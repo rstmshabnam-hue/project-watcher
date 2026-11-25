@@ -53,11 +53,27 @@ def judge(p):
 
 
 # ---------------- http ----------------
-def get(url, as_json=False, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fa-IR,fa;q=0.9"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        body = r.read().decode("utf-8", "replace")
-    return json.loads(body) if as_json else body
+def get(url, as_json=False, timeout=25, tries=3):
+    host = urllib.parse.urlsplit(url)
+    headers = {"User-Agent": UA, "Accept-Language": "fa-IR,fa;q=0.9,en;q=0.8",
+               "Accept": "application/json, text/plain, */*" if as_json else "text/html,*/*",
+               "Referer": f"{host.scheme}://{host.netloc}/search"}
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read().decode("utf-8", "replace")
+            return json.loads(body) if as_json else body
+        except Exception as ex:
+            last = ex
+            if hasattr(ex, "read"):
+                try:
+                    print("http error body:", url, ex.read()[:300])
+                except Exception:
+                    pass
+            time.sleep(5 * (i + 1))
+    raise last
 
 
 def post_json(url, payload, headers=None, timeout=60):
@@ -254,12 +270,15 @@ def main():
         json.dump(seen, open(STATE_FILE, "w"))
         if first_run and projects and cfg.get("TELEGRAM_TOKEN"):
             tg_send(cfg, f"✅ ربات پروژه‌یاب فعال شد. {len(projects)} پروژه‌ی فعلی ثبت شد؛ از این به بعد فقط پروژه‌های تازه‌ی مناسب میاد.")
-        if errors and cfg.get("TELEGRAM_TOKEN"):
-            # report errors at most once every 3 hours
-            if time.time() - seen.get("__err", 0) > 3 * 3600:
-                tg_send(cfg, "⚠️ خطای ربات پروژه‌یاب:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
-                seen["__err"] = int(time.time())
-                json.dump(seen, open(STATE_FILE, "w"))
+        fails = seen.get("__fails", {}) if isinstance(seen.get("__fails"), dict) else {}
+        for name in ("ponisha", "karlancer"):
+            fails[name] = fails.get(name, 0) + 1 if any(e.startswith(name) for e in errors) else 0
+        seen["__fails"] = fails
+        bad = [f"{n}: {c}" for n, c in fails.items() if c >= 6]
+        if bad and cfg.get("TELEGRAM_TOKEN") and time.time() - seen.get("__err", 0) > 6 * 3600:
+            tg_send(cfg, "⚠️ ربات پروژه‌یاب چند ساعته به این سایت‌ها نمی‌رسه:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
+            seen["__err"] = int(time.time())
+        json.dump(seen, open(STATE_FILE, "w"))
     print(f"checked={len(projects)} sent={sent} first_run={first_run} errors={errors}")
 
 
