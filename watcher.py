@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""Project watcher: checks Ponisha + Karlancer for new projects, filters them,
+optionally drafts a proposal with the Claude API, and sends each match to Telegram.
+
+Run every 30 minutes (cron / launchd / GitHub Actions).
+Config comes from config.json next to this file (or env vars of the same names).
+No third-party packages needed.
+"""
+import json, os, re, sys, time, html, urllib.request, urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE_FILE = os.path.join(HERE, "seen.json")
+CONFIG_FILE = os.path.join(HERE, "config.json")
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
+
+# ---------------- filters (her standing rules) ----------------
+MIN_BUDGET = 5_000_000  # toman; project passes if its MAX budget reaches this
+
+# never send
+EXCLUDE = [
+    "پایان نامه", "پایان‌نامه", "پایاننامه", "پروپوزال", "تکلیف", "تمرین دانشگاه", "پروژه دانشجویی",
+    "پروژه درسی", "امتحان", "آزمون آنلاین", "مقاله isi", "مقاله علمی", "رساله",
+    "ثبت سایت در", "ثبت در سایت", "ثبت آگهی", "ثبت کسب و کار", "دایرکتوری", "نیازمندی",
+    "تدوین", "موشن", "انیمیشن", "سه بعدی", "3d", "کتیا", "catia", "معماری", "رندر",
+    "گویندگی", "دوبله", "صداگذاری", "عکاسی", "فیلمبرداری", "حضوری", "تمام وقت", "استخدام",
+    "تایپ و ورود", "ورود اطلاعات", "بازاریاب", "ویزیتور",
+]
+# priority (website + automation) -> marked with a star
+PRIORITY = [
+    "سایت", "وب", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی",
+    "اتوماسیون", "n8n", "make.com", "zapier", "ربات", "بات", "bot", "api", "اسکریپت",
+    "پایتون", "python", "گوگل شیت", "google sheet", "اکسل", "داشبورد", "پنل", "crm",
+    "خودکار", "اسکرپ", "scrap", "یکپارچه", "سئو تکنیکال", "سرعت سایت", "هوش مصنوعی", "chatbot",
+]
+
+
+def norm(s):
+    s = (s or "").lower().replace("ي", "ی").replace("ك", "ک").replace("‌", " ")
+    return re.sub(r"\s+", " ", s)
+
+
+def judge(p):
+    """Return (ok, priority, reason)."""
+    text = norm(" ".join([p["title"], p["description"], " ".join(p["skills"])]))
+    for w in EXCLUDE:
+        if norm(w) in text:
+            return False, False, "excluded:" + w
+    if p["budget_max"] and p["budget_max"] < MIN_BUDGET:
+        return False, False, "budget"
+    pri = any(norm(w) in text for w in PRIORITY)
+    return True, pri, ""
+
+
+# ---------------- http ----------------
+def get(url, as_json=False, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "fa-IR,fa;q=0.9"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        body = r.read().decode("utf-8", "replace")
+    return json.loads(body) if as_json else body
+
+
+def post_json(url, payload, headers=None, timeout=60):
+    data = json.dumps(payload).encode()
+    h = {"Content-Type": "application/json"}
+    h.update(headers or {})
+    req = urllib.request.Request(url, data=data, headers=h)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return json.loads(r.read().decode())
+
+
+# ---------------- sources ----------------
+def fetch_ponisha(pages=2):
+    out = []
+    for page in range(1, pages + 1):
+        page_html = get(f"https://ponisha.ir/search/projects?page={page}")
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page_html, re.S)
+        if not m:
+            raise RuntimeError("ponisha: __NEXT_DATA__ not found")
+        data = json.loads(m.group(1))
+        queries = data["props"]["pageProps"]["dehydratedState"]["queries"]
+        q = next(x for x in queries if x["queryKey"][0] == "search")
+        for p in q["state"]["data"]["data"]:
+            out.append({
+                "site": "پونیشا",
+                "key": "ponisha:" + str(p["id"]),
+                "title": p.get("title", ""),
+                "description": p.get("description", ""),
+                "skills": [s.get("title", "") for s in p.get("skills", [])],
+                "budget_min": p.get("amount_min") or 0,
+                "budget_max": p.get("amount_max") or 0,
+                "days": None,
+                "bids": p.get("project_bids_count"),
+                "url": f"https://ponisha.ir/project/{p['id']}/" + urllib.parse.quote(p.get("slug", "")),
+            })
+    return out
+
+
+def fetch_karlancer(pages=2):
+    out = []
+    for page in range(1, pages + 1):
+        j = get(f"https://www.karlancer.com/api/publics/category-page?order=newest&page={page}", as_json=True)
+        for p in j["data"]["projects"]["data"]:
+            if p.get("is_expired") or p.get("is_onsite") or p.get("is_fulltime"):
+                continue
+            out.append({
+                "site": "کارلنسر",
+                "key": "karlancer:" + str(p["id"]),
+                "title": p.get("title", ""),
+                "description": p.get("description", ""),
+                "skills": [s.get("name", "") for s in p.get("skills", [])],
+                "budget_min": p.get("min_budget") or 0,
+                "budget_max": p.get("max_budget") or 0,
+                "days": p.get("job_duration"),
+                "bids": None,
+                "url": "https://www.karlancer.com/projects/" + urllib.parse.quote(p.get("url", "")),
+            })
+    return out
+
+
+# ---------------- proposal draft (optional) ----------------
+STYLE = """تو فریلنسر هستی و از زبان شبنم (اول شخص) پیشنهاد پروژه می‌نویسی.
+قوانین متن:
+- فارسی محاوره‌ای و گرم، همیشه با «شما» (بگین، ببینین، بفرستین)، نه رسمی و نه «تو».
+- کوتاه: حداکثر ۶ تا ۸ خط. بدون سلام اول متن و بدون امضا یا «با احترام» در آخر.
+- مشخص بگو دقیقاً چی می‌سازی یا چه کار می‌کنی (یک ایده‌ی مشخص یا مراحل کار).
+- جایی که آگهی مبهمه، یک یا دو سؤال دقیق بپرس.
+- یک جمله‌ی کوتاه: هماهنگی‌ها با پیام و ویس انجام می‌شه.
+- اغراق نکن، وعده‌ای که مطمئن نیستی نده، از کلیشه‌های تبلیغاتی دوری کن.
+- زمان تحویل رو تا جایی که واقع‌بینانه است کوتاه‌تر از بقیه پیشنهاد بده.
+سوابق قابل اشاره (فقط اگه مرتبطه): داشبورد گوگل شیت مدیریت قیمت و موجودی متصل به API فروشگاه‌ها (پروژه‌ی تحویل‌شده با رضایت کارفرما)، سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، اتوماسیون n8n، ربات واتساپ و بله، گزارش هفتگی خودکار، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
+خروجی فقط JSON با این کلیدها: amount (عدد به تومان، داخل بازه‌ی بودجه)، days (عدد روز)، text (متن پیشنهاد)."""
+
+
+def draft(p, cfg):
+    key = cfg.get("ANTHROPIC_API_KEY")
+    if not key:
+        return None
+    ad = (f"سایت: {p['site']}\nعنوان: {p['title']}\nبودجه: {p['budget_min']:,} تا {p['budget_max']:,} تومان\n"
+          f"مدت کارفرما: {p['days'] or 'نامشخص'} روز\nمهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description']}")
+    r = post_json("https://api.anthropic.com/v1/messages", {
+        "model": cfg.get("MODEL", "claude-sonnet-5-5"),
+        "max_tokens": 900,
+        "system": STYLE,
+        "messages": [{"role": "user", "content": ad}],
+    }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
+    txt = "".join(b.get("text", "") for b in r.get("content", []))
+    m = re.search(r"\{.*\}", txt, re.S)
+    return json.loads(m.group(0)) if m else None
+
+
+# ---------------- telegram ----------------
+def tg_send(cfg, text):
+    post_json(f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/sendMessage", {
+        "chat_id": cfg["TELEGRAM_CHAT_ID"], "text": text[:4000],
+        "parse_mode": "HTML", "disable_web_page_preview": True,
+    })
+
+
+def fmt(p, pri, d):
+    e = html.escape
+    budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
+    lines = [("⭐ " if pri else "") + f"<b>{e(p['title'])}</b>",
+             f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
+             + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else ""),
+             "",
+             e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
+             "",
+             f"<a href=\"{e(p['url'])}\">باز کردن پروژه</a>"]
+    if d:
+        lines += ["", "— پیش‌نویس پیشنهاد —",
+                  f"مبلغ برای فرم:\n<code>{int(d.get('amount', 0))}</code>",
+                  f"تعداد روز:\n<code>{int(d.get('days', 0))}</code>",
+                  "", f"<code>{e(str(d.get('text', '')))}</code>"]
+    return "\n".join(lines)
+
+
+# ---------------- main ----------------
+def load_cfg():
+    cfg = {}
+    if os.path.exists(CONFIG_FILE):
+        cfg = json.load(open(CONFIG_FILE, encoding="utf-8"))
+    for k in ("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID", "ANTHROPIC_API_KEY", "MODEL"):
+        if os.environ.get(k):
+            cfg[k] = os.environ[k]
+    return cfg
+
+
+def setup(cfg):
+    """Print the chat id after the user has sent /start to the bot."""
+    j = get(f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/getUpdates", as_json=True)
+    ids = {u["message"]["chat"]["id"] for u in j.get("result", []) if "message" in u}
+    print("chat ids:", ids or "none yet - send /start to the bot first")
+
+
+def main():
+    cfg = load_cfg()
+    if "--setup" in sys.argv:
+        return setup(cfg)
+    dry = "--dry" in sys.argv
+    seen = json.load(open(STATE_FILE)) if os.path.exists(STATE_FILE) else {}
+    known_sites = {k.split(":")[0] for k in seen if not k.startswith("__")}
+    first_run = not known_sites
+    if cfg.get("TELEGRAM_TOKEN") and not cfg.get("TELEGRAM_CHAT_ID"):
+        if seen.get("__chat"):
+            cfg["TELEGRAM_CHAT_ID"] = seen["__chat"]
+        else:
+            j = get(f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/getUpdates", as_json=True)
+            ids = [u["message"]["chat"]["id"] for u in j.get("result", []) if "message" in u]
+            if not ids:
+                print("no chat yet: send any message to the bot first")
+                return
+            cfg["TELEGRAM_CHAT_ID"] = seen["__chat"] = ids[-1]
+    projects, errors = [], []
+    for name, fn in (("ponisha", fetch_ponisha), ("karlancer", fetch_karlancer)):
+        try:
+            projects += fn()
+        except Exception as ex:
+            errors.append(f"{name}: {ex}")
+    sent = 0
+    for p in projects:
+        if p["key"] in seen:
+            seen[p["key"]] = int(time.time())
+            continue
+        seen[p["key"]] = int(time.time())
+        if p["key"].split(":")[0] not in known_sites and not dry:
+            continue  # first run only records what exists; no flood
+        ok, pri, why = judge(p)
+        if not ok:
+            if dry:
+                print("SKIP", why, "|", p["title"])
+            continue
+        d = None
+        try:
+            d = draft(p, cfg)
+        except Exception as ex:
+            errors.append(f"draft: {ex}")
+        msg = fmt(p, pri, d)
+        if dry:
+            print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
+        else:
+            tg_send(cfg, msg)
+            time.sleep(1)
+        sent += 1
+    # keep the state small: forget items older than 30 days
+    cutoff = time.time() - 30 * 86400
+    seen = {k: v for k, v in seen.items() if k == "__chat" or v > cutoff}
+    if not dry:
+        json.dump(seen, open(STATE_FILE, "w"))
+        if first_run and projects and cfg.get("TELEGRAM_TOKEN"):
+            tg_send(cfg, f"✅ ربات پروژه‌یاب فعال شد. {len(projects)} پروژه‌ی فعلی ثبت شد؛ از این به بعد فقط پروژه‌های تازه‌ی مناسب میاد.")
+        if errors and cfg.get("TELEGRAM_TOKEN"):
+            # report errors at most once every 3 hours
+            if time.time() - seen.get("__err", 0) > 3 * 3600:
+                tg_send(cfg, "⚠️ خطای ربات پروژه‌یاب:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
+                seen["__err"] = int(time.time())
+                json.dump(seen, open(STATE_FILE, "w"))
+    print(f"checked={len(projects)} sent={sent} first_run={first_run} errors={errors}")
+
+
+if __name__ == "__main__":
+    main()
