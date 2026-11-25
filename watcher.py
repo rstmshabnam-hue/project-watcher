@@ -17,39 +17,57 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
 # ---------------- filters (her standing rules) ----------------
 MIN_BUDGET = 5_000_000  # toman; project passes if its MAX budget reaches this
 
-# never send
-EXCLUDE = [
-    "پایان نامه", "پایان‌نامه", "پایاننامه", "پروپوزال", "تکلیف", "تمرین دانشگاه", "پروژه دانشجویی",
-    "پروژه درسی", "امتحان", "آزمون آنلاین", "مقاله isi", "مقاله علمی", "رساله",
-    "ثبت سایت در", "ثبت در سایت", "ثبت آگهی", "ثبت کسب و کار", "دایرکتوری", "نیازمندی",
-    "تدوین", "موشن", "انیمیشن", "سه بعدی", "3d", "کتیا", "catia", "معماری", "رندر",
-    "گویندگی", "دوبله", "صداگذاری", "عکاسی", "فیلمبرداری", "حضوری", "تمام وقت", "استخدام",
-    "تایپ و ورود", "ورود اطلاعات", "بازاریاب", "ویزیتور",
+# never send - checked anywhere in title/description/skills (academic + directory work)
+EXCLUDE_ANYWHERE = [
+    "پایان نامه", "پایان‌نامه", "پایاننامه", "پروپوزال", "تکلیف دانشگاه", "تمرین دانشگاه", "پروژه دانشجویی",
+    "پروژه درسی", "امتحان", "آزمون آنلاین", "مقاله isi", "رساله",
+    "ثبت سایت در", "ثبت در سایت های", "ثبت آگهی", "ثبت کسب و کار", "دایرکتوری", "ثبت نظر", "ثبت لوکیشن",
 ]
-# priority (website + automation) -> marked with a star
+# never send - checked as whole words in the TITLE only (work we can't deliver)
+EXCLUDE_TITLE = [
+    "تدوین", "موشن", "انیمیشن", "سه بعدی", "سه‌بعدی", "3d", "کتیا", "catia", "رندر", "بلندر", "ماکت",
+    "گوینده", "گویندگی", "نریشن", "دوبله", "صداگذاری", "عکاسی", "فیلمبرداری", "حضوری", "ویزیتور",
+    "پلان", "نقشه کشی", "ادیت ویدیو", "ادیت ویدئو", "ساخت ویدیو", "ساخت ویدئو",
+    "ویدیو تبلیغاتی", "ویدئو تبلیغاتی", "تیزر", "کلیپ",
+]
+# website + automation -> starred; these may also pass with a budget from 3M (flagged)
 PRIORITY = [
-    "سایت", "وب", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی",
-    "اتوماسیون", "n8n", "make.com", "zapier", "ربات", "بات", "bot", "api", "اسکریپت",
-    "پایتون", "python", "گوگل شیت", "google sheet", "اکسل", "داشبورد", "پنل", "crm",
-    "خودکار", "اسکرپ", "scrap", "یکپارچه", "سئو تکنیکال", "سرعت سایت", "هوش مصنوعی", "chatbot",
+    "سایت", "وب", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی", "فروشگاهی",
+    "اتوماسیون", "n8n", "make.com", "zapier", "ربات", "bot", "api", "اسکریپت",
+    "پایتون", "python", "گوگل شیت", "google sheet", "اکسل", "داشبورد", "پنل", "crm", "erp",
+    "خودکار", "اسکرپ", "scrap", "یکپارچه", "سئو", "seo", "سرعت سایت", "هوش مصنوعی", "chatbot",
+    "laravel", "لاراول", "react", "next", "node", "django", "php",
 ]
+LOW_BUDGET_FOR_PRIORITY = 3_000_000
 
 
 def norm(s):
-    s = (s or "").lower().replace("ي", "ی").replace("ك", "ک").replace("‌", " ")
-    return re.sub(r"\s+", " ", s)
+    s = (s or "").lower().replace("ي", "ی").replace("ك", "ک").replace("\u200c", " ")
+    return " " + re.sub(r"[\s\-_،,.:؛()\[\]/]+", " ", s) + " "
+
+
+def has_word(text, w):
+    return (" " + norm(w).strip() + " ") in text
 
 
 def judge(p):
-    """Return (ok, priority, reason)."""
-    text = norm(" ".join([p["title"], p["description"], " ".join(p["skills"])]))
-    for w in EXCLUDE:
-        if norm(w) in text:
-            return False, False, "excluded:" + w
+    """Return (ok, priority, low_budget, reason)."""
+    title = norm(p["title"])
+    full = norm(" ".join([p["title"], p["description"], " ".join(p["skills"])]))
+    for w in EXCLUDE_ANYWHERE:
+        if norm(w).strip() in full:
+            return False, False, False, "excluded:" + w
+    for w in EXCLUDE_TITLE:
+        if has_word(title, w):
+            return False, False, False, "title:" + w
+    pri = any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in PRIORITY)
+    low = False
     if p["budget_max"] and p["budget_max"] < MIN_BUDGET:
-        return False, False, "budget"
-    pri = any(norm(w) in text for w in PRIORITY)
-    return True, pri, ""
+        if pri and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
+            low = True
+        else:
+            return False, False, False, "budget"
+    return True, pri, low, ""
 
 
 # ---------------- http ----------------
@@ -86,7 +104,7 @@ def post_json(url, payload, headers=None, timeout=60):
 
 
 # ---------------- sources ----------------
-def fetch_ponisha(pages=2):
+def fetch_ponisha(pages=3):
     out = []
     for page in range(1, pages + 1):
         page_html = get(f"https://ponisha.ir/search/projects?page={page}")
@@ -112,7 +130,7 @@ def fetch_ponisha(pages=2):
     return out
 
 
-def fetch_karlancer(pages=2):
+def fetch_karlancer(pages=3):
     out = []
     for page in range(1, pages + 1):
         j = get(f"https://www.karlancer.com/api/publics/category-page?order=newest&page={page}", as_json=True)
@@ -172,12 +190,13 @@ def tg_send(cfg, text):
     })
 
 
-def fmt(p, pri, d, num=None):
+def fmt(p, pri, d, num=None, low=False):
     e = html.escape
     budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
     lines = [(f"<b>#{num}</b>  " if num else "") + ("⭐ " if pri else "") + f"<b>{e(p['title'])}</b>",
              f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
-             + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else ""),
+             + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else "")
+             + (" | زیر ۵ میلیون" if low else ""),
              "",
              e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
              "",
@@ -240,7 +259,7 @@ def main():
         seen[p["key"]] = int(time.time())
         if p["key"].split(":")[0] not in known_sites and not dry:
             continue  # first run only records what exists; no flood
-        ok, pri, why = judge(p)
+        ok, pri, low, why = judge(p)
         if not ok:
             if dry:
                 print("SKIP", why, "|", p["title"])
@@ -254,7 +273,7 @@ def main():
         seen["__n"] = num
         sent_map = seen.setdefault("__sent", {})
         sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time())}
-        msg = fmt(p, pri, d, num)
+        msg = fmt(p, pri, d, num, low)
         if dry:
             print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
         else:
