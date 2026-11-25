@@ -157,10 +157,10 @@ def tg_send(cfg, text):
     })
 
 
-def fmt(p, pri, d):
+def fmt(p, pri, d, num=None):
     e = html.escape
     budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
-    lines = [("⭐ " if pri else "") + f"<b>{e(p['title'])}</b>",
+    lines = [(f"<b>#{num}</b>  " if num else "") + ("⭐ " if pri else "") + f"<b>{e(p['title'])}</b>",
              f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
              + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else ""),
              "",
@@ -235,7 +235,11 @@ def main():
             d = draft(p, cfg)
         except Exception as ex:
             errors.append(f"draft: {ex}")
-        msg = fmt(p, pri, d)
+        num = seen.get("__n", 0) + 1
+        seen["__n"] = num
+        sent_map = seen.setdefault("__sent", {})
+        sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time())}
+        msg = fmt(p, pri, d, num)
         if dry:
             print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
         else:
@@ -244,7 +248,9 @@ def main():
         sent += 1
     # keep the state small: forget items older than 30 days
     cutoff = time.time() - 30 * 86400
-    seen = {k: v for k, v in seen.items() if k == "__chat" or v > cutoff}
+    seen = {k: v for k, v in seen.items() if k.startswith("__") or v > cutoff}
+    if "__sent" in seen:
+        seen["__sent"] = {k: v for k, v in seen["__sent"].items() if v["t"] > cutoff}
     if not dry:
         json.dump(seen, open(STATE_FILE, "w"))
         if first_run and projects and cfg.get("TELEGRAM_TOKEN"):
