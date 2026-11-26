@@ -19,15 +19,19 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 
 # ---- targeting (from her rules) -------------------------------------------
 LINKEDIN_QUERIES = [
-    "business development", "partnerships", "key account manager",
-    "account manager", "account executive", "sales operations",
-    "growth marketing", "performance marketing", "export sales",
-    "market research", "customer success", "trade marketing",
-    "B2B sales", "commercial specialist", "farsça", "persian",
+    "business development OR partnerships OR partnership manager",
+    "key account manager OR account manager OR account executive",
+    "sales operations OR commercial specialist OR B2B sales",
+    "growth marketing OR performance marketing OR trade marketing",
+    "export sales OR market research OR customer success",
+    "persian OR farsi OR farsça",
 ]
 LINKEDIN_REMOTE_QUERIES = [  # remote roles open to Turkey
-    "business development", "account executive", "partnerships", "growth marketing",
+    "business development OR partnerships OR account executive OR growth marketing",
 ]
+TIME_BUDGET_SEC = 150  # never slow down the project watcher
+# Kariyer.net blocks GitHub servers (403), so it is off here.
+KARIYER_ENABLED = False
 KARIYER_QUERIES = [
     "business development", "iş geliştirme", "key account", "account manager",
     "ihracat", "dış ticaret", "export", "partnership", "growth",
@@ -56,7 +60,7 @@ ASIAN_SIDE = re.compile(r"(asya|anadolu|kadıköy|ataşehir|ümraniye|üsküdar|
                         r"kartal|pendik|tuzla|sancaktepe|çekmeköy|beykoz|sultanbeyli)", re.I)
 
 
-def get(url, timeout=25, tries=2):
+def get(url, timeout=15, tries=1):
     last = None
     for i in range(tries):
         try:
@@ -77,7 +81,7 @@ def clean(s):
 
 
 def fetch_linkedin(query, remote=False):
-    params = {"keywords": query, "f_TPR": "r86400", "start": "0"}
+    params = {"keywords": query, "f_TPR": "r86400", "sortBy": "DD", "start": "0"}
     if remote:
         params.update({"location": "Turkey", "f_WT": "2"})
     else:
@@ -147,24 +151,22 @@ def main():
         print("jobwatcher: not due yet")
         return
     found, errors = [], []
-    for q in LINKEDIN_QUERIES:
+    t0 = time.time()
+    plan = [(fetch_linkedin, q, False) for q in LINKEDIN_QUERIES]
+    plan += [(fetch_linkedin, q, True) for q in LINKEDIN_REMOTE_QUERIES]
+    if KARIYER_ENABLED:
+        plan += [(fetch_kariyer, q, None) for q in KARIYER_QUERIES]
+    for fn, q, remote in plan:
+        if time.time() - t0 > TIME_BUDGET_SEC:
+            errors.append("time budget reached, skipped the rest")
+            break
         try:
-            found += fetch_linkedin(q)
+            found += fn(q, remote) if remote is not None else fn(q)
         except Exception as e:
-            errors.append("LinkedIn '%s': %s" % (q, str(e)[:80]))
-        time.sleep(2)
-    for q in LINKEDIN_REMOTE_QUERIES:
-        try:
-            found += fetch_linkedin(q, remote=True)
-        except Exception as e:
-            errors.append("LinkedIn remote '%s': %s" % (q, str(e)[:80]))
-        time.sleep(2)
-    for q in KARIYER_QUERIES:
-        try:
-            found += fetch_kariyer(q)
-        except Exception as e:
-            errors.append("Kariyer '%s': %s" % (q, str(e)[:80]))
-        time.sleep(2)
+            errors.append("%s '%s': %s" % (fn.__name__, q, str(e)[:80]))
+            if "429" in str(e):
+                time.sleep(15)
+        time.sleep(6)
 
     new, keys = [], set()
     for j in found:
@@ -205,7 +207,7 @@ def main():
         st.setdefault("sent", []).extend(
             {k: j[k] for k in ("num", "title", "company", "source", "url")} for j in new[:40])
         st["sent"] = st["sent"][-300:]
-    if errors and len(errors) >= len(LINKEDIN_QUERIES) + len(KARIYER_QUERIES):
+    if errors and not found:
         tg_send("⚠️ ربات کاریابی: هیچ سایتی جواب نداد.\n" + "\n".join(errors[:3]))
 
     # forget ads older than 45 days
