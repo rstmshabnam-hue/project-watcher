@@ -42,6 +42,7 @@ jobs:
           git add seen.json || true
           git add jobs_seen.json 2>/dev/null || true
           git add freelance_seen.json 2>/dev/null || true
+          git add freelance_inbox.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "update seen"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
