@@ -44,6 +44,15 @@ PRIORITY = [
 ]
 LOW_BUDGET_FOR_PRIORITY = 3_000_000
 
+# study-abroad / apply services -> tagged, allowed from 3M, academic "proposal" words not excluded
+APPLY = [
+    "اپلای", "apply", "لیست اساتید", "لیست استاد", "استاد راهنما", "ایمیل به استاد", "مکاتبه با استاد",
+    "پذیرش تحصیلی", "اخذ پذیرش", "پذیرش دکتری", "پذیرش ارشد", "پذیرش phd", "فاند", "fund", "بورسیه",
+    "sop", "انگیزه نامه", "انگیزه‌نامه", "motivation letter", "cover letter", "رزومه تحصیلی", "cv آکادمیک",
+    "مهاجرت تحصیلی", "phd position",
+]
+APPLY_ALLOWED = ["پروپوزال"]
+
 
 def to_int(v):
     try:
@@ -65,20 +74,23 @@ def judge(p):
     """Return (ok, priority, low_budget, reason)."""
     title = norm(p["title"])
     full = norm(" ".join([p["title"], p["description"], " ".join(p["skills"])]))
+    apply = any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in APPLY)
     for w in EXCLUDE_ANYWHERE:
+        if apply and w in APPLY_ALLOWED:
+            continue
         if norm(w).strip() in full:
             return False, False, False, "excluded:" + w
     for w in EXCLUDE_TITLE:
         if has_word(title, w):
             return False, False, False, "title:" + w
-    pri = any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in PRIORITY)
+    pri = apply or any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in PRIORITY)
     low = False
     if p["budget_max"] and p["budget_max"] < MIN_BUDGET:
         if pri and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
             low = True
         else:
             return False, False, False, "budget"
-    return True, pri, low, ""
+    return True, pri, low, ("apply" if apply else "")
 
 
 # ---------------- http ----------------
@@ -210,7 +222,8 @@ def tg_send(cfg, text):
 def fmt(p, pri, d, num=None, low=False):
     e = html.escape
     budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
-    lines = [(f"<b>#{num}</b>  " if num else "") + ("⭐ " if pri else "") + f"<b>{e(p['title'])}</b>",
+    tag = "🎓 " if p.get("apply") else ("⭐ " if pri else "")
+    lines = [(f"<b>#{num}</b>  " if num else "") + tag + f"<b>{e(p['title'])}</b>",
              f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
              + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else "")
              + (" | زیر ۵ میلیون" if low else ""),
@@ -281,6 +294,7 @@ def main():
         except Exception as ex:
             errors.append(f"judge: {ex}")
             continue
+        p["apply"] = why == "apply"
         if not ok:
             if dry:
                 print("SKIP", why, "|", p["title"])
