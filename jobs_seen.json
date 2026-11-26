@@ -93,10 +93,22 @@
 "li:4493842355": 1795716074,
 "li:4493814156": 1795716074,
 "li:4495032646": 1795716074,
-"li:4493839461": 1795716074
+"li:4493839461": 1795716074,
+"li:4462187219": 1795723272,
+"li:4494986921": 1795723272,
+"li:4493831868": 1795723272,
+"li:4491697903": 1795723272,
+"li:4493803417": 1795723272,
+"li:4493802668": 1795723272,
+"li:4493843523": 1795723272,
+"li:4492388061": 1795723272,
+"li:4495502053": 1795723272,
+"li:4495271923": 1795723272,
+"li:4493813263": 1795723272,
+"li:4493827456": 1795723272
 },
-"counter": 5,
-"last_run": 1795716074.2185335,
+"counter": 15,
+"last_run": 1795723272.1962543,
 "initialized": true,
 "sent": [
 {
@@ -133,6 +145,76 @@
 "company": "Doktar Technologies",
 "source": "LinkedIn",
 "url": "https://www.linkedin.com/jobs/view/4493839461"
+},
+{
+"num": "J6",
+"title": "Trade Marketing Discounter & Traditional Trade Channel Manager",
+"company": "Ferrero",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4462187219"
+},
+{
+"num": "J7",
+"title": "Glass Coatings Sales Executive",
+"company": "Akcoat",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494986921"
+},
+{
+"num": "J8",
+"title": "Satış Operasyon Uzmanı - Engelli",
+"company": "Kurtsan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493831868"
+},
+{
+"num": "J9",
+"title": "International Sales Specialist (Spanish / English / Arabic / French Speaking)",
+"company": "Estevien Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491697903"
+},
+{
+"num": "J10",
+"title": "Satış Temsilcisi Farsça",
+"company": "Denthouse Dental Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493803417"
+},
+{
+"num": "J11",
+"title": "Arapça Bilen Merkezi Satış Yetkili Yardımcısı/Yetkilisi",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493802668"
+},
+{
+"num": "J12",
+"title": "𝗦𝗔𝗟𝗘𝗦 𝗙𝗜𝗡𝗔𝗡𝗖𝗘 𝗦𝗣𝗘𝗖𝗜𝗔𝗟𝗜𝗦𝗧",
+"company": "HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495502053"
+},
+{
+"num": "J13",
+"title": "Territory & Digital Engagement Executive - İzmir",
+"company": "Philip Morris International",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495271923"
+},
+{
+"num": "J14",
+"title": "Satış Yöneticisi",
+"company": "Techads",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493813263"
+},
+{
+"num": "J15",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "AKS Kağıt ve Plastik Ambalaj",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493827456"
 }
 ]
 }

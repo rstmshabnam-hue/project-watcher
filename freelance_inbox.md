@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-26 22:01 Istanbul
+updated: 2026-11-26 23:02 Istanbul
+
+## F32 Precision Custom Mat Board Cutting
+- found: 2026-11-26 23:02 | USD 30.0-250.0 fixed | bids: 72
+- skills: Graphic Design, Vectorization, Adobe Illustrator, CNC
+- url: https://www.freelancer.com/projects/adobe-illustrator/Precision-Custom-Mat-Board-Cutting
+- I need interior openings cut from 4-ply conservation mat board, but these aren’t ordinary circles or
+
+## F31 Etsy shop build
+- found: 2026-11-26 23:02 | NZD 30.0-250.0 fixed | bids: 53
+- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, eCommerce, eBay
+- url: https://www.freelancer.com/projects/etsy/Etsy-shop-build
+- I’m preparing to launch on Etsy and need the entire shop built and polished so it’s ready for custom
+
+## F30 Audio Cleanup for Clarity
+- found: 2026-11-26 23:02 | GBP 20.0-250.0 fixed | bids: 19
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Audio-Cleanup-for-Clarity-40837366
+- I need a professional to clean up an audio recording. The main issues are: - Voices are too quiet o
+
+## F29 Dolly Parton Biography Research Writer
+- found: 2026-11-26 23:02 | GBP 10.0-15.0 hourly | bids: 31
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/biography-writing/Dolly-Parton-Biography-Research-Writer
+- Dolly Parton: FROM Fiona Cobham We all well know the woman with the name of Dolly Parton. She was 
+
+## F28 STAR HVAC Financial Management Spreadsheet
+- found: 2026-11-26 23:02 | USD 8.0-15.0 hourly | bids: 54
+- skills: Accounting, Excel, Finance, Financial Analysis, Financial Planning, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-analysis/HVAC-Financial-Management-Spreadsheet
+- I need an Excel spreadsheet to manage financial records for my HVAC company. The spreadsheet shoul
+
+## F27 Polish Romantic Lecture Notes
+- found: 2026-11-26 23:02 | USD 250.0-750.0 fixed | bids: 53
+- skills: Copywriting, Proofreading, Editing, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/copy-editing/Polish-Romantic-Lecture-Notes
+- My handwritten lecture notes are filled with heartfelt, romantic language, but they need a professio
+
+## F26 STAR Data Entry and Admin Support
+- found: 2026-11-26 23:02 | USD 30.0-250.0 fixed | bids: 50
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Data-Entry-Admin-Support-40837570
+- We’re looking for dependable, detail-oriented freelancers to assist with data entry, spreadsheet upd
+
+## F25 STAR AI Map Feature Tool
+- found: 2026-11-26 23:02 | USD 10.0-30.0 fixed | bids: 51
+- skills: Java, Cartography & Maps, Machine Learning (ML), Geolocation, Geospatial, Computer Vision
+- url: https://www.freelancer.com/projects/Map-Feature-Tool-fix
+- Use of free mapping software such as google maps/earth, paid subscription or something suggested by 
 
 ## F24 STAR InkSoft Private Store Setup
 - found: 2026-11-26 22:01 | USD 100000.0-? fixed | bids: 57
