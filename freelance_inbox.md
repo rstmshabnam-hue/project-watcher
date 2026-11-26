@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 00:01 Istanbul
+updated: 2026-11-27 01:02 Istanbul
+
+## F48 Reaper Daw Livestream Audio Routing Behringer Wing
+- found: 2026-11-27 01:02 | USD 10.0-30.0 fixed | bids: 6
+- skills: Audio Services, Broadcast Engineering, Sound Design, Audio Production, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-engineering/Reaper-Daw-Livestream-Audio-Routing
+- I am thinking of Using Reaper and Waves plugin to filter the stream. Send everything to an output in
+
+## F47 PCIe Dual-ROM Card Design
+- found: 2026-11-27 01:02 | USD 250.0-750.0 fixed | bids: 35
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Embedded Systems, PCB Design and Layout
+- url: https://www.freelancer.com/projects/pcb-design-and-layout/PCIe-Dual-ROM-Card-Design
+- MANDATORY REQUIREMENT: Must live in the United States (USA) and speak/write fluent English. Do not b
+
+## F46 MATLAB PROJECT (ELECTRICAL)
+- found: 2026-11-27 01:02 | INR 1500.0-2500.0 fixed | bids: 3
+- skills: Electrical Engineering, MATLAB/Simulink
+- url: https://www.freelancer.com/projects/matlab-simulink/MATLAB-PROJECT-ELECTRICAL
+- Need MATLAB project (Electrical)to be executed using SIMULINK Model and give the desired results.
+
+## F45 NYC Business Services Contract Writer
+- found: 2026-11-27 01:02 | USD 15.0-25.0 hourly | bids: 18
+- skills: Legal, Insurance, Contracts, Legal Research, Compliance, Legal Writing
+- url: https://www.freelancer.com/projects/contract-management/NYC-Business-Services-Contract-Writer
+- I need a contract writer to draft a Business Services Agreement for insurance brokerage services in 
+
+## F44 DS-160 Forms for Family Visa
+- found: 2026-11-27 01:02 | CAD 10.0-30.0 fixed | bids: 5
+- skills: Project Management, Data Entry, Research, Compliance, Customer Service, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Forms-for-Family-Visa
+- I want a professional who can take the information my family has already gathered and turn it into e
+
+## F43 Konten Hobi Instagram & TikTok
+- found: 2026-11-27 01:02 | USD 15.0-25.0 hourly | bids: 4
+- skills: Graphic Design, Copywriting, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Konten-Hobi-Instagram-TikTok
+- Saya sedang menyiapkan rangkaian konten seputar menulis, olahraga, musik, dan membaca untuk mengisi 
+
+## F42 HOT STAR Remote Data Entry Assistant
+- found: 2026-11-27 01:02 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Data Entry, Excel, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Remote-Data-Entry-Assistant-40837686
+- I’m looking for a reliable assistant who can take raw information I provide and enter it accurately 
+
+## F41 STAR Telegram AI Support Chatbot
+- found: 2026-11-27 01:02 | USD 15.0-25.0 hourly | bids: 118
+- skills: Java, Python, Software Architecture, CUDA, Telegram API, Natural Language Processing
+- url: https://www.freelancer.com/projects/ai-chatbot/Telegram-Support-Chatbot-40837656
+- I need an AI-driven Telegram bot that can step in as the first line of support, triaging and resolvi
 
 ## F40 Broker USA-India Film Co-Productions
 - found: 2026-11-27 00:01 | USD 2.0-8.0 hourly | bids: 2
