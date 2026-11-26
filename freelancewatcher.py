@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Freelancer.com watcher: checks Freelancer's public project API for new
-projects that fit Shabnam's services and sends them to Telegram as F1, F2, ...
+projects that fit Shabnam's services and writes them to freelance_inbox.md
+(F1, F2, ...). No Telegram (Shabnam, 26 Nov 2026): Claude's 10:02 run reads
+that file every morning instead of the site.
 
 Runs inside the project-watcher workflow; does real work every RUN_EVERY_MIN.
 State: freelance_seen.json. First run only records what exists (no flood).
-Night messages (00:00-09:00 Istanbul) are queued and sent in the morning.
 Standard library only. Lock status ("select freelancers only") needs her login,
 so it is checked by Claude when she sends the F-number.
 """
@@ -12,6 +13,8 @@ import json, os, re, sys, time, html, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "freelance_seen.json")
+INBOX = os.path.join(HERE, "freelance_inbox.md")
+KEEP_DAYS = 3
 RUN_EVERY_MIN = 60
 ACTIVE_UNTIL = "2026-12-31"   # she keeps Freelancer while Plus bids last
 QUIET_FROM, QUIET_TO = 0, 9   # Istanbul hours with no messages
@@ -121,6 +124,33 @@ def fmt(p, num, pri):
     ])
 
 
+def entry(p, num, pri):
+    b = p.get("budget") or {}
+    cur = ((p.get("currency") or {}).get("code") or "USD")
+    bids = (p.get("bid_stats") or {}).get("bid_count")
+    return {"n": num, "t": int(time.time()), "pri": bool(pri),
+            "hot": bool(pri and bids is not None and bids <= 5),
+            "title": p.get("title") or "", "kind": (p.get("type") or "fixed"),
+            "budget": "%s %s-%s" % (cur, b.get("minimum") or "?", b.get("maximum") or "?"),
+            "bids": bids, "skills": ", ".join(j.get("name", "") for j in (p.get("jobs") or [])[:6]),
+            "url": "https://www.freelancer.com/projects/" + (p.get("seo_url") or str(p.get("id"))),
+            "desc": re.sub(r"\s+", " ", (p.get("preview_description") or ""))[:300]}
+
+
+def write_inbox(items, note=""):
+    ist = lambda t: time.strftime("%Y-%m-%d %H:%M", time.gmtime(t + 3 * 3600))
+    out = ["# Freelancer inbox (last %d days, newest first)" % KEEP_DAYS,
+           "updated: %s Istanbul" % ist(time.time())]
+    if note:
+        out.append("note: " + note)
+    for e in sorted(items, key=lambda x: -x["n"]):
+        mark = ("HOT " if e["hot"] else "") + ("STAR " if e["pri"] else "")
+        out += ["", "## F%d %s%s" % (e["n"], mark, e["title"]),
+                "- found: %s | %s %s | bids: %s" % (ist(e["t"]), e["budget"], e["kind"], e["bids"]),
+                "- skills: " + e["skills"], "- url: " + e["url"], "- " + e["desc"]]
+    open(INBOX, "w").write("\n".join(out) + "\n")
+
+
 def main():
     if time.strftime("%Y-%m-%d") > ACTIVE_UNTIL:
         print("freelancewatcher: inactive")
@@ -129,12 +159,8 @@ def main():
     if os.path.exists(STATE):
         st.update(json.load(open(STATE)))
     now = time.time()
-    if st.get("queue") and not quiet_now():
-        q, st["queue"] = st["queue"], []
-        tg_send("☀️ %d پروژه‌ی فریلنسر از شب گذشته:" % len(q))
-        for m in q:
-            tg_send(m)
-            time.sleep(1)
+    st["queue"] = []
+    st.setdefault("inbox", [])
     if "--force" not in sys.argv and now - st.get("last_run", 0) < RUN_EVERY_MIN * 60 - 120:
         json.dump(st, open(STATE, "w"), ensure_ascii=False)
         print("freelancewatcher: not due yet")
@@ -164,24 +190,18 @@ def main():
         if not ok:
             continue
         st["n"] = st.get("n", 0) + 1
-        msg = fmt(p, st["n"], pri)
-        if quiet_now():
-            st.setdefault("queue", []).append(msg)
-        else:
-            tg_send(msg)
-            time.sleep(1)
+        st["inbox"].append(entry(p, st["n"], pri))
         sent += 1
     if not st.get("initialized"):
         st["initialized"] = True
         print("freelancewatcher: first run, seeded", len(st["seen"]))
-    if errors and not found and now - st.get("err_t", 0) > 6 * 3600:
-        tg_send("⚠️ ربات فریلنسر به سایت نمی‌رسه:\n" + html.escape("\n".join(errors[:3])))
-        st["err_t"] = int(now)
+    st["inbox"] = [e for e in st["inbox"] if e["t"] >= now - KEEP_DAYS * 86400]
+    write_inbox(st["inbox"], ("site not reachable: " + "; ".join(errors[:3])) if errors and not found else "")
     cutoff = now - 30 * 86400
     st["seen"] = {k: v for k, v in st["seen"].items() if v >= cutoff}
     st["last_run"] = now
     json.dump(st, open(STATE, "w"), ensure_ascii=False)
-    print("freelancewatcher: fetched", len(found), "sent", sent, "errors", errors[:5])
+    print("freelancewatcher: fetched", len(found), "new", sent, "errors", errors[:5])
 
 
 if __name__ == "__main__":
