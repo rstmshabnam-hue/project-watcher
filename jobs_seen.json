@@ -88,9 +88,51 @@
 "li:4493811595": 1795707993,
 "li:4495259724": 1795707993,
 "li:4487744214": 1795707993,
-"li:4493496814": 1795707993
+"li:4493496814": 1795707993,
+"li:4495524474": 1795716074,
+"li:4493842355": 1795716074,
+"li:4493814156": 1795716074,
+"li:4495032646": 1795716074,
+"li:4493839461": 1795716074
 },
-"counter": 0,
-"last_run": 1795707993.5101938,
-"initialized": true
+"counter": 5,
+"last_run": 1795716074.2185335,
+"initialized": true,
+"sent": [
+{
+"num": "J1",
+"title": "BD Manager",
+"company": "Goldwind",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495524474"
+},
+{
+"num": "J2",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493842355"
+},
+{
+"num": "J3",
+"title": "Bölge Satış Yöneticisi (Gift)",
+"company": "MetropolCard",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493814156"
+},
+{
+"num": "J4",
+"title": "Marketing Manager",
+"company": "Massive Bio",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495032646"
+},
+{
+"num": "J5",
+"title": "Business Development Associate",
+"company": "Doktar Technologies",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493839461"
+}
+]
 }
