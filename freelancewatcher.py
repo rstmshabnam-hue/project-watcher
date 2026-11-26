@@ -77,8 +77,18 @@ def quiet_now():
     return QUIET_FROM <= h < QUIET_TO
 
 
+def chat_id():
+    c = os.environ.get("TELEGRAM_CHAT_ID")
+    if c:
+        return c
+    try:  # the project watcher stores the chat id in seen.json
+        return json.load(open(os.path.join(HERE, "seen.json"))).get("__chat")
+    except Exception:
+        return None
+
+
 def tg_send(text):
-    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    token, chat = os.environ.get("TELEGRAM_TOKEN"), chat_id()
     if not token or not chat:
         print("no telegram config; message:\n" + text)
         return
