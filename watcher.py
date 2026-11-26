@@ -45,6 +45,13 @@ PRIORITY = [
 LOW_BUDGET_FOR_PRIORITY = 3_000_000
 
 
+def to_int(v):
+    try:
+        return int(float(str(v).replace(",", "").strip() or 0))
+    except Exception:
+        return 0
+
+
 def norm(s):
     s = (s or "").lower().replace("ي", "ی").replace("ك", "ک").replace("\u200c", " ")
     return " " + re.sub(r"[\s\-_،,.:؛()\[\]/]+", " ", s) + " "
@@ -125,8 +132,8 @@ def fetch_ponisha(pages=3):
                 "title": p.get("title", ""),
                 "description": p.get("description", ""),
                 "skills": [s.get("title", "") for s in p.get("skills", [])],
-                "budget_min": p.get("amount_min") or 0,
-                "budget_max": p.get("amount_max") or 0,
+                "budget_min": to_int(p.get("amount_min")),
+                "budget_max": to_int(p.get("amount_max")),
                 "days": None,
                 "bids": p.get("project_bids_count"),
                 "url": f"https://ponisha.ir/project/{p['id']}/" + urllib.parse.quote(p.get("slug", "")),
@@ -147,8 +154,8 @@ def fetch_karlancer(pages=3):
                 "title": p.get("title", ""),
                 "description": p.get("description", ""),
                 "skills": [s.get("name", "") for s in p.get("skills", [])],
-                "budget_min": p.get("min_budget") or 0,
-                "budget_max": p.get("max_budget") or 0,
+                "budget_min": to_int(p.get("min_budget")),
+                "budget_max": to_int(p.get("max_budget")),
                 "days": p.get("job_duration"),
                 "bids": None,
                 "url": "https://www.karlancer.com/projects/" + urllib.parse.quote(p.get("url", "")),
@@ -269,7 +276,11 @@ def main():
         seen[p["key"]] = int(time.time())
         if p["key"].split(":")[0] not in known_sites and not dry:
             continue  # first run only records what exists; no flood
-        ok, pri, low, why = judge(p)
+        try:
+            ok, pri, low, why = judge(p)
+        except Exception as ex:
+            errors.append(f"judge: {ex}")
+            continue
         if not ok:
             if dry:
                 print("SKIP", why, "|", p["title"])
