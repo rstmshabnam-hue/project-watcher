@@ -33,14 +33,30 @@ EXCLUDE_TITLE = [
     "پلان", "نقشه کشی", "ادیت ویدیو", "ادیت ویدئو", "ساخت ویدیو", "ساخت ویدئو",
     "ویدیو تبلیغاتی", "ویدئو تبلیغاتی", "تیزر", "کلیپ", "رندرینگ", "solidworks", "fusion",
     "ادمین", "ترب",
+    # packaging/print design and hiring posts
+    "طراحی جعبه", "طراحی بسته بندی", "طراحی لیبل", "طراحی کارت ویزیت",
+    "استخدام", "ارشد", "senior", "تمام وقت", "حضوری",
+    # mobile apps / games (no tools for these) and commission sales roles
+    "اندروید", "android", "ios", "flutter", "فلاتر", "اپلیکیشن موبایل", "اپ موبایل", "یونیتی", "unity", "بازی",
+    "بازاریاب", "پورسانتی", "پورسانت", "فیلم", "زیرنویس",
 ]
+# non-priority projects pass only if title/skills hit one of her other services
+SERVICES = [
+    "محتوا", "اینستاگرام", "سوشال", "social", "ریلز", "کپشن", "سناریو", "پیج", "مقاله", "وبلاگ",
+    "دیجیتال مارکتینگ", "مارکتینگ", "marketing", "تبلیغات", "کمپین", "گوگل ادز", "ads", "برندینگ",
+    "ui", "ux", "رابط کاربری", "تجربه کاربری", "figma", "فیگما", "پاورپوینت", "powerpoint", "ارائه", "پرزنتیشن",
+    "بنر", "canva", "کانوا", "تحقیق بازار", "بیزینس پلن", "طرح کسب و کار", "طرح توجیهی", "مدل مالی",
+    "تحلیل داده", "داده", "spss", "پرسشنامه", "نرم افزار تحت وب", "وب اپ", "web app", "اتسی", "etsy",
+]
+# under 5M these never pass (cheap content work)
+LOW_BUDGET_BLOCK = ["محتوا", "مقاله", "پاورپوینت", "ترجمه", "تایپ"]
 # website + automation -> starred; these may also pass with a budget from 3M (flagged)
 PRIORITY = [
     "سایت", "وب", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی", "فروشگاهی",
     "اتوماسیون", "n8n", "make.com", "zapier", "ربات", "bot", "api", "اسکریپت",
     "پایتون", "python", "گوگل شیت", "google sheet", "اکسل", "داشبورد", "پنل", "crm", "erp",
     "خودکار", "اسکرپ", "scrap", "یکپارچه", "سئو", "seo", "سرعت سایت", "هوش مصنوعی", "chatbot",
-    "laravel", "لاراول", "react", "next", "node", "django", "php",
+    "laravel", "لاراول", "مارکت پلیس", "مارکت‌پلیس", "پلتفرم", "پورتال", "react", "next", "node", "django", "php",
 ]
 LOW_BUDGET_FOR_PRIORITY = 3_000_000
 
@@ -119,10 +135,15 @@ def judge(p):
     for w in EXCLUDE_TITLE:
         if has_word(title, w):
             return False, False, False, "title:" + w
-    pri = apply or any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in PRIORITY)
+    head = norm(" ".join([p["title"], " ".join(p["skills"])]))
+    hit = lambda text: any(has_word(text, w) if len(w) <= 4 else norm(w).strip() in text for w in PRIORITY)
+    pri = apply or hit(head)
+    if not pri and not any(has_word(head, w) if len(w) <= 4 else norm(w).strip() in head for w in SERVICES):
+        return False, False, False, "not our service"
     low = False
     if p["budget_max"] and p["budget_max"] < MIN_BUDGET:
-        if pri and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
+        cheap = any(norm(w).strip() in title for w in LOW_BUDGET_BLOCK)
+        if (apply or hit(title)) and not cheap and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
             low = True
         else:
             return False, False, False, "budget"
