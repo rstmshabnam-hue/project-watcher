@@ -230,6 +230,7 @@ def fetch_karlancer(pages=3):
                 "budget_max": to_int(p.get("max_budget")),
                 "days": p.get("job_duration"),
                 "bids": None,
+                "cost": p.get("token") or p.get("tokens"),
                 "url": "https://www.karlancer.com/projects/" + urllib.parse.quote(p.get("url", "")),
             })
     return out
@@ -283,9 +284,12 @@ def fmt(p, pri, d, num=None, low=False):
     e = html.escape
     budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
     tag = "🎓 " if p.get("apply") else ("⭐ " if pri else "")
+    if pri and p.get("bids") is not None and to_int(p["bids"]) <= 3:
+        tag = "🔥 " + tag
     lines = [(f"<b>#{num}</b>  " if num else "") + tag + f"<b>{e(p['title'])}</b>",
              f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
              + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else "")
+            + (f" | 🪙 {p['cost']} توکن" if p.get("cost") else "")
              + (" | زیر ۵ میلیون" if low else ""),
              "",
              e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
@@ -300,6 +304,49 @@ def fmt(p, pri, d, num=None, low=False):
 
 
 # ---------------- main ----------------
+def quiet_now():
+    """No Telegram messages 00:00-09:00 Istanbul; they are queued and sent in the morning."""
+    h = time.gmtime(time.time() + 3 * 3600).tm_hour
+    return 0 <= h < 9
+
+
+def send_or_queue(cfg, msg, seen):
+    if quiet_now():
+        seen.setdefault("__queue", []).append(msg)
+        return
+    tg_send(cfg, msg)
+
+
+def flush_queue(cfg, seen):
+    q = seen.get("__queue") or []
+    if not q or quiet_now() or not cfg.get("TELEGRAM_TOKEN"):
+        return
+    seen["__queue"] = []
+    tg_send(cfg, f"☀️ {len(q)} پروژه‌ی تازه از شب گذشته:")
+    for m in q:
+        tg_send(cfg, m)
+        time.sleep(1)
+
+
+def weekly(cfg, seen):
+    """Sunday evening: what the bot sent this week, per site and how many were starred."""
+    now = time.time()
+    local = time.gmtime(now + 3 * 3600)
+    if local.tm_wday != 6 or local.tm_hour < 18 or now - seen.get("__weekly", 0) < 5 * 86400:
+        return
+    items = [v for v in seen.get("__sent", {}).values() if v.get("t", 0) > now - 7 * 86400]
+    seen["__weekly"] = int(now)
+    if not items or not cfg.get("TELEGRAM_TOKEN"):
+        return
+    by_site = {}
+    for v in items:
+        by_site[v.get("site", "?")] = by_site.get(v.get("site", "?"), 0) + 1
+    star = sum(1 for v in items if v.get("p"))
+    lines = ["📊 گزارش هفتگی ربات پروژه‌یاب", ""] + [f"{s}: {n}" for s, n in by_site.items()]
+    lines += [f"⭐ اولویت‌دار: {star}", f"کل: {len(items)}"]
+    tg_send(cfg, "\n".join(lines))
+
+
 def load_cfg():
     cfg = {}
     if os.path.exists(CONFIG_FILE):
@@ -341,6 +388,10 @@ def main():
             projects += fn()
         except Exception as ex:
             errors.append(f"{name}: {ex}")
+    try:
+        flush_queue(cfg, seen)
+    except Exception as ex:
+        errors.append(f"queue: {ex}")
     sent = 0
     for p in projects:
         if p["key"] in seen:
@@ -373,12 +424,13 @@ def main():
         seen["__n"] = num
         sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
                               "d": " ".join(sorted(words(p["description"][:400])))}
+        sent_map[str(num)]["p"] = bool(pri)
         msg = fmt(p, pri, d, num, low)
         if dry:
             print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
         else:
             try:
-                tg_send(cfg, msg)
+                send_or_queue(cfg, msg, seen)
             except Exception as ex:
                 errors.append(f"telegram: {ex}")
             json.dump(seen, open(STATE_FILE, "w"))
@@ -397,6 +449,10 @@ def main():
         for name in ("ponisha", "karlancer"):
             fails[name] = fails.get(name, 0) + 1 if any(e.startswith(name) for e in errors) else 0
         seen["__fails"] = fails
+        try:
+            weekly(cfg, seen)
+        except Exception as ex:
+            errors.append(f"weekly: {ex}")
         bad = [f"{n}: {c}" for n, c in fails.items() if c >= 6]
         if bad and cfg.get("TELEGRAM_TOKEN") and time.time() - seen.get("__err", 0) > 6 * 3600:
             tg_send(cfg, "⚠️ ربات پروژه‌یاب چند ساعته به این سایت‌ها نمی‌رسه:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
