@@ -22,6 +22,9 @@ EXCLUDE_ANYWHERE = [
     "پایان نامه", "پایان‌نامه", "پایاننامه", "پروپوزال", "تکلیف دانشگاه", "تمرین دانشگاه", "پروژه دانشجویی",
     "پروژه درسی", "امتحان", "آزمون آنلاین", "مقاله isi", "رساله",
     "ثبت سایت در", "ثبت در سایت های", "ثبت آگهی", "ثبت کسب و کار", "دایرکتوری", "ثبت نظر", "ثبت لوکیشن",
+    # client already chose someone
+    "فریلنسر انتخاب شد", "مجری انتخاب شد", "پیشنهاد ثبت نکنید", "پیشنهاد ندهید", "پیشنهاد نفرستید",
+    "پیشنهاد ارسال نکنید", "انجام دهنده انتخاب شد", "به توافق رسیدیم", "پروژه واگذار شد",
 ]
 # never send - checked as whole words in the TITLE only (work we can't deliver)
 EXCLUDE_TITLE = [
@@ -185,10 +188,16 @@ def draft(p, cfg):
 
 # ---------------- telegram ----------------
 def tg_send(cfg, text):
-    post_json(f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/sendMessage", {
-        "chat_id": cfg["TELEGRAM_CHAT_ID"], "text": text[:4000],
-        "parse_mode": "HTML", "disable_web_page_preview": True,
-    })
+    url = f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/sendMessage"
+    try:
+        post_json(url, {"chat_id": cfg["TELEGRAM_CHAT_ID"], "text": text[:4000],
+                        "parse_mode": "HTML", "disable_web_page_preview": True})
+    except Exception as ex:
+        # fall back to plain text if Telegram rejects the formatting
+        print("telegram html failed, sending plain:", ex)
+        plain = re.sub(r"<[^>]+>", "", text)
+        post_json(url, {"chat_id": cfg["TELEGRAM_CHAT_ID"], "text": html.unescape(plain)[:4000],
+                        "disable_web_page_preview": True})
 
 
 def fmt(p, pri, d, num=None, low=False):
@@ -278,7 +287,11 @@ def main():
         if dry:
             print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
         else:
-            tg_send(cfg, msg)
+            try:
+                tg_send(cfg, msg)
+            except Exception as ex:
+                errors.append(f"telegram: {ex}")
+            json.dump(seen, open(STATE_FILE, "w"))
             time.sleep(1)
         sent += 1
     # keep the state small: forget items older than 30 days
