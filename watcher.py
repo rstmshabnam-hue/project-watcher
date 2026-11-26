@@ -39,6 +39,7 @@ EXCLUDE_TITLE = [
     # mobile apps / games (no tools for these) and commission sales roles
     "اندروید", "android", "ios", "flutter", "فلاتر", "اپلیکیشن موبایل", "اپ موبایل", "یونیتی", "unity", "بازی",
     "بازاریاب", "پورسانتی", "پورسانت", "فیلم", "زیرنویس",
+    "هک", "هکر", "steam", "استیم", "بازیابی حساب", "بازیابی اکانت",
 ]
 # non-priority projects pass only if title/skills hit one of her other services
 SERVICES = [
@@ -135,6 +136,8 @@ def judge(p):
     for w in EXCLUDE_TITLE:
         if has_word(title, w):
             return False, False, False, "title:" + w
+    if (has_word(title, "اپلیکیشن") or has_word(title, "اپ")) and not any(has_word(title, x) for x in ("وب", "web", "pwa")):
+        return False, False, False, "mobile app"
     head = norm(" ".join([p["title"], " ".join(p["skills"])]))
     hit = lambda text: any(has_word(text, w) if len(w) <= 4 else norm(w).strip() in text for w in PRIORITY)
     pri = apply or hit(head)
