@@ -66,6 +66,42 @@ def norm(s):
     return " " + re.sub(r"[\s\-_،,.:؛()\[\]/]+", " ", s) + " "
 
 
+STOP = set("و در به از با برای که را این یک می ها های تا یا هم بر سایت پروژه نیاز داریم دارم انجام لطفا میخواهیم میخوام".split())
+
+
+def stem(w):
+    for suf in ("های", "ها", "ی"):
+        if len(w) > len(suf) + 2 and w.endswith(suf):
+            return w[: -len(suf)]
+    return w
+
+
+def words(s):
+    return {stem(w) for w in norm(s).split() if len(w) > 1 and w not in STOP}
+
+
+def sim(a, b, jac=False):
+    if not a or not b:
+        return 0.0
+    return len(a & b) / (len(a | b) if jac else min(len(a), len(b)))
+
+
+def is_repeat(p, sent_map, days=21):
+    """Same ad re-posted, or the same ad on both sites: very similar title, or similar title + similar description."""
+    cutoff = time.time() - days * 86400
+    tw, dw = words(p["title"]), words(p["description"][:400])
+    for v in sent_map.values():
+        if v.get("t", 0) < cutoff:
+            continue
+        if v.get("url") == p["url"]:
+            return True
+        ts = sim(tw, words(v.get("title", "")), jac=True)
+        ds = sim(dw, set(v.get("d", "").split())) if v.get("d") else 0
+        if (ts >= 0.8 and len(tw) >= 2) or (ts >= 0.4 and ds >= 0.6) or (ds >= 0.85 and len(dw) >= 10):
+            return True
+    return False
+
+
 def has_word(text, w):
     return (" " + norm(w).strip() + " ") in text
 
@@ -299,6 +335,11 @@ def main():
             if dry:
                 print("SKIP", why, "|", p["title"])
             continue
+        sent_map = seen.setdefault("__sent", {})
+        if is_repeat(p, sent_map):
+            if dry:
+                print("REPEAT |", p["title"])
+            continue
         d = None
         try:
             d = draft(p, cfg)
@@ -306,8 +347,8 @@ def main():
             errors.append(f"draft: {ex}")
         num = seen.get("__n", 0) + 1
         seen["__n"] = num
-        sent_map = seen.setdefault("__sent", {})
-        sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time())}
+        sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
+                              "d": " ".join(sorted(words(p["description"][:400])))}
         msg = fmt(p, pri, d, num, low)
         if dry:
             print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
