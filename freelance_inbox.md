@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-26 23:02 Istanbul
+updated: 2026-11-27 00:01 Istanbul
+
+## F40 Broker USA-India Film Co-Productions
+- found: 2026-11-27 00:01 | USD 2.0-8.0 hourly | bids: 2
+- skills: Market Research, Financial Planning, Content Strategy, Talent Acquisition, Film Production, Business Development
+- url: https://www.freelancer.com/projects/film-production/Broker-USA-India-Film-Productions
+- I need a U.S.-based film professional who actively maintains a LinkedIn profile and can open doors f
+
+## F39 Home Internet Setup Assistance
+- found: 2026-11-27 00:01 | USD 15.0-25.0 hourly | bids: 15
+- skills: System Admin, Linux, Wireless, Cisco, Network Administration, Internet of Things (IoT)
+- url: https://www.freelancer.com/projects/network-engineer/Home-Internet-Setup-Assistance
+- I’ve just moved in and my place still has no broadband connection. I need a specialist who can take 
+
+## F38 Prop firm challenge passing. 
+- found: 2026-11-27 00:01 | USD 30.0-250.0 fixed | bids: 4
+- skills: Metatrader 5, TradingView, Forex Trading
+- url: https://www.freelancer.com/projects/forex-trading/Prop-firm-challenge-passing
+- I am looking for an experienced and disciplined Forex/Indices trader who is familiar with FTMO/funde
+
+## F37 Premium Wix Jewelry Store Design
+- found: 2026-11-27 00:01 | INR 1500.0-12500.0 fixed | bids: 47
+- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, Branding, eCommerce
+- url: https://www.freelancer.com/projects/wix/Premium-Wix-Jewelry-Store-Design
+- Create a professional, premium jewelry e-commerce store on Wix targeting the United States market. D
+
+## F36 STAR On-Screen Takeoff 3 Project
+- found: 2026-11-27 00:01 | USD 30.0-250.0 fixed | bids: 27
+- skills: Visual Basic, Data Processing, Project Management, Excel, Microsoft Access, Data Analysis
+- url: https://www.freelancer.com/projects/construction-management/Screen-Takeoff-Project
+- I have a complete set of construction drawings in PDF format and need the entire job built inside On
+
+## F35 Commission Sales Partner for Factory ERP
+- found: 2026-11-27 00:01 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Sales, AutoCAD, ERP, Account Management, B2B Marketing
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Factory
+- We are FactoryNerve (factorynerve.online) — an AI-native Floor Observability & ERP platform built sp
+
+## F34 Indian Forex Trader Lead Generation (Long Term Cooperation)
+- found: 2026-11-27 00:01 | USD 250.0-750.0 fixed | bids: 17
+- skills: Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing, Content Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Indian-Forex-Trader-Lead-Generation
+- I need a steady flow of qualified Indian forex and CFD traders who are actively looking for an edge 
+
+## F33 STAR Facebook Comment Safety Consultation PDF
+- found: 2026-11-27 00:01 | USD 30.0-250.0 fixed | bids: 25
+- skills: Facebook Marketing, Web Scraping, Account Management, Selenium, Automation, Bot Development
+- url: https://www.freelancer.com/projects/selenium/Facebook-Comment-Safety-Consultation-PDF
+- I am looking for a freelancer with real, hands-on experience in automated Facebook commenting bots a
 
 ## F32 Precision Custom Mat Board Cutting
 - found: 2026-11-26 23:02 | USD 30.0-250.0 fixed | bids: 72
