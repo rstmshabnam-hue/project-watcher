@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 10:31 Istanbul
+updated: 2026-11-27 11:31 Istanbul
+
+## F169 Phone System Network Design Bid
+- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Cloud Computing, Technical Writing, Cisco, VoIP, Telecommunications Engineering, Network Administration
+- url: https://www.freelancer.com/projects/telecommunications-engineering/Phone-System-Network-Design-Bid
+- I’m gathering formal proposals for a complete phone-system network design. The scope centers on desk
+
+## F168 Special Needs Dentistry Research Article
+- found: 2026-11-27 11:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Research, Editing, Article Writing, Research Writing, Medical Writing, Academic Writing
+- url: https://www.freelancer.com/projects/scientific-writing/Special-Needs-Dentistry-Research-Article
+- I have a comprehensive literature review on G6PD (Glucose-6-Phosphate Dehydrogenase deficiency) and
+
+## F167 Pharma Software Sales Executive Needed
+- found: 2026-11-27 11:31 | INR 37500.0-75000.0 fixed | bids: 7
+- skills: Sales, CRM, Proposal Writing, Software Sales, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Pharma-Software-Sales-Executive-Needed
+- I need a Business Development Executive with 2–3 years of proven software-sales success, ideally ins
+
+## F166 Expert Photo Retouching Needed
+- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 74
+- skills: Photography, Photoshop, Photo Editing, Visual Arts, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Expert-Photo-Retouching-Needed-40838330
+- I have a set of people and product photos that need thorough, magazine-quality retouching. The job g
+
+## F165 Neat English Handwriting Copy Task
+- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Copywriting, Data Entry, Proofreading, Editing, Transcription, Creative Writing
+- url: https://www.freelancer.com/projects/copywriting/Neat-English-Handwriting-Copy-Task
+- I will supply you with typed English passages; your job is to reproduce them by hand, faithfully and
+
+## F164 Paperback Book Printing Needed
+- found: 2026-11-27 11:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Proofreading, Editing, Publishing, Adobe InDesign, Packaging Design
+- url: https://www.freelancer.com/projects/book-design/Paperback-Book-Printing-Needed
+- I’m ready to take my manuscript to print and need a reliable partner who can handle a paperback run.
+
+## F163 ₹10/Page Note Typing
+- found: 2026-11-27 11:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Data Entry, Proofreading, Editing, Time Management, Typing, Google Docs
+- url: https://www.freelancer.com/projects/data-entry/Page-Note-Typing
+- I have batches of handwritten notes that must be turned into clean, error-free PDFs. Accuracy is cru
+
+## F162 Fashion Designer for Women’s Ethnicwear
+- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Graphic Design, Photoshop, Fashion Design, Corporate Identity, Textile Design, Fashion Consulting
+- url: https://www.freelancer.com/projects/garment-construction/Fashion-Designer-for-Women-Ethnicwear
+- I am looking for a creative and experienced freelance fashion designer to work with my upcoming wome
+
+## F161 Australian Tax Return & Financials
+- found: 2026-11-27 11:31 | AUD 250.0-750.0 fixed | bids: 5
+- skills: Accounting, Finance, Intuit QuickBooks, Tax, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-accounting/Australian-Tax-Return-Financials
+- I am looking for an accountant to finalise financials and look after accounts. Must be registered to
+
+## F160 JioMart Fashion Product Article
+- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Marketing Strategy, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/JioMart-Fashion-Product-Article
+- I need a well-structured article that dives deep into JioMart’s fashion and personal care range. The
+
+## F159 Article Highlighting Local Indian Product Benefits
+- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/research/Article-Highlighting-Local-Indian
+- I’m putting together an engaging article that explains why choosing locally-made Indian products is 
+
+## F158 Medical Product Catalog Design
+- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 43
+- skills: Graphic Design, Illustrator, Adobe InDesign, Medical Writing, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Medical-Product-Catalog-Design
+- I'm seeking a professional to design a comprehensive product catalog for our medical items, includin
+
+## F157 STAR Zero-Rated GST Export Filing
+- found: 2026-11-27 11:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Data Processing, Excel, Intuit QuickBooks, Financial Analysis, Tax Compliance, Tax Management Consulting
+- url: https://www.freelancer.com/projects/tax-compliance/Zero-Rated-GST-Export-Filing
+- My company shipped goods overseas this tax period under a valid Letter of Undertaking, so no IGST wa
+
+## F156 STAR Organize Excel Data for JTL-Wawi
+- found: 2026-11-27 11:31 | EUR 30.0-250.0 fixed | bids: 36
+- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Product Management
+- url: https://www.freelancer.com/projects/inventory-management/Organize-Excel-Data-for-JTL
+- Excel Product Data Organization for JTL-Wawi I am looking for a reliable freelancer to help organiz
+
+## F155 Caption Media Sosial Menarik
+- found: 2026-11-27 11:31 | USD 3000.0-5000.0 fixed | bids: 2
+- skills: Copywriting, Branding, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Caption-Media-Sosial-Menarik
+- Saya membutuhkan bantuan di bidang desain konten untuk menulis artikel ringan—tepatnya caption dan m
+
+## F154 STAR Remote Data Entry Job Blogger
+- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Copywriting, Data Entry, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/article-writing/Remote-Data-Entry-Job-Blogger
+- I’m looking for someone who can help me land legitimate, work-from-home roles in data entry and admi
+
+## F153 Photo Person Addition
+- found: 2026-11-27 11:31 | USD 25.0-100.0 fixed | bids: 88
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Person-Addition
+- I need a real person added to a picture. Requirements: - Use a provided photo of the person. - Plac
+
+## F152 Provide Microsoft 365 tenant with Microsoft Teams and Microsoft Teams Direct Routing Setup
+- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Linux, Asterisk PBX, Cisco, VoIP
+- url: https://www.freelancer.com/projects/voip/Provide-Microsoft-tenant-with-Microsoft
+- Job Description We are looking for an experienced Microsoft Teams Voice Engineer to configure Micro
+
+## F151 School Awareness Advertising Campaign -- 2
+- found: 2026-11-27 11:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Advertisement Design, Flyer Design
+- url: https://www.freelancer.com/projects/advertisement-design/School-Awareness-Advertising-Campaign
+- I need a fresh, attention-grabbing advertisement that builds broad awareness of our school while spe
 
 ## F150 CRM project organic seo and website content writing
 - found: 2026-11-27 10:31 | INR 8000.0-12000.0 fixed | bids: 18
