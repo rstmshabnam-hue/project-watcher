@@ -155,10 +155,16 @@
 "li:4493890783": 1795795275,
 "li:4493886992": 1795795275,
 "li:4493889908": 1795795275,
-"li:4495829633": 1795802473
+"li:4495829633": 1795802473,
+"li:4494202958": 1795809674,
+"li:4494215314": 1795809674,
+"li:4493896009": 1795809674,
+"li:4495812289": 1795809674,
+"li:4494202341": 1795809674,
+"li:4478451778": 1795809674
 },
-"counter": 63,
-"last_run": 1795802473.7902699,
+"counter": 69,
+"last_run": 1795809674.141547,
 "initialized": true,
 "sent": [
 {
@@ -672,6 +678,66 @@
 "url": "https://www.linkedin.com/jobs/view/4495829633",
 "location": "Mersin, İçel, Türkiye",
 "t": 1795802473,
+"asian": false
+},
+{
+"num": "J64",
+"title": "B2B Sales Manager",
+"company": "Phenome Longevity Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494202958",
+"location": "Greater Istanbul",
+"t": 1795809674,
+"asian": false
+},
+{
+"num": "J65",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494215314",
+"location": "Greater Istanbul",
+"t": 1795809674,
+"asian": false
+},
+{
+"num": "J66",
+"title": "Board & Family Office Services Leader",
+"company": "Advent Nexus",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493896009",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795809674,
+"asian": false
+},
+{
+"num": "J67",
+"title": "Satış Müşteri Yöneticisi",
+"company": "Teksan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495812289",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1795809674,
+"asian": true
+},
+{
+"num": "J68",
+"title": "SAHA SATIŞ SORUMLUSU",
+"company": "BABİL PROJE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494202341",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1795809674,
+"asian": false
+},
+{
+"num": "J69",
+"title": "Customer Success Manager (Fluent Russian)",
+"company": "S&P Global",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4478451778",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795809674,
 "asian": false
 }
 ]
