@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 22:31 Istanbul
+updated: 2026-11-27 23:31 Istanbul
+
+## F366 Beginner How-To Blog Series
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: SEO, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Beginner-How-Blog-Series
+- I’m putting together a batch of practical, step-by-step articles that walk absolute beginners throug
+
+## F365 Verbatim Hindi Notes Typing Project
+- found: 2026-11-27 23:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Verbatim-Hindi-Notes-Typing-Project
+- I have a stack of handwritten notes that shift freely between Hindi (Devanagari) and English. Your t
+
+## F364 I'll write a guest post for you 
+- found: 2026-11-27 23:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Link Building, Marketing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/digital-marketing/write-guest-post-for-you
+- I want to boost my site’s authority and trust by securing niche-relevant backlinks through a structu
+
+## F363 Visio-Style PowerPoint Asset Workflows
+- found: 2026-11-27 23:31 | GBP 20.0-250.0 fixed | bids: 87
+- skills: Graphic Design, Powerpoint, Typography, Word, Brochure Design, ServiceNow
+- url: https://www.freelancer.com/projects/visual-design/Visio-Style-PowerPoint-Asset-Workflows
+- I need about forty end-to-end asset-management workflows redrawn inside PowerPoint so they look and 
+
+## F362 Romantic Rewrite of Lecture Notes
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Romantic-Rewrite-Lecture-Notes
+- I have a set of lecture notes that read perfectly well for study purposes, but I want to give them a
+
+## F361 Structural Engineer for Load-Bearing Wall Modification
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 43
+- skills: Project Management, Building Architecture, Structural Engineering, AutoCAD, Building Design, Building Regulations
+- url: https://www.freelancer.com/projects/building-designer/Structural-Engineer-for-Load-Bearing
+- I need a structural engineer to provide calculations and design for removing a load-bearing wall as 
+
+## F360 Distressed Property Lead Generation
+- found: 2026-11-27 23:31 | USD 2.0-8.0 hourly | bids: 15
+- skills: Data Entry, CRM, Market Research, Real Estate, Email Marketing, Data Scraping
+- url: https://www.freelancer.com/projects/lead-generation/Distressed-Property-Lead-Generation
+- I’m assembling a fresh pipeline of motivated-seller leads and need your help locating the right prop
+
+## F359 Family Home Blueprint Layout Review
+- found: 2026-11-27 23:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/architectural-visualization/Family-Home-Blueprint-Layout-Review
+- I already have a complete set of architectural blueprints for our future home, but before we submit 
+
+## F358 Convert NT8 Indicator to Pine
+- found: 2026-11-27 23:31 | USD 50.0-150.0 fixed | bids: 24
+- skills: Pine Script, NinjaTrader, TradingView
+- url: https://www.freelancer.com/projects/pine-script/Convert-Indicator-Pine
+- I have a single custom indicator written for NinjaTrader 8 that I now need to run on TradingView. I 
+
+## F357 Magical Picture Book Story
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Copywriting, Editing, Ghostwriting, eBooks, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/content-writing/Magical-Picture-Book-Story
+- I’m ready to bring a new picture book to life for children ages 3–6 and need a writer who can weave 
+
+## F356 Engaging Informative Blog Articles
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Research, Proofreading, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Informative-Blog-Articles-40839205
+- I need a reliable writer to craft a series of blog-style articles that dive past the basic “how-to” 
+
+## F355 Google business account and social media 
+- found: 2026-11-27 23:31 | USD 2.0-8.0 hourly | bids: 44
+- skills: SEO, Google Analytics, Social Media Marketing, Digital Marketing, Content Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/google-ads/Google-business-account-social-media
+- 4UMRAH.COM. This platform is an independent city and travel logistics guide for pilgrims visiting Ma
+
+## F354 Research Luther’s Political Influence
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Research, Report Writing, Research Writing
+- url: https://www.freelancer.com/projects/research-writing/Research-Luther-Political-Influence
+- I am writing a novel. One of the characters in the novel has a theory that Martin Luther is the wors
+
+## F353 Cartoon Illustrations for Kids Book
+- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 127
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Procreate
+- url: https://www.freelancer.com/projects/character-design/Cartoon-Illustrations-for-Kids-Book-40839224
+- The story for my 32-page picture book is completely written; now I need it to burst into life visual
 
 ## F352 Producción de Cuatro Mixes para Orquesta -- 2
 - found: 2026-11-27 22:31 | USD 2.0-8.0 hourly | bids: 0
