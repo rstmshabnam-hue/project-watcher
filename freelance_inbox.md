@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 20:31 Istanbul
+updated: 2026-11-27 21:31 Istanbul
+
+## F340 Picture Enhancement on Photoshop
+- found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 145
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Creative Design, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Picture-Enhancement-Photoshop
+- I need a skilled Photoshop editor to modify three pictures. Requirements: - Must be able to remove
+
+## F339 Realistic Cartoon Dog Illustration
+- found: 2026-11-27 21:31 | USD 250.0-750.0 fixed | bids: 146
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, Drawing Artist
+- url: https://www.freelancer.com/projects/illustration/Realistic-Cartoon-Dog-Illustration
+- I'm looking for a talented artist to create a detailed and realistic cartoon dog. This artwork will 
+
+## F338 Targeted Sales Job Research
+- found: 2026-11-27 21:31 | USD 8.0-15.0 hourly | bids: 23
+- skills: Copywriting, Data Processing, Data Entry, Powerpoint, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/research/Targeted-Sales-Job-Research
+- I’m looking for help zeroing-in on open Sales Manager positions inside technology and software compa
+
+## F337 KDP Self-Help Sales Boost
+- found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/KDP-Self-Help-Sales-Boost
+- I’ve published a few self-help titles on Amazon KDP and now I want to focus squarely on driving sale
+
+## F336 Intel i5 vs i7 Quotes
+- found: 2026-11-27 21:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Windows Desktop, Microsoft Access, Product Descriptions, Market Research, Procurement, Hardware Security Module
+- url: https://www.freelancer.com/projects/procurement/Intel-Quotes
+- I need two clear purchasing quotes so I can decide whether to refresh our small office build with In
+
+## F335 UK Residential M&E & PV Layouts
+- found: 2026-11-27 21:31 | AUD 10.0-30.0 fixed | bids: 11
+- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD, Building Regulations
+- url: https://www.freelancer.com/projects/plumbing/Residential-Layouts
+- We are looking for an experienced UK-based or UK-standards-fluent M&E (Mechanical, Electrical, and P
+
+## F334 Type 200 Scanned Pages
+- found: 2026-11-27 21:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Project Management, Data Entry, Virtual Assistant, Content Writing, Word Processing, English Spelling
+- url: https://www.freelancer.com/projects/data-entry/Type-Scanned-Pages-40839117
+- I have roughly two-hundred scanned page images that need to be keyed verbatim into a single Microsof
+
+## F333 Family Photo Session Edit
+- found: 2026-11-27 21:31 | USD 10.0-30.0 fixed | bids: 34
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Family-Photo-Session-Edit
+- I'm looking for a skilled photo editor to enhance our family photos. The edits needed are: - Natur
+
+## F332 Amplify GoFundMe Fundraiser Donations
+- found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Amplify-GoFundMe-Fundraiser-Donations
+- I need a digital promoter who can push my GoFundMe campaign far beyond my immediate circle and trans
+
+## F331 STAR Remote Virtual Assistant for Data Entry
+- found: 2026-11-27 21:31 | USD 8.0-15.0 hourly | bids: 43
+- skills: Data Processing, Project Management, Data Entry, Excel, Customer Support, Virtual Assistant
+- url: https://www.freelancer.com/projects/customer-support/Remote-Virtual-Assistant-for-Data
+- I’m looking for a dependable virtual assistant who can work fully remote and keep my day-to-day oper
+
+## F330 Entry-Level Scriptwriter Resume
+- found: 2026-11-27 21:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Article Writing, Creative Writing, Content Writing, Script Writing
+- url: https://www.freelancer.com/projects/article-writing/Entry-Level-Scriptwriter-Resume
+- I need a polished, job-ready resume that positions me as a strong candidate for entry-level content 
+
+## F329 Digital marketing  SEO social media 
+- found: 2026-11-27 21:31 | INR 1500.0-12500.0 fixed | bids: 31
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-marketing-SEO-social-media-40839068
+- We are looking for a proactive freelancer to manage digital marketing, SEO, social media and creator
+
+## F328 STAR Google Maps Listing for Jaipur Hotel
+- found: 2026-11-27 21:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: SEO, Data Entry, Cartography & Maps, Google Analytics, Google Earth, Google Maps API
+- url: https://www.freelancer.com/projects/seo/Google-Maps-Listing-for-Jaipur
+- I need Hotel NoVo Jaipur to show up reliably on Google Maps so guests can find us without confusion.
+
+## F327 B2B Sales Strategy & Client Acquisition Consultant
+- found: 2026-11-27 21:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Business Plans, Market Research, Business Coaching, Sales Management, Business Strategy, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Sales-Strategy-Client-Acquisition
+- We're looking for an experienced B2B sales strategist who can guide us in building a client acquisit
+
+## F326 Targeted LinkedIn Connections
+- found: 2026-11-27 21:31 | CAD 30.0-250.0 fixed | bids: 14
+- skills: Market Research, Digital Marketing, Lead Generation, Market Analysis
+- url: https://www.freelancer.com/projects/market-research/Targeted-LinkedIn-Connections
+- I’d like to expand my LinkedIn network with professionals who squarely fit both the roles and indust
 
 ## F325 Watercolor Children’s Book Illustrations ASAP
 - found: 2026-11-27 20:31 | CAD 250.0-750.0 fixed | bids: 151
