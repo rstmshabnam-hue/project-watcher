@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 19:31 Istanbul
+updated: 2026-11-27 20:31 Istanbul
+
+## F325 Watercolor Children’s Book Illustrations ASAP
+- found: 2026-11-27 20:31 | CAD 250.0-750.0 fixed | bids: 151
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Book Cover Design, Adobe Photoshop
+- url: https://www.freelancer.com/projects/character-design/Watercolor-Children-Book-Illustrations-40838992
+- I have a 23-page children’s story that I’m rushing to print as Christmas gifts for my godchildren an
+
+## F324 Pre-Employment Verification in Germany 
+- found: 2026-11-27 20:31 | USD 10.0-70.0 fixed | bids: 1
+- skills: Photography, Research, Human Resources, Recruitment, Compliance, Local Job
+- url: https://www.freelancer.com/projects/background-research/Pre-Employment-Verification-Germany
+- 1- Task is to visit an institute in Essen physically and take atleast 10-15 geotagged photos of the 
+
+## F323 Find Overseas Water Bottle Distributors
+- found: 2026-11-27 20:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Research, Leads, Web Search, Market Research, Email Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Find-Overseas-Water-Bottle-Distributors
+- I run a well-established South African bottling company that produces premium 330 ml still drinking 
+
+## F322 Addis Ababa Site Verification Task
+- found: 2026-11-27 20:31 | USD 15.0-25.0 hourly | bids: 17
+- skills: Website Design, Graphic Design, Photography, Photo Editing, Construction, Data Collection
+- url: https://www.freelancer.com/projects/photography/Addis-Ababa-Site-Verification-Task
+- I need someone based in Addis Ababa who can head to a specific construction site, verify that the ad
+
+## F321 Informative Blog Articles Needed
+- found: 2026-11-27 20:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Research, Blog, Technical Writing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Informative-Blog-Articles-Needed
+- I’m putting together a new series of blog articles aimed at readers who already grasp the basics but
+
+## F320 Problem Solving Startup Needs Pioneers
+- found: 2026-11-27 20:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Project Management, Engineering, Business Analysis, Market Research, Agile Development, Growth Hacking
+- url: https://www.freelancer.com/projects/project-management/Problem-Solving-Startup-Needs-Pioneers
+- I’m assembling a 30-person expansion team for an ambitious new venture. A major project is about to 
+
+## F319 STAR Windows Remote Management Software Development
+- found: 2026-11-27 20:31 | CAD 250.0-750.0 fixed | bids: 100
+- skills: C Programming, Python, Windows Desktop, C++ Programming, Windows Server, Windows API
+- url: https://www.freelancer.com/projects/network-security/Windows-Remote-Management-Software
+- I'm looking for a developer to create remote desktop software specifically for managing and monitori
+
+## F318 Business Sale Agreement Drafting
+- found: 2026-11-27 20:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Legal, Contracts, Legal Research, Compliance, Risk Management, Legal Writing
+- url: https://www.freelancer.com/projects/business-consultant/Business-Sale-Agreement-Drafting-40839050
+- I’m in the final stages of selling my local service shop and I need a clear, legally sound sale agre
+
+## F317 Boost Website Traffic & Sales
+- found: 2026-11-27 20:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/conversion-rate-optimization/Boost-Website-Traffic-Sales
+- I’ve built a basic website for my online store and now I want to move beyond the beginner stage by t
+
+## F316 STAR AI Telegram Support Chatbot Build
+- found: 2026-11-27 20:31 | INR 750.0-1250.0 hourly | bids: 41
+- skills: Python, API Integration, Telegram API, Natural Language Processing, AI Chatbot Development, AI Model Integration
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Telegram-Support-Chatbot-Build
+- I need a Telegram-based customer support assistant that can answer routine questions, look up order 
+
+## F315 Native English-Speaking Technical Client Representative – US Software Industry
+- found: 2026-11-27 20:31 | USD 50.0-500.0 fixed | bids: 30
+- skills: Technical Writing, Article Writing, Research Writing, Recruitment, Software Development, Content Writing
+- url: https://www.freelancer.com/projects/software-development/Native-English-Speaking-Technical-Client
+- About Us We are a growing software development agency working across full-stack development, AI app
+
+## F314 Brand Awareness Campaign Setup
+- found: 2026-11-27 20:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Brand-Awareness-Campaign-Setup-40839028
+- I need a results-driven marketer who can design, launch, and optimise a cohesive set of online campa
+
+## F313 STAR WhatsApp AI Restaurant Ordering Platform
+- found: 2026-11-27 20:31 | USD 10.0-30.0 fixed | bids: 57
+- skills: Google Maps API, Artificial Intelligence, Payment Gateway Integration, Backend Development, Database Management, API Integration
+- url: https://www.freelancer.com/projects/google-maps-api/WhatsApp-Restaurant-Ordering-Platform
+- # Project Title **Build a Complete AI-Powered WhatsApp Restaurant Ordering and Delivery Management 
 
 ## F312 Event Ticket Sales Social Ads
 - found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 61
