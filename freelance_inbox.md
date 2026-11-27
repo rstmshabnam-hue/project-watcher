@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 15:31 Istanbul
+updated: 2026-11-27 16:31 Istanbul
+
+## F263 Re-type 200 Scanned Pages
+- found: 2026-11-27 16:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/type-Scanned-Pages-40838723
+- I have about 200 scanned pages that need to be re-typed into a Microsoft Word document. The finished
+
+## F262 Credit Hire Claims Assistance
+- found: 2026-11-27 16:31 | GBP 18.0-36.0 hourly | bids: 7
+- skills: Legal, Legal Research, Compliance, Legal Writing, Litigation, Contract Management
+- url: https://www.freelancer.com/projects/legal-consultation/Credit-Hire-Claims-Assistance
+- I need assistance with credit hire claims. The general day to day running is manageable, but need as
+
+## F261 T-Shirt Design Vector Modification
+- found: 2026-11-27 16:31 | USD 15.0-25.0 hourly | bids: 138
+- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/vector-design/Shirt-Design-Vector-Modification
+- I need a JPG image of a T-shirt modified and converted into a vector file. Requirements: - Change t
+
+## F260 Stage Lighting Online Sales Executives Needed
+- found: 2026-11-27 16:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Internet Marketing, Sales, Marketing, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Stage-Lighting-Online-Sales-Executives
+- I run Titu Tech, a stage-lighting manufacturer with a decade of factory experience, and I’m expandin
+
+## F259 STAR PCS7 Demo & Guided Walkthrough
+- found: 2026-11-27 16:31 | EUR 300.0-500.0 fixed | bids: 42
+- skills: Project Management, Technical Writing, Electrical Engineering, Technical Support, Software Development, Data Visualization
+- url: https://www.freelancer.com/projects/automation/PCS-Demo-Guided-Walkthrough
+- I’m looking for a Siemens PCS 7 specialist who can build a compact demo or a working real project 
+
+## F258 STAR Casual Product Use Photo Shoot
+- found: 2026-11-27 16:31 | USD 15.0-25.0 hourly | bids: 39
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, HTML, Lighting
+- url: https://www.freelancer.com/projects/product-photography/Casual-Product-Use-Photo-Shoot
+- I will send you a small batch of products, a simple posing guide, and reference shots. Your task is 
+
+## F257 U.S. Freight Brokerage Specialist Needed
+- found: 2026-11-27 16:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Accounting, Finance, Intuit QuickBooks, Tax, Logistics, Compliance
+- url: https://www.freelancer.com/projects/freight/Freight-Brokerage-Specialist-Needed
+- I'm seeking an experienced freight brokerage professional to assist with: - Finding shippers who ne
+
+## F256 Youth Sports Photographer in Naples
+- found: 2026-11-27 16:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Photography, Photoshop, After Effects, Photo Editing, Event Photography
+- url: https://www.freelancer.com/projects/event-photography/Youth-Sports-Photographer-Naples
+- I’m arranging coverage for an upcoming youth sports event in Naples, Florida and need a photographer
+
+## F255 Source and Ship Cereals from Panama
+- found: 2026-11-27 16:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Product Sourcing, Market Research, Communications, Procurement
+- url: https://www.freelancer.com/projects/product-sourcing/Source-Ship-Cereals-from-Panama
+- I am looking for someone to take part in a short Product Sourcing Project in Panama The project sco
+
+## F254 Senior Tech Recruiter Needed
+- found: 2026-11-27 16:31 | USD 750.0-1500.0 fixed | bids: 11
+- skills: Technical Writing, Report Writing, Human Resources, Research Writing, Market Research, Content Writing
+- url: https://www.freelancer.com/projects/talent-acquisition/Senior-Tech-Recruiter-Needed-40838757
+- I need an experienced recruiter to partner with me at Zerohash and fill several critical senior-leve
+
+## F253 Elegant Calligraphy for Event Place Cards
+- found: 2026-11-27 16:31 | USD 30.0-250.0 fixed | bids: 13
+- skills: Arts & Crafts, Calligraphy
+- url: https://www.freelancer.com/projects/calligraphy/Elegant-Calligraphy-for-Event-Place
+- I need a skilled calligrapher to create beautiful, classic, and elegant script on folded tent cards 
+
+## F252 HOT STAR Catat Transaksi dan Laporan Keuangan
+- found: 2026-11-27 16:31 | USD 8.0-15.0 hourly | bids: 4
+- skills: Data Processing, Data Entry, Accounting, Excel, Word, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Catat-Transaksi-dan-Laporan-Keuangan
+- Saya membutuhkan bantuan akuntansi dasar untuk bisnis kecil saya. Fokus utama pekerjaan ini adalah: 
+
+## F251 Targeted Philippines Nurse Ad Campaign: Social media in the Philippines ONLY
+- found: 2026-11-27 16:31 | CAD 250.0-750.0 fixed | bids: 33
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Targeted-Philippines-Nurse-Campaign
+- => Social media marketing campaign in the Philippines: Highly targeted and with several non-negotiab
+
+## F250 Tailored IT Resume Creation
+- found: 2026-11-27 16:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Copywriting, Data Entry, Research, Proofreading, Technical Writing, Editing
+- url: https://www.freelancer.com/projects/content-writing/Tailored-Resume-Creation
+- I am applying for the technical position shown in the Oracle Cloud and need a resume that aligns lin
+
+## F249 HOT STAR Excel Data Entry & Formatting
+- found: 2026-11-27 16:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, PDF, Microsoft Office, Excel VBA
+- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Formatting-40838778
+- I have a collection of PDFs and scanned images that need to be converted into an Excel workbook. You
+
+## F248 Senior Cloud Engineers Needed for IT Infrastructure and Operations
+- found: 2026-11-27 16:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Linux, Cloud Computing, Amazon Web Services, Windows Server, Google Cloud Platform, Amazon App Development
+- url: https://www.freelancer.com/projects/amazon-cloudformation/Senior-Cloud-Engineers-Needed-for
+- We need 2 Experienced Cloud Engineers with 5 + years of related experience to take charge of our Clo
 
 ## F247 HOT STAR CV Operator Produksi Profesional
 - found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 4
