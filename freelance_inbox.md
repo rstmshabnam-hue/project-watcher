@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 06:01 Istanbul
+updated: 2026-11-27 07:03 Istanbul
+
+## F98 Outlook Calendar Scheduling Assistant
+- found: 2026-11-27 07:03 | EUR 18.0-36.0 hourly | bids: 14
+- skills: Project Management, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-outlook/Outlook-Calendar-Scheduling-Assistant-40837971
+- Virtual Assistance in Manila for Business Trip
+
+## F97 Panduan Jualan Busana Onlinenya
+- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 0
+- skills: Internet Marketing, Data Entry, eCommerce, Product Descriptions, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/market-research/Panduan-Jualan-Busana-Onlinenya
+- Saya ingin mulai menghasilkan uang dengan menjual pakaian dan aksesori secara online, tetapi masih b
+
+## F96 Draft Surat Kesanggupan Kerja Sama
+- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 6
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Proposal Writing, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Draft-Surat-Kesanggupan-Kerja-Sama
+- Saya membutuhkan bantuan untuk menyusun satu surat pernyataan kesanggupan kerja sama proyek. Surat i
+
+## F95 Write My Life Story
+- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 35
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Write-Life-Story-40837969
+- I'm seeking an experienced writer to help me craft my complete autobiography, detailing my life stor
+
+## F94 Grid-Tied Solar PV One-Line
+- found: 2026-11-27 07:03 | USD 50.0-80.0 fixed | bids: 12
+- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/Grid-Tied-Solar-One-Line
+- I need a highly accurate, NEC-compliant one-line electrical diagram for a grid-tied solar-PV system 
+
+## F93 Ιστοσελίδα Online Κρατήσεων
+- found: 2026-11-27 07:03 | EUR 30.0-250.0 fixed | bids: 69
+- skills: Web Development, Website Development, Booking System Development
+- url: https://www.freelancer.com/projects/web-development/Online
+- Θέλω να δημιουργήσω μια ολοκληρωμένη ιστοσελίδα που θα επιτρέπει στους πελάτες μου να κλείνουν ραντε
+
+## F92 Square Unlinked Refund Setup Expert
+- found: 2026-11-27 07:03 | USD 30.0-250.0 fixed | bids: 23
+- skills: Software Testing, Technical Support, Customer Service, Payment Gateway Integration, Documentation, Account Management
+- url: https://www.freelancer.com/projects/payment-processing/Square-Unlinked-Refund-Setup-Expert
+- I'm looking for a freelancer with experience using Square payment processing, particularly its unlin
+
+## F91 Resumen claro de textos publicitarios
+- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 21
+- skills: Copywriting, Advertising, Content Writing, Brand Management, Content Strategy, Content Development
+- url: https://www.freelancer.com/projects/ai-content-writing/Resumen-claro-textos-publicitarios
+- Tengo una serie de textos extensos ‑enfocados a redes sociales, sitios web y campañas de publicidad-
+
+## F90 Teen Novel Manuscript Editing
+- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 4
+- skills: Proofreading, Editing, Publishing, Fiction, Creative Writing, Word Processing
+- url: https://www.freelancer.com/projects/copy-editing/Teen-Novel-Manuscript-Editing
+- I have a completed draft of a creative fiction novel for teenage readers and need a keen editor to r
+
+## F89 STAR Add Stop-Loss to C# Trader
+- found: 2026-11-27 07:03 | USD 10.0-30.0 fixed | bids: 36
+- skills: C# Programming, Software Development, FIX API
+- url: https://www.freelancer.com/projects/fix-api/Add-Stop-Loss-Trader
+- My desktop trading app is written in C# and already places FX orders through a FIX API connection. W
 
 ## F88  General Content Writers – Long-Term Collaboration
 - found: 2026-11-27 06:01 | USD 250.0-750.0 fixed | bids: 44
