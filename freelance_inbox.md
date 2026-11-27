@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 07:03 Istanbul
+updated: 2026-11-27 08:01 Istanbul
+
+## F112 sell my website which is a Student Marketplaces
+- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Advertising, Biology, Mathematics, Physics, Academic Writing, Brand Management
+- url: https://www.freelancer.com/projects/advertising/sell-website-which-Student-Marketplaces-40838048
+- I own an education-based marketplace for students to buy sell study resources online, looking for st
+
+## F111 English Listening Exercise Reviewer for 10 exercises
+- found: 2026-11-27 08:01 | USD 10.0-30.0 fixed | bids: 6
+- skills: Proofreading, Editing, Education & Tutoring, Content Writing, Educational Research, Instructional Design
+- url: https://www.freelancer.com/projects/english-tutoring/English-Listening-Exercise-Reviewer-for
+- Listening Exercise Reviewer We’re looking for current teachers to review short English listening exe
+
+## F110 Event Signage - Typesetting 
+- found: 2026-11-27 08:01 | USD 10.0-30.0 fixed | bids: 59
+- skills: Graphic Design, PDF, Adobe Illustrator, Adobe Creative Suite, Print Design
+- url: https://www.freelancer.com/projects/print-design/Event-Signage-Typesetting
+- I need a clean, consistent set of event signs built from one master layout. The background, white bo
+
+## F109 Exact Handwritten-to-Word Transcription
+- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/Exact-Handwritten-Word-Transcription
+- I need between one and ten pages of neatly written English notes converted into a Microsoft Word doc
+
+## F108 Manual Word Re-typing Project
+- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/data-entry/Manual-Word-typing-Project
+- I need two printed documents, each running well over 100 pages, re-typed word-for-word into Microsof
+
+## F107 Penulisan Makalah Pendidikan Sekolah
+- found: 2026-11-27 08:01 | USD 250.0-750.0 fixed | bids: 5
+- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Penulisan-Makalah-Pendidikan-Sekolah
+- Saya membutuhkan bantuan untuk menulis sebuah laporan/makalah bertema pendidikan yang ditujukan untu
+
+## F106 MEP Design Engineer Required for Residential Plotting Layout – Complete Working Drawings (AutoCAD DWG)
+- found: 2026-11-27 08:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: CAD/CAM, Building Architecture, Electrical Engineering, Civil Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/revit/MEP-Design-Engineer-Required-for
+- **Project: Residential Plotting Layout – MEP Working Drawings** We are looking for an experienced M
+
+## F105 Tamil Word Proof & PDF
+- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/data-entry/Tamil-Word-Proof-PDF
+- I have a Tamil Word document book made up of simple paragraphs—no tables, images, or other elements—
+
+## F104 STAR Comprehensive Australian Dermatology Database
+- found: 2026-11-27 08:01 | AUD 10.0-30.0 fixed | bids: 14
+- skills: Data Entry, Excel, Web Scraping, Web Search, Database Development, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Comprehensive-Australian-Dermatology
+- I need a clean, up-to-date database that lists every skin doctor, dermatologist, cosmetic or medical
+
+## F103 Compelling Marketing Copy Needed
+- found: 2026-11-27 08:01 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Marketing, Ghostwriting, Article Writing, Email Marketing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Compelling-Marketing-Copy-Needed
+- I’m looking for a creative partner who can handle the full spectrum of “create designs, writing, or 
+
+## F102 SEO Boost for Google Rankings
+- found: 2026-11-27 08:01 | INR 1500.0-12500.0 fixed | bids: 31
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/google-analytics/SEO-Boost-for-Google-Rankings
+- I’m launching a focused SEO campaign aimed squarely at lifting your pages higher in Google’s results
+
+## F101 Website Wireframing & Design Thinking Expert
+- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 49
+- skills: Website Design, Graphic Design, UX / User Experience, Wireframes, Prototyping, Figma
+- url: https://www.freelancer.com/projects/user-experience-design/Website-Wireframing-Design-Thinking
+- I want to give my website a digital presence that feels like wandering through an inspiring campus r
+
+## F100 Local SEO Boost KSA & UAE
+- found: 2026-11-27 08:01 | INR 1500.0-12500.0 fixed | bids: 55
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-strategy/Local-SEO-Boost-KSA-UAE
+- I want our company to stand out in the local-pack results across both Saudi Arabia and the United Ar
+
+## F99 Regional Generative SEO for Local Pages
+- found: 2026-11-27 08:01 | USD 250.0-750.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/content-writing/Regional-Generative-SEO-for-Local
+- I want to turn every one of my location-specific pages into a traffic magnet for Google’s organic re
 
 ## F98 Outlook Calendar Scheduling Assistant
 - found: 2026-11-27 07:03 | EUR 18.0-36.0 hourly | bids: 14
