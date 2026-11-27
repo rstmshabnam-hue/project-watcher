@@ -1,5 +1,137 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 13:31 Istanbul
+updated: 2026-11-27 14:31 Istanbul
+
+## F230 Influencer Outreach - Christmas Season
+- found: 2026-11-27 14:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Data Entry, Virtual Assistant, Email Marketing, Digital Marketing, Instagram Marketing, TikTok
+- url: https://www.freelancer.com/projects/influencer-marketing/Influencer-Outreach-Christmas-Season
+- We are looking for a proactive freelancer to secure 60 influencer collaborations for our Christmas c
+
+## F229 Press Release for Business Launch
+- found: 2026-11-27 14:31 | INR 2000.0-5000.0 fixed | bids: 0
+- skills: Copywriting, Ghostwriting, Article Writing, Public Relations, Business Writing, Marketing Strategy
+- url: https://www.freelancer.com/projects/business-writing/Press-Release-for-Business-Launch
+- I’m preparing to announce the launch of a new product-and-service duo and I want the news carried by
+
+## F228 STAR UK Independent Car Dealer Email List -1000 emails
+- found: 2026-11-27 14:31 | USD 30.0-250.0 fixed | bids: 61
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Email Marketing
+- url: https://www.freelancer.com/projects/data-collection/Independent-Car-Dealer-Email-List
+- We are looking for a reliable freelancer to collect business email addresses from UK car dealerships
+
+## F227 US Shopify Checkout Tester Needed
+- found: 2026-11-27 14:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Order Processing, Website Testing, Shopify, Customer Experience, Payment Processing
+- url: https://www.freelancer.com/projects/order-processing/Shopify-Checkout-Tester-Needed
+- Title: US-Based Tester Needed: Place a Test Order on My Shopify Store Hi! I own a small Shopify sto
+
+## F226 Structural Survey for Property Transaction
+- found: 2026-11-27 14:31 | GBP 250.0-750.0 fixed | bids: 0
+- skills: Engineering, Technical Writing, Report Writing, Civil Engineering, Structural Engineering, Building Design
+- url: https://www.freelancer.com/projects/engineering/Structural-Survey-for-Property
+- I need a qualified structural engineer to conduct a survey on a residential property. The survey is 
+
+## F225 Australian Construction Assessment 
+- found: 2026-11-27 14:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Project Management, Technical Writing, Education & Tutoring, Report Writing, Learning Management Systems (LMS), Training Development
+- url: https://www.freelancer.com/projects/construction/Australian-Construction-Assessment
+- Hi, I am looking for an experienced tutor who can help me with my Australian Construction course as
+
+## F224 Verify US Employment Certificate -- 2
+- found: 2026-11-27 14:31 | USD 10.0-70.0 fixed | bids: 7
+- skills: Data Entry, Proofreading, Legal Research, Compliance, Administrative Support, Legal Assistance
+- url: https://www.freelancer.com/projects/document-checking/Verify-Employment-Certificate
+- I need a reliable freelancer for a document verification task. Requirements: Attention to detail Ide
+
+## F223 Buat CV Administrasi Produksi Profesional
+- found: 2026-11-27 14:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Graphic Design, Data Processing, PDF, Adobe InDesign, Adobe Illustrator, Content Creation
+- url: https://www.freelancer.com/projects/graphic-design/Buat-Administrasi-Produksi-Profesional
+- Saya membutuhkan bantuan untuk merancang CV yang kuat dan terstruktur rapi, khusus ditujukan untuk p
+
+## F222 Scopus Journal Manuscript Enhancement
+- found: 2026-11-27 14:31 | INR 1000.0-20000.0 fixed | bids: 11
+- skills: Research, Editing, Legal Research, Research Writing, Legal Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Scopus-Journal-Manuscript-Enhancement
+- I have a completed research-article draft in the field of law / social sciences that now needs to be
+
+## F221 STAR Creating Database Romania Companies
+- found: 2026-11-27 14:31 | USD 10.0-30.0 fixed | bids: 34
+- skills: Data Entry, Excel, Web Scraping, Data Mining, Data Analysis, Database Management
+- url: https://www.freelancer.com/projects/data-collection/Creating-Database-Romania-Companies
+- Creating Database Romania Companies Companies from Romania with email addresses, operating in sector
+
+## F220 MongoDB-SQL Data Migration Specialist
+- found: 2026-11-27 14:31 | USD 15.0-25.0 hourly | bids: 60
+- skills: Oracle, Telecommunications Engineering, Database Administration, Hadoop, QlikView, Database Development
+- url: https://www.freelancer.com/projects/mongodb/MongoDB-SQL-Data-Migration-Specialist
+- The core of this engagement is a full-scale data move between MongoDB and a relational stack (either
+
+## F219 Daglige opslag på TikTok, færdigt indhold (bosat i Danmark, ca. 10 min/dag)
+- found: 2026-11-27 14:31 | USD 63.0-65.0 fixed | bids: 0
+- skills: Digital Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Daglige-opslag-TikTok-rdigt-indhold
+- Vi søger 10 freelancere Hvem vi er Attention Lab er et internationalt mediebureau, der arbejder med
+
+## F218 Publication quotidienne sur TikTok, contenu fourni (résidents en France, ~10 min/jour)
+- found: 2026-11-27 14:31 | USD 63.0-65.0 fixed | bids: 0
+- skills: Social Media Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/tiktok/Publication-quotidienne-sur-TikTok
+- Nous recherchons 10 freelances Qui sommes-nous ? Attention Lab est une agence média internationale 
+
+## F217 Daglig publisering på TikTok, ferdig innhold (bosatt i Norge, ca. 10 min/dag)
+- found: 2026-11-27 14:31 | USD 63.0-65.0 fixed | bids: 0
+- skills: Graphic Design, Digital Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Daglig-publisering-TikTok-ferdig-innhold
+- Vi søker 10 frilansere Hvem vi er Attention Lab er et internasjonalt mediebyrå som jobber med et st
+
+## F216 Dagelijks posten op TikTok, kant-en-klare content (woonachtig in Nederland, ~10 min/dag)
+- found: 2026-11-27 14:31 | USD 63.0-65.0 fixed | bids: 0
+- skills: Social Media Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/tiktok/Dagelijks-posten-TikTok-kant-klare
+- 10 freelancers gezocht Wie we zijn Attention Lab is een internationaal mediabureau dat wereldwijd v
+
+## F215 Codzienne posty na TikToku, gotowe treści (osoby mieszkające w Polsce, ok. 10 min dziennie)
+- found: 2026-11-27 14:31 | USD 47.0-49.0 fixed | bids: 0
+- skills: Digital Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Codzienne-posty-TikToku-gotowe-tre
+- Szukamy 10 freelancerów Kim jesteśmy Attention Lab to międzynarodowa agencja mediowa, która współpr
+
+## F214 Dagliga inlägg på TikTok, färdigt innehåll (bosatt i Sverige, ca 10 min/dag)
+- found: 2026-11-27 14:31 | USD 63.0-65.0 fixed | bids: 0
+- skills: Social Media Marketing, Digital Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Dagliga-inl-TikTok-rdigt-inneh
+- 10 frilansare sökes Vilka vi är Attention Lab är en internationell mediebyrå som arbetar med ett st
+
+## F213 Napi TikTok-posztolás kész tartalommal (magyarországi lakosoknak, kb. napi 10 perc)
+- found: 2026-11-27 14:31 | USD 47.0-49.0 fixed | bids: 1
+- skills: Social Media Marketing, Digital Marketing, Social Media Management, TikTok, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Napi-TikTok-posztol-tartalommal
+- 10 szabadúszót keresünk Kik vagyunk Az Attention Lab egy nemzetközi médiaügynökség, amely világszer
+
+## F212 STAR Data Entry & Website Copywriting
+- found: 2026-11-27 14:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Copywriting, Data Processing, Data Entry, Excel, CRM, Web Search
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40838549
+- I have two parallel tasks that need to move quickly and accurately. First, I’ll supply a stack of 
+
+## F211 Coordinador de seguridad e infraestructura - SOLO ECUADOR GYE -- 2
+- found: 2026-11-27 14:31 | USD 750.0-1500.0 fixed | bids: 0
+- skills: ITIL, Google Cloud Platform, Infrastructure Architecture, Continuous Integration
+- url: https://www.freelancer.com/projects/itil/Coordinador-seguridad-infraestructura-40838603
+- Garantizar la confidencialidad, integridad y disponibilidad (CID) de la información de ICUBE y de su
+
+## F210 UAE First-Page SEO Ranking
+- found: 2026-11-27 14:31 | USD 30.0-250.0 fixed | bids: 95
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/keyword-research/UAE-First-Page-SEO-Ranking
+- My travel and tourism agency depends on corporate clients, so I need the company website to appear o
+
+## F209 Handwrite Text From PDFs
+- found: 2026-11-27 14:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Copywriting, Writing
+- url: https://www.freelancer.com/projects/copywriting/Handwrite-Text-From-PDFs
+- I have several English PDFs and scanned pages that need to be reproduced neatly by hand onto clean A
 
 ## F208 Photo Realistic Man Addition
 - found: 2026-11-27 13:31 | GBP 10.0-20.0 fixed | bids: 69
