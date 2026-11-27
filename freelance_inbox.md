@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 02:01 Istanbul
+updated: 2026-11-27 03:03 Istanbul
+
+## F65 Firearm Rights Restoration Application
+- found: 2026-11-27 03:03 | USD 15.0-25.0 hourly | bids: 22
+- skills: Legal, Project Management, Research, Compliance, Legal Writing, Documentation
+- url: https://www.freelancer.com/projects/legal/Firearm-Rights-Restoration-Application
+- I need assistance with completing a Firearm Restoration application for the DOJ. Requirements: 
+
+## F64 Stamped Foundation Drawings – Effingham Garage
+- found: 2026-11-27 03:03 | USD 750.0-1500.0 fixed | bids: 47
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/2d-drafting/Stamped-Foundation-Drawings-Effingham
+- I need a Georgia-sealed, construction-ready foundation package for a fully enclosed, detached steel-
+
+## F63 STAR Expense Tracking Excel Dashboard
+- found: 2026-11-27 03:03 | USD 30.0-250.0 fixed | bids: 68
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
+- url: https://www.freelancer.com/projects/data-visualization/Expense-Tracking-Excel-Dashboard
+- I need a clean, easy-to-use Excel workbook that helps me track both expenses and income. Each entry 
+
+## F62 Strategi Produk Digital di TikTok
+- found: 2026-11-27 03:03 | USD 250.0-750.0 fixed | bids: 8
+- skills: Copywriting, Article Writing, Product Descriptions, Catch Phrases, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Strategi-Produk-Digital-TikTok
+- Saya ingin mulai menghasilkan cuan dengan menjual produk digital lewat TikTok. Saya sudah mantap mem
+
+## F61 HOT STAR Integrasi Gmail WhatsApp Instagram
+- found: 2026-11-27 03:03 | USD 15.0-25.0 hourly | bids: 5
+- skills: Customer Support, Email Marketing, Digital Marketing, Instagram API, Social Media Management, Automation
+- url: https://www.freelancer.com/projects/zapier/Integrasi-Gmail-WhatsApp-Instagram
+- Saya membutuhkan bantuan untuk menyiapkan satu akun Gmail bisnis yang benar-benar siap dipakai untuk
 
 ## F60 Medium Soft Leather Weekend Bag Design
 - found: 2026-11-27 02:01 | USD 250.0-750.0 fixed | bids: 6
