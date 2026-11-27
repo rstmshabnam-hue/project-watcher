@@ -109,10 +109,12 @@
 "li:4492395166": 1795730469,
 "li:4495050551": 1795737673,
 "li:4495058260": 1795737673,
-"li:4493832954": 1795737673
+"li:4493832954": 1795737673,
+"li:4487469846": 1795744872,
+"li:4491107093": 1795744872
 },
-"counter": 18,
-"last_run": 1795737673.7792344,
+"counter": 20,
+"last_run": 1795744872.8487134,
 "initialized": true,
 "sent": [
 {
@@ -240,6 +242,20 @@
 "company": "Trafimet",
 "source": "LinkedIn",
 "url": "https://www.linkedin.com/jobs/view/4495058260"
+},
+{
+"num": "J19",
+"title": "Satış Yöneticisi OT/VT & Bilişim Donanımları",
+"company": "POSSIFY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487469846"
+},
+{
+"num": "J20",
+"title": "Marketing Manager",
+"company": "Rönesans Gayrimenkul Yatırım",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491107093"
 }
 ]
 }

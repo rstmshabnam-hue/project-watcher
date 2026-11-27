@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 04:01 Istanbul
+updated: 2026-11-27 05:02 Istanbul
+
+## F78 Custom MTG Proxy Art
+- found: 2026-11-27 05:02 | CAD 50.0-150.0 fixed | bids: 54
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/illustration/Custom-MTG-Proxy-Art
+- I need custom art for Magic: The Gathering proxy cards, based on the Wheel of Time series. Requirem
+
+## F77 Hardware design review of a 2-layer ESP32 board before JLCPCB assembly (KiCad 9)
+- found: 2026-11-27 05:02 | USD 50.0-100.0 fixed | bids: 11
+- skills: Electronics, PCB Layout, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/pcb-layout/Hardware-design-review-layer-ESP
+- We need an experienced hardware engineer to review a small ESP32 controller board before we order 5 
+
+## F76 Natural Home Structural & MEP Plans
+- found: 2026-11-27 05:02 | USD 30.0-250.0 fixed | bids: 29
+- skills: CAD/CAM, Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/mep-design/Natural-Home-Structural-MEP-Plans
+- I have an approved concept for a two-storey natural house that will rise in a cloud forest in Mexico
+
+## F75 STAR Google Scrape: Indian Kurti Retailers
+- found: 2026-11-27 05:02 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Python, Web Scraping, Software Architecture, Data Mining, Data Scraping, BeautifulSoup
+- url: https://www.freelancer.com/projects/data-scraping/Google-Scrape-Indian-Kurti-Retailers
+- I need a clean, up-to-date spreadsheet of women’s clothing shops across India that are likely to sto
+
+## F74 STAR AI Project Operations Virtual Assistant
+- found: 2026-11-27 05:02 | USD 15.0-25.0 hourly | bids: 7
+- skills: Project Management, Data Entry, Accounting, Excel, Customer Support, Virtual Assistant
+- url: https://www.freelancer.com/projects/project-management/Project-Operations-Virtual-Assistant-40837871
+- Virtual Assistant for AI Project Operations Company Kweky Group L.L.C Location Remote within the Uni
+
+## F73 Craft Our Company Origin Story
+- found: 2026-11-27 05:02 | USD 10.0-30.0 fixed | bids: 16
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/technical-writing/Craft-Our-Company-Origin-Story
+- Our five-member AI engineering team has already done the hard part: we left our different hometowns,
 
 ## F72 Part-Time Used Test & Measurement Equipment Sourcing Agent – Australia
 - found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 0
