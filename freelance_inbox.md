@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 11:31 Istanbul
+updated: 2026-11-27 12:31 Istanbul
+
+## F190 Clothing Product Photography & Editing
+- found: 2026-11-27 12:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Photography, Photoshop, Photo Editing, Post-Production, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/product-photography/Clothing-Product-Photography-Editing
+- I’m refreshing the product pages for my online store and need a skilled photographer who can also ha
+
+## F189 Customer-Focused Company Brochure Design
+- found: 2026-11-27 12:31 | INR 1500.0-12500.0 fixed | bids: 47
+- skills: Graphic Design, Illustrator, Branding, Adobe InDesign, Brochure Design, Digital Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Customer-Focused-Company-Brochure-Design
+- I need a professionally designed brochure that introduces my company and its range of services while
+
+## F188 Factory Electrical Plan Drafting in EPLAN P8
+- found: 2026-11-27 12:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Project Management, Industrial Design, Electrical Engineering, PCB Layout, Drafting, Technical Documentation
+- url: https://www.freelancer.com/projects/drafting/Factory-Electrical-Plan-Drafting-EPLAN
+- I’m looking for Electrical draft man ready to prepare existing single-line diagram and a few panel d
+
+## F187 Complete MEP Drawings for Mall Stores
+- found: 2026-11-27 12:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: CAD/CAM, Building Architecture, Home Design, Mechanical Engineering, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/hvac/Complete-MEP-Drawings-for-Mall
+- I have several new retail spaces in a shopping mall, each ranging from about 1,000 – 1,500 sq ft, an
+
+## F186 Mexico-US Inventory Forwarding Service
+- found: 2026-11-27 12:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Logistics, Inventory Management, Shipping, Parcel Delivery, Supply Chain, Packaging Design
+- url: https://www.freelancer.com/projects/logistics-shipping/Mexico-Inventory-Forwarding-Service
+- I regularly purchase business inventory that can only be delivered within Mexico. I need a reliable 
+
+## F185 STAR Portfolio Site Revamp Needed
+- found: 2026-11-27 12:31 | USD 8.0-15.0 hourly | bids: 198
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, Web Development
+- url: https://www.freelancer.com/projects/web-design/Portfolio-Site-Revamp-Needed
+- I have an early-stage portfolio hosted at https://roland-one.vercel.app/ and I want it to feel like 
+
+## F184 E-commerce Ads Growth Specialist Needed
+- found: 2026-11-27 12:31 | INR 1500.0-12500.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Brand Management, Keyword Research
+- url: https://www.freelancer.com/projects/account-management/commerce-Ads-Growth-Specialist-Needed
+- Hiring: E-commerce Ads & Account Management Expert We are looking for an experienced E-commerce Adv
+
+## F183 Entry-Level Social Media Writer
+- found: 2026-11-27 12:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Entry-Level-Social-Media-Writer
+- I’m looking for a fresh voice to craft short, engaging posts for Instagram, Facebook, and LinkedIn. 
+
+## F182 STAR Organize Excel Data for JTL-Wawi -- 2
+- found: 2026-11-27 12:31 | EUR 8.0-30.0 fixed | bids: 46
+- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Product Management
+- url: https://www.freelancer.com/projects/inventory-management/Organize-Excel-Data-for-JTL-40838422
+- Excel Product Data Organization for JTL-Wawi I am looking for a reliable freelancer to help organiz
+
+## F181 HOT STAR UAE Tax & Transfer Pricing Accountant
+- found: 2026-11-27 12:31 | USD 8.0-15.0 hourly | bids: 3
+- skills: Accounting, Excel, Financial Research, Finance, Tax, Compliance
+- url: https://www.freelancer.com/projects/transfer-pricing/UAE-Tax-Transfer-Pricing-Accountant
+- Senior Accountant – UAE Corporate Tax, Free Zone & Transfer Pricing Dubai, UAE | Full-time | On-site
+
+## F180 Jiomart Product & Promo Copywriting
+- found: 2026-11-27 12:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Jiomart-Product-Promo-Copywriting
+- I’m scaling my catalogue on Jiomart and Meesho and need a copywriter who can deliver two things for 
+
+## F179 Digital Lead Generation Expert Needed
+- found: 2026-11-27 12:31 | INR 1500.0-12500.0 fixed | bids: 38
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Lead-Generation-Expert-Needed
+- Role Overview We are seeking an experienced, results-oriented Digital Marketing Professional to lead
+
+## F178 STAR Complete PDF Data Entry Task
+- found: 2026-11-27 12:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, PDF, Data Extraction, ABBYY FineReader
+- url: https://www.freelancer.com/projects/adobe-acrobat/Complete-PDF-Data-Entry-Task
+- I have a collection of PDFs and image files that must be converted into a clean, searchable dataset.
+
+## F177 Instagram Caption Template Creation
+- found: 2026-11-27 12:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Graphic Design, Copywriting, Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Instagram-Caption-Template-Creation
+- I want to streamline my content calendar by having a reusable caption template built specifically fo
+
+## F176 Bimbingan Menulis Surat Lamaran
+- found: 2026-11-27 12:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Editing, Human Resources, Recruitment, Content Writing, Microsoft Word
+- url: https://www.freelancer.com/projects/editing/Bimbingan-Menulis-Surat-Lamaran
+- Saya membutuhkan pendampingan pribadi untuk menulis sekaligus menyempurnakan surat lamaran kerja. Fo
+
+## F175 Looking for a UI/UX Designer for a real estate platform
+- found: 2026-11-27 12:31 | USD 15.0-25.0 hourly | bids: 125
+- skills: Website Design, Graphic Design, UX / User Experience, UI / User Interface, Blockchain, Frontend Development
+- url: https://www.freelancer.com/projects/ui-design/Looking-for-Designer-for-real
+- I need an experienced designer to help improve an existing real estate rental and investment platfor
+
+## F174 STAR Build App Connectors & Reports
+- found: 2026-11-27 12:31 | INR 37500.0-75000.0 fixed | bids: 79
+- skills: Python, PostgreSQL, OAuth, Data Integration, API Development, Supabase
+- url: https://www.freelancer.com/projects/api-developmet/Build-App-Connectors-Reports
+- I run a live reporting platform that uses WeWeb for the front-end and Supabase (PostgreSQL) behind t
+
+## F173 Ayodhya All-in-One Delivery App
+- found: 2026-11-27 12:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Food Delivery, Web Content Accessibility Guidelines
+- url: https://www.freelancer.com/projects/food-delivery/Ayodhya-All-One-Delivery-App
+- I’m setting up a 24-hour delivery service in Ayodhya where people can order meals, groceries, and ev
+
+## F172 ClickBank Funnel & Payoneer Setup
+- found: 2026-11-27 12:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: SEO, Market Research, Affiliate Marketing, Email Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/clickbank/ClickBank-Funnel-Payoneer-Setup
+- I need a complete, single-link funnel built inside Systeme.io that promotes a high-converting ClickB
+
+## F171 WeWeb-Supabase Integration Expansion
+- found: 2026-11-27 12:31 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: JavaScript, MySQL, PostgreSQL, Artificial Intelligence, OAuth, Typescript
+- url: https://www.freelancer.com/projects/supabase/WeWeb-Supabase-Integration-Expansion
+- Our live reporting tool already pulls data from Google Ads, Facebook Ads, Shopify and HubSpot throug
+
+## F170 New content Writer needed Beginners level task 
+- found: 2026-11-27 12:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/New-content-Writer-needed-Beginners
+- I’m kicking off a fresh series of business-and-marketing blog posts and need a writer who can turn b
 
 ## F169 Phone System Network Design Bid
 - found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 9
