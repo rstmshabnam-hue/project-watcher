@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 03:03 Istanbul
+updated: 2026-11-27 04:01 Istanbul
+
+## F72 Part-Time Used Test & Measurement Equipment Sourcing Agent – Australia
+- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 0
+- skills: Product Sourcing, Sales, Inventory Management, Market Research, Procurement, Sales Management
+- url: https://www.freelancer.com/projects/procurement/Part-Time-Used-Test-Measurement
+- Job Type: Part-Time / Long-Term Cooperation Location: Australia Payment: Commission-Based – Paid Upo
+
+## F71 Producción de Cuatro Mixes 
+- found: 2026-11-27 04:01 | USD 2.0-8.0 hourly | bids: 0
+- skills: Post-Production, Sound Design, FL Studio, Audio Editing, Ableton Live, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F70 Part-Time Japanese Used Test Equipment Sourcing Specialist – Long-Term Cooperation
+- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 1
+- skills: Data Entry, Research, Web Search, Market Research, Sourcing, B2B Marketing
+- url: https://www.freelancer.com/projects/sourcing/Part-Time-Japanese-Used-Test
+- Job Type: Part-Time / Long-Term Cooperation Location: Japan Payment: Commission-Based (Paid Upon Suc
+
+## F69 Part-Time Used Test & Measurement Equipment Sourcing Agent – USA
+- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 0
+- skills: Electronics, Product Sourcing, Sales, Supplier Sourcing, Inventory Management, Market Research
+- url: https://www.freelancer.com/projects/sourcing/Part-Time-Used-Test-Measurement
+- Job Type: Part-Time / Long-Term Cooperation Location: United States Payment: Commission-Based – Paid
+
+## F68 遠程 AI 產品工程師／AI Product Builder（限台灣・中文溝通）
+- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 16
+- skills: Python, Django, Software Architecture, Git, Typescript, AI Model Development
+- url: https://www.freelancer.com/projects/ai-app-development/project-40837811
+- 【遠程 AI 產品工程師／AI Product Builder】 我們是一個早期 AI 產品團隊，正在建構一個「人生作業系統」，幫助人們在生活的多個維度上成長。專案由創辦人主導，你將直接與創辦人合作，
+
+## F67 AI-Powered Local SEO Leads
+- found: 2026-11-27 04:01 | USD 15.0-25.0 hourly | bids: 48
+- skills: Internet Marketing, SEO, Link Building, Marketing, Web Scraping, Data Analysis
+- url: https://www.freelancer.com/projects/web-scraping/Powered-Local-SEO-Leads
+- I am assembling a fresh prospecting list for my next local-SEO outreach push and need an expert who 
+
+## F66 STAR Escrow-Style Freelancer Payment System
+- found: 2026-11-27 04:01 | USD 50.0-? hourly | bids: 18
+- skills: Project Management, Stripe, Web Development, Payment Gateway Integration, Database Management, API Integration
+- url: https://www.freelancer.com/projects/payment-processing/Escrow-Style-Freelancer-Payment-System
+- I regularly contract writers, marketers, and virtual assistants and I want every payment to stay on 
 
 ## F65 Firearm Rights Restoration Application
 - found: 2026-11-27 03:03 | USD 15.0-25.0 hourly | bids: 22
