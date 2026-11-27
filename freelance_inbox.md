@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 18:31 Istanbul
+updated: 2026-11-27 19:31 Istanbul
+
+## F312 Event Ticket Sales Social Ads
+- found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Copywriting, Social Media Marketing, Digital Marketing, Marketing Strategy, Instagram Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/copywriting/Event-Ticket-Sales-Social-Ads
+- I’m gearing up for an upcoming event aimed squarely at business owners and professionals and I need 
+
+## F311 Informational App Concept Development
+- found: 2026-11-27 19:31 | INR 750.0-1250.0 hourly | bids: 25
+- skills: Website Design, Graphic Design, iPhone, User Interface / IA, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Informational-App-Concept-Development
+- I’m working on “Welcome Tomorrow,” a fresh digital concept meant purely to help visitors understand 
+
+## F310 Facebook & Influencer Marketing
+- found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Internet Marketing, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/influencer-marketing/Facebook-Influencer-Marketing
+- I am running an immersive theatre event called Merlin's School of Magic and Mysticism near Boston an
+
+## F309 Freelance Business Development Executive (BDE) – 100% Commission Based
+- found: 2026-11-27 19:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Project Management, Sales, Market Research, Proposal Writing, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Freelance-Business-Development-Executive-40838984
+- # Freelance Business Development Executive (BDE) – 100% Commission Based **Work Mode:** Remote **
+
+## F308 HUF Deed Reconstruction and Karta Transition
+- found: 2026-11-27 19:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Legal, Legal Research, Property Law, Legal Writing, Family Law, Legal Consultation
+- url: https://www.freelancer.com/projects/legal/HUF-Deed-Reconstruction-Karta-Transition
+- I have misplaced the original HUF deed and the existing male Karta is no longer willing to act. I no
+
+## F307 Secure Student Election Voting Portal
+- found: 2026-11-27 19:31 | INR 2500.0-3500.0 fixed | bids: 35
+- skills: JavaScript, Website Design, CSS, C# Programming, User Interface / IA, Node.js
+- url: https://www.freelancer.com/projects/full-stack-development/Secure-Student-Election-Voting-Portal
+- Project Title: Full-Stack Web Developer — Student Council Election Polling Software (STD XI & XII) 
+
+## F306 Text Editing and Enhancement -- 2
+- found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Proofreading, Editing, Content Writing, English Spelling, Copy Editing
+- url: https://www.freelancer.com/projects/content-writing/Text-Editing-Enhancement
+- I have a draft text that needs a professional polish. I’m looking for a versatile writer-editor who 
+
+## F305 Transcribe Cursive Notebook Photos
+- found: 2026-11-27 19:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Data Entry, Proofreading, Transcription, OCR, Typing, Google Docs
+- url: https://www.freelancer.com/projects/adobe-acrobat/Transcribe-Cursive-Notebook-Photos
+- I have a set of clear notebook photos filled with mostly cursive handwriting. I need every page re-t
+
+## F304 Multi-Platform Ads for Renovations
+- found: 2026-11-27 19:31 | CAD 250.0-750.0 fixed | bids: 24
+- skills: Internet Marketing, Sales, Google Adwords, Advertising, Google Ads, Tiktok Ads
+- url: https://www.freelancer.com/projects/google-ads/Multi-Platform-Ads-for-Renovations
+- I’m ready to hand over our paid media so we can scale the full-home renovation and extension side of
+
+## F303 STAR PLC-Based Mushroom Farm Monitoring
+- found: 2026-11-27 19:31 | INR 750.0-1250.0 hourly | bids: 27
+- skills: JavaScript, Cloud Computing, HTML5, Web Development, Twilio, API Development
+- url: https://www.freelancer.com/projects/plc/PLC-Based-Mushroom-Farm-Monitoring
+- I run a mushroom facility and need a complete, shop-floor-to-cloud solution that keeps an eye on tem
+
+## F302 STAR Build Staff Appraisal Dashboard Portal
+- found: 2026-11-27 19:31 | INR 3000.0-4500.0 fixed | bids: 24
+- skills: .NET, C# Programming, MVC, Bootstrap, ASP.NET, Microsoft SQL Server
+- url: https://www.freelancer.com/projects/web-api/Build-Staff-Appraisal-Dashboard-Portal
+- Project Title: Full-Stack .NET 8 + MSSQL Developer — Annual Performance Appraisal Dashboard Portal 
+
+## F301 Senior Paid Ads Growth Specialist
+- found: 2026-11-27 19:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Internet Marketing, Google Adwords, Advertising, Google Analytics, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Senior-Paid-Ads-Growth-Specialist
+- Are you a seasoned paid ads expert who knows how to turn budget into predictable, scalable revenue? 
+
+## F300 STAR Bilingual .NET 8 Coaching Platform
+- found: 2026-11-27 19:31 | USD 10.0-30.0 fixed | bids: 35
+- skills: .NET, CSS, C# Programming, HTML5, MVC, Bootstrap
+- url: https://www.freelancer.com/projects/web-application/Bilingual-NET-Coaching-Platform
+- Freelancer.com Job Posting Project Title: Senior .NET 8 Architect Needed: Bilingual (EN/AR) Coaching
+
+## F299 AI E-Commerce Listing Image Designer
+- found: 2026-11-27 19:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, AI Art Creation, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-image-generation/Commerce-Listing-Image-Designer
+- Hiring: AI E-commerce Product Listing Image Designer I am looking for a skilled AI image designer a
 
 ## F298 Instagram Content & Client Growth
 - found: 2026-11-27 18:31 | GBP 20.0-250.0 fixed | bids: 73
