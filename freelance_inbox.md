@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 09:04 Istanbul
+updated: 2026-11-27 10:31 Istanbul
+
+## F150 CRM project organic seo and website content writing
+- found: 2026-11-27 10:31 | INR 8000.0-12000.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Link Building, Technical Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo/CRM-project-organic-seo-website
+- Incentive management software Commission management software Origin specific seo ( UK US Australia c
+
+## F149 CRM project organic seo and website content writing -- 2
+- found: 2026-11-27 10:31 | INR 5000.0-10000.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Technical Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/CRM-project-organic-seo-website
+- Incentive management software Commission management software Origin specific seo ( UK US Australia c
+
+## F148 CRM project organic seo and website content writing -- 3
+- found: 2026-11-27 10:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Technical Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/CRM-project-organic-seo-website-34852604
+- Incentive management software Commission management software Origin specific seo ( UK US Australia c
+
+## F147 Notebook Photos Typed to Word
+- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Image Processing
+- url: https://www.freelancer.com/projects/copy-typing/Notebook-Photos-Typed-Word
+- I have a batch of notebook photos that are clear and easy to read. All I need is each page faithfull
+
+## F146 Full-Time Email Executive Assistant
+- found: 2026-11-27 10:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Copywriting, Data Processing, Data Entry, Virtual Assistant, Word, Microsoft Exchange
+- url: https://www.freelancer.com/projects/customer-service/Full-Time-Email-Executive-Assistant
+- I’m looking for a dedicated, full-time executive assistant whose main mission will be keeping my inb
+
+## F145 We are looking for a creative and passionate Laser Cut Designer Intern to join our team.
+- found: 2026-11-27 10:31 | INR 4000.0-4001.0 fixed | bids: 7
+- skills: Graphic Design, Illustrator, CAD/CAM, AutoCAD, Corel Draw, Adobe Illustrator
+- url: https://www.freelancer.com/projects/vector-design/are-looking-for-creative-passionate
+- osition: Laser Cut Designer Intern Stipend: ₹4,000 per month Job Type: Internship Work Mode: Remo
+
+## F144 Accurate Notebook Photo Typing
+- found: 2026-11-27 10:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Accurate-Notebook-Photo-Typing
+- I have a batch of clear notebook photos written entirely in English. Your task is to re-type every p
+
+## F143 Instagram Copywriting for Customer Acquisition
+- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Article Writing
+- url: https://www.freelancer.com/projects/copywriting/Instagram-Copywriting-for-Customer
+- I’m looking for a sharp copywriter to craft persuasive Instagram posts that turn casual scrollers in
+
+## F142 Word-PDF Conversion Proofreading
+- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Proofreading, Editing, Publishing, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/word-processing/Word-PDF-Conversion-Proofreading
+- I’m ready to publish a Word document as a PDF and want absolute confidence that every word reads per
+
+## F141 Notebook Photo Typing to PDF
+- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Data Entry, Proofreading, Time Management, Typing, Data Management
+- url: https://www.freelancer.com/projects/data-entry/Notebook-Photo-Typing-PDF
+- I have a set of clear photos of handwritten notebook pages in English. I need every word typed accur
+
+## F140 STAR Photo & Quote Rights Clearance
+- found: 2026-11-27 10:31 | EUR 750.0-1500.0 fixed | bids: 12
+- skills: Legal, Data Entry, Research, Excel, Web Search, Copyright
+- url: https://www.freelancer.com/projects/copyright/Photo-Quote-Rights-Clearance
+- The book is already designed, printed, and waiting in the warehouse; what I need now is watertight p
+
+## F139 HOT STAR US Good-Credit Loan Leads
+- found: 2026-11-27 10:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Data Entry, Excel, Web Scraping, CRM, Web Search, Data Scraping
+- url: https://www.freelancer.com/projects/lead-generation/Good-Credit-Loan-Leads
+- I need a steady flow of B2C personal-loan leads from borrowers who already have good credit and live
+
+## F138 Service Clarity Website Copy Rewrite
+- found: 2026-11-27 10:31 | AUD 10.0-30.0 fixed | bids: 22
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/Service-Clarity-Website-Copy-Rewrite
+- I need the wording on my website polished so visitors immediately grasp what we do and why it matter
+
+## F137 STAR Website Data Collection & Entry
+- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Web Scraping, Web Search, Data Analysis, Google Sheets, Data Collection
+- url: https://www.freelancer.com/projects/data-analysis/Website-Data-Collection-Entry
+- I have a straightforward but detail-oriented data-gathering task. I need the information that appear
+
+## F136 1,200-Word SEO Fitness Article low kd research and high search volume
+- found: 2026-11-27 10:31 | INR 600.0-1500.0 fixed | bids: 40
+- skills: SEO, Ghostwriting, Article Writing, Content Writing, SEO Auditing, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/Word-SEO-Fitness-Article-low
+- I need a 1,200-word blog post that inspires absolute beginners to build healthy, sustainable fitness
+
+## F135 STAR Migrate AWS Crypto Algo to CoinSwitch
+- found: 2026-11-27 10:31 | INR 4000.0-5000.0 fixed | bids: 7
+- skills: Software Architecture, Amazon Web Services, Node.js, API Development, CI/CD, Cryptocurrency
+- url: https://www.freelancer.com/projects/api-developmet/Migrate-AWS-Crypto-Algo-CoinSwitch
+- My automated trading stack is already live on AWS and currently talks only to Shark Exchange. It str
+
+## F134 Amazon Listing Photo Package
+- found: 2026-11-27 10:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/photography/Amazon-Listing-Photo-Package
+- I’m preparing a new Amazon listing for a single, medium-sized product from the kitchen/home category
+
+## F133 Full-Time Executive Assistant Needed
+- found: 2026-11-27 10:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: Copywriting, Project Management, Research, Blog, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/research/Full-Time-Executive-Assistant-Needed
+- Hello, I’m searching for a sharp, highly resourceful assistant (located in the USA) who has excepti
+
+## F132 Elevate AI Code Quality
+- found: 2026-11-27 10:31 | USD 15.0-25.0 hourly | bids: 120
+- skills: Python, Django, Software Architecture, Git, Tensorflow, Pytorch
+- url: https://www.freelancer.com/projects/ai-development/Elevate-Code-Quality
+- I’m leading a highly-skilled AI engineering team that ships models quickly, but our speed is startin
+
+## F131 Dedicated SEO & AI Visibility Expert
+- found: 2026-11-27 10:31 | USD 30.0-250.0 fixed | bids: 94
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Dedicated-SEO-Visibility-Expert
+- I need an SEO professional who can lift our young brand so it reliably appears in both Google result
+
+## F130 STAR AI Order Processing Automation
+- found: 2026-11-27 10:31 | EUR 250.0-750.0 fixed | bids: 190
+- skills: Java, Python, Software Architecture, Amazon Web Services, Node.js, FastAPI
+- url: https://www.freelancer.com/projects/ai-automation/Order-Processing-Automation
+- I need an AI-driven agent that sits inside our workflow and, the moment a new order appears in our m
 
 ## F129 STAR Panduan Kontak Admin Pelanggan
 - found: 2026-11-27 09:04 | USD 15.0-25.0 hourly | bids: 13
