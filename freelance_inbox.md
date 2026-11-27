@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 12:31 Istanbul
+updated: 2026-11-27 13:31 Istanbul
+
+## F208 Photo Realistic Man Addition
+- found: 2026-11-27 13:31 | GBP 10.0-20.0 fixed | bids: 69
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/image-processing/Photo-Realistic-Man-Addition
+- I need a freelancer to add a man to an existing photo. The man should be standing naturally beside s
+
+## F207 Content Writer Needed Urgently Beginners Level Task 
+- found: 2026-11-27 13:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Research, Proofreading, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Content-Writer-Needed-Urgently-Beginners
+- I need a well-structured blog post turned around quickly. The piece should teach or explain a single
+
+## F206 Handwritten Notes to Word Typing
+- found: 2026-11-27 13:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Proofreading, Editing, Transcription
+- url: https://www.freelancer.com/projects/proofreading/Handwritten-Notes-Word-Typing-40838516
+- I have a collection of handwritten notes that I need typed into a single Microsoft Word document. Yo
+
+## F205 Indeed Employer Account Holder – Job Posting Specialist ($100 Per Job Post) 
+- found: 2026-11-27 13:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Advertising, Human Resources, Recruitment, Email Marketing, Content Writing, Customer Service
+- url: https://www.freelancer.com/projects/recruitment/Indeed-Employer-Account-Holder-Job
+- We are looking for an experienced Indeed Job Posting Specialist who already has an active and establ
+
+## F204 Full-Time Email Executive Assistant -- 2
+- found: 2026-11-27 13:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Copywriting, Data Processing, Data Entry, Microsoft Access, Virtual Assistant, Word
+- url: https://www.freelancer.com/projects/copywriting/Full-Time-Email-Executive-Assistant
+- I’m looking for a dedicated, full-time executive assistant whose main mission will be keeping my inb
+
+## F203  PDF-to-Word Conversion
+- found: 2026-11-27 13:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Conversion-40838542
+- I have a batch of text-based PDFs whose content I need transferred into editable Word documents. The
+
+## F202 Seeking Long-Term Business Partners
+- found: 2026-11-27 13:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Market Research, Proposal Writing, Business Strategy, Business Development, Strategic Planning
+- url: https://www.freelancer.com/projects/business-development/Seeking-Long-Term-Business-Partners
+- I want to meet professionals and companies who see partnership as a two-way street where knowledge, 
+
+## F201 ANSYS Analysis of High-Pressure Vessel
+- found: 2026-11-27 13:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Engineering, Solidworks, Mechanical Engineering, Chemical Engineering, Finite Element Analysis
+- url: https://www.freelancer.com/projects/mechanical-engineering/ANSYS-Analysis-High-Pressure-Vessel
+- I need a detailed ANSYS analysis to ensure the safety of a high-pressure vessel under its working pr
+
+## F200 Traditional South Indian Wedding Florals
+- found: 2026-11-27 13:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Project Management, Event Planning, Decoration, Event Management, Event Coordination
+- url: https://www.freelancer.com/projects/eventplanning/Traditional-South-Indian-Wedding-Florals
+- Our Walima (wedding reception) near Vijayawada needs an authentic and floral style ambience. The sta
+
+## F199 PDF-to-Report Content Writing
+- found: 2026-11-27 13:31 | INR 650.0-15000.0 hourly | bids: 10
+- skills: Technical Writing, Editing, Ghostwriting, Research Writing, Word, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/PDF-Report-Content-Writing
+- I will supply a single PDF that contains the raw information I need developed into a polished, profe
+
+## F198 STAR Transcribe Financial PDFs to Excel
+- found: 2026-11-27 13:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Data Processing, Data Entry, Excel, Transcription, PDF, Data Extraction
+- url: https://www.freelancer.com/projects/transcription/Transcribe-Financial-PDFs-Excel
+- I have a collection of PDF documents that list numbers, dates, and other straightforward financial f
+
+## F197 STAR Excel Invoice Data Reconciliation
+- found: 2026-11-27 13:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Invoice-Data-Reconciliation
+- I have a stack of PDF and scanned invoices that I need converted into a clean, well-structured Excel
+
+## F196 SEO Blog Content Creator Needed
+- found: 2026-11-27 13:31 | USD 250.0-750.0 fixed | bids: 65
+- skills: Internet Marketing, SEO, Link Building, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/content-writing/SEO-Blog-Content-Creator-Needed
+- My goal is to publish a steady stream of blog posts that rank well and pull fresh, top-of-funnel tra
+
+## F195 Baby Kindness Bedtime Story
+- found: 2026-11-27 13:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Baby-Kindness-Bedtime-Story
+- I need a warm, soothing bedtime tale for little listeners aged 0–3 that gently shows the joy of bein
+
+## F194 Promotional Blog Article Needed
+- found: 2026-11-27 13:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Digital Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/Promotional-Blog-Article-Needed
+- I need a persuasive blog article that introduces our offering to readers who have never interacted w
+
+## F193 Thailand Chemical Sales Channel Partner
+- found: 2026-11-27 13:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Marketing, Leads, Channel Sales, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Thailand-Chemical-Sales-Channel-Partner
+- Job Title: Channel Partner Required in Thailand Swadesh India Chemical Pvt. Ltd., an Indian manufac
+
+## F192 STAR AI-Powered Language Learning Platform
+- found: 2026-11-27 13:31 | USD 30.0-250.0 fixed | bids: 100
+- skills: Machine Learning (ML), Data Science, Natural Language Processing, Machine Learning Algorithms, AI Chatbot Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Powered-Language-Learning-Platform
+- I want to create an adaptive, AI-driven language learning platform that lets every learner choose an
+
+## F191 Natural Group Photo Composite
+- found: 2026-11-27 13:31 | EUR 8.0-30.0 fixed | bids: 75
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Image Processing
+- url: https://www.freelancer.com/projects/photo-editing/Natural-Group-Photo-Composite
+- I have 4 photos of a group. None of the photos are perfect. I want somebody to use the info in the p
 
 ## F190 Clothing Product Photography & Editing
 - found: 2026-11-27 12:31 | INR 600.0-1500.0 fixed | bids: 9
