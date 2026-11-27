@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 23:31 Istanbul
+updated: 2026-11-28 00:31 Istanbul
+
+## F372 STAR Agente de Chat Multicanal
+- found: 2026-11-28 00:31 | USD 15.0-25.0 hourly | bids: 25
+- skills: Customer Support, Content Writing, Social Media Marketing, Customer Service, Time Management, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Agente-Chat-Multicanal
+- Necesito a una persona que gestione, en tiempo real, los mensajes que llegan por WhatsApp, Instagram
+
+## F371 Phone Bill Edit
+- found: 2026-11-28 00:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Data Entry, Proofreading, Technical Writing, Editing, Report Writing, Data Scraping
+- url: https://www.freelancer.com/projects/data-annotation/Phone-Bill-Edit
+- I need phone bills edited to hide personal details before sharing. Requirements: - Remove call det
+
+## F370 Hotmail Account Recovery Help
+- found: 2026-11-28 00:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Web Security, Computer Security, Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook
+- url: https://www.freelancer.com/projects/microsoft/Hotmail-Account-Recovery-Help
+- I need assistance to sign into my Hotmail account. I can't get the security code because I no longer
+
+## F369 Branded Team Training Slides
+- found: 2026-11-28 00:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Powerpoint, Branding, Brochure Design, Infographics
+- url: https://www.freelancer.com/projects/infographics/Branded-Team-Training-Slides
+- I’m kicking off an internal initiative called “Operation” and need a fully-branded slide deck that w
+
+## F368 STAR Asisten Input Data Online
+- found: 2026-11-28 00:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Asisten-Input-Data-Online
+- Saya membutuhkan bantuan administrasi dan input data yang dapat dikerjakan sepenuhnya secara online 
+
+## F367 Enterprise IT Home Lab Setup
+- found: 2026-11-28 00:31 | EUR 250.0-750.0 fixed | bids: 29
+- skills: System Admin, Linux, Cisco, Active Directory, DNS, Windows Server
+- url: https://www.freelancer.com/projects/network-engineer/Enterprise-Home-Lab-Setup
+- Enterprise IT & Network Home Lab Setup + Hands-On Training Hiring: Senior IT Infrastructure / Networ
 
 ## F366 Beginner How-To Blog Series
 - found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 52
