@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 01:31 Istanbul
+updated: 2026-11-28 02:31 Istanbul
+
+## F385 Credit Repair Sales & Client Onboarding Specialist 
+- found: 2026-11-28 02:31 | USD 25.0-75.0 fixed | bids: 22
+- skills: Data Entry, Sales, Customer Support, Customer Service, Sales Promotion, Account Management
+- url: https://www.freelancer.com/projects/sales/Need-sales-person-onboarding-for
+- A1 Credit Repair is Hiring: Sales & Client Onboarding Specialist We are looking for a motivated, ex
+
+## F384 Part-Time Support & Admin
+- found: 2026-11-28 02:31 | USD 8.0-15.0 hourly | bids: 6
+- skills: Data Entry, Customer Support, Virtual Assistant, Phone Support, Order Processing, Time Management
+- url: https://www.freelancer.com/projects/customer-support/India-Part-Time-Support-Admin
+- We’re an online media agency looking for reliable freelancers to help with customer support, data en
+
+## F383 Shopify Growth Partner for US Scaling
+- found: 2026-11-28 02:31 | USD 10.0-10000.0 fixed | bids: 12
+- skills: Website Design, Branding, eCommerce, Shopify, Digital Marketing, Dropshipping
+- url: https://www.freelancer.com/projects/dropshipping/Shopify-Growth-Partner-for-Scaling
+- Hi everyone, I am looking for an experienced e-commerce operator or Shopify growth partner to build
+
+## F382 STAR Shopify Store Clone Today 2 to 3 hours must be able to work together 
+- found: 2026-11-28 02:31 | AUD 2.0-8.0 hourly | bids: 81
+- skills: Website Design, HTML, Shopify Templates, Website Management, Shopify, Web Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Clone-Today-hours
+- IMPORTANT Must be able to live chat during the work process with me and guide me what to do when ne
+
+## F381 STAR Reconnect Meta Pixel to Shopify
+- found: 2026-11-28 02:31 | USD 75.0-125.0 fixed | bids: 106
+- skills: Facebook Marketing, Analytics, Shopify, Facebook API, Digital Marketing, API Integration
+- url: https://www.freelancer.com/projects/shopify-site/Reconnect-Meta-Pixel-Shopify
+- My Meta Pixel was previously wired up through the standard Facebook & Instagram app, but right now E
+
+## F380 Meta Ads Lead Generation
+- found: 2026-11-28 02:31 | NZD 10.0-20.0 hourly | bids: 33
+- skills: Internet Marketing, Social Media Marketing, Digital Marketing, Lead Generation, Instagram Ads, Facebook Ads
+- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Lead-Generation-40839359
+- "Please quote an hourly rate only. no fixed monthly prices. Don't use it as a hook to negotiate fixe
+
+## F379 Digital Products & Partnerships Assistant
+- found: 2026-11-28 02:31 | AUD 2.0-8.0 hourly | bids: 19
+- skills: Internet Marketing, Marketing, eCommerce, Market Research, Affiliate Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Products-Partnerships-Assistant
+- I run @luxurysoloexplorer and need a part-time, remote right hand (up to 20 hrs/week) to turn the br
+
+## F378 SA, Nigeria & ARIPO Patents
+- found: 2026-11-28 02:31 | USD 200.0-300.0 fixed | bids: 10
+- skills: Legal, Cloud Computing, Legal Research, Patents, Legal Writing, Embedded Systems
+- url: https://www.freelancer.com/projects/technology-consulting/Nigeria-ARIPO-Patents
+- I have a South African provisional patent dated 27 Oct 2026 covering a connected-vehicle IoT solutio
 
 ## F377 STAR Shopify Store Redesign
 - found: 2026-11-28 01:31 | USD 250.0-750.0 fixed | bids: 219
