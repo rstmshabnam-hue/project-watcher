@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 14:31 Istanbul
+updated: 2026-11-27 15:31 Istanbul
+
+## F247 HOT STAR CV Operator Produksi Profesional
+- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Data Entry, Excel, Typography, Editing, Word, Resumes
+- url: https://www.freelancer.com/projects/canva/Operator-Produksi-Profesional
+- Saya ingin CV lamaran kerja yang dirancang khusus untuk posisi Operator Produksi. Konten pokoknya su
+
+## F246 AutoCAD Solar Mount Design
+- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: CAD/CAM, Building Architecture, Home Design, Civil Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/AutoCAD-Solar-Mount-Design
+- I need a comprehensive AutoCAD design for a solar ground mount system consisting of fixed-tilt panel
+
+## F245 Export my product 
+- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Marketing, Market Research, Communications
+- url: https://www.freelancer.com/projects/marketing/Export-product
+- I am looking for someone to help me export my physical product to a global market. I do not have any
+
+## F244 Record Devotional Hanuman Chalisa Vocals
+- found: 2026-11-27 15:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/audio-engineering/Record-Devotional-Hanuman-Chalisa-Vocals
+- I’ve completed a full instrumental arrangement and melody for the Hanuman Chalisa and now need a sea
+
+## F243 Professional Photographer Needed for UAE National Day Baby Photoshoot in Abu Dhabi
+- found: 2026-11-27 15:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Event Photography
+- url: https://www.freelancer.com/projects/event-photography/Professional-Photographer-Needed-for-UAE
+- I am looking for a professional photographer based in Abu Dhabi for an outdoor UAE National Day them
+
+## F242 Stamped Attachment Drawing Needed
+- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/building-engineering/Stamped-Attachment-Drawing-Needed
+- I need a stamped point of attachment drawing for a 5-foot roof that will be installed on the back of
+
+## F241 200 Re-type - Scanned Pages Typing
+- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/type-Scanned-Pages-Typing
+- I have roughly 200 page images that I need transcribed into a single Microsoft Word document. The ta
+
+## F240 Signature Tablecloth Hand Embroidery
+- found: 2026-11-27 15:31 | USD 15.0-40.0 hourly | bids: 0
+- skills: Creative Design, Sewing, Embroidery, Textile Design
+- url: https://www.freelancer.com/projects/embroidery/Signature-Tablecloth-Hand-Embroidery
+- This freelancer must be located in the US. I have a plain tablecloth that I’d like turned into a k
+
+## F239 Complete Meta-Analysis Support
+- found: 2026-11-27 15:31 | USD 30.0-250.0 fixed | bids: 39
+- skills: Statistics, Research Writing, Statistical Analysis, SPSS Statistics, Data Extraction, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Complete-Meta-Analysis-Support
+- I already have a folder of eligible studies for my meta-analysis, but the project has stalled there.
+
+## F238 Entry-Level Social Media Copywriter
+- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Article Writing, Content Writing, Social Media Marketing, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/brand-management/Entry-Level-Social-Media-Copywriter
+- I’m looking for a fresh, enthusiastic writer who can craft short, engaging social media posts and ca
+
+## F237 STAR Finish SQL, Excel & Power BI -- 2
+- found: 2026-11-27 15:31 | INR 2000.0-2100.0 fixed | bids: 14
+- skills: Excel, SQL, Microsoft Access, Database Administration, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/power-bi/Finish-SQL-Excel-Power
+- I’m juggling several data-focused tasks and need a reliable expert to carry them over the finish lin
+
+## F236 STAR On-Premise Interview Management System
+- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 174
+- skills: JavaScript, Python, Technical Support, HTML, Node.js, Software Development
+- url: https://www.freelancer.com/projects/web-development/Premise-Interview-Management-System
+- I need a fully self-contained application—server and client included—that will run solely on our loc
+
+## F235 Gestión Integral Marketing Shopify
+- found: 2026-11-27 15:31 | EUR 30.0-250.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Google Adwords, Shopify, Digital Marketing, Google Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Gesti-Integral-Marketing-Shopify
+- Necesito a alguien que tome las riendas de todo el marketing de mi tienda Shopify con el objetivo cl
+
+## F234 US Chemical Sales Channel Partner
+- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Leads, Channel Sales, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Chemical-Sales-Channel-Partner
+- Job Title: Channel Partner Required in the United States Swadesh India Chemical Pvt. Ltd., an Indian
+
+## F233 Comprehensive E-commerce Management and Expansion
+- found: 2026-11-27 15:31 | USD 30.0-250.0 fixed | bids: 221
+- skills: SEO, Product Sourcing, Shopify, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/shopify-site/Launch-Shopify-Amazon-Dropshipping-Store
+- I need a professional who can take ownership of managing my e-commerce operations for both Shopify a
+
+## F232 Dual-Format Poster Design
+- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 39
+- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/poster-design/Dual-Format-Poster-Design
+- I need a clean, eye-catching poster created once and delivered in two ready-to-use versions: one tha
+
+## F231 Virtual Assistant — Growth, Accounts & People Operations (AI Training)
+- found: 2026-11-27 15:31 | USD 2.0-8.0 hourly | bids: 13
+- skills: Project Management, Data Entry, Research, Virtual Assistant, CRM, Account Management
+- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-Growth-Accounts-People
+- Location: Remote (Preferred regions: Europe, LATAM, North Africa, South Africa, Southeast Asia) Abo
 
 ## F230 Influencer Outreach - Christmas Season
 - found: 2026-11-27 14:31 | USD 10.0-30.0 fixed | bids: 12
