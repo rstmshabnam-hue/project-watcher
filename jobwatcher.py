@@ -151,6 +151,23 @@ def tg_send(text):
     urllib.request.urlopen("https://api.telegram.org/bot%s/sendMessage" % token, data, timeout=30).read()
 
 
+INBOX = os.path.join(HERE, "jobs_inbox.md")
+
+
+def write_inbox(sent, now, note=""):
+    """Jobs go to jobs_inbox.md (last 7 days), not Telegram (Shabnam, 27 Nov 2026):
+    Claude reads this file when she asks for jobs."""
+    ist = lambda t: datetime.fromtimestamp(t, IST).strftime("%Y-%m-%d %H:%M")
+    out = ["# LinkedIn jobs inbox (last 7 days, newest first)", "updated: %s Istanbul" % ist(now)]
+    if note:
+        out.append("note: " + note)
+    for j in reversed([j for j in sent if j.get("t", now) >= now - 7 * 86400]):
+        out += ["", "## %s %s%s" % (j["num"], j["title"], " (Asian side)" if j.get("asian") else ""),
+                "- %s | %s | %s | found %s" % (j.get("company", ""), j.get("location", ""), j["source"], ist(j.get("t", now))),
+                "- url: " + j["url"]]
+    open(INBOX, "w").write("\n".join(out) + "\n")
+
+
 def main():
     st = {"seen": {}, "counter": 0, "last_run": 0, "initialized": False}
     if os.path.exists(STATE):
@@ -198,27 +215,15 @@ def main():
         st["initialized"] = True  # first run: just remember what exists
         print("jobwatcher: first run, seeded", len(st["seen"]))
     elif new:
-        lines = []
         for j in new[:40]:
             st["counter"] += 1
             j["num"] = "J%d" % st["counter"]
-            flag = " ⚠️ آسیایی" if ASIAN_SIDE.search(j["location"] + " " + j["title"]) else ""
-            who = (" — " + j["company"]) if j["company"] else ""
-            lines.append("%s · %s%s\n%s · %s%s\n%s" % (j["num"], j["title"], who, j["source"],
-                                                    j["location"], flag, j["url"]))
-        stamp = datetime.now(IST).strftime("%d %b %H:%M")
-        chunk = "💼 آگهی‌های کاری جدید (%s)\n\n" % stamp
-        for ln in lines:
-            if len(chunk) + len(ln) > 3800:
-                tg_send(chunk)
-                chunk = ""
-            chunk += ln + "\n\n"
-        tg_send(chunk)
         st.setdefault("sent", []).extend(
-            {k: j[k] for k in ("num", "title", "company", "source", "url")} for j in new[:40])
+            dict({k: j[k] for k in ("num", "title", "company", "source", "url", "location")}, t=int(now),
+                 asian=bool(ASIAN_SIDE.search(j["location"] + " " + j["title"]))) for j in new[:40])
         st["sent"] = st["sent"][-300:]
-    if errors and not found:
-        tg_send("⚠️ ربات کاریابی: هیچ سایتی جواب نداد.\n" + "\n".join(errors[:3]))
+    write_inbox(st.get("sent", []), now,
+                "no site answered: " + "; ".join(errors[:3]) if errors and not found else "")
 
     # forget ads older than 45 days
     cutoff = now - 45 * 86400
