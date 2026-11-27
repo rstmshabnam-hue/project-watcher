@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 05:02 Istanbul
+updated: 2026-11-27 06:01 Istanbul
+
+## F88  General Content Writers – Long-Term Collaboration
+- found: 2026-11-27 06:01 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Technical Writing, Article Writing, Research Writing, Article Rewriting, Proposal Writing
+- url: https://www.freelancer.com/projects/blog-writing/General-Content-Writers-Long-Term-40837929
+- We are looking for any kind of, any level of writers to join our growing team for ongoing content cr
+
+## F87 Cleanly Remove Non-Lyrical Ad-Libs
+- found: 2026-11-27 06:01 | CAD 30.0-250.0 fixed | bids: 11
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/audio-editing/Cleanly-Remove-Non-Lyrical-Libs
+- I have a Suno-generated song where 27 non-lyrical ad-libs—screams, “ahh,” “woo,” and similar—are sca
+
+## F86 Cleanly Remove Non-Lyrical Ad-Libs -- 2
+- found: 2026-11-27 06:01 | CAD 10.0-30.0 fixed | bids: 5
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/audio-services/Cleanly-Remove-Non-Lyrical-Libs
+- I have a Suno-generated song where 27 non-lyrical ad-libs—screams, “ahh,” “woo,” and similar—are sca
+
+## F85 Accessible Format Creation Specialist
+- found: 2026-11-27 06:01 | AUD 30.0-250.0 fixed | bids: 17
+- skills: Graphic Design, Proofreading, Editing, Transcription, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/transcription/Accessible-Format-Creation-Specialist
+- I need digital masters to transcribe various formats for accessibility, including: - Braille - Audi
+
+## F84 STAR Resolve JWT 401 Timing Bug
+- found: 2026-11-27 06:01 | USD 30.0-250.0 fixed | bids: 103
+- skills: Python, Flex, NoSQL Couch & Mongo, Web Development, Backend Development, NoSQL
+- url: https://www.freelancer.com/projects/fastapi/Resolve-JWT-Timing-Bug
+- I need help chasing down a stubborn timing issue in my FastAPI application. We use JWT for authentic
+
+## F83 Relationship Counselling Client Acquisition
+- found: 2026-11-27 06:01 | AUD 30.0-250.0 fixed | bids: 17
+- skills: Internet Marketing, SEO, Sales, Marketing, Advertising, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Relationship-Counselling-Client
+- I'm looking for an experienced marketer to help attract couples seeking relationship counselling to 
+
+## F82 Trader mahesh
+- found: 2026-11-27 06:01 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Property Law, Forex Trading
+- url: https://www.freelancer.com/projects/forex-trading/Trader-mahesh
+- I’m building a scalable online space that can eventually support more than 91 million professionals 
+
+## F81 Recruitment Support for Sales & Tech
+- found: 2026-11-27 06:01 | USD 30.0-250.0 fixed | bids: 0
+- skills: Data Entry, Sales, Virtual Assistant, Human Resources, Market Research, Talent Acquisition
+- url: https://www.freelancer.com/projects/talent-acquisition/Recruitment-Support-for-Sales-Tech
+- Recruitment Freelancer for MODA Windows & Doors Thailand We are looking for a freelancer to help u
+
+## F80 HOT STAR Residential Builder Lead Generation
+- found: 2026-11-27 06:01 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Data Entry, Excel, Sales, Leads, Web Search, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Residential-Builder-Lead-Generation
+- I need a steady stream of fresh, qualified contacts from builders and property developers who are wo
+
+## F79 Craft Our Company Origin Story -- 2
+- found: 2026-11-27 06:01 | USD 30.0-250.0 fixed | bids: 26
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/copywriting/Craft-Our-Company-Origin-Story
+- Our five-member AI engineering team has already done the hard part: we left our different hometowns,
 
 ## F78 Custom MTG Proxy Art
 - found: 2026-11-27 05:02 | CAD 50.0-150.0 fixed | bids: 54
