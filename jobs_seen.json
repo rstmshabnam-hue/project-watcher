@@ -139,10 +139,19 @@
 "li:4495303131": 1795780873,
 "li:4493883417": 1795780873,
 "li:4487147450": 1795780873,
-"li:4431959855": 1795780873
+"li:4431959855": 1795780873,
+"li:4479335821": 1795788082,
+"li:4495817147": 1795788082,
+"li:4493898383": 1795788082,
+"li:4493885857": 1795788082,
+"li:4495086301": 1795788082,
+"li:4495581903": 1795788082,
+"li:4492317222": 1795788082,
+"li:4493888800": 1795788082,
+"li:4418754110": 1795788082
 },
-"counter": 47,
-"last_run": 1795780873.4294674,
+"counter": 56,
+"last_run": 1795788082.7969022,
 "initialized": true,
 "sent": [
 {
@@ -496,6 +505,96 @@
 "url": "https://www.linkedin.com/jobs/view/4431959855",
 "location": "Istanbul, Türkiye",
 "t": 1795780873,
+"asian": false
+},
+{
+"num": "J48",
+"title": "Sales and Service Operation Specialist",
+"company": "STÄUBLI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4479335821",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1795788082,
+"asian": true
+},
+{
+"num": "J49",
+"title": "Satış Operasyon Uzmanı",
+"company": "Enterprise Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495817147",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1795788082,
+"asian": true
+},
+{
+"num": "J50",
+"title": "Performance Marketing Specialist",
+"company": "Kepler Club",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493898383",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795788082,
+"asian": false
+},
+{
+"num": "J51",
+"title": "E-Ticaret & Dijital Kanallar Uzmanı",
+"company": "minycenter",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493885857",
+"location": "Istanbul, Türkiye",
+"t": 1795788082,
+"asian": false
+},
+{
+"num": "J52",
+"title": "Dijital Ödeme Çözümleri Kampanya Yönetimi Kıdemli Uzmanı",
+"company": "Yapı Kredi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495086301",
+"location": "Istanbul, Türkiye",
+"t": 1795788082,
+"asian": false
+},
+{
+"num": "J53",
+"title": "International Markets Brand Manager",
+"company": "ORZAX",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495581903",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1795788082,
+"asian": false
+},
+{
+"num": "J54",
+"title": "أخصائي تسويق رقمي",
+"company": "Biusmile Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492317222",
+"location": "Istanbul, Türkiye",
+"t": 1795788082,
+"asian": false
+},
+{
+"num": "J55",
+"title": "Business Development Expert",
+"company": "Tiga Healthcare Technologies",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493888800",
+"location": "Çankaya, Ankara, Türkiye",
+"t": 1795788082,
+"asian": false
+},
+{
+"num": "J56",
+"title": "Migros Yemek - Field Sales (Kocaeli)",
+"company": "Migros One",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4418754110",
+"location": "Kocaeli, Türkiye",
+"t": 1795788082,
 "asian": false
 }
 ]
