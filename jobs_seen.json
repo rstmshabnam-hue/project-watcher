@@ -154,10 +154,11 @@
 "li:4494207151": 1795795275,
 "li:4493890783": 1795795275,
 "li:4493886992": 1795795275,
-"li:4493889908": 1795795275
+"li:4493889908": 1795795275,
+"li:4495829633": 1795802473
 },
-"counter": 62,
-"last_run": 1795795275.4135723,
+"counter": 63,
+"last_run": 1795802473.7902699,
 "initialized": true,
 "sent": [
 {
@@ -661,6 +662,16 @@
 "url": "https://www.linkedin.com/jobs/view/4493889908",
 "location": "Başakşehir, Istanbul, Türkiye",
 "t": 1795795275,
+"asian": false
+},
+{
+"num": "J63",
+"title": "Territory & Digital Engagement Executive - Mersin",
+"company": "Philip Morris International",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495829633",
+"location": "Mersin, İçel, Türkiye",
+"t": 1795802473,
 "asian": false
 }
 ]
