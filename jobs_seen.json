@@ -121,10 +121,20 @@
 "li:4495589181": 1795766474,
 "li:4493862886": 1795766474,
 "li:4495589365": 1795766474,
-"li:4493862942": 1795766474
+"li:4493862942": 1795766474,
+"li:4486920420": 1795773680,
+"li:4493872621": 1795773680,
+"li:4493868865": 1795773680,
+"li:4495589812": 1795773680,
+"li:4469682621": 1795773680,
+"li:4471426757": 1795773680,
+"li:4495085489": 1795773680,
+"li:4493877580": 1795773680,
+"li:4493893011": 1795773680,
+"li:4493871546": 1795773680
 },
-"counter": 29,
-"last_run": 1795766474.5946462,
+"counter": 39,
+"last_run": 1795773680.8786733,
 "initialized": true,
 "sent": [
 {
@@ -329,6 +339,76 @@
 "company": "Transsion",
 "source": "LinkedIn remote",
 "url": "https://www.linkedin.com/jobs/view/4493862942"
+},
+{
+"num": "J30",
+"title": "Account Executive, Expansion Sales",
+"company": "Autodesk",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486920420"
+},
+{
+"num": "J31",
+"title": "İstanbul Bölge Satış Sorumlusu",
+"company": "Nilpa Pano",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493872621"
+},
+{
+"num": "J32",
+"title": "Account Manager",
+"company": "51 DIGITAL",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493868865"
+},
+{
+"num": "J33",
+"title": "Distribution Account Manager, Turkey / Eastern Europe",
+"company": "Cohesity",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495589812"
+},
+{
+"num": "J34",
+"title": "Partner Account Specialist",
+"company": "Autodesk",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4469682621"
+},
+{
+"num": "J35",
+"title": "Senior Enterprise Account Executive",
+"company": "Infoblox",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4471426757"
+},
+{
+"num": "J36",
+"title": "Regional Operations Specialist (SALES Capital Equipment Focus)(Based in Istanbul, Turkey)",
+"company": "MicroPort",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495085489"
+},
+{
+"num": "J37",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Tırtaş Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493877580"
+},
+{
+"num": "J38",
+"title": "İhracat Müdürü",
+"company": "ILBAK Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493893011"
+},
+{
+"num": "J39",
+"title": "Satış Birim Yöneticisi / Müşteri Temsilcisi / Satış Destek Uzmanı",
+"company": "PhillipCapital Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493871546"
 }
 ]
 }
