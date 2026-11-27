@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 21:31 Istanbul
+updated: 2026-11-27 22:31 Istanbul
+
+## F352 Producción de Cuatro Mixes para Orquesta -- 2
+- found: 2026-11-27 22:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Audio Editing, MIDI, Audio Engineering, Music Production, Music Transcription
+- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta-40839132
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F351 BPO Client Acquisition Consultant Needed
+- found: 2026-11-27 22:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Project Management, Sales, BPO, Market Research, Sales Management, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/BPO-Client-Acquisition-Consultant-Needed
+- Freelance BPO Business Development Consultant Company: Eternex Technologies Private Limited Positio
+
+## F350 Buy & Mail $10 Money Order
+- found: 2026-11-27 22:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Courier, Local Job, Administrative Support
+- url: https://www.freelancer.com/projects/local-job/Buy-Mail-Money-Order
+- I'm based in the UK and regularly request public records from US police departments for documentary 
+
+## F349 HOT STAR Analisis Data Statistik Lengkap
+- found: 2026-11-27 22:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Data Entry, Excel, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Analisis-Data-Statistik-Lengkap
+- Saya sudah memiliki kumpulan data yang tersimpan di SPSS/Stata dan ingin hasil analisis yang rapi da
+
+## F348 Project: Mineral Property Valuation
+- found: 2026-11-27 22:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Financial Research, Technical Writing, Valuation & Appraisal, Market Research, Financial Analysis, Statistical Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Project-Mineral-Property-Valuation
+- Project: Mineral Property Valuation and Mining Feasibility Analysis I am seeking an experienced min
+
+## F347 Comprehensive Mining Valuation Report
+- found: 2026-11-27 22:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Mining Engineering, Valuation & Appraisal, Financial Analysis, Data Analysis, Financial Modeling, Market Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Comprehensive-Mining-Valuation-Report
+- I need a seasoned valuation professional to prepare a USPAP-compliant formal report covering two ope
+
+## F346 STAR Inbox-Focused Virtual Assistant Needed
+- found: 2026-11-27 22:31 | USD 8.0-15.0 hourly | bids: 29
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service, Microsoft Office
+- url: https://www.freelancer.com/projects/administrative-support/Inbox-Focused-Virtual-Assistant-Needed
+- Each weekday I need a reliable pair of hands to keep my small business running smoothly. Your top pr
+
+## F345 Configuración Odoo Inventario y Capacitación
+- found: 2026-11-27 22:31 | USD 250.0-750.0 fixed | bids: 58
+- skills: Python, Data Entry, Training, Software Architecture, ERP, Inventory Management
+- url: https://www.freelancer.com/projects/odoo/Configuraci-Odoo-Inventario-Capacitaci
+- Quiero dejar mi instancia de Odoo lista para operar de inmediato sin necesidad de desarrollo a medid
+
+## F344 European Health & Wellness Articles
+- found: 2026-11-27 22:31 | USD 250.0-750.0 fixed | bids: 57
+- skills: Copywriting, SEO, Research, Blog, Editing, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/European-Health-Wellness-Articles
+- My lifestyle blog serves readers across Europe, and I’m expanding the health and wellness section wi
+
+## F343 STAR Migración Chatwoot WhatsApp Cloud API
+- found: 2026-11-27 22:31 | USD 30.0-250.0 fixed | bids: 74
+- skills: Website Design, Facebook Marketing, Cloud Computing, Software Development, Customer Service, Facebook API
+- url: https://www.freelancer.com/projects/website-design/Migraci-Chatwoot-WhatsApp-Cloud-API
+- Necesito mover mi operación de atención al cliente de Hibot hacia Chatwoot manteniendo todo 100 % en
+
+## F342 Pakistan Perfume Launch Agent Needed
+- found: 2026-11-27 22:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Internet Marketing, Facebook Marketing, Advertising, Market Research, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Pakistan-Perfume-Launch-Agent-Needed
+- Voodoo, my soon-to-launch fragrance line, is ready for its debut in Pakistan and every bottle sold e
+
+## F341 Natural Photo Noise Reduction
+- found: 2026-11-27 22:31 | USD 10.0-30.0 fixed | bids: 88
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Noise-Reduction
+- I need a skilled photo editor to repair a grainy and noisy portrait or family photo. The goal is to 
 
 ## F340 Picture Enhancement on Photoshop
 - found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 145
