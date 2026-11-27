@@ -114,10 +114,17 @@
 "li:4491107093": 1795744872,
 "li:4486970702": 1795759282,
 "li:4495567939": 1795759282,
-"li:4493875167": 1795759282
+"li:4493875167": 1795759282,
+"li:4493802777": 1795766474,
+"li:4493412631": 1795766474,
+"li:4493885006": 1795766474,
+"li:4495589181": 1795766474,
+"li:4493862886": 1795766474,
+"li:4495589365": 1795766474,
+"li:4493862942": 1795766474
 },
-"counter": 23,
-"last_run": 1795759282.6842115,
+"counter": 29,
+"last_run": 1795766474.5946462,
 "initialized": true,
 "sent": [
 {
@@ -280,6 +287,48 @@
 "company": "LivaNova",
 "source": "LinkedIn remote",
 "url": "https://www.linkedin.com/jobs/view/4493875167"
+},
+{
+"num": "J24",
+"title": "Yerel Zincirler Müşteri Yöneticisi",
+"company": "Eruslu Sağlık Ürünleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493802777"
+},
+{
+"num": "J25",
+"title": "Digital Marketing Sales Specialist",
+"company": "MooF Digital Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493412631"
+},
+{
+"num": "J26",
+"title": "Dijital Performans Yöneticisi",
+"company": "Carex Sweden",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493885006"
+},
+{
+"num": "J27",
+"title": "Global Human Resources Business Partner",
+"company": "Tiryaki Agro",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495589181"
+},
+{
+"num": "J28",
+"title": "Pilates Eğitmeni-Fitness Eğitmeni",
+"company": "Fitness Farm",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493862886"
+},
+{
+"num": "J29",
+"title": "Business Development & Sales Manager (Mobile Gaming)",
+"company": "Transsion",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493862942"
 }
 ]
 }
