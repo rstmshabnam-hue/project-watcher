@@ -148,10 +148,16 @@
 "li:4495581903": 1795788082,
 "li:4492317222": 1795788082,
 "li:4493888800": 1795788082,
-"li:4418754110": 1795788082
+"li:4418754110": 1795788082,
+"li:4493879895": 1795795275,
+"li:4469613923": 1795795275,
+"li:4494207151": 1795795275,
+"li:4493890783": 1795795275,
+"li:4493886992": 1795795275,
+"li:4493889908": 1795795275
 },
-"counter": 56,
-"last_run": 1795788082.7969022,
+"counter": 62,
+"last_run": 1795795275.4135723,
 "initialized": true,
 "sent": [
 {
@@ -595,6 +601,66 @@
 "url": "https://www.linkedin.com/jobs/view/4418754110",
 "location": "Kocaeli, Türkiye",
 "t": 1795788082,
+"asian": false
+},
+{
+"num": "J57",
+"title": "Sales Project Manager",
+"company": "Randstad Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493879895",
+"location": "Istanbul, Türkiye",
+"t": 1795795275,
+"asian": false
+},
+{
+"num": "J58",
+"title": "Key Account Manager, Discounter Channel",
+"company": "JDE Peet's",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4469613923",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1795795275,
+"asian": true
+},
+{
+"num": "J59",
+"title": "Sales Manager, Turkey",
+"company": "Membrana Media",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494207151",
+"location": "Istanbul, Türkiye",
+"t": 1795795275,
+"asian": false
+},
+{
+"num": "J60",
+"title": "Zincir Mağazalar Müdürü",
+"company": "HALITLAR Health and Food Products",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493890783",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795795275,
+"asian": false
+},
+{
+"num": "J61",
+"title": "E-Ticaret ve Dijital Pazarlama Yöneticisi",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493886992",
+"location": "Istanbul, Türkiye",
+"t": 1795795275,
+"asian": false
+},
+{
+"num": "J62",
+"title": "Balkan Bölgesi Yurtdışı Satış Uzmanı",
+"company": "MOS PART",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493889908",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1795795275,
 "asian": false
 }
 ]
