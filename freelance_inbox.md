@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 08:01 Istanbul
+updated: 2026-11-27 09:04 Istanbul
+
+## F129 STAR Panduan Kontak Admin Pelanggan
+- found: 2026-11-27 09:04 | USD 15.0-25.0 hourly | bids: 13
+- skills: Website Design, Data Entry, Excel, User Interface / IA, HTML, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Panduan-Kontak-Admin-Pelanggan
+- Saya ingin menyediakan panduan singkat, jelas, dan mudah diakses agar pelanggan tahu persis bagaiman
+
+## F128 PDF Text Extraction to Word
+- found: 2026-11-27 09:04 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/PDF-Text-Extraction-Word
+- I have a batch of English-language PDFs that are mostly straightforward, plain-text documents. All I
+
+## F127 Pop Mix & Master Engineer
+- found: 2026-11-27 09:04 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/audio-engineering/Rock-Mix-Master-Engineer
+- I have a multi-track recording of a pop / live-band session that now needs the full mixing and maste
+
+## F126 Tamil Proofreading & Formatting
+- found: 2026-11-27 09:04 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Editing, Word, Creative Writing, English Spelling, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Tamil-Proofreading-Formatting
+- I have a collection of Tamil personal letters and short creative pieces saved in both Word documents
+
+## F125 HOT STAR Campus Ambassador Sign-Up Drive
+- found: 2026-11-27 09:04 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Excel, Sales, Marketing, Social Media Marketing, Lead Generation, Public Speaking
+- url: https://www.freelancer.com/projects/marketing/Campus-Ambassador-Sign-Drive
+- I’m rolling out a new service and I want students across as many campuses as possible to join. Your 
+
+## F124 QuickBooks to Xero Migration
+- found: 2026-11-27 09:04 | GBP 250.0-750.0 fixed | bids: 24
+- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/financial-consulting/QuickBooks-Xero-Migration
+- I'm looking for an experienced accountant to convert all my QuickBooks Desktop accounting records to
+
+## F123 Trader mahesh - 27/11/2026 00:33 EST
+- found: 2026-11-27 09:04 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Property Law, Forex Trading
+- url: https://www.freelancer.com/projects/forex-trading/Trader-mahesh-EST
+- I’m building a scalable online space that can eventually support more than 91 million professionals 
+
+## F122 HOT STAR Online Contact Data Upkeep
+- found: 2026-11-27 09:04 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Processing, Data Entry, Excel, Cloud Computing, CRM, Web Search
+- url: https://www.freelancer.com/projects/cloud-computing/Online-Contact-Data-Upkeep
+- I need a detail-oriented assistant who can log into our web-based CRM and keep our existing customer
+
+## F121 HOT STAR Prepare Monthly Balance Sheet
+- found: 2026-11-27 09:04 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Accounting, Excel, Financial Analysis, Bookkeeping, Xero, Tax Compliance
+- url: https://www.freelancer.com/projects/financial-analysis/Prepare-Monthly-Balance-Sheet
+- I maintain our day-to-day bookkeeping in-house and now need an accountant who can turn those figures
+
+## F120 STAR Shopify Store Tune-Up
+- found: 2026-11-27 09:04 | INR 750.0-1250.0 hourly | bids: 71
+- skills: Website Design, HTML, Shopify Templates, Shopify, Conversion Rate Optimization, Web Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Tune
+- I run a clothing shop on Shopify and I need a thorough tune-up so the store feels polished and perfo
+
+## F119 Dental Clinic SEO Specialist -- 2
+- found: 2026-11-27 09:04 | INR 1500.0-12500.0 fixed | bids: 60
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Dental-Clinic-SEO-Specialist
+- I need an experienced SEO and digital marketer to boost my dental clinic's online presence, particul
+
+## F118 Increase Local Google Reviews
+- found: 2026-11-27 09:04 | INR 600.0-1500.0 fixed | bids: 9
+- skills: SEO, Sales, Marketing, Business Plans, Business Analysis, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Increase-Local-Google-Reviews
+- I want to lift the number of Google reviews tied to one specific location of my local-service busine
+
+## F117 Instagram Expert Content Writer
+- found: 2026-11-27 09:04 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Graphic Design, Copywriting, Article Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Expert-Content-Writer
+- I need a reliable specialist to craft and publish expert-level posts to my Instagram account. The go
+
+## F116 Unique Café Wallpaper Design
+- found: 2026-11-27 09:04 | INR 600.0-1500.0 fixed | bids: 34
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Interior Design, Creative Design
+- url: https://www.freelancer.com/projects/print-design/Unique-Caf-Wallpaper-Design
+- I’m refreshing the atmosphere of my café and need a set of custom-designed wallpapers that feels tru
+
+## F115 Custom Scroll Saw Pattern Design
+- found: 2026-11-27 09:04 | USD 10.0-30.0 fixed | bids: 74
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Illustration, Adobe Illustrator
+- url: https://www.freelancer.com/projects/pattern-design/Custom-Scroll-Saw-Pattern-Design
+- I have a clear reference photo ready and need it converted into a scroll-saw-friendly pattern that I
+
+## F114 STAR AI Telegram FAQ Chatbot
+- found: 2026-11-27 09:04 | USD 250.0-750.0 fixed | bids: 141
+- skills: Python, Node.js, Docker, Telegram API, OpenAI, Natural Language Processing
+- url: https://www.freelancer.com/projects/ai-chatbot/Telegram-FAQ-Chatbot-40838081
+- I need an AI-powered Telegram chatbot that can handle the everyday questions my customers ask. Its p
+
+## F113 Generative & Answer Engine SEO
+- found: 2026-11-27 09:04 | USD 15.0-25.0 hourly | bids: 64
+- skills: Internet Marketing, SEO, Link Building, Marketing, AI Content Creation, AI Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Generative-Answer-Engine-SEO
+- We are looking for an experienced SEO freelancer specializing in Generative Engine Optimization (GEO
 
 ## F112 sell my website which is a Student Marketplaces
 - found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 1
