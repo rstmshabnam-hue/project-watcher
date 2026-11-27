@@ -131,10 +131,18 @@
 "li:4495085489": 1795773680,
 "li:4493877580": 1795773680,
 "li:4493893011": 1795773680,
-"li:4493871546": 1795773680
+"li:4493871546": 1795773680,
+"li:4495575973": 1795780873,
+"li:4477078135": 1795780873,
+"li:4493892138": 1795780873,
+"li:4493891207": 1795780873,
+"li:4495303131": 1795780873,
+"li:4493883417": 1795780873,
+"li:4487147450": 1795780873,
+"li:4431959855": 1795780873
 },
-"counter": 39,
-"last_run": 1795773680.8786733,
+"counter": 47,
+"last_run": 1795780873.4294674,
 "initialized": true,
 "sent": [
 {
@@ -409,6 +417,86 @@
 "company": "PhillipCapital Türkiye",
 "source": "LinkedIn",
 "url": "https://www.linkedin.com/jobs/view/4493871546"
+},
+{
+"num": "J40",
+"title": "Alternatif Satış Kanalları Müdürü",
+"company": "Jolly Tur",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495575973",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
+},
+{
+"num": "J41",
+"title": "Information Technology Sales Manager",
+"company": "BGTS International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477078135",
+"location": "Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
+},
+{
+"num": "J42",
+"title": "Kurumsal Satış ve İş Geliştirme Uzmanı",
+"company": "Heta Bilgi Teknolojileri A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493892138",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
+},
+{
+"num": "J43",
+"title": "Sales Specialist",
+"company": "Lena Proje Pazarlama",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493891207",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
+},
+{
+"num": "J44",
+"title": "Dış Ticaret Uzman Yardımcısı",
+"company": "SG İnsan Kaynakları Danışmanlık Şirketi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495303131",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1795780873,
+"asian": true
+},
+{
+"num": "J45",
+"title": "Kıdemli Dijital Pazarlama Uzmanı (Sağlık Sektörü & Lead Kazanımı)",
+"company": "MEDISERA HEALTH TECHNOLOGY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493883417",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
+},
+{
+"num": "J46",
+"title": "Dijital Pazarlama Uzmanı",
+"company": "Sonar Medya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487147450",
+"location": "Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
+},
+{
+"num": "J47",
+"title": "Client Advisor - Istanbul Airport | Russian Speaker",
+"company": "Tiffany & Co.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4431959855",
+"location": "Istanbul, Türkiye",
+"t": 1795780873,
+"asian": false
 }
 ]
 }
