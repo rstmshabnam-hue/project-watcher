@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 00:31 Istanbul
+updated: 2026-11-28 01:31 Istanbul
+
+## F377 STAR Shopify Store Redesign
+- found: 2026-11-28 01:31 | USD 250.0-750.0 fixed | bids: 219
+- skills: Website Design, CSS, HTML, Shopify Templates, Shopify, UX / User Experience
+- url: https://www.freelancer.com/projects/web-design/Shopify-Store-Redesign-40839306
+- I'm looking for an experienced Shopify developer to refresh the design and layout of my existing Sho
+
+## F376 Compact Electronic Circuit Design - 27/11/2026 16:55 EST
+- found: 2026-11-28 01:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Electrical Engineering, PCB Layout, Circuit Design, Electronic Design, Embedded Systems, PCB Design and Layout
+- url: https://www.freelancer.com/projects/analog-electronics/Compact-Electronic-Circuit-Design-EST
+- I am looking for a specialist who can take my concept and turn it into a fully-fledged electronic ci
+
+## F375 Handwritten Notes to Word
+- found: 2026-11-28 01:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Proofreading, Editing, Transcription
+- url: https://www.freelancer.com/projects/transcription/Handwritten-Notes-Word-40839318
+- I have a set of handwritten notes that need to be accurately transcribed into a Microsoft Word docum
+
+## F374 Shopify Sales Social Posts
+- found: 2026-11-28 01:31 | AUD 15.0-25.0 hourly | bids: 59
+- skills: Copywriting, Sales, Facebook Marketing, Shopify, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-creation/Shopify-Sales-Social-Posts
+- I want scroll-stopping social content that turns viewers into paying customers for my Shopify store’
+
+## F373 Remote Online Marketing Assistant Needed
+- found: 2026-11-28 01:31 | USD 300.0-500.0 fixed | bids: 23
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Remote-Online-Marketing-Assistant-Needed
+- I’m searching for a dependable online-marketing assistant who can work remotely and grow with my bus
 
 ## F372 STAR Agente de Chat Multicanal
 - found: 2026-11-28 00:31 | USD 15.0-25.0 hourly | bids: 25
