@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-27 16:31 Istanbul
+updated: 2026-11-27 17:31 Istanbul
+
+## F280 X-Ray Machine Service
+- found: 2026-11-27 17:31 | GBP 250.0-750.0 fixed | bids: 4
+- skills: Research, Medical, Chemical Engineering, Research Writing, Medical Devices Sales, Medical Engineering
+- url: https://www.freelancer.com/projects/medical-engineering/Ray-Machine-Service
+- I need a qualified technician to perform regular servicing and safety checks on our medical X-ray ma
+
+## F279 Bulk White Background Photo Cleanup
+- found: 2026-11-27 17:31 | USD 70.0-150.0 fixed | bids: 130
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Bulk-White-Background-Photo-Cleanup
+- I have about 100 event images shot against a white seamless that proved a little too narrow for our 
+
+## F278 GPON OLT Installation & Setup
+- found: 2026-11-27 17:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Wireless, Cisco, Technical Support, VoIP, Telecommunications Engineering, Network Administration
+- url: https://www.freelancer.com/projects/telecommunications-engineering/GPON-OLT-Installation-Setup
+- HYDERABAD I’m rolling out a brand-new GPON infrastructure and need an experienced hand to take the 
+
+## F277 STAR Deploy Fixed-Supply ERC-20 Token
+- found: 2026-11-27 17:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Blockchain, Ethereum, Continuous Integration, Solidity, Smart Contracts, API Integration
+- url: https://www.freelancer.com/projects/blockchain/Deploy-Fixed-Supply-ERC-Token
+- I am ready to launch a standard ERC-20 token on the Ethereum mainnet and need an experienced blockch
+
+## F276 Altium PCB Layout from KiCad
+- found: 2026-11-27 17:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Manufacturing Engineering
+- url: https://www.freelancer.com/projects/altium-designer/Altium-PCB-Layout-from-KiCad
+- I already have a complete schematic for my product in KiCad and now need it translated into a fully-
+
+## F275 Producción de Cuatro Mixes Orquestales
+- found: 2026-11-27 17:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Audio Editing, Audio Mastering, Audio Engineering, Music Production, Sound Effects
+- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-Orquestales
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F274 Gmail Account Recovery Assistance
+- found: 2026-11-27 17:31 | GBP 10.0-15.0 hourly | bids: 18
+- skills: Customer Support, Troubleshooting, Technical Support, Customer Service, Helpdesk, Email Handling
+- url: https://www.freelancer.com/projects/account-management/Gmail-Account-Recovery-Assistance-40838822
+- Locked out of Gmail account need expert to recover
+
+## F273 URGENT: Photoshop retouch – make tie-dye hoodie plain + clean cut-out (1 photo, today)
+- found: 2026-11-27 17:31 | EUR 8.0-30.0 fixed | bids: 54
+- skills: Photo Editing, Image Processing, Photo Retouching, Adobe Photoshop, Background Removal
+- url: https://www.freelancer.com/projects/adobe-photoshop/URGENT-Photoshop-retouch-make-tie
+- Job: Photoshop retouch of one product/lifestyle photo for a 2 × 2.5 m exhibition print. Start immed
+
+## F272 QuickBooks 2021 Migration Guidance
+- found: 2026-11-27 17:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Accounting, Intuit QuickBooks, Technical Support, MYOB, Billing
+- url: https://www.freelancer.com/projects/accounting/QuickBooks-Migration-Guidance
+- My licensed copy of QuickBooks Desktop Pro 2021 finally started demanding a renewal after five troub
+
+## F271 Entry-Level Social Media Writer
+- found: 2026-11-27 17:31 | USD 250.0-750.0 fixed | bids: 43
+- skills: Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Entry-Level-Social-Media-Writer-40838824
+- I run several growing social channels and want a fresh voice to help me populate them with short, en
+
+## F270 Entry-Level Scriptwriter Resume
+- found: 2026-11-27 17:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Article Writing, Creative Writing, Content Writing, Script Writing
+- url: https://www.freelancer.com/projects/script-writing/Entry-Level-Scriptwriter-Resume
+- I need a polished, job-ready resume that positions me as a strong candidate for entry-level content 
+
+## F269 Re-Type - 50 Scanned Docs
+- found: 2026-11-27 17:31 | USD 250.0-750.0 fixed | bids: 88
+- skills: Copywriting, Editing, PDF, Article Writing, Word, Microsoft
+- url: https://www.freelancer.com/projects/optical-character-recognition/Type-Scanned-Docs
+- I have 50 pages that exist only as scanned images or phone photos and I need them transcribed into e
+
+## F268 STAR Data Entry: 500 Records from PDF/Scans into Excel Sheet
+- found: 2026-11-27 17:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, Web Search, Typing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Records-from-PDF
+- Need a reliable data entry person for a straightforward, well-defined task. SCOPE OF WORK: - Source
+
+## F267 STAR Sales Job Search Assistant
+- found: 2026-11-27 17:31 | USD 2.0-8.0 hourly | bids: 8
+- skills: Data Entry, Research, Excel, Sales, Freelance, Web Search
+- url: https://www.freelancer.com/projects/contract-management/Sales-Job-Search-Assistant
+- I need a detail-oriented assistant who can scan the web each day and hand me a shortlist of open pos
+
+## F266 Interactive Facebook Site for Business Club
+- found: 2026-11-27 17:31 | USD 250.0-750.0 fixed | bids: 115
+- skills: Website Design, Web Development, Social Media Management, Facebook Development, Web Design
+- url: https://www.freelancer.com/projects/facebook-developer/Interactive-Facebook-Site-for-Business
+- I need an experienced developer to create an interactive Facebook site for our professional business
+
+## F265 STAR Telegram AI Support Chatbot
+- found: 2026-11-27 17:31 | USD 250.0-750.0 fixed | bids: 175
+- skills: Java, Python, Software Architecture, C++ Programming, Node.js, API Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Telegram-Support-Chatbot-40838783
+- I need an AI-driven Telegram bot that becomes the first point of contact for my customers. The bot m
+
+## F264 Email Marketing Account Setup & Professional Campaign Design for Accounting Business
+- found: 2026-11-27 17:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, Sales, Marketing, Email Marketing, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Email-Marketing-Account-Setup
+- We are looking for an experienced Email Marketing Specialist to set up and configure a professional 
 
 ## F263 Re-type 200 Scanned Pages
 - found: 2026-11-27 16:31 | INR 12500.0-37500.0 fixed | bids: 16
