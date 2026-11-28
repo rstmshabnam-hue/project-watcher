@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 06:31 Istanbul
+updated: 2026-11-28 07:31 Istanbul
+
+## F425 Tamil Proofreading & PDF Conversion
+- found: 2026-11-28 07:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Proofreading, Technical Writing, Publishing, Copy Editing, Language Tutoring, Adobe Acrobat
+- url: https://www.freelancer.com/projects/proofreading/Tamil-Proofreading-PDF-Conversion
+- I have a Tamil-language Word document that is nearly ready for distribution, but before I share it I
+
+## F424 Glamorous Drag Dress Creation
+- found: 2026-11-28 07:31 | AUD 250.0-750.0 fixed | bids: 19
+- skills: Graphic Design, Photoshop, Fashion Design, Photoshop Design, Pattern Making, Sewing
+- url: https://www.freelancer.com/projects/costume-design/Glamorous-Drag-Dress-Creation
+- I need a custom-made, glamorous, and sparkly dress for a drag photo shoot or costume. Key requirem
+
+## F423 Indeed Employer Account Holder – Job Posting Specialist (Canada)
+- found: 2026-11-28 07:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Human Resources, Recruitment, Content Writing, SEO Writing, Keyword Research, Talent Acquisition
+- url: https://www.freelancer.com/projects/recruitment/Indeed-Employer-Account-Holder-Job-40839555
+- Budget: $100 per job posting Minimum requirement: 5,000 applicants per job Project Description We 
+
+## F422 STAR QuickBooks Cleanup 12-Month Backlog
+- found: 2026-11-28 07:31 | AUD 2.0-8.0 hourly | bids: 11
+- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Cleanup-Month-Backlog
+- I’m looking to bring my QuickBooks file fully up to date after falling more than a year behind. The 
+
+## F421 Instagram Copywriting To Boost DMs
+- found: 2026-11-28 07:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Copywriting, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/copywriting/Instagram-Copywriting-Boost-DMs
+- I want every caption, story frame, and Reel description on my Instagram to nudge a viewer into openi
+
+## F420 Boost Chrome Extension Installs
+- found: 2026-11-28 07:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Copywriting, Internet Marketing, SEO, Google Chrome, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/copywriting/Boost-Chrome-Extension-Installs
+- I have a published Chrome extension that needs one thing above all else: more installs. My focus is 
 
 ## F419 Help needed -  Experienced Litigation Paralegal / Legal Document Specialist
 - found: 2026-11-28 06:31 | USD 250.0-750.0 fixed | bids: 24
