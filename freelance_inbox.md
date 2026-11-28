@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 22:31 Istanbul
+updated: 2026-11-28 23:31 Istanbul
+
+## F633 STAR SMS and Email Campaign Setup
+- found: 2026-11-28 23:31 | USD 250.0-750.0 fixed | bids: 60
+- skills: Copywriting, SEO, Email Marketing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/email-marketing/SMS-Email-Campaign-Setup
+- I need assistance setting up SMS and email text back responses on gohighlevel, as well as campaigns.
+
+## F632 Tennessee Engineer Stamped Plan Verification
+- found: 2026-11-28 23:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Project Management, Engineering, CAD/CAM, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/structural-engineering/Tennessee-Engineer-Stamped-Plan
+- I need to get a set of plans stamped by an Engineer in Tennessee., The stamp must be verified with 
+
+## F631 Instagram & Facebook Sales Content
+- found: 2026-11-28 23:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Instagram-Facebook-Sales-Content
+- I’m looking for a savvy social-media assistant who can keep our Instagram and Facebook feeds selling
+
+## F630 ROS2 Python Robot Control Tutoring
+- found: 2026-11-28 23:31 | USD 2.0-8.0 hourly | bids: 4
+- skills: Python, Matlab and Mathematica, Software Architecture, Robotics, Arduino, Documentation
+- url: https://www.freelancer.com/projects/robotics/ROS-Python-Robot-Control-Tutoring
+- I am ready to dive into ROS 2 and want practical, hands-on guidance that ends with me writing my own
+
+## F629 STAR PDF Survey Data to CSV
+- found: 2026-11-28 23:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-annotation/PDF-Survey-Data-CSV
+- I have a PDF filled with clear, selectable text that presents a series of questions followed by thei
 
 ## F628 STAR E-Commerce Web App and Design Tools - 28/11/2026 13:23 EST
 - found: 2026-11-28 22:31 | INR 1500.0-12500.0 fixed | bids: 36
