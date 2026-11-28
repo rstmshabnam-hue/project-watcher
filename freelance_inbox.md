@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 12:31 Istanbul
+updated: 2026-11-28 13:31 Istanbul
+
+## F503 1st Birthday Beach Photography
+- found: 2026-11-28 13:31 | INR 2000.0-5000.0 fixed | bids: 2
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Event Planning, Photo Retouching
+- url: https://www.freelancer.com/projects/event-photography/Birthday-Beach-Photography
+- My daughter is turning one, and we’re celebrating with a small gathering at the beach. I want a warm
+
+## F502 Trading Channel Ad Specialist
+- found: 2026-11-28 13:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Creative Design
+- url: https://www.freelancer.com/projects/instagram-marketing/Trading-Channel-Specialist
+- I run a fast-growing Telegram channel that shares real-time index research for active day traders. M
+
+## F501 JavaFX Booking App Development Support
+- found: 2026-11-28 13:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Java, JSP, UML Design, JavaFX, Software Testing, MVC
+- url: https://www.freelancer.com/projects/software-testing/JavaFX-Booking-App-Development-Support
+- Project Title: Java Application Development – UML, OOP, JavaFX & Software Testing I am looking for 
+
+## F500 STAR Excel Import to PostgreSQL Table
+- found: 2026-11-28 13:31 | INR 1500.0-12500.0 fixed | bids: 42
+- skills: Python, Excel, SQL, Software Architecture, MySQL, PostgreSQL
+- url: https://www.freelancer.com/projects/postgresql/Excel-Import-PostgreSQL-Table
+- I’m holding an Excel workbook that sits on a single sheet with clear column headers and roughly ten-
+
+## F499 Customer Support Phone Assistant
+- found: 2026-11-28 13:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Customer Support, Virtual Assistant, CRM, Technical Support, Phone Support, Customer Service
+- url: https://www.freelancer.com/projects/call-center/Customer-Support-Phone-Assistant
+- I need a friendly, well-spoken virtual assistant to handle phone support for my business. Your core 
+
+## F498 STAR Accurate PDF Tables to Excel
+- found: 2026-11-28 13:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Accurate-PDF-Tables-Excel
+- I have a batch of PDFs that contain well-structured tables, and I need every row and column transfer
+
+## F497 STAR Image-to-Word/Excel Conversion
+- found: 2026-11-28 13:31 | INR 600.0-1500.0 fixed | bids: 20
+- skills: Graphic Design, Data Entry, Excel, Photoshop, Word, Office 365
+- url: https://www.freelancer.com/projects/microsoft-word/Image-Word-Excel-Conversion
+- I have five photographed pages that need to become two tidy, print-ready files—one Word document and
+
+## F496 JioMart Product Descriptions & Articles
+- found: 2026-11-28 13:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Copywriting, Article Writing, Product Descriptions, Content Writing, Content Strategy, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/JioMart-Product-Descriptions-Articles
+- I run a growing catalogue on JioMart and I’m ready to refresh the copy so shoppers instantly underst
+
+## F495 Ongoing YouTube AI Voiceovers
+- found: 2026-11-28 13:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Audio Engineering, ElevenLabs, AI Voiceover
+- url: https://www.freelancer.com/projects/ai-voiceover/Ongoing-YouTube-Voiceovers
+- You will receive ready-to-record narration scripts for several YouTube channels, along with the exac
+
+## F494 Medico-Legal Consultant (Healthcare Compliance, India)
+- found: 2026-11-28 13:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Risk Management, Legal Writing, Data Protection, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/Medico-Legal-Consultant-Healthcare
+- Medico-Legal Consultant Location: India / Remote Engagement: Part-time consultant or retainer, with
+
+## F493 STAR AI Recommendation SaaS Platform Build
+- found: 2026-11-28 13:31 | USD 1500.0-3000.0 fixed | bids: 153
+- skills: Python, Website Design, Graphic Design, Django, Full Stack Development, AI Chatbot Development
+- url: https://www.freelancer.com/projects/full-stack-development/Recommendation-SaaS-Platform-Build
+- I’m ready to move from concept to working product on a full-stack AI SaaS platform aimed squarely at
+
+## F492 STAR Veterinary AI Automation SaaS Development
+- found: 2026-11-28 13:31 | AUD 250.0-750.0 fixed | bids: 98
+- skills: API Integration, Grok, AI Automation, SaaS Development
+- url: https://www.freelancer.com/projects/saas-development/Veterinary-Automation-SaaS-Development
+- AI Developer Needed – Turn Existing Veterinary AI Automation Bot into a Standalone SaaS Platform Pr
 
 ## F491 Desain Poster & Brosur Promosi
 - found: 2026-11-28 12:31 | USD 15.0-25.0 hourly | bids: 21
