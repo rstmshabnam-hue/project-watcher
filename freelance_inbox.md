@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 05:31 Istanbul
+updated: 2026-11-28 06:31 Istanbul
+
+## F419 Help needed -  Experienced Litigation Paralegal / Legal Document Specialist
+- found: 2026-11-28 06:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Legal, Research, Legal Research, Drafting, Legal Writing, Paralegal Services
+- url: https://www.freelancer.com/projects/legal-writing/Help-needed-Experienced-Litigation
+- Help needed - Experienced Litigation Paralegal / Legal Document Specialist Seeking assistance orga
+
+## F418 Rocky Sunset Mountain Illustration
+- found: 2026-11-28 06:31 | USD 15.0-25.0 hourly | bids: 73
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Procreate
+- url: https://www.freelancer.com/projects/digital-art/Rocky-Sunset-Mountain-Illustration
+- I want to commission a realistic landscape that captures rugged, rocky mountains glowing in the warm
+
+## F417 STAR Claude.ai Pro Subscription Assistant -- 2
+- found: 2026-11-28 06:31 | USD 30.0-40.0 fixed | bids: 24
+- skills: Website Design, Graphic Design, eCommerce, HTML, Payment Gateway Integration, Account Management
+- url: https://www.freelancer.com/projects/website-design/Claude-Pro-Subscription-Assistant
+- I run a United States Claude.ai account but can’t complete the Pro upgrade because my own cards aren
+
+## F416 Residential Boundary & Easement Survey
+- found: 2026-11-28 06:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, CAD / SolidWorks, Land Surveying
+- url: https://www.freelancer.com/projects/land-surveying/Residential-Boundary-Easement-Survey
+- I need a licensed land surveyor to map the exact boundaries and all recorded easements on my single-
+
+## F415 Optimize Meta Ads for Sales
+- found: 2026-11-28 06:31 | USD 30.0-250.0 fixed | bids: 42
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/advertising/Optimize-Meta-Ads-for-Sales
+- I need a performance-driven media buyer to take full ownership of my Meta (Facebook & Instagram) ads
+
+## F414 Engaging English Article and Blog Writer -- 2
+- found: 2026-11-28 06:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-English-Article-Blog-Writer
+- I am looking for a skilled freelance writer to help me write high-quality articles and blog posts in
+
+## F413 STAR ASA24 Dietary Data Entry
+- found: 2026-11-28 06:31 | AUD 300.0-380.0 fixed | bids: 55
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/ASA-Dietary-Data-Entry
+- I have 60 completed 24-hour dietary recalls in an Excel spreadsheet that need to be replicated insid
+
+## F412 HOT STAR Pengelolaan Data Site Tower - Input, Validasi & Laporan Harian
+- found: 2026-11-28 06:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Project Management, Data Entry, Excel, Powerpoint, Report Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Pengelolaan-Data-Site-Tower-Input
+- Saya mencari rekan freelance yang bisa membantu saya mengelola dan merapikan data tower / site BTS m
+
+## F411 STAR Part-Time Remote Bookkeeper
+- found: 2026-11-28 06:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Data Processing, Data Entry, Excel, Sales, Financial Research, Copy Typing
+- url: https://www.freelancer.com/projects/excel/Part-Time-Remote-Bookkeeper-40839506
+- I’m looking for a reliable accountant who can take over our day-to-day bookkeeping and monthly bank 
+
+## F410 Answer Engine SEO Traffic Boost 
+- found: 2026-11-28 06:31 | USD 10.0-60.0 fixed | bids: 34
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Content Strategy, Keyword Research
+- url: https://www.freelancer.com/projects/content-strategy/Answer-Engine-SEO-Traffic-Boost
+- I want to lift organic traffic by making my site show up more often in search-engine answer boxes, A
+
+## F409 STAR WhatsApp Meta API Automation
+- found: 2026-11-28 06:31 | INR 1500.0-12500.0 fixed | bids: 41
+- skills: JavaScript, Python, Google App Engine, Node.js, Automation, API Development
+- url: https://www.freelancer.com/projects/api-developmet/WhatsApp-Meta-API-Automation
+- I already have a verified Meta WhatsApp Business account; what I need now is a small workflow that l
 
 ## F408 Resolve TikTok Ad Delivery
 - found: 2026-11-28 05:31 | GBP 10.0-20.0 fixed | bids: 15
