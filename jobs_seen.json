@@ -212,10 +212,17 @@
 "li:4488412281": 1795881674,
 "li:4490678813": 1795881674,
 "li:4493899373": 1795881674,
-"li:4434478851": 1795881674
+"li:4434478851": 1795881674,
+"li:4494244893": 1795888872,
+"li:4486266418": 1795888872,
+"li:4494247886": 1795888872,
+"li:4494244933": 1795888872,
+"li:4495851308": 1795888872,
+"li:4494254299": 1795888872,
+"li:4494260211": 1795888872
 },
-"counter": 112,
-"last_run": 1795881674.2394648,
+"counter": 119,
+"last_run": 1795888872.3821585,
 "initialized": true,
 "sent": [
 {
@@ -1220,6 +1227,76 @@
 "location": "Greater Istanbul",
 "t": 1795881674,
 "asian": false
+},
+{
+"num": "J113",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494244893",
+"location": "Greater Istanbul",
+"t": 1795888872,
+"asian": false
+},
+{
+"num": "J114",
+"title": "Key Account Manager",
+"company": "Cargill",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486266418",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1795888872,
+"asian": true
+},
+{
+"num": "J115",
+"title": "Customer Marketing Manager",
+"company": "SC Johnson",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494247886",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795888872,
+"asian": false
+},
+{
+"num": "J116",
+"title": "Global Graduate, Marketing",
+"company": "SC Johnson",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494244933",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795888872,
+"asian": false
+},
+{
+"num": "J117",
+"title": "SEO Specialist (Mid-Level)",
+"company": "Travelier",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495851308",
+"location": "Greater Istanbul",
+"t": 1795888872,
+"asian": false
+},
+{
+"num": "J118",
+"title": "YouTube Kanal Yöneticisi & İçerik Üreticisi",
+"company": "Doping Technology",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494254299",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1795888872,
+"asian": false
+},
+{
+"num": "J119",
+"title": "International Sales Representative (Health Tourism)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494260211",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1795888872,
+"asian": true
 }
 ]
 }
