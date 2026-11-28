@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 14:31 Istanbul
+updated: 2026-11-28 15:31 Istanbul
+
+## F529 Facelift Photo Editing
+- found: 2026-11-28 15:31 | USD 10.0-30.0 fixed | bids: 82
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Facelift-Photo-Editing
+- I need a photo edited to remove glare from someone's face. The glare covers a large area across the 
+
+## F528 Radio Module PCB Reengineering
+- found: 2026-11-28 15:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Wireless Radio Frequency Engineering
+- url: https://www.freelancer.com/projects/pcb-layout/Radio-Module-PCB-Reengineering
+- I need a radio module PCB reengineered as an exact replacement for the existing board. Requirements
+
+## F527 Global Software Business Expansion
+- found: 2026-11-28 15:31 | INR 75000.0-150000.0 fixed | bids: 7
+- skills: Sales, Business Plans, Business Analysis, Market Research, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/saas/Global-Software-Business-Expansion
+- I have a mature, ready-to-use software product that performs well in my home market, and now I want 
+
+## F526 Modern Double-Storey House Design
+- found: 2026-11-28 15:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Building Architecture, Building Design
+- url: https://www.freelancer.com/projects/building-designer/Modern-Double-Storey-House-Design
+- I own a compact 95-sq-yard plot in Faridabad, west-facing on a 14-ft road, and I’m ready to turn it 
+
+## F525 Seeking Experienced Legal Professional – Complex UK Multi-Jurisdictional Case (Employment, Civil, Public, Investigatory Powers, Human Rights & Data Protection Law)
+- found: 2026-11-28 15:31 | USD 500.0-1000.0 fixed | bids: 6
+- skills: Legal, Legal Research, Employment Law, Legal Writing, Public Sector and Taxation, Litigation
+- url: https://www.freelancer.com/projects/employment-law/Seeking-Experienced-Legal-Professional
+- I'm looking for a legal professional to undertake a comprehensive review of my master chronology, cu
+
+## F524 AutoCAD Electrical Panel Diagram
+- found: 2026-11-28 15:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: CAD/CAM, Building Architecture, Electrical Engineering, AutoCAD, Engineering Drawing, Circuit Design
+- url: https://www.freelancer.com/projects/electrical-engineering/AutoCAD-Electrical-Panel-Diagram
+- I have a control panel that needs to be documented properly in AutoCAD Electrical. You will receive 
+
+## F523 STAR Comprehensive Student Management Platform
+- found: 2026-11-28 15:31 | INR 750.0-1250.0 hourly | bids: 49
+- skills: JavaScript, Project Management, CSS, HTML, Node.js, Git
+- url: https://www.freelancer.com/projects/api-developmet/Comprehensive-Student-Management
+- I want to build a web-based student management system whose core job is to keep every course, grade,
+
+## F522 Sales-Focused Google Ads Management -- 2
+- found: 2026-11-28 15:31 | INR 3500.0-10000.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Google Adwords, Marketing, Advertising, Google Analytics
+- url: https://www.freelancer.com/projects/internet-marketing/Sales-Focused-Google-Ads-Management
+- The task is to build and actively optimise a Google Ads programme whose single priority is boosting 
+
+## F521 STAR I want to create an AI agent to manage my Instagram and Facebook page. I want agent to create a content and posting on both FB and Insta on the basis of content already created on both social media pages. I want AI agent using all the data available on We
+- found: 2026-11-28 15:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Website Design, Graphic Design, Facebook Marketing, Social Media Marketing, Social Media Management, Content Creation
+- url: https://www.freelancer.com/projects/ai-chatbot/want-create-agent-manage-Instagram
+- AI agent for Social Media management of both FB and Insta
 
 ## F520 Multi-Protocol Microcontroller PCB Design
 - found: 2026-11-28 14:31 | USD 250.0-750.0 fixed | bids: 29
