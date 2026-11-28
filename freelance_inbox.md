@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 04:31 Istanbul
+updated: 2026-11-28 05:31 Istanbul
+
+## F408 Resolve TikTok Ad Delivery
+- found: 2026-11-28 05:31 | GBP 10.0-20.0 fixed | bids: 15
+- skills: SEO, Advertising, Analytics, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/tiktok-ads/Resolve-TikTok-Delivery
+- My TikTok Ads Manager shows a stubborn “Not delivering” warning at the campaign level—even though no
+
+## F407 Local Food Safety Compliance Plan
+- found: 2026-11-28 05:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Compliance, Employee Training, Risk Assessment, Food Safety, Food Safety Auditing, Regulatory Writing
+- url: https://www.freelancer.com/projects/food-safety/Local-Food-Safety-Compliance-Plan
+- I manage a food manufacturing / packaging facility that must meet our local health authority’s food 
+
+## F406 Structural Safety Inspection
+- found: 2026-11-28 05:31 | AUD 15.0-25.0 hourly | bids: 10
+- skills: Structural Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/building-inspection/Structural-Safety-Inspection
+- I'm seeking a qualified structural engineer to assess significant structural defects, specifically d
+
+## F405 Hip-Hop Graduation Choreography
+- found: 2026-11-28 05:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Audio Services, Music, Event Planning, Sound Design, Creative Design, Audio Production
+- url: https://www.freelancer.com/projects/performing-arts/Hip-Hop-Graduation-Choreography
+- Looking for a hip hop dancer to perform at my granddaughter graduation party
+
+## F404 Article or Blog Text Rewrite
+- found: 2026-11-28 05:31 | USD 8.0-15.0 hourly | bids: 21
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Article-Blog-Text-Rewrite
+- I have an existing piece of long-form content—think article, in-depth blog post, or even short book 
 
 ## F403 Instagram & Facebook Lead Generation
 - found: 2026-11-28 04:31 | USD 250.0-750.0 fixed | bids: 19
