@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 19:31 Istanbul
+updated: 2026-11-28 20:31 Istanbul
+
+## F604 Romantic Restaurant Anniversary Painting
+- found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Painting, Oil Painting
+- url: https://www.freelancer.com/projects/painting/Romantic-Restaurant-Anniversary-Painting
+- I'm looking for an oil painting that captures a special moment for an anniversary. Requirements: -
+
+## F603 Student Counseling Expert for Study Abroad Consultancy (Telugu States)
+- found: 2026-11-28 20:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Research, Marketing, Report Writing, CRM, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/education-consulting/Telugu-States-Study-Abroad-Partner
+- Seeking highly experienced professionals in the field of student counseling for study abroad consult
+
+## F602 Global SaaS Sales Partners Needed
+- found: 2026-11-28 20:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Sales, Marketing, Digital Marketing, Sales Promotion, Software Sales, Sales Management
+- url: https://www.freelancer.com/projects/sales/Global-SaaS-Sales-Partners-Needed
+- Title: Global Sales Partner - Liwan Studio (SaaS / Creative Design Software) | Freelance | Commissio
+
+## F601 Commission Sales Partner for Agency Growth
+- found: 2026-11-28 20:31 | USD 5000.0-10000.0 fixed | bids: 4
+- skills: Sales, Marketing, Digital Agency Sales, Lead Generation, Lead Qualification
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Agency
+- Summary Continuation Media is a Rochester, NY marketing and growth agency that helps established sma
+
+## F600 Revamp Story With Thrilling Plot
+- found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/proofreading/Revamp-Story-With-Thrilling-Plot
+- I’ve completed a draft of a short story (potentially novel-length) that feels flat in places, and I’
+
+## F599 STAR Build Mac US Stock Trading Bot
+- found: 2026-11-28 20:31 | USD 30.0-250.0 fixed | bids: 52
+- skills: Python, Docker, NumPy, API Development, Backtesting, Pandas
+- url: https://www.freelancer.com/projects/python/Build-Mac-Stock-Trading-Bot
+- Developer Needed: Build and Deploy an Automated US Stock Trading Bot (Desktop/Mac) Project overview
+
+## F598 SEO & AI Visibility Overhaul
+- found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 58
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, SEO Auditing
+- url: https://www.freelancer.com/projects/content-writing/SEO-Visibility-Overhaul
+- My core objective is to drive noticeably more search-engine visitors to our site, and the fastest pa
+
+## F597 Extract Zilch AI Bot Weights
+- found: 2026-11-28 20:31 | USD 30.0-250.0 fixed | bids: 74
+- skills: C Programming, Python, Software Architecture, C++ Programming, Neural Networks, Reverse Engineering
+- url: https://www.freelancer.com/projects/reverse-engineering/Extract-Zilch-Bot-Weights
+- I have the Windows-based Clash Royale bot “Zilch AI” together with written authorisation to analyse 
 
 ## F596 O’Malley Resume and Cover Letter
 - found: 2026-11-28 19:31 | USD 250.0-750.0 fixed | bids: 39
