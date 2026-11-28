@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 10:31 Istanbul
+updated: 2026-11-28 11:31 Istanbul
+
+## F479 Daily Word File Re- Typing
+- found: 2026-11-28 11:31 | SGD 250.0-750.0 fixed | bids: 84
+- skills: Copywriting, Proofreading, PDF, Article Writing, Word, Microsoft
+- url: https://www.freelancer.com/projects/microsoft-word/Daily-Word-File-Typing
+- I receive a steady stream of scanned PDF files every day and need each one re-typed into Microsoft W
+
+## F478 Antminer S15 Bitcoin Mining Setup
+- found: 2026-11-28 11:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Cryptography, Mining Engineering, Data Mining, Bitcoin, Blockchain, ASIC
+- url: https://www.freelancer.com/projects/cryptocurrency/Antminer-Bitcoin-Mining-Setup
+- The Antminer S15 is a cryptocurrency mining machine developed by BITMAIN for professional and indivi
+
+## F477 Secure Backlinks on Top Publications
+- found: 2026-11-28 11:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Secure-Backlinks-Top-Publications
+- # Backlink Placement Freelancer for IndieTorch – Specific Media Websites We are looking for a freel
+
+## F476 Polish Career Research & CV Tailoring
+- found: 2026-11-28 11:31 | EUR 30.0-250.0 fixed | bids: 30
+- skills: Copywriting, Research, Proofreading, Recruitment, Market Research, English Tutoring
+- url: https://www.freelancer.com/projects/interview-coaching/Polish-Career-Research-Tailoring
+- I am ready to start a long-term partnership with a Polish-speaking career researcher who can uncover
+
+## F475 Smartlaunch Legal Alternative Setup Needed
+- found: 2026-11-28 11:31 | EUR 30.0-250.0 fixed | bids: 38
+- skills: Project Management, SQL, Computer Security, Software Testing, Windows Server, Software Development
+- url: https://www.freelancer.com/projects/windows-server/Smartlaunch-Legal-Alternative-Setup
+- I run an internet-gaming café with 11–50 PCs and I’m currently testing Smartlaunch 4.8.980. I need a
+
+## F474 STAR Comprehensive Financial Reporting & Advice
+- found: 2026-11-28 11:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Data Entry, Accounting, Excel, Finance, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Comprehensive-Financial-Reporting-Advice
+- My books need a fresh set of expert eyes. I have a backlog of bank and credit-card transactions, sal
+
+## F473 STAR Premium Shopify Homepage Redesign
+- found: 2026-11-28 11:31 | GBP 250.0-750.0 fixed | bids: 214
+- skills: Website Design, CSS, HTML, Shopify Templates, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Premium-Shopify-Homepage-Redesign-40839799
+- I want to give our current Shopify store a polished facelift, starting with the homepage. The goal i
+
+## F472 STAR Contact Data Spreadsheet Extraction
+- found: 2026-11-28 11:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Web Search, Email Handling, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/Contact-Data-Spreadsheet-Extraction
+- I have a folder packed with PDFs, images, and email threads that contain valuable contact informatio
+
+## F471 STAR Precise PDF-Table Data Entry
+- found: 2026-11-28 11:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Microsoft Office
+- url: https://www.freelancer.com/projects/data-entry/Precise-PDF-Table-Data-Entry
+- I have a batch of PDF files that contain neatly arranged tables—straight rows and columns, no messy 
+
+## F470 Re-Type 200 Pages to Docs
+- found: 2026-11-28 11:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/transcription/Type-Pages-Docs
+- I have 200 scanned pages of plain typed text that I need transcribed word-for-word into a single Goo
+
+## F469 Blockchain Marketplace Development – Existing Project Modifications
+- found: 2026-11-28 11:31 | INR 12500.0-37500.0 fixed | bids: 36
+- skills: JavaScript, Agile Development, PostgreSQL, Blockchain, Full Stack Development, Backend Development
+- url: https://www.freelancer.com/projects/blockchain/Blockchain-Marketplace-Development
+- Blockchain Marketplace Development – Existing Project Modifications Looking for an experienced bloc
+
+## F468 Desktop Thermometer App Field Trial(only from Uk) -
+- found: 2026-11-28 11:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Report Writing, Software Testing, Bluetooth, Data Analysis, Application Performance Monitoring, Technical Documentation
+- url: https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839809
+- Join CoolRater’s winter 2026–27 field trial of a Windows app that measures the Heat-Transfer Coeffic
+
+## F467 Texas Field Sales for Carfana Launch
+- found: 2026-11-28 11:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Sales, Marketing, Customer Service, Sales Promotion, Field Sales, Sales Management
+- url: https://www.freelancer.com/projects/sales/Texas-Field-Sales-for-Carfana
+- Field Sales Partner (Independent Contractor, Houston, Dallas, San Antonio or Austin area): Help Loca
+
+## F466 STAR Power Automate Approval Workflow Automation
+- found: 2026-11-28 11:31 | INR 400.0-750.0 hourly | bids: 11
+- skills: .NET, Data Entry, Testing / QA, C# Programming, Sharepoint, Full Stack Development
+- url: https://www.freelancer.com/projects/power-automate/Power-Automate-Approval-Workflow
+- I want to turn a manual approval chain inside Microsoft 365 into a fully automated Power Automate cl
 
 ## F465 Telegram Ads For Cricket Betting Lead Generation Expert
 - found: 2026-11-28 10:31 | INR 12500.0-37500.0 fixed | bids: 3
