@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 02:31 Istanbul
+updated: 2026-11-28 03:31 Istanbul
+
+## F397 Producción de Cuatro Mixes para Orquesta -- 3
+- found: 2026-11-28 03:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: FL Studio, Audio Editing, Ableton Live, MIDI, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/midi/Producci-Cuatro-Mixes-para-Orquesta
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F396 Family Vacation Photography Book
+- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Graphic Design, Photography, Photoshop, Illustrator, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/photography/Family-Vacation-Photography-Book
+- I'm seeking a talented designer to create a stunning coffee table book that captures the essence of 
+
+## F395 Performance Booking Music Manager Wanted
+- found: 2026-11-28 03:31 | AUD 250.0-750.0 fixed | bids: 9
+- skills: Facebook Marketing, Music, Social Media Marketing, Audio Production, Instagram Marketing, Music Management
+- url: https://www.freelancer.com/projects/music-management/Performance-Booking-Music-Manager-Wanted
+- I have spent two decades writing lyrics and the last fifteen years sharpening my freestyle craft; no
+
+## F394 Luxury Rental Staging Photography
+- found: 2026-11-28 03:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Photography, Photo Editing, Visual Arts, Photo Retouching, Lighting Design, Real Estate Photography
+- url: https://www.freelancer.com/projects/photography/Luxury-Rental-Staging-Photography
+- I'm seeking a talented photographer to capture high-end images of short-term rental properties aimed
+
+## F393 STAR Office BOQ & Cost Estimate
+- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Excel, Building Architecture, Civil Engineering, Building Information Modeling, Construction, Quantity Surveying
+- url: https://www.freelancer.com/projects/construction/Office-BOQ-Cost-Estimate
+- I have a set of architectural drawings for a new office-style commercial building and need them tran
+
+## F392 US Shopify Dropshipping Growth Partner
+- found: 2026-11-28 03:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Website Design, eCommerce, Shopify, Creative Design, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Growth-Partner-40839370
+- Hi everyone, I am looking for an experienced e-commerce operator or Shopify growth partner to build
+
+## F391 Shopify US Dropshipping Growth Partner Needed
+- found: 2026-11-28 03:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: Website Design, Shopping Cart Integration, eCommerce, Shopify, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Growth-Partner-40839375
+- Hi everyone, I am looking for an experienced e-commerce operator or Shopify growth partner to build
+
+## F390 Sales-Driven Product Blog Posts
+- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: SEO, Ghostwriting, Article Writing, Content Writing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/blog-writing/Sales-Driven-Product-Blog-Posts
+- I need a skilled blog writer to create persuasive product or service articles that turn individual c
+
+## F389 Write Toddler Kindness Storybook
+- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/illustration/Write-Toddler-Kindness-Storybook
+- I’m creating a short, educational picture-book for very young listeners (ages 2–4) that gently teach
+
+## F388 Scholastic Writing Competition Guidance
+- found: 2026-11-28 03:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Proofreading, Editing, Creative Writing, Content Writing, Academic Writing, Writing Tutoring
+- url: https://www.freelancer.com/projects/creative-writing/Scholastic-Writing-Competition-Guidance
+- I’m polishing a submission for the Scholastic Art & Writing Awards and want focused, insider feedbac
+
+## F387 Expert-Level Educational Articles
+- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: SEO, Research, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Expert-Level-Educational-Articles
+- I’m putting together a set of thoroughly researched blog posts that unpack advanced concepts for rea
+
+## F386 STAR Magento – Cursor / AI-Assisted Developer Required
+- found: 2026-11-28 03:31 | AUD 250.0-750.0 fixed | bids: 98
+- skills: Magento, Debian, Odoo, Payment Gateway Integration, Magento 2, API Integration
+- url: https://www.freelancer.com/projects/magento/Magento-Cursor-Assisted-Developer
+- # Urgent Magento 2 Rebuild – Ecommerce Recovery, Odoo Integration & AI-Assisted Development We are 
 
 ## F385 Credit Repair Sales & Client Onboarding Specialist 
 - found: 2026-11-28 02:31 | USD 25.0-75.0 fixed | bids: 22
