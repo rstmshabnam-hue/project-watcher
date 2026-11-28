@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 11:31 Istanbul
+updated: 2026-11-28 12:31 Istanbul
+
+## F491 Desain Poster & Brosur Promosi
+- found: 2026-11-28 12:31 | USD 15.0-25.0 hourly | bids: 21
+- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Adobe Illustrator, Canva
+- url: https://www.freelancer.com/projects/adobe-illustrator/Desain-Poster-Brosur-Promosi
+- Saya sedang membangun layanan desain grafis online dan membutuhkan seorang desainer andal yang bisa 
+
+## F490 Ρύθμιση Bypass Cloudflare Ελλάδας
+- found: 2026-11-28 12:31 | EUR 30.0-250.0 fixed | bids: 8
+- skills: Web Security, Network Security, Cloudflare
+- url: https://www.freelancer.com/projects/cloudflare/Bypass-Cloudflare
+- Διαχειρίζομαι έναν ιστότοπο που προστατεύεται από το δωρεάν πακέτο του Cloudflare και αυτή τη στιγμή
+
+## F489 Instagram Lead-Generation Ad Campaign
+- found: 2026-11-28 12:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Lead-Generation-Campaign-40839851
+- I need a streamlined Instagram ads setup that focuses on driving qualified prospects straight into m
+
+## F488 PDF Re-Typing to Editable PDF
+- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Proofreading, Editing, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Typing-Editable-PDF
+- I need several existing PDF and Word files re-typed from scratch and returned as fully editable PDFs
+
+## F487 Economic Policy Research Report
+- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Research, Financial Research, Report Writing, Research Writing, Statistical Analysis, Economics
+- url: https://www.freelancer.com/projects/academic-writing/Economic-Policy-Research-Report
+- I need a comprehensive research report on an economic policy or public issue topic. The report is fo
+
+## F486 Medical Malpractice Expert Report
+- found: 2026-11-28 12:31 | AUD 750.0-1500.0 fixed | bids: 8
+- skills: Medical Writing, Expert Witness
+- url: https://www.freelancer.com/projects/expert-witness/Medical-Malpractice-Expert-Report
+- I need a qualified medical specialist who can act as an expert witness in an ongoing malpractice cla
+
+## F485 Proofreading and Copy Editing 
+- found: 2026-11-28 12:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Proofreading, Technical Writing, Editing, Article Rewriting, Content Writing, English Grammar
+- url: https://www.freelancer.com/projects/copy-editing/Proofreading-Copy-Editing-40839885
+- I have a set of internal school documents—mainly policies, staff reports, and related paperwork—that
+
+## F484 Hyderabad Instagram Saree Sales Manager
+- found: 2026-11-28 12:31 | INR 5000.0-20000.0 fixed | bids: 16
+- skills: Graphic Design, Facebook Marketing, Illustration, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Hyderabad-Instagram-Saree-Sales-Manager
+- Looking exclusive from hyderabad only: I’ve just launched an online saree store in Hyderabad, India
+
+## F483 HOT STAR Input Data Penjualan Excel
+- found: 2026-11-28 12:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Data Processing, Data Entry, Accounting, Excel, Word, Data Cleansing
+- url: https://www.freelancer.com/projects/accounting/Input-Data-Penjualan-Excel
+- Saya memerlukan bantuan administrasi untuk memasukkan dan mengolah data penjualan serta keuangan per
+
+## F482 Bookkeeping Proposal Writing Assistant
+- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Accounting, Editing, Proposal Writing, Content Writing, Business Writing, Bookkeeping
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Bookkeeping-Proposal-Writing-Assistant
+- Our cloud-based accounting practice supports small service companies, online stores, and professiona
+
+## F481 150 Pages - Google Document Re-Typing
+- found: 2026-11-28 12:31 | SGD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/proofreading/Pages-Google-Document-Typing
+- I have 150 pages of scanned PDFs/images that I need retyped, word-for-word, into a single Google Doc
+
+## F480 STAR Shopify-to-Next.js Medusa Redesign
+- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 99
+- skills: JavaScript, Website Design, HTML, Shopify, Typescript, Web Development
+- url: https://www.freelancer.com/projects/nextjs/Shopify-Next-Medusa-Redesign
+- My current Shopify store is ready for a full rebuild on a modern stack. I need every product, catego
 
 ## F479 Daily Word File Re- Typing
 - found: 2026-11-28 11:31 | SGD 250.0-750.0 fixed | bids: 84
