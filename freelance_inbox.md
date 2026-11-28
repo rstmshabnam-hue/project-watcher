@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 17:31 Istanbul
+updated: 2026-11-28 18:31 Istanbul
+
+## F571 PDF-to-Word Conversion
+- found: 2026-11-28 18:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Editing, PDF, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40840245
+- I have a batch of text-based PDFs whose content I need transcribed into Microsoft Word. Because the 
+
+## F570 Strategi Cepat Tambah Penghasilan
+- found: 2026-11-28 18:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Project Management, Sales, Market Research, Content Writing, Customer Service, Sales Management
+- url: https://www.freelancer.com/projects/business-consultant/Strategi-Cepat-Tambah-Penghasilan
+- Saya butuh panduan praktis untuk segera menambah penghasilan harian. Kekuatan saya ada di pekerjaan 
+
+## F569 LinkedIn Job Outreach and Networking Help
+- found: 2026-11-28 18:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: Recruitment, Linkedin, Social Media Marketing, Career Coaching, Interview Coaching
+- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Job-Outreach-Networking-Help
+- loooking for jobs through linked in and networking can any one teach me how to rreach out also do th
+
+## F568 Amplify GoFundMe Fundraiser Donations -- 2
+- found: 2026-11-28 18:31 | USD 30.0-250.0 fixed | bids: 13
+- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Amplify-GoFundMe-Fundraiser-Donations
+- I need a digital promoter who can push my GoFundMe campaign far beyond my immediate circle and trans
+
+## F567 STAR Build Clean PDF Template Generator
+- found: 2026-11-28 18:31 | USD 30.0-250.0 fixed | bids: 148
+- skills: JavaScript, Python, Data Entry, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Clean-PDF-Template-Generator
+- I'm building a startup and need a developer to turn my own document templates (my company's forms, w
+
+## F566 Indian Only - Writing & Typing Work
+- found: 2026-11-28 18:31 | EUR 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/blog-writing/Indian-Freelancer-Only-Writing-Trying
+- The job is to craft engaging 800–1,000-word blog posts on health, lifestyle and travel that discreet
+
+## F565 STAR Shopify Product Research & Listing
+- found: 2026-11-28 18:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Copywriting, SEO, Data Entry, Excel, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/product-research/Shopify-Product-Research-Listing
+- I need a detail-oriented Shopify specialist to populate my store with new products right away. The c
+
+## F564 Busy Professionals’ Self-Care Guide
+- found: 2026-11-28 18:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Graphic Design, Copywriting, Research, Proofreading, Editing, PDF
+- url: https://www.freelancer.com/projects/content-writing/Busy-Professionals-Self-Care-Guide
+- I need a concise, actionable guide — essentially a one-to-two-page checklist — that busy working adu
+
+## F563 Travel Linkbuilding & Parasite SEO
+- found: 2026-11-28 18:31 | USD 10.0-50.0 fixed | bids: 21
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Travel-Linkbuilding-Parasite-SEO
+- Hello, we are travel compliance site that sells itineraries, we need highly skilled parasite SEO exp
 
 ## F562 Supply Chain Optimization
 - found: 2026-11-28 17:31 | USD 30.0-250.0 fixed | bids: 21
