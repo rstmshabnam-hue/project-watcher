@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 23:31 Istanbul
+updated: 2026-11-29 00:31 Istanbul
+
+## F636 AutoDock Binding Prediction Project
+- found: 2026-11-29 00:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Statistics, Chemical Engineering, Mathematics, Statistical Analysis, Data Science, Data Analysis
+- url: https://www.freelancer.com/projects/bioinformatics/AutoDock-Binding-Prediction-Project
+- I would like an experienced molecular modeler to predict how one specific small molecule binds to my
+
+## F635 HOT STAR Jasa Kirim Promosi WhatsApp Bisnis
+- found: 2026-11-29 00:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Email Marketing, Social Media Marketing, Digital Marketing, Twilio, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/automation/Jasa-Kirim-Promosi-WhatsApp-Bisnis
+- Saya membutuhkan bantuan untuk mengirimkan promosi melalui WhatsApp kepada pemilik bisnis atau pelak
+
+## F634 US Macro Forecasting Analyst Needed
+- found: 2026-11-29 00:31 | USD 50.0-100.0 hourly | bids: 1
+- skills: Financial Research, Market Research, Financial Analysis, Statistical Analysis, Economics, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed
+- We are looking for 10 experienced US-based macroeconomists and macro strategists for an ongoing free
 
 ## F633 STAR SMS and Email Campaign Setup
 - found: 2026-11-28 23:31 | USD 250.0-750.0 fixed | bids: 60
