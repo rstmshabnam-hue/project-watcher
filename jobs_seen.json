@@ -193,10 +193,23 @@
 "li:4494214438": 1795867286,
 "li:4494226973": 1795867286,
 "li:4440484673": 1795867286,
-"li:4495896098": 1795867286
+"li:4495896098": 1795867286,
+"li:4496035178": 1795874478,
+"li:4494238967": 1795874478,
+"li:4470147958": 1795874478,
+"li:4494261099": 1795874478,
+"li:4494251336": 1795874478,
+"li:4462179286": 1795874478,
+"li:4494246526": 1795874478,
+"li:4494205356": 1795874478,
+"li:4479888036": 1795874478,
+"li:4487818817": 1795874478,
+"li:4494203224": 1795874478,
+"li:4487369165": 1795874478,
+"li:4487301936": 1795874478
 },
-"counter": 94,
-"last_run": 1795867286.0882688,
+"counter": 107,
+"last_run": 1795874478.4819686,
 "initialized": true,
 "sent": [
 {
@@ -1020,6 +1033,136 @@
 "url": "https://www.linkedin.com/jobs/view/4495896098",
 "location": "Diyarbakır, Diyarbakır, Türkiye",
 "t": 1795867286,
+"asian": false
+},
+{
+"num": "J95",
+"title": "Business Development Manager, Delivery Services Partner (DSP), Delivery Service Partner (DSP)",
+"company": "Amazon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496035178",
+"location": "Greater Istanbul",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J96",
+"title": "Senior Sales Manager – Identity & Access Security",
+"company": "AuthTake",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494238967",
+"location": "Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J97",
+"title": "Global Demand Accelerator, Commercial Analytics & Capability Manager",
+"company": "PepsiCo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4470147958",
+"location": "Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J98",
+"title": "Sales And Marketing Specialist",
+"company": "Qpien",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494261099",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J99",
+"title": "Satış ve İş Geliştirme Uzmanı",
+"company": "Me Sa Proje (PoinWork Markası ile)",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494251336",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J100",
+"title": "Trade Marketing Category Development Manager - Nutella & Premium Chocolate",
+"company": "Ferrero",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4462179286",
+"location": "Greater Istanbul",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J101",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494246526",
+"location": "Greater Istanbul",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J102",
+"title": "Influencer Pazarlama Uzmanı (Influencer Marketing Specialist)",
+"company": "Persona Ajans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494205356",
+"location": "Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J103",
+"title": "Product Manager / Senior Product Manager",
+"company": "Sandoz",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4479888036",
+"location": "Greater Istanbul",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J104",
+"title": "Product Growth Manager, Turkey",
+"company": "Trip.com Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487818817",
+"location": "Greater Istanbul",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J105",
+"title": "Sales Specialist",
+"company": "پیام رسان زود",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494203224",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J106",
+"title": "Client Partner - Reddit",
+"company": "Aleph",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4487369165",
+"location": "Istanbul, Türkiye",
+"t": 1795874478,
+"asian": false
+},
+{
+"num": "J107",
+"title": "Senior Client Partner - X",
+"company": "Aleph",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4487301936",
+"location": "Istanbul, Türkiye",
+"t": 1795874478,
 "asian": false
 }
 ]
