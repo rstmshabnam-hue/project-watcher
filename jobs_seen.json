@@ -206,10 +206,16 @@
 "li:4487818817": 1795874478,
 "li:4494203224": 1795874478,
 "li:4487369165": 1795874478,
-"li:4487301936": 1795874478
+"li:4487301936": 1795874478,
+"li:4494243773": 1795881674,
+"li:4494244763": 1795881674,
+"li:4488412281": 1795881674,
+"li:4490678813": 1795881674,
+"li:4493899373": 1795881674,
+"li:4434478851": 1795881674
 },
-"counter": 107,
-"last_run": 1795874478.4819686,
+"counter": 112,
+"last_run": 1795881674.2394648,
 "initialized": true,
 "sent": [
 {
@@ -1163,6 +1169,56 @@
 "url": "https://www.linkedin.com/jobs/view/4487301936",
 "location": "Istanbul, Türkiye",
 "t": 1795874478,
+"asian": false
+},
+{
+"num": "J108",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "BY OS CATERİNG",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494243773",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795881674,
+"asian": false
+},
+{
+"num": "J109",
+"title": "satış uzmanı",
+"company": "Başyazıcı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494244763",
+"location": "Istanbul, Türkiye",
+"t": 1795881674,
+"asian": false
+},
+{
+"num": "J110",
+"title": "Enterprise Account Executive - Turkey",
+"company": "Parloa",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488412281",
+"location": "Greater Istanbul",
+"t": 1795881674,
+"asian": false
+},
+{
+"num": "J111",
+"title": "PAZARYERLERİ SORUMLUSU ARANIYOR",
+"company": "CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493899373",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795881674,
+"asian": false
+},
+{
+"num": "J112",
+"title": "Student Marketeer - Acıbadem Üniversitesi",
+"company": "Red Bull",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4434478851",
+"location": "Greater Istanbul",
+"t": 1795881674,
 "asian": false
 }
 ]
