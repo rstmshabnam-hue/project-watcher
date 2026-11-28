@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 08:31 Istanbul
+updated: 2026-11-28 09:31 Istanbul
+
+## F446 Opioid Crisis and Criminal Justice Research
+- found: 2026-11-28 09:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Research, Technical Writing, Report Writing, Research Writing, Qualitative Research, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Opioid-Crisis-Criminal-Justice-Research
+- I need a comprehensive research paper on the opioid crisis and its intersection with criminal justic
+
+## F445 High-Impact SaaS Blog Articles
+- found: 2026-11-28 09:31 | USD 2.0-8.0 hourly | bids: 25
+- skills: SEO, Blog, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/High-Impact-SaaS-Blog-Articles
+- I need a talented writer to create persuasive blog posts that spotlight and promote my online softwa
+
+## F444 Hindi Acoustic Devotional Vocalists
+- found: 2026-11-28 09:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Hindi-Acoustic-Devotional-Vocalists
+- I run a growing YouTube channel devoted to spiritual music and I’m ready to add completely new, neve
+
+## F443 PDF-to-Word Conversion
+- found: 2026-11-28 09:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40839646
+- I have a batch of text-based PDFs (all with selectable text) that I need converted into Microsoft Wo
+
+## F442 100-Page PDF Retyping
+- found: 2026-11-28 09:31 | SGD 250.0-750.0 fixed | bids: 63
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Page-PDF-Retyping
+- I have a single, 100-page PDF made up almost entirely of plain paragraph text. I need every word re-
+
+## F441 35mm Film-Style Wedding Photo Editing
+- found: 2026-11-28 09:31 | AUD 8.0-15.0 hourly | bids: 23
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Film-Style-Wedding-Photo-Editing
+- I'm seeking a skilled photo editor to give my wedding photos a 35mm film-inspired look. Roughly lik
+
+## F440 Tally Sales & Expense Entry
+- found: 2026-11-28 09:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Data Entry, Accounting
+- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Expense-Entry
+- I have already created a basic company file in Tally (Prime/ERP 9) and now need someone to bring it 
+
+## F439 Energetic Voice For Kids Content
+- found: 2026-11-28 09:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Podcasting, Audio Editing
+- url: https://www.freelancer.com/projects/voice-acting/Energetic-Voice-For-Kids-Content
+- I have a short educational script—roughly 400 words—that needs to sound lively and fun for young lea
+
+## F438 STAR Análisis NOM-035 en Excel -- 2 MEXICO ESPAÑOL
+- found: 2026-11-28 09:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Data Processing, Data Entry, Excel, Web Search, Statistical Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/lisis-NOM-Excel
+- Necesito apoyo para procesar 120 respuestas de mis cuestionarios NOM-035 (Guía I y Guía III). Te com
 
 ## F437 College Leader : Growth & Partnerships
 - found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 0
