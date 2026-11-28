@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 07:31 Istanbul
+updated: 2026-11-28 08:31 Istanbul
+
+## F437 College Leader : Growth & Partnerships
+- found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 0
+- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Data Analysis
+- url: https://www.freelancer.com/projects/strategic-planning/College-Leader-Growth-Partnerships
+- I’m looking for a seasoned higher-ed strategist to craft a forward-thinking leadership plan that wil
+
+## F436 Colorado Litigation Drafting Support Needed
+- found: 2026-11-28 08:31 | USD 30.0-250.0 fixed | bids: 20
+- skills: Legal, Proofreading, Legal Research, Employment Law, Drafting, Legal Writing
+- url: https://www.freelancer.com/projects/litigation-expert/Colorado-Litigation-Drafting-Support
+- Help needed - Experienced Litigation Paralegal / Legal Document Specialist Seeking assistance organ
+
+## F435 Campus-to-Corporate Workshop Trainers Needed
+- found: 2026-11-28 08:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Training, Research Writing, Time Management, Public Speaking, Motivational Speaking
+- url: https://www.freelancer.com/projects/training/Campus-Corporate-Workshop-Trainers
+- I’m scheduling a two-day “Campus to Corporate” workshop for a batch of recent graduates who are abou
+
+## F434 Business Website Copywriting Needed
+- found: 2026-11-28 08:31 | USD 15.0-25.0 hourly | bids: 40
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Web Development, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/Business-Website-Copywriting-Needed
+- I’m refreshing my website and want clear, engaging text that explains who we are, what we do, and wh
+
+## F433 STAR PDF-to-Word Text Cleanup
+- found: 2026-11-28 08:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Text-Cleanup
+- I have a collection of PDFs that need to become clean, editable Word files. Some of the source docum
+
+## F432 Strategic Partnerships VP – EdTech Alliances
+- found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 5
+- skills: Business Plans, Business Analysis, Market Research, Business Writing, Product Marketing, Business Development
+- url: https://www.freelancer.com/projects/business-development/Strategic-Partnerships-EdTech-Alliances
+- I’m looking for an accomplished VP/SVP-level business development leader who can take full ownership
+
+## F431 Forensic Shadow Analysis & Report by EOD Sunday, 29th November.  
+- found: 2026-11-28 08:31 | USD 100.0-300.0 fixed | bids: 11
+- skills: Photoshop Coding, Mathematics, Image Analysis, Image Forensics
+- url: https://www.freelancer.com/projects/Forensic-Image-Analysis-Report-EOD
+- I am preparing expert evidence for an upcoming matter in New South Wales, Australia and need a foren
+
+## F430 STAR Tally Prime Data Entry & Reconciliation
+- found: 2026-11-28 08:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Accounting, Excel, Inventory Management, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Tally-Prime-Data-Entry-Reconciliation
+- I have a backlog of day-to-day activity that now lives in tidy Excel and CSV sheets, and I need ever
+
+## F429 Informational Lead-Generation Website Build
+- found: 2026-11-28 08:31 | INR 750.0-1250.0 hourly | bids: 39
+- skills: Cloud Computing, Docker, Web Development, AWS Lambda, Jenkins, DevOps
+- url: https://www.freelancer.com/projects/aws-lambda/Informational-Lead-Generation-Website
+- I’m ready to commission a clean, modern website that showcases my business and turns visitors into g
+
+## F428 Clear Service Website Copywriting
+- found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 24
+- skills: Copywriting, Data Processing, Data Entry, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/seo-writing/Clear-Service-Website-Copywriting
+- I’m rebuilding the copy for my business website so that visitors instantly understand what we do and
+
+## F427 STAR Automated Local SEO Lead Generation
+- found: 2026-11-28 08:31 | USD 250.0-750.0 fixed | bids: 81
+- skills: Python, Internet Marketing, SEO, Link Building, Data Scraping, AI Content Creation
+- url: https://www.freelancer.com/projects/data-scraping/Automated-Local-SEO-Lead-Generation
+- I need a repeatable AI-driven process that supplies fresh, qualified local-business leads for my SEO
+
+## F426 STAR Choose Ideal Claude.ai Plan
+- found: 2026-11-28 08:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: AI Consulting, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/Choose-Ideal-Claude-Plan
+- I’d like expert guidance on which Claude.ai Pro subscription tier fits me best. My typical use case 
 
 ## F425 Tamil Proofreading & PDF Conversion
 - found: 2026-11-28 07:31 | INR 750.0-1250.0 hourly | bids: 4
