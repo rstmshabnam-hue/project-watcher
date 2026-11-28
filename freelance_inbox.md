@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 21:31 Istanbul
+updated: 2026-11-28 22:31 Istanbul
+
+## F628 STAR E-Commerce Web App and Design Tools - 28/11/2026 13:23 EST
+- found: 2026-11-28 22:31 | INR 1500.0-12500.0 fixed | bids: 36
+- skills: Python, Node.js, OAuth, Web Development, Frontend Development, GraphQL
+- url: https://www.freelancer.com/projects/containerization/Commerce-Web-App-Design-Tools-40840459
+- I’m ready to commission a full-scale e-commerce web application that doubles as a lightweight graphi
+
+## F627 Web & App Project Coordinator
+- found: 2026-11-28 22:31 | USD 750.0-1500.0 fixed | bids: 56
+- skills: Project Management, Technical Writing, Risk Management, Time Management, Asana, Web Development
+- url: https://www.freelancer.com/projects/project-management/Web-App-Project-Coordinator
+- I need a dependable Project Manager who can keep several website and web-application builds running 
+
+## F626 Product Launch & SEO Sales Specialist
+- found: 2026-11-28 22:31 | USD 1500.0-3000.0 fixed | bids: 19
+- skills: Copywriting, Internet Marketing, SEO, Marketing, Product Descriptions
+- url: https://www.freelancer.com/projects/copywriting/Product-Launch-SEO-Sales-Specialist
+- I need a specialist in product launching and SEO, who can craft high converting sales pages targeted
+
+## F625 Custom Cosplay Belt Creation
+- found: 2026-11-28 22:31 | USD 30.0-250.0 fixed | bids: 20
+- skills: Graphic Design, Fashion Design, Product Design, Fashion Modeling, Sewing, Prototyping
+- url: https://www.freelancer.com/projects/costume-design/Custom-Cosplay-Belt-Creation
+- I'm seeking a skilled artisan to create a custom belt for a cosplay or character costume. I have cle
+
+## F624 Print and Mail 3000 Letters
+- found: 2026-11-28 22:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Logistics, Direct Mail
+- url: https://www.freelancer.com/projects/direct-mail/Print-Mail-Letters
+- I need 3000 letters printed, inserted into envelopes, and mailed. I will provide the mailing address
+
+## F623 DOT Drug Test Guidance Needed
+- found: 2026-11-28 22:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Research, Human Resources, Legal Research, Employment Law, Compliance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/DOT-Drug-Test-Guidance-Needed
+- I’m a CDL driver employed by Stack Metallurgical and I’m trying to make sense of several drug-testin
+
+## F622 STAR Female Co-Planner for South India Trip
+- found: 2026-11-28 22:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Photography, Data Entry, Research, Excel, Web Search, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Female-Planner-for-South-India
+- I’m mapping out a delicious, shop-till-you-drop adventure through Bengaluru, Chennai, and Kerala and
+
+## F621 HOT STAR Responden Survei Kepuasan Pelanggan
+- found: 2026-11-28 22:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/market-research/Responden-Survei-Kepuasan-Pelanggan
+- Saya membutuhkan beberapa responden yang baru saja membeli layanan jasa saya untuk mengisi survei ke
+
+## F620 STAR U.S. Virtual Assistant Needed
+- found: 2026-11-28 22:31 | USD 750.0-1500.0 fixed | bids: 10
+- skills: Data Entry, Excel, Virtual Assistant, Customer Service, Time Management, Microsoft Office
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-Needed-40840511
+- We are looking for a reliable, organized, and detail-oriented Virtual Assistant to help with daily a
+
+## F619 Wellness Journal Content Creation
+- found: 2026-11-28 22:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Copywriting, Editing, Nutrition, Personal Development, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Wellness-Journal-Content-Creation
+- I’m putting together a warm, encouraging wellness journal designed for busy adults who need straight
+
+## F618 HOT STAR Rancang Rencana Bisnis Terstruktur
+- found: 2026-11-28 22:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Excel, Product Descriptions, Market Research, Financial Analysis
+- url: https://www.freelancer.com/projects/business-plan-writing/Rancang-Rencana-Bisnis-Terstruktur
+- Saya ingin membawa usaha saya ke tahap berikutnya, dan kunci pertama yang saya butuhkan adalah sebua
 
 ## F617 New Amazon Rug Listing
 - found: 2026-11-28 21:31 | INR 600.0-1500.0 fixed | bids: 21
