@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 01:31 Istanbul
+updated: 2026-11-29 02:31 Istanbul
+
+## F655 News Article Removal Request – Third-Party Website
+- found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 39
+- skills: Programming
+- url: https://www.freelancer.com/projects/web-security/News-Article-Removal-Request-Third
+- Hello, I am looking for a professional who can assist me with the lawful removal of a specific news 
+
+## F654 Complete KiCad BNC Adapter
+- found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design
+- url: https://www.freelancer.com/projects/electronics/Complete-KiCad-BNC-Adapter
+- I have already laid down the schematic for a small BNC-to-Hirose adapter that lets my Autolab potent
+
+## F653 Child Power of Attorney Document Creation
+- found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Contract Management
+- url: https://www.freelancer.com/projects/legal-consultation/Child-Power-Attorney-Document-Creation
+- I need a Child Power of Attorney document specifically for school and childcare decisions. This lega
+
+## F652 Update SketchUp Model
+- found: 2026-11-29 02:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: SketchUp, Architectural Visualization
+- url: https://www.freelancer.com/projects/google-sketchup/Update-SketchUp-Model
+- SketchUp – Update Existing Residential Models Architect seeking a highly proficient SketchUp freela
+
+## F651 Launch and Scale Amazon FBA Business
+- found: 2026-11-29 02:31 | GBP 250.0-750.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Marketing, Supplier Sourcing, eBay, Amazon FBA
+- url: https://www.freelancer.com/projects/amazon-fba/Launch-Scale-Amazon-FBA-Business
+- Hello, I'm looking to start an Amazon FBA business (UK, Europe, US and Canada) and would like a quot
+
+## F650 Promote Bali Fitness Retreat Bookings
+- found: 2026-11-29 02:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Copywriting, Internet Marketing, Sales, Marketing, Affiliate Marketing, Content Writing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Bali-Fitness-Retreat-Bookings
+- About the Project We are launching the Bali Fitness & Adventure Retreat 2027, an exclusive 7-day gr
+
+## F649 Verifica Modello BIM con 2D
+- found: 2026-11-29 02:31 | EUR 12.0-18.0 hourly | bids: 10
+- skills: Building Architecture, AutoCAD, Revit, Revit Architecture, 2D Drafting, BIM Coordination
+- url: https://www.freelancer.com/projects/bim-coordination/Verifica-Modello-BIM-con
+- Ho bisogno di un controllo puntuale del modello BIM sviluppato in Revit confrontandolo con le tavole
+
+## F648 Copy Promosi Instagram/TikTok
+- found: 2026-11-29 02:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Copywriting, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/copywriting/Copy-Promosi-Instagram-TikTok
+- Saya membutuhkan teks promosi yang menarik dan persuasif untuk digunakan di Instagram dan TikTok. Ta
+
+## F647 كتابة مقالات صحة وحياة
+- found: 2026-11-29 02:31 | USD 100000.0-? fixed | bids: 1
+- skills: Internet Marketing, SEO, Link Building, Research, Marketing, Article Writing
+- url: https://www.freelancer.com/projects/content-writing/project-40840668
+- أبحث عن كاتب محتوى عربي متمكن لإعداد مقالات أو تدوينات متخصصة في مجال الصحة ونمط الحياة. أريد مقالات
+
+## F646 SEO Content Writer for Flooring Growth
+- found: 2026-11-29 02:31 | CAD 10.0-6000.0 fixed | bids: 36
+- skills: Market Research, Content Writing, Digital Marketing, Content Marketing, Content Strategy, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/SEO-Content-Writer-for-Flooring
+- Pure Floors: Content Project Brief Client: Pure Floors (purefloors.ca), a flooring company serving t
+
+## F645 HOT STAR Remote Job Application Support
+- found: 2026-11-29 02:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Data Entry, Linkedin, Time Management, Google Sheets, Administrative Support, Career Coaching
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Job-Application-Support
+- I’m looking for a reliable assistant who can take over the full online application cycle for remote,
 
 ## F644 Computer Expert Q&A Partnership
 - found: 2026-11-29 01:31 | USD 1500.0-3000.0 fixed | bids: 14
