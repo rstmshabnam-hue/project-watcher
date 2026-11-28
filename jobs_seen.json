@@ -223,10 +223,12 @@
 "li:4494244981": 1795896079,
 "li:4494256510": 1795896079,
 "li:4494250565": 1795896079,
-"li:4494249521": 1795896079
+"li:4494249521": 1795896079,
+"li:4470955405": 1795903272,
+"li:4494247996": 1795903272
 },
-"counter": 122,
-"last_run": 1795896079.549116,
+"counter": 124,
+"last_run": 1795903272.1907408,
 "initialized": true,
 "sent": [
 {
@@ -1331,6 +1333,26 @@
 "location": "Ankara, Türkiye",
 "t": 1795896079,
 "asian": false
+},
+{
+"num": "J123",
+"title": "Principal Pricing Strategy Analyst",
+"company": "Medtronic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4470955405",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795903272,
+"asian": false
+},
+{
+"num": "J124",
+"title": "Satış Elemanı",
+"company": "GBH MAKİNA ENDÜSTRİ SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494247996",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1795903272,
+"asian": true
 }
 ]
 }
