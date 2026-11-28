@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 13:31 Istanbul
+updated: 2026-11-28 14:31 Istanbul
+
+## F520 Multi-Protocol Microcontroller PCB Design
+- found: 2026-11-28 14:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, GPS, Antenna Design
+- url: https://www.freelancer.com/projects/bluetooth/Multi-Protocol-Microcontroller-PCB
+- I’m preparing a new board that integrates a compact microcontroller core with several communication 
+
+## F519 Single Photo Background Replacement
+- found: 2026-11-28 14:31 | INR 600.0-1500.0 fixed | bids: 26
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Single-Photo-Background-Replacement
+- I have one high-resolution photo that needs a clean background swap right away. The subject must sta
+
+## F518 Hire Female Spa Therapist
+- found: 2026-11-28 14:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Copywriting, Article Writing, Health, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Hire-Female-Spa-Therapist
+- I’m looking for a female therapist (age 18–35) to join my spa on a full-time day shift. Your core du
+
+## F517 Benghazi, Libya On-Site Exterior Photography
+- found: 2026-11-28 14:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Virtual Assistant, Administrative Support
+- url: https://www.freelancer.com/projects/photography/Benghazi-Libya-Site-Exterior-Photography
+- Two locations in Benghazi require fresh exterior documentation. The task is simple: visit each addre
+
+## F516 HOT STAR Export Customs Paperwork Assistance
+- found: 2026-11-28 14:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Accounting, Excel, Finance, Compliance, Risk Management, Bookkeeping
+- url: https://www.freelancer.com/projects/customs-brokerage/Export-Customs-Paperwork-Assistance
+- I have an urgent batch of shipments ready to move and I want every customs document prepared correct
+
+## F515 300 pages- PDF Book Re-Typing
+- found: 2026-11-28 14:31 | HKD 2000.0-6000.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, PDF, Article Writing, Word, Microsoft
+- url: https://www.freelancer.com/projects/typing/pages-PDF-Book-Typing
+- I have a 300-page book available only as scanned pages with printed text. Because the text cannot be
+
+## F514 Personal Device Security Investigation
+- found: 2026-11-28 14:31 | USD 50.0-150.0 fixed | bids: 24
+- skills: Linux, Web Security, Computer Security, Internet Security, Security, Digital Forensics
+- url: https://www.freelancer.com/projects/security/Personal-Device-Security-Investigation
+- My phone, computer, and several personal online accounts are behaving suspiciously, and I have stron
+
+## F513 EU/UK Import Permit Documentation
+- found: 2026-11-28 14:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Compliance, Documentation, Import/Export
+- url: https://www.freelancer.com/projects/compliance/Import-Permit-Documentation
+- I need specialised, step-by-step support to obtain the permits and compliance certificates required 
+
+## F512 Business Letterhead Design in PDF
+- found: 2026-11-28 14:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Graphic Design, Branding, Print, PDF, Stationery Design, Business Card Design
+- url: https://www.freelancer.com/projects/print-design/Business-Letterhead-Design-PDF
+- I need a clean, professional business letterhead that features our logo, company name, postal addres
+
+## F511 Trust-Building Website Copy
+- found: 2026-11-28 14:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Internet Marketing, SEO, Branding, Marketing Strategy, User Experience Research, Content Development
+- url: https://www.freelancer.com/projects/content-development/Trust-Building-Website-Copy
+- My website is being rebuilt and the words on each page must immediately establish credibility with n
+
+## F510 Etsy Handmade Listings Setup
+- found: 2026-11-28 14:31 | INR 600.0-1500.0 fixed | bids: 24
+- skills: SEO, eCommerce, Product Descriptions, Photo Editing, eBay, Amazon Web Services
+- url: https://www.freelancer.com/projects/etsy/Etsy-Handmade-Listings-Setup
+- My line of physical, handmade products is ready for the spotlight on Etsy; what remains is turning e
+
+## F509 Desktop Thermometer App Field Trial(only from Uk
+- found: 2026-11-28 14:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Report Writing, Software Testing, Bluetooth, Data Analysis, Application Performance Monitoring, Technical Documentation
+- url: https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40840009
+- Join CoolRater’s winter 2026–27 field trial of a Windows app that measures the Heat-Transfer Coeffic
+
+## F508 Saudi Arabia Chemical Channel Partner
+- found: 2026-11-28 14:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Sales, Marketing, Leads, Channel Sales, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Saudi-Arabia-Chemical-Channel-Partner
+- Job Title: Channel Partner Required in Saudi Arabia Swadesh India Chemical Pvt. Ltd., an Indian man
+
+## F507 Thailand Chemical Sales Channel Partner
+- found: 2026-11-28 14:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Marketing, Leads, Channel Sales, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Thailand-Chemical-Sales-Channel-Partner-40839993
+- Job Title: Channel Partner Required in Thailand Swadesh India Chemical Pvt. Ltd., an Indian manufac
+
+## F506 Switzerland Chemical Sales Channel Partner
+- found: 2026-11-28 14:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Bulk Marketing, Leads, Channel Sales, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Switzerland-Chemical-Sales-Channel
+- Job Title: Channel Partner Required in Switzerland Swadesh India Chemical Pvt. Ltd., an Indian manu
+
+## F505 Weekly Events Story Template
+- found: 2026-11-28 14:31 | USD 10.0-30.0 fixed | bids: 50
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Digital Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Weekly-Events-Story-Template
+- لدي ستوري واحد أريد أن يجمع كل «فعاليات الأسبوع» في صفحة واحدة بأسلوب Event of the Week مع التزام تا
+
+## F504 Urgent word Writing
+- found: 2026-11-28 14:31 | HKD 2000.0-6000.0 fixed | bids: 58
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/content-writing/Urgent-Data-Entry-Writing
+- I need several existing blog articles rewritten quickly so they read fresh, engaging, and clearly pr
 
 ## F503 1st Birthday Beach Photography
 - found: 2026-11-28 13:31 | INR 2000.0-5000.0 fixed | bids: 2
