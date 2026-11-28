@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 03:31 Istanbul
+updated: 2026-11-28 04:31 Istanbul
+
+## F403 Instagram & Facebook Lead Generation
+- found: 2026-11-28 04:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Internet Marketing, Facebook Marketing, Leads, Social Media Marketing, Instagram Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Instagram-Facebook-Lead-Generation-40839439
+- I run a local service business and my priority on social media is simple: turn Instagram and Faceboo
+
+## F402 Twitter/X Engagement Assistant Needed
+- found: 2026-11-28 04:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Data Entry, Training, Twitter, Customer Support, Virtual Assistant, Time Management
+- url: https://www.freelancer.com/projects/social-media-management/Twitter-Engagement-Assistant-Needed
+- I am looking for a reliable, detail-oriented Virtual Assistant based in the Philippines to help mana
+
+## F401 Workspace & Multilingual SEO Overhaul
+- found: 2026-11-28 04:31 | USD 10.0-30.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Keyword Research
+- url: https://www.freelancer.com/projects/google-analytics/Workspace-Multilingual-SEO-Overhaul
+- I need one partner who can handle two things in parallel: first, a complete Google Workspace rollout
+
+## F400 STAR إدخال بيانات بدقة وسرعة
+- found: 2026-11-28 04:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/data-analysis/project-40839408
+- أحتاج إلى متخصص إدخال بيانات قادر على تحويل ملفات المصدر التي أزوّدك بها إلى صيغة منظمة وخالية من ال
+
+## F399 Comprehensive Music Contract Review -- 2
+- found: 2026-11-28 04:31 | AUD 15.0-25.0 hourly | bids: 12
+- skills: Legal, Data Entry, Contracts, Legal Research, Compliance, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/Comprehensive-Music-Contract-Review
+- I have a Google Drive folder containing 150+ music industry agreements—and Messenger from Funk Maste
+
+## F398 Upscale Image for Car Graphic
+- found: 2026-11-28 04:31 | AUD 30.0-250.0 fixed | bids: 101
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Upscale-Image-for-Car-Graphic
+- I have a single artwork that must be enlarged to 1600 mm in height for a car/van graphic. Right now 
 
 ## F397 Producción de Cuatro Mixes para Orquesta -- 3
 - found: 2026-11-28 03:31 | USD 15.0-25.0 hourly | bids: 3
