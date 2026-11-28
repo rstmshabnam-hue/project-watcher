@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 16:31 Istanbul
+updated: 2026-11-28 17:31 Istanbul
+
+## F562 Supply Chain Optimization
+- found: 2026-11-28 17:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Project Management, Logistics, Inventory Management, Procurement, Data Analysis, Supply Chain
+- url: https://www.freelancer.com/projects/supply-chain/Supply-Chain-Optimization
+- I need a detailed assessment and improvement plan for my supply chain. Key Areas to Address: - Inv
+
+## F561 Amazon Sponsored Brands Ads Optimization
+- found: 2026-11-28 17:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Link Building, Market Research, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Amazon-Sponsored-Brands-Ads-Optimization
+- I need an Amazon ads specialist who can take charge of my Sponsored Brands campaigns and turn them i
+
+## F560 EEOC Charge Drafting
+- found: 2026-11-28 17:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Legal, Human Resources, Contracts, Legal Research, Employment Law, Legal Writing
+- url: https://www.freelancer.com/projects/legal-writing/EEOC-Charge-Drafting
+- It is primarily about termination (position elimination), retaliation, and another employment action
+
+## F559 Producción de Cuatro Mixes para Orquesta -- 4
+- found: 2026-11-28 17:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Audio Editing, Music Management, MIDI, Audio Engineering, Music Production, Music Transcription
+- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta-40840200
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F558 STAR Admin Arsip Dokumen Perusahaan
+- found: 2026-11-28 17:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/administrative-support/Admin-Arsip-Dokumen-Perusahaan
+- Saya membutuhkan bantuan administrasi untuk menangani input data dan pengelolaan arsip dokumen perus
+
+## F557 Consulting Profile & Portfolio Creation
+- found: 2026-11-28 17:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Proofreading, Editing, Article Writing, Proposal Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-consultant/Consulting-Profile-Portfolio-Creation
+- I need a compelling professional profile and portfolio that will position my business-consulting ser
+
+## F556 Content Writers Wanted – Beginners Welcome!
+- found: 2026-11-28 17:31 | USD 750.0-1500.0 fixed | bids: 43
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Content-Writers-Wanted-Beginners-Welcome
+- I need a steady flow of short, punchy LinkedIn posts and captions that actively invite conversation 
+
+## F555 STAR Meticulous Data Entry & Verification
+- found: 2026-11-28 17:31 | USD 15.0-25.0 hourly | bids: 33
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/google-sheets/Meticulous-Data-Entry-Verification
+- I have a collection of records that need to be transferred from a mix of PDFs, scanned images, and a
+
+## F554 Tata Office Job Application Support
+- found: 2026-11-28 17:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Career Consulting, Career Coaching
+- url: https://www.freelancer.com/projects/career-consulting/Tata-Office-Job-Application-Support
+- I want to secure an office or customer-service position with Tata, ideally within their India Hair d
+
+## F553 Butuh Desain Ilustrasi Fleksibel
+- found: 2026-11-28 17:31 | USD 100000.0-? fixed | bids: 6
+- skills: Graphic Design, Illustrator, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-illustrator/Butuh-Desain-Ilustrasi-Fleksibel
+- Saya mencari ide desain yang benar-benar fleksibel. Bentuknya boleh ilustrasi digital, logo & identi
+
+## F552 Full-Service SEO for Two Sites
+- found: 2026-11-28 17:31 | USD 10.0-30.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Full-Service-SEO-for-Two
+- I’m gearing up for an aggressive push to improve how two separate websites rank for their own high-v
+
+## F551 Cybersecurity Experts for AI Training Data Review - US Remote Contract
+- found: 2026-11-28 17:31 | USD 50.0-? hourly | bids: 3
+- skills: Python, Web Security, Computer Security, Research Writing, Network Administration, Internet Security
+- url: https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data
+- Applied Work (appliedwork.ai) is hiring US-based cybersecurity experts for remote contract work with
 
 ## F550 warung Bu ina 
 - found: 2026-11-28 16:31 | USD 10.0-30.0 fixed | bids: 13
