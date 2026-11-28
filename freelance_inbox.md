@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 00:31 Istanbul
+updated: 2026-11-29 01:31 Istanbul
+
+## F644 Computer Expert Q&A Partnership
+- found: 2026-11-29 01:31 | USD 1500.0-3000.0 fixed | bids: 14
+- skills: Computer Security, Troubleshooting, Technical Support, Computer Support, Computer Repair, Technical Documentation
+- url: https://www.freelancer.com/projects/computer-help/Computer-Expert-Partnership
+- I have a list of computer-related questions and would like to work through them one by one. To be su
+
+## F643 Crowdfunding Campaign Promotion Specialist (Chuffed)
+- found: 2026-11-29 01:31 | USD 10.0-16000.0 fixed | bids: 7
+- skills: Event Planning, Public Relations, Fundraising, Social Media Marketing, Marketing Strategy, Crowdfunding
+- url: https://www.freelancer.com/projects/eventplanning/Crowdfunding-Campaign-Promotion
+- Crowdfunding Campaign Promotion Specialist – Chuffed (No Win, No Fee) Project Description I am loo
+
+## F642 Podcast Audio Restoration Needed
+- found: 2026-11-29 01:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Audio Services, Music, Sound Design, Audio Production, Podcasting, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Podcast-Audio-Restoration-Needed
+- I have a full episode recorded only through our DSLR mics after the soundboard died, so every track 
+
+## F641 HOT STAR Bluebeam Quantity Take-Off Exercises
+- found: 2026-11-29 01:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Excel, CAD/CAM, PDF, Civil Engineering, AutoCAD, Bluebeam
+- url: https://www.freelancer.com/projects/bluebeam/Bluebeam-Quantity-Take-Off-Exercises
+- Complete the four quantity take-off exercises using Bluebeam Revu and submit the required deliverabl
+
+## F640 ESP32 Industrial PCB Design & Validation
+- found: 2026-11-29 01:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Industrial Design, Electrical Engineering, Embedded Systems, PCB Design and Layout, Schematic Review, Thermal Analysis
+- url: https://www.freelancer.com/projects/embedded-systems/ESP-Industrial-PCB-Design-Validation-40840606
+- 4-Layer ESP32 Hardware completion & Thermal Simulation (Current: 80% Schematic) ====================
+
+## F639 Sosyal Medya Kampanya Kapak Tasarımı
+- found: 2026-11-29 01:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Graphic Design, Branding, Social Media Marketing, Canva, Visual Design, Adobe Photoshop
+- url: https://www.freelancer.com/projects/graphic-design/Sosyal-Medya-Kampanya-Kapak-Tasar
+- Markam için düzenli olarak yürüttüğüm sosyal medya reklamlarında güçlü kampanya ve indirim duyurular
+
+## F638 Special Forces Operator Needed – Remote | $80–$170/hr
+- found: 2026-11-29 01:31 | USD 80.0-170.0 hourly | bids: 2
+- skills: Technical Writing, Report Writing
+- url: https://www.freelancer.com/projects/technical-writing/Special-Forces-Operator-Needed-Remote
+- Looking for 10 current or former Special Operations Forces (SOF) personnel for an ongoing remote fre
+
+## F637 Erase AI Watermarks for Publication
+- found: 2026-11-29 01:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Python, Photoshop, Illustrator, Photo Editing, AI Content Editing
+- url: https://www.freelancer.com/projects/python/Erase-Watermarks-for-Publication
+- I have a collection of images and accompanying passages that still carry tell-tale AI watermarks, bo
 
 ## F636 AutoDock Binding Prediction Project
 - found: 2026-11-29 00:31 | INR 12500.0-37500.0 fixed | bids: 6
