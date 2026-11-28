@@ -184,10 +184,19 @@
 "li:4493890626": 1795860089,
 "li:4493891761": 1795860089,
 "li:4469672903": 1795860089,
-"li:4493884557": 1795860089
+"li:4493884557": 1795860089,
+"li:4495826677": 1795867286,
+"li:4474828022": 1795867286,
+"li:4487314737": 1795867286,
+"li:4494215050": 1795867286,
+"li:4494205031": 1795867286,
+"li:4494214438": 1795867286,
+"li:4494226973": 1795867286,
+"li:4440484673": 1795867286,
+"li:4495896098": 1795867286
 },
-"counter": 86,
-"last_run": 1795860089.4811182,
+"counter": 94,
+"last_run": 1795867286.0882688,
 "initialized": true,
 "sent": [
 {
@@ -931,6 +940,86 @@
 "url": "https://www.linkedin.com/jobs/view/4493884557",
 "location": "Marmaris, Muğla, Türkiye",
 "t": 1795860089,
+"asian": false
+},
+{
+"num": "J87",
+"title": "Local Division Manager- Turkiye (B&R)",
+"company": "ABB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495826677",
+"location": "Istanbul, Türkiye",
+"t": 1795867286,
+"asian": false
+},
+{
+"num": "J88",
+"title": "Satış Müdürü – Çince Bilen",
+"company": "DABHANDS TECHNOLOGY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4474828022",
+"location": "Istanbul, Türkiye",
+"t": 1795867286,
+"asian": false
+},
+{
+"num": "J89",
+"title": "Customer Services Account Management Professional",
+"company": "Siemens",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487314737",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1795867286,
+"asian": true
+},
+{
+"num": "J90",
+"title": "Account Manager - Advanced Surgery (Ankara)",
+"company": "Baxter International Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494215050",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795867286,
+"asian": false
+},
+{
+"num": "J91",
+"title": "Junior Project Manager",
+"company": "Socialand",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494205031",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795867286,
+"asian": false
+},
+{
+"num": "J92",
+"title": "Medical Sales Representative",
+"company": "Phenome Longevity Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494214438",
+"location": "Greater Istanbul",
+"t": 1795867286,
+"asian": false
+},
+{
+"num": "J93",
+"title": "Sales Representative - Dental Implants & Biomaterials | Kayseri",
+"company": "Straumann Group",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4440484673",
+"location": "Kayseri, Kayseri, Türkiye",
+"t": 1795867286,
+"asian": false
+},
+{
+"num": "J94",
+"title": "Sales Representative - Diyarbakır",
+"company": "Reckitt",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495896098",
+"location": "Diyarbakır, Diyarbakır, Türkiye",
+"t": 1795867286,
 "asian": false
 }
 ]
