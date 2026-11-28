@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-28 20:31 Istanbul
+updated: 2026-11-28 21:31 Istanbul
+
+## F617 New Amazon Rug Listing
+- found: 2026-11-28 21:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Copywriting, SEO, Product Descriptions, eBay, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/amazon/New-Amazon-Rug-Listing
+- I’m launching a line of rugs on Amazon and need a compelling listing built from scratch. My priority
+
+## F616 STAR Shopify Clothing Store Build
+- found: 2026-11-28 21:31 | INR 1500.0-12500.0 fixed | bids: 54
+- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Web Development
+- url: https://www.freelancer.com/projects/web-development/Shopify-Clothing-Store-Build-40840428
+- I’m launching an online clothing and accessories line and I need a complete Shopify storefront set u
+
+## F615 Toddler Adventure Storybook on Kindness
+- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Graphic Design, Illustrator, Editing, Illustration, Caricature & Cartoons, Book Writing
+- url: https://www.freelancer.com/projects/creative-writing/Toddler-Adventure-Storybook-Kindness
+- I’m creating a warm, engaging picture-book adventure for children aged 0–3. The story needs simple, 
+
+## F614 Blog Article to Attract New Customers
+- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Blog, Marketing, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Blog-Article-Attract-New-Customers
+- I need a persuasive blog-style article that introduces my product/service to people who have never h
+
+## F613 Secure Dell UEFI Firmware Remediation
+- found: 2026-11-28 21:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Linux, Computer Security, Cisco, Network Administration, Documentation, Technical Documentation
+- url: https://www.freelancer.com/projects/reverse-engineering/Secure-Dell-UEFI-Firmware-Remediation
+- We are seeking an experienced BIOS/UEFI firmware security engineer to investigate and remediate secu
+
+## F612 ESP8266 Wi-Fi Control Page
+- found: 2026-11-28 21:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Programming, Embedded Systems
+- url: https://www.freelancer.com/projects/programming/ESP-Control-Page
+- I need an ESP8266 programmer to upload my code to an ESP8266 Requirements: I supply code and ESP8266
+
+## F611 Cybersecurity Proposal Legal Review Needed
+- found: 2026-11-28 21:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Technical Writing, Compliance, Legal Writing, Risk Assessment, Data Protection, Contract Management
+- url: https://www.freelancer.com/projects/legal-writing/Cybersecurity-Proposal-Legal-Review
+- I have a draft technical-software proposal that will be sent to an enterprise client and I want to b
+
+## F610 Commercial Renovation Ads Across Platforms
+- found: 2026-11-28 21:31 | USD 15.0-25.0 hourly | bids: 30
+- skills: Internet Marketing, Sales, Google Adwords, Facebook Marketing, Advertising, Digital Marketing
+- url: https://www.freelancer.com/projects/advertising/Commercial-Renovation-Ads-Across
+- I need a seasoned ads specialist to set up and optimise multi-platform campaigns that spotlight our 
+
+## F609 Beginner Finance Blog Writer
+- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, SEO, Blog, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Beginner-Finance-Blog-Writer
+- I’m building a knowledge hub that breaks down business and personal finance concepts for absolute be
+
+## F608 STAR Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga
+- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 83
+- skills: Logistics, Automation, API Integration, AI Model Development, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema
+- Estamos buscando um desenvolvedor experiente para integrar nosso sistema de verificação e otimização
+
+## F607 STAR Meta Ads for Plot Sales
+- found: 2026-11-28 21:31 | INR 5000.0-8000.0 fixed | bids: 11
+- skills: Internet Marketing, Data Entry, Excel, Google Adwords, Facebook Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-for-Plot-Sales
+- I need a results-oriented marketer to run Meta (Facebook/Instagram) campaigns that turn buyers from 
+
+## F606 Content Creator & SEO Launch Campaign
+- found: 2026-11-28 21:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: SEO, Viral Marketing, Social Media Marketing, Growth Hacking, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Content-Creator-SEO-Launch-Campaign
+- We are just opening our doors and the very first milestone is clear: bring the brand to life online 
+
+## F605 International Client Acquisition Partner
+- found: 2026-11-28 21:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Sales, Web Development, SaaS Sales, Business Development, Lead Qualification
+- url: https://www.freelancer.com/projects/business-development/International-Client-Acquisition-Partner
+- Freelance Business Development & Client Acquisition Partner Project Overview I'm looking for a proa
 
 ## F604 Romantic Restaurant Anniversary Painting
 - found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 11
