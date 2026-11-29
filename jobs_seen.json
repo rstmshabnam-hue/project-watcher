@@ -231,10 +231,12 @@
 "li:4494238652": 1795924868,
 "li:4495368267": 1795924868,
 "li:4434313852": 1795924868,
-"li:4494226037": 1795924868
+"li:4494226037": 1795924868,
+"li:4494271627": 1795932080,
+"li:4494281114": 1795932080
 },
-"counter": 129,
-"last_run": 1795924868.6446705,
+"counter": 131,
+"last_run": 1795932080.392747,
 "initialized": true,
 "sent": [
 {
@@ -1409,6 +1411,26 @@
 "location": "Gungoren, Istanbul, Türkiye",
 "t": 1795924868,
 "asian": false
+},
+{
+"num": "J130",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494271627",
+"location": "Greater Istanbul",
+"t": 1795932080,
+"asian": false
+},
+{
+"num": "J131",
+"title": "Uluslararası Mobilya Satış ve Proje Uzmanı",
+"company": "Horeca Architectural Project Applications and Equipment Ltd. Co.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494281114",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1795932080,
+"asian": true
 }
 ]
 }
