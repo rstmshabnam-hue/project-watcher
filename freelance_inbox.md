@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 06:31 Istanbul
+updated: 2026-11-29 07:31 Istanbul
+
+## F696 Outlook Calendar Scheduling Assistant -- 2
+- found: 2026-11-29 07:31 | EUR 2.0-6.0 hourly | bids: 7
+- skills: Project Management, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management, Microsoft Office
+- url: https://www.freelancer.com/projects/project-management/Outlook-Calendar-Scheduling-Assistant
+- Virtual Assistance in Manila for Business Trip
+
+## F695 Corporate Consulting Model & Marketing
+- found: 2026-11-29 07:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Internet Marketing, Project Management, Marketing, Business Plans, Business Analysis, Marketing Strategy
+- url: https://www.freelancer.com/projects/business-consultant/Corporate-Consulting-Model-Marketing
+- I’m launching a service-based venture that will deliver business advice, training, and consulting sp
+
+## F694 HOT STAR QuickBooks Year-Long Cleanup & Reconciliation
+- found: 2026-11-29 07:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Data Entry, Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/QuickBooks-Year-Long-Cleanup
+- My QuickBooks file has fallen a full twelve months behind and I now need every account and transacti
+
+## F693 Self-Improvement Skills Guide Writing -- 3
+- found: 2026-11-29 07:31 | USD 25.0-50.0 hourly | bids: 20
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Personal Development, Creative Writing
+- url: https://www.freelancer.com/projects/proofreading/Self-Improvement-Skills-Guide-Writing
+- I’m putting together a concise yet powerful self-improvement guide aimed at readers who crave person
+
+## F692 Residential Plot Structural and Utility Mapping
+- found: 2026-11-29 07:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Interior Design
+- url: https://www.freelancer.com/projects/autocad/Residential-Plot-Structural-Utility
+- I'm looking for a detailed map and related drawings for my North-facing, 10m x 20m residential plot.
+
+## F691 HOT STAR Asisten Balas Chat Pribadi
+- found: 2026-11-29 07:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Data Entry, Content Writing, Social Media Marketing, Customer Service, Email Handling, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Asisten-Balas-Chat-Pribadi-40840882
+- Saya aktif di beberapa akun media sosial dan jumlah pesan pribadi yang masuk makin banyak setiap har
+
+## F690 US Employee-Matching Campaign
+- found: 2026-11-29 07:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: CRM, Fundraising, Email Marketing, Social Media Marketing, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/fundraising/Employee-Matching-Campaign
+- I want to drive fresh, sustained funding for our nonprofit by convincing local and regional companie
+
+## F689 HOT STAR Bulk Job Application Assistant -- 2
+- found: 2026-11-29 07:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Internet Marketing, SEO, Excel, Sales, Marketing, Branding
+- url: https://www.freelancer.com/projects/internet-marketing/Bulk-Job-Application-Assistant
+- I need a reliable assistant who can lodge 100-200 job applications for me every single day. All subm
+
+## F688 Sales-Driven Perfume Ad Strategy
+- found: 2026-11-29 07:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Sales-Driven-Perfume-Strategy
+- I need a digital marketer who can turn my perfume line’s scroll-stopping images and stories into rea
+
+## F687 Azure DevOps Lead
+- found: 2026-11-29 07:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Jenkins, DevOps
+- url: https://www.freelancer.com/projects/php/Help-needed-Farmer-CMS
+- We are looking for an experienced Azure DevOps Engineer to own our deployment infrastructure and lea
+
+## F686 HOT STAR Indian Car Master Data Collection
+- found: 2026-11-29 07:31 | INR 5000.0-10000.0 fixed | bids: 5
+- skills: Python, Data Processing, Data Entry, Research, Excel, Web Scraping
+- url: https://www.freelancer.com/projects/data-collection/Indian-Car-Master-Data-Collection
+- **Indian Car Master Database – Vehicle Specifications, Features and Variant-Level Data Collection** 
+
+## F685 HOT STAR Female Storytellers for AI Roleplay Chats - 5
+- found: 2026-11-29 07:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Testing / QA, Illustrator, Illustration, Article Writing, Caricature & Cartoons, Content Writing
+- url: https://www.freelancer.com/projects/illustrator/Female-Storytellers-for-Roleplay-Chats-40840883
+- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
 
 ## F684 Fatafat Website/App Developer Chahiye
 - found: 2026-11-29 06:31 | INR 1500.0-12500.0 fixed | bids: 5
