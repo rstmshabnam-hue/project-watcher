@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 10:31 Istanbul
+updated: 2026-11-29 11:31 Istanbul
+
+## F766 Campañas Meta Ads Oficinas USA
+- found: 2026-11-29 11:31 | USD 30.0-250.0 fixed | bids: 26
+- skills: Advertising, Social Media Marketing, Digital Marketing, Social Media Management, Lead Generation, A/B Testing
+- url: https://www.freelancer.com/projects/ab-testing/Campa-Meta-Ads-Oficinas-USA
+- En W3RL Corporation queremos lanzar anuncios en Facebook e Instagram que generen clientes potenciale
+
+## F765 Photo Blending for Memorial
+- found: 2026-11-29 11:31 | SGD 12.0-30.0 fixed | bids: 42
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Blending-for-Memorial
+- I need two individual photos of deceased persons blended into one shared image. This will be used fo
+
+## F764 Faithful Transcription of Mixed Notes
+- found: 2026-11-29 11:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Editing
+- url: https://www.freelancer.com/projects/proofreading/Faithful-Transcription-Mixed-Notes
+- I have a set of scanned pages that blend handwritten jotting with printed text. I need every word, l
+
+## F763 Submersible Pump Visual Inspection
+- found: 2026-11-29 11:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Photography, Project Management, Engineering, Report Writing, Mechanical Engineering, Technical Documentation
+- url: https://www.freelancer.com/projects/engineering/Submersible-Pump-Visual-Inspection
+- I have a set of submersible pumps installed at a single site in England and need a qualified technic
+
+## F762 Non-Fiction Guide Ghostwriter
+- found: 2026-11-29 11:31 | INR 5000.0-15000.0 fixed | bids: 3
+- skills: Research, Technical Writing, Editing, Ghostwriting, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/book-writing/Non-Fiction-Guide-Ghostwriter
+- I have a solid outline and detailed notes for most chapters of a practical non-fiction guide. The ob
+
+## F761 Install Affordable Electrical CAD
+- found: 2026-11-29 11:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Project Management, CAD/CAM, Troubleshooting, Solidworks, Technical Support, PCB Layout
+- url: https://www.freelancer.com/projects/cad-solidworks/Install-Affordable-Electrical-CAD
+- I need to draw electrical control panels on my Windows PC, but I don’t own an AutoCAD Electrical lic
+
+## F760 Hiring: GST Registration Expert – Commission-Based Partnership
+- found: 2026-11-29 11:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Accounting, Compliance, Tax Compliance, Tax Preparation, Business Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Hiring-GST-Registration-Expert
+- Hiring: GST Registration Expert – Commission-Based Partnership We are looking for an experienced GS
+
+## F759 12-Month QuickBooks Cleanup & Reconciliation
+- found: 2026-11-29 11:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Accounting, Intuit QuickBooks, MYOB, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Month-QuickBooks-Cleanup-Reconciliation
+- I have about a year’s worth of uncaught-up activity sitting in QuickBooks and need to bring everythi
+
+## F758 Boost My Social Media Visibility
+- found: 2026-11-29 11:31 | INR 1250.0-2500.0 hourly | bids: 5
+- skills: Internet Marketing, Twitter, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Boost-Social-Media-Visibility
+- I want a clear, actionable plan that lifts the view count on my social-media profile and every post 
+
+## F757 PickMyWork Referral Lead Generation -- 2
+- found: 2026-11-29 11:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Internet Marketing, Data Entry, Customer Support, Marketing, Leads, Social Media Marketing
+- url: https://www.freelancer.com/projects/lead-generation/PickMyWork-Referral-Lead-Generation
+- I need support bringing fresh users to the PickMyWork platform and want someone who enjoys outreach 
+
+## F756 STAR Sales Data Duplicate Cleanup
+- found: 2026-11-29 11:31 | INR 12500.0-37500.0 fixed | bids: 33
+- skills: Data Processing, Excel, SQL, Software Architecture, MySQL, Data Cleansing
+- url: https://www.freelancer.com/projects/data-cleansing/Sales-Data-Duplicate-Cleanup
+- I have a sales / customer dataset that needs a thorough quality sweep focused on two things: pinpoin
+
+## F755 STAR Credit Dispute Letter VA
+- found: 2026-11-29 11:31 | USD 30.0-250.0 fixed | bids: 22
+- skills: Data Entry, Excel, Virtual Assistant, Word, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/credit-repair/Credit-Dispute-Letter
+- I run a busy credit-repair practice and need a reliable virtual assistant who can take every new cli
+
+## F754 Rewrite and Clarify Family Lectures
+- found: 2026-11-29 11:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/proofreading/Rewrite-Clarify-Family-Lectures
+- I have a set of family lecture notes that need a clear, polished rewrite. The originals can arrive i
+
+## F753 Typing from Scanned Documents
+- found: 2026-11-29 11:31 | EUR 250.0-750.0 fixed | bids: 59
+- skills: Copywriting, Editing, PDF, Article Writing, Word, Microsoft
+- url: https://www.freelancer.com/projects/data-entry/Typing-from-Scanned-Documents
+- I will share a series of scanned pages that need to be turned into a Google Doc. Every word, punctua
+
+## F752 Family Lecture Notes Rewrite
+- found: 2026-11-29 11:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Proofreading, Editing, Transcription, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/proofreading/Family-Lecture-Notes-Rewrite
+- I’ll be handing over a collection of family lecture notes that span everything from neat typewritten
+
+## F751 English Content Writer needed Beginners level task
+- found: 2026-11-29 11:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/English-Content-Writer-needed-Beginners
+- I’m putting together a series of beginner-friendly blog posts on technology and software and I need 
+
+## F750 Full-Stack / AI Developer & Growth Specialist for SwapLearn Platform (  Smart Hiring, Talent Assessments, Project-Based Hiring & Freelance Marketplace) (Project Available on Google -  swaplearn.me)
+- found: 2026-11-29 11:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Website Design, Graphic Design, Software Development, Social Media Marketing, Full Stack Development, SaaS Sales
+- url: https://www.freelancer.com/projects/full-stack-development/Full-Stack-Developer-Growth-Specialist
+- We are preparing the next product sprint for SwapLearn (swaplearn . me), our open-source hub where d
+
+## F749 Riyadh SEO & GEO Growth Specialist
+- found: 2026-11-29 11:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Internet Marketing, SEO, Link Building, Analytics, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Riyadh-SEO-GEO-Growth-Specialist
+- # SEO & GEO Specialist – Riyadh Based We are looking for an experienced SEO and GEO specialist **cu
+
+## F748 English Content Writers needed urgently Beginners level task 
+- found: 2026-11-29 11:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Proofreading, Blog, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/seo-writing/English-Content-Writers-needed-urgently
+- I’m putting together a fresh series of beginner-friendly blog articles that cover everyday health an
 
 ## F747 Business Development Manager Hire
 - found: 2026-11-29 10:31 | INR 12500.0-37500.0 fixed | bids: 0
