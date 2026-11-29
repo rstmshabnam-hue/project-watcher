@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 13:31 Istanbul
+updated: 2026-11-29 14:31 Istanbul
+
+## F808 Classical Christmas Spotify Playlist Placement
+- found: 2026-11-29 14:31 | EUR 50.0-100.0 fixed | bids: 9
+- skills: Public Relations, Market Research, Email Marketing, Social Media Marketing, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/digital-marketing/Classical-Christmas-Spotify-Playlist
+- My latest release is a collection of choir-led Christmas carol and I want it heard by as many festiv
+
+## F807 B2B Marketing Strategy Consultant – Industrial Machinery Trading & Supply
+- found: 2026-11-29 14:31 | USD 25.0-80.0 hourly | bids: 9
+- skills: Market Research, Marketing Strategy, Brand Marketing, Lead Generation, Competitor Analysis, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Marketing-Strategy-Consultant-Industrial
+- About ZAONEX ZAONEX is a China-based company specializing in industrial machinery trading and suppl
+
+## F806 Clear Explanation Needed
+- found: 2026-11-29 14:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/technical-writing/Clear-Explanation-Needed
+- I’m looking for someone who can take a topic I provide and break it down into plain, straightforward
+
+## F805 LinkedIn Profile & Content Specialist
+- found: 2026-11-29 14:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: Copywriting, Branding, Linkedin, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/LinkedIn-Profile-Content-Specialist
+- I'm looking for an experienced LinkedIn manager and content creator to help build my personal brand.
+
+## F804 Romantic Good-Night Poem Needed
+- found: 2026-11-29 14:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Copywriting, Poetry, Short Stories, Creative Writing, Content Writing, Writing
+- url: https://www.freelancer.com/projects/creative-writing/Romantic-Good-Night-Poem-Needed
+- I’d like a brief, original poem I can send to my partner each night to wish them sweet dreams. The t
+
+## F803 Strategi Kolaborasi Penjualan Perusahaan
+- found: 2026-11-29 14:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Market Research, Proposal Writing, Email Marketing, Sales Management, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/business-development/Strategi-Kolaborasi-Penjualan-Perusahaan
+- Saya ingin menyusun strategi kemitraan bisnis dengan perusahaan yang menawarkan produk atau layanan 
+
+## F802 TradingView XAUUSD 1-Minute Backtest
+- found: 2026-11-29 14:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Market Research, Risk Management, Financial Analysis, Pine Script, Data Analysis, Backtesting
+- url: https://www.freelancer.com/projects/pine-script/TradingView-XAUUSD-Minute-Backtest
+- I need a complete back-test of a price-action strategy on XAUUSD using 1-minute candles in TradingVi
+
+## F801 Luxury Jewellery Ads Growth Specialist
+- found: 2026-11-29 14:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Google Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Luxury-Jewellery-Ads-Growth-Specialist
+- Meta & Google Ads Specialist Required | Luxury Jewellery Brand | India & USA *Job Type:* Hourly / F
+
+## F800 Shopify SEO for Luxury Jewellery
+- found: 2026-11-29 14:31 | INR 750.0-1250.0 hourly | bids: 30
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-SEO-for-Luxury-Jewellery
+- SEO Specialist Required | Luxury Jewellery Brand | Hourly Freelance Work *Job Type:* Hourly / Freel
+
+## F799 Write Romantic Short Story
+- found: 2026-11-29 14:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/proofreading/Write-Romantic-Short-Story
+- I want a heartfelt, original short-fiction romance that opens with the line “Hay, nama aku Mantasiah
+
+## F798 Collaborative Weight-Loss Meal Planning
+- found: 2026-11-29 14:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Virtual Assistant, Nutrition, Diet
+- url: https://www.freelancer.com/projects/nutrition/Collaborative-Weight-Loss-Meal-Planning
+- I want to partner with a nutrition-savvy foodie who can turn my tastes into a sustainable meal plan 
+
+## F797 STAR AI-Powered Social Content Drafts
+- found: 2026-11-29 14:31 | AUD 250.0-750.0 fixed | bids: 126
+- skills: Python, OpenAI, LangChain, AI Chatbot, AI Model Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-content-creation/Powered-Social-Content-Drafts
+- I need a small, dependable AI agent that can pump out ready-to-tweak post drafts for my personal bra
 
 ## F796 HOT STAR Optimasi Penjualan Affiliate Shopee WhatsApp
 - found: 2026-11-29 13:31 | USD 10.0-30.0 fixed | bids: 0
