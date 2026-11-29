@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 02:31 Istanbul
+updated: 2026-11-29 03:31 Istanbul
+
+## F664 Product Image Background Removal
+- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Graphic Design, Photoshop, Image Processing, Photo Retouching, Adobe Photoshop, Background Removal
+- url: https://www.freelancer.com/projects/adobe-photoshop/Product-Image-Background-Removal
+- I have a batch of product and social-media pictures that need clean, professional background removal
+
+## F663 10 Original Future Garage / Deep Bass Instrumentals for Timiroff Music
+- found: 2026-11-29 03:31 | NZD 149.0-150.0 fixed | bids: 0
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Music Production
+- url: https://www.freelancer.com/projects/music-production/Original-Future-Garage-Deep-Bass
+- I’m commissioning 10 original instrumentals for Timiroff Music. The fixed budget is NZ$150 for the f
+
+## F662 STAR Senior Functional Consultant (Talent, Learning, Recruiting) - Workday Success Plans
+- found: 2026-11-29 03:31 | USD 2.0-8.0 hourly | bids: 6
+- skills: Talent Acquisition, Performance Management, Workflow Automation
+- url: https://www.freelancer.com/projects/workflow-automation/Senior-Functional-Consultant-Talent
+- I need an experienced Workday functional consultant to overhaul the candidate-facing parts of our Re
+
+## F661 Fun Adventure Story for Preschoolers
+- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Editing, Ghostwriting, Illustration, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/illustration/Fun-Adventure-Story-for-Preschoolers
+- I’m looking for a creative writer to craft a lively, age-appropriate adventure story for children ag
+
+## F660 STAR High-Converting Landing Page Copy
+- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, SEO, Marketing, Advertising, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/advertising/High-Converting-Landing-Page-Copy
+- I’m overhauling a key landing page and need sharp, persuasive website copy that pushes visitors to t
+
+## F659 Medical Article Writing & Editing
+- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Research, Proofreading, Editing, Article Writing, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/editing/Medical-Article-Writing-Editing
+- I need an experienced medical writer with solid research skills to turn a topic I provide into a pub
+
+## F658 Trainer Needed To Teach About Organization To New Hires
+- found: 2026-11-29 03:31 | USD 2.0-8.0 hourly | bids: 4
+- skills: Powerpoint, Learning Management Systems (LMS), Training Development, Educational Research, Instructional Design, Canva
+- url: https://www.freelancer.com/projects/instructional-design/Trainer-Needed-Teach-About-Organization
+- I need a well-structured induction programme created and delivered for a cohort of brand-new teacher
+
+## F657 Beginner How-To Blog Articles
+- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Articles-40840692
+- Every article on my blog is designed to guide absolute beginners through a new skill, tool, or workf
+
+## F656 STAR Build MedAspire EdTech Growth Platform
+- found: 2026-11-29 03:31 | INR 37500.0-75000.0 fixed | bids: 26
+- skills: SEO, Research, Conversion Rate Optimization, Web Development, Content Strategy, Full Stack Development
+- url: https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform
+- Hiring Expert Website Developers & Digital Marketing Specialists – Med Aspire Project Title End-to-
 
 ## F655 News Article Removal Request – Third-Party Website
 - found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 39
