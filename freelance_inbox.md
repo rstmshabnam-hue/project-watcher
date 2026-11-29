@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 05:31 Istanbul
+updated: 2026-11-29 06:31 Istanbul
+
+## F684 Fatafat Website/App Developer Chahiye
+- found: 2026-11-29 06:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: UX / User Experience, Backend Development
+- url: https://www.freelancer.com/projects/user-experience-design/Fatafat-Website-App-Developer-Chahiye
+- Mujhe turant ek “website ya app banane wala” freelancer chahiye. मेरा लक्ष्य है कि हम झटपट कनेक्ट 
+
+## F683 Women's Sweater Pattern Design
+- found: 2026-11-29 06:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Graphic Design, Photoshop, Fashion Design, Product Design, Creative Design, Sewing
+- url: https://www.freelancer.com/projects/pattern-design/Women-Sweater-Pattern-Design
+- I'm looking for someone to create a knitting pattern idea I have for a sweater.
+
+## F682 Paris Anki Tutorial for Japanese
+- found: 2026-11-29 06:31 | EUR 30.0-250.0 fixed | bids: 0
+- skills: Desktop Support, Japanese Tutoring, Japanese Teaching
+- url: https://www.freelancer.com/projects/japanese-tutoring/Paris-Anki-Tutorial-for-Japanese
+- I’m looking for an experienced Anki user who can meet me in Paris 16ᵉ for a four-hour, face-to-face 
+
+## F681 Alphabet Learning Storybook
+- found: 2026-11-29 06:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Copywriting, Editing, Publishing, Illustration, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Alphabet-Learning-Storybook
+- I need an engaging educational children’s story that guides preschoolers through the alphabet while 
+
+## F680 Strategi Penghasilan Online Pribadi
+- found: 2026-11-29 06:31 | USD 20.0-24.0 hourly | bids: 0
+- skills: SEO, Freelance, Market Research, Affiliate Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Strategi-Penghasilan-Online-Pribadi
+- Saya memiliki cukup waktu luang setiap hari dan lebih nyaman menyelesaikan tugas melalui ponsel atau
+
+## F679 Konsultan Pemilihan Barang Rumah Tangga
+- found: 2026-11-29 06:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Research, Report Writing, Market Research, Content Writing, Customer Service, Data Analysis
+- url: https://www.freelancer.com/projects/research/Konsultan-Pemilihan-Barang-Rumah-Tangga
+- Saya ingin menawarkan layanan konsultasi singkat bagi klien yang sedang bingung memilih barang kebut
+
+## F678 Engaging Product Descriptions
+- found: 2026-11-29 06:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Copywriting, Editing, Article Writing, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Engaging-Product-Descriptions
+- I’ll provide you with the key features and benefits for each of my products and services. Using that
 
 ## F677 12-Month Financial Projection
 - found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 24
