@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 09:31 Istanbul
+updated: 2026-11-29 10:31 Istanbul
+
+## F747 Business Development Manager Hire
+- found: 2026-11-29 10:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Sales, Recruitment, Market Research, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Manager-Hire
+- We're Hiring – Business Development Manager (BDM) Industry: IT Staffing & Recruitment Location: Ben
+
+## F746 Long-Term IT Staffing Leads Sourcing
+- found: 2026-11-29 10:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Data Entry, Research, Leads, Web Search, Recruitment, Linkedin
+- url: https://www.freelancer.com/projects/linkedin/Long-Term-Staffing-Leads-Sourcing
+- I need a precise list of HR decision-makers at staffing and recruiting agencies that actively place 
+
+## F745  Handwritten Notes to Word
+- found: 2026-11-29 10:31 | INR 1250.0-2500.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/document-checking/Handwritten-Notes-Word-40841042
+- I have a set of very clear, legible handwritten notes that need to be transcribed verbatim into an e
+
+## F744 Lifestyle E-Commerce Copywriter Needed
+- found: 2026-11-29 10:31 | INR 400.0-750.0 hourly | bids: 15
+- skills: Copywriting, SEO, Sales, Marketing, Branding, Article Writing
+- url: https://www.freelancer.com/projects/article-writing/Lifestyle-Commerce-Copywriter-Needed
+- I’m launching a new online store and need a copywriter who can turn browsers into buyers with words 
+
+## F743 STAR Dramatic Dark Portfolio GitHub Site
+- found: 2026-11-29 10:31 | INR 600.0-1500.0 fixed | bids: 45
+- skills: JavaScript, CSS, HTML5, HTML, Web Development, GitHub
+- url: https://www.freelancer.com/projects/github/Dramatic-Dark-Portfolio-GitHub-Site
+- I want a single-page portfolio that I can drop straight into a GitHub Pages repo and have live withi
+
+## F742 Fresh Writer for Social Posts
+- found: 2026-11-29 10:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Copywriting, Research, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/copywriting/Fresh-Writer-for-Social-Posts
+- I’m building a steady stream of short, engaging updates across Instagram, LinkedIn and Facebook, all
+
+## F741 Find people abroad who want TCM treatment in China — $50 per completed first visit
+- found: 2026-11-29 10:31 | USD 50.0-51.0 fixed | bids: 1
+- skills: Sales, Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/marketing/Find-people-abroad-who-want
+- I run a China TCM coordination service in Beijing. I need part-timers abroad to find people who want
+
+## F740 Civil Court Appeal Specialist
+- found: 2026-11-29 10:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing
+- url: https://www.freelancer.com/projects/legal/Civil-Court-Appeal-Specialist
+- I need a legal expert to help me prepare an appeal to completely overturn a court decision. The appe
+
+## F739 Startup Seeks IT Staffing BDM
+- found: 2026-11-29 10:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Project Management, Research, Sales, CRM, Research Writing, Recruitment
+- url: https://www.freelancer.com/projects/business-development/Startup-Seeks-Staffing-BDM
+- I’ve just launched an IT staffing startup and now need a hands-on Business Development Manager who c
+
+## F738 STAR Tally Sales & Expense Recording
+- found: 2026-11-29 10:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Excel Macros
+- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Expense-Recording
+- I need all of last quarter’s sales invoices and expense bills captured in my Tally company. You’ll r
+
+## F737 Indian Beauty Product Copywriting Bundle 
+- found: 2026-11-29 10:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Copywriting, SEO, Branding, Advertising, Product Descriptions, Creative Writing
+- url: https://www.freelancer.com/projects/seo/Indian-Beauty-Product-Copywriting-Bundle
+- I need a skilled copywriter to craft persuasive, India-focused content that highlights our beauty an
+
+## F736 STAR Scrape NCR Real Estate Consultants
+- found: 2026-11-29 10:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Scraping, Google Sheets
+- url: https://www.freelancer.com/projects/data-scraping/Scrape-NCR-Real-Estate-Consultants
+- I need a clean, well-structured spreadsheet that captures every real-estate consultant actively mark
+
+## F735 Affiliate Funnel Page + Ads
+- found: 2026-11-29 10:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Affiliate Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Funnel-Page-Ads
+- I’m gearing up to promote Warriplus digital software products—starting with their Business and Marke
+
+## F734 Campus-to-Corporate Interview Skills Trainers
+- found: 2026-11-29 10:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Training, Article Writing, Research Writing, Content Writing, Learning Management Systems (LMS), Public Speaking
+- url: https://www.freelancer.com/projects/article-writing/Campus-Corporate-Interview-Skills
+- I’m rolling out a series of Campus-to-Corporate workshops and need seasoned trainers who can help st
+
+## F733 HOT STAR Admin WhatsApp Balas Pelanggan
+- found: 2026-11-29 10:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Copywriting, Data Processing, Data Entry, Excel, Customer Support, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Admin-WhatsApp-Balas-Pelanggan
+- Saya membutuhkan bantuan jarak jauh untuk peran admin media sosial—fokus utama Anda adalah membalas 
+
+## F732 Minute-Level Sensex Options Dataset
+- found: 2026-11-29 10:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Data Processing, Financial Research, Financial Markets, Data Mining, Data Analysis, Trading
+- url: https://www.freelancer.com/projects/data-collection/Minute-Level-Sensex-Options-Dataset
+- I need complete minute-by-minute price, volume and Open Interest (OI) data for every listed BSE Sens
+
+## F731 Rustic Log Home Deck
+- found: 2026-11-29 10:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Graphic Design, Building Architecture, AutoCAD, Interior Design, Building Design, Landscape Design
+- url: https://www.freelancer.com/projects/architecture/Rustic-Log-Home-Deck
+- I'm looking to build a second-story deck on our square log home. The primary purpose of this deck is
+
+## F730 Ancient Parchment Family Tree Design
+- found: 2026-11-29 10:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/digital-art/Ancient-Parchment-Family-Tree-Design
+- All the research is finished—I already have every name, date, and relationship mapped out. What I ne
+
+## F729 Telegram Order & Account Support Bot
+- found: 2026-11-29 10:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Customer Support, Natural Language Processing
+- url: https://www.freelancer.com/projects/natural-language-processing/Telegram-Order-Account-Support-Bot
+- I want to give customers instant, 24/7 help inside Telegram for anything related to their orders, bo
+
+## F728 STAR Mobile CRM Flow for Showroom
+- found: 2026-11-29 10:31 | INR 1000.0-3000.0 fixed | bids: 17
+- skills: CRM, Google Sheets, Database Management, App Development
+- url: https://www.freelancer.com/projects/google-sheets/Mobile-CRM-Flow-for-Showroom
+- *CRM Flow – Ashok Leyland LCV Showroom* (Google Sheet + Apps Script web app, login by Google account
 
 ## F727 Craft Optimized eBay Product Listings
 - found: 2026-11-29 09:31 | GBP 10.0-20.0 fixed | bids: 42
