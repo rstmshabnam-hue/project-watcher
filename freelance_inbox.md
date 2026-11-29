@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 22:31 Istanbul
+updated: 2026-11-29 23:31 Istanbul
+
+## F916 Social Media Manager for InstantCheff
+- found: 2026-11-29 23:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Graphic Design, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-for-InstantCheff
+- Hiring: Freelance Social Media Manager for InstantCheff We are looking for a creative and experienc
+
+## F915 Fiction Manuscript Developmental Editor Needed
+- found: 2026-11-29 23:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Proofreading, Editing, Publishing, Creative Writing, Word Processing, English Spelling
+- url: https://www.freelancer.com/projects/Fiction-Manuscript-Developmental-Editor
+- My completed draft of a novel (full-length fiction) now needs an expert eye to refine its writing st
+
+## F914 Drive Bookings for Bali Retreat
+- found: 2026-11-29 23:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Drive-Bookings-for-Bali-Retreat
+- Affiliate & Travel Partnership Marketer – Generate Bookings for Our Bali Retreat We are looking for
+
+## F913 HOT STAR Recruit Female Payroll Accountant
+- found: 2026-11-29 23:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Data Entry, Accounting, Excel, Human Resources, Finance, Payroll
+- url: https://www.freelancer.com/projects/human-resources/Recruit-Female-Payroll-Accountant
+- My car-compliance business in Australia is ready to bring a new accountant on board and I’d like an 
+
+## F912 Drive 10 Daily Lingerie Sales
+- found: 2026-11-29 23:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Google Adwords, Advertising, Search Engine Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Drive-Daily-Lingerie-Sales
+- My online store specialises in lingerie, with costumes and everyday clothing as secondary lines, and
+
+## F911 Arabic Thuluth Calligraphy – Circular Name Designs
+- found: 2026-11-29 23:31 | CAD 10.0-30.0 fixed | bids: 10
+- skills: Illustrator, Typography, Illustration, Visual Arts, Creative Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/vector-design/Arabic-Thuluth-Calligraphy-Circular-Name
+- Please review the attached sample I am looking for a skilled Arabic calligrapher to design 4-5 Arabi
+
+## F910 STAR Comprehensive Manual E-Commerce Site Testing
+- found: 2026-11-29 23:31 | INR 600.0-1500.0 fixed | bids: 20
+- skills: Testing / QA, Test Automation, Website Testing, Usability Testing, Regression Testing, User Experience Research
+- url: https://www.freelancer.com/projects/testing-qa/Comprehensive-Manual-Commerce-Site
+- I need a careful pair of human eyes—not automation—to run through every corner of my e-commerce site
 
 ## F909 Freelance Satış Danışmanı Aranıyor
 - found: 2026-11-29 22:31 | USD 10.0-2000.0 fixed | bids: 2
@@ -5262,51 +5304,3 @@ updated: 2026-11-29 22:31 Istanbul
 - skills: Facebook Marketing, Web Scraping, Account Management, Selenium, Automation, Bot Development
 - url: https://www.freelancer.com/projects/selenium/Facebook-Comment-Safety-Consultation-PDF
 - I am looking for a freelancer with real, hands-on experience in automated Facebook commenting bots a
-
-## F32 Precision Custom Mat Board Cutting
-- found: 2026-11-26 23:02 | USD 30.0-250.0 fixed | bids: 72
-- skills: Graphic Design, Vectorization, Adobe Illustrator, CNC
-- url: https://www.freelancer.com/projects/adobe-illustrator/Precision-Custom-Mat-Board-Cutting
-- I need interior openings cut from 4-ply conservation mat board, but these aren’t ordinary circles or
-
-## F31 Etsy shop build
-- found: 2026-11-26 23:02 | NZD 30.0-250.0 fixed | bids: 53
-- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, eCommerce, eBay
-- url: https://www.freelancer.com/projects/etsy/Etsy-shop-build
-- I’m preparing to launch on Etsy and need the entire shop built and polished so it’s ready for custom
-
-## F30 Audio Cleanup for Clarity
-- found: 2026-11-26 23:02 | GBP 20.0-250.0 fixed | bids: 19
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Audio-Cleanup-for-Clarity-40837366
-- I need a professional to clean up an audio recording. The main issues are: - Voices are too quiet o
-
-## F29 Dolly Parton Biography Research Writer
-- found: 2026-11-26 23:02 | GBP 10.0-15.0 hourly | bids: 31
-- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/biography-writing/Dolly-Parton-Biography-Research-Writer
-- Dolly Parton: FROM Fiona Cobham We all well know the woman with the name of Dolly Parton. She was 
-
-## F28 STAR HVAC Financial Management Spreadsheet
-- found: 2026-11-26 23:02 | USD 8.0-15.0 hourly | bids: 54
-- skills: Accounting, Excel, Finance, Financial Analysis, Financial Planning, Financial Modeling
-- url: https://www.freelancer.com/projects/financial-analysis/HVAC-Financial-Management-Spreadsheet
-- I need an Excel spreadsheet to manage financial records for my HVAC company. The spreadsheet shoul
-
-## F27 Polish Romantic Lecture Notes
-- found: 2026-11-26 23:02 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Proofreading, Editing, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/copy-editing/Polish-Romantic-Lecture-Notes
-- My handwritten lecture notes are filled with heartfelt, romantic language, but they need a professio
-
-## F26 STAR Data Entry and Admin Support
-- found: 2026-11-26 23:02 | USD 30.0-250.0 fixed | bids: 50
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Data-Entry-Admin-Support-40837570
-- We’re looking for dependable, detail-oriented freelancers to assist with data entry, spreadsheet upd
-
-## F25 STAR AI Map Feature Tool
-- found: 2026-11-26 23:02 | USD 10.0-30.0 fixed | bids: 51
-- skills: Java, Cartography & Maps, Machine Learning (ML), Geolocation, Geospatial, Computer Vision
-- url: https://www.freelancer.com/projects/Map-Feature-Tool-fix
-- Use of free mapping software such as google maps/earth, paid subscription or something suggested by 
