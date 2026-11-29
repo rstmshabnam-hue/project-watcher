@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 03:31 Istanbul
+updated: 2026-11-29 04:31 Istanbul
+
+## F668 Fast Meta Ads Buyer Wanted (Facebook & Instagram) — $100/Wk Trial to $600–$800/Mo Retainers
+- found: 2026-11-29 04:31 | CAD 30.0-250.0 fixed | bids: 28
+- skills: Internet Marketing, Sales, Facebook Marketing, Advertising, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Fast-Meta-Ads-Buyer-Wanted
+- I am the founder of Ecompulse Marketing, a fast-growing digital agency scaling local service busines
+
+## F667 RAID 1 Image Data Recovery
+- found: 2026-11-29 04:31 | AUD 250.0-750.0 fixed | bids: 40
+- skills: Windows Server, Database Administration, Database Development, Data Extraction, Database Design, Data Management
+- url: https://www.freelancer.com/projects/data-recovery/RAID-Image-Data-Recovery
+- I have a disk image from a Windows Server that ran on a mirrored RAID-1/10 array and was maliciously
+
+## F666 Persuasive Bid Proposal Writing
+- found: 2026-11-29 04:31 | INR 900.0-1000.0 fixed | bids: 6
+- skills: Copywriting, Technical Writing, Editing, Grant Writing, Proposal Writing, Creative Writing
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Persuasive-Bid-Proposal-Writing
+- I’m looking for a freelancer who can draft a concise, persuasive written proposal that I’ll submit a
+
+## F665 STAR AI-Accelerated Python Dev: Web Scraping, Automation & Web Apps
+- found: 2026-11-29 04:31 | USD 50.0-100.0 fixed | bids: 76
+- skills: Python, Engineering, Web Scraping, Artificial Intelligence, Web Development, Automation
+- url: https://www.freelancer.com/projects/python/Accelerated-Python-Dev-Web-Scraping
+- Looking for a fast, hands-on Python developer for a long-term collaboration covering web scraping, b
 
 ## F664 Product Image Background Removal
 - found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 25
