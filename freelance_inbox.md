@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 18:31 Istanbul
+updated: 2026-11-29 19:31 Istanbul
+
+## F880 Sell wholesale99cents.com — 20% Commission for a Domain Sales Closer
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Marketing, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Sell-wholesale-cents-com-Commission
+- I'm selling the premium domain wholesale99cents.com and I'm looking for a sales partner to find the 
+
+## F879 Toddler Adventure Kindness Storybook
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Publishing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Toddler-Adventure-Kindness-Storybook
+- I want a playful, age-appropriate adventure that toddlers (2–4 years old) can enjoy while gently lea
+
+## F878 Telegram Ads Targeting Indian Cricket Bettors
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Analytics, Creative Design
+- url: https://www.freelancer.com/projects/advertising/Telegram-Ads-Targeting-Indian-Cricket
+- I need a results-driven Telegram advertising campaign that reaches cricket fans across India who are
+
+## F877 Type Handwritten Notes ₹20/Page
+- found: 2026-11-29 19:31 | INR 400.0-750.0 hourly | bids: 10
+- skills: Proofreading, Editing, Transcription, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Type-Handwritten-Notes-Page
+- I have a stack of clear, handwritten English notes that I’d like converted into a Microsoft Word doc
+
+## F876 Maximize My Medicaid Plan Benefits
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Research, Technical Writing, Report Writing, Research Writing, Health Planning, Health Care Management
+- url: https://www.freelancer.com/projects/health-care-management/Maximize-Medicaid-Plan-Benefits
+- I’m currently uninsured and want to make the most of Medicaid as soon as I’m approved. What I need f
+
+## F875 Personal Secretary for Travel Errands
+- found: 2026-11-29 19:31 | INR 1500.0-2500.0 hourly | bids: 2
+- skills: Research, Logistics, Event Planning, Fashion Modeling, Time Management, Travel Ready
+- url: https://www.freelancer.com/projects/time-management/Personal-Secretary-for-Travel-Errands
+- I need someone who can step in and take charge of my personal errands, with a strong emphasis on tra
+
+## F874 Colorado Litigation Drafting Paralegal Needed - PART II of II (Part I already let)
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Legal, Editing, Legal Research, Drafting, Time Management, Legal Writing
+- url: https://www.freelancer.com/projects/litigation-expert/Colorado-Litigation-Drafting-Paralegal
+- Project Details $30.00 – 250.00 USD Help needed - PART II Experienced Litigation Paralegal / Legal 
+
+## F873 Business-sale freelancer needed: GCC buyer for a SHAMS-licensed company, paid on close
+- found: 2026-11-29 19:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Sales, Financial Research, Business Plans, Business Analysis, Market Research, Mergers and Acquisitions
+- url: https://www.freelancer.com/projects/business-development/Business-sale-freelancer-needed-GCC
+- I’m selling RentingEase, an asset-light student accommodation business registered in the UAE (Sharja
+
+## F872 STAR Scanned PDFs to Word Conversion
+- found: 2026-11-29 19:31 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Data Entry, Excel, Editing, PDF, Word, Typing
+- url: https://www.freelancer.com/projects/typing/Scanned-PDFs-Word-Conversion
+- I have a batch of scanned PDF documents that need to be turned into fully editable Word files. Every
+
+## F871 Beginner How-To Blog Articles
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Research, Blog, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Articles-40841636
+- The task is to produce clear, step-by-step how-to blog posts that help complete beginners master a p
+
+## F870 Professional Service Copywriting Needed
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/seo-writing/Professional-Service-Copywriting-Needed
+- I’m refreshing my site and want clear, persuasive website copy that explains my professional service
+
+## F869 Google Business Profile & Multilingual SEO
+- found: 2026-11-29 19:31 | USD 10.0-30.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-website-optimizer/Google-Business-Profile-Multilingual-SEO
+- I am looking to hire an SEO specialist to assist with two specific tasks for my website 1. Google B
+
+## F868 Copy Printed Text by Hand
+- found: 2026-11-29 19:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Copywriting, Data Entry, Proofreading, Editing, Transcription, PDF
+- url: https://www.freelancer.com/projects/transcription/Copy-Printed-Text-Hand
+- I need several printed pages and PDFs copied word-for-word onto clean sheets of paper in neat, consi
+
+## F867 Concise TikTok Ad Copy Summaries
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Branding, Advertising, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/copywriting/Concise-TikTok-Copy-Summaries
+- Cuento con varios anuncios ya escritos y necesito versiones mucho más cortas y directas que mantenga
+
+## F866 Business Launch Guidance Needed
+- found: 2026-11-29 19:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Marketing, Business Plans, Business Analysis, Business Writing, Marketing Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Business-Launch-Guidance-Needed
+- I’m in the early stages of building a product-based business that I want to sell both online and fac
+
+## F865 Medical SEO for Patient Leads -- 2
+- found: 2026-11-29 19:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: SEO, Website Management, SEO Writing, White Hat SEO
+- url: https://www.freelancer.com/projects/seo/Medical-SEO-for-Patient-Leads-40841693
+- I run a physiotherapy medical website that showcases a range of specialized treatments and I want to
+
+## F864 STAR Virtual Assistant for Development Task Management
+- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Project Management, Virtual Assistant, Agile Development, Software Development, Scripting, Documentation
+- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Development-Task
+- I’m looking for a reliable virtual assistant who can step into an engineering-heavy environment and 
 
 ## F863 Professional Results Presentation Design
 - found: 2026-11-29 18:31 | USD 15.0-25.0 hourly | bids: 74
