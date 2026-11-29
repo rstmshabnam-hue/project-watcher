@@ -226,10 +226,15 @@
 "li:4494249521": 1795896079,
 "li:4470955405": 1795903272,
 "li:4494247996": 1795903272,
-"li:4494266254": 1795917673
+"li:4494266254": 1795917673,
+"li:4494247381": 1795924868,
+"li:4494238652": 1795924868,
+"li:4495368267": 1795924868,
+"li:4434313852": 1795924868,
+"li:4494226037": 1795924868
 },
-"counter": 125,
-"last_run": 1795917673.5837586,
+"counter": 129,
+"last_run": 1795924868.6446705,
 "initialized": true,
 "sent": [
 {
@@ -1364,6 +1369,46 @@
 "location": "Kartal, Istanbul, Türkiye",
 "t": 1795917673,
 "asian": true
+},
+{
+"num": "J126",
+"title": "Satış Danışmanı",
+"company": "Jına Gold",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494247381",
+"location": "Istanbul, Türkiye",
+"t": 1795924868,
+"asian": false
+},
+{
+"num": "J127",
+"title": "Protez Uzmanı Diş Hekimi",
+"company": "Promed Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494238652",
+"location": "Avcilar, Istanbul, Türkiye",
+"t": 1795924868,
+"asian": false
+},
+{
+"num": "J128",
+"title": "Human Resources Specialist",
+"company": "ASICS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495368267",
+"location": "Istanbul, Türkiye",
+"t": 1795924868,
+"asian": false
+},
+{
+"num": "J129",
+"title": "ÖRME KUMAŞ TASARIM VE ÜRÜN GELİŞTİRME YÖNETİCİSİ",
+"company": "Ortaklar iplik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494226037",
+"location": "Gungoren, Istanbul, Türkiye",
+"t": 1795924868,
+"asian": false
 }
 ]
 }
