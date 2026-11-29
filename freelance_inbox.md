@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 00:31 Istanbul
+updated: 2026-11-30 01:31 Istanbul
+
+## F941 CCTV Audio Enhancement – Improve Speech Clarity and Recover Hard-to-Hear Dialogue ( Hindi n Punjabi)
+- found: 2026-11-30 01:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Audio Services, Sound Design, Audio Production, Audio Processing, Audio Editing, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-editing/CCTV-Audio-Enhancement-Improve-Speech
+- Title: CCTV Audio Enhancement – Improve Speech Clarity and Recover Hard-to-Hear Dialogue ( Hindi n P
+
+## F940 Building inspection
+- found: 2026-11-30 01:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Report Writing, Building Inspection
+- url: https://www.freelancer.com/projects/building-inspection/Building-inspection
+- Requirements: 1- On-site visit 2- Structural report covering all items 3- List of missing requiremen
+
+## F939 Complete Wood Retaining Wall & Stairs
+- found: 2026-11-30 01:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Carpentry, Landscaping
+- url: https://www.freelancer.com/projects/landscaping/Complete-Wood-Retaining-Wall-Stairs
+- I have a partially built retaining wall that still needs posts and final courses installed. An outdo
+
+## F938 Eye Adjustment for Portrait
+- found: 2026-11-30 01:31 | USD 10.0-30.0 fixed | bids: 38
+- skills: Photoshop, Photo Editing, Photoshop Design, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Eye-Adjustment-for-Portrait
+- I need a photo editing expert to adjust my daughter's eyes so she is looking directly at the camera.
+
+## F937 GIS Spatial Analysis & Mapping -- 2
+- found: 2026-11-30 01:31 | INR 400.0-750.0 hourly | bids: 1
+- skills: Report Writing, Cartography & Maps, Remote Sensing, Geospatial, Geographical Information System (GIS), Data Visualization
+- url: https://www.freelancer.com/projects/geographical-information-system/GIS-Spatial-Analysis-Mapping-40842019
+- I need an experienced GIS specialist to run a full spatial analysis workflow for me. The core task i
+
+## F936 HOT STAR Atención WhatsApp Ventas Express
+- found: 2026-11-30 01:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Data Entry, Sales, Customer Service, Time Management, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/google-sheets/Atenci-WhatsApp-Ventas-Express
+- Recibo entre 20 y 100 mensajes diarios en WhatsApp Business y quiero que cada persona que pregunte p
+
+## F935 Panduan Memilih Freelancer Penulis Pemasaran
+- found: 2026-11-30 01:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Copywriting, Data Entry, Proposal Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Panduan-Memilih-Freelancer-Penulis
+- Saya membutuhkan panduan praktis langkah-demi-langkah agar saya dapat mencari, menyeleksi, dan merek
+
+## F934 Guest post and link insertion suppliers wanted: monthly orders, UK and US sites
+- found: 2026-11-30 01:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: SEO, Link Building, Article Writing
+- url: https://www.freelancer.com/projects/link-building/Guest-post-link-insertion-suppliers
+- We buy guest posts and link insertions every month across many client projects, and we're adding sup
+
+## F933 Specjalista Ads i SEO sklepu
+- found: 2026-11-30 01:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Specjalista-Ads-SEO-sklepu
+- Prowadzę sklep internetowy i chcę znacząco zwiększyć sprzedaż. Szukam jednej osoby – nie agencji – k
+
+## F932 STAR Copilot–Dataverse Chatbot Integration
+- found: 2026-11-30 01:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Software Development, API Integration, Power Automate, GitHub CoPilot, AI Agents, Chatbot Development
+- url: https://www.freelancer.com/projects/power-automate/Copilot-Dataverse-Chatbot-Integration
+- I’m rolling out a production-grade Microsoft Copilot Studio chat agent and need an expert who can wi
 
 ## F931 Tamil Novel Proofreader Needed
 - found: 2026-11-30 00:31 | USD 25.0-100.0 fixed | bids: 5
@@ -5298,51 +5358,3 @@ updated: 2026-11-30 00:31 Istanbul
 - skills: PCB Layout, Circuit Design, Internet Security, Embedded Systems, Signal Processing, Network Security
 - url: https://www.freelancer.com/projects/embedded-systems/Industrial-Data-Diode-Development
 - Needed is a purpose-built data diode that can move live sensor information from operational technolo
-
-## F48 Reaper Daw Livestream Audio Routing Behringer Wing
-- found: 2026-11-27 01:02 | USD 10.0-30.0 fixed | bids: 6
-- skills: Audio Services, Broadcast Engineering, Sound Design, Audio Production, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-engineering/Reaper-Daw-Livestream-Audio-Routing
-- I am thinking of Using Reaper and Waves plugin to filter the stream. Send everything to an output in
-
-## F47 PCIe Dual-ROM Card Design
-- found: 2026-11-27 01:02 | USD 250.0-750.0 fixed | bids: 35
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/pcb-design-and-layout/PCIe-Dual-ROM-Card-Design
-- MANDATORY REQUIREMENT: Must live in the United States (USA) and speak/write fluent English. Do not b
-
-## F46 MATLAB PROJECT (ELECTRICAL)
-- found: 2026-11-27 01:02 | INR 1500.0-2500.0 fixed | bids: 3
-- skills: Electrical Engineering, MATLAB/Simulink
-- url: https://www.freelancer.com/projects/matlab-simulink/MATLAB-PROJECT-ELECTRICAL
-- Need MATLAB project (Electrical)to be executed using SIMULINK Model and give the desired results.
-
-## F45 NYC Business Services Contract Writer
-- found: 2026-11-27 01:02 | USD 15.0-25.0 hourly | bids: 18
-- skills: Legal, Insurance, Contracts, Legal Research, Compliance, Legal Writing
-- url: https://www.freelancer.com/projects/contract-management/NYC-Business-Services-Contract-Writer
-- I need a contract writer to draft a Business Services Agreement for insurance brokerage services in 
-
-## F44 DS-160 Forms for Family Visa
-- found: 2026-11-27 01:02 | CAD 10.0-30.0 fixed | bids: 5
-- skills: Project Management, Data Entry, Research, Compliance, Customer Service, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Forms-for-Family-Visa
-- I want a professional who can take the information my family has already gathered and turn it into e
-
-## F43 Konten Hobi Instagram & TikTok
-- found: 2026-11-27 01:02 | USD 15.0-25.0 hourly | bids: 4
-- skills: Graphic Design, Copywriting, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Konten-Hobi-Instagram-TikTok
-- Saya sedang menyiapkan rangkaian konten seputar menulis, olahraga, musik, dan membaca untuk mengisi 
-
-## F42 HOT STAR Remote Data Entry Assistant
-- found: 2026-11-27 01:02 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Data Entry, Excel, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Remote-Data-Entry-Assistant-40837686
-- I’m looking for a reliable assistant who can take raw information I provide and enter it accurately 
-
-## F41 STAR Telegram AI Support Chatbot
-- found: 2026-11-27 01:02 | USD 15.0-25.0 hourly | bids: 118
-- skills: Java, Python, Software Architecture, CUDA, Telegram API, Natural Language Processing
-- url: https://www.freelancer.com/projects/ai-chatbot/Telegram-Support-Chatbot-40837656
-- I need an AI-driven Telegram bot that can step in as the first line of support, triaging and resolvi
