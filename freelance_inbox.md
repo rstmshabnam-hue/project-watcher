@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 20:31 Istanbul
+updated: 2026-11-29 21:31 Istanbul
+
+## F895 Photo Retouch and Person Swap
+- found: 2026-11-29 21:31 | USD 30.0-250.0 fixed | bids: 104
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Photo-Retouch-Person-Swap
+- I need two photos combined with some editing. Requirements: - Remove one person from the first pho
+
+## F894 STAR KNX-DALI Gateway Commissioning Abu Dhabi
+- found: 2026-11-29 21:31 | USD 25.0-50.0 hourly | bids: 16
+- skills: Project Management, Troubleshooting, Electrical Engineering, Technical Support, Technical Documentation, Automation
+- url: https://www.freelancer.com/projects/electrical-engineering/KNX-DALI-Gateway-Commissioning-Abu
+- KNX-DALI driver addressing and gateway commissioning at 5 panels I need an experienced KNX/DALI co
+
+## F893 Google Ads Setup & Management
+- found: 2026-11-29 21:31 | USD 30.0-250.0 fixed | bids: 58
+- skills: Internet Marketing, SEO, Google Adwords, Google Analytics, Search Engine Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-Management-40841819
+- I’m looking for a seasoned Google Ads specialist to build and continuously optimise an integrated Se
+
+## F892 STAR E-commerce Site for Custom Printing
+- found: 2026-11-29 21:31 | INR 12500.0-37500.0 fixed | bids: 47
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-development/commerce-Site-for-Custom-Printing
+- I need an e-commerce website for my printing business. Customers should be able to order both ready-
+
+## F891 STAR Strategi Promosi WhatsApp & Email
+- found: 2026-11-29 21:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Copywriting, Internet Marketing, CRM, Product Descriptions, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/email-marketing/Strategi-Promosi-WhatsApp-Email
+- Saya membutuhkan sebuah strategi pemasaran yang terfokus pada WhatsApp, email, dan basis pelanggan l
 
 ## F890 Experienced Female Spa Therapist Needed
 - found: 2026-11-29 20:31 | USD 15.0-25.0 hourly | bids: 0
