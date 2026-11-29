@@ -237,10 +237,15 @@
 "li:4494268711": 1795939269,
 "li:4494266793": 1795939269,
 "li:4494254515": 1795939269,
-"li:4495591532": 1795939269
+"li:4495591532": 1795939269,
+"li:4471875866": 1795946469,
+"li:4494282273": 1795946469,
+"li:4487605189": 1795946469,
+"li:4495603000": 1795946469,
+"li:4482998908": 1795946469
 },
-"counter": 135,
-"last_run": 1795939269.9470441,
+"counter": 138,
+"last_run": 1795946469.181094,
 "initialized": true,
 "sent": [
 {
@@ -1474,6 +1479,36 @@
 "url": "https://www.linkedin.com/jobs/view/4495591532",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1795939269,
+"asian": false
+},
+{
+"num": "J136",
+"title": "Account Manager, Government & Diplomatic Relations - Conrad Istanbul Bosphorus",
+"company": "Hilton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4471875866",
+"location": "Greater Istanbul",
+"t": 1795946469,
+"asian": false
+},
+{
+"num": "J137",
+"title": "Akasya Sales Associate Part Time",
+"company": "Tommy Hilfiger",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495603000",
+"location": "Greater Istanbul",
+"t": 1795946469,
+"asian": true
+},
+{
+"num": "J138",
+"title": "Network Planning Supervisor",
+"company": "UPS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482998908",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795946469,
 "asian": false
 }
 ]
