@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 01:31 Istanbul
+updated: 2026-11-30 02:31 Istanbul
+
+## F955 Esperto Shopify Store Personalizzati
+- found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 63
+- skills: Website Design, Graphic Design, Internet Marketing, SEO, Link Building, Shopify Templates
+- url: https://www.freelancer.com/projects/shopify-development/Esperto-Shopify-Store-Personalizzati
+- Sto cercando un partner esperto nello sviluppo di store Shopify che possa affiancarmi sia nella crea
+
+## F954 Write Friendly Animal Adventure Storybook
+- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/content-writing/Write-Friendly-Animal-Adventure
+- I’m looking for a children’s writer to craft a lively, fun-filled adventure aimed at ages 3–5. The s
+
+## F953 Conversion-Focused Booking Copy
+- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Conversion Rate Optimization, Marketing Strategy
+- url: https://www.freelancer.com/projects/seo-writing/Conversion-Focused-Booking-Copy
+- I need persuasive website copy that turns visitors into confirmed appointments. The focus is sales-o
+
+## F952 Family Gathering Companion
+- found: 2026-11-30 02:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Customer Service, Event Management
+- url: https://www.freelancer.com/projects/customer-service/Family-Gathering-Companion
+- I am looking for a warm, attentive person to sit with my young adult during our occasional larger fa
+
+## F951 Prediction Market Deposit and Trade Test
+- found: 2026-11-30 02:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Usability Testing, Market Research, Financial Analysis, Account Management, Trading, Financial Consulting
+- url: https://www.freelancer.com/projects/user-experience-research/Prediction-Market-Deposit-Trade-Test
+- READ THIS FIRST: ONLY APPLY IF YOU CAN DO THE DEPOSIT. We need freelancers to test a prediction mark
+
+## F950 Convert Image to PDF File
+- found: 2026-11-30 02:31 | GBP 250.0-750.0 fixed | bids: 55
+- skills: PDF, Photo Editing, FileMaker, Image Processing, Photo Retouching, Adobe Acrobat
+- url: https://www.freelancer.com/projects/pdf/Convert-Image-PDF-File-40842088
+- Need a freelancer to convert a provided image into a PDF file. The work is straightforward and shoul
+
+## F949 STAR PDF-to-Word Conversion Needed
+- found: 2026-11-30 02:31 | GBP 250.0-750.0 fixed | bids: 34
+- skills: Data Entry, Excel, Technical Writing, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/editing/PDF-Word-Conversion-Needed
+- verted to editable Word documents (.docx) while preserving the text flow, headings, simple tables, a
+
+## F948 QuickBooks Online Bank Reconciliation
+- found: 2026-11-30 02:31 | EUR 250.0-750.0 fixed | bids: 13
+- skills: Data Entry, Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Online-Bank-Reconciliation
+- My QuickBooks Online file needs a clean-up: several recent months of bank transactions remain unreco
+
+## F947 Business Website Content Writing
+- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Business Writing, SEO Writing
+- url: https://www.freelancer.com/projects/business-writing/Business-Website-Content-Writing
+- I’m in the middle of building a new business website whose sole purpose is to present our services a
+
+## F946 Write Beginner How-To Articles
+- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, SEO, Technical Writing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Write-Beginner-How-Articles
+- I’m putting together a series of friendly, step-by-step blog posts aimed at readers who have little 
+
+## F945 STAR Elevate Luxury Skincare Shopify Store E'lore LLC
+- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 160
+- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify, Email Marketing
+- url: https://www.freelancer.com/projects/shopify-site/Elevate-Luxury-Skincare-Shopify-Store
+- I have an almost-finished Shopify store for E’LORE, my premium, fragrance-free face & hand cream aim
+
+## F944 Media Buyer Ecommerce Ads
+- found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 15
+- skills: Internet Marketing, Google Adwords, Advertising, eCommerce, Instagram Marketing, Market Analysis
+- url: https://www.freelancer.com/projects/facebook-ads/Media-Buyer-Ecommerce-Ads
+- Sto cercando un professionista che gestisca le campagne pubblicitarie per il lancio del mio nuovo e-
+
+## F943 Specialista Ricerca Prodotti e Sourcing
+- found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 4
+- skills: eCommerce, Sourcing, Dropshipping, Market Analysis, Product Research
+- url: https://www.freelancer.com/projects/product-research/Specialista-Ricerca-Prodotti-Sourcing
+- Gestisco diversi store in dropshipping e desidero collaborare con un esperto capace di individuare n
+
+## F942 STAR Marketing Support for Consultancy and Book
+- found: 2026-11-30 02:31 | USD 8.0-15.0 hourly | bids: 34
+- skills: SEO, Marketing, Advertising, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing/Marketing-Support-for-Consultancy-Book
+- Full marketing and advertising support for support of new a new business management consultancy and 
 
 ## F941 CCTV Audio Enhancement – Improve Speech Clarity and Recover Hard-to-Hear Dialogue ( Hindi n Punjabi)
 - found: 2026-11-30 01:31 | INR 600.0-1500.0 fixed | bids: 2
@@ -5286,75 +5370,3 @@ updated: 2026-11-30 01:31 Istanbul
 - skills: Customer Support, Email Marketing, Digital Marketing, Instagram API, Social Media Management, Automation
 - url: https://www.freelancer.com/projects/zapier/Integrasi-Gmail-WhatsApp-Instagram
 - Saya membutuhkan bantuan untuk menyiapkan satu akun Gmail bisnis yang benar-benar siap dipakai untuk
-
-## F60 Medium Soft Leather Weekend Bag Design
-- found: 2026-11-27 02:01 | USD 250.0-750.0 fixed | bids: 6
-- skills: Fashion Design, Pattern Making
-- url: https://www.freelancer.com/projects/pattern-making/Medium-Soft-Leather-Weekend-Bag
-- I'm looking for an experienced leather designer and craftsman to create a medium-sized, soft leather
-
-## F59 General Content Writers – Long-Term Collaboration
-- found: 2026-11-27 02:01 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/General-Content-Writers-Long-Term
-- We are looking for talented writers to join our growing team for ongoing content creation projects. 
-
-## F58 Delhi CA for ROC Filings
-- found: 2026-11-27 02:01 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Accounting, Finance, Tax, Contracts, Research Writing, Compliance
-- url: https://www.freelancer.com/projects/compliance/Delhi-for-ROC-Filings
-- I have just incorporated a private limited company in Delhi and now need a practising CA or CS locat
-
-## F57 Cute Cartoon Portrait
-- found: 2026-11-27 02:01 | AUD 30.0-250.0 fixed | bids: 63
-- skills: Illustration, Caricature & Cartoons, 2D Drawing
-- url: https://www.freelancer.com/projects/caricature-cartoons/Cute-Cartoon-Portrait
-- I need a couple cartoon portrait from photo to de drawn ASAP and posted or delivered to an address i
-
-## F56 HOT STAR Ketik & Rapi Surat Administrasi
-- found: 2026-11-27 02:01 | USD 15.0-25.0 hourly | bids: 1
-- skills: Graphic Design, Data Entry, Proofreading, Excel, Word, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Ketik-Rapi-Surat-Administrasi
-- Saya membutuhkan bantuan untuk mengetik ulang sekaligus merapikan beberapa surat dan dokumen adminis
-
-## F55 Define and Outline Project Scope
-- found: 2026-11-27 02:01 | USD 15.0-25.0 hourly | bids: 13
-- skills: Project Management, Business Analysis, Agile Development, Documentation, Business Consulting, User Story Writing
-- url: https://www.freelancer.com/projects/project-management/Define-Outline-Project-Scope
-- I have an idea in mind, yet the details are still scattered. Before we jump into design, development
-
-## F54 Verify Executive Contact Details
-- found: 2026-11-27 02:01 | EUR 30.0-250.0 fixed | bids: 19
-- skills: Research, Report Writing, Web Search, Internet Research, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Verify-Executive-Contact-Details
-- I need help confirming a reliable, publicly available way to reach Feisal Suleiman S. Abukscem, who 
-
-## F53 STAR Verified B2B Lead List: Melbourne Residential Real Estate Agency Principals (With Rent Rolls)
-- found: 2026-11-27 02:01 | AUD 30.0-250.0 fixed | bids: 25
-- skills: Excel, Web Scraping, Leads, Data Mining, Market Research, Data Scraping
-- url: https://www.freelancer.com/projects/b2b-marketing/Verified-Lead-List-Melbourne-Residential
-- Project Description: Hi there, I am looking for an experienced B2B lead generation and data scraping
-
-## F52 Beginner How-To Blog Articles
-- found: 2026-11-27 02:01 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, SEO, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo/Beginner-How-Blog-Articles-40837733
-- I’m building a new blog focused entirely on helpful how-to articles. Every post must guide absolute 
-
-## F51 Friendship Picture Book Manuscript
-- found: 2026-11-27 02:01 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Friendship-Picture-Book-Manuscript
-- I’d like a warm, engaging picture-book manuscript for children aged 3–6 that gently models friendshi
-
-## F50 Finish a working handheld spirometer prototype (ESP32 + ultrasonic flow): Rev B PCB, firmware, 3 tested units
-- found: 2026-11-27 02:01 | USD 50.0-1000.0 fixed | bids: 21
-- skills: Electrical Engineering, Rapid Prototyping, Embedded Systems, Signal Processing, Prototyping, Micropython
-- url: https://www.freelancer.com/projects/embedded-systems/Finish-working-handheld-spirometer
-- We are MSTFA Industries, a Houston medical device startup. We have a handheld spirometer (lung funct
-
-## F49 Industrial Data Diode Development
-- found: 2026-11-27 02:01 | USD 750.0-1500.0 fixed | bids: 5
-- skills: PCB Layout, Circuit Design, Internet Security, Embedded Systems, Signal Processing, Network Security
-- url: https://www.freelancer.com/projects/embedded-systems/Industrial-Data-Diode-Development
-- Needed is a purpose-built data diode that can move live sensor information from operational technolo
