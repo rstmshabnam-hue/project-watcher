@@ -246,10 +246,17 @@
 "li:4494266989": 1795953677,
 "li:4469761029": 1795953677,
 "li:4484381227": 1795953677,
-"li:4468528130": 1795953677
+"li:4468528130": 1795953677,
+"li:4494261211": 1795960877,
+"li:4494283313": 1795960877,
+"li:4494272891": 1795960877,
+"li:4461187511": 1795960877,
+"li:4416642901": 1795960877,
+"li:4469742927": 1795960877,
+"li:4484358405": 1795960877
 },
-"counter": 142,
-"last_run": 1795953677.3465047,
+"counter": 149,
+"last_run": 1795960877.140069,
 "initialized": true,
 "sent": [
 {
@@ -1553,6 +1560,76 @@
 "url": "https://www.linkedin.com/jobs/view/4468528130",
 "location": "Ankara, Ankara, Türkiye",
 "t": 1795953677,
+"asian": false
+},
+{
+"num": "J143",
+"title": "Account Manager - Advanced Surgery (Diyarbakır or Malatya)",
+"company": "Baxter International Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494261211",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795960877,
+"asian": false
+},
+{
+"num": "J144",
+"title": "Dijital Sağlık sigortası Satış Uzman / Uzman yardımcısı",
+"company": "Mars Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494283313",
+"location": "Istanbul, Türkiye",
+"t": 1795960877,
+"asian": false
+},
+{
+"num": "J145",
+"title": "Satış Danışmanı – İstanbul",
+"company": "Atalay Yazılım",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494272891",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795960877,
+"asian": false
+},
+{
+"num": "J146",
+"title": "Aerospace Application Specialist, Eskişehir",
+"company": "Sandvik Coromant",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4461187511",
+"location": "Greater Istanbul",
+"t": 1795960877,
+"asian": false
+},
+{
+"num": "J147",
+"title": "German Speaking Customer Representative",
+"company": "TELUS Digital",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4416642901",
+"location": "Greater Istanbul",
+"t": 1795960877,
+"asian": false
+},
+{
+"num": "J148",
+"title": "MV Pre-order Quotation Leader",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4469742927",
+"location": "Greater Istanbul",
+"t": 1795960877,
+"asian": false
+},
+{
+"num": "J149",
+"title": "3D Artist - New Puzzle Games",
+"company": "Rollic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4484358405",
+"location": "Istanbul, Türkiye",
+"t": 1795960877,
 "asian": false
 }
 ]
