@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 14:31 Istanbul
+updated: 2026-11-29 15:31 Istanbul
+
+## F826 Amazon.de Ads neu strukturieren
+- found: 2026-11-29 15:31 | EUR 12.0-18.0 hourly | bids: 34
+- skills: SEO, Advertising, Analytics, Digital Marketing, Content Strategy, Keyword Research
+- url: https://www.freelancer.com/projects/amazon-ads/Amazon-Ads-neu-strukturieren
+- +++ Projektstart verschoben - das Projekt beginnt erst im Februar/März 2027 +++ +++ Project launch p
+
+## F825 Fanuc CNC Lathe Programming
+- found: 2026-11-29 15:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: CNC Programming, Fusion 360, Mastercam, G-code, CAM
+- url: https://www.freelancer.com/projects/cnc-programming/Fanuc-CNC-Lathe-Programming
+- I have a steel / stainless-steel part ready for production on a lathe that runs a Fanuc controller, 
+
+## F824  Digital Product expert needed 
+- found: 2026-11-29 15:31 | INR 600.0-3000.0 fixed | bids: 9
+- skills: Graphic Design, Branding, Product Descriptions, Business Analysis, eBay, Product Design
+- url: https://www.freelancer.com/projects/content-creation/Digital-Product-expert-needed
+- I need a digital-product specialist who can turn solid market insight into a sell-ready asset I can 
+
+## F823 Precise Text Edits in Scanned PDF
+- found: 2026-11-29 15:31 | USD 30.0-250.0 fixed | bids: 72
+- skills: Graphic Design, Proofreading, PDF, Adobe InDesign, Word, OCR
+- url: https://www.freelancer.com/projects/adobe-acrobat/Precise-Text-Edits-Scanned-PDF
+- I have a 20-page document that exists only as a scanned PDF. I will supply a clear list of the exact
+
+## F822 Referral Partner for Training Services
+- found: 2026-11-29 15:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, Affiliate Marketing, Email Marketing, Digital Marketing, Account Management, Customer Retention
+- url: https://www.freelancer.com/projects/affiliate-marketing/Referral-Partner-for-Training-Services
+- I run a learning and training platform and need a partner who can consistently send me people who ar
+
+## F821 Endodontic Lab Study Proposal - Experts in Endodontics/Dentistry Only
+- found: 2026-11-29 15:31 | USD 30.0-250.0 fixed | bids: 53
+- skills: Research, Scientific Research, Technical Writing, Research Writing, Data Analysis, Medical Research
+- url: https://www.freelancer.com/projects/scientific-research/Endodontic-Lab-Study-Proposal
+- I’m seeking a comprehensive research protocol title in endodontics. Key requirements: - Develop a d
+
+## F820 Articles & Academic Proofreading Partner
+- found: 2026-11-29 15:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Copywriting, Proofreading, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Articles-Academic-Proofreading-Partner
+- I’m seeking a dependable collaborator who can first and foremost draft engaging, well-researched art
+
+## F819 iPhone Resale Email Marketing Partnership
+- found: 2026-11-29 15:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Internet Marketing, iPhone, Sales, Shopify, Email Marketing, Mailchimp
+- url: https://www.freelancer.com/projects/email-marketing/iPhone-Resale-Email-Marketing
+- I run iCell, a private-access online store specializing in certified used iPhones, and I’m ready to 
+
+## F818 STAR PDF to Excel Data Entry
+- found: 2026-11-29 15:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Data Processing, Data Entry, Excel, PDF, OCR, Data Cleansing
+- url: https://www.freelancer.com/projects/data-cleansing/PDF-Excel-Data-Entry-40841371
+- I need the contents of several PDF and Word files transferred into a structured Excel spreadsheet. I
+
+## F817 Content writer needed for English Writing Beginners level task 
+- found: 2026-11-29 15:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/english-tutoring/Content-writer-needed-for-English
+- Creating a fresh set of English resources aimed at absolute beginners. The first module will tackle 
+
+## F816 Virtual Assistant Female
+- found: 2026-11-29 15:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Project Management, Data Entry, Virtual Assistant, Time Management, Documentation, Administrative Support
+- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-Female-40841393
+- I need a detail-oriented virtual assistant to take daily ownership of my inbox and calendar. Your ma
+
+## F815 STAR Monthly Financial Summary Build
+- found: 2026-11-29 15:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Financial Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Monthly-Financial-Summary-Build
+- I have a working spreadsheet that already holds every transaction with its date. What I need now is 
+
+## F814 Preschool SEO & Social Leads
+- found: 2026-11-29 15:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Social Media Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Preschool-SEO-Social-Leads
+- I run a preschool and want to fill the coming term with fresh admissions. Right now the site receive
+
+## F813 Traffic-Boosting Finance Articles
+- found: 2026-11-29 15:31 | USD 25.0-50.0 hourly | bids: 9
+- skills: Copywriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Traffic-Boosting-Finance-Articles
+- We are seeking a talented writer to create SEO-optimized finance articles tailored for readers with 
+
+## F812 Hand-Drawn Christmas Card Illustration
+- found: 2026-11-29 15:31 | GBP 10.0-100.0 fixed | bids: 48
+- skills: Photoshop, Illustrator, Illustration, Drawing Artist, AI Image Generation
+- url: https://www.freelancer.com/projects/drawing/Hand-Drawn-Christmas-Card-Illustration
+- I already have an AI-generated Christmas card layout that captures the idea I want, but it feels syn
+
+## F811 Amazon-Bildsets und A+ Content
+- found: 2026-11-29 15:31 | EUR 12.0-18.0 hourly | bids: 39
+- skills: Graphic Design, Photography, Infographics, Product Photography, Amazon, Content Creation
+- url: https://www.freelancer.com/projects/graphic-design/Amazon-Bildsets-und-Content
+- +++ Projektstart verschoben - das Projekt beginnt erst im Februar/März 2027 +++ +++ Project launch p
+
+## F810 Creative Gen-Z T-Shirt Designs
+- found: 2026-11-29 15:31 | INR 600.0-1000.0 fixed | bids: 18
+- skills: Graphic Design, Photoshop, Typography, Illustration, Photoshop Design, T-Shirts
+- url: https://www.freelancer.com/projects/illustration/Creative-Gen-Shirt-Designs
+- My clothing line speaks directly to teenagers and Gen-Z, so every tee needs to feel fresh, scroll-st
+
+## F809 Business and Personal Assistant / Strategic Communicator
+- found: 2026-11-29 15:31 | USD 2.0-8.0 hourly | bids: 12
+- skills: Project Management, Research, Public Relations, Communications, Customer Service, Writing
+- url: https://www.freelancer.com/projects/writing/Business-Personal-Assistant-Strategic
+- I’m a strategist looking for a dependable human right hand to keep work organized, communicate clear
 
 ## F808 Classical Christmas Spotify Playlist Placement
 - found: 2026-11-29 14:31 | EUR 50.0-100.0 fixed | bids: 9
