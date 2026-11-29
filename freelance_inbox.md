@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 12:31 Istanbul
+updated: 2026-11-29 13:31 Istanbul
+
+## F796 HOT STAR Optimasi Penjualan Affiliate Shopee WhatsApp
+- found: 2026-11-29 13:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Internet Marketing, Product Descriptions, Affiliate Marketing, Slogans, Catch Phrases, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Optimasi-Penjualan-Affiliate-Shopee
+- Saya menjalankan program Shopee Affiliate dan ingin Meningkatkan jumlah penjualan dari link affiliat
+
+## F795 HOT STAR Remote Jewellery Sales Executives Needed
+- found: 2026-11-29 13:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Excel, Sales, Customer Service, Sales Promotion, Sales Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Remote-Jewellery-Sales-Executives-Needed
+- TRAYA JEWELS, a growing online jewellery brand, is hiring 3 Sales Executives for a remote, long-term
+
+## F794 Urgent Medical GoFundMe Organizer
+- found: 2026-11-29 13:31 | USD 5000.0-10000.0 fixed | bids: 4
+- skills: Project Management, Event Planning, Public Relations, Fundraising, Compliance, Social Media Marketing
+- url: https://www.freelancer.com/projects/fundraising/Urgent-Medical-GoFundMe-Organizer
+- I need a GoFundMe-verified organizer who lives in one of the 20 supported countries (US, UK, Canada,
+
+## F793 Clinical Review of EMS Study Handbook
+- found: 2026-11-29 13:31 | EUR 30.0-250.0 fixed | bids: 7
+- skills: Medical Writing, Reviews, Medical Products
+- url: https://www.freelancer.com/projects/medical-writing/Clinical-Review-EMS-Study-Handbook
+- Summary I'm an independent publisher with an unpublished study handbook for US EMT, AEMT and Paramed
+
+## F792 STAR Proxy Full-Stack Interview Specialist
+- found: 2026-11-29 13:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Java, JavaScript, Python, Django, Test Automation, Full Stack Development
+- url: https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274
+- I need a US-born full-stack engineer with at least five years of real, hands-on experience to step i
+
+## F791 UK Desktop Thermometer Testing
+- found: 2026-11-29 13:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: User Interface / IA, Software Testing, Technical Support, Usability Testing, Software Development, User Experience Research
+- url: https://www.freelancer.com/projects/software-testing/Desktop-Thermometer-Testing
+- I have a lightweight Windows desktop thermometer that needs real-world feedback from people physical
+
+## F790 Custom Motor Control Panel Design
+- found: 2026-11-29 13:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Electronics, Mechanical Engineering, Electrical Engineering, AutoCAD, Circuit Design, Motor Control
+- url: https://www.freelancer.com/projects/autocad/Custom-Motor-Control-Panel-Design
+- I need a complete engineering package for a common control panel that will serve two rooms on a 415 
+
+## F789 Saisie manuelle d'un document en français (environ 396 pages) — 100 % manuel, sans IA
+- found: 2026-11-29 13:31 | CAD 10.0-30.0 fixed | bids: 1
+- skills: Data Entry, Research, Proofreading, Transcription, Time Management, Typing
+- url: https://www.freelancer.com/projects/data-entry/Saisie-manuelle-document-fran-ais
+- Nous recherchons une ou plusieurs personnes pour la saisie d'un document universitaire en français d
+
+## F788 Fashion Listing & Promotion Boost
+- found: 2026-11-29 13:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Copywriting, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Fashion-Listing-Promotion-Boost
+- I sell fashion and accessory items on both JioMart and Flipkart, and I need a specialist who can han
+
+## F787 Business Economics Literature Review
+- found: 2026-11-29 13:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Research, Report Writing, Research Writing, Business Analysis, Word Processing, Business Writing
+- url: https://www.freelancer.com/projects/academic-writing/Business-Economics-Literature-Review
+- I am preparing an academic literature review within the field of Business and economics and would li
+
+## F786 STAR Clean & Organize Financial Spreadsheet
+- found: 2026-11-29 13:31 | USD 10.0-30.0 fixed | bids: 61
+- skills: Data Processing, Data Entry, Excel, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Organize-Financial-Spreadsheet
+- I will send you a raw Excel file that lists my expenses, payments, and other financial records. Your
+
+## F785 120-Page Handwriting Re-Typing
+- found: 2026-11-29 13:31 | EUR 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/proofreading/Page-Handwriting-Typing
+- I have 120 pages of fairly neat handwritten material that must be converted into clean, error-free G
+
+## F784 Digital Marketing, SEO & Performance Marketing Specialist
+- found: 2026-11-29 13:31 | INR 4000.0-5000.0 fixed | bids: 17
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Analytics
+- url: https://www.freelancer.com/projects/google-ads/Digital-Marketing-SEO-Performance
+- Company: MYLEARNINGSTEP Website: https://mylearningstep.com Position: Digital Marketing & SEO Specia
+
+## F783 Loud Modern Song Mixing
+- found: 2026-11-29 13:31 | GBP 20.0-250.0 fixed | bids: 13
+- skills: Audio Services, Music, Sound Design, Audio Production, Parallel Processing, Ableton
+- url: https://www.freelancer.com/projects/audio-engineering/Loud-Modern-Song-Mixing
+- I’ll be sending over the full multitrack session of my latest song and want it shaped into a loud, p
 
 ## F782 Structural Safety Assessment of Suspended Lighting Bar
 - found: 2026-11-29 12:31 | GBP 20.0-250.0 fixed | bids: 0
