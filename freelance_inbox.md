@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 16:31 Istanbul
+updated: 2026-11-29 17:31 Istanbul
+
+## F847 STAR Arabic OCR Workflow Optimization
+- found: 2026-11-29 17:31 | USD 25.0-50.0 hourly | bids: 41
+- skills: Machine Learning (ML), OCR, OCR Automation
+- url: https://www.freelancer.com/projects/optical-character-recognition/Arabic-OCR-Workflow-Optimization
+- We have an OCR project for Arabic documents. There is a set of more than 10 types of official docume
+
+## F846 Do you have Amazon in your country? 
+- found: 2026-11-29 17:31 | GBP 10.0-20.0 fixed | bids: 45
+- skills: Copywriting, Proofreading, Editing, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/you-have-Amazon-your-country
+- I want to check and see if my book is accessible in your country for purchase. as in some countries 
+
+## F845 Basic Algebra Inequality Help
+- found: 2026-11-29 17:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Matlab and Mathematica, Education & Tutoring, PDF, Word, Mathematics, Physics
+- url: https://www.freelancer.com/projects/algebra-tutoring/Basic-Algebra-Inequality-Help
+- I have a short set of basic-level algebra questions that center on solving inequalities and graphing
+
+## F844 Build and Test 555 Timer Device
+- found: 2026-11-29 17:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Project Management, Electronics, Microcontroller, Electrical Engineering, Arduino, Circuit Design
+- url: https://www.freelancer.com/projects/circuit-design/Build-Test-Timer-Device
+- Job Title: Simple 555 Timer Circuit Assembly (India Only) Job Description: I need a simple, custom
+
+## F843 Social Ad Editing & Marketing
+- found: 2026-11-29 17:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Copywriting, Social Media Marketing, Digital Marketing, Instagram Marketing, Content Creation, Facebook Ads
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Editing-Marketing
+- I need a skilled marketer-editor to take my existing ideas and turn them into high-performing social
+
+## F842 STAR Part-Time Finance & Planning Support -- 2
+- found: 2026-11-29 17:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Part-Time-Finance-Planning-Support
+- I’m looking for ongoing, part-time help keeping my numbers organised and turning them into clear dir
+
+## F841 STAR Past Transactions Bookkeeping Cleanup
+- found: 2026-11-29 17:31 | CAD 15.0-25.0 hourly | bids: 6
+- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Past-Transactions-Bookkeeping-Cleanup
+- I’m looking to bring my books fully up to date with a one-time cleanup focused strictly on bookkeepi
+
+## F840 STAR Convert PDF Invoices to Excel
+- found: 2026-11-29 17:31 | INR 750.0-1250.0 hourly | bids: 30
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Convert-PDF-Invoices-Excel
+- I have a set of clear, text-selectable PDF invoices and receipts that need to be transcribed into a 
+
+## F839 STAR Shopify Wellness Product Store Setup
+- found: 2026-11-29 17:31 | USD 30.0-250.0 fixed | bids: 179
+- skills: Website Design, SEO, eCommerce, Product Descriptions, HTML, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Wellness-Product-Store-Setup
+- I need a conversion-focused Shopify store built for BumpBan, a health and wellness brand aimed at ad
+
+## F838 STAR Business Gmail Promo Setup
+- found: 2026-11-29 17:31 | USD 15.0-25.0 hourly | bids: 30
+- skills: Website Design, Graphic Design, Email Marketing, Mailchimp, Digital Marketing, Google Sheets
+- url: https://www.freelancer.com/projects/digital-marketing/Business-Gmail-Promo-Setup
+- I want a Google-powered inbox that is more than just an email address. The goal is to turn a fresh G
+
+## F837 Urgent Website Buyer Acquisition
+- found: 2026-11-29 17:31 | USD 250.0-750.0 fixed | bids: 10
+- skills: Website Design, Graphic Design, Sales, Facebook Marketing, Marketing, Instagram
+- url: https://www.freelancer.com/projects/sales/Urgent-Website-Buyer-Acquisition
+- I have to sell a website, along with the domain, within the next 24 hours strictly. The commission i
+
+## F836 Content writer needed for English Writing Beginners level task 
+- found: 2026-11-29 17:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Content-writer-needed-for-English
+- I’m creating a small pack of printable, child-friendly practice sheets that help absolute beginners 
+
+## F835 Engaging Instagram Content Copywriter
+- found: 2026-11-29 17:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Content-Copywriter
+- Every week I need a fresh batch of Instagram post ideas, copies and captions that spark conversation
 
 ## F834 STAR Build Beauty Shopify Store
 - found: 2026-11-29 16:31 | USD 30.0-250.0 fixed | bids: 187
