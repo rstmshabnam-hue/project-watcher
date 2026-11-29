@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 15:31 Istanbul
+updated: 2026-11-29 16:31 Istanbul
+
+## F834 STAR Build Beauty Shopify Store
+- found: 2026-11-29 16:31 | USD 30.0-250.0 fixed | bids: 187
+- skills: Website Design, CSS, eCommerce, HTML, Shopify, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopify-development/Build-Beauty-Shopify-Store
+- I’m launching a line of beauty and wellness products and need a complete Shopify store set up to sel
+
+## F833 Precast Post-Tension Tank Design
+- found: 2026-11-29 16:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Engineering, Civil Engineering, Structural Engineering, Building Design, Water Treatment
+- url: https://www.freelancer.com/projects/water-treatment/Precast-Post-Tension-Tank-Design
+- Structural Engineer – Precast & Post-Tensioned Concrete Tanks Looking for an experienced structural
+
+## F832 Convert Scanned PDF to Word
+- found: 2026-11-29 16:31 | INR 2500.0-? hourly | bids: 18
+- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/document-checking/Convert-Scanned-PDF-Word
+- I have an English-language document that only exists as a scanned PDF. I need every word transcribed
+
+## F831 Fusion Ethnic-Western Womenswear Collection
+- found: 2026-11-29 16:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Graphic Design, Fashion Design, Illustration, Pattern Making, Textile Design, Technical Drawing / Tech Pack
+- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Fusion-Ethnic-Western-Womenswear
+- I’m building a new womenswear label that marries Indian heritage with modern, global style. Think fl
+
+## F830 STAR Business Site with Contact Form
+- found: 2026-11-29 16:31 | USD 750.0-1500.0 fixed | bids: 223
+- skills: JavaScript, Website Design, CSS, HTML, Web Development, Frontend Development
+- url: https://www.freelancer.com/projects/web-development/Business-Site-with-Contact-Form
+- I need a clean, professional business website built from scratch, and the very first milestone will 
+
+## F829 TikTok Account Growth Specialist Needed
+- found: 2026-11-29 16:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Social Media Marketing, Tiktok Ads
+- url: https://www.freelancer.com/projects/tiktok-ads/TikTok-Account-Growth-Specialist-Needed
+- I am looking for an experienced TikTok growth specialist to help grow my TikTok account organically.
+
+## F828 Data Entry & PDF Conversion
+- found: 2026-11-29 16:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, PDF, Word, Copy Typing, OCR, Word Processing
+- url: https://www.freelancer.com/projects/adobe-acrobat/Data-Entry-PDF-Conversion
+- I need a detail-oriented freelancer who can keep pace with two recurring tasks. Most of the workl
+
+## F827 Beginner-Friendly Tech Product Descriptions
+- found: 2026-11-29 16:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Product Descriptions
+- url: https://www.freelancer.com/projects/technical-writing/Beginner-Friendly-Tech-Product
+- I have a range of technology and electronics items that need clear, easy-to-read product description
 
 ## F826 Amazon.de Ads neu strukturieren
 - found: 2026-11-29 15:31 | EUR 12.0-18.0 hourly | bids: 34
