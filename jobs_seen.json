@@ -264,10 +264,15 @@
 "li:4351193430": 1795968073,
 "li:4494290400": 1795975270,
 "li:4494291275": 1795975270,
-"li:4494291332": 1795975270
+"li:4494291332": 1795975270,
+"li:4494500105": 1795982466,
+"li:4494276990": 1795982466,
+"li:4494285831": 1795982466,
+"li:4494291427": 1795982466,
+"li:4494501049": 1795982466
 },
-"counter": 159,
-"last_run": 1795975270.7193232,
+"counter": 163,
+"last_run": 1795982466.8279028,
 "initialized": true,
 "sent": [
 {
@@ -1741,6 +1746,46 @@
 "url": "https://www.linkedin.com/jobs/view/4494291332",
 "location": "Greater Istanbul",
 "t": 1795975270,
+"asian": false
+},
+{
+"num": "J160",
+"title": "Satış Sorumlusu",
+"company": "Sozen Organization and Publishing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494500105",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795982466,
+"asian": false
+},
+{
+"num": "J161",
+"title": "Satış ve İş Geliştirme Müdürü",
+"company": "CW Plus İstanbul",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494276990",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1795982466,
+"asian": true
+},
+{
+"num": "J162",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "ENNURSAN GRUP FORKLİF MAKİNE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494285831",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1795982466,
+"asian": false
+},
+{
+"num": "J163",
+"title": "Sales Süpervisor",
+"company": "Great Fortune Hotels",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494291427",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795982466,
 "asian": false
 }
 ]
