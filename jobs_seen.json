@@ -242,10 +242,14 @@
 "li:4494282273": 1795946469,
 "li:4487605189": 1795946469,
 "li:4495603000": 1795946469,
-"li:4482998908": 1795946469
+"li:4482998908": 1795946469,
+"li:4494266989": 1795953677,
+"li:4469761029": 1795953677,
+"li:4484381227": 1795953677,
+"li:4468528130": 1795953677
 },
-"counter": 138,
-"last_run": 1795946469.181094,
+"counter": 142,
+"last_run": 1795953677.3465047,
 "initialized": true,
 "sent": [
 {
@@ -1509,6 +1513,46 @@
 "url": "https://www.linkedin.com/jobs/view/4482998908",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1795946469,
+"asian": false
+},
+{
+"num": "J139",
+"title": "Kanal Satış Müdürü",
+"company": "UNV Turkey by Uniview",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494266989",
+"location": "Istanbul, Türkiye",
+"t": 1795953677,
+"asian": false
+},
+{
+"num": "J140",
+"title": "MV Pre-order Quotation Leader",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4469761029",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795953677,
+"asian": false
+},
+{
+"num": "J141",
+"title": "Supply Chain Planner (Secondment, 1 Year Contract))",
+"company": "GSK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4484381227",
+"location": "Greater Istanbul",
+"t": 1795953677,
+"asian": false
+},
+{
+"num": "J142",
+"title": "İHRACAT YETKİLİSİ",
+"company": "BARKOM GROUP Drilling Rigs & Equipment Inc.",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4468528130",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1795953677,
 "asian": false
 }
 ]
