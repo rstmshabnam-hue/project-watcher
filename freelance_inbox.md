@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 07:31 Istanbul
+updated: 2026-11-29 08:31 Istanbul
+
+## F711 Kelola Sosmed 
+- found: 2026-11-29 08:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Data Entry, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Kelola-Sosmed
+- Saya membutuhkan seseorang yang bisa menangani pengelolaan media sosial sekaligus pemasaran online s
+
+## F710 Engineer Stamp for Workshop Plans -- 2
+- found: 2026-11-29 08:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Engineering Drawing, Building Engineering
+- url: https://www.freelancer.com/projects/cad-cam/Engineer-Stamp-for-Workshop-Plans
+- I need an engineer to review and stamp my plans for a wood-framed workshop to get it permitted in Ch
+
+## F709 STAR PDF Proofreading & Grammar Fixes
+- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Proofreading, Excel, Technical Writing, PDF
+- url: https://www.freelancer.com/projects/word-processing/PDF-Proofreading-Grammar-Fixes
+- I need a careful proofread of a PDF document. Your job is to spot and correct every spelling and gra
+
+## F708 STAR Handwritten Notes to Editable Word
+- found: 2026-11-29 08:31 | INR 1250.0-2500.0 hourly | bids: 14
+- skills: Data Entry, Proofreading, Excel, Editing, Transcription, PDF
+- url: https://www.freelancer.com/projects/word-processing/Handwritten-Notes-Editable-Word
+- I have a set of handwritten pages that I need converted into an editable Word (.docx) file. The page
+
+## F707 STAR Choose Ideal Claude.ai Pro Plan
+- found: 2026-11-29 08:31 | INR 2500.0-? hourly | bids: 6
+- skills: AI Consulting, AI Model Development, AI Content Creation, AI Research, AI Writing, AI Development
+- url: https://www.freelancer.com/projects/ai-consulting/Choose-Ideal-Claude-Pro-Plan
+- I’m exploring Claude.ai Pro and want to be sure I pick the subscription tier that truly matches my d
+
+## F706 Licensed Civil Stamp for Dairy
+- found: 2026-11-29 08:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: CAD/CAM, Civil Engineering, AutoCAD, Engineering Drawing, Drafting, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Licensed-Civil-Stamp-for-Dairy
+- I already have a basic floor-plan layout for a small dairy unit and now need it formally signed and 
+
+## F705 Trust-Building Full Website Copy
+- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Website Design, SEO, Ghostwriting, SEO Writing, Content Creation, Content Development
+- url: https://www.freelancer.com/projects/content-creation/Trust-Building-Full-Website-Copy
+- I’m rebuilding my company’s website from the ground up and need a skilled copywriter who can clearly
+
+## F704 US PBR for TikTok Verification
+- found: 2026-11-29 08:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Customer Support, Compliance, Social Media Marketing, Digital Marketing, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/tiktok/PBR-for-TikTok-Verification
+- I have a fully-formed LLC that I own and control myself, and I’m in the final steps of opening a Tik
+
+## F703 Convert Handwritten Notes to Word
+- found: 2026-11-29 08:31 | EUR 250.0-750.0 fixed | bids: 39
+- skills: Proofreading, Editing, Transcription, Copy Editing
+- url: https://www.freelancer.com/projects/proofreading/Convert-Handwritten-Notes-Word-40840144
+- I have a collection of handwritten pages that I need converted into an accurately typed Word documen
+
+## F702 Warm Behind-The-Scenes Captions
+- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/article-writing/Warm-Behind-The-Scenes-Captions
+- I’m putting together a library of plug-and-play Instagram caption templates that I can drop beneath 
+
+## F701 High-Converting Sales Email Sequence -- 2
+- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Internet Marketing, SEO, Marketing, Email Marketing, Content Writing, Mailchimp
+- url: https://www.freelancer.com/projects/email-marketing/High-Converting-Sales-Email-Sequence
+- My goal is simple: written content that pushes prospects to click “Buy Now.” I’m launching a short, 
+
+## F700 Conversion-Focused Ad Copywriting
+- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Copywriting, Internet Marketing, Advertising, Product Descriptions, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Conversion-Focused-Copywriting
+- I’m looking for sharp, compelling copy that will run on social media and other online ad placements.
+
+## F699 Rancang Strategi Penjualan Jasa Marketing
+- found: 2026-11-29 08:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Copywriting, Market Research, Proposal Writing, Email Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Rancang-Strategi-Penjualan-Jasa
+- Saya ingin mulai menghasilkan pendapatan dengan menjual jasa keahlian di bidang pemasaran dan media 
+
+## F698 Experienced UI/UX Designer – Figma | Car Dealership SaaS Platform | Short-Term Contract
+- found: 2026-11-29 08:31 | INR 30000.0-60000.0 fixed | bids: 32
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/ui-design/Experienced-Designer-Figma-Car
+- # Experienced UI/UX Designer – Figma | Car Dealership SaaS Platform | Short-Term Contract ## About 
+
+## F697 HOT STAR Balasan Chat Order WhatsApp
+- found: 2026-11-29 08:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Data Processing, Data Entry, Excel, Product Descriptions, Customer Service, Chatbot
+- url: https://www.freelancer.com/projects/chatbot/Balasan-Chat-Order-WhatsApp
+- Saya membutuhkan rangkaian balasan terstruktur untuk chat WhatsApp yang saya gunakan dalam layanan/p
 
 ## F696 Outlook Calendar Scheduling Assistant -- 2
 - found: 2026-11-29 07:31 | EUR 2.0-6.0 hourly | bids: 7
