@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 19:31 Istanbul
+updated: 2026-11-29 20:31 Istanbul
+
+## F890 Experienced Female Spa Therapist Needed
+- found: 2026-11-29 20:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Customer Service, Customer Experience
+- url: https://www.freelancer.com/projects/customer-experience/Experienced-Female-Spa-Therapist-Needed
+- I’m looking for a female spa therapist who can confidently handle the full spectrum of in-demand ser
+
+## F889 Social Ad Posting & Consultation Leads
+- found: 2026-11-29 20:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, Data Entry, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Posting-Consultation-Leads
+- My team designs every visual, caption, and ad creative—we simply need a skilled hand to publish them
+
+## F888 Trust-Focused Service Page Copy
+- found: 2026-11-29 20:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-development/Trust-Focused-Service-Page-Copy
+- My business website’s service pages need polished, persuasive copy that instantly reassures visitors
+
+## F887 Content Writing and English proofreading task  Beginners level
+- found: 2026-11-29 20:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/content-writing/Content-Writing-English-proofreading
+- I have a school-level personal document that explains an education / career topic to readers who are
+
+## F886 EMS & Intercom System Setup
+- found: 2026-11-29 20:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: AutoCAD, Drafting, Technical Documentation
+- url: https://www.freelancer.com/projects/technical-documentation/EMS-Intercom-System-Setup
+- We are looking for an experienced AutoCAD draftsman to prepare detailed shop drawings. We already 
+
+## F885 Courtyard Enclosure Inspection
+- found: 2026-11-29 20:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: CAD/CAM, Building Architecture, Solidworks, Civil Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/building-inspection/Courtyard-Enclosure-Inspection
+- I need a building inspection for a metal structure 35 min north if Pensacola, Florida,55 min from mo
+
+## F884 HOT STAR Bimbingan Ilmu Sosial & Riset
+- found: 2026-11-29 20:31 | USD 100000.0-? fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, Analytics, Qualitative Research, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Bimbingan-Ilmu-Sosial-Riset
+- Saya membutuhkan pendampingan untuk menyelesaikan tugas kuliah di ranah ilmu sosial—fokusnya pada me
+
+## F883 Entry-Level Tech Blog Writer
+- found: 2026-11-29 20:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Copywriting, Research, Blog, Technical Writing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Tech-Blog-Writer-40841748
+- I’m putting together a series of beginner-friendly blog articles that compare popular technology and
+
+## F882 Online Sales Growth Mentorship
+- found: 2026-11-29 20:31 | NZD 3.0-10.0 hourly | bids: 3
+- skills: Copywriting, Sales, Marketing, Social Media Marketing, Tiktok Ads, Instagram Ads
+- url: https://www.freelancer.com/projects/marketing/Online-Sales-Growth-Mentorship
+- Saya sedang merintis bisnis jualan online dan ingin dibimbing secara menyeluruh—mulai dari memahami 
+
+## F881 International IT Sales Growth Consultant
+- found: 2026-11-29 20:31 | USD 10.0-100.0 fixed | bids: 1
+- skills: CRM, Sales Promotion, SaaS Sales, Analytics Sales, Technology Sales, Sales Account Management
+- url: https://www.freelancer.com/projects/pitch-deck-writing/International-Sales-Growth-Consultant
+- IT Business Development Consultant – International B2B Sales Engagement Type: Freelance / Independe
 
 ## F880 Sell wholesale99cents.com — 20% Commission for a Domain Sales Closer
 - found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 3
