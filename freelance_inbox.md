@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 21:31 Istanbul
+updated: 2026-11-29 22:31 Istanbul
+
+## F909 Freelance Satış Danışmanı Aranıyor
+- found: 2026-11-29 22:31 | USD 10.0-2000.0 fixed | bids: 2
+- skills: Sales, CRM, Market Research, Digital Marketing, Content Marketing, Sales Promotion
+- url: https://www.freelancer.com/projects/sales/Freelance-Sat-Dan-man-Aran
+- CNR E-Commerce olarak e-ticarete yeni adım atacak firmalara da, mevcut mağazasını büyütmek isteyen i
+
+## F908 Quản lý Tin Nhắn Facebook
+- found: 2026-11-29 22:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Data Entry, Facebook Marketing, Virtual Assistant, Customer Service, Time Management, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Tin-Facebook
+- Tôi đang tìm một trợ lý trực tuyến có thể giúp tôi sắp xếp công việc rất đơn giản: trả lời tin nhắn 
+
+## F907 STAR Rs.10/Page Typing Task
+- found: 2026-11-29 22:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Proofreading, Excel, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/data-entry/Page-Typing-Task
+- I have a collection of printed pages and image files that I need converted into editable text. Your 
+
+## F906 NOW HIRING: ONLINE ENGLISH TEACHERS – WORK FROM ANYWHERE! 
+- found: 2026-11-29 22:31 | USD 8.0-15.0 hourly | bids: 7
+- skills: Freelance, Education & Tutoring, eLearning, English Teaching, English Tutoring, Education Consulting
+- url: https://www.freelancer.com/projects/english-tutoring/NOW-HIRING-ONLINE-ENGLISH-TEACHERS
+- Job Highlights Job Location:Online Salary:8 US Dollar/Hour Teaching Language:English Payment Date:Mo
+
+## F905 B2B Software Sales Deck & Guide
+- found: 2026-11-29 22:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Graphic Design, Copywriting, Marketing, Technical Writing, Brochure Design, Content Writing
+- url: https://www.freelancer.com/projects/brochure-design/Software-Sales-Deck-Guide
+- I need a cohesive set of customer-facing assets built around my B2B SaaS platform. The core delivera
+
+## F904 Texas LLC Operating Agreement Review for Incoming 50/50 Member (Houston/Richmon TX)
+- found: 2026-11-29 22:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Project Management, Entrepreneurship, Startups, Business Strategy, Technology Consulting, Consulting
+- url: https://www.freelancer.com/projects/consulting/Texas-LLC-Operating-Agreement-Review
+- I'm looking for a Texas-licensed business attorney, ideally Houston-based, to represent me personall
+
+## F903 Gain Indian Female IG Followers
+- found: 2026-11-29 22:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Gain-Indian-Female-Followers
+- I need genuine, India-based female followers added to my Instagram account so I can promote a beauty
+
+## F902 STAR Format and Type Word Report
+- found: 2026-11-29 22:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Entry, Proofreading, Excel, Technical Writing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Format-Type-Word-Report
+- I have an existing Word report that needs to be re-typed accurately and polished with consistent hea
+
+## F901 Canadian Editorial Link Building Campaign
+- found: 2026-11-29 22:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Canadian-Editorial-Link-Building
+- About Our Company Sign Guru is an established Canadian sign rental company providing mobile signs, 
+
+## F900 Worldwide Boiler Ads Campaign
+- found: 2026-11-29 22:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, A/B Testing, Google Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Worldwide-Boiler-Ads-Campaign
+- I want to launch a coordinated Facebook, Google and TikTok advertising campaign that puts every piec
+
+## F899 B2B Facebook Content Creation
+- found: 2026-11-29 22:31 | USD 10.0-30.0 fixed | bids: 22
+- skills: Article Writing, Content Writing, Brand Management
+- url: https://www.freelancer.com/projects/brand-management/Facebook-Content-Creation
+- I need five concise, engaging Facebook posts that speak directly to other businesses and motivate th
+
+## F898 Ebook Layout & Sales Page
+- found: 2026-11-29 22:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Website Design, Graphic Design, eBooks, Adobe InDesign, Content Writing, eBook Design
+- url: https://www.freelancer.com/projects/ebook-design/Ebook-Layout-Sales-Page
+- I have the complete manuscript ready in a Word document and now need it transformed into a polished,
+
+## F897 STAR Meta WhatsApp Embedded Signup Setup
+- found: 2026-11-29 22:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Website Design, Project Management, Troubleshooting, Software Architecture, Software Development, Technical Documentation
+- url: https://www.freelancer.com/projects/api-integration/Meta-WhatsApp-Embedded-Signup-Setup
+- Meta WhatsApp Business Platform setup for a multi-product SaaS company (Tech Provider + Embedded Sig
+
+## F896 Cerchiamo Professionisti per Piattaforma E-commerce
+- found: 2026-11-29 22:31 | EUR 30.0-250.0 fixed | bids: 38
+- skills: Graphic Design, Sales, Shopify, Digital Marketing, Full Stack Development
+- url: https://www.freelancer.com/projects/graphic-design/Cerchiamo-Professionisti-per-Piattaforma
+- CERCHIAMO COLLABORATORI Stiamo costruendo una piattaforma digitale dedicata alla creazione, alla cr
 
 ## F895 Photo Retouch and Person Swap
 - found: 2026-11-29 21:31 | USD 30.0-250.0 fixed | bids: 104
@@ -5226,57 +5310,3 @@ updated: 2026-11-29 21:31 Istanbul
 - skills: Java, Cartography & Maps, Machine Learning (ML), Geolocation, Geospatial, Computer Vision
 - url: https://www.freelancer.com/projects/Map-Feature-Tool-fix
 - Use of free mapping software such as google maps/earth, paid subscription or something suggested by 
-
-## F24 STAR InkSoft Private Store Setup
-- found: 2026-11-26 22:01 | USD 100000.0-? fixed | bids: 57
-- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, HTML, Product Management
-- url: https://www.freelancer.com/projects/web-design/InkSoft-Private-Store-Setup
-- Proposal for InkSoft Private Stores Setup Hello, I am interested in working on your InkSoft Privat
-
-## F23 Self-Discipline and Consistency Article
-- found: 2026-11-26 22:01 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Copywriting, Article Writing, Personal Development, Life Coaching, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Self-Discipline-Consistency-Article
-- The Journey Begins with You Every great achievement begins with a simple decision: the decision to s
-
-## F22 Influencer Marketing Manager Needed – Brand Collaborations & Paid Partnerships
-- found: 2026-11-26 22:01 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Marketing, Public Relations, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Influencer-Marketing-Manager-Needed-40837512
-- I am looking for an experienced Influencer Marketing Manager / Brand Partnerships Manager who can he
-
-## F21 Indeed Job Ads Recruiter Needed
-- found: 2026-11-26 22:01 | NZD 3.0-10.0 hourly | bids: 0
-- skills: Human Resources, Recruitment, Linkedin, Talent Acquisition, Technical Recruiter, LinkedIn Recruiting
-- url: https://www.freelancer.com/projects/talent-acquisition/Indeed-Job-Ads-Recruiter-Needed
-- I need a recruiter who already owns an active Indeed employer account and can keep 1–3 job ads live 
-
-## F20 PhD-Level Development Economics Presentations
-- found: 2026-11-26 22:01 | USD 10.0-30.0 fixed | bids: 38
-- skills: Research, Proofreading, Powerpoint, Editing, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/academic-writing/PhD-Level-Development-Economics
-- I have to defend two separate pieces of work in development economics before an audience of academic
-
-## F19  Passive Income Advisor
-- found: 2026-11-26 22:01 | USD 250.0-750.0 fixed | bids: 5
-- skills: Business Plans, Finance, Business Analysis, Market Research, Risk Management, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-consulting/Passive-Income-Advisor
-- I’m ready to put a portion of my capital to work in ventures that can spin off steady, “hands-off” i
-
-## F18 STAR Excel Invoice Recording & Reconciliation
-- found: 2026-11-26 22:01 | USD 50.0-? hourly | bids: 14
-- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Excel-Invoice-Recording-Reconciliation
-- My income, expense, and invoice data lives in a set of Excel/Google Sheets files, but the informatio
-
-## F17 STAR Excel Invoice Recording & Reconciliation - 26/11/2026 13:08 EST
-- found: 2026-11-26 22:01 | USD 50.0-? hourly | bids: 23
-- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Excel-Invoice-Recording-Reconciliation-40837484
-- My income, expense, and invoice data lives in a set of Excel/Google Sheets files, but the informatio
-
-## F16 Business Conversation English Tutor
-- found: 2026-11-26 22:01 | USD 30.0-250.0 fixed | bids: 3
-- skills: Teaching/Lecturing, English Tutoring, Language Tutoring, Public Speaking, Zoom
-- url: https://www.freelancer.com/projects/english-tutoring/Business-Conversation-English-Tutor
-- I’m looking for a patient, upbeat English tutor to run live conversation sessions focused on busines
