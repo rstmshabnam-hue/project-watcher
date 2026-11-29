@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 08:31 Istanbul
+updated: 2026-11-29 09:31 Istanbul
+
+## F727 Craft Optimized eBay Product Listings
+- found: 2026-11-29 09:31 | GBP 10.0-20.0 fixed | bids: 42
+- skills: Copywriting, SEO, eCommerce, Product Descriptions, eBay, Content Writing
+- url: https://www.freelancer.com/projects/seo/Craft-Optimized-eBay-Product-Listings
+- I already have clear photos and full product details for every item; what I need now is a set of pro
+
+## F726 Handwritten Note Transcription to PDF
+- found: 2026-11-29 09:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Transcription, PDF, Word, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Handwritten-Note-Transcription-PDF
+- I will share a scanned handwritten note and need it transformed into a fully typed PDF. The finished
+
+## F725 STAR Printable Alphabet Storybook Creation
+- found: 2026-11-29 09:31 | USD 8.0-15.0 hourly | bids: 26
+- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/adobe-illustrator/Printable-Alphabet-Storybook-Creation
+- I’m putting together a print-ready PDF storybook that guides children through the alphabet by weavin
+
+## F724 Child Beginner English Tutoring
+- found: 2026-11-29 09:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Education & Tutoring, Teaching/Lecturing, Childrens Book Illustration, English Teaching, Language Tutoring, Child Counselling
+- url: https://www.freelancer.com/projects/teaching-lecturing/Child-Beginner-English-Tutoring
+- My son is just starting out in English—he only recognises a handful of words—so I need a patient, up
+
+## F723 Transcribe Scanned Notes into Word
+- found: 2026-11-29 09:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Scanned-Notes-into-Word
+- I have a set of clearly scanned handwritten pages that need to be turned into editable Microsoft Wor
+
+## F722 HOT STAR 12-Month QuickBooks Reconciliation
+- found: 2026-11-29 09:31 | INR 400.0-750.0 hourly | bids: 4
+- skills: Data Entry, Accounting, Excel, Microsoft Access, Intuit QuickBooks, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Month-QuickBooks-Reconciliation
+- I have a full year of activity sitting in QuickBooks that has never been reconciled. The objective i
+
+## F721 Recruit Embroidery Machine Operators
+- found: 2026-11-29 09:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Human Resources, Employment Law, Embroidery, Talent Acquisition, LinkedIn Recruiting, Interviewing
+- url: https://www.freelancer.com/projects/human-resources/Recruit-Embroidery-Machine-Operators
+- I need a freelance recruiter who can quickly line up experienced embroidery machine operators for my
+
+## F720 Transcribe 10 Handwritten Pages
+- found: 2026-11-29 09:31 | INR 75000.0-150000.0 fixed | bids: 7
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Pages-40841008
+- I have ten scanned pages of very clear, handwritten text that I need typed verbatim into a single Mi
+
+## F719 Secondary School Competition Short Story
+- found: 2026-11-29 09:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Short Stories
+- url: https://www.freelancer.com/projects/short-stories/Secondary-School-Competition-Short-Story
+- I’m entering a scholastic contest and need a completely original short story written from the ground
+
+## F718 Green Lakefront Family Resort Design
+- found: 2026-11-29 09:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Building Architecture, Home Design, Electrical Engineering, AutoCAD, Interior Design, Landscape Design
+- url: https://www.freelancer.com/projects/architecture/Green-Lakefront-Family-Resort-Design
+- Freelancer project title Experienced Architect Needed for a 15-Room Lakefront Family Resort | Archit
+
+## F717 Python Machine Learning Pipeline, Jupyter Notebook & Analysis Report
+- found: 2026-11-29 09:31 | USD 30.0-250.0 fixed | bids: 35
+- skills: Python, Machine Learning (ML), Data Mining, Statistical Analysis, Data Science, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Python-Machine-Learning-Pipeline-Jupyter
+- I am looking for an experienced Data Scientist or Machine Learning Engineer to build a complete end-
+
+## F716 STAR Tally Sales & Expense Data Entry
+- found: 2026-11-29 09:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Tally-Sales-Expense-Data-Entry
+- My Tally file needs to be brought fully up to date with both sales and expense transactions. I will 
+
+## F715 HOT STAR BOQ & Construction Drawings Support
+- found: 2026-11-29 09:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Excel, Building Architecture, Civil Engineering, AutoCAD, Drafting, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/BOQ-Construction-Drawings-Support
+- I need a reliable civil or quantity-surveying professional who can take my architectural concept and
+
+## F714 Funny Tamil Urban Family Story
+- found: 2026-11-29 09:31 | INR 400.0-750.0 hourly | bids: 6
+- skills: Proofreading, Editing, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/creative-writing/Funny-Tamil-Urban-Family-Story
+- I’d like a short story written in Tamil that captures the everyday bustle of an urban family while k
+
+## F713 Google Ads for Peptide Sales
+- found: 2026-11-29 09:31 | AUD 250.0-750.0 fixed | bids: 24
+- skills: Internet Marketing, SEO, Google Adwords, Google Analytics, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Peptide-Sales
+- I sell research-use peptides online to Australian customers and I want a specialist who can turn Goo
+
+## F712 dées revenus pour services conseil
+- found: 2026-11-29 09:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Training, Social Media Marketing, Content Strategy, Lead Generation, Business Consulting, Content Creation
+- url: https://www.freelancer.com/projects/business-consultant/revenus-pour-services-conseil
+- Je souhaite lancer une activité en ligne de prestation de service orientée conseil, formation et acc
 
 ## F711 Kelola Sosmed 
 - found: 2026-11-29 08:31 | USD 2.0-8.0 hourly | bids: 1
