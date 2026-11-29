@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 23:31 Istanbul
+updated: 2026-11-30 00:31 Istanbul
+
+## F931 Tamil Novel Proofreader Needed
+- found: 2026-11-30 00:31 | USD 25.0-100.0 fixed | bids: 5
+- skills: Proofreading, Editing, Word Processing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/language-tutoring/Tamil-Novel-Proofreader-Needed
+- I have a full-length Tamil novel in draft form and I want a sharp pair of eyes to run through it sol
+
+## F930 Personalised Song Website Content
+- found: 2026-11-30 00:31 | GBP 5.0-10.0 hourly | bids: 15
+- skills: Content Creation, Acting
+- url: https://www.freelancer.com/projects/content-creation/Personalised-Song-Website-Content
+- I'm seeking a talented content creator to develop engaging and emotive website content for my person
+
+## F929 Personalised Song Website Content -- 2
+- found: 2026-11-30 00:31 | GBP 5.0-10.0 hourly | bids: 13
+- skills: Content Creation, Acting
+- url: https://www.freelancer.com/projects/content-creation/Personalised-Song-Website-Content-40841942
+- I'm seeking a talented content creator to develop engaging and emotive website content for my person
+
+## F928 STAR Luxury Footstools E-commerce Optimization
+- found: 2026-11-30 00:31 | GBP 2.0-5.0 hourly | bids: 83
+- skills: Website Design, Graphic Design, eCommerce, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization
+- I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main 
+
+## F927 Amazon Book Review Posting
+- found: 2026-11-30 00:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Copywriting, Editing, Creative Writing, Content Writing, Writing, Amazon
+- url: https://www.freelancer.com/projects/writing/Amazon-Book-Review-Posting
+- I need a freelancer to post a short star rating with a brief comment on Amazon. Requirements: - An
+
+## F926 Need Genuine Local SEO Backlinks
+- found: 2026-11-30 00:31 | USD 30.0-250.0 fixed | bids: 47
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, SEO Auditing
+- url: https://www.freelancer.com/projects/content-writing/Need-Genuine-Local-SEO-Backlinks
+- I manage several websites that target local customers, most of them in the home-service space (plumb
+
+## F925 Liquor store - Local marketing and Sales Growth
+- found: 2026-11-30 00:31 | USD 8.0-15.0 hourly | bids: 31
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Liquor-store-Local-marketing-Sales
+- Royal Liquors of Inman is a liquor store based in Inman, South Carolina, USA. We offer wide select
+
+## F924 HOT STAR Secure First 20 Agency Clients
+- found: 2026-11-30 00:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Internet Marketing, Data Entry, Excel, Web Search, Digital Marketing, Account Management
+- url: https://www.freelancer.com/projects/digital-marketing/Secure-First-Agency-Clients
+- I run a full-service digital marketing agency that already excels at delivery: • custom websites f
+
+## F923 Children's Book Illustration & Design
+- found: 2026-11-30 00:31 | USD 30.0-250.0 fixed | bids: 68
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Book Design
+- url: https://www.freelancer.com/projects/digital-art/Children-Book-Illustration-Design
+- I'm creating a children's picture book and need a talented illustrator and book designer. Requirem
+
+## F922 Corporate Dispute Legal Action
+- found: 2026-11-30 00:31 | CAD 30.0-250.0 fixed | bids: 3
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Litigation
+- url: https://www.freelancer.com/projects/corporate-law/Corporate-Dispute-Legal-Action
+- I need a legal expert to handle a dispute between owners/shareholders in a corporation. The main iss
+
+## F921 Accurate Typing of Printed Documents
+- found: 2026-11-30 00:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Proofreading, Editing, Transcription
+- url: https://www.freelancer.com/projects/editing/Accurate-Typing-Printed-Documents
+- I have a collection of printed documents that must be re-typed with absolute accuracy into Microsoft
+
+## F920 STAR Saudi Consumer Phone List Needed
+- found: 2026-11-30 00:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Data Entry, Excel, Leads, Web Search, Data Analysis, Database Management
+- url: https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed
+- I’m putting together a targeted sales outreach campaign and need a current database of individual co
+
+## F919 Grow Our Tall Denim E-Commerce Brand
+- found: 2026-11-30 00:31 | AUD 30.0-250.0 fixed | bids: 52
+- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, Shopify, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Our-Tall-Denim-Commerce
+- Digital Marketing Specialist – Ongoing Monthly Work (10 Hours Per Month) We are looking for an expe
+
+## F918 Strategi Penawaran Pelanggan Eksisting
+- found: 2026-11-30 00:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Strategi-Penawaran-Pelanggan-Eksisting
+- Saya ingin meningkatkan penjualan dari pelanggan yang sudah ada melalui kanal utama Instagram. Saat 
+
+## F917 STAR Car Enthusiast Shopify POD Store Setup
+- found: 2026-11-30 00:31 | USD 75.0-150.0 fixed | bids: 180
+- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store
+- Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negoti
 
 ## F916 Social Media Manager for InstantCheff
 - found: 2026-11-29 23:31 | INR 1500.0-12500.0 fixed | bids: 12
@@ -5256,51 +5346,3 @@ updated: 2026-11-29 23:31 Istanbul
 - skills: Java, Python, Software Architecture, CUDA, Telegram API, Natural Language Processing
 - url: https://www.freelancer.com/projects/ai-chatbot/Telegram-Support-Chatbot-40837656
 - I need an AI-driven Telegram bot that can step in as the first line of support, triaging and resolvi
-
-## F40 Broker USA-India Film Co-Productions
-- found: 2026-11-27 00:01 | USD 2.0-8.0 hourly | bids: 2
-- skills: Market Research, Financial Planning, Content Strategy, Talent Acquisition, Film Production, Business Development
-- url: https://www.freelancer.com/projects/film-production/Broker-USA-India-Film-Productions
-- I need a U.S.-based film professional who actively maintains a LinkedIn profile and can open doors f
-
-## F39 Home Internet Setup Assistance
-- found: 2026-11-27 00:01 | USD 15.0-25.0 hourly | bids: 15
-- skills: System Admin, Linux, Wireless, Cisco, Network Administration, Internet of Things (IoT)
-- url: https://www.freelancer.com/projects/network-engineer/Home-Internet-Setup-Assistance
-- I’ve just moved in and my place still has no broadband connection. I need a specialist who can take 
-
-## F38 Prop firm challenge passing. 
-- found: 2026-11-27 00:01 | USD 30.0-250.0 fixed | bids: 4
-- skills: Metatrader 5, TradingView, Forex Trading
-- url: https://www.freelancer.com/projects/forex-trading/Prop-firm-challenge-passing
-- I am looking for an experienced and disciplined Forex/Indices trader who is familiar with FTMO/funde
-
-## F37 Premium Wix Jewelry Store Design
-- found: 2026-11-27 00:01 | INR 1500.0-12500.0 fixed | bids: 47
-- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, Branding, eCommerce
-- url: https://www.freelancer.com/projects/wix/Premium-Wix-Jewelry-Store-Design
-- Create a professional, premium jewelry e-commerce store on Wix targeting the United States market. D
-
-## F36 STAR On-Screen Takeoff 3 Project
-- found: 2026-11-27 00:01 | USD 30.0-250.0 fixed | bids: 27
-- skills: Visual Basic, Data Processing, Project Management, Excel, Microsoft Access, Data Analysis
-- url: https://www.freelancer.com/projects/construction-management/Screen-Takeoff-Project
-- I have a complete set of construction drawings in PDF format and need the entire job built inside On
-
-## F35 Commission Sales Partner for Factory ERP
-- found: 2026-11-27 00:01 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Sales, AutoCAD, ERP, Account Management, B2B Marketing
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Factory
-- We are FactoryNerve (factorynerve.online) — an AI-native Floor Observability & ERP platform built sp
-
-## F34 Indian Forex Trader Lead Generation (Long Term Cooperation)
-- found: 2026-11-27 00:01 | USD 250.0-750.0 fixed | bids: 17
-- skills: Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing, Content Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Indian-Forex-Trader-Lead-Generation
-- I need a steady flow of qualified Indian forex and CFD traders who are actively looking for an edge 
-
-## F33 STAR Facebook Comment Safety Consultation PDF
-- found: 2026-11-27 00:01 | USD 30.0-250.0 fixed | bids: 25
-- skills: Facebook Marketing, Web Scraping, Account Management, Selenium, Automation, Bot Development
-- url: https://www.freelancer.com/projects/selenium/Facebook-Comment-Safety-Consultation-PDF
-- I am looking for a freelancer with real, hands-on experience in automated Facebook commenting bots a
