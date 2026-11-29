@@ -269,10 +269,17 @@
 "li:4494276990": 1795982466,
 "li:4494285831": 1795982466,
 "li:4494291427": 1795982466,
-"li:4494501049": 1795982466
+"li:4494501049": 1795982466,
+"li:4494287844": 1795989669,
+"li:4494295381": 1795989669,
+"li:4494294256": 1795989669,
+"li:4494278961": 1795989669,
+"li:4480549458": 1795989669,
+"li:4492680030": 1795989669,
+"li:4494287130": 1795989669
 },
-"counter": 163,
-"last_run": 1795982466.8279028,
+"counter": 170,
+"last_run": 1795989669.1121538,
 "initialized": true,
 "sent": [
 {
@@ -1786,6 +1793,76 @@
 "url": "https://www.linkedin.com/jobs/view/4494291427",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1795982466,
+"asian": false
+},
+{
+"num": "J164",
+"title": "Business Development Executive",
+"company": "Seyyar",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494287844",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795989669,
+"asian": false
+},
+{
+"num": "J165",
+"title": "Satış Temsilcisi",
+"company": "YourSizer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494295381",
+"location": "Greater Istanbul",
+"t": 1795989669,
+"asian": false
+},
+{
+"num": "J166",
+"title": "Videograf & Video Editörü",
+"company": "Alaka Pictures & Projects",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494294256",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795989669,
+"asian": false
+},
+{
+"num": "J167",
+"title": "Aftercare Specialist",
+"company": "CevreDent Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494278961",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1795989669,
+"asian": false
+},
+{
+"num": "J168",
+"title": "AI Product Owner",
+"company": "iSoftStone",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4480549458",
+"location": "Istanbul, Türkiye",
+"t": 1795989669,
+"asian": false
+},
+{
+"num": "J169",
+"title": "Release Manager",
+"company": "TARK Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492680030",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1795989669,
+"asian": false
+},
+{
+"num": "J170",
+"title": "Klinik Psikolog",
+"company": "Psikohayat Akademi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494287130",
+"location": "Istanbul, Türkiye",
+"t": 1795989669,
 "asian": false
 }
 ]
