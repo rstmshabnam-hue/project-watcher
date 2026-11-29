@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-29 04:31 Istanbul
+updated: 2026-11-29 05:31 Istanbul
+
+## F677 12-Month Financial Projection
+- found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Accounting, Financial Research, Finance, Business Analysis, Financial Analysis, Financial Planning
+- url: https://www.freelancer.com/projects/financial-planning/Month-Financial-Projection
+- I need a detailed financial projection for internal business planning. The projection should cover a
+
+## F676 Bantu Saya Menghasilkan Uang Cepat
+- found: 2026-11-29 05:31 | INR 5000000.0-? fixed | bids: 0
+- skills: Project Management, Marketing, Freelance, Content Writing, Social Media Marketing, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Bantu-Saya-Menghasilkan-Uang-Cepat
+- Saya membutuhkan panduan praktis dan langsung dapat diterapkan untuk mulai menghasilkan uang secara 
+
+## F675 Internet Research & Outreach Assistant
+- found: 2026-11-29 05:31 | USD 2.0-8.0 hourly | bids: 24
+- skills: Data Entry, Research, Web Search, Email Marketing, Internet Research, Lead Generation
+- url: https://www.freelancer.com/projects/email-marketing/Internet-Research-Outreach-Assistant
+- We are seeking a reliable, detail-oriented individual to assist with internet research, website outr
+
+## F674 Flooring Takeoff Specialist Needed
+- found: 2026-11-29 05:31 | CAD 15.0-25.0 hourly | bids: 22
+- skills: Building Architecture, Home Design, Civil Engineering, AutoCAD, Interior Design, Flooring
+- url: https://www.freelancer.com/projects/quantity-surveying/Flooring-Takeoff-Specialist-Needed
+- Project title: Flooring Estimator / Quantity Takeoff Specialist (Remote, Ongoing Work) Project desc
+
+## F673 Photo Edit: Add Granddaughter, Clear Counter
+- found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 67
+- skills: Graphic Design, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-lightroom/Photo-Edit-Add-Granddaughter-Clear
+- I need a clear photo edit to add my granddaughter to a group photo and clean up a counter. Requirem
+
+## F672 THE IDEAL HUSBAND: BUILDING A HAPPY AND LOVING FAMILY
+- found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Personal Development, Life Coaching, Conflict Resolution
+- url: https://www.freelancer.com/projects/personal-development/THE-IDEAL-HUSBAND-BUILDING-HAPPY
+- THE IDEAL HUSBAND: BUILDING A HAPPY AND LOVING FAMILY A journey of love, respect, responsibility, a
+
+## F671 Buat Contoh Proposal Freelance
+- found: 2026-11-29 05:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Graphic Design, Proposal Writing, Content Writing, Social Media Marketing, Adobe Illustrator, Marketing Strategy
+- url: https://www.freelancer.com/projects/graphic-design/Buat-Contoh-Proposal-Freelance
+- Saya mahasiswa semester 7 yang ingin mulai berkarier sebagai freelancer di bidang desain grafis dan 
+
+## F670 Family Photo Merge
+- found: 2026-11-29 05:31 | USD 30.0-250.0 fixed | bids: 67
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Merge-40840787
+- I'm looking to create a single, natural-looking family picture by merging four different family phot
+
+## F669 Australian Accountant for Urgent Insurance Review
+- found: 2026-11-29 05:31 | AUD 250.0-750.0 fixed | bids: 5
+- skills: Accounting, Finance, Intuit QuickBooks, Business Analysis, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Australian-Accountant-for-Urgent
+- We are seeking an experienced accountant to assist an Australian Pty Ltd company with an urgent insu
 
 ## F668 Fast Meta Ads Buyer Wanted (Facebook & Instagram) — $100/Wk Trial to $600–$800/Mo Retainers
 - found: 2026-11-29 04:31 | CAD 30.0-250.0 fixed | bids: 28
