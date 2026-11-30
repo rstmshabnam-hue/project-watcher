@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 15:31 Istanbul
+updated: 2026-11-30 16:31 Istanbul
+
+## F1158 LinkedIn Follower Growth Campaign
+- found: 2026-11-30 16:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/LinkedIn-Follower-Growth-Campaign
+- I need support growing the follower base of my LinkedIn company page with the clear purpose of attra
+
+## F1157 Client Acquisition for Marketing Agency
+- found: 2026-11-30 16:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Sales, Marketing, Leads, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Client-Acquisition-for-Marketing-Agency
+- I need help filling my pipeline with paying clients for our digital marketing services. To get thing
+
+## F1156 Beginner Content Writer Needed for Simple Writing Tasks
+- found: 2026-11-30 16:31 | NZD 250.0-750.0 fixed | bids: 54
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Beginner-Content-Writer-Needed-for
+- I have a range of clothing and accessory pieces that now need elegant, sales-driven copy. Each item 
+
+## F1155 Draft Reassuring Workplace Letter
+- found: 2026-11-30 16:31 | USD 25.0-50.0 hourly | bids: 38
+- skills: Copywriting, Proofreading, Article Writing, Research Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Draft-Reassuring-Workplace-Letter
+- I need a polished, sincere message that tells a colleague “everything will be fine” without sounding
+
+## F1154 Lifestyle IG & TikTok Growth
+- found: 2026-11-30 16:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Research, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Lifestyle-TikTok-Growth
+- I run lifestyle-focused Instagram and TikTok profiles that blend everyday “science and life” insight
+
+## F1153 Revise My Project Listing
+- found: 2026-11-30 16:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Copywriting, SEO, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Revise-Project-Listing
+- I recently published a job on Freelancer, but the post isn’t drawing the calibre of talent I need. I
+
+## F1152 Workers’ Comp ALJ Appeal Prep
+- found: 2026-11-30 16:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: Legal, Proofreading, Contracts, Legal Research, Legal Writing, Legal Analysis
+- url: https://www.freelancer.com/projects/proofreading/Workers-Comp-ALJ-Appeal-Prep
+- My emergency motion in an ongoing workers’ compensation case was denied on the grounds that it was f
+
+## F1151 STAR Full-Time Landing Page Copywriter & Creative Assistant – Karachi | PKR 70,000/Month | 9 AM–5 PM | Weekends Off
+- found: 2026-11-30 16:31 | USD 200.0-300.0 fixed | bids: 18
+- skills: HTML, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/need-shopify-experience-Shopify-landing
+- I already have the design and structure of my Shopify landing pages mapped out. I’m looking for some
+
+## F1150 STAR Interactive Excel Expense Dashboard
+- found: 2026-11-30 16:31 | USD 250.0-750.0 fixed | bids: 101
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-visualization/Interactive-Excel-Expense-Dashboard
+- I need a clean, intuitive dashboard built entirely in Excel that lets me track expenses and instantl
+
+## F1149 HOT STAR Panduan Pembagian Tugas Tim Jelas
+- found: 2026-11-30 16:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Copywriting, Data Processing, Project Management, Data Entry, Excel, Business Analysis
+- url: https://www.freelancer.com/projects/business-analysis/Panduan-Pembagian-Tugas-Tim-Jelas
+- Saya ingin menyusun sistem kerja berupa panduan komprehensif yang secara spesifik menata pembagian t
+
+## F1148 STAR Contact Data Entry & Cleanup
+- found: 2026-11-30 16:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Data Processing, Data Entry, Excel, Data Visualization, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Contact-Data-Entry-Cleanup
+- I have a stack of handwritten customer contact sheets that must be converted into a clean, searchabl
+
+## F1147 business attorney 
+- found: 2026-11-30 16:31 | USD 250.0-750.0 fixed | bids: 8
+- skills: Compliance, Corporate Law
+- url: https://www.freelancer.com/projects/compliance/business-attorney
+- Below is a summary of how the business works, followed by the questions I need answered. I can send 
+
+## F1146 Content Clients Ki Talaash - 26/11/2026 10:44 EST
+- found: 2026-11-30 16:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: SEO, Sales, Marketing, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Content-Clients-Talaash-EST-40843113
+- Main content writing aur social media management ki services deti/ deta hun, lekin ab mujhe aise job
 
 ## F1145 Retrieve Newspaper Article at GISKO
 - found: 2026-11-30 15:31 | AUD 15.0-25.0 hourly | bids: 1
@@ -5388,105 +5466,3 @@ updated: 2026-11-30 15:31 Istanbul
 - skills: Linux, Cloud Computing, Amazon Web Services, Windows Server, Google Cloud Platform, Amazon App Development
 - url: https://www.freelancer.com/projects/amazon-cloudformation/Senior-Cloud-Engineers-Needed-for
 - We need 2 Experienced Cloud Engineers with 5 + years of related experience to take charge of our Clo
-
-## F247 HOT STAR CV Operator Produksi Profesional
-- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Data Entry, Excel, Typography, Editing, Word, Resumes
-- url: https://www.freelancer.com/projects/canva/Operator-Produksi-Profesional
-- Saya ingin CV lamaran kerja yang dirancang khusus untuk posisi Operator Produksi. Konten pokoknya su
-
-## F246 AutoCAD Solar Mount Design
-- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: CAD/CAM, Building Architecture, Home Design, Civil Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/autocad/AutoCAD-Solar-Mount-Design
-- I need a comprehensive AutoCAD design for a solar ground mount system consisting of fixed-tilt panel
-
-## F245 Export my product 
-- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Marketing, Market Research, Communications
-- url: https://www.freelancer.com/projects/marketing/Export-product
-- I am looking for someone to help me export my physical product to a global market. I do not have any
-
-## F244 Record Devotional Hanuman Chalisa Vocals
-- found: 2026-11-27 15:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/audio-engineering/Record-Devotional-Hanuman-Chalisa-Vocals
-- I’ve completed a full instrumental arrangement and melody for the Hanuman Chalisa and now need a sea
-
-## F243 Professional Photographer Needed for UAE National Day Baby Photoshoot in Abu Dhabi
-- found: 2026-11-27 15:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Event Photography
-- url: https://www.freelancer.com/projects/event-photography/Professional-Photographer-Needed-for-UAE
-- I am looking for a professional photographer based in Abu Dhabi for an outdoor UAE National Day them
-
-## F242 Stamped Attachment Drawing Needed
-- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/building-engineering/Stamped-Attachment-Drawing-Needed
-- I need a stamped point of attachment drawing for a 5-foot roof that will be installed on the back of
-
-## F241 200 Re-type - Scanned Pages Typing
-- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/type-Scanned-Pages-Typing
-- I have roughly 200 page images that I need transcribed into a single Microsoft Word document. The ta
-
-## F240 Signature Tablecloth Hand Embroidery
-- found: 2026-11-27 15:31 | USD 15.0-40.0 hourly | bids: 0
-- skills: Creative Design, Sewing, Embroidery, Textile Design
-- url: https://www.freelancer.com/projects/embroidery/Signature-Tablecloth-Hand-Embroidery
-- This freelancer must be located in the US. I have a plain tablecloth that I’d like turned into a k
-
-## F239 Complete Meta-Analysis Support
-- found: 2026-11-27 15:31 | USD 30.0-250.0 fixed | bids: 39
-- skills: Statistics, Research Writing, Statistical Analysis, SPSS Statistics, Data Extraction, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Complete-Meta-Analysis-Support
-- I already have a folder of eligible studies for my meta-analysis, but the project has stalled there.
-
-## F238 Entry-Level Social Media Copywriter
-- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Article Writing, Content Writing, Social Media Marketing, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/brand-management/Entry-Level-Social-Media-Copywriter
-- I’m looking for a fresh, enthusiastic writer who can craft short, engaging social media posts and ca
-
-## F237 STAR Finish SQL, Excel & Power BI -- 2
-- found: 2026-11-27 15:31 | INR 2000.0-2100.0 fixed | bids: 14
-- skills: Excel, SQL, Microsoft Access, Database Administration, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/power-bi/Finish-SQL-Excel-Power
-- I’m juggling several data-focused tasks and need a reliable expert to carry them over the finish lin
-
-## F236 STAR On-Premise Interview Management System
-- found: 2026-11-27 15:31 | USD 250.0-750.0 fixed | bids: 174
-- skills: JavaScript, Python, Technical Support, HTML, Node.js, Software Development
-- url: https://www.freelancer.com/projects/web-development/Premise-Interview-Management-System
-- I need a fully self-contained application—server and client included—that will run solely on our loc
-
-## F235 Gestión Integral Marketing Shopify
-- found: 2026-11-27 15:31 | EUR 30.0-250.0 fixed | bids: 32
-- skills: Internet Marketing, SEO, Google Adwords, Shopify, Digital Marketing, Google Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Gesti-Integral-Marketing-Shopify
-- Necesito a alguien que tome las riendas de todo el marketing de mi tienda Shopify con el objetivo cl
-
-## F234 US Chemical Sales Channel Partner
-- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Leads, Channel Sales, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Chemical-Sales-Channel-Partner
-- Job Title: Channel Partner Required in the United States Swadesh India Chemical Pvt. Ltd., an Indian
-
-## F233 Comprehensive E-commerce Management and Expansion
-- found: 2026-11-27 15:31 | USD 30.0-250.0 fixed | bids: 221
-- skills: SEO, Product Sourcing, Shopify, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/shopify-site/Launch-Shopify-Amazon-Dropshipping-Store
-- I need a professional who can take ownership of managing my e-commerce operations for both Shopify a
-
-## F232 Dual-Format Poster Design
-- found: 2026-11-27 15:31 | INR 12500.0-37500.0 fixed | bids: 39
-- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/poster-design/Dual-Format-Poster-Design
-- I need a clean, eye-catching poster created once and delivered in two ready-to-use versions: one tha
-
-## F231 Virtual Assistant — Growth, Accounts & People Operations (AI Training)
-- found: 2026-11-27 15:31 | USD 2.0-8.0 hourly | bids: 13
-- skills: Project Management, Data Entry, Research, Virtual Assistant, CRM, Account Management
-- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-Growth-Accounts-People
-- Location: Remote (Preferred regions: Europe, LATAM, North Africa, South Africa, Southeast Asia) Abo
