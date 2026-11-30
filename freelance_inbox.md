@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 23:31 Istanbul
+updated: 2026-12-01 00:31 Istanbul
+
+## F1290 1120 and 5472 Preparation for Foreign-Owned LLC -- 2
+- found: 2026-12-01 00:31 | CAD 250.0-750.0 fixed | bids: 23
+- skills: Accounting, Tax, Tax Law, Financial Analysis, Tax Compliance, Tax Accounting
+- url: https://www.freelancer.com/projects/tax/Preparation-for-Foreign-Owned-LLC
+- I need assistance preparing Form 1120 and Form 5472 for a U.S. LLC owned by a foreign person. Idea
+
+## F1289 Christmas Photo Background & Shoe Fix
+- found: 2026-12-01 00:31 | USD 10.0-30.0 fixed | bids: 94
+- skills: Photoshop, Photo Editing, Photoshop Design, Photo Retouching, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Christmas-Photo-Background-Shoe-Fix
+- I have a family Christmas photo that I love, but I’d like the current backdrop replaced with one fro
+
+## F1288 Romantic Couple Photoshoot
+- found: 2026-12-01 00:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Photoshop, Illustration, Photo Editing, Visual Arts, Adobe Lightroom
+- url: https://www.freelancer.com/projects/adobe-photoshop/Romantic-Couple-Photoshoot
+- I'm looking for a talented photographer to capture romantic and posed couple photos for our engageme
+
+## F1287 Skincare Packaging & Label Design
+- found: 2026-12-01 00:31 | AUD 250.0-750.0 fixed | bids: 128
+- skills: Graphic Design, Typography, Corporate Identity, Covers & Packaging, Market Research, Creative Design
+- url: https://www.freelancer.com/projects/packaging-design/Skincare-Packaging-Label-Design
+- I'm looking for a creative designer to develop packaging and labels for a new line of skincare produ
+
+## F1286 URGENT TODAY: drone aerial photos of BMX track and reserve, St Agnes SA
+- found: 2026-12-01 00:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Drones, Drone Photography
+- url: https://www.freelancer.com/projects/drone-photography/URGENT-TODAY-drone-aerial-photos
+- I need current aerial drone photos of the Tea Tree Gully BMX track and the reserve and walking paths
+
+## F1285 Instagram Promotional Post Copywriter Needed
+- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Branding, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Promotional-Post-Copywriter
+- I want a skilled copywriter who can craft engaging, product-focused posts tailored specifically for 
+
+## F1284 CST8318 Final Project Development
+- found: 2026-12-01 00:31 | CAD 15.0-25.0 hourly | bids: 50
+- skills: Graphic Design, Project Management, Typography, Software Development, Adobe Illustrator, Prototyping
+- url: https://www.freelancer.com/projects/project-management/CST-Final-Project-Development
+- /Users/moustafaosman/Downloads/CST8318 - Final Project Part I.docx 1. Wireframes & Mock-ups Creati
+
+## F1283 STAR Marian Shrines Apparitions Research
+- found: 2026-12-01 00:31 | USD 10.0-30.0 fixed | bids: 20
+- skills: Data Processing, Data Entry, Excel, CRM, Web Search, Property Management
+- url: https://www.freelancer.com/projects/crm/Marian-Shrines-Apparitions-Research
+- I need concise, well-sourced online research that highlights reported apparitions, miracles, and liv
+
+## F1282 Cold Email Deliverability Setup
+- found: 2026-12-01 00:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Bulk Marketing, Troubleshooting, DNS, Interspire, Email Marketing, Technical Documentation
+- url: https://www.freelancer.com/projects/smtp/Cold-Email-Deliverability-Setup
+- I’m ready to launch a large-scale cold email campaign aimed at companies within a single industry, p
+
+## F1281 Weight-Loss Nutrition Blog Writer
+- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, SEO, Blog, Ghostwriting, Article Writing, Nutrition
+- url: https://www.freelancer.com/projects/nutrition/Weight-Loss-Nutrition-Blog-Writer-40843780
+- I run a health-and-wellness blog focused on helping readers who want to lose weight through smarter 
+
+## F1280 Solar Thermal Generator Model Design
+- found: 2026-12-01 00:31 | USD 100.0-150.0 fixed | bids: 48
+- skills: Engineering, CAD/CAM, Technical Writing, Report Writing, Solidworks, Mechanical Engineering
+- url: https://www.freelancer.com/projects/thermodynamics/Solar-Thermal-Generator-Model-Design
+- I’m preparing a school-level project that demonstrates how solar heat can be harnessed to run a smal
+
+## F1279 Medical Journal Article Writing Assistance
+- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Research, Research Writing, Medical Writing, Statistical Analysis, SPSS Statistics, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Medical-Journal-Article-Writing
+- I’m preparing a publishable medical research article and need expert support with the medical writin
+
+## F1278 Amazon UAE – Technical Validation of 3 Products Using Helium 10
+- found: 2026-12-01 00:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Amazon FBA, Product Research
+- url: https://www.freelancer.com/projects/amazon-fba/Amazon-UAE-Technical-Validation-Products
+- Amazon UAE – Technical Validation of 3 Products Using Helium 10 I am looking for an experienced Ama
+
+## F1277 STAR Fresh Verified Homeowner Leads Needed
+- found: 2026-12-01 00:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Data Entry, Excel, Leads, Web Search, Data Mining, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed
+- Looking for Fresh Homeowner Leads – Sample Required First I'm looking for an experienced lead gener
+
+## F1276 Beginner How-To Blog Writing
+- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Copywriting, SEO, Research, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Writing
+- I need clear, step-by-step how-to articles that guide absolute beginners through everyday tasks in a
+
+## F1275 Write Toddler Animal Adventure
+- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/editing/Write-Toddler-Animal-Adventure
+- I need a lively adventure story for children aged 3–5 starring a friendly animal who carries the plo
 
 ## F1274 Local Awareness Meta Ads
 - found: 2026-11-30 23:31 | GBP 20.0-250.0 fixed | bids: 69
@@ -5448,87 +5544,3 @@ updated: 2026-11-30 23:31 Istanbul
 - skills: System Admin, Linux, Cisco, Active Directory, DNS, Windows Server
 - url: https://www.freelancer.com/projects/network-engineer/Enterprise-Home-Lab-Setup
 - Enterprise IT & Network Home Lab Setup + Hands-On Training Hiring: Senior IT Infrastructure / Networ
-
-## F366 Beginner How-To Blog Series
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: SEO, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Beginner-How-Blog-Series
-- I’m putting together a batch of practical, step-by-step articles that walk absolute beginners throug
-
-## F365 Verbatim Hindi Notes Typing Project
-- found: 2026-11-27 23:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Verbatim-Hindi-Notes-Typing-Project
-- I have a stack of handwritten notes that shift freely between Hindi (Devanagari) and English. Your t
-
-## F364 I'll write a guest post for you 
-- found: 2026-11-27 23:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Link Building, Marketing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/digital-marketing/write-guest-post-for-you
-- I want to boost my site’s authority and trust by securing niche-relevant backlinks through a structu
-
-## F363 Visio-Style PowerPoint Asset Workflows
-- found: 2026-11-27 23:31 | GBP 20.0-250.0 fixed | bids: 87
-- skills: Graphic Design, Powerpoint, Typography, Word, Brochure Design, ServiceNow
-- url: https://www.freelancer.com/projects/visual-design/Visio-Style-PowerPoint-Asset-Workflows
-- I need about forty end-to-end asset-management workflows redrawn inside PowerPoint so they look and 
-
-## F362 Romantic Rewrite of Lecture Notes
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Romantic-Rewrite-Lecture-Notes
-- I have a set of lecture notes that read perfectly well for study purposes, but I want to give them a
-
-## F361 Structural Engineer for Load-Bearing Wall Modification
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 43
-- skills: Project Management, Building Architecture, Structural Engineering, AutoCAD, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/building-designer/Structural-Engineer-for-Load-Bearing
-- I need a structural engineer to provide calculations and design for removing a load-bearing wall as 
-
-## F360 Distressed Property Lead Generation
-- found: 2026-11-27 23:31 | USD 2.0-8.0 hourly | bids: 15
-- skills: Data Entry, CRM, Market Research, Real Estate, Email Marketing, Data Scraping
-- url: https://www.freelancer.com/projects/lead-generation/Distressed-Property-Lead-Generation
-- I’m assembling a fresh pipeline of motivated-seller leads and need your help locating the right prop
-
-## F359 Family Home Blueprint Layout Review
-- found: 2026-11-27 23:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/architectural-visualization/Family-Home-Blueprint-Layout-Review
-- I already have a complete set of architectural blueprints for our future home, but before we submit 
-
-## F358 Convert NT8 Indicator to Pine
-- found: 2026-11-27 23:31 | USD 50.0-150.0 fixed | bids: 24
-- skills: Pine Script, NinjaTrader, TradingView
-- url: https://www.freelancer.com/projects/pine-script/Convert-Indicator-Pine
-- I have a single custom indicator written for NinjaTrader 8 that I now need to run on TradingView. I 
-
-## F357 Magical Picture Book Story
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 56
-- skills: Copywriting, Editing, Ghostwriting, eBooks, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/content-writing/Magical-Picture-Book-Story
-- I’m ready to bring a new picture book to life for children ages 3–6 and need a writer who can weave 
-
-## F356 Engaging Informative Blog Articles
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Research, Proofreading, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Informative-Blog-Articles-40839205
-- I need a reliable writer to craft a series of blog-style articles that dive past the basic “how-to” 
-
-## F355 Google business account and social media 
-- found: 2026-11-27 23:31 | USD 2.0-8.0 hourly | bids: 44
-- skills: SEO, Google Analytics, Social Media Marketing, Digital Marketing, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/google-ads/Google-business-account-social-media
-- 4UMRAH.COM. This platform is an independent city and travel logistics guide for pilgrims visiting Ma
-
-## F354 Research Luther’s Political Influence
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Research, Report Writing, Research Writing
-- url: https://www.freelancer.com/projects/research-writing/Research-Luther-Political-Influence
-- I am writing a novel. One of the characters in the novel has a theory that Martin Luther is the wors
-
-## F353 Cartoon Illustrations for Kids Book
-- found: 2026-11-27 23:31 | USD 250.0-750.0 fixed | bids: 127
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Procreate
-- url: https://www.freelancer.com/projects/character-design/Cartoon-Illustrations-for-Kids-Book-40839224
-- The story for my 32-page picture book is completely written; now I need it to burst into life visual
