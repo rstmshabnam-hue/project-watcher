@@ -349,10 +349,11 @@
 "li:4494533242": 1796068882,
 "li:4494525817": 1796068882,
 "li:4496359145": 1796068882,
-"li:4494529505": 1796068882
+"li:4494529505": 1796068882,
+"li:4494573247": 1796076070
 },
-"counter": 236,
-"last_run": 1796068882.4840794,
+"counter": 237,
+"last_run": 1796076070.1799917,
 "initialized": true,
 "sent": [
 {
@@ -2597,6 +2598,16 @@
 "location": "Istanbul, Türkiye",
 "t": 1796068882,
 "asian": false
+},
+{
+"num": "J237",
+"title": "Yurtdışı Satış Temsilcisi",
+"company": "Foamac Machinery",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494573247",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796076070,
+"asian": true
 }
 ]
 }
