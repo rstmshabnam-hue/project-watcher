@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 09:31 Istanbul
+updated: 2026-11-30 10:31 Istanbul
+
+## F1046 Manufacturing Plant Plan & Layout
+- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: CAD/CAM, Manufacturing, Building Architecture, Solidworks, Business Plans, AutoCAD
+- url: https://www.freelancer.com/projects/manufacturing/Manufacturing-Plant-Plan-Layout
+- I am setting up a new manufacturing factory that will produce metal and other mechanical parts, and 
+
+## F1045 STAR Custom ERP for Assembly Manufacturer
+- found: 2026-11-30 10:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Project Management, Manufacturing, ERP, Inventory Management, Odoo, Sales Management
+- url: https://www.freelancer.com/projects/erp/Custom-ERP-for-Assembly-Manufacturer
+- Our business assembles finished products from individual parts and I need an ERP system rolled out w
+
+## F1044 C# VPN App Enhancement $1k
+- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 110
+- skills: Windows Desktop, C# Programming, Software Architecture, C++ Programming, Software Development, Git
+- url: https://www.freelancer.com/projects/software-development/VPN-App-Enhancement
+- Our in-house Windows desktop VPN client is roughly 40 % complete and now needs an experienced C# dev
+
+## F1043 Trust-Building Indian Beauty Articles
+- found: 2026-11-30 10:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Copywriting, Ghostwriting, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Trust-Building-Indian-Beauty-Articles
+- I want a skilled content writer to craft a small series of engaging articles and matching product de
+
+## F1042 TripAdvisor Listing Creation Support
+- found: 2026-11-30 10:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Photography, SEO, Travel Writing, Social Media Marketing, Digital Marketing, Web Development
+- url: https://www.freelancer.com/projects/brand-management/TripAdvisor-Listing-Creation-Support
+- I’ve spent the last decade building DharsanChallo into Coimbatore’s go-to operator for spiritual yat
+
+## F1041 Web Development Sales Partners
+- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Sales, Social Media Marketing, Digital Marketing, Marketing Strategy, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/business-development/Web-Development-Sales-Partners
+- Looking for International Business Development Partners to Bring Website Development Clients – 10% C
+
+## F1040 Beginner Cooking How-To Articles
+- found: 2026-11-30 10:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/seo-writing/Beginner-Cooking-How-Articles
+- I’m putting together a new series of beginner-friendly blog posts that teach readers the essential c
+
+## F1039 STAR LinkedIn Posting & Resume Sorting
+- found: 2026-11-30 10:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Project Management, Human Resources, Recruitment, Linkedin, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Posting-Resume-Sorting
+- I have several open positions and need help managing the hiring flow on LinkedIn from start to finis
+
+## F1038 Draft Surat Kenaikan Gaji
+- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Human Resources, Proposal Writing
+- url: https://www.freelancer.com/projects/content-writing/Draft-Surat-Kenaikan-Gaji
+- Saya membutuhkan bantuan untuk menyiapkan satu surat permohonan kenaikan gaji yang ringkas, profesio
+
+## F1037 STAR Excel Employee Data Cleanup
+- found: 2026-11-30 10:31 | INR 400.0-750.0 hourly | bids: 22
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Employee-Data-Cleanup
+- I have a master employee spreadsheet that needs a thorough clean-up in Microsoft Excel. The file con
+
+## F1036 100 Pages - Google PDF Typing
+- found: 2026-11-30 10:31 | EUR 250.0-750.0 fixed | bids: 111
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/data-entry/Pages-Google-PDF-Typing
+- I have one hundred Google-hosted PDF pages that I need re-typed, word-for-word, into a single Word d
+
+## F1035 STAR 100-Page PDF to Google Docs
+- found: 2026-11-30 10:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Graphic Design, Data Entry, Proofreading, Excel, PDF, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Page-PDF-Google-Docs-40842621
+- I have a 100-page PDF made up of already-typed text. I need every page recreated in Google Docs so t
+
+## F1034 AI-Centric SEO & GEO Boost
+- found: 2026-11-30 10:31 | HKD 2000.0-2500.0 fixed | bids: 82
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Keyword Research, Competitor Analysis
+- url: https://www.freelancer.com/projects/competitor-analysis/Centric-SEO-GEO-Boost
+- My priority is to make our B2B custom-product line surface inside AI-driven answers—ChatGPT, Google 
+
+## F1033 AI-Centric SEO & GEO Boost -- 2
+- found: 2026-11-30 10:31 | HKD 2000.0-2500.0 fixed | bids: 92
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Keyword Research, Competitor Analysis
+- url: https://www.freelancer.com/projects/keyword-research/Centric-SEO-GEO-Boost
+- My priority is to make our B2B custom-product line surface inside AI-driven answers—ChatGPT, Google 
+
+## F1032 Humanize 100 SEO Articles
+- found: 2026-11-30 10:31 | CAD 250.0-750.0 fixed | bids: 52
+- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Copy Editing
+- url: https://www.freelancer.com/projects/seo-writing/Humanize-SEO-Articles
+- Project Title: Bulk Editing: Humanize 100 AI-Generated SEO Articles (~1,000 Words Each) — $500 Total
+
+## F1031 STAR AI Document Organization Automation
+- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 63
+- skills: Python, Cloud Computing, Azure, OCR, Node.js, API Development
+- url: https://www.freelancer.com/projects/ai-automation/Document-Organization-Automation
+- I need an AI-driven workflow that takes every property document sitting in our cloud-hosted property
 
 ## F1030 Topeka Pre-Employment Vetting Needed
 - found: 2026-11-30 09:31 | USD 10.0-30.0 fixed | bids: 0
