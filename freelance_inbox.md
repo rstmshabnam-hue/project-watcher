@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 22:31 Istanbul
+updated: 2026-11-30 23:31 Istanbul
+
+## F1274 Local Awareness Meta Ads
+- found: 2026-11-30 23:31 | GBP 20.0-250.0 fixed | bids: 69
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Local-Awareness-Meta-Ads
+- I run a small UK-based business and want more neighbours to discover us, follow our pages, and start
+
+## F1273 Elegant Nature Journal Cover Art
+- found: 2026-11-30 23:31 | CAD 30.0-250.0 fixed | bids: 130
+- skills: Graphic Design, Illustrator, Illustration, Creative Design, Digital Art, Book Cover Design
+- url: https://www.freelancer.com/projects/book-cover-design/Elegant-Nature-Journal-Cover-Art
+- I'm seeking a talented illustrator to create an elegant and artistic journal cover. The artwork shou
+
+## F1272 Nirvana-Themed Custom Playing Cards
+- found: 2026-11-30 23:31 | USD 30.0-250.0 fixed | bids: 109
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photoshop Design, Visual Arts
+- url: https://www.freelancer.com/projects/creative-design/Nirvana-Themed-Custom-Playing-Cards
+- I'm looking for talented artists or designers to create a custom set of playing cards inspired by Ni
+
+## F1271 Need Female Psychiatrist Online
+- found: 2026-11-30 23:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Research, Psychology, Abnormal Psychology, Psychological Assessment
+- url: https://www.freelancer.com/projects/psychology/Need-Female-Psychiatrist-Online
+- I’m a 26-year-old corporate employee (9 AM – 6 PM) and I’m currently struggling with issues that fee
+
+## F1270 Casual Fashion Photos for Social Media
+- found: 2026-11-30 23:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Photography, Photoshop, Photo Editing, Social Media Marketing, Adobe Lightroom, Product Photography
+- url: https://www.freelancer.com/projects/social-media-marketing/Casual-Fashion-Photos-for-Social
+- I need a photographer who feels at home shooting fashion or clothing photos but with a casual, every
+
+## F1269 Dispensary Floor Plan CAD Updates
+- found: 2026-11-30 23:31 | CAD 100.0-250.0 fixed | bids: 85
+- skills: CAD/CAM, AutoCAD, Interior Design, Drafting, Building Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Dispensary-Floor-Plan-CAD-Updates
+- I have two existing dispensary floor plans available only as PDFs and I need them redrawn and update
+
+## F1268 Strategic Online Presence Growth Partner -- 2
+- found: 2026-11-30 23:31 | USD 8.0-15.0 hourly | bids: 34
+- skills: Copywriting, Internet Marketing, SEO, Report Writing, Book Writing, Content Writing
+- url: https://www.freelancer.com/projects/digital-marketing/Strategic-Online-Presence-Growth-Partner
+- I run an online business rooted in writing and digital marketing, and my next milestone is clear: tu
+
+## F1267 Kickstarter Promotion Strategy Expert
+- found: 2026-11-30 23:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Internet Marketing, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Kickstarter-Promotion-Strategy-Expert
+- Our Kickstarter page is almost ready; what I need now is a clear, actionable plan to reach the profe
+
+## F1266 STAR TikTok & YouTube Channel Growth
+- found: 2026-11-30 23:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Internet Marketing, Excel, Google Adwords, Google Analytics, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/analytics/TikTok-YouTube-Channel-Growth
+- My TikTok and YouTube channels need a dedicated manager who can turn consistent, well-timed promotio
+
+## F1265 English Content Writing task open to beginners 
+- found: 2026-11-30 23:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Research, Proofreading, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/English-Content-Writing-task-open
+- I’m putting together a new series of beginner-friendly blog posts that explain key business and pers
+
+## F1264 Launch My Music YouTube Channel
+- found: 2026-11-30 23:31 | EUR 30.0-250.0 fixed | bids: 25
+- skills: Graphic Design, SEO, Social Networking, Facebook Marketing, Branding, YouTube
+- url: https://www.freelancer.com/projects/seo/Launch-Music-YouTube-Channel
+- I have five finished tracks and I’m ready to turn them into a thriving YouTube presence. My priority
+
+## F1263 Shasta Lake Visitor Map Redesign
+- found: 2026-11-30 23:31 | USD 250.0-750.0 fixed | bids: 92
+- skills: Adobe InDesign, Cartography & Maps, Brochure Design, Adobe Illustrator, Print Design
+- url: https://www.freelancer.com/projects/indesign/Shasta-Lake-Visitor-Map-Redesign
+- We’re updating the Shasta Lake Business Owners Association’s visitor map for 2027. It’s a full-color
+
+## F1262 Build AI-Powered Data Cleaning Platform
+- found: 2026-11-30 23:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Java, Python, Data Processing, Software Architecture, Data Mining, NumPy
+- url: https://www.freelancer.com/projects/data-analysis/Build-Powered-Data-Cleaning-Platform
+- D-Cleanse – AI Data Cleaning Agent D-Cleanse is an intelligent, AI-powered data cleaning and prepro
+
+## F1261 Restaurant Supplier Invoice Management Guide
+- found: 2026-11-30 23:31 | EUR 8.0-30.0 fixed | bids: 23
+- skills: Copywriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-writing/Restaurant-Supplier-Invoice-Management
+- CUADRE BLOG ARTICLE (for www.cuadre.cc, displaying on cuadre.cc/en/blog) Topic: Restaurant supplie
 
 ## F1260 Traffic-Boosting Blog & Social Content
 - found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 14
@@ -5448,75 +5532,3 @@ updated: 2026-11-30 22:31 Istanbul
 - skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Procreate
 - url: https://www.freelancer.com/projects/character-design/Cartoon-Illustrations-for-Kids-Book-40839224
 - The story for my 32-page picture book is completely written; now I need it to burst into life visual
-
-## F352 Producción de Cuatro Mixes para Orquesta -- 2
-- found: 2026-11-27 22:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Audio Editing, MIDI, Audio Engineering, Music Production, Music Transcription
-- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta-40839132
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F351 BPO Client Acquisition Consultant Needed
-- found: 2026-11-27 22:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Project Management, Sales, BPO, Market Research, Sales Management, Business Strategy
-- url: https://www.freelancer.com/projects/business-development/BPO-Client-Acquisition-Consultant-Needed
-- Freelance BPO Business Development Consultant Company: Eternex Technologies Private Limited Positio
-
-## F350 Buy & Mail $10 Money Order
-- found: 2026-11-27 22:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Courier, Local Job, Administrative Support
-- url: https://www.freelancer.com/projects/local-job/Buy-Mail-Money-Order
-- I'm based in the UK and regularly request public records from US police departments for documentary 
-
-## F349 HOT STAR Analisis Data Statistik Lengkap
-- found: 2026-11-27 22:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Data Entry, Excel, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Analisis-Data-Statistik-Lengkap
-- Saya sudah memiliki kumpulan data yang tersimpan di SPSS/Stata dan ingin hasil analisis yang rapi da
-
-## F348 Project: Mineral Property Valuation
-- found: 2026-11-27 22:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Financial Research, Technical Writing, Valuation & Appraisal, Market Research, Financial Analysis, Statistical Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Project-Mineral-Property-Valuation
-- Project: Mineral Property Valuation and Mining Feasibility Analysis I am seeking an experienced min
-
-## F347 Comprehensive Mining Valuation Report
-- found: 2026-11-27 22:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Mining Engineering, Valuation & Appraisal, Financial Analysis, Data Analysis, Financial Modeling, Market Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Comprehensive-Mining-Valuation-Report
-- I need a seasoned valuation professional to prepare a USPAP-compliant formal report covering two ope
-
-## F346 STAR Inbox-Focused Virtual Assistant Needed
-- found: 2026-11-27 22:31 | USD 8.0-15.0 hourly | bids: 29
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service, Microsoft Office
-- url: https://www.freelancer.com/projects/administrative-support/Inbox-Focused-Virtual-Assistant-Needed
-- Each weekday I need a reliable pair of hands to keep my small business running smoothly. Your top pr
-
-## F345 Configuración Odoo Inventario y Capacitación
-- found: 2026-11-27 22:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: Python, Data Entry, Training, Software Architecture, ERP, Inventory Management
-- url: https://www.freelancer.com/projects/odoo/Configuraci-Odoo-Inventario-Capacitaci
-- Quiero dejar mi instancia de Odoo lista para operar de inmediato sin necesidad de desarrollo a medid
-
-## F344 European Health & Wellness Articles
-- found: 2026-11-27 22:31 | USD 250.0-750.0 fixed | bids: 57
-- skills: Copywriting, SEO, Research, Blog, Editing, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/European-Health-Wellness-Articles
-- My lifestyle blog serves readers across Europe, and I’m expanding the health and wellness section wi
-
-## F343 STAR Migración Chatwoot WhatsApp Cloud API
-- found: 2026-11-27 22:31 | USD 30.0-250.0 fixed | bids: 74
-- skills: Website Design, Facebook Marketing, Cloud Computing, Software Development, Customer Service, Facebook API
-- url: https://www.freelancer.com/projects/website-design/Migraci-Chatwoot-WhatsApp-Cloud-API
-- Necesito mover mi operación de atención al cliente de Hibot hacia Chatwoot manteniendo todo 100 % en
-
-## F342 Pakistan Perfume Launch Agent Needed
-- found: 2026-11-27 22:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Internet Marketing, Facebook Marketing, Advertising, Market Research, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Pakistan-Perfume-Launch-Agent-Needed
-- Voodoo, my soon-to-launch fragrance line, is ready for its debut in Pakistan and every bottle sold e
-
-## F341 Natural Photo Noise Reduction
-- found: 2026-11-27 22:31 | USD 10.0-30.0 fixed | bids: 88
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Noise-Reduction
-- I need a skilled photo editor to repair a grainy and noisy portrait or family photo. The goal is to 
