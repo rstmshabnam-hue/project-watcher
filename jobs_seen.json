@@ -327,10 +327,17 @@
 "li:4494524554": 1796040084,
 "li:4494508762": 1796040084,
 "li:4496331934": 1796040084,
-"li:4495937549": 1796047278
+"li:4495937549": 1796047278,
+"li:4494553005": 1796054478,
+"li:4496340951": 1796054478,
+"li:4496355310": 1796054478,
+"li:4496335671": 1796054478,
+"li:4494537398": 1796054478,
+"li:4494544278": 1796054478,
+"li:4494540445": 1796054478
 },
-"counter": 215,
-"last_run": 1796047278.1566725,
+"counter": 222,
+"last_run": 1796054478.1346724,
 "initialized": true,
 "sent": [
 {
@@ -2364,6 +2371,76 @@
 "url": "https://www.linkedin.com/jobs/view/4495937549",
 "location": "Istanbul, Türkiye",
 "t": 1796047278,
+"asian": false
+},
+{
+"num": "J216",
+"title": "Satış ve İş Geliştirme Müdürü (BDS)",
+"company": "Co Print",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494553005",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796054478,
+"asian": true
+},
+{
+"num": "J217",
+"title": "Business Development & Marketing Manager – Diabetes Care",
+"company": "Tech Recruit",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496340951",
+"location": "Istanbul, Türkiye",
+"t": 1796054478,
+"asian": false
+},
+{
+"num": "J218",
+"title": "Satış ve Pazarlama Temsilcisi - Fransızca",
+"company": "Prefekta Container",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496355310",
+"location": "Istanbul, Türkiye",
+"t": 1796054478,
+"asian": false
+},
+{
+"num": "J219",
+"title": "Sales Specialist",
+"company": "Datassist",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496335671",
+"location": "Beyoğlu, Istanbul, Türkiye",
+"t": 1796054478,
+"asian": false
+},
+{
+"num": "J220",
+"title": "İş Geliştirme ve Kurumsal Satış Yöneticisi",
+"company": "Internettescil",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494537398",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1796054478,
+"asian": false
+},
+{
+"num": "J221",
+"title": "Pazar Geliştirme Uzmanı (İspanyolca)",
+"company": "Turkish Aerospace",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494544278",
+"location": "Kazan, Ankara, Türkiye",
+"t": 1796054478,
+"asian": false
+},
+{
+"num": "J222",
+"title": "Kurumsal Satış Sorumlusu",
+"company": "e-Mesai",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494540445",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1796054478,
 "asian": false
 }
 ]
