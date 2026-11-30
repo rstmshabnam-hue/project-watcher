@@ -279,10 +279,14 @@
 "li:4494287130": 1795989669,
 "li:4494507067": 1795996877,
 "li:4469751644": 1795996877,
-"li:4492627715": 1796004069
+"li:4492627715": 1796004069,
+"li:4496093853": 1796011267,
+"li:4485451867": 1796011267,
+"li:4494267983": 1796011267,
+"li:4494289639": 1796011267
 },
-"counter": 172,
-"last_run": 1796004069.064535,
+"counter": 176,
+"last_run": 1796011267.0462766,
 "initialized": true,
 "sent": [
 {
@@ -1886,6 +1890,46 @@
 "url": "https://www.linkedin.com/jobs/view/4492627715",
 "location": "Beylikduzu, Istanbul, Türkiye",
 "t": 1796004069,
+"asian": false
+},
+{
+"num": "J173",
+"title": "Relationship Manager - Wealth Management (Middle East & Central Asia)",
+"company": "Hex Trust",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496093853",
+"location": "Istanbul, Türkiye",
+"t": 1796011267,
+"asian": false
+},
+{
+"num": "J174",
+"title": "Channel Sales Manager",
+"company": "Ruijie Networks",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4485451867",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1796011267,
+"asian": false
+},
+{
+"num": "J175",
+"title": "Profesyonel Yönetici Adayları (Emekli)",
+"company": "@E-Özgürlük",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494267983",
+"location": "Türkiye",
+"t": 1796011267,
+"asian": false
+},
+{
+"num": "J176",
+"title": "Saha Pazarlama Temsilcisi",
+"company": "DEFNE GIDA",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494289639",
+"location": "Bayrampasa, Istanbul, Türkiye",
+"t": 1796011267,
 "asian": false
 }
 ]
