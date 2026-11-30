@@ -337,10 +337,22 @@
 "li:4494540445": 1796054478,
 "li:4494547918": 1796061675,
 "li:4488840133": 1796061675,
-"li:4496388022": 1796061675
+"li:4496388022": 1796061675,
+"li:4494573187": 1796068882,
+"li:4494533057": 1796068882,
+"li:4494546164": 1796068882,
+"li:4496331875": 1796068882,
+"li:4496339753": 1796068882,
+"li:4494538476": 1796068882,
+"li:4494538143": 1796068882,
+"li:4495980220": 1796068882,
+"li:4494533242": 1796068882,
+"li:4494525817": 1796068882,
+"li:4496359145": 1796068882,
+"li:4494529505": 1796068882
 },
-"counter": 225,
-"last_run": 1796061675.6864994,
+"counter": 236,
+"last_run": 1796068882.4840794,
 "initialized": true,
 "sent": [
 {
@@ -2474,6 +2486,116 @@
 "url": "https://www.linkedin.com/jobs/view/4496388022",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796061675,
+"asian": false
+},
+{
+"num": "J226",
+"title": "Account Manager (Müşteri Yöneticisi)",
+"company": "Privia Security",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494573187",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J227",
+"title": "SALES ACCOUNT MANAGER",
+"company": "Turkcell",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494533057",
+"location": "Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J228",
+"title": "Consumables and Parts Sales Representative",
+"company": "Lectra",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494546164",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J229",
+"title": "Account Manager",
+"company": "Timo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496331875",
+"location": "Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J230",
+"title": "Sales Support Specialist",
+"company": "Datassist",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496339753",
+"location": "Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J231",
+"title": "Performance Marketing Specialist",
+"company": "Kepler Club",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494538143",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J232",
+"title": "Marketing Manager",
+"company": "Wide and Wise",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495980220",
+"location": "Greater Istanbul",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J233",
+"title": "E-Ticaret ve Dijital Pazarlama Uzmanı",
+"company": "DS V-LINE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494533242",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1796068882,
+"asian": true
+},
+{
+"num": "J234",
+"title": "Marketing Manager",
+"company": "Velavit Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494525817",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796068882,
+"asian": false
+},
+{
+"num": "J235",
+"title": "Pazarlama Uzmanı",
+"company": "Plaza Premium Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496359145",
+"location": "Pendik, Istanbul, Türkiye",
+"t": 1796068882,
+"asian": true
+},
+{
+"num": "J236",
+"title": "CRM Revenue Intelligence Manager (CRM Gelir Analitiği Yöneticisi)",
+"company": "Dr. Cinik Plastic Surgery & Hair Transplant",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494529505",
+"location": "Istanbul, Türkiye",
+"t": 1796068882,
 "asian": false
 }
 ]
