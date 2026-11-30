@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 01:31 Istanbul
+updated: 2026-12-01 02:31 Istanbul
+
+## F1314 Seamless Fabric Print Refinement
+- found: 2026-12-01 02:31 | USD 30.0-250.0 fixed | bids: 112
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, 2D Drawing
+- url: https://www.freelancer.com/projects/adobe-illustrator/Seamless-Fabric-Print-Refinement
+- I'm looking for an experienced designer to refine an existing print and match the edges for seamless
+
+## F1313 Cross-Border Tax Advisory for Coaching Platform
+- found: 2026-12-01 02:31 | CAD 250.0-750.0 fixed | bids: 15
+- skills: Accounting, Research Writing, Tax Law, Tax Compliance, Tax Management Consulting, Business Strategy
+- url: https://www.freelancer.com/projects/financial-consulting/Cross-Border-Tax-Advisory-for
+- I need a cross-border tax advisor and accountant to help me understand the tax implications and requ
+
+## F1312 Structural Plans Safety Review
+- found: 2026-12-01 02:31 | USD 150.0-500.0 fixed | bids: 30
+- skills: Building Architecture, Structural Engineering, Construction Engineering
+- url: https://www.freelancer.com/projects/construction-engineering/Structural-Plans-Safety-Review
+- Title: Alaska-licensed PE – structural review and optional stamp, residential pier/glulam house (Sol
+
+## F1311 Forensic Roofing PE Needed
+- found: 2026-12-01 02:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Project Management, Engineering, Technical Writing, Report Writing, Civil Engineering, Structural Engineering
+- url: https://www.freelancer.com/projects/report-writing/Forensic-Roofing-Needed
+- I need an independent Florida-licensed professional engineer with forensic roofing experience to pro
+
+## F1310 Organic Traffic & UGC Promoter for Audiobook App ($50 USD – 2-Week Campaign)
+- found: 2026-12-01 02:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Internet Marketing, Facebook Marketing, Affiliate Marketing, Digital Marketing, Instagram Marketing, TikTok
+- url: https://www.freelancer.com/projects/digital-marketing/Organic-Traffic-UGC-Promoter-for
+- Hi there! I am looking for proactive UGC creators, micro-influencers, or digital promoters specializ
+
+## F1309 British Magical Story Voiceover Needed
+- found: 2026-12-01 02:31 | GBP 10.0-20.0 fixed | bids: 3
+- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-acting/British-Magical-Story-Voiceover-Needed
+- I have written a short introduction—fewer than 200 words—that will open my son’s first-birthday vide
+
+## F1308 Deep Edit: Blog Chapters 4–5
+- found: 2026-12-01 02:31 | EUR 8.0-30.0 fixed | bids: 11
+- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Blog Writing
+- url: https://www.freelancer.com/projects/content-writing/Deep-Edit-Blog-Chapters
+- I have chapters 4 and 5 of my ongoing blog series ready in draft form, and they need a true deep edi
+
+## F1307 STAR Role-Based HRM Portal Testing
+- found: 2026-12-01 02:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Testing / QA, Software Testing, Test Automation, Usability Testing, Regression Testing
+- url: https://www.freelancer.com/projects/test-automation/Role-Based-HRM-Portal-Testing
+- I run an HRM portal that supports nine distinct user roles—Director/CEO, Super Admin, HR Admin, HR E
 
 ## F1306 Producción de Cuatro Mixes para Orquesta -- 6
 - found: 2026-12-01 01:31 | USD 2.0-8.0 hourly | bids: 3
@@ -5574,33 +5622,3 @@ updated: 2026-12-01 01:31 Istanbul
 - skills: Legal, Cloud Computing, Legal Research, Patents, Legal Writing, Embedded Systems
 - url: https://www.freelancer.com/projects/technology-consulting/Nigeria-ARIPO-Patents
 - I have a South African provisional patent dated 27 Oct 2026 covering a connected-vehicle IoT solutio
-
-## F377 STAR Shopify Store Redesign
-- found: 2026-11-28 01:31 | USD 250.0-750.0 fixed | bids: 219
-- skills: Website Design, CSS, HTML, Shopify Templates, Shopify, UX / User Experience
-- url: https://www.freelancer.com/projects/web-design/Shopify-Store-Redesign-40839306
-- I'm looking for an experienced Shopify developer to refresh the design and layout of my existing Sho
-
-## F376 Compact Electronic Circuit Design - 27/11/2026 16:55 EST
-- found: 2026-11-28 01:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Electrical Engineering, PCB Layout, Circuit Design, Electronic Design, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/analog-electronics/Compact-Electronic-Circuit-Design-EST
-- I am looking for a specialist who can take my concept and turn it into a fully-fledged electronic ci
-
-## F375 Handwritten Notes to Word
-- found: 2026-11-28 01:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Proofreading, Editing, Transcription
-- url: https://www.freelancer.com/projects/transcription/Handwritten-Notes-Word-40839318
-- I have a set of handwritten notes that need to be accurately transcribed into a Microsoft Word docum
-
-## F374 Shopify Sales Social Posts
-- found: 2026-11-28 01:31 | AUD 15.0-25.0 hourly | bids: 59
-- skills: Copywriting, Sales, Facebook Marketing, Shopify, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-creation/Shopify-Sales-Social-Posts
-- I want scroll-stopping social content that turns viewers into paying customers for my Shopify store’
-
-## F373 Remote Online Marketing Assistant Needed
-- found: 2026-11-28 01:31 | USD 300.0-500.0 fixed | bids: 23
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Remote-Online-Marketing-Assistant-Needed
-- I’m searching for a dependable online-marketing assistant who can work remotely and grow with my bus
