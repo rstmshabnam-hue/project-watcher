@@ -1,5 +1,149 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 18:31 Istanbul
+updated: 2026-11-30 19:31 Istanbul
+
+## F1216 STAR Atendimento Online por WhatsApp
+- found: 2026-11-30 19:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Sales, Customer Support, Social Media Marketing, Customer Service, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Atendimento-Online-por-WhatsApp
+- Estou procurando alguém que assuma o atendimento ao cliente nas minhas redes sociais e no WhatsApp. 
+
+## F1215 Client-Facing Technical Lead for a Software Development Team
+- found: 2026-11-30 19:31 | USD 250.0-750.0 fixed | bids: 72
+- skills: Project Management, Technical Writing, Business Analysis, Agile Development, Software Development, Full Stack Development
+- url: https://www.freelancer.com/projects/project-management/Client-Facing-Technical-Lead-for
+- We're looking for an experienced software developer to lead client conversations and turn business n
+
+## F1214  Need Professional UI/UX Design
+- found: 2026-11-30 19:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Prototyping, Figma
+- url: https://www.freelancer.com/projects/figma/Need-Professional-Design
+- Citizen Services UI/UX Design Ongoing freelance UI/UX design colaboration for Civic Saral Technologi
+
+## F1213 Engaging Services Brochure Design
+- found: 2026-11-30 19:31 | CAD 150.0-200.0 fixed | bids: 177
+- skills: Graphic Design, Branding, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Engaging-Services-Brochure-Design
+- Our company needs a fresh brochure that promotes our core products and services to potential new cus
+
+## F1212 Cutting Master Western Wear Mumbai
+- found: 2026-11-30 19:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Pattern Making, Textile Engineering, Sewing, Textile Design
+- url: https://www.freelancer.com/projects/textile-engineering/Cutting-Master-Western-Wear-Mumbai
+- I run a women’s garment unit in Jogeshwari East and need an experienced cutting master who can take 
+
+## F1211 Secure SQL Server Migration to AWS
+- found: 2026-11-30 19:31 | USD 250.0-750.0 fixed | bids: 196
+- skills: Cloud Computing, MySQL, Amazon Web Services, Database Administration, Microsoft SQL Server, AWS Lambda
+- url: https://www.freelancer.com/projects/cloud-computing/Secure-SQL-Server-Migration-AWS
+- My son run a medical practice in New Jersey (Northern Valley Allergy) and need a small, fixed-scope
+
+## F1210 STAR Digital School Reunion Cookbook
+- found: 2026-11-30 19:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, HTML5, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Digital-School-Reunion-Cookbook
+- I’m putting together a keepsake cookbook for our upcoming school reunion and need a creative hand to
+
+## F1209 Achieve 4K YouTube Watch Hours
+- found: 2026-11-30 19:31 | USD 50.0-55.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-strategy/Achieve-YouTube-Watch-Hours-40843399
+- I’m looking for a proven strategy that will legitimately add the remaining 4,000 public watch hours 
+
+## F1208 Edición Profesional de 4 Mixes
+- found: 2026-11-30 19:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: FL Studio, Ableton Live, Audio Mastering, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/music-production/Edici-Profesional-Mixes
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F1207 Transcribe Clear Handwritten Notes - 30/11/2026 11:08 EST
+- found: 2026-11-30 19:31 | USD 15.0-25.0 hourly | bids: 14
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Transcribe-Clear-Handwritten-Notes-EST
+- I have a collection of neatly written notes that now need to live in digital form. The handwriting i
+
+## F1206 Wikipedia Article Creation for Event
+- found: 2026-11-30 19:31 | USD 30.0-250.0 fixed | bids: 34
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Wikipedia
+- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Article-Creation-for-Event
+- I need a skilled Wikipedia writer to create a new article about a specific event, show, or competiti
+
+## F1205 Membership Management App Development -- 2
+- found: 2026-11-30 19:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Graphic Design, Facebook Marketing, Marketing, Social Media Marketing, Instagram, Brand Management
+- url: https://www.freelancer.com/projects/marketing/Membership-Management-App-Development
+- * STRONG potential for fulltime contracting * I'm launching a fitness and wellness membership app a
+
+## F1204 Meta Ads Lead Generation Expert
+- found: 2026-11-30 19:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Digital Marketing, Marketing Strategy, Content Marketing, Instagram Marketing, Lead Generation, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Lead-Generation-Expert-40843429
+- # Freelance Meta Ads Specialist / Digital Marketing Agency ### Lead Generation Campaigns | Racewin C
+
+## F1203 STAR Excel Data Entry Project
+- found: 2026-11-30 19:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Excel, Data Scraping, Data Analysis, Data Management
+- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Project-40843436
+- I have a collection of Excel or CSV files that need to be consolidated into a single, clean dataset.
+
+## F1202 STAR Data Entry & Online Support
+- found: 2026-11-30 19:31 | USD 25.0-50.0 hourly | bids: 39
+- skills: Data Processing, Excel, Virtual Assistant, Administrative Support, Data Management
+- url: https://www.freelancer.com/projects/data-management/Data-Entry-Online-Support
+- I need an organised professional to take over a series of data-entry and general online-support task
+
+## F1201 STAR Extract Contact Data Into Spreadsheet
+- found: 2026-11-30 19:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Python, Data Processing, Excel, Web Scraping, Data Mining, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Extract-Contact-Data-Into-Spreadsheet
+- I need a detail-oriented freelancer to pull contact information from sources I will supply and recor
+
+## F1200 Artikel Kesehatan dan Gaya Hidup
+- found: 2026-11-30 19:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Copywriting, Data Entry, Research, Editing, Report Writing, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Artikel-Kesehatan-dan-Gaya-Hidup
+- Saya ingin menghadirkan konten blog atau website bertema kesehatan dan gaya hidup yang mudah dipaham
+
+## F1199 STAR Data Entry & Online Support
+- found: 2026-11-30 19:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Processing, Project Management, Data Entry, Excel, Virtual Assistant, Microsoft Office
+- url: https://www.freelancer.com/projects/data-processing/Data-Entry-Online-Support
+- I need an organised professional to take over a series of data-entry and general online-support task
+
+## F1198 Polished Proofreading for Clarity
+- found: 2026-11-30 19:31 | USD 2.0-35.0 hourly | bids: 31
+- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/microsoft-word/Polished-Proofreading-for-Clarity
+- I have a document that needs a careful second pair of eyes. I’m looking for more than a simple spell
+
+## F1197 Sales-Driven Social Media Ads
+- found: 2026-11-30 19:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Sales-Driven-Social-Media-Ads-40843353
+- I need a specialist who can turn Facebook and Instagram advertising into a steady stream of qualifie
+
+## F1196 Costco Promo Ads Creation
+- found: 2026-11-30 19:31 | CAD 250.0-750.0 fixed | bids: 107
+- skills: Graphic Design, Banner Design, Facebook Marketing, Advertising, Advertisement Design, Ad Planning & Buying
+- url: https://www.freelancer.com/projects/facebook-marketing/Costco-Promo-Ads-Creation
+- I need unique ad creatives for a Facebook campaign promoting a cross-promotion with Costco. AI-gener
+
+## F1195 Car Parts Polygon Annotation
+- found: 2026-11-30 19:31 | USD 2.0-8.0 hourly | bids: 33
+- skills: Machine Learning (ML), Image Processing, Computer Vision, Data Collection, Data Management, Image Recognition
+- url: https://www.freelancer.com/projects/data-annotation/Car-Parts-Polygon-Annotation
+- I have a pilot batch that needs polygon annotation on car photos and I will pay strictly by the hour
+
+## F1194 Short Story Writer – Beginners Welcom
+- found: 2026-11-30 19:31 | NZD 250.0-750.0 fixed | bids: 21
+- skills: Proofreading, Editing, Publishing, Ghostwriting, Fiction, Short Stories
+- url: https://www.freelancer.com/projects/editing/Short-Story-Writer-Beginners-Welcom
+- I’m looking for an imaginative writer to craft an original fantasy-adventure short story for an adul
+
+## F1193 STAR Deploy Automated Options Trading Bot
+- found: 2026-11-30 19:31 | INR 12500.0-37500.0 fixed | bids: 48
+- skills: Python, Financial Markets, OCR, OpenCV, API Integration, Financial APIs
+- url: https://www.freelancer.com/projects/optical-character-recognition/Deploy-Automated-Options-Trading-Bot
+- PROJECT OVERVIEW I need an experienced Python developer to finish, test and deploy a fully automatic
 
 ## F1192 Polish My Business Report
 - found: 2026-11-30 18:31 | USD 2.0-35.0 hourly | bids: 82
@@ -5364,111 +5508,3 @@ updated: 2026-11-30 18:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, AI Art Creation, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-image-generation/Commerce-Listing-Image-Designer
 - Hiring: AI E-commerce Product Listing Image Designer I am looking for a skilled AI image designer a
-
-## F298 Instagram Content & Client Growth
-- found: 2026-11-27 18:31 | GBP 20.0-250.0 fixed | bids: 73
-- skills: Website Design, Graphic Design, Internet Marketing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-creation/Instagram-Content-Client-Growth
-- I run a professional health and wellness coaching/consulting practice and I want Instagram to become
-
-## F297 Create Bold Book Cover Photo Variations
-- found: 2026-11-27 18:31 | USD 30.0-250.0 fixed | bids: 146
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/book-cover-design/Create-Bold-Book-Cover-Photo
-- Book Cover Brief: Abducted – My Mother's Plot To Erase Me I posted this as a contest, but I'm looki
-
-## F296 Rock Guitarist & Bassist Needed
-- found: 2026-11-27 18:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-engineering/Rock-Guitarist-Bassist-Needed
-- I’m assembling a hard-hitting rock/metal release and need a dedicated guitarist and bassist to lay d
-
-## F295 Investor Outreach 
-- found: 2026-11-27 18:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Internet Marketing, Project Management, SEO, Sales, Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/business-consultant/Investor-Outreach
-- Investor Research & Outreach Specialist – Retail Business Acquisition in Sweden Project Description
-
-## F294 Taboo Erotica Collection Promotion
-- found: 2026-11-27 18:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Internet Marketing, Marketing, Advertising, Email Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/marketing/Taboo-Erotica-Collection-Promotion
-- I'm seeking an experienced marketer to help advertise my exclusive taboo erotica collection on Smash
-
-## F293 Retail Profitability Pro Forma -- 2
-- found: 2026-11-27 18:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Finance, Business Analysis, Market Research, Business Consulting, Business Plan Writing, Business Development
-- url: https://www.freelancer.com/projects/business-development/Retail-Profitability-Pro-Forma
-- I need a detailed pro forma business plan to evaluate the profitability of a low-cost women’s tops, 
-
-## F292 Ongoing Amazon & Social Media Management
-- found: 2026-11-27 18:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/amazon/Ongoing-Amazon-Social-Media-Management
-- I’m ready to hand over the daily care of my Amazon store and my Facebook & Instagram feeds so I can 
-
-## F291 Producción de Cuatro Mixes para Orquesta
-- found: 2026-11-27 18:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: FL Studio, Audio Editing, Ableton Live, Audio Mastering, Audio Engineering, Music Production
-- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F290 Event Photo Glare Removal
-- found: 2026-11-27 18:31 | EUR 8.0-30.0 fixed | bids: 57
-- skills: Photoshop, After Effects, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Event-Photo-Glare-Removal-40838923
-- I have a single candid-event shot where an on-camera flash reflected in the window behind the subjec
-
-## F289 Low CPM For Facebook and Instagram Ads ($0.10 - $0.20 Target in the USA)
-- found: 2026-11-27 18:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Low-CPM-For-Facebook-Instagram
-- We are looking for a highly experienced and data-driven Meta Ads (Facebook & Instagram) specialist w
-
-## F288 HOT STAR Admin WhatsApp Pelanggan Responsif
-- found: 2026-11-27 18:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Customer Support, Product Descriptions, Customer Service, Time Management, Data Management
-- url: https://www.freelancer.com/projects/customer-service/Admin-WhatsApp-Pelanggan-Responsif-40838897
-- Setiap hari pelanggan menghubungi WhatsApp bisnis saya untuk menanyakan detail produk, harga, dan ke
-
-## F287 STAR Excel Data Entry & Cleanup
-- found: 2026-11-27 18:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Excel, Excel Macros, Data Scraping, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Cleanup-40838914
-- I need support pulling information out of a collection of existing PDFs, Word files, and legacy spre
-
-## F286 Panduan Menulis Freelance Pemula
-- found: 2026-11-27 18:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Copywriting, Article Writing, Content Writing, eBook Design, Writing Tutoring
-- url: https://www.freelancer.com/projects/content-writing/Panduan-Menulis-Freelance-Pemula
-- Saya ingin menyusun sebuah e-book ringkas yang mengajarkan cara menulis artikel promosi produk atau 
-
-## F285 Kampanye Iklan Digital Efektif
-- found: 2026-11-27 18:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Copywriting, Internet Marketing, SEO, Data Entry, Google Adwords, Advertising
-- url: https://www.freelancer.com/projects/digital-marketing/Kampanye-Iklan-Digital-Efektif
-- Saya ingin meningkatkan jumlah pelanggan dengan menayangkan iklan berbayar di media sosial dan Googl
-
-## F284 Resúmenes Concisos de Textos Publicitarios
-- found: 2026-11-27 18:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Copywriting, Proofreading, Marketing, Advertising, Editing, Creative Writing
-- url: https://www.freelancer.com/projects/copywriting/Res-menes-Concisos-Textos-Publicitarios
-- Necesito condensar distintos textos publicitarios en resúmenes claros que permitan evaluar rápidamen
-
-## F283 E-Commerce Ads Specialist for Home Furnishings
-- found: 2026-11-27 18:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Internet Marketing, SEO, Marketing, Advertising, Market Research, Analytics
-- url: https://www.freelancer.com/projects/google-ads/Commerce-Ads-Specialist-for-Home
-- U.S.-Based Google Ads & Meta Ads Specialist | Home Furnishings E-Commerce We're seeking an experien
-
-## F282 Improve AI Answer Accuracy
-- found: 2026-11-27 18:31 | AUD 10.0-30.0 fixed | bids: 39
-- skills: Website Design, Website Management
-- url: https://www.freelancer.com/projects/website-design/Improve-Answer-Accuracy
-- We need a Highly Skilled AI Developer to complete the websites and APPS that we build via Claude, Ch
-
-## F281 Subtle Shirt Smoothing – 11 Photos
-- found: 2026-11-27 18:31 | USD 30.0-250.0 fixed | bids: 72
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, T-Shirts, Adobe Lightroom
-- url: https://www.freelancer.com/projects/image-processing/Subtle-Shirt-Smoothing-Photos
-- I have eleven high-resolution portraits of a man whose shirt pulls a little too tightly from the wai
