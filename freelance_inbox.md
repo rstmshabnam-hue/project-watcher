@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 00:31 Istanbul
+updated: 2026-12-01 01:31 Istanbul
+
+## F1306 Producción de Cuatro Mixes para Orquesta -- 6
+- found: 2026-12-01 01:31 | USD 2.0-8.0 hourly | bids: 3
+- skills: Post-Production, Sound Design, FL Studio, Audio Editing, Ableton Live, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta-40843364
+- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
+
+## F1305 Motion Filing for Foreclosure Extension
+- found: 2026-12-01 01:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Legal, Contracts, Legal Research, Property Law, Real Estate, Compliance
+- url: https://www.freelancer.com/projects/real-estate/Motion-Filing-for-Foreclosure-Extension
+- I need assistance with filing a motion for an extension of time to respond to a foreclosure complain
+
+## F1304 Image Editing for E-commerce & Social Media
+- found: 2026-12-01 01:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Photoshop Coding, Photo Editing, Photoshop Design
+- url: https://www.freelancer.com/projects/photoshop/Image-Editing-for-commerce-Social
+- I'm in need of an experienced image editor who can carry out specific tasks on my JPEG images. The g
+
+## F1303 Experienced Wix Designer Needed for Existing Website Redesign
+- found: 2026-12-01 01:31 | USD 100.0-200.0 fixed | bids: 152
+- skills: Website Design, Graphic Design, SEO, Branding, User Interface / IA, Wix
+- url: https://www.freelancer.com/projects/wix/Experienced-Wix-Designer-Needed-for
+- Project Description I’m looking for an experienced Wix website designer to redesign and modernize m
+
+## F1302 Artistic Editorial Headshot
+- found: 2026-12-01 01:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Photoshop, Illustration, Photo Editing, Visual Arts
+- url: https://www.freelancer.com/projects/creative-design/Artistic-Editorial-Headshot
+- I'm looking for a creative and editorial-style headshot for a magazine feature article. The photo sh
+
+## F1301 Long-Term Graphic Designer Needed
+- found: 2026-12-01 01:31 | AUD 10.0-30.0 fixed | bids: 45
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Social Media Marketing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Long-Term-Graphic-Designer-Needed-40843814
+- I’m searching for a versatile graphic artist I can rely on month after month for an ongoing stream o
+
+## F1300 STAR Solder Aviation Connector to Servo
+- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Soldering
+- url: https://www.freelancer.com/projects/soldering/Solder-Aviation-Connector-Servo
+- I need a skilled freelancer to solder a circular aviation connector to a servo motor. This is for a 
+
+## F1299 LLC EIN Application Assistance
+- found: 2026-12-01 01:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Legal, Accounting, Tax, Business Writing, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/accounting/LLC-EIN-Application-Assistance
+- I recently formed an LLC in the United States to sell products and services and now I must secure a 
+
+## F1298 STAR Bold Hero Gym Landing Page
+- found: 2026-12-01 01:31 | USD 10.0-30.0 fixed | bids: 62
+- skills: JavaScript, Website Design, Graphic Design, SEO, CSS, HTML
+- url: https://www.freelancer.com/projects/web-design/Bold-Hero-Gym-Landing-Page
+- I’m ready to launch a one-page website that turns visitors into subscribers for Hero Gym. The design
+
+## F1297 Prescription Pharma Market Research
+- found: 2026-12-01 01:31 | USD 15.0-25.0 hourly | bids: 44
+- skills: Research, Report Writing, Research Writing, Business Analysis, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Prescription-Pharma-Market-Research
+- I need a concise but reliable snapshot of today’s prescription-medicine landscape. My priority is cl
+
+## F1296 Solar Thermal Generator Model Design -- 2
+- found: 2026-12-01 01:31 | USD 50.0-100.0 fixed | bids: 25
+- skills: Engineering, CAD/CAM, Technical Writing, Report Writing, Solidworks, Mechanical Engineering
+- url: https://www.freelancer.com/projects/technical-writing/Solar-Thermal-Generator-Model-Design
+- I’m preparing a school-level project that demonstrates how solar heat can be harnessed to run a smal
+
+## F1295 Short-Term Rental Tax Planning
+- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Accounting, Finance, Business Analysis, Tax Law, Tax Compliance, Tax Management Consulting
+- url: https://www.freelancer.com/projects/financial-consulting/Short-Term-Rental-Tax-Planning
+- I want to get ahead of the 2026 filing season by mapping out a clear, IRS-ready strategy for my sing
+
+## F1294 US, Oregon Commercial Site Grading & Stormwater Plans and Site Plan
+- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Project Management, Building Architecture, Civil Engineering, AutoCAD, Urban Planning, Land Surveying
+- url: https://www.freelancer.com/projects/urban-planning/Oregon-Commercial-Site-Grading
+- I need a site plan and a complete grading and stormwater management plan for a new retail/office bu
+
+## F1293 Partenaire bien connecté pour présenter des créateurs (commission seule)
+- found: 2026-12-01 01:31 | USD 100.0-2000.0 fixed | bids: 3
+- skills: Marketing, Social Media Marketing, Digital Marketing, Content Marketing, Influencer Marketing, Event Management
+- url: https://www.freelancer.com/projects/marketing/Partenaire-bien-connect-pour-senter-40843830
+- Komp est une agence brésilienne de distribution de contenu. Clients : Alfredo Soares (plus grand ven
+
+## F1292 Weird West Harem Novel Cover Art
+- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 107
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Book Cover Design
+- url: https://www.freelancer.com/projects/character-design/Weird-West-Harem-Novel-Cover
+- I'm seeking a talented cover artist for my weird west harem novel. The cover should be a stylized il
+
+## F1291 Humanize AI Written Research Paper
+- found: 2026-12-01 01:31 | GBP 20.0-250.0 fixed | bids: 35
+- skills: Proofreading, Editing, Ghostwriting, Research Writing, Academic Writing, AI Content Editing
+- url: https://www.freelancer.com/projects/academic-writing/Humanize-Written-Research-Paper
+- I have a research paper that was drafted with the help of AI tools and it still reads that way—overl
 
 ## F1290 1120 and 5472 Preparation for Foreign-Owned LLC -- 2
 - found: 2026-12-01 00:31 | CAD 250.0-750.0 fixed | bids: 23
@@ -5508,39 +5604,3 @@ updated: 2026-12-01 00:31 Istanbul
 - skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Email Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Remote-Online-Marketing-Assistant-Needed
 - I’m searching for a dependable online-marketing assistant who can work remotely and grow with my bus
-
-## F372 STAR Agente de Chat Multicanal
-- found: 2026-11-28 00:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: Customer Support, Content Writing, Social Media Marketing, Customer Service, Time Management, Social Media Management
-- url: https://www.freelancer.com/projects/customer-service/Agente-Chat-Multicanal
-- Necesito a una persona que gestione, en tiempo real, los mensajes que llegan por WhatsApp, Instagram
-
-## F371 Phone Bill Edit
-- found: 2026-11-28 00:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Data Entry, Proofreading, Technical Writing, Editing, Report Writing, Data Scraping
-- url: https://www.freelancer.com/projects/data-annotation/Phone-Bill-Edit
-- I need phone bills edited to hide personal details before sharing. Requirements: - Remove call det
-
-## F370 Hotmail Account Recovery Help
-- found: 2026-11-28 00:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Web Security, Computer Security, Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook
-- url: https://www.freelancer.com/projects/microsoft/Hotmail-Account-Recovery-Help
-- I need assistance to sign into my Hotmail account. I can't get the security code because I no longer
-
-## F369 Branded Team Training Slides
-- found: 2026-11-28 00:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop, Powerpoint, Branding, Brochure Design, Infographics
-- url: https://www.freelancer.com/projects/infographics/Branded-Team-Training-Slides
-- I’m kicking off an internal initiative called “Operation” and need a fully-branded slide deck that w
-
-## F368 STAR Asisten Input Data Online
-- found: 2026-11-28 00:31 | USD 15.0-25.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Asisten-Input-Data-Online
-- Saya membutuhkan bantuan administrasi dan input data yang dapat dikerjakan sepenuhnya secara online 
-
-## F367 Enterprise IT Home Lab Setup
-- found: 2026-11-28 00:31 | EUR 250.0-750.0 fixed | bids: 29
-- skills: System Admin, Linux, Cisco, Active Directory, DNS, Windows Server
-- url: https://www.freelancer.com/projects/network-engineer/Enterprise-Home-Lab-Setup
-- Enterprise IT & Network Home Lab Setup + Hands-On Training Hiring: Senior IT Infrastructure / Networ
