@@ -1,5 +1,161 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 10:31 Istanbul
+updated: 2026-11-30 11:31 Istanbul
+
+## F1072 Real TikTok Followers Needed
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Growth Hacking, Content Strategy
+- url: https://www.freelancer.com/projects/influencer-marketing/Real-TikTok-Followers-Needed
+- I run the comedy-focused TikTok account @jokester_048_ and I’m ready to expand its reach. My priorit
+
+## F1071 Retail Box Design for Machines
+- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/packaging-design/Retail-Box-Design-for-Machines
+- I'm seeking an experienced designer to create a retail display box for my machines. The design shoul
+
+## F1070 Looking for a Long-Term Programming Partner
+- found: 2026-11-30 11:31 | USD 30.0-250.0 fixed | bids: 57
+- skills: Software Testing, Research Writing, Agile Development, R Programming Language, Software Development, Programming
+- url: https://www.freelancer.com/projects/programming/Looking-for-Long-Term-Programming
+- I am looking for a skilled, passionate, and dedicated Programmer who is interested in building a lon
+
+## F1069 Handwritten Notes to Word
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Word-40842674
+- I have a stack of clearly-scanned handwritten study notes that need to be converted into an editable
+
+## F1068 Norwegian Wonders Facebook Ad Management
+- found: 2026-11-30 11:31 | AUD 50.0-100.0 fixed | bids: 43
+- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Conversion Rate Optimization, Social Media Management, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Norwegian-Wonders-Facebook-Management
+- I’m ready to hand over day-to-day control of the Norwegian Wonders Facebook page so it can finally b
+
+## F1067 Commission-Based GST Registration Partner
+- found: 2026-11-30 11:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Project Management, Accounting, Research Writing, Tax Law, Tax Compliance, Business Strategy
+- url: https://www.freelancer.com/projects/tax-compliance/Commission-Based-GST-Registration
+- I work with a steady stream of entrepreneurs—brick-and-mortar shops, online sellers, and established
+
+## F1066 Amazon Product Launch Specialist Needed
+- found: 2026-11-30 11:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Copywriting, SEO, Product Descriptions, eBay, Amazon Web Services
+- url: https://www.freelancer.com/projects/amazon/Amazon-Product-Launch-Specialist-Needed
+- I need an Amazon manager to help launch new physical consumer products on the platform. The ideal ca
+
+## F1065 Timber Guesthouse Structural Design
+- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Project Management, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Construction Engineering
+- url: https://www.freelancer.com/projects/building-designer/Timber-Guesthouse-Structural-Design
+- I am looking for an experienced Civil/Structural Engineer to work on a timber construction project i
+
+## F1064 Commission-Based Business Development Partner – Marketing Advisory Services (10–15% Commission)
+- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Sales, Branding, CRM, Market Research, Proposal Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/business-development/Commission-Based-Business-Development-40842757
+- # Commission-Based Business Development Partner – Marketing Advisory Services (10–15% Commission) #
+
+## F1063 Artikel Edukasi Bisnis Pemula
+- found: 2026-11-30 11:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Copywriting, Technical Writing, Article Writing, Research Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/content-writing/Artikel-Edukasi-Bisnis-Pemula
+- Saya membutuhkan satu artikel bertema bisnis dan keuangan yang fokus pada edukasi pembaca pemula. Ar
+
+## F1062 Global Church Lead Generation Partner
+- found: 2026-11-30 11:31 | CAD 30.0-250.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Web Scraping, Web Search, Data Mining, Email Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Global-Church-Lead-Generation-Partner
+- Subject: Long-Term Lead Generation Partner Needed: 1,000 Daily Global Church Leads ​Hello, ​We are
+
+## F1061 Energetic Telugu & Tamil Ad Voiceovers
+- found: 2026-11-30 11:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Audio Services, Voice Talent, Commercials, Social Media Marketing, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/voice-acting/Energetic-Telugu-Tamil-Voiceovers
+- We are looking for talented female voice-over artists for our haircare brand, Herbiqroots. We alrea
+
+## F1060 STAR Input Data & Laporan Keuangan
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Visual Basic, Data Processing, Excel, Financial Analysis, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/data-analysis/Input-Data-Laporan-Keuangan
+- Saya membutuhkan dukungan administrasi yang terstruktur untuk merapikan data yang saat ini sudah ada
+
+## F1059 Content Writing and proofreading task Beginners level
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Proofreading, Editing, Research Writing, Content Writing, English Grammar, Academic Writing
+- url: https://www.freelancer.com/projects/content-writing/Content-Writing-proofreading-task-40842690
+- I have an academic research paper that is otherwise complete but still needs a careful pass for spel
+
+## F1058 STAR PDF Tables to Excel Sheets
+- found: 2026-11-30 11:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Processing, Data Entry, Excel, PDF, OCR, Data Extraction
+- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Tables-Excel-Sheets-40842680
+- I have a collection of PDF files that contain clear, row-and-column tables. I need each table reprod
+
+## F1057 STAR PDF Contact Details Data Entry
+- found: 2026-11-30 11:31 | USD 15.0-25.0 hourly | bids: 34
+- skills: Data Processing, Data Entry, Excel, Word, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/data-analysis/PDF-Contact-Details-Data-Entry
+- I have a collection of PDFs that contains very meaningful information, and I need every name, street
+
+## F1056 Entry-Level Writers Needed for Multiple Writing Tasks.
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: SEO, Research, Ghostwriting, Article Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/seo-writing/Entry-Level-Writers-Needed-for
+- I need a few enthusiastic entry-level writers to help me turn a backlog of business, finance, and te
+
+## F1055 Beginner-Friendly How-To Blog Writer
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Research, Technical Writing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Writer
+- I’m building a library of clear, step-by-step how-to articles aimed squarely at absolute beginners. 
+
+## F1054 Soothing Toddler Bedtime Story
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Editing, Ghostwriting, Illustration, Fiction, Caricature & Cartoons
+- url: https://www.freelancer.com/projects/creative-writing/Soothing-Toddler-Bedtime-Story-40842735
+- I’m putting together a gentle bedtime book for little ones aged 0–3 and need a complete manuscript t
+
+## F1053 Brand-Trust About Us Copywriting
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, SEO, Branding, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Brand-Trust-About-Copywriting
+- I need a polished, trust-building About Us page for my website. The copy should quickly give visitor
+
+## F1052 Boost Global Google Ads Traffic
+- found: 2026-11-30 11:31 | CAD 15.0-25.0 hourly | bids: 64
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Analytics
+- url: https://www.freelancer.com/projects/google-ads/Boost-Global-Google-Ads-Traffic
+- I already run several well-structured Google Ads campaigns that bring in steady business, yet I know
+
+## F1051 E-Commerce Website development Ads Campaign
+- found: 2026-11-30 11:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Commerce-Website-development-Ads
+- My budget is only 1K; only bid if you are comfortable, but I can give you more work if this works an
+
+## F1050 Abstract Cricket T-Shirt Designs
+- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 35
+- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Adobe Illustrator
+- url: https://www.freelancer.com/projects/vector-design/Abstract-Cricket-Shirt-Designs
+- I’m putting together a new line of cricket-themed shirts and need a designer who can translate the e
+
+## F1049 English online content writing task Beginners level task.
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/English-online-content-writing-task-40842710
+- I need a concise, beginner-friendly blog article that explains a technology or education topic in cl
+
+## F1048 STAR Add Members to WhatsApp Groups
+- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Project Management, Data Entry, Customer Support, CRM, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/automation/Add-Members-WhatsApp-Groups
+- I have several customer-facing WhatsApp groups that I use exclusively for updates and promotions, an
+
+## F1047 Remote Rexroth SERCOS Motion Control Expert
+- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Project Management, Electronics, Microcontroller, PLC & SCADA, Electrical Engineering, Technical Documentation
+- url: https://www.freelancer.com/projects/servo-motion/Remote-Rexroth-SERCOS-Motion-Control
+- Remote Bosch Rexroth Indramat Motion Control Expert (SERCOS / VisualMotion): Servo Motion Modificati
 
 ## F1046 Manufacturing Plant Plan & Layout
 - found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 19
@@ -5376,129 +5532,3 @@ updated: 2026-11-30 10:31 Istanbul
 - skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Advertisement Design, Flyer Design
 - url: https://www.freelancer.com/projects/advertisement-design/School-Awareness-Advertising-Campaign
 - I need a fresh, attention-grabbing advertisement that builds broad awareness of our school while spe
-
-## F150 CRM project organic seo and website content writing
-- found: 2026-11-27 10:31 | INR 8000.0-12000.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Technical Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo/CRM-project-organic-seo-website
-- Incentive management software Commission management software Origin specific seo ( UK US Australia c
-
-## F149 CRM project organic seo and website content writing -- 2
-- found: 2026-11-27 10:31 | INR 5000.0-10000.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Technical Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/CRM-project-organic-seo-website
-- Incentive management software Commission management software Origin specific seo ( UK US Australia c
-
-## F148 CRM project organic seo and website content writing -- 3
-- found: 2026-11-27 10:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Technical Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/CRM-project-organic-seo-website-34852604
-- Incentive management software Commission management software Origin specific seo ( UK US Australia c
-
-## F147 Notebook Photos Typed to Word
-- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Image Processing
-- url: https://www.freelancer.com/projects/copy-typing/Notebook-Photos-Typed-Word
-- I have a batch of notebook photos that are clear and easy to read. All I need is each page faithfull
-
-## F146 Full-Time Email Executive Assistant
-- found: 2026-11-27 10:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Copywriting, Data Processing, Data Entry, Virtual Assistant, Word, Microsoft Exchange
-- url: https://www.freelancer.com/projects/customer-service/Full-Time-Email-Executive-Assistant
-- I’m looking for a dedicated, full-time executive assistant whose main mission will be keeping my inb
-
-## F145 We are looking for a creative and passionate Laser Cut Designer Intern to join our team.
-- found: 2026-11-27 10:31 | INR 4000.0-4001.0 fixed | bids: 7
-- skills: Graphic Design, Illustrator, CAD/CAM, AutoCAD, Corel Draw, Adobe Illustrator
-- url: https://www.freelancer.com/projects/vector-design/are-looking-for-creative-passionate
-- osition: Laser Cut Designer Intern Stipend: ₹4,000 per month Job Type: Internship Work Mode: Remo
-
-## F144 Accurate Notebook Photo Typing
-- found: 2026-11-27 10:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Accurate-Notebook-Photo-Typing
-- I have a batch of clear notebook photos written entirely in English. Your task is to re-type every p
-
-## F143 Instagram Copywriting for Customer Acquisition
-- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Copywriting, Article Writing
-- url: https://www.freelancer.com/projects/copywriting/Instagram-Copywriting-for-Customer
-- I’m looking for a sharp copywriter to craft persuasive Instagram posts that turn casual scrollers in
-
-## F142 Word-PDF Conversion Proofreading
-- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Proofreading, Editing, Publishing, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/Word-PDF-Conversion-Proofreading
-- I’m ready to publish a Word document as a PDF and want absolute confidence that every word reads per
-
-## F141 Notebook Photo Typing to PDF
-- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Data Entry, Proofreading, Time Management, Typing, Data Management
-- url: https://www.freelancer.com/projects/data-entry/Notebook-Photo-Typing-PDF
-- I have a set of clear photos of handwritten notebook pages in English. I need every word typed accur
-
-## F140 STAR Photo & Quote Rights Clearance
-- found: 2026-11-27 10:31 | EUR 750.0-1500.0 fixed | bids: 12
-- skills: Legal, Data Entry, Research, Excel, Web Search, Copyright
-- url: https://www.freelancer.com/projects/copyright/Photo-Quote-Rights-Clearance
-- The book is already designed, printed, and waiting in the warehouse; what I need now is watertight p
-
-## F139 HOT STAR US Good-Credit Loan Leads
-- found: 2026-11-27 10:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Entry, Excel, Web Scraping, CRM, Web Search, Data Scraping
-- url: https://www.freelancer.com/projects/lead-generation/Good-Credit-Loan-Leads
-- I need a steady flow of B2C personal-loan leads from borrowers who already have good credit and live
-
-## F138 Service Clarity Website Copy Rewrite
-- found: 2026-11-27 10:31 | AUD 10.0-30.0 fixed | bids: 22
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/Service-Clarity-Website-Copy-Rewrite
-- I need the wording on my website polished so visitors immediately grasp what we do and why it matter
-
-## F137 STAR Website Data Collection & Entry
-- found: 2026-11-27 10:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Web Scraping, Web Search, Data Analysis, Google Sheets, Data Collection
-- url: https://www.freelancer.com/projects/data-analysis/Website-Data-Collection-Entry
-- I have a straightforward but detail-oriented data-gathering task. I need the information that appear
-
-## F136 1,200-Word SEO Fitness Article low kd research and high search volume
-- found: 2026-11-27 10:31 | INR 600.0-1500.0 fixed | bids: 40
-- skills: SEO, Ghostwriting, Article Writing, Content Writing, SEO Auditing, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/Word-SEO-Fitness-Article-low
-- I need a 1,200-word blog post that inspires absolute beginners to build healthy, sustainable fitness
-
-## F135 STAR Migrate AWS Crypto Algo to CoinSwitch
-- found: 2026-11-27 10:31 | INR 4000.0-5000.0 fixed | bids: 7
-- skills: Software Architecture, Amazon Web Services, Node.js, API Development, CI/CD, Cryptocurrency
-- url: https://www.freelancer.com/projects/api-developmet/Migrate-AWS-Crypto-Algo-CoinSwitch
-- My automated trading stack is already live on AWS and currently talks only to Shark Exchange. It str
-
-## F134 Amazon Listing Photo Package
-- found: 2026-11-27 10:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/photography/Amazon-Listing-Photo-Package
-- I’m preparing a new Amazon listing for a single, medium-sized product from the kitchen/home category
-
-## F133 Full-Time Executive Assistant Needed
-- found: 2026-11-27 10:31 | USD 30.0-250.0 fixed | bids: 19
-- skills: Copywriting, Project Management, Research, Blog, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/research/Full-Time-Executive-Assistant-Needed
-- Hello, I’m searching for a sharp, highly resourceful assistant (located in the USA) who has excepti
-
-## F132 Elevate AI Code Quality
-- found: 2026-11-27 10:31 | USD 15.0-25.0 hourly | bids: 120
-- skills: Python, Django, Software Architecture, Git, Tensorflow, Pytorch
-- url: https://www.freelancer.com/projects/ai-development/Elevate-Code-Quality
-- I’m leading a highly-skilled AI engineering team that ships models quickly, but our speed is startin
-
-## F131 Dedicated SEO & AI Visibility Expert
-- found: 2026-11-27 10:31 | USD 30.0-250.0 fixed | bids: 94
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Dedicated-SEO-Visibility-Expert
-- I need an SEO professional who can lift our young brand so it reliably appears in both Google result
-
-## F130 STAR AI Order Processing Automation
-- found: 2026-11-27 10:31 | EUR 250.0-750.0 fixed | bids: 190
-- skills: Java, Python, Software Architecture, Amazon Web Services, Node.js, FastAPI
-- url: https://www.freelancer.com/projects/ai-automation/Order-Processing-Automation
-- I need an AI-driven agent that sits inside our workflow and, the moment a new order appears in our m
