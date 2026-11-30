@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 02:31 Istanbul
+updated: 2026-11-30 03:31 Istanbul
+
+## F967 AutoCAD Drafting Specialist Needed for 2D Drawings
+- found: 2026-11-30 03:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Civil Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/AutoCAD-Drafting-Specialist-Needed-for
+- Summary We’re looking for a detail-oriented AutoCAD freelancer to create and update professional 2D 
+
+## F966 Shopify Sales & Crowdfunding Growth Expert
+- found: 2026-11-30 03:31 | EUR 30.0-250.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Marketing, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Sales-Crowdfunding-Growth-Expert
+- # Urgent: Shopify Sales & Crowdfunding Expert Needed – Generate First Sales ASAP **We are looking f
+
+## F965 Elegant Shopify Store for Luxury Skincare Brand – Beauty Experience Required
+- found: 2026-11-30 03:31 | USD 250.0-750.0 fixed | bids: 134
+- skills: Website Design, Graphic Design, SEO, eCommerce, Shopify, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Elegant-Shopify-Store-for-Luxury-40842132
+- Description: E'LORE is a new luxury skincare brand for women 45–60. Our message: "Your beauty has n
+
+## F964 Old Photo Restoration
+- found: 2026-11-30 03:31 | USD 10.0-30.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/photo-restoration/Old-Photo-Restoration-40842134
+- I need an old photo restored for an 8x10 print. Requirements: - Fix fading and dull colors - Enhan
+
+## F963 STAR Online Store Modernization
+- found: 2026-11-30 03:31 | USD 30.0-250.0 fixed | bids: 142
+- skills: Website Design, Graphic Design, Branding, eCommerce, HTML, Web Development
+- url: https://www.freelancer.com/projects/branding/Online-Store-Modernization
+- I'm looking for a complete overhaul of my online store to make it look more modern and trustworthy. 
+
+## F962 Reproductive Mental Health Flyer Design
+- found: 2026-11-30 03:31 | CAD 30.0-250.0 fixed | bids: 76
+- skills: Graphic Design, Marketing, Advertising, Brochure Design, Flyer Design, Content Creation
+- url: https://www.freelancer.com/projects/marketing/Reproductive-Mental-Health-Flyer-Design
+- I need a professional flyer to advertise my private practice as a reproductive mental health counsel
+
+## F961 Weekly Online Grocery Ordering
+- found: 2026-11-30 03:31 | USD 15.0-25.0 hourly | bids: 41
+- skills: Website Design, Data Entry, Shopping Cart Integration, eCommerce, General Labor
+- url: https://www.freelancer.com/projects/data-entry/Weekly-Online-Grocery-Ordering
+- I’m looking for someone who can take the hassle out of my weekly household shopping by handling the 
+
+## F960 Enhance Shop Appeal & Source Trending Apparel
+- found: 2026-11-30 03:31 | USD 30.0-250.0 fixed | bids: 99
+- skills: Website Design, Graphic Design, eCommerce, Product Descriptions, eBay
+- url: https://www.freelancer.com/projects/website-design/Enhance-Shop-Appeal-Source-Trending
+- I'm seeking an expert to improve my online store's attractiveness and identify popular apparel produ
+
+## F959 Google Business Profiles Setup
+- found: 2026-11-30 03:31 | AUD 30.0-250.0 fixed | bids: 19
+- skills: Internet Marketing, Data Entry, Marketing, Flyer Design, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Google-Business-Profiles-Setup
+- I run a group of home-and-trade service brands in Perth that cover plumbing, electrical, and general
+
+## F958 Pet Supply Shopify Sales Boost
+- found: 2026-11-30 03:31 | AUD 8.0-15.0 hourly | bids: 42
+- skills: Internet Marketing, SEO, Google Adwords, Shopify, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/shopify-site/Pet-Supply-Shopify-Sales-Boost
+- My Shopify store focuses on quality pet supplies, and the immediate goal is to unlock fresh revenue 
+
+## F957 STAR UK & Australia Design Firm Leads
+- found: 2026-11-30 03:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Internet Research
+- url: https://www.freelancer.com/projects/web-scraping/Australia-Design-Firm-Leads
+- I need a clean, well-structured spreadsheet that lists architecture AND interior design firms, split
+
+## F956 STAR Part-Time AI Automation Specialist
+- found: 2026-11-30 03:31 | USD 250.0-750.0 fixed | bids: 92
+- skills: Python, Cloud Computing, Azure, Amazon Web Services, Windows Server, Node.js
+- url: https://www.freelancer.com/projects/ai-automation/Part-Time-Automation-Specialist
+- I oversee a growing property-management portfolio as well as several cloud-hosted applications. I ne
 
 ## F955 Esperto Shopify Store Personalizzati
 - found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 63
@@ -5340,33 +5412,3 @@ updated: 2026-11-30 02:31 Istanbul
 - skills: Project Management, Stripe, Web Development, Payment Gateway Integration, Database Management, API Integration
 - url: https://www.freelancer.com/projects/payment-processing/Escrow-Style-Freelancer-Payment-System
 - I regularly contract writers, marketers, and virtual assistants and I want every payment to stay on 
-
-## F65 Firearm Rights Restoration Application
-- found: 2026-11-27 03:03 | USD 15.0-25.0 hourly | bids: 22
-- skills: Legal, Project Management, Research, Compliance, Legal Writing, Documentation
-- url: https://www.freelancer.com/projects/legal/Firearm-Rights-Restoration-Application
-- I need assistance with completing a Firearm Restoration application for the DOJ. Requirements: 
-
-## F64 Stamped Foundation Drawings – Effingham Garage
-- found: 2026-11-27 03:03 | USD 750.0-1500.0 fixed | bids: 47
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/2d-drafting/Stamped-Foundation-Drawings-Effingham
-- I need a Georgia-sealed, construction-ready foundation package for a fully enclosed, detached steel-
-
-## F63 STAR Expense Tracking Excel Dashboard
-- found: 2026-11-27 03:03 | USD 30.0-250.0 fixed | bids: 68
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
-- url: https://www.freelancer.com/projects/data-visualization/Expense-Tracking-Excel-Dashboard
-- I need a clean, easy-to-use Excel workbook that helps me track both expenses and income. Each entry 
-
-## F62 Strategi Produk Digital di TikTok
-- found: 2026-11-27 03:03 | USD 250.0-750.0 fixed | bids: 8
-- skills: Copywriting, Article Writing, Product Descriptions, Catch Phrases, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Strategi-Produk-Digital-TikTok
-- Saya ingin mulai menghasilkan cuan dengan menjual produk digital lewat TikTok. Saya sudah mantap mem
-
-## F61 HOT STAR Integrasi Gmail WhatsApp Instagram
-- found: 2026-11-27 03:03 | USD 15.0-25.0 hourly | bids: 5
-- skills: Customer Support, Email Marketing, Digital Marketing, Instagram API, Social Media Management, Automation
-- url: https://www.freelancer.com/projects/zapier/Integrasi-Gmail-WhatsApp-Instagram
-- Saya membutuhkan bantuan untuk menyiapkan satu akun Gmail bisnis yang benar-benar siap dipakai untuk
