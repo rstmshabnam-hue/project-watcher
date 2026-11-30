@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 06:31 Istanbul
+updated: 2026-11-30 07:31 Istanbul
+
+## F1000 STAR Home Evacuation Plan
+- found: 2026-11-30 07:31 | AUD 10.0-30.0 fixed | bids: 18
+- skills: Project Management, Technical Writing, Article Writing, Research Writing, Interior Design, Building Design
+- url: https://www.freelancer.com/projects/architecture/Home-Evacuation-Plan
+- Please create a one-page A4 Emergency Evacuation Diagram suitable for short-term accommodation guest
+
+## F999 Daily Accountability Check-In Partner
+- found: 2026-11-30 07:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Project Management, Virtual Assistant, Customer Service, Time Management, Account Management, Administrative Support
+- url: https://www.freelancer.com/projects/account-management/Daily-Accountability-Check-Partner
+- I’m running a simple accountability experiment and need someone who can reliably ping me every day. 
+
+## F998 PDF to Word Replica
+- found: 2026-11-30 07:31 | INR 400.0-750.0 hourly | bids: 6
+- skills: Graphic Design, Data Entry, Proofreading, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/data-entry/PDF-Word-Replica
+- I have several PDF files that must be rebuilt as fully editable Word documents. Every element—text, 
+
+## F997 SEO Project for ONE website -- 2
+- found: 2026-11-30 07:31 | SGD 12.0-30.0 fixed | bids: 27
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-Project-for-ONE-website-40842365
+- For One website. We need to be in TOP ranking, first page for GOOGLE Singapore for 1 WEBSITE. Webs
+
+## F996 HOT STAR Riset & Ringkasan Tren Industri  
+- found: 2026-11-30 07:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Data Processing, Data Entry, Research, Excel, Powerpoint, Market Research
+- url: https://www.freelancer.com/projects/research/Riset-Ringkasan-Tren-Industri
+- Saya membutuhkan bantuan administrasi berupa riset mendalam untuk mengumpulkan sekaligus merangkum b
+
+## F995 STAR Clean Up Inventory Spreadsheet
+- found: 2026-11-30 07:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet
+- I have an existing product inventory spreadsheet that’s grown messy over time. What I need now is a 
+
+## F994 Indian Beauty Wellness Promotion Articles
+- found: 2026-11-30 07:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Copywriting, SEO, Blog, Article Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/blog-writing/Indian-Beauty-Wellness-Promotion
+- I want a series of persuasive, search-friendly articles that spotlight locally-made Indian beauty an
+
+## F993 AEO GEO Developer
+- found: 2026-11-30 07:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO)
+- url: https://www.freelancer.com/projects/generative-engine-optimization/AEO-GEO-Developer
+- Greetings! My goal is to build a repeatable Answer-Engine Optimization program that lifts any compa
+
+## F992 SENIOR MACHINE LEARNING ENGINEER
+- found: 2026-11-30 07:31 | USD 15.0-25.0 hourly | bids: 37
+- skills: Python, Machine Learning (ML), Artificial Intelligence, Docker, Pytorch, Computer Vision
+- url: https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408
+- JOB DESCRIPTION: SENIOR MACHINE LEARNING ENGINEER (DOCUMENT INTELLIGENCE & AGENTIC WORKFLOWS) Job ty
 
 ## F991 Inbound Sales & Customer Service Representative
 - found: 2026-11-30 06:31 | AUD 8.0-15.0 hourly | bids: 9
@@ -5358,63 +5412,3 @@ updated: 2026-11-30 06:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Google Analytics, Content Writing, Search Engine Marketing
 - url: https://www.freelancer.com/projects/content-writing/Regional-Generative-SEO-for-Local
 - I want to turn every one of my location-specific pages into a traffic magnet for Google’s organic re
-
-## F98 Outlook Calendar Scheduling Assistant
-- found: 2026-11-27 07:03 | EUR 18.0-36.0 hourly | bids: 14
-- skills: Project Management, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-outlook/Outlook-Calendar-Scheduling-Assistant-40837971
-- Virtual Assistance in Manila for Business Trip
-
-## F97 Panduan Jualan Busana Onlinenya
-- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 0
-- skills: Internet Marketing, Data Entry, eCommerce, Product Descriptions, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/market-research/Panduan-Jualan-Busana-Onlinenya
-- Saya ingin mulai menghasilkan uang dengan menjual pakaian dan aksesori secara online, tetapi masih b
-
-## F96 Draft Surat Kesanggupan Kerja Sama
-- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 6
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Proposal Writing, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Draft-Surat-Kesanggupan-Kerja-Sama
-- Saya membutuhkan bantuan untuk menyusun satu surat pernyataan kesanggupan kerja sama proyek. Surat i
-
-## F95 Write My Life Story
-- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 35
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Write-Life-Story-40837969
-- I'm seeking an experienced writer to help me craft my complete autobiography, detailing my life stor
-
-## F94 Grid-Tied Solar PV One-Line
-- found: 2026-11-27 07:03 | USD 50.0-80.0 fixed | bids: 12
-- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/autocad/Grid-Tied-Solar-One-Line
-- I need a highly accurate, NEC-compliant one-line electrical diagram for a grid-tied solar-PV system 
-
-## F93 Ιστοσελίδα Online Κρατήσεων
-- found: 2026-11-27 07:03 | EUR 30.0-250.0 fixed | bids: 69
-- skills: Web Development, Website Development, Booking System Development
-- url: https://www.freelancer.com/projects/web-development/Online
-- Θέλω να δημιουργήσω μια ολοκληρωμένη ιστοσελίδα που θα επιτρέπει στους πελάτες μου να κλείνουν ραντε
-
-## F92 Square Unlinked Refund Setup Expert
-- found: 2026-11-27 07:03 | USD 30.0-250.0 fixed | bids: 23
-- skills: Software Testing, Technical Support, Customer Service, Payment Gateway Integration, Documentation, Account Management
-- url: https://www.freelancer.com/projects/payment-processing/Square-Unlinked-Refund-Setup-Expert
-- I'm looking for a freelancer with experience using Square payment processing, particularly its unlin
-
-## F91 Resumen claro de textos publicitarios
-- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 21
-- skills: Copywriting, Advertising, Content Writing, Brand Management, Content Strategy, Content Development
-- url: https://www.freelancer.com/projects/ai-content-writing/Resumen-claro-textos-publicitarios
-- Tengo una serie de textos extensos ‑enfocados a redes sociales, sitios web y campañas de publicidad-
-
-## F90 Teen Novel Manuscript Editing
-- found: 2026-11-27 07:03 | USD 250.0-750.0 fixed | bids: 4
-- skills: Proofreading, Editing, Publishing, Fiction, Creative Writing, Word Processing
-- url: https://www.freelancer.com/projects/copy-editing/Teen-Novel-Manuscript-Editing
-- I have a completed draft of a creative fiction novel for teenage readers and need a keen editor to r
-
-## F89 STAR Add Stop-Loss to C# Trader
-- found: 2026-11-27 07:03 | USD 10.0-30.0 fixed | bids: 36
-- skills: C# Programming, Software Development, FIX API
-- url: https://www.freelancer.com/projects/fix-api/Add-Stop-Loss-Trader
-- My desktop trading app is written in C# and already places FX orders through a FIX API connection. W
