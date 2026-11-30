@@ -278,10 +278,11 @@
 "li:4492680030": 1795989669,
 "li:4494287130": 1795989669,
 "li:4494507067": 1795996877,
-"li:4469751644": 1795996877
+"li:4469751644": 1795996877,
+"li:4492627715": 1796004069
 },
-"counter": 171,
-"last_run": 1795996877.5971591,
+"counter": 172,
+"last_run": 1796004069.064535,
 "initialized": true,
 "sent": [
 {
@@ -1875,6 +1876,16 @@
 "url": "https://www.linkedin.com/jobs/view/4494507067",
 "location": "Greater Istanbul",
 "t": 1795996877,
+"asian": false
+},
+{
+"num": "J172",
+"title": "Influencer Marketing Manager",
+"company": "Mica Talent",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492627715",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1796004069,
 "asian": false
 }
 ]
