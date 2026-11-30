@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 11:31 Istanbul
+updated: 2026-11-30 12:31 Istanbul
+
+## F1090 Boost Shopify Trust Flow 40+
+- found: 2026-11-30 12:31 | USD 30.0-250.0 fixed | bids: 50
+- skills: Internet Marketing, SEO, Data Entry, Link Building, Shopify, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Boost-Shopify-Trust-Flow
+- My Shopify store’s current Trust Flow sits below where I need it to be, and I want it lifted to 40+ 
+
+## F1089 City-Targeted Meta Ads Leads, Ads creating and running
+- found: 2026-11-30 12:31 | INR 600.0-1500.0 fixed | bids: 29
+- skills: Advertising, Creative Design, Social Media Marketing, Digital Marketing, Lead Generation, A/B Testing
+- url: https://www.freelancer.com/projects/facebook-ads/City-Targeted-Meta-Ads-Leads
+- I need a Meta (Facebook & Instagram) ads specialist to design and run a lead-generation campaign tha
+
+## F1088 China Event Staffing Coordinator Needed
+- found: 2026-11-30 12:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Project Management, Recruitment, Event Planning, Customer Service, Event Management, Event Coordination
+- url: https://www.freelancer.com/projects/event-management/China-Event-Staffing-Coordinator-Needed
+- Event Staffing Coordinator / Event Manager – China Company: Representing a large multinational orga
+
+## F1087 Senior Advertising Strategy & Client Partner — Independent Consultant
+- found: 2026-11-30 12:31 | USD 20.0-30.0 hourly | bids: 4
+- skills: Project Management, Advertising, Market Research, Proposal Writing, Marketing Strategy, Account Management
+- url: https://www.freelancer.com/projects/advertising/Senior-Advertising-Strategy-Client
+- Lucas Advertise Inc. seeks an independent freelance consultant based in Los Angeles or Orange County
+
+## F1086 Altium PCB Review & Optimization
+- found: 2026-11-30 12:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Altium-PCB-Review-Optimization
+- I have an existing Altium Designer project built around an ESP32-C3, an HX711 load-cell interface an
+
+## F1085 STAR Modern Website Redesign
+- found: 2026-11-30 12:31 | USD 250.0-750.0 fixed | bids: 177
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
+- url: https://www.freelancer.com/projects/graphic-design/Modern-Website-Redesign-40842831
+- I need a professional to revamp my website to give it a more modern and professional look. The goal 
+
+## F1084 Penulisan Konten TikTok Interaktif
+- found: 2026-11-30 12:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Copywriting, Article Writing, Product Descriptions, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Penulisan-Konten-TikTok-Interaktif
+- Saya membutuhkan bantuan untuk menulis sekaligus menyunting konten TikTok yang mampu meningkatkan in
+
+## F1083 Marketing team needed to promote our services in Europe & USA
+- found: 2026-11-30 12:31 | USD 750.0-1500.0 fixed | bids: 22
+- skills: Internet Marketing, Sales, Marketing, Leads, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Marketing-team-needed-promote-our
+- Hi, We are looking for an experienced marketing team or freelancers to help us promote our services
+
+## F1082 Convert Notes to Word
+- found: 2026-11-30 12:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Entry, Research, Proofreading, Technical Writing, Editing, Transcription
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Notes-Word
+- I have a set of handwritten notes that I need transcribed into a Word document. Please keep every pa
+
+## F1081 Polymer Science Expert Needed for Research Literature Review & Manuscript Development
+- found: 2026-11-30 12:31 | INR 1500.0-4000.0 fixed | bids: 4
+- skills: Research, Scientific Research, Technical Writing, Chemical Engineering, Data Analysis, Scientific Writing
+- url: https://www.freelancer.com/projects/materials-science/Polymer-Science-Expert-Needed-for
+- I have completed an experimental research project involving natural rubber latex modified using wate
+
+## F1080 Link Building Outreach expert (Don't apply generic link building only outreach expert)
+- found: 2026-11-30 12:31 | USD 10.0-50.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Link-Building-Outreach-expert-Don
+- Hi outreach experts, I need someone who can do link building outreach for our travel website. I myse
+
+## F1079 HOT STAR Proposal Bisnis Lengkap Investasi
+- found: 2026-11-30 12:31 | USD 25.0-50.0 hourly | bids: 1
+- skills: Data Processing, Data Entry, Excel, Word, Market Research, Proposal Writing
+- url: https://www.freelancer.com/projects/business-writing/Proposal-Bisnis-Lengkap-Investasi
+- Saya sedang menyiapkan dokumen resmi untuk menawarkan sebuah kerja sama atau investasi pada proyek t
+
+## F1078 STAR Power BI Fulfillment Bottleneck Dashboard
+- found: 2026-11-30 12:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: SQL, Data Warehousing, Business Intelligence, Data Visualization, Data Integration, Data Governance
+- url: https://www.freelancer.com/projects/power-bi/Power-Fulfillment-Bottleneck-Dashboard
+- I want to turn a mix of raw, multi-source order files into a single, automated Power BI workspace th
+
+## F1077 Boost AI Search Visibility plus potential ongoing SEO
+- found: 2026-11-30 12:31 | AUD 250.0-750.0 fixed | bids: 99
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Boost-Search-Visibility-plus-potential
+- I run a business-services website and need expert help so my services shows up prominently inside AI
+
+## F1076 Urgent Premium Print Brochure Design
+- found: 2026-11-30 12:31 | USD 50.0-125.0 fixed | bids: 111
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Typography, Adobe InDesign
+- url: https://www.freelancer.com/projects/print-design/Urgent-Premium-Print-Brochure-Design
+- I need an experienced print designer to turn a finished layout into a print-ready, premium brochure 
+
+## F1075 Urgent Premium Print Brochure Design -- 2
+- found: 2026-11-30 12:31 | USD 10.0-65.0 fixed | bids: 78
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Typography, Adobe InDesign
+- url: https://www.freelancer.com/projects/graphic-design/Urgent-Premium-Print-Brochure-Design
+- I need an experienced print designer to turn a finished layout into a print-ready, premium brochure 
+
+## F1074 Need mockup images for my Etsy adhd digital planner
+- found: 2026-11-30 12:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Graphic Design, Photoshop, Photoshop Design, Etsy, Adobe Illustrator, Product Photography
+- url: https://www.freelancer.com/projects/etsy/Need-mockup-images-for-Etsy
+- Hi, I have a design of my undated ADHD digital planner. I need it's cover image and 9 mockup images
+
+## F1073 STAR WhatsApp Order Reply Templates
+- found: 2026-11-30 12:31 | USD 8.0-15.0 hourly | bids: 9
+- skills: Copywriting, Data Entry, Excel, Customer Support, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/WhatsApp-Order-Reply-Templates
+- I need a clear, well-structured set of WhatsApp message templates that my admin team can copy-paste 
 
 ## F1072 Real TikTok Followers Needed
 - found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 26
@@ -5418,117 +5526,3 @@ updated: 2026-11-30 11:31 Istanbul
 - skills: Copywriting, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
 - url: https://www.freelancer.com/projects/blog-writing/New-content-Writer-needed-Beginners
 - I’m kicking off a fresh series of business-and-marketing blog posts and need a writer who can turn b
-
-## F169 Phone System Network Design Bid
-- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Cloud Computing, Technical Writing, Cisco, VoIP, Telecommunications Engineering, Network Administration
-- url: https://www.freelancer.com/projects/telecommunications-engineering/Phone-System-Network-Design-Bid
-- I’m gathering formal proposals for a complete phone-system network design. The scope centers on desk
-
-## F168 Special Needs Dentistry Research Article
-- found: 2026-11-27 11:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Research, Editing, Article Writing, Research Writing, Medical Writing, Academic Writing
-- url: https://www.freelancer.com/projects/scientific-writing/Special-Needs-Dentistry-Research-Article
-- I have a comprehensive literature review on G6PD (Glucose-6-Phosphate Dehydrogenase deficiency) and
-
-## F167 Pharma Software Sales Executive Needed
-- found: 2026-11-27 11:31 | INR 37500.0-75000.0 fixed | bids: 7
-- skills: Sales, CRM, Proposal Writing, Software Sales, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Pharma-Software-Sales-Executive-Needed
-- I need a Business Development Executive with 2–3 years of proven software-sales success, ideally ins
-
-## F166 Expert Photo Retouching Needed
-- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 74
-- skills: Photography, Photoshop, Photo Editing, Visual Arts, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Expert-Photo-Retouching-Needed-40838330
-- I have a set of people and product photos that need thorough, magazine-quality retouching. The job g
-
-## F165 Neat English Handwriting Copy Task
-- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Copywriting, Data Entry, Proofreading, Editing, Transcription, Creative Writing
-- url: https://www.freelancer.com/projects/copywriting/Neat-English-Handwriting-Copy-Task
-- I will supply you with typed English passages; your job is to reproduce them by hand, faithfully and
-
-## F164 Paperback Book Printing Needed
-- found: 2026-11-27 11:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Proofreading, Editing, Publishing, Adobe InDesign, Packaging Design
-- url: https://www.freelancer.com/projects/book-design/Paperback-Book-Printing-Needed
-- I’m ready to take my manuscript to print and need a reliable partner who can handle a paperback run.
-
-## F163 ₹10/Page Note Typing
-- found: 2026-11-27 11:31 | INR 12500.0-37500.0 fixed | bids: 27
-- skills: Data Entry, Proofreading, Editing, Time Management, Typing, Google Docs
-- url: https://www.freelancer.com/projects/data-entry/Page-Note-Typing
-- I have batches of handwritten notes that must be turned into clean, error-free PDFs. Accuracy is cru
-
-## F162 Fashion Designer for Women’s Ethnicwear
-- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Graphic Design, Photoshop, Fashion Design, Corporate Identity, Textile Design, Fashion Consulting
-- url: https://www.freelancer.com/projects/garment-construction/Fashion-Designer-for-Women-Ethnicwear
-- I am looking for a creative and experienced freelance fashion designer to work with my upcoming wome
-
-## F161 Australian Tax Return & Financials
-- found: 2026-11-27 11:31 | AUD 250.0-750.0 fixed | bids: 5
-- skills: Accounting, Finance, Intuit QuickBooks, Tax, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-accounting/Australian-Tax-Return-Financials
-- I am looking for an accountant to finalise financials and look after accounts. Must be registered to
-
-## F160 JioMart Fashion Product Article
-- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Marketing Strategy, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Fashion-Product-Article
-- I need a well-structured article that dives deep into JioMart’s fashion and personal care range. The
-
-## F159 Article Highlighting Local Indian Product Benefits
-- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/research/Article-Highlighting-Local-Indian
-- I’m putting together an engaging article that explains why choosing locally-made Indian products is 
-
-## F158 Medical Product Catalog Design
-- found: 2026-11-27 11:31 | INR 1500.0-12500.0 fixed | bids: 43
-- skills: Graphic Design, Illustrator, Adobe InDesign, Medical Writing, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Medical-Product-Catalog-Design
-- I'm seeking a professional to design a comprehensive product catalog for our medical items, includin
-
-## F157 STAR Zero-Rated GST Export Filing
-- found: 2026-11-27 11:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Data Processing, Excel, Intuit QuickBooks, Financial Analysis, Tax Compliance, Tax Management Consulting
-- url: https://www.freelancer.com/projects/tax-compliance/Zero-Rated-GST-Export-Filing
-- My company shipped goods overseas this tax period under a valid Letter of Undertaking, so no IGST wa
-
-## F156 STAR Organize Excel Data for JTL-Wawi
-- found: 2026-11-27 11:31 | EUR 30.0-250.0 fixed | bids: 36
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Product Management
-- url: https://www.freelancer.com/projects/inventory-management/Organize-Excel-Data-for-JTL
-- Excel Product Data Organization for JTL-Wawi I am looking for a reliable freelancer to help organiz
-
-## F155 Caption Media Sosial Menarik
-- found: 2026-11-27 11:31 | USD 3000.0-5000.0 fixed | bids: 2
-- skills: Copywriting, Branding, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Caption-Media-Sosial-Menarik
-- Saya membutuhkan bantuan di bidang desain konten untuk menulis artikel ringan—tepatnya caption dan m
-
-## F154 STAR Remote Data Entry Job Blogger
-- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Copywriting, Data Entry, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/article-writing/Remote-Data-Entry-Job-Blogger
-- I’m looking for someone who can help me land legitimate, work-from-home roles in data entry and admi
-
-## F153 Photo Person Addition
-- found: 2026-11-27 11:31 | USD 25.0-100.0 fixed | bids: 88
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Person-Addition
-- I need a real person added to a picture. Requirements: - Use a provided photo of the person. - Plac
-
-## F152 Provide Microsoft 365 tenant with Microsoft Teams and Microsoft Teams Direct Routing Setup
-- found: 2026-11-27 11:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Linux, Asterisk PBX, Cisco, VoIP
-- url: https://www.freelancer.com/projects/voip/Provide-Microsoft-tenant-with-Microsoft
-- Job Description We are looking for an experienced Microsoft Teams Voice Engineer to configure Micro
-
-## F151 School Awareness Advertising Campaign -- 2
-- found: 2026-11-27 11:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Advertisement Design, Flyer Design
-- url: https://www.freelancer.com/projects/advertisement-design/School-Awareness-Advertising-Campaign
-- I need a fresh, attention-grabbing advertisement that builds broad awareness of our school while spe
