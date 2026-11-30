@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 19:31 Istanbul
+updated: 2026-11-30 20:31 Istanbul
+
+## F1234 Just Listed Postcard Design
+- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 113
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Just-Listed-Postcard-Design
+- I need a crisp, modern postcard that spotlights a newly listed property and drives immediate interes
+
+## F1233 Administrative Assistant | Online Store Processing | Logo Prep | Strong Computer Skills | Full-Time
+- found: 2026-11-30 20:31 | USD 2.0-8.0 hourly | bids: 40
+- skills: Graphic Design, Internet Marketing, Data Entry, Customer Support, Marketing, Web Search
+- url: https://www.freelancer.com/projects/inkscape/Administrative-Assistant-Online-Store
+- About Us Company Outfitter builds branded apparel stores for businesses and organizations. Much of o
+
+## F1232 STAR Shopify Category, Shipping & Mobile Fixes
+- found: 2026-11-30 20:31 | INR 1500.0-12500.0 fixed | bids: 63
+- skills: JavaScript, eCommerce, HTML, Product Management, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Category-Shipping-Mobile-Fixes
+- I’ve taken my Shopify store almost to the finish line, yet a few details still need expert attention
+
+## F1231 Business Idea Launch Guidance
+- found: 2026-11-30 20:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Financial Research, Business Plans, Finance, Market Research, Product Management, Business Strategy
+- url: https://www.freelancer.com/projects/business-consultant/Business-Idea-Launch-Guidance
+- I’m sitting on a fresh product idea and want clear, actionable guidance to transform it from concept
+
+## F1230 Earn $15 Per Referral + $100–$350 Per Sale
+- found: 2026-11-30 20:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Internet Marketing, Sales, Marketing, Leads, Real Estate, Property Management
+- url: https://www.freelancer.com/projects/lead-generation/Earn-Per-Referral-Per-Sale
+- **Earn $15 Per Qualified Referral PLUS $100–$350 Per Successful Sale!** I'm seeking independent ref
+
+## F1229 Engaging Instagram Reels Content Writer
+- found: 2026-11-30 20:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Reels-Content-Writer
+- I'm seeking a creative content writer to craft captivating scripts for my Instagram Reels. My goal i
+
+## F1228 Dreamy R&B Mix & Mastering
+- found: 2026-11-30 20:31 | INR 600.0-1000.0 fixed | bids: 3
+- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-mastering/Dreamy-Mix-Mastering
+- I have an original R&B track ready for its final polish: the beat is fully produced and my lead voca
+
+## F1227 Sales-Driven Content Writer Needed
+- found: 2026-11-30 20:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Sales-Driven-Content-Writer-Needed
+- I'm seeking a skilled content writer to craft engaging and persuasive About and Contact pages for my
+
+## F1226 Moody Social Media Photo Edits -- 2
+- found: 2026-11-30 20:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Photoshop, After Effects, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/color-grading/Moody-Social-Media-Photo-Edits
+- I have a set of images ready for posting, but they need the right cinematic punch before they go liv
+
+## F1225 EMS Physical Wellness Research Paper - 30/11/2026 12:26 EST
+- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Research, Medical, Research Writing, Medical Writing, Health, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/EMS-Physical-Wellness-Research-Paper-40843511
+- This paper outlines why you believe physical wellness is integral to a career in EMS. In the career 
+
+## F1224 EMS Physical Wellness Research Paper
+- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: Research, Medical, Research Writing, Medical Writing, Health, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/EMS-Physical-Wellness-Research-Paper
+- This paper outlines why you believe physical wellness is integral to a career in EMS. In the career 
+
+## F1223 Daycare Bookkeeping Setup on QuickBooks
+- found: 2026-11-30 20:31 | CAD 250.0-750.0 fixed | bids: 39
+- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Tax Preparation
+- url: https://www.freelancer.com/projects/financial-analysis/Daycare-Bookkeeping-Setup-QuickBooks
+- I need an experienced accountant to set up bookkeeping and expense tracking for my daycare business 
+
+## F1222 On-Site Ecommerce Order Packing
+- found: 2026-11-30 20:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Data Entry, eCommerce, Logistics, Order Processing, Inventory Management, Customer Service
+- url: https://www.freelancer.com/projects/logistics-shipping/Site-Ecommerce-Order-Packing
+- I need a reliable helper who can be physically present at my warehouse each working day to turn inco
+
+## F1221 French-Asian Female Voiceover
+- found: 2026-11-30 20:31 | CAD 30.0-250.0 fixed | bids: 11
+- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Adobe Audition
+- url: https://www.freelancer.com/projects/voice-acting/French-Asian-Female-Voiceover
+- I’m recording an English script that calls for a female voice carrying a distinctly French accent wi
+
+## F1220 STAR Part-Time Moving House Assistant
+- found: 2026-11-30 20:31 | SGD 15.0-30.0 hourly | bids: 22
+- skills: Project Management, Facebook Marketing, Marketing, eBay, Content Writing, Google Sheets
+- url: https://www.freelancer.com/projects/administrative-support/Part-Time-Moving-House-Assistant
+- I need a reliable set of hands to smooth out all the admin around my upcoming house move and to make
+
+## F1219 SEO Guest Post Outreach Specialist
+- found: 2026-11-30 20:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-Guest-Post-Outreach-Specialist
+- Hello, I am looking for an experienced SEO Outreach Specialist to help publish guest posts for my o
+
+## F1218 Google Shopping Setup & Optimization
+- found: 2026-11-30 20:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Data Entry, Google Adwords, eCommerce, Shopify
+- url: https://www.freelancer.com/projects/google-ads/Google-Shopping-Setup-Optimization
+- I run a new street-wear clothing brand with a live Shopify site that already generates a trickle of 
+
+## F1217 Fashion Technical Designer Needed – Overalls / Dungarees Tech Pack Development
+- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 20
+- skills: Graphic Design, Industrial Design, Fashion Design, Illustration, Product Design, Pattern Making
+- url: https://www.freelancer.com/projects/garment-construction/Fashion-Technical-Designer-Needed
+- Fashion Technical Designer Needed – Overalls / Dungarees Tech Pack Development Project Overview I 
 
 ## F1216 STAR Atendimento Online por WhatsApp
 - found: 2026-11-30 19:31 | USD 250.0-750.0 fixed | bids: 11
@@ -5424,87 +5532,3 @@ updated: 2026-11-30 19:31 Istanbul
 - skills: Google Maps API, Artificial Intelligence, Payment Gateway Integration, Backend Development, Database Management, API Integration
 - url: https://www.freelancer.com/projects/google-maps-api/WhatsApp-Restaurant-Ordering-Platform
 - # Project Title **Build a Complete AI-Powered WhatsApp Restaurant Ordering and Delivery Management 
-
-## F312 Event Ticket Sales Social Ads
-- found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Copywriting, Social Media Marketing, Digital Marketing, Marketing Strategy, Instagram Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/copywriting/Event-Ticket-Sales-Social-Ads
-- I’m gearing up for an upcoming event aimed squarely at business owners and professionals and I need 
-
-## F311 Informational App Concept Development
-- found: 2026-11-27 19:31 | INR 750.0-1250.0 hourly | bids: 25
-- skills: Website Design, Graphic Design, iPhone, User Interface / IA, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Informational-App-Concept-Development
-- I’m working on “Welcome Tomorrow,” a fresh digital concept meant purely to help visitors understand 
-
-## F310 Facebook & Influencer Marketing
-- found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Internet Marketing, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/influencer-marketing/Facebook-Influencer-Marketing
-- I am running an immersive theatre event called Merlin's School of Magic and Mysticism near Boston an
-
-## F309 Freelance Business Development Executive (BDE) – 100% Commission Based
-- found: 2026-11-27 19:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Project Management, Sales, Market Research, Proposal Writing, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Freelance-Business-Development-Executive-40838984
-- # Freelance Business Development Executive (BDE) – 100% Commission Based **Work Mode:** Remote **
-
-## F308 HUF Deed Reconstruction and Karta Transition
-- found: 2026-11-27 19:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Legal, Legal Research, Property Law, Legal Writing, Family Law, Legal Consultation
-- url: https://www.freelancer.com/projects/legal/HUF-Deed-Reconstruction-Karta-Transition
-- I have misplaced the original HUF deed and the existing male Karta is no longer willing to act. I no
-
-## F307 Secure Student Election Voting Portal
-- found: 2026-11-27 19:31 | INR 2500.0-3500.0 fixed | bids: 35
-- skills: JavaScript, Website Design, CSS, C# Programming, User Interface / IA, Node.js
-- url: https://www.freelancer.com/projects/full-stack-development/Secure-Student-Election-Voting-Portal
-- Project Title: Full-Stack Web Developer — Student Council Election Polling Software (STD XI & XII) 
-
-## F306 Text Editing and Enhancement -- 2
-- found: 2026-11-27 19:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Proofreading, Editing, Content Writing, English Spelling, Copy Editing
-- url: https://www.freelancer.com/projects/content-writing/Text-Editing-Enhancement
-- I have a draft text that needs a professional polish. I’m looking for a versatile writer-editor who 
-
-## F305 Transcribe Cursive Notebook Photos
-- found: 2026-11-27 19:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Data Entry, Proofreading, Transcription, OCR, Typing, Google Docs
-- url: https://www.freelancer.com/projects/adobe-acrobat/Transcribe-Cursive-Notebook-Photos
-- I have a set of clear notebook photos filled with mostly cursive handwriting. I need every page re-t
-
-## F304 Multi-Platform Ads for Renovations
-- found: 2026-11-27 19:31 | CAD 250.0-750.0 fixed | bids: 24
-- skills: Internet Marketing, Sales, Google Adwords, Advertising, Google Ads, Tiktok Ads
-- url: https://www.freelancer.com/projects/google-ads/Multi-Platform-Ads-for-Renovations
-- I’m ready to hand over our paid media so we can scale the full-home renovation and extension side of
-
-## F303 STAR PLC-Based Mushroom Farm Monitoring
-- found: 2026-11-27 19:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: JavaScript, Cloud Computing, HTML5, Web Development, Twilio, API Development
-- url: https://www.freelancer.com/projects/plc/PLC-Based-Mushroom-Farm-Monitoring
-- I run a mushroom facility and need a complete, shop-floor-to-cloud solution that keeps an eye on tem
-
-## F302 STAR Build Staff Appraisal Dashboard Portal
-- found: 2026-11-27 19:31 | INR 3000.0-4500.0 fixed | bids: 24
-- skills: .NET, C# Programming, MVC, Bootstrap, ASP.NET, Microsoft SQL Server
-- url: https://www.freelancer.com/projects/web-api/Build-Staff-Appraisal-Dashboard-Portal
-- Project Title: Full-Stack .NET 8 + MSSQL Developer — Annual Performance Appraisal Dashboard Portal 
-
-## F301 Senior Paid Ads Growth Specialist
-- found: 2026-11-27 19:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Internet Marketing, Google Adwords, Advertising, Google Analytics, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Senior-Paid-Ads-Growth-Specialist
-- Are you a seasoned paid ads expert who knows how to turn budget into predictable, scalable revenue? 
-
-## F300 STAR Bilingual .NET 8 Coaching Platform
-- found: 2026-11-27 19:31 | USD 10.0-30.0 fixed | bids: 35
-- skills: .NET, CSS, C# Programming, HTML5, MVC, Bootstrap
-- url: https://www.freelancer.com/projects/web-application/Bilingual-NET-Coaching-Platform
-- Freelancer.com Job Posting Project Title: Senior .NET 8 Architect Needed: Bilingual (EN/AR) Coaching
-
-## F299 AI E-Commerce Listing Image Designer
-- found: 2026-11-27 19:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, AI Art Creation, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-image-generation/Commerce-Listing-Image-Designer
-- Hiring: AI E-commerce Product Listing Image Designer I am looking for a skilled AI image designer a
