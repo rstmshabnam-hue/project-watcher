@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 21:31 Istanbul
+updated: 2026-11-30 22:31 Istanbul
+
+## F1260 Traffic-Boosting Blog & Social Content
+- found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Copywriting, Internet Marketing, SEO, Article Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Traffic-Boosting-Blog-Social-Content
+- I need a skilled writer to create fresh, engaging articles, blog posts, and short social updates tha
+
+## F1259 Affiliate SEO to Boost Sales
+- found: 2026-11-30 22:31 | AUD 30.0-250.0 fixed | bids: 49
+- skills: SEO, Link Building, Marketing, Google Analytics, Affiliate Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/ppc-marketing/Affiliate-SEO-Boost-Sales
+- SEO & PPC Executive – Affiliate Marketing We operate a multi-brand affiliate website and want to gr
+
+## F1258 CMS Function Testing & UX Upgrade
+- found: 2026-11-30 22:31 | EUR 30.0-250.0 fixed | bids: 144
+- skills: Testing / QA, User Interface / IA, CMS, Software Testing, Usability Testing, Software Development
+- url: https://www.freelancer.com/projects/cms/CMS-Function-Testing-Upgrade
+- I need a fresh set of expert eyes on SveltyCMS to ensure every feature works flawlessly and the ov
+
+## F1257 Court Document Preparation Specialist
+- found: 2026-11-30 22:31 | CAD 250.0-750.0 fixed | bids: 22
+- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Court-Document-Preparation-Specialist
+- I need assistance preparing or reviewing court documents, specifically a statement, affidavit, or ev
+
+## F1256 Simple Line Art Drawing
+- found: 2026-11-30 22:31 | USD 10000.0-20000.0 fixed | bids: 12
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, Character Illustration
+- url: https://www.freelancer.com/projects/graphic-design/Simple-Line-Art-Drawing
+- I need a figure line drawing of a person or character. The drawing should have a simple, clean outli
+
+## F1255 Beginning needed for content writing task online 
+- found: 2026-11-30 22:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/seo-writing/Beginning-needed-for-content-writing
+- I’m about to launch a fresh piece of online content and want the opening section to grab readers imm
+
+## F1254 E-commerce Product Photo Touch-Ups
+- found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/commerce-Product-Photo-Touch-Ups
+- I have a batch of product images that need straightforward, professional polishing so they look cons
+
+## F1253 STAR Indian New Car Data Compilation
+- found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Indian-New-Car-Data-Compilation
+- I need a clean, up-to-date master sheet of every new car and variant currently on sale in India. For
+
+## F1252 STAR Precise Data Entry Assistance
+- found: 2026-11-30 22:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Web Search, Data Cleansing, Google Sheets, Data Management
+- url: https://www.freelancer.com/projects/google-sheets/Precise-Data-Entry-Assistance-40843627
+- I have a collection of source material—some on paper, some digital—that needs to be keyed in accurat
+
+## F1251 Program Kurangi PMO dan Kesepian
+- found: 2026-11-30 22:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Psychology, Personal Development, Motivational Speaking
+- url: https://www.freelancer.com/projects/psychology/Program-Kurangi-PMO-dan-Kesepian
+- Saya ingin lepas dari kebiasaan PMO yang kerap muncul saat saya merasa kesepian dan sulit mengelola 
+
+## F1250 STAR AI Sound Range & FX Generator
+- found: 2026-11-30 22:31 | USD 10.0-30.0 fixed | bids: 28
+- skills: Sound Design, Audio Production, Audio Editing, Audio Engineering, AI Audio-to-audio, AI Model Development
+- url: https://www.freelancer.com/projects/sound-design/Sound-Range-Generator
+- Unlimited high or low sound effect. Compression. Rise. AI generated sounds and upload to use s
+
+## F1249 Part-Time Legal Bookkeeping Specialist
+- found: 2026-11-30 22:31 | USD 2.0-8.0 hourly | bids: 21
+- skills: Accounting, Finance, Tax, Financial Analysis, Bookkeeping, Bank Reconciliation
+- url: https://www.freelancer.com/projects/bank-reconciliation/Part-Time-Legal-Bookkeeping-Specialist
+- Part-Time Accountant / Bookkeeper We are looking for a reliable, detail-oriented, and experienced A
 
 ## F1248 Luxury Fragrance Social Media Design
 - found: 2026-11-30 21:31 | INR 600.0-1500.0 fixed | bids: 11
@@ -5448,93 +5520,3 @@ updated: 2026-11-30 21:31 Istanbul
 - skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
 - url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Noise-Reduction
 - I need a skilled photo editor to repair a grainy and noisy portrait or family photo. The goal is to 
-
-## F340 Picture Enhancement on Photoshop
-- found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 145
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Creative Design, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Picture-Enhancement-Photoshop
-- I need a skilled Photoshop editor to modify three pictures. Requirements: - Must be able to remove
-
-## F339 Realistic Cartoon Dog Illustration
-- found: 2026-11-27 21:31 | USD 250.0-750.0 fixed | bids: 146
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, Drawing Artist
-- url: https://www.freelancer.com/projects/illustration/Realistic-Cartoon-Dog-Illustration
-- I'm looking for a talented artist to create a detailed and realistic cartoon dog. This artwork will 
-
-## F338 Targeted Sales Job Research
-- found: 2026-11-27 21:31 | USD 8.0-15.0 hourly | bids: 23
-- skills: Copywriting, Data Processing, Data Entry, Powerpoint, Virtual Assistant, PDF
-- url: https://www.freelancer.com/projects/research/Targeted-Sales-Job-Research
-- I’m looking for help zeroing-in on open Sales Manager positions inside technology and software compa
-
-## F337 KDP Self-Help Sales Boost
-- found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/amazon-ads/KDP-Self-Help-Sales-Boost
-- I’ve published a few self-help titles on Amazon KDP and now I want to focus squarely on driving sale
-
-## F336 Intel i5 vs i7 Quotes
-- found: 2026-11-27 21:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Windows Desktop, Microsoft Access, Product Descriptions, Market Research, Procurement, Hardware Security Module
-- url: https://www.freelancer.com/projects/procurement/Intel-Quotes
-- I need two clear purchasing quotes so I can decide whether to refresh our small office build with In
-
-## F335 UK Residential M&E & PV Layouts
-- found: 2026-11-27 21:31 | AUD 10.0-30.0 fixed | bids: 11
-- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD, Building Regulations
-- url: https://www.freelancer.com/projects/plumbing/Residential-Layouts
-- We are looking for an experienced UK-based or UK-standards-fluent M&E (Mechanical, Electrical, and P
-
-## F334 Type 200 Scanned Pages
-- found: 2026-11-27 21:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Project Management, Data Entry, Virtual Assistant, Content Writing, Word Processing, English Spelling
-- url: https://www.freelancer.com/projects/data-entry/Type-Scanned-Pages-40839117
-- I have roughly two-hundred scanned page images that need to be keyed verbatim into a single Microsof
-
-## F333 Family Photo Session Edit
-- found: 2026-11-27 21:31 | USD 10.0-30.0 fixed | bids: 34
-- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Family-Photo-Session-Edit
-- I'm looking for a skilled photo editor to enhance our family photos. The edits needed are: - Natur
-
-## F332 Amplify GoFundMe Fundraiser Donations
-- found: 2026-11-27 21:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Amplify-GoFundMe-Fundraiser-Donations
-- I need a digital promoter who can push my GoFundMe campaign far beyond my immediate circle and trans
-
-## F331 STAR Remote Virtual Assistant for Data Entry
-- found: 2026-11-27 21:31 | USD 8.0-15.0 hourly | bids: 43
-- skills: Data Processing, Project Management, Data Entry, Excel, Customer Support, Virtual Assistant
-- url: https://www.freelancer.com/projects/customer-support/Remote-Virtual-Assistant-for-Data
-- I’m looking for a dependable virtual assistant who can work fully remote and keep my day-to-day oper
-
-## F330 Entry-Level Scriptwriter Resume
-- found: 2026-11-27 21:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Article Writing, Creative Writing, Content Writing, Script Writing
-- url: https://www.freelancer.com/projects/article-writing/Entry-Level-Scriptwriter-Resume
-- I need a polished, job-ready resume that positions me as a strong candidate for entry-level content 
-
-## F329 Digital marketing  SEO social media 
-- found: 2026-11-27 21:31 | INR 1500.0-12500.0 fixed | bids: 31
-- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-marketing-SEO-social-media-40839068
-- We are looking for a proactive freelancer to manage digital marketing, SEO, social media and creator
-
-## F328 STAR Google Maps Listing for Jaipur Hotel
-- found: 2026-11-27 21:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: SEO, Data Entry, Cartography & Maps, Google Analytics, Google Earth, Google Maps API
-- url: https://www.freelancer.com/projects/seo/Google-Maps-Listing-for-Jaipur
-- I need Hotel NoVo Jaipur to show up reliably on Google Maps so guests can find us without confusion.
-
-## F327 B2B Sales Strategy & Client Acquisition Consultant
-- found: 2026-11-27 21:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Business Plans, Market Research, Business Coaching, Sales Management, Business Strategy, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Sales-Strategy-Client-Acquisition
-- We're looking for an experienced B2B sales strategist who can guide us in building a client acquisit
-
-## F326 Targeted LinkedIn Connections
-- found: 2026-11-27 21:31 | CAD 30.0-250.0 fixed | bids: 14
-- skills: Market Research, Digital Marketing, Lead Generation, Market Analysis
-- url: https://www.freelancer.com/projects/market-research/Targeted-LinkedIn-Connections
-- I’d like to expand my LinkedIn network with professionals who squarely fit both the roles and indust
