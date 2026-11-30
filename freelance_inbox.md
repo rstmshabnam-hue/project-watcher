@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 07:31 Istanbul
+updated: 2026-11-30 08:31 Istanbul
+
+## F1009 STAR Precise Form Typing to Word
+- found: 2026-11-30 08:31 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Data Entry, Proofreading, Excel, Editing, Word, Typing
+- url: https://www.freelancer.com/projects/data-entry/Precise-Form-Typing-Word
+- I need several printed forms and reports converted into clean, error-free Word documents that I can 
+
+## F1008 STAR Finish Shopify Website Design
+- found: 2026-11-30 08:31 | USD 250.0-750.0 fixed | bids: 292
+- skills: JavaScript, Website Design, SEO, CSS, HTML, Shopify Templates
+- url: https://www.freelancer.com/projects/shopify-development/Finish-Shopify-Website-Design
+- My Shopify store is live but the visual side still feels half-done. I already mapped out a complete 
+
+## F1007 SEEDLabs Eight-Lab Walkthrough
+- found: 2026-11-30 08:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Linux, Computer Security, Troubleshooting, Technical Writing, Cisco, Ubuntu
+- url: https://www.freelancer.com/projects/cisco/SEEDLabs-Eight-Lab-Walkthrough
+- I have eight specific SEEDLabs home-computer security labs that I must finish for my course. I’ll se
+
+## F1006 Penulisan Artikel Promosi Bisnis
+- found: 2026-11-30 08:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/marketing/Penulisan-Artikel-Promosi-Bisnis
+- Saya memerlukan content writer yang mampu menulis artikel promosi bertema bisnis, keuangan, dan pema
+
+## F1005 C Bank Account Management Prototype
+- found: 2026-11-30 08:31 | USD 15.0-25.0 hourly | bids: 68
+- skills: C Programming, Linux, Software Architecture, C++ Programming, Software Development, Programming
+- url: https://www.freelancer.com/projects/c-programming/Bank-Account-Management-Prototype
+- I need a small, menu-driven C program that simulates a simple bank or billing system. The core requi
+
+## F1004 STAR Global Startup Funding Data Research
+- found: 2026-11-30 08:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Data Entry, Research, Excel, Web Search, Market Research, Financial Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Global-Startup-Funding-Data-Research
+- Bloomberg (any other database) financial and funding data for startups across countries I’m looking
+
+## F1003 STAR Extract Contacts from PDFs
+- found: 2026-11-30 08:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Extraction
+- url: https://www.freelancer.com/projects/copy-typing/Extract-Contacts-from-PDFs
+- I have a batch of PDF documents and need every name, full postal address, phone number, and email th
+
+## F1002 STAR LinkedIn Job Sourcing Assistant
+- found: 2026-11-30 08:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Talent Acquisition
+- url: https://www.freelancer.com/projects/research/LinkedIn-Job-Sourcing-Assistant
+- I need help uncovering fresh job openings that truly align with my skills and professional backgroun
+
+## F1001 STAR Affiliate Promoters Wanted — Earn 20% Commission on Completed Orders (AI Services Studio)
+- found: 2026-11-30 08:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Internet Marketing, Sales, Affiliate Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Promoters-Wanted-Earn-40842453
+- 5S HQ (Five S LLC, a US AI automation & consulting studio) is recruiting a small number of promoters
 
 ## F1000 STAR Home Evacuation Plan
 - found: 2026-11-30 07:31 | AUD 10.0-30.0 fixed | bids: 18
@@ -5328,87 +5382,3 @@ updated: 2026-11-30 07:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, AI Content Creation, AI Development
 - url: https://www.freelancer.com/projects/ai-content-creation/Generative-Answer-Engine-SEO
 - We are looking for an experienced SEO freelancer specializing in Generative Engine Optimization (GEO
-
-## F112 sell my website which is a Student Marketplaces
-- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Advertising, Biology, Mathematics, Physics, Academic Writing, Brand Management
-- url: https://www.freelancer.com/projects/advertising/sell-website-which-Student-Marketplaces-40838048
-- I own an education-based marketplace for students to buy sell study resources online, looking for st
-
-## F111 English Listening Exercise Reviewer for 10 exercises
-- found: 2026-11-27 08:01 | USD 10.0-30.0 fixed | bids: 6
-- skills: Proofreading, Editing, Education & Tutoring, Content Writing, Educational Research, Instructional Design
-- url: https://www.freelancer.com/projects/english-tutoring/English-Listening-Exercise-Reviewer-for
-- Listening Exercise Reviewer We’re looking for current teachers to review short English listening exe
-
-## F110 Event Signage - Typesetting 
-- found: 2026-11-27 08:01 | USD 10.0-30.0 fixed | bids: 59
-- skills: Graphic Design, PDF, Adobe Illustrator, Adobe Creative Suite, Print Design
-- url: https://www.freelancer.com/projects/print-design/Event-Signage-Typesetting
-- I need a clean, consistent set of event signs built from one master layout. The background, white bo
-
-## F109 Exact Handwritten-to-Word Transcription
-- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Exact-Handwritten-Word-Transcription
-- I need between one and ten pages of neatly written English notes converted into a Microsoft Word doc
-
-## F108 Manual Word Re-typing Project
-- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/data-entry/Manual-Word-typing-Project
-- I need two printed documents, each running well over 100 pages, re-typed word-for-word into Microsof
-
-## F107 Penulisan Makalah Pendidikan Sekolah
-- found: 2026-11-27 08:01 | USD 250.0-750.0 fixed | bids: 5
-- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Penulisan-Makalah-Pendidikan-Sekolah
-- Saya membutuhkan bantuan untuk menulis sebuah laporan/makalah bertema pendidikan yang ditujukan untu
-
-## F106 MEP Design Engineer Required for Residential Plotting Layout – Complete Working Drawings (AutoCAD DWG)
-- found: 2026-11-27 08:01 | INR 600.0-1500.0 fixed | bids: 1
-- skills: CAD/CAM, Building Architecture, Electrical Engineering, Civil Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/revit/MEP-Design-Engineer-Required-for
-- **Project: Residential Plotting Layout – MEP Working Drawings** We are looking for an experienced M
-
-## F105 Tamil Word Proof & PDF
-- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Tamil-Word-Proof-PDF
-- I have a Tamil Word document book made up of simple paragraphs—no tables, images, or other elements—
-
-## F104 STAR Comprehensive Australian Dermatology Database
-- found: 2026-11-27 08:01 | AUD 10.0-30.0 fixed | bids: 14
-- skills: Data Entry, Excel, Web Scraping, Web Search, Database Development, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Comprehensive-Australian-Dermatology
-- I need a clean, up-to-date database that lists every skin doctor, dermatologist, cosmetic or medical
-
-## F103 Compelling Marketing Copy Needed
-- found: 2026-11-27 08:01 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Marketing, Ghostwriting, Article Writing, Email Marketing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Compelling-Marketing-Copy-Needed
-- I’m looking for a creative partner who can handle the full spectrum of “create designs, writing, or 
-
-## F102 SEO Boost for Google Rankings
-- found: 2026-11-27 08:01 | INR 1500.0-12500.0 fixed | bids: 31
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/google-analytics/SEO-Boost-for-Google-Rankings
-- I’m launching a focused SEO campaign aimed squarely at lifting your pages higher in Google’s results
-
-## F101 Website Wireframing & Design Thinking Expert
-- found: 2026-11-27 08:01 | INR 12500.0-37500.0 fixed | bids: 49
-- skills: Website Design, Graphic Design, UX / User Experience, Wireframes, Prototyping, Figma
-- url: https://www.freelancer.com/projects/user-experience-design/Website-Wireframing-Design-Thinking
-- I want to give my website a digital presence that feels like wandering through an inspiring campus r
-
-## F100 Local SEO Boost KSA & UAE
-- found: 2026-11-27 08:01 | INR 1500.0-12500.0 fixed | bids: 55
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-strategy/Local-SEO-Boost-KSA-UAE
-- I want our company to stand out in the local-pack results across both Saudi Arabia and the United Ar
-
-## F99 Regional Generative SEO for Local Pages
-- found: 2026-11-27 08:01 | USD 250.0-750.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Content Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/content-writing/Regional-Generative-SEO-for-Local
-- I want to turn every one of my location-specific pages into a traffic magnet for Google’s organic re
