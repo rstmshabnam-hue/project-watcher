@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 03:31 Istanbul
+updated: 2026-11-30 04:31 Istanbul
+
+## F975 Local SEO Audit for Driving School
+- found: 2026-11-30 04:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/Website-Audit/Local-SEO-Audit-for-Driving
+- I own a driving school website: https://roadmastersdrivingschoolva.com/. I also have social media ac
+
+## F974 Experienced NDIS Admin Support (Must have experience) -- 2
+- found: 2026-11-30 04:31 | AUD 8.0-15.0 hourly | bids: 7
+- skills: Project Management, Data Entry, Accounting, Audit, Tax Law, Compliance
+- url: https://www.freelancer.com/projects/project-management/Experienced-NDIS-Admin-Support-Must
+- I run an Australian disability services practice and need ongoing, intermediate-level help from some
+
+## F973 Custom Karaoke Track Creation
+- found: 2026-11-30 04:31 | CAD 10.0-30.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Custom-Karaoke-Track-Creation
+- I'm looking for a skilled musician to create a karaoke track for a song. Requirements: - Instrumen
+
+## F972 HOT STAR Full Report Typing & Formatting
+- found: 2026-11-30 04:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Data Entry, Excel, Report Writing, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Full-Report-Typing-Formatting
+- I will send you a set of scanned PDF pages that contain the entire content of my report. Your job is
+
+## F971 VIN & Plate Owner Lookup
+- found: 2026-11-30 04:31 | USD 10.0-1000.0 fixed | bids: 8
+- skills: Data Processing, Legal Research, Data Visualization, Data Analysis, Data Integration, Data Collection
+- url: https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup
+- I regularly investigate vehicle-related legal matters and need reliable, lawful access to full conta
+
+## F970 STAR tloXP Plate & VIN Lookup
+- found: 2026-11-30 04:31 | USD 10.0-100.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Excel, Microsoft Access, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-analysis/tloXP-Plate-VIN-Lookup
+- I have a set of license plates and VINs that I need run through tloXP—or another legally authorized 
+
+## F969 Исполнительная документация для сдачи объекта（）
+- found: 2026-11-30 04:31 | USD 11.0-14.0 hourly | bids: 3
+- skills: Project Management, Data Entry
+- url: https://www.freelancer.com/projects/project-management/project-40842200
+- Работа долгосрочная, предпочтение отдаем носителям русского языка. Тре́буется носи́тель языка́, рабо
+
+## F968 STAR Virtual Assistant: Data Entry & Outreach
+- found: 2026-11-30 04:31 | USD 8.0-15.0 hourly | bids: 24
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, CRM, Email Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Virtual-Assistant-Data-Entry-Outreach
+- I’m looking for a reliable virtual assistant who can own three core activities for me on an ongoing 
 
 ## F967 AutoCAD Drafting Specialist Needed for 2D Drawings
 - found: 2026-11-30 03:31 | USD 250.0-750.0 fixed | bids: 45
@@ -5370,45 +5418,3 @@ updated: 2026-11-30 03:31 Istanbul
 - skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
 - url: https://www.freelancer.com/projects/technical-writing/Craft-Our-Company-Origin-Story
 - Our five-member AI engineering team has already done the hard part: we left our different hometowns,
-
-## F72 Part-Time Used Test & Measurement Equipment Sourcing Agent – Australia
-- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 0
-- skills: Product Sourcing, Sales, Inventory Management, Market Research, Procurement, Sales Management
-- url: https://www.freelancer.com/projects/procurement/Part-Time-Used-Test-Measurement
-- Job Type: Part-Time / Long-Term Cooperation Location: Australia Payment: Commission-Based – Paid Upo
-
-## F71 Producción de Cuatro Mixes 
-- found: 2026-11-27 04:01 | USD 2.0-8.0 hourly | bids: 0
-- skills: Post-Production, Sound Design, FL Studio, Audio Editing, Ableton Live, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F70 Part-Time Japanese Used Test Equipment Sourcing Specialist – Long-Term Cooperation
-- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 1
-- skills: Data Entry, Research, Web Search, Market Research, Sourcing, B2B Marketing
-- url: https://www.freelancer.com/projects/sourcing/Part-Time-Japanese-Used-Test
-- Job Type: Part-Time / Long-Term Cooperation Location: Japan Payment: Commission-Based (Paid Upon Suc
-
-## F69 Part-Time Used Test & Measurement Equipment Sourcing Agent – USA
-- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 0
-- skills: Electronics, Product Sourcing, Sales, Supplier Sourcing, Inventory Management, Market Research
-- url: https://www.freelancer.com/projects/sourcing/Part-Time-Used-Test-Measurement
-- Job Type: Part-Time / Long-Term Cooperation Location: United States Payment: Commission-Based – Paid
-
-## F68 遠程 AI 產品工程師／AI Product Builder（限台灣・中文溝通）
-- found: 2026-11-27 04:01 | USD 30.0-250.0 fixed | bids: 16
-- skills: Python, Django, Software Architecture, Git, Typescript, AI Model Development
-- url: https://www.freelancer.com/projects/ai-app-development/project-40837811
-- 【遠程 AI 產品工程師／AI Product Builder】 我們是一個早期 AI 產品團隊，正在建構一個「人生作業系統」，幫助人們在生活的多個維度上成長。專案由創辦人主導，你將直接與創辦人合作，
-
-## F67 AI-Powered Local SEO Leads
-- found: 2026-11-27 04:01 | USD 15.0-25.0 hourly | bids: 48
-- skills: Internet Marketing, SEO, Link Building, Marketing, Web Scraping, Data Analysis
-- url: https://www.freelancer.com/projects/web-scraping/Powered-Local-SEO-Leads
-- I am assembling a fresh prospecting list for my next local-SEO outreach push and need an expert who 
-
-## F66 STAR Escrow-Style Freelancer Payment System
-- found: 2026-11-27 04:01 | USD 50.0-? hourly | bids: 18
-- skills: Project Management, Stripe, Web Development, Payment Gateway Integration, Database Management, API Integration
-- url: https://www.freelancer.com/projects/payment-processing/Escrow-Style-Freelancer-Payment-System
-- I regularly contract writers, marketers, and virtual assistants and I want every payment to stay on 
