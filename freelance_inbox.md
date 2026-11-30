@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 20:31 Istanbul
+updated: 2026-11-30 21:31 Istanbul
+
+## F1248 Luxury Fragrance Social Media Design
+- found: 2026-11-30 21:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Graphic Design, Photoshop, Branding, Social Media Marketing, Adobe Illustrator, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Luxury-Fragrance-Social-Media-Design
+- I run FRAGRANCE WORLD, a perfume and attar brand positioned at the premium-luxury end of the market.
+
+## F1247 Grow Our UK TikTok Shop Sales
+- found: 2026-11-30 21:31 | GBP 20.0-250.0 fixed | bids: 24
+- skills: Internet Marketing, Sales, Marketing, eCommerce, eBay, Affiliate Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Grow-Our-TikTok-Shop-Sales
+- We are looking for an experienced TikTok Shop UK Manager / TikTok Shop Growth Specialist for our UK 
+
+## F1246 Annotate Handwritten Notes PDF
+- found: 2026-11-30 21:31 | USD 10.0-2000.0 fixed | bids: 41
+- skills: Proofreading, Editing, PDF, Word, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Annotate-Handwritten-Notes-PDF
+- I have a set of handwritten notes that need a precise once-over for spelling and grammar. Please kee
+
+## F1245 EB-2 NIW Green Card Guidance
+- found: 2026-11-30 21:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Legal, Legal Research, Employment Law, Visa / Immigration, Legal Writing, Immigration
+- url: https://www.freelancer.com/projects/immigration/NIW-Green-Card-Guidance
+- I am looking for an experienced professional to fully prepare an EB-2 National Interest Waiver (NIW)
+
+## F1244 File 1065 for Foreign Partners
+- found: 2026-11-30 21:31 | USD 30.0-250.0 fixed | bids: 17
+- skills: Accounting, Intuit QuickBooks, Tax, Bookkeeping, Tax Compliance, Tax Accounting
+- url: https://www.freelancer.com/projects/tax-compliance/File-for-Foreign-Partners
+- I operate a U.S.-registered LLC that is taxed as a partnership. Both partners live outside the Unite
+
+## F1243 Image Expansion for Flyer
+- found: 2026-11-30 21:31 | USD 10.0-30.0 fixed | bids: 86
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Digital Design, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Image-Expansion-for-Flyer
+- I need an image expanded to create a more complete scene for a portrait-oriented flyer. Requiremen
+
+## F1242 Hospital Médica Cancún, located in Cancún, Quintana Roo, Mexico.
+- found: 2026-11-30 21:31 | USD 10.0-55.0 fixed | bids: 0
+- skills: Photography, Report Writing, Documentation, Data Collection, Field Research, Site Inspection
+- url: https://www.freelancer.com/projects/photography/Hospital-dica-Canc-located-Canc
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F1241 Regional Craft Beer Distributor Partner
+- found: 2026-11-30 21:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, Logistics, Market Research, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Regional-Craft-Beer-Distributor-Partner
+- I own a growing craft brewery and am ready to expand beyond our taproom. I’m searching for a license
+
+## F1240 Python CSV Cleaning & Transformation
+- found: 2026-11-30 21:31 | USD 10.0-30.0 fixed | bids: 69
+- skills: JavaScript, Python, Data Processing, Software Architecture, Scripting, Data Visualization
+- url: https://www.freelancer.com/projects/pandas/Python-CSV-Cleaning-Transformation
+- I will send you a single CSV file that needs a thorough yet beginner-friendly clean-up in Python wit
+
+## F1239 Simple Python SQLite ETL Pipeline
+- found: 2026-11-30 21:31 | USD 10.0-30.0 fixed | bids: 91
+- skills: Python, MySQL, Hadoop, PostgreSQL, SQLite, Data Analysis
+- url: https://www.freelancer.com/projects/sqlite/Simple-Python-SQLite-ETL-Pipeline
+- I have a single CSV that needs to travel through a lightweight ETL flow. Using Python (pandas prefer
+
+## F1238 U.S. Vehicle CAD Drawing Library
+- found: 2026-11-30 21:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: 2D Drafting, Technical Drawing / Tech Pack, Vector Design, CAD / SolidWorks
+- url: https://www.freelancer.com/projects/2d-drafting/Vehicle-CAD-Drawing-Library
+- **Job title** Scaled 2D Vehicle Drawings for All Vehicles Sold in the U.S., Including Imports | Mod
+
+## F1237 STAR ASP.NET Core + SQL Server Developer for Healthcare Project | ongoing | India
+- found: 2026-11-30 21:31 | INR 400.0-750.0 hourly | bids: 21
+- skills: JavaScript, .NET, C# Programming, ASP.NET, Microsoft SQL Server, ADO.NET
+- url: https://www.freelancer.com/projects/dot-net-core/ASP-NET-Core-SQL-Server
+- About the project We're looking for an individual developer to help improve an existing healthcare 
+
+## F1236 SaaS Sales Specialist for folioV
+- found: 2026-11-30 21:31 | EUR 30.0-250.0 fixed | bids: 14
+- skills: Sales, Email Marketing, SaaS Sales, ATS Sales, Recruiting Sales, Software Sales
+- url: https://www.freelancer.com/projects/sales/SaaS-Sales-Specialist-for-folioV
+- SaaS Sales Specialist for an AI Career Platform About folioV folioV (foliov.com) is an AI career pl
+
+## F1235 English AI Training Knowledge Interview -- 2
+- found: 2026-11-30 21:31 | USD 3.0-5.0 hourly | bids: 7
+- skills: Machine Learning (ML), English Grammar, Artificial Intelligence, English Tutoring, Natural Language Processing, AI Research
+- url: https://www.freelancer.com/projects/machine-learning/English-Training-Knowledge-Interview
+- # Paid 1-Hour Interview – English Proficiency & AI Model Training Knowledge **Job Type:** Freelan
 
 ## F1234 Just Listed Postcard Design
 - found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 113
@@ -5454,81 +5538,3 @@ updated: 2026-11-30 20:31 Istanbul
 - skills: Market Research, Digital Marketing, Lead Generation, Market Analysis
 - url: https://www.freelancer.com/projects/market-research/Targeted-LinkedIn-Connections
 - I’d like to expand my LinkedIn network with professionals who squarely fit both the roles and indust
-
-## F325 Watercolor Children’s Book Illustrations ASAP
-- found: 2026-11-27 20:31 | CAD 250.0-750.0 fixed | bids: 151
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Book Cover Design, Adobe Photoshop
-- url: https://www.freelancer.com/projects/character-design/Watercolor-Children-Book-Illustrations-40838992
-- I have a 23-page children’s story that I’m rushing to print as Christmas gifts for my godchildren an
-
-## F324 Pre-Employment Verification in Germany 
-- found: 2026-11-27 20:31 | USD 10.0-70.0 fixed | bids: 1
-- skills: Photography, Research, Human Resources, Recruitment, Compliance, Local Job
-- url: https://www.freelancer.com/projects/background-research/Pre-Employment-Verification-Germany
-- 1- Task is to visit an institute in Essen physically and take atleast 10-15 geotagged photos of the 
-
-## F323 Find Overseas Water Bottle Distributors
-- found: 2026-11-27 20:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Research, Leads, Web Search, Market Research, Email Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Find-Overseas-Water-Bottle-Distributors
-- I run a well-established South African bottling company that produces premium 330 ml still drinking 
-
-## F322 Addis Ababa Site Verification Task
-- found: 2026-11-27 20:31 | USD 15.0-25.0 hourly | bids: 17
-- skills: Website Design, Graphic Design, Photography, Photo Editing, Construction, Data Collection
-- url: https://www.freelancer.com/projects/photography/Addis-Ababa-Site-Verification-Task
-- I need someone based in Addis Ababa who can head to a specific construction site, verify that the ad
-
-## F321 Informative Blog Articles Needed
-- found: 2026-11-27 20:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Research, Blog, Technical Writing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Informative-Blog-Articles-Needed
-- I’m putting together a new series of blog articles aimed at readers who already grasp the basics but
-
-## F320 Problem Solving Startup Needs Pioneers
-- found: 2026-11-27 20:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Project Management, Engineering, Business Analysis, Market Research, Agile Development, Growth Hacking
-- url: https://www.freelancer.com/projects/project-management/Problem-Solving-Startup-Needs-Pioneers
-- I’m assembling a 30-person expansion team for an ambitious new venture. A major project is about to 
-
-## F319 STAR Windows Remote Management Software Development
-- found: 2026-11-27 20:31 | CAD 250.0-750.0 fixed | bids: 100
-- skills: C Programming, Python, Windows Desktop, C++ Programming, Windows Server, Windows API
-- url: https://www.freelancer.com/projects/network-security/Windows-Remote-Management-Software
-- I'm looking for a developer to create remote desktop software specifically for managing and monitori
-
-## F318 Business Sale Agreement Drafting
-- found: 2026-11-27 20:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Legal, Contracts, Legal Research, Compliance, Risk Management, Legal Writing
-- url: https://www.freelancer.com/projects/business-consultant/Business-Sale-Agreement-Drafting-40839050
-- I’m in the final stages of selling my local service shop and I need a clear, legally sound sale agre
-
-## F317 Boost Website Traffic & Sales
-- found: 2026-11-27 20:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/conversion-rate-optimization/Boost-Website-Traffic-Sales
-- I’ve built a basic website for my online store and now I want to move beyond the beginner stage by t
-
-## F316 STAR AI Telegram Support Chatbot Build
-- found: 2026-11-27 20:31 | INR 750.0-1250.0 hourly | bids: 41
-- skills: Python, API Integration, Telegram API, Natural Language Processing, AI Chatbot Development, AI Model Integration
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Telegram-Support-Chatbot-Build
-- I need a Telegram-based customer support assistant that can answer routine questions, look up order 
-
-## F315 Native English-Speaking Technical Client Representative – US Software Industry
-- found: 2026-11-27 20:31 | USD 50.0-500.0 fixed | bids: 30
-- skills: Technical Writing, Article Writing, Research Writing, Recruitment, Software Development, Content Writing
-- url: https://www.freelancer.com/projects/software-development/Native-English-Speaking-Technical-Client
-- About Us We are a growing software development agency working across full-stack development, AI app
-
-## F314 Brand Awareness Campaign Setup
-- found: 2026-11-27 20:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Brand-Awareness-Campaign-Setup-40839028
-- I need a results-driven marketer who can design, launch, and optimise a cohesive set of online campa
-
-## F313 STAR WhatsApp AI Restaurant Ordering Platform
-- found: 2026-11-27 20:31 | USD 10.0-30.0 fixed | bids: 57
-- skills: Google Maps API, Artificial Intelligence, Payment Gateway Integration, Backend Development, Database Management, API Integration
-- url: https://www.freelancer.com/projects/google-maps-api/WhatsApp-Restaurant-Ordering-Platform
-- # Project Title **Build a Complete AI-Powered WhatsApp Restaurant Ordering and Delivery Management 
