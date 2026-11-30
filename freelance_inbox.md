@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 16:31 Istanbul
+updated: 2026-11-30 17:31 Istanbul
+
+## F1173 Comprehensive Product Launch Strategy
+- found: 2026-11-30 17:31 | USD 1500.0-3000.0 fixed | bids: 3
+- skills: Internet Marketing, Project Management, Chemical Engineering, Project Scheduling, Business Analysis, Market Research
+- url: https://www.freelancer.com/projects/business-strategy/Comprehensive-Product-Launch-Strategy
+- We provide specialized, end-to-end Project Advisory services for complex capital projects across the
+
+## F1172 Handwritten Notes to Word 
+- found: 2026-11-30 17:31 | INR 1250.0-2500.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Notes-Word-40843214
+- I have a set of handwritten notes in English that I need transcribed into an editable Microsoft Word
+
+## F1171 Gaming Tech Instagram Collaboration Outreach
+- found: 2026-11-30 17:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Research, Affiliate Marketing, Digital Marketing, Brand Management, Content Creation, Influencer Marketing
+- url: https://www.freelancer.com/projects/influencer-marketing/Gaming-Tech-Instagram-Collaboration
+- I need help opening conversations with Instagram accounts in the gaming and tech space so I can arra
+
+## F1170 Sales-Focused Social Media Copy
+- found: 2026-11-30 17:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/article-writing/Sales-Focused-Social-Media-Copy
+- I’m looking for a copywriter who can craft persuasive social-media posts that turn scrollers into wa
+
+## F1169 Structural Inspection of Brick Crack
+- found: 2026-11-30 17:31 | USD 250.0-1200.0 fixed | bids: 22
+- skills: Structural Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/structural-engineering/Structural-Inspection-Brick-Crack
+- I need a qualified structural engineer to inspect a crack in the brick on the side of my house, near
+
+## F1168 Rent Oracle RMS Practice Sandbox
+- found: 2026-11-30 17:31 | INR 10000.0-25000.0 fixed | bids: 13
+- skills: Linux, SQL, Oracle, ERP, MySQL, Database Administration
+- url: https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox
+- I need a fully-functioning Oracle Retail Merchandising environment that a small cohort of 5–10 learn
+
+## F1167 5 Artikel Tips Kesehatan Kantor
+- found: 2026-11-30 17:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Copywriting, Data Entry, Research, Editing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Artikel-Tips-Kesehatan-Kantor
+- Saya ingin menerbitkan rangkaian lima artikel blog, masing-masing paling sedikit 600 kata, yang ditu
+
+## F1166 STAR Interactive KPI Dashboard from Database
+- found: 2026-11-30 17:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Tableau, Business Intelligence, Data Visualization, Data Analysis, Power BI, Database Management
+- url: https://www.freelancer.com/projects/data-visualization/Interactive-KPI-Dashboard-from-Database
+- I need a clear, real-time dashboard that pulls the essential numbers from our existing business data
+
+## F1165 STAR Simple Data Entry Work – Beginners Welcome (Remote)
+- found: 2026-11-30 17:31 | USD 2.0-8.0 hourly | bids: 40
+- skills: Data Processing, Data Entry, Excel, Web Search, Time Management, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Simple-Data-Entry-Work-Beginners
+- About Us: We are a growing consulting company based in MI, US. We are working with clients in variou
+
+## F1164 High-Authority SEO Backlink Campaign
+- found: 2026-11-30 17:31 | GBP 10.0-20.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/High-Authority-SEO-Backlink-Campaign-40843194
+- I need a focused backlink outreach effort that will nudge a cluster of informational blog keywords o
+
+## F1163 Creative Short Story Writer – Beginners Welcome
+- found: 2026-11-30 17:31 | NZD 250.0-750.0 fixed | bids: 43
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Fiction, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Creative-Short-Story-Writer-Beginners
+- I’m looking for an imaginative writer to craft a standalone romance short story where two long-time 
+
+## F1162 STAR Excel Plastic Shop Management System
+- found: 2026-11-30 17:31 | INR 12000.0-13500.0 fixed | bids: 27
+- skills: Visual Basic, Copywriting, Data Processing, Data Entry, Excel, Editing
+- url: https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System
+- I run a small plastic-ware shop and I already log my day-to-day figures in scattered Excel sheets. I
+
+## F1161 SEO Guest Post Outreach Specialist
+- found: 2026-11-30 17:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Content Writing
+- url: https://www.freelancer.com/projects/digital-marketing/SEO-Guest-Post-Outreach-Specialist
+- Hello, I am looking for an experienced SEO Outreach Specialist to help publish guest posts for my o
+
+## F1160 HOT STAR Advanced Excel Training for Automation
+- found: 2026-11-30 17:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Report Writing, Excel VBA
+- url: https://www.freelancer.com/projects/excel-macros/Advanced-Excel-Training-for-Automation
+- I'm seeking an expert Excel trainer to provide one-on-one coaching. The focus will be on advanced sk
+
+## F1159 LinkedIn Outreach Campaign Administrator
+- found: 2026-11-30 17:31 | GBP 20.0-250.0 fixed | bids: 25
+- skills: Internet Marketing, Sales, Google Adwords, Linkedin, Email Marketing, Email Handling
+- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Outreach-Campaign-Administrator
+- I run several B2B sales funnels built around LinkedIn and I’m ready to hand the day-to-day execution
 
 ## F1158 LinkedIn Follower Growth Campaign
 - found: 2026-11-30 16:31 | USD 10.0-30.0 fixed | bids: 11
@@ -5370,99 +5460,3 @@ updated: 2026-11-30 16:31 Istanbul
 - skills: Internet Marketing, Sales, Marketing, Email Marketing, B2B Marketing
 - url: https://www.freelancer.com/projects/b2b-marketing/Email-Marketing-Account-Setup
 - We are looking for an experienced Email Marketing Specialist to set up and configure a professional 
-
-## F263 Re-type 200 Scanned Pages
-- found: 2026-11-27 16:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/type-Scanned-Pages-40838723
-- I have about 200 scanned pages that need to be re-typed into a Microsoft Word document. The finished
-
-## F262 Credit Hire Claims Assistance
-- found: 2026-11-27 16:31 | GBP 18.0-36.0 hourly | bids: 7
-- skills: Legal, Legal Research, Compliance, Legal Writing, Litigation, Contract Management
-- url: https://www.freelancer.com/projects/legal-consultation/Credit-Hire-Claims-Assistance
-- I need assistance with credit hire claims. The general day to day running is manageable, but need as
-
-## F261 T-Shirt Design Vector Modification
-- found: 2026-11-27 16:31 | USD 15.0-25.0 hourly | bids: 138
-- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/vector-design/Shirt-Design-Vector-Modification
-- I need a JPG image of a T-shirt modified and converted into a vector file. Requirements: - Change t
-
-## F260 Stage Lighting Online Sales Executives Needed
-- found: 2026-11-27 16:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Internet Marketing, Sales, Marketing, Leads, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Stage-Lighting-Online-Sales-Executives
-- I run Titu Tech, a stage-lighting manufacturer with a decade of factory experience, and I’m expandin
-
-## F259 STAR PCS7 Demo & Guided Walkthrough
-- found: 2026-11-27 16:31 | EUR 300.0-500.0 fixed | bids: 42
-- skills: Project Management, Technical Writing, Electrical Engineering, Technical Support, Software Development, Data Visualization
-- url: https://www.freelancer.com/projects/automation/PCS-Demo-Guided-Walkthrough
-- I’m looking for a Siemens PCS 7 specialist who can build a compact demo or a working real project 
-
-## F258 STAR Casual Product Use Photo Shoot
-- found: 2026-11-27 16:31 | USD 15.0-25.0 hourly | bids: 39
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, HTML, Lighting
-- url: https://www.freelancer.com/projects/product-photography/Casual-Product-Use-Photo-Shoot
-- I will send you a small batch of products, a simple posing guide, and reference shots. Your task is 
-
-## F257 U.S. Freight Brokerage Specialist Needed
-- found: 2026-11-27 16:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Accounting, Finance, Intuit QuickBooks, Tax, Logistics, Compliance
-- url: https://www.freelancer.com/projects/freight/Freight-Brokerage-Specialist-Needed
-- I'm seeking an experienced freight brokerage professional to assist with: - Finding shippers who ne
-
-## F256 Youth Sports Photographer in Naples
-- found: 2026-11-27 16:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Photography, Photoshop, After Effects, Photo Editing, Event Photography
-- url: https://www.freelancer.com/projects/event-photography/Youth-Sports-Photographer-Naples
-- I’m arranging coverage for an upcoming youth sports event in Naples, Florida and need a photographer
-
-## F255 Source and Ship Cereals from Panama
-- found: 2026-11-27 16:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Product Sourcing, Market Research, Communications, Procurement
-- url: https://www.freelancer.com/projects/product-sourcing/Source-Ship-Cereals-from-Panama
-- I am looking for someone to take part in a short Product Sourcing Project in Panama The project sco
-
-## F254 Senior Tech Recruiter Needed
-- found: 2026-11-27 16:31 | USD 750.0-1500.0 fixed | bids: 11
-- skills: Technical Writing, Report Writing, Human Resources, Research Writing, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/talent-acquisition/Senior-Tech-Recruiter-Needed-40838757
-- I need an experienced recruiter to partner with me at Zerohash and fill several critical senior-leve
-
-## F253 Elegant Calligraphy for Event Place Cards
-- found: 2026-11-27 16:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Arts & Crafts, Calligraphy
-- url: https://www.freelancer.com/projects/calligraphy/Elegant-Calligraphy-for-Event-Place
-- I need a skilled calligrapher to create beautiful, classic, and elegant script on folded tent cards 
-
-## F252 HOT STAR Catat Transaksi dan Laporan Keuangan
-- found: 2026-11-27 16:31 | USD 8.0-15.0 hourly | bids: 4
-- skills: Data Processing, Data Entry, Accounting, Excel, Word, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Catat-Transaksi-dan-Laporan-Keuangan
-- Saya membutuhkan bantuan akuntansi dasar untuk bisnis kecil saya. Fokus utama pekerjaan ini adalah: 
-
-## F251 Targeted Philippines Nurse Ad Campaign: Social media in the Philippines ONLY
-- found: 2026-11-27 16:31 | CAD 250.0-750.0 fixed | bids: 33
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Targeted-Philippines-Nurse-Campaign
-- => Social media marketing campaign in the Philippines: Highly targeted and with several non-negotiab
-
-## F250 Tailored IT Resume Creation
-- found: 2026-11-27 16:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Copywriting, Data Entry, Research, Proofreading, Technical Writing, Editing
-- url: https://www.freelancer.com/projects/content-writing/Tailored-Resume-Creation
-- I am applying for the technical position shown in the Oracle Cloud and need a resume that aligns lin
-
-## F249 HOT STAR Excel Data Entry & Formatting
-- found: 2026-11-27 16:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, PDF, Microsoft Office, Excel VBA
-- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Formatting-40838778
-- I have a collection of PDFs and scanned images that need to be converted into an Excel workbook. You
-
-## F248 Senior Cloud Engineers Needed for IT Infrastructure and Operations
-- found: 2026-11-27 16:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Linux, Cloud Computing, Amazon Web Services, Windows Server, Google Cloud Platform, Amazon App Development
-- url: https://www.freelancer.com/projects/amazon-cloudformation/Senior-Cloud-Engineers-Needed-for
-- We need 2 Experienced Cloud Engineers with 5 + years of related experience to take charge of our Clo
