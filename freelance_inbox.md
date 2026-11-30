@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-11-30 04:31 Istanbul
+updated: 2026-11-30 05:31 Istanbul
+
+## F986 Write Beginner How-To Articles
+- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Write-Beginner-How-Articles-40842224
+- I run a blog that teaches absolute beginners how to tackle everyday tech and DIY tasks, and I’m look
+
+## F985 Minimal Line Art Birds
+- found: 2026-11-30 05:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, 2D Drawing
+- url: https://www.freelancer.com/projects/2d-drawing/Minimal-Line-Art-Birds
+- I'm looking for a minimal line art piece featuring two birds. Requirements: - Style: Minimal line 
+
+## F984 Homepage & About Page Copywriting
+- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Homepage-About-Page-Copywriting
+- My website’s first impression hinges on two pages—the Home page and the About page—and both need cri
+
+## F983 Urgent Cyber Extortion Incident Response URGENT: Cybersecurity, Digital Forensics & Online Blackmail Response Expert Needed
+- found: 2026-11-30 05:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Risk Management, Social Media Management, Network Security, Digital Forensics, Risk Assessment, Data Protection
+- url: https://www.freelancer.com/projects/digital-forensics/Urgent-Cyber-Extortion-Incident-Response
+- Seeking an experienced cybersecurity and digital forensics specialist for an urgent, confidential on
+
+## F982 Secure DA50+ Travel Backlink from your connection
+- found: 2026-11-30 05:31 | USD 10.0-100.0 fixed | bids: 3
+- skills: Internet Marketing, SEO, Link Building, Marketing, Travel Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Secure-Travel-Backlink-from-your
+- I want travel agency or freelancer who has travel website clients and can help me secure backlink wi
+
+## F981 Political Book Copy Editing
+- found: 2026-11-30 05:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Copywriting, Proofreading, Editing, Publishing, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Political-Book-Copy-Editing
+- I need a copy editor for a 60,000-word book on politics. The editor's primary task will be to fix sp
+
+## F980 Bimbingan Trading Crypto Harian
+- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Risk Management, Financial Analysis, Trading, Portfolio Management, Market Analysis, Binance
+- url: https://www.freelancer.com/projects/cryptocurrency/Bimbingan-Trading-Crypto-Harian
+- Saya ingin meningkatkan penghasilan USD lewat trading crypto jangka pendek. Fokus saya adalah prakti
+
+## F979 Business Partner & Virtual Assistant
+- found: 2026-11-30 05:31 | EUR 250.0-750.0 fixed | bids: 25
+- skills: Project Management, Virtual Assistant, Entrepreneurship, Time Management, Asana, Slack
+- url: https://www.freelancer.com/projects/virtual-assistant/Business-Partner-Virtual-Assistant-40842220
+- My workload has outgrown the hours in a day and I’m ready to bring someone in who can keep the engin
+
+## F978 Kindness Picture Book Script
+- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing, Word Processing
+- url: https://www.freelancer.com/projects/content-writing/Kindness-Picture-Book-Script
+- I’m putting together a warm, engaging picture book aimed squarely at children aged 3-6. The heart of
+
+## F977 STAR Input Data Excel Akurat
+- found: 2026-11-30 05:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Input-Data-Excel-Akurat
+- Saya memiliki kumpulan data yang perlu segera dimasukkan ke dalam Excel atau Google Sheets dengan ti
+
+## F976 Conversion-Driven Product Descriptions
+- found: 2026-11-30 05:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/seo-writing/Conversion-Driven-Product-Descriptions
+- I need a skilled copywriter to craft persuasive product descriptions that directly drive online sale
 
 ## F975 Local SEO Audit for Driving School
 - found: 2026-11-30 04:31 | USD 30.0-250.0 fixed | bids: 0
@@ -5381,40 +5447,4 @@ updated: 2026-11-30 04:31 Istanbul
 - found: 2026-11-27 06:01 | USD 30.0-250.0 fixed | bids: 26
 - skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
 - url: https://www.freelancer.com/projects/copywriting/Craft-Our-Company-Origin-Story
-- Our five-member AI engineering team has already done the hard part: we left our different hometowns,
-
-## F78 Custom MTG Proxy Art
-- found: 2026-11-27 05:02 | CAD 50.0-150.0 fixed | bids: 54
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/illustration/Custom-MTG-Proxy-Art
-- I need custom art for Magic: The Gathering proxy cards, based on the Wheel of Time series. Requirem
-
-## F77 Hardware design review of a 2-layer ESP32 board before JLCPCB assembly (KiCad 9)
-- found: 2026-11-27 05:02 | USD 50.0-100.0 fixed | bids: 11
-- skills: Electronics, PCB Layout, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/pcb-layout/Hardware-design-review-layer-ESP
-- We need an experienced hardware engineer to review a small ESP32 controller board before we order 5 
-
-## F76 Natural Home Structural & MEP Plans
-- found: 2026-11-27 05:02 | USD 30.0-250.0 fixed | bids: 29
-- skills: CAD/CAM, Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/mep-design/Natural-Home-Structural-MEP-Plans
-- I have an approved concept for a two-storey natural house that will rise in a cloud forest in Mexico
-
-## F75 STAR Google Scrape: Indian Kurti Retailers
-- found: 2026-11-27 05:02 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Python, Web Scraping, Software Architecture, Data Mining, Data Scraping, BeautifulSoup
-- url: https://www.freelancer.com/projects/data-scraping/Google-Scrape-Indian-Kurti-Retailers
-- I need a clean, up-to-date spreadsheet of women’s clothing shops across India that are likely to sto
-
-## F74 STAR AI Project Operations Virtual Assistant
-- found: 2026-11-27 05:02 | USD 15.0-25.0 hourly | bids: 7
-- skills: Project Management, Data Entry, Accounting, Excel, Customer Support, Virtual Assistant
-- url: https://www.freelancer.com/projects/project-management/Project-Operations-Virtual-Assistant-40837871
-- Virtual Assistant for AI Project Operations Company Kweky Group L.L.C Location Remote within the Uni
-
-## F73 Craft Our Company Origin Story
-- found: 2026-11-27 05:02 | USD 10.0-30.0 fixed | bids: 16
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/technical-writing/Craft-Our-Company-Origin-Story
 - Our five-member AI engineering team has already done the hard part: we left our different hometowns,
