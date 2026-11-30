@@ -283,10 +283,18 @@
 "li:4496093853": 1796011267,
 "li:4485451867": 1796011267,
 "li:4494267983": 1796011267,
-"li:4494289639": 1796011267
+"li:4494289639": 1796011267,
+"li:4384819358": 1796018484,
+"li:4494510381": 1796018484,
+"li:4494509458": 1796018484,
+"li:4488162850": 1796018484,
+"li:4484317533": 1796018484,
+"li:4494501100": 1796018484,
+"li:4491134127": 1796018484,
+"li:4496307786": 1796018484
 },
-"counter": 176,
-"last_run": 1796011267.0462766,
+"counter": 184,
+"last_run": 1796018484.7538817,
 "initialized": true,
 "sent": [
 {
@@ -1930,6 +1938,86 @@
 "url": "https://www.linkedin.com/jobs/view/4494289639",
 "location": "Bayrampasa, Istanbul, Türkiye",
 "t": 1796011267,
+"asian": false
+},
+{
+"num": "J177",
+"title": "Bölge Satış Yöneticisi - İstanbul Anadolu",
+"company": "Kolay Gelsin",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4384819358",
+"location": "Istanbul, Türkiye",
+"t": 1796018484,
+"asian": true
+},
+{
+"num": "J178",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494510381",
+"location": "Greater Istanbul",
+"t": 1796018484,
+"asian": false
+},
+{
+"num": "J179",
+"title": "TOPTAN SATIŞ BÖLGE MÜDÜRÜ",
+"company": "OUTMORE Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494509458",
+"location": "Istanbul, Türkiye",
+"t": 1796018484,
+"asian": false
+},
+{
+"num": "J180",
+"title": "Pazarlama Yöneticisi",
+"company": "Rönesans Gayrimenkul Yatırım",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488162850",
+"location": "Istanbul, Türkiye",
+"t": 1796018484,
+"asian": false
+},
+{
+"num": "J181",
+"title": "Ürün Müdürü",
+"company": "Santa Farma Pharmaceuticals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4484317533",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1796018484,
+"asian": false
+},
+{
+"num": "J182",
+"title": "Büyüme ve İş Geliştirme Ekip Üyesi (Üniversite Öğrencisi) | Outfit Checkers",
+"company": "Outfit Checkers",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494501100",
+"location": "Istanbul, Türkiye",
+"t": 1796018484,
+"asian": false
+},
+{
+"num": "J183",
+"title": "Sales & Business Development Manager",
+"company": "Aksa Carbon",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4491134127",
+"location": "Yalova, Türkiye",
+"t": 1796018484,
+"asian": false
+},
+{
+"num": "J184",
+"title": "Area Sales Manager",
+"company": "Zoomlion Türkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496307786",
+"location": "İzmir, Türkiye",
+"t": 1796018484,
 "asian": false
 }
 ]
