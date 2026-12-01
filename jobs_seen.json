@@ -386,10 +386,26 @@
 "li:4494821357": 1796126479,
 "li:4494829874": 1796126479,
 "li:4480085676": 1796126479,
-"li:4494828508": 1796126479
+"li:4494828508": 1796126479,
+"li:4496266907": 1796133685,
+"li:4494841333": 1796133685,
+"li:4494861472": 1796133685,
+"li:4496602134": 1796133685,
+"li:4489742963": 1796133685,
+"li:4494837331": 1796133685,
+"li:3996944926": 1796133685,
+"li:4494864169": 1796133685,
+"li:4474834113": 1796133685,
+"li:4494851886": 1796133685,
+"li:4494848978": 1796133685,
+"li:4494812877": 1796133685,
+"li:4496601985": 1796133685,
+"li:4494831016": 1796133685,
+"li:4496620162": 1796133685,
+"li:4489192205": 1796133685
 },
-"counter": 272,
-"last_run": 1796126479.7752218,
+"counter": 288,
+"last_run": 1796133685.985058,
 "initialized": true,
 "sent": [
 {
@@ -2993,6 +3009,166 @@
 "url": "https://www.linkedin.com/jobs/view/4494828508",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796126479,
+"asian": false
+},
+{
+"num": "J273",
+"title": "Global Expansion Manager",
+"company": "Doğadan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496266907",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J274",
+"title": "Bölge Müdürü (Marmara Bölgesi)",
+"company": "Spine Entertainment",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494841333",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J275",
+"title": "Business Development Manager — Maritime Catering & Procurement",
+"company": "A-GOS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494861472",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J276",
+"title": "Satış Müdürü",
+"company": "English Home",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496602134",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J277",
+"title": "Proje ve Pazar Geliştirme",
+"company": "Wiak Bakemarkt",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489742963",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J278",
+"title": "SALES ACCOUNT MANAGER",
+"company": "Turkcell",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494837331",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J279",
+"title": "Satış Sorumlusu",
+"company": "Kobe Poliüretan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/3996944926",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796133685,
+"asian": true
+},
+{
+"num": "J280",
+"title": "İhracat Satış Uzmanı",
+"company": "Tekirdag Flourmills Co Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494864169",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J281",
+"title": "Dijital Müşteri Kazanımı ve Performans Pazarlama Uzmanı/Yetkilisi",
+"company": "DenizBank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4474834113",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J282",
+"title": "Google Ads Specialist",
+"company": "GGM Gastro Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494851886",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J283",
+"title": "Ticari Pazarlama ve Saha Uygulamaları Müdürü",
+"company": "Sütaş Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494848978",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J284",
+"title": "Kurumsal Müşteri İlişkileri Yöneticisi / Yönetici Yardımcısı (İnovatif Kurumlar)",
+"company": "TEB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494812877",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J285",
+"title": "B2B SaaS Satış Uzmanı (Hunter)",
+"company": "Yolwise",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496601985",
+"location": "Istanbul, Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J286",
+"title": "Senior Project Executive – Innovation (Market Research)",
+"company": "Ipsos Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494831016",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796133685,
+"asian": true
+},
+{
+"num": "J287",
+"title": "Full-Cycle Account Executive (TR)",
+"company": "Hardal",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496620162",
+"location": "Türkiye",
+"t": 1796133685,
+"asian": false
+},
+{
+"num": "J288",
+"title": "Open Source Enterprise Sales / Alliances",
+"company": "Canonical",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4489192205",
+"location": "Greater Istanbul",
+"t": 1796133685,
 "asian": false
 }
 ]
