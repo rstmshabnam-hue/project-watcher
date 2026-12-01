@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 06:31 Istanbul
+updated: 2026-12-01 07:31 Istanbul
+
+## F1373 Panduan Jual-Beli Online
+- found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Copywriting, Article Writing, Product Descriptions, Market Research, Product Management, Content Writing
+- url: https://www.freelancer.com/projects/digital-marketing/Panduan-Jual-Beli-Online
+- Saya ingin mulai menghasilkan uang lewat jual-beli online. Metode yang paling saya minati adalah “ju
+
+## F1372 Swiss Lathe Fanuc Programmer-Operator
+- found: 2026-12-01 07:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Mechanical Engineering, CNC Programming, CNC
+- url: https://www.freelancer.com/projects/cnc/Swiss-Lathe-Fanuc-Programmer-Operator
+- I have a CNC Swiss sliding-head shop running Fanuc-controlled machines, and I need an experienced ha
+
+## F1371 HOT STAR Semak Word & Eksport PDF
+- found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, PDF
+- url: https://www.freelancer.com/projects/data-entry/Semak-Word-Eksport-PDF
+- Saya memerlukan seorang pakar Microsoft Word untuk menyunting serta membetulkan satu dokumen sebelum
+
+## F1370 Georgia PE Deck Design & Seal
+- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 30
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Architectural Engineering
+- url: https://www.freelancer.com/projects/building-designer/Georgia-Deck-Design-Seal
+- **Georgia Licensed Structural Engineer – Existing Deck Plan Review, Optimization & PE Seal** I have
+
+## F1369 Door & Window Repair Carpentry
+- found: 2026-12-01 07:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Interior Design, Carpentry, Painting, Construction
+- url: https://www.freelancer.com/projects/carpentry/Door-Window-Repair-Carpentry
+- Several of the wooden doors and window frames in my house have cracked panels, loose joints, and sma
+
+## F1368 STAR Homeopathy Clinic Website Development
+- found: 2026-12-01 07:31 | INR 1500.0-12500.0 fixed | bids: 70
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
+- url: https://www.freelancer.com/projects/web-design/Homeopathy-Clinic-Website-Development
+- I'm looking for an experienced web developer to create a professional website for my homeopathy clin
+
+## F1367 12 Bike images clipping task
+- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 79
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/adobe-photoshop/Bike-images-clipping-task-40844209
+- There are 12 bike images that require professional photo retouching in Adobe Photoshop. Requirement
+
+## F1366 Find US Etsy Partners for MEMORA
+- found: 2026-12-01 07:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Affiliate Marketing, Social Media Marketing, Digital Marketing, Consumer Products, Lead Generation, Market Analysis
+- url: https://www.freelancer.com/projects/business-development/Find-Etsy-Partners-for-MEMORA
+- ## Project: Finding US-Based Etsy Shop Owners for a Unique Personalized Gift Product ### About Our 
+
+## F1365 Sports Team Portraits Photography
+- found: 2026-12-01 07:31 | USD 100.0-150.0 fixed | bids: 7
+- skills: Photography, Photoshop, Illustration, Photo Editing, Time Management, Image Processing
+- url: https://www.freelancer.com/projects/event-photography/Sports-Team-Portraits-Photography
+- I'm looking for a skilled sports photographer to capture team and player portraits during a team gam
+
+## F1364 Conversational Nigerian Pidgin Coaching
+- found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Audio Services, Education & Tutoring, Article Writing, Voice Talent, Tutoring
+- url: https://www.freelancer.com/projects/tutoring/Conversational-Nigerian-Pidgin-Coaching
+- I want to become comfortable holding everyday conversations in Nigerian Pidgin. Rather than memorisi
+
+## F1363 High-Authority Backlink Outreach Needed
+- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Link Building, Marketing, Public Relations, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-marketing/High-Authority-Backlink-Outreach-Needed
+- I’m ready to run a genuine outreach campaign and need a link-builder who can secure real, do-follow 
+
+## F1362 Solar Thermal Demonstration Model Report
+- found: 2026-12-01 07:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Engineering, Technical Writing, Report Writing, Mechanical Engineering, Electrical Engineering, Physics
+- url: https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report
+- I need a clear, well-structured written report that walks university students through the entire jou
+
+## F1361 STAR Research Augmentation Quotes Turkey/Mexico
+- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Research-Augmentation-Quotes-Turkey
+- I am looking for someone to research breast augmentation using silicone implants and would like soli
+
+## F1360 Rewrite Document For Clarity
+- found: 2026-12-01 07:31 | USD 10.0-30.0 fixed | bids: 51
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Rewrite-Document-For-Clarity
+- I have an existing document that needs a full rewrite so it flows naturally, removes any jargon, and
+
+## F1359 EdTech Marketing Manager for Schools
+- found: 2026-12-01 07:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/marketing/EdTech-Marketing-Manager-for-Schools
+- I’m looking for a hands-on marketing partner who can quickly increase the number of schools that tes
+
+## F1358 STAR TikTok Shop Growth & Automation Manager
+- found: 2026-12-01 07:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Affiliate Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager
+- TikTok Shop Manager – Marketing, Automation & Sales Growth We are an established U.S. e-commerce bu
 
 ## F1357 Poland Rail Logistics Industry Writer
 - found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 15
@@ -5628,69 +5724,3 @@ updated: 2026-12-01 06:31 Istanbul
 - skills: Copywriting, Internet Marketing, SEO, Google Chrome, Digital Marketing, Content Strategy
 - url: https://www.freelancer.com/projects/copywriting/Boost-Chrome-Extension-Installs
 - I have a published Chrome extension that needs one thing above all else: more installs. My focus is 
-
-## F419 Help needed -  Experienced Litigation Paralegal / Legal Document Specialist
-- found: 2026-11-28 06:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Legal, Research, Legal Research, Drafting, Legal Writing, Paralegal Services
-- url: https://www.freelancer.com/projects/legal-writing/Help-needed-Experienced-Litigation
-- Help needed - Experienced Litigation Paralegal / Legal Document Specialist Seeking assistance orga
-
-## F418 Rocky Sunset Mountain Illustration
-- found: 2026-11-28 06:31 | USD 15.0-25.0 hourly | bids: 73
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Procreate
-- url: https://www.freelancer.com/projects/digital-art/Rocky-Sunset-Mountain-Illustration
-- I want to commission a realistic landscape that captures rugged, rocky mountains glowing in the warm
-
-## F417 STAR Claude.ai Pro Subscription Assistant -- 2
-- found: 2026-11-28 06:31 | USD 30.0-40.0 fixed | bids: 24
-- skills: Website Design, Graphic Design, eCommerce, HTML, Payment Gateway Integration, Account Management
-- url: https://www.freelancer.com/projects/website-design/Claude-Pro-Subscription-Assistant
-- I run a United States Claude.ai account but can’t complete the Pro upgrade because my own cards aren
-
-## F416 Residential Boundary & Easement Survey
-- found: 2026-11-28 06:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, CAD / SolidWorks, Land Surveying
-- url: https://www.freelancer.com/projects/land-surveying/Residential-Boundary-Easement-Survey
-- I need a licensed land surveyor to map the exact boundaries and all recorded easements on my single-
-
-## F415 Optimize Meta Ads for Sales
-- found: 2026-11-28 06:31 | USD 30.0-250.0 fixed | bids: 42
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/advertising/Optimize-Meta-Ads-for-Sales
-- I need a performance-driven media buyer to take full ownership of my Meta (Facebook & Instagram) ads
-
-## F414 Engaging English Article and Blog Writer -- 2
-- found: 2026-11-28 06:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-English-Article-Blog-Writer
-- I am looking for a skilled freelance writer to help me write high-quality articles and blog posts in
-
-## F413 STAR ASA24 Dietary Data Entry
-- found: 2026-11-28 06:31 | AUD 300.0-380.0 fixed | bids: 55
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/ASA-Dietary-Data-Entry
-- I have 60 completed 24-hour dietary recalls in an Excel spreadsheet that need to be replicated insid
-
-## F412 HOT STAR Pengelolaan Data Site Tower - Input, Validasi & Laporan Harian
-- found: 2026-11-28 06:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Project Management, Data Entry, Excel, Powerpoint, Report Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Pengelolaan-Data-Site-Tower-Input
-- Saya mencari rekan freelance yang bisa membantu saya mengelola dan merapikan data tower / site BTS m
-
-## F411 STAR Part-Time Remote Bookkeeper
-- found: 2026-11-28 06:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Data Processing, Data Entry, Excel, Sales, Financial Research, Copy Typing
-- url: https://www.freelancer.com/projects/excel/Part-Time-Remote-Bookkeeper-40839506
-- I’m looking for a reliable accountant who can take over our day-to-day bookkeeping and monthly bank 
-
-## F410 Answer Engine SEO Traffic Boost 
-- found: 2026-11-28 06:31 | USD 10.0-60.0 fixed | bids: 34
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Content Strategy, Keyword Research
-- url: https://www.freelancer.com/projects/content-strategy/Answer-Engine-SEO-Traffic-Boost
-- I want to lift organic traffic by making my site show up more often in search-engine answer boxes, A
-
-## F409 STAR WhatsApp Meta API Automation
-- found: 2026-11-28 06:31 | INR 1500.0-12500.0 fixed | bids: 41
-- skills: JavaScript, Python, Google App Engine, Node.js, Automation, API Development
-- url: https://www.freelancer.com/projects/api-developmet/WhatsApp-Meta-API-Automation
-- I already have a verified Meta WhatsApp Business account; what I need now is a small workflow that l
