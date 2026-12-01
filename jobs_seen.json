@@ -353,10 +353,11 @@
 "li:4494573247": 1796076070,
 "li:4494529354": 1796083273,
 "li:4494583468": 1796083273,
-"li:4496365647": 1796083273
+"li:4496365647": 1796083273,
+"li:4496572392": 1796097669
 },
-"counter": 240,
-"last_run": 1796090475.8578813,
+"counter": 241,
+"last_run": 1796097669.6193352,
 "initialized": true,
 "sent": [
 {
@@ -2640,6 +2641,16 @@
 "url": "https://www.linkedin.com/jobs/view/4496365647",
 "location": "Zeytinburnu, Istanbul, Türkiye",
 "t": 1796083273,
+"asian": false
+},
+{
+"num": "J241",
+"title": "Regional Sales Manager",
+"company": "Gotion Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496572392",
+"location": "Istanbul, Türkiye",
+"t": 1796097669,
 "asian": false
 }
 ]
