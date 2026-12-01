@@ -360,10 +360,16 @@
 "li:4494829049": 1796104888,
 "li:4487470101": 1796104888,
 "li:4494564945": 1796104888,
-"li:4494550995": 1796104888
+"li:4494550995": 1796104888,
+"li:4494812654": 1796112077,
+"li:4494832062": 1796112077,
+"li:4496273315": 1796112077,
+"li:4494815609": 1796112077,
+"li:4496267629": 1796112077,
+"li:4494811872": 1796112077
 },
-"counter": 247,
-"last_run": 1796104888.4516728,
+"counter": 253,
+"last_run": 1796112077.6175187,
 "initialized": true,
 "sent": [
 {
@@ -2717,6 +2723,66 @@
 "url": "https://www.linkedin.com/jobs/view/4494550995",
 "location": "Istanbul, Türkiye",
 "t": 1796104888,
+"asian": false
+},
+{
+"num": "J248",
+"title": "Yurt Dışı Franchise Bölge Satış Yöneticisi",
+"company": "FLO Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494812654",
+"location": "Istanbul, Türkiye",
+"t": 1796112077,
+"asian": false
+},
+{
+"num": "J249",
+"title": "Kurumsal Satış ve Pazarlama Yönetmeni",
+"company": "INTERLINK Şirketler Grubu",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494832062",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796112077,
+"asian": false
+},
+{
+"num": "J250",
+"title": "Key Account Sales Executive",
+"company": "Satürn Spor | On",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496273315",
+"location": "Istanbul, Türkiye",
+"t": 1796112077,
+"asian": false
+},
+{
+"num": "J251",
+"title": "Hamilton Sales Representative",
+"company": "Swatch Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494815609",
+"location": "Istanbul, Türkiye",
+"t": 1796112077,
+"asian": false
+},
+{
+"num": "J252",
+"title": "Satış Operasyon Uzmanı",
+"company": "Workforce İnsan Kaynakları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496267629",
+"location": "Istanbul, Türkiye",
+"t": 1796112077,
+"asian": false
+},
+{
+"num": "J253",
+"title": "Kıdemli Satış Temsilcisi",
+"company": "Studio Yazılım Teknoloji",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494811872",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796112077,
 "asian": false
 }
 ]
