@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 21:32 Istanbul
+updated: 2026-12-01 22:31 Istanbul
+
+## F1610 Plan de Negocio Granizados Panamá
+- found: 2026-12-01 22:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Market Research, Financial Analysis, Startup Consulting, Business Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Plan-Negocio-Granizados-Panam
+- Estoy por abrir un local de granizados en el interior de Panamá y quiero empezar con bases sólidas. 
+
+## F1609 Amazon India Listing Optimization Expert
+- found: 2026-12-01 22:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: eCommerce, Amazon, Amazon Product Launch, Amazon Listings Optimization, Amazon Ads
+- url: https://www.freelancer.com/projects/amazon/Amazon-India-Listing-Optimization-Expert
+- We sell mobile spare parts on Amazon India. We need help getting our listings set up as non-returnab
+
+## F1608 Rainbow Rhinestone Yardstick Bedazzling
+- found: 2026-12-01 22:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: Graphic Design, Illustrator, Fashion Design, Visual Arts, Creative Design, Decoration
+- url: https://www.freelancer.com/projects/creative-design/Rainbow-Rhinestone-Yardstick-Bedazzling
+- I need a plain wooden yard-stick that I’d like turned into a show-stopping conversation piece. Pictu
+
+## F1607 Payment Testing Specialist Needed ONLY BASED IN TURKEY
+- found: 2026-12-01 22:31 | USD 8.0-15.0 hourly | bids: 9
+- skills: Google Adwords, Testing / QA, Freelance, Software Testing, Website Testing, Payment Processing
+- url: https://www.freelancer.com/projects/freelance/Payment-Testing-Specialist-Needed-ONLY
+- Payment Testing Freelancer, Turkey (Remote, Ongoing) We're looking for a reliable freelancer based 
+
+## F1606 EU & Asia Article Publication
+- found: 2026-12-01 22:31 | EUR 30.0-250.0 fixed | bids: 24
+- skills: Internet Marketing, SEO, Link Building, Article Writing, Public Relations, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Asia-Article-Publication
+- I need help getting a series of company news pieces published on reputable news outlets across both 
+
+## F1605 Cisco Networking & Security – GNS3 Implementation and Technical Support
+- found: 2026-12-01 22:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: System Admin, Wireless, Cisco, Technical Support, Network Administration, Technical Documentation
+- url: https://www.freelancer.com/projects/network-security/Cisco-Networking-Security-GNS
+- Project Overview I am looking for an experienced Cisco Network Engineer / Networking Specialist wit
+
+## F1604 Full-Format 300-Page PDF to Word
+- found: 2026-12-01 22:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Graphic Design, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Full-Format-Page-PDF-Word
+- I need my 300-page PDF converted into an editable Word document that mirrors the original as closely
+
+## F1603 STAR Desktop App Feature Testing
+- found: 2026-12-01 22:31 | USD 30.0-250.0 fixed | bids: 92
+- skills: Testing / QA, C# Programming, Software Testing, Test Automation, Test Strategy Writing, Test Plan Writing
+- url: https://www.freelancer.com/projects/testing-qa/Desktop-App-Feature-Testing
+- I need a fresh set of eyes on C-Shell for Windows to confirm every feature behaves exactly as design
+
+## F1602 Professional NGO Profile and CSR Proposals
+- found: 2026-12-01 22:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Powerpoint, Word, Brochure Design, Proposal Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Professional-NGO-Profile-CSR-Proposals
+- I would like to professionally redesign and prepare our NGO Profile and CSR Project Proposals using 
+
+## F1601 Legal Pages Review for Service Website
+- found: 2026-12-01 22:31 | CAD 30.0-250.0 fixed | bids: 22
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Contract Management
+- url: https://www.freelancer.com/projects/compliance/Legal-Pages-Review-for-Service
+- I'm seeking a legal expert to review and ensure compliance for my website's legal pages. The website
+
+## F1600 FDA Compliance Review for Dental Tea
+- found: 2026-12-01 22:31 | USD 50.0-150.0 fixed | bids: 1
+- skills: Risk Assessment, Product Development, Food Safety
+- url: https://www.freelancer.com/projects/FDA-Compliance-Review-for-Dental
+- I need a U.S.-based FDA regulatory specialist who can give me a clear, written roadmap for bringing 
+
+## F1599 New Yorker cover-style watercolor illustration for a save-the-date card
+- found: 2026-12-01 22:31 | USD 30.0-150.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Concept Art, Character Design
+- url: https://www.freelancer.com/projects/character-design/New-Yorker-cover-style-watercolor
+- I'm looking for an illustrator to create one finished illustration in the style of a New Yorker maga
+
+## F1598 Luxury Streetwear Design Transformation
+- found: 2026-12-01 22:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Graphic Design, Fashion Design, Product Design, Pattern Making, Fashion Modeling, Sewing
+- url: https://www.freelancer.com/projects/fashion-consulting/Luxury-Streetwear-Design-Transformation
+- I'm looking for an experienced fashion designer who can take my original designs and transform them 
+
+## F1597 OrCAD DSN to Altium Conversion
+- found: 2026-12-01 22:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: PCB Layout, Altium Designer
+- url: https://www.freelancer.com/projects/altium-designer/OrCAD-DSN-Altium-Conversion
+- I need my existing OrCAD Capture .DSN project converted into native Altium Designer files that open 
+
+## F1596 Compelling and Winning Op-Ed on Indigenous Rights
+- found: 2026-12-01 22:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Copywriting, Research, Report Writing, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/journalist/Compelling-Winning-Indigenous-Rights
+- I need a seasoned journalist to craft a winning opinion-editorial that will run in a high-visibility
+
+## F1595 STAR Versatile Remote IT Assistant
+- found: 2026-12-01 22:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Project Management, Data Entry, Excel, Report Writing, Virtual Assistant, Salesforce.com
+- url: https://www.freelancer.com/projects/project-management/Versatile-Remote-Assistant
+- I run an IT-focused company that juggles multiple client projects at once, and I need a reliable rem
+
+## F1594 Social Media & SEO Lead Generation
+- found: 2026-12-01 22:31 | INR 12500.0-37500.0 fixed | bids: 31
+- skills: Internet Marketing, SEO, Link Building, Facebook Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-SEO-Lead-Generation-40845399
+- I run a design-and-build company focused on commercial design and construction, and my biggest prior
+
+## F1593 STAR Remote IT Support Assistant Needed
+- found: 2026-12-01 22:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Data Entry, Excel, Technical Writing, Virtual Assistant, Technical Support, Zendesk
+- url: https://www.freelancer.com/projects/technical-support/Remote-Support-Assistant-Needed
+- I’m seeking a reliable remote assistant who can step straight into technical support such as data en
+
+## F1592 Flash USDT Token Script Development -- 2
+- found: 2026-12-01 22:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Java, JavaScript, Adobe Flash, Software Architecture, Blockchain, Solidity
+- url: https://www.freelancer.com/projects/java/Flash-USDT-Token-Script-Development
+- I want to turn my outline for a Flash-style USDT token script into a clear, build-ready solution. Th
+
+## F1591 Humanize Tech Literature Review Writing
+- found: 2026-12-01 22:31 | USD 10.0-30.0 fixed | bids: 55
+- skills: Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Humanize-Tech-Literature-Review-Writing
+- I have a completed literature review in the technology/engineering field that reads a little too muc
 
 ## F1590 Transcribe Scanned Documents Accurately - 01/12/2026 12:24 EST
 - found: 2026-12-01 21:32 | INR 750.0-1250.0 hourly | bids: 11
@@ -5838,81 +5958,3 @@ updated: 2026-12-01 21:32 Istanbul
 - skills: Data Processing, Data Entry, Excel, Product Descriptions, Market Research, Financial Analysis
 - url: https://www.freelancer.com/projects/business-plan-writing/Rancang-Rencana-Bisnis-Terstruktur
 - Saya ingin membawa usaha saya ke tahap berikutnya, dan kunci pertama yang saya butuhkan adalah sebua
-
-## F617 New Amazon Rug Listing
-- found: 2026-11-28 21:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Copywriting, SEO, Product Descriptions, eBay, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/amazon/New-Amazon-Rug-Listing
-- I’m launching a line of rugs on Amazon and need a compelling listing built from scratch. My priority
-
-## F616 STAR Shopify Clothing Store Build
-- found: 2026-11-28 21:31 | INR 1500.0-12500.0 fixed | bids: 54
-- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Web Development
-- url: https://www.freelancer.com/projects/web-development/Shopify-Clothing-Store-Build-40840428
-- I’m launching an online clothing and accessories line and I need a complete Shopify storefront set u
-
-## F615 Toddler Adventure Storybook on Kindness
-- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Graphic Design, Illustrator, Editing, Illustration, Caricature & Cartoons, Book Writing
-- url: https://www.freelancer.com/projects/creative-writing/Toddler-Adventure-Storybook-Kindness
-- I’m creating a warm, engaging picture-book adventure for children aged 0–3. The story needs simple, 
-
-## F614 Blog Article to Attract New Customers
-- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Blog, Marketing, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Blog-Article-Attract-New-Customers
-- I need a persuasive blog-style article that introduces my product/service to people who have never h
-
-## F613 Secure Dell UEFI Firmware Remediation
-- found: 2026-11-28 21:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Linux, Computer Security, Cisco, Network Administration, Documentation, Technical Documentation
-- url: https://www.freelancer.com/projects/reverse-engineering/Secure-Dell-UEFI-Firmware-Remediation
-- We are seeking an experienced BIOS/UEFI firmware security engineer to investigate and remediate secu
-
-## F612 ESP8266 Wi-Fi Control Page
-- found: 2026-11-28 21:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Programming, Embedded Systems
-- url: https://www.freelancer.com/projects/programming/ESP-Control-Page
-- I need an ESP8266 programmer to upload my code to an ESP8266 Requirements: I supply code and ESP8266
-
-## F611 Cybersecurity Proposal Legal Review Needed
-- found: 2026-11-28 21:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Technical Writing, Compliance, Legal Writing, Risk Assessment, Data Protection, Contract Management
-- url: https://www.freelancer.com/projects/legal-writing/Cybersecurity-Proposal-Legal-Review
-- I have a draft technical-software proposal that will be sent to an enterprise client and I want to b
-
-## F610 Commercial Renovation Ads Across Platforms
-- found: 2026-11-28 21:31 | USD 15.0-25.0 hourly | bids: 30
-- skills: Internet Marketing, Sales, Google Adwords, Facebook Marketing, Advertising, Digital Marketing
-- url: https://www.freelancer.com/projects/advertising/Commercial-Renovation-Ads-Across
-- I need a seasoned ads specialist to set up and optimise multi-platform campaigns that spotlight our 
-
-## F609 Beginner Finance Blog Writer
-- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, SEO, Blog, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Finance-Blog-Writer
-- I’m building a knowledge hub that breaks down business and personal finance concepts for absolute be
-
-## F608 STAR Integração da Api de Ia do Tokenroute.app ao sistema de verificação de carga
-- found: 2026-11-28 21:31 | USD 250.0-750.0 fixed | bids: 83
-- skills: Logistics, Automation, API Integration, AI Model Development, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/api-integration/Integra-Api-Tokenroute-app-sistema
-- Estamos buscando um desenvolvedor experiente para integrar nosso sistema de verificação e otimização
-
-## F607 STAR Meta Ads for Plot Sales
-- found: 2026-11-28 21:31 | INR 5000.0-8000.0 fixed | bids: 11
-- skills: Internet Marketing, Data Entry, Excel, Google Adwords, Facebook Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-for-Plot-Sales
-- I need a results-oriented marketer to run Meta (Facebook/Instagram) campaigns that turn buyers from 
-
-## F606 Content Creator & SEO Launch Campaign
-- found: 2026-11-28 21:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: SEO, Viral Marketing, Social Media Marketing, Growth Hacking, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/content-creation/Content-Creator-SEO-Launch-Campaign
-- We are just opening our doors and the very first milestone is clear: bring the brand to life online 
-
-## F605 International Client Acquisition Partner
-- found: 2026-11-28 21:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Sales, Web Development, SaaS Sales, Business Development, Lead Qualification
-- url: https://www.freelancer.com/projects/business-development/International-Client-Acquisition-Partner
-- Freelance Business Development & Client Acquisition Partner Project Overview I'm looking for a proa
