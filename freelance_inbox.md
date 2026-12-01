@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 15:31 Istanbul
+updated: 2026-12-01 16:31 Istanbul
+
+## F1527 Teachers whose native language is English are needed to teach in China
+- found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Education & Tutoring, English Spelling, English Grammar, English Teaching, English Tutoring
+- url: https://www.freelancer.com/projects/english-tutoring/Teachers-whose-native-language-English
+- I'm in China and need a native English speaker who can turn every class into an energetic language p
+
+## F1526 4k watch hours needed on my youtube channel
+- found: 2026-12-01 16:31 | USD 50.0-55.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/watch-hours-needed-youtube-channel
+- I’m looking for a proven strategy that will legitimately add the remaining 4,000 public watch hours 
+
+## F1525 STAR E-commerce Website Development
+- found: 2026-12-01 16:31 | INR 12500.0-37500.0 fixed | bids: 127
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, UX / User Experience, Web Development
+- url: https://www.freelancer.com/projects/web-development/commerce-Website-Development-40844943
+- I'm looking for an experienced web developer to create an online store for me. The site needs to be 
+
+## F1524 Copywriter Konten Promosi Produk
+- found: 2026-12-01 16:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Copywriting, Branding, Advertising, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Copywriter-Konten-Promosi-Produk
+- Saya membutuhkan seorang penulis kreatif yang dapat merancang konten media sosial yang persuasif unt
+
+## F1523 Janzur and Tripoli LIbya local needed for location photography
+- found: 2026-12-01 16:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Virtual Assistant
+- url: https://www.freelancer.com/projects/photography/Janzur-Tripoli-LIbya-local-needed
+- I need a local photographer in Janzur and Tripoli to capture clear, well-lit images of 2 addresses l
+
+## F1522 STAR Two Verified FB Marketplace Accounts
+- found: 2026-12-01 16:31 | AUD 30.0-250.0 fixed | bids: 19
+- skills: Facebook Marketing, Facebook API, Digital Marketing, Social Media Management, Account Management, Facebook Development
+- url: https://www.freelancer.com/projects/facebook-marketing/Two-Verified-Marketplace-Accounts
+- I am setting up a long-term, legitimate business Marketplace presence and need two fresh, fully auth
+
+## F1521 Business Management EE Writing
+- found: 2026-12-01 16:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Business Plans, Research Writing, Business Analysis, Market Research, Business Writing, Marketing Strategy
+- url: https://www.freelancer.com/projects/academic-writing/Business-Management-Writing-40844970
+- I have to submit a full Business Management Extended Essay by 10 December and need a writer who can 
+
+## F1520 Math IA Battery Model Review
+- found: 2026-12-01 16:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Technical Writing, Statistics, Research Writing, Mathematics, Statistical Analysis, Academic Writing
+- url: https://www.freelancer.com/projects/technical-writing/Math-Battery-Model-Review
+- I already have a full draft of my Math IA that models the battery usage of the iPad Air M3. The core
+
+## F1519 Social Media Management Needed 
+- found: 2026-12-01 16:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Facebook Marketing, Research Writing, Social Media Management, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Management-Needed-40844986
+- I need a proactive social media specialist to take full ownership of my accounts from strategy throu
+
+## F1518 STAR PDF Invoices to Excel Conversion
+- found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 64
+- skills: Data Processing, Data Entry, Excel, PDF, OCR, Data Cleansing
+- url: https://www.freelancer.com/projects/optical-character-recognition/PDF-Invoices-Excel-Conversion
+- I have a collection of PDF invoices—some are native digital files, others may be scans—that need to 
+
+## F1517 Clear Customer-Focused Content Creation
+- found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 29
+- skills: Copywriting, Proofreading, Technical Writing, Ghostwriting, Article Writing, Blog Writing
+- url: https://www.freelancer.com/projects/article-writing/Clear-Customer-Focused-Content-Creation
+- I’m looking for a writer who can turn sometimes dense or technical information into clear, engaging 
+
+## F1516 STAR Excel Data Summary Report
+- found: 2026-12-01 16:31 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Summary-Report
+- I have several Excel sheets filled with raw data and need a single-page “Summary” tab that rolls eve
+
+## F1515 Full-Spectrum SEO Growth
+- found: 2026-12-01 16:31 | EUR 30.0-250.0 fixed | bids: 72
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Full-Spectrum-SEO-Growth
+- I run a business-focused website and need an SEO partner who can drive a steady rise in organic visi
+
+## F1514 NSE Options Dynamic Flip Trading Bot
+- found: 2026-12-01 16:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Python, Web Scraping, Algorithm Analysis
+- url: https://www.freelancer.com/projects/NSE-Options-Dynamic-Flip-Trading
+- Project TitlePython Algo Trading Bot for NSE Index/Stock Options (Dynamic Flip & Premium Matching vi
 
 ## F1513 STAR Optimise and Launch UK Business Website
 - found: 2026-12-01 15:31 | GBP 100.0-300.0 fixed | bids: 263
@@ -5904,57 +5988,3 @@ updated: 2026-12-01 15:31 Istanbul
 - skills: Visual Basic, Data Processing, Excel, Web Scraping, C# Programming, Software Architecture
 - url: https://www.freelancer.com/projects/data-extraction/EgramSwaraj-Panchayat-Report-Automation
 - I need a program to extract clean, ready-to-use spreadsheet that brings together two public reports 
-
-## F529 Facelift Photo Editing
-- found: 2026-11-28 15:31 | USD 10.0-30.0 fixed | bids: 82
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Facelift-Photo-Editing
-- I need a photo edited to remove glare from someone's face. The glare covers a large area across the 
-
-## F528 Radio Module PCB Reengineering
-- found: 2026-11-28 15:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Wireless Radio Frequency Engineering
-- url: https://www.freelancer.com/projects/pcb-layout/Radio-Module-PCB-Reengineering
-- I need a radio module PCB reengineered as an exact replacement for the existing board. Requirements
-
-## F527 Global Software Business Expansion
-- found: 2026-11-28 15:31 | INR 75000.0-150000.0 fixed | bids: 7
-- skills: Sales, Business Plans, Business Analysis, Market Research, Data Analysis, Lead Generation
-- url: https://www.freelancer.com/projects/saas/Global-Software-Business-Expansion
-- I have a mature, ready-to-use software product that performs well in my home market, and now I want 
-
-## F526 Modern Double-Storey House Design
-- found: 2026-11-28 15:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Building Architecture, Building Design
-- url: https://www.freelancer.com/projects/building-designer/Modern-Double-Storey-House-Design
-- I own a compact 95-sq-yard plot in Faridabad, west-facing on a 14-ft road, and I’m ready to turn it 
-
-## F525 Seeking Experienced Legal Professional – Complex UK Multi-Jurisdictional Case (Employment, Civil, Public, Investigatory Powers, Human Rights & Data Protection Law)
-- found: 2026-11-28 15:31 | USD 500.0-1000.0 fixed | bids: 6
-- skills: Legal, Legal Research, Employment Law, Legal Writing, Public Sector and Taxation, Litigation
-- url: https://www.freelancer.com/projects/employment-law/Seeking-Experienced-Legal-Professional
-- I'm looking for a legal professional to undertake a comprehensive review of my master chronology, cu
-
-## F524 AutoCAD Electrical Panel Diagram
-- found: 2026-11-28 15:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: CAD/CAM, Building Architecture, Electrical Engineering, AutoCAD, Engineering Drawing, Circuit Design
-- url: https://www.freelancer.com/projects/electrical-engineering/AutoCAD-Electrical-Panel-Diagram
-- I have a control panel that needs to be documented properly in AutoCAD Electrical. You will receive 
-
-## F523 STAR Comprehensive Student Management Platform
-- found: 2026-11-28 15:31 | INR 750.0-1250.0 hourly | bids: 49
-- skills: JavaScript, Project Management, CSS, HTML, Node.js, Git
-- url: https://www.freelancer.com/projects/api-developmet/Comprehensive-Student-Management
-- I want to build a web-based student management system whose core job is to keep every course, grade,
-
-## F522 Sales-Focused Google Ads Management -- 2
-- found: 2026-11-28 15:31 | INR 3500.0-10000.0 fixed | bids: 14
-- skills: Internet Marketing, SEO, Google Adwords, Marketing, Advertising, Google Analytics
-- url: https://www.freelancer.com/projects/internet-marketing/Sales-Focused-Google-Ads-Management
-- The task is to build and actively optimise a Google Ads programme whose single priority is boosting 
-
-## F521 STAR I want to create an AI agent to manage my Instagram and Facebook page. I want agent to create a content and posting on both FB and Insta on the basis of content already created on both social media pages. I want AI agent using all the data available on We
-- found: 2026-11-28 15:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Website Design, Graphic Design, Facebook Marketing, Social Media Marketing, Social Media Management, Content Creation
-- url: https://www.freelancer.com/projects/ai-chatbot/want-create-agent-manage-Instagram
-- AI agent for Social Media management of both FB and Insta
