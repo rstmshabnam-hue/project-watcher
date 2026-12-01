@@ -402,40 +402,30 @@
 "li:4496601985": 1796133685,
 "li:4494831016": 1796133685,
 "li:4496620162": 1796133685,
-"li:4489192205": 1796133685
+"li:4489192205": 1796133685,
+"li:4456314494": 1796140882,
+"li:4489128318": 1796140882,
+"li:4489481319": 1796140882,
+"li:4494869369": 1796140882,
+"li:4487449495": 1796140882,
+"li:4489185720": 1796140882,
+"li:4494873020": 1796140882,
+"li:4496756373": 1796140882,
+"li:4494860423": 1796140882,
+"li:4488885754": 1796140882,
+"li:4487454279": 1796140882,
+"li:4496632111": 1796140882,
+"li:4494838403": 1796140882,
+"li:4496285796": 1796140882,
+"li:4496733147": 1796140882,
+"li:4489187293": 1796140882,
+"li:4494837372": 1796140882,
+"li:4494843941": 1796140882
 },
-"counter": 288,
-"last_run": 1796133685.985058,
+"counter": 304,
+"last_run": 1796140882.631605,
 "initialized": true,
 "sent": [
-{
-"num": "J1",
-"title": "BD Manager",
-"company": "Goldwind",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495524474"
-},
-{
-"num": "J2",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493842355"
-},
-{
-"num": "J3",
-"title": "Bölge Satış Yöneticisi (Gift)",
-"company": "MetropolCard",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493814156"
-},
-{
-"num": "J4",
-"title": "Marketing Manager",
-"company": "Massive Bio",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495032646"
-},
 {
 "num": "J5",
 "title": "Business Development Associate",
@@ -3169,6 +3159,166 @@
 "url": "https://www.linkedin.com/jobs/view/4489192205",
 "location": "Greater Istanbul",
 "t": 1796133685,
+"asian": false
+},
+{
+"num": "J289",
+"title": "Business Development Manager",
+"company": "DHL Supply Chain",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4456314494",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796140882,
+"asian": true
+},
+{
+"num": "J290",
+"title": "Silicon Alliances Ecosystem Development Manager",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489128318",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J291",
+"title": "Partner Sales Manager - IHV Alliances",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489481319",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J292",
+"title": "Kongre İş Geliştirme Müdürü",
+"company": "evronas events",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494869369",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J293",
+"title": "Embedded Devices Software Solution Sales Account Manager",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487449495",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J294",
+"title": "Enterprise Account Executive",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489185720",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J295",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "KARJEN JENERATÖR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494873020",
+"location": "Cekmekoy, Istanbul, Türkiye",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J296",
+"title": "Sales Operation -Foreign Trade Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496756373",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J297",
+"title": "Satış Gücü Etkinliği Uzmanı",
+"company": "Santa Farma Pharmaceuticals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494860423",
+"location": "Istanbul, Türkiye",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J298",
+"title": "Field Sales Specialist",
+"company": "Red Bull",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488885754",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J299",
+"title": "Embedded Devices Software Solution Sales - All Roles",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487454279",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J300",
+"title": "Ürün Yöneticisi (Product Manager)",
+"company": "Mettler-Toledo International, Inc",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496632111",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J301",
+"title": "Country Manager - Turkey",
+"company": "Pandora",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494838403",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J302",
+"title": "Account Manager",
+"company": "Trelleborg Sealing Solutions",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496285796",
+"location": "Greater Istanbul",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J303",
+"title": "Komi ve Demi chef de parti",
+"company": "Picca by No8",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494837372",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796140882,
+"asian": false
+},
+{
+"num": "J304",
+"title": "Mutfak Personeli",
+"company": "SERİ STREET FOOD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494843941",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1796140882,
 "asian": false
 }
 ]

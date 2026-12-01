@@ -1,5 +1,69 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-01 17:01 Istanbul
+updated: 2026-12-01 19:01 Istanbul
+
+## J304 Mutfak Personeli
+- SERİ STREET FOOD | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4494843941
+
+## J303 Komi ve Demi chef de parti
+- Picca by No8 | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4494837372
+
+## J302 Account Manager
+- Trelleborg Sealing Solutions | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4496285796
+
+## J301 Country Manager - Turkey
+- Pandora | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4494838403
+
+## J300 Ürün Yöneticisi (Product Manager)
+- Mettler-Toledo International, Inc | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4496632111
+
+## J299 Embedded Devices Software Solution Sales - All Roles
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4487454279
+
+## J298 Field Sales Specialist
+- Red Bull | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4488885754
+
+## J297 Satış Gücü Etkinliği Uzmanı
+- Santa Farma Pharmaceuticals | Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4494860423
+
+## J296 Sales Operation -Foreign Trade Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4496756373
+
+## J295 Satış ve Pazarlama Uzmanı
+- KARJEN JENERATÖR | Cekmekoy, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4494873020
+
+## J294 Enterprise Account Executive
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4489185720
+
+## J293 Embedded Devices Software Solution Sales Account Manager
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4487449495
+
+## J292 Kongre İş Geliştirme Müdürü
+- evronas events | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4494869369
+
+## J291 Partner Sales Manager - IHV Alliances
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4489481319
+
+## J290 Silicon Alliances Ecosystem Development Manager
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4489128318
+
+## J289 Business Development Manager (Asian side)
+- DHL Supply Chain | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
+- url: https://www.linkedin.com/jobs/view/4456314494
 
 ## J288 Open Source Enterprise Sales / Alliances
 - Canonical | Greater Istanbul | LinkedIn remote | found 2026-12-01 17:01
@@ -998,157 +1062,141 @@ updated: 2026-12-01 17:01 Istanbul
 - url: https://www.linkedin.com/jobs/view/4495575973
 
 ## J39 Satış Birim Yöneticisi / Müşteri Temsilcisi / Satış Destek Uzmanı
-- PhillipCapital Türkiye |  | LinkedIn | found 2026-12-01 17:01
+- PhillipCapital Türkiye |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493871546
 
 ## J38 İhracat Müdürü
-- ILBAK Holding |  | LinkedIn | found 2026-12-01 17:01
+- ILBAK Holding |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493893011
 
 ## J37 Satış ve Pazarlama Uzmanı
-- Tırtaş Logistics |  | LinkedIn | found 2026-12-01 17:01
+- Tırtaş Logistics |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493877580
 
 ## J36 Regional Operations Specialist (SALES Capital Equipment Focus)(Based in Istanbul, Turkey)
-- MicroPort |  | LinkedIn | found 2026-12-01 17:01
+- MicroPort |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495085489
 
 ## J35 Senior Enterprise Account Executive
-- Infoblox |  | LinkedIn | found 2026-12-01 17:01
+- Infoblox |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4471426757
 
 ## J34 Partner Account Specialist
-- Autodesk |  | LinkedIn | found 2026-12-01 17:01
+- Autodesk |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4469682621
 
 ## J33 Distribution Account Manager, Turkey / Eastern Europe
-- Cohesity |  | LinkedIn | found 2026-12-01 17:01
+- Cohesity |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495589812
 
 ## J32 Account Manager
-- 51 DIGITAL |  | LinkedIn | found 2026-12-01 17:01
+- 51 DIGITAL |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493868865
 
 ## J31 İstanbul Bölge Satış Sorumlusu
-- Nilpa Pano |  | LinkedIn | found 2026-12-01 17:01
+- Nilpa Pano |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493872621
 
 ## J30 Account Executive, Expansion Sales
-- Autodesk |  | LinkedIn | found 2026-12-01 17:01
+- Autodesk |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4486920420
 
 ## J29 Business Development & Sales Manager (Mobile Gaming)
-- Transsion |  | LinkedIn remote | found 2026-12-01 17:01
+- Transsion |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493862942
 
 ## J28 Pilates Eğitmeni-Fitness Eğitmeni
-- Fitness Farm |  | LinkedIn | found 2026-12-01 17:01
+- Fitness Farm |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493862886
 
 ## J27 Global Human Resources Business Partner
-- Tiryaki Agro |  | LinkedIn | found 2026-12-01 17:01
+- Tiryaki Agro |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495589181
 
 ## J26 Dijital Performans Yöneticisi
-- Carex Sweden |  | LinkedIn | found 2026-12-01 17:01
+- Carex Sweden |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493885006
 
 ## J25 Digital Marketing Sales Specialist
-- MooF Digital Agency |  | LinkedIn | found 2026-12-01 17:01
+- MooF Digital Agency |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493412631
 
 ## J24 Yerel Zincirler Müşteri Yöneticisi
-- Eruslu Sağlık Ürünleri |  | LinkedIn | found 2026-12-01 17:01
+- Eruslu Sağlık Ürünleri |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493802777
 
 ## J23 Territory Manager, Cardio Pulmonary
-- LivaNova |  | LinkedIn remote | found 2026-12-01 17:01
+- LivaNova |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493875167
 
 ## J22 Sales Senior Advisor - Turkey & North Africa (d/f/m)
-- Baker Hughes |  | LinkedIn remote | found 2026-12-01 17:01
+- Baker Hughes |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495567939
 
 ## J21 Senior Account Executive, Ads
-- Unity |  | LinkedIn remote | found 2026-12-01 17:01
+- Unity |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4486970702
 
 ## J20 Marketing Manager
-- Rönesans Gayrimenkul Yatırım |  | LinkedIn | found 2026-12-01 17:01
+- Rönesans Gayrimenkul Yatırım |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4491107093
 
 ## J19 Satış Yöneticisi OT/VT & Bilişim Donanımları
-- POSSIFY |  | LinkedIn | found 2026-12-01 17:01
+- POSSIFY |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4487469846
 
 ## J18 Country Manager TKS, Turkey
-- Trafimet |  | LinkedIn | found 2026-12-01 17:01
+- Trafimet |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495058260
 
 ## J17 Sales Operations Manager (Jack Daniel's)
-- Brown-Forman |  | LinkedIn | found 2026-12-01 17:01
+- Brown-Forman |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495050551
 
 ## J16 Hotel General Manager
-- Gulf Turk Medya |  | LinkedIn | found 2026-12-01 17:01
+- Gulf Turk Medya |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4492395166
 
 ## J15 Satış ve Pazarlama Uzmanı
-- AKS Kağıt ve Plastik Ambalaj |  | LinkedIn remote | found 2026-12-01 17:01
+- AKS Kağıt ve Plastik Ambalaj |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493827456
 
 ## J14 Satış Yöneticisi
-- Techads |  | LinkedIn remote | found 2026-12-01 17:01
+- Techads |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493813263
 
 ## J13 Territory & Digital Engagement Executive - İzmir
-- Philip Morris International |  | LinkedIn remote | found 2026-12-01 17:01
+- Philip Morris International |  | LinkedIn remote | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495271923
 
 ## J12 𝗦𝗔𝗟𝗘𝗦 𝗙𝗜𝗡𝗔𝗡𝗖𝗘 𝗦𝗣𝗘𝗖𝗜𝗔𝗟𝗜𝗦𝗧
-- HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd. |  | LinkedIn | found 2026-12-01 17:01
+- HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd. |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4495502053
 
 ## J11 Arapça Bilen Merkezi Satış Yetkili Yardımcısı/Yetkilisi
-- Türkiye Finans |  | LinkedIn | found 2026-12-01 17:01
+- Türkiye Finans |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493802668
 
 ## J10 Satış Temsilcisi Farsça
-- Denthouse Dental Group |  | LinkedIn | found 2026-12-01 17:01
+- Denthouse Dental Group |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493803417
 
 ## J9 International Sales Specialist (Spanish / English / Arabic / French Speaking)
-- Estevien Clinic |  | LinkedIn | found 2026-12-01 17:01
+- Estevien Clinic |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4491697903
 
 ## J8 Satış Operasyon Uzmanı - Engelli
-- Kurtsan |  | LinkedIn | found 2026-12-01 17:01
+- Kurtsan |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493831868
 
 ## J7 Glass Coatings Sales Executive
-- Akcoat |  | LinkedIn | found 2026-12-01 17:01
+- Akcoat |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4494986921
 
 ## J6 Trade Marketing Discounter & Traditional Trade Channel Manager
-- Ferrero |  | LinkedIn | found 2026-12-01 17:01
+- Ferrero |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4462187219
 
 ## J5 Business Development Associate
-- Doktar Technologies |  | LinkedIn | found 2026-12-01 17:01
+- Doktar Technologies |  | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4493839461
-
-## J4 Marketing Manager
-- Massive Bio |  | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4495032646
-
-## J3 Bölge Satış Yöneticisi (Gift)
-- MetropolCard |  | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4493814156
-
-## J2 Territory Manager, Cardio Pulmonary
-- LivaNova |  | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4493842355
-
-## J1 BD Manager
-- Goldwind |  | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4495524474
