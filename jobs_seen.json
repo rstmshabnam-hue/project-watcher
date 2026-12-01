@@ -366,10 +366,18 @@
 "li:4496273315": 1796112077,
 "li:4494815609": 1796112077,
 "li:4496267629": 1796112077,
-"li:4494811872": 1796112077
+"li:4494811872": 1796112077,
+"li:4494821445": 1796119279,
+"li:4494827463": 1796119279,
+"li:4494815859": 1796119279,
+"li:4494820607": 1796119279,
+"li:4494816673": 1796119279,
+"li:4494822455": 1796119279,
+"li:4491124359": 1796119279,
+"li:4494815975": 1796119279
 },
-"counter": 253,
-"last_run": 1796112077.6175187,
+"counter": 260,
+"last_run": 1796119279.9072928,
 "initialized": true,
 "sent": [
 {
@@ -2783,6 +2791,76 @@
 "url": "https://www.linkedin.com/jobs/view/4494811872",
 "location": "Sariyer, Istanbul, Türkiye",
 "t": 1796112077,
+"asian": false
+},
+{
+"num": "J254",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Akay Mimarlık",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494821445",
+"location": "Greater Istanbul",
+"t": 1796119279,
+"asian": false
+},
+{
+"num": "J255",
+"title": "Satış Operasyon ve Koordinasyon Uzmanı",
+"company": "GrowOn Enterprise Solutions and Services",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494827463",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796119279,
+"asian": false
+},
+{
+"num": "J256",
+"title": "Sales Specialist",
+"company": "BOEMAR Grup",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494815859",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796119279,
+"asian": true
+},
+{
+"num": "J257",
+"title": "Financial Controlling & Reporting Manager",
+"company": "Patis Food Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494820607",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796119279,
+"asian": true
+},
+{
+"num": "J258",
+"title": "Şişli Şube - Varlıklı Portföy Yönetmeni/Yrd.",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494816673",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796119279,
+"asian": false
+},
+{
+"num": "J259",
+"title": "Satış Uzmanı",
+"company": "Matar Project Marketing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494822455",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796119279,
+"asian": false
+},
+{
+"num": "J260",
+"title": "Sales & Business Development Executive",
+"company": "Keiken Consultancy",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494815975",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1796119279,
 "asian": false
 }
 ]
