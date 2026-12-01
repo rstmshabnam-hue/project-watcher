@@ -430,26 +430,14 @@
 "li:4496764985": 1796148082,
 "li:4489192140": 1796148082,
 "li:4487428503": 1796148082,
-"li:4494882753": 1796155365
+"li:4494882753": 1796155365,
+"li:4497065481": 1796162474,
+"li:4494894307": 1796162474
 },
-"counter": 314,
-"last_run": 1796155365.0341115,
+"counter": 316,
+"last_run": 1796162474.2429419,
 "initialized": true,
 "sent": [
-{
-"num": "J15",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "AKS Kağıt ve Plastik Ambalaj",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493827456"
-},
-{
-"num": "J16",
-"title": "Hotel General Manager",
-"company": "Gulf Turk Medya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492395166"
-},
 {
 "num": "J17",
 "title": "Sales Operations Manager (Jack Daniel's)",
@@ -3359,6 +3347,26 @@
 "url": "https://www.linkedin.com/jobs/view/4494882753",
 "location": "Istanbul, Türkiye",
 "t": 1796155365,
+"asian": false
+},
+{
+"num": "J315",
+"title": "Import Specialist-Sales Support Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497065481",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796162474,
+"asian": false
+},
+{
+"num": "J316",
+"title": "General Manager, International Patient Operations",
+"company": "Gizli",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494894307",
+"location": "Istanbul, Türkiye",
+"t": 1796162474,
 "asian": false
 }
 ]
