@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 22:31 Istanbul
+updated: 2026-12-01 23:31 Istanbul
+
+## F1624 Future Income Loss Calculation
+- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Legal, Research, Accounting, Financial Research, Finance, Business Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Future-Income-Loss-Calculation
+- I need a comprehensive calculation of future income loss for a personal injury claim. This is due to
+
+## F1623 Photo Shadow Removal & Enhancement
+- found: 2026-12-01 23:31 | USD 10.0-30.0 fixed | bids: 85
+- skills: Photoshop, iPhone, Objective C, Photo Editing, Swift, Image Processing
+- url: https://www.freelancer.com/projects/photo-editing/Photo-Shadow-Removal-Enhancement
+- I have one high-resolution photo that is too dark and needs swift, expert attention. Please eliminat
+
+## F1622 Structural Engineering Drawings for Permit
+- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 80
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Design
+- url: https://www.freelancer.com/projects/engineering-drawing/Structural-Engineering-Drawings-for
+- I'm seeking a skilled structural engineer to create detailed structural engineering drawings. These 
+
+## F1621 STAR Add Physical Product in Webflow
+- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 292
+- skills: Website Design, eCommerce, HTML, BigCommerce, Stripe, Web Development
+- url: https://www.freelancer.com/projects/webflow/Add-Physical-Product-Webflow
+- I have an existing Webflow site with e-commerce enabled, and I’m ready to offer a new physical produ
+
+## F1620 STAR Shopify Theme Upgrade & Migration
+- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 162
+- skills: CSS, HTML, Shopify Templates, Shopify, Git, JSON
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Theme-Upgrade-Migration
+- I am ready to move our store to the latest release of the same Shopify theme, but every line of cust
+
+## F1619 North Carolina Electrical PE Seal Needed
+- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Electronics, CAD/CAM, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/electrical-engineering/North-Carolina-Electrical-Seal-Needed
+- I have a set of electrical plans that cover an upcoming service upgrade in North Carolina. The scope
+
+## F1618 Script & Story Writer for Instagram Reels (Comedy + Aesthetic Vlogs)
+- found: 2026-12-01 23:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Audio Services, Ghostwriting, Article Writing, Voice Talent, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/comedy-writing/Script-Story-Writer-for-Instagram
+- Hi! I'm an Instagram creator (@unoffcial.areeb) making comedy skits and aesthetic vlogs. I'm looking
+
+## F1617 Comedic Thriller Book Writer for Summer Camp
+- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Editing, Fiction, Book Writing, Short Stories, Creative Writing, Audio Production
+- url: https://www.freelancer.com/projects/script-writing/Comedic-Thriller-Book-Writer-for
+- I'm looking for a talented scriptwriter to craft a comedic thriller radio script. Requirements: - 
+
+## F1616 Academic Review: Korean Culture Book
+- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Research, Article Writing, Research Writing, Content Writing, Academic Writing, Academic Research
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Review-Korean-Culture-Book
+- I need a critical academic review of a 272-page book on Korean culture. Rather than a simple recap
+
+## F1615 Teach English to Children Online
+- found: 2026-12-01 23:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: English Tutoring, Zoom
+- url: https://www.freelancer.com/projects/english-tutoring/Teach-English-Children-Online
+- I run a growing online language program for young learners and need additional teachers to handle ne
+
+## F1614 STAR Build Role-Based University Management System -- 2
+- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 141
+- skills: C Programming, JavaScript, CSS, HTML, Web Development, Backend Development
+- url: https://www.freelancer.com/projects/backend-development/Build-Role-Based-University-Management
+- The student logs in using their university code (e.g., 2023001) and password 1234. They have eight s
+
+## F1613 AI Response Evaluation Assistant Needed
+- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Data Processing, Content Writing, Data Analysis, Data Management, AI Content Editing, AI Quality Assurance
+- url: https://www.freelancer.com/projects/ai-content-editing/Response-Evaluation-Assistant-Needed
+- Your main task will be to read AI-generated answers, compare alternatives and identify problems with
+
+## F1612 STAR Reddit Mentions for AI Visibility
+- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 79
+- skills: Python, Internet Marketing, Research, Social Media Marketing, Search Engine Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Reddit-Mentions-for-Visibility
+- I run a software-based online service and I’ve noticed that AI products like Google’s new Overviews,
+
+## F1611 STAR AI Time-Saving Consumer Startup Concept -- 2
+- found: 2026-12-01 23:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Business Analysis, Market Research, Business Consulting, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-app-development/Time-Saving-Consumer-Startup-Concept
+- I want to build a completely new, AI-powered venture that helps everyday consumers reclaim lost minu
 
 ## F1610 Plan de Negocio Granizados Panamá
 - found: 2026-12-01 22:31 | USD 250.0-750.0 fixed | bids: 7
@@ -5892,69 +5976,3 @@ updated: 2026-12-01 22:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
 - url: https://www.freelancer.com/projects/data-annotation/PDF-Survey-Data-CSV
 - I have a PDF filled with clear, selectable text that presents a series of questions followed by thei
-
-## F628 STAR E-Commerce Web App and Design Tools - 28/11/2026 13:23 EST
-- found: 2026-11-28 22:31 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Python, Node.js, OAuth, Web Development, Frontend Development, GraphQL
-- url: https://www.freelancer.com/projects/containerization/Commerce-Web-App-Design-Tools-40840459
-- I’m ready to commission a full-scale e-commerce web application that doubles as a lightweight graphi
-
-## F627 Web & App Project Coordinator
-- found: 2026-11-28 22:31 | USD 750.0-1500.0 fixed | bids: 56
-- skills: Project Management, Technical Writing, Risk Management, Time Management, Asana, Web Development
-- url: https://www.freelancer.com/projects/project-management/Web-App-Project-Coordinator
-- I need a dependable Project Manager who can keep several website and web-application builds running 
-
-## F626 Product Launch & SEO Sales Specialist
-- found: 2026-11-28 22:31 | USD 1500.0-3000.0 fixed | bids: 19
-- skills: Copywriting, Internet Marketing, SEO, Marketing, Product Descriptions
-- url: https://www.freelancer.com/projects/copywriting/Product-Launch-SEO-Sales-Specialist
-- I need a specialist in product launching and SEO, who can craft high converting sales pages targeted
-
-## F625 Custom Cosplay Belt Creation
-- found: 2026-11-28 22:31 | USD 30.0-250.0 fixed | bids: 20
-- skills: Graphic Design, Fashion Design, Product Design, Fashion Modeling, Sewing, Prototyping
-- url: https://www.freelancer.com/projects/costume-design/Custom-Cosplay-Belt-Creation
-- I'm seeking a skilled artisan to create a custom belt for a cosplay or character costume. I have cle
-
-## F624 Print and Mail 3000 Letters
-- found: 2026-11-28 22:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Logistics, Direct Mail
-- url: https://www.freelancer.com/projects/direct-mail/Print-Mail-Letters
-- I need 3000 letters printed, inserted into envelopes, and mailed. I will provide the mailing address
-
-## F623 DOT Drug Test Guidance Needed
-- found: 2026-11-28 22:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Research, Human Resources, Legal Research, Employment Law, Compliance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/DOT-Drug-Test-Guidance-Needed
-- I’m a CDL driver employed by Stack Metallurgical and I’m trying to make sense of several drug-testin
-
-## F622 STAR Female Co-Planner for South India Trip
-- found: 2026-11-28 22:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Photography, Data Entry, Research, Excel, Web Search, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Female-Planner-for-South-India
-- I’m mapping out a delicious, shop-till-you-drop adventure through Bengaluru, Chennai, and Kerala and
-
-## F621 HOT STAR Responden Survei Kepuasan Pelanggan
-- found: 2026-11-28 22:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/market-research/Responden-Survei-Kepuasan-Pelanggan
-- Saya membutuhkan beberapa responden yang baru saja membeli layanan jasa saya untuk mengisi survei ke
-
-## F620 STAR U.S. Virtual Assistant Needed
-- found: 2026-11-28 22:31 | USD 750.0-1500.0 fixed | bids: 10
-- skills: Data Entry, Excel, Virtual Assistant, Customer Service, Time Management, Microsoft Office
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-Needed-40840511
-- We are looking for a reliable, organized, and detail-oriented Virtual Assistant to help with daily a
-
-## F619 Wellness Journal Content Creation
-- found: 2026-11-28 22:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Copywriting, Editing, Nutrition, Personal Development, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Wellness-Journal-Content-Creation
-- I’m putting together a warm, encouraging wellness journal designed for busy adults who need straight
-
-## F618 HOT STAR Rancang Rencana Bisnis Terstruktur
-- found: 2026-11-28 22:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Data Processing, Data Entry, Excel, Product Descriptions, Market Research, Financial Analysis
-- url: https://www.freelancer.com/projects/business-plan-writing/Rancang-Rencana-Bisnis-Terstruktur
-- Saya ingin membawa usaha saya ke tahap berikutnya, dan kunci pertama yang saya butuhkan adalah sebua
