@@ -420,75 +420,21 @@
 "li:4496733147": 1796140882,
 "li:4489187293": 1796140882,
 "li:4494837372": 1796140882,
-"li:4494843941": 1796140882
+"li:4494843941": 1796140882,
+"li:4494878465": 1796148082,
+"li:4487950507": 1796148082,
+"li:4494873887": 1796148082,
+"li:4494865628": 1796148082,
+"li:4496778747": 1796148082,
+"li:4494860884": 1796148082,
+"li:4496764985": 1796148082,
+"li:4489192140": 1796148082,
+"li:4487428503": 1796148082
 },
-"counter": 304,
-"last_run": 1796140882.631605,
+"counter": 313,
+"last_run": 1796148082.835636,
 "initialized": true,
 "sent": [
-{
-"num": "J5",
-"title": "Business Development Associate",
-"company": "Doktar Technologies",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493839461"
-},
-{
-"num": "J6",
-"title": "Trade Marketing Discounter & Traditional Trade Channel Manager",
-"company": "Ferrero",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4462187219"
-},
-{
-"num": "J7",
-"title": "Glass Coatings Sales Executive",
-"company": "Akcoat",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494986921"
-},
-{
-"num": "J8",
-"title": "Satış Operasyon Uzmanı - Engelli",
-"company": "Kurtsan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493831868"
-},
-{
-"num": "J9",
-"title": "International Sales Specialist (Spanish / English / Arabic / French Speaking)",
-"company": "Estevien Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491697903"
-},
-{
-"num": "J10",
-"title": "Satış Temsilcisi Farsça",
-"company": "Denthouse Dental Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493803417"
-},
-{
-"num": "J11",
-"title": "Arapça Bilen Merkezi Satış Yetkili Yardımcısı/Yetkilisi",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493802668"
-},
-{
-"num": "J12",
-"title": "𝗦𝗔𝗟𝗘𝗦 𝗙𝗜𝗡𝗔𝗡𝗖𝗘 𝗦𝗣𝗘𝗖𝗜𝗔𝗟𝗜𝗦𝗧",
-"company": "HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495502053"
-},
-{
-"num": "J13",
-"title": "Territory & Digital Engagement Executive - İzmir",
-"company": "Philip Morris International",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495271923"
-},
 {
 "num": "J14",
 "title": "Satış Yöneticisi",
@@ -3319,6 +3265,96 @@
 "url": "https://www.linkedin.com/jobs/view/4494843941",
 "location": "Kadikoy, Istanbul, Türkiye",
 "t": 1796140882,
+"asian": false
+},
+{
+"num": "J305",
+"title": "Account Manager",
+"company": "SKF Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494878465",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796148082,
+"asian": false
+},
+{
+"num": "J306",
+"title": "Business Development Manager",
+"company": "PHINIA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487950507",
+"location": "Greater Istanbul",
+"t": 1796148082,
+"asian": false
+},
+{
+"num": "J307",
+"title": "Business Development Specialist",
+"company": "MARGAD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494873887",
+"location": "Istanbul, Türkiye",
+"t": 1796148082,
+"asian": false
+},
+{
+"num": "J308",
+"title": "Performance Marketing Specialist",
+"company": "Fevup Brands",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494865628",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796148082,
+"asian": true
+},
+{
+"num": "J309",
+"title": "Omnichannel Marketing Specialist",
+"company": "Servier",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496778747",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796148082,
+"asian": false
+},
+{
+"num": "J310",
+"title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
+"company": "Beckman Coulter Diagnostics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494860884",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796148082,
+"asian": true
+},
+{
+"num": "J311",
+"title": "Strategic Accounts Management Country Leader Türkiye",
+"company": "Medtronic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496764985",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796148082,
+"asian": false
+},
+{
+"num": "J312",
+"title": "Telecom Account Executive",
+"company": "Canonical",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4489192140",
+"location": "Greater Istanbul",
+"t": 1796148082,
+"asian": false
+},
+{
+"num": "J313",
+"title": "GenAI Business Development Manager-Turkey",
+"company": "Alibaba Cloud",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4487428503",
+"location": "İstanbul, Türkiye",
+"t": 1796148082,
 "asian": false
 }
 ]
