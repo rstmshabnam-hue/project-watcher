@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 08:31 Istanbul
+updated: 2026-12-01 09:31 Istanbul
+
+## F1399 HOT STAR Delhi Bag Units Field Survey
+- found: 2026-12-01 09:31 | INR 1000.0-3000.0 fixed | bids: 3
+- skills: Photography, Data Entry, Excel, Web Search, Business Analysis, Market Research
+- url: https://www.freelancer.com/projects/field-research/Delhi-Bag-Units-Field-Survey
+- # Field Executive Required – Physical Market Survey in Delhi Looking for a reliable field executive
+
+## F1398 Pengelolaan Kreatif Facebook & Instagram
+- found: 2026-12-01 09:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Graphic Design, Facebook Marketing, Digital Marketing, Social Media Management, Brand Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Pengelolaan-Kreatif-Facebook-Instagram
+- Saya mencari satu partner yang bisa menangani akun Facebook dan Instagram saya secara konsisten deng
+
+## F1397 STAR PDF to Word With Formatting
+- found: 2026-12-01 09:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/word-processing/PDF-Word-With-Formatting
+- I have a text-based PDF whose content is already selectable, so no OCR is required. I need it transf
+
+## F1396 Precision CNC Custom Mat Board Cutting & Shipping
+- found: 2026-12-01 09:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Manufacturing, Shipping, CNC
+- url: https://www.freelancer.com/projects/cnc/Precision-CNC-Custom-Mat-Board
+- NOTE: PHYSICAL MANUFACTURING & SHIPPING ONLY – NO DIGITAL DESIGNERS I need interior openings cut f
+
+## F1395 Naskah Drama Tangkuban Perahu SD
+- found: 2026-12-01 09:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Creative Writing, Script Writing
+- url: https://www.freelancer.com/projects/creative-writing/Naskah-Drama-Tangkuban-Perahu
+- Saya membutuhkan sebuah naskah drama “Tangkuban Perahu” yang akan dipentaskan oleh siswa sekolah das
+
+## F1394 Two-Page Product Feature Flyer
+- found: 2026-12-01 09:31 | INR 600.0-1500.0 fixed | bids: 27
+- skills: Graphic Design, Photoshop, Branding, Adobe InDesign, Brochure Design, Flyer Design
+- url: https://www.freelancer.com/projects/indesign/Two-Page-Product-Feature-Flyer
+- I need a clean, visually engaging two-page flyer that helps industry professionals and other technic
+
+## F1393 QuickBooks Online Monthly Reconciliation Fix
+- found: 2026-12-01 09:31 | USD 15.0-25.0 hourly | bids: 17
+- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Online-Monthly-Reconciliation
+- My QuickBooks Online file shows two bank and one credit-card account whose register balances no long
+
+## F1392 Targeted Telegram Betting Ads
+- found: 2026-12-01 09:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Facebook Marketing, Leads, Market Research, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Targeted-Telegram-Betting-Ads
+- I’m looking for a skilled freelancer or agency to help with Telegram marketing and lead generation f
+
+## F1391 PDF Layout Correction for Notepad
+- found: 2026-12-01 09:31 | USD 10.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Proofreading, Typography, Technical Writing, Editing, PDF
+- url: https://www.freelancer.com/projects/proofreading/PDF-Layout-Correction-for-Notepad
+- I need help correcting a PDF before saving it in Notepad. The primary issue is layout and formatting
+
+## F1390 Non-Fiction Book DTP Formatting
+- found: 2026-12-01 09:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Graphic Design, Publishing, eBooks, Adobe InDesign, Adobe Acrobat, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/adobe-creative-suite/Non-Fiction-Book-DTP-Formatting
+- I need professional DTP formatting for my non-fiction book, specifically for the inside pages, to pr
+
+## F1389 HOT STAR Latin American Virtual Assistant Search
+- found: 2026-12-01 09:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Project Management, Data Entry, Research, Excel, Customer Support, Virtual Assistant
+- url: https://www.freelancer.com/projects/research/Latin-American-Virtual-Assistant-Search
+- I need an individual freelancer—no agencies—who is currently living in any Latin American country to
+
+## F1388 Beginner Children's Story Writer Needed.
+- found: 2026-12-01 09:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Editing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/book-writing/Beginner-Children-Story-Writer-Needed
+- I’m putting together an illustrated story aimed at readers aged 9–12 that centers on friendship and 
+
+## F1387 Setup Gmail Bisnis Profesional
+- found: 2026-12-01 09:31 | USD 15.0-25.0 hourly | bids: 5
+- skills: Technical Support, Web Hosting, Documentation
+- url: https://www.freelancer.com/projects/documentation/Setup-Gmail-Bisnis-Profesional
+- Saya ingin memakai Gmail dengan alamat email berakhiran nama usaha saya sendiri agar tampak lebih pr
+
+## F1386 STAR Clean Customer Sales Data
+- found: 2026-12-01 09:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Python, Data Processing, Data Entry, Excel, Software Architecture, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Customer-Sales-Data
+- I have a collection of customer and sales records that need to be organized and thoroughly cleaned. 
+
+## F1385 STAR PDF Contact Data Extraction
+- found: 2026-12-01 09:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Entry, Excel, Web Search
+- url: https://www.freelancer.com/projects/data-entry/PDF-Contact-Data-Extraction
+- I have a batch of PDFs that contain contact information in mixed layouts. I want every piece of usab
+
+## F1384 GMB SEO Specialist for Delhi Mumbai
+- found: 2026-12-01 09:31 | INR 1500.0-12500.0 fixed | bids: 56
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/keyword-research/GMB-SEO-Specialist-for-Delhi
+- Google My Business (GMB) & Local SEO Expert Required – Delhi & Mumbai Our company is an established
+
+## F1383 Hand-drawn colored-pencil book cover (redraw existing design) + hi-res scan
+- found: 2026-12-01 09:31 | CAD 30.0-250.0 fixed | bids: 67
+- skills: Illustration, Visual Arts, Sketching, Book Cover Design, 2D Drawing, Drawing Artist
+- url: https://www.freelancer.com/projects/drawing/Hand-drawn-colored-pencil-book
+- Hand-drawn colored-pencil book cover: redraw an existing cover design by hand (full wrap: back, spin
 
 ## F1382 Natural Indian Beauty Copywriting
 - found: 2026-12-01 08:31 | INR 12500.0-37500.0 fixed | bids: 21
@@ -5670,75 +5772,3 @@ updated: 2026-12-01 08:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Web Search, Statistical Analysis, Data Visualization
 - url: https://www.freelancer.com/projects/data-analysis/lisis-NOM-Excel
 - Necesito apoyo para procesar 120 respuestas de mis cuestionarios NOM-035 (Guía I y Guía III). Te com
-
-## F437 College Leader : Growth & Partnerships
-- found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 0
-- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Data Analysis
-- url: https://www.freelancer.com/projects/strategic-planning/College-Leader-Growth-Partnerships
-- I’m looking for a seasoned higher-ed strategist to craft a forward-thinking leadership plan that wil
-
-## F436 Colorado Litigation Drafting Support Needed
-- found: 2026-11-28 08:31 | USD 30.0-250.0 fixed | bids: 20
-- skills: Legal, Proofreading, Legal Research, Employment Law, Drafting, Legal Writing
-- url: https://www.freelancer.com/projects/litigation-expert/Colorado-Litigation-Drafting-Support
-- Help needed - Experienced Litigation Paralegal / Legal Document Specialist Seeking assistance organ
-
-## F435 Campus-to-Corporate Workshop Trainers Needed
-- found: 2026-11-28 08:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Training, Research Writing, Time Management, Public Speaking, Motivational Speaking
-- url: https://www.freelancer.com/projects/training/Campus-Corporate-Workshop-Trainers
-- I’m scheduling a two-day “Campus to Corporate” workshop for a batch of recent graduates who are abou
-
-## F434 Business Website Copywriting Needed
-- found: 2026-11-28 08:31 | USD 15.0-25.0 hourly | bids: 40
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Web Development, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/Business-Website-Copywriting-Needed
-- I’m refreshing my website and want clear, engaging text that explains who we are, what we do, and wh
-
-## F433 STAR PDF-to-Word Text Cleanup
-- found: 2026-11-28 08:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Text-Cleanup
-- I have a collection of PDFs that need to become clean, editable Word files. Some of the source docum
-
-## F432 Strategic Partnerships VP – EdTech Alliances
-- found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 5
-- skills: Business Plans, Business Analysis, Market Research, Business Writing, Product Marketing, Business Development
-- url: https://www.freelancer.com/projects/business-development/Strategic-Partnerships-EdTech-Alliances
-- I’m looking for an accomplished VP/SVP-level business development leader who can take full ownership
-
-## F431 Forensic Shadow Analysis & Report by EOD Sunday, 29th November.  
-- found: 2026-11-28 08:31 | USD 100.0-300.0 fixed | bids: 11
-- skills: Photoshop Coding, Mathematics, Image Analysis, Image Forensics
-- url: https://www.freelancer.com/projects/Forensic-Image-Analysis-Report-EOD
-- I am preparing expert evidence for an upcoming matter in New South Wales, Australia and need a foren
-
-## F430 STAR Tally Prime Data Entry & Reconciliation
-- found: 2026-11-28 08:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Accounting, Excel, Inventory Management, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Tally-Prime-Data-Entry-Reconciliation
-- I have a backlog of day-to-day activity that now lives in tidy Excel and CSV sheets, and I need ever
-
-## F429 Informational Lead-Generation Website Build
-- found: 2026-11-28 08:31 | INR 750.0-1250.0 hourly | bids: 39
-- skills: Cloud Computing, Docker, Web Development, AWS Lambda, Jenkins, DevOps
-- url: https://www.freelancer.com/projects/aws-lambda/Informational-Lead-Generation-Website
-- I’m ready to commission a clean, modern website that showcases my business and turns visitors into g
-
-## F428 Clear Service Website Copywriting
-- found: 2026-11-28 08:31 | USD 8.0-15.0 hourly | bids: 24
-- skills: Copywriting, Data Processing, Data Entry, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/seo-writing/Clear-Service-Website-Copywriting
-- I’m rebuilding the copy for my business website so that visitors instantly understand what we do and
-
-## F427 STAR Automated Local SEO Lead Generation
-- found: 2026-11-28 08:31 | USD 250.0-750.0 fixed | bids: 81
-- skills: Python, Internet Marketing, SEO, Link Building, Data Scraping, AI Content Creation
-- url: https://www.freelancer.com/projects/data-scraping/Automated-Local-SEO-Lead-Generation
-- I need a repeatable AI-driven process that supplies fresh, qualified local-business leads for my SEO
-
-## F426 STAR Choose Ideal Claude.ai Plan
-- found: 2026-11-28 08:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: AI Consulting, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-automation/Choose-Ideal-Claude-Plan
-- I’d like expert guidance on which Claude.ai Pro subscription tier fits me best. My typical use case 
