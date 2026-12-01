@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 20:31 Istanbul
+updated: 2026-12-01 21:32 Istanbul
+
+## F1590 Transcribe Scanned Documents Accurately - 01/12/2026 12:24 EST
+- found: 2026-12-01 21:32 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Proofreading, Transcription, Word, Copy Typing, OCR, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Transcribe-Scanned-Documents-Accurately-40845318
+- I have a collection of scanned pages that need to become clean, editable text files. Your task is st
+
+## F1589 Concise Writing for Project Completion
+- found: 2026-12-01 21:32 | USD 15.0-25.0 hourly | bids: 43
+- skills: Proofreading, Technical Writing, Editing, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Concise-Writing-for-Project-Completion
+- I need a clear, well-structured piece of written content delivered ready for use. The topic, length,
+
+## F1588 London University Credential Verification
+- found: 2026-12-01 21:32 | USD 10.0-90.0 fixed | bids: 1
+- skills: Photography, Research, Proofreading, Report Writing, Time Management, Documentation
+- url: https://www.freelancer.com/projects/documentation/London-University-Credential
+- I need a detail-oriented professional to verify the university degrees and transcripts of several ex
+
+## F1587 Academic Articles Clarity Editor Needed
+- found: 2026-12-01 21:32 | USD 250.0-750.0 fixed | bids: 36
+- skills: Proofreading, Editing, Article Writing, Research Writing, Article Rewriting, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Articles-Clarity-Editor-Needed
+- I have a set of articles and reports written for an academic readership—primarily students, teachers
+
+## F1586 International Business Development Partners Wanted
+- found: 2026-12-01 21:32 | USD 250.0-750.0 fixed | bids: 1
+- skills: Communications, Interviewing
+- url: https://www.freelancer.com/projects/communications/International-Business-Development
+- International Business Development Partners & Recruitment Associates Remote Collaboration Opportuni
+
+## F1585 Dental Research on Green Tea & Ginger
+- found: 2026-12-01 21:32 | USD 100.0-200.0 fixed | bids: 28
+- skills: Research, Medical, Research Writing, Medical Writing, Health, Nutrition
+- url: https://www.freelancer.com/projects/health/Dental-Research-Green-Tea-Ginger
+- I need a qualified dental researcher to evaluate scientific evidence on green tea and ginger for too
+
+## F1584 Online Reputation Management (ORM) Expert Required for Canadian Market
+- found: 2026-12-01 21:32 | CAD 2.0-8.0 hourly | bids: 6
+- skills: Public Relations, Customer Service, Digital Marketing, Content Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/digital-marketing/Online-Reputation-Management-ORM-Expert
+- We are looking for an experienced Online Reputation Management (ORM) Specialist to manage and improv
+
+## F1583 STAR Shopify POD Store Setup
+- found: 2026-12-01 21:32 | USD 250.0-750.0 fixed | bids: 339
+- skills: Website Design, HTML, Shopify Templates, Shopify, Conversion Rate Optimization, Web Development
+- url: https://www.freelancer.com/projects/web-development/Shopify-POD-Store-Setup-40845330
+- I’m ready to move beyond Amazon and open a Shopify storefront that works like a streamlined CaféPres
+
+## F1582 Software Engineer - Backend
+- found: 2026-12-01 21:32 | USD 30.0-250.0 fixed | bids: 79
+- skills: Java, Python, Project Management, Software Architecture, Software Development, Typescript
+- url: https://www.freelancer.com/projects/python/Software-Engineer-Backend
+- Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-ba
+
+## F1581 STAR AI Social Post Drafting
+- found: 2026-12-01 21:32 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Content Writing, Social Media Management, AI Chatbot, AI Model Development, AI Content Creation, AI Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting
+- I’m looking for someone who can take the key information on my website, in my blog posts, and across
 
 ## F1580 Industrial E-Plan Wiring Tool - 01/12/2026 11:20 EST
 - found: 2026-12-01 20:31 | INR 600.0-1500.0 fixed | bids: 7
@@ -5856,51 +5916,3 @@ updated: 2026-12-01 20:31 Istanbul
 - skills: Sales, Web Development, SaaS Sales, Business Development, Lead Qualification
 - url: https://www.freelancer.com/projects/business-development/International-Client-Acquisition-Partner
 - Freelance Business Development & Client Acquisition Partner Project Overview I'm looking for a proa
-
-## F604 Romantic Restaurant Anniversary Painting
-- found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Painting, Oil Painting
-- url: https://www.freelancer.com/projects/painting/Romantic-Restaurant-Anniversary-Painting
-- I'm looking for an oil painting that captures a special moment for an anniversary. Requirements: -
-
-## F603 Student Counseling Expert for Study Abroad Consultancy (Telugu States)
-- found: 2026-11-28 20:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Research, Marketing, Report Writing, CRM, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/education-consulting/Telugu-States-Study-Abroad-Partner
-- Seeking highly experienced professionals in the field of student counseling for study abroad consult
-
-## F602 Global SaaS Sales Partners Needed
-- found: 2026-11-28 20:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Sales, Marketing, Digital Marketing, Sales Promotion, Software Sales, Sales Management
-- url: https://www.freelancer.com/projects/sales/Global-SaaS-Sales-Partners-Needed
-- Title: Global Sales Partner - Liwan Studio (SaaS / Creative Design Software) | Freelance | Commissio
-
-## F601 Commission Sales Partner for Agency Growth
-- found: 2026-11-28 20:31 | USD 5000.0-10000.0 fixed | bids: 4
-- skills: Sales, Marketing, Digital Agency Sales, Lead Generation, Lead Qualification
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Agency
-- Summary Continuation Media is a Rochester, NY marketing and growth agency that helps established sma
-
-## F600 Revamp Story With Thrilling Plot
-- found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/proofreading/Revamp-Story-With-Thrilling-Plot
-- I’ve completed a draft of a short story (potentially novel-length) that feels flat in places, and I’
-
-## F599 STAR Build Mac US Stock Trading Bot
-- found: 2026-11-28 20:31 | USD 30.0-250.0 fixed | bids: 52
-- skills: Python, Docker, NumPy, API Development, Backtesting, Pandas
-- url: https://www.freelancer.com/projects/python/Build-Mac-Stock-Trading-Bot
-- Developer Needed: Build and Deploy an Automated US Stock Trading Bot (Desktop/Mac) Project overview
-
-## F598 SEO & AI Visibility Overhaul
-- found: 2026-11-28 20:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, SEO Auditing
-- url: https://www.freelancer.com/projects/content-writing/SEO-Visibility-Overhaul
-- My core objective is to drive noticeably more search-engine visitors to our site, and the fastest pa
-
-## F597 Extract Zilch AI Bot Weights
-- found: 2026-11-28 20:31 | USD 30.0-250.0 fixed | bids: 74
-- skills: C Programming, Python, Software Architecture, C++ Programming, Neural Networks, Reverse Engineering
-- url: https://www.freelancer.com/projects/reverse-engineering/Extract-Zilch-Bot-Weights
-- I have the Windows-based Clash Royale bot “Zilch AI” together with written authorisation to analyse 
