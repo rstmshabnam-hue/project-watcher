@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 18:31 Istanbul
+updated: 2026-12-01 19:31 Istanbul
+
+## F1573 Research Paper on Empire Bins Impact
+- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Research, Technical Writing, Report Writing, Research Writing, Academic Writing, Writing
+- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Empire-Bins-Impact
+- I need a research paper analyzing the Empire Bins, part of NYC's plastic bins pilot program in Harle
+
+## F1572 PDF to Word Conversion
+- found: 2026-12-01 19:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Entry, Editing, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40845175
+- I have a collection of regular PDFs—each with selectable text—that I need turned into fully editable
+
+## F1571 Instagram Posts for Rajeshwari
+- found: 2026-12-01 19:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Posts-for-Rajeshwari
+- I need a skilled content creator to craft engaging Instagram posts that capture Rajeshwari’s voice a
+
+## F1570 Beginner Content Writer Needed for Simple Blog Articles.
+- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Content-Writer-Needed-for-40845223
+- I run a growing website that targets small business owners who want straightforward advice on busine
+
+## F1569 European Care Roles Job Descriptions
+- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, Human Resources, Ghostwriting, Article Writing, Recruitment, Employment Law
+- url: https://www.freelancer.com/projects/human-resources/European-Care-Roles-Job-Descriptions
+- I need a skilled writer to create clear, engaging job descriptions for entry-level care workers and 
+
+## F1568 Email Support for Ecommerce Orders
+- found: 2026-12-01 19:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Proofreading, Customer Support, eCommerce, Customer Service, Email Handling
+- url: https://www.freelancer.com/projects/customer-service/Email-Support-for-Ecommerce-Orders-40845188
+- I need a detail-oriented freelancer to take full ownership of our customer inbox and keep our buyers
+
+## F1567 Recruiter to help Zerohash
+- found: 2026-12-01 19:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Project Management, Marketing, Human Resources, Software Development, Data Analytics, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Recruiter-help-Zerohash
+- Zerohash is actively hiring for many roles of the company. Developers, data analysists, marketing ex
+
+## F1566 STAR Shopify Creator Outreach Campaign
+- found: 2026-12-01 19:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Copywriting, Internet Marketing, Sales, Google Adwords, Email Marketing, Mailchimp
+- url: https://www.freelancer.com/projects/email-marketing/Shopify-Creator-Outreach-Campaign
+- I need an email-marketing specialist who can jump straight into my Shopify Collabs dashboard, pull t
+
+## F1565 Industrial Engineer for OEE Assessment
+- found: 2026-12-01 19:31 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Industrial Engineering
+- url: https://www.freelancer.com/projects/industrial-engineering/Industrial-Engineer-for-OEE-Assessment
+- Profile: Industrial Engineer, Machine Productivity Assessment Qualification: B.E./B.Tech in Industr
+
+## F1564 STAR Toy Warehouse Excel Tracker
+- found: 2026-12-01 19:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-vba/Toy-Warehouse-Excel-Tracker
+- Help me build a single-workbook solution in Microsoft Excel that keeps my toy warehouse organised fr
+
+## F1563 Fresh Social Media Post Copywriting
+- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 43
+- skills: Facebook Marketing, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/article-writing/Fresh-Social-Media-Post-Copywriting
+- I need a set of original, scroll-stopping social media captions created from scratch. The goal is to
+
+## F1562 Soporte y Capacitación de Software
+- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Training, SQL, Troubleshooting, Technical Support, Software Development, Customer Service
+- url: https://www.freelancer.com/projects/technical-support/Soporte-Capacitaci-Software
+- Técnico(a) de Soporte y Capacitación de Sistemas En LATINSOFT estamos buscando una persona dinámica
+
+## F1561 Classic Business Card Design
+- found: 2026-12-01 19:31 | USD 15.0-25.0 hourly | bids: 165
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Business Card Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Classic-Business-Card-Design-40845163
+- I need a classic, professional business card that reflects our company’s polished image. The front s
+
+## F1560 UAE IT Business Head
+- found: 2026-12-01 19:31 | AUD 250.0-750.0 fixed | bids: 21
+- skills: Research, Sales, Cloud Computing, Salesforce.com, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/lead-generation/UAE-Lead-Generation
+- I’m expanding our IT and software-development practice and need a proactive Arabic- and English-spea
+
+## F1559 looking for students from various streams and college/ schools, to upload high quality notes. students should be high skilled, no AI, NO BOT, NO PLAGIARISM. contributor should be owner -- 2
+- found: 2026-12-01 19:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Engineering, Editing, Education & Tutoring, Civil Engineering, Biology, Physics
+- url: https://www.freelancer.com/projects/engineering/looking-for-students-from-various
+- looking for students from various streams and college/ schools, to upload high quality notes. studen
+
+## F1558 Write 2026 Technology Trends Article
+- found: 2026-12-01 19:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Java, Cloud Computing, Article Writing, C++ Programming, Robotics, Artificial Intelligence
+- url: https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article
+- Top 10 Technology Trends to Watch in 2026 Introduction Technology is changing the world faster tha
 
 ## F1557 Setup Gmail Bisnis Menghasilkan Uang -- 2
 - found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 4
@@ -5916,57 +6012,3 @@ updated: 2026-12-01 18:31 Istanbul
 - skills: Sales, Marketing, CRM, Business Analysis, Market Research, Sales Promotion
 - url: https://www.freelancer.com/projects/lead-generation/Remote-Sales-Partner
 - I’m ready to team up with an independent closer who can open doors to small- and medium-sized compan
-
-## F571 PDF-to-Word Conversion
-- found: 2026-11-28 18:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Editing, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40840245
-- I have a batch of text-based PDFs whose content I need transcribed into Microsoft Word. Because the 
-
-## F570 Strategi Cepat Tambah Penghasilan
-- found: 2026-11-28 18:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Project Management, Sales, Market Research, Content Writing, Customer Service, Sales Management
-- url: https://www.freelancer.com/projects/business-consultant/Strategi-Cepat-Tambah-Penghasilan
-- Saya butuh panduan praktis untuk segera menambah penghasilan harian. Kekuatan saya ada di pekerjaan 
-
-## F569 LinkedIn Job Outreach and Networking Help
-- found: 2026-11-28 18:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: Recruitment, Linkedin, Social Media Marketing, Career Coaching, Interview Coaching
-- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Job-Outreach-Networking-Help
-- loooking for jobs through linked in and networking can any one teach me how to rreach out also do th
-
-## F568 Amplify GoFundMe Fundraiser Donations -- 2
-- found: 2026-11-28 18:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Amplify-GoFundMe-Fundraiser-Donations
-- I need a digital promoter who can push my GoFundMe campaign far beyond my immediate circle and trans
-
-## F567 STAR Build Clean PDF Template Generator
-- found: 2026-11-28 18:31 | USD 30.0-250.0 fixed | bids: 148
-- skills: JavaScript, Python, Data Entry, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Clean-PDF-Template-Generator
-- I'm building a startup and need a developer to turn my own document templates (my company's forms, w
-
-## F566 Indian Only - Writing & Typing Work
-- found: 2026-11-28 18:31 | EUR 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/blog-writing/Indian-Freelancer-Only-Writing-Trying
-- The job is to craft engaging 800–1,000-word blog posts on health, lifestyle and travel that discreet
-
-## F565 STAR Shopify Product Research & Listing
-- found: 2026-11-28 18:31 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Copywriting, SEO, Data Entry, Excel, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/product-research/Shopify-Product-Research-Listing
-- I need a detail-oriented Shopify specialist to populate my store with new products right away. The c
-
-## F564 Busy Professionals’ Self-Care Guide
-- found: 2026-11-28 18:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Graphic Design, Copywriting, Research, Proofreading, Editing, PDF
-- url: https://www.freelancer.com/projects/content-writing/Busy-Professionals-Self-Care-Guide
-- I need a concise, actionable guide — essentially a one-to-two-page checklist — that busy working adu
-
-## F563 Travel Linkbuilding & Parasite SEO
-- found: 2026-11-28 18:31 | USD 10.0-50.0 fixed | bids: 21
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Travel-Linkbuilding-Parasite-SEO
-- Hello, we are travel compliance site that sells itineraries, we need highly skilled parasite SEO exp
