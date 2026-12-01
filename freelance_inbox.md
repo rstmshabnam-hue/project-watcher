@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 01:31 Istanbul
+updated: 2026-12-02 02:31 Istanbul
+
+## F1657 Neutralize Activated Date-Pit Biochar
+- found: 2026-12-02 02:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Chemical Engineering, Environmental Engineering, Environmental Science
+- url: https://www.freelancer.com/projects/environmental-engineering/Neutralize-Activated-Date-Pit-Biochar
+- I have several kilos of date-pit biochar that was chemically activated with 40 % H₃PO₄. After extens
+
+## F1656 Galway City Immersion Vacation Planning
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Photography, Customer Service
+- url: https://www.freelancer.com/projects/photography/Galway-City-Immersion-Vacation-Planning
+- I'm looking for an immersive vacation experience in Galway, Ireland, in late May 2027. I want to exp
+
+## F1655 Marketing Blog Posts for Pros
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Internet Marketing, SEO, Link Building, Article Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Marketing-Blog-Posts-for-Pros
+- I need fresh, insightful business-and-marketing articles that speak directly to marketing profession
+
+## F1654 Develop Safe Biochar Neutralization Method
+- found: 2026-12-02 02:31 | USD 10000.0-20000.0 fixed | bids: 1
+- skills: Materials Engineering, Chemical Engineering, Water Treatment, Environmental Engineering, Environmental Consulting, Chemistry Tutoring
+- url: https://www.freelancer.com/projects/chemical-engineering/Develop-Safe-Biochar-Neutralization
+- I have a batch of date-pit biochar that was chemically activated with 40 % H₃PO₄. After extensive wa
+
+## F1653 Repair Outlook Inbox Space Error
+- found: 2026-12-02 02:31 | USD 10.0-30.0 fixed | bids: 19
+- skills: Windows Desktop, Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook, Technical Documentation
+- url: https://www.freelancer.com/projects/microsoft-365/Repair-Outlook-Inbox-Space-Error
+- I need someone who can quickly get my Outlook desktop app on Windows working again. Each time I open
+
+## F1652 Compose Health Psychology Literature Review
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Research, Scientific Research, Editing, Research Writing, Medical Writing, Psychology
+- url: https://www.freelancer.com/projects/academic-writing/Compose-Health-Psychology-Literature
+- I need a complete, publication-ready academic paper in the health/psychology/social-science field. F
+
+## F1651 Remote Data/DevOps Application Assistant
+- found: 2026-12-02 02:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Communications, Bid Writing
+- url: https://www.freelancer.com/projects/bid-writing/Remote-Data-DevOps-Application-Assistant
+- Looking for a Job Applier I'm looking for someone to help apply for U.S. remote jobs, mainly in Data
+
+## F1650 STAR Beginner Advertisement Content Writer Needed
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Advertising, Ghostwriting, Article Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/ab-testing/Beginner-Advertisement-Content-Writer
+- I’m launching a new landing page for my professional business services and I need short, punchy copy
+
+## F1649 Global Website Visibility Campaign
+- found: 2026-12-02 02:31 | EUR 30.0-250.0 fixed | bids: 51
+- skills: Internet Marketing, SEO, Link Building, Analytics, Search Engine Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Global-Website-Visibility-Campaign
+- I have just launched a new website and need it to surface prominently in search results across the U
+
+## F1648 Soothing Toddler Bedtime Story
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Proofreading, Ghostwriting, Fiction, Book Writing, Poetry
+- url: https://www.freelancer.com/projects/content-writing/Soothing-Toddler-Bedtime-Story
+- I’m looking for a children’s author to craft a gentle bedtime story for little ones aged 0–3. The ma
+
+## F1647 STAR AI’s Everyday Impact Article
+- found: 2026-12-02 02:31 | USD 15.0-25.0 hourly | bids: 51
+- skills: Research, Ghostwriting, Article Writing, Research Writing, Content Writing, AI Chatbot
+- url: https://www.freelancer.com/projects/research/Everyday-Impact-Article
+- I need a well-researched, clearly written article that explains how artificial intelligence shapes o
+
+## F1646 Sweet Romantic Story Writer Needed
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/romance-writing/Sweet-Romantic-Story-Writer-Needed
+- I’d like a talented storyteller to craft a short, sweet, and heartfelt romance that ends with the co
+
+## F1645 Literature Review for Medical Report
+- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Research, Technical Writing, Report Writing, Research Writing, Medical Writing, Academic Writing
+- url: https://www.freelancer.com/projects/technical-writing/Literature-Review-for-Medical-Report
+- I need an experienced medical writer to develop a rigorous literature review that will serve as the 
 
 ## F1644 Social Media Sales Boost
 - found: 2026-12-02 01:31 | INR 1500.0-12500.0 fixed | bids: 14
@@ -6000,51 +6078,3 @@ updated: 2026-12-02 01:31 Istanbul
 - skills: Data Entry, Linkedin, Time Management, Google Sheets, Administrative Support, Career Coaching
 - url: https://www.freelancer.com/projects/administrative-support/Remote-Job-Application-Support
 - I’m looking for a reliable assistant who can take over the full online application cycle for remote,
-
-## F644 Computer Expert Q&A Partnership
-- found: 2026-11-29 01:31 | USD 1500.0-3000.0 fixed | bids: 14
-- skills: Computer Security, Troubleshooting, Technical Support, Computer Support, Computer Repair, Technical Documentation
-- url: https://www.freelancer.com/projects/computer-help/Computer-Expert-Partnership
-- I have a list of computer-related questions and would like to work through them one by one. To be su
-
-## F643 Crowdfunding Campaign Promotion Specialist (Chuffed)
-- found: 2026-11-29 01:31 | USD 10.0-16000.0 fixed | bids: 7
-- skills: Event Planning, Public Relations, Fundraising, Social Media Marketing, Marketing Strategy, Crowdfunding
-- url: https://www.freelancer.com/projects/eventplanning/Crowdfunding-Campaign-Promotion
-- Crowdfunding Campaign Promotion Specialist – Chuffed (No Win, No Fee) Project Description I am loo
-
-## F642 Podcast Audio Restoration Needed
-- found: 2026-11-29 01:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Audio Services, Music, Sound Design, Audio Production, Podcasting, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Podcast-Audio-Restoration-Needed
-- I have a full episode recorded only through our DSLR mics after the soundboard died, so every track 
-
-## F641 HOT STAR Bluebeam Quantity Take-Off Exercises
-- found: 2026-11-29 01:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Excel, CAD/CAM, PDF, Civil Engineering, AutoCAD, Bluebeam
-- url: https://www.freelancer.com/projects/bluebeam/Bluebeam-Quantity-Take-Off-Exercises
-- Complete the four quantity take-off exercises using Bluebeam Revu and submit the required deliverabl
-
-## F640 ESP32 Industrial PCB Design & Validation
-- found: 2026-11-29 01:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Industrial Design, Electrical Engineering, Embedded Systems, PCB Design and Layout, Schematic Review, Thermal Analysis
-- url: https://www.freelancer.com/projects/embedded-systems/ESP-Industrial-PCB-Design-Validation-40840606
-- 4-Layer ESP32 Hardware completion & Thermal Simulation (Current: 80% Schematic) ====================
-
-## F639 Sosyal Medya Kampanya Kapak Tasarımı
-- found: 2026-11-29 01:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Graphic Design, Branding, Social Media Marketing, Canva, Visual Design, Adobe Photoshop
-- url: https://www.freelancer.com/projects/graphic-design/Sosyal-Medya-Kampanya-Kapak-Tasar
-- Markam için düzenli olarak yürüttüğüm sosyal medya reklamlarında güçlü kampanya ve indirim duyurular
-
-## F638 Special Forces Operator Needed – Remote | $80–$170/hr
-- found: 2026-11-29 01:31 | USD 80.0-170.0 hourly | bids: 2
-- skills: Technical Writing, Report Writing
-- url: https://www.freelancer.com/projects/technical-writing/Special-Forces-Operator-Needed-Remote
-- Looking for 10 current or former Special Operations Forces (SOF) personnel for an ongoing remote fre
-
-## F637 Erase AI Watermarks for Publication
-- found: 2026-11-29 01:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Python, Photoshop, Illustrator, Photo Editing, AI Content Editing
-- url: https://www.freelancer.com/projects/python/Erase-Watermarks-for-Publication
-- I have a collection of images and accompanying passages that still carry tell-tale AI watermarks, bo
