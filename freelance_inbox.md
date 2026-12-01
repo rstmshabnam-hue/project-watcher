@@ -1,5 +1,173 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 10:32 Istanbul
+updated: 2026-12-01 11:31 Istanbul
+
+## F1445 STAR Criação de Apresentação Profissional Destacando Pontualidade, Atendimento de Excelência e Expertise em Vendas
+- found: 2026-12-01 11:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Graphic Design, Copywriting, Sales, Customer Service, Strategic Planning
+- url: https://www.freelancer.com/projects/sales/Cria-Apresenta-Profissional-Destacando
+- Gostaria de um freelancer para me ajudar a criar uma apresentação profissional clara, envolvente e e
+
+## F1444 Forex 27-Cycle Growth Plan
+- found: 2026-12-01 11:31 | USD 1500.0-3000.0 fixed | bids: 11
+- skills: Financial Research, Business Plans, Finance, Business Analysis, Risk Management, Financial Analysis
+- url: https://www.freelancer.com/projects/forex-trading/Forex-Cycle-Growth-Plan
+- I’m looking to turn an initial stake of $1,000 into roughly $1 million across 27 trading cycles, com
+
+## F1443 India-Based App Tester Needed
+- found: 2026-12-01 11:31 | GBP 10.0-20.0 fixed | bids: 16
+- skills: Testing / QA, Usability Testing, User Experience Research
+- url: https://www.freelancer.com/projects/user-experience-research/India-Based-App-Tester-Needed
+- I need someone for a small task to check if something is working from India on the website
+
+## F1442 Dash Cam Transfer & Installation
+- found: 2026-12-01 11:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Electrical Engineering, Automotive, Installation, Automotive Engineering
+- url: https://www.freelancer.com/projects/automotive/Dash-Cam-Transfer-Installation
+- I need the front-and-rear dash cam that is currently hardwired into my old vehicle’s fuse box profes
+
+## F1441 Elegant Beauty Copywriting for Indian Products
+- found: 2026-12-01 11:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Copywriting, Marketing, Branding, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Elegant-Beauty-Copywriting-for-Indian
+- I’m building out a line of Indian beauty and personal care products and need a skilled writer who ca
+
+## F1440 Quick Basic Cooking Skills Articles
+- found: 2026-12-01 11:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Graphic Design, Copywriting, SEO, Proofreading, Editing, Article Writing
+- url: https://www.freelancer.com/projects/seo/Quick-Basic-Cooking-Skills-Articles
+- I’d like a small series of how-to cooking articles that break down essential skills—think knife safe
+
+## F1439 Convert PDF to Editable Word
+- found: 2026-12-01 11:31 | USD 8.0-15.0 hourly | bids: 12
+- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/content-creation/Convert-PDF-Editable-Word
+- I have a PDF that I need re-created in Microsoft Word. The goal is to keep all of the content, headi
+
+## F1438 Build Digital Ecosystem for Clothing Brand -- 2
+- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 20
+- skills: Website Design, SEO, Social Media Marketing, Digital Marketing, Content Creation
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Digital-Ecosystem-for-Clothing
+- Need a freelancer to create a digital ecosystem for my offline clothing business
+
+## F1437 Recruit Marketing Leaders & Digital Marketers
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Internet Marketing, Facebook Marketing, Marketing, Human Resources, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Recruit-Marketing-Leaders-Digital
+- I’m building a fast-growing startup and need an experienced recruiter or HR partner who can bring in
+
+## F1436 Replicate Handwritten Notes in Word
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Proofreading, Typography, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Replicate-Handwritten-Notes-Word
+- I have a set of handwritten pages that are very clear and easy to read, and I need them reproduced i
+
+## F1435 Pre Employment Vetting - France
+- found: 2026-12-01 11:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Customer Support, Human Resources, Compliance
+- url: https://www.freelancer.com/projects/Pre-Employment-Vetting-France-fix
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
+
+## F1434 E-commerce Instagram & Facebook Branding
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Internet Marketing, Social Networking, Facebook Marketing, Branding, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/commerce-Instagram-Facebook-Branding
+- I run a growing ecommerce platform and I’m ready to strengthen our presence on Instagram and Faceboo
+
+## F1433 Clutch & GoodFirms Review Posting
+- found: 2026-12-01 11:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Copywriting, Public Relations, Content Writing, Marketing Strategy, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/content-writing/Clutch-GoodFirms-Review-Posting
+- I want to strengthen ManyStrategy’s credibility by securing fresh, positive reviews on Clutch, GoodF
+
+## F1432 STAR Data Cleaning for Customer Records
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Data Mining, Data Analysis, Data Architecture
+- url: https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records
+- I need help cleaning and organizing customer or sales records. The data is messy and needs to be str
+
+## F1431 Technology Blog Writer Needed 1000word ke liye mai 300 dunga to bina mtlb koi message na kre
+- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Copywriting, SEO, Research, Blog, Technical Writing, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Technology-Blog-Writer-Needed-word
+- I’m putting together a new series of blog posts that explore the intersection of technology, softwar
+
+## F1430 Estratégia de Parcerias Lucrativas
+- found: 2026-12-01 11:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: CRM, Market Research, Email Marketing, Lead Generation, B2B Marketing, Hubspot
+- url: https://www.freelancer.com/projects/business-development/Estrat-gia-Parcerias-Lucrativas
+- Quero conquistar novos clientes por meio de um programa robusto de parcerias e indicações. Meu foco 
+
+## F1429 STAR HTML Web Suite for e-Learning
+- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 29
+- skills: JavaScript, User Interface / IA, HTML5, HTML, Coding, Web Development
+- url: https://www.freelancer.com/projects/web-development/HTML-Web-Suite-for-Learning
+- I’m building a heavyweight, HTML-only web suite for my online education brand and I need a developer
+
+## F1428 Write Practical How-To Blog Posts
+- found: 2026-12-01 11:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Blog, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Write-Practical-How-Blog-Posts
+- I’m looking for a writer who can turn my topic outlines into clear, actionable how-to articles aimed
+
+## F1427 Write Fun Adventure Kids Book
+- found: 2026-12-01 11:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Write-Fun-Adventure-Kids-Book
+- I want an engaging, fun adventure story for children aged 3–5 featuring a talking animal as the hero
+
+## F1426 Website Home & About Copy
+- found: 2026-12-01 11:31 | USD 250.0-750.0 fixed | bids: 59
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Website-Home-About-Copy
+- I’m refreshing my site and need concise, engaging copy that clearly explains what my products and se
+
+## F1425 Penguin Adventure Picture-Book Manuscript
+- found: 2026-12-01 11:31 | INR 400.0-750.0 hourly | bids: 13
+- skills: Copywriting, Ghostwriting, Photo Editing, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Penguin-Adventure-Picture-Book
+- I’d like a complete 400–600-word picture-book manuscript about a brave young penguin who helps a tin
+
+## F1424 STAR Pricing & Profit Optimization Plan
+- found: 2026-12-01 11:31 | USD 50.0-? hourly | bids: 18
+- skills: Data Processing, Accounting, Excel, Business Analysis, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan
+- My current cost-tracking system hides the true margin on each service, so prices drift and profits e
+
+## F1423 STAR Data Entry and Online Support Assistant
+- found: 2026-12-01 11:31 | INR 400.0-750.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Analysis, Airtable
+- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Online-Support-Assistant
+- I need an organised professional to take over a series of data-entry and general online-support task
+
+## F1422 STAR Inventory Spreadsheet Cleanup & Entry
+- found: 2026-12-01 11:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Inventory-Spreadsheet-Cleanup-Entry
+- I have an inventory spreadsheet that needs a focused clean-up centered on accurate data entry. Your 
+
+## F1421 STAR Firebase phone OTP login for existing HTML ledger app -- 2
+- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 32
+- skills: JavaScript, Web Development
+- url: https://www.freelancer.com/projects/web-development/Firebase-phone-OTP-login-for
+- I have a single-file HTML billing and credit ledger app for a chicken shop (Marathi UI). It currentl
+
+## F1420 STAR Build BumpBan Shopify Store
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 91
+- skills: Website Design, Graphic Design, SEO, eCommerce, HTML, Shopify Templates
+- url: https://www.freelancer.com/projects/ecommerce/Build-BumpBan-Shopify-Store
+- Hello, I would love to work on building your BumpBan Shopify E-Commerce Store. At Clikr Media, we 
+
+## F1419 SEO & AI Specialist for Ecommerce
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 60
+- skills: Internet Marketing, SEO, Link Building, Sales, Marketing, eCommerce
+- url: https://www.freelancer.com/projects/ecommerce/SEO-Specialist-for-Ecommerce
+- I'm seeking an SEO expert with a strong understanding of AI to enhance my ecommerce platform. Our pr
+
+## F1418 STAR Windows App Reverse Engineering Automation
+- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: C Programming, Python, Windows Desktop, C# Programming, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577
+- there is option in netflix coming in netlix while i open main proffile to add phone number , i havee
 
 ## F1417 Convert Scanned Notes to Word
 - found: 2026-12-01 10:32 | USD 15.0-25.0 hourly | bids: 18
