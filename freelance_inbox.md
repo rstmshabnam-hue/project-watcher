@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 12:31 Istanbul
+updated: 2026-12-01 13:31 Istanbul
+
+## F1478 Startup\MSME Funding Support 
+- found: 2026-12-01 13:31 | INR 600.0-15000.0 fixed | bids: 2
+- skills: Business Plans, Business Analysis, Grant Writing, Market Research, Business Writing, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Startup-MSME-Funding-Support
+- We are looking for an experienced funding specialist who can provide end-to-end funding support for 
+
+## F1477 Verify Website Login From India
+- found: 2026-12-01 13:31 | GBP 10.0-20.0 fixed | bids: 33
+- skills: Web Security, Website Testing
+- url: https://www.freelancer.com/projects/website-testing/Verify-Website-Login-From-India
+- I need someone for a small task to check if something is working from India on the website
+
+## F1476 Mediclinic Nelspruit Hospital & Day Clinic Dr Faheem Seedat's Clinic, Suite 108, 1st Floor, Medical Centre 1 Louise Street, Sonheuwel, Mbombela, 1201 Mpumalanga, South Africa
+- found: 2026-12-01 13:31 | USD 10.0-35.0 fixed | bids: 1
+- skills: Photography, Project Management, Report Writing, Geolocation, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/photography/Mediclinic-Nelspruit-Hospital-Day-Clinic
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F1475 STAR Premium Website Pages and Refinements
+- found: 2026-12-01 13:31 | USD 10.0-30.0 fixed | bids: 154
+- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Premium-Website-Pages-Refinements
+- I would like to add two additional, professionally designed pages to my existing website. In additio
+
+## F1474 Subtle Abs Photo Edit
+- found: 2026-12-01 13:31 | AUD 30.0-250.0 fixed | bids: 105
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Subtle-Abs-Photo-Edit
+- I need a photo edited to add subtle, natural-looking abs to a male body. The final image should have
+
+## F1473 Flipkart & Meesho Listing Specialist
+- found: 2026-12-01 13:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Photoshop, Product Descriptions, Photo Editing, eBay, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Flipkart-Meesho-Listing-Specialist
+- I run several seller accounts and need help keeping our catalogue of artificial jewellery fresh and 
+
+## F1472 Corporate Pitch Deck and Company Profile Redesign
+- found: 2026-12-01 13:31 | INR 4500.0-6000.0 fixed | bids: 43
+- skills: Graphic Design, Photoshop, Powerpoint, Branding, Corporate Identity, Brochure Design
+- url: https://www.freelancer.com/projects/branding/Corporate-Pitch-Deck-Company-Profile
+- I’m ready to give our 21-slide pitch deck and 15-slide company profile a complete visual overhaul so
+
+## F1471 SEO & ASO Growth Strategy
+- found: 2026-12-01 13:31 | USD 3000.0-5000.0 fixed | bids: 74
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/SEO-ASO-Growth-Strategy
+- We are looking for an experienced SEO and digital marketing specialist to improve our website's visi
+
+## F1470 STAR Sales Invoice Data Entry Assistant
+- found: 2026-12-01 13:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, Web Scraping, PDF, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Sales-Invoice-Data-Entry-Assistant
+- I have a growing stack of sales-related PDFs and scanned invoices that need to be turned into clean,
+
+## F1469 Triển Khai Marketing Đa Kênh
+- found: 2026-12-01 13:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: SEO, Marketing, Google Analytics, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/marketing/Tri-Khai-Marketing
+- Tôi cần một chuyên gia marketing full stack giúp tăng mạnh độ nhận diện thương hiệu. Mục tiêu chí
+
+## F1468 Product Graphics Designer for 50+ Items
+- found: 2026-12-01 13:31 | USD 2.0-8.0 hourly | bids: 34
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Product Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/product-design/Product-Graphics-Designer-for-Items
+- Urgent Hiring: Professional Product Graphic Designer Needed (50+ Products) I am looking for a skill
+
+## F1467 Performance Marketing Freelancer (Meta, Google, Amazon and Myntra Ads) for D2C Apparel Brand
+- found: 2026-12-01 13:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Google Adwords, Analytics, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Performance-Marketing-Freelancer-Meta
+- Oxyzone is an Indian men's premium basics brand (innerwear, polos, shirts, tees). We sell on Myntra,
+
+## F1466 STAR Kitchen Cabinetry Lead-Gen Campaigns
+- found: 2026-12-01 13:31 | CAD 250.0-750.0 fixed | bids: 73
+- skills: Website Design, Graphic Design, Internet Marketing, HTML, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Kitchen-Cabinetry-Lead-Gen-Campaigns
+- I run an online store that specialises in ready-to-assemble kitchen cabinets and accessories, and I’
+
+## F1465 200 Pages- Google File Typing
+- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/data-entry/Pages-Google-File-Typing
+- I have a set of 200 scanned PDF pages that I need reproduced in Google Docs. Each page must be typed
+
+## F1464 Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP
+- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 139
+- skills: Node.js, PostgreSQL, Ubuntu, Redis, Typescript, Docker
+- url: https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer
+- We are looking for an experienced, fast-moving Senior Full-Stack Engineer to take a completed UI/UX 
+
+## F1463 STAR RFQ for AI Engineering and Support Team (6 Positions are in the ATTACHED)
+- found: 2026-12-01 13:31 | USD 8.0-15.0 hourly | bids: 90
+- skills: Python, Web Scraping, Django, Software Architecture, Machine Learning (ML), Data Analysis
+- url: https://www.freelancer.com/projects/machine-learning/Engineering-Support-Talent
+- Dear all, Attached is the RFQ for Engineering and Support Talent for 6 positions. Please, read it 
+
+## F1462 Cinematic Minimalist Poster Design
+- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 63
+- skills: Graphic Design, Photoshop, Typography, Illustration, Poster Design, Visual Arts
+- url: https://www.freelancer.com/projects/adobe-photoshop/Cinematic-Minimalist-Poster-Design
+- I need a striking movie poster for my short film that balances atmosphere, minimalism, and drama. Th
+
+## F1461 Grow Vietnamese B2B SaaS Organic Traffic
+- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: SEO, Answer Engine Optimization (AEO)
+- url: https://www.freelancer.com/projects/seo/Grow-Vietnamese-SaaS-Organic-Traffic
+- **Title:** SEO / AEO expert to grow organic traffic for a B2B SaaS website: results-based pay (3-mon
+
+## F1460 B2B Sales Partner – Software & IT Services (Commission-Based)
+- found: 2026-12-01 13:31 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Market Research, Sales Management, IT strategy, Lead Generation, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/b2b-marketing/Sales-Partner-Software-Services
+- I'm looking for an experienced B2B Sales Partner to help grow my independent software development an
+
+## F1459 HOT STAR 4BHK MEP & Wired Automation
+- found: 2026-12-01 13:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Engineering, CAD/CAM, Mechanical Engineering, AutoCAD, Home Automation, Revit
+- url: https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation
+- I need a complete MEP package for a new 4-bedroom residence, together with a fully wired home-automa
 
 ## F1458 Clean PDF Text Conversion
 - found: 2026-12-01 12:31 | USD 8.0-10.0 hourly | bids: 21
@@ -5802,75 +5922,3 @@ updated: 2026-12-01 12:31 Istanbul
 - skills: API Integration, Grok, AI Automation, SaaS Development
 - url: https://www.freelancer.com/projects/saas-development/Veterinary-Automation-SaaS-Development
 - AI Developer Needed – Turn Existing Veterinary AI Automation Bot into a Standalone SaaS Platform Pr
-
-## F491 Desain Poster & Brosur Promosi
-- found: 2026-11-28 12:31 | USD 15.0-25.0 hourly | bids: 21
-- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/adobe-illustrator/Desain-Poster-Brosur-Promosi
-- Saya sedang membangun layanan desain grafis online dan membutuhkan seorang desainer andal yang bisa 
-
-## F490 Ρύθμιση Bypass Cloudflare Ελλάδας
-- found: 2026-11-28 12:31 | EUR 30.0-250.0 fixed | bids: 8
-- skills: Web Security, Network Security, Cloudflare
-- url: https://www.freelancer.com/projects/cloudflare/Bypass-Cloudflare
-- Διαχειρίζομαι έναν ιστότοπο που προστατεύεται από το δωρεάν πακέτο του Cloudflare και αυτή τη στιγμή
-
-## F489 Instagram Lead-Generation Ad Campaign
-- found: 2026-11-28 12:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Lead-Generation-Campaign-40839851
-- I need a streamlined Instagram ads setup that focuses on driving qualified prospects straight into m
-
-## F488 PDF Re-Typing to Editable PDF
-- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Proofreading, Editing, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Typing-Editable-PDF
-- I need several existing PDF and Word files re-typed from scratch and returned as fully editable PDFs
-
-## F487 Economic Policy Research Report
-- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Research, Financial Research, Report Writing, Research Writing, Statistical Analysis, Economics
-- url: https://www.freelancer.com/projects/academic-writing/Economic-Policy-Research-Report
-- I need a comprehensive research report on an economic policy or public issue topic. The report is fo
-
-## F486 Medical Malpractice Expert Report
-- found: 2026-11-28 12:31 | AUD 750.0-1500.0 fixed | bids: 8
-- skills: Medical Writing, Expert Witness
-- url: https://www.freelancer.com/projects/expert-witness/Medical-Malpractice-Expert-Report
-- I need a qualified medical specialist who can act as an expert witness in an ongoing malpractice cla
-
-## F485 Proofreading and Copy Editing 
-- found: 2026-11-28 12:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Proofreading, Technical Writing, Editing, Article Rewriting, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/copy-editing/Proofreading-Copy-Editing-40839885
-- I have a set of internal school documents—mainly policies, staff reports, and related paperwork—that
-
-## F484 Hyderabad Instagram Saree Sales Manager
-- found: 2026-11-28 12:31 | INR 5000.0-20000.0 fixed | bids: 16
-- skills: Graphic Design, Facebook Marketing, Illustration, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Hyderabad-Instagram-Saree-Sales-Manager
-- Looking exclusive from hyderabad only: I’ve just launched an online saree store in Hyderabad, India
-
-## F483 HOT STAR Input Data Penjualan Excel
-- found: 2026-11-28 12:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Data Processing, Data Entry, Accounting, Excel, Word, Data Cleansing
-- url: https://www.freelancer.com/projects/accounting/Input-Data-Penjualan-Excel
-- Saya memerlukan bantuan administrasi untuk memasukkan dan mengolah data penjualan serta keuangan per
-
-## F482 Bookkeeping Proposal Writing Assistant
-- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 34
-- skills: Accounting, Editing, Proposal Writing, Content Writing, Business Writing, Bookkeeping
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Bookkeeping-Proposal-Writing-Assistant
-- Our cloud-based accounting practice supports small service companies, online stores, and professiona
-
-## F481 150 Pages - Google Document Re-Typing
-- found: 2026-11-28 12:31 | SGD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/proofreading/Pages-Google-Document-Typing
-- I have 150 pages of scanned PDFs/images that I need retyped, word-for-word, into a single Google Doc
-
-## F480 STAR Shopify-to-Next.js Medusa Redesign
-- found: 2026-11-28 12:31 | INR 12500.0-37500.0 fixed | bids: 99
-- skills: JavaScript, Website Design, HTML, Shopify, Typescript, Web Development
-- url: https://www.freelancer.com/projects/nextjs/Shopify-Next-Medusa-Redesign
-- My current Shopify store is ready for a full rebuild on a modern stack. I need every product, catego
