@@ -429,19 +429,13 @@
 "li:4494860884": 1796148082,
 "li:4496764985": 1796148082,
 "li:4489192140": 1796148082,
-"li:4487428503": 1796148082
+"li:4487428503": 1796148082,
+"li:4494882753": 1796155365
 },
-"counter": 313,
-"last_run": 1796148082.835636,
+"counter": 314,
+"last_run": 1796155365.0341115,
 "initialized": true,
 "sent": [
-{
-"num": "J14",
-"title": "Satış Yöneticisi",
-"company": "Techads",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493813263"
-},
 {
 "num": "J15",
 "title": "Satış ve Pazarlama Uzmanı",
@@ -3355,6 +3349,16 @@
 "url": "https://www.linkedin.com/jobs/view/4487428503",
 "location": "İstanbul, Türkiye",
 "t": 1796148082,
+"asian": false
+},
+{
+"num": "J314",
+"title": "Growth Strategy Lead",
+"company": "Skex",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494882753",
+"location": "Istanbul, Türkiye",
+"t": 1796155365,
 "asian": false
 }
 ]
