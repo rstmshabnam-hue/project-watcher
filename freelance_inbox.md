@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 09:31 Istanbul
+updated: 2026-12-01 10:32 Istanbul
+
+## F1417 Convert Scanned Notes to Word
+- found: 2026-12-01 10:32 | USD 15.0-25.0 hourly | bids: 18
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/copy-editing/Convert-Scanned-Notes-Word
+- I will upload a set of scanned PDFs containing clear handwritten notes in English. Your task is to r
+
+## F1416 Compelling Client Pitch PowerPoint
+- found: 2026-12-01 10:32 | INR 1500.0-12500.0 fixed | bids: 30
+- skills: Powerpoint, Technical Writing
+- url: https://www.freelancer.com/projects/powerpoint/Compelling-Client-Pitch-PowerPoint
+- I have a business proposal that needs to be turned into a polished, persuasive PowerPoint deck aimed
+
+## F1415 Share Your Japan Trip Experience - $10 Online Survey (U.S. Residents, ~10 min)
+- found: 2026-12-01 10:32 | USD 10.0-11.0 fixed | bids: 0
+- skills: Travel Writing, Market Research, Statistical Analysis, Qualitative Research, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/market-research/Share-Your-Japan-Trip-Experience
+- Have you traveled to Japan for fun? Tell us about your trip in a short online survey and get $10. W
+
+## F1414 Premium UI/UX Redesign for NailZenMart
+- found: 2026-12-01 10:32 | INR 1500.0-12500.0 fixed | bids: 49
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Figma
+- url: https://www.freelancer.com/projects/ui-design/Premium-Redesign-for-NailZenMart
+- I’m updating NailZenMart.com and want every pixel to feel elevated, polished, and trustworthy. The o
+
+## F1413 Global Sales Agency / Sales Consultant for eCommerce, SaaS & Development – 100% Commission Based
+- found: 2026-12-01 10:32 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Sales, eCommerce, Market Research, SaaS Sales, Retail Sales, Sales Account Management
+- url: https://www.freelancer.com/projects/business-development/Global-Sales-Agency-Sales-Consultant
+- We are an emerging technology company focused on building scalable digital solutions for businesses 
+
+## F1412 Encrypted Drive Data Recovery
+- found: 2026-12-01 10:32 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Computer Security, Technical Support, Cryptography, Encryption, Data Management, Data Backup
+- url: https://www.freelancer.com/projects/data-recovery/Encrypted-Drive-Data-Recovery
+- I have some files that will encrypted with certificated and we have re install the windows and by mi
+
+## F1411 HOT STAR Accounting, Reconciliation & Inventory Management
+- found: 2026-12-01 10:32 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Data Entry, Accounting, Excel, Finance, Intuit QuickBooks, Inventory Management
+- url: https://www.freelancer.com/projects/inventory-management/Accounting-Reconciliation-Inventory
+- I need ongoing help keeping our books and stock records perfectly in-sync with daily operations. AC
+
+## F1410 HOT STAR Hindi Excel Sheet Assistance -- 2
+- found: 2026-12-01 10:32 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Processing, Data Entry, Excel Macros, Data Management
+- url: https://www.freelancer.com/projects/excel-macros/Hindi-Excel-Sheet-Assistance
+- I have a spreadsheet that needs to work seamlessly in Hindi—text entry, formulas, and formatting sho
+
+## F1409 STAR Convert PDF Tables to Excel
+- found: 2026-12-01 10:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, PDF, Data Analysis, ABBYY FineReader
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Tables-Excel-40844467
+- I have several PDFs that contain a mix of selectable text tables and scanned‐image tables. I need ev
+
+## F1408 Mumbai Expo Logistics Lead Generation -- 2
+- found: 2026-12-01 10:32 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Data Entry, Sales, Virtual Assistant, Leads, Logistics, Lead Generation
+- url: https://www.freelancer.com/projects/data-entry/Mumbai-Expo-Logistics-Lead-Generation
+- Job Title: On-Site Lead Generation Specialist for IICS Expo 2026 (Mumbai) – Shipping & Freight For
+
+## F1407 Indian Beauty Brand Marketing Boost
+- found: 2026-12-01 10:32 | INR 12500.0-37500.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Social Media Marketing, Search Engine Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Indian-Beauty-Brand-Marketing-Boost
+- I’m looking for a versatile digital-marketing partner who can take my Indian beauty line from a mode
+
+## F1406 STAR Trading Application developer required
+- found: 2026-12-01 10:32 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Python, Software Architecture, Metatrader, Financial Analysis, NumPy, Data Analysis
+- url: https://www.freelancer.com/projects/python/Trading-Application-developer-required
+- I need a solid Python script that connects to my Brokers account through the official API, automates
+
+## F1405 I need a placement agent to Secure Formal Office Position
+- found: 2026-12-01 10:32 | USD 30.0-250.0 fixed | bids: 7
+- skills: Data Entry, Research, Accounting, Research Writing, Business Analysis, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/need-placement-agent-Secure-Formal
+- I need hands-on support securing an entry-level office administration or customer service role in a 
+
+## F1404 Need Remote Customer Support Placement
+- found: 2026-12-01 10:32 | USD 10.0-30.0 fixed | bids: 0
+- skills: Recruitment, Talent Acquisition
+- url: https://www.freelancer.com/projects/recruitment/Need-Remote-Customer-Support-Placement
+- I’m a 28-year-old male from Zimbabwe with solid customer-service experience and an advanced written 
+
+## F1403 STAR AI Instagram Content Drafts
+- found: 2026-12-01 10:32 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Ghostwriting, Article Writing, Voice Talent, Content Writing, Social Media Marketing, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-content-creation/Instagram-Content-Drafts
+- I’m ready to scale my Instagram presence and want a creative partner who can lean on generative AI t
+
+## F1402 STAR PWA 청소인력 관리 시스템
+- found: 2026-12-01 10:32 | AUD 250.0-750.0 fixed | bids: 77
+- skills: HTML, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-chatbot/PWA
+- 우리 청소 업체의 인력 관리 전 과정을 한 곳에서 처리할 수 있는 PWA가 필요합니다. 모바일과 PC 어디서나 설치 없이 열리도록 만들어 주시면 됩니다. 1) 클리너 화면 
+
+## F1401 STAR Comprehensive Product Data Web Scraping
+- found: 2026-12-01 10:32 | AUD 10.0-30.0 fixed | bids: 69
+- skills: JavaScript, Python, Excel, Web Scraping, Scrapy, Data Extraction
+- url: https://www.freelancer.com/projects/beautifulsoup/Comprehensive-Product-Data-Web-Scraping
+- I need every scrapable detail for a set of products gathered directly from their source websites—not
+
+## F1400 Social Media Growth Strategist Needed
+- found: 2026-12-01 10:32 | INR 600.0-1500.0 fixed | bids: 20
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Social-Media-Growth-Strategist-Needed-40844477
+- Hiring: Social Media Manager & Digital Marketing Specialist Join Our Startup and Grow With Us We a
 
 ## F1399 HOT STAR Delhi Bag Units Field Survey
 - found: 2026-12-01 09:31 | INR 1000.0-3000.0 fixed | bids: 3
@@ -5604,171 +5712,3 @@ updated: 2026-12-01 09:31 Istanbul
 - skills: .NET, Data Entry, Testing / QA, C# Programming, Sharepoint, Full Stack Development
 - url: https://www.freelancer.com/projects/power-automate/Power-Automate-Approval-Workflow
 - I want to turn a manual approval chain inside Microsoft 365 into a fully automated Power Automate cl
-
-## F465 Telegram Ads For Cricket Betting Lead Generation Expert
-- found: 2026-11-28 10:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Telegram-Ads-For-Cricket-Betting
-- Telegram Ads & Digital Marketing Expert – Cricket Betting Leads (Indian Audience) We are looking fo
-
-## F464 Econometrics Talk Redesign Package
-- found: 2026-11-28 10:31 | USD 25.0-50.0 fixed | bids: 46
-- skills: Graphic Design, Powerpoint, Research Writing, Presentations, Prezi, Econometrics
-- url: https://www.freelancer.com/projects/academic-writing/Econometrics-Talk-Redesign-Package
-- I have a 20-minute PhD presentation based on my already-published econometrics paper and an existing
-
-## F463 STAR Shopify Website Design Rebrand
-- found: 2026-11-28 10:31 | USD 10.0-30.0 fixed | bids: 69
-- skills: JavaScript, Website Design, CSS, HTML, Shopify Templates, Figma
-- url: https://www.freelancer.com/projects/web-design/Shopify-Website-Design-Rebrand
-- I’m refreshing the look and feel of my existing Shopify store and want a designer-developer who can 
-
-## F462 ₹10/Page Notebook Photo Typing
-- found: 2026-11-28 10:31 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Data Entry, Proofreading, Editing, Transcription, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/transcription/Page-Notebook-Photo-Typing
-- I have a set of clear, handwritten English notebook pages that I will share as photos. Each page nee
-
-## F461 Indian Beauty Product Article Writer
-- found: 2026-11-28 10:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Indian-Beauty-Product-Article-Writer
-- I’m rolling out a line of Indian-made beauty and personal care items and need clear, persuasive arti
-
-## F460 Telegram Ads for Cricket Betting Leads for India
-- found: 2026-11-28 10:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Telegram-Ads-for-Cricket-Betting-40839749
-- Telegram Ads & Digital Marketing Expert – Cricket Betting Leads (Indian Audience) We are looking fo
-
-## F459 Accurate Notes Transcription to Word
-- found: 2026-11-28 10:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: Proofreading, Editing, Transcription, Copy Editing
-- url: https://www.freelancer.com/projects/proofreading/Accurate-Notes-Transcription-Word
-- I have a set of handwritten notes and a few scanned pages that I need re-typed with perfect accuracy
-
-## F458 Database, Network & Firewall Setup
-- found: 2026-11-28 10:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: System Admin, Linux, MySQL, Database Administration, Network Administration, Network Security
-- url: https://www.freelancer.com/projects/database-administration/Database-Network-Firewall-Setup
-- I’m building out a fresh environment and need an experienced hand to stand up and harden the underly
-
-## F457 Canada Industrial Tech Visa Help
-- found: 2026-11-28 10:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Mechanical Engineering, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Canada-Industrial-Tech-Visa-Help
-- I am an experienced mechanical technician focused on industrial maintenance and I’m ready to take my
-
-## F456 STAR Scraped Data Proofing & Fixes
-- found: 2026-11-28 10:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Proofreading, Excel, Editing, Data Extraction, Data Management
-- url: https://www.freelancer.com/projects/microsoft-word/Scraped-Data-Proofing-Fixes
-- I have a Word document that was populated by scraping content from various files, and the result inc
-
-## F455 Developmental Edit and Beta Reader for High-Stakes Memoir
-- found: 2026-11-28 10:31 | INR 37500.0-75000.0 fixed | bids: 8
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Creative Writing, Memoir Writing
-- url: https://www.freelancer.com/projects/creative-writing/Developmental-Edit-Beta-Reader-for
-- Summary I am seeking an experienced developmental editor and beta reader specializing in creative no
-
-## F454 Meta Ads for Online Sales
-- found: 2026-11-28 10:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Online-Sales
-- I need a results-driven marketer who can set up and manage Meta (Facebook and Instagram) ad campaign
-
-## F453 Meesho Beauty & Care Trust Articles
-- found: 2026-11-28 10:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Copywriting, SEO, Ghostwriting, Article Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo/Meesho-Beauty-Care-Trust-Articles
-- I’m putting together a series of engaging articles that showcase Meesho’s beauty and personal care r
-
-## F452 STAR Análisis NOM-035 y México conozca la norma
-- found: 2026-11-28 10:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Excel, Web Search, Statistical Analysis, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/lisis-NOM-xico-conozca-norma
-- Cuento con 120 respuestas obtenidas en Google Forms de la NOM-035, aplicando la Guía de Referencia I
-
-## F451 STAR Invoice Verification & Spreadsheet Entry
-- found: 2026-11-28 10:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Virtual Assistant, Data Analysis
-- url: https://www.freelancer.com/projects/administrative-support/Invoice-Verification-Spreadsheet-Entry
-- I have a backlog of supplier invoices that need to be captured accurately in a single spreadsheet. E
-
-## F450 Short Film Sound & Foley Design
-- found: 2026-11-28 10:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
-- url: https://www.freelancer.com/projects/foley/Short-Film-Sound-Foley-Design
-- My short film is picture-locked and ready for its sonic identity. I need a seasoned sound designer w
-
-## F449 STAR Batch Quiz Question Generator
-- found: 2026-11-28 10:31 | INR 600.0-1500.0 fixed | bids: 33
-- skills: Python, Data Processing, JSON, Documentation, Google Sheets, Automation
-- url: https://www.freelancer.com/projects/python/Batch-Quiz-Question-Generator
-- I need an automated workflow that takes a list of topics and sub-topics I will supply and produces r
-
-## F448 Australian Conversational Voice Recording Project
-- found: 2026-11-28 10:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Audio Engineering
-- url: https://www.freelancer.com/projects/voice-acting/Australian-Conversational-Voice
-- I’m gathering high-quality Australian English audio to improve an AI speech-recognition model. I onl
-
-## F447 STAR Implementasi WhatsApp API & Pelatihan
-- found: 2026-11-28 10:31 | USD 750.0-1500.0 fixed | bids: 27
-- skills: Training, Customer Support, Customer Service, Automation, Chatbot, API Integration
-- url: https://www.freelancer.com/projects/chatbot/Implementasi-WhatsApp-API-Pelatihan
-- Saya membutuhkan solusi WhatsApp Business API lengkap yang langsung siap dipakai di perusahaan saya.
-
-## F446 Opioid Crisis and Criminal Justice Research
-- found: 2026-11-28 09:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Research, Technical Writing, Report Writing, Research Writing, Qualitative Research, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Opioid-Crisis-Criminal-Justice-Research
-- I need a comprehensive research paper on the opioid crisis and its intersection with criminal justic
-
-## F445 High-Impact SaaS Blog Articles
-- found: 2026-11-28 09:31 | USD 2.0-8.0 hourly | bids: 25
-- skills: SEO, Blog, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/High-Impact-SaaS-Blog-Articles
-- I need a talented writer to create persuasive blog posts that spotlight and promote my online softwa
-
-## F444 Hindi Acoustic Devotional Vocalists
-- found: 2026-11-28 09:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Engineering
-- url: https://www.freelancer.com/projects/music-production/Hindi-Acoustic-Devotional-Vocalists
-- I run a growing YouTube channel devoted to spiritual music and I’m ready to add completely new, neve
-
-## F443 PDF-to-Word Conversion
-- found: 2026-11-28 09:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40839646
-- I have a batch of text-based PDFs (all with selectable text) that I need converted into Microsoft Wo
-
-## F442 100-Page PDF Retyping
-- found: 2026-11-28 09:31 | SGD 250.0-750.0 fixed | bids: 63
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Page-PDF-Retyping
-- I have a single, 100-page PDF made up almost entirely of plain paragraph text. I need every word re-
-
-## F441 35mm Film-Style Wedding Photo Editing
-- found: 2026-11-28 09:31 | AUD 8.0-15.0 hourly | bids: 23
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Film-Style-Wedding-Photo-Editing
-- I'm seeking a skilled photo editor to give my wedding photos a 35mm film-inspired look. Roughly lik
-
-## F440 Tally Sales & Expense Entry
-- found: 2026-11-28 09:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Data Entry, Accounting
-- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Expense-Entry
-- I have already created a basic company file in Tally (Prime/ERP 9) and now need someone to bring it 
-
-## F439 Energetic Voice For Kids Content
-- found: 2026-11-28 09:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Podcasting, Audio Editing
-- url: https://www.freelancer.com/projects/voice-acting/Energetic-Voice-For-Kids-Content
-- I have a short educational script—roughly 400 words—that needs to sound lively and fun for young lea
-
-## F438 STAR Análisis NOM-035 en Excel -- 2 MEXICO ESPAÑOL
-- found: 2026-11-28 09:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Data Processing, Data Entry, Excel, Web Search, Statistical Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/lisis-NOM-Excel
-- Necesito apoyo para procesar 120 respuestas de mis cuestionarios NOM-035 (Guía I y Guía III). Te com
