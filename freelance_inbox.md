@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 19:31 Istanbul
+updated: 2026-12-01 20:31 Istanbul
+
+## F1580 Industrial E-Plan Wiring Tool - 01/12/2026 11:20 EST
+- found: 2026-12-01 20:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Electronics, CAD/CAM, Electrical Engineering, PCB Layout, Engineering Drawing, Software Development
+- url: https://www.freelancer.com/projects/cad-solidworks/Industrial-Plan-Wiring-Tool-EST
+- I need a straightforward application that lets engineers draw precise electrical wiring diagrams for
+
+## F1579 300-Page PDF Conversion to Word
+- found: 2026-12-01 20:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Proofreading, Editing, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/word-processing/Page-PDF-Conversion-Word
+- I have a single PDF of about 300 pages, all in clean, typed text. I need the entire content re-typed
+
+## F1578 Pristine Edits for Scanned Documents
+- found: 2026-12-01 20:31 | USD 10.0-30.0 fixed | bids: 55
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/photo-editing/Pristine-Edits-for-Scanned-Documents
+- Most of my day-to-day work involves cleaning and enhancing documents and other scanned files. I regu
+
+## F1577 Instagram Growth & Ad Management
+- found: 2026-12-01 20:31 | USD 30.0-250.0 fixed | bids: 55
+- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Growth-Management-40845273
+- I run an online store that sells physical products and I’m ready to hand over the day-to-day Instagr
+
+## F1576 Dada entry 
+- found: 2026-12-01 20:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Technical Writing, Transcription, Report Writing, Article Writing
+- url: https://www.freelancer.com/projects/transcription/Dada-entry
+- मैं अपने आगामी लेखन-मार्केटिंग अभियान के लिए एक ठोस, एक-दृष्टि संक्षिप्त विवरण (ब्रीफ) तैयार करवाना 
+
+## F1575 McDonald’s Mystery Shoppers Needed from 10 Latin American Countries
+- found: 2026-12-01 20:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Data Entry, Market Research, Statistical Analysis, Data Analysis, Customer Experience
+- url: https://www.freelancer.com/projects/market-research/McDonald-Mystery-Shoppers-Needed-from
+- Hello, I am representing CERGE-EI (Joint workplace of Charles University and Czech Academy of Scienc
+
+## F1574 Full-Funnel Attribution Tracking
+- found: 2026-12-01 20:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Google Adwords, Facebook Marketing, Google Analytics, Conversion Rate Optimization, Google Tag Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Full-Funnel-Attribution-Tracking
+- I run a multi-location site that lives in several GoHighLevel sub-accounts. Each location controls i
 
 ## F1573 Research Paper on Empire Bins Impact
 - found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 61
@@ -5862,153 +5904,3 @@ updated: 2026-12-01 19:31 Istanbul
 - skills: C Programming, Python, Software Architecture, C++ Programming, Neural Networks, Reverse Engineering
 - url: https://www.freelancer.com/projects/reverse-engineering/Extract-Zilch-Bot-Weights
 - I have the Windows-based Clash Royale bot “Zilch AI” together with written authorisation to analyse 
-
-## F596 O’Malley Resume and Cover Letter
-- found: 2026-11-28 19:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Malley-Resume-Cover-Letter
-- I’d like a seasoned resume writer to take my current résumé and draft cover letter and turn them int
-
-## F595 Precise PDF-to-Word Conversion
-- found: 2026-11-28 19:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Graphic Design, Data Processing, Data Entry, Photoshop, Typography, PDF
-- url: https://www.freelancer.com/projects/data-entry/Precise-PDF-Word-Conversion-40840263
-- I have a batch of text-based PDFs with fully selectable text that I need transferred into Microsoft 
-
-## F594 Photo Lighting & Color Enhancement
-- found: 2026-11-28 19:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photo-Lighting-Color-Enhancement
-- I have a collection of images that are technically fine but feel flat and uneven. I need a photo-edi
-
-## F593 US Sales Growth Partner Needed
-- found: 2026-11-28 19:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Sales, Market Research, Entrepreneurship, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Sales-Growth-Partner-Needed
-- # Experienced Sales & Business Development Partner Wanted **Project Type:** Long-Term Business Part
-
-## F592 Bright Wedding Photo Editing
-- found: 2026-11-28 19:31 | GBP 20.0-250.0 fixed | bids: 111
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Bright-Wedding-Photo-Editing-40840297
-- I need a skilled photo editor to retouch and edit my wedding photos. Requirements: - Bright, light
-
-## F591 Producción de Cuatro Mixes para Orquesta -- 5
-- found: 2026-11-28 19:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Sound Design, FL Studio, Audio Editing, Ableton Live, Audio Mastering, MIDI
-- url: https://www.freelancer.com/projects/ableton-live/Producci-Cuatro-Mixes-para-Orquesta
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F590 Chip Technology Researchers for AMMC
-- found: 2026-11-28 19:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Engineering, Electronics, Microcontroller, Electrical Engineering, Digital Design, Embedded Systems
-- url: https://www.freelancer.com/projects/digital-design/Chip-Technology-Researchers-for-AMMC
-- Title: Chip Technology Researchers Needed for New Chip Company (AMMC) ​Description: We are launching
-
-## F589 Dark Fiction Book Cover Design
-- found: 2026-11-28 19:31 | USD 30.0-250.0 fixed | bids: 113
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Book Cover Design
-- url: https://www.freelancer.com/projects/book-cover-design/Dark-Fiction-Book-Cover-Design-40840330
-- I'm looking for a skilled book cover designer to create a cover for my dark and suspenseful novel us
-
-## F588 STAR Premium Four-Product Shopify Store
-- found: 2026-11-28 19:31 | USD 30.0-250.0 fixed | bids: 172
-- skills: Website Design, HTML, Shopify Templates, Shopify, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Premium-Four-Product-Shopify-Store
-- I need a brand-new Shopify site that showcases just four flagship products in a way that feels unmis
-
-## F587 People Combination Photo Edit
-- found: 2026-11-28 19:31 | USD 10.0-30.0 fixed | bids: 42
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Image Consultation
-- url: https://www.freelancer.com/projects/image-processing/People-Combination-Photo-Edit
-- I have a photo that needs professional manipulation focused exclusively on the people in the shot. 
-
-## F586 Hillah, Al Balsam Building, Iraq Exterior Photos of an address
-- found: 2026-11-28 19:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Virtual Assistant
-- url: https://www.freelancer.com/projects/photography/Hillah-Balsam-Building-Iraq-Exterior
-- I need a Hilla-based photographer to capture a complete set of exterior images of the Al Balsam Buil
-
-## F585 STAR Interactive Power BI Operations Dashboard
-- found: 2026-11-28 19:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Excel, Powerpoint, Statistical Analysis, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/business-intelligence/Interactive-Power-Operations-Dashboard
-- I have a data set that tracks day-to-day operations and overall business performance. I need it brou
-
-## F584 STAR Spreadsheet Data Cleanup Support
-- found: 2026-11-28 19:31 | INR 400.0-750.0 hourly | bids: 20
-- skills: Data Processing, Data Entry, Excel, Word, Excel Macros, Data Scraping
-- url: https://www.freelancer.com/projects/google-sheets/Spreadsheet-Data-Cleanup-Support
-- I have a collection of documents, forms, and survey responses that have already been keyed into Exce
-
-## F583 مساعد إداري لتنسيق الأعمال اليومية
-- found: 2026-11-28 19:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Virtual Assistant, Time Management, Administrative Support
-- url: https://www.freelancer.com/projects/virtual-assistant/project-40840290
-- أحتاج إلى يدٍ تساعدني في إبقاء كل تفاصيل شركتنا الإلكترونية تحت السيطرة بينما أركّز على أعمال أخرى. 
-
-## F582 Dark Humor Sketch Writer Needed -- 2
-- found: 2026-11-28 19:31 | INR 75000.0-150000.0 fixed | bids: 6
-- skills: Illustration, Fiction, Caricature & Cartoons, Screenwriting, Creative Writing, Content Creation
-- url: https://www.freelancer.com/projects/illustration/Dark-Humor-Sketch-Writer-Needed
-- I’m building a YouTube channel devoted entirely to short, punch-packed dark-humor sketches and I nee
-
-## F581 HOT STAR Boutique Stitching Work Sourcing Help
-- found: 2026-11-28 19:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Excel, Manufacturing, Fashion Design, Chemical Engineering, Pattern Making, Sourcing
-- url: https://www.freelancer.com/projects/sourcing/Boutique-Stitching-Work-Sourcing-Help
-- I run a small, home-based tailoring set-up and want to fill my spare hour each day with paid orders.
-
-## F580 Google PDF File Re-typing 
-- found: 2026-11-28 19:31 | EUR 250.0-750.0 fixed | bids: 65
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/proofreading/Google-PDF-File-typing
-- I have a Google document that I need reproduced in Microsoft Word. Only the text needs to come acros
-
-## F579 STAR Lead Generation, Web Research, Data Entry & Business Email Collection
-- found: 2026-11-28 19:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Entry, Excel, CRM, Leads, Web Search, Market Research
-- url: https://www.freelancer.com/projects/data-collection/Lead-Generation-Web-Research-Data
-- The objective of this project is to build a high-quality, accurate, and well-organized database of p
-
-## F578 Long-Term Website Marketing Partner Needed
-- found: 2026-11-28 19:31 | USD 8.0-15.0 hourly | bids: 16
-- skills: Internet Marketing, Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Long-Term-Website-Marketing-Partner
-- I run a steady pipeline of website and e-commerce builds for small-to-mid-sized clients and I’m look
-
-## F577 Long-Term Website Marketing Partner Needed - 27/11/2026 18:08 EST
-- found: 2026-11-28 19:31 | USD 8.0-15.0 hourly | bids: 20
-- skills: Internet Marketing, Marketing, Analytics, Email Marketing
-- url: https://www.freelancer.com/projects/analytics/Long-Term-Website-Marketing-Partner
-- I run a steady pipeline of website and e-commerce builds for small-to-mid-sized clients and I’m look
-
-## F576 Lecture Notes Into Engaging Story
-- found: 2026-11-28 19:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/proofreading/Lecture-Notes-Into-Engaging-Story
-- I have a collection of lecture notes that I’d like reshaped into a flowing, readable story rather th
-
-## F575 Transcribe Cursive Notebook Photos - 28/11/2026 11:11 EST
-- found: 2026-11-28 19:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Data Entry, Proofreading, Transcription, OCR, Typing, Google Docs
-- url: https://www.freelancer.com/projects/adobe-acrobat/Transcribe-Cursive-Notebook-Photos-EST
-- I have a set of clear notebook photos filled with mostly cursive handwriting. I need every page re-t
-
-## F574 Lead-Gen Meta Ads Setup
-- found: 2026-11-28 19:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/facebook-ads/Lead-Gen-Meta-Ads-Setup
-- I need a full Meta (Facebook & Instagram) ads campaign configured from the ground up with the Lead G
-
-## F573 Audio Enhancement & AI Transcription
-- found: 2026-11-28 19:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Audio Services, Transcription, Music, Sound Design, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Audio-Enhancement-Transcription-40840343
-- I have several covert recordings tied to an ongoing stalking situation. The voices I need to hear ar
-
-## F572 Remote B2B Sales Partner
-- found: 2026-11-28 19:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Sales, Marketing, CRM, Business Analysis, Market Research, Sales Promotion
-- url: https://www.freelancer.com/projects/lead-generation/Remote-Sales-Partner
-- I’m ready to team up with an independent closer who can open doors to small- and medium-sized compan
