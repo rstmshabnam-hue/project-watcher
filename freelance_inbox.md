@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 16:31 Istanbul
+updated: 2026-12-01 17:31 Istanbul
+
+## F1541 Federal Family Law Affidavit Draft
+- found: 2026-12-01 17:31 | AUD 30.0-250.0 fixed | bids: 23
+- skills: Legal Research, Legal Writing, Family Law, Legal Analysis, Legal Review
+- url: https://www.freelancer.com/projects/legal-writing/Federal-Family-Law-Affidavit-Draft
+- I have all the facts, exhibits, and dates relating to my parenting arrangements application in the F
+
+## F1540 Polished Resume in Word
+- found: 2026-12-01 17:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Graphic Design, Editing, Word, Resumes, Microsoft Office, Visual Design
+- url: https://www.freelancer.com/projects/microsoft-word/Polished-Resume-Word
+- I’m looking for a detail-oriented Word specialist who can turn my career information into a compelli
+
+## F1539 Gospel Keyboard Lessons Needed
+- found: 2026-12-01 17:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, Music Production, Music Lessons
+- url: https://www.freelancer.com/projects/music-lessons/Gospel-Keyboard-Lessons-Needed
+- I’m looking for a patient, encouraging keyboard tutor who can guide me through the basics—simple cho
+
+## F1538 Instagram Growth Strategist Needed (0 to 100K Followers)
+- found: 2026-12-01 17:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Research, Editing, Business Plans, Business Analysis, Social Media Marketing, Growth Hacking
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Growth-Strategist-Needed-40844999
+- We are launching a new Instagram account and looking for an experienced Instagram Growth Strategist 
+
+## F1537 STAR Transfer Product Data to Excel
+- found: 2026-12-01 17:31 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Data Processing, Excel, Web Search, Data Cleansing, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Transfer-Product-Data-Excel
+- I need all of our product, sales, and inventory records moved out of the various spreadsheets and on
+
+## F1536 STAR Virtual Assistant: Email & Support
+- found: 2026-12-01 17:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Email Marketing, Administrative Support
+- url: https://www.freelancer.com/projects/microsoft-365/Virtual-Assistant-Email-Support
+- I’m looking for a reliable assistant who can keep our inboxes at zero, our calendars perfectly synce
+
+## F1535 Cleaning Service SEO & Marketing
+- found: 2026-12-01 17:31 | INR 1500.0-12500.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/google-ads/Cleaning-Service-SEO-Marketing
+- I run JanRinse.com and need an experienced hand to lift its visibility and turn that traffic into re
+
+## F1534 Targeted B2B Lead List Build
+- found: 2026-12-01 17:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Data Entry, Research, Leads, Web Search, Email Handling, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Targeted-Lead-List-Build
+- I need a reliable lead-generation partner to compile a fresh, well-researched list of decision-maker
+
+## F1533 STAR Excel-Based Toy Warehouse Manager -- 2
+- found: 2026-12-01 17:31 | INR 400.0-750.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Excel, Editing, Inventory Management, Excel VBA
+- url: https://www.freelancer.com/projects/data-processing/Excel-Based-Toy-Warehouse-Manager
+- I’d like a single, well-structured Excel workbook that lets me stay on top of the entire toy warehou
+
+## F1532 Recreate 100-Page PDF in Docs
+- found: 2026-12-01 17:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Proofreading, Editing, Adobe InDesign, Word, Typing, Google Docs
+- url: https://www.freelancer.com/projects/indesign/Recreate-Page-PDF-Docs
+- I have a 100-page PDF made up of poor-quality scans—so nothing is selectable and everything must be 
+
+## F1531 Beginner Content Writer Needed for Simple Blog Articles.
+- found: 2026-12-01 17:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Content-Writer-Needed-for-40845058
+- I’m looking for a beginner-friendly writer who can turn simple outlines into engaging lifestyle and 
+
+## F1530 HOT STAR Template Balasan Pesan Pelanggan
+- found: 2026-12-01 17:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Copywriting, Data Processing, Data Entry, Excel, Word, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Template-Balasan-Pesan-Pelanggan
+- Saya membutuhkan kumpulan template balasan yang sopan untuk situasi saat pelanggan menanyakan harga 
+
+## F1529 HOT STAR AI Draft Instagram Carousel Copy
+- found: 2026-12-01 17:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Graphic Design, Copywriting, Ghostwriting, Content Writing, ChatGPT, GPT-4
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy
+- I want an efficient, repeatable way to turn a simple product brief into persuasive text for Instagra
+
+## F1528 STAR Collect AI Usage Survey Responses from IT/IT ES sector employees in India
+- found: 2026-12-01 17:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Data Entry, Research, Excel, Market Research, Linkedin, Analytics
+- url: https://www.freelancer.com/projects/data-collection/Collect-Usage-Survey-Responses-from
+- I need help gathering genuine survey responses from people in India’s IT / IT ES sector who rely on 
 
 ## F1527 Teachers whose native language is English are needed to teach in China
 - found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 1
@@ -5862,129 +5946,3 @@ updated: 2026-12-01 16:31 Istanbul
 - skills: Python, Web Security, Computer Security, Research Writing, Network Administration, Internet Security
 - url: https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data
 - Applied Work (appliedwork.ai) is hiring US-based cybersecurity experts for remote contract work with
-
-## F550 warung Bu ina 
-- found: 2026-11-28 16:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: Graphic Design, Photoshop, Brochure Design, Poster Design, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/poster-design/warung-ina
-- saya membutuhkan 1 desain poster /flyer promosi warung Bu ina produk yang di promosikan: nasi gore
-
-## F549 Rs.10 Per Page Typing
-- found: 2026-11-28 16:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Entry, Editing, Transcription, PDF, Word, Time Management
-- url: https://www.freelancer.com/projects/data-entry/Per-Page-Typing-40840097
-- I have a steady stream of clear, English-language handwritten notes that I need transcribed word-for
-
-## F548 Natural Portrait Glare Removal
-- found: 2026-11-28 16:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Visual Arts
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Glare-Removal
-- Hi there, ​I would love to help you remove the heavy glare across the cheek, forehead, and chin in y
-
-## F547 1960s Photo Restoration and Colorization
-- found: 2026-11-28 16:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/photo-restoration/Photo-Restoration-Colorization-40838517
-- I'm seeking a skilled photo restorer to repair and colorize a 1960s photograph. The restored image w
-
-## F546 DevOps Mentor / Freelancer: Hands-on Kubernetes, Docker, AWS, Jenkins, Prometheus & Grafana
-- found: 2026-11-28 16:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Amazon Web Services, Docker, Jenkins, Kubernetes, DevOps, Terraform
-- url: https://www.freelancer.com/projects/devops/DevOps-Mentor-Freelancer-Hands
-- **Project Description** We are looking for an experienced DevOps engineer to mentor a candidate thr
-
-## F545 Toddler Adventure Story Writer Needed
-- found: 2026-11-28 16:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/writing/Toddler-Adventure-Story-Writer-Needed
-- I’m putting together a short children’s book aimed at ages 0–3 and I need a skilled writer to craft 
-
-## F544 Holiday Card Design and Layout
-- found: 2026-11-28 16:31 | USD 250.0-750.0 fixed | bids: 111
-- skills: Photoshop, Photo Editing, Digital Design, Adobe Photoshop, Card Design, Print Design
-- url: https://www.freelancer.com/projects/print-design/Holiday-Card-Design-Layout
-- I need a talented designer to create holiday cards using my mock-up. Requirements: - Edit two prov
-
-## F543 Social media Organic Facebook Traffic Needed Growth Specialist
-- found: 2026-11-28 16:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: Internet Marketing, Facebook Marketing, Bulk Marketing, Google Adsense, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/content-creation/Social-media-Organic-Facebook-Traffic
-- We are looking for an experienced Facebook social media marketing specialist to promote our website 
-
-## F542 Exact PDF-to-Word Conversion
-- found: 2026-11-28 16:31 | EUR 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/document-checking/Exact-PDF-Word-Conversion-40840124
-- I have a 100-page PDF made up of clear, printed text that I need reproduced in Microsoft Word. The n
-
-## F541 HOT STAR Simple Data Entry Assistance
-- found: 2026-11-28 16:31 | AUD 2.0-8.0 hourly | bids: 5
-- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, Web Search
-- url: https://www.freelancer.com/projects/virtual-assistant/Simple-Data-Entry-Assistance
-- I need thousand plus freelancer who have L-i-n-k++e-d--i-n a-c-c--ou--nt . I want- R-E-N-T you
-
-## F540 STAR Automatic Wheelchair Battery Redundancy
-- found: 2026-11-28 16:31 | GBP 250.0-750.0 fixed | bids: 19
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/embedded-systems/Automatic-Wheelchair-Battery-Redundancy
-- My self-balancing electric wheelchair now runs on a single 60 V 13.5 Ah lithium pack that feeds two 
-
-## F539 STAR Comprehensive Data Analysis
-- found: 2026-11-28 16:31 | USD 15.0-25.0 hourly | bids: 65
-- skills: Python, Excel, Statistics, Statistical Analysis, SPSS Statistics, Data Science
-- url: https://www.freelancer.com/projects/data-analysis/Comprehensive-Data-Analysis-40840089
-- I have a raw dataset that is currently just rows and columns—no story, no insight, and no clear next
-
-## F538 Comprehensive Data Analysis
-- found: 2026-11-28 16:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, Data Science, Data Visualization
-- url: https://www.freelancer.com/projects/python/Comprehensive-Data-Analysis-40840096
-- I have a raw dataset that is currently just rows and columns—no story, no insight, and no clear next
-
-## F537 STAR Multi-Period Ledger Reconciliation Cleanup
-- found: 2026-11-28 16:31 | USD 10.0-30.0 fixed | bids: 31
-- skills: Visual Basic, Data Processing, Accounting, Excel, Financial Analysis, Excel Macros
-- url: https://www.freelancer.com/projects/data-analysis/Multi-Period-Ledger-Reconciliation
-- All of the bank and card activity for the past several months sits in a series of Microsoft Excel wo
-
-## F536 Daily Contextual 40 Backlinks Creation of 9 webs 2
-- found: 2026-11-28 16:31 | USD 10.0-30.0 fixed | bids: 20
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Daily-Contextual-Backlinks-Creation-webs
-- don't bid more than $14 new freelancer allowed to bid daily 40 x 30 days =1200 backlinks 30 days I
-
-## F535 Conversion-Focused Promo Blog Articles
-- found: 2026-11-28 16:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Copywriting, SEO, Ghostwriting, Article Writing, Content Writing, Content Marketing
-- url: https://www.freelancer.com/projects/seo/Conversion-Focused-Promo-Blog-Articles
-- I need a skilled blog writer who can turn product benefits into engaging stories that motivate reade
-
-## F534 looking for students from various streams and college/ schools, to upload high quality notes. students should be high skilled, no AI, NO BOT, NO PLAGIARISM. contributor should be owner
-- found: 2026-11-28 16:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Engineering, Editing, Education & Tutoring, Civil Engineering, Biology, Physics
-- url: https://www.freelancer.com/projects/academic-writing/looking-for-students-from-various
-- looking for students from various streams and college/ schools, to upload high quality notes. studen
-
-## F533 Digital Marketing Blog Content
-- found: 2026-11-28 16:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: SEO, Blog, Article Writing, Article Rewriting, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Blog-Content
-- I run a business-focused website and want to attract a larger stream of visitors through fresh, high
-
-## F532 STAR Build Snowflake AI Query Automation Agent -- 2
-- found: 2026-11-28 16:31 | USD 8.0-15.0 hourly | bids: 153
-- skills: Python, SQL, MySQL, Snowflake, AI Chatbot Development, AI Integration
-- url: https://www.freelancer.com/projects/python/Build-Snowflake-Query-Automation-Agent-40840092
-- I want to have a 25 tables in snowflake under 3 different schemas with 10 in 1 schema another 10 in 
-
-## F531 HOT STAR Dual-Side Labelling Machine for Small Cartons
-- found: 2026-11-28 16:31 | INR 37500.0-75000.0 fixed | bids: 4
-- skills: Solidworks, Mechanical Engineering, Manufacturing Design, Product Design, Industrial Engineering, Process Automation
-- url: https://www.freelancer.com/projects/machinery-mobile/Dual-Side-Labelling-Machine-for
-- I'm seeking a specialized labelling machine designed for small cosmetic or medicine cartons. The mac
-
-## F530 STAR EgramSwaraj Panchayat Report Automation
-- found: 2026-11-28 16:31 | INR 1500.0-12500.0 fixed | bids: 27
-- skills: Visual Basic, Data Processing, Excel, Web Scraping, C# Programming, Software Architecture
-- url: https://www.freelancer.com/projects/data-extraction/EgramSwaraj-Panchayat-Report-Automation
-- I need a program to extract clean, ready-to-use spreadsheet that brings together two public reports 
