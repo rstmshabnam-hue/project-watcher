@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 03:31 Istanbul
+updated: 2026-12-01 04:31 Istanbul
+
+## F1333 Cinematic Movie Poster Designer Needed
+- found: 2026-12-01 04:31 | USD 30.0-250.0 fixed | bids: 60
+- skills: Graphic Design, Photography, Photoshop, Typography, Illustration, Poster Design
+- url: https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed
+- GRAPHIC DESIGNER WANTED I'm looking for a talented graphic designer to create a cinematic movie pos
+
+## F1332 Beginner Business Blog Writer
+- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, SEO, Blog, Marketing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-Blog-Writer
+- I’m putting together a new series of beginner-friendly articles that demystify core business and mar
+
+## F1331 Write Magical Adventure Kids Book
+- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/illustration/Write-Magical-Adventure-Kids-Book
+- I’d like your help crafting a lively, picture-book style story that whisks children aged 3–5 on a ma
+
+## F1330 Patient-Specific Education Content
+- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Research, Medical Writing, Content Writing, Word Processing, Public Health
+- url: https://www.freelancer.com/projects/medical-writing/Patient-Specific-Education-Content
+- I need clear, engaging patient education materials tailored to people who have a single, well-define
+
+## F1329 Photo Collage Recreation – 11 Collages | Urgent 48-Hour Delivery | Closely Match Referenc
+- found: 2026-12-01 04:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-creative-suite/Photo-Collage-Recreation-Collages-Urgent
+- I am looking for a skilled graphic designer or photo editor to recreate 11 photo collages using our 
+
+## F1328 CNC Program for Aluminum Shaft
+- found: 2026-12-01 04:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: CAD/CAM, Manufacturing, Solidworks, Manufacturing Design, CNC Programming, CNC
+- url: https://www.freelancer.com/projects/cnc-programming/CNC-Program-for-Aluminum-Shaft
+- I need a CNC program for a Star SR32 screw machine to create a simple turned aluminum shaft or pin. 
+
+## F1327 Decompile ex5
+- found: 2026-12-01 04:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: .NET, Linux, MySQL
+- url: https://www.freelancer.com/projects/mysql/Decompile
+- Need to decompile ex5 to mq5 or source code
+
+## F1326 Veranda & Pergola Feasibility Review
+- found: 2026-12-01 04:31 | USD 10.0-30.0 fixed | bids: 14
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/architectural-engineering/Veranda-Pergola-Feasibility-Review
+- I already hold complete architectural floor plans and elevations for the building, and I have been t
+
+## F1325 B2B Lead Generation Ads
+- found: 2026-12-01 04:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Ads-40843972
+- # Performance Marketing Partner Required – Miyaad We are looking for an experienced performance mar
+
+## F1324 STAR Advanced Power BI Dashboard Integration
+- found: 2026-12-01 04:31 | USD 2.0-8.0 hourly | bids: 40
+- skills: JavaScript, C# Programming, Sharepoint, SAP, HTML, Data Integration
+- url: https://www.freelancer.com/projects/power-bi/Advanced-Power-Dashboard-Integration
+- My sales, finance, and operations data lives in SAP, while project documents and task logs sit in Sh
+
+## F1323 STAR HubSpot Sales-Marketing Integration Setup
+- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: CRM, Email Marketing, Digital Marketing, Sales Management, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/hubspot/HubSpot-Sales-Marketing-Integration
+- I need an experienced HubSpot consultant, ideally based in South Africa, to align our sales and mark
+
+## F1322 STAR Multi-Agent Research Dashboard
+- found: 2026-12-01 04:31 | USD 15.0-25.0 hourly | bids: 94
+- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, NumPy, Data Analysis
+- url: https://www.freelancer.com/projects/ai-agents/Multi-Agent-Research-Dashboard
+- I’m creating a low-level, multi-agent AI system whose single purpose is to scout the web for market 
 
 ## F1321 Instagram Organic Growth
 - found: 2026-12-01 03:31 | USD 10.0-30.0 fixed | bids: 22
@@ -5544,75 +5616,3 @@ updated: 2026-12-01 03:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Image Processing, Adobe Illustrator
 - url: https://www.freelancer.com/projects/adobe-illustrator/Upscale-Image-for-Car-Graphic
 - I have a single artwork that must be enlarged to 1600 mm in height for a car/van graphic. Right now 
-
-## F397 Producción de Cuatro Mixes para Orquesta -- 3
-- found: 2026-11-28 03:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: FL Studio, Audio Editing, Ableton Live, MIDI, Audio Engineering, Music Production
-- url: https://www.freelancer.com/projects/midi/Producci-Cuatro-Mixes-para-Orquesta
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F396 Family Vacation Photography Book
-- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Graphic Design, Photography, Photoshop, Illustrator, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/photography/Family-Vacation-Photography-Book
-- I'm seeking a talented designer to create a stunning coffee table book that captures the essence of 
-
-## F395 Performance Booking Music Manager Wanted
-- found: 2026-11-28 03:31 | AUD 250.0-750.0 fixed | bids: 9
-- skills: Facebook Marketing, Music, Social Media Marketing, Audio Production, Instagram Marketing, Music Management
-- url: https://www.freelancer.com/projects/music-management/Performance-Booking-Music-Manager-Wanted
-- I have spent two decades writing lyrics and the last fifteen years sharpening my freestyle craft; no
-
-## F394 Luxury Rental Staging Photography
-- found: 2026-11-28 03:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Photography, Photo Editing, Visual Arts, Photo Retouching, Lighting Design, Real Estate Photography
-- url: https://www.freelancer.com/projects/photography/Luxury-Rental-Staging-Photography
-- I'm seeking a talented photographer to capture high-end images of short-term rental properties aimed
-
-## F393 STAR Office BOQ & Cost Estimate
-- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Excel, Building Architecture, Civil Engineering, Building Information Modeling, Construction, Quantity Surveying
-- url: https://www.freelancer.com/projects/construction/Office-BOQ-Cost-Estimate
-- I have a set of architectural drawings for a new office-style commercial building and need them tran
-
-## F392 US Shopify Dropshipping Growth Partner
-- found: 2026-11-28 03:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Website Design, eCommerce, Shopify, Creative Design, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Growth-Partner-40839370
-- Hi everyone, I am looking for an experienced e-commerce operator or Shopify growth partner to build
-
-## F391 Shopify US Dropshipping Growth Partner Needed
-- found: 2026-11-28 03:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: Website Design, Shopping Cart Integration, eCommerce, Shopify, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Growth-Partner-40839375
-- Hi everyone, I am looking for an experienced e-commerce operator or Shopify growth partner to build
-
-## F390 Sales-Driven Product Blog Posts
-- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: SEO, Ghostwriting, Article Writing, Content Writing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/blog-writing/Sales-Driven-Product-Blog-Posts
-- I need a skilled blog writer to create persuasive product or service articles that turn individual c
-
-## F389 Write Toddler Kindness Storybook
-- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/illustration/Write-Toddler-Kindness-Storybook
-- I’m creating a short, educational picture-book for very young listeners (ages 2–4) that gently teach
-
-## F388 Scholastic Writing Competition Guidance
-- found: 2026-11-28 03:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Proofreading, Editing, Creative Writing, Content Writing, Academic Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/creative-writing/Scholastic-Writing-Competition-Guidance
-- I’m polishing a submission for the Scholastic Art & Writing Awards and want focused, insider feedbac
-
-## F387 Expert-Level Educational Articles
-- found: 2026-11-28 03:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: SEO, Research, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Expert-Level-Educational-Articles
-- I’m putting together a set of thoroughly researched blog posts that unpack advanced concepts for rea
-
-## F386 STAR Magento – Cursor / AI-Assisted Developer Required
-- found: 2026-11-28 03:31 | AUD 250.0-750.0 fixed | bids: 98
-- skills: Magento, Debian, Odoo, Payment Gateway Integration, Magento 2, API Integration
-- url: https://www.freelancer.com/projects/magento/Magento-Cursor-Assisted-Developer
-- # Urgent Magento 2 Rebuild – Ecommerce Recovery, Odoo Integration & AI-Assisted Development We are 
