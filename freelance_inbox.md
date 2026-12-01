@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 04:31 Istanbul
+updated: 2026-12-01 05:31 Istanbul
+
+## F1346 Create/Build Smart Contract
+- found: 2026-12-01 05:31 | USD 10.0-50.0 fixed | bids: 7
+- skills: Blockchain, Ethereum, Continuous Integration, Solidity, Smart Contracts, Web3.js
+- url: https://www.freelancer.com/projects/solidity/Create-Build-Smart-Contract
+- I need a solid BEP-20 smart contract written for the BNB Chain that lets users buy, sell and transfe
+
+## F1345 STAR Buy Approved TikTok Developer App
+- found: 2026-12-01 05:31 | USD 100.0-400.0 fixed | bids: 15
+- skills: TikTok, API Development, Tiktok Ads
+- url: https://www.freelancer.com/projects/api-developmet/Buy-Approved-TikTok-Developer-App
+- I want to acquire a fully approved TikTok developer app that I can plug straight into my website—no 
+
+## F1344 10-Page Children's Adventure Book
+- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Page-Children-Adventure-Book
+- I'm looking for a creative writer to craft a 10-page children's book. The story should be an engagin
+
+## F1343 Desktop Vector Design Tool Prototype
+- found: 2026-12-01 05:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Graphic Design, Software Architecture, Software Development, Qt, SVG, Prototyping
+- url: https://www.freelancer.com/projects/desktop-application/Desktop-Vector-Design-Tool-Prototype
+- I’m kicking off a small-scale prototype of a desktop application focused on logo, icon, and general 
+
+## F1342 STAR New PLC-HMI SCADA Build
+- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Electronics, Manufacturing, Microcontroller, Electrical Engineering, PCB Layout, Control Engineering
+- url: https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build
+- I need a complete PLC, HMI, and SCADA package engineered from the ground up for a manufacturing mach
+
+## F1341 Ministry Lead Scraping & Email Outreach
+- found: 2026-12-01 05:31 | CAD 30.0-250.0 fixed | bids: 21
+- skills: Project Management, Email Marketing, Social Media Marketing, Data Scraping, Lead Generation, Apify
+- url: https://www.freelancer.com/projects/data-scraping/Ministry-Lead-Scraping-Email-Outreach
+- Title: Social Media Lead Scraping & Cold Email Outreach Specialist (Niche Ministry Collaboration) ​
+
+## F1340 STAR Buy Approved Facebook App
+- found: 2026-12-01 05:31 | USD 100.0-400.0 fixed | bids: 7
+- skills: Facebook Marketing, Facebook API, Facebook Development, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-api/Buy-Approved-Facebook-App-40844050
+- I want to purchase an existing Facebook app that already has the following advanced permissions appr
+
+## F1339 تحديد معدات وتكاليف مدشة أعلاف
+- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 8
+- skills: Project Management, Manufacturing
+- url: https://www.freelancer.com/projects/project-management/project-40844033
+- أنا بصدد التقدّم إلى البنك بطلب تمويل لإنشاء مدشة أعلاف مخصَّصة لإنتاج أعلاف الدواجن بطاقة تفوق ٥ أط
+
+## F1338 STAR Accurate Excel Data Entry
+- found: 2026-12-01 05:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Scraping, Data Analysis
+- url: https://www.freelancer.com/projects/data-cleansing/Accurate-Excel-Data-Entry-40844070
+- I need a reliable freelancer to move a set of raw information into an Excel spreadsheet that I’ve al
+
+## F1337 Gestión integral de agendas y mensajes
+- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Project Management, Report Writing, Virtual Assistant, Customer Service, Time Management, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Gesti-integral-agendas-mensajes
+- Necesito apoyo administrativo continuo centrado en atender mensajes, correos y mi agenda diaria. Qui
+
+## F1336 Bantuan Perhitungan Akuntansi Tugas
+- found: 2026-12-01 05:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Accounting, Financial Analysis, Financial Accounting
+- url: https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas
+- Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fok
+
+## F1335 Bantuan Perhitungan Akuntansi Tugas -- 2
+- found: 2026-12-01 05:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Accounting, Financial Analysis, Financial Accounting
+- url: https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas-40844075
+- Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fok
+
+## F1334 STAR Zoho Inventory Xero Shopify Integration Expert
+- found: 2026-12-01 05:31 | AUD 30.0-250.0 fixed | bids: 65
+- skills: Website Design, Accounting, Cloud Computing, Inventory Management, HTML, Shopify
+- url: https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration
+- We’re an Australian business selling physical products through Shopify and directly through Zoho Inv
 
 ## F1333 Cinematic Movie Poster Designer Needed
 - found: 2026-12-01 04:31 | USD 30.0-250.0 fixed | bids: 60
@@ -5580,39 +5658,3 @@ updated: 2026-12-01 04:31 Istanbul
 - skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
 - url: https://www.freelancer.com/projects/content-writing/Article-Blog-Text-Rewrite
 - I have an existing piece of long-form content—think article, in-depth blog post, or even short book 
-
-## F403 Instagram & Facebook Lead Generation
-- found: 2026-11-28 04:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Internet Marketing, Facebook Marketing, Leads, Social Media Marketing, Instagram Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Instagram-Facebook-Lead-Generation-40839439
-- I run a local service business and my priority on social media is simple: turn Instagram and Faceboo
-
-## F402 Twitter/X Engagement Assistant Needed
-- found: 2026-11-28 04:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Data Entry, Training, Twitter, Customer Support, Virtual Assistant, Time Management
-- url: https://www.freelancer.com/projects/social-media-management/Twitter-Engagement-Assistant-Needed
-- I am looking for a reliable, detail-oriented Virtual Assistant based in the Philippines to help mana
-
-## F401 Workspace & Multilingual SEO Overhaul
-- found: 2026-11-28 04:31 | USD 10.0-30.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Keyword Research
-- url: https://www.freelancer.com/projects/google-analytics/Workspace-Multilingual-SEO-Overhaul
-- I need one partner who can handle two things in parallel: first, a complete Google Workspace rollout
-
-## F400 STAR إدخال بيانات بدقة وسرعة
-- found: 2026-11-28 04:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/data-analysis/project-40839408
-- أحتاج إلى متخصص إدخال بيانات قادر على تحويل ملفات المصدر التي أزوّدك بها إلى صيغة منظمة وخالية من ال
-
-## F399 Comprehensive Music Contract Review -- 2
-- found: 2026-11-28 04:31 | AUD 15.0-25.0 hourly | bids: 12
-- skills: Legal, Data Entry, Contracts, Legal Research, Compliance, Contract Management
-- url: https://www.freelancer.com/projects/contract-management/Comprehensive-Music-Contract-Review
-- I have a Google Drive folder containing 150+ music industry agreements—and Messenger from Funk Maste
-
-## F398 Upscale Image for Car Graphic
-- found: 2026-11-28 04:31 | AUD 30.0-250.0 fixed | bids: 101
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Upscale-Image-for-Car-Graphic
-- I have a single artwork that must be enlarged to 1600 mm in height for a car/van graphic. Right now 
