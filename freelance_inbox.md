@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 07:31 Istanbul
+updated: 2026-12-01 08:31 Istanbul
+
+## F1382 Natural Indian Beauty Copywriting
+- found: 2026-12-01 08:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Natural-Indian-Beauty-Copywriting
+- I need a copywriter who can breathe a warm, natural and trustworthy voice into my new Indian beauty 
+
+## F1381 Structural Issue Assessment Needed
+- found: 2026-12-01 08:31 | AUD 250.0-750.0 fixed | bids: 14
+- skills: Structural Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/structural-engineering/Structural-Issue-Assessment-Needed
+- I'm considering buying a house, but the building inspection has flagged a possible structural or fou
+
+## F1380 STAR PDF-to-Word Conversion
+- found: 2026-12-01 08:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Excel, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40844296
+- I have several normal, fully-digital PDFs with selectable text that need to be reproduced in Word so
+
+## F1379 Braybrook-Ballarat Home Removalists Needed
+- found: 2026-12-01 08:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Logistics, Inventory Management, Customer Service, Furniture Removal
+- url: https://www.freelancer.com/projects/furniture-removal/Braybrook-Ballarat-Home-Removalists
+- I’m relocating my entire household—full furniture and packed boxes from a larger home—out of Braybro
+
+## F1378 Indian Beauty Social Copywriting
+- found: 2026-12-01 08:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Facebook Marketing, Creative Writing, Catch Phrases, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Indian-Beauty-Social-Copywriting
+- I need a skilled beauty copywriter to craft a bundle of persuasive, product-focused social media pos
+
+## F1377 Art Studio Floor-Plan Sheets
+- found: 2026-12-01 08:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Graphic Design, CAD/CAM, Building Architecture, AutoCAD, Drafting, Revit
+- url: https://www.freelancer.com/projects/revit/Art-Studio-Floor-Plan-Sheets
+- I’m preparing a full presentation package for a collegiate-level design of a small art studio and I 
+
+## F1376 Everyday Makeup Product Descriptions
+- found: 2026-12-01 08:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Creative Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Everyday-Makeup-Product-Descriptions
+- I have a bundle of Indian-market makeup items that need concise, benefits-led product descriptions a
+
+## F1375 Inclusive Healthcare Grant Proposal
+- found: 2026-12-01 08:31 | USD 30.0-250.0 fixed | bids: 25
+- skills: Project Management, Research, Editing, Grant Writing, Fundraising, Proposal Writing
+- url: https://www.freelancer.com/projects/grant-writing/Inclusive-Healthcare-Grant-Proposal
+- URGENT: I need a grant writer who understands humanitarian work to craft a full but short proposal t
+
+## F1374 Comprehensive Digital Marketing Support
+- found: 2026-12-01 08:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Comprehensive-Digital-Marketing-Support-40844270
+- I’m looking for a versatile digital-marketing partner who can help me grow brand awareness and stead
 
 ## F1373 Panduan Jual-Beli Online
 - found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 6
@@ -5688,39 +5742,3 @@ updated: 2026-12-01 07:31 Istanbul
 - skills: AI Consulting, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-automation/Choose-Ideal-Claude-Plan
 - I’d like expert guidance on which Claude.ai Pro subscription tier fits me best. My typical use case 
-
-## F425 Tamil Proofreading & PDF Conversion
-- found: 2026-11-28 07:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Proofreading, Technical Writing, Publishing, Copy Editing, Language Tutoring, Adobe Acrobat
-- url: https://www.freelancer.com/projects/proofreading/Tamil-Proofreading-PDF-Conversion
-- I have a Tamil-language Word document that is nearly ready for distribution, but before I share it I
-
-## F424 Glamorous Drag Dress Creation
-- found: 2026-11-28 07:31 | AUD 250.0-750.0 fixed | bids: 19
-- skills: Graphic Design, Photoshop, Fashion Design, Photoshop Design, Pattern Making, Sewing
-- url: https://www.freelancer.com/projects/costume-design/Glamorous-Drag-Dress-Creation
-- I need a custom-made, glamorous, and sparkly dress for a drag photo shoot or costume. Key requirem
-
-## F423 Indeed Employer Account Holder – Job Posting Specialist (Canada)
-- found: 2026-11-28 07:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Human Resources, Recruitment, Content Writing, SEO Writing, Keyword Research, Talent Acquisition
-- url: https://www.freelancer.com/projects/recruitment/Indeed-Employer-Account-Holder-Job-40839555
-- Budget: $100 per job posting Minimum requirement: 5,000 applicants per job Project Description We 
-
-## F422 STAR QuickBooks Cleanup 12-Month Backlog
-- found: 2026-11-28 07:31 | AUD 2.0-8.0 hourly | bids: 11
-- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Cleanup-Month-Backlog
-- I’m looking to bring my QuickBooks file fully up to date after falling more than a year behind. The 
-
-## F421 Instagram Copywriting To Boost DMs
-- found: 2026-11-28 07:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Copywriting, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/copywriting/Instagram-Copywriting-Boost-DMs
-- I want every caption, story frame, and Reel description on my Instagram to nudge a viewer into openi
-
-## F420 Boost Chrome Extension Installs
-- found: 2026-11-28 07:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Copywriting, Internet Marketing, SEO, Google Chrome, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/copywriting/Boost-Chrome-Extension-Installs
-- I have a published Chrome extension that needs one thing above all else: more installs. My focus is 
