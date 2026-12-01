@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 00:31 Istanbul
+updated: 2026-12-02 01:31 Istanbul
+
+## F1644 Social Media Sales Boost
+- found: 2026-12-02 01:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Sales-Boost-40845599
+- I'm seeking an experienced social media manager to boost my sales on Instagram and Facebook Key Tas
+
+## F1643 2015 Z800 Clutch Cable Swap
+- found: 2026-12-02 01:31 | AUD 30.0-250.0 fixed | bids: 1
+- skills: Mechanical Engineering, Automotive, Technical Support, Local Job, Automotive Engineering
+- url: https://www.freelancer.com/projects/mechanical-engineering/Clutch-Cable-Swap
+- My 2015 Kawasaki Z800 has a frayed clutch cable that I’m ready to replace. I already have the correc
+
+## F1642 Minimalist Wedding Stationery Suite (Canva)
+- found: 2026-12-02 01:31 | EUR 30.0-150.0 fixed | bids: 117
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Canva
+- url: https://www.freelancer.com/projects/canva/Minimalist-Wedding-Stationery-Suite
+- Looking for an experienced stationery designer to create a cohesive, 5-piece editable wedding invita
+
+## F1641 Obsidian Star Tragic Score
+- found: 2026-12-02 01:31 | EUR 250.0-750.0 fixed | bids: 13
+- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/music-production/Obsidian-Star-Tragic-Score
+- I want an original music track titled “Fall of the Obsidian Star!” that captures a vision born to up
+
+## F1640 Engaging Blog Post Creation - 01/12/2026 16:43 EST
+- found: 2026-12-02 01:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Blog, Ghostwriting, Article Writing, Article Rewriting, Blog Writing
+- url: https://www.freelancer.com/projects/article-rewriting/Engaging-Blog-Post-Creation-EST
+- I need a reliable writer to craft a series of well-researched, engaging blog posts for my site. Each
+
+## F1639 Audio Balancing for Music Track
+- found: 2026-12-02 01:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
+- url: https://www.freelancer.com/projects/audio-mixing-mastering/Audio-Balancing-for-Music-Track
+- I need an audio professional to enhance a music track. The primary focus is on achieving a more bala
+
+## F1638 STAR One-Page Landing Page Coding
+- found: 2026-12-02 01:31 | USD 30.0-250.0 fixed | bids: 271
+- skills: Website Design, CSS, PSD to HTML, HTML, Web Development, Frontend Development
+- url: https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding
+- I already have the full layout and copy approved, so I now need a developer to turn that finished de
+
+## F1637 Mental Health Therapy SEO Boost
+- found: 2026-12-02 01:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Mental-Health-Therapy-SEO-Boost
+- My website offers therapy, counselling and psychotherapy, and I want it to appear far higher in sear
+
+## F1636 STAR HMRC Tax Services Integration
+- found: 2026-12-02 01:31 | GBP 250.0-750.0 fixed | bids: 85
+- skills: Troubleshooting, Tax, Software Development, Compliance, API, Financial Software Development
+- url: https://www.freelancer.com/projects/api/HMRC-Tax-Services-Integration
+- I need a skilled developer to connect software to HMRC tax services, specifically Making Tax Digital
+
+## F1635 STAR Chatbot WhatsApp para Atención Automática
+- found: 2026-12-02 01:31 | USD 100000.0-? fixed | bids: 35
+- skills: Website Design, Graphic Design, Software Architecture, Chatbot, AI Chatbot Development, AI Integration
+- url: https://www.freelancer.com/projects/chatbot/Chatbot-WhatsApp-para-Atenci-Autom
+- Necesito poner en marcha un asistente virtual en WhatsApp que responda de forma automática las pregu
 
 ## F1634 Advertising Space Sales Specialist
 - found: 2026-12-02 00:31 | CAD 30.0-250.0 fixed | bids: 29
@@ -5988,21 +6048,3 @@ updated: 2026-12-02 00:31 Istanbul
 - skills: Python, Photoshop, Illustrator, Photo Editing, AI Content Editing
 - url: https://www.freelancer.com/projects/python/Erase-Watermarks-for-Publication
 - I have a collection of images and accompanying passages that still carry tell-tale AI watermarks, bo
-
-## F636 AutoDock Binding Prediction Project
-- found: 2026-11-29 00:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Statistics, Chemical Engineering, Mathematics, Statistical Analysis, Data Science, Data Analysis
-- url: https://www.freelancer.com/projects/bioinformatics/AutoDock-Binding-Prediction-Project
-- I would like an experienced molecular modeler to predict how one specific small molecule binds to my
-
-## F635 HOT STAR Jasa Kirim Promosi WhatsApp Bisnis
-- found: 2026-11-29 00:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Email Marketing, Social Media Marketing, Digital Marketing, Twilio, Data Analysis, Lead Generation
-- url: https://www.freelancer.com/projects/automation/Jasa-Kirim-Promosi-WhatsApp-Bisnis
-- Saya membutuhkan bantuan untuk mengirimkan promosi melalui WhatsApp kepada pemilik bisnis atau pelak
-
-## F634 US Macro Forecasting Analyst Needed
-- found: 2026-11-29 00:31 | USD 50.0-100.0 hourly | bids: 1
-- skills: Financial Research, Market Research, Financial Analysis, Statistical Analysis, Economics, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed
-- We are looking for 10 experienced US-based macroeconomists and macro strategists for an ongoing free
