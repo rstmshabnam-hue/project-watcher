@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 23:31 Istanbul
+updated: 2026-12-02 00:31 Istanbul
+
+## F1634 Advertising Space Sales Specialist
+- found: 2026-12-02 00:31 | CAD 30.0-250.0 fixed | bids: 29
+- skills: Internet Marketing, SEO, Link Building, Sales, Advertising, Digital Marketing
+- url: https://www.freelancer.com/projects/sales/Advertising-Space-Sales-Specialist
+- I operate a content-rich website that attracts a growing audience, and I’m ready to monetise it more
+
+## F1633 Armed Policing and Public Trust Analysis
+- found: 2026-12-02 00:31 | GBP 20.0-250.0 fixed | bids: 30
+- skills: Research, Report Writing, Article Writing, Research Writing, Public Relations, Qualitative Research
+- url: https://www.freelancer.com/projects/public-relations/Armed-Policing-Public-Trust-Analysis
+- I need a comprehensive Level 3 extended project focusing on armed policing and its impact on public 
+
+## F1632 Custom DeFi Smart Contract Development
+- found: 2026-12-02 00:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Risk Management, Blockchain, Ethereum, Solidity, Smart Contracts, DApps
+- url: https://www.freelancer.com/projects/solidity/Custom-DeFi-Smart-Contract-Development
+- I need an experienced Solidity developer to create a custom smart contract on Ethereum Layer 1. The 
+
+## F1631 Hiring LinkedIn Networking & Outreach Manager
+- found: 2026-12-02 00:31 | CAD 2.0-8.0 hourly | bids: 8
+- skills: Internet Marketing, SEO, Sales, Facebook Marketing, Linkedin, Social Media Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Hiring-LinkedIn-Networking-Outreach
+- I'm looking for a reliable LinkedIn Outreach Specialist for ongoing daily lead generation. You will 
+
+## F1630 Pants Pattern Design Alterations
+- found: 2026-12-02 00:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Illustrator, Fashion Design, Illustration, Pattern Making
+- url: https://www.freelancer.com/projects/pattern-making/Pants-Pattern-Design-Alterations
+- I already have a well-fitting pattern and now need a skilled patternmaker to revise the design detai
+
+## F1629 SEO Website Content Writer Wanted
+- found: 2026-12-02 00:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/research/SEO-Website-Content-Writer-Wanted
+- Web Content Writer Needed for Website Content Job Description We are looking for an experienced fr
+
+## F1628 Fotografía de productos en supermercado | Cartago
+- found: 2026-12-02 00:31 | USD 25.0-38.0 fixed | bids: 0
+- skills: Data Processing, Local Job
+- url: https://www.freelancer.com/projects/local-job/Fotograf-productos-supermercado-Cartago
+- Busco persona para fotografía de productos en supermercado — Cartago Requisitos: - Celular con cáma
+
+## F1627 Transform Lecture Notes into Romance
+- found: 2026-12-02 00:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Creative Writing
+- url: https://www.freelancer.com/projects/romance-writing/Transform-Lecture-Notes-into-Romance
+- I have a stack of lecture notes—definitions, diagrams, and marginal doodles—that deserve a second li
+
+## F1626 STAR Article on AI’s Daily Impact
+- found: 2026-12-02 00:31 | USD 10.0-30.0 fixed | bids: 33
+- skills: Research, Ghostwriting, Article Writing, Medical Writing, Health, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Article-Daily-Impact
+- Please craft a clear, engaging original article that shows how AI is changing everyday life and work
+
+## F1625 STAR AVEVA Batch Training & Sandbox
+- found: 2026-12-02 00:31 | EUR 12.0-18.0 hourly | bids: 34
+- skills: Project Management, Training, Cloud Computing, Technical Support, Software Development, VMware
+- url: https://www.freelancer.com/projects/automation/AVEVA-Batch-Training-Sandbox
+- I am an automation engineer preparing for an upcoming project involving AVEVA System Platform (Appli
 
 ## F1624 Future Income Loss Calculation
 - found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 35
@@ -5946,33 +6006,3 @@ updated: 2026-12-01 23:31 Istanbul
 - skills: Financial Research, Market Research, Financial Analysis, Statistical Analysis, Economics, Data Analysis
 - url: https://www.freelancer.com/projects/data-analysis/Macro-Forecasting-Analyst-Needed
 - We are looking for 10 experienced US-based macroeconomists and macro strategists for an ongoing free
-
-## F633 STAR SMS and Email Campaign Setup
-- found: 2026-11-28 23:31 | USD 250.0-750.0 fixed | bids: 60
-- skills: Copywriting, SEO, Email Marketing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/email-marketing/SMS-Email-Campaign-Setup
-- I need assistance setting up SMS and email text back responses on gohighlevel, as well as campaigns.
-
-## F632 Tennessee Engineer Stamped Plan Verification
-- found: 2026-11-28 23:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Project Management, Engineering, CAD/CAM, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/structural-engineering/Tennessee-Engineer-Stamped-Plan
-- I need to get a set of plans stamped by an Engineer in Tennessee., The stamp must be verified with 
-
-## F631 Instagram & Facebook Sales Content
-- found: 2026-11-28 23:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/content-creation/Instagram-Facebook-Sales-Content
-- I’m looking for a savvy social-media assistant who can keep our Instagram and Facebook feeds selling
-
-## F630 ROS2 Python Robot Control Tutoring
-- found: 2026-11-28 23:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Python, Matlab and Mathematica, Software Architecture, Robotics, Arduino, Documentation
-- url: https://www.freelancer.com/projects/robotics/ROS-Python-Robot-Control-Tutoring
-- I am ready to dive into ROS 2 and want practical, hands-on guidance that ends with me writing my own
-
-## F629 STAR PDF Survey Data to CSV
-- found: 2026-11-28 23:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-annotation/PDF-Survey-Data-CSV
-- I have a PDF filled with clear, selectable text that presents a series of questions followed by thei
