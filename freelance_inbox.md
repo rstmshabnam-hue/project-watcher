@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 11:31 Istanbul
+updated: 2026-12-01 12:31 Istanbul
+
+## F1458 Clean PDF Text Conversion
+- found: 2026-12-01 12:31 | USD 8.0-10.0 hourly | bids: 21
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Clean-PDF-Text-Conversion
+- I have a set of PDFs whose written content I need moved into Microsoft Word. The task is purely text
+
+## F1457 Modern Realistic Male Portrait
+- found: 2026-12-01 12:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/digital-art/Modern-Realistic-Male-Portrait
+- I’m commissioning a realistic portrait of a single man that still feels fresh, modern, and unclutter
+
+## F1456 MAV Health Company Verification
+- found: 2026-12-01 12:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, PDF, Word, Documentation, Data Collection, Field Research
+- url: https://www.freelancer.com/projects/photography/MAV-Health-Company-Verification
+- 1- Task is to visit MAV HEALTH CONSULTING CHILE SpA physically and take atleast 10-15 geotagged phot
+
+## F1455 Instagram Influencer Outreach Campaign
+- found: 2026-12-01 12:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/influencer-marketing/Instagram-Influencer-Outreach-Campaign
+- I want to move fast on an Instagram-first push and need a freelancer who can connect me with the rig
+
+## F1454 Precise Image Layout Refinement
+- found: 2026-12-01 12:31 | EUR 8.0-30.0 fixed | bids: 66
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-photoshop/Precise-Image-Layout-Refinement
+- I have one flattened document-style image that needs the trained eye of a senior Photoshop artist. T
+
+## F1453 US Organic Traffic Growth Campaign
+- found: 2026-12-01 12:31 | INR 1500.0-12500.0 fixed | bids: 43
+- skills: Website Design, Internet Marketing, SEO, Link Building, Marketing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Organic-Traffic-Growth-Campaign
+- I need help driving purely organic, United-States traffic to my digital-marketing agency’s website. 
+
+## F1452 Dramatic Chapter-Length Romance Story
+- found: 2026-12-01 12:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Dramatic-Chapter-Length-Romance-Story
+- I’m looking for a skilled storyteller to craft an emotional, dramatic romance that unfolds over a ch
+
+## F1451 Bakery Digital Marketing Management
+- found: 2026-12-01 12:31 | INR 12500.0-37500.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Bakery-Digital-Marketing-Management
+- My bakery needs a consistent, city-wide digital push, and every online touchpoint has to work togeth
+
+## F1450 Reviews pas work (ONLY IF YOU LIVE IN THE UK)
+- found: 2026-12-01 12:31 | USD 100.0-110.0 fixed | bids: 23
+- skills: Facebook Marketing, Email Marketing, Content Writing, Marketing Strategy, Social Media Management, Data Analysis
+- url: https://www.freelancer.com/projects/email-marketing/Reviews-pas-work
+- What you'll do: Use our list of past clients (about [X] contacts) to run a polite outreach campaign
+
+## F1449 Outdoor LED Display Programming
+- found: 2026-12-01 12:31 | GBP 250.0-750.0 fixed | bids: 37
+- skills: Troubleshooting, Technical Support, Software Development, Programming, Content Strategy, Content Creation
+- url: https://www.freelancer.com/projects/programming/Outdoor-LED-Display-Programming
+- I'm looking for an experienced programmer to help set up a large outdoor LED display panel. The disp
+
+## F1448 STAR LinkedIn Profile Longevity Test
+- found: 2026-12-01 12:31 | USD 1000.0-1001.0 fixed | bids: 37
+- skills: Social Media Management, AI Chatbot, AI Model Development, AI Content Creation, AI Content Editing, AI Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test
+- I need a fresh personal LinkedIn profile opened in my real name, Andrii Osipov, with the entire feed
+
+## F1447 STAR Sell Agentic AI Solutions
+- found: 2026-12-01 12:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Sales, Sales Account Management, Sales Management, Lead Generation, Business Development, AI Consulting
+- url: https://www.freelancer.com/projects/sales/Sell-Agentic-Solutions
+- I head the Agentic AI division together with our MCP development team, and I’m looking for a sales-d
+
+## F1446 STAR Python Playwright Post-Login Automation
+- found: 2026-12-01 12:31 | INR 1500.0-12500.0 fixed | bids: 45
+- skills: C Programming, Python, Web Scraping, Software Architecture, C++ Programming, Web Development
+- url: https://www.freelancer.com/projects/automation/Python-Playwright-Post-Login-Automation
+- I already have a working Playwright framework in Python and my first priority is to extend it so tha
 
 ## F1445 STAR Criação de Apresentação Profissional Destacando Pontualidade, Atendimento de Excelência e Expertise em Vendas
 - found: 2026-12-01 11:31 | USD 15.0-25.0 hourly | bids: 13
@@ -5796,87 +5874,3 @@ updated: 2026-12-01 11:31 Istanbul
 - skills: JavaScript, Website Design, HTML, Shopify, Typescript, Web Development
 - url: https://www.freelancer.com/projects/nextjs/Shopify-Next-Medusa-Redesign
 - My current Shopify store is ready for a full rebuild on a modern stack. I need every product, catego
-
-## F479 Daily Word File Re- Typing
-- found: 2026-11-28 11:31 | SGD 250.0-750.0 fixed | bids: 84
-- skills: Copywriting, Proofreading, PDF, Article Writing, Word, Microsoft
-- url: https://www.freelancer.com/projects/microsoft-word/Daily-Word-File-Typing
-- I receive a steady stream of scanned PDF files every day and need each one re-typed into Microsoft W
-
-## F478 Antminer S15 Bitcoin Mining Setup
-- found: 2026-11-28 11:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Cryptography, Mining Engineering, Data Mining, Bitcoin, Blockchain, ASIC
-- url: https://www.freelancer.com/projects/cryptocurrency/Antminer-Bitcoin-Mining-Setup
-- The Antminer S15 is a cryptocurrency mining machine developed by BITMAIN for professional and indivi
-
-## F477 Secure Backlinks on Top Publications
-- found: 2026-11-28 11:31 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Secure-Backlinks-Top-Publications
-- # Backlink Placement Freelancer for IndieTorch – Specific Media Websites We are looking for a freel
-
-## F476 Polish Career Research & CV Tailoring
-- found: 2026-11-28 11:31 | EUR 30.0-250.0 fixed | bids: 30
-- skills: Copywriting, Research, Proofreading, Recruitment, Market Research, English Tutoring
-- url: https://www.freelancer.com/projects/interview-coaching/Polish-Career-Research-Tailoring
-- I am ready to start a long-term partnership with a Polish-speaking career researcher who can uncover
-
-## F475 Smartlaunch Legal Alternative Setup Needed
-- found: 2026-11-28 11:31 | EUR 30.0-250.0 fixed | bids: 38
-- skills: Project Management, SQL, Computer Security, Software Testing, Windows Server, Software Development
-- url: https://www.freelancer.com/projects/windows-server/Smartlaunch-Legal-Alternative-Setup
-- I run an internet-gaming café with 11–50 PCs and I’m currently testing Smartlaunch 4.8.980. I need a
-
-## F474 STAR Comprehensive Financial Reporting & Advice
-- found: 2026-11-28 11:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Data Entry, Accounting, Excel, Finance, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/Comprehensive-Financial-Reporting-Advice
-- My books need a fresh set of expert eyes. I have a backlog of bank and credit-card transactions, sal
-
-## F473 STAR Premium Shopify Homepage Redesign
-- found: 2026-11-28 11:31 | GBP 250.0-750.0 fixed | bids: 214
-- skills: Website Design, CSS, HTML, Shopify Templates, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Premium-Shopify-Homepage-Redesign-40839799
-- I want to give our current Shopify store a polished facelift, starting with the homepage. The goal i
-
-## F472 STAR Contact Data Spreadsheet Extraction
-- found: 2026-11-28 11:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Web Search, Email Handling, Data Cleansing
-- url: https://www.freelancer.com/projects/google-sheets/Contact-Data-Spreadsheet-Extraction
-- I have a folder packed with PDFs, images, and email threads that contain valuable contact informatio
-
-## F471 STAR Precise PDF-Table Data Entry
-- found: 2026-11-28 11:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Microsoft Office
-- url: https://www.freelancer.com/projects/data-entry/Precise-PDF-Table-Data-Entry
-- I have a batch of PDF files that contain neatly arranged tables—straight rows and columns, no messy 
-
-## F470 Re-Type 200 Pages to Docs
-- found: 2026-11-28 11:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/transcription/Type-Pages-Docs
-- I have 200 scanned pages of plain typed text that I need transcribed word-for-word into a single Goo
-
-## F469 Blockchain Marketplace Development – Existing Project Modifications
-- found: 2026-11-28 11:31 | INR 12500.0-37500.0 fixed | bids: 36
-- skills: JavaScript, Agile Development, PostgreSQL, Blockchain, Full Stack Development, Backend Development
-- url: https://www.freelancer.com/projects/blockchain/Blockchain-Marketplace-Development
-- Blockchain Marketplace Development – Existing Project Modifications Looking for an experienced bloc
-
-## F468 Desktop Thermometer App Field Trial(only from Uk) -
-- found: 2026-11-28 11:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Report Writing, Software Testing, Bluetooth, Data Analysis, Application Performance Monitoring, Technical Documentation
-- url: https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40839809
-- Join CoolRater’s winter 2026–27 field trial of a Windows app that measures the Heat-Transfer Coeffic
-
-## F467 Texas Field Sales for Carfana Launch
-- found: 2026-11-28 11:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Sales, Marketing, Customer Service, Sales Promotion, Field Sales, Sales Management
-- url: https://www.freelancer.com/projects/sales/Texas-Field-Sales-for-Carfana
-- Field Sales Partner (Independent Contractor, Houston, Dallas, San Antonio or Austin area): Help Loca
-
-## F466 STAR Power Automate Approval Workflow Automation
-- found: 2026-11-28 11:31 | INR 400.0-750.0 hourly | bids: 11
-- skills: .NET, Data Entry, Testing / QA, C# Programming, Sharepoint, Full Stack Development
-- url: https://www.freelancer.com/projects/power-automate/Power-Automate-Approval-Workflow
-- I want to turn a manual approval chain inside Microsoft 365 into a fully automated Power Automate cl
