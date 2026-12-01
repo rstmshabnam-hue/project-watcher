@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 02:31 Istanbul
+updated: 2026-12-01 03:31 Istanbul
+
+## F1321 Instagram Organic Growth
+- found: 2026-12-01 03:31 | USD 10.0-30.0 fixed | bids: 22
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Organic-Growth
+- Instagram Organic Growth & Engagement Specialist – Travel & Adventure Niche Project Overview I’m l
+
+## F1320 Clean 8x11 Tri-Fold Brochure
+- found: 2026-12-01 03:31 | CAD 30.0-250.0 fixed | bids: 125
+- skills: Graphic Design, Branding, Typography, Adobe InDesign, Covers & Packaging, Brochure Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Clean-Tri-Fold-Brochure
+- I have all of the core assets—logo, final text, and high-resolution photos—ready to go and need them
+
+## F1319 STAR Reliable Data Entry Specialist (Copy-Paste & File Uploads into Web Forms)
+- found: 2026-12-01 03:31 | EUR 30.0-60.0 fixed | bids: 64
+- skills: Copywriting, Data Processing, Data Entry, Excel, Virtual Assistant, Copy Typing
+- url: https://www.freelancer.com/projects/google-sheets/Reliable-Data-Entry-Specialist-Copy
+- We are looking for a detail-oriented and reliable Virtual Assistant to help us upload e-books onto p
+
+## F1318 Private Investor Fundraising Support
+- found: 2026-12-01 03:31 | AUD 10.0-30.0 fixed | bids: 2
+- skills: Internet Marketing, Financial Research, Business Plans, Finance
+- url: https://www.freelancer.com/projects/business-plans/Private-Investor-Fundraising-Support
+- I’m preparing to raise capital from private investors and need a seasoned financial controller / con
+
+## F1317 STAR Trading Application developer needed
+- found: 2026-12-01 03:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Python, Software Architecture, Metatrader, Financial Analysis, NumPy, Data Analysis
+- url: https://www.freelancer.com/projects/python/Trading-Application-developer-needed
+- I need a solid Python script that connects to my Brokers account through the official API, automates
+
+## F1316 STAR Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troubleshooting
+- found: 2026-12-01 03:31 | USD 249.0-250.0 fixed | bids: 64
+- skills: Linux, Microsoft Exchange, DNS, PostgreSQL, Redis, Powershell
+- url: https://www.freelancer.com/projects/microsoft-graph/Senior-Microsoft-Google-Workspace-Email
+- Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troubleshooting We are looki
+
+## F1315 Exact Form Image Edits
+- found: 2026-12-01 03:31 | USD 10.0-30.0 fixed | bids: 48
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Photo Editing, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Exact-Form-Image-Edits
+- I have a high-resolution scan of a single-page form/certificate that needs to be updated. Several fi
 
 ## F1314 Seamless Fabric Print Refinement
 - found: 2026-12-01 02:31 | USD 30.0-250.0 fixed | bids: 112
@@ -5574,51 +5616,3 @@ updated: 2026-12-01 02:31 Istanbul
 - skills: Magento, Debian, Odoo, Payment Gateway Integration, Magento 2, API Integration
 - url: https://www.freelancer.com/projects/magento/Magento-Cursor-Assisted-Developer
 - # Urgent Magento 2 Rebuild – Ecommerce Recovery, Odoo Integration & AI-Assisted Development We are 
-
-## F385 Credit Repair Sales & Client Onboarding Specialist 
-- found: 2026-11-28 02:31 | USD 25.0-75.0 fixed | bids: 22
-- skills: Data Entry, Sales, Customer Support, Customer Service, Sales Promotion, Account Management
-- url: https://www.freelancer.com/projects/sales/Need-sales-person-onboarding-for
-- A1 Credit Repair is Hiring: Sales & Client Onboarding Specialist We are looking for a motivated, ex
-
-## F384 Part-Time Support & Admin
-- found: 2026-11-28 02:31 | USD 8.0-15.0 hourly | bids: 6
-- skills: Data Entry, Customer Support, Virtual Assistant, Phone Support, Order Processing, Time Management
-- url: https://www.freelancer.com/projects/customer-support/India-Part-Time-Support-Admin
-- We’re an online media agency looking for reliable freelancers to help with customer support, data en
-
-## F383 Shopify Growth Partner for US Scaling
-- found: 2026-11-28 02:31 | USD 10.0-10000.0 fixed | bids: 12
-- skills: Website Design, Branding, eCommerce, Shopify, Digital Marketing, Dropshipping
-- url: https://www.freelancer.com/projects/dropshipping/Shopify-Growth-Partner-for-Scaling
-- Hi everyone, I am looking for an experienced e-commerce operator or Shopify growth partner to build
-
-## F382 STAR Shopify Store Clone Today 2 to 3 hours must be able to work together 
-- found: 2026-11-28 02:31 | AUD 2.0-8.0 hourly | bids: 81
-- skills: Website Design, HTML, Shopify Templates, Website Management, Shopify, Web Development
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Clone-Today-hours
-- IMPORTANT Must be able to live chat during the work process with me and guide me what to do when ne
-
-## F381 STAR Reconnect Meta Pixel to Shopify
-- found: 2026-11-28 02:31 | USD 75.0-125.0 fixed | bids: 106
-- skills: Facebook Marketing, Analytics, Shopify, Facebook API, Digital Marketing, API Integration
-- url: https://www.freelancer.com/projects/shopify-site/Reconnect-Meta-Pixel-Shopify
-- My Meta Pixel was previously wired up through the standard Facebook & Instagram app, but right now E
-
-## F380 Meta Ads Lead Generation
-- found: 2026-11-28 02:31 | NZD 10.0-20.0 hourly | bids: 33
-- skills: Internet Marketing, Social Media Marketing, Digital Marketing, Lead Generation, Instagram Ads, Facebook Ads
-- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Lead-Generation-40839359
-- "Please quote an hourly rate only. no fixed monthly prices. Don't use it as a hook to negotiate fixe
-
-## F379 Digital Products & Partnerships Assistant
-- found: 2026-11-28 02:31 | AUD 2.0-8.0 hourly | bids: 19
-- skills: Internet Marketing, Marketing, eCommerce, Market Research, Affiliate Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Products-Partnerships-Assistant
-- I run @luxurysoloexplorer and need a part-time, remote right hand (up to 20 hrs/week) to turn the br
-
-## F378 SA, Nigeria & ARIPO Patents
-- found: 2026-11-28 02:31 | USD 200.0-300.0 fixed | bids: 10
-- skills: Legal, Cloud Computing, Legal Research, Patents, Legal Writing, Embedded Systems
-- url: https://www.freelancer.com/projects/technology-consulting/Nigeria-ARIPO-Patents
-- I have a South African provisional patent dated 27 Oct 2026 covering a connected-vehicle IoT solutio
