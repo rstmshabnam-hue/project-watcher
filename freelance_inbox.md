@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 17:31 Istanbul
+updated: 2026-12-01 18:31 Istanbul
+
+## F1557 Setup Gmail Bisnis Menghasilkan Uang -- 2
+- found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Copywriting, Email Marketing, Conversion Rate Optimization, Digital Marketing, Marketing Strategy, Lead Generation
+- url: https://www.freelancer.com/projects/copywriting/Setup-Gmail-Bisnis-Menghasilkan-Uang-40845099
+- Saya ingin memanfaatkan Gmail sebagai pusat kampanye email marketing untuk bisnis saya dan menargetk
+
+## F1556 300 Pages - PDF to Word Re-Typing
+- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 70
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Pages-PDF-Word-Typing
+- I have a 300-page PDF made up entirely of clear, typed text. I need every word re-keyed into Microso
+
+## F1555 Wedding Photos Natural Retouching
+- found: 2026-12-01 18:31 | GBP 10.0-20.0 fixed | bids: 68
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photos-Natural-Retouching
+- I have three treasured wedding shots that need professional, yet invisible, touch-ups. • In the fir
+
+## F1554 Chess Coach Needed for Course Review
+- found: 2026-12-01 18:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Creative Writing, Instructional Design, Content Creation, Public Speaking
+- url: https://www.freelancer.com/projects/instructional-design/Chess-Coach-Needed-for-Course
+- I need an experienced chess coach to review a children's chess course I have created: Chess from Scr
+
+## F1553 iPhone Christmas Influencer Outreach
+- found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Affiliate Marketing, Shopify, Email Marketing, Social Media Marketing, Digital Marketing, Content Creation
+- url: https://www.freelancer.com/projects/email-marketing/iPhone-Christmas-Influencer-Outreach
+- I run a Shopify store that ships A-grade, gently-used iPhones across the USA and Canada. With Christ
+
+## F1552 Christmas iPhone Influencer Email Campaign
+- found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Shopify, Email Marketing, Social Media Marketing, A/B Testing, Content Creation, Influencer Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Christmas-iPhone-Influencer-Email
+- My Shopify-based used-iPhone store is rolling out a limited-time Christmas promotion, and the single
+
+## F1551 Christmas Eve Choir Collaboration
+- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Audio Services, Music, Voice Talent, Sound Design, Music Production
+- url: https://www.freelancer.com/projects/music-production/Christmas-Eve-Choir-Collaboration
+- I'm looking to hire a soprano and alto for a Christmas Eve church service. They will be performing c
+
+## F1550 STAR US Local Research Virtual Assistants
+- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Data Entry, Research, Excel, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/research/Local-Research-Virtual-Assistants
+- US Local Virtual Assistant Needed – Join Our Growing Nationwide Team Location: United States (All 5
+
+## F1549 SEO Health & Lifestyle Content
+- found: 2026-12-01 18:31 | USD 25.0-50.0 hourly | bids: 24
+- skills: Copywriting, SEO, Research, Ghostwriting, Article Writing, Content Strategy
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Health-Lifestyle-Content
+- I need a versatile writer who can deliver well-researched health and lifestyle articles that pull in
+
+## F1548 Trilingual Group Tour Manager Needed
+- found: 2026-12-01 18:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Event Planning, Customer Service, Time Management, Public Speaking
+- url: https://www.freelancer.com/projects/customer-service/Trilingual-Group-Tour-Manager-Needed
+- I organise escorted group holidays for Dharshan Challo across Maharashtra, Mangalore and Hyderabad, 
+
+## F1547 Drive Buyer Enquiries for Flats
+- found: 2026-12-01 18:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Marketing, Leads, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-Buyer-Enquiries-for-Flats
+- I’m looking for a results-oriented marketer to fill the enquiry pipeline for a set of newly built fl
+
+## F1546 Social Media Manager and Brand Reviewer, UK Agency, £1,500
+- found: 2026-12-01 18:31 | GBP 750.0-1500.0 fixed | bids: 50
+- skills: Internet Marketing, Data Entry, Link Building, Branding, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-Brand-Reviewer
+- Brand review and social media project for Axarez, a web design and SEO agency in Birmingham, UK. We 
+
+## F1545 Business Website Copywriting
+- found: 2026-12-01 18:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Website Design, Copywriting, Internet Marketing, SEO, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/seo-writing/Business-Website-Copywriting
+- I’m rebuilding my company site and need a copywriter who can turn a rough outline of ideas into poli
+
+## F1544 European History Worksheets Ages 9-12
+- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Graphic Design, Adobe InDesign, Creative Writing, Instructional Design, Content Creation, Canva
+- url: https://www.freelancer.com/projects/content-creation/European-History-Worksheets-Ages
+- I am putting together a fresh set of educational worksheets that will introduce European history and
+
+## F1543 Refine AI Portrait Facial Details
+- found: 2026-12-01 18:31 | USD 10.0-30.0 fixed | bids: 71
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Procreate
+- url: https://www.freelancer.com/projects/ai-art-creation/Refine-Portrait-Facial-Details
+- I have an AI-generated portrait that is close to what I need but still not quite there. The overall 
+
+## F1542 STAR Global Architecture Firms Database Research
+- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 119
+- skills: Python, Data Entry, Research, Excel, Web Scraping, Web Search
+- url: https://www.freelancer.com/projects/web-scraping/Global-Architecture-Firms-Database
+- Update : We are looking for an experienced freelancer or data research team to build a comprehensive
 
 ## F1541 Federal Family Law Affidavit Draft
 - found: 2026-12-01 17:31 | AUD 30.0-250.0 fixed | bids: 23
@@ -5874,75 +5970,3 @@ updated: 2026-12-01 17:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/content-marketing/Travel-Linkbuilding-Parasite-SEO
 - Hello, we are travel compliance site that sells itineraries, we need highly skilled parasite SEO exp
-
-## F562 Supply Chain Optimization
-- found: 2026-11-28 17:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Project Management, Logistics, Inventory Management, Procurement, Data Analysis, Supply Chain
-- url: https://www.freelancer.com/projects/supply-chain/Supply-Chain-Optimization
-- I need a detailed assessment and improvement plan for my supply chain. Key Areas to Address: - Inv
-
-## F561 Amazon Sponsored Brands Ads Optimization
-- found: 2026-11-28 17:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Link Building, Market Research, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Amazon-Sponsored-Brands-Ads-Optimization
-- I need an Amazon ads specialist who can take charge of my Sponsored Brands campaigns and turn them i
-
-## F560 EEOC Charge Drafting
-- found: 2026-11-28 17:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Legal, Human Resources, Contracts, Legal Research, Employment Law, Legal Writing
-- url: https://www.freelancer.com/projects/legal-writing/EEOC-Charge-Drafting
-- It is primarily about termination (position elimination), retaliation, and another employment action
-
-## F559 Producción de Cuatro Mixes para Orquesta -- 4
-- found: 2026-11-28 17:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Audio Editing, Music Management, MIDI, Audio Engineering, Music Production, Music Transcription
-- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta-40840200
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F558 STAR Admin Arsip Dokumen Perusahaan
-- found: 2026-11-28 17:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/administrative-support/Admin-Arsip-Dokumen-Perusahaan
-- Saya membutuhkan bantuan administrasi untuk menangani input data dan pengelolaan arsip dokumen perus
-
-## F557 Consulting Profile & Portfolio Creation
-- found: 2026-11-28 17:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Proofreading, Editing, Article Writing, Proposal Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/business-consultant/Consulting-Profile-Portfolio-Creation
-- I need a compelling professional profile and portfolio that will position my business-consulting ser
-
-## F556 Content Writers Wanted – Beginners Welcome!
-- found: 2026-11-28 17:31 | USD 750.0-1500.0 fixed | bids: 43
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Content-Writers-Wanted-Beginners-Welcome
-- I need a steady flow of short, punchy LinkedIn posts and captions that actively invite conversation 
-
-## F555 STAR Meticulous Data Entry & Verification
-- found: 2026-11-28 17:31 | USD 15.0-25.0 hourly | bids: 33
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/google-sheets/Meticulous-Data-Entry-Verification
-- I have a collection of records that need to be transferred from a mix of PDFs, scanned images, and a
-
-## F554 Tata Office Job Application Support
-- found: 2026-11-28 17:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Career Consulting, Career Coaching
-- url: https://www.freelancer.com/projects/career-consulting/Tata-Office-Job-Application-Support
-- I want to secure an office or customer-service position with Tata, ideally within their India Hair d
-
-## F553 Butuh Desain Ilustrasi Fleksibel
-- found: 2026-11-28 17:31 | USD 100000.0-? fixed | bids: 6
-- skills: Graphic Design, Illustrator, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-illustrator/Butuh-Desain-Ilustrasi-Fleksibel
-- Saya mencari ide desain yang benar-benar fleksibel. Bentuknya boleh ilustrasi digital, logo & identi
-
-## F552 Full-Service SEO for Two Sites
-- found: 2026-11-28 17:31 | USD 10.0-30.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Full-Service-SEO-for-Two
-- I’m gearing up for an aggressive push to improve how two separate websites rank for their own high-v
-
-## F551 Cybersecurity Experts for AI Training Data Review - US Remote Contract
-- found: 2026-11-28 17:31 | USD 50.0-? hourly | bids: 3
-- skills: Python, Web Security, Computer Security, Research Writing, Network Administration, Internet Security
-- url: https://www.freelancer.com/projects/python/Cybersecurity-Experts-for-Training-Data
-- Applied Work (appliedwork.ai) is hiring US-based cybersecurity experts for remote contract work with
