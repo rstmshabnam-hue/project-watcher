@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 05:31 Istanbul
+updated: 2026-12-01 06:31 Istanbul
+
+## F1357 Poland Rail Logistics Industry Writer
+- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Research, Article Writing, Logistics, Business Analysis, Market Research, Content Writing
+- url: https://www.freelancer.com/projects/logistics-shipping/Poland-Rail-Logistics-Industry-Writer
+- We are looking for Poland-based professionals with experience in the railway, freight transportation
+
+## F1356 Bold Professional PowerPoint Makeover
+- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 114
+- skills: Graphic Design, Photoshop, Illustrator, Powerpoint, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/visual-design/Bold-Professional-PowerPoint-Makeover
+- I have an existing PowerPoint deck that needs a full visual and content refresh. The priority is to 
+
+## F1355 Compile QuickBooks Unpaid Invoices PDF
+- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Accounting, Intuit QuickBooks, Bookkeeping
+- url: https://www.freelancer.com/projects/bookkeeping/Compile-QuickBooks-Unpaid-Invoices-PDF
+- I need help pulling together every open or unpaid invoice for 34 specific customers inside our Quick
+
+## F1354 academic paper
+- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Research, Proofreading, Editing, Medical, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/academic-writing/academic-paper-40844129
+- I need a academic paper Deliverables 1. Complete manuscript in Word and PDF.
+
+## F1353 Home Page Service Copy Refresh
+- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, SEO, Editing, Product Descriptions, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/seo-writing/Home-Page-Service-Copy-Refresh
+- I’m looking for a concise, persuasive rewrite of my website’s Home page so visitors instantly unders
+
+## F1352 Photo Person Removal
+- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Photo-Person-Removal-40844149
+- I need a skilled photo editor to remove a large, prominent person from a photo without compromising 
+
+## F1351 Accessible PDF Remediation $15/Page Pdf
+- found: 2026-12-01 06:31 | INR 1500.0-2000.0 fixed | bids: 0
+- skills: Accessibility, AODA, Accessibility Testing, Screen Reader Compatibility, NVDA, Section 508
+- url: https://www.freelancer.com/projects/accessibiliy/Accessible-PDF-Remediation-Page-Pdf
+- I’m looking for a skilled accessibility professional who can take my existing PDFs—anything from sim
+
+## F1350 STAR Website Contact Data Entry
+- found: 2026-12-01 06:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Web Search, Google Sheets, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Website-Contact-Data-Entry-40840163
+- I have a list of websites and need each one combed for the business name, contact person or departme
+
+## F1349 SEO Marketing Blog Articles
+- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Marketing, Article Writing, Content Writing, Content Marketing
+- url: https://www.freelancer.com/projects/content-writing/SEO-Marketing-Blog-Articles
+- I’m expanding my blog’s Business & Marketing section and need search-focused articles that bring mor
+
+## F1348 Toddler Kindness Story Writer
+- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Copywriting, Editing, Ghostwriting, Fiction, Short Stories, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Toddler-Kindness-Story-Writer-40844138
+- I need a short, engaging educational story aimed at children aged 2–4 that gently teaches kindness a
+
+## F1347 24-Hour Book Chapter Summary
+- found: 2026-12-01 06:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Book Writing, Content Writing
+- url: https://www.freelancer.com/projects/proofreading/Hour-Book-Chapter-Summary
+- I have a full-length book that I need distilled today—chapter by chapter—into short, cohesive paragr
 
 ## F1346 Create/Build Smart Contract
 - found: 2026-12-01 05:31 | USD 10.0-50.0 fixed | bids: 7
@@ -5628,33 +5694,3 @@ updated: 2026-12-01 05:31 Istanbul
 - skills: JavaScript, Python, Google App Engine, Node.js, Automation, API Development
 - url: https://www.freelancer.com/projects/api-developmet/WhatsApp-Meta-API-Automation
 - I already have a verified Meta WhatsApp Business account; what I need now is a small workflow that l
-
-## F408 Resolve TikTok Ad Delivery
-- found: 2026-11-28 05:31 | GBP 10.0-20.0 fixed | bids: 15
-- skills: SEO, Advertising, Analytics, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/tiktok-ads/Resolve-TikTok-Delivery
-- My TikTok Ads Manager shows a stubborn “Not delivering” warning at the campaign level—even though no
-
-## F407 Local Food Safety Compliance Plan
-- found: 2026-11-28 05:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Compliance, Employee Training, Risk Assessment, Food Safety, Food Safety Auditing, Regulatory Writing
-- url: https://www.freelancer.com/projects/food-safety/Local-Food-Safety-Compliance-Plan
-- I manage a food manufacturing / packaging facility that must meet our local health authority’s food 
-
-## F406 Structural Safety Inspection
-- found: 2026-11-28 05:31 | AUD 15.0-25.0 hourly | bids: 10
-- skills: Structural Engineering, Building Inspection
-- url: https://www.freelancer.com/projects/building-inspection/Structural-Safety-Inspection
-- I'm seeking a qualified structural engineer to assess significant structural defects, specifically d
-
-## F405 Hip-Hop Graduation Choreography
-- found: 2026-11-28 05:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Audio Services, Music, Event Planning, Sound Design, Creative Design, Audio Production
-- url: https://www.freelancer.com/projects/performing-arts/Hip-Hop-Graduation-Choreography
-- Looking for a hip hop dancer to perform at my granddaughter graduation party
-
-## F404 Article or Blog Text Rewrite
-- found: 2026-11-28 05:31 | USD 8.0-15.0 hourly | bids: 21
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Article-Blog-Text-Rewrite
-- I have an existing piece of long-form content—think article, in-depth blog post, or even short book 
