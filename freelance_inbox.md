@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-01 13:31 Istanbul
+updated: 2026-12-01 14:31 Istanbul
+
+## F1495 Produce Original Tracks for Artist
+- found: 2026-12-01 14:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Produce-Original-Tracks-for-Artist
+- I need a musician for a track that needs to be turned into a karaoke track with no lead or backgroun
+
+## F1494 Neurologist Consultation: Smartwatch Effects
+- found: 2026-12-01 14:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Research, Medical, Health, Healthcare Sales, Health Care Management, Consulting
+- url: https://www.freelancer.com/projects/medical/Neurologist-Consultation-Smartwatch
+- I need a neurologist to walk me through whether wearing a fitness / smart watch band could stimulate
+
+## F1493 War Documentary Voice-Over Needed - 01/12/2026 05:58 EST
+- found: 2026-12-01 14:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/audio-editing/War-Documentary-Voice-Over-Needed
+- I have a fully-edited war documentary that now requires a rich, deep adult male narration to replace
+
+## F1492 Cinematic Wedding Photographer in Istanbul
+- found: 2026-12-01 14:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Photo Editing, Lighting, Event Photography
+- url: https://www.freelancer.com/projects/photography/Cinematic-Wedding-Photographer-Istanbul
+- I'm seeking a talented wedding photographer who specializes in creative, cinematic-style photography
+
+## F1491 Norwegian Medical Copy Review - Norway fluent
+- found: 2026-12-01 14:31 | EUR 8.0-30.0 fixed | bids: 3
+- skills: Proofreading, Technical Writing, Editing, Medical Writing, Market Research, Content Strategy
+- url: https://www.freelancer.com/projects/medical-writing/Norwegian-Medical-Copy-Review-Norway
+- I have a set of Norwegian-language website pages, brochures, and other marketing pieces for a medica
+
+## F1490 HOT STAR Employment  Verification at Verkehrsbetriebe Hamburg-Holstein GmbH (vhh.mobility)
+- found: 2026-12-01 14:31 | USD 10.0-45.0 fixed | bids: 1
+- skills: Photography, Data Entry, Excel, PDF, Word, Documentation
+- url: https://www.freelancer.com/projects/photography/Employment-Verification-Verkehrsbetriebe
+- 1- Task is to visit Verkehrsbetriebe Hamburg-Holstein GmbH (vhh.mobility) physically and take atleas
+
+## F1489 Event Promotion & Business Development Freelancers
+- found: 2026-12-01 14:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Social Networking, Facebook Marketing, Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/business-development/Event-Promotion-Business-Development
+- Freelancers Wanted – Event Promotion & Business Development Remote Work | Work from Home | Immediat
+
+## F1488 Education Service Product Manager
+- found: 2026-12-01 14:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Project Management, Market Research, Product Management, Agile Development, Data Analysis, Education Consulting
+- url: https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager
+- I’m looking for an experienced product manager who can take full ownership of Educonsultix’s educati
+
+## F1487 Build Our Multihomed ISP Network
+- found: 2026-12-01 14:31 | HKD 10000.0-20000.0 fixed | bids: 6
+- skills: Troubleshooting, Network Engineering, Network Monitoring
+- url: https://www.freelancer.com/projects/network-engineer/Build-Our-Multihomed-ISP-Network
+- # ISP & BGP Network Engineer **Location** — Hong Kong (locally based candidates preferred) **Enga
+
+## F1486 Fire & Gas Mapping Design
+- found: 2026-12-01 14:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Project Management, Engineering, Mechanical Engineering, Civil Engineering, AutoCAD, Technical Documentation
+- url: https://www.freelancer.com/projects/technical-documentation/Fire-Gas-Mapping-Design
+- I need a complete fire and gas detection layout created from scratch for an outdoor upstream oil-and
+
+## F1485 STAR Customer Data Cleanup & Validation
+- found: 2026-12-01 14:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/data-cleansing/Customer-Data-Cleanup-Validation
+- I have an existing spreadsheet-style database filled with customer and contact details, and it needs
+
+## F1484 E-shop Ρουχισμού & Προώθηση Πωλήσεων
+- found: 2026-12-01 14:31 | EUR 250.0-750.0 fixed | bids: 121
+- skills: SEO, Web Development
+- url: https://www.freelancer.com/projects/seo/shop
+- Θέλω να λανσάρω ένα ολοκληρωμένο e-shop ρούχων που θα απευθύνεται σε πελάτες σε όλη την Ευρώπη και ν
+
+## F1483 STAR Global Architecture Firms Database Build
+- found: 2026-12-01 14:31 | USD 250.0-750.0 fixed | bids: 77
+- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Database Development
+- url: https://www.freelancer.com/projects/database-development/Global-Architecture-Firms-Database-Build
+- Hi, Could you build a fresh Excel database of at least 100,000 unique architecture firms across 10,
+
+## F1482 Ecommerce SEO Sales Boost
+- found: 2026-12-01 14:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Ecommerce-SEO-Sales-Boost
+- My ecommerce store is up and running, but organic traffic from Google is not translating into enough
+
+## F1481 STAR Odoo Custom Integration Specialist
+- found: 2026-12-01 14:31 | USD 250.0-750.0 fixed | bids: 167
+- skills: Python, Software Architecture, ERP, Inventory Management, MySQL, Odoo
+- url: https://www.freelancer.com/projects/odoo/Odoo-Custom-Integration-Specialist
+- I need an experienced Odoo integrator to connect Odoo with another business system or custom app. Th
+
+## F1480 Manual Vector Illustration (No Auto-Trace)
+- found: 2026-12-01 14:31 | AUD 10.0-30.0 fixed | bids: 39
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-illustrator/Manual-Vector-Illustration-Auto-Trace
+- I have an existing illustration/character that must be recreated as a true, hand-drawn vector. I’m s
+
+## F1479 Comprehensive Teaching Handbook Development
+- found: 2026-12-01 14:31 | GBP 250.0-750.0 fixed | bids: 72
+- skills: Graphic Design, Instructional Design, Visual Design
+- url: https://www.freelancer.com/projects/instructional-design/Comprehensive-Teaching-Handbook
+- I'm seeking an experienced content developer to do the design work on a 180-page teaching handbook a
 
 ## F1478 Startup\MSME Funding Support 
 - found: 2026-12-01 13:31 | INR 600.0-15000.0 fixed | bids: 2
@@ -5850,75 +5952,3 @@ updated: 2026-12-01 13:31 Istanbul
 - skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
 - url: https://www.freelancer.com/projects/content-writing/Urgent-Data-Entry-Writing
 - I need several existing blog articles rewritten quickly so they read fresh, engaging, and clearly pr
-
-## F503 1st Birthday Beach Photography
-- found: 2026-11-28 13:31 | INR 2000.0-5000.0 fixed | bids: 2
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Event Planning, Photo Retouching
-- url: https://www.freelancer.com/projects/event-photography/Birthday-Beach-Photography
-- My daughter is turning one, and we’re celebrating with a small gathering at the beach. I want a warm
-
-## F502 Trading Channel Ad Specialist
-- found: 2026-11-28 13:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Creative Design
-- url: https://www.freelancer.com/projects/instagram-marketing/Trading-Channel-Specialist
-- I run a fast-growing Telegram channel that shares real-time index research for active day traders. M
-
-## F501 JavaFX Booking App Development Support
-- found: 2026-11-28 13:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Java, JSP, UML Design, JavaFX, Software Testing, MVC
-- url: https://www.freelancer.com/projects/software-testing/JavaFX-Booking-App-Development-Support
-- Project Title: Java Application Development – UML, OOP, JavaFX & Software Testing I am looking for 
-
-## F500 STAR Excel Import to PostgreSQL Table
-- found: 2026-11-28 13:31 | INR 1500.0-12500.0 fixed | bids: 42
-- skills: Python, Excel, SQL, Software Architecture, MySQL, PostgreSQL
-- url: https://www.freelancer.com/projects/postgresql/Excel-Import-PostgreSQL-Table
-- I’m holding an Excel workbook that sits on a single sheet with clear column headers and roughly ten-
-
-## F499 Customer Support Phone Assistant
-- found: 2026-11-28 13:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Customer Support, Virtual Assistant, CRM, Technical Support, Phone Support, Customer Service
-- url: https://www.freelancer.com/projects/call-center/Customer-Support-Phone-Assistant
-- I need a friendly, well-spoken virtual assistant to handle phone support for my business. Your core 
-
-## F498 STAR Accurate PDF Tables to Excel
-- found: 2026-11-28 13:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/Accurate-PDF-Tables-Excel
-- I have a batch of PDFs that contain well-structured tables, and I need every row and column transfer
-
-## F497 STAR Image-to-Word/Excel Conversion
-- found: 2026-11-28 13:31 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Graphic Design, Data Entry, Excel, Photoshop, Word, Office 365
-- url: https://www.freelancer.com/projects/microsoft-word/Image-Word-Excel-Conversion
-- I have five photographed pages that need to become two tidy, print-ready files—one Word document and
-
-## F496 JioMart Product Descriptions & Articles
-- found: 2026-11-28 13:31 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Copywriting, Article Writing, Product Descriptions, Content Writing, Content Strategy, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Product-Descriptions-Articles
-- I run a growing catalogue on JioMart and I’m ready to refresh the copy so shoppers instantly underst
-
-## F495 Ongoing YouTube AI Voiceovers
-- found: 2026-11-28 13:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Audio Engineering, ElevenLabs, AI Voiceover
-- url: https://www.freelancer.com/projects/ai-voiceover/Ongoing-YouTube-Voiceovers
-- You will receive ready-to-record narration scripts for several YouTube channels, along with the exac
-
-## F494 Medico-Legal Consultant (Healthcare Compliance, India)
-- found: 2026-11-28 13:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Risk Management, Legal Writing, Data Protection, Contract Management
-- url: https://www.freelancer.com/projects/contract-management/Medico-Legal-Consultant-Healthcare
-- Medico-Legal Consultant Location: India / Remote Engagement: Part-time consultant or retainer, with
-
-## F493 STAR AI Recommendation SaaS Platform Build
-- found: 2026-11-28 13:31 | USD 1500.0-3000.0 fixed | bids: 153
-- skills: Python, Website Design, Graphic Design, Django, Full Stack Development, AI Chatbot Development
-- url: https://www.freelancer.com/projects/full-stack-development/Recommendation-SaaS-Platform-Build
-- I’m ready to move from concept to working product on a full-stack AI SaaS platform aimed squarely at
-
-## F492 STAR Veterinary AI Automation SaaS Development
-- found: 2026-11-28 13:31 | AUD 250.0-750.0 fixed | bids: 98
-- skills: API Integration, Grok, AI Automation, SaaS Development
-- url: https://www.freelancer.com/projects/saas-development/Veterinary-Automation-SaaS-Development
-- AI Developer Needed – Turn Existing Veterinary AI Automation Bot into a Standalone SaaS Platform Pr
