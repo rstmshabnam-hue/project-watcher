@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 13:31 Istanbul
+updated: 2026-12-02 14:31 Istanbul
+
+## F1826 Rotational Molding Materials Consultant
+- found: 2026-12-02 14:31 | USD 3000.0-5000.0 fixed | bids: 16
+- skills: Engineering, CAD/CAM, Mechanical Engineering, Chemical Engineering, Industrial Engineering, Materials Science
+- url: https://www.freelancer.com/projects/materials-science/Rotational-Molding-Materials-Consultant
+- Polymer Materials & Rotational Molding Engineer We are establishing a rotational molding manufactur
+
+## F1825 Write Wellness Product Sales Articles
+- found: 2026-12-02 14:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Marketing, Ghostwriting, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Write-Wellness-Product-Sales-Articles
+- I’m putting together a series of persuasive articles that spotlight our line of health-and-wellness 
+
+## F1824 Home-Based Female Fashion Model
+- found: 2026-12-02 14:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Photography, Photo Editing, Visual Arts, Fashion Modeling, Creative Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/photography/Home-Based-Female-Fashion-Model
+- I will courier a selection of handbags, cell phones, small electronics, and perfumes directly to you
+
+## F1823 Bangalore PR for Service Launch
+- found: 2026-12-02 14:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Marketing, Public Relations, Content Writing, Media Relations
+- url: https://www.freelancer.com/projects/public-relations/Bangalore-for-Service-Launch
+- I’m preparing to roll out a brand-new service in Bangalore and need an experienced local PR agency t
+
+## F1822 E6013 Electrode Line Setup & Training
+- found: 2026-12-02 14:31 | USD 1500.0-3000.0 fixed | bids: 3
+- skills: Project Management, Training, Manufacturing, Troubleshooting, Mechanical Engineering, Electrical Engineering
+- url: https://www.freelancer.com/projects/mechanical-engineering/Electrode-Line-Setup-Training
+- Our factory already has the full suite of E6013 welding-electrode machinery on the floor—wire prepar
+
+## F1821 Preschool Science Activity Books
+- found: 2026-12-02 14:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Writing, Book Cover Design
+- url: https://www.freelancer.com/projects/print-design/Preschool-Science-Activity-Books
+- I’m expanding our Kids Books brand with a fresh line of hands-on activity and learning titles aimed 
+
+## F1820 Spa Aphrodite verification task
+- found: 2026-12-02 14:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Data Entry, Report Writing, PDF, Word, Documentation
+- url: https://www.freelancer.com/projects/photography/Spa-Aphrodite-verification-task
+- 1- Task is to visit Spa Aphrodite Rajecke Teplice physically and take atleast 10-15 geotagged photos
+
+## F1819 HR-Tech Sales & Marketing Co-Founder
+- found: 2026-12-02 14:31 | INR 75000.0-150000.0 fixed | bids: 5
+- skills: Sales, Marketing, Business Plans, Research Writing, Business Analysis, Entrepreneurship
+- url: https://www.freelancer.com/projects/sales/Tech-Sales-Marketing-Founder
+- I'm looking for a passionate and entrepreneurial-minded Sales & Marketing Co-Founder to join an earl
+
+## F1818 ACAS Timeline Folder Creation
+- found: 2026-12-02 14:31 | GBP 250.0-750.0 fixed | bids: 38
+- skills: Project Management, Report Writing, Time Management, Documentation, Data Management, Microsoft Word
+- url: https://www.freelancer.com/projects/documentation/ACAS-Timeline-Folder-Creation
+- I need a comprehensive ACAS timeline folder. This should include: - Emails and attachments in date 
+
+## F1817 FIPS-Compliant Kubernetes IPsec Expert Needed
+- found: 2026-12-02 14:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: System Admin, Linux, Cryptography, Ubuntu, Network Administration, Encryption
+- url: https://www.freelancer.com/projects/kubernetes/FIPS-Compliant-Kubernetes-IPsec-Expert
+- Looking for Cilium / Kubernetes Expert — FIPS 140-3 on Oracle Linux or RHEL I’m working on a person
+
+## F1816 Unlock BitLocker-Locked Windows PC
+- found: 2026-12-02 14:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Windows Desktop, Computer Security, C# Programming, Software Architecture, C++ Programming, Powershell
+- url: https://www.freelancer.com/projects/powershell/Unlock-BitLocker-Locked-Windows
+- My Windows PC will not move past the BitLocker recovery screen and I never saved or linked a recover
+
+## F1815 HOT STAR Tally Prime GST Report Assistance
+- found: 2026-12-02 14:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/tax-preparation/Tally-Prime-GST-Report-Assistance
+- My business records every sale, purchase, and expense in Tally Prime, and now I need those numbers t
+
+## F1814 STAR Daily Customer Data Entry
+- found: 2026-12-02 14:31 | GBP 2.0-5.0 hourly | bids: 56
+- skills: Data Processing, Data Entry, Excel, CRM, Web Search, Email Handling
+- url: https://www.freelancer.com/projects/google-sheets/Daily-Customer-Data-Entry-40846597
+- I need someone who can log in every day and keep my customer database up-to-date. The job is simple 
+
+## F1813 STAR Probation Goal-Setting Framework
+- found: 2026-12-02 14:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Data Processing, Project Management, Data Entry, Excel, Editing, Documentation
+- url: https://www.freelancer.com/projects/project-management/Probation-Goal-Setting-Framework
+- I need a straightforward framework that turns the broad idea of “doing well in probation” into cryst
+
+## F1812 Performance Marketing Consultant
+- found: 2026-12-02 14:31 | INR 1250.0-2500.0 hourly | bids: 12
+- skills: Google Analytics, Marketing Strategy, Lead Generation, B2B Marketing, Performance Management, Google Ads
+- url: https://www.freelancer.com/projects/performance-management/Performance-Marketing-Consultant
+- Role Overview We are looking for an experienced Performance Marketing Consultant to support and st
+
+## F1811 STAR Shopify E-Commerce & Administration Assistant – Part-Time, Ongoing
+- found: 2026-12-02 14:31 | INR 600.0-1500.0 fixed | bids: 27
+- skills: Data Entry, Excel, Customer Support, eCommerce, Order Processing, Inventory Management
+- url: https://www.freelancer.com/projects/data-entry/Shopify-Commerce-Administration
+- Shopify E-Commerce & Administration Assistant – Part-Time, Ongoing We operate multiple Shopify hair
+
+## F1810 STAR Residential Toilet Cost Comparison
+- found: 2026-12-02 14:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Excel, Report Writing, Market Research, Data Analysis, Plumbing, MEP Design
+- url: https://www.freelancer.com/projects/data-analysis/Residential-Toilet-Cost-Comparison
+- I need a concise report that compares the upfront costs of flush-valve toilets with those of conceal
+
+## F1809 HOT STAR Accountant for E-Commerce Finance Operations
+- found: 2026-12-02 14:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Accounting, Finance, Payroll, Inventory Management, Shopify, Financial Analysis
+- url: https://www.freelancer.com/projects/shopify-site/Accountant-for-Commerce-Finance
+- PROFESSIONAL SUMMARY Detail-oriented Accountant and Finance Professional with 3–5 years of experien
 
 ## F1808 Engaging Print Ad Design
 - found: 2026-12-02 13:31 | INR 12500.0-37500.0 fixed | bids: 50
@@ -6072,87 +6180,3 @@ updated: 2026-12-02 13:31 Istanbul
 - skills: Python, OpenAI, LangChain, AI Chatbot, AI Model Development, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-content-creation/Powered-Social-Content-Drafts
 - I need a small, dependable AI agent that can pump out ready-to-tweak post drafts for my personal bra
-
-## F796 HOT STAR Optimasi Penjualan Affiliate Shopee WhatsApp
-- found: 2026-11-29 13:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Internet Marketing, Product Descriptions, Affiliate Marketing, Slogans, Catch Phrases, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Optimasi-Penjualan-Affiliate-Shopee
-- Saya menjalankan program Shopee Affiliate dan ingin Meningkatkan jumlah penjualan dari link affiliat
-
-## F795 HOT STAR Remote Jewellery Sales Executives Needed
-- found: 2026-11-29 13:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Excel, Sales, Customer Service, Sales Promotion, Sales Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Remote-Jewellery-Sales-Executives-Needed
-- TRAYA JEWELS, a growing online jewellery brand, is hiring 3 Sales Executives for a remote, long-term
-
-## F794 Urgent Medical GoFundMe Organizer
-- found: 2026-11-29 13:31 | USD 5000.0-10000.0 fixed | bids: 4
-- skills: Project Management, Event Planning, Public Relations, Fundraising, Compliance, Social Media Marketing
-- url: https://www.freelancer.com/projects/fundraising/Urgent-Medical-GoFundMe-Organizer
-- I need a GoFundMe-verified organizer who lives in one of the 20 supported countries (US, UK, Canada,
-
-## F793 Clinical Review of EMS Study Handbook
-- found: 2026-11-29 13:31 | EUR 30.0-250.0 fixed | bids: 7
-- skills: Medical Writing, Reviews, Medical Products
-- url: https://www.freelancer.com/projects/medical-writing/Clinical-Review-EMS-Study-Handbook
-- Summary I'm an independent publisher with an unpublished study handbook for US EMT, AEMT and Paramed
-
-## F792 STAR Proxy Full-Stack Interview Specialist
-- found: 2026-11-29 13:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Java, JavaScript, Python, Django, Test Automation, Full Stack Development
-- url: https://www.freelancer.com/projects/full-stack-development/Proxy-Full-Stack-Interview-Specialist-40841274
-- I need a US-born full-stack engineer with at least five years of real, hands-on experience to step i
-
-## F791 UK Desktop Thermometer Testing
-- found: 2026-11-29 13:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: User Interface / IA, Software Testing, Technical Support, Usability Testing, Software Development, User Experience Research
-- url: https://www.freelancer.com/projects/software-testing/Desktop-Thermometer-Testing
-- I have a lightweight Windows desktop thermometer that needs real-world feedback from people physical
-
-## F790 Custom Motor Control Panel Design
-- found: 2026-11-29 13:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Electronics, Mechanical Engineering, Electrical Engineering, AutoCAD, Circuit Design, Motor Control
-- url: https://www.freelancer.com/projects/autocad/Custom-Motor-Control-Panel-Design
-- I need a complete engineering package for a common control panel that will serve two rooms on a 415 
-
-## F789 Saisie manuelle d'un document en français (environ 396 pages) — 100 % manuel, sans IA
-- found: 2026-11-29 13:31 | CAD 10.0-30.0 fixed | bids: 1
-- skills: Data Entry, Research, Proofreading, Transcription, Time Management, Typing
-- url: https://www.freelancer.com/projects/data-entry/Saisie-manuelle-document-fran-ais
-- Nous recherchons une ou plusieurs personnes pour la saisie d'un document universitaire en français d
-
-## F788 Fashion Listing & Promotion Boost
-- found: 2026-11-29 13:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Copywriting, SEO, Link Building, Marketing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Fashion-Listing-Promotion-Boost
-- I sell fashion and accessory items on both JioMart and Flipkart, and I need a specialist who can han
-
-## F787 Business Economics Literature Review
-- found: 2026-11-29 13:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Research, Report Writing, Research Writing, Business Analysis, Word Processing, Business Writing
-- url: https://www.freelancer.com/projects/academic-writing/Business-Economics-Literature-Review
-- I am preparing an academic literature review within the field of Business and economics and would li
-
-## F786 STAR Clean & Organize Financial Spreadsheet
-- found: 2026-11-29 13:31 | USD 10.0-30.0 fixed | bids: 61
-- skills: Data Processing, Data Entry, Excel, Financial Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Clean-Organize-Financial-Spreadsheet
-- I will send you a raw Excel file that lists my expenses, payments, and other financial records. Your
-
-## F785 120-Page Handwriting Re-Typing
-- found: 2026-11-29 13:31 | EUR 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/proofreading/Page-Handwriting-Typing
-- I have 120 pages of fairly neat handwritten material that must be converted into clean, error-free G
-
-## F784 Digital Marketing, SEO & Performance Marketing Specialist
-- found: 2026-11-29 13:31 | INR 4000.0-5000.0 fixed | bids: 17
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Analytics
-- url: https://www.freelancer.com/projects/google-ads/Digital-Marketing-SEO-Performance
-- Company: MYLEARNINGSTEP Website: https://mylearningstep.com Position: Digital Marketing & SEO Specia
-
-## F783 Loud Modern Song Mixing
-- found: 2026-11-29 13:31 | GBP 20.0-250.0 fixed | bids: 13
-- skills: Audio Services, Music, Sound Design, Audio Production, Parallel Processing, Ableton
-- url: https://www.freelancer.com/projects/audio-engineering/Loud-Modern-Song-Mixing
-- I’ll be sending over the full multitrack session of my latest song and want it shaped into a loud, p
