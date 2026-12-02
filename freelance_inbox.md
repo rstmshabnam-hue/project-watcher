@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 06:31 Istanbul
+updated: 2026-12-02 07:31 Istanbul
+
+## F1701 US-Canada Tax Specialist Needed
+- found: 2026-12-02 07:31 | CAD 750.0-1500.0 fixed | bids: 13
+- skills: Accounting, Intuit QuickBooks, Tax, Tax Law, Tax Compliance, Tax Management Consulting
+- url: https://www.freelancer.com/projects/tax-compliance/Canada-Tax-Specialist-Needed
+- I need a cross-border tax specialist to assist with filing US estate tax due to my spouse's passing.
+
+## F1700 Residential Zoning Compliance Review
+- found: 2026-12-02 07:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Property Law, Real Estate, Property Management, Urban Design, Building Regulations, Urban Planning
+- url: https://www.freelancer.com/projects/property-management/Residential-Zoning-Compliance-Review
+- Hello, I’m hoping you can help with a zoning issue at my property at 23600 SW 209th PL in the Homest
+
+## F1699 HOT STAR Extract Bloomberg Company Data (YOU NEED TO HAVE BLOOMBERG TERMINAL ACCESS)
+- found: 2026-12-02 07:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Finance, Financial Analysis
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Bloomberg-Company-Data-YOU
+- I need a freelancer with active Bloomberg Terminal access to pull detailed company‐level information
+
+## F1698 Hydrating Skincare Launch Social Copy
+- found: 2026-12-02 07:31 | USD 15.0-25.0 hourly | bids: 25
+- skills: Copywriting, Branding, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/branding/Hydrating-Skincare-Launch-Social-Copy
+- I’m gearing up to introduce a new skincare range in India that promises hydration and noticeably smo
+
+## F1697 STAR Local Business Data Entry
+- found: 2026-12-02 07:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, Excel, Web Scraping, Web Search, Internet Research, Data Scraping
+- url: https://www.freelancer.com/projects/google-sheets/Local-Business-Data-Entry
+- I need a careful, self-managed assistant to build a clean contact list for local shops and service p
+
+## F1696 Local Footfall GMB Ads running but low visibility
+- found: 2026-12-02 07:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Internet Marketing, Data Entry, Google Adwords, Advertising, Google Analytics, Content Writing
+- url: https://www.freelancer.com/projects/google-ads/Local-Footfall-GMB-Ads-running
+- I have two physical stores and I want to drive more in-person visits from people who already live cl
+
+## F1695 STAR Perfume Store E-commerce Website Development
+- found: 2026-12-02 07:31 | USD 30.0-250.0 fixed | bids: 245
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-development/Perfume-Store-commerce-Website
+- I'm looking to develop an e-commerce website for my perfume store. The primary goal is to sell perfu
 
 ## F1694 STAR Word Proofing & PDF Conversion
 - found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 11
@@ -6060,45 +6102,3 @@ updated: 2026-12-02 06:31 Istanbul
 - skills: Testing / QA, Illustrator, Illustration, Article Writing, Caricature & Cartoons, Content Writing
 - url: https://www.freelancer.com/projects/illustrator/Female-Storytellers-for-Roleplay-Chats-40840883
 - Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
-
-## F684 Fatafat Website/App Developer Chahiye
-- found: 2026-11-29 06:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: UX / User Experience, Backend Development
-- url: https://www.freelancer.com/projects/user-experience-design/Fatafat-Website-App-Developer-Chahiye
-- Mujhe turant ek “website ya app banane wala” freelancer chahiye. मेरा लक्ष्य है कि हम झटपट कनेक्ट 
-
-## F683 Women's Sweater Pattern Design
-- found: 2026-11-29 06:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Graphic Design, Photoshop, Fashion Design, Product Design, Creative Design, Sewing
-- url: https://www.freelancer.com/projects/pattern-design/Women-Sweater-Pattern-Design
-- I'm looking for someone to create a knitting pattern idea I have for a sweater.
-
-## F682 Paris Anki Tutorial for Japanese
-- found: 2026-11-29 06:31 | EUR 30.0-250.0 fixed | bids: 0
-- skills: Desktop Support, Japanese Tutoring, Japanese Teaching
-- url: https://www.freelancer.com/projects/japanese-tutoring/Paris-Anki-Tutorial-for-Japanese
-- I’m looking for an experienced Anki user who can meet me in Paris 16ᵉ for a four-hour, face-to-face 
-
-## F681 Alphabet Learning Storybook
-- found: 2026-11-29 06:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Copywriting, Editing, Publishing, Illustration, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Alphabet-Learning-Storybook
-- I need an engaging educational children’s story that guides preschoolers through the alphabet while 
-
-## F680 Strategi Penghasilan Online Pribadi
-- found: 2026-11-29 06:31 | USD 20.0-24.0 hourly | bids: 0
-- skills: SEO, Freelance, Market Research, Affiliate Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Strategi-Penghasilan-Online-Pribadi
-- Saya memiliki cukup waktu luang setiap hari dan lebih nyaman menyelesaikan tugas melalui ponsel atau
-
-## F679 Konsultan Pemilihan Barang Rumah Tangga
-- found: 2026-11-29 06:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Research, Report Writing, Market Research, Content Writing, Customer Service, Data Analysis
-- url: https://www.freelancer.com/projects/research/Konsultan-Pemilihan-Barang-Rumah-Tangga
-- Saya ingin menawarkan layanan konsultasi singkat bagi klien yang sedang bingung memilih barang kebut
-
-## F678 Engaging Product Descriptions
-- found: 2026-11-29 06:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Copywriting, Editing, Article Writing, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Engaging-Product-Descriptions
-- I’ll provide you with the key features and benefits for each of my products and services. Using that
