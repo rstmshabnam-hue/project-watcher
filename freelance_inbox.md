@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 03:31 Istanbul
+updated: 2026-12-02 04:31 Istanbul
+
+## F1675 Professional Photographer Needed for High-Quality Photography
+- found: 2026-12-02 04:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Lighting, Adobe Lightroom
+- url: https://www.freelancer.com/projects/adobe-photoshop/Professional-Photographer-Needed-for
+- We are looking for a talented and experienced professional photographer to help us create high-quali
+
+## F1674 Employment Lawyer Needed for Workplace Dispute
+- found: 2026-12-02 04:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Litigation
+- url: https://www.freelancer.com/projects/legal-consultation/Employment-Lawyer-Needed-for-Workplace
+- I need an experienced employment lawyer to assist with a workplace dispute involving discrimination 
+
+## F1673 STAR Retype Scans into Word
+- found: 2026-12-02 04:31 | USD 750.0-1500.0 fixed | bids: 24
+- skills: Data Entry, Proofreading, Excel, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/transcription/Retype-Scans-into-Word
+- I have a collection of photos and scanned pages that need to be converted into an editable Word docu
+
+## F1672 Premium Sales Pitch Deck Design
+- found: 2026-12-02 04:31 | USD 30.0-250.0 fixed | bids: 92
+- skills: Graphic Design, Photoshop, Illustrator, Powerpoint, Marketing, Branding
+- url: https://www.freelancer.com/projects/infographics/Premium-Sales-Pitch-Deck-Design
+- I need a seasoned graphic designer who can turn my rough outline into a polished, visually striking 
+
+## F1671 STAR Fencing Takeoff & Estimating Services — Ongoing Support (Australia)
+- found: 2026-12-02 04:31 | AUD 100.0-500.0 fixed | bids: 32
+- skills: Project Management, Excel, Building Architecture, Civil Engineering, AutoCAD, Fencing
+- url: https://www.freelancer.com/projects/fencing/Fencing-Takeoff-Estimating-Services
+- Need an external estimator to provide fencing-specific quantity takeoffs and cost estimates for an A
+
+## F1670 STAR FREELANCE DATA ENTRY ASSISTANT – FLEXIBLE, STRAIGHTFORWARD PROJECT
+- found: 2026-12-02 04:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Data Processing, Data Entry, Excel, Web Search, Time Management, Internet Research
+- url: https://www.freelancer.com/projects/google-sheets/FREELANCE-DATA-ENTRY-ASSISTANT-FLEXIBLE
+- I'm currently looking for a reliable and detail-oriented freelancer to assist with a data entry proj
+
+## F1669 Admin & Social Media Support
+- found: 2026-12-02 04:31 | GBP 2.0-5.0 hourly | bids: 14
+- skills: Data Entry, Social Media Marketing, Customer Service, Email Handling, Social Media Management, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Admin-Social-Media-Support
+- I’m looking for a reliable pair of hands to keep three day-to-day areas running smoothly: First, I 
+
+## F1668 Investor Lead Generation Campaign
+- found: 2026-12-02 04:31 | AUD 250.0-750.0 fixed | bids: 28
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Investor-Lead-Generation-Campaign
+- I’m ready to scale an investment programme and my priority is clear: generate a steady flow of quali
+
+## F1667 Local SEO for Albany Restaurant Growth (Monthly Engagement) -- 2
+- found: 2026-12-02 04:31 | USD 30.0-250.0 fixed | bids: 62
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Local-SEO-for-Albany-Restaurant
+- PROJECT DESCRIPTION: Local & Website SEO Specialist for Hospitality Group PROJECT OVERVIEW: We are 
+
+## F1666 I would like to have an AI image of my wife, in various "adult " scenarios, outfits, extra things, etc..
+- found: 2026-12-02 04:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, AI Art Creation, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-image-generation/would-like-have-image-wife
+- More details: Can you confirm that everyone shown in the requested images is 18 or older and has ag
+
+## F1665 Nationwide EdTech School Outreach
+- found: 2026-12-02 04:31 | INR 150000.0-250000.0 fixed | bids: 1
+- skills: Sales, Market Research, Account Management, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Nationwide-EdTech-School-Outreach
+- Planrs Academy is a Bengaluru-based EdTech company that helps schools prepare students for the futur
+
+## F1664 STAR End-to-End Greenhouse ATS Setup
+- found: 2026-12-02 04:31 | AUD 250.0-750.0 fixed | bids: 54
+- skills: Recruitment, ServiceNow, Microsoft Azure, AI Chatbot, AI Development, AI Agents
+- url: https://www.freelancer.com/projects/recruitment/End-End-Greenhouse-ATS-Setup
+- Project Overview We are looking for an experienced Greenhouse ATS implementation consultant to conf
 
 ## F1663 Ecommerce Client Acquisition Partner Needed
 - found: 2026-12-02 03:31 | USD 30.0-250.0 fixed | bids: 6
@@ -5994,57 +6066,3 @@ updated: 2026-12-02 03:31 Istanbul
 - skills: Python, Engineering, Web Scraping, Artificial Intelligence, Web Development, Automation
 - url: https://www.freelancer.com/projects/python/Accelerated-Python-Dev-Web-Scraping
 - Looking for a fast, hands-on Python developer for a long-term collaboration covering web scraping, b
-
-## F664 Product Image Background Removal
-- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Image Processing, Photo Retouching, Adobe Photoshop, Background Removal
-- url: https://www.freelancer.com/projects/adobe-photoshop/Product-Image-Background-Removal
-- I have a batch of product and social-media pictures that need clean, professional background removal
-
-## F663 10 Original Future Garage / Deep Bass Instrumentals for Timiroff Music
-- found: 2026-11-29 03:31 | NZD 149.0-150.0 fixed | bids: 0
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Music Production
-- url: https://www.freelancer.com/projects/music-production/Original-Future-Garage-Deep-Bass
-- I’m commissioning 10 original instrumentals for Timiroff Music. The fixed budget is NZ$150 for the f
-
-## F662 STAR Senior Functional Consultant (Talent, Learning, Recruiting) - Workday Success Plans
-- found: 2026-11-29 03:31 | USD 2.0-8.0 hourly | bids: 6
-- skills: Talent Acquisition, Performance Management, Workflow Automation
-- url: https://www.freelancer.com/projects/workflow-automation/Senior-Functional-Consultant-Talent
-- I need an experienced Workday functional consultant to overhaul the candidate-facing parts of our Re
-
-## F661 Fun Adventure Story for Preschoolers
-- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Editing, Ghostwriting, Illustration, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/illustration/Fun-Adventure-Story-for-Preschoolers
-- I’m looking for a creative writer to craft a lively, age-appropriate adventure story for children ag
-
-## F660 STAR High-Converting Landing Page Copy
-- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, SEO, Marketing, Advertising, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/advertising/High-Converting-Landing-Page-Copy
-- I’m overhauling a key landing page and need sharp, persuasive website copy that pushes visitors to t
-
-## F659 Medical Article Writing & Editing
-- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Research, Proofreading, Editing, Article Writing, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/editing/Medical-Article-Writing-Editing
-- I need an experienced medical writer with solid research skills to turn a topic I provide into a pub
-
-## F658 Trainer Needed To Teach About Organization To New Hires
-- found: 2026-11-29 03:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Powerpoint, Learning Management Systems (LMS), Training Development, Educational Research, Instructional Design, Canva
-- url: https://www.freelancer.com/projects/instructional-design/Trainer-Needed-Teach-About-Organization
-- I need a well-structured induction programme created and delivered for a cohort of brand-new teacher
-
-## F657 Beginner How-To Blog Articles
-- found: 2026-11-29 03:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Articles-40840692
-- Every article on my blog is designed to guide absolute beginners through a new skill, tool, or workf
-
-## F656 STAR Build MedAspire EdTech Growth Platform
-- found: 2026-11-29 03:31 | INR 37500.0-75000.0 fixed | bids: 26
-- skills: SEO, Research, Conversion Rate Optimization, Web Development, Content Strategy, Full Stack Development
-- url: https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform
-- Hiring Expert Website Developers & Digital Marketing Specialists – Med Aspire Project Title End-to-
