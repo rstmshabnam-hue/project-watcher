@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 17:31 Istanbul
+updated: 2026-12-02 18:31 Istanbul
+
+## F1904 Executive Finance Leadership Interview Pack
+- found: 2026-12-02 18:31 | EUR 30.0-250.0 fixed | bids: 29
+- skills: Article Writing, Research Writing, Business Analysis, Business Writing, Leadership Development, Business Consulting
+- url: https://www.freelancer.com/projects/executive-coaching/Executive-Finance-Leadership-Interview
+- Executive Interview Preparation Pack for Senior Finance & Operations Leadership Role Project Descri
+
+## F1903 Long-Term Virtual Business Assistant | Monthly Compensation | Flexible Partnership
+- found: 2026-12-02 18:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Project Management, Data Entry, Technical Support, Customer Service, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Long-Term-Virtual-Business-Assistant
+- I'm a software developer looking for a motivated, reliable, and adventurous individual interested in
+
+## F1902 A Desperate Medical Student from Gaza Seeking Fundraising Help – Commission After Donations Only
+- found: 2026-12-02 18:31 | USD 10.0-16000.0 fixed | bids: 11
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Fundraising, Digital Marketing
+- url: https://www.freelancer.com/projects/fundraising/Desperate-Medical-Student-from-Gaza
+- Please Help Me Rebuild My Life – Fundraising Promoter Needed Dear friends, I am a medical student 
+
+## F1901 California MEP PE Stamp Needed
+- found: 2026-12-02 18:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/mechanical-engineering/California-MEP-Stamp-Needed
+- A complete set of mechanical, electrical, and plumbing drawings for a project in California is ready
+
+## F1900 PowerLynx Hotspot Configuration for ISP
+- found: 2026-12-02 18:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: System Admin, Computer Security, Cisco, Network Administration, WiFi, Network Security
+- url: https://www.freelancer.com/projects/network-engineer/PowerLynx-Hotspot-Configuration-for-ISP
+- I'm seeking a skilled professional to configure PowerLynx for my ISP hotspot network. Key requirem
+
+## F1899 Local Equipment Logistics Coordinator -- 2
+- found: 2026-12-02 18:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Logistics, Inventory Management, Time Management, Shipping
+- url: https://www.freelancer.com/projects/logistics-shipping/Local-Equipment-Logistics-Coordinator
+- Local Operations & Logistics Coordinator Company: Noveralis Solutions LLC Location: New Hampshire, F
+
+## F1898 IT Project Presentation & Client Engagement Specialist in Gangtok , East Sikkim
+- found: 2026-12-02 18:31 | INR 400.0-750.0 hourly | bids: 0
+- skills: Training, IT Project Management, Public Speaking, Consulting, Strategic Planning
+- url: https://www.freelancer.com/projects/public-speaking/Project-Presentation-Client-Engagement
+- I need a confident, articulate presenter to act as the face of our company during an upcoming sessio
+
+## F1897 Entry level Content Writer needed for new task
+- found: 2026-12-02 18:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Content-Writer-needed-40847032
+- I have a new content series planned for my site that focuses on education and personal growth, and I
+
+## F1896 STAR Dashboards Financieros en Excel y Power BI
+- found: 2026-12-02 18:31 | USD 30.0-250.0 fixed | bids: 50
+- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Financial Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/power-bi/Dashboards-Financieros-Excel-Power
+- Se busca especialista en Excel y Power BI Estamos buscando un profesional con experiencia en Excel 
+
+## F1895 STAR Virtual assistant and bookkeeping task Document Editing
+- found: 2026-12-02 18:31 | USD 250.0-750.0 fixed | bids: 60
+- skills: Data Entry, Proofreading, Excel, Editing, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/bookkeeping/Virtual-assistant-bookkeeping-task
+- I need a detail-minded editor to go through my invoices, receipts, and other bookkeeping records and
+
+## F1894 Google Ads Policy Workaround Campaign
+- found: 2026-12-02 18:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Market Research, Analytics
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Policy-Workaround-Campaign
+- I need a seasoned advertising professional who truly understands Google Ads policies—enough to keep 
+
+## F1893 Ecommerce Store SEO Traffic Boost
+- found: 2026-12-02 18:31 | INR 1500.0-12500.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Google Analytics
+- url: https://www.freelancer.com/projects/keyword-research/Ecommerce-Store-SEO-Traffic-Boost
+- My online store is stocked with a large catalog, yet Google sends only a trickle of visitors. I want
+
+## F1892 Engaging IG & FB Content Writer
+- found: 2026-12-02 18:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/copywriting/Engaging-Content-Writer
+- I want to hand over the day-to-day writing for my Instagram and Facebook accounts to someone who can
+
+## F1891 STAR Accurate Data Entry Specialist
+- found: 2026-12-02 18:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Specialist
+- I need support transferring information from various websites and online stores into a well-organize
+
+## F1890 STAR C#/.NET Developer Wanted – Cryptocurrency Trading Desktop Application
+- found: 2026-12-02 18:31 | USD 30.0-250.0 fixed | bids: 52
+- skills: .NET, C# Programming, Software Architecture, C++ Programming, Software Development, API
+- url: https://www.freelancer.com/projects/api/NET-Developer-Wanted-Cryptocurrency
+- We are looking for an experienced C#/.NET developer to modify and complete an existing desktop appli
 
 ## F1889 Comprehensive Manual Website Testing - No Development
 - found: 2026-12-02 17:31 | USD 10.0-100.0 fixed | bids: 75
@@ -6252,81 +6342,3 @@ updated: 2026-12-02 17:31 Istanbul
 - skills: Property Management, ChatGPT, AI Chatbot, AI Development, AI Agent Swarms, AI Integration
 - url: https://www.freelancer.com/projects/ai-automation/Operations-Manager-Property-Management
 - Pay: Above market for the right person, for about 20 hours a week, with raises at 90 days and one ye
-
-## F847 STAR Arabic OCR Workflow Optimization
-- found: 2026-11-29 17:31 | USD 25.0-50.0 hourly | bids: 41
-- skills: Machine Learning (ML), OCR, OCR Automation
-- url: https://www.freelancer.com/projects/optical-character-recognition/Arabic-OCR-Workflow-Optimization
-- We have an OCR project for Arabic documents. There is a set of more than 10 types of official docume
-
-## F846 Do you have Amazon in your country? 
-- found: 2026-11-29 17:31 | GBP 10.0-20.0 fixed | bids: 45
-- skills: Copywriting, Proofreading, Editing, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/you-have-Amazon-your-country
-- I want to check and see if my book is accessible in your country for purchase. as in some countries 
-
-## F845 Basic Algebra Inequality Help
-- found: 2026-11-29 17:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Matlab and Mathematica, Education & Tutoring, PDF, Word, Mathematics, Physics
-- url: https://www.freelancer.com/projects/algebra-tutoring/Basic-Algebra-Inequality-Help
-- I have a short set of basic-level algebra questions that center on solving inequalities and graphing
-
-## F844 Build and Test 555 Timer Device
-- found: 2026-11-29 17:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Project Management, Electronics, Microcontroller, Electrical Engineering, Arduino, Circuit Design
-- url: https://www.freelancer.com/projects/circuit-design/Build-Test-Timer-Device
-- Job Title: Simple 555 Timer Circuit Assembly (India Only) Job Description: I need a simple, custom
-
-## F843 Social Ad Editing & Marketing
-- found: 2026-11-29 17:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Copywriting, Social Media Marketing, Digital Marketing, Instagram Marketing, Content Creation, Facebook Ads
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Editing-Marketing
-- I need a skilled marketer-editor to take my existing ideas and turn them into high-performing social
-
-## F842 STAR Part-Time Finance & Planning Support -- 2
-- found: 2026-11-29 17:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/Part-Time-Finance-Planning-Support
-- I’m looking for ongoing, part-time help keeping my numbers organised and turning them into clear dir
-
-## F841 STAR Past Transactions Bookkeeping Cleanup
-- found: 2026-11-29 17:31 | CAD 15.0-25.0 hourly | bids: 6
-- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/Past-Transactions-Bookkeeping-Cleanup
-- I’m looking to bring my books fully up to date with a one-time cleanup focused strictly on bookkeepi
-
-## F840 STAR Convert PDF Invoices to Excel
-- found: 2026-11-29 17:31 | INR 750.0-1250.0 hourly | bids: 30
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Convert-PDF-Invoices-Excel
-- I have a set of clear, text-selectable PDF invoices and receipts that need to be transcribed into a 
-
-## F839 STAR Shopify Wellness Product Store Setup
-- found: 2026-11-29 17:31 | USD 30.0-250.0 fixed | bids: 179
-- skills: Website Design, SEO, eCommerce, Product Descriptions, HTML, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Wellness-Product-Store-Setup
-- I need a conversion-focused Shopify store built for BumpBan, a health and wellness brand aimed at ad
-
-## F838 STAR Business Gmail Promo Setup
-- found: 2026-11-29 17:31 | USD 15.0-25.0 hourly | bids: 30
-- skills: Website Design, Graphic Design, Email Marketing, Mailchimp, Digital Marketing, Google Sheets
-- url: https://www.freelancer.com/projects/digital-marketing/Business-Gmail-Promo-Setup
-- I want a Google-powered inbox that is more than just an email address. The goal is to turn a fresh G
-
-## F837 Urgent Website Buyer Acquisition
-- found: 2026-11-29 17:31 | USD 250.0-750.0 fixed | bids: 10
-- skills: Website Design, Graphic Design, Sales, Facebook Marketing, Marketing, Instagram
-- url: https://www.freelancer.com/projects/sales/Urgent-Website-Buyer-Acquisition
-- I have to sell a website, along with the domain, within the next 24 hours strictly. The commission i
-
-## F836 Content writer needed for English Writing Beginners level task 
-- found: 2026-11-29 17:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Content-writer-needed-for-English
-- I’m creating a small pack of printable, child-friendly practice sheets that help absolute beginners 
-
-## F835 Engaging Instagram Content Copywriter
-- found: 2026-11-29 17:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Content-Copywriter
-- Every week I need a fresh batch of Instagram post ideas, copies and captions that spark conversation
