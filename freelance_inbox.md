@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 01:31 Istanbul
+updated: 2026-12-03 02:31 Istanbul
+
+## F2014 Manhattan Item Pickup Assistant
+- found: 2026-12-03 02:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Freelance, Logistics, Delivery, Customer Service, Time Management, Appointment Setting
+- url: https://www.freelancer.com/projects/delivery/Manhattan-Item-Pickup-Assistant
+- The task is straightforward: meet my contact at a specified Manhattan location, collect a single ite
+
+## F2013 Maryland Barndominium Architectural Plans
+- found: 2026-12-03 02:31 | USD 250.0-750.0 fixed | bids: 68
+- skills: Building Architecture, Home Design, Structural Engineering, AutoCAD, Interior Design, Drafting
+- url: https://www.freelancer.com/projects/building-designer/Maryland-Barndominium-Architectural
+- # Architectural Designer Needed – 50′ × 100′ Barndominium / Pole Barn I am looking for an experienc
+
+## F2012 Affordable Facebook Ads Growth Support
+- found: 2026-12-03 02:31 | AUD 15.0-25.0 hourly | bids: 57
+- skills: Graphic Design, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Affordable-Facebook-Ads-Growth-Support
+- I need someone to help my small business with face book advertising. I will provide creatives. We ar
+
+## F2011 Safety & Quality Training PowerPoints
+- found: 2026-12-03 02:31 | USD 15.0-25.0 hourly | bids: 47
+- skills: Research, Powerpoint, Technical Writing, Research Writing, Training Development, Safety Consulting
+- url: https://www.freelancer.com/projects/training-development/Safety-Quality-Training-PowerPoints
+- I need PowerPoint presentations to train factory, warehouse, or field workers on safety and quality 
+
+## F2010 Long-Term Online Assistant (6~10h/day)
+- found: 2026-12-03 02:31 | USD 2.0-8.0 hourly | bids: 19
+- skills: JavaScript, Linux, PCB Layout, AutoCAD, Real Estate, Construction
+- url: https://www.freelancer.com/projects/pcb-layout/Long-Term-Online-Assistant-day
+- I’m looking for one dependable person to help me out with some simple, day-to-day online tasks on a 
+
+## F2009 Australian CA/CPA Statement Certification
+- found: 2026-12-03 02:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Accounting, Finance, Financial Analysis, Bookkeeping, Xero, Tax Compliance
+- url: https://www.freelancer.com/projects/financial-analysis/Australian-CPA-Statement-Certification
+- My bookkeeping for the last financial year is fully reconciled and sitting in Xero, complete with tr
+
+## F2008 Healthcare recruiter: find radiology techs in Dallas-Fort Worth, paid per verified sign-up
+- found: 2026-12-03 02:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Human Resources, Leads, Web Search, Recruitment, Linkedin, Healthcare Sales
+- url: https://www.freelancer.com/projects/linkedin/Healthcare-recruiter-find-radiology
+- RadCover is a new app in Dallas-Fort Worth (Texas, USA) where hospitals, ERs and imaging centers pos
+
+## F2007 Dropshipping Home Workout Store Setup
+- found: 2026-12-03 02:31 | USD 30.0-250.0 fixed | bids: 135
+- skills: Website Design, SEO, Shopping Cart Integration, eCommerce, eBay, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Dropshipping-Home-Workout-Store-Setup
+- This project covers everything needed to launch a ready-to-sell dropshipping store that centres on h
 
 ## F2006 Web-App Workspace Setup Help
 - found: 2026-12-03 01:31 | USD 750.0-1500.0 fixed | bids: 188
@@ -6390,63 +6438,3 @@ updated: 2026-12-03 01:31 Istanbul
 - skills: SEO, Marketing, Advertising, Email Marketing, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/marketing/Marketing-Support-for-Consultancy-Book
 - Full marketing and advertising support for support of new a new business management consultancy and 
-
-## F941 CCTV Audio Enhancement – Improve Speech Clarity and Recover Hard-to-Hear Dialogue ( Hindi n Punjabi)
-- found: 2026-11-30 01:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Audio Services, Sound Design, Audio Production, Audio Processing, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/CCTV-Audio-Enhancement-Improve-Speech
-- Title: CCTV Audio Enhancement – Improve Speech Clarity and Recover Hard-to-Hear Dialogue ( Hindi n P
-
-## F940 Building inspection
-- found: 2026-11-30 01:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Report Writing, Building Inspection
-- url: https://www.freelancer.com/projects/building-inspection/Building-inspection
-- Requirements: 1- On-site visit 2- Structural report covering all items 3- List of missing requiremen
-
-## F939 Complete Wood Retaining Wall & Stairs
-- found: 2026-11-30 01:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Carpentry, Landscaping
-- url: https://www.freelancer.com/projects/landscaping/Complete-Wood-Retaining-Wall-Stairs
-- I have a partially built retaining wall that still needs posts and final courses installed. An outdo
-
-## F938 Eye Adjustment for Portrait
-- found: 2026-11-30 01:31 | USD 10.0-30.0 fixed | bids: 38
-- skills: Photoshop, Photo Editing, Photoshop Design, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Eye-Adjustment-for-Portrait
-- I need a photo editing expert to adjust my daughter's eyes so she is looking directly at the camera.
-
-## F937 GIS Spatial Analysis & Mapping -- 2
-- found: 2026-11-30 01:31 | INR 400.0-750.0 hourly | bids: 1
-- skills: Report Writing, Cartography & Maps, Remote Sensing, Geospatial, Geographical Information System (GIS), Data Visualization
-- url: https://www.freelancer.com/projects/geographical-information-system/GIS-Spatial-Analysis-Mapping-40842019
-- I need an experienced GIS specialist to run a full spatial analysis workflow for me. The core task i
-
-## F936 HOT STAR Atención WhatsApp Ventas Express
-- found: 2026-11-30 01:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Data Entry, Sales, Customer Service, Time Management, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/google-sheets/Atenci-WhatsApp-Ventas-Express
-- Recibo entre 20 y 100 mensajes diarios en WhatsApp Business y quiero que cada persona que pregunte p
-
-## F935 Panduan Memilih Freelancer Penulis Pemasaran
-- found: 2026-11-30 01:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Copywriting, Data Entry, Proposal Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Panduan-Memilih-Freelancer-Penulis
-- Saya membutuhkan panduan praktis langkah-demi-langkah agar saya dapat mencari, menyeleksi, dan merek
-
-## F934 Guest post and link insertion suppliers wanted: monthly orders, UK and US sites
-- found: 2026-11-30 01:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: SEO, Link Building, Article Writing
-- url: https://www.freelancer.com/projects/link-building/Guest-post-link-insertion-suppliers
-- We buy guest posts and link insertions every month across many client projects, and we're adding sup
-
-## F933 Specjalista Ads i SEO sklepu
-- found: 2026-11-30 01:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Specjalista-Ads-SEO-sklepu
-- Prowadzę sklep internetowy i chcę znacząco zwiększyć sprzedaż. Szukam jednej osoby – nie agencji – k
-
-## F932 STAR Copilot–Dataverse Chatbot Integration
-- found: 2026-11-30 01:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Software Development, API Integration, Power Automate, GitHub CoPilot, AI Agents, Chatbot Development
-- url: https://www.freelancer.com/projects/power-automate/Copilot-Dataverse-Chatbot-Integration
-- I’m rolling out a production-grade Microsoft Copilot Studio chat agent and need an expert who can wi
