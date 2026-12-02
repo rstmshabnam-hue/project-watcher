@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 15:01 Istanbul
+updated: 2026-12-02 17:01 Istanbul
+
+## J350 Export Area Executive (Spanish Speaker)
+- Kastamonu Entegre | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4495186753
+
+## J349 Satış Uzmanı
+- Salt Analitik Laboratuvar Teknolojileri A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4495138994
+
+## J348 International Road Freight Sales Executive
+- CEVA Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4495189742
+
+## J347 Export Area Executive
+- Kastamonu Entegre | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4495192551
+
+## J346 Growth Specialist
+- Fomo Games | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4487892756
+
+## J345 Senior Sales Specialist
+- Bigg Dream | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4423121748
+
+## J344 Kıdemli Kilit Müşteri Yöneticisi
+- FELLAS FOODS | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4495185967
+
+## J343 Anlaşmalı Kurumlar Müdürü
+- Liv Hospital Group | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
+- url: https://www.linkedin.com/jobs/view/4495199444
 
 ## J342 2D Artist (Full-Time / Freelance)
 - Fugo Games | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-02 15:01 Istanbul
 ## J51 E-Ticaret & Dijital Kanallar Uzmanı
 - minycenter | Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
 - url: https://www.linkedin.com/jobs/view/4493885857
-
-## J50 Performance Marketing Specialist
-- Kepler Club | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4493898383
-
-## J49 Satış Operasyon Uzmanı (Asian side)
-- Enterprise Turkey | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4495817147
-
-## J48 Sales and Service Operation Specialist (Asian side)
-- STÄUBLI | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4479335821
-
-## J47 Client Advisor - Istanbul Airport | Russian Speaker
-- Tiffany & Co. | Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4431959855
-
-## J46 Dijital Pazarlama Uzmanı
-- Sonar Medya | Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4487147450
-
-## J45 Kıdemli Dijital Pazarlama Uzmanı (Sağlık Sektörü & Lead Kazanımı)
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4493883417
-
-## J44 Dış Ticaret Uzman Yardımcısı (Asian side)
-- SG İnsan Kaynakları Danışmanlık Şirketi | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4495303131
-
-## J43 Sales Specialist
-- Lena Proje Pazarlama | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4493891207
