@@ -1,5 +1,149 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 19:31 Istanbul
+updated: 2026-12-02 20:31 Istanbul
+
+## F1942 Polish & De-Plagiarize Research Paper
+- found: 2026-12-02 20:31 | USD 10.0-30.0 fixed | bids: 53
+- skills: Research, Proofreading, Editing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Polish-Plagiarize-Research-Paper
+- I’m finalizing a research paper in the health-education field and need a fresh set of expert eyes to
+
+## F1941 STAR 300-Page PDF to Word Conversion
+- found: 2026-12-02 20:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Entry, Proofreading, Excel, Technical Writing, PDF, Word
+- url: https://www.freelancer.com/projects/copy-editing/Page-PDF-Word-Conversion
+- I have a 300-page PDF whose text is fully selectable. I need it reproduced in Microsoft Word so the 
+
+## F1940 Realistic Dog Portrait Painting
+- found: 2026-12-02 20:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Photography, Photoshop, Illustration, Photo Editing, Painting, Art Consulting
+- url: https://www.freelancer.com/projects/painting/Realistic-Dog-Portrait-Painting-40847177
+- I'm looking for a skilled painter to create a realistic and detailed portrait of two dogs. The paint
+
+## F1939 Social Media English Content Writer
+- found: 2026-12-02 20:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-English-Content-Writer
+- I need a sharp English copywriter who can turn ideas and images into scroll-stopping social media po
+
+## F1938 Festive Touch-Up for Two Photos
+- found: 2026-12-02 20:31 | USD 30.0-250.0 fixed | bids: 146
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/image-processing/Festive-Touch-for-Two-Photos
+- I have two favorite holiday shots that I’d like to print as keepsakes and possibly turn into simple 
+
+## F1937 Long-Term Shopify Dropshipping Partner
+- found: 2026-12-02 20:31 | USD 8.0-15.0 hourly | bids: 41
+- skills: Management, Shopify, Digital Marketing, Instagram Marketing, Dropshipping, A/B Testing
+- url: https://www.freelancer.com/projects/shopify-site/Long-Term-Shopify-Dropshipping-Partner
+- I’m ready to hand the daily reins of my established Shopify store to a seasoned dropshipping profess
+
+## F1936 Options Strategy Analysis for Equity Derivatives
+- found: 2026-12-02 20:31 | INR 7500.0-15000.0 fixed | bids: 5
+- skills: Financial Research, Finance, Research Writing, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/business-analysis/Options-Strategy-Analysis-for-Equity
+- I need a written options strategy analysis delivered within 2 days. I am looking for a freelancer wh
+
+## F1935 Monthly SEO Specialist Required – Travel Website
+- found: 2026-12-02 20:31 | GBP 20.0-250.0 fixed | bids: 81
+- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Monthly-SEO-Specialist-Required-Travel
+- We are looking for an experienced SEO specialist who can help us improve organic search visibility, 
+
+## F1934 Shopify Customer Support & Admin
+- found: 2026-12-02 20:31 | USD 2.0-8.0 hourly | bids: 51
+- skills: Order Processing, Shopify, Customer Service, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/customer-service/Shopify-Customer-Support-Admin
+- I run a growing Shopify store and need day-to-day help keeping both customers and the back office ha
+
+## F1933 STAR Convert Scanned PDFs to Excel
+- found: 2026-12-02 20:31 | INR 12500.0-37500.0 fixed | bids: 38
+- skills: Python, Data Entry, Excel, OCR, Data Extraction, ABBYY FineReader
+- url: https://www.freelancer.com/projects/abbyy-finereader/Convert-Scanned-PDFs-Excel-40847119
+- I have a set of scanned PDF documents whose tables need to be lifted into an Excel workbook. Because
+
+## F1932 Ghostwriter Needed for Memoir Draft
+- found: 2026-12-02 20:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Ghostwriting, eBooks, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/memoir-writing/Ghostwriter-Needed-for-Memoir-Draft
+- I’m ready to turn my life’s journey into a publish-ready memoir and need an experienced ghostwriter 
+
+## F1931 HOT STAR Ketik Tulisan Tangan ke Word
+- found: 2026-12-02 20:31 | USD 50.0-? hourly | bids: 1
+- skills: Data Processing, Data Entry, Proofreading, Excel, Word, Typing
+- url: https://www.freelancer.com/projects/typing/Ketik-Tulisan-Tangan-Word
+- Saya memiliki sejumlah formulir dan catatan tulisan tangan berbahasa Indonesia yang perlu diketik ra
+
+## F1930 Write Soothing Baby Bedtime Story
+- found: 2026-12-02 20:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Editing, Illustration, Fiction, Book Writing, Poetry, Short Stories
+- url: https://www.freelancer.com/projects/editing/Write-Soothing-Baby-Bedtime-Story
+- I need a gentle bedtime story tailored to babies and toddlers aged 0–3. The tone must be soft and rh
+
+## F1929 Journal-Ready Medical Literature Review
+- found: 2026-12-02 20:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Research, Proofreading, Research Writing, Medical Writing, Statistical Analysis, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Journal-Ready-Medical-Literature-Review
+- I’m preparing a research article / literature review that must meet the standards of a peer-reviewed
+
+## F1928 दुनिया को अच्छा जीवन जीने के लिए सबसे प्रगति से खिलवाड़ नहीं करें प्रगति का विशेष क्या ध्यान रखें विशेष ध्यान यह रखा जाए पहले से सबसे ज्यादा प्रदूषण का प्रदूषण से कम करो जहां प्रदूषण ज्यादा हो रहा है वह बहुत ही ज्यादा पेड़ पौधे लगाए पेड़ पौधों को सबसे ज्य
+- found: 2026-12-02 20:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Delphi, J2ME, Office 365, Voice Acting (Seiyuu)
+- url: https://www.freelancer.com/projects/j-me/project-40847176
+- मुझे हिन्दी में एक आकर्षक वीडियो-स्क्रिप्ट चाहिए, जिसका केंद्र-बिंदु “दुनिया की सबसे बहुमूल्य चीज—प्
+
+## F1927 Virtual Assistant Email Copywriter $20/hr
+- found: 2026-12-02 20:31 | USD 30.0-250.0 fixed | bids: 65
+- skills: Copywriting, Research, Editing, Virtual Assistant, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/email-handling/Virtual-Assistant-Email-Copywriter
+- I handle a steady stream of internal communications and would like a reliable virtual assistant to k
+
+## F1926 B2B Lead Generation Ad Campaigns
+- found: 2026-12-02 20:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Marketing, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Lead-Generation-Campaigns
+- Project Description: I'm seeking a skilled digital marketer to create and optimize ads aimed at gene
+
+## F1925 SEO for Shipping Leads and Calls
+- found: 2026-12-02 20:31 | USD 250.0-750.0 fixed | bids: 72
+- skills: SEO, Link Building, Conversion Rate Optimization, Content Strategy, Lead Generation
+- url: https://www.freelancer.com/projects/seo/SEO-for-Shipping-Leads-Calls
+- ## Project Overview We are looking for an experienced SEO company or specialist to improve our webs
+
+## F1924 STAR OAuth2 Email API for M365/D365
+- found: 2026-12-02 20:31 | USD 250.0-750.0 fixed | bids: 110
+- skills: C# Programming, Software Architecture, Azure, Microsoft, RESTful, VB.NET
+- url: https://www.freelancer.com/projects/api-developmet/OAuth-Email-API-for
+- I need a compact, server-side REST API that will accept a caller’s email address, Azure Application 
+
+## F1923 Security SaaS Journey Prototypes
+- found: 2026-12-02 20:31 | CAD 2.0-8.0 hourly | bids: 71
+- skills: Web Security, Cloud Computing, Software Architecture, Amazon Web Services, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/figma/Security-SaaS-Journey-Prototypes
+- I need an interactive Figma file that walks a user through the entire experience of my upcoming secu
+
+## F1922 STAR SAP S/4HANA Upgrade Implementation Experts
+- found: 2026-12-02 20:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Technical Support, SAP, SAP Transformation, SAP Pay, SAP Master Data Governance, SAP HANA
+- url: https://www.freelancer.com/projects/sap/SAP-HANA-Upgrade-Implementation-Experts
+- Seeking SAP S/4HANA Implementation Partner – Enterprise Project We are seeking an experienced cons
+
+## F1921 Beginner How-To Blog Content
+- found: 2026-12-02 20:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Beginner-How-Blog-Content
+- I need a clear, friendly writer to craft a series of how-to, educational blog posts that walk true b
+
+## F1920 Kuliner makanan
+- found: 2026-12-02 20:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Graphic Design, Photoshop, Marketing, Packaging Design
+- url: https://www.freelancer.com/projects/graphic-design/Kuliner-makanan
+- Saya mencari ide logo baru yang segar dan mudah diingat untuk bisnis makanan dan minuman saya. Logo 
+
+## F1919 STAR AI GoHighLevel Lead Follow-Up Workflow
+- found: 2026-12-02 20:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Lead Generation, AI Chatbot, AI Development, GoHighLevel, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/GoHighLevel-Lead-Follow-Workflow
+- I need an AI-driven workflow built inside my GoHighLevel account that automatically follows up with 
 
 ## F1918 Metal Workshop Weld Up Kit Engineering Plan 
 - found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 74
@@ -6228,105 +6372,3 @@ updated: 2026-12-02 19:31 Istanbul
 - skills: CRM, Sales Promotion, SaaS Sales, Analytics Sales, Technology Sales, Sales Account Management
 - url: https://www.freelancer.com/projects/pitch-deck-writing/International-Sales-Growth-Consultant
 - IT Business Development Consultant – International B2B Sales Engagement Type: Freelance / Independe
-
-## F880 Sell wholesale99cents.com — 20% Commission for a Domain Sales Closer
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sell-wholesale-cents-com-Commission
-- I'm selling the premium domain wholesale99cents.com and I'm looking for a sales partner to find the 
-
-## F879 Toddler Adventure Kindness Storybook
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Publishing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Toddler-Adventure-Kindness-Storybook
-- I want a playful, age-appropriate adventure that toddlers (2–4 years old) can enjoy while gently lea
-
-## F878 Telegram Ads Targeting Indian Cricket Bettors
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Analytics, Creative Design
-- url: https://www.freelancer.com/projects/advertising/Telegram-Ads-Targeting-Indian-Cricket
-- I need a results-driven Telegram advertising campaign that reaches cricket fans across India who are
-
-## F877 Type Handwritten Notes ₹20/Page
-- found: 2026-11-29 19:31 | INR 400.0-750.0 hourly | bids: 10
-- skills: Proofreading, Editing, Transcription, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Type-Handwritten-Notes-Page
-- I have a stack of clear, handwritten English notes that I’d like converted into a Microsoft Word doc
-
-## F876 Maximize My Medicaid Plan Benefits
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Research, Technical Writing, Report Writing, Research Writing, Health Planning, Health Care Management
-- url: https://www.freelancer.com/projects/health-care-management/Maximize-Medicaid-Plan-Benefits
-- I’m currently uninsured and want to make the most of Medicaid as soon as I’m approved. What I need f
-
-## F875 Personal Secretary for Travel Errands
-- found: 2026-11-29 19:31 | INR 1500.0-2500.0 hourly | bids: 2
-- skills: Research, Logistics, Event Planning, Fashion Modeling, Time Management, Travel Ready
-- url: https://www.freelancer.com/projects/time-management/Personal-Secretary-for-Travel-Errands
-- I need someone who can step in and take charge of my personal errands, with a strong emphasis on tra
-
-## F874 Colorado Litigation Drafting Paralegal Needed - PART II of II (Part I already let)
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Legal, Editing, Legal Research, Drafting, Time Management, Legal Writing
-- url: https://www.freelancer.com/projects/litigation-expert/Colorado-Litigation-Drafting-Paralegal
-- Project Details $30.00 – 250.00 USD Help needed - PART II Experienced Litigation Paralegal / Legal 
-
-## F873 Business-sale freelancer needed: GCC buyer for a SHAMS-licensed company, paid on close
-- found: 2026-11-29 19:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Sales, Financial Research, Business Plans, Business Analysis, Market Research, Mergers and Acquisitions
-- url: https://www.freelancer.com/projects/business-development/Business-sale-freelancer-needed-GCC
-- I’m selling RentingEase, an asset-light student accommodation business registered in the UAE (Sharja
-
-## F872 STAR Scanned PDFs to Word Conversion
-- found: 2026-11-29 19:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Data Entry, Excel, Editing, PDF, Word, Typing
-- url: https://www.freelancer.com/projects/typing/Scanned-PDFs-Word-Conversion
-- I have a batch of scanned PDF documents that need to be turned into fully editable Word files. Every
-
-## F871 Beginner How-To Blog Articles
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Research, Blog, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Articles-40841636
-- The task is to produce clear, step-by-step how-to blog posts that help complete beginners master a p
-
-## F870 Professional Service Copywriting Needed
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/seo-writing/Professional-Service-Copywriting-Needed
-- I’m refreshing my site and want clear, persuasive website copy that explains my professional service
-
-## F869 Google Business Profile & Multilingual SEO
-- found: 2026-11-29 19:31 | USD 10.0-30.0 fixed | bids: 32
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/google-website-optimizer/Google-Business-Profile-Multilingual-SEO
-- I am looking to hire an SEO specialist to assist with two specific tasks for my website 1. Google B
-
-## F868 Copy Printed Text by Hand
-- found: 2026-11-29 19:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Copywriting, Data Entry, Proofreading, Editing, Transcription, PDF
-- url: https://www.freelancer.com/projects/transcription/Copy-Printed-Text-Hand
-- I need several printed pages and PDFs copied word-for-word onto clean sheets of paper in neat, consi
-
-## F867 Concise TikTok Ad Copy Summaries
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Copywriting, Branding, Advertising, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/copywriting/Concise-TikTok-Copy-Summaries
-- Cuento con varios anuncios ya escritos y necesito versiones mucho más cortas y directas que mantenga
-
-## F866 Business Launch Guidance Needed
-- found: 2026-11-29 19:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Marketing, Business Plans, Business Analysis, Business Writing, Marketing Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Business-Launch-Guidance-Needed
-- I’m in the early stages of building a product-based business that I want to sell both online and fac
-
-## F865 Medical SEO for Patient Leads -- 2
-- found: 2026-11-29 19:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: SEO, Website Management, SEO Writing, White Hat SEO
-- url: https://www.freelancer.com/projects/seo/Medical-SEO-for-Patient-Leads-40841693
-- I run a physiotherapy medical website that showcases a range of specialized treatments and I want to
-
-## F864 STAR Virtual Assistant for Development Task Management
-- found: 2026-11-29 19:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Project Management, Virtual Assistant, Agile Development, Software Development, Scripting, Documentation
-- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Development-Task
-- I’m looking for a reliable virtual assistant who can step into an engineering-heavy environment and 
