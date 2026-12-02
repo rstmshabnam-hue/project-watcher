@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 00:31 Istanbul
+updated: 2026-12-03 01:31 Istanbul
+
+## F2006 Web-App Workspace Setup Help
+- found: 2026-12-03 01:31 | USD 750.0-1500.0 fixed | bids: 188
+- skills: JavaScript, Linux, Cloud Computing, NoSQL Couch & Mongo, Node.js, Software Development
+- url: https://www.freelancer.com/projects/web-development/Web-App-Workspace-Setup-Help
+- I need a hand getting a clean, ready-to-use website / web-app workspace in place so I can focus on w
+
+## F2005 Private Driveway Bridge H&H Study
+- found: 2026-12-03 01:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Engineering, Civil Engineering, Finite Element Analysis
+- url: https://www.freelancer.com/projects/civil-engineering/Private-Driveway-Bridge-Study
+- I have a new private‐driveway bridge planned for a small creek in Summit County, Ohio. The site surv
+
+## F2004 Small Claims Filing Assistance
+- found: 2026-12-03 01:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Contracts, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-assistance/Small-Claims-Filing-Assistance
+- I need help preparing and filing a small claims case for a debt owed to me. Requirements: - Prepar
+
+## F2003 Draft Dutch DGA and Intercompany Agreements
+- found: 2026-12-03 01:31 | EUR 250.0-750.0 fixed | bids: 8
+- skills: Legal, Contracts, Employment Law, Compliance, Legal Writing, Invoicing
+- url: https://www.freelancer.com/projects/corporate-law/Draft-Dutch-DGA-Intercompany-Agreements
+- I need legally sound Dutch-law agreements for a DGA structure: - An employment agreement between th
+
+## F2002 10V Reference PCB Layout
+- found: 2026-12-03 01:31 | USD 30.0-250.0 fixed | bids: 30
+- skills: Electronics, Electrical Engineering, PCB Layout, Prototyping
+- url: https://www.freelancer.com/projects/prototyping/Reference-PCB-Layout
+- I already have a complete, verified circuit for a precision 10 V reference. What I now need is a cle
+
+## F2001 STAR Finance Data Verification and Reconciliation
+- found: 2026-12-03 01:31 | USD 2.0-8.0 hourly | bids: 32
+- skills: Data Entry, Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis
+- url: https://www.freelancer.com/projects/data-entry/Finance-Data-Verification-Reconciliation
+- I need assistance in verifying invoices, receipts, and entries, confirming data, and reconciling pay
+
+## F2000 Jamovi Statistics Expert Needed
+- found: 2026-12-03 01:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Statistics, Mathematics, Statistical Analysis, SPSS Statistics
+- url: https://www.freelancer.com/projects/statistics/Jamovi-Statistics-Expert-Needed
+- I need a Jamovi-savvy statistician to take my raw data, choose and run the appropriate tests, and tr
+
+## F1999 STAR AI Romance Roleplay Scripts
+- found: 2026-12-03 01:31 | USD 15.0-25.0 hourly | bids: 30
+- skills: Audio Services, Fiction, Voice Talent, Creative Writing, Romance Writing, AI Chatbot Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts
+- Craft five immersive, text-based roleplay chat scripts for an AI companion app. The stories must cen
+
+## F1998 U.S. Sales Partner - Individuals Only. -- 2
+- found: 2026-12-03 01:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Legal, Accounting, Sales, Business Plans, Business Analysis, Sales Promotion
+- url: https://www.freelancer.com/projects/legal/Sales-Partner-Individuals-Only
+- I’m ready to grow our boutique tech agency’s reach across U.S and need a driven individual—no agenci
 
 ## F1997 STAR Optimize Existing Business Listings
 - found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 44
@@ -6396,93 +6450,3 @@ updated: 2026-12-03 00:31 Istanbul
 - skills: Software Development, API Integration, Power Automate, GitHub CoPilot, AI Agents, Chatbot Development
 - url: https://www.freelancer.com/projects/power-automate/Copilot-Dataverse-Chatbot-Integration
 - I’m rolling out a production-grade Microsoft Copilot Studio chat agent and need an expert who can wi
-
-## F931 Tamil Novel Proofreader Needed
-- found: 2026-11-30 00:31 | USD 25.0-100.0 fixed | bids: 5
-- skills: Proofreading, Editing, Word Processing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/language-tutoring/Tamil-Novel-Proofreader-Needed
-- I have a full-length Tamil novel in draft form and I want a sharp pair of eyes to run through it sol
-
-## F930 Personalised Song Website Content
-- found: 2026-11-30 00:31 | GBP 5.0-10.0 hourly | bids: 15
-- skills: Content Creation, Acting
-- url: https://www.freelancer.com/projects/content-creation/Personalised-Song-Website-Content
-- I'm seeking a talented content creator to develop engaging and emotive website content for my person
-
-## F929 Personalised Song Website Content -- 2
-- found: 2026-11-30 00:31 | GBP 5.0-10.0 hourly | bids: 13
-- skills: Content Creation, Acting
-- url: https://www.freelancer.com/projects/content-creation/Personalised-Song-Website-Content-40841942
-- I'm seeking a talented content creator to develop engaging and emotive website content for my person
-
-## F928 STAR Luxury Footstools E-commerce Optimization
-- found: 2026-11-30 00:31 | GBP 2.0-5.0 hourly | bids: 83
-- skills: Website Design, Graphic Design, eCommerce, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Luxury-Footstools-commerce-Optimization
-- I need a skilled web developer and UI/UX designer to enhance my luxury footstools website. The main 
-
-## F927 Amazon Book Review Posting
-- found: 2026-11-30 00:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: Copywriting, Editing, Creative Writing, Content Writing, Writing, Amazon
-- url: https://www.freelancer.com/projects/writing/Amazon-Book-Review-Posting
-- I need a freelancer to post a short star rating with a brief comment on Amazon. Requirements: - An
-
-## F926 Need Genuine Local SEO Backlinks
-- found: 2026-11-30 00:31 | USD 30.0-250.0 fixed | bids: 47
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, SEO Auditing
-- url: https://www.freelancer.com/projects/content-writing/Need-Genuine-Local-SEO-Backlinks
-- I manage several websites that target local customers, most of them in the home-service space (plumb
-
-## F925 Liquor store - Local marketing and Sales Growth
-- found: 2026-11-30 00:31 | USD 8.0-15.0 hourly | bids: 31
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Liquor-store-Local-marketing-Sales
-- Royal Liquors of Inman is a liquor store based in Inman, South Carolina, USA. We offer wide select
-
-## F924 HOT STAR Secure First 20 Agency Clients
-- found: 2026-11-30 00:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Internet Marketing, Data Entry, Excel, Web Search, Digital Marketing, Account Management
-- url: https://www.freelancer.com/projects/digital-marketing/Secure-First-Agency-Clients
-- I run a full-service digital marketing agency that already excels at delivery: • custom websites f
-
-## F923 Children's Book Illustration & Design
-- found: 2026-11-30 00:31 | USD 30.0-250.0 fixed | bids: 68
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Book Design
-- url: https://www.freelancer.com/projects/digital-art/Children-Book-Illustration-Design
-- I'm creating a children's picture book and need a talented illustrator and book designer. Requirem
-
-## F922 Corporate Dispute Legal Action
-- found: 2026-11-30 00:31 | CAD 30.0-250.0 fixed | bids: 3
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Litigation
-- url: https://www.freelancer.com/projects/corporate-law/Corporate-Dispute-Legal-Action
-- I need a legal expert to handle a dispute between owners/shareholders in a corporation. The main iss
-
-## F921 Accurate Typing of Printed Documents
-- found: 2026-11-30 00:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Proofreading, Editing, Transcription
-- url: https://www.freelancer.com/projects/editing/Accurate-Typing-Printed-Documents
-- I have a collection of printed documents that must be re-typed with absolute accuracy into Microsoft
-
-## F920 STAR Saudi Consumer Phone List Needed
-- found: 2026-11-30 00:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Data Entry, Excel, Leads, Web Search, Data Analysis, Database Management
-- url: https://www.freelancer.com/projects/data-collection/Saudi-Consumer-Phone-List-Needed
-- I’m putting together a targeted sales outreach campaign and need a current database of individual co
-
-## F919 Grow Our Tall Denim E-Commerce Brand
-- found: 2026-11-30 00:31 | AUD 30.0-250.0 fixed | bids: 52
-- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, Shopify, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Our-Tall-Denim-Commerce
-- Digital Marketing Specialist – Ongoing Monthly Work (10 Hours Per Month) We are looking for an expe
-
-## F918 Strategi Penawaran Pelanggan Eksisting
-- found: 2026-11-30 00:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Strategi-Penawaran-Pelanggan-Eksisting
-- Saya ingin meningkatkan penjualan dari pelanggan yang sudah ada melalui kanal utama Instagram. Saat 
-
-## F917 STAR Car Enthusiast Shopify POD Store Setup
-- found: 2026-11-30 00:31 | USD 75.0-150.0 fixed | bids: 180
-- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store
-- Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negoti
