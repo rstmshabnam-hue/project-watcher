@@ -1,5 +1,143 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 16:31 Istanbul
+updated: 2026-12-02 17:31 Istanbul
+
+## F1889 Comprehensive Manual Website Testing - No Development
+- found: 2026-12-02 17:31 | USD 10.0-100.0 fixed | bids: 75
+- skills: Testing / QA, Website Testing, Usability Testing, Test Plan Writing, Regression Testing, Accessibility Testing
+- url: https://www.freelancer.com/projects/testing-qa/Comprehensive-Manual-Website-Testing-40846856
+- I’m ready to hand over full access to our staging site and need a sharp-eyed tester to walk through 
+
+## F1888 Sample Size & Sampling Framework
+- found: 2026-12-02 17:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Research, Technical Writing, Statistical Analysis, Documentation, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/statistical-analysis/Sample-Size-Sampling-Framework
+- i am looking for a person who can help me to frame research methodology for my phd work. need help t
+
+## F1887 Design 3 Meta Ad Creatives - All Placement Sizes
+- found: 2026-12-02 17:31 | USD 10.0-30.0 fixed | bids: 39
+- skills: Graphic Design, Banner Design, Photoshop, Advertising, Photoshop Design, Advertisement Design
+- url: https://www.freelancer.com/projects/advertisement-design/Design-Meta-Creatives-All-Placement
+- We need three static ad creatives for a Meta (Facebook and Instagram) campaign promoting Sellable In
+
+## F1886 Vegetarian 7-Day Weight-Loss Plan
+- found: 2026-12-02 17:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Nutrition, Food Safety
+- url: https://www.freelancer.com/projects/nutrition/Vegetarian-Day-Weight-Loss-Plan
+- I need a complete seven-day meal plan that helps me drop weight quickly yet safely, using only veget
+
+## F1885 STAR Modern QR Menu Design with Photos
+- found: 2026-12-02 17:31 | INR 699.0-999.0 fixed | bids: 40
+- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, UX / User Experience
+- url: https://www.freelancer.com/projects/css/Modern-Menu-Design-with-Photos
+- I need a sleek, mobile-first menu that opens instantly when guests scan a single QR code at the tabl
+
+## F1884 Low-Risk Binance Futures Signals
+- found: 2026-12-02 17:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Algorithm, Statistics, Metatrader, Mathematics, Risk Management, Trading
+- url: https://www.freelancer.com/projects/trading/Low-Risk-Binance-Futures-Signals
+- I trade primarily on Binance Futures and I’m looking for clear, low-risk signals I can execute quick
+
+## F1883 STAR Department Job Classification System
+- found: 2026-12-02 17:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Research, Excel, Technical Writing, Human Resources, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/compensation-consulting/Department-Job-Classification-System
+- I need a complete job classification framework for a single department so that everyone’s level and 
+
+## F1882 Contemporary Diamond Jewelry Designer Needed
+- found: 2026-12-02 17:31 | INR 30000.0-50000.0 fixed | bids: 8
+- skills: Graphic Design, Illustration, Concept Design, Product Design, Jewellery, Concept Art
+- url: https://www.freelancer.com/projects/sketching/Contemporary-Diamond-Jewelry-Designer
+- Freelance Jewelry Designer – Contemporary Diamond Jewelry (Concept Sketches to Technical Sheets) We'
+
+## F1881 STAR Easy Remote Assistant Job – Support Our Software Team
+- found: 2026-12-02 17:31 | USD 2.0-8.0 hourly | bids: 25
+- skills: Project Management, Data Entry, Research, Excel, Customer Support, Virtual Assistant
+- url: https://www.freelancer.com/projects/administrative-support/Easy-Remote-Assistant-Job-Support
+- I’m looking for a reliable helper who can free up my engineers by taking over the simple but time-co
+
+## F1880 Australian Import Setup for Amazon FBA
+- found: 2026-12-02 17:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Logistics, Import/Export, Tax Compliance, Amazon FBA
+- url: https://www.freelancer.com/projects/import-export/Australian-Import-Setup-for-Amazon
+- Australian Customs & Import Specialist — Non-Resident Importer Setup (ABN, GST, Duty) for Amazon AU 
+
+## F1879 Commission Agent for Scarf Retailers
+- found: 2026-12-02 17:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Research, Sales, Marketing, Web Search, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Commission-Agent-for-Scarf-Retailers
+- Connecting my scarf line with boutiques and fashion stores in India’s major metro cities is the imme
+
+## F1878 Artistic Bronze Plaque Collage Design
+- found: 2026-12-02 17:31 | USD 30.0-250.0 fixed | bids: 137
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Creative Design
+- url: https://www.freelancer.com/projects/photo-editing/Artistic-Bronze-Plaque-Collage-Design
+- I'm seeking a skilled graphic designer to create a six-photo collage for a bronze memorial plaque fo
+
+## F1877 Verify Saudi Architectural Design Guidelines (Central Najdi) item by item — architect
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 6
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1876 Verify Saudi Architectural Design Guidelines (Hejazi Coast) item by item — architect
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 4
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846921
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1875 Verify Saudi Architectural Design Guidelines (Abha Highlands) item by item — architect
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 5
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846923
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1874 Verify Saudi Architectural Design Guidelines: Farasan Islands + East Coast
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 4
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846925
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1873 Verify Saudi Architectural Design Guidelines: Aseer Escarpment (Asdar Asir) + Qatif Oasis
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 4
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846926
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1872 Verify Saudi Architectural Design Guidelines (Bisha Desert + Najran) item by item — architect
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 4
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846927
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1871 Verify Saudi Architectural Design Guidelines: Tihama Coast + Al-Ahsa Oasis
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 4
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846928
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1870 Verify Saudi Architectural Design Guidelines: Tihama Slopes (Foothills) + Taif Highlands
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 4
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846929
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1869 Verify Saudi Architectural Design Guidelines: Eastern Najdi + Sarawat Mountains
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 6
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846930
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1868 Verify Saudi Architectural Design Guidelines: Northern Najdi + Inner Madinah
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 5
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846931
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
+
+## F1867 Verify Saudi Architectural Design Guidelines: Tabuk Coast + Madinah Rural
+- found: 2026-12-02 17:31 | USD 60.0-60.0 fixed | bids: 8
+- skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
+- url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846932
+- Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
 
 ## F1866 Event Poster & Flyer Design
 - found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 116
@@ -6192,51 +6330,3 @@ updated: 2026-12-02 16:31 Istanbul
 - skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
 - url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Content-Copywriter
 - Every week I need a fresh batch of Instagram post ideas, copies and captions that spark conversation
-
-## F834 STAR Build Beauty Shopify Store
-- found: 2026-11-29 16:31 | USD 30.0-250.0 fixed | bids: 187
-- skills: Website Design, CSS, eCommerce, HTML, Shopify, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/shopify-development/Build-Beauty-Shopify-Store
-- I’m launching a line of beauty and wellness products and need a complete Shopify store set up to sel
-
-## F833 Precast Post-Tension Tank Design
-- found: 2026-11-29 16:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Engineering, Civil Engineering, Structural Engineering, Building Design, Water Treatment
-- url: https://www.freelancer.com/projects/water-treatment/Precast-Post-Tension-Tank-Design
-- Structural Engineer – Precast & Post-Tensioned Concrete Tanks Looking for an experienced structural
-
-## F832 Convert Scanned PDF to Word
-- found: 2026-11-29 16:31 | INR 2500.0-? hourly | bids: 18
-- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/document-checking/Convert-Scanned-PDF-Word
-- I have an English-language document that only exists as a scanned PDF. I need every word transcribed
-
-## F831 Fusion Ethnic-Western Womenswear Collection
-- found: 2026-11-29 16:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Graphic Design, Fashion Design, Illustration, Pattern Making, Textile Design, Technical Drawing / Tech Pack
-- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Fusion-Ethnic-Western-Womenswear
-- I’m building a new womenswear label that marries Indian heritage with modern, global style. Think fl
-
-## F830 STAR Business Site with Contact Form
-- found: 2026-11-29 16:31 | USD 750.0-1500.0 fixed | bids: 223
-- skills: JavaScript, Website Design, CSS, HTML, Web Development, Frontend Development
-- url: https://www.freelancer.com/projects/web-development/Business-Site-with-Contact-Form
-- I need a clean, professional business website built from scratch, and the very first milestone will 
-
-## F829 TikTok Account Growth Specialist Needed
-- found: 2026-11-29 16:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Social Media Marketing, Tiktok Ads
-- url: https://www.freelancer.com/projects/tiktok-ads/TikTok-Account-Growth-Specialist-Needed
-- I am looking for an experienced TikTok growth specialist to help grow my TikTok account organically.
-
-## F828 Data Entry & PDF Conversion
-- found: 2026-11-29 16:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, PDF, Word, Copy Typing, OCR, Word Processing
-- url: https://www.freelancer.com/projects/adobe-acrobat/Data-Entry-PDF-Conversion
-- I need a detail-oriented freelancer who can keep pace with two recurring tasks. Most of the workl
-
-## F827 Beginner-Friendly Tech Product Descriptions
-- found: 2026-11-29 16:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Product Descriptions
-- url: https://www.freelancer.com/projects/technical-writing/Beginner-Friendly-Tech-Product
-- I have a range of technology and electronics items that need clear, easy-to-read product description
