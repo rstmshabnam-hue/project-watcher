@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 19:01 Istanbul
+updated: 2026-12-02 21:01 Istanbul
+
+## J373 BD Specialist – Turkey (Remote)
+- TradeInt | Trade Intelligence Global | Türkiye | LinkedIn remote | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4495195435
+
+## J372 YURT DIŞI KANAL SATIŞ YÖNETİCİSİ - ANKARA - YAZILIM SEKTÖRÜ
+- Michael Page | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4495401156
+
+## J371 B2B Satış ve İş Geliştirme Uzmanı
+- Oto Stüdyo 360 | Türkiye | LinkedIn remote | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4495106061
+
+## J370 Dijital Kampanyalar Uzmanı
+- AÇEV - Anne Çocuk Eğitim Vakfı | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4495185975
+
+## J369 Sales Operations Executive (FMCG)
+- MINDPICKED | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4495412233
+
+## J368 District Commercial Manager
+- Philip Morris International | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4495133547
+
+## J367 NKA & E-Commerce Sales Manager
+- Danone | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
+- url: https://www.linkedin.com/jobs/view/4497653081
 
 ## J366 Kurumsal Satış Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-02 19:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-02 19:01 Istanbul
 ## J74 B2B Sales Manager
 - CAFEPASTE | Istanbul, Türkiye | LinkedIn remote | found 2026-11-28 05:01
 - url: https://www.linkedin.com/jobs/view/4494232208
-
-## J73 İş Geliştirme ve Satış Uzmanı
-- Siem Grup | Çorlu, Tekirdağ, Türkiye | LinkedIn remote | found 2026-11-28 05:01
-- url: https://www.linkedin.com/jobs/view/4494227034
-
-## J72 Chef De Partie (Isokyo)-Asian Restaurant
-- Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2026-11-28 05:01
-- url: https://www.linkedin.com/jobs/view/4480327051
-
-## J71 Medical Tourism Sales Specialist (Asian side)
-- Voilà Health Tourism | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-28 03:01
-- url: https://www.linkedin.com/jobs/view/4493894598
-
-## J70 Nakit Yönetimi Satış Yönetmeni
-- Yapı Kredi | Istanbul, Türkiye | LinkedIn | found 2026-11-28 03:01
-- url: https://www.linkedin.com/jobs/view/4495302676
-
-## J69 Customer Success Manager (Fluent Russian)
-- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-27 23:01
-- url: https://www.linkedin.com/jobs/view/4478451778
-
-## J68 SAHA SATIŞ SORUMLUSU
-- BABİL PROJE | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-11-27 23:01
-- url: https://www.linkedin.com/jobs/view/4494202341
-
-## J67 Satış Müşteri Yöneticisi (Asian side)
-- Teksan | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-11-27 23:01
-- url: https://www.linkedin.com/jobs/view/4495812289

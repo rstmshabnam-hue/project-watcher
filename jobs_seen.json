@@ -486,82 +486,19 @@
 "li:4495199622": 1796227274,
 "li:4495409088": 1796227274,
 "li:4495195309": 1796227274,
-"li:4495179986": 1796227274
+"li:4495179986": 1796227274,
+"li:4497653081": 1796234483,
+"li:4495133547": 1796234483,
+"li:4495412233": 1796234483,
+"li:4495185975": 1796234483,
+"li:4495106061": 1796234483,
+"li:4495401156": 1796234483,
+"li:4495195435": 1796234483
 },
-"counter": 366,
-"last_run": 1796227274.302929,
+"counter": 373,
+"last_run": 1796234483.459864,
 "initialized": true,
 "sent": [
-{
-"num": "J67",
-"title": "Satış Müşteri Yöneticisi",
-"company": "Teksan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495812289",
-"location": "Sancaktepe, Istanbul, Türkiye",
-"t": 1795809674,
-"asian": true
-},
-{
-"num": "J68",
-"title": "SAHA SATIŞ SORUMLUSU",
-"company": "BABİL PROJE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494202341",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1795809674,
-"asian": false
-},
-{
-"num": "J69",
-"title": "Customer Success Manager (Fluent Russian)",
-"company": "S&P Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4478451778",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795809674,
-"asian": false
-},
-{
-"num": "J70",
-"title": "Nakit Yönetimi Satış Yönetmeni",
-"company": "Yapı Kredi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495302676",
-"location": "Istanbul, Türkiye",
-"t": 1795824074,
-"asian": false
-},
-{
-"num": "J71",
-"title": "Medical Tourism Sales Specialist",
-"company": "Voilà Health Tourism",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493894598",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1795824074,
-"asian": true
-},
-{
-"num": "J72",
-"title": "Chef De Partie (Isokyo)-Asian Restaurant",
-"company": "Raffles Hotels & Resorts",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4480327051",
-"location": "Istanbul, Türkiye",
-"t": 1795831269,
-"asian": false
-},
-{
-"num": "J73",
-"title": "İş Geliştirme ve Satış Uzmanı",
-"company": "Siem Grup",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494227034",
-"location": "Çorlu, Tekirdağ, Türkiye",
-"t": 1795831269,
-"asian": false
-},
 {
 "num": "J74",
 "title": "B2B Sales Manager",
@@ -3490,6 +3427,76 @@
 "url": "https://www.linkedin.com/jobs/view/4495179986",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1796227274,
+"asian": false
+},
+{
+"num": "J367",
+"title": "NKA & E-Commerce Sales Manager",
+"company": "Danone",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497653081",
+"location": "Istanbul, Türkiye",
+"t": 1796234483,
+"asian": false
+},
+{
+"num": "J368",
+"title": "District Commercial Manager",
+"company": "Philip Morris International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495133547",
+"location": "Istanbul, Türkiye",
+"t": 1796234483,
+"asian": false
+},
+{
+"num": "J369",
+"title": "Sales Operations Executive (FMCG)",
+"company": "MINDPICKED",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495412233",
+"location": "Istanbul, Türkiye",
+"t": 1796234483,
+"asian": false
+},
+{
+"num": "J370",
+"title": "Dijital Kampanyalar Uzmanı",
+"company": "AÇEV - Anne Çocuk Eğitim Vakfı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495185975",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1796234483,
+"asian": false
+},
+{
+"num": "J371",
+"title": "B2B Satış ve İş Geliştirme Uzmanı",
+"company": "Oto Stüdyo 360",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495106061",
+"location": "Türkiye",
+"t": 1796234483,
+"asian": false
+},
+{
+"num": "J372",
+"title": "YURT DIŞI KANAL SATIŞ YÖNETİCİSİ - ANKARA - YAZILIM SEKTÖRÜ",
+"company": "Michael Page",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495401156",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1796234483,
+"asian": false
+},
+{
+"num": "J373",
+"title": "BD Specialist – Turkey (Remote)",
+"company": "TradeInt | Trade Intelligence Global",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495195435",
+"location": "Türkiye",
+"t": 1796234483,
 "asian": false
 }
 ]
