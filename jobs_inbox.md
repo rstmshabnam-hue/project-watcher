@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 09:01 Istanbul
+updated: 2026-12-02 11:01 Istanbul
+
+## J323 B2B İş Geliştirme ve Satış Partneri
+- Psirez Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
+- url: https://www.linkedin.com/jobs/view/4494860342
+
+## J322 Satış ve Pazarlama Uzmanı (Asian side)
+- E-Peak Trading & Consulting | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
+- url: https://www.linkedin.com/jobs/view/4497601269
+
+## J321 TikTok Commerce - Campaign Manager
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
+- url: https://www.linkedin.com/jobs/view/4496903254
+
+## J320 Dijital Performans Uzmanı
+- ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
+- url: https://www.linkedin.com/jobs/view/4497606417
+
+## J319 Key Account Manager
+- METRANS Group | Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
+- url: https://www.linkedin.com/jobs/view/4495156095
+
+## J318 Business Development Manager (Mobile Gaming)
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
+- url: https://www.linkedin.com/jobs/view/4495152678
 
 ## J317 TikTok Commerce - Senior Account Manager
 - TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-02 05:01
@@ -1114,89 +1138,65 @@ updated: 2026-12-02 09:01 Istanbul
 - url: https://www.linkedin.com/jobs/view/4495575973
 
 ## J39 Satış Birim Yöneticisi / Müşteri Temsilcisi / Satış Destek Uzmanı
-- PhillipCapital Türkiye |  | LinkedIn | found 2026-12-02 09:01
+- PhillipCapital Türkiye |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493871546
 
 ## J38 İhracat Müdürü
-- ILBAK Holding |  | LinkedIn | found 2026-12-02 09:01
+- ILBAK Holding |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493893011
 
 ## J37 Satış ve Pazarlama Uzmanı
-- Tırtaş Logistics |  | LinkedIn | found 2026-12-02 09:01
+- Tırtaş Logistics |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493877580
 
 ## J36 Regional Operations Specialist (SALES Capital Equipment Focus)(Based in Istanbul, Turkey)
-- MicroPort |  | LinkedIn | found 2026-12-02 09:01
+- MicroPort |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4495085489
 
 ## J35 Senior Enterprise Account Executive
-- Infoblox |  | LinkedIn | found 2026-12-02 09:01
+- Infoblox |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4471426757
 
 ## J34 Partner Account Specialist
-- Autodesk |  | LinkedIn | found 2026-12-02 09:01
+- Autodesk |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4469682621
 
 ## J33 Distribution Account Manager, Turkey / Eastern Europe
-- Cohesity |  | LinkedIn | found 2026-12-02 09:01
+- Cohesity |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4495589812
 
 ## J32 Account Manager
-- 51 DIGITAL |  | LinkedIn | found 2026-12-02 09:01
+- 51 DIGITAL |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493868865
 
 ## J31 İstanbul Bölge Satış Sorumlusu
-- Nilpa Pano |  | LinkedIn | found 2026-12-02 09:01
+- Nilpa Pano |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493872621
 
 ## J30 Account Executive, Expansion Sales
-- Autodesk |  | LinkedIn | found 2026-12-02 09:01
+- Autodesk |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4486920420
 
 ## J29 Business Development & Sales Manager (Mobile Gaming)
-- Transsion |  | LinkedIn remote | found 2026-12-02 09:01
+- Transsion |  | LinkedIn remote | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493862942
 
 ## J28 Pilates Eğitmeni-Fitness Eğitmeni
-- Fitness Farm |  | LinkedIn | found 2026-12-02 09:01
+- Fitness Farm |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493862886
 
 ## J27 Global Human Resources Business Partner
-- Tiryaki Agro |  | LinkedIn | found 2026-12-02 09:01
+- Tiryaki Agro |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4495589181
 
 ## J26 Dijital Performans Yöneticisi
-- Carex Sweden |  | LinkedIn | found 2026-12-02 09:01
+- Carex Sweden |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493885006
 
 ## J25 Digital Marketing Sales Specialist
-- MooF Digital Agency |  | LinkedIn | found 2026-12-02 09:01
+- MooF Digital Agency |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493412631
 
 ## J24 Yerel Zincirler Müşteri Yöneticisi
-- Eruslu Sağlık Ürünleri |  | LinkedIn | found 2026-12-02 09:01
+- Eruslu Sağlık Ürünleri |  | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4493802777
-
-## J23 Territory Manager, Cardio Pulmonary
-- LivaNova |  | LinkedIn remote | found 2026-12-02 09:01
-- url: https://www.linkedin.com/jobs/view/4493875167
-
-## J22 Sales Senior Advisor - Turkey & North Africa (d/f/m)
-- Baker Hughes |  | LinkedIn remote | found 2026-12-02 09:01
-- url: https://www.linkedin.com/jobs/view/4495567939
-
-## J21 Senior Account Executive, Ads
-- Unity |  | LinkedIn remote | found 2026-12-02 09:01
-- url: https://www.linkedin.com/jobs/view/4486970702
-
-## J20 Marketing Manager
-- Rönesans Gayrimenkul Yatırım |  | LinkedIn | found 2026-12-02 09:01
-- url: https://www.linkedin.com/jobs/view/4491107093
-
-## J19 Satış Yöneticisi OT/VT & Bilişim Donanımları
-- POSSIFY |  | LinkedIn | found 2026-12-02 09:01
-- url: https://www.linkedin.com/jobs/view/4487469846
-
-## J18 Country Manager TKS, Turkey
-- Trafimet |  | LinkedIn | found 2026-12-02 09:01
-- url: https://www.linkedin.com/jobs/view/4495058260
