@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 15:31 Istanbul
+updated: 2026-12-02 16:31 Istanbul
+
+## F1866 Event Poster & Flyer Design
+- found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 116
+- skills: Graphic Design, Illustrator, Branding, Adobe InDesign, Poster Design, Flyer Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Event-Poster-Flyer-Design
+- I run an established business and I need a fresh set of print materials—think eye-catching posters a
+
+## F1865 Business Report Proofreading
+- found: 2026-12-02 16:31 | USD 2.0-35.0 hourly | bids: 52
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Business Plans, Business Analysis
+- url: https://www.freelancer.com/projects/copy-editing/Business-Report-Proofreading-40846805
+- I have a business report that is ready in draft form and now requires a careful proofread and light 
+
+## F1864 Natural Photo Editing
+- found: 2026-12-02 16:31 | AUD 30.0-250.0 fixed | bids: 130
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Editing
+- I need a skilled photo editor to enhance a set of 8 photos. The goal is to achieve a natural and rea
+
+## F1863 Write Heartfelt Picture Book Story
+- found: 2026-12-02 16:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Editing, Ghostwriting, eBooks, Illustration, Fiction, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Write-Heartfelt-Picture-Book-Story
+- I need a warm, engaging picture-book manuscript for children aged 3–6. The heart of the tale will be
+
+## F1862 Format 9,500-Word Private Booklet
+- found: 2026-12-02 16:31 | GBP 10.0-15.0 hourly | bids: 98
+- skills: Graphic Design, Editing, Publishing, PDF, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/publishing/Format-Word-Private-Booklet
+- I have a 9,500-word article that I want to circulate only among family and friends, yet I’d like it 
+
+## F1861 Copyright Registration for Manuscript
+- found: 2026-12-02 16:31 | INR 400.0-750.0 hourly | bids: 1
+- skills: Legal Research, Legal Writing, Copyright, Legal Consultation, Intellectual Property Law
+- url: https://www.freelancer.com/projects/copyright/Copyright-Registration-for-Manuscript
+- I have a completed piece of written work that is ready to be placed on record, and I want the regist
+
+## F1860 Ongoing Luxury Wedding Photo Editing
+- found: 2026-12-02 16:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Ongoing-Luxury-Wedding-Photo-Editing
+- I need a reliable editor who can take entire wedding galleries and give them a cohesive, high-end lo
+
+## F1859 Business Proposal PDF Creation
+- found: 2026-12-02 16:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Graphic Design, Powerpoint, Branding, Typography, Editing, Adobe InDesign
+- url: https://www.freelancer.com/projects/typography/Business-Proposal-PDF-Creation
+- I have all the copy, charts, and branding guidelines ready—I now need them shaped into a polished, c
+
+## F1858 Custom Soyjak Image Creation
+- found: 2026-12-02 16:31 | EUR 8.0-30.0 fixed | bids: 38
+- skills: Illustrator, Illustration, Caricature & Cartoons, Digital Art, Character Design
+- url: https://www.freelancer.com/projects/digital-art/Custom-Soyjak-Image-Creation
+- I'm looking for an artist to convert a photo of a friend of mine into a Soyjak-style image. Require
+
+## F1857 STAR Virtual Assistant for Data Organization
+- found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Data Processing, Project Management, Data Entry, Excel, Virtual Assistant, Microsoft Outlook
+- url: https://www.freelancer.com/projects/microsoft-outlook/Virtual-Assistant-for-Data-Organization
+- I need a reliable virtual assistant who can jump straight into cleaning up and maintaining my digita
+
+## F1856 Professional Proofreading and Editing
+- found: 2026-12-02 16:31 | USD 2.0-35.0 hourly | bids: 38
+- skills: Proofreading, Editing, Content Writing, Word Processing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/copy-editing/Professional-Proofreading-Editing
+- I have a complete draft that now needs a meticulous proof-read to make sure every sentence is clear,
+
+## F1855 Type 10-Page Class Notes PDF
+- found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Typing
+- url: https://www.freelancer.com/projects/proofreading/Type-Page-Class-Notes-PDF
+- I will send you scans of ten handwritten class-notes pages and need every word transcribed accuratel
+
+## F1854 Beginner Digital Marketing Mentorship
+- found: 2026-12-02 16:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Marketing, Analytics, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Beginner-Digital-Marketing-Mentorship
+- I need a patient coach who can take me from zero experience to confidently running campaigns for pay
+
+## F1853 White-Label Google & Meta Ads
+- found: 2026-12-02 16:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/google-ads/White-Label-Google-Meta-Ads
+- I run a digital marketing agency specializing in local lead generation for [Niche, e.g., roofing con
+
+## F1852 STAR Female Storytellers for AI Roleplay Chats - 6
+- found: 2026-12-02 16:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Testing / QA, Illustrator, Illustration, Article Writing, Caricature & Cartoons, Content Writing
+- url: https://www.freelancer.com/projects/testing-qa/Female-Storytellers-for-Roleplay-Chats
+- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
+
+## F1851 Human-Centred AI Research Support
+- found: 2026-12-02 16:31 | USD 10.0-50.0 fixed | bids: 48
+- skills: Report Writing, Data Science, Data Analysis, AI Model Development, AI Research, AI Development
+- url: https://www.freelancer.com/projects/ai-research/Human-Centred-Research-Support
+- Hi there, please read the attached document. I need solution of pptx along extra file to understand 
+
+## F1850 Cozy Café BOGO Poster Design
+- found: 2026-12-02 16:31 | USD 10.0-30.0 fixed | bids: 68
+- skills: Graphic Design, Photoshop, Advertisement Design, Poster Design, Adobe Illustrator, Canva
+- url: https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design
+- I’m preparing a “buy one drink, get one free” coffee-only promotion and need a graphic designer who 
+
+## F1849 Cozy Cafe Promo Poster Design
+- found: 2026-12-02 16:31 | USD 10.0-30.0 fixed | bids: 57
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Poster Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design
+- I’m rolling out a limited-time discount on selected menu items and want a single poster that looks a
 
 ## F1848 4-Page Brochure, Poster & Card
 - found: 2026-12-02 15:31 | INR 1500.0-12500.0 fixed | bids: 58
@@ -6132,111 +6240,3 @@ updated: 2026-12-02 15:31 Istanbul
 - skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Product Descriptions
 - url: https://www.freelancer.com/projects/technical-writing/Beginner-Friendly-Tech-Product
 - I have a range of technology and electronics items that need clear, easy-to-read product description
-
-## F826 Amazon.de Ads neu strukturieren
-- found: 2026-11-29 15:31 | EUR 12.0-18.0 hourly | bids: 34
-- skills: SEO, Advertising, Analytics, Digital Marketing, Content Strategy, Keyword Research
-- url: https://www.freelancer.com/projects/amazon-ads/Amazon-Ads-neu-strukturieren
-- +++ Projektstart verschoben - das Projekt beginnt erst im Februar/März 2027 +++ +++ Project launch p
-
-## F825 Fanuc CNC Lathe Programming
-- found: 2026-11-29 15:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: CNC Programming, Fusion 360, Mastercam, G-code, CAM
-- url: https://www.freelancer.com/projects/cnc-programming/Fanuc-CNC-Lathe-Programming
-- I have a steel / stainless-steel part ready for production on a lathe that runs a Fanuc controller, 
-
-## F824  Digital Product expert needed 
-- found: 2026-11-29 15:31 | INR 600.0-3000.0 fixed | bids: 9
-- skills: Graphic Design, Branding, Product Descriptions, Business Analysis, eBay, Product Design
-- url: https://www.freelancer.com/projects/content-creation/Digital-Product-expert-needed
-- I need a digital-product specialist who can turn solid market insight into a sell-ready asset I can 
-
-## F823 Precise Text Edits in Scanned PDF
-- found: 2026-11-29 15:31 | USD 30.0-250.0 fixed | bids: 72
-- skills: Graphic Design, Proofreading, PDF, Adobe InDesign, Word, OCR
-- url: https://www.freelancer.com/projects/adobe-acrobat/Precise-Text-Edits-Scanned-PDF
-- I have a 20-page document that exists only as a scanned PDF. I will supply a clear list of the exact
-
-## F822 Referral Partner for Training Services
-- found: 2026-11-29 15:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Sales, Affiliate Marketing, Email Marketing, Digital Marketing, Account Management, Customer Retention
-- url: https://www.freelancer.com/projects/affiliate-marketing/Referral-Partner-for-Training-Services
-- I run a learning and training platform and need a partner who can consistently send me people who ar
-
-## F821 Endodontic Lab Study Proposal - Experts in Endodontics/Dentistry Only
-- found: 2026-11-29 15:31 | USD 30.0-250.0 fixed | bids: 53
-- skills: Research, Scientific Research, Technical Writing, Research Writing, Data Analysis, Medical Research
-- url: https://www.freelancer.com/projects/scientific-research/Endodontic-Lab-Study-Proposal
-- I’m seeking a comprehensive research protocol title in endodontics. Key requirements: - Develop a d
-
-## F820 Articles & Academic Proofreading Partner
-- found: 2026-11-29 15:31 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Copywriting, Proofreading, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Articles-Academic-Proofreading-Partner
-- I’m seeking a dependable collaborator who can first and foremost draft engaging, well-researched art
-
-## F819 iPhone Resale Email Marketing Partnership
-- found: 2026-11-29 15:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Internet Marketing, iPhone, Sales, Shopify, Email Marketing, Mailchimp
-- url: https://www.freelancer.com/projects/email-marketing/iPhone-Resale-Email-Marketing
-- I run iCell, a private-access online store specializing in certified used iPhones, and I’m ready to 
-
-## F818 STAR PDF to Excel Data Entry
-- found: 2026-11-29 15:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Data Processing, Data Entry, Excel, PDF, OCR, Data Cleansing
-- url: https://www.freelancer.com/projects/data-cleansing/PDF-Excel-Data-Entry-40841371
-- I need the contents of several PDF and Word files transferred into a structured Excel spreadsheet. I
-
-## F817 Content writer needed for English Writing Beginners level task 
-- found: 2026-11-29 15:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/english-tutoring/Content-writer-needed-for-English
-- Creating a fresh set of English resources aimed at absolute beginners. The first module will tackle 
-
-## F816 Virtual Assistant Female
-- found: 2026-11-29 15:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Project Management, Data Entry, Virtual Assistant, Time Management, Documentation, Administrative Support
-- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-Female-40841393
-- I need a detail-oriented virtual assistant to take daily ownership of my inbox and calendar. Your ma
-
-## F815 STAR Monthly Financial Summary Build
-- found: 2026-11-29 15:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Financial Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Monthly-Financial-Summary-Build
-- I have a working spreadsheet that already holds every transaction with its date. What I need now is 
-
-## F814 Preschool SEO & Social Leads
-- found: 2026-11-29 15:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Preschool-SEO-Social-Leads
-- I run a preschool and want to fill the coming term with fresh admissions. Right now the site receive
-
-## F813 Traffic-Boosting Finance Articles
-- found: 2026-11-29 15:31 | USD 25.0-50.0 hourly | bids: 9
-- skills: Copywriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Traffic-Boosting-Finance-Articles
-- We are seeking a talented writer to create SEO-optimized finance articles tailored for readers with 
-
-## F812 Hand-Drawn Christmas Card Illustration
-- found: 2026-11-29 15:31 | GBP 10.0-100.0 fixed | bids: 48
-- skills: Photoshop, Illustrator, Illustration, Drawing Artist, AI Image Generation
-- url: https://www.freelancer.com/projects/drawing/Hand-Drawn-Christmas-Card-Illustration
-- I already have an AI-generated Christmas card layout that captures the idea I want, but it feels syn
-
-## F811 Amazon-Bildsets und A+ Content
-- found: 2026-11-29 15:31 | EUR 12.0-18.0 hourly | bids: 39
-- skills: Graphic Design, Photography, Infographics, Product Photography, Amazon, Content Creation
-- url: https://www.freelancer.com/projects/graphic-design/Amazon-Bildsets-und-Content
-- +++ Projektstart verschoben - das Projekt beginnt erst im Februar/März 2027 +++ +++ Project launch p
-
-## F810 Creative Gen-Z T-Shirt Designs
-- found: 2026-11-29 15:31 | INR 600.0-1000.0 fixed | bids: 18
-- skills: Graphic Design, Photoshop, Typography, Illustration, Photoshop Design, T-Shirts
-- url: https://www.freelancer.com/projects/illustration/Creative-Gen-Shirt-Designs
-- My clothing line speaks directly to teenagers and Gen-Z, so every tee needs to feel fresh, scroll-st
-
-## F809 Business and Personal Assistant / Strategic Communicator
-- found: 2026-11-29 15:31 | USD 2.0-8.0 hourly | bids: 12
-- skills: Project Management, Research, Public Relations, Communications, Customer Service, Writing
-- url: https://www.freelancer.com/projects/writing/Business-Personal-Assistant-Strategic
-- I’m a strategist looking for a dependable human right hand to keep work organized, communicate clear
