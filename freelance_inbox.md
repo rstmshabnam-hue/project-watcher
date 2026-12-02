@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 22:31 Istanbul
+updated: 2026-12-02 23:31 Istanbul
+
+## F1986 Expert Finance Ghostwriter Needed
+- found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Research, Article Writing, Finance, Research Writing, Book Writing, Financial Analysis
+- url: https://www.freelancer.com/projects/research-writing/Expert-Finance-Ghostwriter-Needed
+- I'm seeking a skilled ghostwriter to create high-level finance materials. The target audience includ
+
+## F1985 60-Page Teacher Guide Layout
+- found: 2026-12-02 23:31 | USD 30.0-250.0 fixed | bids: 163
+- skills: Graphic Design, Typography, PDF, Adobe InDesign, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/adobe-acrobat/Page-Teacher-Guide-Layout
+- I have a 60-page draft of a teacher’s guide, complete with styled templates and all supporting image
+
+## F1984 Personal Life Story Writing
+- found: 2026-12-02 23:31 | GBP 20.0-250.0 fixed | bids: 51
+- skills: Ghostwriting, Article Writing, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/ghostwriting/Personal-Life-Story-Writing
+- I need a skilled writer to craft my personal life story. The narrative should be engaging and reflec
+
+## F1983 CV Reformatting to Word Template
+- found: 2026-12-02 23:31 | USD 10.0-210.0 fixed | bids: 88
+- skills: Proofreading, Editing, Microsoft Word, CV Design
+- url: https://www.freelancer.com/projects/microsoft-word/Reformatting-Word-Template
+- My current CV needs a clean transfer into a Word document template I will supply. The task is purely
+
+## F1982 Urgent Amazon Listing Specialist Needed
+- found: 2026-12-02 23:31 | USD 15.0-25.0 hourly | bids: 40
+- skills: Data Entry, Compliance, Content Writing, Amazon
+- url: https://www.freelancer.com/projects/amazon/Urgent-Amazon-Listing-Specialist-Needed
+- I’m looking for someone EXPERIENCED who can jump in TODAY and create several brand-new product listi
+
+## F1981 English Business Book KDP Formatting
+- found: 2026-12-02 23:31 | EUR 250.0-750.0 fixed | bids: 92
+- skills: PDF, Adobe InDesign, Book Design, Microsoft Word, Print Design
+- url: https://www.freelancer.com/projects/microsoft-word/English-Business-Book-KDP-Formatting
+- I have a 355-page business book, 7" × 10", that I first published in Russian. The Russian edition is
+
+## F1980 Retouch Daughter’s Hair in Photos
+- found: 2026-12-02 23:31 | USD 10.0-30.0 fixed | bids: 111
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/image-processing/Retouch-Daughter-Hair-Photos
+- I have a few photos of my daughter from a recent family photo shoot and her hair needs to be retouch
+
+## F1979 Help Me Find Freelance Projects
+- found: 2026-12-02 23:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Internet Marketing, Project Management, SEO, Data Entry, Research, Lead Generation
+- url: https://www.freelancer.com/projects/project-management/Help-Find-Freelance-Projects
+- I’m ready to move fully into freelance project work and I need someone who can quickly point me to t
+
+## F1978 IT Recruiter / Candidate Interview Specialist
+- found: 2026-12-02 23:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Ghostwriting, Article Writing, Research Writing, Content Writing, Time Management, Public Speaking
+- url: https://www.freelancer.com/projects/career-coaching/Recruiter-Candidate-Interview-Specialist
+- I'm looking for a reliable and professional recruiter to help identify, screen, and interview potent
+
+## F1977 Best Country for IV Facility
+- found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Project Management, Research, Technical Writing, Article Writing, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility
+- I am moving forward with an IV solution production facility aimed at reliably supplying local hospit
+
+## F1976 STAR VirtualBox Toolchain for ES2832
+- found: 2026-12-02 23:31 | USD 30.0-250.0 fixed | bids: 57
+- skills: Debugging, Software Development, Programming, Scripting, Documentation, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/VirtualBox-Toolchain-for
+- I need a pre-configured VirtualBox image that boots on a Windows 10/11 host and lets me compile, fla
+
+## F1975 People Photo Solid Background Editing -- 2
+- found: 2026-12-02 23:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: Graphic Design, Photoshop, Photo Editing, Image Processing, Digital Art, Background Removal
+- url: https://www.freelancer.com/projects/image-processing/People-Photo-Solid-Background-Editing
+- I have a batch of portrait shots that need the current backgrounds removed and replaced with a clean
+
+## F1974 E-Commerce SEO Traffic Boost
+- found: 2026-12-02 23:31 | USD 30.0-100.0 fixed | bids: 30
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Commerce-SEO-Traffic-Boost-fix
+- My online store converts well, yet organic traffic from Google is still below its potential. I want 
+
+## F1973 STAR Build Premium Shopify Fashion Store
+- found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 303
+- skills: Website Design, SEO, eCommerce, HTML, Shopify, Shopify Development
+- url: https://www.freelancer.com/projects/web-design/Build-Premium-Shopify-Fashion-Store
+- Shopify expert required. Complete fashion & activewear E-commerce website design. Setup & training 
+
+## F1972 STAR AI GIS Election Survey Platform
+- found: 2026-12-02 23:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: AI Text-to-speech, AI Text-to-text, AI Chatbot, AI Model Development, AI Content Creation, AI Development
+- url: https://www.freelancer.com/projects/ai-development/GIS-Election-Survey-Platform
+- Job Title: Looking for AI Developers to Build an AI-Based GIS Survey Platform I am looking for an e
+
+## F1971 STAR AI Forex Trading Dashboard
+- found: 2026-12-02 23:31 | INR 12000.0-25000.0 fixed | bids: 47
+- skills: Java, JavaScript, Python, Software Architecture, Web Development, Data Visualization
+- url: https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard
+- I need a dashboard that harnesses artificial intelligence to follow the forex and commodities market
 
 ## F1970 Business Directory Research & Review Management
 - found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 36
@@ -6366,87 +6462,3 @@ updated: 2026-12-02 22:31 Istanbul
 - skills: Testing / QA, Test Automation, Website Testing, Usability Testing, Regression Testing, User Experience Research
 - url: https://www.freelancer.com/projects/testing-qa/Comprehensive-Manual-Commerce-Site
 - I need a careful pair of human eyes—not automation—to run through every corner of my e-commerce site
-
-## F909 Freelance Satış Danışmanı Aranıyor
-- found: 2026-11-29 22:31 | USD 10.0-2000.0 fixed | bids: 2
-- skills: Sales, CRM, Market Research, Digital Marketing, Content Marketing, Sales Promotion
-- url: https://www.freelancer.com/projects/sales/Freelance-Sat-Dan-man-Aran
-- CNR E-Commerce olarak e-ticarete yeni adım atacak firmalara da, mevcut mağazasını büyütmek isteyen i
-
-## F908 Quản lý Tin Nhắn Facebook
-- found: 2026-11-29 22:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Data Entry, Facebook Marketing, Virtual Assistant, Customer Service, Time Management, Social Media Management
-- url: https://www.freelancer.com/projects/customer-service/Tin-Facebook
-- Tôi đang tìm một trợ lý trực tuyến có thể giúp tôi sắp xếp công việc rất đơn giản: trả lời tin nhắn 
-
-## F907 STAR Rs.10/Page Typing Task
-- found: 2026-11-29 22:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Proofreading, Excel, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/Page-Typing-Task
-- I have a collection of printed pages and image files that I need converted into editable text. Your 
-
-## F906 NOW HIRING: ONLINE ENGLISH TEACHERS – WORK FROM ANYWHERE! 
-- found: 2026-11-29 22:31 | USD 8.0-15.0 hourly | bids: 7
-- skills: Freelance, Education & Tutoring, eLearning, English Teaching, English Tutoring, Education Consulting
-- url: https://www.freelancer.com/projects/english-tutoring/NOW-HIRING-ONLINE-ENGLISH-TEACHERS
-- Job Highlights Job Location:Online Salary:8 US Dollar/Hour Teaching Language:English Payment Date:Mo
-
-## F905 B2B Software Sales Deck & Guide
-- found: 2026-11-29 22:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Graphic Design, Copywriting, Marketing, Technical Writing, Brochure Design, Content Writing
-- url: https://www.freelancer.com/projects/brochure-design/Software-Sales-Deck-Guide
-- I need a cohesive set of customer-facing assets built around my B2B SaaS platform. The core delivera
-
-## F904 Texas LLC Operating Agreement Review for Incoming 50/50 Member (Houston/Richmon TX)
-- found: 2026-11-29 22:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Project Management, Entrepreneurship, Startups, Business Strategy, Technology Consulting, Consulting
-- url: https://www.freelancer.com/projects/consulting/Texas-LLC-Operating-Agreement-Review
-- I'm looking for a Texas-licensed business attorney, ideally Houston-based, to represent me personall
-
-## F903 Gain Indian Female IG Followers
-- found: 2026-11-29 22:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Gain-Indian-Female-Followers
-- I need genuine, India-based female followers added to my Instagram account so I can promote a beauty
-
-## F902 STAR Format and Type Word Report
-- found: 2026-11-29 22:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Format-Type-Word-Report
-- I have an existing Word report that needs to be re-typed accurately and polished with consistent hea
-
-## F901 Canadian Editorial Link Building Campaign
-- found: 2026-11-29 22:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Canadian-Editorial-Link-Building
-- About Our Company Sign Guru is an established Canadian sign rental company providing mobile signs, 
-
-## F900 Worldwide Boiler Ads Campaign
-- found: 2026-11-29 22:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, A/B Testing, Google Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Worldwide-Boiler-Ads-Campaign
-- I want to launch a coordinated Facebook, Google and TikTok advertising campaign that puts every piec
-
-## F899 B2B Facebook Content Creation
-- found: 2026-11-29 22:31 | USD 10.0-30.0 fixed | bids: 22
-- skills: Article Writing, Content Writing, Brand Management
-- url: https://www.freelancer.com/projects/brand-management/Facebook-Content-Creation
-- I need five concise, engaging Facebook posts that speak directly to other businesses and motivate th
-
-## F898 Ebook Layout & Sales Page
-- found: 2026-11-29 22:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Website Design, Graphic Design, eBooks, Adobe InDesign, Content Writing, eBook Design
-- url: https://www.freelancer.com/projects/ebook-design/Ebook-Layout-Sales-Page
-- I have the complete manuscript ready in a Word document and now need it transformed into a polished,
-
-## F897 STAR Meta WhatsApp Embedded Signup Setup
-- found: 2026-11-29 22:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Website Design, Project Management, Troubleshooting, Software Architecture, Software Development, Technical Documentation
-- url: https://www.freelancer.com/projects/api-integration/Meta-WhatsApp-Embedded-Signup-Setup
-- Meta WhatsApp Business Platform setup for a multi-product SaaS company (Tech Provider + Embedded Sig
-
-## F896 Cerchiamo Professionisti per Piattaforma E-commerce
-- found: 2026-11-29 22:31 | EUR 30.0-250.0 fixed | bids: 38
-- skills: Graphic Design, Sales, Shopify, Digital Marketing, Full Stack Development
-- url: https://www.freelancer.com/projects/graphic-design/Cerchiamo-Professionisti-per-Piattaforma
-- CERCHIAMO COLLABORATORI Stiamo costruendo una piattaforma digitale dedicata alla creazione, alla cr
