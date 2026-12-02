@@ -432,19 +432,13 @@
 "li:4487428503": 1796148082,
 "li:4494882753": 1796155365,
 "li:4497065481": 1796162474,
-"li:4494894307": 1796162474
+"li:4494894307": 1796162474,
+"li:4496694633": 1796176869
 },
-"counter": 316,
-"last_run": 1796169673.371396,
+"counter": 317,
+"last_run": 1796176869.7874289,
 "initialized": true,
 "sent": [
-{
-"num": "J17",
-"title": "Sales Operations Manager (Jack Daniel's)",
-"company": "Brown-Forman",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495050551"
-},
 {
 "num": "J18",
 "title": "Country Manager TKS, Turkey",
@@ -3367,6 +3361,16 @@
 "url": "https://www.linkedin.com/jobs/view/4494894307",
 "location": "Istanbul, Türkiye",
 "t": 1796162474,
+"asian": false
+},
+{
+"num": "J317",
+"title": "TikTok Commerce - Senior Account Manager",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496694633",
+"location": "Istanbul, Türkiye",
+"t": 1796176869,
 "asian": false
 }
 ]
