@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 21:31 Istanbul
+updated: 2026-12-02 22:31 Istanbul
+
+## F1970 Business Directory Research & Review Management
+- found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: SEO, Reviews, Social Media Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Business-Directory-Research-Review
+- We are looking for someone to help locate Liberty Capital Group, Inc. across business directories th
+
+## F1969 Fix 40+ Shopify Issues on GOPAC
+- found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 87
+- skills: JavaScript, Website Design, Shopify Templates, Shopify, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/javascript/Fix-Shopify-Issues-GOPAC
+- Our Shopify store, gopacgo.com, went through a full audit and more than forty problem spots surfaced
+
+## F1968 STAR WhatsApp Business Promotion Admin
+- found: 2026-12-02 22:31 | USD 10.0-20.0 fixed | bids: 7
+- skills: Internet Marketing, Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/WhatsApp-Business-Promotion-Admin
+- I need a dedicated Promotor within my WhatsApp Business account who can actively engage potential cu
+
+## F1967 Attorney Needed for Consulting Fee Recovery
+- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Legal, Compliance, Attorney, Litigation, Corporate Law, Contract Management
+- url: https://www.freelancer.com/projects/legal-consultation/Attorney-Needed-for-Consulting-Fee
+- I am an independent consultant in Fairfield CT, not a large corporation, and I am seeking to recover
+
+## F1966 Meta Ads Campaign Setup
+- found: 2026-12-02 22:31 | GBP 10.0-15.0 hourly | bids: 30
+- skills: Facebook Shops, Instagram Ads, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Campaign-Setup-40847344
+- I'm looking for an experienced Meta Ads specialist who can help set up and manage ad campaigns aimed
+
+## F1965 Meta Ads for Award Nominations
+- found: 2026-12-02 22:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Award-Nominations
+- I need a Meta advertising specialist who can design and run a short-term campaign that drives self-n
+
+## F1964 Website Content Writer needed
+- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, SEO, Research, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/research/Website-Content-Writer-needed
+- Web Content Writer Needed for Website Content Job Description We are looking for an experienced fr
+
+## F1963 Windows VPN Peer Access
+- found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 64
+- skills: Linux, Web Security, UNIX, Windows Server, VPS, Internet Security
+- url: https://www.freelancer.com/projects/openvpn/Windows-VPN-Peer-Access
+- Project title Windows VPN hub: allow one consultant PC to reach one client PC on TCP 445 and 135, w
+
+## F1962 Meta Ads Award Nominations
+- found: 2026-12-02 22:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Award-Nominations
+- My business awards programme opens for entries shortly, and I need a sharp, conversion-focused Meta 
+
+## F1961 Set Up Employee Emails and Microsoft 365
+- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook, Microsoft Office, Documentation
+- url: https://www.freelancer.com/projects/microsoft-365/Set-Employee-Emails-Microsoft
+- I need an IT specialist to configure separate email accounts for all employees using Windows desktop
+
+## F1960 HOT STAR Support Ticket Email Coordinator
+- found: 2026-12-02 22:31 | INR 400.0-750.0 hourly | bids: 5
+- skills: Data Processing, Data Entry, Customer Support, Time Management, Email Handling, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Support-Ticket-Email-Coordinator
+- I need ongoing, detail-oriented help making sure every support ticket we raise stays visible until i
+
+## F1959 Lead-Focused Cross-Channel Media Buying
+- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Internet Marketing, Google Adwords, Advertising, YouTube, Social Media Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/google-ads/Lead-Focused-Cross-Channel-Media
+- I’m ready to scale our sales funnel and need an experienced media buyer who can plan, launch, and op
+
+## F1958 Playful Animal Illustration for Box
+- found: 2026-12-02 22:31 | AUD 10.0-30.0 fixed | bids: 69
+- skills: Graphic Design, Photoshop, Illustration, Vector Design, Character Design
+- url: https://www.freelancer.com/projects/character-design/Playful-Animal-Illustration-for-Box
+- I’m updating a product’s packaging and need a vibrant, full-colour illustration placed on the lid of
 
 ## F1957 Brand-Building Content Writer for insta reels
 - found: 2026-12-02 21:31 | INR 400.0-750.0 hourly | bids: 15
@@ -6372,33 +6450,3 @@ updated: 2026-12-02 21:31 Istanbul
 - skills: Graphic Design, Sales, Shopify, Digital Marketing, Full Stack Development
 - url: https://www.freelancer.com/projects/graphic-design/Cerchiamo-Professionisti-per-Piattaforma
 - CERCHIAMO COLLABORATORI Stiamo costruendo una piattaforma digitale dedicata alla creazione, alla cr
-
-## F895 Photo Retouch and Person Swap
-- found: 2026-11-29 21:31 | USD 30.0-250.0 fixed | bids: 104
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Photo-Retouch-Person-Swap
-- I need two photos combined with some editing. Requirements: - Remove one person from the first pho
-
-## F894 STAR KNX-DALI Gateway Commissioning Abu Dhabi
-- found: 2026-11-29 21:31 | USD 25.0-50.0 hourly | bids: 16
-- skills: Project Management, Troubleshooting, Electrical Engineering, Technical Support, Technical Documentation, Automation
-- url: https://www.freelancer.com/projects/electrical-engineering/KNX-DALI-Gateway-Commissioning-Abu
-- KNX-DALI driver addressing and gateway commissioning at 5 panels I need an experienced KNX/DALI co
-
-## F893 Google Ads Setup & Management
-- found: 2026-11-29 21:31 | USD 30.0-250.0 fixed | bids: 58
-- skills: Internet Marketing, SEO, Google Adwords, Google Analytics, Search Engine Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-Management-40841819
-- I’m looking for a seasoned Google Ads specialist to build and continuously optimise an integrated Se
-
-## F892 STAR E-commerce Site for Custom Printing
-- found: 2026-11-29 21:31 | INR 12500.0-37500.0 fixed | bids: 47
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-development/commerce-Site-for-Custom-Printing
-- I need an e-commerce website for my printing business. Customers should be able to order both ready-
-
-## F891 STAR Strategi Promosi WhatsApp & Email
-- found: 2026-11-29 21:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Copywriting, Internet Marketing, CRM, Product Descriptions, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/email-marketing/Strategi-Promosi-WhatsApp-Email
-- Saya membutuhkan sebuah strategi pemasaran yang terfokus pada WhatsApp, email, dan basis pelanggan l
