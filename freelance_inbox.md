@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 08:31 Istanbul
+updated: 2026-12-02 09:31 Istanbul
+
+## F1729 Licensed Architect Needed for Ongoing Seals
+- found: 2026-12-02 09:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Compliance, OpenStack
+- url: https://www.freelancer.com/projects/architectural-engineering/Licensed-Architect-Needed-for-Ongoing
+- Some residential & commercial projects leaving my drafting desk need a professional stamp to move fr
+
+## F1728 Repair WHM DNS Configuration
+- found: 2026-12-02 09:31 | INR 600.0-1500.0 fixed | bids: 26
+- skills: System Admin, Linux, Troubleshooting, Technical Support, DNS, Web Hosting
+- url: https://www.freelancer.com/projects/cpanel/Repair-WHM-DNS-Configuration
+- dcit123.in (server IP 122.179.152.111) dropped off the Internet around 20 Nov and now throws DNS_PRO
+
+## F1727 Scanned PDF to Word Rebuild
+- found: 2026-12-02 09:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Graphic Design, PDF, Adobe InDesign, Word, OCR, ABBYY FineReader
+- url: https://www.freelancer.com/projects/optical-character-recognition/Scanned-PDF-Word-Rebuild
+- I have a scanned, image-only PDF that needs to become a fully editable Word (.docx) file. The finish
+
+## F1726 Handwritten Notes to Word Conversion
+- found: 2026-12-02 09:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Graphic Design, Data Entry, PDF, Adobe InDesign, Word, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Notes-Word-Conversion-40846174
+- I have a set of handwritten class and meeting notes that I now need in a fully editable Word file. Y
+
+## F1725 Copy Instagram & TikTok Menarik
+- found: 2026-12-02 09:31 | USD 15.0-25.0 hourly | bids: 18
+- skills: Copywriting, Branding, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Copy-Instagram-TikTok-Menarik
+- Saya membutuhkan penulis kreatif berbahasa Indonesia untuk membuat teks singkat yang mampu memicu in
+
+## F1724 Bulk Photo Background Erasing
+- found: 2026-12-02 09:31 | INR 12500.0-37500.0 fixed | bids: 33
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/background-removal/Bulk-Photo-Background-Erasing
+- I have roughly 1,000 product shots that need a clean, consistent look. Each image must have every un
+
+## F1723 Formulate Wet Coffee Body Scrub
+- found: 2026-12-02 09:31 | USD 25.0-50.0 hourly | bids: 2
+- skills: Marketing Strategy, Product Development
+- url: https://www.freelancer.com/projects/product-development/Formulate-Wet-Coffee-Body-Scrub
+- I’m developing a ready-to-use coffee scrub specifically for the body, and the primary benefit I want
+
+## F1722 Digital Jewellery Catalogue Creation
+- found: 2026-12-02 09:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Digital Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Digital-Jewellery-Catalogue-Creation
+- I’m ready to launch a polished, online-friendly catalogue that presents my DIAMOND jewellery line a
+
+## F1721 Detailed Oil Painting of House
+- found: 2026-12-02 09:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Illustration, Visual Arts, Creative Design, Painting, Art Consulting, Oil Painting
+- url: https://www.freelancer.com/projects/oil-painting/Detailed-Oil-Painting-House
+- I'm looking for a skilled artist to create a detailed oil painting of a house from a photograph. R
+
+## F1720 STAR Monthly Commercial Sitework Estimator
+- found: 2026-12-02 09:31 | USD 10.0-30.0 fixed | bids: 20
+- skills: Excel, CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Excavation
+- url: https://www.freelancer.com/projects/excel/Monthly-Commercial-Sitework-Estimator
+- I need a skilled estimator on a month-to-month basis to prepare quantity takeoffs for our commercial
+
+## F1719 Instagram Reels Sales Scriptwriter
+- found: 2026-12-02 09:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Copywriting, Branding, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Instagram-Reels-Sales-Scriptwriter
+- I need a sharp-thinking writer who can turn my digital product offer into scroll-stopping Instagram 
+
+## F1718 E-Commerce Product Storytelling Articles Indian Products
+- found: 2026-12-02 09:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Commerce-Product-Storytelling-Articles
+- I’m looking for a skilled writer who can turn each of our local Indian products into an engaging sto
+
+## F1717 STAR PDF to Spreadsheet Data Entry
+- found: 2026-12-02 09:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Excel, PDF, Word, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/PDF-Spreadsheet-Data-Entry-40846199
+- I need the contents of several PDF files transferred into a clear, well-structured spreadsheet. The 
+
+## F1716 Instagram Sales SEO & Ads
+- found: 2026-12-02 09:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Sales-SEO-Ads
+- I run a women’s-clothing label that lives mostly on Instagram, and my biggest goal right now is simp
+
+## F1715 STAR Build Luxury Bilingual Oud Store
+- found: 2026-12-02 09:31 | USD 30.0-250.0 fixed | bids: 233
+- skills: JavaScript, Website Design, Graphic Design, SEO, CSS, eCommerce
+- url: https://www.freelancer.com/projects/web-development/Build-Luxury-Bilingual-Oud-Store
+- Project Brief: Almaha Oud – Bilingual E-Commerce Website We need a professional, premium e-commerce
+
+## F1714 Gold Industry Partner Acquisition Specialists
+- found: 2026-12-02 09:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Research, Sales, Leads, Business Analysis, Market Research, Sales Management
+- url: https://www.freelancer.com/projects/business-development/Gold-Industry-Partner-Acquisition
+- # Freelance Business Development Associate – 40% Commission | GoldConnect **Project Type:** Freelan
+
+## F1713 STAR PLC Programmer for Water System
+- found: 2026-12-02 09:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Electronics, PLC & SCADA, PCB Layout, Instrumentation, Arduino, Control Engineering
+- url: https://www.freelancer.com/projects/plc/PLC-Programmer-for-Water-System
+- I need a PLC program to control a pump, tank, or water system. Requirements: - Create a new PLC pr
 
 ## F1712 Compelling Business Website Copy
 - found: 2026-12-02 08:31 | INR 750.0-1250.0 hourly | bids: 27
@@ -6006,93 +6108,3 @@ updated: 2026-12-02 08:31 Istanbul
 - skills: Training, Social Media Marketing, Content Strategy, Lead Generation, Business Consulting, Content Creation
 - url: https://www.freelancer.com/projects/business-consultant/revenus-pour-services-conseil
 - Je souhaite lancer une activité en ligne de prestation de service orientée conseil, formation et acc
-
-## F711 Kelola Sosmed 
-- found: 2026-11-29 08:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: Data Entry, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Kelola-Sosmed
-- Saya membutuhkan seseorang yang bisa menangani pengelolaan media sosial sekaligus pemasaran online s
-
-## F710 Engineer Stamp for Workshop Plans -- 2
-- found: 2026-11-29 08:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Engineering Drawing, Building Engineering
-- url: https://www.freelancer.com/projects/cad-cam/Engineer-Stamp-for-Workshop-Plans
-- I need an engineer to review and stamp my plans for a wood-framed workshop to get it permitted in Ch
-
-## F709 STAR PDF Proofreading & Grammar Fixes
-- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Proofreading, Excel, Technical Writing, PDF
-- url: https://www.freelancer.com/projects/word-processing/PDF-Proofreading-Grammar-Fixes
-- I need a careful proofread of a PDF document. Your job is to spot and correct every spelling and gra
-
-## F708 STAR Handwritten Notes to Editable Word
-- found: 2026-11-29 08:31 | INR 1250.0-2500.0 hourly | bids: 14
-- skills: Data Entry, Proofreading, Excel, Editing, Transcription, PDF
-- url: https://www.freelancer.com/projects/word-processing/Handwritten-Notes-Editable-Word
-- I have a set of handwritten pages that I need converted into an editable Word (.docx) file. The page
-
-## F707 STAR Choose Ideal Claude.ai Pro Plan
-- found: 2026-11-29 08:31 | INR 2500.0-? hourly | bids: 6
-- skills: AI Consulting, AI Model Development, AI Content Creation, AI Research, AI Writing, AI Development
-- url: https://www.freelancer.com/projects/ai-consulting/Choose-Ideal-Claude-Pro-Plan
-- I’m exploring Claude.ai Pro and want to be sure I pick the subscription tier that truly matches my d
-
-## F706 Licensed Civil Stamp for Dairy
-- found: 2026-11-29 08:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: CAD/CAM, Civil Engineering, AutoCAD, Engineering Drawing, Drafting, Building Design
-- url: https://www.freelancer.com/projects/architectural-engineering/Licensed-Civil-Stamp-for-Dairy
-- I already have a basic floor-plan layout for a small dairy unit and now need it formally signed and 
-
-## F705 Trust-Building Full Website Copy
-- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Website Design, SEO, Ghostwriting, SEO Writing, Content Creation, Content Development
-- url: https://www.freelancer.com/projects/content-creation/Trust-Building-Full-Website-Copy
-- I’m rebuilding my company’s website from the ground up and need a skilled copywriter who can clearly
-
-## F704 US PBR for TikTok Verification
-- found: 2026-11-29 08:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Customer Support, Compliance, Social Media Marketing, Digital Marketing, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/tiktok/PBR-for-TikTok-Verification
-- I have a fully-formed LLC that I own and control myself, and I’m in the final steps of opening a Tik
-
-## F703 Convert Handwritten Notes to Word
-- found: 2026-11-29 08:31 | EUR 250.0-750.0 fixed | bids: 39
-- skills: Proofreading, Editing, Transcription, Copy Editing
-- url: https://www.freelancer.com/projects/proofreading/Convert-Handwritten-Notes-Word-40840144
-- I have a collection of handwritten pages that I need converted into an accurately typed Word documen
-
-## F702 Warm Behind-The-Scenes Captions
-- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/article-writing/Warm-Behind-The-Scenes-Captions
-- I’m putting together a library of plug-and-play Instagram caption templates that I can drop beneath 
-
-## F701 High-Converting Sales Email Sequence -- 2
-- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Internet Marketing, SEO, Marketing, Email Marketing, Content Writing, Mailchimp
-- url: https://www.freelancer.com/projects/email-marketing/High-Converting-Sales-Email-Sequence
-- My goal is simple: written content that pushes prospects to click “Buy Now.” I’m launching a short, 
-
-## F700 Conversion-Focused Ad Copywriting
-- found: 2026-11-29 08:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Copywriting, Internet Marketing, Advertising, Product Descriptions, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Conversion-Focused-Copywriting
-- I’m looking for sharp, compelling copy that will run on social media and other online ad placements.
-
-## F699 Rancang Strategi Penjualan Jasa Marketing
-- found: 2026-11-29 08:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Copywriting, Market Research, Proposal Writing, Email Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/digital-marketing/Rancang-Strategi-Penjualan-Jasa
-- Saya ingin mulai menghasilkan pendapatan dengan menjual jasa keahlian di bidang pemasaran dan media 
-
-## F698 Experienced UI/UX Designer – Figma | Car Dealership SaaS Platform | Short-Term Contract
-- found: 2026-11-29 08:31 | INR 30000.0-60000.0 fixed | bids: 32
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/ui-design/Experienced-Designer-Figma-Car
-- # Experienced UI/UX Designer – Figma | Car Dealership SaaS Platform | Short-Term Contract ## About 
-
-## F697 HOT STAR Balasan Chat Order WhatsApp
-- found: 2026-11-29 08:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: Data Processing, Data Entry, Excel, Product Descriptions, Customer Service, Chatbot
-- url: https://www.freelancer.com/projects/chatbot/Balasan-Chat-Order-WhatsApp
-- Saya membutuhkan rangkaian balasan terstruktur untuk chat WhatsApp yang saya gunakan dalam layanan/p
