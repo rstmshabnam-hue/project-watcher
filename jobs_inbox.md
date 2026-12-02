@@ -1,5 +1,69 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 17:01 Istanbul
+updated: 2026-12-02 19:01 Istanbul
+
+## J366 Kurumsal Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495179986
+
+## J365 Satış ve İş Geliştirme Uzmanı (EdTech)
+- Motivo | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495195309
+
+## J364 Corporate Sales Executive
+- Swissôtel Büyük Efes, İzmir | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495409088
+
+## J363 Strategic Accounts Sales Executive
+- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn remote | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495199622
+
+## J362 Translator
+- Nove Group | Greater Istanbul | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495190354
+
+## J361 Sales Representative – Medical Tourism
+- BLUECARE CLINIC TR | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4497655846
+
+## J360 Bilgi Teknolojileri Müdürü (IT Manager)
+- Peoplefocus HR | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495199213
+
+## J359 Android Geliştirici
+- Pera | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495183935
+
+## J358 Büyüme Pazarlaması Uzman Yardımcısı / Yöneticisi
+- temizlikciabla | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4483084216
+
+## J357 Performance Marketing Specialist (Google, TikTok, X)
+- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495199630
+
+## J356 Senior Sales Operations Analyst
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4489643105
+
+## J355 Satış Destek Uzmanı (Asian side)
+- Logosoft Bilişim Teknolojileri A.Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4493008415
+
+## J354 ımport -Export Specialist-Sales Operation Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4497658835
+
+## J353 DenizFaktoring Kurumsal-Ticari Satış Yönetmeni
+- DenizBank | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4474024685
+
+## J352 Kurumsal Tanıtım ve Pazarlama Yöneticisi - Onkoloji
+- Liv Hospital Group | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4495188813
+
+## J351 Solution Sales Manager - Cloud&Security
+- Vodafone | Greater Istanbul | LinkedIn | found 2026-12-02 19:01
+- url: https://www.linkedin.com/jobs/view/4487495606
 
 ## J350 Export Area Executive (Spanish Speaker)
 - Kastamonu Entegre | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
@@ -1136,67 +1200,3 @@ updated: 2026-12-02 17:01 Istanbul
 ## J67 Satış Müşteri Yöneticisi (Asian side)
 - Teksan | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-11-27 23:01
 - url: https://www.linkedin.com/jobs/view/4495812289
-
-## J66 Board & Family Office Services Leader
-- Advent Nexus | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-27 23:01
-- url: https://www.linkedin.com/jobs/view/4493896009
-
-## J65 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-27 23:01
-- url: https://www.linkedin.com/jobs/view/4494215314
-
-## J64 B2B Sales Manager
-- Phenome Longevity Türkiye | Greater Istanbul | LinkedIn | found 2026-11-27 23:01
-- url: https://www.linkedin.com/jobs/view/4494202958
-
-## J63 Territory & Digital Engagement Executive - Mersin
-- Philip Morris International | Mersin, İçel, Türkiye | LinkedIn remote | found 2026-11-27 21:01
-- url: https://www.linkedin.com/jobs/view/4495829633
-
-## J62 Balkan Bölgesi Yurtdışı Satış Uzmanı
-- MOS PART | Başakşehir, Istanbul, Türkiye | LinkedIn remote | found 2026-11-27 19:01
-- url: https://www.linkedin.com/jobs/view/4493889908
-
-## J61 E-Ticaret ve Dijital Pazarlama Yöneticisi
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-11-27 19:01
-- url: https://www.linkedin.com/jobs/view/4493886992
-
-## J60 Zincir Mağazalar Müdürü
-- HALITLAR Health and Food Products | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-27 19:01
-- url: https://www.linkedin.com/jobs/view/4493890783
-
-## J59 Sales Manager, Turkey
-- Membrana Media | Istanbul, Türkiye | LinkedIn | found 2026-11-27 19:01
-- url: https://www.linkedin.com/jobs/view/4494207151
-
-## J58 Key Account Manager, Discounter Channel (Asian side)
-- JDE Peet's | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-27 19:01
-- url: https://www.linkedin.com/jobs/view/4469613923
-
-## J57 Sales Project Manager
-- Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-11-27 19:01
-- url: https://www.linkedin.com/jobs/view/4493879895
-
-## J56 Migros Yemek - Field Sales (Kocaeli)
-- Migros One | Kocaeli, Türkiye | LinkedIn remote | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4418754110
-
-## J55 Business Development Expert
-- Tiga Healthcare Technologies | Çankaya, Ankara, Türkiye | LinkedIn remote | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4493888800
-
-## J54 أخصائي تسويق رقمي
-- Biusmile Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4492317222
-
-## J53 International Markets Brand Manager
-- ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4495581903
-
-## J52 Dijital Ödeme Çözümleri Kampanya Yönetimi Kıdemli Uzmanı
-- Yapı Kredi | Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4495086301
-
-## J51 E-Ticaret & Dijital Kanallar Uzmanı
-- minycenter | Istanbul, Türkiye | LinkedIn | found 2026-11-27 17:01
-- url: https://www.linkedin.com/jobs/view/4493885857

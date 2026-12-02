@@ -469,172 +469,29 @@
 "li:4495192551": 1796220077,
 "li:4495189742": 1796220077,
 "li:4495138994": 1796220077,
-"li:4495186753": 1796220077
+"li:4495186753": 1796220077,
+"li:4487495606": 1796227274,
+"li:4495188813": 1796227274,
+"li:4474024685": 1796227274,
+"li:4497658835": 1796227274,
+"li:4493008415": 1796227274,
+"li:4489643105": 1796227274,
+"li:4495199630": 1796227274,
+"li:4483084216": 1796227274,
+"li:4495183935": 1796227274,
+"li:4495199213": 1796227274,
+"li:4497655846": 1796227274,
+"li:4495186761": 1796227274,
+"li:4495190354": 1796227274,
+"li:4495199622": 1796227274,
+"li:4495409088": 1796227274,
+"li:4495195309": 1796227274,
+"li:4495179986": 1796227274
 },
-"counter": 350,
-"last_run": 1796220077.6551044,
+"counter": 366,
+"last_run": 1796227274.302929,
 "initialized": true,
 "sent": [
-{
-"num": "J51",
-"title": "E-Ticaret & Dijital Kanallar Uzmanı",
-"company": "minycenter",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493885857",
-"location": "Istanbul, Türkiye",
-"t": 1795788082,
-"asian": false
-},
-{
-"num": "J52",
-"title": "Dijital Ödeme Çözümleri Kampanya Yönetimi Kıdemli Uzmanı",
-"company": "Yapı Kredi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495086301",
-"location": "Istanbul, Türkiye",
-"t": 1795788082,
-"asian": false
-},
-{
-"num": "J53",
-"title": "International Markets Brand Manager",
-"company": "ORZAX",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495581903",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1795788082,
-"asian": false
-},
-{
-"num": "J54",
-"title": "أخصائي تسويق رقمي",
-"company": "Biusmile Dental Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492317222",
-"location": "Istanbul, Türkiye",
-"t": 1795788082,
-"asian": false
-},
-{
-"num": "J55",
-"title": "Business Development Expert",
-"company": "Tiga Healthcare Technologies",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493888800",
-"location": "Çankaya, Ankara, Türkiye",
-"t": 1795788082,
-"asian": false
-},
-{
-"num": "J56",
-"title": "Migros Yemek - Field Sales (Kocaeli)",
-"company": "Migros One",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4418754110",
-"location": "Kocaeli, Türkiye",
-"t": 1795788082,
-"asian": false
-},
-{
-"num": "J57",
-"title": "Sales Project Manager",
-"company": "Randstad Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493879895",
-"location": "Istanbul, Türkiye",
-"t": 1795795275,
-"asian": false
-},
-{
-"num": "J58",
-"title": "Key Account Manager, Discounter Channel",
-"company": "JDE Peet's",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4469613923",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1795795275,
-"asian": true
-},
-{
-"num": "J59",
-"title": "Sales Manager, Turkey",
-"company": "Membrana Media",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494207151",
-"location": "Istanbul, Türkiye",
-"t": 1795795275,
-"asian": false
-},
-{
-"num": "J60",
-"title": "Zincir Mağazalar Müdürü",
-"company": "HALITLAR Health and Food Products",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493890783",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795795275,
-"asian": false
-},
-{
-"num": "J61",
-"title": "E-Ticaret ve Dijital Pazarlama Yöneticisi",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493886992",
-"location": "Istanbul, Türkiye",
-"t": 1795795275,
-"asian": false
-},
-{
-"num": "J62",
-"title": "Balkan Bölgesi Yurtdışı Satış Uzmanı",
-"company": "MOS PART",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493889908",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1795795275,
-"asian": false
-},
-{
-"num": "J63",
-"title": "Territory & Digital Engagement Executive - Mersin",
-"company": "Philip Morris International",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495829633",
-"location": "Mersin, İçel, Türkiye",
-"t": 1795802473,
-"asian": false
-},
-{
-"num": "J64",
-"title": "B2B Sales Manager",
-"company": "Phenome Longevity Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494202958",
-"location": "Greater Istanbul",
-"t": 1795809674,
-"asian": false
-},
-{
-"num": "J65",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494215314",
-"location": "Greater Istanbul",
-"t": 1795809674,
-"asian": false
-},
-{
-"num": "J66",
-"title": "Board & Family Office Services Leader",
-"company": "Advent Nexus",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493896009",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795809674,
-"asian": false
-},
 {
 "num": "J67",
 "title": "Satış Müşteri Yöneticisi",
@@ -3473,6 +3330,166 @@
 "url": "https://www.linkedin.com/jobs/view/4495186753",
 "location": "Istanbul, Türkiye",
 "t": 1796220077,
+"asian": false
+},
+{
+"num": "J351",
+"title": "Solution Sales Manager - Cloud&Security",
+"company": "Vodafone",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487495606",
+"location": "Greater Istanbul",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J352",
+"title": "Kurumsal Tanıtım ve Pazarlama Yöneticisi - Onkoloji",
+"company": "Liv Hospital Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495188813",
+"location": "Beşiktaş, Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J353",
+"title": "DenizFaktoring Kurumsal-Ticari Satış Yönetmeni",
+"company": "DenizBank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4474024685",
+"location": "Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J354",
+"title": "ımport -Export Specialist-Sales Operation Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497658835",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J355",
+"title": "Satış Destek Uzmanı",
+"company": "Logosoft Bilişim Teknolojileri A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493008415",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796227274,
+"asian": true
+},
+{
+"num": "J356",
+"title": "Senior Sales Operations Analyst",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489643105",
+"location": "Greater Istanbul",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J357",
+"title": "Performance Marketing Specialist (Google, TikTok, X)",
+"company": "MEDISERA HEALTH TECHNOLOGY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495199630",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J358",
+"title": "Büyüme Pazarlaması Uzman Yardımcısı / Yöneticisi",
+"company": "temizlikciabla",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4483084216",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J359",
+"title": "Android Geliştirici",
+"company": "Pera",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495183935",
+"location": "Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J360",
+"title": "Bilgi Teknolojileri Müdürü (IT Manager)",
+"company": "Peoplefocus HR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495199213",
+"location": "Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J361",
+"title": "Sales Representative – Medical Tourism",
+"company": "BLUECARE CLINIC TR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497655846",
+"location": "Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J362",
+"title": "Translator",
+"company": "Nove Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495190354",
+"location": "Greater Istanbul",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J363",
+"title": "Strategic Accounts Sales Executive",
+"company": "Pluxee Türkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495199622",
+"location": "Istanbul, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J364",
+"title": "Corporate Sales Executive",
+"company": "Swissôtel Büyük Efes, İzmir",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495409088",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J365",
+"title": "Satış ve İş Geliştirme Uzmanı (EdTech)",
+"company": "Motivo",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495195309",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1796227274,
+"asian": false
+},
+{
+"num": "J366",
+"title": "Kurumsal Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495179986",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796227274,
 "asian": false
 }
 ]
