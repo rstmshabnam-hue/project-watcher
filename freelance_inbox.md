@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 02:31 Istanbul
+updated: 2026-12-02 03:31 Istanbul
+
+## F1663 Ecommerce Client Acquisition Partner Needed
+- found: 2026-12-02 03:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Sales, eCommerce, Email Marketing, Customer Service, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Ecommerce-Client-Acquisition-Partner
+- I run a remote team that provides dedicated customer support and virtual-assistant services to onlin
+
+## F1662 Energetic Podcast Intro
+- found: 2026-12-02 03:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Audio Services, Music, Voice Talent, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-over/Energetic-Podcast-Intro
+- I'm seeking a talented voice-over artist and musician to create an engaging intro for my podcast. R
+
+## F1661 Lay Crushed Gravel Path
+- found: 2026-12-02 03:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Project Management, Excavation, Landscaping, General Labor, Construction, Construction Management
+- url: https://www.freelancer.com/projects/landscaping/Lay-Crushed-Gravel-Path
+- I have an existing garden pathway with a well-compacted base that simply needs its final surface. I 
+
+## F1660 Pre-Arrival Grocery & Party Setup
+- found: 2026-12-02 03:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Logistics, Event Planning, Delivery, Shopping, Food Delivery, Customer Service
+- url: https://www.freelancer.com/projects/delivery/Pre-Arrival-Grocery-Party-Setup
+- I need a dependable local in Sevierville, TN to stock our Airbnb before we arrive. The job is straig
+
+## F1659 Remove Unwanted Google Review
+- found: 2026-12-02 03:31 | AUD 50.0-100.0 fixed | bids: 22
+- skills: SEO, Public Relations, Google Analytics, Customer Service, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/google-ads/Remove-Unwanted-Google-Review
+- I need a single, negative Google review taken down from a Business Profile I used to manage. I no lo
+
+## F1658 HOT STAR Entri Data Kontak Dari PDF
+- found: 2026-12-02 03:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Data Entry, Excel, Report Writing, Word, Microsoft Office, Data Extraction
+- url: https://www.freelancer.com/projects/google-sheets/Entri-Data-Kontak-Dari-PDF
+- Saya membutuhkan bantuan untuk menyalin dan merapikan data pelanggan yang saat ini tersimpan dalam d
 
 ## F1657 Neutralize Activated Date-Pit Biochar
 - found: 2026-12-02 02:31 | USD 30.0-250.0 fixed | bids: 1
@@ -6012,69 +6048,3 @@ updated: 2026-12-02 02:31 Istanbul
 - skills: SEO, Research, Conversion Rate Optimization, Web Development, Content Strategy, Full Stack Development
 - url: https://www.freelancer.com/projects/web-development/Build-MedAspire-EdTech-Growth-Platform
 - Hiring Expert Website Developers & Digital Marketing Specialists – Med Aspire Project Title End-to-
-
-## F655 News Article Removal Request – Third-Party Website
-- found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 39
-- skills: Programming
-- url: https://www.freelancer.com/projects/web-security/News-Article-Removal-Request-Third
-- Hello, I am looking for a professional who can assist me with the lawful removal of a specific news 
-
-## F654 Complete KiCad BNC Adapter
-- found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design
-- url: https://www.freelancer.com/projects/electronics/Complete-KiCad-BNC-Adapter
-- I have already laid down the schematic for a small BNC-to-Hirose adapter that lets my Autolab potent
-
-## F653 Child Power of Attorney Document Creation
-- found: 2026-11-29 02:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Contract Management
-- url: https://www.freelancer.com/projects/legal-consultation/Child-Power-Attorney-Document-Creation
-- I need a Child Power of Attorney document specifically for school and childcare decisions. This lega
-
-## F652 Update SketchUp Model
-- found: 2026-11-29 02:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: SketchUp, Architectural Visualization
-- url: https://www.freelancer.com/projects/google-sketchup/Update-SketchUp-Model
-- SketchUp – Update Existing Residential Models Architect seeking a highly proficient SketchUp freela
-
-## F651 Launch and Scale Amazon FBA Business
-- found: 2026-11-29 02:31 | GBP 250.0-750.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Marketing, Supplier Sourcing, eBay, Amazon FBA
-- url: https://www.freelancer.com/projects/amazon-fba/Launch-Scale-Amazon-FBA-Business
-- Hello, I'm looking to start an Amazon FBA business (UK, Europe, US and Canada) and would like a quot
-
-## F650 Promote Bali Fitness Retreat Bookings
-- found: 2026-11-29 02:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Copywriting, Internet Marketing, Sales, Marketing, Affiliate Marketing, Content Writing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Bali-Fitness-Retreat-Bookings
-- About the Project We are launching the Bali Fitness & Adventure Retreat 2027, an exclusive 7-day gr
-
-## F649 Verifica Modello BIM con 2D
-- found: 2026-11-29 02:31 | EUR 12.0-18.0 hourly | bids: 10
-- skills: Building Architecture, AutoCAD, Revit, Revit Architecture, 2D Drafting, BIM Coordination
-- url: https://www.freelancer.com/projects/bim-coordination/Verifica-Modello-BIM-con
-- Ho bisogno di un controllo puntuale del modello BIM sviluppato in Revit confrontandolo con le tavole
-
-## F648 Copy Promosi Instagram/TikTok
-- found: 2026-11-29 02:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Copywriting, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/copywriting/Copy-Promosi-Instagram-TikTok
-- Saya membutuhkan teks promosi yang menarik dan persuasif untuk digunakan di Instagram dan TikTok. Ta
-
-## F647 كتابة مقالات صحة وحياة
-- found: 2026-11-29 02:31 | USD 100000.0-? fixed | bids: 1
-- skills: Internet Marketing, SEO, Link Building, Research, Marketing, Article Writing
-- url: https://www.freelancer.com/projects/content-writing/project-40840668
-- أبحث عن كاتب محتوى عربي متمكن لإعداد مقالات أو تدوينات متخصصة في مجال الصحة ونمط الحياة. أريد مقالات
-
-## F646 SEO Content Writer for Flooring Growth
-- found: 2026-11-29 02:31 | CAD 10.0-6000.0 fixed | bids: 36
-- skills: Market Research, Content Writing, Digital Marketing, Content Marketing, Content Strategy, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/SEO-Content-Writer-for-Flooring
-- Pure Floors: Content Project Brief Client: Pure Floors (purefloors.ca), a flooring company serving t
-
-## F645 HOT STAR Remote Job Application Support
-- found: 2026-11-29 02:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Data Entry, Linkedin, Time Management, Google Sheets, Administrative Support, Career Coaching
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Job-Application-Support
-- I’m looking for a reliable assistant who can take over the full online application cycle for remote,
