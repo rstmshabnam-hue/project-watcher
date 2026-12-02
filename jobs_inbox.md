@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 23:01 Istanbul
+updated: 2026-12-03 01:01 Istanbul
 
 ## J376 Satış Sorumlusu
 - İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-02 23:01
