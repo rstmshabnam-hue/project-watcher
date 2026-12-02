@@ -1,5 +1,69 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 13:01 Istanbul
+updated: 2026-12-02 15:01 Istanbul
+
+## J342 2D Artist (Full-Time / Freelance)
+- Fugo Games | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4454672225
+
+## J341 Game Artist
+- Krafters | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495174821
+
+## J340 2D Game Artist
+- FIFTH Games | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4478652954
+
+## J339 ORGANIZATIONAL DEVELOPMENT EXECUTIVE (SENIOR SPECIALIST)
+- VitrA Karo | Greater Istanbul | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495160538
+
+## J338 Pazarlama Uzmanı
+- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4494879101
+
+## J337 Performans Pazarlama Uzmanı
+- Umran Oto Ekspertiz | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495159695
+
+## J336 Kurumsal Satış ve İş Geliştirme Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4494846965
+
+## J335 Satış Destek Uzmanı
+- Workforce İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4486391325
+
+## J334 Sales Specialist
+- IDC | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4478620131
+
+## J333 Clinical Sales Representative
+- Masimo Medikal Ürünler Ticaret Limited Şirketi | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4497602924
+
+## J332 Sales Specialist
+- Bimaks Water Treatment Chemicals | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495156676
+
+## J331 Junior Account Executive – Western Markets
+- Bulunmaz | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495151992
+
+## J330 Jr. E-Commerce Key Account Specialist (Asian side)
+- Laboratoires Pierre Fabre | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495180003
+
+## J329 Sales Manager
+- Volvo Penta | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4473215813
+
+## J328 Discounter Channel Manager
+- Gorilla Energy Drink | Istanbul, Türkiye | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495179313
+
+## J327 Sales Lead (Defense Industry)
+- HR Effect | Greater Istanbul | LinkedIn | found 2026-12-02 15:01
+- url: https://www.linkedin.com/jobs/view/4495176334
 
 ## J326 Sales Executive, Government & Diplomatic Relations - Conrad Istanbul Bosphorus
 - Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-02 13:01
@@ -1136,67 +1200,3 @@ updated: 2026-12-02 13:01 Istanbul
 ## J43 Sales Specialist
 - Lena Proje Pazarlama | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
 - url: https://www.linkedin.com/jobs/view/4493891207
-
-## J42 Kurumsal Satış ve İş Geliştirme Uzmanı
-- Heta Bilgi Teknolojileri A.Ş. | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4493892138
-
-## J41 Information Technology Sales Manager
-- BGTS International | Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4477078135
-
-## J40 Alternatif Satış Kanalları Müdürü
-- Jolly Tur | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-11-27 15:01
-- url: https://www.linkedin.com/jobs/view/4495575973
-
-## J39 Satış Birim Yöneticisi / Müşteri Temsilcisi / Satış Destek Uzmanı
-- PhillipCapital Türkiye |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493871546
-
-## J38 İhracat Müdürü
-- ILBAK Holding |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493893011
-
-## J37 Satış ve Pazarlama Uzmanı
-- Tırtaş Logistics |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493877580
-
-## J36 Regional Operations Specialist (SALES Capital Equipment Focus)(Based in Istanbul, Turkey)
-- MicroPort |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4495085489
-
-## J35 Senior Enterprise Account Executive
-- Infoblox |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4471426757
-
-## J34 Partner Account Specialist
-- Autodesk |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4469682621
-
-## J33 Distribution Account Manager, Turkey / Eastern Europe
-- Cohesity |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4495589812
-
-## J32 Account Manager
-- 51 DIGITAL |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493868865
-
-## J31 İstanbul Bölge Satış Sorumlusu
-- Nilpa Pano |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493872621
-
-## J30 Account Executive, Expansion Sales
-- Autodesk |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4486920420
-
-## J29 Business Development & Sales Manager (Mobile Gaming)
-- Transsion |  | LinkedIn remote | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493862942
-
-## J28 Pilates Eğitmeni-Fitness Eğitmeni
-- Fitness Farm |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4493862886
-
-## J27 Global Human Resources Business Partner
-- Tiryaki Agro |  | LinkedIn | found 2026-12-02 13:01
-- url: https://www.linkedin.com/jobs/view/4495589181

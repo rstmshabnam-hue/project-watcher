@@ -445,133 +445,28 @@
 "li:4494860342": 1796198502,
 "li:4455305938": 1796205682,
 "li:4495156921": 1796205682,
-"li:4489466144": 1796205682
+"li:4489466144": 1796205682,
+"li:4495176334": 1796212878,
+"li:4495179313": 1796212878,
+"li:4473215813": 1796212878,
+"li:4495180003": 1796212878,
+"li:4495151992": 1796212878,
+"li:4495156676": 1796212878,
+"li:4497602924": 1796212878,
+"li:4478620131": 1796212878,
+"li:4486391325": 1796212878,
+"li:4494846965": 1796212878,
+"li:4495159695": 1796212878,
+"li:4494879101": 1796212878,
+"li:4495160538": 1796212878,
+"li:4478652954": 1796212878,
+"li:4495174821": 1796212878,
+"li:4454672225": 1796212878
 },
-"counter": 326,
-"last_run": 1796205682.9897087,
+"counter": 342,
+"last_run": 1796212878.1969242,
 "initialized": true,
 "sent": [
-{
-"num": "J27",
-"title": "Global Human Resources Business Partner",
-"company": "Tiryaki Agro",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495589181"
-},
-{
-"num": "J28",
-"title": "Pilates Eğitmeni-Fitness Eğitmeni",
-"company": "Fitness Farm",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493862886"
-},
-{
-"num": "J29",
-"title": "Business Development & Sales Manager (Mobile Gaming)",
-"company": "Transsion",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493862942"
-},
-{
-"num": "J30",
-"title": "Account Executive, Expansion Sales",
-"company": "Autodesk",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486920420"
-},
-{
-"num": "J31",
-"title": "İstanbul Bölge Satış Sorumlusu",
-"company": "Nilpa Pano",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493872621"
-},
-{
-"num": "J32",
-"title": "Account Manager",
-"company": "51 DIGITAL",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493868865"
-},
-{
-"num": "J33",
-"title": "Distribution Account Manager, Turkey / Eastern Europe",
-"company": "Cohesity",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495589812"
-},
-{
-"num": "J34",
-"title": "Partner Account Specialist",
-"company": "Autodesk",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4469682621"
-},
-{
-"num": "J35",
-"title": "Senior Enterprise Account Executive",
-"company": "Infoblox",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4471426757"
-},
-{
-"num": "J36",
-"title": "Regional Operations Specialist (SALES Capital Equipment Focus)(Based in Istanbul, Turkey)",
-"company": "MicroPort",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495085489"
-},
-{
-"num": "J37",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Tırtaş Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493877580"
-},
-{
-"num": "J38",
-"title": "İhracat Müdürü",
-"company": "ILBAK Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493893011"
-},
-{
-"num": "J39",
-"title": "Satış Birim Yöneticisi / Müşteri Temsilcisi / Satış Destek Uzmanı",
-"company": "PhillipCapital Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493871546"
-},
-{
-"num": "J40",
-"title": "Alternatif Satış Kanalları Müdürü",
-"company": "Jolly Tur",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495575973",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1795780873,
-"asian": false
-},
-{
-"num": "J41",
-"title": "Information Technology Sales Manager",
-"company": "BGTS International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477078135",
-"location": "Istanbul, Türkiye",
-"t": 1795780873,
-"asian": false
-},
-{
-"num": "J42",
-"title": "Kurumsal Satış ve İş Geliştirme Uzmanı",
-"company": "Heta Bilgi Teknolojileri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493892138",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1795780873,
-"asian": false
-},
 {
 "num": "J43",
 "title": "Sales Specialist",
@@ -3410,6 +3305,166 @@
 "url": "https://www.linkedin.com/jobs/view/4489466144",
 "location": "Greater Istanbul",
 "t": 1796205682,
+"asian": false
+},
+{
+"num": "J327",
+"title": "Sales Lead (Defense Industry)",
+"company": "HR Effect",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495176334",
+"location": "Greater Istanbul",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J328",
+"title": "Discounter Channel Manager",
+"company": "Gorilla Energy Drink",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495179313",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J329",
+"title": "Sales Manager",
+"company": "Volvo Penta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4473215813",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J330",
+"title": "Jr. E-Commerce Key Account Specialist",
+"company": "Laboratoires Pierre Fabre",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495180003",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796212878,
+"asian": true
+},
+{
+"num": "J331",
+"title": "Junior Account Executive – Western Markets",
+"company": "Bulunmaz",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495151992",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J332",
+"title": "Sales Specialist",
+"company": "Bimaks Water Treatment Chemicals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495156676",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J333",
+"title": "Clinical Sales Representative",
+"company": "Masimo Medikal Ürünler Ticaret Limited Şirketi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497602924",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J334",
+"title": "Sales Specialist",
+"company": "IDC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4478620131",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J335",
+"title": "Satış Destek Uzmanı",
+"company": "Workforce İnsan Kaynakları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486391325",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J336",
+"title": "Kurumsal Satış ve İş Geliştirme Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494846965",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J337",
+"title": "Performans Pazarlama Uzmanı",
+"company": "Umran Oto Ekspertiz",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495159695",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J338",
+"title": "Pazarlama Uzmanı",
+"company": "OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494879101",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J339",
+"title": "ORGANIZATIONAL DEVELOPMENT EXECUTIVE (SENIOR SPECIALIST)",
+"company": "VitrA Karo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495160538",
+"location": "Greater Istanbul",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J340",
+"title": "2D Game Artist",
+"company": "FIFTH Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4478652954",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J341",
+"title": "Game Artist",
+"company": "Krafters",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495174821",
+"location": "Istanbul, Türkiye",
+"t": 1796212878,
+"asian": false
+},
+{
+"num": "J342",
+"title": "2D Artist (Full-Time / Freelance)",
+"company": "Fugo Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4454672225",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1796212878,
 "asian": false
 }
 ]
