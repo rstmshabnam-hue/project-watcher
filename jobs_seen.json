@@ -442,33 +442,15 @@
 "li:4497601269": 1796198502,
 "li:4493650426": 1796198502,
 "li:4495139976": 1796198502,
-"li:4494860342": 1796198502
+"li:4494860342": 1796198502,
+"li:4455305938": 1796205682,
+"li:4495156921": 1796205682,
+"li:4489466144": 1796205682
 },
-"counter": 323,
-"last_run": 1796198502.9996986,
+"counter": 326,
+"last_run": 1796205682.9897087,
 "initialized": true,
 "sent": [
-{
-"num": "J24",
-"title": "Yerel Zincirler Müşteri Yöneticisi",
-"company": "Eruslu Sağlık Ürünleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493802777"
-},
-{
-"num": "J25",
-"title": "Digital Marketing Sales Specialist",
-"company": "MooF Digital Agency",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493412631"
-},
-{
-"num": "J26",
-"title": "Dijital Performans Yöneticisi",
-"company": "Carex Sweden",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493885006"
-},
 {
 "num": "J27",
 "title": "Global Human Resources Business Partner",
@@ -3398,6 +3380,36 @@
 "url": "https://www.linkedin.com/jobs/view/4494860342",
 "location": "Istanbul, Türkiye",
 "t": 1796198502,
+"asian": false
+},
+{
+"num": "J324",
+"title": "Business Development & Customer Relations Manager RMCC Europe",
+"company": "Hilton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4455305938",
+"location": "Greater Istanbul",
+"t": 1796205682,
+"asian": false
+},
+{
+"num": "J325",
+"title": "Kurumsal İş Geliştirme ve Satış Yöneticisi",
+"company": "SUT Plus",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495156921",
+"location": "Istanbul, Türkiye",
+"t": 1796205682,
+"asian": false
+},
+{
+"num": "J326",
+"title": "Sales Executive, Government & Diplomatic Relations - Conrad Istanbul Bosphorus",
+"company": "Hilton",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4489466144",
+"location": "Greater Istanbul",
+"t": 1796205682,
 "asian": false
 }
 ]
