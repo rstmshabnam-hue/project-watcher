@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 23:31 Istanbul
+updated: 2026-12-03 00:31 Istanbul
+
+## F1997 STAR Optimize Existing Business Listings
+- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 44
+- skills: SEO, Data Entry, Proofreading, Excel, Web Search, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Optimize-Existing-Business-Listings
+- We need help configuring and optimizing profiles on our company's existing accounts. You'll work wit
+
+## F1996 Jazz Vocal Transcription
+- found: 2026-12-03 00:31 | EUR 50.0-90.0 fixed | bids: 5
+- skills: Audio Services, Transcription, Music, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/music-transcription/Jazz-Vocal-Transcription
+- Hi! I'm looking for an experienced jazz transcriber, ideally with vocal jazz experience, to prepare 
+
+## F1995 Apartment Plans, MEP & Rooftop Upgrade
+- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 48
+- skills: CAD/CAM, Building Architecture, Home Design, Electrical Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/cad-drafting-review/Apartment-Plans-MEP-Rooftop-Upgrade
+- I already have the full set of drawings for a small apartment building (1-3 floors) with two L-shape
+
+## F1994 Bold CorelDRAW Aerosol Label
+- found: 2026-12-03 00:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Graphic Design, Illustrator, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/coreldraw/Bold-CorelDRAW-Aerosol-Label
+- This project calls for a bold, colorful label for my new cleaning- and maintenance-grade aerosol can
+
+## F1993 Optimize PDF for Web and Print ! We provide FIGMA's AND UNOPTIMIZED PDFs 16 Web+16 PRINT
+- found: 2026-12-03 00:31 | USD 250.0-750.0 fixed | bids: 122
+- skills: Graphic Design, PDF, Figma, Adobe Photoshop, Print Design
+- url: https://www.freelancer.com/projects/graphic-design/Optimize-PDF-for-Web-Print
+- Optimize PDF for Web and Print ! We provide FIGMA's AND UNOPTIMIZED PDFs FOR WEB: We have XX PDF
+
+## F1992 Hand-Deliver Printed Letter, Helsinki
+- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Report Writing, Logistics, Delivery, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/delivery/Hand-Deliver-Printed-Letter-Helsinki
+- I will email you a 10-page PDF letter that you will print and personally hand over to the named reci
+
+## F1991 Migrate 20 SiteGround Sites
+- found: 2026-12-03 00:31 | CAD 30.0-250.0 fixed | bids: 110
+- skills: Linux, Technical Support, DNS, MySQL, Website Management, Web Hosting
+- url: https://www.freelancer.com/projects/mysql/Migrate-SiteGround-Sites
+- I have twenty live websites sitting inside a single SiteGround account and I’m opening a brand-new S
+
+## F1990 STAR Earn2Trade 100k Account Management -- 2
+- found: 2026-12-03 00:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Excel, Metatrader, Quantum, Risk Management, Financial Analysis, Trading
+- url: https://www.freelancer.com/projects/excel/Earn-Trade-Account-Management
+- I have a fresh US$100,000 Earn2Trade account ready to go. Your mission is to clear the evaluation ph
+
+## F1989 STAR Construction Cost Estimate Excel Template
+- found: 2026-12-03 00:31 | USD 250.0-750.0 fixed | bids: 92
+- skills: Project Management, Data Entry, Accounting, Excel, Finance, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Construction-Cost-Estimate-Excel
+- I need a professional Excel spreadsheet template for construction project cost estimating and budget
+
+## F1988 Holiday Photo Retouching
+- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 126
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Visual Arts, Adobe Lightroom
+- url: https://www.freelancer.com/projects/photo-retouching/Holiday-Photo-Retouching
+- # Luxury Holiday Editorial Portrait Collection I have a collection of holiday family portraits that
+
+## F1987 STAR PLC Control for Synchronized Stepper Motors -- 2
+- found: 2026-12-03 00:31 | GBP 20.0-250.0 fixed | bids: 38
+- skills: Engineering, Electronics, PLC & SCADA, Electrical Engineering, Embedded Systems, Control Engineering
+- url: https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper
+- I'm seeking an expert in PLC programming to control two hybrid stepper motors in sync to four differ
 
 ## F1986 Expert Finance Ghostwriter Needed
 - found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 52
@@ -6420,45 +6486,3 @@ updated: 2026-12-02 23:31 Istanbul
 - skills: Website Design, Graphic Design, eCommerce, HTML, Shopify Templates, Shopify
 - url: https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store
 - Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negoti
-
-## F916 Social Media Manager for InstantCheff
-- found: 2026-11-29 23:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Graphic Design, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-for-InstantCheff
-- Hiring: Freelance Social Media Manager for InstantCheff We are looking for a creative and experienc
-
-## F915 Fiction Manuscript Developmental Editor Needed
-- found: 2026-11-29 23:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Proofreading, Editing, Publishing, Creative Writing, Word Processing, English Spelling
-- url: https://www.freelancer.com/projects/Fiction-Manuscript-Developmental-Editor
-- My completed draft of a novel (full-length fiction) now needs an expert eye to refine its writing st
-
-## F914 Drive Bookings for Bali Retreat
-- found: 2026-11-29 23:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Drive-Bookings-for-Bali-Retreat
-- Affiliate & Travel Partnership Marketer – Generate Bookings for Our Bali Retreat We are looking for
-
-## F913 HOT STAR Recruit Female Payroll Accountant
-- found: 2026-11-29 23:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Data Entry, Accounting, Excel, Human Resources, Finance, Payroll
-- url: https://www.freelancer.com/projects/human-resources/Recruit-Female-Payroll-Accountant
-- My car-compliance business in Australia is ready to bring a new accountant on board and I’d like an 
-
-## F912 Drive 10 Daily Lingerie Sales
-- found: 2026-11-29 23:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Internet Marketing, Sales, Google Adwords, Advertising, Search Engine Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Drive-Daily-Lingerie-Sales
-- My online store specialises in lingerie, with costumes and everyday clothing as secondary lines, and
-
-## F911 Arabic Thuluth Calligraphy – Circular Name Designs
-- found: 2026-11-29 23:31 | CAD 10.0-30.0 fixed | bids: 10
-- skills: Illustrator, Typography, Illustration, Visual Arts, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/vector-design/Arabic-Thuluth-Calligraphy-Circular-Name
-- Please review the attached sample I am looking for a skilled Arabic calligrapher to design 4-5 Arabi
-
-## F910 STAR Comprehensive Manual E-Commerce Site Testing
-- found: 2026-11-29 23:31 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Testing / QA, Test Automation, Website Testing, Usability Testing, Regression Testing, User Experience Research
-- url: https://www.freelancer.com/projects/testing-qa/Comprehensive-Manual-Commerce-Site
-- I need a careful pair of human eyes—not automation—to run through every corner of my e-commerce site
