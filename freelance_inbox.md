@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 20:31 Istanbul
+updated: 2026-12-02 21:31 Istanbul
+
+## F1957 Brand-Building Content Writer for insta reels
+- found: 2026-12-02 21:31 | INR 400.0-750.0 hourly | bids: 15
+- skills: Copywriting, Branding, Ghostwriting, Creative Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/branding/Brand-Building-Content-Writer-for
+- I need clear, engaging copy that strengthens my brand’s voice and credibility. Every piece should sh
+
+## F1956 On-Site Employment Verification Bordeaux
+- found: 2026-12-02 21:31 | USD 50.0-70.0 fixed | bids: 0
+- skills: Photography, Project Management, Research, Report Writing, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/field-research/Site-Employment-Verification-Bordeaux
+- I need a reliable freelancer to physically visit at 103b Rue Belleville, 33000 Bordeaux. During the 
+
+## F1955 Job Application Support Needed
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 47
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/career-coaching/Job-Application-Support-Needed
+- I’m ready to move forward in my career but need a hand pulling all the pieces together. I have a dra
+
+## F1954 Engaging Science PPT for Students
+- found: 2026-12-02 21:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Graphic Design, Education & Tutoring, Presentations, Teaching/Lecturing, Educational Research, Visual Design
+- url: https://www.freelancer.com/projects/content-development/Engaging-Science-PPT-for-Students
+- I need a fresh, visually appealing PowerPoint deck that teaches a science-oriented topic to a studen
+
+## F1953 Handwritten Notes Typing ₹10/Page
+- found: 2026-12-02 21:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/pdf/Handwritten-Notes-Typing-Page
+- I have several sets of handwritten notes saved as PDF files that I need transcribed accurately into 
+
+## F1952 Commercial Property Conversion Specialist
+- found: 2026-12-02 21:31 | GBP 10.0-15.0 hourly | bids: 29
+- skills: Project Management, Building Architecture, Home Design, AutoCAD, Interior Design, Drafting
+- url: https://www.freelancer.com/projects/urban-planning/Commercial-Property-Conversion
+- I need someone who can make my ideas a drawing, to UK specifications. Key Requirements: - Detailed 
+
+## F1951 STAR Reliable Part-Time Virtual Assistant
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: Data Entry, Excel, Virtual Assistant, Email Handling
+- url: https://www.freelancer.com/projects/email-handling/Reliable-Part-Time-Virtual-Assistant
+- I need a steady, well-organized virtual assistant who can step in a few hours per week and help me c
+
+## F1950 STAR LinkedIn Outreach Recruiting Annotators
+- found: 2026-12-02 21:31 | GBP 5.0-10.0 hourly | bids: 23
+- skills: Data Entry, Research, Sales, Market Research, Linkedin, Sales Management
+- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Outreach-Recruiting-Annotators
+- Our annotation pipeline needs a steady flow of new reviewers who can spot and correct labeling error
+
+## F1949 Versatile Content Writing & Editing
+- found: 2026-12-02 21:31 | USD 15.0-25.0 hourly | bids: 57
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Versatile-Content-Writing-Editing-40847240
+- My project involves crafting or polishing written material so it reads smoothly, holds attention, an
+
+## F1948 Virtual Assistant for Email & Calendar
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Data Entry, Research, Virtual Assistant, Internet Research, Writing, Google Docs
+- url: https://www.freelancer.com/projects/google-docs/Virtual-Assistant-for-Email-Calendar
+- I need an experienced virtual assistant who can keep my digital life running smoothly. The core of t
+
+## F1947 Vietnam & SE Asia Trip Planning
+- found: 2026-12-02 21:31 | USD 2.0-8.0 hourly | bids: 2
+- skills: Research, Social Networking, Travel Writing, Event Planning, Local Job, Local Area Networking
+- url: https://www.freelancer.com/projects/research/Vietnam-Asia-Trip-Planning
+- I’m putting together a multi-stop adventure that starts in Vietnam and branches out to Thailand and 
+
+## F1946 Green Card Exit Legal Consultation
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Immigration Law, Legal Consultation
+- url: https://www.freelancer.com/projects/immigration-law/Green-Card-Exit-Legal-Consultation
+- I need a low-cost lawyer to advise if I can be detained at the airport when leaving the U.S. if I do
+
+## F1945 Shopify UX/UI Designer – Storefront Enhancements & Theme Optimization
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 284
+- skills: JavaScript, CSS, Typography, eCommerce, Shopify, Web Development
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Designer-Storefront-Enhancements
+- Website: https://casacarlini.com Platform: Shopify Current Theme: Horizon Project Type: UX/UI 
+
+## F1944 Streetwear Clothing Design for 2026 Brand
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 76
+- skills: Graphic Design, Fashion Design, T-Shirts, Adobe Photoshop, Print Design
+- url: https://www.freelancer.com/projects/fashion-design/Streetwear-Clothing-Design-for-Brand
+- I’m launching a new 2026-focused brand and need original artwork that will translate perfectly onto 
+
+## F1943 STAR Enhance 1688 Automation System
+- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 179
+- skills: Python, NoSQL Couch & Mongo, Node.js, PostgreSQL, Redis, Spark
+- url: https://www.freelancer.com/projects/typescript/Enhance-Automation-System
+- Independent project to develop the "1688 Automation" system. Modifications to an existing project a
 
 ## F1942 Polish & De-Plagiarize Research Paper
 - found: 2026-12-02 20:31 | USD 10.0-30.0 fixed | bids: 53
@@ -6312,63 +6402,3 @@ updated: 2026-12-02 20:31 Istanbul
 - skills: Copywriting, Internet Marketing, CRM, Product Descriptions, Email Marketing, Content Writing
 - url: https://www.freelancer.com/projects/email-marketing/Strategi-Promosi-WhatsApp-Email
 - Saya membutuhkan sebuah strategi pemasaran yang terfokus pada WhatsApp, email, dan basis pelanggan l
-
-## F890 Experienced Female Spa Therapist Needed
-- found: 2026-11-29 20:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Customer Service, Customer Experience
-- url: https://www.freelancer.com/projects/customer-experience/Experienced-Female-Spa-Therapist-Needed
-- I’m looking for a female spa therapist who can confidently handle the full spectrum of in-demand ser
-
-## F889 Social Ad Posting & Consultation Leads
-- found: 2026-11-29 20:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Internet Marketing, Data Entry, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Posting-Consultation-Leads
-- My team designs every visual, caption, and ad creative—we simply need a skilled hand to publish them
-
-## F888 Trust-Focused Service Page Copy
-- found: 2026-11-29 20:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-development/Trust-Focused-Service-Page-Copy
-- My business website’s service pages need polished, persuasive copy that instantly reassures visitors
-
-## F887 Content Writing and English proofreading task  Beginners level
-- found: 2026-11-29 20:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/content-writing/Content-Writing-English-proofreading
-- I have a school-level personal document that explains an education / career topic to readers who are
-
-## F886 EMS & Intercom System Setup
-- found: 2026-11-29 20:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: AutoCAD, Drafting, Technical Documentation
-- url: https://www.freelancer.com/projects/technical-documentation/EMS-Intercom-System-Setup
-- We are looking for an experienced AutoCAD draftsman to prepare detailed shop drawings. We already 
-
-## F885 Courtyard Enclosure Inspection
-- found: 2026-11-29 20:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: CAD/CAM, Building Architecture, Solidworks, Civil Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/building-inspection/Courtyard-Enclosure-Inspection
-- I need a building inspection for a metal structure 35 min north if Pensacola, Florida,55 min from mo
-
-## F884 HOT STAR Bimbingan Ilmu Sosial & Riset
-- found: 2026-11-29 20:31 | USD 100000.0-? fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, Analytics, Qualitative Research, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Bimbingan-Ilmu-Sosial-Riset
-- Saya membutuhkan pendampingan untuk menyelesaikan tugas kuliah di ranah ilmu sosial—fokusnya pada me
-
-## F883 Entry-Level Tech Blog Writer
-- found: 2026-11-29 20:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Research, Blog, Technical Writing, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Tech-Blog-Writer-40841748
-- I’m putting together a series of beginner-friendly blog articles that compare popular technology and
-
-## F882 Online Sales Growth Mentorship
-- found: 2026-11-29 20:31 | NZD 3.0-10.0 hourly | bids: 3
-- skills: Copywriting, Sales, Marketing, Social Media Marketing, Tiktok Ads, Instagram Ads
-- url: https://www.freelancer.com/projects/marketing/Online-Sales-Growth-Mentorship
-- Saya sedang merintis bisnis jualan online dan ingin dibimbing secara menyeluruh—mulai dari memahami 
-
-## F881 International IT Sales Growth Consultant
-- found: 2026-11-29 20:31 | USD 10.0-100.0 fixed | bids: 1
-- skills: CRM, Sales Promotion, SaaS Sales, Analytics Sales, Technology Sales, Sales Account Management
-- url: https://www.freelancer.com/projects/pitch-deck-writing/International-Sales-Growth-Consultant
-- IT Business Development Consultant – International B2B Sales Engagement Type: Freelance / Independe
