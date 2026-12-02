@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 18:31 Istanbul
+updated: 2026-12-02 19:31 Istanbul
+
+## F1918 Metal Workshop Weld Up Kit Engineering Plan 
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 74
+- skills: CAD/CAM, Mechanical Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Design
+- url: https://www.freelancer.com/projects/autocad/Metal-Workshop-Weld-Kit-Engineering
+- I have a concept for a bolt-together metal building that will serve as a workshop/garage, and I need
+
+## F1917 General Project Assistance Needed
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Project Management, Business Analysis, Agile Development, Creative Writing, Business Writing, Business Strategy
+- url: https://www.freelancer.com/projects/project-management/General-Project-Assistance-Needed-40847067
+- I have a project in mind but haven’t pinned down all the details yet. I’d like to connect with a ver
+
+## F1916 Whimsical Wedding Watercolor
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 77
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Creative Design
+- url: https://www.freelancer.com/projects/watercolor-painting/Whimsical-Wedding-Watercolor
+- I'm looking for a talented watercolor artist to create a whimsical illustration of me and my spouse 
+
+## F1915 Bilingual Pacific Time Recruiting Assistant
+- found: 2026-12-02 19:31 | USD 2.0-8.0 hourly | bids: 7
+- skills: Virtual Assistant, Customer Service, Time Management, Documentation, Talent Acquisition, Interviewing
+- url: https://www.freelancer.com/projects/customer-service/Bilingual-Pacific-Time-Recruiting
+- I’m looking for a sharp, client-facing assistant who can keep our recruiting workflow moving smoothl
+
+## F1914 Bulk Activewear Marketplace Management
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 57
+- skills: Copywriting, Internet Marketing, SEO, Data Entry, Sales, Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Bulk-Activewear-Marketplace-Management
+- I am in need of assistance to sell overstock items from my activewear brand. I would like to turn ou
+
+## F1913 Engine Failure Analysis Report
+- found: 2026-12-02 19:31 | GBP 250.0-750.0 fixed | bids: 27
+- skills: Technical Writing, Report Writing, Legal Writing, Documentation, Data Analysis, Automotive Engineering
+- url: https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report
+- I need a detailed report to find the root cause of a car engine failure. This report is crucial for 
+
+## F1912 Family Beach Photo Session
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Photography, Photoshop, Illustration, Photo Editing, Image Processing, Event Photography
+- url: https://www.freelancer.com/projects/event-photography/Family-Beach-Photo-Session
+- I'm looking for a talented photographer to capture a beautiful mix of posed and candid family photos
+
+## F1911 Stamped Drawings for Metal Shed
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 57
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Regulations
+- url: https://www.freelancer.com/projects/architectural-engineering/Stamped-Drawings-for-Metal-Shed
+- I need stamped drawings for a 14x20x9.4 ft metal shed to obtain a building permit in Ohio. The drawi
+
+## F1910 Discrete Geometry and Graph Theory Proof
+- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Engineering, Proofreading, Matlab and Mathematica, Algorithm, Research Writing, Physics
+- url: https://www.freelancer.com/projects/algorithm/Discrete-Geometry-Graph-Theory-Proof
+- Mathematician Required — Discrete Geometry, Geometric Decomposition and Graph Theory Project Overvi
+
+## F1909 UK Law Proposal Drafting
+- found: 2026-12-02 19:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Legal, Research, Report Writing, Legal Research, Research Writing, Proposal Writing
+- url: https://www.freelancer.com/projects/legal-writing/Law-Proposal-Drafting
+- I have an idea that needs to be turned into a structured UK-law proposal. At this stage the precise 
+
+## F1908 C# OPC DA Data Logger
+- found: 2026-12-02 19:31 | INR 12500.0-37500.0 fixed | bids: 46
+- skills: .NET, C# Programming, Software Architecture, C++ Programming, Software Development, Data Visualization
+- url: https://www.freelancer.com/projects/visual-studio/OPC-Data-Logger
+- I need a small Windows-Forms application written in C# (Visual Studio) that connects to a Kepware OP
+
+## F1907 North American AI Software Marketing
+- found: 2026-12-02 19:31 | USD 8.0-15.0 hourly | bids: 22
+- skills: Internet Marketing, Business Analysis, SaaS
+- url: https://www.freelancer.com/projects/saas/North-American-Software-Marketing
+- I am looking for a motivated and experienced marketing specialist to help me introduce software and 
+
+## F1906 STAR SOC 2 Automation Engineer Needed
+- found: 2026-12-02 19:31 | USD 8.0-15.0 hourly | bids: 86
+- skills: Troubleshooting, Software Development, Programming, Documentation, GitHub, Automation
+- url: https://www.freelancer.com/projects/ai-automation/SOC-Automation-Engineer-Needed
+- Freelance SOC 2 Compliance Automation Engineer SOCiT2U, a US-based startup, seeks an independent fr
+
+## F1905 STAR Excel Data Cleanup & Dashboard
+- found: 2026-12-02 19:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Excel, Microsoft Access, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleanup-Dashboard-40847126
+- I’m handing you a single Excel workbook containing about 1,000 customer-level sales records. Before 
 
 ## F1904 Executive Finance Leadership Interview Pack
 - found: 2026-12-02 18:31 | EUR 30.0-250.0 fixed | bids: 29
@@ -6246,99 +6330,3 @@ updated: 2026-12-02 18:31 Istanbul
 - skills: Project Management, Virtual Assistant, Agile Development, Software Development, Scripting, Documentation
 - url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Development-Task
 - I’m looking for a reliable virtual assistant who can step into an engineering-heavy environment and 
-
-## F863 Professional Results Presentation Design
-- found: 2026-11-29 18:31 | USD 15.0-25.0 hourly | bids: 74
-- skills: Graphic Design, Photoshop, Illustrator, Powerpoint, Infographics, Visual Design
-- url: https://www.freelancer.com/projects/google-slides/Professional-Results-Presentation-Design
-- I’m getting ready to share a set of project results and updates, and I need those findings packaged 
-
-## F862 Med-Surg Presentation Slides Creation
-- found: 2026-11-29 18:31 | USD 15.0-25.0 hourly | bids: 54
-- skills: Powerpoint, Article Writing, Research Writing, Medical Writing, Content Writing, Instructional Design
-- url: https://www.freelancer.com/projects/medical-writing/Med-Surg-Presentation-Slides-Creation
-- I need a set of informative and engaging slides for a medical-surgical presentation on "Palliative, 
-
-## F861 Commission-Based Sales Partner Wanted (Remote, India)
-- found: 2026-11-29 18:31 | INR 1000.0-1001.0 fixed | bids: 0
-- skills: Sales, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Commission-Based-Sales-Partner-Wanted-40841565
-- We are SURYVANT, a website design agency from Arrah, Bihar. We build business websites, coaching/ins
-
-## F860 Part-time Online Lecturers – ABE UK Level 4 Business Management (Zoom)
-- found: 2026-11-29 18:31 | USD 12.0-16.0 hourly | bids: 5
-- skills: Project Management, Training, Education & Tutoring, Finance, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/business-management/Part-time-Online-Lecturers-ABE
-- We are an ABE UK–accredited education provider in Sri Lanka seeking part-time online lecturers to te
-
-## F859 Academic Research Paper Retrieval Specialist
-- found: 2026-11-29 18:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Research, Technical Writing, Research Writing, Physics, Computer Science, Academic Research
-- url: https://www.freelancer.com/projects/academic-research/Academic-Research-Paper-Retrieval
-- I am looking for someone with access to academic databases and scientific publishers such as IEEE Xp
-
-## F858 Confidence & Etiquette Coaching Support
-- found: 2026-11-29 18:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: SEO, Training, Personal Development, Life Coaching, Public Speaking, Conflict Resolution
-- url: https://www.freelancer.com/projects/personal-development/Confidence-Etiquette-Coaching-Support
-- I’m transitioning out of a contractor environment and want to feel just as capable in everyday civil
-
-## F857 Sell athnile.com — 30% Commission for a Domain Sales Closer
-- found: 2026-11-29 18:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sell-athnile-com-Commission-for
-- I'm selling the premium domain athnile.com and I'm looking for a sales partner to find the buyer. Th
-
-## F856 Sell spaceheateronline.com — 30% Commission for a Domain Sales Closer
-- found: 2026-11-29 18:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sell-spaceheateronline-com-Commission
-- I'm selling the premium domain spaceheateronline.com and I'm looking for a sales partner to find the
-
-## F855 HOT STAR Bluebeam Quantity Take-Off Exercises -- 2
-- found: 2026-11-29 18:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Excel, CAD/CAM, PDF, Civil Engineering, AutoCAD, Bluebeam
-- url: https://www.freelancer.com/projects/excel/Bluebeam-Quantity-Take-Off-Exercises
-- Complete the four quantity take-off exercises using Bluebeam Revu and submit the required deliverabl
-
-## F854 Sell financiallyinsurance.com — 30% Commission for a Domain Sales Closer
-- found: 2026-11-29 18:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Internet Marketing, Sales, Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sell-financiallyinsurance-com-Commission
-- I'm selling the premium domain financiallyinsurance.com and I'm looking for a sales partner to find 
-
-## F853 Trompe-l’œil House Chest Painting
-- found: 2026-11-29 18:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Painting, Concept Art
-- url: https://www.freelancer.com/projects/painting/Trompe-House-Chest-Painting
-- I have a 12" × 24" wooden chest whose front panel I want transformed into a convincing trompe-l’œil 
-
-## F852 Google Ads Expert Required – Genuine B2B Lead Generation (Australia)
-- found: 2026-11-29 18:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Search Engine Marketing, Digital Marketing, Keyword Research, Lead Generation, B2B Marketing, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Expert-Required-Genuine
-- We are looking for an experienced Google Ads Specialist who can generate genuine business leads, not
-
-## F851 Beginner Lecture Note Story Writing
-- found: 2026-11-29 18:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, PDF, Article Writing
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Lecture-Note-Story-Writing
-- I’m putting together a fresh collection of very short, beginner-friendly lecture note stories and ne
-
-## F850 HOT STAR Chat Agent SaaS Sales Closer
-- found: 2026-11-29 18:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Sales, Customer Support, Sales Promotion, Sales Management, Customer Experience, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Chat-Agent-SaaS-Sales-Closer
-- I run a conversational-commerce SaaS that plugs an online store straight into WhatsApp. The system a
-
-## F849 STAR AI Caption TikTok & YouTube
-- found: 2026-11-29 18:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: AI Text-to-text, AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-content-creation/Caption-TikTok-YouTube
-- Saya membutuhkan sebuah sistem AI yang secara otomatis menghasilkan teks promosi—caption dan copy ik
-
-## F848 STAR AI Operations Manager, Property Management (Remote, Part Time)
-- found: 2026-11-29 18:31 | USD 8.0-30.0 hourly | bids: 63
-- skills: Property Management, ChatGPT, AI Chatbot, AI Development, AI Agent Swarms, AI Integration
-- url: https://www.freelancer.com/projects/ai-automation/Operations-Manager-Property-Management
-- Pay: Above market for the right person, for about 20 hours a week, with raises at 90 days and one ye
