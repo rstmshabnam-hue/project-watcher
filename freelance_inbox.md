@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 12:31 Istanbul
+updated: 2026-12-02 13:31 Istanbul
+
+## F1808 Engaging Print Ad Design
+- found: 2026-12-02 13:31 | INR 12500.0-37500.0 fixed | bids: 50
+- skills: Graphic Design, Photoshop, Brochure Design, Advertisement Design, Poster Design, Creative Design
+- url: https://www.freelancer.com/projects/advertisement-design/Engaging-Print-Design
+- I'm looking for a creative designer to create a print flyer or poster. The goal is to promote a serv
+
+## F1807 Poster Role Player
+- found: 2026-12-02 13:31 | USD 10.0-30.0 fixed | bids: 31
+- skills: Graphic Design, Copywriting, Photoshop, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Poster-Role-Player
+- I’m looking for someone who can take full ownership of my Instagram feed—everything from planning th
+
+## F1806 Minimalist Educational Workbook & Guide Design
+- found: 2026-12-02 13:31 | USD 250.0-750.0 fixed | bids: 72
+- skills: Graphic Design, Branding, Typography, Adobe InDesign, Corporate Identity, Brochure Design
+- url: https://www.freelancer.com/projects/canva/Minimalist-Educational-Workbook-Guide
+- I’m ready to launch a line of downloadable workbooks and guides for students and teachers and need a
+
+## F1805 Microsoft 365 Email Setup Expert
+- found: 2026-12-02 13:31 | GBP 20.0-250.0 fixed | bids: 40
+- skills: Troubleshooting, Technical Support, Microsoft Exchange, Microsoft, Windows Server, Microsoft Outlook
+- url: https://www.freelancer.com/projects/microsoft-365/Microsoft-Email-Setup-Expert
+- I need assistance with setting up Microsoft 365, particularly Email and Outlook. Key Tasks: - S
+
+## F1804 Warm Morning Coffee Verse
+- found: 2026-12-02 13:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Editing, Ghostwriting, Poetry, Short Stories, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/poetry/Warm-Morning-Coffee-Verse
+- I’m looking to have a brief piece of writing—somewhere between a free-verse poem and reflective pros
+
+## F1803 Crime Romance Novel Ghostwriting
+- found: 2026-12-02 13:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Proofreading, Publishing, Ghostwriting, eBooks, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/creative-writing/Crime-Romance-Novel-Ghostwriting
+- I already have a cast of characters, their intertwined backstories, and a chapter-by-chapter outline
+
+## F1802 Operational Performance and Efficiency Analysis Using Data Envelopment Analysis
+- found: 2026-12-02 13:31 | GBP 20.0-250.0 fixed | bids: 28
+- skills: Statistics, Research Writing, Statistical Analysis, SPSS Statistics, Data Science, Econometrics
+- url: https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency
+- I need a complete, academically-rigorous Data Envelopment Analysis that evaluates how the operationa
+
+## F1801 STAR Excel Data Cleaning & MIS Reports
+- found: 2026-12-02 13:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Python, Visual Basic, Data Processing, Data Entry, Excel, SQL
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-MIS-Reports
+- Excel & MIS Reporting / Data Cleaning Project Need a data analyst / MIS specialist to clean, organiz
+
+## F1800 Saudi Day Surgery Feasibility Study
+- found: 2026-12-02 13:31 | USD 750.0-1000.0 fixed | bids: 18
+- skills: Project Management, Business Plans, Business Analysis, Data Analysis, Business Strategy, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study
+- Project: Feasibility Study for a Day Surgery Expansion in Saudi Arabia We are seeking an experience
+
+## F1799 Articles Promoting Indian Beauty Products
+- found: 2026-12-02 13:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Copywriting, Research, Marketing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Articles-Promoting-Indian-Beauty
+- I need a skilled writer to craft persuasive promotional articles that directly boost sales of a rang
+
+## F1798 HOT STAR Copy Data From PDFs to Sheets
+- found: 2026-12-02 13:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Data Processing, Data Entry, Excel, Word, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Copy-Data-From-PDFs-Sheets
+- I have a batch of PDFs and a few scanned documents that need to be turned into a clean, well-organiz
+
+## F1797 STAR AI GoHighLevel Workflow Builder
+- found: 2026-12-02 13:31 | USD 30.0-250.0 fixed | bids: 170
+- skills: API Development, Prompt Engineering, AI Chatbot, AI Development, GoHighLevel, AI Integration
+- url: https://www.freelancer.com/projects/go-high-level/GoHighLevel-Workflow-Builder
+- I’m building an AI-powered assistant that sits on top of GoHighLevel and takes over the heavy liftin
+
+## F1796 Product Advertising Brochure Designg
+- found: 2026-12-02 13:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Brochure Design, Poster Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg
+- I have a product line ready to hit the market and I need a striking brochure (or flyer/poster—whiche
 
 ## F1795 Daily Jewellery Marketplace Listing Specialist
 - found: 2026-12-02 12:31 | INR 600.0-1500.0 fixed | bids: 9
@@ -6078,99 +6156,3 @@ updated: 2026-12-02 12:31 Istanbul
 - skills: Audio Services, Music, Sound Design, Audio Production, Parallel Processing, Ableton
 - url: https://www.freelancer.com/projects/audio-engineering/Loud-Modern-Song-Mixing
 - I’ll be sending over the full multitrack session of my latest song and want it shaped into a loud, p
-
-## F782 Structural Safety Assessment of Suspended Lighting Bar
-- found: 2026-11-29 12:31 | GBP 20.0-250.0 fixed | bids: 0
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/safety-consulting/Structural-Safety-Assessment-Suspended
-- I need a comprehensive safety assessment of a lighting bar suspended in a village hall. The assessme
-
-## F781 Local Flyer Distribution Campaign
-- found: 2026-11-29 12:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Sales, Marketing, Advertising, Public Relations, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing/Local-Flyer-Distribution-Campaign
-- I have 500 A5 flyers ready and need them in the hands of real people, not sitting in a box. Within a
-
-## F780 Handwritten Notes Typing ₹20/Page
-- found: 2026-11-29 12:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Notes-Typing-Page
-- I have a stack of clearly-scanned English notes that now need to live in a Word document. Each handw
-
-## F779 Professional CV Revamp Needed
-- found: 2026-11-29 12:31 | USD 15.0-25.0 hourly | bids: 29
-- skills: Copywriting, Proofreading, Editing, Resumes, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/cv-design/Professional-Revamp-Needed
-- My current CV feels dated and isn’t opening doors the way it should, so I need a skilled resume writ
-
-## F778 Social Media Post Rewrite
-- found: 2026-11-29 12:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Copywriting, SEO, Facebook Marketing, Email Marketing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/digital-marketing/Social-Media-Post-Rewrite
-- I’m looking for people who are interested in online marketing, digital promotion, and customer acqui
-
-## F777 Re-type 150-Page PDF
-- found: 2026-11-29 12:31 | EUR 250.0-750.0 fixed | bids: 67
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/type-Page-PDF-40841221
-- I have a 150-page PDF made up of scanned, printed text that I need re-typed into Microsoft Word. The
-
-## F776 Part-Time Chat Support Assistant
-- found: 2026-11-29 12:31 | USD 50.0-? hourly | bids: 3
-- skills: Copywriting, Customer Support, Editing, Article Writing, Research Writing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Part-Time-Chat-Support-Assistant
-- I need a dependable extra pair of hands to keep our customer conversations flowing smoothly across t
-
-## F775 Setup 10+ Domain Email Accounts
-- found: 2026-11-29 12:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Linux, Technical Support, DNS, Windows Server, Web Hosting, IMAP
-- url: https://www.freelancer.com/projects/cpanel/Setup-Domain-Email-Accounts
-- I already have a domain that sits on a hosting plan with its own built-in email service (cPanel styl
-
-## F774 STAR 线下门店暗访评测项目
-- found: 2026-11-29 12:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Excel, Report Writing, Word, Market Research
-- url: https://www.freelancer.com/projects/customer-experience/project-40841208
-- 我需要一位能够到店实地暗访的测评员，以普通顾客的身份进入指定的线下门店或场地，完成一次全面而客观的体验评测。核心关注点有三项： • 服务态度与整体客户体验 • 环境、卫生及设施状况 • 产品
-
-## F773 Precise Handwriting Transcription
-- found: 2026-11-29 12:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Precise-Handwriting-Transcription-40841207
-- I have a set of handwritten pages that need to be transcribed verbatim into a clean, editable Micros
-
-## F772 Indian Beauty Copywriting Bundle
-- found: 2026-11-29 12:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Data Processing, Data Entry, Ghostwriting, Article Writing, Word, Microsoft Exchange
-- url: https://www.freelancer.com/projects/seo/Indian-Beauty-Copywriting-Bundle
-- I need a skilled copywriter to craft persuasive, India-focused content that highlights our beauty an
-
-## F771 Comprehensive SEO Growth for Business Site
-- found: 2026-11-29 12:31 | USD 30.0-250.0 fixed | bids: 65
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Comprehensive-SEO-Growth-for-Business
-- I want to bring significantly more visitors from Google to my business-services website and need an 
-
-## F770 YouTube Growth Strategist Needed
-- found: 2026-11-29 12:31 | AUD 30.0-250.0 fixed | bids: 25
-- skills: SEO, YouTube, Analytics, Social Media Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-strategy/YouTube-Growth-Strategist-Needed
-- Hiring: YouTube Growth Strategist – travel channel (15K subs, monetised) I run Luxury Solo Explorer
-
-## F769 Academic Manuscript Editing & Turnitin Review
-- found: 2026-11-29 12:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Academic Research
-- url: https://www.freelancer.com/projects/academic-research/Academic-Manuscript-Editing-Turnitin
-- Academic Research Editing and Originality Review with Turnitin Reports I am looking for an experien
-
-## F768 Minimalist Bold Cat Shirt Design
-- found: 2026-11-29 12:31 | USD 10.0-30.0 fixed | bids: 35
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, T-Shirts, Adobe Illustrator
-- url: https://www.freelancer.com/projects/illustration/Minimalist-Bold-Cat-Shirt-Design
-- I’m creating a new tee that features a clean, simple-to-wear cat motif and I need a designer who can
-
-## F767 STAR AI WhatsApp Order Automation
-- found: 2026-11-29 12:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Accounting, Google Sheets, Automation, API Integration, AI Chatbot, AI Model Development
-- url: https://www.freelancer.com/projects/ai-automation/WhatsApp-Order-Automation
-- Project Overview: I am looking for an automation and API specialist to build an end-to-end order man
