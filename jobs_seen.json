@@ -493,42 +493,15 @@
 "li:4495185975": 1796234483,
 "li:4495106061": 1796234483,
 "li:4495401156": 1796234483,
-"li:4495195435": 1796234483
+"li:4495195435": 1796234483,
+"li:4488682319": 1796241676,
+"li:4495142455": 1796241676,
+"li:4495190716": 1796241676
 },
-"counter": 373,
-"last_run": 1796234483.459864,
+"counter": 376,
+"last_run": 1796241676.1550713,
 "initialized": true,
 "sent": [
-{
-"num": "J74",
-"title": "B2B Sales Manager",
-"company": "CAFEPASTE",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494232208",
-"location": "Istanbul, Türkiye",
-"t": 1795831269,
-"asian": false
-},
-{
-"num": "J75",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494240421",
-"location": "Greater Istanbul",
-"t": 1795845691,
-"asian": false
-},
-{
-"num": "J76",
-"title": "Hasta Temsilcisi",
-"company": "Dr. Emre Türkmen Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494244075",
-"location": "Nişantaşı, Istanbul, Türkiye",
-"t": 1795845691,
-"asian": false
-},
 {
 "num": "J77",
 "title": "Dış Ticaret Müdürü",
@@ -3497,6 +3470,36 @@
 "url": "https://www.linkedin.com/jobs/view/4495195435",
 "location": "Türkiye",
 "t": 1796234483,
+"asian": false
+},
+{
+"num": "J374",
+"title": "Account Executive",
+"company": "BAT",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488682319",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796241676,
+"asian": false
+},
+{
+"num": "J375",
+"title": "MARKA MÜDÜR YARDIMCISI",
+"company": "Biota Laboratuvarları Kariyer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495142455",
+"location": "Istanbul, Türkiye",
+"t": 1796241676,
+"asian": false
+},
+{
+"num": "J376",
+"title": "Satış Sorumlusu",
+"company": "İş ve Çözüm Danışmanlık",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495190716",
+"location": "Konya, Konya, Türkiye",
+"t": 1796241676,
 "asian": false
 }
 ]

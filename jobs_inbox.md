@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-02 21:01 Istanbul
+updated: 2026-12-02 23:01 Istanbul
+
+## J376 Satış Sorumlusu
+- İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-02 23:01
+- url: https://www.linkedin.com/jobs/view/4495190716
+
+## J375 MARKA MÜDÜR YARDIMCISI
+- Biota Laboratuvarları Kariyer | Istanbul, Türkiye | LinkedIn | found 2026-12-02 23:01
+- url: https://www.linkedin.com/jobs/view/4495142455
+
+## J374 Account Executive
+- BAT | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 23:01
+- url: https://www.linkedin.com/jobs/view/4488682319
 
 ## J373 BD Specialist – Turkey (Remote)
 - TradeInt | Trade Intelligence Global | Türkiye | LinkedIn remote | found 2026-12-02 21:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-02 21:01 Istanbul
 ## J77 Dış Ticaret Müdürü (Asian side)
 - Karmod | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
 - url: https://www.linkedin.com/jobs/view/4493884991
-
-## J76 Hasta Temsilcisi
-- Dr. Emre Türkmen Clinic | Nişantaşı, Istanbul, Türkiye | LinkedIn | found 2026-11-28 09:01
-- url: https://www.linkedin.com/jobs/view/4494244075
-
-## J75 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-28 09:01
-- url: https://www.linkedin.com/jobs/view/4494240421
-
-## J74 B2B Sales Manager
-- CAFEPASTE | Istanbul, Türkiye | LinkedIn remote | found 2026-11-28 05:01
-- url: https://www.linkedin.com/jobs/view/4494232208
