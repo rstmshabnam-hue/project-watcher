@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-02 05:31 Istanbul
+updated: 2026-12-02 06:31 Istanbul
+
+## F1694 STAR Word Proofing & PDF Conversion
+- found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/proofreading/Word-Proofing-PDF-Conversion
+- I have several Microsoft Word documents that need one focused polish before they can be shared exter
+
+## F1693 STAR Extract Continuous Text From PDFs
+- found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, PDF, Data Cleansing, Data Analysis, Automation
+- url: https://www.freelancer.com/projects/pdf/Extract-Continuous-Text-From-PDFs
+- I need the text lifted out of several clear, digital-native PDFs that already have selectable text. 
+
+## F1692 Recruit U.S. Medical Decision-Makers
+- found: 2026-12-02 06:31 | USD 2.0-8.0 hourly | bids: 3
+- skills: Research, Medical, Research Writing, Market Research, Business Writing, Data Analysis
+- url: https://www.freelancer.com/projects/medical/Recruit-Medical-Decision-Makers
+- Summary We are conducting a paid research study with decision-makers at independent, owner-run medic
+
+## F1691 QuickBooks Invoice PDF Compilation 2 Hours. Review freelancer for future needs long term
+- found: 2026-12-02 06:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Data Entry, Accounting, PDF, Intuit QuickBooks, Time Management, Data Management
+- url: https://www.freelancer.com/projects/pdf/QuickBooks-Invoice-PDF-Compilation-Hours
+- I need a Filipino-speaking freelancer based in the Philippines to jump into our QuickBooks account a
+
+## F1690 STAR Technical SEO, ON-PAGE SEO & Landing Page Expert - www.immeksoftech.com
+- found: 2026-12-02 06:31 | INR 12500.0-37500.0 fixed | bids: 45
+- skills: Website Design, SEO, Link Building, Technical Writing, Content Writing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/seo/Technical-SEO-PAGE-SEO-Landing
+- I NEED AN EXPERT TO WORK WITH TECHNICAL SEO, ON-PAGE OPTIMIZATION, AND LANDING PAGE OPTIMIZATION - w
+
+## F1689 FinTech Cross-Border Payment UI
+- found: 2026-12-02 06:31 | USD 30.0-250.0 fixed | bids: 34
+- skills: Graphic Design, User Interface / IA, Sketch, Figma, Adobe XD, FinTech
+- url: https://www.freelancer.com/projects/figma/FinTech-Cross-Border-Payment
+- I need a complete mobile-first UI design for a cross-border payment platform that lets users manage 
+
+## F1688 Engaging Business Website Copy
+- found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Business Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Engaging-Business-Website-Copy
+- I’m refreshing my company’s website and now need crisp, persuasive copy that tells our story, showca
+
+## F1687 Senior Google Ads Expert Required – 1-to-1 Consulting & Campaign Optimisation -- 2
+- found: 2026-12-02 06:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: SEO, Google Adwords, Google Analytics, Search Engine Marketing, Keyword Research, Lead Generation
+- url: https://www.freelancer.com/projects/seo/Senior-Google-Ads-Expert-Required
+- Senior Google Ads Expert Required – 1-to-1 Consulting & Campaign Optimisation Budget: Open to Bids 
+
+## F1686 STAR Build Agentic AI Cyber Defense
+- found: 2026-12-02 06:31 | USD 250.0-750.0 fixed | bids: 67
+- skills: Machine Learning (ML), Simulation, Generative AI, AI Model Development, Reinforcement Learning, Large Language Models (LLMs)
+- url: https://www.freelancer.com/projects/ai-model-development/Build-Agentic-Cyber-Defense
+- CyberShield: E2E Agentic AI-native VLA for Autonomous Cyber Defense Software Key Requirements • 
+
+## F1685 Vector Relief for Metal Stamping die 20mm by 45mm
+- found: 2026-12-02 06:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: Graphic Design, Illustrator, CAD/CAM, Illustration, Adobe Illustrator, Vector Design
+- url: https://www.freelancer.com/projects/vector-design/Vector-Relief-for-Metal-Stamping
+- I have a flat image that I need converted into a precision-clean vector relief, ready for metal die 
+
+## F1684 Family Photo Merging
+- found: 2026-12-02 06:31 | USD 25.0-80.0 fixed | bids: 96
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Adobe Lightroom, Adobe Photoshop
+- url: https://www.freelancer.com/projects/ai-image-generation/Family-Photo-Merging
+- I need six or seven separate family photos combined into one large group photo. The final image shou
 
 ## F1683 Engaging Clinical Case PowerPoint -- 2
 - found: 2026-12-02 05:31 | USD 20.0-100.0 hourly | bids: 17
@@ -6036,57 +6102,3 @@ updated: 2026-12-02 05:31 Istanbul
 - skills: Copywriting, Editing, Article Writing, Product Descriptions, Content Writing, SEO Writing
 - url: https://www.freelancer.com/projects/seo-writing/Engaging-Product-Descriptions
 - I’ll provide you with the key features and benefits for each of my products and services. Using that
-
-## F677 12-Month Financial Projection
-- found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Accounting, Financial Research, Finance, Business Analysis, Financial Analysis, Financial Planning
-- url: https://www.freelancer.com/projects/financial-planning/Month-Financial-Projection
-- I need a detailed financial projection for internal business planning. The projection should cover a
-
-## F676 Bantu Saya Menghasilkan Uang Cepat
-- found: 2026-11-29 05:31 | INR 5000000.0-? fixed | bids: 0
-- skills: Project Management, Marketing, Freelance, Content Writing, Social Media Marketing, Business Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Bantu-Saya-Menghasilkan-Uang-Cepat
-- Saya membutuhkan panduan praktis dan langsung dapat diterapkan untuk mulai menghasilkan uang secara 
-
-## F675 Internet Research & Outreach Assistant
-- found: 2026-11-29 05:31 | USD 2.0-8.0 hourly | bids: 24
-- skills: Data Entry, Research, Web Search, Email Marketing, Internet Research, Lead Generation
-- url: https://www.freelancer.com/projects/email-marketing/Internet-Research-Outreach-Assistant
-- We are seeking a reliable, detail-oriented individual to assist with internet research, website outr
-
-## F674 Flooring Takeoff Specialist Needed
-- found: 2026-11-29 05:31 | CAD 15.0-25.0 hourly | bids: 22
-- skills: Building Architecture, Home Design, Civil Engineering, AutoCAD, Interior Design, Flooring
-- url: https://www.freelancer.com/projects/quantity-surveying/Flooring-Takeoff-Specialist-Needed
-- Project title: Flooring Estimator / Quantity Takeoff Specialist (Remote, Ongoing Work) Project desc
-
-## F673 Photo Edit: Add Granddaughter, Clear Counter
-- found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 67
-- skills: Graphic Design, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/adobe-lightroom/Photo-Edit-Add-Granddaughter-Clear
-- I need a clear photo edit to add my granddaughter to a group photo and clean up a counter. Requirem
-
-## F672 THE IDEAL HUSBAND: BUILDING A HAPPY AND LOVING FAMILY
-- found: 2026-11-29 05:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Personal Development, Life Coaching, Conflict Resolution
-- url: https://www.freelancer.com/projects/personal-development/THE-IDEAL-HUSBAND-BUILDING-HAPPY
-- THE IDEAL HUSBAND: BUILDING A HAPPY AND LOVING FAMILY A journey of love, respect, responsibility, a
-
-## F671 Buat Contoh Proposal Freelance
-- found: 2026-11-29 05:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Graphic Design, Proposal Writing, Content Writing, Social Media Marketing, Adobe Illustrator, Marketing Strategy
-- url: https://www.freelancer.com/projects/graphic-design/Buat-Contoh-Proposal-Freelance
-- Saya mahasiswa semester 7 yang ingin mulai berkarier sebagai freelancer di bidang desain grafis dan 
-
-## F670 Family Photo Merge
-- found: 2026-11-29 05:31 | USD 30.0-250.0 fixed | bids: 67
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Merge-40840787
-- I'm looking to create a single, natural-looking family picture by merging four different family phot
-
-## F669 Australian Accountant for Urgent Insurance Review
-- found: 2026-11-29 05:31 | AUD 250.0-750.0 fixed | bids: 5
-- skills: Accounting, Finance, Intuit QuickBooks, Business Analysis, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/Australian-Accountant-for-Urgent
-- We are seeking an experienced accountant to assist an Australian Pty Ltd company with an urgent insu
