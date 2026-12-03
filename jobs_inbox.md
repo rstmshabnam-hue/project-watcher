@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 01:01 Istanbul
+updated: 2026-12-03 03:01 Istanbul
+
+## J377 İngilizce-Rusça Bilen Medikal Danışman
+- Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-03 03:01
+- url: https://www.linkedin.com/jobs/view/4495178999
 
 ## J376 Satış Sorumlusu
 - İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-02 23:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-03 01:01 Istanbul
 ## J78 Bölge Satış Müdürü İstanbul / Akdeniz Bölge
 - TalentWay Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
 - url: https://www.linkedin.com/jobs/view/4495811291
-
-## J77 Dış Ticaret Müdürü (Asian side)
-- Karmod | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4493884991

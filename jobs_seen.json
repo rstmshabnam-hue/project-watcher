@@ -497,22 +497,14 @@
 "li:4488682319": 1796241676,
 "li:4495142455": 1796241676,
 "li:4495190716": 1796241676,
-"li:4497651119": 1796248877
+"li:4497651119": 1796248877,
+"li:4495178999": 1796256076,
+"li:4487852997": 1796256076
 },
-"counter": 376,
-"last_run": 1796248877.0780444,
+"counter": 377,
+"last_run": 1796256076.630779,
 "initialized": true,
 "sent": [
-{
-"num": "J77",
-"title": "Dış Ticaret Müdürü",
-"company": "Karmod",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493884991",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1795860089,
-"asian": true
-},
 {
 "num": "J78",
 "title": "Bölge Satış Müdürü İstanbul / Akdeniz Bölge",
@@ -3501,6 +3493,16 @@
 "url": "https://www.linkedin.com/jobs/view/4495190716",
 "location": "Konya, Konya, Türkiye",
 "t": 1796241676,
+"asian": false
+},
+{
+"num": "J377",
+"title": "İngilizce-Rusça Bilen Medikal Danışman",
+"company": "Lema Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495178999",
+"location": "Istanbul, Türkiye",
+"t": 1796256076,
 "asian": false
 }
 ]
