@@ -505,102 +505,21 @@
 "li:4495189376": 1796270476,
 "li:4495442204": 1796270476,
 "li:4495465134": 1796277683,
-"li:4497117345": 1796277683
+"li:4497117345": 1796277683,
+"li:4498112688": 1796284874,
+"li:4498123449": 1796284874,
+"li:4498105855": 1796284874,
+"li:4495470027": 1796284874,
+"li:4495467284": 1796284874,
+"li:4495469298": 1796284874,
+"li:4498113030": 1796284874,
+"li:4495463492": 1796284874,
+"li:4498108803": 1796284874
 },
-"counter": 383,
-"last_run": 1796277683.2347429,
+"counter": 392,
+"last_run": 1796284874.8868868,
 "initialized": true,
 "sent": [
-{
-"num": "J84",
-"title": "Plastik Cerrah",
-"company": "Voilà Health Tourism",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493891761",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1795860089,
-"asian": true
-},
-{
-"num": "J85",
-"title": "Partner Account Specialist",
-"company": "Autodesk",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4469672903",
-"location": "Greater Istanbul",
-"t": 1795860089,
-"asian": false
-},
-{
-"num": "J86",
-"title": "Satış Pazarlama Sorumlusu",
-"company": "NUUP",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493884557",
-"location": "Marmaris, Muğla, Türkiye",
-"t": 1795860089,
-"asian": false
-},
-{
-"num": "J87",
-"title": "Local Division Manager- Turkiye (B&R)",
-"company": "ABB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495826677",
-"location": "Istanbul, Türkiye",
-"t": 1795867286,
-"asian": false
-},
-{
-"num": "J88",
-"title": "Satış Müdürü – Çince Bilen",
-"company": "DABHANDS TECHNOLOGY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4474828022",
-"location": "Istanbul, Türkiye",
-"t": 1795867286,
-"asian": false
-},
-{
-"num": "J89",
-"title": "Customer Services Account Management Professional",
-"company": "Siemens",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487314737",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1795867286,
-"asian": true
-},
-{
-"num": "J90",
-"title": "Account Manager - Advanced Surgery (Ankara)",
-"company": "Baxter International Inc.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494215050",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795867286,
-"asian": false
-},
-{
-"num": "J91",
-"title": "Junior Project Manager",
-"company": "Socialand",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494205031",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795867286,
-"asian": false
-},
-{
-"num": "J92",
-"title": "Medical Sales Representative",
-"company": "Phenome Longevity Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494214438",
-"location": "Greater Istanbul",
-"t": 1795867286,
-"asian": false
-},
 {
 "num": "J93",
 "title": "Sales Representative - Dental Implants & Biomaterials | Kayseri",
@@ -3509,6 +3428,96 @@
 "url": "https://www.linkedin.com/jobs/view/4497117345",
 "location": "Istanbul, Türkiye",
 "t": 1796277683,
+"asian": false
+},
+{
+"num": "J384",
+"title": "Key Account Manager- Watsons",
+"company": "Confidential Global Company",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498112688",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J385",
+"title": "Key Account Manager- Gratis",
+"company": "Confidential Global Company",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498123449",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J386",
+"title": "Eczacı (Key Account Manager)",
+"company": "NBT İlaç",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498105855",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J387",
+"title": "Senior Sales Executive",
+"company": "ARMAKSA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495470027",
+"location": "Greater Istanbul",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J388",
+"title": "Bayi ve Satış Kanalı Yönetimi Uzmanı",
+"company": "WeHRacademy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495467284",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J389",
+"title": "Senior OEM Remote Sales Representative",
+"company": "Schneider Electric",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495469298",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J390",
+"title": "Müşteri İlişkileri Yönetimi Uzmanı",
+"company": "Elmor Tesisat Malzemeleri Tic. A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498113030",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J391",
+"title": "Ürün Geliştirme ve Yönetimi Müdürü",
+"company": "Palmet Finansal Hizmetler A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495463492",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
+"asian": false
+},
+{
+"num": "J392",
+"title": "Logistics Manager",
+"company": "Ronesans Endustri Tesisleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498108803",
+"location": "Istanbul, Türkiye",
+"t": 1796284874,
 "asian": false
 }
 ]

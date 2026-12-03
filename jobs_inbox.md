@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 09:01 Istanbul
+updated: 2026-12-03 11:01 Istanbul
+
+## J392 Logistics Manager
+- Ronesans Endustri Tesisleri | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4498108803
+
+## J391 Ürün Geliştirme ve Yönetimi Müdürü
+- Palmet Finansal Hizmetler A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4495463492
+
+## J390 Müşteri İlişkileri Yönetimi Uzmanı
+- Elmor Tesisat Malzemeleri Tic. A.Ş. | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4498113030
+
+## J389 Senior OEM Remote Sales Representative
+- Schneider Electric | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4495469298
+
+## J388 Bayi ve Satış Kanalı Yönetimi Uzmanı
+- WeHRacademy | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4495467284
+
+## J387 Senior Sales Executive
+- ARMAKSA | Greater Istanbul | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4495470027
+
+## J386 Eczacı (Key Account Manager)
+- NBT İlaç | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4498105855
+
+## J385 Key Account Manager- Gratis
+- Confidential Global Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4498123449
+
+## J384 Key Account Manager- Watsons
+- Confidential Global Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
+- url: https://www.linkedin.com/jobs/view/4498112688
 
 ## J383 Financial Analyst
 - Rhombus Pharma | Istanbul, Türkiye | LinkedIn | found 2026-12-03 09:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-03 09:01 Istanbul
 ## J93 Sales Representative - Dental Implants & Biomaterials | Kayseri
 - Straumann Group | Kayseri, Kayseri, Türkiye | LinkedIn remote | found 2026-11-28 15:01
 - url: https://www.linkedin.com/jobs/view/4440484673
-
-## J92 Medical Sales Representative
-- Phenome Longevity Türkiye | Greater Istanbul | LinkedIn | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4494214438
-
-## J91 Junior Project Manager
-- Socialand | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4494205031
-
-## J90 Account Manager - Advanced Surgery (Ankara)
-- Baxter International Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4494215050
-
-## J89 Customer Services Account Management Professional (Asian side)
-- Siemens | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4487314737
-
-## J88 Satış Müdürü – Çince Bilen
-- DABHANDS TECHNOLOGY | Istanbul, Türkiye | LinkedIn | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4474828022
-
-## J87 Local Division Manager- Turkiye (B&R)
-- ABB | Istanbul, Türkiye | LinkedIn | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4495826677
-
-## J86 Satış Pazarlama Sorumlusu
-- NUUP | Marmaris, Muğla, Türkiye | LinkedIn remote | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4493884557
-
-## J85 Partner Account Specialist
-- Autodesk | Greater Istanbul | LinkedIn remote | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4469672903
-
-## J84 Plastik Cerrah (Asian side)
-- Voilà Health Tourism | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4493891761
