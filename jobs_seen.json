@@ -499,22 +499,13 @@
 "li:4495190716": 1796241676,
 "li:4497651119": 1796248877,
 "li:4495178999": 1796256076,
-"li:4487852997": 1796256076
+"li:4487852997": 1796256076,
+"li:4480093356": 1796263275
 },
-"counter": 377,
-"last_run": 1796256076.630779,
+"counter": 378,
+"last_run": 1796263275.85664,
 "initialized": true,
 "sent": [
-{
-"num": "J78",
-"title": "Bölge Satış Müdürü İstanbul / Akdeniz Bölge",
-"company": "TalentWay Consultancy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495811291",
-"location": "Istanbul, Türkiye",
-"t": 1795860089,
-"asian": false
-},
 {
 "num": "J79",
 "title": "Kıdemli Dijital Pazarlama Uzmanı – Performans Pazarlama",
@@ -3503,6 +3494,16 @@
 "url": "https://www.linkedin.com/jobs/view/4495178999",
 "location": "Istanbul, Türkiye",
 "t": 1796256076,
+"asian": false
+},
+{
+"num": "J378",
+"title": "Inside Sales Specialist (Dell)",
+"company": "TD SYNNEX Turkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4480093356",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796263275,
 "asian": false
 }
 ]

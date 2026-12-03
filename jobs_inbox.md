@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 03:01 Istanbul
+updated: 2026-12-03 05:01 Istanbul
+
+## J378 Inside Sales Specialist (Dell)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 05:01
+- url: https://www.linkedin.com/jobs/view/4480093356
 
 ## J377 İngilizce-Rusça Bilen Medikal Danışman
 - Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-03 03:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-03 03:01 Istanbul
 ## J79 Kıdemli Dijital Pazarlama Uzmanı – Performans Pazarlama
 - nowshopfun.com | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
 - url: https://www.linkedin.com/jobs/view/4494254019
-
-## J78 Bölge Satış Müdürü İstanbul / Akdeniz Bölge
-- TalentWay Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4495811291
