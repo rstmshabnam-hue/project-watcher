@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 07:01 Istanbul
+updated: 2026-12-03 09:01 Istanbul
+
+## J383 Financial Analyst
+- Rhombus Pharma | Istanbul, Türkiye | LinkedIn | found 2026-12-03 09:01
+- url: https://www.linkedin.com/jobs/view/4497117345
+
+## J382 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-03 09:01
+- url: https://www.linkedin.com/jobs/view/4495465134
 
 ## J381 Marketing Manager - Neuromodulation
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-03 07:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-03 07:01 Istanbul
 ## J84 Plastik Cerrah (Asian side)
 - Voilà Health Tourism | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
 - url: https://www.linkedin.com/jobs/view/4493891761
-
-## J83 Ofis Destek ve Karşılama Görevlisi
-- Safran & Safran | Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4493890626
-
-## J82 Athlete Marketing Manager
-- Red Bull | Greater Istanbul | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4495807026

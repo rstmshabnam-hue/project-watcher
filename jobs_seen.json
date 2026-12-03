@@ -503,32 +503,14 @@
 "li:4480093356": 1796263275,
 "li:4497865821": 1796270476,
 "li:4495189376": 1796270476,
-"li:4495442204": 1796270476
+"li:4495442204": 1796270476,
+"li:4495465134": 1796277683,
+"li:4497117345": 1796277683
 },
-"counter": 381,
-"last_run": 1796270476.528793,
+"counter": 383,
+"last_run": 1796277683.2347429,
 "initialized": true,
 "sent": [
-{
-"num": "J82",
-"title": "Athlete Marketing Manager",
-"company": "Red Bull",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495807026",
-"location": "Greater Istanbul",
-"t": 1795860089,
-"asian": false
-},
-{
-"num": "J83",
-"title": "Ofis Destek ve Karşılama Görevlisi",
-"company": "Safran & Safran",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493890626",
-"location": "Istanbul, Türkiye",
-"t": 1795860089,
-"asian": false
-},
 {
 "num": "J84",
 "title": "Plastik Cerrah",
@@ -3507,6 +3489,26 @@
 "url": "https://www.linkedin.com/jobs/view/4495442204",
 "location": "Greater Istanbul",
 "t": 1796270476,
+"asian": false
+},
+{
+"num": "J382",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495465134",
+"location": "Greater Istanbul",
+"t": 1796277683,
+"asian": false
+},
+{
+"num": "J383",
+"title": "Financial Analyst",
+"company": "Rhombus Pharma",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497117345",
+"location": "Istanbul, Türkiye",
+"t": 1796277683,
 "asian": false
 }
 ]
