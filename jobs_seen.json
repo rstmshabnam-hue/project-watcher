@@ -514,102 +514,23 @@
 "li:4495469298": 1796284874,
 "li:4498113030": 1796284874,
 "li:4495463492": 1796284874,
-"li:4498108803": 1796284874
+"li:4498108803": 1796284874,
+"li:4497117847": 1796292087,
+"li:4495477075": 1796292087,
+"li:4495473423": 1796292087,
+"li:4497128010": 1796292087,
+"li:4497122603": 1796292087,
+"li:4224459090": 1796292087,
+"li:4495468312": 1796292087,
+"li:4494536696": 1796292087,
+"li:4495468404": 1796292087,
+"li:4497678230": 1796292087,
+"li:4485085336": 1796292087
 },
-"counter": 392,
-"last_run": 1796284874.8868868,
+"counter": 401,
+"last_run": 1796292087.9691277,
 "initialized": true,
 "sent": [
-{
-"num": "J93",
-"title": "Sales Representative - Dental Implants & Biomaterials | Kayseri",
-"company": "Straumann Group",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4440484673",
-"location": "Kayseri, Kayseri, Türkiye",
-"t": 1795867286,
-"asian": false
-},
-{
-"num": "J94",
-"title": "Sales Representative - Diyarbakır",
-"company": "Reckitt",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495896098",
-"location": "Diyarbakır, Diyarbakır, Türkiye",
-"t": 1795867286,
-"asian": false
-},
-{
-"num": "J95",
-"title": "Business Development Manager, Delivery Services Partner (DSP), Delivery Service Partner (DSP)",
-"company": "Amazon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496035178",
-"location": "Greater Istanbul",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J96",
-"title": "Senior Sales Manager – Identity & Access Security",
-"company": "AuthTake",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494238967",
-"location": "Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J97",
-"title": "Global Demand Accelerator, Commercial Analytics & Capability Manager",
-"company": "PepsiCo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4470147958",
-"location": "Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J98",
-"title": "Sales And Marketing Specialist",
-"company": "Qpien",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494261099",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J99",
-"title": "Satış ve İş Geliştirme Uzmanı",
-"company": "Me Sa Proje (PoinWork Markası ile)",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494251336",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J100",
-"title": "Trade Marketing Category Development Manager - Nutella & Premium Chocolate",
-"company": "Ferrero",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4462179286",
-"location": "Greater Istanbul",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J101",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494246526",
-"location": "Greater Istanbul",
-"t": 1795874478,
-"asian": false
-},
 {
 "num": "J102",
 "title": "Influencer Pazarlama Uzmanı (Influencer Marketing Specialist)",
@@ -3518,6 +3439,96 @@
 "url": "https://www.linkedin.com/jobs/view/4498108803",
 "location": "Istanbul, Türkiye",
 "t": 1796284874,
+"asian": false
+},
+{
+"num": "J393",
+"title": "Business Development Manager",
+"company": "Workforce İnsan Kaynakları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497117847",
+"location": "Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J394",
+"title": "Sales & Business Development Manager – CIS",
+"company": "Jungheinrich Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495477075",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796292087,
+"asian": true
+},
+{
+"num": "J395",
+"title": "Kanal Yöneticisi",
+"company": "Bilkom",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495473423",
+"location": "Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J396",
+"title": "Heavy Industry Sales Manager(EU)",
+"company": "Inovance",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497128010",
+"location": "Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J397",
+"title": "Sales Account Manager",
+"company": "SESTEK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497122603",
+"location": "Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J398",
+"title": "Satış",
+"company": "RST Measurement Control Instruments and Automation Services",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4224459090",
+"location": "Silivri, Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J399",
+"title": "Growth Specialist (New Grad)",
+"company": "Agave Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495468312",
+"location": "Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J400",
+"title": "Product Specialist, Performance Marketing",
+"company": "Dream Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494536696",
+"location": "Istanbul, Türkiye",
+"t": 1796292087,
+"asian": false
+},
+{
+"num": "J401",
+"title": "Sephora Collection Category Manager",
+"company": "SEPHORA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497678230",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796292087,
 "asian": false
 }
 ]

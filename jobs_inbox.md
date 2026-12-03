@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 11:01 Istanbul
+updated: 2026-12-03 13:01 Istanbul
+
+## J401 Sephora Collection Category Manager
+- SEPHORA | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4497678230
+
+## J400 Product Specialist, Performance Marketing
+- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4494536696
+
+## J399 Growth Specialist (New Grad)
+- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4495468312
+
+## J398 Satış
+- RST Measurement Control Instruments and Automation Services | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4224459090
+
+## J397 Sales Account Manager
+- SESTEK | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4497122603
+
+## J396 Heavy Industry Sales Manager(EU)
+- Inovance | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4497128010
+
+## J395 Kanal Yöneticisi
+- Bilkom | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4495473423
+
+## J394 Sales & Business Development Manager – CIS (Asian side)
+- Jungheinrich Türkiye | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4495477075
+
+## J393 Business Development Manager
+- Workforce İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
+- url: https://www.linkedin.com/jobs/view/4497117847
 
 ## J392 Logistics Manager
 - Ronesans Endustri Tesisleri | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-03 11:01 Istanbul
 ## J102 Influencer Pazarlama Uzmanı (Influencer Marketing Specialist)
 - Persona Ajans | Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
 - url: https://www.linkedin.com/jobs/view/4494205356
-
-## J101 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4494246526
-
-## J100 Trade Marketing Category Development Manager - Nutella & Premium Chocolate
-- Ferrero | Greater Istanbul | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4462179286
-
-## J99 Satış ve İş Geliştirme Uzmanı
-- Me Sa Proje (PoinWork Markası ile) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4494251336
-
-## J98 Sales And Marketing Specialist
-- Qpien | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4494261099
-
-## J97 Global Demand Accelerator, Commercial Analytics & Capability Manager
-- PepsiCo | Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4470147958
-
-## J96 Senior Sales Manager – Identity & Access Security
-- AuthTake | Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4494238967
-
-## J95 Business Development Manager, Delivery Services Partner (DSP), Delivery Service Partner (DSP)
-- Amazon | Greater Istanbul | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4496035178
-
-## J94 Sales Representative - Diyarbakır
-- Reckitt | Diyarbakır, Diyarbakır, Türkiye | LinkedIn remote | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4495896098
-
-## J93 Sales Representative - Dental Implants & Biomaterials | Kayseri
-- Straumann Group | Kayseri, Kayseri, Türkiye | LinkedIn remote | found 2026-11-28 15:01
-- url: https://www.linkedin.com/jobs/view/4440484673
