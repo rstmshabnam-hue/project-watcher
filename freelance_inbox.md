@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 20:31 Istanbul
+updated: 2026-12-03 21:31 Istanbul
+
+## F2317 Publish Permanent Pakistani Website Backlink
+- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Publish-Permanent-Pakistani-Website
+- Looking for a reliable freelancer to publish a permanent backlink on a well-known, active, high-traf
+
+## F2316 Quitting porn & masturbation
+- found: 2026-12-03 21:31 | INR 600.0-4000.0 fixed | bids: 5
+- skills: Customer Support, Biology, Health, Psychology, Personal Development, Health Planning
+- url: https://www.freelancer.com/projects/personal-development/Quitting-porn-masturbation
+- Help me quit masturbation & pornography ! Be with me throughout this long/short journey until the a
+
+## F2315 STAR Source Ungated Amazon Grocery Supplier
+- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Data Entry, Excel, Web Search, Supplier Sourcing, eBay, Market Research
+- url: https://www.freelancer.com/projects/amazon/Source-Ungated-Amazon-Grocery-Supplier
+- I’m preparing to expand my Amazon catalogue into the Grocery category but want to avoid lengthy unga
+
+## F2314 Local Laptop Support Across Europe
+- found: 2026-12-03 21:31 | GBP 20.0-250.0 fixed | bids: 2
+- skills: Customer Support, Virtual Assistant, Customer Service, Computer Support
+- url: https://www.freelancer.com/projects/customer-service/Local-Laptop-Support-Across-Europe
+- You’ll act as our hands-on IT partner in the United Kingdom, Ireland and Spain, stepping in whenever
+
+## F2313 AutoCAD Assembly Drawing Needed
+- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: Engineering, AutoCAD, Engineering Drawing, Drafting, Mechanical Design
+- url: https://www.freelancer.com/projects/mechanical-design/AutoCAD-Assembly-Drawing-Needed
+- I have a mechanical product that needs to be turned into a clear, professional assembly drawing. You
+
+## F2312 Finalize Industrial ESP32 PCB Design
+- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 20
+- skills: Electronics, Electrical Engineering, PCB Layout, Thermal Analysis, Altium Designer, Audio Engineering
+- url: https://www.freelancer.com/projects/altium-designer/Finalize-Industrial-ESP-PCB-Design
+- We are looking for a skilled Hardware & PCB Design Engineer (Altium Designer) to audit, optimize, an
+
+## F2311 U.S. Liaison for Startup Requirements
+- found: 2026-12-03 21:31 | USD 750.0-1500.0 fixed | bids: 1
+- skills: Copywriting, Project Management, Technical Writing, Report Writing, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/project-management/Liaison-for-Startup-Requirements
+- I’m an experienced software engineer who often fields inquiries from U.S.-based startups looking to 
+
+## F2310 50/50 Partnership Agreement Draft
+- found: 2026-12-03 21:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Legal, Contracts, Legal Research, Legal Writing, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/contract-management/Partnership-Agreement-Draft-40849072
+- I need a comprehensive partnership agreement for two partners starting a new business together with 
+
+## F2309 Secure $1M Entry-Level Job Placement
+- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Human Resources, Employment Law, Customer Service, Talent Acquisition, Construction, Workforce Management
+- url: https://www.freelancer.com/projects/customer-service/Secure-Entry-Level-Job-Placement
+- I’m searching for a recruiter with proven connections who can place me directly into an entry-level 
+
+## F2308 STAR Real Estate Skip Tracing
+- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Data Processing, Data Entry, Research, Excel, Email Handling, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Real-Estate-Skip-Tracing
+- I’m working with a spreadsheet of property addresses and recorded owners and need every owner on tha
+
+## F2307 STAR Dashboard Power BI e Informe
+- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Visual Basic, Data Processing, Excel, Powerpoint, Business Intelligence, Business Analytics
+- url: https://www.freelancer.com/projects/power-bi/Dashboard-Power-Informe
+- Necesito tener listo en 24 horas un dashboard en Power BI (.pbix) y un informe estratégico de exacta
+
+## F2306 STAR Launch-Ready Shopify Food Store
+- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 253
+- skills: Website Design, SEO, eCommerce, HTML, Shopify Templates, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Launch-Ready-Shopify-Food-Store
+- My Shopify account is open, a theme is installed, and a few demo products sit in the catalogue—but t
+
+## F2305 US-Based Digital Marketing Specialist - Online Reputation & Brand Visibility
+- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Social Media Marketing, Digital Marketing, Content Marketing, Brand Management
+- url: https://www.freelancer.com/projects/digital-marketing/Based-Digital-Marketing-Specialist-40849038
+- # US-Based Digital Marketing Specialist – Online Reputation & Brand Visibility #Job Overview We are
+
+## F2304 Gather 200 Global Form Responses
+- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Data Entry, Market Research, Email Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/data-collection/Gather-Global-Form-Responses
+- I need 200 genuine submissions to my Google Form. The form is open to the general public, so you can
+
+## F2303 200 Pan-India Google Form Responses
+- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Data Processing, Data Entry, Market Research, Data Visualization, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Pan-India-Google-Form-Responses
+- I need 200 genuine Google Form submissions from adults living across India. The target pool is the g
+
+## F2302 STAR Indian Land Mapping on Google Maps
+- found: 2026-12-03 21:31 | GBP 10.0-20.0 fixed | bids: 9
+- skills: Cartography & Maps, Google Earth, Geospatial, Google Maps API, Geographical Information System (GIS), Data Visualization
+- url: https://www.freelancer.com/projects/geographical-information-system/Indian-Land-Mapping-Google-Maps
+- I need an Indian land map accurately drawn on Google Maps. Requirements: - Land boundary with area
+
+## F2301 Retail NLP Maintenance & Patterns
+- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Java, Python, Data Processing, Software Architecture, Machine Learning (ML), Data Mining
+- url: https://www.freelancer.com/projects/natural-language-processing/Retail-NLP-Maintenance-Patterns
+- I need steady, part-time help (about four hours every week) to keep my retail support platforms heal
+
+## F2300 College Varsity Merch Design
+- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-illustrator/College-Varsity-Merch-Design
+- I’m putting together a fresh range of college T-shirts and hoodies and need print-ready artwork in a
+
+## F2299 Sports Jersey Graphic Designer Needed
+- found: 2026-12-03 21:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Graphic Design, Photoshop, Illustrator, Fashion Design, T-Shirts, Corel Draw
+- url: https://www.freelancer.com/projects/corel-draw/Sports-Jersey-Graphic-Designer-Needed
+- I need a designer who can jump straight into creating eye-catching football (soccer) jerseys. The fi
+
+## F2298 Humanize AI-Written History Paper
+- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 70
+- skills: Research, Proofreading, Editing, Research Writing, Article Rewriting, History
+- url: https://www.freelancer.com/projects/ai-writing/Humanize-Written-History-Paper
+- I need a research paper on history that was generated by AI to be rewritten in a more human manner. 
+
+## F2297 US SSDI Facebook Lead Generation
+- found: 2026-12-03 21:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Internet Marketing, Sales, Google Adwords, Facebook Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/SSDI-Facebook-Lead-Generation
+- I’m ready to launch new Facebook Instant Form campaigns for the U.S. Social Security Disability Insu
 
 ## F2296 Build Simple Personal Profile Website
 - found: 2026-12-03 20:31 | INR 750.0-1250.0 hourly | bids: 7
@@ -6372,111 +6498,3 @@ updated: 2026-12-03 20:31 Istanbul
 - skills: Machine Learning (ML), English Grammar, Artificial Intelligence, English Tutoring, Natural Language Processing, AI Research
 - url: https://www.freelancer.com/projects/machine-learning/English-Training-Knowledge-Interview
 - # Paid 1-Hour Interview – English Proficiency & AI Model Training Knowledge **Job Type:** Freelan
-
-## F1234 Just Listed Postcard Design
-- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 113
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Just-Listed-Postcard-Design
-- I need a crisp, modern postcard that spotlights a newly listed property and drives immediate interes
-
-## F1233 Administrative Assistant | Online Store Processing | Logo Prep | Strong Computer Skills | Full-Time
-- found: 2026-11-30 20:31 | USD 2.0-8.0 hourly | bids: 40
-- skills: Graphic Design, Internet Marketing, Data Entry, Customer Support, Marketing, Web Search
-- url: https://www.freelancer.com/projects/inkscape/Administrative-Assistant-Online-Store
-- About Us Company Outfitter builds branded apparel stores for businesses and organizations. Much of o
-
-## F1232 STAR Shopify Category, Shipping & Mobile Fixes
-- found: 2026-11-30 20:31 | INR 1500.0-12500.0 fixed | bids: 63
-- skills: JavaScript, eCommerce, HTML, Product Management, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Category-Shipping-Mobile-Fixes
-- I’ve taken my Shopify store almost to the finish line, yet a few details still need expert attention
-
-## F1231 Business Idea Launch Guidance
-- found: 2026-11-30 20:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Financial Research, Business Plans, Finance, Market Research, Product Management, Business Strategy
-- url: https://www.freelancer.com/projects/business-consultant/Business-Idea-Launch-Guidance
-- I’m sitting on a fresh product idea and want clear, actionable guidance to transform it from concept
-
-## F1230 Earn $15 Per Referral + $100–$350 Per Sale
-- found: 2026-11-30 20:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Internet Marketing, Sales, Marketing, Leads, Real Estate, Property Management
-- url: https://www.freelancer.com/projects/lead-generation/Earn-Per-Referral-Per-Sale
-- **Earn $15 Per Qualified Referral PLUS $100–$350 Per Successful Sale!** I'm seeking independent ref
-
-## F1229 Engaging Instagram Reels Content Writer
-- found: 2026-11-30 20:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Reels-Content-Writer
-- I'm seeking a creative content writer to craft captivating scripts for my Instagram Reels. My goal i
-
-## F1228 Dreamy R&B Mix & Mastering
-- found: 2026-11-30 20:31 | INR 600.0-1000.0 fixed | bids: 3
-- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-mastering/Dreamy-Mix-Mastering
-- I have an original R&B track ready for its final polish: the beat is fully produced and my lead voca
-
-## F1227 Sales-Driven Content Writer Needed
-- found: 2026-11-30 20:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Sales-Driven-Content-Writer-Needed
-- I'm seeking a skilled content writer to craft engaging and persuasive About and Contact pages for my
-
-## F1226 Moody Social Media Photo Edits -- 2
-- found: 2026-11-30 20:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Photoshop, After Effects, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/color-grading/Moody-Social-Media-Photo-Edits
-- I have a set of images ready for posting, but they need the right cinematic punch before they go liv
-
-## F1225 EMS Physical Wellness Research Paper - 30/11/2026 12:26 EST
-- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Research, Medical, Research Writing, Medical Writing, Health, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/EMS-Physical-Wellness-Research-Paper-40843511
-- This paper outlines why you believe physical wellness is integral to a career in EMS. In the career 
-
-## F1224 EMS Physical Wellness Research Paper
-- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Research, Medical, Research Writing, Medical Writing, Health, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/EMS-Physical-Wellness-Research-Paper
-- This paper outlines why you believe physical wellness is integral to a career in EMS. In the career 
-
-## F1223 Daycare Bookkeeping Setup on QuickBooks
-- found: 2026-11-30 20:31 | CAD 250.0-750.0 fixed | bids: 39
-- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Tax Preparation
-- url: https://www.freelancer.com/projects/financial-analysis/Daycare-Bookkeeping-Setup-QuickBooks
-- I need an experienced accountant to set up bookkeeping and expense tracking for my daycare business 
-
-## F1222 On-Site Ecommerce Order Packing
-- found: 2026-11-30 20:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Data Entry, eCommerce, Logistics, Order Processing, Inventory Management, Customer Service
-- url: https://www.freelancer.com/projects/logistics-shipping/Site-Ecommerce-Order-Packing
-- I need a reliable helper who can be physically present at my warehouse each working day to turn inco
-
-## F1221 French-Asian Female Voiceover
-- found: 2026-11-30 20:31 | CAD 30.0-250.0 fixed | bids: 11
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Adobe Audition
-- url: https://www.freelancer.com/projects/voice-acting/French-Asian-Female-Voiceover
-- I’m recording an English script that calls for a female voice carrying a distinctly French accent wi
-
-## F1220 STAR Part-Time Moving House Assistant
-- found: 2026-11-30 20:31 | SGD 15.0-30.0 hourly | bids: 22
-- skills: Project Management, Facebook Marketing, Marketing, eBay, Content Writing, Google Sheets
-- url: https://www.freelancer.com/projects/administrative-support/Part-Time-Moving-House-Assistant
-- I need a reliable set of hands to smooth out all the admin around my upcoming house move and to make
-
-## F1219 SEO Guest Post Outreach Specialist
-- found: 2026-11-30 20:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/SEO-Guest-Post-Outreach-Specialist
-- Hello, I am looking for an experienced SEO Outreach Specialist to help publish guest posts for my o
-
-## F1218 Google Shopping Setup & Optimization
-- found: 2026-11-30 20:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Data Entry, Google Adwords, eCommerce, Shopify
-- url: https://www.freelancer.com/projects/google-ads/Google-Shopping-Setup-Optimization
-- I run a new street-wear clothing brand with a live Shopify site that already generates a trickle of 
-
-## F1217 Fashion Technical Designer Needed – Overalls / Dungarees Tech Pack Development
-- found: 2026-11-30 20:31 | USD 10.0-30.0 fixed | bids: 20
-- skills: Graphic Design, Industrial Design, Fashion Design, Illustration, Product Design, Pattern Making
-- url: https://www.freelancer.com/projects/garment-construction/Fashion-Technical-Designer-Needed
-- Fashion Technical Designer Needed – Overalls / Dungarees Tech Pack Development Project Overview I 
