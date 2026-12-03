@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 19:01 Istanbul
+updated: 2026-12-03 21:01 Istanbul
+
+## J435 Account Manager - 2027 Start
+- TikTok | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4489019421
+
+## J434 Home Appliance Account Manager - Turkey
+- Molex | Türkiye | LinkedIn remote | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4488696731
+
+## J433 Major Account Manager - Public Finance Sector
+- Palo Alto Networks | Greater Istanbul | LinkedIn remote | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4479444631
+
+## J432 Sales Executive, Corporate
+- Fairmont Hotels & Resorts | Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4472161327
+
+## J431 International Markets Product Manager
+- DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4495488625
+
+## J430 AI Marketing Operations Specialist
+- Hotel Linkage | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4497303923
+
+## J429 Trade Marketing E-Commerce Channel Manager
+- Ferrero | Greater Istanbul | LinkedIn | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4482463885
+
+## J428 Inside Sales Representative - Türkiye
+- Palo Alto Networks | Greater Istanbul | LinkedIn | found 2026-12-03 21:01
+- url: https://www.linkedin.com/jobs/view/4442824686
 
 ## J427 Revenue Growth Management Lead/Manager, Consumer Products
 - L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-03 19:01 Istanbul
 ## J136 Account Manager, Government & Diplomatic Relations - Conrad Istanbul Bosphorus
 - Hilton | Greater Istanbul | LinkedIn | found 2026-11-29 13:01
 - url: https://www.linkedin.com/jobs/view/4471875866
-
-## J135 BÜTÇE VE KONTROL UZMANI
-- HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 11:01
-- url: https://www.linkedin.com/jobs/view/4495591532
-
-## J134 Founder's Associate (Almanca)
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-29 11:01
-- url: https://www.linkedin.com/jobs/view/4494254515
-
-## J133 CEO (Asian side)
-- Reha Academy | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-11-29 11:01
-- url: https://www.linkedin.com/jobs/view/4494266793
-
-## J132 Yurtdışı Satış Müdürü
-- Ses Kimya A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 11:01
-- url: https://www.linkedin.com/jobs/view/4494268711
-
-## J131 Uluslararası Mobilya Satış ve Proje Uzmanı (Asian side)
-- Horeca Architectural Project Applications and Equipment Ltd. Co. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-11-29 09:01
-- url: https://www.linkedin.com/jobs/view/4494281114
-
-## J130 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-29 09:01
-- url: https://www.linkedin.com/jobs/view/4494271627
-
-## J129 ÖRME KUMAŞ TASARIM VE ÜRÜN GELİŞTİRME YÖNETİCİSİ
-- Ortaklar iplik | Gungoren, Istanbul, Türkiye | LinkedIn | found 2026-11-29 07:01
-- url: https://www.linkedin.com/jobs/view/4494226037
-
-## J128 Human Resources Specialist
-- ASICS | Istanbul, Türkiye | LinkedIn | found 2026-11-29 07:01
-- url: https://www.linkedin.com/jobs/view/4495368267

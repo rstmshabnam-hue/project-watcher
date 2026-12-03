@@ -552,92 +552,20 @@
 "li:4495491437": 1796313682,
 "li:4495700038": 1796313682,
 "li:4489202653": 1796313682,
-"li:4498175355": 1796313682
+"li:4498175355": 1796313682,
+"li:4442824686": 1796320878,
+"li:4482463885": 1796320878,
+"li:4497303923": 1796320878,
+"li:4495488625": 1796320878,
+"li:4472161327": 1796320878,
+"li:4479444631": 1796320878,
+"li:4488696731": 1796320878,
+"li:4489019421": 1796320878
 },
-"counter": 427,
-"last_run": 1796313682.579714,
+"counter": 435,
+"last_run": 1796320878.7525592,
 "initialized": true,
 "sent": [
-{
-"num": "J128",
-"title": "Human Resources Specialist",
-"company": "ASICS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495368267",
-"location": "Istanbul, Türkiye",
-"t": 1795924868,
-"asian": false
-},
-{
-"num": "J129",
-"title": "ÖRME KUMAŞ TASARIM VE ÜRÜN GELİŞTİRME YÖNETİCİSİ",
-"company": "Ortaklar iplik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494226037",
-"location": "Gungoren, Istanbul, Türkiye",
-"t": 1795924868,
-"asian": false
-},
-{
-"num": "J130",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494271627",
-"location": "Greater Istanbul",
-"t": 1795932080,
-"asian": false
-},
-{
-"num": "J131",
-"title": "Uluslararası Mobilya Satış ve Proje Uzmanı",
-"company": "Horeca Architectural Project Applications and Equipment Ltd. Co.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494281114",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1795932080,
-"asian": true
-},
-{
-"num": "J132",
-"title": "Yurtdışı Satış Müdürü",
-"company": "Ses Kimya A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494268711",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795939269,
-"asian": false
-},
-{
-"num": "J133",
-"title": "CEO",
-"company": "Reha Academy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494266793",
-"location": "Pendik, Istanbul, Türkiye",
-"t": 1795939269,
-"asian": true
-},
-{
-"num": "J134",
-"title": "Founder's Associate (Almanca)",
-"company": "MEDISERA HEALTH TECHNOLOGY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494254515",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1795939269,
-"asian": false
-},
-{
-"num": "J135",
-"title": "BÜTÇE VE KONTROL UZMANI",
-"company": "HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495591532",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795939269,
-"asian": false
-},
 {
 "num": "J136",
 "title": "Account Manager, Government & Diplomatic Relations - Conrad Istanbul Bosphorus",
@@ -3556,6 +3484,86 @@
 "url": "https://www.linkedin.com/jobs/view/4489202653",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796313682,
+"asian": false
+},
+{
+"num": "J428",
+"title": "Inside Sales Representative - Türkiye",
+"company": "Palo Alto Networks",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4442824686",
+"location": "Greater Istanbul",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J429",
+"title": "Trade Marketing E-Commerce Channel Manager",
+"company": "Ferrero",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482463885",
+"location": "Greater Istanbul",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J430",
+"title": "AI Marketing Operations Specialist",
+"company": "Hotel Linkage",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497303923",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J431",
+"title": "International Markets Product Manager",
+"company": "DEVA Holding A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495488625",
+"location": "Küçükçekmece, Istanbul, Türkiye",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J432",
+"title": "Sales Executive, Corporate",
+"company": "Fairmont Hotels & Resorts",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4472161327",
+"location": "Istanbul, Türkiye",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J433",
+"title": "Major Account Manager - Public Finance Sector",
+"company": "Palo Alto Networks",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4479444631",
+"location": "Greater Istanbul",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J434",
+"title": "Home Appliance Account Manager - Turkey",
+"company": "Molex",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4488696731",
+"location": "Türkiye",
+"t": 1796320878,
+"asian": false
+},
+{
+"num": "J435",
+"title": "Account Manager - 2027 Start",
+"company": "TikTok",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4489019421",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796320878,
 "asian": false
 }
 ]
