@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 05:01 Istanbul
+updated: 2026-12-03 07:01 Istanbul
+
+## J381 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-03 07:01
+- url: https://www.linkedin.com/jobs/view/4495442204
+
+## J380 Marka Müdürü Yardımcısı
+- Ajinomoto Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-03 07:01
+- url: https://www.linkedin.com/jobs/view/4495189376
+
+## J379 销售经理
+- BODUO International | Istanbul, Türkiye | LinkedIn | found 2026-12-03 07:01
+- url: https://www.linkedin.com/jobs/view/4497865821
 
 ## J378 Inside Sales Specialist (Dell)
 - TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 05:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-03 05:01 Istanbul
 ## J82 Athlete Marketing Manager
 - Red Bull | Greater Istanbul | LinkedIn | found 2026-11-28 13:01
 - url: https://www.linkedin.com/jobs/view/4495807026
-
-## J81 Reklamcı
-- CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ | Nişantaşı, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4493883998
-
-## J80 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4494229811
-
-## J79 Kıdemli Dijital Pazarlama Uzmanı – Performans Pazarlama
-- nowshopfun.com | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-11-28 13:01
-- url: https://www.linkedin.com/jobs/view/4494254019

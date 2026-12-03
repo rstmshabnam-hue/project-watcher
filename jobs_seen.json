@@ -500,42 +500,15 @@
 "li:4497651119": 1796248877,
 "li:4495178999": 1796256076,
 "li:4487852997": 1796256076,
-"li:4480093356": 1796263275
+"li:4480093356": 1796263275,
+"li:4497865821": 1796270476,
+"li:4495189376": 1796270476,
+"li:4495442204": 1796270476
 },
-"counter": 378,
-"last_run": 1796263275.85664,
+"counter": 381,
+"last_run": 1796270476.528793,
 "initialized": true,
 "sent": [
-{
-"num": "J79",
-"title": "Kıdemli Dijital Pazarlama Uzmanı – Performans Pazarlama",
-"company": "nowshopfun.com",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494254019",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1795860089,
-"asian": false
-},
-{
-"num": "J80",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494229811",
-"location": "Greater Istanbul",
-"t": 1795860089,
-"asian": false
-},
-{
-"num": "J81",
-"title": "Reklamcı",
-"company": "CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493883998",
-"location": "Nişantaşı, Istanbul, Türkiye",
-"t": 1795860089,
-"asian": false
-},
 {
 "num": "J82",
 "title": "Athlete Marketing Manager",
@@ -3504,6 +3477,36 @@
 "url": "https://www.linkedin.com/jobs/view/4480093356",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796263275,
+"asian": false
+},
+{
+"num": "J379",
+"title": "销售经理",
+"company": "BODUO International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497865821",
+"location": "Istanbul, Türkiye",
+"t": 1796270476,
+"asian": false
+},
+{
+"num": "J380",
+"title": "Marka Müdürü Yardımcısı",
+"company": "Ajinomoto Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495189376",
+"location": "Istanbul, Türkiye",
+"t": 1796270476,
+"asian": false
+},
+{
+"num": "J381",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495442204",
+"location": "Greater Istanbul",
+"t": 1796270476,
 "asian": false
 }
 ]
