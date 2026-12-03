@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 02:31 Istanbul
+updated: 2026-12-03 03:31 Istanbul
+
+## F2024 Australian Provisional Patent Writer Required – Two Product Inventions
+- found: 2026-12-03 03:31 | AUD 30.0-250.0 fixed | bids: 6
+- skills: Legal, Contracts, Legal Research, Patents, Product Design, Legal Writing
+- url: https://www.freelancer.com/projects/contracts/Australian-Provisional-Patent-Writer
+- I have two physical-product inventions documented only as written concepts and rough sketches—no pro
+
+## F2023 High-Impact Luxury Graphics Design
+- found: 2026-12-03 03:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Graphic Design, Branding, Social Media Marketing, Adobe Creative Suite, Web Design
+- url: https://www.freelancer.com/projects/branding/High-Impact-Luxury-Graphics-Design
+- My upcoming promotional push for a new product needs a striking visual suite that feels bold, modern
+
+## F2022 Rapunzel Performer for 18th Birthday
+- found: 2026-12-03 03:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Event Planning, Creative Writing, Costume Design, Acting, Voice Acting, Event Management
+- url: https://www.freelancer.com/projects/acting/Rapunzel-Performer-for-Birthday
+- Looking for someone to play Rapunzel for my daughter's birthday. She is actually turning 18 but want
+
+## F2021 Precise Document Date Editing
+- found: 2026-12-03 03:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/image-processing/Precise-Document-Date-Editing
+- I have a high-resolution photograph of an official document whose visible issue and expiry dates mus
+
+## F2020 Solenoid Coil Control Circuit Design
+- found: 2026-12-03 03:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, PCB Design and Layout
+- url: https://www.freelancer.com/projects/control-engineering/Solenoid-Coil-Control-Circuit-Design
+- I'm looking for an experienced circuit designer to create a circuit that operates a solenoid coil at
+
+## F2019 Grow US Social Media Following for Brand Accounts on Instagram and Tiktok
+- found: 2026-12-03 03:31 | USD 30.0-250.0 fixed | bids: 31
+- skills: Facebook Marketing, Content Writing, Social Media Marketing, Growth Hacking, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Social-Media-Following-for
+- I launched TikTok, Instagram and X profiles for my brand two weeks ago and, despite posting consiste
+
+## F2018 India Gym Email Database Needed
+- found: 2026-12-03 03:31 | USD 20.0-25.0 fixed | bids: 11
+- skills: Data Entry, Market Research, Email Marketing, Email Handling, Lead Generation, Database Management
+- url: https://www.freelancer.com/projects/email-marketing/India-Gym-Email-Database-Needed
+- If anyone have all gyms emails data list for email marketing from your exiting data list same as bra
+
+## F2017 Eco Bottle Label Copy
+- found: 2026-12-03 03:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Eco-Bottle-Label-Copy
+- I’m finalising the packaging for a 750 ml minimalist, double-wall, vacuum-insulated stainless-steel 
+
+## F2016 Buat Iklan Online Efektif
+- found: 2026-12-03 03:31 | USD 10.0-11.0 fixed | bids: 3
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Google Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Buat-Iklan-Online-Efektif
+- Saya akan mulai menjual produk atau jasa secara online dan butuh bantuan khusus di sisi promosi sert
+
+## F2015 STAR OpenAI-Powered Support Chatbot -- 2
+- found: 2026-12-03 03:31 | USD 750.0-1500.0 fixed | bids: 229
+- skills: JavaScript, Python, NoSQL Couch & Mongo, Node.js, OpenAI, Prompt Engineering
+- url: https://www.freelancer.com/projects/ai-chatbot/OpenAI-Powered-Support-Chatbot
+- I want to create a production-ready chatbot that reliably answers our customer support questions by 
 
 ## F2014 Manhattan Item Pickup Assistant
 - found: 2026-12-03 02:31 | USD 10.0-30.0 fixed | bids: 0
@@ -6354,87 +6414,3 @@ updated: 2026-12-03 02:31 Istanbul
 - skills: Python, Cloud Computing, Azure, Amazon Web Services, Windows Server, Node.js
 - url: https://www.freelancer.com/projects/ai-automation/Part-Time-Automation-Specialist
 - I oversee a growing property-management portfolio as well as several cloud-hosted applications. I ne
-
-## F955 Esperto Shopify Store Personalizzati
-- found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 63
-- skills: Website Design, Graphic Design, Internet Marketing, SEO, Link Building, Shopify Templates
-- url: https://www.freelancer.com/projects/shopify-development/Esperto-Shopify-Store-Personalizzati
-- Sto cercando un partner esperto nello sviluppo di store Shopify che possa affiancarmi sia nella crea
-
-## F954 Write Friendly Animal Adventure Storybook
-- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/content-writing/Write-Friendly-Animal-Adventure
-- I’m looking for a children’s writer to craft a lively, fun-filled adventure aimed at ages 3–5. The s
-
-## F953 Conversion-Focused Booking Copy
-- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Conversion Rate Optimization, Marketing Strategy
-- url: https://www.freelancer.com/projects/seo-writing/Conversion-Focused-Booking-Copy
-- I need persuasive website copy that turns visitors into confirmed appointments. The focus is sales-o
-
-## F952 Family Gathering Companion
-- found: 2026-11-30 02:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Customer Service, Event Management
-- url: https://www.freelancer.com/projects/customer-service/Family-Gathering-Companion
-- I am looking for a warm, attentive person to sit with my young adult during our occasional larger fa
-
-## F951 Prediction Market Deposit and Trade Test
-- found: 2026-11-30 02:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Usability Testing, Market Research, Financial Analysis, Account Management, Trading, Financial Consulting
-- url: https://www.freelancer.com/projects/user-experience-research/Prediction-Market-Deposit-Trade-Test
-- READ THIS FIRST: ONLY APPLY IF YOU CAN DO THE DEPOSIT. We need freelancers to test a prediction mark
-
-## F950 Convert Image to PDF File
-- found: 2026-11-30 02:31 | GBP 250.0-750.0 fixed | bids: 55
-- skills: PDF, Photo Editing, FileMaker, Image Processing, Photo Retouching, Adobe Acrobat
-- url: https://www.freelancer.com/projects/pdf/Convert-Image-PDF-File-40842088
-- Need a freelancer to convert a provided image into a PDF file. The work is straightforward and shoul
-
-## F949 STAR PDF-to-Word Conversion Needed
-- found: 2026-11-30 02:31 | GBP 250.0-750.0 fixed | bids: 34
-- skills: Data Entry, Excel, Technical Writing, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/editing/PDF-Word-Conversion-Needed
-- verted to editable Word documents (.docx) while preserving the text flow, headings, simple tables, a
-
-## F948 QuickBooks Online Bank Reconciliation
-- found: 2026-11-30 02:31 | EUR 250.0-750.0 fixed | bids: 13
-- skills: Data Entry, Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Online-Bank-Reconciliation
-- My QuickBooks Online file needs a clean-up: several recent months of bank transactions remain unreco
-
-## F947 Business Website Content Writing
-- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Business Writing, SEO Writing
-- url: https://www.freelancer.com/projects/business-writing/Business-Website-Content-Writing
-- I’m in the middle of building a new business website whose sole purpose is to present our services a
-
-## F946 Write Beginner How-To Articles
-- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Copywriting, SEO, Technical Writing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Write-Beginner-How-Articles
-- I’m putting together a series of friendly, step-by-step blog posts aimed at readers who have little 
-
-## F945 STAR Elevate Luxury Skincare Shopify Store E'lore LLC
-- found: 2026-11-30 02:31 | USD 250.0-750.0 fixed | bids: 160
-- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify, Email Marketing
-- url: https://www.freelancer.com/projects/shopify-site/Elevate-Luxury-Skincare-Shopify-Store
-- I have an almost-finished Shopify store for E’LORE, my premium, fragrance-free face & hand cream aim
-
-## F944 Media Buyer Ecommerce Ads
-- found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 15
-- skills: Internet Marketing, Google Adwords, Advertising, eCommerce, Instagram Marketing, Market Analysis
-- url: https://www.freelancer.com/projects/facebook-ads/Media-Buyer-Ecommerce-Ads
-- Sto cercando un professionista che gestisca le campagne pubblicitarie per il lancio del mio nuovo e-
-
-## F943 Specialista Ricerca Prodotti e Sourcing
-- found: 2026-11-30 02:31 | EUR 30.0-250.0 fixed | bids: 4
-- skills: eCommerce, Sourcing, Dropshipping, Market Analysis, Product Research
-- url: https://www.freelancer.com/projects/product-research/Specialista-Ricerca-Prodotti-Sourcing
-- Gestisco diversi store in dropshipping e desidero collaborare con un esperto capace di individuare n
-
-## F942 STAR Marketing Support for Consultancy and Book
-- found: 2026-11-30 02:31 | USD 8.0-15.0 hourly | bids: 34
-- skills: SEO, Marketing, Advertising, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing/Marketing-Support-for-Consultancy-Book
-- Full marketing and advertising support for support of new a new business management consultancy and 
