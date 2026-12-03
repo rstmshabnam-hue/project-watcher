@@ -40,6 +40,8 @@ EXCLUDE_TITLE = [
     "اندروید", "android", "ios", "flutter", "فلاتر", "اپلیکیشن موبایل", "اپ موبایل", "یونیتی", "unity", "بازی",
     "بازاریاب", "پورسانتی", "پورسانت", "فیلم", "زیرنویس",
     "هک", "هکر", "steam", "استیم", "بازیابی حساب", "بازیابی اکانت",
+    # video work (After Effects / Premiere / AI video) — not ours even if the title says «سایت»
+    "ویدئو", "ویدیو", "ویدئویی", "ویدیویی", "ویرایش کلیپ",
 ]
 # non-priority projects pass only if title/skills hit one of her other services
 SERVICES = [
@@ -66,7 +68,7 @@ APPLY = [
     "اپلای", "apply", "لیست اساتید", "لیست استاد", "استاد راهنما", "ایمیل به استاد", "مکاتبه با استاد",
     "پذیرش تحصیلی", "اخذ پذیرش", "پذیرش دکتری", "پذیرش ارشد", "پذیرش phd", "فاند", "fund", "بورسیه",
     "sop", "انگیزه نامه", "انگیزه‌نامه", "motivation letter", "cover letter", "رزومه تحصیلی", "cv آکادمیک",
-    "مهاجرت تحصیلی", "phd position",
+    "مهاجرت تحصیلی", "phd position", "اساتید", "استاد دانشگاه",
 ]
 APPLY_ALLOWED = ["پروپوزال"]
 
