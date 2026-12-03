@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 21:31 Istanbul
+updated: 2026-12-03 22:31 Istanbul
+
+## F2331 Georgia Sovereignty Legal Feasibility Research
+- found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Legal, Legal Research, Patents, Legal Writing, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Georgia-Sovereignty-Legal-Feasibility
+- Project Title International Sovereignty, Princely Recognition, Letters Patent & Establishment of a 
+
+## F2330 Fundraising Brochure Design
+- found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 199
+- skills: Graphic Design, Adobe InDesign, Brochure Design, Fundraising, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/fundraising/Fundraising-Brochure-Design
+- I'm looking for a skilled designer to create an 11x17 bifold fundraising brochure aimed at individua
+
+## F2329 URGENT: B2B High-Ticket Closer ($3k–$20k Deals | 10%–30% Comm)
+- found: 2026-12-03 22:31 | USD 25.0-50.0 hourly | bids: 2
+- skills: Sales, Sales Promotion, Account Management, Sales Management, Customer Retention, Customer Experience
+- url: https://www.freelancer.com/projects/sales-management/URGENT-High-Ticket-Closer-Deals
+- URGENT: B2B High-Ticket Closer ($3k–$20k Deals | 10%–30% Comm) Hiring an experienced B2B closer for
+
+## F2328 E-Commerce Clothing Photo Shoot
+- found: 2026-12-03 22:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Photography, Photoshop, Photo Editing, Post-Production, Adobe Lightroom, Visual Merchandising
+- url: https://www.freelancer.com/projects/product-photography/Commerce-Clothing-Photo-Shoot
+- I need a set of clean, high-resolution product images that will drop straight into the product pages
+
+## F2327 STAR Earn Up to $30/Mo – Run Automated Software on Your Home Computer
+- found: 2026-12-03 22:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Windows Desktop, Data Processing, Virtual Assistant, Technical Support, Desktop Support, Google Chrome
+- url: https://www.freelancer.com/projects/computer-help/Earn-Run-Automated-Software-Your
+- We are seeking reliable individuals willing to run our automated, browser-based research software on
+
+## F2326 Accurate Document Retyping Needed
+- found: 2026-12-03 22:31 | GBP 250.0-750.0 fixed | bids: 41
+- skills: Proofreading, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/typing/Accurate-Document-Retyping-Needed
+- I have a batch of documents that need to be transformed from their current, non-editable state into 
+
+## F2325 Bulk Photo Background Removal
+- found: 2026-12-03 22:31 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Graphic Design, Photoshop, Photoshop Design, GIMP, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/image-processing/Bulk-Photo-Background-Removal-40849114
+- I have a batch of product and lifestyle photos that need their backgrounds cleanly removed or swappe
+
+## F2324 Aumentar tráfico tiendas físicas Argentina
+- found: 2026-12-03 22:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Aumentar-fico-tiendas-sicas-Argentina
+- Tengo varias tiendas físicas en Argentina y quiero que entren más personas de la zona. Mi prioridad 
+
+## F2323 Load-Bearing Wall Design Needed
+- found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 58
+- skills: Structural Engineering, Construction Engineering
+- url: https://www.freelancer.com/projects/construction-engineering/Load-Bearing-Wall-Design-Needed
+- I need a professional design for replacing a load-bearing wall with an engineered wood beam. Requi
+
+## F2322 Mobile-First UI/UX Website Refresh
+- found: 2026-12-03 22:31 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: Website Design, Graphic Design, CSS, User Interface / IA, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Mobile-First-Website-Refresh
+- MotherWise.in already serves expecting and new mothers with physiotherapy and lactation support, yet
+
+## F2321 California Form 568 Correction Specialist
+- found: 2026-12-03 22:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Accounting, Tax, Tax Law, Financial Analysis, Bookkeeping, Tax Compliance
+- url: https://www.freelancer.com/projects/cpa-services/California-Form-Correction-Specialist
+- **CPA or Enrolled Agent Needed – California Form 568 Correction for 2024 (State Only)** I am lookin
+
+## F2320 Illustrator Image & Text Updates
+- found: 2026-12-03 22:31 | INR 600.0-1500.0 fixed | bids: 24
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Illustrator-Image-Text-Updates
+- I have a single Adobe Illustrator (.ai) files that already contain the core branding and visual styl
+
+## F2319 Turnitin-Safe Paper Paraphrasing
+- found: 2026-12-03 22:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Proofreading, Technical Writing, Editing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Turnitin-Safe-Paper-Paraphrasing
+- I have several flagged passages in my research paper that need to be rewritten so they no longer tri
+
+## F2318 STAR US Virtual Assistant & Tester
+- found: 2026-12-03 22:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Data Entry, Excel, Virtual Assistant, Software Testing, Analytics, Internet Research
+- url: https://www.freelancer.com/projects/software-testing/Virtual-Assistant-Tester
+- I run a fast-growing AI software studio and I’m looking for a dependable assistant who is already in
 
 ## F2317 Publish Permanent Pakistani Website Backlink
 - found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 8
@@ -6414,87 +6498,3 @@ updated: 2026-12-03 21:31 Istanbul
 - skills: Accounting, Finance, Tax, Financial Analysis, Bookkeeping, Bank Reconciliation
 - url: https://www.freelancer.com/projects/bank-reconciliation/Part-Time-Legal-Bookkeeping-Specialist
 - Part-Time Accountant / Bookkeeper We are looking for a reliable, detail-oriented, and experienced A
-
-## F1248 Luxury Fragrance Social Media Design
-- found: 2026-11-30 21:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Graphic Design, Photoshop, Branding, Social Media Marketing, Adobe Illustrator, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Luxury-Fragrance-Social-Media-Design
-- I run FRAGRANCE WORLD, a perfume and attar brand positioned at the premium-luxury end of the market.
-
-## F1247 Grow Our UK TikTok Shop Sales
-- found: 2026-11-30 21:31 | GBP 20.0-250.0 fixed | bids: 24
-- skills: Internet Marketing, Sales, Marketing, eCommerce, eBay, Affiliate Marketing
-- url: https://www.freelancer.com/projects/ecommerce/Grow-Our-TikTok-Shop-Sales
-- We are looking for an experienced TikTok Shop UK Manager / TikTok Shop Growth Specialist for our UK 
-
-## F1246 Annotate Handwritten Notes PDF
-- found: 2026-11-30 21:31 | USD 10.0-2000.0 fixed | bids: 41
-- skills: Proofreading, Editing, PDF, Word, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Annotate-Handwritten-Notes-PDF
-- I have a set of handwritten notes that need a precise once-over for spelling and grammar. Please kee
-
-## F1245 EB-2 NIW Green Card Guidance
-- found: 2026-11-30 21:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Legal, Legal Research, Employment Law, Visa / Immigration, Legal Writing, Immigration
-- url: https://www.freelancer.com/projects/immigration/NIW-Green-Card-Guidance
-- I am looking for an experienced professional to fully prepare an EB-2 National Interest Waiver (NIW)
-
-## F1244 File 1065 for Foreign Partners
-- found: 2026-11-30 21:31 | USD 30.0-250.0 fixed | bids: 17
-- skills: Accounting, Intuit QuickBooks, Tax, Bookkeeping, Tax Compliance, Tax Accounting
-- url: https://www.freelancer.com/projects/tax-compliance/File-for-Foreign-Partners
-- I operate a U.S.-registered LLC that is taxed as a partnership. Both partners live outside the Unite
-
-## F1243 Image Expansion for Flyer
-- found: 2026-11-30 21:31 | USD 10.0-30.0 fixed | bids: 86
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Digital Design, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Image-Expansion-for-Flyer
-- I need an image expanded to create a more complete scene for a portrait-oriented flyer. Requiremen
-
-## F1242 Hospital Médica Cancún, located in Cancún, Quintana Roo, Mexico.
-- found: 2026-11-30 21:31 | USD 10.0-55.0 fixed | bids: 0
-- skills: Photography, Report Writing, Documentation, Data Collection, Field Research, Site Inspection
-- url: https://www.freelancer.com/projects/photography/Hospital-dica-Canc-located-Canc
-- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
-
-## F1241 Regional Craft Beer Distributor Partner
-- found: 2026-11-30 21:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Sales, Logistics, Market Research, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Regional-Craft-Beer-Distributor-Partner
-- I own a growing craft brewery and am ready to expand beyond our taproom. I’m searching for a license
-
-## F1240 Python CSV Cleaning & Transformation
-- found: 2026-11-30 21:31 | USD 10.0-30.0 fixed | bids: 69
-- skills: JavaScript, Python, Data Processing, Software Architecture, Scripting, Data Visualization
-- url: https://www.freelancer.com/projects/pandas/Python-CSV-Cleaning-Transformation
-- I will send you a single CSV file that needs a thorough yet beginner-friendly clean-up in Python wit
-
-## F1239 Simple Python SQLite ETL Pipeline
-- found: 2026-11-30 21:31 | USD 10.0-30.0 fixed | bids: 91
-- skills: Python, MySQL, Hadoop, PostgreSQL, SQLite, Data Analysis
-- url: https://www.freelancer.com/projects/sqlite/Simple-Python-SQLite-ETL-Pipeline
-- I have a single CSV that needs to travel through a lightweight ETL flow. Using Python (pandas prefer
-
-## F1238 U.S. Vehicle CAD Drawing Library
-- found: 2026-11-30 21:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: 2D Drafting, Technical Drawing / Tech Pack, Vector Design, CAD / SolidWorks
-- url: https://www.freelancer.com/projects/2d-drafting/Vehicle-CAD-Drawing-Library
-- **Job title** Scaled 2D Vehicle Drawings for All Vehicles Sold in the U.S., Including Imports | Mod
-
-## F1237 STAR ASP.NET Core + SQL Server Developer for Healthcare Project | ongoing | India
-- found: 2026-11-30 21:31 | INR 400.0-750.0 hourly | bids: 21
-- skills: JavaScript, .NET, C# Programming, ASP.NET, Microsoft SQL Server, ADO.NET
-- url: https://www.freelancer.com/projects/dot-net-core/ASP-NET-Core-SQL-Server
-- About the project We're looking for an individual developer to help improve an existing healthcare 
-
-## F1236 SaaS Sales Specialist for folioV
-- found: 2026-11-30 21:31 | EUR 30.0-250.0 fixed | bids: 14
-- skills: Sales, Email Marketing, SaaS Sales, ATS Sales, Recruiting Sales, Software Sales
-- url: https://www.freelancer.com/projects/sales/SaaS-Sales-Specialist-for-folioV
-- SaaS Sales Specialist for an AI Career Platform About folioV folioV (foliov.com) is an AI career pl
-
-## F1235 English AI Training Knowledge Interview -- 2
-- found: 2026-11-30 21:31 | USD 3.0-5.0 hourly | bids: 7
-- skills: Machine Learning (ML), English Grammar, Artificial Intelligence, English Tutoring, Natural Language Processing, AI Research
-- url: https://www.freelancer.com/projects/machine-learning/English-Training-Knowledge-Interview
-- # Paid 1-Hour Interview – English Proficiency & AI Model Training Knowledge **Job Type:** Freelan
