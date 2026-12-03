@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 00:31 Istanbul
+updated: 2026-12-04 01:31 Istanbul
+
+## F2358 Trust pilot review
+- found: 2026-12-04 01:31 | USD 2.0-8.0 hourly | bids: 9
+- skills: Copywriting, Marketing, Article Writing, Research Writing, Content Writing, Social Media Management
+- url: https://www.freelancer.com/projects/business-consultant/Trust-pilot-review
+- More details: Is this project for business or personal use? For an existing business What informati
+
+## F2357 Sales Partner for Booking Systems and Custom Software | 10% Commission ( US, UK, EU, Aus )
+- found: 2026-12-04 01:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Research, Sales, Market Research, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Sales-Partner-for-Booking-Systems
+- We’re looking for a sales partner who can find and close clients for booking systems, custom softwar
+
+## F2356 Captivating Manuscript Polish
+- found: 2026-12-04 01:31 | GBP 20.0-250.0 fixed | bids: 51
+- skills: Copywriting, Proofreading, Editing, Publishing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Captivating-Manuscript-Polish
+- I have a complete piece of creative writing that now needs a careful yet spirited polish. The brief 
+
+## F2355 Meta Ads Insurance Leads Campaign -- 2
+- found: 2026-12-04 01:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, Sales, Advertising, Leads, Analytics, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Insurance-Leads-Campaign
+- I’m gearing up for a 7-day Meta (Facebook + Instagram) push across Maharashtra that will do two thin
+
+## F2354 STAR Spreadsheet Data Entry Assistants Needed
+- found: 2026-12-04 01:31 | USD 8.0-15.0 hourly | bids: 53
+- skills: Copywriting, Data Processing, Data Entry, Excel, Copy Typing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Spreadsheet-Data-Entry-Assistants-Needed
+- I have a straightforward data-entry project that involves typing information into Excel or Google Sh
+
+## F2353 UI/UX Creative Web Designer Needed ($100/page) 
+- found: 2026-12-04 01:31 | USD 10.0-100.0 fixed | bids: 20
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/marketing/Web-Designer-Needed-page
+- (Note: Don't apply if you are not ready to put efforts and time and just trying to take this project
+
+## F2352 Weekly Specials Flyer Grid
+- found: 2026-12-04 01:31 | EUR 30.0-250.0 fixed | bids: 132
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-photoshop/Weekly-Specials-Flyer-Grid
+- I need a clean, eye-catching grid flyer that lets me showcase our supermarket’s weekly special offer
+
+## F2351 Essay Polishing & Originality Check -- 2
+- found: 2026-12-04 01:31 | GBP 20.0-250.0 fixed | bids: 24
+- skills: Proofreading, Editing, Report Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Essay-Polishing-Originality-Check
+- I have an academic essay that is already drafted but still needs a final, professional touch before 
+
+## F2350 STAR Brevo Automation Specialist Needed
+- found: 2026-12-04 01:31 | USD 10.0-30.0 fixed | bids: 40
+- skills: Software Architecture, CRM
+- url: https://www.freelancer.com/projects/software-architecture/Brevo-Automation-Specialist-Needed
+- I rely on Brevo (formerly Sendinblue) for all of my CRM and subscriber outreach on multiple web site
 
 ## F2349 Vintage Rock Drum Tracks x10
 - found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 12
@@ -6354,99 +6408,3 @@ updated: 2026-12-04 00:31 Istanbul
 - skills: Proofreading, Editing, Ghostwriting, Research Writing, Academic Writing, AI Content Editing
 - url: https://www.freelancer.com/projects/academic-writing/Humanize-Written-Research-Paper
 - I have a research paper that was drafted with the help of AI tools and it still reads that way—overl
-
-## F1290 1120 and 5472 Preparation for Foreign-Owned LLC -- 2
-- found: 2026-12-01 00:31 | CAD 250.0-750.0 fixed | bids: 23
-- skills: Accounting, Tax, Tax Law, Financial Analysis, Tax Compliance, Tax Accounting
-- url: https://www.freelancer.com/projects/tax/Preparation-for-Foreign-Owned-LLC
-- I need assistance preparing Form 1120 and Form 5472 for a U.S. LLC owned by a foreign person. Idea
-
-## F1289 Christmas Photo Background & Shoe Fix
-- found: 2026-12-01 00:31 | USD 10.0-30.0 fixed | bids: 94
-- skills: Photoshop, Photo Editing, Photoshop Design, Photo Retouching, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Christmas-Photo-Background-Shoe-Fix
-- I have a family Christmas photo that I love, but I’d like the current backdrop replaced with one fro
-
-## F1288 Romantic Couple Photoshoot
-- found: 2026-12-01 00:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Photoshop, Illustration, Photo Editing, Visual Arts, Adobe Lightroom
-- url: https://www.freelancer.com/projects/adobe-photoshop/Romantic-Couple-Photoshoot
-- I'm looking for a talented photographer to capture romantic and posed couple photos for our engageme
-
-## F1287 Skincare Packaging & Label Design
-- found: 2026-12-01 00:31 | AUD 250.0-750.0 fixed | bids: 128
-- skills: Graphic Design, Typography, Corporate Identity, Covers & Packaging, Market Research, Creative Design
-- url: https://www.freelancer.com/projects/packaging-design/Skincare-Packaging-Label-Design
-- I'm looking for a creative designer to develop packaging and labels for a new line of skincare produ
-
-## F1286 URGENT TODAY: drone aerial photos of BMX track and reserve, St Agnes SA
-- found: 2026-12-01 00:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Drones, Drone Photography
-- url: https://www.freelancer.com/projects/drone-photography/URGENT-TODAY-drone-aerial-photos
-- I need current aerial drone photos of the Tea Tree Gully BMX track and the reserve and walking paths
-
-## F1285 Instagram Promotional Post Copywriter Needed
-- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Branding, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Promotional-Post-Copywriter
-- I want a skilled copywriter who can craft engaging, product-focused posts tailored specifically for 
-
-## F1284 CST8318 Final Project Development
-- found: 2026-12-01 00:31 | CAD 15.0-25.0 hourly | bids: 50
-- skills: Graphic Design, Project Management, Typography, Software Development, Adobe Illustrator, Prototyping
-- url: https://www.freelancer.com/projects/project-management/CST-Final-Project-Development
-- /Users/moustafaosman/Downloads/CST8318 - Final Project Part I.docx 1. Wireframes & Mock-ups Creati
-
-## F1283 STAR Marian Shrines Apparitions Research
-- found: 2026-12-01 00:31 | USD 10.0-30.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Excel, CRM, Web Search, Property Management
-- url: https://www.freelancer.com/projects/crm/Marian-Shrines-Apparitions-Research
-- I need concise, well-sourced online research that highlights reported apparitions, miracles, and liv
-
-## F1282 Cold Email Deliverability Setup
-- found: 2026-12-01 00:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Bulk Marketing, Troubleshooting, DNS, Interspire, Email Marketing, Technical Documentation
-- url: https://www.freelancer.com/projects/smtp/Cold-Email-Deliverability-Setup
-- I’m ready to launch a large-scale cold email campaign aimed at companies within a single industry, p
-
-## F1281 Weight-Loss Nutrition Blog Writer
-- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, SEO, Blog, Ghostwriting, Article Writing, Nutrition
-- url: https://www.freelancer.com/projects/nutrition/Weight-Loss-Nutrition-Blog-Writer-40843780
-- I run a health-and-wellness blog focused on helping readers who want to lose weight through smarter 
-
-## F1280 Solar Thermal Generator Model Design
-- found: 2026-12-01 00:31 | USD 100.0-150.0 fixed | bids: 48
-- skills: Engineering, CAD/CAM, Technical Writing, Report Writing, Solidworks, Mechanical Engineering
-- url: https://www.freelancer.com/projects/thermodynamics/Solar-Thermal-Generator-Model-Design
-- I’m preparing a school-level project that demonstrates how solar heat can be harnessed to run a smal
-
-## F1279 Medical Journal Article Writing Assistance
-- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Research, Research Writing, Medical Writing, Statistical Analysis, SPSS Statistics, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Medical-Journal-Article-Writing
-- I’m preparing a publishable medical research article and need expert support with the medical writin
-
-## F1278 Amazon UAE – Technical Validation of 3 Products Using Helium 10
-- found: 2026-12-01 00:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Amazon FBA, Product Research
-- url: https://www.freelancer.com/projects/amazon-fba/Amazon-UAE-Technical-Validation-Products
-- Amazon UAE – Technical Validation of 3 Products Using Helium 10 I am looking for an experienced Ama
-
-## F1277 STAR Fresh Verified Homeowner Leads Needed
-- found: 2026-12-01 00:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Data Entry, Excel, Leads, Web Search, Data Mining, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/Fresh-Verified-Homeowner-Leads-Needed
-- Looking for Fresh Homeowner Leads – Sample Required First I'm looking for an experienced lead gener
-
-## F1276 Beginner How-To Blog Writing
-- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Copywriting, SEO, Research, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Writing
-- I need clear, step-by-step how-to articles that guide absolute beginners through everyday tasks in a
-
-## F1275 Write Toddler Animal Adventure
-- found: 2026-12-01 00:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/editing/Write-Toddler-Animal-Adventure
-- I need a lively adventure story for children aged 3–5 starring a friendly animal who carries the plo
