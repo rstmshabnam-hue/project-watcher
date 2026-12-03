@@ -547,52 +547,17 @@
 "li:4497182692": 1796306486,
 "li:4495480622": 1796306486,
 "li:4495487224": 1796306486,
-"li:4488266241": 1796306486
+"li:4488266241": 1796306486,
+"li:4495492754": 1796313682,
+"li:4495491437": 1796313682,
+"li:4495700038": 1796313682,
+"li:4489202653": 1796313682,
+"li:4498175355": 1796313682
 },
-"counter": 423,
-"last_run": 1796306486.7934093,
+"counter": 427,
+"last_run": 1796313682.579714,
 "initialized": true,
 "sent": [
-{
-"num": "J124",
-"title": "Satış Elemanı",
-"company": "GBH MAKİNA ENDÜSTRİ SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494247996",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1795903272,
-"asian": true
-},
-{
-"num": "J125",
-"title": "Sosyal Medya Pazarlama",
-"company": "Self-employed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494266254",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1795917673,
-"asian": true
-},
-{
-"num": "J126",
-"title": "Satış Danışmanı",
-"company": "Jına Gold",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494247381",
-"location": "Istanbul, Türkiye",
-"t": 1795924868,
-"asian": false
-},
-{
-"num": "J127",
-"title": "Protez Uzmanı Diş Hekimi",
-"company": "Promed Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494238652",
-"location": "Avcilar, Istanbul, Türkiye",
-"t": 1795924868,
-"asian": false
-},
 {
 "num": "J128",
 "title": "Human Resources Specialist",
@@ -3551,6 +3516,46 @@
 "url": "https://www.linkedin.com/jobs/view/4488266241",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796306486,
+"asian": false
+},
+{
+"num": "J424",
+"title": "KEY ACCOUNT MANAGER",
+"company": "Kozmoklinik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495492754",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796313682,
+"asian": false
+},
+{
+"num": "J425",
+"title": "Kurumsal Satış Sorumlusu",
+"company": "Zero Second®",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495491437",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796313682,
+"asian": false
+},
+{
+"num": "J426",
+"title": "Senior Dijital Medya Planlamacı",
+"company": "Digital House",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495700038",
+"location": "Istanbul, Türkiye",
+"t": 1796313682,
+"asian": false
+},
+{
+"num": "J427",
+"title": "Revenue Growth Management Lead/Manager, Consumer Products",
+"company": "L'Oréal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489202653",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796313682,
 "asian": false
 }
 ]

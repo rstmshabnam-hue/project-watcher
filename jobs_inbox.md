@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 17:01 Istanbul
+updated: 2026-12-03 19:01 Istanbul
+
+## J427 Revenue Growth Management Lead/Manager, Consumer Products
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
+- url: https://www.linkedin.com/jobs/view/4489202653
+
+## J426 Senior Dijital Medya Planlamacı
+- Digital House | Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
+- url: https://www.linkedin.com/jobs/view/4495700038
+
+## J425 Kurumsal Satış Sorumlusu
+- Zero Second® | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
+- url: https://www.linkedin.com/jobs/view/4495491437
+
+## J424 KEY ACCOUNT MANAGER
+- Kozmoklinik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
+- url: https://www.linkedin.com/jobs/view/4495492754
 
 ## J423 General Manager
 - Fever | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-03 17:01 Istanbul
 ## J128 Human Resources Specialist
 - ASICS | Istanbul, Türkiye | LinkedIn | found 2026-11-29 07:01
 - url: https://www.linkedin.com/jobs/view/4495368267
-
-## J127 Protez Uzmanı Diş Hekimi
-- Promed Clinic | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-11-29 07:01
-- url: https://www.linkedin.com/jobs/view/4494238652
-
-## J126 Satış Danışmanı
-- Jına Gold | Istanbul, Türkiye | LinkedIn | found 2026-11-29 07:01
-- url: https://www.linkedin.com/jobs/view/4494247381
-
-## J125 Sosyal Medya Pazarlama (Asian side)
-- Self-employed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-11-29 05:01
-- url: https://www.linkedin.com/jobs/view/4494266254
-
-## J124 Satış Elemanı (Asian side)
-- GBH MAKİNA ENDÜSTRİ SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-11-29 01:01
-- url: https://www.linkedin.com/jobs/view/4494247996
