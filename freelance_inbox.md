@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 01:31 Istanbul
+updated: 2026-12-04 02:31 Istanbul
+
+## F2366 Outdoor English Conversation Walks
+- found: 2026-12-04 02:31 | AUD 10.0-30.0 fixed | bids: 0
+- skills: Music, Event Planning, Public Relations, Personal Development, Life Coaching, Teaching/Lecturing
+- url: https://www.freelancer.com/projects/english-tutoring/Outdoor-English-Conversation-Walks
+- I’m an intermediate English speaker who learns best when the lesson feels like a normal day out. I’d
+
+## F2365 STAR Teach Me Customer Message Workflow
+- found: 2026-12-04 02:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Training, Customer Support, Customer Service, Zendesk, Social Media Management, Documentation
+- url: https://www.freelancer.com/projects/customer-service/Teach-Customer-Message-Workflow
+- I handle a steady flow of customer emails, chat pings, and social-media DMs each day, but I’m missin
+
+## F2364 Instagram Growth Expert Needed
+- found: 2026-12-04 02:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-Expert-Needed-40849297
+- I'm seeking a skilled Instagram growth specialist to help build brand awareness for my company. My g
+
+## F2363 Run Indoor iBwave Simulation
+- found: 2026-12-04 02:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Report Writing, Technical Support, Telecommunications Engineering, Building Design, Data Visualization, Technical Documentation
+- url: https://www.freelancer.com/projects/building-designer/Run-Indoor-iBwave-Simulation
+- I already have a complete iBwave Design file for our building and now need the predictive simulation
+
+## F2362 Publishing Partner for American Book Series
+- found: 2026-12-04 02:31 | USD 10.0-1000.0 fixed | bids: 15
+- skills: Research, Editing, Publishing, Creative Writing, Catch Phrases, Book Marketing
+- url: https://www.freelancer.com/projects/publishing/Publishing-Partner-for-American-Book
+- I have a completed book and a clear vision for a three-book series targeting the American market. I'
+
+## F2361 Fiction Manuscript Developmental Edit
+- found: 2026-12-04 02:31 | CAD 250.0-750.0 fixed | bids: 12
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Creative Writing, Google Docs
+- url: https://www.freelancer.com/projects/creative-writing/Fiction-Manuscript-Developmental-Edit-40849291
+- I’ve completed the draft of a fiction manuscript and now need an experienced developmental editor to
+
+## F2360 Ancient Civilization Documentary Scripts
+- found: 2026-12-04 02:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: Research, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/script-writing/Ancient-Civilization-Documentary-Scripts
+- I run a growing YouTube channel that explores ancient civilizations and empires through an education
+
+## F2359 STAR Mexico City CEO Contact Research
+- found: 2026-12-04 02:31 | USD 10.0-30.0 fixed | bids: 28
+- skills: Data Entry, Research, Leads, Web Search, Lead Generation, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Mexico-City-CEO-Contact-Research
+- Create a contact list of owners/CEOs of companies based in Mexico City and its metropolitan area, fo
 
 ## F2358 Trust pilot review
 - found: 2026-12-04 01:31 | USD 2.0-8.0 hourly | bids: 9
@@ -6312,99 +6360,3 @@ updated: 2026-12-04 01:31 Istanbul
 - skills: Testing / QA, Software Testing, Test Automation, Usability Testing, Regression Testing
 - url: https://www.freelancer.com/projects/test-automation/Role-Based-HRM-Portal-Testing
 - I run an HRM portal that supports nine distinct user roles—Director/CEO, Super Admin, HR Admin, HR E
-
-## F1306 Producción de Cuatro Mixes para Orquesta -- 6
-- found: 2026-12-01 01:31 | USD 2.0-8.0 hourly | bids: 3
-- skills: Post-Production, Sound Design, FL Studio, Audio Editing, Ableton Live, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Producci-Cuatro-Mixes-para-Orquesta-40843364
-- INSTRUCCIONES DEL TRABAJO – PRIMERA ETAPA Hola, aquí tienes todo lo que necesitas para hacer este t
-
-## F1305 Motion Filing for Foreclosure Extension
-- found: 2026-12-01 01:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Legal, Contracts, Legal Research, Property Law, Real Estate, Compliance
-- url: https://www.freelancer.com/projects/real-estate/Motion-Filing-for-Foreclosure-Extension
-- I need assistance with filing a motion for an extension of time to respond to a foreclosure complain
-
-## F1304 Image Editing for E-commerce & Social Media
-- found: 2026-12-01 01:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop, Photoshop Coding, Photo Editing, Photoshop Design
-- url: https://www.freelancer.com/projects/photoshop/Image-Editing-for-commerce-Social
-- I'm in need of an experienced image editor who can carry out specific tasks on my JPEG images. The g
-
-## F1303 Experienced Wix Designer Needed for Existing Website Redesign
-- found: 2026-12-01 01:31 | USD 100.0-200.0 fixed | bids: 152
-- skills: Website Design, Graphic Design, SEO, Branding, User Interface / IA, Wix
-- url: https://www.freelancer.com/projects/wix/Experienced-Wix-Designer-Needed-for
-- Project Description I’m looking for an experienced Wix website designer to redesign and modernize m
-
-## F1302 Artistic Editorial Headshot
-- found: 2026-12-01 01:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Graphic Design, Photography, Photoshop, Illustration, Photo Editing, Visual Arts
-- url: https://www.freelancer.com/projects/creative-design/Artistic-Editorial-Headshot
-- I'm looking for a creative and editorial-style headshot for a magazine feature article. The photo sh
-
-## F1301 Long-Term Graphic Designer Needed
-- found: 2026-12-01 01:31 | AUD 10.0-30.0 fixed | bids: 45
-- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Social Media Marketing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Long-Term-Graphic-Designer-Needed-40843814
-- I’m searching for a versatile graphic artist I can rely on month after month for an ongoing stream o
-
-## F1300 STAR Solder Aviation Connector to Servo
-- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Soldering
-- url: https://www.freelancer.com/projects/soldering/Solder-Aviation-Connector-Servo
-- I need a skilled freelancer to solder a circular aviation connector to a servo motor. This is for a 
-
-## F1299 LLC EIN Application Assistance
-- found: 2026-12-01 01:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Legal, Accounting, Tax, Business Writing, Business Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/accounting/LLC-EIN-Application-Assistance
-- I recently formed an LLC in the United States to sell products and services and now I must secure a 
-
-## F1298 STAR Bold Hero Gym Landing Page
-- found: 2026-12-01 01:31 | USD 10.0-30.0 fixed | bids: 62
-- skills: JavaScript, Website Design, Graphic Design, SEO, CSS, HTML
-- url: https://www.freelancer.com/projects/web-design/Bold-Hero-Gym-Landing-Page
-- I’m ready to launch a one-page website that turns visitors into subscribers for Hero Gym. The design
-
-## F1297 Prescription Pharma Market Research
-- found: 2026-12-01 01:31 | USD 15.0-25.0 hourly | bids: 44
-- skills: Research, Report Writing, Research Writing, Business Analysis, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Prescription-Pharma-Market-Research
-- I need a concise but reliable snapshot of today’s prescription-medicine landscape. My priority is cl
-
-## F1296 Solar Thermal Generator Model Design -- 2
-- found: 2026-12-01 01:31 | USD 50.0-100.0 fixed | bids: 25
-- skills: Engineering, CAD/CAM, Technical Writing, Report Writing, Solidworks, Mechanical Engineering
-- url: https://www.freelancer.com/projects/technical-writing/Solar-Thermal-Generator-Model-Design
-- I’m preparing a school-level project that demonstrates how solar heat can be harnessed to run a smal
-
-## F1295 Short-Term Rental Tax Planning
-- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Accounting, Finance, Business Analysis, Tax Law, Tax Compliance, Tax Management Consulting
-- url: https://www.freelancer.com/projects/financial-consulting/Short-Term-Rental-Tax-Planning
-- I want to get ahead of the 2026 filing season by mapping out a clear, IRS-ready strategy for my sing
-
-## F1294 US, Oregon Commercial Site Grading & Stormwater Plans and Site Plan
-- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Project Management, Building Architecture, Civil Engineering, AutoCAD, Urban Planning, Land Surveying
-- url: https://www.freelancer.com/projects/urban-planning/Oregon-Commercial-Site-Grading
-- I need a site plan and a complete grading and stormwater management plan for a new retail/office bu
-
-## F1293 Partenaire bien connecté pour présenter des créateurs (commission seule)
-- found: 2026-12-01 01:31 | USD 100.0-2000.0 fixed | bids: 3
-- skills: Marketing, Social Media Marketing, Digital Marketing, Content Marketing, Influencer Marketing, Event Management
-- url: https://www.freelancer.com/projects/marketing/Partenaire-bien-connect-pour-senter-40843830
-- Komp est une agence brésilienne de distribution de contenu. Clients : Alfredo Soares (plus grand ven
-
-## F1292 Weird West Harem Novel Cover Art
-- found: 2026-12-01 01:31 | USD 250.0-750.0 fixed | bids: 107
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Book Cover Design
-- url: https://www.freelancer.com/projects/character-design/Weird-West-Harem-Novel-Cover
-- I'm seeking a talented cover artist for my weird west harem novel. The cover should be a stylized il
-
-## F1291 Humanize AI Written Research Paper
-- found: 2026-12-01 01:31 | GBP 20.0-250.0 fixed | bids: 35
-- skills: Proofreading, Editing, Ghostwriting, Research Writing, Academic Writing, AI Content Editing
-- url: https://www.freelancer.com/projects/academic-writing/Humanize-Written-Research-Paper
-- I have a research paper that was drafted with the help of AI tools and it still reads that way—overl
