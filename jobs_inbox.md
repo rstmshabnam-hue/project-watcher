@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 23:01 Istanbul
+updated: 2026-12-04 01:01 Istanbul
 
 ## J436 Coffee Trader
 - Louis Dreyfus Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 23:01
