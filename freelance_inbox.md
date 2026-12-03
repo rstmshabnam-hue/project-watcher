@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 07:31 Istanbul
+updated: 2026-12-03 08:31 Istanbul
+
+## F2089 Off-Page SEO Specialist
+- found: 2026-12-03 08:31 | INR 1500.0-12500.0 fixed | bids: 46
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-writing/Off-Page-SEO-Specialist
+- Off-Page SEO Specialist Job Title: Off-Page SEO Specialist Experience: 1–3 Years Employment Type: P
+
+## F2088 Affiliate Marketers for Home Improvement
+- found: 2026-12-03 08:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Marketing, Advertising, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Home-Improvement
+- Affiliate Marketers Wanted – Home Improvement Products | Performance-Based Commission | Long-Term Op
+
+## F2087 SMS-Verified Secure RDP Access Using Cloudflare
+- found: 2026-12-03 08:31 | USD 10.0-30.0 fixed | bids: 29
+- skills: System Admin, Web Security, Windows Server, Network Administration, Encryption, Cloud Security
+- url: https://www.freelancer.com/projects/cloudflare/SMS-Verified-Secure-RDP-Access
+- I would like to setup a secure RDP access by using Cloudflare. I need to setup the SERVER PLUS THE C
+
+## F2086 Handwritten Notes Transcription to Word
+- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Transcription-Word-40847934
+- I have a collection of scanned, handwritten pages that I need faithfully transcribed into a single M
+
+## F2085 Ukraine Passport Photo Retouching
+- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching, Digital Art
+- url: https://www.freelancer.com/projects/photo-retouching/Ukraine-Passport-Photo-Retouching
+- I need a photo professionally edited to meet Ukraine passport photo requirements. Requirements: - F
+
+## F2084 On-Site Document Verification, Colombia
+- found: 2026-12-03 08:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Data Entry, Research, Audit, Compliance, Administrative Support, Legal Assistance
+- url: https://www.freelancer.com/projects/document-checking/Site-Document-Verification-Colombia
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F2083 B2B Lead Generation for Fulfillment
+- found: 2026-12-03 08:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Data Entry, Research, Sales, Leads, Market Research, Email Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Fulfillment
+- I need a lead generation specialist to identify qualified B2B prospects for my fulfillment company a
+
+## F2082 Chip-Off SD Card JPEG Recovery
+- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Wireless, Electronics, Microcontroller, Electrical Engineering, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery
+- My 64 GB SanDisk SDXC suddenly stopped being detected by every camera, phone, and reader I own. The 
+
+## F2081 STAR Bloomberg Financial Data Extraction
+- found: 2026-12-03 08:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: Data Processing, Accounting, Excel, Finance, Business Analysis, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Bloomberg-Financial-Data-Extraction
+- I need someone with active Bloomberg Terminal access to pull a clean set of company financials for m
+
+## F2080 Psychotherapy Practice Digital Growth
+- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: Internet Marketing, SEO, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Psychotherapy-Practice-Digital-Growth
+- I run a small group psychotherapy practice and I’m ready to expand by attracting a steady flow of ne
+
+## F2079 Exact PDF-to-Google Docs Conversion
+- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 32
+- skills: Graphic Design, Proofreading, PDF, Adobe InDesign, Word, OCR
+- url: https://www.freelancer.com/projects/adobe-acrobat/Exact-PDF-Google-Docs-Conversion
+- I have a 100-page PDF made up almost entirely of plain text and headings, and I need it reproduced i
+
+## F2078 STAR Reliable Data Entry Assistance
+- found: 2026-12-03 08:31 | INR 37500.0-75000.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/data-management/Reliable-Data-Entry-Assistance
+- I have a backlog of information that needs to be digitised and organised. The source material ranges
+
+## F2077 Boost Google Scholar Citations
+- found: 2026-12-03 08:31 | CAD 30.0-250.0 fixed | bids: 48
+- skills: SEO, Research, Technical Writing, Report Writing, Research Writing, Content Strategy
+- url: https://www.freelancer.com/projects/academic-research/Boost-Google-Scholar-Citations
+- My published papers are indexed in Google Scholar, yet the citation count is lagging behind their ac
+
+## F2076 STAR Accurate Product Data Entry
+- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Product-Data-Entry
+- I have a steady stream of Word and other text documents containing product details, prices, and curr
+
+## F2075 Urgent Gmail Account Recovery Assistance -- 2
+- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Technical Support, Account Management, Data Protection, Incident Response
+- url: https://www.freelancer.com/projects/data-protection/Urgent-Gmail-Account-Recovery-Assistance
+- I need urgent help recovering my husband’s Gmail account after the password was changed or rejected 
+
+## F2074 Local Google Ads Lead Boost
+- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 22
+- skills: Google Adwords, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Local-Google-Ads-Lead-Boost
+- I need a Google Ads campaign built and optimised to drive phone calls and direct messages for the ph
+
+## F2073 Buck Converter PWM Design
+- found: 2026-12-03 08:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Electronics, Testing / QA, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/analog-electronics/Buck-Converter-PWM-Design
+- I need a buck converter design with adjustable output voltage. Requirements: - Dual power supply i
+
+## F2072 STAR ShopEase: Full-Stack E-Commerce Platform
+- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 47
+- skills: Java, MySQL, Docker, Backend Development, Database Management, API Development
+- url: https://www.freelancer.com/projects/java/ShopEase-Full-Stack-Commerce-Platform
+- ShopEase: Full-Stack E-Commerce Platform Java 17, Spring Boot 3, Spring Security (JWT), MySQL 8, Fly
+
+## F2071 Python OpenAI Doc Q&A Assistant
+- found: 2026-12-03 08:31 | USD 250.0-750.0 fixed | bids: 207
+- skills: JavaScript, Python, Django, Software Architecture, Flask, FastAPI
+- url: https://www.freelancer.com/projects/openai/Python-OpenAI-Doc-Assistant
+- I need a small Python application that lets a user upload a document, ask natural-language questions
+
+## F2070 Procurement Transformation and Analytics Expert
+- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Product Sourcing, Supplier Sourcing, Inventory Management, Marketing Strategy, Data Analytics, Transfer Pricing
+- url: https://www.freelancer.com/projects/finance-transformation/Procurement-Transformation-Analytics
+- Project accomplished- Led, Managed and Delivered 1. Direct Procurement & Strategic Sourcing Manageme
 
 ## F2069 Professional Freelancer Bio Creation
 - found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 11
@@ -6414,57 +6534,3 @@ updated: 2026-12-03 07:31 Istanbul
 - skills: Internet Marketing, Sales, Affiliate Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
 - url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Promoters-Wanted-Earn-40842453
 - 5S HQ (Five S LLC, a US AI automation & consulting studio) is recruiting a small number of promoters
-
-## F1000 STAR Home Evacuation Plan
-- found: 2026-11-30 07:31 | AUD 10.0-30.0 fixed | bids: 18
-- skills: Project Management, Technical Writing, Article Writing, Research Writing, Interior Design, Building Design
-- url: https://www.freelancer.com/projects/architecture/Home-Evacuation-Plan
-- Please create a one-page A4 Emergency Evacuation Diagram suitable for short-term accommodation guest
-
-## F999 Daily Accountability Check-In Partner
-- found: 2026-11-30 07:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Project Management, Virtual Assistant, Customer Service, Time Management, Account Management, Administrative Support
-- url: https://www.freelancer.com/projects/account-management/Daily-Accountability-Check-Partner
-- I’m running a simple accountability experiment and need someone who can reliably ping me every day. 
-
-## F998 PDF to Word Replica
-- found: 2026-11-30 07:31 | INR 400.0-750.0 hourly | bids: 6
-- skills: Graphic Design, Data Entry, Proofreading, PDF, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/data-entry/PDF-Word-Replica
-- I have several PDF files that must be rebuilt as fully editable Word documents. Every element—text, 
-
-## F997 SEO Project for ONE website -- 2
-- found: 2026-11-30 07:31 | SGD 12.0-30.0 fixed | bids: 27
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/SEO-Project-for-ONE-website-40842365
-- For One website. We need to be in TOP ranking, first page for GOOGLE Singapore for 1 WEBSITE. Webs
-
-## F996 HOT STAR Riset & Ringkasan Tren Industri  
-- found: 2026-11-30 07:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Data Processing, Data Entry, Research, Excel, Powerpoint, Market Research
-- url: https://www.freelancer.com/projects/research/Riset-Ringkasan-Tren-Industri
-- Saya membutuhkan bantuan administrasi berupa riset mendalam untuk mengumpulkan sekaligus merangkum b
-
-## F995 STAR Clean Up Inventory Spreadsheet
-- found: 2026-11-30 07:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet
-- I have an existing product inventory spreadsheet that’s grown messy over time. What I need now is a 
-
-## F994 Indian Beauty Wellness Promotion Articles
-- found: 2026-11-30 07:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Copywriting, SEO, Blog, Article Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Indian-Beauty-Wellness-Promotion
-- I want a series of persuasive, search-friendly articles that spotlight locally-made Indian beauty an
-
-## F993 AEO GEO Developer
-- found: 2026-11-30 07:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO)
-- url: https://www.freelancer.com/projects/generative-engine-optimization/AEO-GEO-Developer
-- Greetings! My goal is to build a repeatable Answer-Engine Optimization program that lifts any compa
-
-## F992 SENIOR MACHINE LEARNING ENGINEER
-- found: 2026-11-30 07:31 | USD 15.0-25.0 hourly | bids: 37
-- skills: Python, Machine Learning (ML), Artificial Intelligence, Docker, Pytorch, Computer Vision
-- url: https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408
-- JOB DESCRIPTION: SENIOR MACHINE LEARNING ENGINEER (DOCUMENT INTELLIGENCE & AGENTIC WORKFLOWS) Job ty
