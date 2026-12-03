@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 05:31 Istanbul
+updated: 2026-12-03 06:31 Istanbul
+
+## F2053 Native Greek Audio Transcription
+- found: 2026-12-03 06:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Audio Services, Proofreading, Editing, Transcription, Content Writing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Native-Greek-Audio-Transcription-40847792
+- I’m expanding my team of native Greek transcribers for an ongoing project centred on everyday conver
+
+## F2052 Shopify Admin Support for Product Updates $20.00 / ABOUT 3 HOURS OF WORK/ FIRM ON PRICE
+- found: 2026-12-03 06:31 | USD 10.0-30.0 fixed | bids: 34
+- skills: Data Entry, Freelance, Virtual Assistant, Product Descriptions, Inventory Management, Product Management
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Admin-Support-for-Product
+- # Shopify Administrative Assistant – Freelance Gig **Payment: $20 USD TOTAL (firm) | Approximately 
+
+## F2051 STAR FY25 Trade Ledger Reconciliation
+- found: 2026-12-03 06:31 | AUD 250.0-750.0 fixed | bids: 27
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Trade-Ledger-Reconciliation
+- I need our FY25 supplier and customer aged-trial balances fully reconciled to the underlying trade c
+
+## F2050 HOT STAR Hitung RAB & Material Rumah
+- found: 2026-12-03 06:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Data Processing, Data Entry, Excel, Building Design, Building Engineering, Construction
+- url: https://www.freelancer.com/projects/construction/Hitung-RAB-Material-Rumah
+- Saya sudah menyiapkan gambar kerja lengkap—termasuk detail struktur—untuk sebuah rumah yang akan seg
+
+## F2049 STAR Extract PDF Data to Spreadsheet
+- found: 2026-12-03 06:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/google-sheets/Extract-PDF-Data-Spreadsheet-40847791
+- I have a collection of PDFs, images, and scanned files that need to be turned into a clean, structur
+
+## F2048 HOT STAR Pengetikan dan Entry Data
+- found: 2026-12-03 06:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Data Processing, Data Entry, Proofreading, Excel, Web Search, Typing
+- url: https://www.freelancer.com/projects/google-sheets/Pengetikan-dan-Entry-Data
+- Saya mencari pekerja lepas yang dapat menangani pengetikan sekaligus memasukkan data secara online. 
+
+## F2047 Luxury Packaging Cost Review Consultant/ Rate is $50.00 / Firm
+- found: 2026-12-03 06:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Project Management, Manufacturing, Branding, Market Research, Visual Merchandising, Packaging Design
+- url: https://www.freelancer.com/projects/consulting/Luxury-Packaging-Cost-Review-Consultant
+- # Freelance Packaging Consultant – Luxury Packaging **Location:** India / Remote **Type:** Freela
+
+## F2046 STAR Jarvis-Style Mac Home Assistant
+- found: 2026-12-03 06:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Python, Mac OS, Node.js, Swift, Git, HomeKit
+- url: https://www.freelancer.com/projects/nodejs/Jarvis-Style-Mac-Home-Assistant
+- I want to turn my Apple Mac mini into a voice-activated “Jarvis” that feels as conversational and ca
 
 ## F2045 Sales Experts for Personal and Business Loan Campaign.
 - found: 2026-12-03 05:31 | USD 250.0-750.0 fixed | bids: 3
@@ -6354,69 +6402,3 @@ updated: 2026-12-03 05:31 Istanbul
 - skills: Graphic Design, Banner Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator
 - url: https://www.freelancer.com/projects/adobe-photoshop/Instagram-Facebook-Promo-Graphics
 - I’m refreshing the online presence for my brand, RDTFS Grafix, and need a designer who can craft eye
-
-## F986 Write Beginner How-To Articles
-- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Write-Beginner-How-Articles-40842224
-- I run a blog that teaches absolute beginners how to tackle everyday tech and DIY tasks, and I’m look
-
-## F985 Minimal Line Art Birds
-- found: 2026-11-30 05:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, 2D Drawing
-- url: https://www.freelancer.com/projects/2d-drawing/Minimal-Line-Art-Birds
-- I'm looking for a minimal line art piece featuring two birds. Requirements: - Style: Minimal line 
-
-## F984 Homepage & About Page Copywriting
-- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Homepage-About-Page-Copywriting
-- My website’s first impression hinges on two pages—the Home page and the About page—and both need cri
-
-## F983 Urgent Cyber Extortion Incident Response URGENT: Cybersecurity, Digital Forensics & Online Blackmail Response Expert Needed
-- found: 2026-11-30 05:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Risk Management, Social Media Management, Network Security, Digital Forensics, Risk Assessment, Data Protection
-- url: https://www.freelancer.com/projects/digital-forensics/Urgent-Cyber-Extortion-Incident-Response
-- Seeking an experienced cybersecurity and digital forensics specialist for an urgent, confidential on
-
-## F982 Secure DA50+ Travel Backlink from your connection
-- found: 2026-11-30 05:31 | USD 10.0-100.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, Link Building, Marketing, Travel Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Secure-Travel-Backlink-from-your
-- I want travel agency or freelancer who has travel website clients and can help me secure backlink wi
-
-## F981 Political Book Copy Editing
-- found: 2026-11-30 05:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Copywriting, Proofreading, Editing, Publishing, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Political-Book-Copy-Editing
-- I need a copy editor for a 60,000-word book on politics. The editor's primary task will be to fix sp
-
-## F980 Bimbingan Trading Crypto Harian
-- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Risk Management, Financial Analysis, Trading, Portfolio Management, Market Analysis, Binance
-- url: https://www.freelancer.com/projects/cryptocurrency/Bimbingan-Trading-Crypto-Harian
-- Saya ingin meningkatkan penghasilan USD lewat trading crypto jangka pendek. Fokus saya adalah prakti
-
-## F979 Business Partner & Virtual Assistant
-- found: 2026-11-30 05:31 | EUR 250.0-750.0 fixed | bids: 25
-- skills: Project Management, Virtual Assistant, Entrepreneurship, Time Management, Asana, Slack
-- url: https://www.freelancer.com/projects/virtual-assistant/Business-Partner-Virtual-Assistant-40842220
-- My workload has outgrown the hours in a day and I’m ready to bring someone in who can keep the engin
-
-## F978 Kindness Picture Book Script
-- found: 2026-11-30 05:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing, Word Processing
-- url: https://www.freelancer.com/projects/content-writing/Kindness-Picture-Book-Script
-- I’m putting together a warm, engaging picture book aimed squarely at children aged 3-6. The heart of
-
-## F977 STAR Input Data Excel Akurat
-- found: 2026-11-30 05:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Input-Data-Excel-Akurat
-- Saya memiliki kumpulan data yang perlu segera dimasukkan ke dalam Excel atau Google Sheets dengan ti
-
-## F976 Conversion-Driven Product Descriptions
-- found: 2026-11-30 05:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/seo-writing/Conversion-Driven-Product-Descriptions
-- I need a skilled copywriter to craft persuasive product descriptions that directly drive online sale
