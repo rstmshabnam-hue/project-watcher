@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 22:31 Istanbul
+updated: 2026-12-03 23:31 Istanbul
+
+## F2340 Sheet-Metal Fabrication Drawings Needed
+- found: 2026-12-03 23:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: CAD/CAM, Solidworks, AutoCAD, Manufacturing Design, Product Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Sheet-Metal-Fabrication-Drawings-Needed
+- I’m ready to move a new sheet-metal assembly into production and need a seasoned designer to turn my
+
+## F2339 Provide Turnitin Class Enrollment Key
+- found: 2026-12-03 23:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Customer Support, User Interface / IA, Technical Support, Online Writing, Account Management, Administrative Support
+- url: https://www.freelancer.com/projects/account-management/Provide-Turnitin-Class-Enrollment-Key
+- I want to make a Turnitin Accoitn need Enrollment key and class
+
+## F2338 Water Heater Replacement
+- found: 2026-12-03 23:31 | USD 100.0-300.0 fixed | bids: 49
+- skills: Engineering, Mechanical Engineering, Heating Systems, Piping, Plumbing
+- url: https://www.freelancer.com/projects/plumbing/Water-Heater-Replacement-40849148
+- I need a design checked, Current system I have is Lochinvar CWN360 with RJS 120 tank. Current piping
+
+## F2337 Pianist for Office Holiday Event - Dallas, Texas
+- found: 2026-12-03 23:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Music
+- url: https://www.freelancer.com/projects/eventplanning/Pianist-for-Office-Holiday-Event
+- Next Thursday, December 10th, from 6-8 PM our office will hold a festive gathering and the heartbeat
+
+## F2336 Book writing - children's literature and storytelling.
+- found: 2026-12-03 23:31 | USD 10.0-30.0 fixed | bids: 39
+- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Fiction
+- url: https://www.freelancer.com/projects/creative-writing/Book-writing-children-literature
+- Children's Book Writer / Ghostwriter Wanted I am seeking an experienced children's book writer or pr
+
+## F2335 Realistic Book Illustration
+- found: 2026-12-03 23:31 | GBP 250.0-750.0 fixed | bids: 121
+- skills: Illustrator, Illustration
+- url: https://www.freelancer.com/projects/illustration/Realistic-Book-Illustration
+- I'm seeking a skilled illustrator for a book project. The illustrations need to be realistic and pri
+
+## F2334 Instagram Engagement & Follower Boost
+- found: 2026-12-03 23:31 | USD 10.0-30.0 fixed | bids: 26
+- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Engagement-Follower-Boost
+- I need a concentrated push on one Instagram post so it snowballs in likes and shares, then turns tha
+
+## F2333 STAR Sales MIS Trend Analysis Report
+- found: 2026-12-03 23:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Processing, Excel, Statistics, Data Visualization, Data Analysis, Power BI
+- url: https://www.freelancer.com/projects/data-analysis/Sales-MIS-Trend-Analysis-Report
+- I need an experienced analyst-writer to turn raw sales data into a concise MIS that I can review eve
+
+## F2332 U.S. AI Business Growth Partner
+- found: 2026-12-03 23:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Project Management, Sales, Proposal Writing, Software Development, Software Sales, Business Development
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Business-Growth-Partner
+- I’m looking for a partner in the U.S. to help build an AI and software business. I’ve worked in AI f
 
 ## F2331 Georgia Sovereignty Legal Feasibility Research
 - found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 21
@@ -6426,75 +6480,3 @@ updated: 2026-12-03 22:31 Istanbul
 - skills: Copywriting, Article Writing, Content Writing, Blog Writing, SEO Writing
 - url: https://www.freelancer.com/projects/content-writing/Restaurant-Supplier-Invoice-Management
 - CUADRE BLOG ARTICLE (for www.cuadre.cc, displaying on cuadre.cc/en/blog) Topic: Restaurant supplie
-
-## F1260 Traffic-Boosting Blog & Social Content
-- found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, Internet Marketing, SEO, Article Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Traffic-Boosting-Blog-Social-Content
-- I need a skilled writer to create fresh, engaging articles, blog posts, and short social updates tha
-
-## F1259 Affiliate SEO to Boost Sales
-- found: 2026-11-30 22:31 | AUD 30.0-250.0 fixed | bids: 49
-- skills: SEO, Link Building, Marketing, Google Analytics, Affiliate Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/ppc-marketing/Affiliate-SEO-Boost-Sales
-- SEO & PPC Executive – Affiliate Marketing We operate a multi-brand affiliate website and want to gr
-
-## F1258 CMS Function Testing & UX Upgrade
-- found: 2026-11-30 22:31 | EUR 30.0-250.0 fixed | bids: 144
-- skills: Testing / QA, User Interface / IA, CMS, Software Testing, Usability Testing, Software Development
-- url: https://www.freelancer.com/projects/cms/CMS-Function-Testing-Upgrade
-- I need a fresh set of expert eyes on SveltyCMS to ensure every feature works flawlessly and the ov
-
-## F1257 Court Document Preparation Specialist
-- found: 2026-11-30 22:31 | CAD 250.0-750.0 fixed | bids: 22
-- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Court-Document-Preparation-Specialist
-- I need assistance preparing or reviewing court documents, specifically a statement, affidavit, or ev
-
-## F1256 Simple Line Art Drawing
-- found: 2026-11-30 22:31 | USD 10000.0-20000.0 fixed | bids: 12
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, Character Illustration
-- url: https://www.freelancer.com/projects/graphic-design/Simple-Line-Art-Drawing
-- I need a figure line drawing of a person or character. The drawing should have a simple, clean outli
-
-## F1255 Beginning needed for content writing task online 
-- found: 2026-11-30 22:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/seo-writing/Beginning-needed-for-content-writing
-- I’m about to launch a fresh piece of online content and want the opening section to grab readers imm
-
-## F1254 E-commerce Product Photo Touch-Ups
-- found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/commerce-Product-Photo-Touch-Ups
-- I have a batch of product images that need straightforward, professional polishing so they look cons
-
-## F1253 STAR Indian New Car Data Compilation
-- found: 2026-11-30 22:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Indian-New-Car-Data-Compilation
-- I need a clean, up-to-date master sheet of every new car and variant currently on sale in India. For
-
-## F1252 STAR Precise Data Entry Assistance
-- found: 2026-11-30 22:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Web Search, Data Cleansing, Google Sheets, Data Management
-- url: https://www.freelancer.com/projects/google-sheets/Precise-Data-Entry-Assistance-40843627
-- I have a collection of source material—some on paper, some digital—that needs to be keyed in accurat
-
-## F1251 Program Kurangi PMO dan Kesepian
-- found: 2026-11-30 22:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Psychology, Personal Development, Motivational Speaking
-- url: https://www.freelancer.com/projects/psychology/Program-Kurangi-PMO-dan-Kesepian
-- Saya ingin lepas dari kebiasaan PMO yang kerap muncul saat saya merasa kesepian dan sulit mengelola 
-
-## F1250 STAR AI Sound Range & FX Generator
-- found: 2026-11-30 22:31 | USD 10.0-30.0 fixed | bids: 28
-- skills: Sound Design, Audio Production, Audio Editing, Audio Engineering, AI Audio-to-audio, AI Model Development
-- url: https://www.freelancer.com/projects/sound-design/Sound-Range-Generator
-- Unlimited high or low sound effect. Compression. Rise. AI generated sounds and upload to use s
-
-## F1249 Part-Time Legal Bookkeeping Specialist
-- found: 2026-11-30 22:31 | USD 2.0-8.0 hourly | bids: 21
-- skills: Accounting, Finance, Tax, Financial Analysis, Bookkeeping, Bank Reconciliation
-- url: https://www.freelancer.com/projects/bank-reconciliation/Part-Time-Legal-Bookkeeping-Specialist
-- Part-Time Accountant / Bookkeeper We are looking for a reliable, detail-oriented, and experienced A
