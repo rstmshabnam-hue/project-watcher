@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 10:31 Istanbul
+updated: 2026-12-03 11:31 Istanbul
+
+## F2138 Captación de Inversores inmobiliarios Dubái por Instagram y otras redes
+- found: 2026-12-03 11:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Market Research, Real Estate, Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Captaci-Inversores-inmobiliarios-Dub-por
+- Título: Busco especialista en captación de inversores inmobiliarios en Instagram – Pago por lead cua
+
+## F2137 PDF Scans to Editable Word - 03/12/2026 02:32 EST
+- found: 2026-12-03 11:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Graphic Design, Data Entry, PDF, Word, OCR, Word Processing
+- url: https://www.freelancer.com/projects/data-entry/PDF-Scans-Editable-Word-EST-40848164
+- I have a set of scanned pages and photographed documents that need to be turned into a fully editabl
+
+## F2136 HOT STAR Section 8 Registration Fee Quote
+- found: 2026-12-03 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Data Entry, Accounting, Excel, Finance, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/business-consultant/Section-Registration-Fee-Quote
+- I’m setting up a Section 8 company in Bihar and need a clear, item-by-item picture of what the regis
+
+## F2135 STAR 24-Hour Business Research Task
+- found: 2026-12-03 11:31 | USD 10.0-30.0 fixed | bids: 31
+- skills: Data Entry, Research, Excel, Report Writing, Business Analysis, Word Processing
+- url: https://www.freelancer.com/projects/data-analysis/Hour-Business-Research-Task
+- I have a single administrative duty that needs to be wrapped up within the next 24 hours: focused re
+
+## F2134 Paints & Coatings Technical Writer for LinkedIn Page
+- found: 2026-12-03 11:31 | USD 8.0-15.0 hourly | bids: 4
+- skills: Research, Technical Writing, Chemical Engineering, Market Research, Blog Writing
+- url: https://www.freelancer.com/projects/technical-writing/Paints-Coatings-Technical-Writer-for
+- Have you worked for paints & coatings industry as technical writer? If yes, pls share your profile a
+
+## F2133 Register My Indian Pvt Ltd
+- found: 2026-12-03 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Project Management, Accounting, Tax Compliance, Corporate Transactions, Startup Consulting, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Register-Indian-Pvt-Ltd
+- I need end-to-end help incorporating a Private Limited Company in India. The business will provide m
+
+## F2132 Jiomart & Meesho Product Copy
+- found: 2026-12-03 11:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Copywriting, Product Descriptions, Content Writing, SEO Writing, Content Creation, Product Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Jiomart-Meesho-Product-Copy
+- I’m refreshing hundreds of listings on Jiomart and Meesho and need a skilled copywriter who can craf
+
+## F2131 We're Hiring! Passionate Special Educators
+- found: 2026-12-03 11:31 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Learning Management Systems (LMS), Training Development, Educational Research, Counseling Psychology
+- url: https://www.freelancer.com/projects/training-development/Hiring-Passionate-Special-Educators
+- WE’RE HIRING! Are you passionate about helping children learn, grow and reach their fullest potenti
+
+## F2130 Python Programming Basics Tutor
+- found: 2026-12-03 11:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Python, Coding
+- url: https://www.freelancer.com/projects/coding/Python-Programming-Basics-Tutor
+- I’m brand-new to coding and want to build a solid foundation in programming by learning Python first
+
+## F2129 Australian Bookkeeping, BAS & Tax Return Preparation – Experienced Offshore Accountant
+- found: 2026-12-03 11:31 | INR 1250.0-2500.0 hourly | bids: 0
+- skills: Accounting, Finance, Payroll, MYOB, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/tax-preparation/Australian-Bookkeeping-BAS-Tax-Return
+- Sabarinath I'm India-based offshore accounting support initiative focused on providing professional 
+
+## F2128 Compelling Business Website Copy -- 2
+- found: 2026-12-03 11:31 | INR 750.0-1250.0 hourly | bids: 45
+- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Compelling-Business-Website-Copy
+- I need fresh, persuasive copy for my business website that instantly tells visitors who we are, what
+
+## F2127 Define My Ideal Career Path
+- found: 2026-12-03 11:31 | USD 50.0-? hourly | bids: 0
+- skills: Report Writing, Personal Development, Life Coaching, Time Management, Workshops, Strategic Planning
+- url: https://www.freelancer.com/projects/career-coaching/Define-Ideal-Career-Path
+- I’m ready to move beyond vague ambitions and shape a concrete vision for my future. Success in this 
+
+## F2126 STAR Clean Financial Records Spreadsheet
+- found: 2026-12-03 11:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Financial-Records-Spreadsheet
+- An existing Excel workbook containing financial records and invoice line-items needs structured clea
+
+## F2125 Docs & Social Media Assistant
+- found: 2026-12-03 11:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: Graphic Design, Powerpoint, Virtual Assistant, Content Writing, Social Media Management, Google Docs
+- url: https://www.freelancer.com/projects/virtual-assistant/Docs-Social-Media-Assistant
+- I need a reliable virtual assistant who can take two recurring tasks off my plate: 1. Drafting poli
+
+## F2124 Amazon India Seller Setup & Management
+- found: 2026-12-03 11:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Data Entry, Product Sourcing, Inventory Management, Market Research
+- url: https://www.freelancer.com/projects/amazon/Amazon-India-Seller-Setup-Management
+- Mujhe poora Amazon India seller account ground-up banana hai. Wholesale / resale model follow karung
 
 ## F2123 Pemasaran Media Sosial Produk Fisik
 - found: 2026-12-03 10:31 | USD 15.0-25.0 hourly | bids: 13
@@ -6462,99 +6552,3 @@ updated: 2026-12-03 10:31 Istanbul
 - skills: Project Management, Electronics, Microcontroller, PLC & SCADA, Electrical Engineering, Technical Documentation
 - url: https://www.freelancer.com/projects/servo-motion/Remote-Rexroth-SERCOS-Motion-Control
 - Remote Bosch Rexroth Indramat Motion Control Expert (SERCOS / VisualMotion): Servo Motion Modificati
-
-## F1046 Manufacturing Plant Plan & Layout
-- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: CAD/CAM, Manufacturing, Building Architecture, Solidworks, Business Plans, AutoCAD
-- url: https://www.freelancer.com/projects/manufacturing/Manufacturing-Plant-Plan-Layout
-- I am setting up a new manufacturing factory that will produce metal and other mechanical parts, and 
-
-## F1045 STAR Custom ERP for Assembly Manufacturer
-- found: 2026-11-30 10:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Project Management, Manufacturing, ERP, Inventory Management, Odoo, Sales Management
-- url: https://www.freelancer.com/projects/erp/Custom-ERP-for-Assembly-Manufacturer
-- Our business assembles finished products from individual parts and I need an ERP system rolled out w
-
-## F1044 C# VPN App Enhancement $1k
-- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 110
-- skills: Windows Desktop, C# Programming, Software Architecture, C++ Programming, Software Development, Git
-- url: https://www.freelancer.com/projects/software-development/VPN-App-Enhancement
-- Our in-house Windows desktop VPN client is roughly 40 % complete and now needs an experienced C# dev
-
-## F1043 Trust-Building Indian Beauty Articles
-- found: 2026-11-30 10:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Copywriting, Ghostwriting, Article Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Trust-Building-Indian-Beauty-Articles
-- I want a skilled content writer to craft a small series of engaging articles and matching product de
-
-## F1042 TripAdvisor Listing Creation Support
-- found: 2026-11-30 10:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Photography, SEO, Travel Writing, Social Media Marketing, Digital Marketing, Web Development
-- url: https://www.freelancer.com/projects/brand-management/TripAdvisor-Listing-Creation-Support
-- I’ve spent the last decade building DharsanChallo into Coimbatore’s go-to operator for spiritual yat
-
-## F1041 Web Development Sales Partners
-- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Sales, Social Media Marketing, Digital Marketing, Marketing Strategy, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/business-development/Web-Development-Sales-Partners
-- Looking for International Business Development Partners to Bring Website Development Clients – 10% C
-
-## F1040 Beginner Cooking How-To Articles
-- found: 2026-11-30 10:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
-- url: https://www.freelancer.com/projects/seo-writing/Beginner-Cooking-How-Articles
-- I’m putting together a new series of beginner-friendly blog posts that teach readers the essential c
-
-## F1039 STAR LinkedIn Posting & Resume Sorting
-- found: 2026-11-30 10:31 | USD 30.0-250.0 fixed | bids: 23
-- skills: Project Management, Human Resources, Recruitment, Linkedin, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Posting-Resume-Sorting
-- I have several open positions and need help managing the hiring flow on LinkedIn from start to finis
-
-## F1038 Draft Surat Kenaikan Gaji
-- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Human Resources, Proposal Writing
-- url: https://www.freelancer.com/projects/content-writing/Draft-Surat-Kenaikan-Gaji
-- Saya membutuhkan bantuan untuk menyiapkan satu surat permohonan kenaikan gaji yang ringkas, profesio
-
-## F1037 STAR Excel Employee Data Cleanup
-- found: 2026-11-30 10:31 | INR 400.0-750.0 hourly | bids: 22
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Employee-Data-Cleanup
-- I have a master employee spreadsheet that needs a thorough clean-up in Microsoft Excel. The file con
-
-## F1036 100 Pages - Google PDF Typing
-- found: 2026-11-30 10:31 | EUR 250.0-750.0 fixed | bids: 111
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/data-entry/Pages-Google-PDF-Typing
-- I have one hundred Google-hosted PDF pages that I need re-typed, word-for-word, into a single Word d
-
-## F1035 STAR 100-Page PDF to Google Docs
-- found: 2026-11-30 10:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Graphic Design, Data Entry, Proofreading, Excel, PDF, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Page-PDF-Google-Docs-40842621
-- I have a 100-page PDF made up of already-typed text. I need every page recreated in Google Docs so t
-
-## F1034 AI-Centric SEO & GEO Boost
-- found: 2026-11-30 10:31 | HKD 2000.0-2500.0 fixed | bids: 82
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Keyword Research, Competitor Analysis
-- url: https://www.freelancer.com/projects/competitor-analysis/Centric-SEO-GEO-Boost
-- My priority is to make our B2B custom-product line surface inside AI-driven answers—ChatGPT, Google 
-
-## F1033 AI-Centric SEO & GEO Boost -- 2
-- found: 2026-11-30 10:31 | HKD 2000.0-2500.0 fixed | bids: 92
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Keyword Research, Competitor Analysis
-- url: https://www.freelancer.com/projects/keyword-research/Centric-SEO-GEO-Boost
-- My priority is to make our B2B custom-product line surface inside AI-driven answers—ChatGPT, Google 
-
-## F1032 Humanize 100 SEO Articles
-- found: 2026-11-30 10:31 | CAD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Copy Editing
-- url: https://www.freelancer.com/projects/seo-writing/Humanize-SEO-Articles
-- Project Title: Bulk Editing: Humanize 100 AI-Generated SEO Articles (~1,000 Words Each) — $500 Total
-
-## F1031 STAR AI Document Organization Automation
-- found: 2026-11-30 10:31 | USD 250.0-750.0 fixed | bids: 63
-- skills: Python, Cloud Computing, Azure, OCR, Node.js, API Development
-- url: https://www.freelancer.com/projects/ai-automation/Document-Organization-Automation
-- I need an AI-driven workflow that takes every property document sitting in our cloud-hosted property
