@@ -1,5 +1,69 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 15:01 Istanbul
+updated: 2026-12-03 17:01 Istanbul
+
+## J423 General Manager
+- Fever | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4488266241
+
+## J422 Senior Specialist, Senior Financial Controller
+- Pandora | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495487224
+
+## J421 Bölge Müdürü - İstanbul Avrupa(Kardiyometabolik)
+- Santa Farma Pharmaceuticals | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495480622
+
+## J420 Ağ ve Altyapı Uzmanı
+- PayTR | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4497182692
+
+## J419 Enterprise Architect (Asian side)
+- Aras Kargo | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495492445
+
+## J418 Market Access Manager
+- Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495464938
+
+## J417 Forward Deployed Growth Partner, EMEA
+- Hilbert | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4491118262
+
+## J416 Sales Manager - Türkiye, Lubricant Additives BU
+- LANXESS | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4497185050
+
+## J415 Regional Export Manager -Europe & CIS
+- ixirHR | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495490129
+
+## J414 E-Ticaret Marketplace Uzmanı (Asian side)
+- BEEO Arı Ürünleri | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495402345
+
+## J413 Sosyal Medya ve Grafik & Tasarım Sorumlusu
+- Efsy Coffee | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495461636
+
+## J412 Senior Product Marketing Manager
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4489644236
+
+## J411 Dijital Pazarlama Yöneticisi
+- ARCON Kozmetik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4480653603
+
+## J410 Kurumsal Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4495495585
+
+## J409 Account Specialist (Asian side)
+- DT Cloud | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4498177153
+
+## J408 Sales Process Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
+- url: https://www.linkedin.com/jobs/view/4498147897
 
 ## J407 Kurumsal Satış ve Pazarlama Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 15:01
@@ -1136,67 +1200,3 @@ updated: 2026-12-03 15:01 Istanbul
 ## J124 Satış Elemanı (Asian side)
 - GBH MAKİNA ENDÜSTRİ SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-11-29 01:01
 - url: https://www.linkedin.com/jobs/view/4494247996
-
-## J123 Principal Pricing Strategy Analyst
-- Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 01:01
-- url: https://www.linkedin.com/jobs/view/4470955405
-
-## J122 Deneyimli İş Geliştirme Uzmanı
-- CAŞ Coşkun Altınyakıt Renault ve Dacia Yetkili Servisi | Ankara, Türkiye | LinkedIn remote | found 2026-11-28 23:01
-- url: https://www.linkedin.com/jobs/view/4494249521
-
-## J121 4 clinics chose Avlu in our first month after launch. Now we're growing our sales team.
-- Avlu Soft | Istanbul, Türkiye | LinkedIn | found 2026-11-28 23:01
-- url: https://www.linkedin.com/jobs/view/4494250565
-
-## J120 Satış Operasyon Uzmanı
-- ACE International | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-11-28 23:01
-- url: https://www.linkedin.com/jobs/view/4494256510
-
-## J119 International Sales Representative (Health Tourism) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4494260211
-
-## J118 YouTube Kanal Yöneticisi & İçerik Üreticisi
-- Doping Technology | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4494254299
-
-## J117 SEO Specialist (Mid-Level)
-- Travelier | Greater Istanbul | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4495851308
-
-## J116 Global Graduate, Marketing
-- SC Johnson | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4494244933
-
-## J115 Customer Marketing Manager
-- SC Johnson | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4494247886
-
-## J114 Key Account Manager (Asian side)
-- Cargill | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4486266418
-
-## J113 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-28 21:01
-- url: https://www.linkedin.com/jobs/view/4494244893
-
-## J112 Student Marketeer - Acıbadem Üniversitesi
-- Red Bull | Greater Istanbul | LinkedIn | found 2026-11-28 19:01
-- url: https://www.linkedin.com/jobs/view/4434478851
-
-## J111 PAZARYERLERİ SORUMLUSU ARANIYOR
-- CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 19:01
-- url: https://www.linkedin.com/jobs/view/4493899373
-
-## J110 Enterprise Account Executive - Turkey
-- Parloa | Greater Istanbul | LinkedIn | found 2026-11-28 19:01
-- url: https://www.linkedin.com/jobs/view/4488412281
-
-## J109 satış uzmanı
-- Başyazıcı | Istanbul, Türkiye | LinkedIn | found 2026-11-28 19:01
-- url: https://www.linkedin.com/jobs/view/4494244763
-
-## J108 Satış ve Pazarlama Uzmanı
-- BY OS CATERİNG | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 19:01
-- url: https://www.linkedin.com/jobs/view/4494243773

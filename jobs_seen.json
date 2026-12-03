@@ -531,172 +531,28 @@
 "li:4495472124": 1796299287,
 "li:4498149232": 1796299287,
 "li:4497115829": 1796299287,
-"li:4495475650": 1796299287
+"li:4495475650": 1796299287,
+"li:4498147897": 1796306486,
+"li:4498177153": 1796306486,
+"li:4495495585": 1796306486,
+"li:4480653603": 1796306486,
+"li:4489644236": 1796306486,
+"li:4495461636": 1796306486,
+"li:4495402345": 1796306486,
+"li:4495490129": 1796306486,
+"li:4497185050": 1796306486,
+"li:4491118262": 1796306486,
+"li:4495464938": 1796306486,
+"li:4495492445": 1796306486,
+"li:4497182692": 1796306486,
+"li:4495480622": 1796306486,
+"li:4495487224": 1796306486,
+"li:4488266241": 1796306486
 },
-"counter": 407,
-"last_run": 1796299287.1290398,
+"counter": 423,
+"last_run": 1796306486.7934093,
 "initialized": true,
 "sent": [
-{
-"num": "J108",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "BY OS CATERİNG",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494243773",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795881674,
-"asian": false
-},
-{
-"num": "J109",
-"title": "satış uzmanı",
-"company": "Başyazıcı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494244763",
-"location": "Istanbul, Türkiye",
-"t": 1795881674,
-"asian": false
-},
-{
-"num": "J110",
-"title": "Enterprise Account Executive - Turkey",
-"company": "Parloa",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4488412281",
-"location": "Greater Istanbul",
-"t": 1795881674,
-"asian": false
-},
-{
-"num": "J111",
-"title": "PAZARYERLERİ SORUMLUSU ARANIYOR",
-"company": "CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493899373",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795881674,
-"asian": false
-},
-{
-"num": "J112",
-"title": "Student Marketeer - Acıbadem Üniversitesi",
-"company": "Red Bull",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4434478851",
-"location": "Greater Istanbul",
-"t": 1795881674,
-"asian": false
-},
-{
-"num": "J113",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494244893",
-"location": "Greater Istanbul",
-"t": 1795888872,
-"asian": false
-},
-{
-"num": "J114",
-"title": "Key Account Manager",
-"company": "Cargill",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486266418",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1795888872,
-"asian": true
-},
-{
-"num": "J115",
-"title": "Customer Marketing Manager",
-"company": "SC Johnson",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494247886",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795888872,
-"asian": false
-},
-{
-"num": "J116",
-"title": "Global Graduate, Marketing",
-"company": "SC Johnson",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494244933",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795888872,
-"asian": false
-},
-{
-"num": "J117",
-"title": "SEO Specialist (Mid-Level)",
-"company": "Travelier",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495851308",
-"location": "Greater Istanbul",
-"t": 1795888872,
-"asian": false
-},
-{
-"num": "J118",
-"title": "YouTube Kanal Yöneticisi & İçerik Üreticisi",
-"company": "Doping Technology",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494254299",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1795888872,
-"asian": false
-},
-{
-"num": "J119",
-"title": "International Sales Representative (Health Tourism)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494260211",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1795888872,
-"asian": true
-},
-{
-"num": "J120",
-"title": "Satış Operasyon Uzmanı",
-"company": "ACE International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494256510",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1795896079,
-"asian": false
-},
-{
-"num": "J121",
-"title": "4 clinics chose Avlu in our first month after launch. Now we're growing our sales team.",
-"company": "Avlu Soft",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494250565",
-"location": "Istanbul, Türkiye",
-"t": 1795896079,
-"asian": false
-},
-{
-"num": "J122",
-"title": "Deneyimli İş Geliştirme Uzmanı",
-"company": "CAŞ Coşkun Altınyakıt Renault ve Dacia Yetkili Servisi",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494249521",
-"location": "Ankara, Türkiye",
-"t": 1795896079,
-"asian": false
-},
-{
-"num": "J123",
-"title": "Principal Pricing Strategy Analyst",
-"company": "Medtronic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4470955405",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795903272,
-"asian": false
-},
 {
 "num": "J124",
 "title": "Satış Elemanı",
@@ -3535,6 +3391,166 @@
 "url": "https://www.linkedin.com/jobs/view/4495475650",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1796299287,
+"asian": false
+},
+{
+"num": "J408",
+"title": "Sales Process Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498147897",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J409",
+"title": "Account Specialist",
+"company": "DT Cloud",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498177153",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": true
+},
+{
+"num": "J410",
+"title": "Kurumsal Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495495585",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J411",
+"title": "Dijital Pazarlama Yöneticisi",
+"company": "ARCON Kozmetik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4480653603",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J412",
+"title": "Senior Product Marketing Manager",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489644236",
+"location": "Greater Istanbul",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J413",
+"title": "Sosyal Medya ve Grafik & Tasarım Sorumlusu",
+"company": "Efsy Coffee",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495461636",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J414",
+"title": "E-Ticaret Marketplace Uzmanı",
+"company": "BEEO Arı Ürünleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495402345",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": true
+},
+{
+"num": "J415",
+"title": "Regional Export Manager -Europe & CIS",
+"company": "ixirHR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495490129",
+"location": "Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J416",
+"title": "Sales Manager - Türkiye, Lubricant Additives BU",
+"company": "LANXESS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497185050",
+"location": "Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J417",
+"title": "Forward Deployed Growth Partner, EMEA",
+"company": "Hilbert",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491118262",
+"location": "Greater Istanbul",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J418",
+"title": "Market Access Manager",
+"company": "Randstad Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495464938",
+"location": "Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J419",
+"title": "Enterprise Architect",
+"company": "Aras Kargo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495492445",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1796306486,
+"asian": true
+},
+{
+"num": "J420",
+"title": "Ağ ve Altyapı Uzmanı",
+"company": "PayTR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497182692",
+"location": "Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J421",
+"title": "Bölge Müdürü - İstanbul Avrupa(Kardiyometabolik)",
+"company": "Santa Farma Pharmaceuticals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495480622",
+"location": "Istanbul, Türkiye",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J422",
+"title": "Senior Specialist, Senior Financial Controller",
+"company": "Pandora",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495487224",
+"location": "Greater Istanbul",
+"t": 1796306486,
+"asian": false
+},
+{
+"num": "J423",
+"title": "General Manager",
+"company": "Fever",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488266241",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796306486,
 "asian": false
 }
 ]
