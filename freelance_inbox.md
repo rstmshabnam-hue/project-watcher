@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 12:31 Istanbul
+updated: 2026-12-03 13:31 Istanbul
+
+## F2177 STAR Handwritten Notes into PDF
+- found: 2026-12-03 13:31 | INR 1250.0-2500.0 hourly | bids: 17
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Handwritten-Notes-into-PDF
+- I have a set of handwritten notes that I want converted into a tidy, typed PDF. The content should b
+
+## F2176 Source Premium Raw Indonesian Hair
+- found: 2026-12-03 13:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Product Sourcing, Supplier Sourcing, Logistics, Market Research, Import/Export, Supply Chain
+- url: https://www.freelancer.com/projects/sourcing/Source-Premium-Raw-Indonesian-Hair
+- I am looking for a reliable hair sourcing agency in Indonesia that can help me source premium-qualit
+
+## F2175 Freelance Investor Relations & Refund Resolution Specialist
+- found: 2026-12-03 13:31 | INR 400.0-750.0 hourly | bids: 0
+- skills: Communications, Customer Service, Customer Strategy
+- url: https://www.freelancer.com/projects/customer-service/Freelance-Investor-Relations-Refund
+- Freelance Investor Relations & Refund Resolution Executive Job Type: Freelance / Project-based Work
+
+## F2174 Nature-Inspired Kids Playground Design
+- found: 2026-12-03 13:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: AutoCAD, Landscape Design
+- url: https://www.freelancer.com/projects/landscape-design/Nature-Inspired-Kids-Playground-Design
+- I want a full concept plan for a children’s playground that feels organic and blends into its surrou
+
+## F2173 Australian Swimwear PR & Links
+- found: 2026-12-03 13:31 | AUD 250.0-750.0 fixed | bids: 40
+- skills: Internet Marketing, SEO, Link Building, Marketing, Public Relations, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Australian-Swimwear-Links
+- I run an independent Australian swimwear label and I’m ready to lift our visibility through strategi
+
+## F2172 STAR Amazon SmartBiz Store Setup for YORIK
+- found: 2026-12-03 13:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Website Design, Graphic Design, SEO, eBay, HTML, Content Writing
+- url: https://www.freelancer.com/projects/seo/Amazon-SmartBiz-Store-Setup-for
+- # Hiring: Amazon SmartBiz Website Designer & Product Listing Expert for YORIK **Project Budget:** ₹
+
+## F2171 STAR E-commerce Website Design Expert Needed
+- found: 2026-12-03 13:31 | INR 1500.0-12500.0 fixed | bids: 68
+- skills: Website Design, Graphic Design, CSS, HTML, Bootstrap
+- url: https://www.freelancer.com/projects/website-design/commerce-Website-Design-Expert-Needed-38522043
+- I am in need of a highly skilled professional with expertise in HTML5, CSS3, and Bootstrap for desig
+
+## F2170 Website Content Writer 
+- found: 2026-12-03 13:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Website-Content-Writer-37523602
+- Website Content Writer I am looking for a skilled content writer to create engaging and informative
+
+## F2169 STAR California Form 100 Filing & Abatement
+- found: 2026-12-03 13:31 | GBP 250.0-750.0 fixed | bids: 13
+- skills: Data Entry, Accounting, Excel, Tax Law, Bookkeeping, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-preparation/California-Form-Filing-Abatement
+- I need help getting completely current with the California Franchise Tax Board. We are a UK limited 
+
+## F2168 Transcribe 509 Quote Images Accurately
+- found: 2026-12-03 13:31 | USD 8.0-15.0 hourly | bids: 21
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Quote-Images-Accurately
+- I have 509 images that each contain a short quote. Your task is to transcribe every quote into a sin
+
+## F2167 Neighborhood Air Pollution Dispersion Model
+- found: 2026-12-03 13:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Technical Writing, Documentation, Data Visualization, Scientific Computing, Simulation, Computational Fluid Dynamics
+- url: https://www.freelancer.com/projects/computational-fluid-dynamics/Neighborhood-Air-Pollution-Dispersion
+- I would like a clear, science-based simulation that shows how emissions released by local traffic an
+
+## F2166 STAR Power BI HR Analytics Dashboard
+- found: 2026-12-03 13:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Excel, Analytics, Statistical Analysis, Data Warehousing, Business Intelligence, Data Visualization
+- url: https://www.freelancer.com/projects/analytics/Power-Analytics-Dashboard
+- I have a clean, synthetic HR dataset—1,500 employee records, 12,000 candidate records and 12 recruit
+
+## F2165 STAR UK & Australia Contractor Lead Research
+- found: 2026-12-03 13:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Data Entry, Excel, Web Search, Market Research, Lead Generation, Construction
+- url: https://www.freelancer.com/projects/construction/Australia-Contractor-Lead-Research
+- Hi, I can handle this project from start to finish and deliver a well-organized, accurate, and prof
+
+## F2164 Australian CA/CPA Statement Certification Reg
+- found: 2026-12-03 13:31 | AUD 30.0-250.0 fixed | bids: 1
+- skills: Accounting, Finance, Financial Analysis, Bookkeeping, Xero, Tax Compliance
+- url: https://www.freelancer.com/projects/accounting/Australian-CPA-Statement-Certification
+- My bookkeeping for the last financial year is fully reconciled and sitting in Xero, complete with tr
+
+## F2163 HOT STAR Scanned Data Entry & Cleanup
+- found: 2026-12-03 13:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Scanned-Data-Entry-Cleanup
+- I have a stack of scanned documents that need to be turned into a clean, analysis-ready Excel workbo
+
+## F2162 HOT STAR Greenfield Project Manager Needed
+- found: 2026-12-03 13:31 | INR 100000.0-200000.0 fixed | bids: 4
+- skills: Project Management, Excel, Powerpoint, Project Scheduling, HVAC, Project Planning
+- url: https://www.freelancer.com/projects/project-management/Greenfield-Project-Manager-Needed
+- Position: Manager/Senior Manager Greenfield Experience: 12+ yrs Industry- Industrial/FMCG/Pharma sec
+
+## F2161 Content writer for words editing task Entry level allowed
+- found: 2026-12-03 13:31 | USD 250.0-750.0 fixed | bids: 74
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/proofreading/Content-writer-for-words-editing
+- I have a batch of draft blog posts that read a bit clunky right now. I’m looking for someone who can
+
+## F2160 Revit Structural Design Package
+- found: 2026-12-03 13:31 | USD 15.0-25.0 hourly | bids: 16
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Autodesk Revit
+- url: https://www.freelancer.com/projects/revit/Revit-Structural-Design-Package
+- My high-rise apartment project (more than eight storeys) now needs a complete structural package bui
+
+## F2159 Admissions-Focused Social Media Strategy
+- found: 2026-12-03 13:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Facebook Marketing, YouTube, Social Media Marketing, Content Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/google-ads/Admissions-Focused-Social-Media-Strategy
+- I’m looking for a hands-on social media marketing executive who can turn our Instagram and Facebook 
+
+## F2158 Comprehensive Website Penetration Test
+- found: 2026-12-03 13:31 | USD 750.0-1500.0 fixed | bids: 90
+- skills: Web Security, Testing / QA, Software Testing, Website Testing, Usability Testing, Penetration Testing
+- url: https://www.freelancer.com/projects/penetration-testing/Comprehensive-Website-Penetration-Test-40848362
+- I’ve just launched a publicly-accessible website that was built entirely with AI tools, and before I
+
+## F2157 Instagram Service Poster Design
+- found: 2026-12-03 13:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Photoshop, Poster Design
+- url: https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design
+- I want a striking Instagram poster (1080 × 1350 px) that advertises my service with a modern, clean 
 
 ## F2156 Children’s Yoga Camp Instructor Needed
 - found: 2026-12-03 12:31 | INR 12500.0-37500.0 fixed | bids: 0
@@ -6396,111 +6522,3 @@ updated: 2026-12-03 12:31 Istanbul
 - skills: Project Management, SEO, Advertising, Social Media Marketing, Digital Marketing, Marketing Strategy
 - url: https://www.freelancer.com/projects/Build-Manage-Digital-Marketing-Agency
 - # Digital Marketing Agency Setup & Management – Full-Service Expert Needed **Project Type:** Agency
-
-## F1090 Boost Shopify Trust Flow 40+
-- found: 2026-11-30 12:31 | USD 30.0-250.0 fixed | bids: 50
-- skills: Internet Marketing, SEO, Data Entry, Link Building, Shopify, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Boost-Shopify-Trust-Flow
-- My Shopify store’s current Trust Flow sits below where I need it to be, and I want it lifted to 40+ 
-
-## F1089 City-Targeted Meta Ads Leads, Ads creating and running
-- found: 2026-11-30 12:31 | INR 600.0-1500.0 fixed | bids: 29
-- skills: Advertising, Creative Design, Social Media Marketing, Digital Marketing, Lead Generation, A/B Testing
-- url: https://www.freelancer.com/projects/facebook-ads/City-Targeted-Meta-Ads-Leads
-- I need a Meta (Facebook & Instagram) ads specialist to design and run a lead-generation campaign tha
-
-## F1088 China Event Staffing Coordinator Needed
-- found: 2026-11-30 12:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Project Management, Recruitment, Event Planning, Customer Service, Event Management, Event Coordination
-- url: https://www.freelancer.com/projects/event-management/China-Event-Staffing-Coordinator-Needed
-- Event Staffing Coordinator / Event Manager – China Company: Representing a large multinational orga
-
-## F1087 Senior Advertising Strategy & Client Partner — Independent Consultant
-- found: 2026-11-30 12:31 | USD 20.0-30.0 hourly | bids: 4
-- skills: Project Management, Advertising, Market Research, Proposal Writing, Marketing Strategy, Account Management
-- url: https://www.freelancer.com/projects/advertising/Senior-Advertising-Strategy-Client
-- Lucas Advertise Inc. seeks an independent freelance consultant based in Los Angeles or Orange County
-
-## F1086 Altium PCB Review & Optimization
-- found: 2026-11-30 12:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/Altium-PCB-Review-Optimization
-- I have an existing Altium Designer project built around an ESP32-C3, an HX711 load-cell interface an
-
-## F1085 STAR Modern Website Redesign
-- found: 2026-11-30 12:31 | USD 250.0-750.0 fixed | bids: 177
-- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
-- url: https://www.freelancer.com/projects/graphic-design/Modern-Website-Redesign-40842831
-- I need a professional to revamp my website to give it a more modern and professional look. The goal 
-
-## F1084 Penulisan Konten TikTok Interaktif
-- found: 2026-11-30 12:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Copywriting, Article Writing, Product Descriptions, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Penulisan-Konten-TikTok-Interaktif
-- Saya membutuhkan bantuan untuk menulis sekaligus menyunting konten TikTok yang mampu meningkatkan in
-
-## F1083 Marketing team needed to promote our services in Europe & USA
-- found: 2026-11-30 12:31 | USD 750.0-1500.0 fixed | bids: 22
-- skills: Internet Marketing, Sales, Marketing, Leads, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Marketing-team-needed-promote-our
-- Hi, We are looking for an experienced marketing team or freelancers to help us promote our services
-
-## F1082 Convert Notes to Word
-- found: 2026-11-30 12:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Entry, Research, Proofreading, Technical Writing, Editing, Transcription
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Notes-Word
-- I have a set of handwritten notes that I need transcribed into a Word document. Please keep every pa
-
-## F1081 Polymer Science Expert Needed for Research Literature Review & Manuscript Development
-- found: 2026-11-30 12:31 | INR 1500.0-4000.0 fixed | bids: 4
-- skills: Research, Scientific Research, Technical Writing, Chemical Engineering, Data Analysis, Scientific Writing
-- url: https://www.freelancer.com/projects/materials-science/Polymer-Science-Expert-Needed-for
-- I have completed an experimental research project involving natural rubber latex modified using wate
-
-## F1080 Link Building Outreach expert (Don't apply generic link building only outreach expert)
-- found: 2026-11-30 12:31 | USD 10.0-50.0 fixed | bids: 32
-- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Link-Building-Outreach-expert-Don
-- Hi outreach experts, I need someone who can do link building outreach for our travel website. I myse
-
-## F1079 HOT STAR Proposal Bisnis Lengkap Investasi
-- found: 2026-11-30 12:31 | USD 25.0-50.0 hourly | bids: 1
-- skills: Data Processing, Data Entry, Excel, Word, Market Research, Proposal Writing
-- url: https://www.freelancer.com/projects/business-writing/Proposal-Bisnis-Lengkap-Investasi
-- Saya sedang menyiapkan dokumen resmi untuk menawarkan sebuah kerja sama atau investasi pada proyek t
-
-## F1078 STAR Power BI Fulfillment Bottleneck Dashboard
-- found: 2026-11-30 12:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: SQL, Data Warehousing, Business Intelligence, Data Visualization, Data Integration, Data Governance
-- url: https://www.freelancer.com/projects/power-bi/Power-Fulfillment-Bottleneck-Dashboard
-- I want to turn a mix of raw, multi-source order files into a single, automated Power BI workspace th
-
-## F1077 Boost AI Search Visibility plus potential ongoing SEO
-- found: 2026-11-30 12:31 | AUD 250.0-750.0 fixed | bids: 99
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Boost-Search-Visibility-plus-potential
-- I run a business-services website and need expert help so my services shows up prominently inside AI
-
-## F1076 Urgent Premium Print Brochure Design
-- found: 2026-11-30 12:31 | USD 50.0-125.0 fixed | bids: 111
-- skills: Graphic Design, Photoshop, Illustrator, Branding, Typography, Adobe InDesign
-- url: https://www.freelancer.com/projects/print-design/Urgent-Premium-Print-Brochure-Design
-- I need an experienced print designer to turn a finished layout into a print-ready, premium brochure 
-
-## F1075 Urgent Premium Print Brochure Design -- 2
-- found: 2026-11-30 12:31 | USD 10.0-65.0 fixed | bids: 78
-- skills: Graphic Design, Photoshop, Illustrator, Branding, Typography, Adobe InDesign
-- url: https://www.freelancer.com/projects/graphic-design/Urgent-Premium-Print-Brochure-Design
-- I need an experienced print designer to turn a finished layout into a print-ready, premium brochure 
-
-## F1074 Need mockup images for my Etsy adhd digital planner
-- found: 2026-11-30 12:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Graphic Design, Photoshop, Photoshop Design, Etsy, Adobe Illustrator, Product Photography
-- url: https://www.freelancer.com/projects/etsy/Need-mockup-images-for-Etsy
-- Hi, I have a design of my undated ADHD digital planner. I need it's cover image and 9 mockup images
-
-## F1073 STAR WhatsApp Order Reply Templates
-- found: 2026-11-30 12:31 | USD 8.0-15.0 hourly | bids: 9
-- skills: Copywriting, Data Entry, Excel, Customer Support, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/WhatsApp-Order-Reply-Templates
-- I need a clear, well-structured set of WhatsApp message templates that my admin team can copy-paste 
