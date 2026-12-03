@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 17:31 Istanbul
+updated: 2026-12-03 18:31 Istanbul
+
+## F2255 HOT STAR Balas Chat WhatsApp Pelanggan
+- found: 2026-12-03 18:31 | USD 8.0-15.0 hourly | bids: 0
+- skills: Customer Support, Report Writing, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/customer-service/Balas-Chat-WhatsApp-Pelanggan-40848832
+- Perlu dukungan harian untuk membalas chat pelanggan di WhatsApp seputar pertanyaan produk dan layana
+
+## F2254 STAR Website/App Development for Fajri
+- found: 2026-12-03 18:31 | USD 250.0-750.0 fixed | bids: 170
+- skills: JavaScript, Website Design, CSS, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-development/Website-App-Development-for-Fajri
+- I’m looking for a developer who can turn the name “Fajri Solehudin” into a polished digital presence
+
+## F2253 NIST Information Security Policy Development
+- found: 2026-12-03 18:31 | USD 15.0-25.0 hourly | bids: 33
+- skills: Technical Writing, Article Writing, Research Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/technical-writing/NIST-Information-Security-Policy
+- I'm seeking an experienced professional to write an NIST-compliant information security policy for m
+
+## F2252 South American Political Events Analysis
+- found: 2026-12-03 18:31 | USD 750.0-1500.0 fixed | bids: 25
+- skills: Research, Report Writing, Content Writing, Qualitative Research, Data Analysis, Political science
+- url: https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis
+- I’m putting together a series of briefs on government decisions, new laws, and major policy shifts u
+
+## F2251 Hindi & English Document Typing
+- found: 2026-12-03 18:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Proofreading, PDF, Word, Copy Typing, Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Hindi-English-Document-Typing
+- I have a steady flow of handwritten notes and scanned PDFs/images that need to be accurately re-type
+
+## F2250 Activate & Forward UAE Etisalat SIM
+- found: 2026-12-03 18:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Freelance, Virtual Assistant, Logistics
+- url: https://www.freelancer.com/projects/logistics-shipping/Activate-Forward-UAE-Etisalat-SIM
+- I need a Dubai-based freelancer to register a physical prepaid Etisalat by e& SIM on your own Emirat
+
+## F2249 First-Floor Walkway Structural Calculations -- 2
+- found: 2026-12-03 18:31 | GBP 250.0-750.0 fixed | bids: 42
+- skills: Civil Engineering, Structural Engineering, AutoCAD, Construction Engineering
+- url: https://www.freelancer.com/projects/civil-engineering/First-Floor-Walkway-Structural
+- I need a full set of structural calculations and a concise report for a replacement first-floor walk
+
+## F2248 Spy Film Crowd Photos
+- found: 2026-12-03 18:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: Photography, Photoshop, Illustration, Photo Editing, Public Relations, Visual Arts
+- url: https://www.freelancer.com/projects/image-processing/Spy-Film-Crowd-Photos
+- I’m filling the background of my upcoming spy movie and I need a library of authentic, model-release
+
+## F2247 Student Leads: UK & Europe
+- found: 2026-12-03 18:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Research, Leads, Web Search, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Student-Leads-Europe
+- I’m expanding my overseas education service and need a reliable partner who can deliver fresh, accur
+
+## F2246 STAR Copy Web Data into Excel
+- found: 2026-12-03 18:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Mining, Data Scraping
+- url: https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel
+- I have a set of websites and online directories that need to be mined for specific information. Your
+
+## F2245 HOT STAR Manajemen Akun Media Sosial
+- found: 2026-12-03 18:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Internet Marketing, Data Processing, Data Entry, Excel, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Manajemen-Akun-Media-Sosial
+- Saya mencari seorang spesialis media sosial yang dapat benar-benar mengambil alih pengelolaan akun-a
+
+## F2244 STAR Data Entry & Web Copy Refresh
+- found: 2026-12-03 18:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Copywriting, Data Processing, SEO, CMS, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/seo/Data-Entry-Web-Copy-Refresh
+- I need reliable support on two fronts: first, entering a backlog of information into the spreadsheet
+
+## F2243 STAR Data Entry Internee Fresh (US Only) -- 2
+- found: 2026-12-03 18:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Customer Service
+- url: https://www.freelancer.com/projects/data-processing/Data-Entry-Internee-Fresh-Only
+- I need a detail-minded US-based intern to keep the product catalog on my online store accurate and u
+
+## F2242 AI-Powered Document Writer
+- found: 2026-12-03 18:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Copywriting, PDF, Article Writing, Resumes, Natural Language Processing, AI Model Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Powered-Document-Writer
+- I want to create a small-footprint AI assistant that can both generate fresh documents from brief pr
+
+## F2241 STAR Virtual Assistant Needed - Data Entry, Research & AI Content
+- found: 2026-12-03 18:31 | USD 10.0-100.0 fixed | bids: 41
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Content Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/Virtual-Assistant-Needed-Data-Entry
+- Looking for a reliable VA for online data entry, research, and AI-assisted content creation. Must be
+
+## F2240 Content Writer Needed for Multiple Blog Articles
+- found: 2026-12-03 18:31 | USD 250.0-750.0 fixed | bids: 59
+- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Content-Writer-Needed-for-Multiple
+- I’m building a content series that shows business owners and other key decision-makers exactly how t
+
+## F2239 Growth Leader, Full-Stack Developer and SEO Growth Leader all in one person.
+- found: 2026-12-03 18:31 | USD 250.0-750.0 fixed | bids: 180
+- skills: SEO, Google Analytics, Website Management, Node.js, PostgreSQL, Typescript
+- url: https://www.freelancer.com/projects/website-management/Growth-Leader-Full-Stack-Developer
+- Senior Full-Stack Developer, SEO Expert & Website Growth Manager Growth Manager - Long-Term Position
 
 ## F2238 USB Isolated ±2.5 V Supply
 - found: 2026-12-03 17:31 | USD 30.0-250.0 fixed | bids: 31
@@ -6390,93 +6492,3 @@ updated: 2026-12-03 17:31 Istanbul
 - skills: Linux, Ruby on Rails, Cloud Computing, Amazon Web Services, Git, Backend Development
 - url: https://www.freelancer.com/projects/flask/Enhance-Deploy-Flask-Cloud
 - I already have a Flask-based Cloud Disaster Recovery app on GitHub. I want you to do a full code rev
-
-## F1173 Comprehensive Product Launch Strategy
-- found: 2026-11-30 17:31 | USD 1500.0-3000.0 fixed | bids: 3
-- skills: Internet Marketing, Project Management, Chemical Engineering, Project Scheduling, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/business-strategy/Comprehensive-Product-Launch-Strategy
-- We provide specialized, end-to-end Project Advisory services for complex capital projects across the
-
-## F1172 Handwritten Notes to Word 
-- found: 2026-11-30 17:31 | INR 1250.0-2500.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Notes-Word-40843214
-- I have a set of handwritten notes in English that I need transcribed into an editable Microsoft Word
-
-## F1171 Gaming Tech Instagram Collaboration Outreach
-- found: 2026-11-30 17:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Research, Affiliate Marketing, Digital Marketing, Brand Management, Content Creation, Influencer Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Gaming-Tech-Instagram-Collaboration
-- I need help opening conversations with Instagram accounts in the gaming and tech space so I can arra
-
-## F1170 Sales-Focused Social Media Copy
-- found: 2026-11-30 17:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/article-writing/Sales-Focused-Social-Media-Copy
-- I’m looking for a copywriter who can craft persuasive social-media posts that turn scrollers into wa
-
-## F1169 Structural Inspection of Brick Crack
-- found: 2026-11-30 17:31 | USD 250.0-1200.0 fixed | bids: 22
-- skills: Structural Engineering, Building Inspection
-- url: https://www.freelancer.com/projects/structural-engineering/Structural-Inspection-Brick-Crack
-- I need a qualified structural engineer to inspect a crack in the brick on the side of my house, near
-
-## F1168 Rent Oracle RMS Practice Sandbox
-- found: 2026-11-30 17:31 | INR 10000.0-25000.0 fixed | bids: 13
-- skills: Linux, SQL, Oracle, ERP, MySQL, Database Administration
-- url: https://www.freelancer.com/projects/oracle-retail/Rent-Oracle-RMS-Practice-Sandbox
-- I need a fully-functioning Oracle Retail Merchandising environment that a small cohort of 5–10 learn
-
-## F1167 5 Artikel Tips Kesehatan Kantor
-- found: 2026-11-30 17:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Copywriting, Data Entry, Research, Editing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Artikel-Tips-Kesehatan-Kantor
-- Saya ingin menerbitkan rangkaian lima artikel blog, masing-masing paling sedikit 600 kata, yang ditu
-
-## F1166 STAR Interactive KPI Dashboard from Database
-- found: 2026-11-30 17:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Tableau, Business Intelligence, Data Visualization, Data Analysis, Power BI, Database Management
-- url: https://www.freelancer.com/projects/data-visualization/Interactive-KPI-Dashboard-from-Database
-- I need a clear, real-time dashboard that pulls the essential numbers from our existing business data
-
-## F1165 STAR Simple Data Entry Work – Beginners Welcome (Remote)
-- found: 2026-11-30 17:31 | USD 2.0-8.0 hourly | bids: 40
-- skills: Data Processing, Data Entry, Excel, Web Search, Time Management, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Simple-Data-Entry-Work-Beginners
-- About Us: We are a growing consulting company based in MI, US. We are working with clients in variou
-
-## F1164 High-Authority SEO Backlink Campaign
-- found: 2026-11-30 17:31 | GBP 10.0-20.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/High-Authority-SEO-Backlink-Campaign-40843194
-- I need a focused backlink outreach effort that will nudge a cluster of informational blog keywords o
-
-## F1163 Creative Short Story Writer – Beginners Welcome
-- found: 2026-11-30 17:31 | NZD 250.0-750.0 fixed | bids: 43
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Fiction, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Creative-Short-Story-Writer-Beginners
-- I’m looking for an imaginative writer to craft a standalone romance short story where two long-time 
-
-## F1162 STAR Excel Plastic Shop Management System
-- found: 2026-11-30 17:31 | INR 12000.0-13500.0 fixed | bids: 27
-- skills: Visual Basic, Copywriting, Data Processing, Data Entry, Excel, Editing
-- url: https://www.freelancer.com/projects/data-management/Excel-Plastic-Shop-Management-System
-- I run a small plastic-ware shop and I already log my day-to-day figures in scattered Excel sheets. I
-
-## F1161 SEO Guest Post Outreach Specialist
-- found: 2026-11-30 17:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Content Writing
-- url: https://www.freelancer.com/projects/digital-marketing/SEO-Guest-Post-Outreach-Specialist
-- Hello, I am looking for an experienced SEO Outreach Specialist to help publish guest posts for my o
-
-## F1160 HOT STAR Advanced Excel Training for Automation
-- found: 2026-11-30 17:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Report Writing, Excel VBA
-- url: https://www.freelancer.com/projects/excel-macros/Advanced-Excel-Training-for-Automation
-- I'm seeking an expert Excel trainer to provide one-on-one coaching. The focus will be on advanced sk
-
-## F1159 LinkedIn Outreach Campaign Administrator
-- found: 2026-11-30 17:31 | GBP 20.0-250.0 fixed | bids: 25
-- skills: Internet Marketing, Sales, Google Adwords, Linkedin, Email Marketing, Email Handling
-- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Outreach-Campaign-Administrator
-- I run several B2B sales funnels built around LinkedIn and I’m ready to hand the day-to-day execution
