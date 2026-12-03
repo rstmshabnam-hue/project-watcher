@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 09:31 Istanbul
+updated: 2026-12-03 10:31 Istanbul
+
+## F2123 Pemasaran Media Sosial Produk Fisik
+- found: 2026-12-03 10:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Copywriting, Digital Marketing, Instagram Marketing, Competitor Analysis, Content Creation, Facebook Ads
+- url: https://www.freelancer.com/projects/content-creation/Pemasaran-Media-Sosial-Produk-Fisik
+- Saya ingin meningkatkan penjualan produk fisik saya dengan kampanye media sosial yang terarah dan ko
+
+## F2122 Telegram Betting Lead Generation India
+- found: 2026-12-03 10:31 | INR 75000.0-150000.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Facebook Marketing, Market Research, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Telegram-Betting-Lead-Generation-India
+- Telegram Ads & Digital Marketing Expert – Cricket Betting Leads (India) We are looking for an exper
+
+## F2121 Boutique Scarf Supply Leads Needed
+- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Sales, Market Research, Social Media Marketing, Retail Sales, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/market-research/Boutique-Scarf-Supply-Leads-Needed
+- I produce a steady line of everyday, affordable scarves and stoles and am ready to place them in wom
+
+## F2120 STAR Responsive Consultancy Website Build
+- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 100
+- skills: JavaScript, Website Design, CSS, HTML, Bootstrap, Web Development
+- url: https://www.freelancer.com/projects/html/Responsive-Consultancy-Website-Build
+- I need a modern, fully responsive website that will showcase my professional consultancy agency and 
+
+## F2119 STAR PDFs Into Editable Word
+- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/word-processing/PDFs-Into-Editable-Word
+- I have a collection of mostly-text PDF documents that I need turned into clean, fully editable Word 
+
+## F2118 Accurate Document Retyping to Plain Text
+- found: 2026-12-03 10:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Proofreading, Editing, Transcription
+- url: https://www.freelancer.com/projects/transcription/Accurate-Document-Retyping-Plain-Text
+- I have a collection of printed pages and scanned images that I need converted into a clean, error-fr
+
+## F2117 600 Genuine YouTube Subscribers Needed
+- found: 2026-12-03 10:31 | INR 3000.0-3001.0 fixed | bids: 10
+- skills: Internet Marketing, Twitter, YouTube, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Genuine-YouTube-Subscribers-Needed
+- I need 600 real, human subscribers on my YouTube channel, all of whom are genuinely interested in en
+
+## F2116 AWS Singapore to Hong Kong Migration
+- found: 2026-12-03 10:31 | HKD 6000.0-12000.0 fixed | bids: 46
+- skills: Linux, Cloud Computing, Amazon Web Services, Network Administration, Cloud Security
+- url: https://www.freelancer.com/projects/cloud-security/AWS-Singapore-Hong-Kong-Migration
+- I need a seasoned AWS specialist to move my entire production footprint from the Singapore (ap-south
+
+## F2115 STAR Web-Based E-Commerce Platform – Flash Market
+- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 124
+- skills: JavaScript, Website Design, CSS, User Interface / IA, eCommerce, HTML
+- url: https://www.freelancer.com/projects/web-development/Web-Based-Commerce-Platform-Flash
+- I want to develop a modern, responsive, and user-friendly web-based e-commerce platform called "Flas
+
+## F2114 Meta Suite Setup & Verification
+- found: 2026-12-03 10:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Facebook Marketing, Digital Marketing, Social Media Management, Instagram Marketing, Documentation, Account Management
+- url: https://www.freelancer.com/projects/facebook-marketing/Meta-Suite-Setup-Verification
+- I need an experienced Meta Business Suite specialist to build a brand-new Business Portfolio in Meta
+
+## F2113 HOT STAR Precise PDF-to-Word Conversion
+- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Graphic Design, Data Entry, Proofreading, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/word-processing/Precise-PDF-Word-Conversion-40844749
+- I have a collection of text-only PDFs that I need converted into fully editable Word or, when approp
+
+## F2112 Google Ads Setup for Travel
+- found: 2026-12-03 10:31 | INR 1500.0-12500.0 fixed | bids: 38
+- skills: Google Adwords, PPC Marketing, Keyword Research, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Travel
+- I have a brand-new Google Ads account for my travel company and I want it structured correctly from 
+
+## F2111 Handwritten Notes to Typed PDF
+- found: 2026-12-03 10:31 | INR 1250.0-2500.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/pdf/Handwritten-Notes-Typed-PDF-40848131
+- I have a small batch of handwritten notes—fewer than ten pages—that I need transcribed into a clean,
+
+## F2110 Instagram Product Poster Design
+- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 48
+- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Poster Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design
+- I’m looking for a designer who can create a striking poster specifically for Instagram to advertise 
+
+## F2109 Academic Review Rewrite & Figure Creation
+- found: 2026-12-03 10:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Graphic Design, Technical Writing, Editing, Ghostwriting, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Review-Rewrite-Figure-Creation
+- I have a completed review spanning materials science, biomedicine, and semiconductor research that s
+
+## F2108 STAR Automated Word Proofread and PDF Conversion
+- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/automation/Automated-Word-Proofread-PDF-Conversion
+- I need a small utility that lets a user upload a Word file—most of the time it will be a letter or o
+
+## F2107 Find Clients For Email Support
+- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Internet Marketing, Data Entry, Sales, Leads, Email Marketing, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Find-Clients-For-Email-Support
+- I provide administrative coordination and customer communication, specialising in courteous, timely 
 
 ## F2106 Tsunami Focused Disaster Management PPT
 - found: 2026-12-03 09:31 | INR 600.0-1500.0 fixed | bids: 16
@@ -6456,129 +6558,3 @@ updated: 2026-12-03 09:31 Istanbul
 - skills: Python, Cloud Computing, Azure, OCR, Node.js, API Development
 - url: https://www.freelancer.com/projects/ai-automation/Document-Organization-Automation
 - I need an AI-driven workflow that takes every property document sitting in our cloud-hosted property
-
-## F1030 Topeka Pre-Employment Vetting Needed
-- found: 2026-11-30 09:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Report Writing, Business Analysis, Compliance, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/documentation/Topeka-Pre-Employment-Vetting-Needed
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
-
-## F1029 Steel Villa Structural Design Optimization
-- found: 2026-11-30 09:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Civil Engineering, Structural Engineering, AutoCAD, Building Design, Construction Engineering, Construction Management
-- url: https://www.freelancer.com/projects/construction-engineering/Steel-Villa-Structural-Design
-- Structural Engineer Required – Steel Structure Villa with Rooftop Banquet Lawn I am looking for an 
-
-## F1028 Simple Line Art Drawing
-- found: 2026-11-30 09:31 | USD 250.0-750.0 fixed | bids: 89
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, Character Illustration
-- url: https://www.freelancer.com/projects/2d-drawing/Simple-Line-Art-Drawing
-- I need a figure line drawing of a person or character. The drawing should have a simple, clean outli
-
-## F1027 Portfolio Website UI/UX & Graphics Design
-- found: 2026-11-30 09:31 | INR 12500.0-37500.0 fixed | bids: 94
-- skills: Website Design, Graphic Design, Photoshop, User Interface / IA, UX / User Experience
-- url: https://www.freelancer.com/projects/user-interface-ia/Portfolio-Website-Graphics-Design
-- I need a UI/UX and graphics designer to create a new website interface from scratch for a portfolio/
-
-## F1026 Print-Ready Architect Diary Review
-- found: 2026-11-30 09:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Print-Ready-Architect-Diary-Review
-- I’ve finished designing a bespoke diary aimed at architects and exported the layout as a PDF file. B
-
-## F1025 Boost YouTube Watch Time Fast
-- found: 2026-11-30 09:31 | USD 10.0-30.0 fixed | bids: 14
-- skills: Internet Marketing, Facebook Marketing, YouTube, Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/analytics/Boost-YouTube-Watch-Time-Fast
-- I need a reliable freelancer who can deliver additional watch hours to my YouTube channel by sending
-
-## F1024 Teach Kids English Online Anywhere
-- found: 2026-11-30 09:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Education & Tutoring, English Teaching
-- url: https://www.freelancer.com/projects/english-teaching/Teach-Kids-English-Online-Anywhere
-- I’m growing an online program dedicated to 7- to 12-year-olds and would love energetic teachers who 
-
-## F1023 Freelance Business Development & Project Acquisition Executive
-- found: 2026-11-30 09:31 | INR 10000.0-12000.0 fixed | bids: 7
-- skills: Project Management, Market Research, Proposal Writing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/business-development/Freelance-Business-Development-Project
-- # Job Title: Freelance Business Development & Project Acquisition Executive ## Job Description We 
-
-## F1022 Produce 100-200 Smart Bands
-- found: 2026-11-30 09:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Project Management, Electronics, Manufacturing, PCB Layout, Manufacturing Design, Product Design
-- url: https://www.freelancer.com/projects/manufacturing/Produce-Smart-Bands
-- I already have a fully functioning smart-band prototype, complete design files, a detailed bill of m
-
-## F1021 Pre-Employment Vetting Project - Coro (Falcon), Venezuela
-- found: 2026-11-30 09:31 | USD 10.0-50.0 fixed | bids: 0
-- skills: Photography, Human Resources, Phone Support, Customer Service, Documentation, Interviewing
-- url: https://www.freelancer.com/projects/data-collection/Pre-Employment-Vetting-Project-Coro
-- I need a reliable professional on the ground in Coro (state of Falcón) to carry out employment verif
-
-## F1020 STAR Excel Data Cleaning & Organization
-- found: 2026-11-30 09:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Python, Data Processing, Excel, SPSS Statistics, Excel VBA, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-Organization-40842492
-- I have a set of Excel/CSV files that need a professional tidy-up. The goal is to clean and organize 
-
-## F1019 Roadmap Pemasaran Global Lanskap
-- found: 2026-11-30 09:31 | USD 25.0-50.0 hourly | bids: 7
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Market Research, Marketing Strategy
-- url: https://www.freelancer.com/projects/marketing-strategy/Roadmap-Pemasaran-Global-Lanskap
-- Saya menjalankan perusahaan desain-build lanskap yang melayani klien di seluruh dunia. Saat ini saya
-
-## F1018 HOT STAR Kirim Blast Promo WhatsApp 50k
-- found: 2026-11-30 09:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Internet Marketing, Data Processing, Data Entry, Excel, Marketing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Kirim-Blast-Promo-WhatsApp
-- Saya mencari bantuan selama 1 jam untuk mengirim pesan promo/diskon terbaru ke seluruh kontak pelang
-
-## F1017 STAR Indian Used-Car Data Compilation
-- found: 2026-11-30 09:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Research, Excel, Technical Writing, Data Mining
-- url: https://www.freelancer.com/projects/data-analysis/Indian-Used-Car-Data-Compilation
-- I want to build a master spreadsheet covering every used or discontinued passenger car ever sold in 
-
-## F1016 Word Styles for Policy Handbook
-- found: 2026-11-30 09:31 | USD 15.0-25.0 hourly | bids: 31
-- skills: Editing, Writing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Word-Styles-for-Policy-Handbook
-- I’m finalising a policies and procedures handbook in Microsoft Word and need a specialist to tidy up
-
-## F1015 Educational Podcast Script Writer
-- found: 2026-11-30 09:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Audio Services, Research, Ghostwriting, Fiction, Voice Talent, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Educational-Podcast-Script-Writer
-- I’m putting together a series of beginner-friendly podcast episodes and I need well-structured scrip
-
-## F1014 STAR Football Player Stats to Excel
-- found: 2026-11-30 09:31 | AUD 250.0-750.0 fixed | bids: 95
-- skills: JavaScript, Python, Excel, Web Scraping, BeautifulSoup, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Football-Player-Stats-Excel
-- I need an automated way to pull player (first names only) directly into Excel to analyse. Also want 
-
-## F1013 X (Twitter) Organic Growth Consultation — US-Based Expert
-- found: 2026-11-30 09:31 | USD 150.0-150.0 fixed | bids: 18
-- skills: Social Networking, Twitter, Social Media Marketing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/twitter/Twitter-Organic-Growth-Consultation
-- I'm looking for an experienced X growth strategist for a one-hour, one-on-one consultation. My acco
-
-## F1012 Premium Shopify Rebrand and Growth Setup
-- found: 2026-11-30 09:31 | USD 250.0-750.0 fixed | bids: 214
-- skills: Graphic Design, SEO, Branding, Shopify, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/branding/Premium-Shopify-Rebrand-Growth-Setup
-- Experienced Shopify Web Designer & E-Commerce Branding Specialist – Complete Business Rebrand I am 
-
-## F1011 B2B SaaS Growth Partner Needed
-- found: 2026-11-30 09:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Internet Marketing, Sales, Market Research, Email Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/SaaS-Growth-Partner-Needed
-- **B2B SaaS Sales & Customer Acquisition Partner — ASCRYV** ASCRYV is a live B2B SaaS platform speci
-
-## F1010 Corporate Marketing Sales Strategy Design
-- found: 2026-11-30 09:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: CRM, Market Research, Email Marketing, Marketing Strategy, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/lead-generation/Corporate-Marketing-Sales-Strategy
-- Saya membutuhkan rancangan strategi penjualan yang solid agar jasa pengelolaan media sosial dan pemb
