@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 21:01 Istanbul
+updated: 2026-12-03 23:01 Istanbul
+
+## J436 Coffee Trader
+- Louis Dreyfus Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 23:01
+- url: https://www.linkedin.com/jobs/view/4488506868
 
 ## J435 Account Manager - 2027 Start
 - TikTok | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 21:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-03 21:01 Istanbul
 ## J137 Akasya Sales Associate Part Time (Asian side)
 - Tommy Hilfiger | Greater Istanbul | LinkedIn | found 2026-11-29 13:01
 - url: https://www.linkedin.com/jobs/view/4495603000
-
-## J136 Account Manager, Government & Diplomatic Relations - Conrad Istanbul Bosphorus
-- Hilton | Greater Istanbul | LinkedIn | found 2026-11-29 13:01
-- url: https://www.linkedin.com/jobs/view/4471875866

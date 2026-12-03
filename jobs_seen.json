@@ -560,22 +560,13 @@
 "li:4472161327": 1796320878,
 "li:4479444631": 1796320878,
 "li:4488696731": 1796320878,
-"li:4489019421": 1796320878
+"li:4489019421": 1796320878,
+"li:4488506868": 1796328075
 },
-"counter": 435,
-"last_run": 1796320878.7525592,
+"counter": 436,
+"last_run": 1796328075.239314,
 "initialized": true,
 "sent": [
-{
-"num": "J136",
-"title": "Account Manager, Government & Diplomatic Relations - Conrad Istanbul Bosphorus",
-"company": "Hilton",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4471875866",
-"location": "Greater Istanbul",
-"t": 1795946469,
-"asian": false
-},
 {
 "num": "J137",
 "title": "Akasya Sales Associate Part Time",
@@ -3564,6 +3555,16 @@
 "url": "https://www.linkedin.com/jobs/view/4489019421",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796320878,
+"asian": false
+},
+{
+"num": "J436",
+"title": "Coffee Trader",
+"company": "Louis Dreyfus Company",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488506868",
+"location": "Istanbul, Türkiye",
+"t": 1796328075,
 "asian": false
 }
 ]
