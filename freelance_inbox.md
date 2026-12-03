@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 11:31 Istanbul
+updated: 2026-12-03 12:31 Istanbul
+
+## F2156 Children’s Yoga Camp Instructor Needed
+- found: 2026-12-03 12:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Yoga, Event Coordination
+- url: https://www.freelancer.com/projects/yoga/Children-Yoga-Camp-Instructor-Needed
+- Little Yogis – Move · Breathe · Grow is ready for its first 10-day Winter Yoga Camp at Purva Skywood
+
+## F2155 Door and Cabinet Hardware Catalog
+- found: 2026-12-03 12:31 | INR 1500.0-12500.0 fixed | bids: 36
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/catalog-design/Door-Cabinet-Hardware-Catalog
+- I'm seeking a professional to create a comprehensive printable PDF catalog for our door and cabinet 
+
+## F2154 Satellite Vehicle Image Annotation
+- found: 2026-12-03 12:31 | EUR 8.0-30.0 fixed | bids: 12
+- skills: Data Entry, Image Processing, Data Annotation
+- url: https://www.freelancer.com/projects/data-annotation/Satellite-Vehicle-Image-Annotation
+- Satellite Image Annotation – Vehicle Identification and Marking Project Description I am looking f
+
+## F2153 Engaging Middle-Grade Rewrite
+- found: 2026-12-03 12:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Proofreading, Editing, Publishing, Ghostwriting, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/book-writing/Engaging-Middle-Grade-Rewrite
+- I have a complete middle-grade manuscript that needs new energy. My priority is to make the story ir
+
+## F2152 KDP account Setup need indian freelancers only 
+- found: 2026-12-03 12:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Ghostwriting, eBooks, Amazon Kindle, Book Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/book-marketing/KDP-Non-Fiction-Publishing-Setup
+- Freelancer Job Description: Amazon KDP Account Setup – Indian Freelancers Only We are looking for a
+
+## F2151 Classic Mega Man Robot Master Portrait
+- found: 2026-12-03 12:31 | EUR 30.0-250.0 fixed | bids: 80
+- skills: Illustrator, Illustration, Digital Art, Character Design
+- url: https://www.freelancer.com/projects/character-design/Classic-Mega-Man-Robot-Master
+- I'm looking for a talented artist to create a full-body character portrait of a Mega Man Robot Maste
+
+## F2150 Structural Assessment of Roof Issues
+- found: 2026-12-03 12:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Civil Engineering, Structural Engineering, Building Design, Building Surveying, Building Regulations, Construction Management
+- url: https://www.freelancer.com/projects/structural-engineering/Structural-Assessment-Roof-Issues
+- I need a thorough assessment of my house to identify potential structural issues in the roof that ma
+
+## F2149 Patrones Fajas Colombianas 3 Modelos -- 2
+- found: 2026-12-03 12:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Fashion Design, Pattern Making, Textile Engineering, Sewing, Fashion Consulting, Technical Drawing / Tech Pack
+- url: https://www.freelancer.com/projects/fashion-design/Patrones-Fajas-Colombianas-Modelos
+- Soy de Lima, Perú, y mientras curso el programa de Fajas del Instituto Freddy Caro necesito colabora
+
+## F2148 Home Address Verification Visit -- 2
+- found: 2026-12-03 12:31 | USD 10.0-50.0 fixed | bids: 0
+- skills: Photography, Data Entry, Proofreading, Report Writing, Compliance, Customer Service
+- url: https://www.freelancer.com/projects/photography/Home-Address-Verification-Visit
+- Project Details: I need a reliable freelancer for a document verification task. Requirements: - Ver
+
+## F2147 Workshop Rules Handbook Articles
+- found: 2026-12-03 12:31 | USD 8.0-15.0 hourly | bids: 7
+- skills: Copywriting, Ghostwriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Workshop-Rules-Handbook-Articles
+- I’m putting together a concise handbook that clarifies the rules and expectations of our upcoming ad
+
+## F2146 Facebook & Instagram Sales Campaign
+- found: 2026-12-03 12:31 | USD 250.0-750.0 fixed | bids: 62
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Sales-Campaign-40848274
+- I want to generate a steady flow of new customers by running conversion-focused ads on Facebook and 
+
+## F2145 HOT STAR Comprehensive Tally Prime Data Entry
+- found: 2026-12-03 12:31 | INR 400.0-750.0 hourly | bids: 4
+- skills: Data Entry, Accounting, Excel, Finance, Inventory Management, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Comprehensive-Tally-Prime-Data-Entry
+- I need an experienced Tally Prime operator to post a backlog of transactions into my live company fi
+
+## F2144 STAR Daily WhatsApp Follow-Up Logs
+- found: 2026-12-03 12:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Copywriting, Data Processing, Data Entry, Excel, Time Management
+- url: https://www.freelancer.com/projects/data-entry/Daily-WhatsApp-Follow-Logs
+- Each day I need brief WhatsApp follow-ups sent to my existing customers and the outcome logged right
+
+## F2143 Persuasive Product Description Copy
+- found: 2026-12-03 12:31 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Persuasive-Product-Description-Copy-40848257
+- I’m refreshing my online catalogue and want concise, benefit-driven product descriptions (and the oc
+
+## F2142 Optimize My Google Business Listing
+- found: 2026-12-03 12:31 | INR 600.0-1500.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Marketing, Google Analytics, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Business-Listing
+- I have few flats listed on Airbnbs, I want a Google search engine page with from walkthrough, direct
+
+## F2141 STAR Buat Presentasi Portofolio Desain
+- found: 2026-12-03 12:31 | USD 25.0-50.0 hourly | bids: 11
+- skills: Graphic Design, Data Entry, Excel, PDF, Adobe InDesign, Visual Design
+- url: https://www.freelancer.com/projects/indesign/Buat-Presentasi-Portofolio-Desain
+- Saya ingin merapikan kumpulan karya visual saya menjadi satu dokumen atau presentasi yang terlihat p
+
+## F2140 STAR Verified UK/Australia Construction Leads
+- found: 2026-12-03 12:31 | AUD 30.0-250.0 fixed | bids: 38
+- skills: Data Entry, Excel, Leads, Web Search, Market Research, Data Scraping
+- url: https://www.freelancer.com/projects/market-research/Verified-Australia-Construction-Leads
+- I need a fresh, accurate spreadsheet of construction contractors in the United Kingdom and Australia
+
+## F2139 HOT STAR Audit AI Support Replies
+- found: 2026-12-03 12:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Proofreading, Editing, Customer Service, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Audit-Support-Replies
+- I run an AI-driven help desk and need every automated reply double-checked before it reaches custome
 
 ## F2138 Captación de Inversores inmobiliarios Dubái por Instagram y otras redes
 - found: 2026-12-03 11:31 | USD 10.0-30.0 fixed | bids: 2
@@ -6396,159 +6504,3 @@ updated: 2026-12-03 11:31 Istanbul
 - skills: Copywriting, Data Entry, Excel, Customer Support, Product Descriptions, Content Writing
 - url: https://www.freelancer.com/projects/business-writing/WhatsApp-Order-Reply-Templates
 - I need a clear, well-structured set of WhatsApp message templates that my admin team can copy-paste 
-
-## F1072 Real TikTok Followers Needed
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Growth Hacking, Content Strategy
-- url: https://www.freelancer.com/projects/influencer-marketing/Real-TikTok-Followers-Needed
-- I run the comedy-focused TikTok account @jokester_048_ and I’m ready to expand its reach. My priorit
-
-## F1071 Retail Box Design for Machines
-- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 32
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Packaging Design
-- url: https://www.freelancer.com/projects/packaging-design/Retail-Box-Design-for-Machines
-- I'm seeking an experienced designer to create a retail display box for my machines. The design shoul
-
-## F1070 Looking for a Long-Term Programming Partner
-- found: 2026-11-30 11:31 | USD 30.0-250.0 fixed | bids: 57
-- skills: Software Testing, Research Writing, Agile Development, R Programming Language, Software Development, Programming
-- url: https://www.freelancer.com/projects/programming/Looking-for-Long-Term-Programming
-- I am looking for a skilled, passionate, and dedicated Programmer who is interested in building a lon
-
-## F1069 Handwritten Notes to Word
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Word-40842674
-- I have a stack of clearly-scanned handwritten study notes that need to be converted into an editable
-
-## F1068 Norwegian Wonders Facebook Ad Management
-- found: 2026-11-30 11:31 | AUD 50.0-100.0 fixed | bids: 43
-- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Conversion Rate Optimization, Social Media Management, Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Norwegian-Wonders-Facebook-Management
-- I’m ready to hand over day-to-day control of the Norwegian Wonders Facebook page so it can finally b
-
-## F1067 Commission-Based GST Registration Partner
-- found: 2026-11-30 11:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Project Management, Accounting, Research Writing, Tax Law, Tax Compliance, Business Strategy
-- url: https://www.freelancer.com/projects/tax-compliance/Commission-Based-GST-Registration
-- I work with a steady stream of entrepreneurs—brick-and-mortar shops, online sellers, and established
-
-## F1066 Amazon Product Launch Specialist Needed
-- found: 2026-11-30 11:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Copywriting, SEO, Product Descriptions, eBay, Amazon Web Services
-- url: https://www.freelancer.com/projects/amazon/Amazon-Product-Launch-Specialist-Needed
-- I need an Amazon manager to help launch new physical consumer products on the platform. The ideal ca
-
-## F1065 Timber Guesthouse Structural Design
-- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Project Management, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Construction Engineering
-- url: https://www.freelancer.com/projects/building-designer/Timber-Guesthouse-Structural-Design
-- I am looking for an experienced Civil/Structural Engineer to work on a timber construction project i
-
-## F1064 Commission-Based Business Development Partner – Marketing Advisory Services (10–15% Commission)
-- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Sales, Branding, CRM, Market Research, Proposal Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/business-development/Commission-Based-Business-Development-40842757
-- # Commission-Based Business Development Partner – Marketing Advisory Services (10–15% Commission) #
-
-## F1063 Artikel Edukasi Bisnis Pemula
-- found: 2026-11-30 11:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Copywriting, Technical Writing, Article Writing, Research Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/content-writing/Artikel-Edukasi-Bisnis-Pemula
-- Saya membutuhkan satu artikel bertema bisnis dan keuangan yang fokus pada edukasi pembaca pemula. Ar
-
-## F1062 Global Church Lead Generation Partner
-- found: 2026-11-30 11:31 | CAD 30.0-250.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Web Scraping, Web Search, Data Mining, Email Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Global-Church-Lead-Generation-Partner
-- Subject: Long-Term Lead Generation Partner Needed: 1,000 Daily Global Church Leads ​Hello, ​We are
-
-## F1061 Energetic Telugu & Tamil Ad Voiceovers
-- found: 2026-11-30 11:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Audio Services, Voice Talent, Commercials, Social Media Marketing, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/voice-acting/Energetic-Telugu-Tamil-Voiceovers
-- We are looking for talented female voice-over artists for our haircare brand, Herbiqroots. We alrea
-
-## F1060 STAR Input Data & Laporan Keuangan
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Visual Basic, Data Processing, Excel, Financial Analysis, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/data-analysis/Input-Data-Laporan-Keuangan
-- Saya membutuhkan dukungan administrasi yang terstruktur untuk merapikan data yang saat ini sudah ada
-
-## F1059 Content Writing and proofreading task Beginners level
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Proofreading, Editing, Research Writing, Content Writing, English Grammar, Academic Writing
-- url: https://www.freelancer.com/projects/content-writing/Content-Writing-proofreading-task-40842690
-- I have an academic research paper that is otherwise complete but still needs a careful pass for spel
-
-## F1058 STAR PDF Tables to Excel Sheets
-- found: 2026-11-30 11:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Processing, Data Entry, Excel, PDF, OCR, Data Extraction
-- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Tables-Excel-Sheets-40842680
-- I have a collection of PDF files that contain clear, row-and-column tables. I need each table reprod
-
-## F1057 STAR PDF Contact Details Data Entry
-- found: 2026-11-30 11:31 | USD 15.0-25.0 hourly | bids: 34
-- skills: Data Processing, Data Entry, Excel, Word, Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/data-analysis/PDF-Contact-Details-Data-Entry
-- I have a collection of PDFs that contains very meaningful information, and I need every name, street
-
-## F1056 Entry-Level Writers Needed for Multiple Writing Tasks.
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: SEO, Research, Ghostwriting, Article Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/seo-writing/Entry-Level-Writers-Needed-for
-- I need a few enthusiastic entry-level writers to help me turn a backlog of business, finance, and te
-
-## F1055 Beginner-Friendly How-To Blog Writer
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Research, Technical Writing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Writer
-- I’m building a library of clear, step-by-step how-to articles aimed squarely at absolute beginners. 
-
-## F1054 Soothing Toddler Bedtime Story
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Editing, Ghostwriting, Illustration, Fiction, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/creative-writing/Soothing-Toddler-Bedtime-Story-40842735
-- I’m putting together a gentle bedtime book for little ones aged 0–3 and need a complete manuscript t
-
-## F1053 Brand-Trust About Us Copywriting
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: Copywriting, SEO, Branding, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Brand-Trust-About-Copywriting
-- I need a polished, trust-building About Us page for my website. The copy should quickly give visitor
-
-## F1052 Boost Global Google Ads Traffic
-- found: 2026-11-30 11:31 | CAD 15.0-25.0 hourly | bids: 64
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Analytics
-- url: https://www.freelancer.com/projects/google-ads/Boost-Global-Google-Ads-Traffic
-- I already run several well-structured Google Ads campaigns that bring in steady business, yet I know
-
-## F1051 E-Commerce Website development Ads Campaign
-- found: 2026-11-30 11:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Commerce-Website-development-Ads
-- My budget is only 1K; only bid if you are comfortable, but I can give you more work if this works an
-
-## F1050 Abstract Cricket T-Shirt Designs
-- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 35
-- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Adobe Illustrator
-- url: https://www.freelancer.com/projects/vector-design/Abstract-Cricket-Shirt-Designs
-- I’m putting together a new line of cricket-themed shirts and need a designer who can translate the e
-
-## F1049 English online content writing task Beginners level task.
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/English-online-content-writing-task-40842710
-- I need a concise, beginner-friendly blog article that explains a technology or education topic in cl
-
-## F1048 STAR Add Members to WhatsApp Groups
-- found: 2026-11-30 11:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Project Management, Data Entry, Customer Support, CRM, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/automation/Add-Members-WhatsApp-Groups
-- I have several customer-facing WhatsApp groups that I use exclusively for updates and promotions, an
-
-## F1047 Remote Rexroth SERCOS Motion Control Expert
-- found: 2026-11-30 11:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Project Management, Electronics, Microcontroller, PLC & SCADA, Electrical Engineering, Technical Documentation
-- url: https://www.freelancer.com/projects/servo-motion/Remote-Rexroth-SERCOS-Motion-Control
-- Remote Bosch Rexroth Indramat Motion Control Expert (SERCOS / VisualMotion): Servo Motion Modificati
