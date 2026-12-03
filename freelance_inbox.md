@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 06:31 Istanbul
+updated: 2026-12-03 07:31 Istanbul
+
+## F2069 Professional Freelancer Bio Creation
+- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Copywriting, Proofreading, Editing, Creative Writing, Catch Phrases, Content Writing
+- url: https://www.freelancer.com/projects/editing/Professional-Freelancer-Bio-Creation
+- I’d like a writer who can turn my name—Faizan Uddin—into a compelling, polished narrative I can plac
+
+## F2068 STAR Rockwell Studio 5000 PLC Ladder Programs
+- found: 2026-12-03 07:31 | USD 30.0-250.0 fixed | bids: 44
+- skills: Electronics, Matlab and Mathematica, Electrical Engineering, Mathematics, Debugging, Software Development
+- url: https://www.freelancer.com/projects/automation/Rockwell-Studio-PLC-Ladder-Programs
+- Need experienced Rockwell Studio 5000 programmer to create ladder logic programs for a PLC class. De
+
+## F2067 STAR Handwritten Notes to Word
+- found: 2026-12-03 07:31 | INR 1250.0-2500.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/Handwritten-Notes-Word-40847838
+- I have several pages of clear, printed handwritten notes that need to be typed verbatim into Microso
+
+## F2066 300-Page PDF Word Retype
+- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/data-entry/Page-PDF-Word-Retype
+- I have a 300-page PDF made up of clear, typed text that needs to be recreated in Word. I want the fi
+
+## F2065 Transcribe Meeting Notes to Word
+- found: 2026-12-03 07:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Transcribe-Meeting-Notes-Word
+- I have several pages of handwritten meeting notes that I need typed into a clean, professional-looki
+
+## F2064 CorelDRAW Design Editor Needed
+- found: 2026-12-03 07:31 | INR 1000.0-3500.0 fixed | bids: 13
+- skills: Graphic Design, Photoshop, Illustrator, Editing, Photoshop Design, Design
+- url: https://www.freelancer.com/projects/coreldraw/CorelDRAW-Design-Editor-Needed
+- I need an experienced CorelDRAW designer to edit an existing design. The design requires: - Change
+
+## F2063 LinkedIn & SEO Growth for Fractional Controller -- 2
+- found: 2026-12-03 07:31 | USD 750.0-1500.0 fixed | bids: 51
+- skills: Internet Marketing, SEO, Link Building, Marketing, Linkedin, Marketing Strategy
+- url: https://www.freelancer.com/projects/linkedin/LinkedIn-SEO-Growth-for-Fractional
+- I’m seeking a marketing specialist to build my client base for a newly launched fractional controlle
+
+## F2062 Copywriting Penjualan Website Persuasif
+- found: 2026-12-03 07:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Copywriting-Penjualan-Website-Persuasif
+- Saya membutuhkan tulisan promosi yang benar-benar kreatif untuk halaman penjualan di website kami. F
+
+## F2061 Amazon FBA PPC & Product Research
+- found: 2026-12-03 07:31 | USD 2.0-8.0 hourly | bids: 8
+- skills: Internet Marketing, SEO, Google Adwords, Market Research, PPC Marketing, Data Analytics
+- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-PPC-Product-Research
+- I run a growing Amazon FBA business on the UAE marketplace and I’m ready to hand the reins of all ad
+
+## F2060 STAR Lead Generation & Sales via Email and WhatsApp Campaigns
+- found: 2026-12-03 07:31 | SGD 375.0-750.0 fixed | bids: 21
+- skills: Internet Marketing, SEO, Sales, Marketing, Leads
+- url: https://www.freelancer.com/projects/internet-marketing/Lead-Generation-Sales-via-Email
+- I’m seeking an experienced lead generation expert or sales professional specializing in Email and Wh
+
+## F2059 Retail Store Expansion Strategy
+- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Marketing, Business Analysis, Google Analytics, Market Research, Data Analysis, Business Strategy
+- url: https://www.freelancer.com/projects/business-strategy/Retail-Store-Expansion-Strategy
+- I’ve taken over a long-running retail operation and it’s time to move from simply maintaining sales 
+
+## F2058 Comprehensive E-Commerce SEO Audit
+- found: 2026-12-03 07:31 | USD 30.0-250.0 fixed | bids: 104
+- skills: Internet Marketing, SEO, Link Building, eCommerce, Google Analytics, Usability Testing
+- url: https://www.freelancer.com/projects/conversion-rate-optimization/Comprehensive-Commerce-SEO-Audit
+- I run an online store and need a fresh, expert set of eyes on everything that influences organic tra
+
+## F2057 Spain Email & Calendar Assistant
+- found: 2026-12-03 07:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Report Writing, Virtual Assistant, Customer Service, Time Management, Email Handling, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Spain-Email-Calendar-Assistant
+- You will take full ownership of my inbox, calendar, and daily appointment scheduling while giving Sp
+
+## F2056 Maintenance and Remodeling Meta Ads Leads
+- found: 2026-12-03 07:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Facebook Marketing, Advertising, Conversion Rate Optimization, Digital Marketing, Instagram Marketing, Data Analysis
+- url: https://www.freelancer.com/projects/facebook-ads/Maintenance-Remodeling-Meta-Ads-Leads
+- I run a home-repair company that focuses on maintenance , painting, and full-scale remodeling, and I
+
+## F2055 School ERP & Future-Skills Courses Sales Partner
+- found: 2026-12-03 07:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Sales, Customer Support, Market Research, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/School-ERP-Future-Skills-Courses
+- Planrs is a Bengaluru-based EdTech company. We give schools two things in one partnership: Planrs C
+
+## F2054 Part-Time Marketer for Clinic App
+- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Sales, Marketing, Market Research, Digital Marketing, Lead Generation, Appointment Setting
+- url: https://www.freelancer.com/projects/sales/Part-Time-Marketer-for-Clinic
+- ***For people living in and around Electronic City, Bengaluru*** I need a self-driven marketing exec
 
 ## F2053 Native Greek Audio Transcription
 - found: 2026-12-03 06:31 | USD 15.0-25.0 hourly | bids: 6
@@ -6372,33 +6468,3 @@ updated: 2026-12-03 06:31 Istanbul
 - skills: Python, Machine Learning (ML), Artificial Intelligence, Docker, Pytorch, Computer Vision
 - url: https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408
 - JOB DESCRIPTION: SENIOR MACHINE LEARNING ENGINEER (DOCUMENT INTELLIGENCE & AGENTIC WORKFLOWS) Job ty
-
-## F991 Inbound Sales & Customer Service Representative
-- found: 2026-11-30 06:31 | AUD 8.0-15.0 hourly | bids: 9
-- skills: Sales, Customer Support, Marketing, Customer Service, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/customer-service/Inbound-Sales-Customer-Service-40842300
-- Inbound Sales & Customer Service Representative We are an Australian tile and grout restoration bus
-
-## F990 The immortal 
-- found: 2026-11-30 06:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, Manga
-- url: https://www.freelancer.com/projects/manga/The-immortal
-- Project Title: Manga Artist Needed for Original Series — The Immortal I’m looking for a talented ma
-
-## F989 College President Growth & Partnerships
-- found: 2026-11-30 06:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Data Analysis
-- url: https://www.freelancer.com/projects/business-analysis/College-President-Growth-Partnerships
-- I’m looking for a seasoned higher-ed strategist to craft a forward-thinking leadership plan that wil
-
-## F988 ROI-Focused Landscape Marketing Blueprint
-- found: 2026-11-30 06:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/marketing-strategy/ROI-Focused-Landscape-Marketing
-- I run a landscape design-build company serving Baton Rouge, and our brand-new website is only the fi
-
-## F987 Instagram & Facebook Promo Graphics
-- found: 2026-11-30 06:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Graphic Design, Banner Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-photoshop/Instagram-Facebook-Promo-Graphics
-- I’m refreshing the online presence for my brand, RDTFS Grafix, and need a designer who can craft eye
