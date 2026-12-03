@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 23:31 Istanbul
+updated: 2026-12-04 00:31 Istanbul
+
+## F2349 Vintage Rock Drum Tracks x10
+- found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 12
+- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/music-production/Vintage-Rock-Drum-Tracks
+- I have ten finished song demos that already include guide drums, and I now need those parts recreate
+
+## F2348 Experienced Japa Caretaker Needed
+- found: 2026-12-04 00:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Health, Care Management
+- url: https://www.freelancer.com/projects/care-management/Experienced-Japa-Caretaker-Needed
+- EchoSoul Mom Care (a specialized maternal and newborn care vertical under the EchoSoul brand, known 
+
+## F2347 US-Based Operation Support Specialist
+- found: 2026-12-04 00:31 | USD 5.0-40.0 hourly | bids: 6
+- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, Web Search, Recruitment
+- url: https://www.freelancer.com/projects/social-media-management/Based-Operation-Support-Specialist
+- I’m looking for a dependable U.S.-based virtual assistant to keep our hiring pipeline moving smoothl
+
+## F2346 STAR Quick easy task: Check 500 Amazon Links for broken links
+- found: 2026-12-04 00:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Virtual Assistant, Customer Service
+- url: https://www.freelancer.com/projects/amazon/Quick-easy-task-Check-Amazon
+- I have roughly 500 Amazon product links published on my site and I need a quick, sweep to catch any 
+
+## F2345 Suppress Negative Google Article
+- found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-creation/Suppress-Negative-Google-Article
+- I need help reducing the visibility of a specific webpage — a companies house result that appears wh
+
+## F2344 Hiring: Freelance Digital Marketing & SEO Specialist – Velaro
+- found: 2026-12-04 00:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Hiring-Freelance-Digital-Marketing-SEO
+- We are looking for an experienced freelancer to grow our footwear ecommerce brand, Velaro. Responsi
+
+## F2343 STAR DocuSign Templates & Security Overhaul
+- found: 2026-12-04 00:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Branding, Change Management, System Administration, Workflow Automation
+- url: https://www.freelancer.com/projects/workflow-automation/DocuSign-Templates-Security-Overhaul
+- I need you to take full ownership of our DocuSign environment, starting with a complete rebuild of t
+
+## F2342 STAR Updating ASP.NET Web Forms, VB.NET, SQL Server to latest version of web forms - Only Bid if your a senior full stack dev - Don't waste my time FIXED PRICE
+- found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 154
+- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
+- url: https://www.freelancer.com/projects/javascript/Updating-ASP-NET-Web-Forms-40849216
+- Full-Stack Developer Needed to Upgrade Existing Website, Backend, Features & Mobile Compatibility #
+
+## F2341 Sports Construction SEO Content Overhaul
+- found: 2026-12-04 00:31 | USD 1500.0-3000.0 fixed | bids: 63
+- skills: SEO, Link Building, Article Writing, Content Writing, SEO Auditing, SEO Writing
+- url: https://www.freelancer.com/projects/keyword-research/Sports-Construction-SEO-Content-Overhaul
+- SEO Content Specialist for Sports Construction Website – 66 Existing Pages + 30 Local SEO Pages Job
 
 ## F2340 Sheet-Metal Fabrication Drawings Needed
 - found: 2026-12-03 23:31 | INR 12500.0-37500.0 fixed | bids: 9
@@ -6396,87 +6450,3 @@ updated: 2026-12-03 23:31 Istanbul
 - skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Book Writing
 - url: https://www.freelancer.com/projects/editing/Write-Toddler-Animal-Adventure
 - I need a lively adventure story for children aged 3–5 starring a friendly animal who carries the plo
-
-## F1274 Local Awareness Meta Ads
-- found: 2026-11-30 23:31 | GBP 20.0-250.0 fixed | bids: 69
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Local-Awareness-Meta-Ads
-- I run a small UK-based business and want more neighbours to discover us, follow our pages, and start
-
-## F1273 Elegant Nature Journal Cover Art
-- found: 2026-11-30 23:31 | CAD 30.0-250.0 fixed | bids: 130
-- skills: Graphic Design, Illustrator, Illustration, Creative Design, Digital Art, Book Cover Design
-- url: https://www.freelancer.com/projects/book-cover-design/Elegant-Nature-Journal-Cover-Art
-- I'm seeking a talented illustrator to create an elegant and artistic journal cover. The artwork shou
-
-## F1272 Nirvana-Themed Custom Playing Cards
-- found: 2026-11-30 23:31 | USD 30.0-250.0 fixed | bids: 109
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photoshop Design, Visual Arts
-- url: https://www.freelancer.com/projects/creative-design/Nirvana-Themed-Custom-Playing-Cards
-- I'm looking for talented artists or designers to create a custom set of playing cards inspired by Ni
-
-## F1271 Need Female Psychiatrist Online
-- found: 2026-11-30 23:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Research, Psychology, Abnormal Psychology, Psychological Assessment
-- url: https://www.freelancer.com/projects/psychology/Need-Female-Psychiatrist-Online
-- I’m a 26-year-old corporate employee (9 AM – 6 PM) and I’m currently struggling with issues that fee
-
-## F1270 Casual Fashion Photos for Social Media
-- found: 2026-11-30 23:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Photography, Photoshop, Photo Editing, Social Media Marketing, Adobe Lightroom, Product Photography
-- url: https://www.freelancer.com/projects/social-media-marketing/Casual-Fashion-Photos-for-Social
-- I need a photographer who feels at home shooting fashion or clothing photos but with a casual, every
-
-## F1269 Dispensary Floor Plan CAD Updates
-- found: 2026-11-30 23:31 | CAD 100.0-250.0 fixed | bids: 85
-- skills: CAD/CAM, AutoCAD, Interior Design, Drafting, Building Design, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Dispensary-Floor-Plan-CAD-Updates
-- I have two existing dispensary floor plans available only as PDFs and I need them redrawn and update
-
-## F1268 Strategic Online Presence Growth Partner -- 2
-- found: 2026-11-30 23:31 | USD 8.0-15.0 hourly | bids: 34
-- skills: Copywriting, Internet Marketing, SEO, Report Writing, Book Writing, Content Writing
-- url: https://www.freelancer.com/projects/digital-marketing/Strategic-Online-Presence-Growth-Partner
-- I run an online business rooted in writing and digital marketing, and my next milestone is clear: tu
-
-## F1267 Kickstarter Promotion Strategy Expert
-- found: 2026-11-30 23:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Internet Marketing, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Kickstarter-Promotion-Strategy-Expert
-- Our Kickstarter page is almost ready; what I need now is a clear, actionable plan to reach the profe
-
-## F1266 STAR TikTok & YouTube Channel Growth
-- found: 2026-11-30 23:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Internet Marketing, Excel, Google Adwords, Google Analytics, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/analytics/TikTok-YouTube-Channel-Growth
-- My TikTok and YouTube channels need a dedicated manager who can turn consistent, well-timed promotio
-
-## F1265 English Content Writing task open to beginners 
-- found: 2026-11-30 23:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Research, Proofreading, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/English-Content-Writing-task-open
-- I’m putting together a new series of beginner-friendly blog posts that explain key business and pers
-
-## F1264 Launch My Music YouTube Channel
-- found: 2026-11-30 23:31 | EUR 30.0-250.0 fixed | bids: 25
-- skills: Graphic Design, SEO, Social Networking, Facebook Marketing, Branding, YouTube
-- url: https://www.freelancer.com/projects/seo/Launch-Music-YouTube-Channel
-- I have five finished tracks and I’m ready to turn them into a thriving YouTube presence. My priority
-
-## F1263 Shasta Lake Visitor Map Redesign
-- found: 2026-11-30 23:31 | USD 250.0-750.0 fixed | bids: 92
-- skills: Adobe InDesign, Cartography & Maps, Brochure Design, Adobe Illustrator, Print Design
-- url: https://www.freelancer.com/projects/indesign/Shasta-Lake-Visitor-Map-Redesign
-- We’re updating the Shasta Lake Business Owners Association’s visitor map for 2027. It’s a full-color
-
-## F1262 Build AI-Powered Data Cleaning Platform
-- found: 2026-11-30 23:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Java, Python, Data Processing, Software Architecture, Data Mining, NumPy
-- url: https://www.freelancer.com/projects/data-analysis/Build-Powered-Data-Cleaning-Platform
-- D-Cleanse – AI Data Cleaning Agent D-Cleanse is an intelligent, AI-powered data cleaning and prepro
-
-## F1261 Restaurant Supplier Invoice Management Guide
-- found: 2026-11-30 23:31 | EUR 8.0-30.0 fixed | bids: 23
-- skills: Copywriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-writing/Restaurant-Supplier-Invoice-Management
-- CUADRE BLOG ARTICLE (for www.cuadre.cc, displaying on cuadre.cc/en/blog) Topic: Restaurant supplie
