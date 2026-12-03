@@ -525,72 +525,18 @@
 "li:4494536696": 1796292087,
 "li:4495468404": 1796292087,
 "li:4497678230": 1796292087,
-"li:4485085336": 1796292087
+"li:4485085336": 1796292087,
+"li:4462504595": 1796299287,
+"li:4498155059": 1796299287,
+"li:4495472124": 1796299287,
+"li:4498149232": 1796299287,
+"li:4497115829": 1796299287,
+"li:4495475650": 1796299287
 },
-"counter": 401,
-"last_run": 1796292087.9691277,
+"counter": 407,
+"last_run": 1796299287.1290398,
 "initialized": true,
 "sent": [
-{
-"num": "J102",
-"title": "Influencer Pazarlama Uzmanı (Influencer Marketing Specialist)",
-"company": "Persona Ajans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494205356",
-"location": "Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J103",
-"title": "Product Manager / Senior Product Manager",
-"company": "Sandoz",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4479888036",
-"location": "Greater Istanbul",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J104",
-"title": "Product Growth Manager, Turkey",
-"company": "Trip.com Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487818817",
-"location": "Greater Istanbul",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J105",
-"title": "Sales Specialist",
-"company": "پیام رسان زود",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494203224",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J106",
-"title": "Client Partner - Reddit",
-"company": "Aleph",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4487369165",
-"location": "Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
-{
-"num": "J107",
-"title": "Senior Client Partner - X",
-"company": "Aleph",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4487301936",
-"location": "Istanbul, Türkiye",
-"t": 1795874478,
-"asian": false
-},
 {
 "num": "J108",
 "title": "Satış ve Pazarlama Uzmanı",
@@ -3529,6 +3475,66 @@
 "url": "https://www.linkedin.com/jobs/view/4497678230",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796292087,
+"asian": false
+},
+{
+"num": "J402",
+"title": "Territory Manager",
+"company": "Getinge",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4462504595",
+"location": "Greater Istanbul",
+"t": 1796299287,
+"asian": false
+},
+{
+"num": "J403",
+"title": "Account Executive - Portfolio - Istanbul",
+"company": "Cisco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498155059",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796299287,
+"asian": false
+},
+{
+"num": "J404",
+"title": "Antrepo Satış Uzmanı",
+"company": "Makaroğlu Lojistik & Antrepo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495472124",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1796299287,
+"asian": true
+},
+{
+"num": "J405",
+"title": "Dijital Pazarlama Uzmanı",
+"company": "ADS Tıbbi Cihazlar A.Ş. / ADS Medical Systems Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498149232",
+"location": "Istanbul, Türkiye",
+"t": 1796299287,
+"asian": false
+},
+{
+"num": "J406",
+"title": "Sales Specialist (Digital Pathology & AI)",
+"company": "Wide and Wise",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497115829",
+"location": "Ankara, Türkiye",
+"t": 1796299287,
+"asian": false
+},
+{
+"num": "J407",
+"title": "Kurumsal Satış ve Pazarlama Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495475650",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796299287,
 "asian": false
 }
 ]

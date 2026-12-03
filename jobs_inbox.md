@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-03 13:01 Istanbul
+updated: 2026-12-03 15:01 Istanbul
+
+## J407 Kurumsal Satış ve Pazarlama Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 15:01
+- url: https://www.linkedin.com/jobs/view/4495475650
+
+## J406 Sales Specialist (Digital Pathology & AI)
+- Wide and Wise | Ankara, Türkiye | LinkedIn remote | found 2026-12-03 15:01
+- url: https://www.linkedin.com/jobs/view/4497115829
+
+## J405 Dijital Pazarlama Uzmanı
+- ADS Tıbbi Cihazlar A.Ş. / ADS Medical Systems Inc. | Istanbul, Türkiye | LinkedIn | found 2026-12-03 15:01
+- url: https://www.linkedin.com/jobs/view/4498149232
+
+## J404 Antrepo Satış Uzmanı (Asian side)
+- Makaroğlu Lojistik & Antrepo | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-03 15:01
+- url: https://www.linkedin.com/jobs/view/4495472124
+
+## J403 Account Executive - Portfolio - Istanbul
+- Cisco | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 15:01
+- url: https://www.linkedin.com/jobs/view/4498155059
+
+## J402 Territory Manager
+- Getinge | Greater Istanbul | LinkedIn | found 2026-12-03 15:01
+- url: https://www.linkedin.com/jobs/view/4462504595
 
 ## J401 Sephora Collection Category Manager
 - SEPHORA | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-03 13:01 Istanbul
 ## J108 Satış ve Pazarlama Uzmanı
 - BY OS CATERİNG | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 19:01
 - url: https://www.linkedin.com/jobs/view/4494243773
-
-## J107 Senior Client Partner - X
-- Aleph | Istanbul, Türkiye | LinkedIn remote | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4487301936
-
-## J106 Client Partner - Reddit
-- Aleph | Istanbul, Türkiye | LinkedIn remote | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4487369165
-
-## J105 Sales Specialist
-- پیام رسان زود | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4494203224
-
-## J104 Product Growth Manager, Turkey
-- Trip.com Group | Greater Istanbul | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4487818817
-
-## J103 Product Manager / Senior Product Manager
-- Sandoz | Greater Istanbul | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4479888036
-
-## J102 Influencer Pazarlama Uzmanı (Influencer Marketing Specialist)
-- Persona Ajans | Istanbul, Türkiye | LinkedIn | found 2026-11-28 17:01
-- url: https://www.linkedin.com/jobs/view/4494205356
