@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 15:31 Istanbul
+updated: 2026-12-03 16:31 Istanbul
+
+## F2219 STAR Factory Robot Commissioning
+- found: 2026-12-03 16:31 | USD 15.0-25.0 hourly | bids: 24
+- skills: Project Management, Troubleshooting, Mechanical Engineering, Technical Support, Robotics, Technical Documentation
+- url: https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning
+- I have an Aubo collaborative arm ready to be installed on our production line and need an experience
+
+## F2218 STAR Save website pages - Page 1 redo
+- found: 2026-12-03 16:31 | CAD 10.0-30.0 fixed | bids: 41
+- skills: Data Entry, Web Scraping, HTML, Website Management, Web Development, Web Page Writer
+- url: https://www.freelancer.com/projects/web-scraping/Save-website-pages-Page-redo
+- Save website pages - Page 1 redo Manual web search, no bots. This job is PAGE 1 ONLY for 10 search 
+
+## F2217 Promotional Flyer & Poster Designer
+- found: 2026-12-03 16:31 | INR 1500.0-12500.0 fixed | bids: 36
+- skills: Graphic Design, Photoshop, Illustrator, Flyer Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Promotional-Flyer-Poster-Designer
+- Looking for a creative Freelance Graphic Designer to transform provided content, images, and brand a
+
+## F2216 International full cycle sales executive
+- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Marketing, Leads, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/International-full-cycle-sales-executive
+- I need a self-driven international sales executive who can personally take a prospect from cold lead
+
+## F2215 STAR Reverse-Engineer Email Extractor Tool
+- found: 2026-12-03 16:31 | EUR 8.0-30.0 fixed | bids: 60
+- skills: Java, JavaScript, Python, C# Programming, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/reverse-engineering/Reverse-Engineer-Email-Extractor-Tool
+- I already own a working email-extractor and now need its inner logic replicated in a clean, modern b
+
+## F2214 Cheerful Female Voicemail Greeting
+- found: 2026-12-03 16:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-over/Cheerful-Female-Voicemail-Greeting
+- I need a bright, energetic female voice to record the main welcome greeting for my phone system. The
+
+## F2213 Experience content writer needed for new task entry level allowed
+- found: 2026-12-03 16:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Copywriting, Research, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Experience-content-writer-needed-for
+- I need clear, well-researched blog articles that walk absolute beginners through new topics step by 
+
+## F2212 Craft My Inspiring Life Story
+- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Personal Development, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Craft-Inspiring-Life-Story
+- I want to turn the most challenging season of my life into a 1,500–2,500-word narrative that lifts p
+
+## F2211 Build AI Coding Challenge Environments
+- found: 2026-12-03 16:31 | USD 250.0-750.0 fixed | bids: 97
+- skills: Java, Python, Typescript, Rust, Reinforcement Learning
+- url: https://www.freelancer.com/projects/python/Build-Coding-Challenge-Environments
+- Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-ba
+
+## F2210 Polish Marathi AI Content
+- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Copywriting, Proofreading, Ghostwriting, Content Writing, AI Content Creation, AI Content Editing
+- url: https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content
+- I have a stream of Marathi text that is already being produced by ChatGPT, Gemini, and Claude for a 
+
+## F2209 Complete Rocket Project Presentation
+- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 31
+- skills: Graphic Design, Illustrator, Powerpoint, Illustration, Adobe Illustrator, Adobe XD
+- url: https://www.freelancer.com/projects/adobe-illustrator/Complete-Rocket-Project-Presentation
+- I need my rocket concept turned into a clear, visually engaging slide deck that can stand up in a te
+
+## F2208 Real Estate Listings Virtual Assistant
+- found: 2026-12-03 16:31 | EUR 3.0-5.0 hourly | bids: 19
+- skills: Copywriting, Marketing, Virtual Assistant, Article Writing, Product Descriptions, Photo Editing
+- url: https://www.freelancer.com/projects/real-estate/Real-Estate-Listings-Virtual-Assistant
+- # FREELANCE REAL ESTATE VIRTUAL ASSISTANT García Navarro Real Estate | Costa del Sol, Spain We are 
+
+## F2207 STAR Compelling PowerPoint, Excel Automation & Poster
+- found: 2026-12-03 16:31 | INR 400.0-750.0 hourly | bids: 12
+- skills: Visual Basic, Graphic Design, Data Processing, Excel, Powerpoint, Branding
+- url: https://www.freelancer.com/projects/data-visualization/Compelling-PowerPoint-Excel-Automation
+- I’m preparing for an upcoming client-pitch and I need a slide deck that does far more than look pret
 
 ## F2206 Themed Doodle Art for Branding
 - found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 15
@@ -6366,75 +6444,3 @@ updated: 2026-12-03 15:31 Istanbul
 - skills: SEO, Sales, Marketing, Market Research, Lead Generation
 - url: https://www.freelancer.com/projects/lead-generation/Content-Clients-Talaash-EST-40843113
 - Main content writing aur social media management ki services deti/ deta hun, lekin ab mujhe aise job
-
-## F1145 Retrieve Newspaper Article at GISKO
-- found: 2026-11-30 15:31 | AUD 15.0-25.0 hourly | bids: 1
-- skills: Research, Academic Research, Data Collection
-- url: https://www.freelancer.com/projects/research/Retrieve-Newspaper-Article-GISKO
-- I need someone who can physically visit Gradska i sveučilišna knjižnica Osijek (GISKO) and pull a sp
-
-## F1144 Sales-Focused Product Paragraph
-- found: 2026-11-30 15:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Sales, Marketing, Advertising, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/sales/Sales-Focused-Product-Paragraph
-- I need a single, punchy paragraph that sells my business or product in clear, compelling language. T
-
-## F1143 Europe SMB Outreach & Sales
-- found: 2026-11-30 15:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Research, Sales, Market Research, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/lead-generation/Europe-SMB-Outreach-Sales
-- I need a proactive sales partner to expand my software and website development services across Europ
-
-## F1142 HOT STAR Hospital Verification Task, Spain
-- found: 2026-11-30 15:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Data Processing, Data Entry, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/field-research/Hospital-Verification-Task-Spain
-- 1- Task is to visit Hospital Universitario Virgen del Rocio Spain • Recipient / Department: Direcci
-
-## F1141 HOT STAR Indian Formal Welcome Message
-- found: 2026-11-30 15:31 | INR 400.0-750.0 hourly | bids: 1
-- skills: Copywriting, Data Processing, Data Entry, Excel, Ghostwriting, Word
-- url: https://www.freelancer.com/projects/content-writing/Indian-Formal-Welcome-Message
-- I need a concise, professionally worded welcome message that I can drop straight into an email campa
-
-## F1140 STAR File UK Small Company Accounts
-- found: 2026-11-30 15:31 | USD 70.0-100.0 fixed | bids: 17
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Financial Analysis
-- url: https://www.freelancer.com/projects/tax-compliance/File-Small-Company-Accounts
-- I need our small-sized UK company’s year-end accounts prepared from scratch and filed at Companies H
-
-## F1139 E-Commerce Bookkeeping Setup & Maintenance
-- found: 2026-11-30 15:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Data Entry, Accounting, Intuit QuickBooks, MYOB, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/Commerce-Bookkeeping-Setup-Maintenance
-- I run a growing online retail operation and need reliable, part-time support to keep our finances cl
-
-## F1138 STAR Bot WhatsApp FAQ Automático
-- found: 2026-11-30 15:31 | USD 15.0-25.0 hourly | bids: 48
-- skills: Natural Language Processing, AI Chatbot Development, AI Chatbot, AI Content Creation, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-chatbot/Bot-WhatsApp-FAQ-Autom-tico
-- Necesito configurar un asistente virtual que responda de forma automática las preguntas frecuentes q
-
-## F1137 Health & Wellness Blog Writer
-- found: 2026-11-30 15:31 | USD 8.0-15.0 hourly | bids: 21
-- skills: Copywriting, Data Processing, Data Entry, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Health-Wellness-Blog-Writer-40843028
-- I run an educational blog aimed at everyday adults who want practical, evidence-based guidance on he
-
-## F1136 Soothing Toddler Bedtime Story
-- found: 2026-11-30 15:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Copywriting, Editing, Ghostwriting, Illustration, Fiction, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/copywriting/Soothing-Toddler-Bedtime-Story
-- I’m putting together a gentle bedtime book for little ones aged 0–3 and need a complete manuscript t
-
-## F1135 Ongoing Google Shopping Campaign Setup
-- found: 2026-11-30 15:31 | GBP 18.0-36.0 hourly | bids: 55
-- skills: Internet Marketing, SEO, Google Adwords, Google Analytics, Search Engine Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Ongoing-Google-Shopping-Campaign-Setup
-- I’m ready to turn my best-selling products into steady online sales through Google Shopping. What I 
-
-## F1134 Bold Luxury Jewelry Prompts
-- found: 2026-11-30 15:31 | EUR 30.0-250.0 fixed | bids: 49
-- skills: Photography, Visual Arts, Creative Writing, Content Writing, Content Creation, Lighting Design
-- url: https://www.freelancer.com/projects/creative-writing/Bold-Luxury-Jewelry-Prompts
-- I want a collection of original photo prompts that showcase high-end jewelry—think iced-out rings, w
