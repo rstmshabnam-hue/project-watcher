@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 14:31 Istanbul
+updated: 2026-12-03 15:31 Istanbul
+
+## F2206 Themed Doodle Art for Branding
+- found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Graphic Design, Illustrator, Branding, Illustration, Caricature & Cartoons, Creative Design
+- url: https://www.freelancer.com/projects/creative-design/Themed-Doodle-Art-for-Branding
+- I'm looking for an artist to create detailed, themed doodle art to represent my business or brand. T
+
+## F2205 Boost Home Wi-Fi Coverage - 03/12/2026 05:24 EST
+- found: 2026-12-03 15:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Wireless, WiFi, Network Engineering, Wireless Site Survey, Wireless Coverage Assessment, Wireless Network Security Analysis
+- url: https://www.freelancer.com/projects/network-engineer/Boost-Home-Coverage-EST
+- My current router sits near the center of the house, yet the Wi-Fi signal dies as soon as I step int
+
+## F2204 Beauty Product Review Female Models Required
+- found: 2026-12-03 15:31 | GBP 10.0-15.0 hourly | bids: 12
+- skills: Photography, Data Entry, Photo Editing, Fashion Modeling, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Beauty-Product-Review-Female-Models
+- I have a line-up of new beauty and skincare items that need authentic, influencer-style photo review
+
+## F2203 Transcribe Cursive Notes to PDF
+- found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, OCR
+- url: https://www.freelancer.com/projects/transcription/Transcribe-Cursive-Notes-PDF
+- I have a collection of scanned pages written entirely in cursive that need to become a clean, search
+
+## F2202 STAR Virtueller Assistent für Organisation
+- found: 2026-12-03 15:31 | EUR 2.0-6.0 hourly | bids: 9
+- skills: Virtual Assistant, Time Management, Google Sheets, Administrative Support
+- url: https://www.freelancer.com/projects/virtual-assistant/Virtueller-Assistent-Organisation
+- Ich suche einen zuverlässigen virtuellen persönlichen Assistenten, der mir alltägliche Aufgaben abni
+
+## F2201 STAR تكامل سلة وواتساب والبصمة مع Odoo - Odoo Integration Specialist – Salla, WhatsApp Business & ZKTeco F18
+- found: 2026-12-03 15:31 | USD 250.0-750.0 fixed | bids: 71
+- skills: Odoo, API Integration
+- url: https://www.freelancer.com/projects/odoo/Odoo-40848527
+- نحن شركة متخصصة في التصميم الداخلي والأثاث في المملكة العربية السعودية، ونبحث عن متخصص لديه خبرة في 
+
+## F2200 STAR Integrate Facebook Into SaaS Platform
+- found: 2026-12-03 15:31 | AUD 30.0-250.0 fixed | bids: 189
+- skills: JavaScript, Software Architecture, Facebook API, Web Development, API Integration, SaaS Development
+- url: https://www.freelancer.com/projects/api-integration/Integrate-Facebook-Into-SaaS-Platform
+- I’m extending my social-media management app and now need full Facebook Page support built with the 
+
+## F2199 800 White-Hat Backlinks Needed
+- found: 2026-12-03 15:31 | INR 5000.0-6000.0 fixed | bids: 21
+- skills: Internet Marketing, SEO, Link Building, Analytics, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/White-Hat-Backlinks-Needed-40848568
+- **1. What I need from you before you start** - A separate written strategy for each site: source ty
+
+## F2198 STAR Australia & NZ Driver Content Scraping
+- found: 2026-12-03 15:31 | AUD 15.0-25.0 hourly | bids: 114
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Extraction
+- url: https://www.freelancer.com/projects/automation/Australia-Driver-Content-Scraping
+- Web Scraping & Learner Driver Educational Content Extraction We require a web scraping and automati
+
+## F2197 ATS-Optimized DevOps Resume Creation
+- found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Linux, Azure, Amazon Web Services, VMware, Network Administration, Docker
+- url: https://www.freelancer.com/projects/devops/ATS-Optimized-DevOps-Resume-Creation
+- I’m ready to move into my next mid-level DevOps role and need a resume that sails through Applicant 
 
 ## F2196 G+3 Column Layout Optimization
 - found: 2026-12-03 14:31 | INR 600.0-1500.0 fixed | bids: 6
@@ -6378,117 +6438,3 @@ updated: 2026-12-03 14:31 Istanbul
 - skills: Photography, Visual Arts, Creative Writing, Content Writing, Content Creation, Lighting Design
 - url: https://www.freelancer.com/projects/creative-writing/Bold-Luxury-Jewelry-Prompts
 - I want a collection of original photo prompts that showcase high-end jewelry—think iced-out rings, w
-
-## F1133 PPC Ads for Secure Meetings - 30/11/2026 05:52 EST
-- found: 2026-11-30 14:31 | AUD 10.0-30.0 fixed | bids: 11
-- skills: Facebook Marketing, Advertising, Social Media Marketing, Search Engine Marketing, Digital Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/advertising/PPC-Ads-for-Secure-Meetings
-- Welcome to a new way of meeting, where presentations are no longer something you show. They are wher
-
-## F1132 Glamorous Photo Retouching Needed - 30/11/2026 05:40 EST
-- found: 2026-11-30 14:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/color-grading/Glamorous-Photo-Retouching-Needed-EST
-- I have a collection of photos that need to move beyond basic edits and reach a smooth, polished, and
-
-## F1131 Personalised Parent-Child Adventure Storybook
-- found: 2026-11-30 14:31 | GBP 5.0-10.0 hourly | bids: 52
-- skills: Graphic Design, Illustrator, Adobe InDesign, Illustration, Fiction, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Personalised-Parent-Child-Adventure
-- I’d like your help turning our family passions into a warm, toddler-friendly tale where my child and
-
-## F1130 Classic Calligraphy Poem Art
-- found: 2026-11-30 14:31 | AUD 30.0-250.0 fixed | bids: 63
-- skills: Illustration, Calligraphy
-- url: https://www.freelancer.com/projects/calligraphy/Classic-Calligraphy-Poem-Art
-- I'm seeking a skilled calligrapher to create an elegant and classic piece of poetry. The artwork wil
-
-## F1129 STAR Transfer Records to SharePoint
-- found: 2026-11-30 14:31 | GBP 750.0-1500.0 fixed | bids: 61
-- skills: Excel, Sharepoint, Microsoft Office, Data Management
-- url: https://www.freelancer.com/projects/data-management/Transfer-Records-SharePoint
-- I need assistance transferring a variety of records from an old server to SharePoint as we close dow
-
-## F1128 Exact PDF-to-Word Transcription
-- found: 2026-11-30 14:31 | USD 15.0-25.0 hourly | bids: 18
-- skills: Proofreading, Typing
-- url: https://www.freelancer.com/projects/proofreading/Exact-PDF-Word-Transcription
-- I have a collection of PDFs and need every word, number, and symbol transcribed into Microsoft Word 
-
-## F1127 Employee Skills Assessment Design
-- found: 2026-11-30 14:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Human Resources, Documentation, Data Analysis, Psychometric Testing, Psychological Assessment
-- url: https://www.freelancer.com/projects/psychological-assessment/Employee-Skills-Assessment-Design
-- I’m putting together a psychological assessment specifically for work or employee selection evaluati
-
-## F1126 Small Business Web App QA
-- found: 2026-11-30 14:31 | USD 30.0-250.0 fixed | bids: 69
-- skills: Testing / QA, Software Testing, Usability Testing, Salesforce.com, Test Strategy Writing, Test Plan Writing
-- url: https://www.freelancer.com/projects/web-testing/Small-Business-Web-App
-- I’m looking for a hands-on QA tester to test a web app that small businesses use to manage sales, in
-
-## F1125 STAR Professional Shopify Store Redesign
-- found: 2026-11-30 14:31 | INR 1500.0-12500.0 fixed | bids: 102
-- skills: Website Design, CSS, eCommerce, HTML, Shopify, UX / User Experience
-- url: https://www.freelancer.com/projects/web-design/Professional-Shopify-Store-Redesign
-- My current Shopify store needs a complete visual and UX refresh so it immediately feels modern and t
-
-## F1124 Educational Blog Content Writer
-- found: 2026-11-30 14:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Editing, Human Resources, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Educational-Blog-Content-Writer
-- I need a skilled writer who can develop clear, engaging articles, web pages, and blog posts that gen
-
-## F1123 Indonesian Welcome Message Copywriting
-- found: 2026-11-30 14:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Copy Typing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Indonesian-Welcome-Message-Copywriting
-- I’m launching a new aplikasi atau platform digital and I want every fresh user to feel immediately v
-
-## F1122 Strategi Marketing untuk Pekerja Profesional
-- found: 2026-11-30 14:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Google Analytics
-- url: https://www.freelancer.com/projects/social-media-marketing/Strategi-Marketing-untuk-Pekerja
-- Saya ingin menaikkan penjualan produk dengan menjangkau segmen pekerja dan profesional. Untuk itu, s
-
-## F1121 STAR Indian Online Clothing Store Development
-- found: 2026-11-30 14:31 | INR 1500.0-12500.0 fixed | bids: 89
-- skills: Website Design, Graphic Design, eCommerce, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-development/Indian-Online-Clothing-Store-Development
-- I'm looking to create a user-friendly e-commerce website for my clothing store based in India. The i
-
-## F1120 Enhance .NET App Integrations
-- found: 2026-11-30 14:31 | INR 12500.0-37500.0 fixed | bids: 45
-- skills: .NET, C# Programming, C++ Programming, Software Development, ASP.NET, Documentation
-- url: https://www.freelancer.com/projects/dot-net-core/Enhance-NET-App-Integrations
-- I have a stable, production-grade .NET web application that needs its feature set extended rather th
-
-## F1119 Indian Restaurant Turnaround Consultant
-- found: 2026-11-30 14:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Building Architecture, Article Writing, Interior Design, Inventory Management, Market Research, Kitchen Design
-- url: https://www.freelancer.com/projects/kitchen-design/Indian-Restaurant-Turnaround-Consultant
-- Chef M.S. Ghouri, a seasoned chef and kitchen administrator with over three decades of hands-on expe
-
-## F1118 SLED IT Proposal Writer Needed
-- found: 2026-11-30 14:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Technical Writing, Proposal Writing, Software Development
-- url: https://www.freelancer.com/projects/proposal-bid-writing/SLED-Proposal-Writer-Needed
-- SLED Technical Proposal Writer Software & IT Solutions Experience: 2–6 Years Location: Anywhere in
-
-## F1117 Hydraulic Turbine IOM Manual Development
-- found: 2026-11-30 14:31 | EUR 12.0-18.0 hourly | bids: 6
-- skills: Troubleshooting, Technical Writing, Mechanical Engineering, Documentation, Technical Documentation, Risk Assessment
-- url: https://www.freelancer.com/projects/mechanical-engineering/Hydraulic-Turbine-IOM-Manual-Development
-- # Mechanical Engineer / Technical Writer – Professional Hydraulic Turbine Operation & Maintenance Ma
-
-## F1116 Freelance International Business Development & Client Success Partner
-- found: 2026-11-30 14:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Sales, Market Research, Proposal Writing, Digital Marketing, Web Development, Account Management
-- url: https://www.freelancer.com/projects/sales/Freelance-International-Business
-- Tessivio is a technology services brand of Build from Reality PVT LTD. We help startups and growing 
-
-## F1115 Design VLC AWS Cloud Platform
-- found: 2026-11-30 14:31 | USD 15.0-25.0 hourly | bids: 82
-- skills: Cloud Computing, AWS Lambda, Enterprise Architecture, Data Architecture, DevOps, SaaS Development
-- url: https://www.freelancer.com/projects/cloud-computing/Design-VLC-AWS-Cloud-Platform
-- ## 1. Objective Design a comprehensive, secure, scalable and cost-effective AWS cloud architecture 
