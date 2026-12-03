@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-03 04:31 Istanbul
+updated: 2026-12-03 05:31 Istanbul
+
+## F2045 Sales Experts for Personal and Business Loan Campaign.
+- found: 2026-12-03 05:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Marketing, Leads, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/Sales-Experts-for-Personal-Business
+- Global Outsource Solutions, located in Memphis Tennessee. Is seeking several Sales Experts. Your wo
+
+## F2044 Family Photo Skin Tone Correction
+- found: 2026-12-03 05:31 | CAD 30.0-250.0 fixed | bids: 91
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Skin-Tone-Correction
+- I have a full set of family portraits that unfortunately came back with a grey cast and uneven colou
+
+## F2043 Billboard Design with Headshots
+- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 120
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Visual Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Billboard-Design-with-Headshots
+- I need an image for a billboard done. Background with headshots in front and company logo/info. I ha
+
+## F2042 Resolve Walmart Listing Rejections
+- found: 2026-12-03 05:31 | USD 15.0-25.0 hourly | bids: 29
+- skills: eCommerce, Product Descriptions, eBay, Inventory Management, Audit, Amazon Web Services
+- url: https://www.freelancer.com/projects/account-management/Resolve-Walmart-Listing-Rejections
+- Job Description Toads Pens is looking for a Walmart Marketplace specialist to help us finish and lau
+
+## F2041 Japan-Based Personal Support Assistant
+- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Project Management, Customer Support, Virtual Assistant, Phone Support, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Japan-Based-Personal-Support-Assistant
+- I am looking for someone based in Japan who can provide online support with some of my activities th
+
+## F2040 Polished Cover Letter Writing
+- found: 2026-12-03 05:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Grant Writing, Creative Writing
+- url: https://www.freelancer.com/projects/business-writing/Polished-Cover-Letter-Writing
+- I need a compelling cover letter that clearly communicates my value to prospective employers. I can 
+
+## F2039 Modern Retail Flyer Design
+- found: 2026-12-03 05:31 | CAD 30.0-250.0 fixed | bids: 107
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/indesign/Modern-Retail-Flyer-Design
+- I need a single-page retail flyer that spotlights our key products alongside clear, compelling price
+
+## F2038 STAR Complete Static HTML Site Clone
+- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 191
+- skills: JavaScript, Website Design, SEO, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Complete-Static-HTML-Site-Clone
+- I need every page of my current website reproduced as static HTML, CSS, and vanilla JavaScript while
+
+## F2037 Family Property Transfer Deed
+- found: 2026-12-03 05:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Legal, Contracts, Legal Research, Property Law, Real Estate, Compliance
+- url: https://www.freelancer.com/projects/real-estate/Family-Property-Transfer-Deed
+- I need a the recorders forms filled out to a family member or trust in the United States. Requirem
+
+## F2036 Multi-Channel Sales Growth Campaign for an astrology Vastu and fengshui Brand
+- found: 2026-12-03 05:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Internet Marketing, Marketing, Advertising, Public Relations, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Multi-Channel-Sales-Growth-Campaign
+- I’m preparing a focused push to convert more prospects into paying customers and need a marketer who
+
+## F2035 STAR Integrasi & Troubleshoot Barcode Warehouse
+- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: .NET, Data Processing, Data Entry, Training, Excel, Troubleshooting
+- url: https://www.freelancer.com/projects/troubleshooting/Integrasi-Troubleshoot-Barcode-Warehouse
+- INDONESIAN ONLY - TANGERANG SELATAN AREA Saya perlu menghubungkan dua printer Zebra, tiga scanner K
+
+## F2034 Mock Interview Preparation
+- found: 2026-12-03 05:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Interviewing, Public Speaking
+- url: https://www.freelancer.com/projects/public-speaking/Mock-Interview-Preparation
+- I need someone to read a script I created for a mock interview for a class i am in
+
+## F2033 Clear Explanatory Article Needed
+- found: 2026-12-03 05:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Clear-Explanatory-Article-Needed
+- I need a well-structured article that explains a chosen topic in simple, engaging language. I’ll sha
+
+## F2032 Airbnb & NDIS Marketing Strategy
+- found: 2026-12-03 05:31 | AUD 250.0-750.0 fixed | bids: 46
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Airbnb-NDIS-Marketing-Strategy
+- I operate a beachfront home in Christies Beach that doubles as a holiday escape and an NDIS short-te
+
+## F2031 Instagram Facebook Promotional Post Designs
+- found: 2026-12-03 05:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Graphic Design, Banner Design, Photoshop, Illustrator, Branding, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Facebook-Promotional-Post
+- I need a set of striking social-media visuals that will directly promote my products and services on
 
 ## F2030 Brisbane Event Photography
 - found: 2026-12-03 04:31 | AUD 250.0-750.0 fixed | bids: 0
@@ -6330,51 +6420,3 @@ updated: 2026-12-03 04:31 Istanbul
 - skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, Conversion Rate Optimization
 - url: https://www.freelancer.com/projects/seo-writing/Conversion-Driven-Product-Descriptions
 - I need a skilled copywriter to craft persuasive product descriptions that directly drive online sale
-
-## F975 Local SEO Audit for Driving School
-- found: 2026-11-30 04:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/Website-Audit/Local-SEO-Audit-for-Driving
-- I own a driving school website: https://roadmastersdrivingschoolva.com/. I also have social media ac
-
-## F974 Experienced NDIS Admin Support (Must have experience) -- 2
-- found: 2026-11-30 04:31 | AUD 8.0-15.0 hourly | bids: 7
-- skills: Project Management, Data Entry, Accounting, Audit, Tax Law, Compliance
-- url: https://www.freelancer.com/projects/project-management/Experienced-NDIS-Admin-Support-Must
-- I run an Australian disability services practice and need ongoing, intermediate-level help from some
-
-## F973 Custom Karaoke Track Creation
-- found: 2026-11-30 04:31 | CAD 10.0-30.0 fixed | bids: 2
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
-- url: https://www.freelancer.com/projects/music-production/Custom-Karaoke-Track-Creation
-- I'm looking for a skilled musician to create a karaoke track for a song. Requirements: - Instrumen
-
-## F972 HOT STAR Full Report Typing & Formatting
-- found: 2026-11-30 04:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Data Entry, Excel, Report Writing, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Full-Report-Typing-Formatting
-- I will send you a set of scanned PDF pages that contain the entire content of my report. Your job is
-
-## F971 VIN & Plate Owner Lookup
-- found: 2026-11-30 04:31 | USD 10.0-1000.0 fixed | bids: 8
-- skills: Data Processing, Legal Research, Data Visualization, Data Analysis, Data Integration, Data Collection
-- url: https://www.freelancer.com/projects/data-analysis/VIN-Plate-Owner-Lookup
-- I regularly investigate vehicle-related legal matters and need reliable, lawful access to full conta
-
-## F970 STAR tloXP Plate & VIN Lookup
-- found: 2026-11-30 04:31 | USD 10.0-100.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Excel, Microsoft Access, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-analysis/tloXP-Plate-VIN-Lookup
-- I have a set of license plates and VINs that I need run through tloXP—or another legally authorized 
-
-## F969 Исполнительная документация для сдачи объекта（）
-- found: 2026-11-30 04:31 | USD 11.0-14.0 hourly | bids: 3
-- skills: Project Management, Data Entry
-- url: https://www.freelancer.com/projects/project-management/project-40842200
-- Работа долгосрочная, предпочтение отдаем носителям русского языка. Тре́буется носи́тель языка́, рабо
-
-## F968 STAR Virtual Assistant: Data Entry & Outreach
-- found: 2026-11-30 04:31 | USD 8.0-15.0 hourly | bids: 24
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, CRM, Email Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Virtual-Assistant-Data-Entry-Outreach
-- I’m looking for a reliable virtual assistant who can own three core activities for me on an ongoing 
