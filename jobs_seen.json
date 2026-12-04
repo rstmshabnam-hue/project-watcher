@@ -572,92 +572,20 @@
 "li:4498502231": 1796364080,
 "li:4495784205": 1796364080,
 "li:4472958370": 1796364080,
-"li:4498281973": 1796364080
+"li:4498281973": 1796364080,
+"li:4459153808": 1796371274,
+"li:4495778657": 1796371274,
+"li:4495772964": 1796371274,
+"li:4495775681": 1796371274,
+"li:4495792081": 1796371274,
+"li:4495777729": 1796371274,
+"li:4495787097": 1796371274,
+"li:4497510075": 1796371274
 },
-"counter": 444,
-"last_run": 1796364080.9162896,
+"counter": 452,
+"last_run": 1796371274.495786,
 "initialized": true,
 "sent": [
-{
-"num": "J145",
-"title": "Satış Danışmanı – İstanbul",
-"company": "Atalay Yazılım",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494272891",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1795960877,
-"asian": false
-},
-{
-"num": "J146",
-"title": "Aerospace Application Specialist, Eskişehir",
-"company": "Sandvik Coromant",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4461187511",
-"location": "Greater Istanbul",
-"t": 1795960877,
-"asian": false
-},
-{
-"num": "J147",
-"title": "German Speaking Customer Representative",
-"company": "TELUS Digital",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4416642901",
-"location": "Greater Istanbul",
-"t": 1795960877,
-"asian": false
-},
-{
-"num": "J148",
-"title": "MV Pre-order Quotation Leader",
-"company": "Eaton",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4469742927",
-"location": "Greater Istanbul",
-"t": 1795960877,
-"asian": false
-},
-{
-"num": "J149",
-"title": "3D Artist - New Puzzle Games",
-"company": "Rollic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4484358405",
-"location": "Istanbul, Türkiye",
-"t": 1795960877,
-"asian": false
-},
-{
-"num": "J150",
-"title": "Kurumsal Satış ve İş Geliştirme Yöneticisi",
-"company": "Vizyoner Bakış Eğitim ve Danışmanlık",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494294161",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J151",
-"title": "Salesperson",
-"company": "Hyper Flow AI & Robotics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494276866",
-"location": "Greater Istanbul",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J152",
-"title": "Otomotiv Proje ve Operasyon Yöneticisi",
-"company": "E-Autotrek",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494287528",
-"location": "Istanbul, Türkiye",
-"t": 1795968073,
-"asian": false
-},
 {
 "num": "J153",
 "title": "Digital Marketing Specialist",
@@ -3576,6 +3504,86 @@
 "url": "https://www.linkedin.com/jobs/view/4498281973",
 "location": "Istanbul, Türkiye",
 "t": 1796364080,
+"asian": false
+},
+{
+"num": "J445",
+"title": "Sales Manager (International)",
+"company": "Doğuş Teknoloji",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4459153808",
+"location": "Istanbul, Türkiye",
+"t": 1796371274,
+"asian": false
+},
+{
+"num": "J446",
+"title": "Business Development Specialist (Dual Citizenship: Turkish & EU)",
+"company": "KARUB HOLDİNG",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495778657",
+"location": "Beyoglu, Istanbul, Türkiye",
+"t": 1796371274,
+"asian": false
+},
+{
+"num": "J447",
+"title": "Kurumsal Satış ve Pazarlama Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495772964",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796371274,
+"asian": false
+},
+{
+"num": "J448",
+"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
+"company": "Metropolmed Health Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495775681",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1796371274,
+"asian": true
+},
+{
+"num": "J449",
+"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495792081",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1796371274,
+"asian": true
+},
+{
+"num": "J450",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Mor Yapım Reklam Ajansı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495777729",
+"location": "Umraniye, Istanbul, Türkiye",
+"t": 1796371274,
+"asian": false
+},
+{
+"num": "J451",
+"title": "Performance Marketing Senior Specialist",
+"company": "MediaMarkt Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495787097",
+"location": "Istanbul, Türkiye",
+"t": 1796371274,
+"asian": false
+},
+{
+"num": "J452",
+"title": "Senior Sales Executive (Banking & Financial Services)",
+"company": "VeriPark",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497510075",
+"location": "Istanbul, Türkiye",
+"t": 1796371274,
 "asian": false
 }
 ]

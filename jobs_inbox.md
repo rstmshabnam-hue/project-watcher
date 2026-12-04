@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 09:01 Istanbul
+updated: 2026-12-04 11:01 Istanbul
+
+## J452 Senior Sales Executive (Banking & Financial Services)
+- VeriPark | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4497510075
+
+## J451 Performance Marketing Senior Specialist
+- MediaMarkt Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4495787097
+
+## J450 Satış ve Pazarlama Uzmanı
+- Mor Yapım Reklam Ajansı | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4495777729
+
+## J449 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4495792081
+
+## J448 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
+- Metropolmed Health Group | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4495775681
+
+## J447 Kurumsal Satış ve Pazarlama Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4495772964
+
+## J446 Business Development Specialist (Dual Citizenship: Turkish & EU)
+- KARUB HOLDİNG | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4495778657
+
+## J445 Sales Manager (International)
+- Doğuş Teknoloji | Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
+- url: https://www.linkedin.com/jobs/view/4459153808
 
 ## J444 Global Sales Lead
 - Zuzzuu | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 09:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-04 09:01 Istanbul
 ## J153 Digital Marketing Specialist
 - titrazh | Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
 - url: https://www.linkedin.com/jobs/view/4496070731
-
-## J152 Otomotiv Proje ve Operasyon Yöneticisi
-- E-Autotrek | Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4494287528
-
-## J151 Salesperson
-- Hyper Flow AI & Robotics | Greater Istanbul | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4494276866
-
-## J150 Kurumsal Satış ve İş Geliştirme Yöneticisi
-- Vizyoner Bakış Eğitim ve Danışmanlık | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4494294161
-
-## J149 3D Artist - New Puzzle Games
-- Rollic | Istanbul, Türkiye | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4484358405
-
-## J148 MV Pre-order Quotation Leader
-- Eaton | Greater Istanbul | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4469742927
-
-## J147 German Speaking Customer Representative
-- TELUS Digital | Greater Istanbul | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4416642901
-
-## J146 Aerospace Application Specialist, Eskişehir
-- Sandvik Coromant | Greater Istanbul | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4461187511
-
-## J145 Satış Danışmanı – İstanbul
-- Atalay Yazılım | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4494272891
