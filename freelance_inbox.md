@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 19:31 Istanbul
+updated: 2026-12-04 20:31 Istanbul
+
+## F2627 Detailed Negative-Space SVG Creation
+- found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 97
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, SVG
+- url: https://www.freelancer.com/projects/svg/Detailed-Negative-Space-SVG-Creation
+- I’ll supply a raster image and need it converted into a clean, single-colour SVG that uses negative 
+
+## F2626 Product Promotion Poster & Social Content
+- found: 2026-12-04 20:31 | USD 15.0-25.0 hourly | bids: 47
+- skills: Graphic Design, Photoshop, Illustrator, Brochure Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Product-Promotion-Poster-Social-Content
+- I need a creative designer to turn my product-and-service offer into eye-catching visuals that I can
+
+## F2625 Facebook & Instagram Ad Content
+- found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 41
+- skills: Copywriting, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-marketing/Facebook-Instagram-Content-40850615
+- I’m looking for a sharp copy-first creative who can jump in immediately and craft high-impact social
+
+## F2624 Abstract Geometric Wall Mural
+- found: 2026-12-04 20:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Visual Arts, Creative Design, Mural Painting
+- url: https://www.freelancer.com/projects/mural-painting/Abstract-Geometric-Wall-Mural
+- I'm looking for a talented wall mural artist to create a photo-worthy feature wall. The mural should
+
+## F2623 Revise Torsional Vibration Lab Report
+- found: 2026-12-04 20:31 | USD 30.0-250.0 fixed | bids: 31
+- skills: Engineering, Matlab and Mathematica, Technical Writing, Mechanical Engineering, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/matlab/Revise-Torsional-Vibration-Lab-Report
+- Mechanical / vibration engineer needed to revise a torsional vibration lab report (Word + MATLAB) 
+
+## F2622 STAR Handwritten Images Re-Typed PDF
+- found: 2026-12-04 20:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Data Entry, Excel, PDF, Adobe InDesign, Word, Typing
+- url: https://www.freelancer.com/projects/typing/Handwritten-Images-Typed-PDF
+- I have a set of handwritten page scans that must be re-typed into a clean, searchable PDF. The finis
+
+## F2621 Textes marketing Instagram & Facebook
+- found: 2026-12-04 20:31 | EUR 250.0-750.0 fixed | bids: 19
+- skills: Copywriting, Internet Marketing, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-writing/Textes-marketing-Instagram-Facebook
+- Je recherche un(e) expert(e) capable de rédiger des textes percutants et convaincants spécialement p
+
+## F2620 STAR Image Contact Details Extraction
+- found: 2026-12-04 20:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/data-annotation/Image-Contact-Details-Extraction
+- I have a folder of photos that contain business cards and other small documents. From every image, I
+
+## F2619 STAR Recover Backend & Neon Database and order flow
+- found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 45
+- skills: System Admin, Linux, MySQL, Node.js, PostgreSQL, Ubuntu
+- url: https://www.freelancer.com/projects/digitalocean/Recover-Backend-Neon-Database-order
+- I accidentally destroyed the original Ubuntu droplet on DigitalOcean and spun up a new App Platform 
+
+## F2618 Looking for Strategic Marketing & Brand Leadership Partners for Future AI Chip Venture – ASMD (2030 Vision)
+- found: 2026-12-04 20:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Marketing, Market Research, Growth Hacking, Digital Marketing, Brand Management, Leadership Development
+- url: https://www.freelancer.com/projects/marketing/Looking-for-Strategic-Marketing-Brand
+- ​We are building ASMD (Advanced Semiconductor Microprocessor Design), an ambitious next-generation f
+
+## F2617 STAR AI Sales & Finance Analytics Dashboard
+- found: 2026-12-04 20:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Python, Software Architecture, Statistics, Statistical Analysis, NumPy, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Sales-Finance-Analytics-Dashboard
+- I have a collection of sales and finance datasets that need to be turned into clear, decision-ready 
+
+## F2616 STAR PLC Automation for High-Speed Carton Labeller
+- found: 2026-12-04 20:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Project Management, Electronics, PLC & SCADA, Electrical Engineering, PCB Layout, Documentation
+- url: https://www.freelancer.com/projects/plc/PLC-Automation-for-High-Speed
+- We are looking for an experienced Industrial Automation Engineer to develop a complete PLC and autom
+
+## F2615 STAR Manual QA for ERP Accounting SaaS
+- found: 2026-12-04 20:31 | USD 30.0-250.0 fixed | bids: 53
+- skills: Accounting, Testing / QA, Software Testing, Test Automation, Website Testing, Business Analysis
+- url: https://www.freelancer.com/projects/saas/Manual-for-ERP-Accounting-SaaS
+- # Independent Manual QA Testing – SaaS ERP & Accounting Platform We are looking for an experienced 
 
 ## F2614 Dark-Web Threat Intelligence Research
 - found: 2026-12-04 19:31 | INR 1500.0-12500.0 fixed | bids: 3
@@ -6249,99 +6327,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Google Adwords, Facebook Marketing, Google Analytics, Conversion Rate Optimization, Google Tag Management, Lead Generation
 - url: https://www.freelancer.com/projects/lead-generation/Full-Funnel-Attribution-Tracking
 - I run a multi-location site that lives in several GoHighLevel sub-accounts. Each location controls i
-
-## F1573 Research Paper on Empire Bins Impact
-- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Research, Technical Writing, Report Writing, Research Writing, Academic Writing, Writing
-- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Empire-Bins-Impact
-- I need a research paper analyzing the Empire Bins, part of NYC's plastic bins pilot program in Harle
-
-## F1572 PDF to Word Conversion
-- found: 2026-12-01 19:31 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Data Entry, Editing, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40845175
-- I have a collection of regular PDFs—each with selectable text—that I need turned into fully editable
-
-## F1571 Instagram Posts for Rajeshwari
-- found: 2026-12-01 19:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Posts-for-Rajeshwari
-- I need a skilled content creator to craft engaging Instagram posts that capture Rajeshwari’s voice a
-
-## F1570 Beginner Content Writer Needed for Simple Blog Articles.
-- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Content-Writer-Needed-for-40845223
-- I run a growing website that targets small business owners who want straightforward advice on busine
-
-## F1569 European Care Roles Job Descriptions
-- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, Human Resources, Ghostwriting, Article Writing, Recruitment, Employment Law
-- url: https://www.freelancer.com/projects/human-resources/European-Care-Roles-Job-Descriptions
-- I need a skilled writer to create clear, engaging job descriptions for entry-level care workers and 
-
-## F1568 Email Support for Ecommerce Orders
-- found: 2026-12-01 19:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Proofreading, Customer Support, eCommerce, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/customer-service/Email-Support-for-Ecommerce-Orders-40845188
-- I need a detail-oriented freelancer to take full ownership of our customer inbox and keep our buyers
-
-## F1567 Recruiter to help Zerohash
-- found: 2026-12-01 19:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Project Management, Marketing, Human Resources, Software Development, Data Analytics, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Recruiter-help-Zerohash
-- Zerohash is actively hiring for many roles of the company. Developers, data analysists, marketing ex
-
-## F1566 STAR Shopify Creator Outreach Campaign
-- found: 2026-12-01 19:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Copywriting, Internet Marketing, Sales, Google Adwords, Email Marketing, Mailchimp
-- url: https://www.freelancer.com/projects/email-marketing/Shopify-Creator-Outreach-Campaign
-- I need an email-marketing specialist who can jump straight into my Shopify Collabs dashboard, pull t
-
-## F1565 Industrial Engineer for OEE Assessment
-- found: 2026-12-01 19:31 | INR 37500.0-75000.0 fixed | bids: 1
-- skills: Industrial Engineering
-- url: https://www.freelancer.com/projects/industrial-engineering/Industrial-Engineer-for-OEE-Assessment
-- Profile: Industrial Engineer, Machine Productivity Assessment Qualification: B.E./B.Tech in Industr
-
-## F1564 STAR Toy Warehouse Excel Tracker
-- found: 2026-12-01 19:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-vba/Toy-Warehouse-Excel-Tracker
-- Help me build a single-workbook solution in Microsoft Excel that keeps my toy warehouse organised fr
-
-## F1563 Fresh Social Media Post Copywriting
-- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 43
-- skills: Facebook Marketing, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/article-writing/Fresh-Social-Media-Post-Copywriting
-- I need a set of original, scroll-stopping social media captions created from scratch. The goal is to
-
-## F1562 Soporte y Capacitación de Software
-- found: 2026-12-01 19:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Training, SQL, Troubleshooting, Technical Support, Software Development, Customer Service
-- url: https://www.freelancer.com/projects/technical-support/Soporte-Capacitaci-Software
-- Técnico(a) de Soporte y Capacitación de Sistemas En LATINSOFT estamos buscando una persona dinámica
-
-## F1561 Classic Business Card Design
-- found: 2026-12-01 19:31 | USD 15.0-25.0 hourly | bids: 165
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Business Card Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Classic-Business-Card-Design-40845163
-- I need a classic, professional business card that reflects our company’s polished image. The front s
-
-## F1560 UAE IT Business Head
-- found: 2026-12-01 19:31 | AUD 250.0-750.0 fixed | bids: 21
-- skills: Research, Sales, Cloud Computing, Salesforce.com, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/lead-generation/UAE-Lead-Generation
-- I’m expanding our IT and software-development practice and need a proactive Arabic- and English-spea
-
-## F1559 looking for students from various streams and college/ schools, to upload high quality notes. students should be high skilled, no AI, NO BOT, NO PLAGIARISM. contributor should be owner -- 2
-- found: 2026-12-01 19:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Engineering, Editing, Education & Tutoring, Civil Engineering, Biology, Physics
-- url: https://www.freelancer.com/projects/engineering/looking-for-students-from-various
-- looking for students from various streams and college/ schools, to upload high quality notes. studen
-
-## F1558 Write 2026 Technology Trends Article
-- found: 2026-12-01 19:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Java, Cloud Computing, Article Writing, C++ Programming, Robotics, Artificial Intelligence
-- url: https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article
-- Top 10 Technology Trends to Watch in 2026 Introduction Technology is changing the world faster tha
