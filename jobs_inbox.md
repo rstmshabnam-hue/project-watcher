@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 11:01 Istanbul
+updated: 2026-12-04 13:01 Istanbul
+
+## J463 Senior Treasury & Risk Trader
+- FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4498297864
+
+## J462 Senior Human Resources Specialist
+- FLORMAR | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4495787472
+
+## J461 Fındıkzade Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni
+- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4486205499
+
+## J460 Import -Export Specialist -Sales Operation Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4498519020
+
+## J459 Kurumsal Satış Sorumlusu
+- Neon Reasürans ve Sigorta Brokerliği A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4495776712
+
+## J458 Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi
+- Garanti BBVA Leasing | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4498506321
+
+## J457 Account Manager, Google Workspace
+- Global IT International | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4482109577
+
+## J456 Project Sales Manager
+- Hannover Fairs Turkey & MENA | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4495776750
+
+## J455 Şube Dışı Kanallar Satış Müdürü
+- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4485088591
+
+## J454 Regional Sales Manager - Fleet Solutions
+- Continental | Greater Istanbul | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4486256026
+
+## J453 Lesiure Sales Manager - Hilton Istanbul Bosphorus
+- Hilton | Greater Istanbul | LinkedIn | found 2026-12-04 13:01
+- url: https://www.linkedin.com/jobs/view/4490329360
 
 ## J452 Senior Sales Executive (Banking & Financial Services)
 - VeriPark | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 11:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-04 11:01 Istanbul
 ## J164 Business Development Executive
 - Seyyar | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
 - url: https://www.linkedin.com/jobs/view/4494287844
-
-## J163 Sales Süpervisor
-- Great Fortune Hotels | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 23:01
-- url: https://www.linkedin.com/jobs/view/4494291427
-
-## J162 Satış ve Pazarlama Uzmanı
-- ENNURSAN GRUP FORKLİF MAKİNE | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-11-29 23:01
-- url: https://www.linkedin.com/jobs/view/4494285831
-
-## J161 Satış ve İş Geliştirme Müdürü (Asian side)
-- CW Plus İstanbul | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-11-29 23:01
-- url: https://www.linkedin.com/jobs/view/4494276990
-
-## J160 Satış Sorumlusu
-- Sozen Organization and Publishing | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-29 23:01
-- url: https://www.linkedin.com/jobs/view/4494500105
-
-## J159 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-29 21:01
-- url: https://www.linkedin.com/jobs/view/4494291332
-
-## J158 Dijital Medya Uzmanı
-- Alaka Pictures & Projects | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 21:01
-- url: https://www.linkedin.com/jobs/view/4494291275
-
-## J157 Motion Designer, Performance Marketing (New Grad)
-- Peak | Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4351193430
-
-## J156 E-ticaret Uzmanı
-- Sağlıkbio | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4494250837
-
-## J155 Student Marketeer - İstanbul Medeniyet Üniversitesi
-- Red Bull | Greater Istanbul | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4434493242
-
-## J154 Influencer Marketing Manager
-- I Stalk In | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4494292023
-
-## J153 Digital Marketing Specialist
-- titrazh | Istanbul, Türkiye | LinkedIn | found 2026-11-29 19:01
-- url: https://www.linkedin.com/jobs/view/4496070731

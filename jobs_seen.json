@@ -580,122 +580,23 @@
 "li:4495792081": 1796371274,
 "li:4495777729": 1796371274,
 "li:4495787097": 1796371274,
-"li:4497510075": 1796371274
+"li:4497510075": 1796371274,
+"li:4490329360": 1796378484,
+"li:4486256026": 1796378484,
+"li:4485088591": 1796378484,
+"li:4495776750": 1796378484,
+"li:4482109577": 1796378484,
+"li:4498506321": 1796378484,
+"li:4495776712": 1796378484,
+"li:4498519020": 1796378484,
+"li:4486205499": 1796378484,
+"li:4495787472": 1796378484,
+"li:4498297864": 1796378484
 },
-"counter": 452,
-"last_run": 1796371274.495786,
+"counter": 463,
+"last_run": 1796378484.0428524,
 "initialized": true,
 "sent": [
-{
-"num": "J153",
-"title": "Digital Marketing Specialist",
-"company": "titrazh",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496070731",
-"location": "Istanbul, Türkiye",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J154",
-"title": "Influencer Marketing Manager",
-"company": "I Stalk In",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494292023",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J155",
-"title": "Student Marketeer - İstanbul Medeniyet Üniversitesi",
-"company": "Red Bull",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4434493242",
-"location": "Greater Istanbul",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J156",
-"title": "E-ticaret Uzmanı",
-"company": "Sağlıkbio",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494250837",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J157",
-"title": "Motion Designer, Performance Marketing (New Grad)",
-"company": "Peak",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4351193430",
-"location": "Istanbul, Türkiye",
-"t": 1795968073,
-"asian": false
-},
-{
-"num": "J158",
-"title": "Dijital Medya Uzmanı",
-"company": "Alaka Pictures & Projects",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494291275",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795975270,
-"asian": false
-},
-{
-"num": "J159",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494291332",
-"location": "Greater Istanbul",
-"t": 1795975270,
-"asian": false
-},
-{
-"num": "J160",
-"title": "Satış Sorumlusu",
-"company": "Sozen Organization and Publishing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494500105",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1795982466,
-"asian": false
-},
-{
-"num": "J161",
-"title": "Satış ve İş Geliştirme Müdürü",
-"company": "CW Plus İstanbul",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494276990",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1795982466,
-"asian": true
-},
-{
-"num": "J162",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "ENNURSAN GRUP FORKLİF MAKİNE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494285831",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1795982466,
-"asian": false
-},
-{
-"num": "J163",
-"title": "Sales Süpervisor",
-"company": "Great Fortune Hotels",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494291427",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795982466,
-"asian": false
-},
 {
 "num": "J164",
 "title": "Business Development Executive",
@@ -3584,6 +3485,116 @@
 "url": "https://www.linkedin.com/jobs/view/4497510075",
 "location": "Istanbul, Türkiye",
 "t": 1796371274,
+"asian": false
+},
+{
+"num": "J453",
+"title": "Lesiure Sales Manager - Hilton Istanbul Bosphorus",
+"company": "Hilton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490329360",
+"location": "Greater Istanbul",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J454",
+"title": "Regional Sales Manager - Fleet Solutions",
+"company": "Continental",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486256026",
+"location": "Greater Istanbul",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J455",
+"title": "Şube Dışı Kanallar Satış Müdürü",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4485088591",
+"location": "Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J456",
+"title": "Project Sales Manager",
+"company": "Hannover Fairs Turkey & MENA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495776750",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J457",
+"title": "Account Manager, Google Workspace",
+"company": "Global IT International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482109577",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J458",
+"title": "Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi",
+"company": "Garanti BBVA Leasing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498506321",
+"location": "Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J459",
+"title": "Kurumsal Satış Sorumlusu",
+"company": "Neon Reasürans ve Sigorta Brokerliği A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495776712",
+"location": "Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J460",
+"title": "Import -Export Specialist -Sales Operation Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498519020",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J461",
+"title": "Fındıkzade Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486205499",
+"location": "Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J462",
+"title": "Senior Human Resources Specialist",
+"company": "FLORMAR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495787472",
+"location": "Istanbul, Türkiye",
+"t": 1796378484,
+"asian": false
+},
+{
+"num": "J463",
+"title": "Senior Treasury & Risk Trader",
+"company": "FTD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498297864",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796378484,
 "asian": false
 }
 ]
