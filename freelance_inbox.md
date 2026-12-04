@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 01:31 Istanbul
+updated: 2026-12-05 02:31 Istanbul
+
+## F2694 تنظيم سحوبات مجانية اجتماعية
+- found: 2026-12-05 02:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Graphic Design, Social Media Marketing, Instagram, Digital Marketing, Social Media Management, Content Strategy
+- url: https://www.freelancer.com/projects/social-media-marketing/project-40850970
+- سأطلق سلسلة من السحوبات المجانية على صفحاتي في إنستغرام وتيك توك وفيسبوك بهدف زيادة التفاعل وعدد الم
+
+## F2693 eBay Store Setup & Listings
+- found: 2026-12-05 02:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: SEO, eCommerce, Product Descriptions, eBay, Inventory Management, Market Research
+- url: https://www.freelancer.com/projects/dropshipping/eBay-Store-Setup-Listings
+- I already have an eBay seller account, but it’s still in its default state. I’d like an eBay dropshi
+
+## F2692 E-commerce Website for Jewellery Sales
+- found: 2026-12-05 02:31 | GBP 10.0-10000.0 fixed | bids: 190
+- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, eCommerce, UX / User Experience
+- url: https://www.freelancer.com/projects/web-development/commerce-Website-for-Jewellery-Sales
+- I'm seeking an experienced web developer to create a user-friendly e-commerce website for my jewelle
+
+## F2691 Analyze ‘Lost Soul’ Presidency Book
+- found: 2026-12-05 02:31 | USD 30.0-250.0 fixed | bids: 31
+- skills: Editing, Ghostwriting, Article Writing, Research Writing, History, Writing
+- url: https://www.freelancer.com/projects/book-review/Analyze-Lost-Soul-Presidency-Book
+- I’d like a thoughtful book review of Stephen F. Knott’s ​The Lost Soul of the American Presidency​. 
+
+## F2690 Sales-Driven Social Copywriting
+- found: 2026-12-05 02:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, SEO, Article Writing, Email Marketing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Sales-Driven-Social-Copywriting
+- I need an English copywriter who can jump straight into producing persuasive content that converts r
+
+## F2689 South Asia Geopolitics Research Reports
+- found: 2026-12-05 02:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Research, Technical Writing, Report Writing, Research Writing, Qualitative Research, Academic Writing
+- url: https://www.freelancer.com/projects/conflict-resolution/South-Asia-Geopolitics-Research-Reports
+- I commission standalone, remote-based research projects that unpack current geopolitical and interna
+
+## F2688 Help integrate off-the-shelf battery/inverter modules into a custom portable power station (12V, 700W)
+- found: 2026-12-05 02:31 | EUR 12.0-18.0 hourly | bids: 31
+- skills: Project Management, Electronics, Microcontroller, Electrical Engineering, PCB Layout, Technical Documentation
+- url: https://www.freelancer.com/projects/technical-documentation/Help-integrate-off-the-shelf
+- I'm building a custom-enclosure portable power station (personal project, not commercial) and need h
+
+## F2687 STAR Kommo CRM Integrations Repair
+- found: 2026-12-05 02:31 | GBP 20.0-250.0 fixed | bids: 90
+- skills: CRM, Facebook API, API, Data Integration, Google Sheets, Technical Documentation
+- url: https://www.freelancer.com/projects/api/Kommo-CRM-Integrations-Repair
+- I use Kommo as the main CRM and right now the integrations with Facebook / Instagram, Google Sheets 
+
+## F2686 PR Specialist Required – 7 Guaranteed Article Placements in US Retirement Publications
+- found: 2026-12-05 02:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Article Writing, Public Relations, Digital Marketing, Editorial Writing
+- url: https://www.freelancer.com/projects/public-relations/Specialist-Required-Guaranteed-Article
+- # PR Specialist Required – 7 Guaranteed Article Placements in US Retirement Publications **Fixed bu
+
+## F2685 STAR Google/Avvo/Yelp Review Outreach
+- found: 2026-12-05 02:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Internet Marketing, Sales, Marketing, CRM, Analytics, Email Marketing
+- url: https://www.freelancer.com/projects/automation/Google-Avvo-Yelp-Review-Outreach
+- I want to turn the appreciation my clients already share privately into public, verifiable reviews o
 
 ## F2684 Academic Wikipedia Page Creation
 - found: 2026-12-05 01:31 | USD 15.0-25.0 hourly | bids: 24
@@ -6243,63 +6303,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Research, Technical Writing, Report Writing, Research Writing, Medical Writing, Academic Writing
 - url: https://www.freelancer.com/projects/technical-writing/Literature-Review-for-Medical-Report
 - I need an experienced medical writer to develop a rigorous literature review that will serve as the 
-
-## F1644 Social Media Sales Boost
-- found: 2026-12-02 01:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Sales-Boost-40845599
-- I'm seeking an experienced social media manager to boost my sales on Instagram and Facebook Key Tas
-
-## F1643 2015 Z800 Clutch Cable Swap
-- found: 2026-12-02 01:31 | AUD 30.0-250.0 fixed | bids: 1
-- skills: Mechanical Engineering, Automotive, Technical Support, Local Job, Automotive Engineering
-- url: https://www.freelancer.com/projects/mechanical-engineering/Clutch-Cable-Swap
-- My 2015 Kawasaki Z800 has a frayed clutch cable that I’m ready to replace. I already have the correc
-
-## F1642 Minimalist Wedding Stationery Suite (Canva)
-- found: 2026-12-02 01:31 | EUR 30.0-150.0 fixed | bids: 117
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/canva/Minimalist-Wedding-Stationery-Suite
-- Looking for an experienced stationery designer to create a cohesive, 5-piece editable wedding invita
-
-## F1641 Obsidian Star Tragic Score
-- found: 2026-12-02 01:31 | EUR 250.0-750.0 fixed | bids: 13
-- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/music-production/Obsidian-Star-Tragic-Score
-- I want an original music track titled “Fall of the Obsidian Star!” that captures a vision born to up
-
-## F1640 Engaging Blog Post Creation - 01/12/2026 16:43 EST
-- found: 2026-12-02 01:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Article Rewriting, Blog Writing
-- url: https://www.freelancer.com/projects/article-rewriting/Engaging-Blog-Post-Creation-EST
-- I need a reliable writer to craft a series of well-researched, engaging blog posts for my site. Each
-
-## F1639 Audio Balancing for Music Track
-- found: 2026-12-02 01:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
-- url: https://www.freelancer.com/projects/audio-mixing-mastering/Audio-Balancing-for-Music-Track
-- I need an audio professional to enhance a music track. The primary focus is on achieving a more bala
-
-## F1638 STAR One-Page Landing Page Coding
-- found: 2026-12-02 01:31 | USD 30.0-250.0 fixed | bids: 271
-- skills: Website Design, CSS, PSD to HTML, HTML, Web Development, Frontend Development
-- url: https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding
-- I already have the full layout and copy approved, so I now need a developer to turn that finished de
-
-## F1637 Mental Health Therapy SEO Boost
-- found: 2026-12-02 01:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Mental-Health-Therapy-SEO-Boost
-- My website offers therapy, counselling and psychotherapy, and I want it to appear far higher in sear
-
-## F1636 STAR HMRC Tax Services Integration
-- found: 2026-12-02 01:31 | GBP 250.0-750.0 fixed | bids: 85
-- skills: Troubleshooting, Tax, Software Development, Compliance, API, Financial Software Development
-- url: https://www.freelancer.com/projects/api/HMRC-Tax-Services-Integration
-- I need a skilled developer to connect software to HMRC tax services, specifically Making Tax Digital
-
-## F1635 STAR Chatbot WhatsApp para Atención Automática
-- found: 2026-12-02 01:31 | USD 100000.0-? fixed | bids: 35
-- skills: Website Design, Graphic Design, Software Architecture, Chatbot, AI Chatbot Development, AI Integration
-- url: https://www.freelancer.com/projects/chatbot/Chatbot-WhatsApp-para-Atenci-Autom
-- Necesito poner en marcha un asistente virtual en WhatsApp que responda de forma automática las pregu
