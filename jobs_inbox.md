@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 17:01 Istanbul
+updated: 2026-12-04 19:01 Istanbul
+
+## J483 Account Manager (B2B Satış)
+- Kargonomi | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4496121173
+
+## J482 Digital Marketing Manager
+- team.blue | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4440044986
+
+## J481 CRM & Lifecycle Marketing Manager
+- PlusMinusOne | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4496103565
+
+## J480 D&R Dijital Pazarlama Yöneticisi
+- D&R | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4496112415
+
+## J479 Performance Marketing Specialist
+- Ticimax | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4490713128
+
+## J478 Satış Destek Koordinatörü
+- ARFERAS Mühendislik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4496113493
+
+## J477 B2B Saha Satış ve İş Geliştirme Uzmanı
+- MATRİX YAZILIM LTD ŞTİ | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4497197834
+
+## J476 Yazılım Satış Uzmanı (B2B SaaS)
+- Parola | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4496106685
+
+## J475 Away-from-Home Channel Execution Lead
+- PepsiCo | Greater Istanbul | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4496105471
+
+## J474 Export-Import Specialist -Sales Operation Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
+- url: https://www.linkedin.com/jobs/view/4498559152
 
 ## J473 Sales Manager
 - Omterra | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 17:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-04 17:01 Istanbul
 ## J184 Area Sales Manager
 - Zoomlion Türkiye | İzmir, Türkiye | LinkedIn remote | found 2026-11-30 09:01
 - url: https://www.linkedin.com/jobs/view/4496307786
-
-## J183 Sales & Business Development Manager
-- Aksa Carbon | Yalova, Türkiye | LinkedIn remote | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4491134127
-
-## J182 Büyüme ve İş Geliştirme Ekip Üyesi (Üniversite Öğrencisi) | Outfit Checkers
-- Outfit Checkers | Istanbul, Türkiye | LinkedIn | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4494501100
-
-## J181 Ürün Müdürü
-- Santa Farma Pharmaceuticals | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4484317533
-
-## J180 Pazarlama Yöneticisi
-- Rönesans Gayrimenkul Yatırım | Istanbul, Türkiye | LinkedIn | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4488162850
-
-## J179 TOPTAN SATIŞ BÖLGE MÜDÜRÜ
-- OUTMORE Group | Istanbul, Türkiye | LinkedIn | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4494509458
-
-## J178 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4494510381
-
-## J177 Bölge Satış Yöneticisi - İstanbul Anadolu (Asian side)
-- Kolay Gelsin | Istanbul, Türkiye | LinkedIn | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4384819358
-
-## J176 Saha Pazarlama Temsilcisi
-- DEFNE GIDA | Bayrampasa, Istanbul, Türkiye | LinkedIn remote | found 2026-11-30 07:01
-- url: https://www.linkedin.com/jobs/view/4494289639
-
-## J175 Profesyonel Yönetici Adayları (Emekli)
-- @E-Özgürlük | Türkiye | LinkedIn remote | found 2026-11-30 07:01
-- url: https://www.linkedin.com/jobs/view/4494267983
-
-## J174 Channel Sales Manager
-- Ruijie Networks | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-11-30 07:01
-- url: https://www.linkedin.com/jobs/view/4485451867
