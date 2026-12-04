@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 07:01 Istanbul
+updated: 2026-12-04 09:01 Istanbul
+
+## J444 Global Sales Lead
+- Zuzzuu | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 09:01
+- url: https://www.linkedin.com/jobs/view/4498281973
+
+## J443 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 09:01
+- url: https://www.linkedin.com/jobs/view/4495784205
+
+## J442 Üye İlişkileri Ticari Gelişim Müdürü (Asian side)
+- SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-04 09:01
+- url: https://www.linkedin.com/jobs/view/4498502231
 
 ## J441 Dijital Pazarlama Uzmanı
 - Blabro | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-04 07:01 Istanbul
 ## J145 Satış Danışmanı – İstanbul
 - Atalay Yazılım | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-29 17:01
 - url: https://www.linkedin.com/jobs/view/4494272891
-
-## J144 Dijital Sağlık sigortası Satış Uzman / Uzman yardımcısı
-- Mars Logistics | Istanbul, Türkiye | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4494283313
-
-## J143 Account Manager - Advanced Surgery (Diyarbakır or Malatya)
-- Baxter International Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 17:01
-- url: https://www.linkedin.com/jobs/view/4494261211
-
-## J142 İHRACAT YETKİLİSİ
-- BARKOM GROUP Drilling Rigs & Equipment Inc. | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-11-29 15:01
-- url: https://www.linkedin.com/jobs/view/4468528130
