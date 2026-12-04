@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 13:31 Istanbul
+updated: 2026-12-04 14:31 Istanbul
+
+## F2538 STAR Recreate 300-Page PDF in Word
+- found: 2026-12-04 14:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Excel, PDF, Word, Microsoft Office, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Recreate-Page-PDF-Word
+- I have a 300-page PDF whose text is already clear and selectable, so no OCR cleanup is needed. What 
+
+## F2537 Eye-Catching Packaging Design
+- found: 2026-12-04 14:31 | INR 1500.0-12500.0 fixed | bids: 50
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Creative Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Eye-Catching-Packaging-Design-40850169
+- I'm seeking an experienced graphic designer specializing in packaging. The goal is to create designs
+
+## F2536 Instagram Post Design for Upal.in Launch
+- found: 2026-12-04 14:31 | INR 400.0-750.0 hourly | bids: 25
+- skills: Graphic Design, Copywriting, Branding, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/graphic-design/Instagram-Post-Design-for-Upal
+- I'm looking for a creative Instagram post to announce a new product/service launch from Upal.in. The
+
+## F2535 STAR Personal Portfolio Website Development
+- found: 2026-12-04 14:31 | USD 8.0-15.0 hourly | bids: 99
+- skills: JavaScript, Banner Design, SEO, HTML, Database Programming, Network Administration
+- url: https://www.freelancer.com/projects/web-development/Personal-Portfolio-Website-Development-40850205
+- I want a streamlined personal portfolio site that highlights my software, website, and app projects.
+
+## F2534 Micro-Batch Luxury Perfume Boxes
+- found: 2026-12-04 14:31 | GBP 18.0-36.0 hourly | bids: 64
+- skills: Graphic Design, Manufacturing, Corporate Identity, Covers & Packaging, Product Design, Packaging Design
+- url: https://www.freelancer.com/projects/packaging-design/Micro-Batch-Luxury-Perfume-Boxes
+- My artwork files are finalised and I’m ready to put them on a short run of just five drawer-style sl
+
+## F2533 Recreate 300-Page PDF in Word
+- found: 2026-12-04 14:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Recreate-Page-PDF-Word
+- I have a 300-page PDF that needs to be fully retyped and rebuilt in Microsoft Word, mirroring the or
+
+## F2532 HOT STAR Indeed Job Posting & Candidate Sourcing
+- found: 2026-12-04 14:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Internet Marketing, Data Entry, Excel, Sales, Virtual Assistant, Human Resources
+- url: https://www.freelancer.com/projects/sales/Indeed-Job-Posting-Candidate-Sourcing
+- I need help reaching hourly, entry-level talent on Indeed for fully remote positions in sales / insu
+
+## F2531 STAR Precise Excel Data Input
+- found: 2026-12-04 14:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Precise-Excel-Data-Input
+- I have a set of raw information that must be transcribed into a clean, well-structured Excel workboo
+
+## F2530 STAR Rencana Kerja Tim Terstruktur
+- found: 2026-12-04 14:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Data Processing, Project Management, Data Entry, Excel, Powerpoint, Time Management
+- url: https://www.freelancer.com/projects/project-management/Rencana-Kerja-Tim-Terstruktur
+- Saya membutuhkan dukungan profesional untuk menyusun rencana kerja yang lebih jelas bagi proyek-proy
+
+## F2529 Shopify SEO Optimisation for Auto Parts
+- found: 2026-12-04 14:31 | AUD 30.0-250.0 fixed | bids: 195
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-SEO-Optimisation-for-Auto
+- Project: Complete SEO Audit & Optimisation – Tonal Auto Parts We are looking for an experienced Sho
+
+## F2528 New Audience Needs Research
+- found: 2026-12-04 14:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Research, Google Analytics, Analytics, SPSS Statistics, Qualitative Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/New-Audience-Needs-Research
+- I want to launch an entirely new product or service aimed at a customer segment we have never served
+
+## F2527 STAR E-commerce Site for Solar Kits
+- found: 2026-12-04 14:31 | INR 1500.0-12500.0 fixed | bids: 109
+- skills: Website Design, Graphic Design, SEO, eCommerce, HTML, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/commerce-Site-for-Solar-Kits
+- I'm looking to build a comprehensive e-commerce website dedicated to selling complete solar kits, sp
+
+## F2526 STAR BRAZIL DEVELOPERS ONLY – SENIOR FULL-STACK ASP.NET WEB FORMS / VB.NET DEVELOPER REQUIRED
+- found: 2026-12-04 14:31 | GBP 250.0-750.0 fixed | bids: 83
+- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
+- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-SENIOR-FULL
+- BRAZIL DEVELOPERS ONLY!!!! ## COMPLETE WEBSITE UPGRADE – LAYOUT, FEATURES, FUNCTIONALITY, BUG FIXING
+
+## F2525 Klaviyo Welcome Flow for Fashion
+- found: 2026-12-04 14:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Copywriting, Branding, Analytics, Email Marketing, Conversion Rate Optimization, Marketing Strategy
+- url: https://www.freelancer.com/projects/ab-testing/Klaviyo-Welcome-Flow-for-Fashion
+- I need a complete Klaviyo welcome-series flow built for my fashion label. The flow’s single objectiv
+
+## F2524 Polish AI Home-Improvement Blogs
+- found: 2026-12-04 14:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Content Writing, AI Content Creation, AI Content Editing
+- url: https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs
+- I’ll provide AI-assisted drafts for you to edit. Your job is to fact-check the content, remove fille
+
+## F2523 STAR Build an Automated Email Lead Generation System | Instantly, Outlook & Claude
+- found: 2026-12-04 14:31 | EUR 250.0-750.0 fixed | bids: 30
+- skills: Email Marketing, Microsoft Outlook, Lead Generation, B2B Marketing, Claude (Anthropic)
+- url: https://www.freelancer.com/projects/lead-generation/Build-Automated-Email-Lead-Generation
+- Required: hands-on experience using Instantly, Outlook/Microsoft 365 and Claude together. Start your
+
+## F2522 Klaviyo Welcome Email Creation
+- found: 2026-12-04 14:31 | USD 15.0-25.0 hourly | bids: 15
+- skills: Website Design, Graphic Design, Copywriting, Templates, Email Marketing, Mailchimp
+- url: https://www.freelancer.com/projects/email-marketing/Klaviyo-Welcome-Email-Creation
+- I’m ready to launch a single, high-impact welcome email in Klaviyo aimed at people who have joined o
 
 ## F2521 Facebook Posts for Seviaasmurni30
 - found: 2026-12-04 13:31 | USD 15.0-25.0 hourly | bids: 39
@@ -6258,123 +6360,3 @@ updated: 2026-12-04 13:31 Istanbul
 - skills: Graphic Design, Instructional Design, Visual Design
 - url: https://www.freelancer.com/projects/instructional-design/Comprehensive-Teaching-Handbook
 - I'm seeking an experienced content developer to do the design work on a 180-page teaching handbook a
-
-## F1478 Startup\MSME Funding Support 
-- found: 2026-12-01 13:31 | INR 600.0-15000.0 fixed | bids: 2
-- skills: Business Plans, Business Analysis, Grant Writing, Market Research, Business Writing, Business Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Startup-MSME-Funding-Support
-- We are looking for an experienced funding specialist who can provide end-to-end funding support for 
-
-## F1477 Verify Website Login From India
-- found: 2026-12-01 13:31 | GBP 10.0-20.0 fixed | bids: 33
-- skills: Web Security, Website Testing
-- url: https://www.freelancer.com/projects/website-testing/Verify-Website-Login-From-India
-- I need someone for a small task to check if something is working from India on the website
-
-## F1476 Mediclinic Nelspruit Hospital & Day Clinic Dr Faheem Seedat's Clinic, Suite 108, 1st Floor, Medical Centre 1 Louise Street, Sonheuwel, Mbombela, 1201 Mpumalanga, South Africa
-- found: 2026-12-01 13:31 | USD 10.0-35.0 fixed | bids: 1
-- skills: Photography, Project Management, Report Writing, Geolocation, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/photography/Mediclinic-Nelspruit-Hospital-Day-Clinic
-- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
-
-## F1475 STAR Premium Website Pages and Refinements
-- found: 2026-12-01 13:31 | USD 10.0-30.0 fixed | bids: 154
-- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Premium-Website-Pages-Refinements
-- I would like to add two additional, professionally designed pages to my existing website. In additio
-
-## F1474 Subtle Abs Photo Edit
-- found: 2026-12-01 13:31 | AUD 30.0-250.0 fixed | bids: 105
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Subtle-Abs-Photo-Edit
-- I need a photo edited to add subtle, natural-looking abs to a male body. The final image should have
-
-## F1473 Flipkart & Meesho Listing Specialist
-- found: 2026-12-01 13:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Photoshop, Product Descriptions, Photo Editing, eBay, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Flipkart-Meesho-Listing-Specialist
-- I run several seller accounts and need help keeping our catalogue of artificial jewellery fresh and 
-
-## F1472 Corporate Pitch Deck and Company Profile Redesign
-- found: 2026-12-01 13:31 | INR 4500.0-6000.0 fixed | bids: 43
-- skills: Graphic Design, Photoshop, Powerpoint, Branding, Corporate Identity, Brochure Design
-- url: https://www.freelancer.com/projects/branding/Corporate-Pitch-Deck-Company-Profile
-- I’m ready to give our 21-slide pitch deck and 15-slide company profile a complete visual overhaul so
-
-## F1471 SEO & ASO Growth Strategy
-- found: 2026-12-01 13:31 | USD 3000.0-5000.0 fixed | bids: 74
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/SEO-ASO-Growth-Strategy
-- We are looking for an experienced SEO and digital marketing specialist to improve our website's visi
-
-## F1470 STAR Sales Invoice Data Entry Assistant
-- found: 2026-12-01 13:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Processing, Data Entry, Excel, Web Scraping, PDF, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/Sales-Invoice-Data-Entry-Assistant
-- I have a growing stack of sales-related PDFs and scanned invoices that need to be turned into clean,
-
-## F1469 Triển Khai Marketing Đa Kênh
-- found: 2026-12-01 13:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: SEO, Marketing, Google Analytics, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/marketing/Tri-Khai-Marketing
-- Tôi cần một chuyên gia marketing full stack giúp tăng mạnh độ nhận diện thương hiệu. Mục tiêu chí
-
-## F1468 Product Graphics Designer for 50+ Items
-- found: 2026-12-01 13:31 | USD 2.0-8.0 hourly | bids: 34
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Product Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/product-design/Product-Graphics-Designer-for-Items
-- Urgent Hiring: Professional Product Graphic Designer Needed (50+ Products) I am looking for a skill
-
-## F1467 Performance Marketing Freelancer (Meta, Google, Amazon and Myntra Ads) for D2C Apparel Brand
-- found: 2026-12-01 13:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Google Adwords, Analytics, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Performance-Marketing-Freelancer-Meta
-- Oxyzone is an Indian men's premium basics brand (innerwear, polos, shirts, tees). We sell on Myntra,
-
-## F1466 STAR Kitchen Cabinetry Lead-Gen Campaigns
-- found: 2026-12-01 13:31 | CAD 250.0-750.0 fixed | bids: 73
-- skills: Website Design, Graphic Design, Internet Marketing, HTML, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Kitchen-Cabinetry-Lead-Gen-Campaigns
-- I run an online store that specialises in ready-to-assemble kitchen cabinets and accessories, and I’
-
-## F1465 200 Pages- Google File Typing
-- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/data-entry/Pages-Google-File-Typing
-- I have a set of 200 scanned PDF pages that I need reproduced in Google Docs. Each page must be typed
-
-## F1464 Senior Full-Stack TypeScript Developer (AI-First: Claude Code, Open AI Codex & Cursor) – B2B SaaS MVP
-- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 139
-- skills: Node.js, PostgreSQL, Ubuntu, Redis, Typescript, Docker
-- url: https://www.freelancer.com/projects/typescript/Senior-Full-Stack-TypeScript-Developer
-- We are looking for an experienced, fast-moving Senior Full-Stack Engineer to take a completed UI/UX 
-
-## F1463 STAR RFQ for AI Engineering and Support Team (6 Positions are in the ATTACHED)
-- found: 2026-12-01 13:31 | USD 8.0-15.0 hourly | bids: 90
-- skills: Python, Web Scraping, Django, Software Architecture, Machine Learning (ML), Data Analysis
-- url: https://www.freelancer.com/projects/machine-learning/Engineering-Support-Talent
-- Dear all, Attached is the RFQ for Engineering and Support Talent for 6 positions. Please, read it 
-
-## F1462 Cinematic Minimalist Poster Design
-- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 63
-- skills: Graphic Design, Photoshop, Typography, Illustration, Poster Design, Visual Arts
-- url: https://www.freelancer.com/projects/adobe-photoshop/Cinematic-Minimalist-Poster-Design
-- I need a striking movie poster for my short film that balances atmosphere, minimalism, and drama. Th
-
-## F1461 Grow Vietnamese B2B SaaS Organic Traffic
-- found: 2026-12-01 13:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: SEO, Answer Engine Optimization (AEO)
-- url: https://www.freelancer.com/projects/seo/Grow-Vietnamese-SaaS-Organic-Traffic
-- **Title:** SEO / AEO expert to grow organic traffic for a B2B SaaS website: results-based pay (3-mon
-
-## F1460 B2B Sales Partner – Software & IT Services (Commission-Based)
-- found: 2026-12-01 13:31 | INR 37500.0-75000.0 fixed | bids: 1
-- skills: Market Research, Sales Management, IT strategy, Lead Generation, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/b2b-marketing/Sales-Partner-Software-Services
-- I'm looking for an experienced B2B Sales Partner to help grow my independent software development an
-
-## F1459 HOT STAR 4BHK MEP & Wired Automation
-- found: 2026-12-01 13:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Engineering, CAD/CAM, Mechanical Engineering, AutoCAD, Home Automation, Revit
-- url: https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation
-- I need a complete MEP package for a new 4-bedroom residence, together with a fully wired home-automa
