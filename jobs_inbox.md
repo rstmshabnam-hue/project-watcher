@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 15:01 Istanbul
+updated: 2026-12-04 17:01 Istanbul
+
+## J473 Sales Manager
+- Omterra | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 17:01
+- url: https://www.linkedin.com/jobs/view/4497529217
+
+## J472 Satış ve İş Geliştirme Grup Müdürü
+- ManpowerGroup Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-04 17:01
+- url: https://www.linkedin.com/jobs/view/4496108468
 
 ## J471 Service Sales Account Manager
 - Siemens | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 15:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-04 15:01 Istanbul
 ## J174 Channel Sales Manager
 - Ruijie Networks | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-11-30 07:01
 - url: https://www.linkedin.com/jobs/view/4485451867
-
-## J173 Relationship Manager - Wealth Management (Middle East & Central Asia)
-- Hex Trust | Istanbul, Türkiye | LinkedIn | found 2026-11-30 07:01
-- url: https://www.linkedin.com/jobs/view/4496093853
-
-## J172 Influencer Marketing Manager
-- Mica Talent | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-11-30 05:01
-- url: https://www.linkedin.com/jobs/view/4492627715

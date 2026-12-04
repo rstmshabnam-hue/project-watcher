@@ -602,32 +602,14 @@
 "li:4495799497": 1796385680,
 "li:4495789771": 1796385680,
 "li:4480609636": 1796385680,
-"li:4489260989": 1796385680
+"li:4489260989": 1796385680,
+"li:4496108468": 1796392881,
+"li:4497529217": 1796392881
 },
-"counter": 471,
-"last_run": 1796385680.769683,
+"counter": 473,
+"last_run": 1796392881.1704082,
 "initialized": true,
 "sent": [
-{
-"num": "J172",
-"title": "Influencer Marketing Manager",
-"company": "Mica Talent",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492627715",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1796004069,
-"asian": false
-},
-{
-"num": "J173",
-"title": "Relationship Manager - Wealth Management (Middle East & Central Asia)",
-"company": "Hex Trust",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496093853",
-"location": "Istanbul, Türkiye",
-"t": 1796011267,
-"asian": false
-},
 {
 "num": "J174",
 "title": "Channel Sales Manager",
@@ -3606,6 +3588,26 @@
 "url": "https://www.linkedin.com/jobs/view/4489260989",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796385680,
+"asian": false
+},
+{
+"num": "J472",
+"title": "Satış ve İş Geliştirme Grup Müdürü",
+"company": "ManpowerGroup Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496108468",
+"location": "Istanbul, Türkiye",
+"t": 1796392881,
+"asian": false
+},
+{
+"num": "J473",
+"title": "Sales Manager",
+"company": "Omterra",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497529217",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796392881,
 "asian": false
 }
 ]
