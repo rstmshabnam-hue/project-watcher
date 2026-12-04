@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 12:31 Istanbul
+updated: 2026-12-04 13:31 Istanbul
+
+## F2521 Facebook Posts for Seviaasmurni30
+- found: 2026-12-04 13:31 | USD 15.0-25.0 hourly | bids: 39
+- skills: Graphic Design, Copywriting, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/graphic-design/Facebook-Posts-for-Seviaasmurni
+- I need fresh, engaging Facebook posts that keep the Seviaasmurni30 audience interested and active. Y
+
+## F2520 Secure Domain & Acquisition Specialist Needed to Research and Purchase Domain
+- found: 2026-12-04 13:31 | USD 10.0-50.0 fixed | bids: 7
+- skills: Legal, Accounting, Tax, DNS, Cloudflare, Market Analysis
+- url: https://www.freelancer.com/projects/domain-research/Secure-Domain-Acquisition-Specialist
+- I am looking for a knowledgeable domain specialist to help me identify, negotiate, and acquire the r
+
+## F2519 50 Pages - PDF o Word Re-Typing
+- found: 2026-12-04 13:31 | USD 15.0-25.0 hourly | bids: 104
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/data-entry/Pages-PDF-Word-Typing
+- I will send you a 50-page source file and need every word faithfully re-typed into a single, fully e
+
+## F2518 300-Page PDF to Word
+- found: 2026-12-04 13:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/transcription/Page-PDF-Word
+- I have a single PDF of roughly 300 pages that I need re-typed into an editable Microsoft Word file. 
+
+## F2517 Polished Business Report Formatting
+- found: 2026-12-04 13:31 | USD 8.0-15.0 hourly | bids: 38
+- skills: Copywriting, Data Processing, Data Entry, Report Writing, Article Writing, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Polished-Business-Report-Formatting
+- I have a completed business report in Microsoft Word that needs a professional once-over. The conten
+
+## F2516 STAR PDF Text-to-Word Conversion
+- found: 2026-12-04 13:31 | INR 1250.0-2500.0 hourly | bids: 20
+- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/word/PDF-Text-Word-Conversion-40850093
+- I have a PDF that I need transcribed into an editable Word (.docx) file. The content is plain text o
+
+## F2515 Windows Fee Tracker App - 04/12/2026 04:37 EST
+- found: 2026-12-04 13:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Software Development, Programming, Application Performance Monitoring, Database Management, Software Engineering, Desktop Application
+- url: https://www.freelancer.com/projects/application-performance-monitoring/Windows-Fee-Tracker-App-EST
+- I need a small, self-contained desktop application that runs natively on Windows and keeps the full 
+
+## F2514 Polished Business Report Formatting -- 2
+- found: 2026-12-04 13:31 | USD 8.0-15.0 hourly | bids: 26
+- skills: Copywriting, Data Processing, Data Entry, Report Writing, Article Writing, Copy Typing
+- url: https://www.freelancer.com/projects/copywriting/Polished-Business-Report-Formatting
+- I have a completed business report in Microsoft Word that needs a professional once-over. The conten
+
+## F2513 Source Social Media Marketing Clients
+- found: 2026-12-04 13:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Research, Sales, Facebook Marketing, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Source-Social-Media-Marketing-Clients
+- I run a digital-first business focused on social media and online marketing and I’m ready to expand 
+
+## F2512 Licensed PI for Vehicle Owner Lookups
+- found: 2026-12-04 13:31 | USD 10.0-1000.0 fixed | bids: 8
+- skills: Legal Research, Legal Writing, Data Analysis, Data Management, Data Protection, Contract Management
+- url: https://www.freelancer.com/projects/investigation/Licensed-for-Vehicle-Owner-Lookups
+- Licensed PI or credentialed firm needed: vehicle owner lookups (TLOxp, Accurint, IDICore, or Tracers
+
+## F2511 Sports Science Literature Research Pack
+- found: 2026-12-04 13:31 | EUR 8.0-30.0 fixed | bids: 22
+- skills: Research, Scientific Research, Research Writing, Statistical Analysis, Academic Writing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Sports-Science-Literature-Research-Pack
+- Must be legit references. I need research papers, literature and peer reviewed and published researc
+
+## F2510 STAR Verified Nordic VC/PE Contact Database
+- found: 2026-12-04 13:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Data Entry, Research, Excel, Web Search, Data Analysis, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Verified-Nordic-Contact-Database
+- Verified contact database: VC, PE and M&A firms in Sweden & Norway I need an experienced B2B resear
+
+## F2509 STAR Delhi Commercial Plumbing & Fire BOQ
+- found: 2026-12-04 13:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Project Management, Excel, Civil Engineering, AutoCAD, Bill of Materials (BOM) Analysis, Building Engineering
+- url: https://www.freelancer.com/projects/bill-of-materials-analysis/Delhi-Commercial-Plumbing-Fire-BOQ
+- Not a big project, I have a single commercial building in Delhi and I need a detailed Bill of Quanti
+
+## F2508 STAR E-commerce Product Description Specialist
+- found: 2026-12-04 13:31 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: Data Entry, Excel, Article Writing, Product Descriptions, Shopify, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/commerce-Product-Description-Specialist-40850114
+- I need crisp, accurate descriptions for the physical products in my online store. My priority is cle
+
+## F2507 Nursing Study Platform Content Creation
+- found: 2026-12-04 13:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Research, Medical, Research Writing, Medical Writing, eLearning, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Nursing-Study-Platform-Content-Creation
+- I’m putting together a comprehensive, student-friendly knowledge platform that will make day-to-day 
+
+## F2506 Rancang Bisnis Sosial Media
+- found: 2026-12-04 13:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Copywriting, Internet Marketing, SEO, Marketing, Social Media Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/social-media-marketing/Rancang-Bisnis-Sosial-Media
+- Saya ingin memulai bisnis online/digital yang menawarkan jasa pemasaran dan pengelolaan media sosial
+
+## F2505 Создание Shopify-магазина с нуля
+- found: 2026-12-04 13:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Google Analytics, Shopify Templates, Shopify, Web Development, Payment Gateway Integration, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-40850110
+- Ищем опытного специалиста по платформе Shopify для запуска современного, минималистичного интернет-м
+
+## F2504 Order & Delivery Email Support -- 2
+- found: 2026-12-04 13:31 | USD 8.0-15.0 hourly | bids: 27
+- skills: Copywriting, Data Processing, Customer Support, Editing, Virtual Assistant, Microsoft Exchange
+- url: https://www.freelancer.com/projects/copywriting/Order-Delivery-Email-Support
+- I receive a steady flow of customer emails that ask specifically about shipping costs and delivery t
+
+## F2503 Youth-Focused Health Article Writing
+- found: 2026-12-04 13:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Youth-Focused-Health-Article-Writing
+- I’m putting together a series of health and lifestyle pieces aimed at young adults who want practica
+
+## F2502 STAR Zerodha API Stabilization & Uptime
+- found: 2026-12-04 13:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: Test Automation, Brain Storming, VPS, Artificial Intelligence, Web Development, Continuous Integration
+- url: https://www.freelancer.com/projects/api-developmet/Zerodha-API-Stabilization-Uptime
+- My trading automation built on Zerodha Kite Connect is feature-complete but not production-ready. In
 
 ## F2501 Transcribe Handwritten Notes Accurately
 - found: 2026-12-04 12:31 | INR 1250.0-2500.0 hourly | bids: 15
@@ -6258,81 +6378,3 @@ updated: 2026-12-04 12:31 Istanbul
 - skills: Engineering, CAD/CAM, Mechanical Engineering, AutoCAD, Home Automation, Revit
 - url: https://www.freelancer.com/projects/mep-design/BHK-MEP-Wired-Automation
 - I need a complete MEP package for a new 4-bedroom residence, together with a fully wired home-automa
-
-## F1458 Clean PDF Text Conversion
-- found: 2026-12-01 12:31 | USD 8.0-10.0 hourly | bids: 21
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Clean-PDF-Text-Conversion
-- I have a set of PDFs whose written content I need moved into Microsoft Word. The task is purely text
-
-## F1457 Modern Realistic Male Portrait
-- found: 2026-12-01 12:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/digital-art/Modern-Realistic-Male-Portrait
-- I’m commissioning a realistic portrait of a single man that still feels fresh, modern, and unclutter
-
-## F1456 MAV Health Company Verification
-- found: 2026-12-01 12:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, PDF, Word, Documentation, Data Collection, Field Research
-- url: https://www.freelancer.com/projects/photography/MAV-Health-Company-Verification
-- 1- Task is to visit MAV HEALTH CONSULTING CHILE SpA physically and take atleast 10-15 geotagged phot
-
-## F1455 Instagram Influencer Outreach Campaign
-- found: 2026-12-01 12:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Social Media Management
-- url: https://www.freelancer.com/projects/influencer-marketing/Instagram-Influencer-Outreach-Campaign
-- I want to move fast on an Instagram-first push and need a freelancer who can connect me with the rig
-
-## F1454 Precise Image Layout Refinement
-- found: 2026-12-01 12:31 | EUR 8.0-30.0 fixed | bids: 66
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-photoshop/Precise-Image-Layout-Refinement
-- I have one flattened document-style image that needs the trained eye of a senior Photoshop artist. T
-
-## F1453 US Organic Traffic Growth Campaign
-- found: 2026-12-01 12:31 | INR 1500.0-12500.0 fixed | bids: 43
-- skills: Website Design, Internet Marketing, SEO, Link Building, Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Organic-Traffic-Growth-Campaign
-- I need help driving purely organic, United-States traffic to my digital-marketing agency’s website. 
-
-## F1452 Dramatic Chapter-Length Romance Story
-- found: 2026-12-01 12:31 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Dramatic-Chapter-Length-Romance-Story
-- I’m looking for a skilled storyteller to craft an emotional, dramatic romance that unfolds over a ch
-
-## F1451 Bakery Digital Marketing Management
-- found: 2026-12-01 12:31 | INR 12500.0-37500.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Bakery-Digital-Marketing-Management
-- My bakery needs a consistent, city-wide digital push, and every online touchpoint has to work togeth
-
-## F1450 Reviews pas work (ONLY IF YOU LIVE IN THE UK)
-- found: 2026-12-01 12:31 | USD 100.0-110.0 fixed | bids: 23
-- skills: Facebook Marketing, Email Marketing, Content Writing, Marketing Strategy, Social Media Management, Data Analysis
-- url: https://www.freelancer.com/projects/email-marketing/Reviews-pas-work
-- What you'll do: Use our list of past clients (about [X] contacts) to run a polite outreach campaign
-
-## F1449 Outdoor LED Display Programming
-- found: 2026-12-01 12:31 | GBP 250.0-750.0 fixed | bids: 37
-- skills: Troubleshooting, Technical Support, Software Development, Programming, Content Strategy, Content Creation
-- url: https://www.freelancer.com/projects/programming/Outdoor-LED-Display-Programming
-- I'm looking for an experienced programmer to help set up a large outdoor LED display panel. The disp
-
-## F1448 STAR LinkedIn Profile Longevity Test
-- found: 2026-12-01 12:31 | USD 1000.0-1001.0 fixed | bids: 37
-- skills: Social Media Management, AI Chatbot, AI Model Development, AI Content Creation, AI Content Editing, AI Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/LinkedIn-Profile-Longevity-Test
-- I need a fresh personal LinkedIn profile opened in my real name, Andrii Osipov, with the entire feed
-
-## F1447 STAR Sell Agentic AI Solutions
-- found: 2026-12-01 12:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Sales, Sales Account Management, Sales Management, Lead Generation, Business Development, AI Consulting
-- url: https://www.freelancer.com/projects/sales/Sell-Agentic-Solutions
-- I head the Agentic AI division together with our MCP development team, and I’m looking for a sales-d
-
-## F1446 STAR Python Playwright Post-Login Automation
-- found: 2026-12-01 12:31 | INR 1500.0-12500.0 fixed | bids: 45
-- skills: C Programming, Python, Web Scraping, Software Architecture, C++ Programming, Web Development
-- url: https://www.freelancer.com/projects/automation/Python-Playwright-Post-Login-Automation
-- I already have a working Playwright framework in Python and my first priority is to extend it so tha
