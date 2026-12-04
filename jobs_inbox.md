@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 03:01 Istanbul
+updated: 2026-12-04 05:01 Istanbul
+
+## J441 Dijital Pazarlama Uzmanı
+- Blabro | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
+- url: https://www.linkedin.com/jobs/view/4495766307
+
+## J440 Yapay Zekâ Destekli Dijital Pazarlama ve Büyüme Uzmanı
+- Delta Mobilya | Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
+- url: https://www.linkedin.com/jobs/view/4495736854
 
 ## J439 Marketing Manager - Neuromodulation
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 03:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-04 03:01 Istanbul
 ## J142 İHRACAT YETKİLİSİ
 - BARKOM GROUP Drilling Rigs & Equipment Inc. | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-11-29 15:01
 - url: https://www.linkedin.com/jobs/view/4468528130
-
-## J141 Supply Chain Planner (Secondment, 1 Year Contract))
-- GSK | Greater Istanbul | LinkedIn | found 2026-11-29 15:01
-- url: https://www.linkedin.com/jobs/view/4484381227
-
-## J140 MV Pre-order Quotation Leader
-- Eaton | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 15:01
-- url: https://www.linkedin.com/jobs/view/4469761029
