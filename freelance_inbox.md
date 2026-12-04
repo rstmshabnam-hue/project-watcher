@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 23:31 Istanbul
+updated: 2026-12-05 00:31 Istanbul
+
+## F2676 Realistic Couple Sketch Portrait
+- found: 2026-12-05 00:31 | USD 30.0-250.0 fixed | bids: 79
+- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Art Installation
+- url: https://www.freelancer.com/projects/drawing/Realistic-Couple-Sketch-Portrait
+- I'm seeking a talented artist to create a realistic pencil sketch portrait of a couple. The portrait
+
+## F2675 Realistic Couple Sketch Portrait -- 2
+- found: 2026-12-05 00:31 | USD 30.0-250.0 fixed | bids: 58
+- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Art Installation
+- url: https://www.freelancer.com/projects/drawing/Realistic-Couple-Sketch-Portrait-40850841
+- I'm seeking a talented artist to create a realistic pencil sketch portrait of a couple. The portrait
+
+## F2674 Nursing care
+- found: 2026-12-05 00:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Human Resources, Career Coaching
+- url: https://www.freelancer.com/projects/human-resources/Nursing-care
+- I am a PCL-qualified nurse with a solid 10-year track record in direct patient care and ward managem
+
+## F2673 Photo Composite & Object Insertion
+- found: 2026-12-05 00:31 | USD 3000.0-5000.0 fixed | bids: 41
+- skills: Photoshop, After Effects, Photo Editing, Photoshop Design, Image Processing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photo-Composite-Object-Insertion
+- I have several images that need precise compositing work. The main task is to take a person or objec
+
+## F2672 Fashion & Beauty Dropship Sourcing
+- found: 2026-12-05 00:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Supplier Sourcing, Logistics, Inventory Management, Shopify, Customer Service, Shipping
+- url: https://www.freelancer.com/projects/dropshipping/Fashion-Beauty-Dropship-Sourcing
+- I run a Shopify store that specializes in fashion accessories, beauty items, and wigs. To keep scali
+
+## F2671 Urgent Facebook Access Recovery
+- found: 2026-12-05 00:31 | GBP 20.0-250.0 fixed | bids: 11
+- skills: Social Media Marketing, Risk Management, Social Media Management, Account Management, Facebook Development, Digital Forensics
+- url: https://www.freelancer.com/projects/facebook-developer/Urgent-Facebook-Access-Recovery
+- I am looking for an experienced cybersecurity specialist who can assist with recovering a Facebook a
+
+## F2670 Remote Support Job Sourcing
+- found: 2026-12-05 00:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Internet Marketing, Data Entry, Research, Leads, Web Search, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Remote-Support-Job-Sourcing
+- I need help tracking down fresh, legitimate openings for a fully-remote customer service position wh
+
+## F2669 STAR USA County Electrical Inspection Directory
+- found: 2026-12-05 00:31 | USD 250.0-750.0 fixed | bids: 59
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Database Development
+- url: https://www.freelancer.com/projects/research/USA-County-Electrical-Inspection
+- I need a comprehensive directory of electrical inspection contacts for every county in the United St
+
+## F2668 SEO for Shipping Leads and Calls - New
+- found: 2026-12-05 00:31 | USD 375.0-750.0 fixed | bids: 47
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-for-Shipping-Leads-Calls
+- ## Project Overview We are looking for an experienced SEO company or specialist that can guarantee a
 
 ## F2667 Texas PE Go-Kart Site Plan -- 2
 - found: 2026-12-04 23:31 | USD 750.0-1500.0 fixed | bids: 73
@@ -6261,87 +6315,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Project Management, Training, Cloud Computing, Technical Support, Software Development, VMware
 - url: https://www.freelancer.com/projects/automation/AVEVA-Batch-Training-Sandbox
 - I am an automation engineer preparing for an upcoming project involving AVEVA System Platform (Appli
-
-## F1624 Future Income Loss Calculation
-- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Legal, Research, Accounting, Financial Research, Finance, Business Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Future-Income-Loss-Calculation
-- I need a comprehensive calculation of future income loss for a personal injury claim. This is due to
-
-## F1623 Photo Shadow Removal & Enhancement
-- found: 2026-12-01 23:31 | USD 10.0-30.0 fixed | bids: 85
-- skills: Photoshop, iPhone, Objective C, Photo Editing, Swift, Image Processing
-- url: https://www.freelancer.com/projects/photo-editing/Photo-Shadow-Removal-Enhancement
-- I have one high-resolution photo that is too dark and needs swift, expert attention. Please eliminat
-
-## F1622 Structural Engineering Drawings for Permit
-- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 80
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Design
-- url: https://www.freelancer.com/projects/engineering-drawing/Structural-Engineering-Drawings-for
-- I'm seeking a skilled structural engineer to create detailed structural engineering drawings. These 
-
-## F1621 STAR Add Physical Product in Webflow
-- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 292
-- skills: Website Design, eCommerce, HTML, BigCommerce, Stripe, Web Development
-- url: https://www.freelancer.com/projects/webflow/Add-Physical-Product-Webflow
-- I have an existing Webflow site with e-commerce enabled, and I’m ready to offer a new physical produ
-
-## F1620 STAR Shopify Theme Upgrade & Migration
-- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 162
-- skills: CSS, HTML, Shopify Templates, Shopify, Git, JSON
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Theme-Upgrade-Migration
-- I am ready to move our store to the latest release of the same Shopify theme, but every line of cust
-
-## F1619 North Carolina Electrical PE Seal Needed
-- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Electronics, CAD/CAM, Electrical Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/electrical-engineering/North-Carolina-Electrical-Seal-Needed
-- I have a set of electrical plans that cover an upcoming service upgrade in North Carolina. The scope
-
-## F1618 Script & Story Writer for Instagram Reels (Comedy + Aesthetic Vlogs)
-- found: 2026-12-01 23:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Audio Services, Ghostwriting, Article Writing, Voice Talent, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/comedy-writing/Script-Story-Writer-for-Instagram
-- Hi! I'm an Instagram creator (@unoffcial.areeb) making comedy skits and aesthetic vlogs. I'm looking
-
-## F1617 Comedic Thriller Book Writer for Summer Camp
-- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Editing, Fiction, Book Writing, Short Stories, Creative Writing, Audio Production
-- url: https://www.freelancer.com/projects/script-writing/Comedic-Thriller-Book-Writer-for
-- I'm looking for a talented scriptwriter to craft a comedic thriller radio script. Requirements: - 
-
-## F1616 Academic Review: Korean Culture Book
-- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Research, Article Writing, Research Writing, Content Writing, Academic Writing, Academic Research
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Review-Korean-Culture-Book
-- I need a critical academic review of a 272-page book on Korean culture. Rather than a simple recap
-
-## F1615 Teach English to Children Online
-- found: 2026-12-01 23:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: English Tutoring, Zoom
-- url: https://www.freelancer.com/projects/english-tutoring/Teach-English-Children-Online
-- I run a growing online language program for young learners and need additional teachers to handle ne
-
-## F1614 STAR Build Role-Based University Management System -- 2
-- found: 2026-12-01 23:31 | USD 30.0-250.0 fixed | bids: 141
-- skills: C Programming, JavaScript, CSS, HTML, Web Development, Backend Development
-- url: https://www.freelancer.com/projects/backend-development/Build-Role-Based-University-Management
-- The student logs in using their university code (e.g., 2023001) and password 1234. They have eight s
-
-## F1613 AI Response Evaluation Assistant Needed
-- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Data Processing, Content Writing, Data Analysis, Data Management, AI Content Editing, AI Quality Assurance
-- url: https://www.freelancer.com/projects/ai-content-editing/Response-Evaluation-Assistant-Needed
-- Your main task will be to read AI-generated answers, compare alternatives and identify problems with
-
-## F1612 STAR Reddit Mentions for AI Visibility
-- found: 2026-12-01 23:31 | USD 250.0-750.0 fixed | bids: 79
-- skills: Python, Internet Marketing, Research, Social Media Marketing, Search Engine Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Reddit-Mentions-for-Visibility
-- I run a software-based online service and I’ve noticed that AI products like Google’s new Overviews,
-
-## F1611 STAR AI Time-Saving Consumer Startup Concept -- 2
-- found: 2026-12-01 23:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Business Analysis, Market Research, Business Consulting, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-app-development/Time-Saving-Consumer-Startup-Concept
-- I want to build a completely new, AI-powered venture that helps everyday consumers reclaim lost minu
