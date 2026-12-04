@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 21:31 Istanbul
+updated: 2026-12-04 22:31 Istanbul
+
+## F2658 B2B Software Sales Demo Partner
+- found: 2026-12-04 22:31 | USD 25.0-50.0 hourly | bids: 9
+- skills: Sales, CRM, ERP, Sales Promotion, Software Sales, Account Management
+- url: https://www.freelancer.com/projects/erp/Software-Sales-Demo-Partner
+- Commission-Based Sales & Demo Partner – Retrievia (Software) | Remote Retrievia builds systems tha
+
+## F2657 Simple Renovation Schedule with Critical Path
+- found: 2026-12-04 22:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Project Scheduling, Construction Management
+- url: https://www.freelancer.com/projects/construction-management/Simple-Renovation-Schedule-with-Critical
+- I need a construction schedule for a simple renovation project, highlighting the critical path. The 
+
+## F2656 Immediate Cease-and-Desist Email
+- found: 2026-12-04 22:31 | EUR 8.0-30.0 fixed | bids: 11
+- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Immediate-Cease-Desist-Email
+- I need a professional cease-and-desist email to address harassment. The email should demand the reci
+
+## F2655 Immediate Cease-and-Desist Email -- 2
+- found: 2026-12-04 22:31 | EUR 8.0-30.0 fixed | bids: 8
+- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Immediate-Cease-Desist-Email-40850757
+- I need a professional cease-and-desist email to address harassment. The email should demand the reci
+
+## F2654 Lead-Focused E-Commerce Ad Creatives
+- found: 2026-12-04 22:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Graphic Design, Advertising, Photo Editing, Social Media Marketing, Digital Marketing, Product Photography
+- url: https://www.freelancer.com/projects/advertising/Lead-Focused-Commerce-Creatives
+- Most online businesses struggle to convert basic smartphone photos into ads that people actually cli
+
+## F2653 Rank Etsy Listings for Competitive Keywords
+- found: 2026-12-04 22:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Internet Marketing, SEO, Link Building, Marketing, Conversion Rate Optimization, Etsy
+- url: https://www.freelancer.com/projects/etsy/Rank-Etsy-Listings-for-Competitive
+- Hello, I am looking for an experienced and results-driven Etsy SEO and Ranking Specialist to help r
+
+## F2652 HOT STAR Comprehensive GIS Layer Digitization
+- found: 2026-12-04 22:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Excel, Cartography & Maps, Geolocation, Geospatial, Data Integration, ArcGIS
+- url: https://www.freelancer.com/projects/arcgis/Comprehensive-GIS-Layer-Digitization
+- I need to turn a collection of scanned paper maps, high-resolution satellite or aerial imagery, and 
+
+## F2651 STAR Survey Response Data Entry
+- found: 2026-12-04 22:31 | INR 1250.0-2500.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Survey-Response-Data-Entry-40850741
+- I have a batch of survey responses sitting in an online form/spreadsheet that now needs to live in a
+
+## F2650 STAR Complete Villa Quantity Takeoff
+- found: 2026-12-04 22:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Project Management, Excel, CAD/CAM, Building Architecture, AutoCAD, Building Information Modeling
+- url: https://www.freelancer.com/projects/quantity-surveying/Complete-Villa-Quantity-Takeoff
+- Hello, I am looking to hire a specialized Quantity Surveyor to prepare a complete and accurate Quan
+
+## F2649 STAR Excel Bank Ledger Reconciliation and Cleanup
+- found: 2026-12-04 22:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: Data Processing, Data Entry, Accounting, Excel, Excel Macros, Data Cleansing
+- url: https://www.freelancer.com/projects/data-cleansing/Excel-Bank-Ledger-Reconciliation-Cleanup
+- All of the bank and card activity for the past several months sits in a series of Microsoft Excel wo
+
+## F2648 STAR Complete Villa Quantity Takeoff -- 2
+- found: 2026-12-04 22:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Project Management, Excel, CAD/CAM, Building Architecture, AutoCAD, Building Information Modeling
+- url: https://www.freelancer.com/projects/excel/Complete-Villa-Quantity-Takeoff-fix
+- Hello, I am looking to hire a specialized Quantity Surveyor to prepare a complete and accurate Quan
+
+## F2647 X.com Finance Audience Growth Specialist
+- found: 2026-12-04 22:31 | USD 2.0-8.0 hourly | bids: 12
+- skills: Finance, Market Research, Analytics, Financial Analysis, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/social-media-management/com-Finance-Audience-Growth-Specialist
+- I run a finance-focused X account packed with original charts, trade ideas, and commentary; now I wa
+
+## F2646 STAR Ecosistema IA para Gestión empresa de servicios agropecuarios
+- found: 2026-12-04 22:31 | USD 30.0-250.0 fixed | bids: 66
+- skills: CRM, Data Analysis, Automation, AI Chatbot Development, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-automation/Ecosistema-para-Gesti-empresa-servicios
+- Búsqueda de freelancer especializado en Inteligencia Artificial y automatización empresarial Buscam
 
 ## F2645 US Business Representative Needed
 - found: 2026-12-04 21:31 | USD 30.0-250.0 fixed | bids: 4
@@ -6333,63 +6411,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting, Content Writing
 - url: https://www.freelancer.com/projects/academic-writing/Humanize-Tech-Literature-Review-Writing
 - I have a completed literature review in the technology/engineering field that reads a little too muc
-
-## F1590 Transcribe Scanned Documents Accurately - 01/12/2026 12:24 EST
-- found: 2026-12-01 21:32 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Proofreading, Transcription, Word, Copy Typing, OCR, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Transcribe-Scanned-Documents-Accurately-40845318
-- I have a collection of scanned pages that need to become clean, editable text files. Your task is st
-
-## F1589 Concise Writing for Project Completion
-- found: 2026-12-01 21:32 | USD 15.0-25.0 hourly | bids: 43
-- skills: Proofreading, Technical Writing, Editing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Concise-Writing-for-Project-Completion
-- I need a clear, well-structured piece of written content delivered ready for use. The topic, length,
-
-## F1588 London University Credential Verification
-- found: 2026-12-01 21:32 | USD 10.0-90.0 fixed | bids: 1
-- skills: Photography, Research, Proofreading, Report Writing, Time Management, Documentation
-- url: https://www.freelancer.com/projects/documentation/London-University-Credential
-- I need a detail-oriented professional to verify the university degrees and transcripts of several ex
-
-## F1587 Academic Articles Clarity Editor Needed
-- found: 2026-12-01 21:32 | USD 250.0-750.0 fixed | bids: 36
-- skills: Proofreading, Editing, Article Writing, Research Writing, Article Rewriting, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Articles-Clarity-Editor-Needed
-- I have a set of articles and reports written for an academic readership—primarily students, teachers
-
-## F1586 International Business Development Partners Wanted
-- found: 2026-12-01 21:32 | USD 250.0-750.0 fixed | bids: 1
-- skills: Communications, Interviewing
-- url: https://www.freelancer.com/projects/communications/International-Business-Development
-- International Business Development Partners & Recruitment Associates Remote Collaboration Opportuni
-
-## F1585 Dental Research on Green Tea & Ginger
-- found: 2026-12-01 21:32 | USD 100.0-200.0 fixed | bids: 28
-- skills: Research, Medical, Research Writing, Medical Writing, Health, Nutrition
-- url: https://www.freelancer.com/projects/health/Dental-Research-Green-Tea-Ginger
-- I need a qualified dental researcher to evaluate scientific evidence on green tea and ginger for too
-
-## F1584 Online Reputation Management (ORM) Expert Required for Canadian Market
-- found: 2026-12-01 21:32 | CAD 2.0-8.0 hourly | bids: 6
-- skills: Public Relations, Customer Service, Digital Marketing, Content Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/digital-marketing/Online-Reputation-Management-ORM-Expert
-- We are looking for an experienced Online Reputation Management (ORM) Specialist to manage and improv
-
-## F1583 STAR Shopify POD Store Setup
-- found: 2026-12-01 21:32 | USD 250.0-750.0 fixed | bids: 339
-- skills: Website Design, HTML, Shopify Templates, Shopify, Conversion Rate Optimization, Web Development
-- url: https://www.freelancer.com/projects/web-development/Shopify-POD-Store-Setup-40845330
-- I’m ready to move beyond Amazon and open a Shopify storefront that works like a streamlined CaféPres
-
-## F1582 Software Engineer - Backend
-- found: 2026-12-01 21:32 | USD 30.0-250.0 fixed | bids: 79
-- skills: Java, Python, Project Management, Software Architecture, Software Development, Typescript
-- url: https://www.freelancer.com/projects/python/Software-Engineer-Backend
-- Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-ba
-
-## F1581 STAR AI Social Post Drafting
-- found: 2026-12-01 21:32 | INR 12500.0-37500.0 fixed | bids: 27
-- skills: Content Writing, Social Media Management, AI Chatbot, AI Model Development, AI Content Creation, AI Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting
-- I’m looking for someone who can take the key information on my website, in my blog posts, and across
