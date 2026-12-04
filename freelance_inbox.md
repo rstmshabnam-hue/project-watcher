@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 20:31 Istanbul
+updated: 2026-12-04 21:31 Istanbul
+
+## F2645 US Business Representative Needed
+- found: 2026-12-04 21:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Sales, Customer Support, Customer Service, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/business-development/Business-Representative-Needed
+- [US only] English-Speaking Business Representative – No Sales Experience Required
+
+## F2644 California Janitorial Compliance Attorney Needed
+- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Legal, Contracts, Employment Law, Legal Assistance, Legal Consultation
+- url: https://www.freelancer.com/projects/legal/California-Janitorial-Compliance
+- **California Licensed Attorney Needed – Regulatory Compliance, Penalty Mitigation and Business Regis
+
+## F2643 Detailed Product Description Copywriting
+- found: 2026-12-04 21:31 | INR 750.0-1250.0 hourly | bids: 22
+- skills: Copywriting, Proofreading, Technical Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-development/Detailed-Product-Description-Copywriting
+- I need a seasoned copywriter to craft a single, stand-alone business/product description that reads 
+
+## F2642 Single-Owner S-Corp Registration Help
+- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Legal, Accounting, Tax, Business Consulting, Corporate Law
+- url: https://www.freelancer.com/projects/business-consultant/Single-Owner-Corp-Registration-Help
+- I’m ready to formalize my new professional-services venture as an S-Corporation and need a formation
+
+## F2641 Social Media Copywriting for Engagement
+- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Copywriting, Blog, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Copywriting-for-Engagement-40850670
+- Saya sedang menyiapkan rangkaian konten media sosial dan membutuhkan copy yang luwes, ringkas, serta
+
+## F2640 B2B Sales Professionals – Recurring Monthly Commission -- 2
+- found: 2026-12-04 21:31 | GBP 250.0-750.0 fixed | bids: 5
+- skills: Sales, Recruitment, Recruiting Sales, Sales Management, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/recruitment/Sales-Professionals-Recurring-Monthly
+- Freelance Business Development & Sales Professionals Required – UK & USA Attractive Long-Term Remun
+
+## F2639 CAD Conversion with Modifications
+- found: 2026-12-04 21:31 | GBP 10.0-15.0 hourly | bids: 93
+- skills: AutoCAD, CAD Drafting Review
+- url: https://www.freelancer.com/projects/cad-drafting-review/CAD-Conversion-with-Modifications
+- I need a single PDF drawing converted into CAD. I'm also looking for someone who can add or remove p
+
+## F2638 Convert PDF Scans to Word
+- found: 2026-12-04 21:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Editing, PDF, Adobe InDesign, Word, OCR, ABBYY FineReader
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Scans-Word
+- I have a collection of scanned PDFs that need to become fully editable, proof-read Word documents. E
+
+## F2637 Recover Locked Instagram Account
+- found: 2026-12-04 21:31 | CAD 30.0-250.0 fixed | bids: 12
+- skills: Customer Support, Social Media Marketing, Instagram, Social Media Management, Account Management, Security
+- url: https://www.freelancer.com/projects/instagram/Recover-Locked-Instagram-Account-40850692
+- I need help accessing my old Instagram account. I remember the username but can't provide clear pers
+
+## F2636 Sales Partner for Web Projects
+- found: 2026-12-04 21:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Internet Marketing, Sales, Marketing, Advertising, Digital Marketing, Web Development
+- url: https://www.freelancer.com/projects/digital-marketing/Sales-Partner-for-Web-Projects
+- I’m expanding my website development studio and need a motivated sales partner who can bring in proj
+
+## F2635 STAR Tech Job Application Support
+- found: 2026-12-04 21:31 | USD 8.0-15.0 hourly | bids: 9
+- skills: Copywriting, Internet Marketing, Project Management, SEO, Technical Writing, Proposal Writing
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Tech-Job-Application-Support
+- I’m ready to win more projects on this platform but need expert, hands-on help finding the right ope
+
+## F2634 Sales Focused Digital Marketing Campaign -- 2
+- found: 2026-12-04 21:31 | USD 2.0-8.0 hourly | bids: 14
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Creative Design, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Sales-Focused-Digital-Marketing-Campaign-40850694
+- My business is ready for an aggressive digital push that translates directly into more sales. I alre
+
+## F2633 HOT STAR Namibia Scrap Yard Price Scout
+- found: 2026-12-04 21:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Data Entry, Excel, Web Scraping, Report Writing, Web Search
+- url: https://www.freelancer.com/projects/market-research/Namibia-Scrap-Yard-Price-Scout
+- I need on-the-ground confirmation of current ferrite (iron) scrap prices around Walvis Bay. Because 
+
+## F2632 Pipelined CPU Verilog Implementation
+- found: 2026-12-04 21:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Engineering, Verilog / VHDL, Microcontroller, Digital Design, FPGA, Documentation
+- url: https://www.freelancer.com/projects/documentation/Pipelined-CPU-Verilog-Implementation
+- Verilog Developer Needed – Pipelined CPU Design Looking for an experienced Verilog developer to pro
+
+## F2631 Action Feature Screenplay Writer Needed
+- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Editing, Ghostwriting, Fiction, Book Writing, Screenwriting, Creative Writing
+- url: https://www.freelancer.com/projects/screenwriting/Action-Feature-Screenplay-Writer-Needed
+- I’m looking for an experienced screenwriter who can turn my rough concept into a full-length, studio
+
+## F2630 Repeat Purchase Marketing Plan
+- found: 2026-12-04 21:31 | USD 15.0-25.0 hourly | bids: 25
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, CRM, Analytics
+- url: https://www.freelancer.com/projects/marketing-strategy/Repeat-Purchase-Marketing-Plan
+- I’m ready to scale my revenue by getting current customers to buy from me more often, and I need a p
+
+## F2629 STAR Comprehensive Typing & Social Posts
+- found: 2026-12-04 21:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Excel, Word, Copy Typing, Word Processing, Social Media Management
+- url: https://www.freelancer.com/projects/word-processing/Comprehensive-Typing-Social-Posts
+- I have a batch of material—scanned images, PDFs, and handwritten notes—that all need to be re-typed 
+
+## F2628 STAR Data & Inventory Entry VA
+- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Data-Inventory-Entry
+- I’m looking for ongoing help keeping my product, inventory, and order spreadsheets perfectly up to d
 
 ## F2627 Detailed Negative-Space SVG Creation
 - found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 97
@@ -6285,45 +6393,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Content Writing, Social Media Management, AI Chatbot, AI Model Development, AI Content Creation, AI Writing
 - url: https://www.freelancer.com/projects/ai-content-creation/Social-Post-Drafting
 - I’m looking for someone who can take the key information on my website, in my blog posts, and across
-
-## F1580 Industrial E-Plan Wiring Tool - 01/12/2026 11:20 EST
-- found: 2026-12-01 20:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Electronics, CAD/CAM, Electrical Engineering, PCB Layout, Engineering Drawing, Software Development
-- url: https://www.freelancer.com/projects/cad-solidworks/Industrial-Plan-Wiring-Tool-EST
-- I need a straightforward application that lets engineers draw precise electrical wiring diagrams for
-
-## F1579 300-Page PDF Conversion to Word
-- found: 2026-12-01 20:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Proofreading, Editing, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/Page-PDF-Conversion-Word
-- I have a single PDF of about 300 pages, all in clean, typed text. I need the entire content re-typed
-
-## F1578 Pristine Edits for Scanned Documents
-- found: 2026-12-01 20:31 | USD 10.0-30.0 fixed | bids: 55
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/photo-editing/Pristine-Edits-for-Scanned-Documents
-- Most of my day-to-day work involves cleaning and enhancing documents and other scanned files. I regu
-
-## F1577 Instagram Growth & Ad Management
-- found: 2026-12-01 20:31 | USD 30.0-250.0 fixed | bids: 55
-- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Instagram-Growth-Management-40845273
-- I run an online store that sells physical products and I’m ready to hand over the day-to-day Instagr
-
-## F1576 Dada entry 
-- found: 2026-12-01 20:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Technical Writing, Transcription, Report Writing, Article Writing
-- url: https://www.freelancer.com/projects/transcription/Dada-entry
-- मैं अपने आगामी लेखन-मार्केटिंग अभियान के लिए एक ठोस, एक-दृष्टि संक्षिप्त विवरण (ब्रीफ) तैयार करवाना 
-
-## F1575 McDonald’s Mystery Shoppers Needed from 10 Latin American Countries
-- found: 2026-12-01 20:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Data Entry, Market Research, Statistical Analysis, Data Analysis, Customer Experience
-- url: https://www.freelancer.com/projects/market-research/McDonald-Mystery-Shoppers-Needed-from
-- Hello, I am representing CERGE-EI (Joint workplace of Charles University and Czech Academy of Scienc
-
-## F1574 Full-Funnel Attribution Tracking
-- found: 2026-12-01 20:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Google Adwords, Facebook Marketing, Google Analytics, Conversion Rate Optimization, Google Tag Management, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Full-Funnel-Attribution-Tracking
-- I run a multi-location site that lives in several GoHighLevel sub-accounts. Each location controls i
