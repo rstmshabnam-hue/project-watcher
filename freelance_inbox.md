@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 05:31 Istanbul
+updated: 2026-12-04 06:31 Istanbul
+
+## F2398 On-Site Photo Verification, Mazar
+- found: 2026-12-04 06:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Photo Editing, Image Processing, Photo Retouching, Real Estate Photography
+- url: https://www.freelancer.com/projects/photography/Site-Photo-Verification-Mazar
+- I need someone currently in Mazar-e-Sharif to visit a specific business location and capture a clear
+
+## F2397 Global Casino Platform SEO Boost
+- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/digital-marketing/Global-Casino-Platform-SEO-Boost
+- Last week, I launched an online casino gaming platform (https://www.cardmaster.day). I am looking fo
+
+## F2396 Direct Channel to connect.de Needed for Energy Storage Product Review (Individuals / Freelancers / PRs Welcome)
+- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Copywriting, Marketing, Public Relations, Press Releases, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Direct-Channel-connect-Needed-for
+- I’m ready to ship our new energy-storage unit, at my expense, to someone who can guarantee an indepe
+
+## F2395 Annual Compliance For New Pvt Ltd
+- found: 2026-12-04 06:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Accounting, Intuit QuickBooks, Tax, Payroll, Compliance, Bookkeeping
+- url: https://www.freelancer.com/projects/compliance/Annual-Compliance-For-New-Pvt
+- A freshly incorporated private limited company in the food sector needs its entire statutory calenda
+
+## F2394 SaaS Support Specialist Needed
+- found: 2026-12-04 06:31 | USD 8.0-15.0 hourly | bids: 9
+- skills: Training, Customer Support, Troubleshooting, Software Testing, Technical Support, Customer Service
+- url: https://www.freelancer.com/projects/customer-support/SaaS-Support-Specialist-Needed
+- SaaS Customer Support Specialist – Long-Term, On-Demand We are a growing software company looking f
+
+## F2393 Church Sound System Overhaul
+- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, A/V Systems
+- url: https://www.freelancer.com/projects/audio-engineering/Church-Sound-System-Overhaul
+- I'm seeking a skilled audio engineer to fix multiple issues with our church sound system. The system
+
+## F2392 Rs.10 INR per page typing
+- found: 2026-12-04 06:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Data Entry, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/INR-per-page-typing-40849568
+- I will give you image files, and you need to copy type them into word document. i will give you 10 r
+
+## F2391 Konfigurasi Jaringan & IP Kantor
+- found: 2026-12-04 06:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Troubleshooting, Technical Support, DNS, Network Administration, Technical Documentation, Network Security
+- url: https://www.freelancer.com/projects/network-administration/Konfigurasi-Jaringan-Kantor
+- Jaringan kantor saya sering melambat dan koneksi putus-putus. Saya membutuhkan teknisi IT yang bisa:
+
+## F2390 Optimize Amazon Ads Campaign
+- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Internet Marketing, SEO, Google Adwords, Marketing, Keyword Research, Data Analysis
+- url: https://www.freelancer.com/projects/amazon-ads/Optimize-Amazon-Ads-Campaign
+- My Amazon PPC has drifted off course and I’m ready for a fresh set of expert eyes. I need you to div
+
+## F2389 TotallyCOS Azure Pilot — Technical Build Review
+- found: 2026-12-04 06:31 | AUD 30.0-250.0 fixed | bids: 116
+- skills: Python, Cloud Computing, SAP, Azure, Amazon Web Services, PostgreSQL
+- url: https://www.freelancer.com/projects/azure/TotallyCOS-Azure-Pilot-Technical-Build
+- TotallyCOS Pty Ltd is commissioning a fixed-price technical review of TotallyCOS, a Python/FastAPI a
+
+## F2388 STAR I need ui ux designer for jewellery erp system make new like 2027 designer and single window screen ui ux
+- found: 2026-12-04 06:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Website Design, HTML, UX / User Experience, App Design, Figma, UX Research
+- url: https://www.freelancer.com/projects/website-design/need-designer-for-jewellery-erp
+- More details: Which main screen should be designed first for the jewellery ERP system? Dashboard wi
+
+## F2387 Smart Contract Compilation Fix
+- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 110
+- skills: JavaScript, Node.js, Typescript, Blockchain, Ethereum, Solidity
+- url: https://www.freelancer.com/projects/solidity/Smart-Contract-Compilation-Fix
+- My Solidity contract refuses to compile or deploy in my Hardhat/Foundry workflow. I need the exact s
+
+## F2386 Two-Plane Permit-Ready Hangar Home
+- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 64
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/architectural-engineering/Two-Plane-Permit-Ready-Hangar
+- I am planning on building a two-storey hangar home in a U.S. jurisdiction known for particularly str
+
+## F2385 Academic Research Paper on AI -- 2
+- found: 2026-12-04 06:31 | USD 15.0-25.0 hourly | bids: 38
+- skills: Research, Technical Writing, Research Writing, Machine Learning (ML), Data Science, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Research-Paper-40849522
+- I need an in-depth research paper on a cutting-edge topic in computer science or using federated lea
+
+## F2384 Scale-Accurate Floor Plan Redraw
+- found: 2026-12-04 06:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Graphic Design, Illustrator, Adobe InDesign, AutoCAD, Adobe Illustrator, 2D Drafting
+- url: https://www.freelancer.com/projects/adobe-illustrator/Scale-Accurate-Floor-Plan-Redraw
+- I will provide a clear PDF image of an existing residential layout and need it meticulously redrawn 
 
 ## F2383 Sales-Focused Social Media Posts
 - found: 2026-12-04 05:31 | INR 1500.0-12500.0 fixed | bids: 12
@@ -6222,81 +6312,3 @@ updated: 2026-12-04 05:31 Istanbul
 - skills: Proofreading, Editing, Ghostwriting, Article Writing, Book Writing, Content Writing
 - url: https://www.freelancer.com/projects/proofreading/Hour-Book-Chapter-Summary
 - I have a full-length book that I need distilled today—chapter by chapter—into short, cohesive paragr
-
-## F1346 Create/Build Smart Contract
-- found: 2026-12-01 05:31 | USD 10.0-50.0 fixed | bids: 7
-- skills: Blockchain, Ethereum, Continuous Integration, Solidity, Smart Contracts, Web3.js
-- url: https://www.freelancer.com/projects/solidity/Create-Build-Smart-Contract
-- I need a solid BEP-20 smart contract written for the BNB Chain that lets users buy, sell and transfe
-
-## F1345 STAR Buy Approved TikTok Developer App
-- found: 2026-12-01 05:31 | USD 100.0-400.0 fixed | bids: 15
-- skills: TikTok, API Development, Tiktok Ads
-- url: https://www.freelancer.com/projects/api-developmet/Buy-Approved-TikTok-Developer-App
-- I want to acquire a fully approved TikTok developer app that I can plug straight into my website—no 
-
-## F1344 10-Page Children's Adventure Book
-- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Fiction, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Page-Children-Adventure-Book
-- I'm looking for a creative writer to craft a 10-page children's book. The story should be an engagin
-
-## F1343 Desktop Vector Design Tool Prototype
-- found: 2026-12-01 05:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Graphic Design, Software Architecture, Software Development, Qt, SVG, Prototyping
-- url: https://www.freelancer.com/projects/desktop-application/Desktop-Vector-Design-Tool-Prototype
-- I’m kicking off a small-scale prototype of a desktop application focused on logo, icon, and general 
-
-## F1342 STAR New PLC-HMI SCADA Build
-- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Electronics, Manufacturing, Microcontroller, Electrical Engineering, PCB Layout, Control Engineering
-- url: https://www.freelancer.com/projects/plc/New-PLC-HMI-SCADA-Build
-- I need a complete PLC, HMI, and SCADA package engineered from the ground up for a manufacturing mach
-
-## F1341 Ministry Lead Scraping & Email Outreach
-- found: 2026-12-01 05:31 | CAD 30.0-250.0 fixed | bids: 21
-- skills: Project Management, Email Marketing, Social Media Marketing, Data Scraping, Lead Generation, Apify
-- url: https://www.freelancer.com/projects/data-scraping/Ministry-Lead-Scraping-Email-Outreach
-- Title: Social Media Lead Scraping & Cold Email Outreach Specialist (Niche Ministry Collaboration) ​
-
-## F1340 STAR Buy Approved Facebook App
-- found: 2026-12-01 05:31 | USD 100.0-400.0 fixed | bids: 7
-- skills: Facebook Marketing, Facebook API, Facebook Development, Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-api/Buy-Approved-Facebook-App-40844050
-- I want to purchase an existing Facebook app that already has the following advanced permissions appr
-
-## F1339 تحديد معدات وتكاليف مدشة أعلاف
-- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 8
-- skills: Project Management, Manufacturing
-- url: https://www.freelancer.com/projects/project-management/project-40844033
-- أنا بصدد التقدّم إلى البنك بطلب تمويل لإنشاء مدشة أعلاف مخصَّصة لإنتاج أعلاف الدواجن بطاقة تفوق ٥ أط
-
-## F1338 STAR Accurate Excel Data Entry
-- found: 2026-12-01 05:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Scraping, Data Analysis
-- url: https://www.freelancer.com/projects/data-cleansing/Accurate-Excel-Data-Entry-40844070
-- I need a reliable freelancer to move a set of raw information into an Excel spreadsheet that I’ve al
-
-## F1337 Gestión integral de agendas y mensajes
-- found: 2026-12-01 05:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Project Management, Report Writing, Virtual Assistant, Customer Service, Time Management, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Gesti-integral-agendas-mensajes
-- Necesito apoyo administrativo continuo centrado en atender mensajes, correos y mi agenda diaria. Qui
-
-## F1336 Bantuan Perhitungan Akuntansi Tugas
-- found: 2026-12-01 05:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Accounting, Financial Analysis, Financial Accounting
-- url: https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas
-- Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fok
-
-## F1335 Bantuan Perhitungan Akuntansi Tugas -- 2
-- found: 2026-12-01 05:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Accounting, Financial Analysis, Financial Accounting
-- url: https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas-40844075
-- Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fok
-
-## F1334 STAR Zoho Inventory Xero Shopify Integration Expert
-- found: 2026-12-01 05:31 | AUD 30.0-250.0 fixed | bids: 65
-- skills: Website Design, Accounting, Cloud Computing, Inventory Management, HTML, Shopify
-- url: https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration
-- We’re an Australian business selling physical products through Shopify and directly through Zoho Inv
