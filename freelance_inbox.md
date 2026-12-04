@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 17:31 Istanbul
+updated: 2026-12-04 18:31 Istanbul
+
+## F2604 Experienced Freelance Media Sales Executive – Remote
+- found: 2026-12-04 18:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Data Entry, Sales, Advertising, Leads, Media Sales
+- url: https://www.freelancer.com/projects/b2b-marketing/Experienced-Freelance-Media-Sales
+- Hiring: Experienced Freelance Media Sales Executive – Remote Company: Achiever Media Position: Free
+
+## F2603 STAR Shopify Store Updates Needed
+- found: 2026-12-04 18:31 | GBP 10.0-11.0 fixed | bids: 186
+- skills: Website Design, HTML, Shopify Templates, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Updates-Needed-40850456
+- Need help changing a few things on Shopify store such as faqs need changing shipping information etc
+
+## F2602 Box Truck Driver Austin–DC Haul
+- found: 2026-12-04 18:31 | USD 900.0-1800.0 fixed | bids: 3
+- skills: Logistics, Customer Service, Freight
+- url: https://www.freelancer.com/projects/logistics-shipping/Box-Truck-Driver-Austin-Haul
+- I need an experienced driver to take a 26-foot Penske box truck (non-CDL) loaded with roughly 10,000
+
+## F2601 Correction orthographique mémoire académique Word
+- found: 2026-12-04 18:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Proofreading, Editing
+- url: https://www.freelancer.com/projects/editing/Correction-orthographique-moire-acad
+- Je dispose d’un mémoire rédigé sous Word et j’ai uniquement besoin d’une relecture technique : corri
+
+## F2600 SEO / AEO expert to grow organic traffic for a B2B SaaS website
+- found: 2026-12-04 18:31 | NZD 14.0-100.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/ab-testing/SEO-AEO-expert-grow-organic
+- Hi I will share the details with the shortlisted candidates. Thanks
+
+## F2599 Reliable Business Partner Wanted
+- found: 2026-12-04 18:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Project Management, Marketing, Market Research, Entrepreneurship, Marketing Strategy, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/Reliable-Business-Partner-Wanted
+- I’m ready to launch a new venture and I’d like to bring on a dependable partner who can help drive t
+
+## F2598 Correct SAP Bank Posting Errors
+- found: 2026-12-04 18:31 | USD 8.0-15.0 hourly | bids: 6
+- skills: Data Entry, Accounting, Finance, Tax, SAP, Audit
+- url: https://www.freelancer.com/projects/sap/Correct-SAP-Bank-Posting-Errors
+- Our SAP cash-book looks off because several manual bank postings were either duplicated or never ent
+
+## F2597 Home Cleaner Needed for Regular House Cleaning
+- found: 2026-12-04 18:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Customer Service, Time Management, Home Organization
+- url: https://www.freelancer.com/projects/home-organization/Home-Cleaner-Needed-for-Regular
+- My home needs ongoing attention that combines thorough cleaning with thoughtful organizing. Each vis
+
+## F2596 Immediate Hotel Kitchen Steward
+- found: 2026-12-04 18:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: House Cleaning, Commercial Cleaning, Time Management, Food Safety, Cleaning & Redrawing
+- url: https://www.freelancer.com/projects/cleaning-redrawing/Immediate-Hotel-Kitchen-Steward
+- Our resort’s kitchen team needs an extra set of hands right away. The role centers on washing dishes
+
+## F2595 Tech Blog Content Writer Needed
+- found: 2026-12-04 18:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Research, Technical Writing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/technical-writing/Tech-Blog-Content-Writer-Needed-40850481
+- I have a steady queue of technology and software topics that need to be turned into clear, engaging 
+
+## F2594 Multi-Year Tax Return Preparation
+- found: 2026-12-04 18:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Accounting, Tax, Tax Compliance, Tax Accounting, Tax Preparation
+- url: https://www.freelancer.com/projects/tax/Multi-Year-Tax-Return-Preparation
+- I have fallen behind on my tax self-assessment filings and now need every outstanding return prepare
+
+## F2593 US English Conversation Data Collection
+- found: 2026-12-04 18:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Audio Services, Data Processing, Voice Talent, Audio Production, Audio Editing, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/English-Conversation-Data-Collection
+- I am running Project 510 and need a reliable partner to gather and annotate fresh US-English speech 
+
+## F2592 STAR AI Lead Generation Strategy
+- found: 2026-12-04 18:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Data Analytics, Lead Generation, Google Ads
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Strategy
+- I want to overhaul my marketing so it actually delivers qualified leads. My priority is to attract i
 
 ## F2591 Sculpture Photogrammetry Shoot
 - found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 0
@@ -6303,87 +6381,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Python, Data Entry, Research, Excel, Web Scraping, Web Search
 - url: https://www.freelancer.com/projects/web-scraping/Global-Architecture-Firms-Database
 - Update : We are looking for an experienced freelancer or data research team to build a comprehensive
-
-## F1541 Federal Family Law Affidavit Draft
-- found: 2026-12-01 17:31 | AUD 30.0-250.0 fixed | bids: 23
-- skills: Legal Research, Legal Writing, Family Law, Legal Analysis, Legal Review
-- url: https://www.freelancer.com/projects/legal-writing/Federal-Family-Law-Affidavit-Draft
-- I have all the facts, exhibits, and dates relating to my parenting arrangements application in the F
-
-## F1540 Polished Resume in Word
-- found: 2026-12-01 17:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Graphic Design, Editing, Word, Resumes, Microsoft Office, Visual Design
-- url: https://www.freelancer.com/projects/microsoft-word/Polished-Resume-Word
-- I’m looking for a detail-oriented Word specialist who can turn my career information into a compelli
-
-## F1539 Gospel Keyboard Lessons Needed
-- found: 2026-12-01 17:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Music Production, Music Lessons
-- url: https://www.freelancer.com/projects/music-lessons/Gospel-Keyboard-Lessons-Needed
-- I’m looking for a patient, encouraging keyboard tutor who can guide me through the basics—simple cho
-
-## F1538 Instagram Growth Strategist Needed (0 to 100K Followers)
-- found: 2026-12-01 17:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Research, Editing, Business Plans, Business Analysis, Social Media Marketing, Growth Hacking
-- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Growth-Strategist-Needed-40844999
-- We are launching a new Instagram account and looking for an experienced Instagram Growth Strategist 
-
-## F1537 STAR Transfer Product Data to Excel
-- found: 2026-12-01 17:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Data Processing, Excel, Web Search, Data Cleansing, Data Extraction, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Transfer-Product-Data-Excel
-- I need all of our product, sales, and inventory records moved out of the various spreadsheets and on
-
-## F1536 STAR Virtual Assistant: Email & Support
-- found: 2026-12-01 17:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Email Marketing, Administrative Support
-- url: https://www.freelancer.com/projects/microsoft-365/Virtual-Assistant-Email-Support
-- I’m looking for a reliable assistant who can keep our inboxes at zero, our calendars perfectly synce
-
-## F1535 Cleaning Service SEO & Marketing
-- found: 2026-12-01 17:31 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/google-ads/Cleaning-Service-SEO-Marketing
-- I run JanRinse.com and need an experienced hand to lift its visibility and turn that traffic into re
-
-## F1534 Targeted B2B Lead List Build
-- found: 2026-12-01 17:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Data Entry, Research, Leads, Web Search, Email Handling, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Targeted-Lead-List-Build
-- I need a reliable lead-generation partner to compile a fresh, well-researched list of decision-maker
-
-## F1533 STAR Excel-Based Toy Warehouse Manager -- 2
-- found: 2026-12-01 17:31 | INR 400.0-750.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Excel, Editing, Inventory Management, Excel VBA
-- url: https://www.freelancer.com/projects/data-processing/Excel-Based-Toy-Warehouse-Manager
-- I’d like a single, well-structured Excel workbook that lets me stay on top of the entire toy warehou
-
-## F1532 Recreate 100-Page PDF in Docs
-- found: 2026-12-01 17:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Proofreading, Editing, Adobe InDesign, Word, Typing, Google Docs
-- url: https://www.freelancer.com/projects/indesign/Recreate-Page-PDF-Docs
-- I have a 100-page PDF made up of poor-quality scans—so nothing is selectable and everything must be 
-
-## F1531 Beginner Content Writer Needed for Simple Blog Articles.
-- found: 2026-12-01 17:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Content-Writer-Needed-for-40845058
-- I’m looking for a beginner-friendly writer who can turn simple outlines into engaging lifestyle and 
-
-## F1530 HOT STAR Template Balasan Pesan Pelanggan
-- found: 2026-12-01 17:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Copywriting, Data Processing, Data Entry, Excel, Word, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Template-Balasan-Pesan-Pelanggan
-- Saya membutuhkan kumpulan template balasan yang sopan untuk situasi saat pelanggan menanyakan harga 
-
-## F1529 HOT STAR AI Draft Instagram Carousel Copy
-- found: 2026-12-01 17:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Graphic Design, Copywriting, Ghostwriting, Content Writing, ChatGPT, GPT-4
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Draft-Instagram-Carousel-Copy
-- I want an efficient, repeatable way to turn a simple product brief into persuasive text for Instagra
-
-## F1528 STAR Collect AI Usage Survey Responses from IT/IT ES sector employees in India
-- found: 2026-12-01 17:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Data Entry, Research, Excel, Market Research, Linkedin, Analytics
-- url: https://www.freelancer.com/projects/data-collection/Collect-Usage-Survey-Responses-from
-- I need help gathering genuine survey responses from people in India’s IT / IT ES sector who rely on 
