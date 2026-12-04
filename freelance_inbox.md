@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 06:31 Istanbul
+updated: 2026-12-04 07:31 Istanbul
+
+## F2412 Professional ATS Resume & CV Writer – Long-Term Collaboration ($1/Resume)
+- found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Research, Proofreading, Technical Writing, Editing, Human Resources, Microsoft Word
+- url: https://www.freelancer.com/projects/technical-writing/Professional-ATS-Resume-Writer-Long
+- I am looking for a professional and detail-oriented Resume and CV Specialist who can prepare customi
+
+## F2411 Urgent End-Of-Lease Deep Clean
+- found: 2026-12-04 07:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: House Cleaning, General Labor, Cleaning & Redrawing
+- url: https://www.freelancer.com/projects/cleaning-redrawing/Urgent-End-Lease-Deep-Clean
+- My one-bedroom flat (bedroom, bathroom and a combined living room/open kitchen) needs an end-of-leas
+
+## F2410 Authentic Local Backlink Outreach
+- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 48
+- skills: SEO, Link Building
+- url: https://www.freelancer.com/projects/seo/Authentic-Local-Backlink-Outreach
+- I manage a portfolio of 20+ contractor websites and I’m ready to scale genuine, authority-building b
+
+## F2409 Precise 300-Page PDF Conversion
+- found: 2026-12-04 07:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Editing, PDF, Word, OCR, Word Processing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Precise-Page-PDF-Conversion
+- I need my 300-page PDF reproduced in Microsoft Word so that every page reads and looks just like the
+
+## F2408 Expert Photoshop Editing for Social Media
+- found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 42
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Social Media Marketing, Visual Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Expert-Photoshop-Editing-for-Social
+- I need a Photoshop specialist who can jump straight into a time-sensitive editing cycle for images t
+
+## F2407 Realistic Photoshop Retouch & Swap
+- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 91
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Realistic-Photoshop-Retouch-Swap
+- I have a set of high-profile images heading straight to large social media pages, so every pixel nee
+
+## F2406 Retail Stand Die-Cut Artwork
+- found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 52
+- skills: Graphic Design, Illustrator, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Retail-Stand-Die-Cut-Artwork
+- I already have two files ready for you: a blank die-cut template in PDF and the finished artwork sho
+
+## F2405 Amazon FBA PPC & Research
+- found: 2026-12-04 07:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Internet Marketing, Google Adwords, Google Analytics, Search Engine Marketing, PPC Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-PPC-Research
+- I need a data-driven Amazon FBA partner who can handle both sides of the growth equation: first, pin
+
+## F2404 Freelance TikTok Ads Specialist (Dating App / Website User Acquisition)
+- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/tiktok-ads/Freelance-TikTok-Ads-Specialist-Dating
+- Project Overview: We are looking for an experienced TikTok Ads freelancer to launch, manage, and sc
+
+## F2403 Disable Gmail Two-Step Verification
+- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Web Security, Testing / QA, Computer Security, Customer Support, Technical Support, Internet Security
+- url: https://www.freelancer.com/projects/account-management/Disable-Gmail-Two-Step-Verification
+- I need assistance removing two-step verification from my Gmail account. I can’t access the verificat
+
+## F2402 STAR Alibaba Supplier Vetting Assistant Needed
+- found: 2026-12-04 07:31 | AUD 2.0-8.0 hourly | bids: 9
+- skills: Data Entry, Product Sourcing, Market Research, Alibaba, Import/Export, Google Sheets
+- url: https://www.freelancer.com/projects/alibaba/Alibaba-Supplier-Vetting-Assistant
+- TITLE: Alibaba Sourcing Assistant - Supplier Vetting & Shortlisting (Ongoing) DESCRIPTION: We're Ha
+
+## F2401 Especialista en Meta Ads o Google Ads para captar pacientes de psicoterapia online
+- found: 2026-12-04 07:31 | USD 69.0-70.0 fixed | bids: 14
+- skills: Internet Marketing, Advertising, Digital Marketing, Lead Generation, Google Ads
+- url: https://www.freelancer.com/projects/advertising/Especialista-Meta-Ads-Google-Ads
+- Soy psicólogo clínico en Chile. Busco un profesional independiente que me ayude a conseguir contacto
+
+## F2400 Micro project jst edit few stuff to make medical certificate for leave
+- found: 2026-12-04 07:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Graphic Design, Photoshop, PDF, Photo Editing
+- url: https://www.freelancer.com/projects/photoshop/Micro-project-jst-edit-few
+- Need anyone who has basic knowledge of editing and creating a PDF file medical certificate for leave
+
+## F2399 Professional Photo Editing -- 2
+- found: 2026-12-04 07:31 | AUD 10.0-30.0 fixed | bids: 45
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/graphic-design/Professional-Photo-Editing-40849630
+- I need a professional photo edited for a media release. Requirements: - Remove additional people f
 
 ## F2398 On-Site Photo Verification, Mazar
 - found: 2026-12-04 06:31 | USD 10.0-30.0 fixed | bids: 0
@@ -6246,69 +6330,3 @@ updated: 2026-12-04 06:31 Istanbul
 - skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Affiliate Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager
 - TikTok Shop Manager – Marketing, Automation & Sales Growth We are an established U.S. e-commerce bu
-
-## F1357 Poland Rail Logistics Industry Writer
-- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Research, Article Writing, Logistics, Business Analysis, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/logistics-shipping/Poland-Rail-Logistics-Industry-Writer
-- We are looking for Poland-based professionals with experience in the railway, freight transportation
-
-## F1356 Bold Professional PowerPoint Makeover
-- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 114
-- skills: Graphic Design, Photoshop, Illustrator, Powerpoint, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/visual-design/Bold-Professional-PowerPoint-Makeover
-- I have an existing PowerPoint deck that needs a full visual and content refresh. The priority is to 
-
-## F1355 Compile QuickBooks Unpaid Invoices PDF
-- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Accounting, Intuit QuickBooks, Bookkeeping
-- url: https://www.freelancer.com/projects/bookkeeping/Compile-QuickBooks-Unpaid-Invoices-PDF
-- I need help pulling together every open or unpaid invoice for 34 specific customers inside our Quick
-
-## F1354 academic paper
-- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Research, Proofreading, Editing, Medical, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/academic-writing/academic-paper-40844129
-- I need a academic paper Deliverables 1. Complete manuscript in Word and PDF.
-
-## F1353 Home Page Service Copy Refresh
-- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, SEO, Editing, Product Descriptions, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/seo-writing/Home-Page-Service-Copy-Refresh
-- I’m looking for a concise, persuasive rewrite of my website’s Home page so visitors instantly unders
-
-## F1352 Photo Person Removal
-- found: 2026-12-01 06:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Photo-Person-Removal-40844149
-- I need a skilled photo editor to remove a large, prominent person from a photo without compromising 
-
-## F1351 Accessible PDF Remediation $15/Page Pdf
-- found: 2026-12-01 06:31 | INR 1500.0-2000.0 fixed | bids: 0
-- skills: Accessibility, AODA, Accessibility Testing, Screen Reader Compatibility, NVDA, Section 508
-- url: https://www.freelancer.com/projects/accessibiliy/Accessible-PDF-Remediation-Page-Pdf
-- I’m looking for a skilled accessibility professional who can take my existing PDFs—anything from sim
-
-## F1350 STAR Website Contact Data Entry
-- found: 2026-12-01 06:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, Web Search, Google Sheets, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Website-Contact-Data-Entry-40840163
-- I have a list of websites and need each one combed for the business name, contact person or departme
-
-## F1349 SEO Marketing Blog Articles
-- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Marketing, Article Writing, Content Writing, Content Marketing
-- url: https://www.freelancer.com/projects/content-writing/SEO-Marketing-Blog-Articles
-- I’m expanding my blog’s Business & Marketing section and need search-focused articles that bring mor
-
-## F1348 Toddler Kindness Story Writer
-- found: 2026-12-01 06:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Copywriting, Editing, Ghostwriting, Fiction, Short Stories, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Toddler-Kindness-Story-Writer-40844138
-- I need a short, engaging educational story aimed at children aged 2–4 that gently teaches kindness a
-
-## F1347 24-Hour Book Chapter Summary
-- found: 2026-12-01 06:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Book Writing, Content Writing
-- url: https://www.freelancer.com/projects/proofreading/Hour-Book-Chapter-Summary
-- I have a full-length book that I need distilled today—chapter by chapter—into short, cohesive paragr
