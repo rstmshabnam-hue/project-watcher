@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 02:31 Istanbul
+updated: 2026-12-04 03:32 Istanbul
+
+## F2371 STAR 10 usd max bid - add amazon uk price to spreedsheet for my ebay products
+- found: 2026-12-04 03:32 | USD 10.0-30.0 fixed | bids: 45
+- skills: Data Processing, Data Entry, Excel, Web Scraping, eBay, Data Analysis
+- url: https://www.freelancer.com/projects/web-scraping/usd-max-bid-add-amazon
+- 10 usd max bid - add amazon uk price to spreedsheet for my ebay products I have a spreadsheet that 
+
+## F2370 Repaint Solid-Wood Kitchen Cabinetry
+- found: 2026-12-04 03:32 | GBP 20.0-250.0 fixed | bids: 1
+- skills: Project Management, Interior Design, Painting, Customer Service
+- url: https://www.freelancer.com/projects/painting/Repaint-Solid-Wood-Kitchen-Cabinetry
+- I need a careful hand to refresh my kitchen storage. The four solid-wood cupboard doors, one exposed
+
+## F2369 STAR Excel Purchase Tracker Development
+- found: 2026-12-04 03:32 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, Report Writing, PDF, Excel VBA
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Purchase-Tracker-Development
+- I need an Excel file to efficiently track and manage purchase data. The file should be able to: - T
+
+## F2368 STAR High Volume People Data Scraper
+- found: 2026-12-04 03:32 | USD 250.0-750.0 fixed | bids: 136
+- skills: JavaScript, Python, Data Processing, Web Scraping, Software Architecture, Node.js
+- url: https://www.freelancer.com/projects/scrapy/High-Volume-People-Data-Scraper
+- I have about 100,000 public person-detail URLs from a well-known U.S. people-search site and I want 
+
+## F2367 Virtual PA for Property Listings
+- found: 2026-12-04 03:32 | USD 250.0-750.0 fixed | bids: 18
+- skills: Data Entry, Virtual Assistant, Real Estate, Property Management, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-for-Property-Listings
+- My inbox is overflowing with questions about the residential homes and apartments I currently have o
 
 ## F2366 Outdoor English Conversation Walks
 - found: 2026-12-04 02:31 | AUD 10.0-30.0 fixed | bids: 0
@@ -6270,93 +6300,3 @@ updated: 2026-12-04 02:31 Istanbul
 - skills: Python, Statistics, Statistical Analysis, SPSS Statistics, NumPy, Data Analysis
 - url: https://www.freelancer.com/projects/ai-agents/Multi-Agent-Research-Dashboard
 - I’m creating a low-level, multi-agent AI system whose single purpose is to scout the web for market 
-
-## F1321 Instagram Organic Growth
-- found: 2026-12-01 03:31 | USD 10.0-30.0 fixed | bids: 22
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Organic-Growth
-- Instagram Organic Growth & Engagement Specialist – Travel & Adventure Niche Project Overview I’m l
-
-## F1320 Clean 8x11 Tri-Fold Brochure
-- found: 2026-12-01 03:31 | CAD 30.0-250.0 fixed | bids: 125
-- skills: Graphic Design, Branding, Typography, Adobe InDesign, Covers & Packaging, Brochure Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Clean-Tri-Fold-Brochure
-- I have all of the core assets—logo, final text, and high-resolution photos—ready to go and need them
-
-## F1319 STAR Reliable Data Entry Specialist (Copy-Paste & File Uploads into Web Forms)
-- found: 2026-12-01 03:31 | EUR 30.0-60.0 fixed | bids: 64
-- skills: Copywriting, Data Processing, Data Entry, Excel, Virtual Assistant, Copy Typing
-- url: https://www.freelancer.com/projects/google-sheets/Reliable-Data-Entry-Specialist-Copy
-- We are looking for a detail-oriented and reliable Virtual Assistant to help us upload e-books onto p
-
-## F1318 Private Investor Fundraising Support
-- found: 2026-12-01 03:31 | AUD 10.0-30.0 fixed | bids: 2
-- skills: Internet Marketing, Financial Research, Business Plans, Finance
-- url: https://www.freelancer.com/projects/business-plans/Private-Investor-Fundraising-Support
-- I’m preparing to raise capital from private investors and need a seasoned financial controller / con
-
-## F1317 STAR Trading Application developer needed
-- found: 2026-12-01 03:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Python, Software Architecture, Metatrader, Financial Analysis, NumPy, Data Analysis
-- url: https://www.freelancer.com/projects/python/Trading-Application-developer-needed
-- I need a solid Python script that connects to my Brokers account through the official API, automates
-
-## F1316 STAR Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troubleshooting
-- found: 2026-12-01 03:31 | USD 249.0-250.0 fixed | bids: 64
-- skills: Linux, Microsoft Exchange, DNS, PostgreSQL, Redis, Powershell
-- url: https://www.freelancer.com/projects/microsoft-graph/Senior-Microsoft-Google-Workspace-Email
-- Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troubleshooting We are looki
-
-## F1315 Exact Form Image Edits
-- found: 2026-12-01 03:31 | USD 10.0-30.0 fixed | bids: 48
-- skills: Graphic Design, Photoshop, Illustrator, PDF, Photo Editing, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Exact-Form-Image-Edits
-- I have a high-resolution scan of a single-page form/certificate that needs to be updated. Several fi
-
-## F1314 Seamless Fabric Print Refinement
-- found: 2026-12-01 02:31 | USD 30.0-250.0 fixed | bids: 112
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, 2D Drawing
-- url: https://www.freelancer.com/projects/adobe-illustrator/Seamless-Fabric-Print-Refinement
-- I'm looking for an experienced designer to refine an existing print and match the edges for seamless
-
-## F1313 Cross-Border Tax Advisory for Coaching Platform
-- found: 2026-12-01 02:31 | CAD 250.0-750.0 fixed | bids: 15
-- skills: Accounting, Research Writing, Tax Law, Tax Compliance, Tax Management Consulting, Business Strategy
-- url: https://www.freelancer.com/projects/financial-consulting/Cross-Border-Tax-Advisory-for
-- I need a cross-border tax advisor and accountant to help me understand the tax implications and requ
-
-## F1312 Structural Plans Safety Review
-- found: 2026-12-01 02:31 | USD 150.0-500.0 fixed | bids: 30
-- skills: Building Architecture, Structural Engineering, Construction Engineering
-- url: https://www.freelancer.com/projects/construction-engineering/Structural-Plans-Safety-Review
-- Title: Alaska-licensed PE – structural review and optional stamp, residential pier/glulam house (Sol
-
-## F1311 Forensic Roofing PE Needed
-- found: 2026-12-01 02:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Project Management, Engineering, Technical Writing, Report Writing, Civil Engineering, Structural Engineering
-- url: https://www.freelancer.com/projects/report-writing/Forensic-Roofing-Needed
-- I need an independent Florida-licensed professional engineer with forensic roofing experience to pro
-
-## F1310 Organic Traffic & UGC Promoter for Audiobook App ($50 USD – 2-Week Campaign)
-- found: 2026-12-01 02:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Internet Marketing, Facebook Marketing, Affiliate Marketing, Digital Marketing, Instagram Marketing, TikTok
-- url: https://www.freelancer.com/projects/digital-marketing/Organic-Traffic-UGC-Promoter-for
-- Hi there! I am looking for proactive UGC creators, micro-influencers, or digital promoters specializ
-
-## F1309 British Magical Story Voiceover Needed
-- found: 2026-12-01 02:31 | GBP 10.0-20.0 fixed | bids: 3
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-acting/British-Magical-Story-Voiceover-Needed
-- I have written a short introduction—fewer than 200 words—that will open my son’s first-birthday vide
-
-## F1308 Deep Edit: Blog Chapters 4–5
-- found: 2026-12-01 02:31 | EUR 8.0-30.0 fixed | bids: 11
-- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Blog Writing
-- url: https://www.freelancer.com/projects/content-writing/Deep-Edit-Blog-Chapters
-- I have chapters 4 and 5 of my ongoing blog series ready in draft form, and they need a true deep edi
-
-## F1307 STAR Role-Based HRM Portal Testing
-- found: 2026-12-01 02:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Testing / QA, Software Testing, Test Automation, Usability Testing, Regression Testing
-- url: https://www.freelancer.com/projects/test-automation/Role-Based-HRM-Portal-Testing
-- I run an HRM portal that supports nine distinct user roles—Director/CEO, Super Admin, HR Admin, HR E
