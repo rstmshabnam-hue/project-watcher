@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 04:31 Istanbul
+updated: 2026-12-04 05:31 Istanbul
+
+## F2383 Sales-Focused Social Media Posts
+- found: 2026-12-04 05:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Social Media Marketing, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Sales-Focused-Social-Media-Posts
+- I need fresh, persuasive social-media content that pushes my product’s sales on Instagram, Facebook 
+
+## F2382 Seeking Global IT Partners
+- found: 2026-12-04 05:31 | USD 750.0-1500.0 fixed | bids: 2
+- skills: Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-development/Seeking-Global-Partners
+- I run a growing IT consulting firm and I’m ready to expand internationally by teaming up with like-m
+
+## F2381 Judgment Enforcement & Bank Garnishment
+- found: 2026-12-04 05:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Legal, Legal Research, Compliance, Financial Analysis, Legal Writing, Risk Assessment
+- url: https://www.freelancer.com/projects/legal/Judgment-Enforcement-Bank-Garnishment
+- I hold a state court judgment that was entered by default in my favor and is now in appellate status
+
+## F2380 Original Children’s Storybook Writer
+- found: 2026-12-04 05:31 | USD 8.0-15.0 hourly | bids: 18
+- skills: Copywriting, Editing, Ghostwriting, Fiction, Short Stories, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Original-Children-Storybook-Writer
+- I’m putting together a brand-new picture-book for children aged 3–5 and need a writer who can spin a
+
+## F2379 Boost Local Advocate Google Profile
+- found: 2026-12-04 05:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, SEO Auditing
+- url: https://www.freelancer.com/projects/keyword-research/Boost-Local-Advocate-Google-Profile
+- My law chambers serve clients for family and divorce matters right here in my own neighbourhood of B
+
+## F2378 SEO, Google Search & GEO Content Writing Expert
+- found: 2026-12-04 05:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-writing/SEO-Google-Search-GEO-Content
+- We are looking for an experienced SEO Content Writer and SEO Specialist to develop 20–25 high-qualit
+
+## F2377 admin freelance balas chat
+- found: 2026-12-04 05:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Copywriting, Data Entry, Technical Writing, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/admin-freelance-balas-chat
+- Saya memerlukan sebuah panduan praktis berbahasa Indonesia yang menjelaskan secara rinci cara memili
+
+## F2376 STAR PLC Integration for Machine Coordination
+- found: 2026-12-04 05:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Electronics, Microcontroller, PLC & SCADA, Electrical Engineering, Automation, PLC
+- url: https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination
+- I have a PLC in place but the drives, motors, and attached machines still operate as stand-alone uni
+
+## F2375 STAR AI FC27 Automation Suite
+- found: 2026-12-04 05:31 | USD 250.0-750.0 fixed | bids: 99
+- skills: Python, .NET, Windows Desktop, C# Programming, Software Architecture, Software Development
+- url: https://www.freelancer.com/projects/python/Automation-Suite
+- I’m looking for an experienced software developer to build a professional Windows desktop applicatio
 
 ## F2374 Gaza Medical Student Outreach Support
 - found: 2026-12-04 04:31 | USD 10.0-1000.0 fixed | bids: 9
@@ -6246,75 +6300,3 @@ updated: 2026-12-04 04:31 Istanbul
 - skills: Website Design, Accounting, Cloud Computing, Inventory Management, HTML, Shopify
 - url: https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration
 - We’re an Australian business selling physical products through Shopify and directly through Zoho Inv
-
-## F1333 Cinematic Movie Poster Designer Needed
-- found: 2026-12-01 04:31 | USD 30.0-250.0 fixed | bids: 60
-- skills: Graphic Design, Photography, Photoshop, Typography, Illustration, Poster Design
-- url: https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed
-- GRAPHIC DESIGNER WANTED I'm looking for a talented graphic designer to create a cinematic movie pos
-
-## F1332 Beginner Business Blog Writer
-- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, SEO, Blog, Marketing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-Blog-Writer
-- I’m putting together a new series of beginner-friendly articles that demystify core business and mar
-
-## F1331 Write Magical Adventure Kids Book
-- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/illustration/Write-Magical-Adventure-Kids-Book
-- I’d like your help crafting a lively, picture-book style story that whisks children aged 3–5 on a ma
-
-## F1330 Patient-Specific Education Content
-- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Research, Medical Writing, Content Writing, Word Processing, Public Health
-- url: https://www.freelancer.com/projects/medical-writing/Patient-Specific-Education-Content
-- I need clear, engaging patient education materials tailored to people who have a single, well-define
-
-## F1329 Photo Collage Recreation – 11 Collages | Urgent 48-Hour Delivery | Closely Match Referenc
-- found: 2026-12-01 04:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-creative-suite/Photo-Collage-Recreation-Collages-Urgent
-- I am looking for a skilled graphic designer or photo editor to recreate 11 photo collages using our 
-
-## F1328 CNC Program for Aluminum Shaft
-- found: 2026-12-01 04:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: CAD/CAM, Manufacturing, Solidworks, Manufacturing Design, CNC Programming, CNC
-- url: https://www.freelancer.com/projects/cnc-programming/CNC-Program-for-Aluminum-Shaft
-- I need a CNC program for a Star SR32 screw machine to create a simple turned aluminum shaft or pin. 
-
-## F1327 Decompile ex5
-- found: 2026-12-01 04:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: .NET, Linux, MySQL
-- url: https://www.freelancer.com/projects/mysql/Decompile
-- Need to decompile ex5 to mq5 or source code
-
-## F1326 Veranda & Pergola Feasibility Review
-- found: 2026-12-01 04:31 | USD 10.0-30.0 fixed | bids: 14
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/architectural-engineering/Veranda-Pergola-Feasibility-Review
-- I already hold complete architectural floor plans and elevations for the building, and I have been t
-
-## F1325 B2B Lead Generation Ads
-- found: 2026-12-01 04:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Ads-40843972
-- # Performance Marketing Partner Required – Miyaad We are looking for an experienced performance mar
-
-## F1324 STAR Advanced Power BI Dashboard Integration
-- found: 2026-12-01 04:31 | USD 2.0-8.0 hourly | bids: 40
-- skills: JavaScript, C# Programming, Sharepoint, SAP, HTML, Data Integration
-- url: https://www.freelancer.com/projects/power-bi/Advanced-Power-Dashboard-Integration
-- My sales, finance, and operations data lives in SAP, while project documents and task logs sit in Sh
-
-## F1323 STAR HubSpot Sales-Marketing Integration Setup
-- found: 2026-12-01 04:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: CRM, Email Marketing, Digital Marketing, Sales Management, Data Analysis, Lead Generation
-- url: https://www.freelancer.com/projects/hubspot/HubSpot-Sales-Marketing-Integration
-- I need an experienced HubSpot consultant, ideally based in South Africa, to align our sales and mark
-
-## F1322 STAR Multi-Agent Research Dashboard
-- found: 2026-12-01 04:31 | USD 15.0-25.0 hourly | bids: 94
-- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, NumPy, Data Analysis
-- url: https://www.freelancer.com/projects/ai-agents/Multi-Agent-Research-Dashboard
-- I’m creating a low-level, multi-agent AI system whose single purpose is to scout the web for market 
