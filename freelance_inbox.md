@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 16:31 Istanbul
+updated: 2026-12-04 17:31 Istanbul
+
+## F2591 Sculpture Photogrammetry Shoot
+- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Photogrammetry
+- url: https://www.freelancer.com/projects/photography/Sculpture-Photogrammetry-Shoot
+- I need a local photographer in Vitry-sur-Seine to capture Jean Dubuffet’s “Chaufferie avec cheminée,
+
+## F2590 Remote Part-Time Consultant – Oil & Gas / Petrochemical Projects (Persian Speaking)
+- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Market Research, Technical Documentation, Process Engineering
+- url: https://www.freelancer.com/projects/process-engineering/Remote-Part-Time-Consultant-Oil
+- **Location:** Remote, based in selected Asian markets **Engagement:** Part-time, project-based, with
+
+## F2589 Small Claims Representation Needed (KENYAN LAWYER)
+- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Legal, Legal Research, Legal Writing, Litigation, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal/Small-Claims-Representation-Needed
+- I have just been served with a Statement of Claim from the Small Claims Court over an alleged unpaid
+
+## F2588 Photo-to-CorelDRAW Editable Conversion -- 2
+- found: 2026-12-04 17:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Graphic Design, Vector Design, CorelDRAW
+- url: https://www.freelancer.com/projects/coreldraw/Photo-CorelDRAW-Editable-Conversion
+- I have a detailed photo-based artwork that I need rebuilt from the ground up inside CorelDRAW. The f
+
+## F2587 International Website Sales Closer
+- found: 2026-12-04 17:31 | USD 150.0-200.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Sales, Market Research, Sales Management, Closer
+- url: https://www.freelancer.com/projects/sales/International-Website-Sales-Closer-40850388
+- International Sales Closer – Website Development We are looking for an experienced and motivated In
+
+## F2586 Tech Blog Articles Needed
+- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Copywriting, SEO, Blog, Technical Writing, Editing, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Tech-Blog-Articles-Needed
+- I’m looking for a reliable English-language writer who can craft clear, engaging blog articles that 
+
+## F2585 Child Focus and Discipline Coaching
+- found: 2026-12-04 17:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Education & Tutoring, Report Writing, Research Writing, Business Analysis, Life Coaching, Time Management
+- url: https://www.freelancer.com/projects/child-counselling/Child-Focus-Discipline-Coaching
+- I'm looking for a dedicated coach to help my child improve focus, discipline, and study habits. Ke
+
+## F2584 Door Inquiry Task
+- found: 2026-12-04 17:31 | GBP 20.0-250.0 fixed | bids: 5
+- skills: Customer Support, Public Relations, Customer Service, Public Speaking, Conflict Resolution
+- url: https://www.freelancer.com/projects/customer-service/Door-Inquiry-Task
+- I need someone to knock on my old front door and ask a simple question. Requirements: -To discussed
+
+## F2583 Remote Part-Time Consultant – Oil & Gas / Petrochemical Projects (Persian Speaking) - 04/12/2026 09:10 EST
+- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Project Management, Engineering, Research, Technical Writing, Chemical Engineering, Business Analysis
+- url: https://www.freelancer.com/projects/business-analysis/Remote-Part-Time-Consultant-Oil-40850406
+- **Location:** Remote, based in selected Asian markets **Engagement:** Part-time, project-based, with
+
+## F2582 STAR Temu Order Review and Tracking
+- found: 2026-12-04 17:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Data Entry, Excel, Virtual Assistant, Product Descriptions, Market Research, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Temu-Order-Review-Tracking
+- # Temu Shopping Assistant – Product Review, Order Placement & Tracking **Project Description:** I 
+
+## F2581 PDF Scans to Editable Word - 04/12/2026 09:15 EST
+- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Graphic Design, Data Entry, PDF, Word, OCR, Word Processing
+- url: https://www.freelancer.com/projects/data-entry/PDF-Scans-Editable-Word-EST-40850413
+- I have a set of scanned pages and photographed documents that need to be turned into a fully editabl
+
+## F2580 Order & Delivery Email Support
+- found: 2026-12-04 17:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Customer Support, Order Processing, Customer Service, Time Management, Email Handling, Customer Retention
+- url: https://www.freelancer.com/projects/customer-service/Order-Delivery-Email-Support-40850382
+- I need help clearing my inbox whenever customers write in about returns, refunds, or cancellations—t
+
+## F2579 Complete Crusher Plant Fabrication Design
+- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Solidworks, Mechanical Engineering, Manufacturing Design, Product Design, Mining Engineering, DFM (Design for Manufacturing)
+- url: https://www.freelancer.com/projects/mechanical-engineering/Complete-Crusher-Plant-Fabrication
+- Complete Fabrication Design Packages – Jaw, Hammer & Impact Crushers, 4-Deck Screen and Grinding Mil
+
+## F2578 Covered Call Income Strategy Analysis
+- found: 2026-12-04 17:31 | INR 2500.0-? hourly | bids: 0
+- skills: Python, Market Research, Risk Management, Financial Analysis, Statistical Analysis, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-analysis/Covered-Call-Income-Strategy-Analysis
+- I’m holding a basket of large, well-established stocks and want to turn them into a consistent premi
+
+## F2577 Remote Presentation and Document Assistant
+- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Graphic Design, Data Entry, Powerpoint, Word, Business Writing, Canva
+- url: https://www.freelancer.com/projects/canva/Remote-Presentation-Document-Assistant
+- Remote Presentation Design & Business Document Assistant *Project Type: Fixed Price *Budget: $350
+
+## F2576 HOT STAR Storm Drain Level Sheet Creation
+- found: 2026-12-04 17:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Data Entry, Excel, Mechanical Engineering, Civil Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/cad-solidworks/Storm-Drain-Level-Sheet-Creation
+- I need a practical, site-ready level sheet based strictly on my storm-water drainage layout drawing.
+
+## F2575 STAR India-Based E-Commerce Research Assistant
+- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Data Entry, Research, Web Search, Market Research, Time Management, Internet Research
+- url: https://www.freelancer.com/projects/google-sheets/India-Based-Commerce-Research-Assistant
+- # India-Based Research Assistant - Long-Term Remote Project I'm looking for a reliable freelancer b
 
 ## F2574 PEB Designer & Quantity Estimator Needed
 - found: 2026-12-04 16:31 | INR 12500.0-37500.0 fixed | bids: 7
@@ -6285,87 +6387,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Data Entry, Research, Excel, Market Research, Linkedin, Analytics
 - url: https://www.freelancer.com/projects/data-collection/Collect-Usage-Survey-Responses-from
 - I need help gathering genuine survey responses from people in India’s IT / IT ES sector who rely on 
-
-## F1527 Teachers whose native language is English are needed to teach in China
-- found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Education & Tutoring, English Spelling, English Grammar, English Teaching, English Tutoring
-- url: https://www.freelancer.com/projects/english-tutoring/Teachers-whose-native-language-English
-- I'm in China and need a native English speaker who can turn every class into an energetic language p
-
-## F1526 4k watch hours needed on my youtube channel
-- found: 2026-12-01 16:31 | USD 50.0-55.0 fixed | bids: 14
-- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/watch-hours-needed-youtube-channel
-- I’m looking for a proven strategy that will legitimately add the remaining 4,000 public watch hours 
-
-## F1525 STAR E-commerce Website Development
-- found: 2026-12-01 16:31 | INR 12500.0-37500.0 fixed | bids: 127
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, UX / User Experience, Web Development
-- url: https://www.freelancer.com/projects/web-development/commerce-Website-Development-40844943
-- I'm looking for an experienced web developer to create an online store for me. The site needs to be 
-
-## F1524 Copywriter Konten Promosi Produk
-- found: 2026-12-01 16:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Copywriting, Branding, Advertising, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Copywriter-Konten-Promosi-Produk
-- Saya membutuhkan seorang penulis kreatif yang dapat merancang konten media sosial yang persuasif unt
-
-## F1523 Janzur and Tripoli LIbya local needed for location photography
-- found: 2026-12-01 16:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Virtual Assistant
-- url: https://www.freelancer.com/projects/photography/Janzur-Tripoli-LIbya-local-needed
-- I need a local photographer in Janzur and Tripoli to capture clear, well-lit images of 2 addresses l
-
-## F1522 STAR Two Verified FB Marketplace Accounts
-- found: 2026-12-01 16:31 | AUD 30.0-250.0 fixed | bids: 19
-- skills: Facebook Marketing, Facebook API, Digital Marketing, Social Media Management, Account Management, Facebook Development
-- url: https://www.freelancer.com/projects/facebook-marketing/Two-Verified-Marketplace-Accounts
-- I am setting up a long-term, legitimate business Marketplace presence and need two fresh, fully auth
-
-## F1521 Business Management EE Writing
-- found: 2026-12-01 16:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Business Plans, Research Writing, Business Analysis, Market Research, Business Writing, Marketing Strategy
-- url: https://www.freelancer.com/projects/academic-writing/Business-Management-Writing-40844970
-- I have to submit a full Business Management Extended Essay by 10 December and need a writer who can 
-
-## F1520 Math IA Battery Model Review
-- found: 2026-12-01 16:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Technical Writing, Statistics, Research Writing, Mathematics, Statistical Analysis, Academic Writing
-- url: https://www.freelancer.com/projects/technical-writing/Math-Battery-Model-Review
-- I already have a full draft of my Math IA that models the battery usage of the iPad Air M3. The core
-
-## F1519 Social Media Management Needed 
-- found: 2026-12-01 16:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Facebook Marketing, Research Writing, Social Media Management, Content Creation
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Management-Needed-40844986
-- I need a proactive social media specialist to take full ownership of my accounts from strategy throu
-
-## F1518 STAR PDF Invoices to Excel Conversion
-- found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 64
-- skills: Data Processing, Data Entry, Excel, PDF, OCR, Data Cleansing
-- url: https://www.freelancer.com/projects/optical-character-recognition/PDF-Invoices-Excel-Conversion
-- I have a collection of PDF invoices—some are native digital files, others may be scans—that need to 
-
-## F1517 Clear Customer-Focused Content Creation
-- found: 2026-12-01 16:31 | USD 15.0-25.0 hourly | bids: 29
-- skills: Copywriting, Proofreading, Technical Writing, Ghostwriting, Article Writing, Blog Writing
-- url: https://www.freelancer.com/projects/article-writing/Clear-Customer-Focused-Content-Creation
-- I’m looking for a writer who can turn sometimes dense or technical information into clear, engaging 
-
-## F1516 STAR Excel Data Summary Report
-- found: 2026-12-01 16:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Summary-Report
-- I have several Excel sheets filled with raw data and need a single-page “Summary” tab that rolls eve
-
-## F1515 Full-Spectrum SEO Growth
-- found: 2026-12-01 16:31 | EUR 30.0-250.0 fixed | bids: 72
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Full-Spectrum-SEO-Growth
-- I run a business-focused website and need an SEO partner who can drive a steady rise in organic visi
-
-## F1514 NSE Options Dynamic Flip Trading Bot
-- found: 2026-12-01 16:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Python, Web Scraping, Algorithm Analysis
-- url: https://www.freelancer.com/projects/NSE-Options-Dynamic-Flip-Trading
-- Project TitlePython Algo Trading Bot for NSE Index/Stock Options (Dynamic Flip & Premium Matching vi
