@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 05:01 Istanbul
+updated: 2026-12-04 07:01 Istanbul
 
 ## J441 Dijital Pazarlama Uzmanı
 - Blabro | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
