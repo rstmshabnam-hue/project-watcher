@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 07:31 Istanbul
+updated: 2026-12-04 08:31 Istanbul
+
+## F2424 Research on Remote Work Impact
+- found: 2026-12-04 08:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Research, Technical Writing, Human Resources, Article Writing, Research Writing, Psychology
+- url: https://www.freelancer.com/projects/academic-writing/Research-Remote-Work-Impact
+- I need a 2500-word research paper that explores how the transition to long-term remote work affects 
+
+## F2423 Copywriting Penjualan Website Persuasif
+- found: 2026-12-04 08:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Copywriting, SEO, Advertising, Article Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Copywriting-Penjualan-Website-Persuasif-40849677
+- Saya sedang menyiapkan situs baru yang harus sanggup menjual jasa saya secara lebih agresif kepada p
+
+## F2422 STAR Word Docs from PDFs
+- found: 2026-12-04 08:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Docs-from-PDFs
+- I have a batch of PDFs—some already text-based, others scanned as images—that I need turned into edi
+
+## F2421 Natural Indian Beauty Copywriting
+- found: 2026-12-04 08:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/Natural-Indian-Beauty-Copywriting-40849700
+- My natural Indian beauty brand needs fresh, persuasive copy that highlights our botanically sourced 
+
+## F2420 300-Page PDF to Word Retype
+- found: 2026-12-04 08:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/copy-typing/Page-PDF-Word-Retype-40849699
+- I have a 300-page PDF that I need retyped into Word. Only the text itself has to match the original;
+
+## F2419 Urban Environmental Improvement Plan
+- found: 2026-12-04 08:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Project Management, Data Analysis, Budgeting and Forecasting, Environmental Consulting, Urban Planning, Public Health
+- url: https://www.freelancer.com/projects/environmental-consulting/Urban-Environmental-Improvement-Plan
+- I need a clear, evidence-based action plan that will help my city reduce pollution and steadily impr
+
+## F2418 STAR Versatile Virtual Assistant For Developer
+- found: 2026-12-04 08:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Project Management, Data Entry, Excel, Virtual Assistant, Time Management, Internet Research
+- url: https://www.freelancer.com/projects/writing/Versatile-Virtual-Assistant-For
+- I’m a full-time software developer and my day moves quickly between code reviews, client calls, and 
+
+## F2417 250 Pages - Google Word file Typing
+- found: 2026-12-04 08:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/data-entry/Pages-Google-Word-file-Typing-40849718
+- I have 250 pages of PDF and other digital-text files that must be re-typed into a single Google Doc.
+
+## F2416 STAR Gym WhatsApp AI Assistant Setup
+- found: 2026-12-04 08:31 | USD 15.0-25.0 hourly | bids: 76
+- skills: Natural Language Processing, AI Chatbot, Conversational AI, Chatbot Integration, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot/Gym-WhatsApp-Assistant-Setup
+- I want to launch an AI-driven WhatsApp assistant that can handle incoming questions about our gym’s 
+
+## F2415 Print-Ready Artwork
+- found: 2026-12-04 08:31 | USD 10.0-30.0 fixed | bids: 75
+- skills: Graphic Design, Photoshop, Illustrator, T-Shirts, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Artwork
+- I already have finished mockups for a collection of T-shirts and hoodies; what I’m missing are the a
+
+## F2414 STAR Developer’s Data Entry Assistant
+- found: 2026-12-04 08:31 | USD 8.0-15.0 hourly | bids: 33
+- skills: Data Processing, Project Management, Data Entry, Excel, Virtual Assistant, Word
+- url: https://www.freelancer.com/projects/google-sheets/Developer-Data-Entry-Assistant
+- I need a sharp virtual assistant who can keep my project spreadsheets spotless and up to date. Most 
+
+## F2413 HOT STAR GST-ROC Filings & Loan Report
+- found: 2026-12-04 08:31 | INR 37500.0-75000.0 fixed | bids: 4
+- skills: Accounting, Excel, Finance, Audit, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-compliance/GST-ROC-Filings-Loan-Report
+- I’m a practicing CMA who manages a roster of small-to-mid-size businesses and I’m ready to bring in 
 
 ## F2412 Professional ATS Resume & CV Writer – Long-Term Collaboration ($1/Resume)
 - found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 25
@@ -6234,99 +6306,3 @@ updated: 2026-12-04 07:31 Istanbul
 - skills: Internet Marketing, SEO, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Comprehensive-Digital-Marketing-Support-40844270
 - I’m looking for a versatile digital-marketing partner who can help me grow brand awareness and stead
-
-## F1373 Panduan Jual-Beli Online
-- found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Copywriting, Article Writing, Product Descriptions, Market Research, Product Management, Content Writing
-- url: https://www.freelancer.com/projects/digital-marketing/Panduan-Jual-Beli-Online
-- Saya ingin mulai menghasilkan uang lewat jual-beli online. Metode yang paling saya minati adalah “ju
-
-## F1372 Swiss Lathe Fanuc Programmer-Operator
-- found: 2026-12-01 07:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Mechanical Engineering, CNC Programming, CNC
-- url: https://www.freelancer.com/projects/cnc/Swiss-Lathe-Fanuc-Programmer-Operator
-- I have a CNC Swiss sliding-head shop running Fanuc-controlled machines, and I need an experienced ha
-
-## F1371 HOT STAR Semak Word & Eksport PDF
-- found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, PDF
-- url: https://www.freelancer.com/projects/data-entry/Semak-Word-Eksport-PDF
-- Saya memerlukan seorang pakar Microsoft Word untuk menyunting serta membetulkan satu dokumen sebelum
-
-## F1370 Georgia PE Deck Design & Seal
-- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 30
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Architectural Engineering
-- url: https://www.freelancer.com/projects/building-designer/Georgia-Deck-Design-Seal
-- **Georgia Licensed Structural Engineer – Existing Deck Plan Review, Optimization & PE Seal** I have
-
-## F1369 Door & Window Repair Carpentry
-- found: 2026-12-01 07:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Interior Design, Carpentry, Painting, Construction
-- url: https://www.freelancer.com/projects/carpentry/Door-Window-Repair-Carpentry
-- Several of the wooden doors and window frames in my house have cracked panels, loose joints, and sma
-
-## F1368 STAR Homeopathy Clinic Website Development
-- found: 2026-12-01 07:31 | INR 1500.0-12500.0 fixed | bids: 70
-- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
-- url: https://www.freelancer.com/projects/web-design/Homeopathy-Clinic-Website-Development
-- I'm looking for an experienced web developer to create a professional website for my homeopathy clin
-
-## F1367 12 Bike images clipping task
-- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 79
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/adobe-photoshop/Bike-images-clipping-task-40844209
-- There are 12 bike images that require professional photo retouching in Adobe Photoshop. Requirement
-
-## F1366 Find US Etsy Partners for MEMORA
-- found: 2026-12-01 07:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Affiliate Marketing, Social Media Marketing, Digital Marketing, Consumer Products, Lead Generation, Market Analysis
-- url: https://www.freelancer.com/projects/business-development/Find-Etsy-Partners-for-MEMORA
-- ## Project: Finding US-Based Etsy Shop Owners for a Unique Personalized Gift Product ### About Our 
-
-## F1365 Sports Team Portraits Photography
-- found: 2026-12-01 07:31 | USD 100.0-150.0 fixed | bids: 7
-- skills: Photography, Photoshop, Illustration, Photo Editing, Time Management, Image Processing
-- url: https://www.freelancer.com/projects/event-photography/Sports-Team-Portraits-Photography
-- I'm looking for a skilled sports photographer to capture team and player portraits during a team gam
-
-## F1364 Conversational Nigerian Pidgin Coaching
-- found: 2026-12-01 07:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Audio Services, Education & Tutoring, Article Writing, Voice Talent, Tutoring
-- url: https://www.freelancer.com/projects/tutoring/Conversational-Nigerian-Pidgin-Coaching
-- I want to become comfortable holding everyday conversations in Nigerian Pidgin. Rather than memorisi
-
-## F1363 High-Authority Backlink Outreach Needed
-- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Marketing, Public Relations, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-marketing/High-Authority-Backlink-Outreach-Needed
-- I’m ready to run a genuine outreach campaign and need a link-builder who can secure real, do-follow 
-
-## F1362 Solar Thermal Demonstration Model Report
-- found: 2026-12-01 07:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Engineering, Technical Writing, Report Writing, Mechanical Engineering, Electrical Engineering, Physics
-- url: https://www.freelancer.com/projects/academic-writing/Solar-Thermal-Demonstration-Model-Report
-- I need a clear, well-structured written report that walks university students through the entire jou
-
-## F1361 STAR Research Augmentation Quotes Turkey/Mexico
-- found: 2026-12-01 07:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Research-Augmentation-Quotes-Turkey
-- I am looking for someone to research breast augmentation using silicone implants and would like soli
-
-## F1360 Rewrite Document For Clarity
-- found: 2026-12-01 07:31 | USD 10.0-30.0 fixed | bids: 51
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Rewrite-Document-For-Clarity
-- I have an existing document that needs a full rewrite so it flows naturally, removes any jargon, and
-
-## F1359 EdTech Marketing Manager for Schools
-- found: 2026-12-01 07:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/marketing/EdTech-Marketing-Manager-for-Schools
-- I’m looking for a hands-on marketing partner who can quickly increase the number of schools that tes
-
-## F1358 STAR TikTok Shop Growth & Automation Manager
-- found: 2026-12-01 07:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Affiliate Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager
-- TikTok Shop Manager – Marketing, Automation & Sales Growth We are an established U.S. e-commerce bu
