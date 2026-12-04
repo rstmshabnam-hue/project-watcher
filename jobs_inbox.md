@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 13:01 Istanbul
+updated: 2026-12-04 15:01 Istanbul
+
+## J471 Service Sales Account Manager
+- Siemens | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4489260989
+
+## J470 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4495799497
+
+## J469 B2B Customer Growth Lead
+- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4495793784
+
+## J468 E-Ticaret ve Dijital Pazarlama Uzmanı (Asian side)
+- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4495783786
+
+## J467 Dijital Pazarlama Uzmanı (Google Ads & Meta Ads)
+- Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4496100154
+
+## J466 Performance Marketing Specialist (Google, TikTok, X)
+- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4495779887
+
+## J465 Senior Distribution and e-Commerce Field Sales Representative
+- Schneider Electric | Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4486267528
+
+## J464 Used Trucks Sales Executive - Construction
+- Renault Trucks | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
+- url: https://www.linkedin.com/jobs/view/4490390073
 
 ## J463 Senior Treasury & Risk Trader
 - FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-04 13:01 Istanbul
 ## J172 Influencer Marketing Manager
 - Mica Talent | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-11-30 05:01
 - url: https://www.linkedin.com/jobs/view/4492627715
-
-## J171 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-30 03:01
-- url: https://www.linkedin.com/jobs/view/4494507067
-
-## J170 Klinik Psikolog
-- Psikohayat Akademi | Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4494287130
-
-## J169 Release Manager
-- TARK Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4492680030
-
-## J168 AI Product Owner
-- iSoftStone | Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4480549458
-
-## J167 Aftercare Specialist
-- CevreDent Clinic | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4494278961
-
-## J166 Videograf & Video Editörü
-- Alaka Pictures & Projects | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4494294256
-
-## J165 Satış Temsilcisi
-- YourSizer | Greater Istanbul | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4494295381
-
-## J164 Business Development Executive
-- Seyyar | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 01:01
-- url: https://www.linkedin.com/jobs/view/4494287844
