@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 23:01 Istanbul
+updated: 2026-12-05 01:01 Istanbul
+
+## J499 İş Ortaklıkları ve Saha Satış Uzmanı
+- ThriveUp | Istanbul, Türkiye | LinkedIn | found 2026-12-05 01:01
+- url: https://www.linkedin.com/jobs/view/4496109267
 
 ## J498 B2B Saha Satış Uzmanı
 - Dugun.com | Ankara, Türkiye | LinkedIn remote | found 2026-12-04 23:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-04 23:01 Istanbul
 ## J200 Satış Uzmanı
 - Elizler Enerji | İzmir, Türkiye | LinkedIn remote | found 2026-11-30 11:01
 - url: https://www.linkedin.com/jobs/view/4494297995
-
-## J199 Account Executive, SMB | Nordics
-- Jobgether | Türkiye | LinkedIn remote | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4495915648

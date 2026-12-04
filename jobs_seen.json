@@ -633,22 +633,13 @@
 "li:4498504067": 1796414482,
 "li:4496115372": 1796414482,
 "li:4495791705": 1796414482,
-"li:4498556412": 1796414482
+"li:4498556412": 1796414482,
+"li:4496109267": 1796421673
 },
-"counter": 498,
-"last_run": 1796414482.0547154,
+"counter": 499,
+"last_run": 1796421673.5336323,
 "initialized": true,
 "sent": [
-{
-"num": "J199",
-"title": "Account Executive, SMB | Nordics",
-"company": "Jobgether",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495915648",
-"location": "Türkiye",
-"t": 1796025675,
-"asian": false
-},
 {
 "num": "J200",
 "title": "Satış Uzmanı",
@@ -3637,6 +3628,16 @@
 "url": "https://www.linkedin.com/jobs/view/4498556412",
 "location": "Ankara, Türkiye",
 "t": 1796414482,
+"asian": false
+},
+{
+"num": "J499",
+"title": "İş Ortaklıkları ve Saha Satış Uzmanı",
+"company": "ThriveUp",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496109267",
+"location": "Istanbul, Türkiye",
+"t": 1796421673,
 "asian": false
 }
 ]
