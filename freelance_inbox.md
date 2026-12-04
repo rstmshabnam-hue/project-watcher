@@ -1,5 +1,137 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 14:31 Istanbul
+updated: 2026-12-04 15:31 Istanbul
+
+## F2560 Nordic Finance Job Search Partner
+- found: 2026-12-04 15:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Financial Research, Finance, Business Analysis, Market Research, Financial Analysis, Mergers and Acquisitions
+- url: https://www.freelancer.com/projects/market-research/Nordic-Finance-Job-Search-Partner
+- Job search support needed: M&A / Transaction Advisory roles in Sweden and Norway (3 months) I'm a v
+
+## F2559 STAR Personal Developer Portfolio Website
+- found: 2026-12-04 15:31 | USD 8.0-15.0 hourly | bids: 126
+- skills: JavaScript, Data Processing, CSS, HTML5, HTML, Database Administration
+- url: https://www.freelancer.com/projects/web-development/Personal-Developer-Portfolio-Website
+- I want a clean, responsive website that presents my software, web, and app projects in a professiona
+
+## F2558 Transcribe Notes Into Organized PDF
+- found: 2026-12-04 15:31 | INR 2500.0-? hourly | bids: 14
+- skills: Data Entry, Research, Proofreading, Technical Writing, Transcription, PDF
+- url: https://www.freelancer.com/projects/content-development/Transcribe-Notes-Into-Organized-PDF
+- I have a set of handwritten notes that I need converted into a polished, fully-typed PDF. Please ign
+
+## F2557 Church History Book Design
+- found: 2026-12-04 15:31 | USD 30.0-250.0 fixed | bids: 112
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Adobe Illustrator
+- url: https://www.freelancer.com/projects/book-design/Church-History-Book-Design
+- I'm seeking a skilled book designer to create a 350-page non-fiction church history book on South Af
+
+## F2556 Polished Business Report Formatting -- 3
+- found: 2026-12-04 15:31 | USD 8.0-15.0 hourly | bids: 27
+- skills: Copywriting, Data Processing, Data Entry, Report Writing, Article Writing, Copy Typing
+- url: https://www.freelancer.com/projects/copywriting/Polished-Business-Report-Formatting-40850238
+- I have a completed business report in Microsoft Word that needs a professional once-over. The conten
+
+## F2555 US, UK and Australia Based SEO Project Finder (50% Commission)
+- found: 2026-12-04 15:31 | USD 3000.0-5000.0 fixed | bids: 2
+- skills: Internet Marketing, SEO, Link Building, Sales, Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Australia-Based-SEO-Project-Finder
+- Your task is to bring in new SEO projects for my agency and earn a straight 50 % commission on every
+
+## F2554 power transmissionTower Design
+- found: 2026-12-04 15:31 | CAD 2.0-8.0 hourly | bids: 0
+- skills: CAD/CAM, Mechanical Engineering, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing
+- url: https://www.freelancer.com/projects/cad-solidworks/Radio-Tower-Design
+- I'm looking for an experienced engineer to design a power transmission transmission tower. The proje
+
+## F2553 Draft Retail Lease Agreement
+- found: 2026-12-04 15:31 | GBP 250.0-750.0 fixed | bids: 23
+- skills: Legal, Contracts, Legal Research, Property Law, Drafting, Legal Writing
+- url: https://www.freelancer.com/projects/contract-management/Draft-Retail-Lease-Agreement
+- I'm seeking a professional to draft a new commercial lease for a retail shop or restaurant. Essent
+
+## F2552 PowerPoint Creation for Tech Topic
+- found: 2026-12-04 15:31 | USD 10.0-30.0 fixed | bids: 48
+- skills: Graphic Design, Powerpoint, Presentations, Prezi, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/PowerPoint-Creation-for-Tech-Topic
+- I need a complete PowerPoint presentation for a Computer Information Technology class. The topic wil
+
+## F2551 Field Sales Executive — Merchant Onboarding, Bengaluru
+- found: 2026-12-04 15:31 | INR 28285.0-32000.0 fixed | bids: 0
+- skills: Sales, Sales Promotion, Field Sales, Local Job
+- url: https://www.freelancer.com/projects/local-job/Field-Sales-Executive-Merchant
+- Hiring field sales executives in Bengaluru for an ongoing merchant onboarding programme run for a ma
+
+## F2550 India/Bangladesh Reddit Team Lead
+- found: 2026-12-04 15:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Project Management, Training, Recruitment, Compliance, Time Management, Account Management
+- url: https://www.freelancer.com/projects/recruitment/India-Bangladesh-Reddit-Team-Lead
+- Team Lead for Manual Account Creation – India / Bangladesh We are looking for a reliable, English-sp
+
+## F2549 Architectural, Structural & MEP Construction Drawings for G+3 Building – AutoCAD
+- found: 2026-12-04 15:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: CAD/CAM, Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/cad-cam/Architectural-Structural-MEP
+- # Architectural, Structural & MEP Construction Drawings – G+3 Building, Jaipur, India ## Project Ov
+
+## F2548 100 Pages - Word Document Typing
+- found: 2026-12-04 15:31 | HKD 2000.0-6000.0 fixed | bids: 63
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/data-entry/Pages-Word-Document-Typing
+- I have 100 pages of handwritten notes that I need re-typed into Microsoft Word. The task is straight
+
+## F2547 STAR Automate Excel Tasks with VBA
+- found: 2026-12-04 15:31 | USD 15.0-25.0 hourly | bids: 29
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Visual Basic for Apps, Excel VBA
+- url: https://www.freelancer.com/projects/automation/Automate-Excel-Tasks-with-VBA
+- Need a automatic vba expert. Urgently
+
+## F2546 STAR Need a automatic vba expert
+- found: 2026-12-04 15:31 | USD 2.0-8.0 hourly | bids: 24
+- skills: Visual Basic, Excel, Visual Basic for Apps, VB.NET, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-vba/Need-automatic-vba-expert
+- I have an Excel workbook that already contains several report sheets. I want a clean, well-structure
+
+## F2545 STAR Versatile Virtual Admin Assistant
+- found: 2026-12-04 15:31 | USD 2.0-8.0 hourly | bids: 7
+- skills: Data Entry, Excel, CRM, Salesforce.com, Microsoft Office, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Versatile-Virtual-Admin-Assistant
+- Keep my inbox at zero, my calendar current, and every customer inquiry answered promptly while I foc
+
+## F2544 Order & Delivery Email Support -- 3
+- found: 2026-12-04 15:31 | USD 8.0-15.0 hourly | bids: 21
+- skills: Copywriting, Data Processing, Customer Support, Editing, Virtual Assistant, Microsoft Exchange
+- url: https://www.freelancer.com/projects/copywriting/Order-Delivery-Email-Support-40850240
+- I receive a steady flow of customer emails that ask specifically about shipping costs and delivery t
+
+## F2543 STAR BRAZIL DEVELOPERS ONLY – MANDATORY VB.NET / ASP.NET WEB FORMS TEST – SENIOR FULL-STACK DEVELOPER
+- found: 2026-12-04 15:31 | GBP 250.0-750.0 fixed | bids: 62
+- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
+- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-MANDATORY-NET
+- # IMPORTANT – MANDATORY TECHNICAL SCREENING TEST – READ BEFORE BIDDING **BRAZIL-BASED DEVELOPERS ON
+
+## F2542 Business Service Promotional Flyer Design
+- found: 2026-12-04 15:31 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Poster Design, Flyer Design
+- url: https://www.freelancer.com/projects/poster-design/Business-Service-Promotional-Flyer
+- I need a fresh, eye-catching poster or flyer to promote my business and highlight the services we of
+
+## F2541 Short-Form Scriptwriter for Social Series
+- found: 2026-12-04 15:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Copywriting, Ghostwriting, Fiction, Screenwriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/script-writing/Short-Form-Scriptwriter-for-Social
+- Short-Form Scriptwriter (Remote, Latin America) for CLNR Studios. We are a West Hollywood content st
+
+## F2540 STAR Build AI-Powered Microsoft Teams App
+- found: 2026-12-04 15:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Python, Node.js, Software Development, Typescript, Technical Documentation, API Integration
+- url: https://www.freelancer.com/projects/python/Build-Powered-Microsoft-Teams-App
+- Microsoft Teams Native App Developer – Custom Teams App, AI Copilot & Notifications We are looking 
+
+## F2539 STAR n8n Email-to-Google Automation
+- found: 2026-12-04 15:31 | USD 10.0-30.0 fixed | bids: 58
+- skills: JavaScript, JSON, Data Integration, Google Sheets, Automation, API Integration
+- url: https://www.freelancer.com/projects/n8n/Email-Google-Automation
+- I need a compact n8n workflow that springs into action the moment a new email lands in my Gmail inbo
 
 ## F2538 STAR Recreate 300-Page PDF in Word
 - found: 2026-12-04 14:31 | INR 750.0-1250.0 hourly | bids: 10
@@ -6258,105 +6390,3 @@ updated: 2026-12-04 14:31 Istanbul
 - skills: Project Management, Entrepreneurship, AI (Artificial Intelligence) HW/SW, API Development, Product Development, MVP Development
 - url: https://www.freelancer.com/projects/entrepreneurship/Looking-for-Technical-Founder
 - I’m looking for a technical partner with an entrepreneurial mindset to explore and develop innovativ
-
-## F1495 Produce Original Tracks for Artist
-- found: 2026-12-01 14:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Engineering
-- url: https://www.freelancer.com/projects/music-production/Produce-Original-Tracks-for-Artist
-- I need a musician for a track that needs to be turned into a karaoke track with no lead or backgroun
-
-## F1494 Neurologist Consultation: Smartwatch Effects
-- found: 2026-12-01 14:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Research, Medical, Health, Healthcare Sales, Health Care Management, Consulting
-- url: https://www.freelancer.com/projects/medical/Neurologist-Consultation-Smartwatch
-- I need a neurologist to walk me through whether wearing a fitness / smart watch band could stimulate
-
-## F1493 War Documentary Voice-Over Needed - 01/12/2026 05:58 EST
-- found: 2026-12-01 14:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Sound Engineering
-- url: https://www.freelancer.com/projects/audio-editing/War-Documentary-Voice-Over-Needed
-- I have a fully-edited war documentary that now requires a rich, deep adult male narration to replace
-
-## F1492 Cinematic Wedding Photographer in Istanbul
-- found: 2026-12-01 14:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Photo Editing, Lighting, Event Photography
-- url: https://www.freelancer.com/projects/photography/Cinematic-Wedding-Photographer-Istanbul
-- I'm seeking a talented wedding photographer who specializes in creative, cinematic-style photography
-
-## F1491 Norwegian Medical Copy Review - Norway fluent
-- found: 2026-12-01 14:31 | EUR 8.0-30.0 fixed | bids: 3
-- skills: Proofreading, Technical Writing, Editing, Medical Writing, Market Research, Content Strategy
-- url: https://www.freelancer.com/projects/medical-writing/Norwegian-Medical-Copy-Review-Norway
-- I have a set of Norwegian-language website pages, brochures, and other marketing pieces for a medica
-
-## F1490 HOT STAR Employment  Verification at Verkehrsbetriebe Hamburg-Holstein GmbH (vhh.mobility)
-- found: 2026-12-01 14:31 | USD 10.0-45.0 fixed | bids: 1
-- skills: Photography, Data Entry, Excel, PDF, Word, Documentation
-- url: https://www.freelancer.com/projects/photography/Employment-Verification-Verkehrsbetriebe
-- 1- Task is to visit Verkehrsbetriebe Hamburg-Holstein GmbH (vhh.mobility) physically and take atleas
-
-## F1489 Event Promotion & Business Development Freelancers
-- found: 2026-12-01 14:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Social Networking, Facebook Marketing, Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/business-development/Event-Promotion-Business-Development
-- Freelancers Wanted – Event Promotion & Business Development Remote Work | Work from Home | Immediat
-
-## F1488 Education Service Product Manager
-- found: 2026-12-01 14:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Project Management, Market Research, Product Management, Agile Development, Data Analysis, Education Consulting
-- url: https://www.freelancer.com/projects/product-management/Education-Service-Product-Manager
-- I’m looking for an experienced product manager who can take full ownership of Educonsultix’s educati
-
-## F1487 Build Our Multihomed ISP Network
-- found: 2026-12-01 14:31 | HKD 10000.0-20000.0 fixed | bids: 6
-- skills: Troubleshooting, Network Engineering, Network Monitoring
-- url: https://www.freelancer.com/projects/network-engineer/Build-Our-Multihomed-ISP-Network
-- # ISP & BGP Network Engineer **Location** — Hong Kong (locally based candidates preferred) **Enga
-
-## F1486 Fire & Gas Mapping Design
-- found: 2026-12-01 14:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Project Management, Engineering, Mechanical Engineering, Civil Engineering, AutoCAD, Technical Documentation
-- url: https://www.freelancer.com/projects/technical-documentation/Fire-Gas-Mapping-Design
-- I need a complete fire and gas detection layout created from scratch for an outdoor upstream oil-and
-
-## F1485 STAR Customer Data Cleanup & Validation
-- found: 2026-12-01 14:31 | INR 12500.0-37500.0 fixed | bids: 32
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/data-cleansing/Customer-Data-Cleanup-Validation
-- I have an existing spreadsheet-style database filled with customer and contact details, and it needs
-
-## F1484 E-shop Ρουχισμού & Προώθηση Πωλήσεων
-- found: 2026-12-01 14:31 | EUR 250.0-750.0 fixed | bids: 121
-- skills: SEO, Web Development
-- url: https://www.freelancer.com/projects/seo/shop
-- Θέλω να λανσάρω ένα ολοκληρωμένο e-shop ρούχων που θα απευθύνεται σε πελάτες σε όλη την Ευρώπη και ν
-
-## F1483 STAR Global Architecture Firms Database Build
-- found: 2026-12-01 14:31 | USD 250.0-750.0 fixed | bids: 77
-- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Database Development
-- url: https://www.freelancer.com/projects/database-development/Global-Architecture-Firms-Database-Build
-- Hi, Could you build a fresh Excel database of at least 100,000 unique architecture firms across 10,
-
-## F1482 Ecommerce SEO Sales Boost
-- found: 2026-12-01 14:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Ecommerce-SEO-Sales-Boost
-- My ecommerce store is up and running, but organic traffic from Google is not translating into enough
-
-## F1481 STAR Odoo Custom Integration Specialist
-- found: 2026-12-01 14:31 | USD 250.0-750.0 fixed | bids: 167
-- skills: Python, Software Architecture, ERP, Inventory Management, MySQL, Odoo
-- url: https://www.freelancer.com/projects/odoo/Odoo-Custom-Integration-Specialist
-- I need an experienced Odoo integrator to connect Odoo with another business system or custom app. Th
-
-## F1480 Manual Vector Illustration (No Auto-Trace)
-- found: 2026-12-01 14:31 | AUD 10.0-30.0 fixed | bids: 39
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-illustrator/Manual-Vector-Illustration-Auto-Trace
-- I have an existing illustration/character that must be recreated as a true, hand-drawn vector. I’m s
-
-## F1479 Comprehensive Teaching Handbook Development
-- found: 2026-12-01 14:31 | GBP 250.0-750.0 fixed | bids: 72
-- skills: Graphic Design, Instructional Design, Visual Design
-- url: https://www.freelancer.com/projects/instructional-design/Comprehensive-Teaching-Handbook
-- I'm seeking an experienced content developer to do the design work on a 180-page teaching handbook a
