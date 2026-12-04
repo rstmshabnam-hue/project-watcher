@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 19:01 Istanbul
+updated: 2026-12-04 21:01 Istanbul
+
+## J485 Growth Marketing Executive - Corporate
+- Vodafone | Greater Istanbul | LinkedIn | found 2026-12-04 21:01
+- url: https://www.linkedin.com/jobs/view/4488944744
+
+## J484 Commercial Product Specialist - Milking (Asian side)
+- Lely Turkey Software Development | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-04 21:01
+- url: https://www.linkedin.com/jobs/view/4482138842
 
 ## J483 Account Manager (B2B Satış)
 - Kargonomi | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 19:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-04 19:01 Istanbul
 ## J186 Satış Yöneticisi
 - sepascharge | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
 - url: https://www.linkedin.com/jobs/view/4494509595
-
-## J185 İş Ortaklıkları Yöneticisi
-- Rubikpara | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494508573
-
-## J184 Area Sales Manager
-- Zoomlion Türkiye | İzmir, Türkiye | LinkedIn remote | found 2026-11-30 09:01
-- url: https://www.linkedin.com/jobs/view/4496307786

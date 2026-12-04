@@ -614,32 +614,15 @@
 "li:4496112415": 1796400084,
 "li:4496103565": 1796400084,
 "li:4440044986": 1796400084,
-"li:4496121173": 1796400084
+"li:4496121173": 1796400084,
+"li:4482138842": 1796407278,
+"li:4488944744": 1796407278,
+"li:4496132111": 1796407278
 },
-"counter": 483,
-"last_run": 1796400084.7206714,
+"counter": 485,
+"last_run": 1796407278.7163756,
 "initialized": true,
 "sent": [
-{
-"num": "J184",
-"title": "Area Sales Manager",
-"company": "Zoomlion Türkiye",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496307786",
-"location": "İzmir, Türkiye",
-"t": 1796018484,
-"asian": false
-},
-{
-"num": "J185",
-"title": "İş Ortaklıkları Yöneticisi",
-"company": "Rubikpara",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494508573",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
 {
 "num": "J186",
 "title": "Satış Yöneticisi",
@@ -3618,6 +3601,26 @@
 "url": "https://www.linkedin.com/jobs/view/4496121173",
 "location": "Istanbul, Türkiye",
 "t": 1796400084,
+"asian": false
+},
+{
+"num": "J484",
+"title": "Commercial Product Specialist - Milking",
+"company": "Lely Turkey Software Development",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482138842",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796407278,
+"asian": true
+},
+{
+"num": "J485",
+"title": "Growth Marketing Executive - Corporate",
+"company": "Vodafone",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488944744",
+"location": "Greater Istanbul",
+"t": 1796407278,
 "asian": false
 }
 ]
