@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 21:01 Istanbul
+updated: 2026-12-04 23:01 Istanbul
+
+## J498 B2B Saha Satış Uzmanı
+- Dugun.com | Ankara, Türkiye | LinkedIn remote | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4498556412
+
+## J497 Kurumsal İlişkiler ve Ürün Yönetimi Yetkilisi (Asian side)
+- Bileşim Finansal Teknolojiler ve Ödeme Sistemleri | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4495791705
+
+## J496 Sales Support Specialist (Russian Speaking – 1-Year Fixed-Term Contract) (Asian side)
+- Mitsubishi Electric Türkiye | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4498504067
+
+## J495 Ar-Ge Yöneticisi (Asian side)
+- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4496123871
+
+## J494 Social Media Specialist - Aliée Istanbul
+- PARIS SOCIETY | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4497529981
+
+## J493 Senior E-commerce Specialist
+- Authentic Seconds | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4498577925
+
+## J492 Kurumsal Müşteri Yöneticisi – Finansal Piyasalar
+- RASYONET | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4496100979
+
+## J491 Account Manager
+- Globekom | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4496111232
+
+## J490 Key Account Manager
+- Avery Dennison | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4497336386
+
+## J489 TikTok Commerce -Mass Acquisition Manager
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4498575902
+
+## J488 Private Banking Segment Manager
+- MINDPICKED | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4496110533
+
+## J487 Ticaret ve Pazarlama Müdürü
+- Mardaş Deniz İşletmeciliği | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4495786968
+
+## J486 Business Development Manager - Battery Energy Storage Systems (BESS)
+- inavitas | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
+- url: https://www.linkedin.com/jobs/view/4496119498
 
 ## J485 Growth Marketing Executive - Corporate
 - Vodafone | Greater Istanbul | LinkedIn | found 2026-12-04 21:01
@@ -1148,55 +1200,3 @@ updated: 2026-12-04 21:01 Istanbul
 ## J199 Account Executive, SMB | Nordics
 - Jobgether | Türkiye | LinkedIn remote | found 2026-11-30 11:01
 - url: https://www.linkedin.com/jobs/view/4495915648
-
-## J198 Demir Atölyesi Sorumlusu/Şefi
-- Rencons Heavy Industries | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4485480682
-
-## J197 Kıdemli Satın Alma Uzmanı (Asian side)
-- ARY HOLDING | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494506559
-
-## J196 Talent Country Lead (Asian side)
-- Randstad Türkiye | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494506650
-
-## J195 Satış Operasyon Uzmanı (Asian side)
-- Gür Metal Hassas Döküm San. Tic. A.Ş. | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494513461
-
-## J194 Yazılım Satış Uzmanı (Asian side)
-- Mor Yazılım | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494508702
-
-## J193 International Sales Respesentative (Health Tourism) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494516091
-
-## J192 Google ve Sosyal Medya Reklam Yöneticisi (istanbul)
-- Sare Medya | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494519166
-
-## J191 Müşteri Analitiği ve Segment Yönetimi Uzmanı/Kıdemli Uzmanı (Asian side)
-- Albaraka Türk Katılım Bankası A.Ş | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4485435775
-
-## J190 FİLDİŞİ SAHİLİ ÜLKE MÜDÜRÜ
-- Ergunbas Group | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4477025643
-
-## J189 Kilit Müşteri Yöneticisi
-- Rubikpara | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494299995
-
-## J188 Satış Yöneticisi / Satış Yönetici Yardımcısı (İstanbul )
-- BNP Paribas Leasing Solutions | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4495903491
-
-## J187 Product & Channel Sales Manager
-- Inforte Bilişim | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4496326171
-
-## J186 Satış Yöneticisi
-- sepascharge | Istanbul, Türkiye | LinkedIn | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494509595

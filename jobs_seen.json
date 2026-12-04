@@ -617,142 +617,28 @@
 "li:4496121173": 1796400084,
 "li:4482138842": 1796407278,
 "li:4488944744": 1796407278,
-"li:4496132111": 1796407278
+"li:4496132111": 1796407278,
+"li:4496119498": 1796414482,
+"li:4495786968": 1796414482,
+"li:4496110533": 1796414482,
+"li:4498575902": 1796414482,
+"li:4497336386": 1796414482,
+"li:4496111232": 1796414482,
+"li:4496100979": 1796414482,
+"li:4482145522": 1796414482,
+"li:4498577925": 1796414482,
+"li:4497529981": 1796414482,
+"li:4495798930": 1796414482,
+"li:4496123871": 1796414482,
+"li:4498504067": 1796414482,
+"li:4496115372": 1796414482,
+"li:4495791705": 1796414482,
+"li:4498556412": 1796414482
 },
-"counter": 485,
-"last_run": 1796407278.7163756,
+"counter": 498,
+"last_run": 1796414482.0547154,
 "initialized": true,
 "sent": [
-{
-"num": "J186",
-"title": "Satış Yöneticisi",
-"company": "sepascharge",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494509595",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J187",
-"title": "Product & Channel Sales Manager",
-"company": "Inforte Bilişim",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496326171",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J188",
-"title": "Satış Yöneticisi / Satış Yönetici Yardımcısı (İstanbul )",
-"company": "BNP Paribas Leasing Solutions",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495903491",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J189",
-"title": "Kilit Müşteri Yöneticisi",
-"company": "Rubikpara",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494299995",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J190",
-"title": "FİLDİŞİ SAHİLİ ÜLKE MÜDÜRÜ",
-"company": "Ergunbas Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477025643",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J191",
-"title": "Müşteri Analitiği ve Segment Yönetimi Uzmanı/Kıdemli Uzmanı",
-"company": "Albaraka Türk Katılım Bankası A.Ş",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4485435775",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": true
-},
-{
-"num": "J192",
-"title": "Google ve Sosyal Medya Reklam Yöneticisi (istanbul)",
-"company": "Sare Medya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494519166",
-"location": "Bakirkoy, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J193",
-"title": "International Sales Respesentative (Health Tourism)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494516091",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": true
-},
-{
-"num": "J194",
-"title": "Yazılım Satış Uzmanı",
-"company": "Mor Yazılım",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494508702",
-"location": "Kadıköy, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": true
-},
-{
-"num": "J195",
-"title": "Satış Operasyon Uzmanı",
-"company": "Gür Metal Hassas Döküm San. Tic. A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494513461",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": true
-},
-{
-"num": "J196",
-"title": "Talent Country Lead",
-"company": "Randstad Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494506650",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": true
-},
-{
-"num": "J197",
-"title": "Kıdemli Satın Alma Uzmanı",
-"company": "ARY HOLDING",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494506559",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": true
-},
-{
-"num": "J198",
-"title": "Demir Atölyesi Sorumlusu/Şefi",
-"company": "Rencons Heavy Industries",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4485480682",
-"location": "Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
 {
 "num": "J199",
 "title": "Account Executive, SMB | Nordics",
@@ -3621,6 +3507,136 @@
 "url": "https://www.linkedin.com/jobs/view/4488944744",
 "location": "Greater Istanbul",
 "t": 1796407278,
+"asian": false
+},
+{
+"num": "J486",
+"title": "Business Development Manager - Battery Energy Storage Systems (BESS)",
+"company": "inavitas",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496119498",
+"location": "Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J487",
+"title": "Ticaret ve Pazarlama Müdürü",
+"company": "Mardaş Deniz İşletmeciliği",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495786968",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J488",
+"title": "Private Banking Segment Manager",
+"company": "MINDPICKED",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496110533",
+"location": "Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J489",
+"title": "TikTok Commerce -Mass Acquisition Manager",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498575902",
+"location": "Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J490",
+"title": "Key Account Manager",
+"company": "Avery Dennison",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497336386",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J491",
+"title": "Account Manager",
+"company": "Globekom",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496111232",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J492",
+"title": "Kurumsal Müşteri Yöneticisi – Finansal Piyasalar",
+"company": "RASYONET",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496100979",
+"location": "Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J493",
+"title": "Senior E-commerce Specialist",
+"company": "Authentic Seconds",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498577925",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J494",
+"title": "Social Media Specialist - Aliée Istanbul",
+"company": "PARIS SOCIETY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497529981",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": false
+},
+{
+"num": "J495",
+"title": "Ar-Ge Yöneticisi",
+"company": "Farmasi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496123871",
+"location": "Çekmeköy, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": true
+},
+{
+"num": "J496",
+"title": "Sales Support Specialist (Russian Speaking – 1-Year Fixed-Term Contract)",
+"company": "Mitsubishi Electric Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498504067",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": true
+},
+{
+"num": "J497",
+"title": "Kurumsal İlişkiler ve Ürün Yönetimi Yetkilisi",
+"company": "Bileşim Finansal Teknolojiler ve Ödeme Sistemleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495791705",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796414482,
+"asian": true
+},
+{
+"num": "J498",
+"title": "B2B Saha Satış Uzmanı",
+"company": "Dugun.com",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498556412",
+"location": "Ankara, Türkiye",
+"t": 1796414482,
 "asian": false
 }
 ]
