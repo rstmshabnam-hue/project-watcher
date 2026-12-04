@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 09:31 Istanbul
+updated: 2026-12-04 10:31 Istanbul
+
+## F2463 Write Informative Beauty Articles (Indian Products)
+- found: 2026-12-04 10:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Research, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/research/Write-Informative-Beauty-Articles-Indian
+- I run a growing Indian beauty and personal-care brand and I’m ready to expand our educational conten
+
+## F2462 Amazon.in Bulk Listing Creation
+- found: 2026-12-04 10:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/amazon/Amazon-Bulk-Listing-Creation
+- I am preparing to publish 100 home-and-kitchen SKUs on Amazon.in and need each listing built from th
+
+## F2461 Exact PDF-to-Word Conversion
+- found: 2026-12-04 10:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Graphic Design, Data Entry, Proofreading, PDF, Adobe InDesign, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Exact-PDF-Word-Conversion-40849851
+- I need several PDFs rebuilt in Microsoft Word so that each page looks and reads exactly like the ori
+
+## F2460 Freelance Meta Ads Manager for Real Estate Lead Generation (Gurugram Market)
+- found: 2026-12-04 10:31 | INR 1500.0-12500.0 fixed | bids: 29
+- skills: Internet Marketing, Sales, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Freelance-Meta-Ads-Manager-for
+- We are a real estate advisory and channel partner firm based in Gurugram. We are looking for an expe
+
+## F2459 Christmas BBQ Chef Needed
+- found: 2026-12-04 10:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Event Planning, Customer Service, Time Management, Catering Services, Food Safety
+- url: https://www.freelancer.com/projects/catering-services/Christmas-BBQ-Chef-Needed
+- I’m organising our company Christmas party and have decided on a relaxed BBQ rather than a formal si
+
+## F2458 STAR Luxury Shopify Fashion Store Design
+- found: 2026-12-04 10:31 | INR 5000.0-10000.0 fixed | bids: 70
+- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/shopify-development/Luxury-Shopify-Fashion-Store-Design
+- I’m ready to launch an online store for physical fashion, beauty, and accessory products and need so
+
+## F2457 PDF-to-Word Conversion
+- found: 2026-12-04 10:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, Editing, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Conversion-40849901
+- I have a batch of PDFs that are mostly straightforward text documents. I need each one converted int
+
+## F2456 STAR Backdated GST & ITR Filings
+- found: 2026-12-04 10:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Financial Analysis
+- url: https://www.freelancer.com/projects/tax/Backdated-GST-ITR-Filings
+- My company’s GST registration is presently suspended, and the clock is ticking on statutory deadline
+
+## F2455 STAR Shopify Jewellery E-Commerce Build
+- found: 2026-12-04 10:31 | INR 5000.0-9500.0 fixed | bids: 65
+- skills: Website Design, SEO, eCommerce, HTML, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/web-development/Shopify-Jewellery-Commerce-Build
+- I’m ready to move my jewellery brand from concept to checkout and need a full Shopify build that let
+
+## F2454 Energy Storage Social Media Review
+- found: 2026-12-04 10:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Energy-Storage-Social-Media-Review
+- I need a crisp, media-style review of our new home energy-storage system that feels like something y
+
+## F2453 STAR Contact Details Validation & Cleanup
+- found: 2026-12-04 10:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Data Processing, Data Entry, Excel, Microsoft Access, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup
+- I’m handing you access to an existing online spreadsheet/CRM that houses all of our customer contact
+
+## F2452 Business Software Demo and Training
+- found: 2026-12-04 10:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Project Management, Training, Sales, Electrical Engineering, Public Speaking
+- url: https://www.freelancer.com/projects/training/Business-Software-Demo-Training
+- I need a reliable partner who can run live, screen-shared sessions that both introduce and train new
+
+## F2451 STAR Reliable Data Entry Assistance
+- found: 2026-12-04 10:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/data-annotation/Reliable-Data-Entry-Assistance-40849864
+- I have a backlog of information that needs to be digitised and organised. The source material ranges
+
+## F2450 HOT STAR Proyek Input dan Olah Data
+- found: 2026-12-04 10:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Proyek-Input-dan-Olah-Data
+- Saya membutuhkan bantuan untuk menangani pekerjaan input sekaligus pengolahan data. Anda akan meneri
+
+## F2449 Order & Delivery Email Support
+- found: 2026-12-04 10:31 | USD 8.0-15.0 hourly | bids: 24
+- skills: Copywriting, Data Processing, Data Entry, Customer Support, Editing, Virtual Assistant
+- url: https://www.freelancer.com/projects/customer-service/Order-Delivery-Email-Support
+- I receive a steady flow of customer emails that ask specifically about shipping costs and delivery t
+
+## F2448 Adobe Illustrator Poster Layouts
+- found: 2026-12-04 10:31 | INR 600.0-1500.0 fixed | bids: 41
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, SketchUp, Poster Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Adobe-Illustrator-Poster-Layouts
+- I have a fully built SketchUp model ready to go and I need large-format presentation posters laid ou
+
+## F2447 Trendy Clothing Poster Design
+- found: 2026-12-04 10:31 | INR 750.0-1250.0 hourly | bids: 38
+- skills: Graphic Design, Photoshop, Photoshop Design, Poster Design, Adobe Illustrator, Visual Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Trendy-Clothing-Poster-Design
+- I need a set of eye-catching posters that spotlight my latest clothing line and work equally well on
+
+## F2446 STAR Demo Chatbot AI Toko Online
+- found: 2026-12-04 10:31 | USD 750.0-1500.0 fixed | bids: 34
+- skills: Customer Service, Natural Language Processing, AI Chatbot, Conversational AI, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-automation/Demo-Chatbot-Toko-Online
+- DRAF SKRIP DEMO 5 MENIT: CHATBOT AI LAYANAN PELANGGAN TOKO ONLINE Presenter: Rizky Pratama, PT. DIGI
+
+## F2445 Experienced SEO specialist to review an SEO platform's reports and do SEO tasks for an online art shop
+- found: 2026-12-04 10:31 | USD 250.0-750.0 fixed | bids: 116
+- skills: SEO, Link Building, Google Analytics, SEO Auditing, SEO Writing, Keyword Research
+- url: https://www.freelancer.com/projects/google-analytics/Experienced-SEO-specialist-review-SEO
+- We build AkOOre.com , an SEO and AI-visibility platform. We are looking for an experienced SEO spec
+
+## F2444 STAR Zoho People HR Implementation
+- found: 2026-12-04 10:31 | USD 15.0-25.0 hourly | bids: 60
+- skills: Zoho, Automation
+- url: https://www.freelancer.com/projects/automation/Zoho-People-Implementation
+- I’m ready to roll out Zoho People across an organisation of more than 100 employees and need an expe
 
 ## F2443 STAR Email Customer Support Answers
 - found: 2026-12-04 09:31 | USD 2.0-8.0 hourly | bids: 8
@@ -6264,105 +6384,3 @@ updated: 2026-12-04 09:31 Istanbul
 - skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
 - url: https://www.freelancer.com/projects/digital-marketing/Social-Media-Growth-Strategist-Needed-40844477
 - Hiring: Social Media Manager & Digital Marketing Specialist Join Our Startup and Grow With Us We a
-
-## F1399 HOT STAR Delhi Bag Units Field Survey
-- found: 2026-12-01 09:31 | INR 1000.0-3000.0 fixed | bids: 3
-- skills: Photography, Data Entry, Excel, Web Search, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/field-research/Delhi-Bag-Units-Field-Survey
-- # Field Executive Required – Physical Market Survey in Delhi Looking for a reliable field executive
-
-## F1398 Pengelolaan Kreatif Facebook & Instagram
-- found: 2026-12-01 09:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Graphic Design, Facebook Marketing, Digital Marketing, Social Media Management, Brand Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Pengelolaan-Kreatif-Facebook-Instagram
-- Saya mencari satu partner yang bisa menangani akun Facebook dan Instagram saya secara konsisten deng
-
-## F1397 STAR PDF to Word With Formatting
-- found: 2026-12-01 09:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/word-processing/PDF-Word-With-Formatting
-- I have a text-based PDF whose content is already selectable, so no OCR is required. I need it transf
-
-## F1396 Precision CNC Custom Mat Board Cutting & Shipping
-- found: 2026-12-01 09:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Manufacturing, Shipping, CNC
-- url: https://www.freelancer.com/projects/cnc/Precision-CNC-Custom-Mat-Board
-- NOTE: PHYSICAL MANUFACTURING & SHIPPING ONLY – NO DIGITAL DESIGNERS I need interior openings cut f
-
-## F1395 Naskah Drama Tangkuban Perahu SD
-- found: 2026-12-01 09:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Creative Writing, Script Writing
-- url: https://www.freelancer.com/projects/creative-writing/Naskah-Drama-Tangkuban-Perahu
-- Saya membutuhkan sebuah naskah drama “Tangkuban Perahu” yang akan dipentaskan oleh siswa sekolah das
-
-## F1394 Two-Page Product Feature Flyer
-- found: 2026-12-01 09:31 | INR 600.0-1500.0 fixed | bids: 27
-- skills: Graphic Design, Photoshop, Branding, Adobe InDesign, Brochure Design, Flyer Design
-- url: https://www.freelancer.com/projects/indesign/Two-Page-Product-Feature-Flyer
-- I need a clean, visually engaging two-page flyer that helps industry professionals and other technic
-
-## F1393 QuickBooks Online Monthly Reconciliation Fix
-- found: 2026-12-01 09:31 | USD 15.0-25.0 hourly | bids: 17
-- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Online-Monthly-Reconciliation
-- My QuickBooks Online file shows two bank and one credit-card account whose register balances no long
-
-## F1392 Targeted Telegram Betting Ads
-- found: 2026-12-01 09:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Internet Marketing, Facebook Marketing, Leads, Market Research, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Targeted-Telegram-Betting-Ads
-- I’m looking for a skilled freelancer or agency to help with Telegram marketing and lead generation f
-
-## F1391 PDF Layout Correction for Notepad
-- found: 2026-12-01 09:31 | USD 10.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Proofreading, Typography, Technical Writing, Editing, PDF
-- url: https://www.freelancer.com/projects/proofreading/PDF-Layout-Correction-for-Notepad
-- I need help correcting a PDF before saving it in Notepad. The primary issue is layout and formatting
-
-## F1390 Non-Fiction Book DTP Formatting
-- found: 2026-12-01 09:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Graphic Design, Publishing, eBooks, Adobe InDesign, Adobe Acrobat, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/adobe-creative-suite/Non-Fiction-Book-DTP-Formatting
-- I need professional DTP formatting for my non-fiction book, specifically for the inside pages, to pr
-
-## F1389 HOT STAR Latin American Virtual Assistant Search
-- found: 2026-12-01 09:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Project Management, Data Entry, Research, Excel, Customer Support, Virtual Assistant
-- url: https://www.freelancer.com/projects/research/Latin-American-Virtual-Assistant-Search
-- I need an individual freelancer—no agencies—who is currently living in any Latin American country to
-
-## F1388 Beginner Children's Story Writer Needed.
-- found: 2026-12-01 09:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Editing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/book-writing/Beginner-Children-Story-Writer-Needed
-- I’m putting together an illustrated story aimed at readers aged 9–12 that centers on friendship and 
-
-## F1387 Setup Gmail Bisnis Profesional
-- found: 2026-12-01 09:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Technical Support, Web Hosting, Documentation
-- url: https://www.freelancer.com/projects/documentation/Setup-Gmail-Bisnis-Profesional
-- Saya ingin memakai Gmail dengan alamat email berakhiran nama usaha saya sendiri agar tampak lebih pr
-
-## F1386 STAR Clean Customer Sales Data
-- found: 2026-12-01 09:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Python, Data Processing, Data Entry, Excel, Software Architecture, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Clean-Customer-Sales-Data
-- I have a collection of customer and sales records that need to be organized and thoroughly cleaned. 
-
-## F1385 STAR PDF Contact Data Extraction
-- found: 2026-12-01 09:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Data Entry, Excel, Web Search
-- url: https://www.freelancer.com/projects/data-entry/PDF-Contact-Data-Extraction
-- I have a batch of PDFs that contain contact information in mixed layouts. I want every piece of usab
-
-## F1384 GMB SEO Specialist for Delhi Mumbai
-- found: 2026-12-01 09:31 | INR 1500.0-12500.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/keyword-research/GMB-SEO-Specialist-for-Delhi
-- Google My Business (GMB) & Local SEO Expert Required – Delhi & Mumbai Our company is an established
-
-## F1383 Hand-drawn colored-pencil book cover (redraw existing design) + hi-res scan
-- found: 2026-12-01 09:31 | CAD 30.0-250.0 fixed | bids: 67
-- skills: Illustration, Visual Arts, Sketching, Book Cover Design, 2D Drawing, Drawing Artist
-- url: https://www.freelancer.com/projects/drawing/Hand-drawn-colored-pencil-book
-- Hand-drawn colored-pencil book cover: redraw an existing cover design by hand (full wrap: back, spin
