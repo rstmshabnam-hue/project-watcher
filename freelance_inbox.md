@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 18:31 Istanbul
+updated: 2026-12-04 19:31 Istanbul
+
+## F2614 Dark-Web Threat Intelligence Research
+- found: 2026-12-04 19:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Research, Technical Writing, Report Writing, Research Writing, Documentation, Risk Assessment
+- url: https://www.freelancer.com/projects/osint/Dark-Web-Threat-Intelligence-Research
+- # Looking to Hire a Dark-Web Intelligence & Cybersecurity Professional I am looking to hire an expe
+
+## F2613 Dynamic Villain Voiceovers Needed
+- found: 2026-12-04 19:31 | INR 2500.0-? hourly | bids: 3
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/audio-editing/Dynamic-Villain-Voiceovers-Needed
+- I’m putting together a series of bite-sized, action-packed audio dramas and need a voice that can in
+
+## F2612 Real-World Business Study Answers
+- found: 2026-12-04 19:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Research, Report Writing, Research Writing, Business Analysis, Business Writing, Business Strategy
+- url: https://www.freelancer.com/projects/research/Real-World-Business-Study-Answers
+- I have a set of specific business-study questions that I will share once we start. What I need from 
+
+## F2611 STAR Fix YouTube Shorts Thumbnails
+- found: 2026-12-04 19:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: SEO, YouTube, Technical Support, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Fix-YouTube-Shorts-Thumbnails
+- Every time I drop a link to one of my YouTube Shorts in WhatsApp a preview card pops up, but the thu
+
+## F2610 Printable Product Catalogue Design
+- found: 2026-12-04 19:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Graphic Design, Adobe InDesign, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/print-design/Printable-Product-Catalogue-Design-40850566
+- I need a fresh, professionally laid-out product catalogue that customers can flip through in print. 
+
+## F2609 Design Wearable Health Monitor Device
+- found: 2026-12-04 19:31 | USD 750.0-1500.0 fixed | bids: 35
+- skills: Electronics, Microcontroller, PCB Layout, Bluetooth, Embedded Systems, PCB Design and Layout
+- url: https://www.freelancer.com/projects/embedded-systems/Design-Wearable-Health-Monitor-Device
+- I’m ready to move from concept to working prototype for a compact wearable that continuously monitor
+
+## F2608 STAR Dubai Virtual Asset Services - Market Research
+- found: 2026-12-04 19:31 | USD 30.0-250.0 fixed | bids: 20
+- skills: Excel, Report Writing, Market Research, Cryptocurrency, Mystery Shopping
+- url: https://www.freelancer.com/projects/market-research/Dubai-Virtual-Asset-Services-Market
+- We need a short, pilot study that shows how a retail customer in Dubai can buy, sell, or trade digit
+
+## F2607 STAR Sales Performance Power BI Dashboard
+- found: 2026-12-04 19:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: SQL, Microsoft Access, Database Administration, Data Warehousing, Business Intelligence, Data Visualization
+- url: https://www.freelancer.com/projects/power-bi/Sales-Performance-Power-Dashboard-40850553
+- Our sales data sits in a SQL database and I need an interactive Power BI dashboard that translates t
+
+## F2606 STAR Typing and Data Entry Assistant Needed for Diary
+- found: 2026-12-04 19:31 | USD 250.0-750.0 fixed | bids: 69
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, Transcription
+- url: https://www.freelancer.com/projects/microsoft-word/Typing-Data-Entry-Assistant-Needed
+- I have several diaries that have already been scanned into PDF files, and I need every page transcri
+
+## F2605 STAR Development of an Autonomous Production Workflow Orchestration Platform
+- found: 2026-12-04 19:31 | USD 15.0-25.0 hourly | bids: 173
+- skills: Java, XML, Python, C# Programming, Software Architecture, API Development
+- url: https://www.freelancer.com/projects/ai-agent-swarms/Development-Autonomous-Production
+- We are looking to develop an intelligent production orchestration platform that can coordinate compl
 
 ## F2604 Experienced Freelance Media Sales Executive – Remote
 - found: 2026-12-04 18:31 | INR 12500.0-37500.0 fixed | bids: 2
@@ -6285,99 +6345,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Java, Cloud Computing, Article Writing, C++ Programming, Robotics, Artificial Intelligence
 - url: https://www.freelancer.com/projects/artificial-intelligence/Write-Technology-Trends-Article
 - Top 10 Technology Trends to Watch in 2026 Introduction Technology is changing the world faster tha
-
-## F1557 Setup Gmail Bisnis Menghasilkan Uang -- 2
-- found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Copywriting, Email Marketing, Conversion Rate Optimization, Digital Marketing, Marketing Strategy, Lead Generation
-- url: https://www.freelancer.com/projects/copywriting/Setup-Gmail-Bisnis-Menghasilkan-Uang-40845099
-- Saya ingin memanfaatkan Gmail sebagai pusat kampanye email marketing untuk bisnis saya dan menargetk
-
-## F1556 300 Pages - PDF to Word Re-Typing
-- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 70
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Pages-PDF-Word-Typing
-- I have a 300-page PDF made up entirely of clear, typed text. I need every word re-keyed into Microso
-
-## F1555 Wedding Photos Natural Retouching
-- found: 2026-12-01 18:31 | GBP 10.0-20.0 fixed | bids: 68
-- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photos-Natural-Retouching
-- I have three treasured wedding shots that need professional, yet invisible, touch-ups. • In the fir
-
-## F1554 Chess Coach Needed for Course Review
-- found: 2026-12-01 18:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Creative Writing, Instructional Design, Content Creation, Public Speaking
-- url: https://www.freelancer.com/projects/instructional-design/Chess-Coach-Needed-for-Course
-- I need an experienced chess coach to review a children's chess course I have created: Chess from Scr
-
-## F1553 iPhone Christmas Influencer Outreach
-- found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Affiliate Marketing, Shopify, Email Marketing, Social Media Marketing, Digital Marketing, Content Creation
-- url: https://www.freelancer.com/projects/email-marketing/iPhone-Christmas-Influencer-Outreach
-- I run a Shopify store that ships A-grade, gently-used iPhones across the USA and Canada. With Christ
-
-## F1552 Christmas iPhone Influencer Email Campaign
-- found: 2026-12-01 18:31 | USD 15.0-25.0 hourly | bids: 8
-- skills: Shopify, Email Marketing, Social Media Marketing, A/B Testing, Content Creation, Influencer Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Christmas-iPhone-Influencer-Email
-- My Shopify-based used-iPhone store is rolling out a limited-time Christmas promotion, and the single
-
-## F1551 Christmas Eve Choir Collaboration
-- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Audio Services, Music, Voice Talent, Sound Design, Music Production
-- url: https://www.freelancer.com/projects/music-production/Christmas-Eve-Choir-Collaboration
-- I'm looking to hire a soprano and alto for a Christmas Eve church service. They will be performing c
-
-## F1550 STAR US Local Research Virtual Assistants
-- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Data Entry, Research, Excel, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/research/Local-Research-Virtual-Assistants
-- US Local Virtual Assistant Needed – Join Our Growing Nationwide Team Location: United States (All 5
-
-## F1549 SEO Health & Lifestyle Content
-- found: 2026-12-01 18:31 | USD 25.0-50.0 hourly | bids: 24
-- skills: Copywriting, SEO, Research, Ghostwriting, Article Writing, Content Strategy
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Health-Lifestyle-Content
-- I need a versatile writer who can deliver well-researched health and lifestyle articles that pull in
-
-## F1548 Trilingual Group Tour Manager Needed
-- found: 2026-12-01 18:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Event Planning, Customer Service, Time Management, Public Speaking
-- url: https://www.freelancer.com/projects/customer-service/Trilingual-Group-Tour-Manager-Needed
-- I organise escorted group holidays for Dharshan Challo across Maharashtra, Mangalore and Hyderabad, 
-
-## F1547 Drive Buyer Enquiries for Flats
-- found: 2026-12-01 18:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Internet Marketing, Sales, Marketing, Leads, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-Buyer-Enquiries-for-Flats
-- I’m looking for a results-oriented marketer to fill the enquiry pipeline for a set of newly built fl
-
-## F1546 Social Media Manager and Brand Reviewer, UK Agency, £1,500
-- found: 2026-12-01 18:31 | GBP 750.0-1500.0 fixed | bids: 50
-- skills: Internet Marketing, Data Entry, Link Building, Branding, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-Brand-Reviewer
-- Brand review and social media project for Axarez, a web design and SEO agency in Birmingham, UK. We 
-
-## F1545 Business Website Copywriting
-- found: 2026-12-01 18:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Website Design, Copywriting, Internet Marketing, SEO, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/seo-writing/Business-Website-Copywriting
-- I’m rebuilding my company site and need a copywriter who can turn a rough outline of ideas into poli
-
-## F1544 European History Worksheets Ages 9-12
-- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Graphic Design, Adobe InDesign, Creative Writing, Instructional Design, Content Creation, Canva
-- url: https://www.freelancer.com/projects/content-creation/European-History-Worksheets-Ages
-- I am putting together a fresh set of educational worksheets that will introduce European history and
-
-## F1543 Refine AI Portrait Facial Details
-- found: 2026-12-01 18:31 | USD 10.0-30.0 fixed | bids: 71
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Procreate
-- url: https://www.freelancer.com/projects/ai-art-creation/Refine-Portrait-Facial-Details
-- I have an AI-generated portrait that is close to what I need but still not quite there. The overall 
-
-## F1542 STAR Global Architecture Firms Database Research
-- found: 2026-12-01 18:31 | USD 250.0-750.0 fixed | bids: 119
-- skills: Python, Data Entry, Research, Excel, Web Scraping, Web Search
-- url: https://www.freelancer.com/projects/web-scraping/Global-Architecture-Firms-Database
-- Update : We are looking for an experienced freelancer or data research team to build a comprehensive
