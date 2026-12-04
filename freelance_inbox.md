@@ -1,5 +1,92 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 15:31 Istanbul
+updated: 2026-12-04 16:31 Istanbul
+
+## F2574 PEB Designer & Quantity Estimator Needed
+- found: 2026-12-04 16:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/quantity-surveying/PEB-Designer-Quantity-Estimator-Needed
+- Freelance PEB designer/Quanity estimator required to work on project to project basis. Should be av
+
+## F2573 Article Editing & Writing Support.
+- found: 2026-12-04 16:31 | USD 20.0-50.0 hourly | bids: 44
+- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/content-writing/Article-Editing-Writing-Support-40850296
+- I have a bank of articles that now need two things at once: the old ones tightened up and brand-new 
+
+## F2572 Tailor CV & Motivation for CS Role
+- found: 2026-12-04 16:31 | EUR 8.0-30.0 fixed | bids: 30
+- skills: Proofreading, Technical Writing, Editing, Resumes, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/customer-service/Tailor-Motivation-for-Role
+- I'm looking for an expert to tailor my CV and motivational letter for a customer service position. 
+
+## F2571 STAR Enterprise Website UI Overhaul
+- found: 2026-12-04 16:31 | INR 600.0-1500.0 fixed | bids: 36
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Sketch
+- url: https://www.freelancer.com/projects/ui-design/Enterprise-Website-Overhaul
+- Our current web application works, but its look and feel no longer measures up to the enterprise-lev
+
+## F2570 STAR Website Data Entry Specialist
+- found: 2026-12-04 16:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Extraction, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Website-Data-Entry-Specialist
+- I need a skilled data entry professional to gather and input information into an online system. You'
+
+## F2569 STAR Executives Social Media Profiling
+- found: 2026-12-04 16:31 | USD 30.0-250.0 fixed | bids: 43
+- skills: Data Entry, Research, Excel, Web Search, Social Media Management, Data Analysis
+- url: https://www.freelancer.com/projects/social-media-management/Executives-Social-Media-Profiling
+- I already have a spreadsheet of professional-services firms; the next step is enriching it with the 
+
+## F2568 STAR Need:  Excel data entry of 500
+Deliverables: [Clean .xlsx file]
+Deadline:  Within 4 days 
+Application requirement: Share 2–3 links or samples of similar work you have done. - 02/12/2026 11:15 EST
+- found: 2026-12-04 16:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Python, Copywriting, Data Entry, Excel, SQL, Powerpoint
+- url: https://www.freelancer.com/projects/copy-typing/Need-Excel-data-entry-Deliverables
+- More details: Is this project for business or personal use? Personal What information should succes
+
+## F2567 Entry level Article Writer needed for new task
+- found: 2026-12-04 16:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/seo-writing/Entry-level-Article-Writer-needed
+- I’m building a steady stream of news-style health and lifestyle content aimed at everyday readers wh
+
+## F2566 HOT STAR Strategi Trading Saham Harian
+- found: 2026-12-04 16:31 | USD 50.0-? hourly | bids: 0
+- skills: Data Entry, Excel, Finance, Risk Management, Investment Research, Trading
+- url: https://www.freelancer.com/projects/trading/Strategi-Trading-Saham-Harian
+- Saya ingin memaksimalkan keuntungan lewat trading saham jangka pendek. Fokus saya sepenuhnya pada pa
+
+## F2565 SEO Authority Growth Partner
+- found: 2026-12-04 16:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/SEO-Authority-Growth-Partner
+- I run an article-submission platform at https://www.alinscribe.com/ and I’m looking for a long-term 
+
+## F2564 Albanian Grid PV Stability Study using DigSilent Power Factory
+- found: 2026-12-04 16:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: Engineering, Electronics, Mechanical Engineering, Electrical Engineering
+- url: https://www.freelancer.com/projects/electrical-engineering/Albanian-Grid-Stability-Study-using
+- I'm looking for an experienced power systems engineer to help me with a dynamic simulation study. Th
+
+## F2563 STAR Automated Nifty & BankNifty Options Bot
+- found: 2026-12-04 16:31 | INR 12500.0-37500.0 fixed | bids: 36
+- skills: C Programming, Python, Software Architecture, C++ Programming, Automation, API Development
+- url: https://www.freelancer.com/projects/api-developmet/Automated-Nifty-BankNifty-Options-Bot
+- I have a rule-based options-buying strategy for both Nifty and Bank Nifty that I currently trigger b
+
+## F2562 STAR BRAZIL DEVELOPERS ONLY – MANDATORY VB.NET / ASP.NET WEB FORMS TEST – SENIOR FULL-STACK DEVELOPER -- 2
+- found: 2026-12-04 16:31 | GBP 250.0-750.0 fixed | bids: 53
+- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
+- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-MANDATORY-NET-40850318
+- # IMPORTANT – MANDATORY TECHNICAL SCREENING TEST – READ BEFORE BIDDING **BRAZIL-BASED DEVELOPERS ON
+
+## F2561 AI E-Book Affiliate Campaign
+- found: 2026-12-04 16:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Internet Marketing, Facebook Marketing, Marketing, Affiliate Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Book-Affiliate-Campaign
+- I’ve recently published an entry-level artificial intelligence guide on Amazon, available in Kindle,
 
 ## F2560 Nordic Finance Job Search Partner
 - found: 2026-12-04 15:31 | INR 12500.0-37500.0 fixed | bids: 0
@@ -6282,111 +6369,3 @@ updated: 2026-12-04 15:31 Istanbul
 - skills: Python, Web Scraping, Algorithm Analysis
 - url: https://www.freelancer.com/projects/NSE-Options-Dynamic-Flip-Trading
 - Project TitlePython Algo Trading Bot for NSE Index/Stock Options (Dynamic Flip & Premium Matching vi
-
-## F1513 STAR Optimise and Launch UK Business Website
-- found: 2026-12-01 15:31 | GBP 100.0-300.0 fixed | bids: 263
-- skills: Website Design, SEO, Website Testing, HTML, Web Hosting, Web Development
-- url: https://www.freelancer.com/projects/web-development/Optimise-Launch-Business-Website
-- Website Improvement, Optimisation and Launch – UK Business Hi, I am the founder of AJL Housing Sup
-
-## F1512 Quick Autodesk Inventor Add-in Test
-- found: 2026-12-01 15:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Software Testing, Autodesk Inventor, Installation, Technical Documentation
-- url: https://www.freelancer.com/projects/autodesk-inventor/Quick-Autodesk-Inventor-Add-Test
-- I need a fresh set of eyes to confirm that my Inventor add-in installs and loads correctly. All you’
-
-## F1511 Soft Natural Everyday Makeover -- 2
-- found: 2026-12-01 15:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: C Programming, Internet Marketing, Photography, Shopping Cart Integration, Package Design, Hair Styles
-- url: https://www.freelancer.com/projects/make-up/Soft-Natural-Everyday-Makeover
-- I’d like to refresh a girl’s appearance so she looks effortlessly polished on an ordinary day. The g
-
-## F1510 STAR Webflow Site Usability Revamp
-- found: 2026-12-01 15:31 | USD 250.0-750.0 fixed | bids: 250
-- skills: Website Design, Graphic Design, CSS, HTML, Web Development, Webflow
-- url: https://www.freelancer.com/projects/web-design/Webflow-Site-Usability-Revamp
-- My current Webflow site does its job, but visitors tell me they struggle to locate the information t
-
-## F1509 2D Drafting of Tray Panel Drawings
-- found: 2026-12-01 15:31 | INR 37500.0-75000.0 fixed | bids: 11
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, 2D Drawing, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Drafting-Tray-Panel-Drawings
-- I need 2D drawings of simple tray panel drawings nested in one layout. Requirements: - Drawings sho
-
-## F1508 Hospitality ML Final Project Solution
-- found: 2026-12-01 15:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, NumPy, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Hospitality-Final-Project-Solution
-- I must submit a complete university-level machine-learning project that applies intelligent analytic
-
-## F1507 Build Secure Laundry Management System
-- found: 2026-12-01 15:31 | USD 250.0-750.0 fixed | bids: 142
-- skills: .NET, SQL, C# Programming, Software Development, Microsoft SQL Server, ADO.NET
-- url: https://www.freelancer.com/projects/ado-net/Build-Secure-Laundry-Management-System
-- Raha Laundry — C# Windows Forms + SQL Server I need a complete laundry management application follo
-
-## F1506 STAR Precise Excel Data Entry
-- found: 2026-12-01 15:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-analysis/Precise-Excel-Data-Entry-40843021
-- I have an immediate need to transfer a batch of customer and contact details into a clean, well-form
-
-## F1505 STAR Precise Excel Data Entry
-- found: 2026-12-01 15:31 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-processing/Precise-Excel-Data-Entry
-- I have an immediate need to transfer a batch of customer and contact details into a clean, well-form
-
-## F1504 Penyusunan CV Profesional Guru Kreatif
-- found: 2026-12-01 15:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Graphic Design, Education & Tutoring, Creative Writing, Content Writing, Microsoft Office, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Penyusunan-Profesional-Guru-Kreatif
-- Saya merupakan lulusan S1 Pendidikan Guru Sekolah Dasar (PGSD) Universitas Lampung dengan Indeks Pre
-
-## F1503 Looking for Web Developers / SEO Freelancers with Existing Clients
-- found: 2026-12-01 15:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: SEO, Digital Marketing, Web Development
-- url: https://www.freelancer.com/projects/web-development/Looking-for-Web-Developers-SEO
-- Hey bro, quick cash deal. If you have any existing web or SEO clients (US, UK, Dubai, or premium loc
-
-## F1502 Türkçe Çağrı Merkezi Desteği -- 3
-- found: 2026-12-01 15:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Data Entry, Training, Sales, Customer Support, Technical Support, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Merkezi-Deste-40844851
-- Call Center Ve Canlı destek Personeli arayışımız bulunmaktadır. Deneyimli veya deneyimsiz Eğitim mev
-
-## F1501 Remote freelance role: Shopify App
-- found: 2026-12-01 15:31 | AUD 15.0-25.0 hourly | bids: 72
-- skills: Sales, Customer Support, Shopify, Claude (Anthropic)
-- url: https://www.freelancer.com/projects/shopify-site/Remote-freelance-role-Shopify-App
-- I’m Guy from Mate HQ in Perth, Australia. We build ReturnMate (returnmate.io), a Shopify app that he
-
-## F1500 Urgent MBA Supply Chain Case Presentations
-- found: 2026-12-01 15:31 | USD 30.0-250.0 fixed | bids: 53
-- skills: Powerpoint, Management, Research Writing, Business Analysis, Risk Management, Supply Chain
-- url: https://www.freelancer.com/projects/operations-management/Urgent-MBA-Supply-Chain-Case
-- MBA Supply Chain Management – Two Case Study PowerPoint Presentations (Urgent) I am looking for an 
-
-## F1499 STAR AI based website e-commerce  
-- found: 2026-12-01 15:31 | USD 120.0-250.0 fixed | bids: 322
-- skills: Website Design, Graphic Design, SEO, CSS, HTML, Shopify
-- url: https://www.freelancer.com/projects/web-development/based-website-commerce
-- Looking for a freelancer for my t shirt selling e commerce AI based wensite. Must have good tech sk
-
-## F1498 B2B Cloud Infrastructure Sales Partner
-- found: 2026-12-01 15:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Cloud Computing, Market Research, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/cloud-computing/Cloud-Infrastructure-Sales-Partner
-- # B2B Sales & Business Development - Cloud Computing and Managed IT Infrastructure We are Hydenring
-
-## F1497 STAR Build AI Document Extraction Review Platform
-- found: 2026-12-01 15:31 | USD 5000.0-10000.0 fixed | bids: 136
-- skills: Data Processing, OCR, Database Development, JSON, Web Development, Data Extraction
-- url: https://www.freelancer.com/projects/optical-character-recognition/Build-Document-Extraction-Review
-- 1. Goal We want to automate extracting structured data from PDFs, scanned images, and receipts and f
-
-## F1496 STAR Looking for a Technical Co-Founder / Entrepreneurial Developer
-- found: 2026-12-01 15:31 | EUR 30.0-250.0 fixed | bids: 63
-- skills: Project Management, Entrepreneurship, AI (Artificial Intelligence) HW/SW, API Development, Product Development, MVP Development
-- url: https://www.freelancer.com/projects/entrepreneurship/Looking-for-Technical-Founder
-- I’m looking for a technical partner with an entrepreneurial mindset to explore and develop innovativ
