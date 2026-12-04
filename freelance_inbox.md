@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-04 11:31 Istanbul
+updated: 2026-12-04 12:31 Istanbul
+
+## F2501 Transcribe Handwritten Notes Accurately
+- found: 2026-12-04 12:31 | INR 1250.0-2500.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Proofreading, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Accurately-40849992
+- I will send you scans of my notes—each page is written in clear, printed handwriting. Your task is s
+
+## F2500 Visualization Images & Memory Methods
+- found: 2026-12-04 12:31 | USD 30.0-250.0 fixed | bids: 60
+- skills: Graphic Design, Photography, Photoshop, Illustrator, Illustration, Visualization
+- url: https://www.freelancer.com/projects/image-processing/Visualization-Images-Memory-Methods
+- I’m putting together a personal training kit to sharpen my speed-reading and memory skills and I nee
+
+## F2499 Fashion Product Listing Copywriter
+- found: 2026-12-04 12:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Fashion-Product-Listing-Copywriter
+- I need persuasive, keyword-smart copy that will sit directly on our Meesho and JioMart product pages
+
+## F2498 Bold Youth Charles & Keith Magazine -- 2
+- found: 2026-12-04 12:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Magazine Design
+- url: https://www.freelancer.com/projects/print-design/Bold-Youth-Charles-Keith-Magazine
+- I am completing a college project that requires a fully–designed, print-ready magazine on Charles & 
+
+## F2497 Build Ventures With Global Partners
+- found: 2026-12-04 12:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Link Building, Sales, Business Plans, Entrepreneurship
+- url: https://www.freelancer.com/projects/business-development/Build-Ventures-With-Global-Partners
+- Looking for Business Partners, Investors & Entrepreneurs to Build Businesses Together am looking to 
+
+## F2496 High-Authority International Backlinks Needed
+- found: 2026-12-04 12:31 | INR 600.0-1500.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/High-Authority-International-Backlinks
+- I’m looking for a link-building specialist who can secure genuine, high-authority backlinks that sen
+
+## F2495 Expert Feedback On My Project
+- found: 2026-12-04 12:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: User Interface / IA, Usability Testing, Market Research, Product Management, User Experience Research, Product Development
+- url: https://www.freelancer.com/projects/user-experience-research/Expert-Feedback-Project
+- I have an early-stage digital product that’s ready for a fresh, critical eye. I’ll share the current
+
+## F2494 Word Document Formatting & Refinement
+- found: 2026-12-04 12:31 | GBP 250.0-750.0 fixed | bids: 43
+- skills: Data Entry, Proofreading, Technical Writing, Editing, Publishing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Formatting-Refinement
+- I have a batch of office files that I now need presented as polished Word documents. Your job is two
+
+## F2493 Handwritten Notes to Word
+- found: 2026-12-04 12:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Time Management
+- url: https://www.freelancer.com/projects/transcription/Handwritten-Notes-Word-40850050
+- I have a backlog of handwritten pages that need to be transcribed word-for-word into Microsoft Word.
+
+## F2492 Professional Document Proofreading Needed
+- found: 2026-12-04 12:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Proofreading, Technical Writing, Editing, Report Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/editing/Professional-Document-Proofreading
+- I have a business document that is ready for its final polish and I need a sharp eye to correct ever
+
+## F2491 Website Page Copywriter Needed Urgently
+- found: 2026-12-04 12:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Copywriting, SEO, Marketing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/seo/Website-Page-Copywriter-Needed-Urgently
+- I need polished, engaging copy for three essential pages—Home, About, and Contact—so visitors immedi
+
+## F2490 E-Commerce SEO & Checkout Optimization
+- found: 2026-12-04 12:31 | INR 1500.0-12500.0 fixed | bids: 63
+- skills: Website Design, SEO, Website Testing, Google Analytics, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/google-analytics/Commerce-SEO-Checkout-Optimization
+- **Website Manager – E-commerce Website Management, SEO & Digital Marketing** ## **Job Description**
+
+## F2489 ERP Inventory Data Entry
+- found: 2026-12-04 12:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, ERP, Inventory Management, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/ERP-Inventory-Data-Entry
+- I need reliable help transferring product and inventory details from paper or scanned documents into
+
+## F2488 Targeted Social Media Ads Specialist
+- found: 2026-12-04 12:31 | USD 15.0-25.0 hourly | bids: 22
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, A/B Testing, Content Creation
+- url: https://www.freelancer.com/projects/ab-testing/Targeted-Social-Media-Ads-Specialist
+- I’m looking for help running focused social media ad campaigns that directly translate into new cust
+
+## F2487 STAR Updating ASP.NET Web Forms, VB.NET, SQL Server to latest version of web forms - Only Bid if your a senior full stack dev - Don't waste my time FIXED PRICE -- 2
+- found: 2026-12-04 12:31 | GBP 250.0-750.0 fixed | bids: 140
+- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
+- url: https://www.freelancer.com/projects/javascript/Updating-ASP-NET-Web-Forms-40849991
+- Full-Stack Developer Needed to Upgrade Existing Website, Backend, Features & Mobile Compatibility #
+
+## F2486 Online Store Design
+- found: 2026-12-04 12:31 | INR 37500.0-75000.0 fixed | bids: 94
+- skills: Website Design, Graphic Design, Shopping Cart Integration, Photoshop, Branding, eCommerce
+- url: https://www.freelancer.com/projects/web-design/Online-Store-Design
+- I need an online store designed and built for physical products that require shipping. Key Require
+
+## F2485 AI Photo Culling & Enhancement App
+- found: 2026-12-04 12:31 | INR 75000.0-150000.0 fixed | bids: 43
+- skills: Cloud Computing, Machine Learning (ML), Image Processing, Web Development, Data Analysis, Computer Vision
+- url: https://www.freelancer.com/projects/machine-learning/Photo-Culling-Enhancement-App
+- The goal is to build an end-to-end, AI-powered application that streamlines high-volume photo workfl
 
 ## F2484 Pre-Hire Employment Verification Yogyakarta
 - found: 2026-12-04 11:31 | USD 10.0-60.0 fixed | bids: 1
@@ -6234,171 +6336,3 @@ updated: 2026-12-04 11:31 Istanbul
 - skills: C Programming, Python, Web Scraping, Software Architecture, C++ Programming, Web Development
 - url: https://www.freelancer.com/projects/automation/Python-Playwright-Post-Login-Automation
 - I already have a working Playwright framework in Python and my first priority is to extend it so tha
-
-## F1445 STAR Criação de Apresentação Profissional Destacando Pontualidade, Atendimento de Excelência e Expertise em Vendas
-- found: 2026-12-01 11:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Graphic Design, Copywriting, Sales, Customer Service, Strategic Planning
-- url: https://www.freelancer.com/projects/sales/Cria-Apresenta-Profissional-Destacando
-- Gostaria de um freelancer para me ajudar a criar uma apresentação profissional clara, envolvente e e
-
-## F1444 Forex 27-Cycle Growth Plan
-- found: 2026-12-01 11:31 | USD 1500.0-3000.0 fixed | bids: 11
-- skills: Financial Research, Business Plans, Finance, Business Analysis, Risk Management, Financial Analysis
-- url: https://www.freelancer.com/projects/forex-trading/Forex-Cycle-Growth-Plan
-- I’m looking to turn an initial stake of $1,000 into roughly $1 million across 27 trading cycles, com
-
-## F1443 India-Based App Tester Needed
-- found: 2026-12-01 11:31 | GBP 10.0-20.0 fixed | bids: 16
-- skills: Testing / QA, Usability Testing, User Experience Research
-- url: https://www.freelancer.com/projects/user-experience-research/India-Based-App-Tester-Needed
-- I need someone for a small task to check if something is working from India on the website
-
-## F1442 Dash Cam Transfer & Installation
-- found: 2026-12-01 11:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Electrical Engineering, Automotive, Installation, Automotive Engineering
-- url: https://www.freelancer.com/projects/automotive/Dash-Cam-Transfer-Installation
-- I need the front-and-rear dash cam that is currently hardwired into my old vehicle’s fuse box profes
-
-## F1441 Elegant Beauty Copywriting for Indian Products
-- found: 2026-12-01 11:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Copywriting, Marketing, Branding, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Elegant-Beauty-Copywriting-for-Indian
-- I’m building out a line of Indian beauty and personal care products and need a skilled writer who ca
-
-## F1440 Quick Basic Cooking Skills Articles
-- found: 2026-12-01 11:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Graphic Design, Copywriting, SEO, Proofreading, Editing, Article Writing
-- url: https://www.freelancer.com/projects/seo/Quick-Basic-Cooking-Skills-Articles
-- I’d like a small series of how-to cooking articles that break down essential skills—think knife safe
-
-## F1439 Convert PDF to Editable Word
-- found: 2026-12-01 11:31 | USD 8.0-15.0 hourly | bids: 12
-- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/content-creation/Convert-PDF-Editable-Word
-- I have a PDF that I need re-created in Microsoft Word. The goal is to keep all of the content, headi
-
-## F1438 Build Digital Ecosystem for Clothing Brand -- 2
-- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Website Design, SEO, Social Media Marketing, Digital Marketing, Content Creation
-- url: https://www.freelancer.com/projects/digital-marketing/Build-Digital-Ecosystem-for-Clothing
-- Need a freelancer to create a digital ecosystem for my offline clothing business
-
-## F1437 Recruit Marketing Leaders & Digital Marketers
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Internet Marketing, Facebook Marketing, Marketing, Human Resources, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Recruit-Marketing-Leaders-Digital
-- I’m building a fast-growing startup and need an experienced recruiter or HR partner who can bring in
-
-## F1436 Replicate Handwritten Notes in Word
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Proofreading, Typography, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Replicate-Handwritten-Notes-Word
-- I have a set of handwritten pages that are very clear and easy to read, and I need them reproduced i
-
-## F1435 Pre Employment Vetting - France
-- found: 2026-12-01 11:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Customer Support, Human Resources, Compliance
-- url: https://www.freelancer.com/projects/Pre-Employment-Vetting-France-fix
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
-
-## F1434 E-commerce Instagram & Facebook Branding
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Internet Marketing, Social Networking, Facebook Marketing, Branding, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/commerce-Instagram-Facebook-Branding
-- I run a growing ecommerce platform and I’m ready to strengthen our presence on Instagram and Faceboo
-
-## F1433 Clutch & GoodFirms Review Posting
-- found: 2026-12-01 11:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Copywriting, Public Relations, Content Writing, Marketing Strategy, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/content-writing/Clutch-GoodFirms-Review-Posting
-- I want to strengthen ManyStrategy’s credibility by securing fresh, positive reviews on Clutch, GoodF
-
-## F1432 STAR Data Cleaning for Customer Records
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, Data Mining, Data Analysis, Data Architecture
-- url: https://www.freelancer.com/projects/data-management/Data-Cleaning-for-Customer-Records
-- I need help cleaning and organizing customer or sales records. The data is messy and needs to be str
-
-## F1431 Technology Blog Writer Needed 1000word ke liye mai 300 dunga to bina mtlb koi message na kre
-- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Copywriting, SEO, Research, Blog, Technical Writing, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Technology-Blog-Writer-Needed-word
-- I’m putting together a new series of blog posts that explore the intersection of technology, softwar
-
-## F1430 Estratégia de Parcerias Lucrativas
-- found: 2026-12-01 11:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: CRM, Market Research, Email Marketing, Lead Generation, B2B Marketing, Hubspot
-- url: https://www.freelancer.com/projects/business-development/Estrat-gia-Parcerias-Lucrativas
-- Quero conquistar novos clientes por meio de um programa robusto de parcerias e indicações. Meu foco 
-
-## F1429 STAR HTML Web Suite for e-Learning
-- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 29
-- skills: JavaScript, User Interface / IA, HTML5, HTML, Coding, Web Development
-- url: https://www.freelancer.com/projects/web-development/HTML-Web-Suite-for-Learning
-- I’m building a heavyweight, HTML-only web suite for my online education brand and I need a developer
-
-## F1428 Write Practical How-To Blog Posts
-- found: 2026-12-01 11:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Blog, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Write-Practical-How-Blog-Posts
-- I’m looking for a writer who can turn my topic outlines into clear, actionable how-to articles aimed
-
-## F1427 Write Fun Adventure Kids Book
-- found: 2026-12-01 11:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Write-Fun-Adventure-Kids-Book
-- I want an engaging, fun adventure story for children aged 3–5 featuring a talking animal as the hero
-
-## F1426 Website Home & About Copy
-- found: 2026-12-01 11:31 | USD 250.0-750.0 fixed | bids: 59
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Website-Home-About-Copy
-- I’m refreshing my site and need concise, engaging copy that clearly explains what my products and se
-
-## F1425 Penguin Adventure Picture-Book Manuscript
-- found: 2026-12-01 11:31 | INR 400.0-750.0 hourly | bids: 13
-- skills: Copywriting, Ghostwriting, Photo Editing, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Penguin-Adventure-Picture-Book
-- I’d like a complete 400–600-word picture-book manuscript about a brave young penguin who helps a tin
-
-## F1424 STAR Pricing & Profit Optimization Plan
-- found: 2026-12-01 11:31 | USD 50.0-? hourly | bids: 18
-- skills: Data Processing, Accounting, Excel, Business Analysis, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Pricing-Profit-Optimization-Plan
-- My current cost-tracking system hides the true margin on each service, so prices drift and profits e
-
-## F1423 STAR Data Entry and Online Support Assistant
-- found: 2026-12-01 11:31 | INR 400.0-750.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Analysis, Airtable
-- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Online-Support-Assistant
-- I need an organised professional to take over a series of data-entry and general online-support task
-
-## F1422 STAR Inventory Spreadsheet Cleanup & Entry
-- found: 2026-12-01 11:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Inventory-Spreadsheet-Cleanup-Entry
-- I have an inventory spreadsheet that needs a focused clean-up centered on accurate data entry. Your 
-
-## F1421 STAR Firebase phone OTP login for existing HTML ledger app -- 2
-- found: 2026-12-01 11:31 | INR 600.0-1500.0 fixed | bids: 32
-- skills: JavaScript, Web Development
-- url: https://www.freelancer.com/projects/web-development/Firebase-phone-OTP-login-for
-- I have a single-file HTML billing and credit ledger app for a chicken shop (Marathi UI). It currentl
-
-## F1420 STAR Build BumpBan Shopify Store
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 91
-- skills: Website Design, Graphic Design, SEO, eCommerce, HTML, Shopify Templates
-- url: https://www.freelancer.com/projects/ecommerce/Build-BumpBan-Shopify-Store
-- Hello, I would love to work on building your BumpBan Shopify E-Commerce Store. At Clikr Media, we 
-
-## F1419 SEO & AI Specialist for Ecommerce
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 60
-- skills: Internet Marketing, SEO, Link Building, Sales, Marketing, eCommerce
-- url: https://www.freelancer.com/projects/ecommerce/SEO-Specialist-for-Ecommerce
-- I'm seeking an SEO expert with a strong understanding of AI to enhance my ecommerce platform. Our pr
-
-## F1418 STAR Windows App Reverse Engineering Automation
-- found: 2026-12-01 11:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: C Programming, Python, Windows Desktop, C# Programming, C++ Programming, Software Development
-- url: https://www.freelancer.com/projects/reverse-engineering/Windows-App-Reverse-Engineering-40844577
-- there is option in netflix coming in netlix while i open main proffile to add phone number , i havee
