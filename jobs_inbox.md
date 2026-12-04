@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-04 01:01 Istanbul
+updated: 2026-12-04 03:01 Istanbul
+
+## J439 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 03:01
+- url: https://www.linkedin.com/jobs/view/4495750145
+
+## J438 Order Management Specialist (Disability role)
+- Hitachi Energy | Istanbul, Türkiye | LinkedIn | found 2026-12-04 03:01
+- url: https://www.linkedin.com/jobs/view/4427194961
+
+## J437 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 03:01
+- url: https://www.linkedin.com/jobs/view/4495739664
 
 ## J436 Coffee Trader
 - Louis Dreyfus Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 23:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-04 01:01 Istanbul
 ## J140 MV Pre-order Quotation Leader
 - Eaton | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 15:01
 - url: https://www.linkedin.com/jobs/view/4469761029
-
-## J139 Kanal Satış Müdürü
-- UNV Turkey by Uniview | Istanbul, Türkiye | LinkedIn | found 2026-11-29 15:01
-- url: https://www.linkedin.com/jobs/view/4494266989
-
-## J138 Network Planning Supervisor
-- UPS | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-29 13:01
-- url: https://www.linkedin.com/jobs/view/4482998908
-
-## J137 Akasya Sales Associate Part Time (Asian side)
-- Tommy Hilfiger | Greater Istanbul | LinkedIn | found 2026-11-29 13:01
-- url: https://www.linkedin.com/jobs/view/4495603000

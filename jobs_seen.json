@@ -561,42 +561,16 @@
 "li:4479444631": 1796320878,
 "li:4488696731": 1796320878,
 "li:4489019421": 1796320878,
-"li:4488506868": 1796328075
+"li:4488506868": 1796328075,
+"li:4495739664": 1796342478,
+"li:4427194961": 1796342478,
+"li:4495714641": 1796342478,
+"li:4495750145": 1796342478
 },
-"counter": 436,
-"last_run": 1796335277.4625618,
+"counter": 439,
+"last_run": 1796342478.2235126,
 "initialized": true,
 "sent": [
-{
-"num": "J137",
-"title": "Akasya Sales Associate Part Time",
-"company": "Tommy Hilfiger",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495603000",
-"location": "Greater Istanbul",
-"t": 1795946469,
-"asian": true
-},
-{
-"num": "J138",
-"title": "Network Planning Supervisor",
-"company": "UPS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4482998908",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1795946469,
-"asian": false
-},
-{
-"num": "J139",
-"title": "Kanal Satış Müdürü",
-"company": "UNV Turkey by Uniview",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494266989",
-"location": "Istanbul, Türkiye",
-"t": 1795953677,
-"asian": false
-},
 {
 "num": "J140",
 "title": "MV Pre-order Quotation Leader",
@@ -3565,6 +3539,36 @@
 "url": "https://www.linkedin.com/jobs/view/4488506868",
 "location": "Istanbul, Türkiye",
 "t": 1796328075,
+"asian": false
+},
+{
+"num": "J437",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495739664",
+"location": "Greater Istanbul",
+"t": 1796342478,
+"asian": false
+},
+{
+"num": "J438",
+"title": "Order Management Specialist (Disability role)",
+"company": "Hitachi Energy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4427194961",
+"location": "Istanbul, Türkiye",
+"t": 1796342478,
+"asian": false
+},
+{
+"num": "J439",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495750145",
+"location": "Greater Istanbul",
+"t": 1796342478,
 "asian": false
 }
 ]
