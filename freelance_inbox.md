@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 10:31 Istanbul
+updated: 2026-12-05 11:31 Istanbul
+
+## F2788 STAR PDFs into Word
+- found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Copywriting, Data Entry, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/copy-editing/PDFs-into-Word
+- I have several text-based PDFs whose content I need gathered into a single, clean Word document. Bec
+
+## F2787 Premium Gujarati Jiyaru Card Design
+- found: 2026-12-05 11:31 | INR 1500.0-12500.0 fixed | bids: 39
+- skills: Graphic Design, Illustrator, Typography, Adobe InDesign, Brochure Design, Invitation Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Premium-Gujarati-Jiyaru-Card-Design
+- I’m preparing for a Jiyaru ceremony and need a beautifully crafted Gujarati invitation card suitable
+
+## F2786 Accurate PDF-to-Word Re-typing
+- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Editing, PDF, Word, Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/document-checking/Accurate-PDF-Word-typing-40851415
+- I need the text from a small, clearly printed PDF re-typed word-for-word into an editable .docx file
+
+## F2785 Looking for a Female Content Creator for Long-Term Youtube Partnership
+- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: YouTube, Fashion Modeling, Instagram, Content Creation
+- url: https://www.freelancer.com/projects/instagram/Looking-for-Female-Content-Creator
+- I am looking for a creative, confident and enthusiastic female content creator who is interested in 
+
+## F2784 Java Text Analysis Utility - 05/12/2026 02:20 EST -- 2
+- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Java, JavaScript, Python, Software Architecture, Pattern Matching, Software Development
+- url: https://www.freelancer.com/projects/java/Java-Text-Analysis-Utility-EST
+- I need a small, self-contained Java program that can read plain-text input (from a file or a string 
+
+## F2783 Shopify Store Setup for Physical Products
+- found: 2026-12-05 11:31 | INR 1500.0-12500.0 fixed | bids: 56
+- skills: Website Design, eCommerce, Shopify Templates, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-for-Physical-40851473
+- I need a Shopify website to sell physical products. Key requirements: - Product search and filters
+
+## F2782 Indian Product Copywriting Boost
+- found: 2026-12-05 11:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Copywriting, Branding, Product Descriptions, Creative Writing, Content Writing, Content Marketing
+- url: https://www.freelancer.com/projects/branding/Indian-Product-Copywriting-Boost
+- I’m looking for a skilled copywriter who can turn our locally made Indian clothing, handmade accesso
+
+## F2781 Type My Handwritten Notes
+- found: 2026-12-05 11:31 | INR 1250.0-2500.0 hourly | bids: 10
+- skills: Data Entry, Editing, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/document-checking/Type-Handwritten-Notes-40851486
+- I have a batch of handwritten notes in English that I need typed into a Word document. I only need t
+
+## F2780 Add Brother to Family Photo
+- found: 2026-12-05 11:31 | AUD 10.0-30.0 fixed | bids: 55
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Add-Brother-Family-Photo
+- I have a lovely family portrait that’s missing one important face—my brother. I’d like you to seamle
+
+## F2779 Plain-Text PDF Re-Typing
+- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/data-entry/Plain-Text-PDF-Typing-40851494
+- I have a batch of PDFs that are almost entirely straight-forward text paragraphs. I need each one re
+
+## F2778 STAR Python Scraper: Business Contacts
+- found: 2026-12-05 11:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: JavaScript, Python, Data Processing, Web Scraping, Software Architecture, Data Extraction
+- url: https://www.freelancer.com/projects/beautifulsoup/Python-Scraper-Business-Contacts
+- I need a clean, well-documented Python script that can visit several websites I will share with you 
+
+## F2777 Conduct One-Hour Embedded Interview
+- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Linux, Computer Security, Technical Writing, Software Development, Jenkins, Continuous Integration
+- url: https://www.freelancer.com/projects/jenkins/Conduct-One-Hour-Embedded-Interview
+- A candidate for a mid-level Embedded Software Developer role needs to be assessed in a single, 60-mi
+
+## F2776 Polish Business Documents
+- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/article-rewriting/Polish-Business-Documents
+- I have a set of business-facing documents and a few customer-oriented emails that need a sharp rewri
+
+## F2775 Create Beginner Trading Curriculum
+- found: 2026-12-05 11:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Ghostwriting, Article Writing, Research Writing, Content Writing, Learning Management Systems (LMS), Training Development
+- url: https://www.freelancer.com/projects/instructional-design/Create-Beginner-Trading-Curriculum
+- I need a full-scale learning program that takes complete beginners from zero knowledge to confident 
+
+## F2774 STAR Data Entry Virtual Assistant Needed
+- found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Data Entry, Excel, Virtual Assistant, Web Search, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Virtual-Assistant-Needed-40851495
+- I need a detail-oriented virtual assistant who can keep my online forms, spreadsheets, and documents
+
+## F2773 Drive 2,000 AI Contest Signups
+- found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, Facebook Marketing, Email Marketing, Social Media Marketing, Search Engine Marketing, Growth Hacking
+- url: https://www.freelancer.com/projects/lead-generation/Drive-Contest-Signups
+- I’m running a national AI talent contest aimed squarely at students and recent graduates, and I need
 
 ## F2772 PDF-to-Word Conversion
 - found: 2026-12-05 10:31 | INR 12500.0-37500.0 fixed | bids: 21
@@ -6123,141 +6219,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Copywriting, Technical Writing, Editing, Article Writing, Content Writing, SEO Writing
 - url: https://www.freelancer.com/projects/ai-content-writing/Document-Writer-Editor
 - I’m looking for a remote assistant who can take raw notes, outlines, or slide skeletons from my AI-f
-
-## F1752 Monthly GST & Accounting Support - 02/12/2026 01:34 EST
-- found: 2026-12-02 10:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Accounting, Finance, Intuit QuickBooks, Compliance, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Monthly-GST-Accounting-Support-EST
-- I’m looking for an organised accountant who can take charge of my month-to-month compliance and repo
-
-## F1751 Event Flyer Canva Design
-- found: 2026-12-02 10:31 | USD 15.0-25.0 hourly | bids: 57
-- skills: Graphic Design, Photoshop, Photoshop Design, Flyer Design, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/canva/Event-Flyer-Canva-Design
-- I need a clean, eye-catching event flyer built entirely in Canva. The design must highlight the date
-
-## F1750 Natural Indian Beauty Copywriting
-- found: 2026-12-02 10:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Copywriting, Branding, Creative Writing, Catch Phrases, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Natural-Indian-Beauty-Copywriting-40846237
-- My natural Indian beauty line is ready to move from formulation to launch, and the next step is to g
-
-## F1749 Retype 300-Page PDF
-- found: 2026-12-02 10:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/transcription/Retype-Page-PDF
-- I have a 300-page PDF that I need transcribed into Microsoft Word. The task is straightforward: type
-
-## F1748 Global Sales Agency / Sales Consultant for eCommerce, SaaS & Development – 100% Commission / performance Based
-- found: 2026-12-02 10:31 | USD 3000.0-5000.0 fixed | bids: 2
-- skills: Sales, eCommerce, Market Research, SaaS Sales, Retail Sales, Sales Management
-- url: https://www.freelancer.com/projects/sales/Global-Sales-Agency-Sales-Consultant-40846278
-- We are an emerging technology company focused on building scalable digital solutions for businesses 
-
-## F1747 Versatile Business Support Specialist for Startup Operations and Compliance
-- found: 2026-12-02 10:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Legal, Project Management, Contracts, Legal Research, Compliance, Digital Marketing
-- url: https://www.freelancer.com/projects/business-consultant/Versatile-Business-Support-Specialist
-- I am starting a business that provides pan-India business support services, including company regist
-
-## F1746 Instagram How-To Content Strategy
-- found: 2026-12-02 10:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Copywriting, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/content-creation/Instagram-How-Content-Strategy
-- I want a clear, well-structured bank of Instagram how-to post ideas that help me share useful tips, 
-
-## F1745 Indonesia Employment Verification Site Visit
-- found: 2026-12-02 10:31 | USD 35.0-45.0 fixed | bids: 2
-- skills: Photography, Report Writing, Business Analysis, Time Management, Documentation, Data Collection
-- url: https://www.freelancer.com/projects/field-research/Indonesia-Employment-Verification-Site
-- Hello, Employment Vetting Indonesia We are looking for a reliable local freelancer to conduct a site
-
-## F1744 U.S. Trademark Filing Attorney Needed
-- found: 2026-12-02 10:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Legal, Contracts, Legal Research, Patents, Legal Writing, Trademark Registration
-- url: https://www.freelancer.com/projects/intellectual-property-law/Trademark-Filing-Attorney-Needed
-- I am representing a group of Chinese brand owners preparing to enter the U.S. market. We require a l
-
-## F1743 Local Backlinks for Three Sites
-- found: 2026-12-02 10:31 | USD 30.0-250.0 fixed | bids: 45
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Local-Backlinks-for-Three-Sites
-- I need an experienced link-builder to secure quality backlinks that will boost the overall authority
-
-## F1742 News Websites Data Scraper Needed
-- found: 2026-12-02 10:31 | INR 750.0-1250.0 hourly | bids: 44
-- skills: Python, Web Scraping, Software Architecture, Data Mining, Scrapy, Data Scraping
-- url: https://www.freelancer.com/projects/data-scraping/News-Websites-Data-Scraper-Needed
-- I need a tidy dataset that lists every business name, street address, and phone number mentioned on 
-
-## F1741 Senior Full-Stack Interview Coach Needed
-- found: 2026-12-02 10:31 | USD 750.0-1500.0 fixed | bids: 55
-- skills: Java, J2EE, SQL, Technical Writing, Django, Debugging
-- url: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Interview-Coach
-- I’m putting together a hiring process for full-stack positions and need an experienced engineer—ten 
-
-## F1740 High Converting Ad Copy
-- found: 2026-12-02 10:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, Internet Marketing, Marketing, Advertising, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertising/High-Converting-Copy
-- I’m gearing up for a new paid-media push and need crisp, persuasive ad copy that moves people to act
-
-## F1739 JioMart Shopping Guide Articles
-- found: 2026-12-02 10:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Shopping-Guide-Articles
-- I’m building out a bank of practical, reader-first shopping guides for the JioMart audience. Each ar
-
-## F1738 STAR Excel-Based Toy Warehouse Manager -- 3
-- found: 2026-12-02 10:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Editing, Inventory Management
-- url: https://www.freelancer.com/projects/visual-basic/Excel-Based-Toy-Warehouse-Manager
-- I’d like a single, well-structured Excel workbook that lets me stay on top of the entire toy warehou
-
-## F1737 Lead-Generating Digital Marketing Campaign
-- found: 2026-12-02 10:31 | SGD 50.0-75.0 fixed | bids: 42
-- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Lead-Generating-Digital-Marketing-40846257
-- I’m ready to ramp up inbound enquiries and I need a marketer who can turn clicks into phone or messa
-
-## F1736 High DA Guest Posts & Backlinks
-- found: 2026-12-02 10:31 | INR 1500.0-12500.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/High-Guest-Posts-Backlinks
-- I’m boosting the visibility of xralink.com, my marketplace that connects buyers and publishers for g
-
-## F1735 STAR Bulk Email & WhatsApp Outreach
-- found: 2026-12-02 10:31 | USD 30.0-250.0 fixed | bids: 48
-- skills: Internet Marketing, Sales, Bulk Marketing, Email Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/api-integration/Bulk-Email-WhatsApp-Outreach
-- I need a proven, compliant way to send a large volume of promotional emails and WhatsApp messages to
-
-## F1734 STAR NSE Options Flip Bot Development
-- found: 2026-12-02 10:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Python, Software Development, Risk Management, Financial Analysis, Data Analysis, Database Management
-- url: https://www.freelancer.com/projects/python/NSE-Options-Flip-Bot-Development
-- Project TitlePython Positional Options Trading Bot (Zerodha Kite API) – Dynamic PE/CE Flip, Partial-
-
-## F1733 Design Premium Pathra Cookware Packaging
-- found: 2026-12-02 10:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Graphic Design, Covers & Packaging, Product Design, Package Design
-- url: https://www.freelancer.com/projects/product-design/Design-Premium-Pathra-Cookware-Packaging
-- PACKAGING DESIGN CONTEST – PATHRA PREMIUM COOKWARE SET Brand: PATHRA Project: Premium Retail Packag
-
-## F1732 Silk Scarf Artwork Enhancement
-- found: 2026-12-02 10:31 | NZD 30.0-250.0 fixed | bids: 106
-- skills: Graphic Design, Photoshop, Illustrator, T-Shirts, Adobe Illustrator, Textile Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Silk-Scarf-Artwork-Enhancement
-- I have 20 completed scarf designs for my luxury label, Genata & Co, that now need a professional pol
-
-## F1731 Skin Lesion Classification with ViT + Diffusion Hair Removal (Google Colab, PyTorch)
-- found: 2026-12-02 10:31 | USD 30.0-250.0 fixed | bids: 37
-- skills: Matlab and Mathematica, Cartography & Maps, Machine Learning (ML), Statistical Analysis, Data Science, Image Processing
-- url: https://www.freelancer.com/projects/pytorch/Skin-Lesion-Classification-with-ViT
-- I need a deep learning developer to implement a research project on dermoscopy images (ISIC dataset)
-
-## F1730 Professional Freelancer Proposal Template
-- found: 2026-12-02 10:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Project Management, Article Writing, Resumes, Software Development, Content Writing
-- url: https://www.freelancer.com/projects/web-development/Professional-Freelancer-Proposal
-- Hi CV Infotech team, I read your project brief for [project name], and it is the kind of work we do
