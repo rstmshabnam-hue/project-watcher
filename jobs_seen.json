@@ -643,22 +643,13 @@
 "li:4484320443": 1796428877,
 "li:4496144707": 1796436074,
 "li:4498809493": 1796443269,
-"li:4475952300": 1796443269
+"li:4475952300": 1796443269,
+"li:4498594407": 1796450491
 },
-"counter": 508,
-"last_run": 1796443269.7983217,
+"counter": 509,
+"last_run": 1796450491.9141593,
 "initialized": true,
 "sent": [
-{
-"num": "J209",
-"title": "KIDEMLİ MİMAR (EN AZ 15 YIL TECRÜBELİ)",
-"company": "Aartı Planlama Peyzaj Mimarlık İnşaat San. ve Tic.Ltd.Şti.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494501930",
-"location": "Istanbul, Türkiye",
-"t": 1796032881,
-"asian": false
-},
 {
 "num": "J210",
 "title": "Anadolu 2 Bölgesi / İşletme Müşteri İlişkileri Yöneticisi",
@@ -3647,6 +3638,16 @@
 "url": "https://www.linkedin.com/jobs/view/4475952300",
 "location": "Samsun, Samsun, Türkiye",
 "t": 1796443269,
+"asian": false
+},
+{
+"num": "J509",
+"title": "TikTok Commerce - Mass Acquisition and Incubation Lead",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498594407",
+"location": "Istanbul, Türkiye",
+"t": 1796450491,
 "asian": false
 }
 ]

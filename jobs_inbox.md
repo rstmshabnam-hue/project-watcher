@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 07:01 Istanbul
+updated: 2026-12-05 09:01 Istanbul
+
+## J509 TikTok Commerce - Mass Acquisition and Incubation Lead
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-05 09:01
+- url: https://www.linkedin.com/jobs/view/4498594407
 
 ## J508 Territory Manager - Samsun
 - Align Technology | Samsun, Samsun, Türkiye | LinkedIn remote | found 2026-12-05 07:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-05 07:01 Istanbul
 ## J210 Anadolu 2 Bölgesi / İşletme Müşteri İlişkileri Yöneticisi (Asian side)
 - TEB | Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
 - url: https://www.linkedin.com/jobs/view/4494519994
-
-## J209 KIDEMLİ MİMAR (EN AZ 15 YIL TECRÜBELİ)
-- Aartı Planlama Peyzaj Mimarlık İnşaat San. ve Tic.Ltd.Şti. | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494501930
