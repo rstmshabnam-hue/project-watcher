@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 15:01 Istanbul
+updated: 2026-12-05 17:01 Istanbul
+
+## J531 Sr.Associate, Surgical Field Sales
+- Alcon | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4462063830
+
+## J530 Marketing Senior Manager (Carbonated Soft Drinks)
+- PepsiCo | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4463499383
+
+## J529 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4496159028
+
+## J528 Dijital Pazarlama Uzmanı
+- VOID | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4498881859
+
+## J527 Senior Account Manager, AWS Türkiye Public Sector Team
+- Amazon Web Services (AWS) | Greater Istanbul | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4455787792
+
+## J526 Account Manager
+- Yener Gida ve Endustriyel Kimya San. ve Tic. A.S. | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4467359871
+
+## J525 Portfolio Manager
+- Multi Mulk | Global Advisory | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4498907083
+
+## J524 Business Development Manager (Real Estate)
+- Colife Global | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
+- url: https://www.linkedin.com/jobs/view/4496115250
 
 ## J523 Sales Executive, Group & Event
 - Fairmont Hotels & Resorts | Istanbul, Türkiye | LinkedIn remote | found 2026-12-05 15:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-05 15:01 Istanbul
 ## J232 Marketing Manager
 - Wide and Wise | Greater Istanbul | LinkedIn | found 2026-11-30 23:01
 - url: https://www.linkedin.com/jobs/view/4495980220
-
-## J231 Performance Marketing Specialist
-- Kepler Club | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494538143
-
-## J230 Sales Support Specialist
-- Datassist | Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4496339753
-
-## J229 Account Manager
-- Timo | Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4496331875
-
-## J228 Consumables and Parts Sales Representative
-- Lectra | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494546164
-
-## J227 SALES ACCOUNT MANAGER
-- Turkcell | Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494533057
-
-## J226 Account Manager (Müşteri Yöneticisi)
-- Privia Security | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494573187
-
-## J225 Business Partnerships Specialist
-- Ticimax | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-11-30 21:01
-- url: https://www.linkedin.com/jobs/view/4496388022
-
-## J224 Key Account Manager Out Of Home
-- Ferrero | Greater Istanbul | LinkedIn | found 2026-11-30 21:01
-- url: https://www.linkedin.com/jobs/view/4488840133
