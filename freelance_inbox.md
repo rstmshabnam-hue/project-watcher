@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 01:31 Istanbul
+updated: 2026-12-06 02:31 Istanbul
+
+## F2964 CCTV Layout for Home
+- found: 2026-12-06 02:31 | INR 400.0-750.0 hourly | bids: 1
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Security Systems
+- url: https://www.freelancer.com/projects/2d-drafting/CCTV-Layout-for-Home
+- I need a detailed CCTV drawing for a home or apartment building. The drawing should include: - Full
+
+## F2963 Proofread My English Document
+- found: 2026-12-06 02:31 | USD 2.0-35.0 hourly | bids: 25
+- skills: Proofreading, Editing, Word Processing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Proofread-English-Document
+- I need a careful set of eyes on my English document. Your task is to catch every grammar, punctuatio
+
+## F2962 Java /Kafka-KDB+ Trading App Deployment
+- found: 2026-12-06 02:31 | USD 30.0-250.0 fixed | bids: 70
+- skills: Java, JavaScript, J2EE, Risk Management, Docker, Microservices
+- url: https://www.freelancer.com/projects/docker/Java-Kafka-KDB-Trading-App
+- I need a compact trading application built around Apache Kafka for event streaming and kdb+ for high
+
+## F2961 SEO Boost for Ayurveda Clinic
+- found: 2026-12-06 02:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-Boost-for-Ayurveda-Clinic
+- I want themokshaayurveda.com to appear at the very top of Google when potential patients in Kathmand
 
 ## F2960 Recover Misused Milestone Payment
 - found: 2026-12-06 01:31 | AUD 250.0-750.0 fixed | bids: 3
@@ -5727,57 +5751,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Website Design, SEO, Shopping Cart Integration, eCommerce, eBay, Shopify
 - url: https://www.freelancer.com/projects/shopify-site/Dropshipping-Home-Workout-Store-Setup
 - This project covers everything needed to launch a ready-to-sell dropshipping store that centres on h
-
-## F2006 Web-App Workspace Setup Help
-- found: 2026-12-03 01:31 | USD 750.0-1500.0 fixed | bids: 188
-- skills: JavaScript, Linux, Cloud Computing, NoSQL Couch & Mongo, Node.js, Software Development
-- url: https://www.freelancer.com/projects/web-development/Web-App-Workspace-Setup-Help
-- I need a hand getting a clean, ready-to-use website / web-app workspace in place so I can focus on w
-
-## F2005 Private Driveway Bridge H&H Study
-- found: 2026-12-03 01:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Engineering, Civil Engineering, Finite Element Analysis
-- url: https://www.freelancer.com/projects/civil-engineering/Private-Driveway-Bridge-Study
-- I have a new private‐driveway bridge planned for a small creek in Summit County, Ohio. The site surv
-
-## F2004 Small Claims Filing Assistance
-- found: 2026-12-03 01:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Contracts, Legal Assistance
-- url: https://www.freelancer.com/projects/legal-assistance/Small-Claims-Filing-Assistance
-- I need help preparing and filing a small claims case for a debt owed to me. Requirements: - Prepar
-
-## F2003 Draft Dutch DGA and Intercompany Agreements
-- found: 2026-12-03 01:31 | EUR 250.0-750.0 fixed | bids: 8
-- skills: Legal, Contracts, Employment Law, Compliance, Legal Writing, Invoicing
-- url: https://www.freelancer.com/projects/corporate-law/Draft-Dutch-DGA-Intercompany-Agreements
-- I need legally sound Dutch-law agreements for a DGA structure: - An employment agreement between th
-
-## F2002 10V Reference PCB Layout
-- found: 2026-12-03 01:31 | USD 30.0-250.0 fixed | bids: 30
-- skills: Electronics, Electrical Engineering, PCB Layout, Prototyping
-- url: https://www.freelancer.com/projects/prototyping/Reference-PCB-Layout
-- I already have a complete, verified circuit for a precision 10 V reference. What I now need is a cle
-
-## F2001 STAR Finance Data Verification and Reconciliation
-- found: 2026-12-03 01:31 | USD 2.0-8.0 hourly | bids: 32
-- skills: Data Entry, Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis
-- url: https://www.freelancer.com/projects/data-entry/Finance-Data-Verification-Reconciliation
-- I need assistance in verifying invoices, receipts, and entries, confirming data, and reconciling pay
-
-## F2000 Jamovi Statistics Expert Needed
-- found: 2026-12-03 01:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Statistics, Mathematics, Statistical Analysis, SPSS Statistics
-- url: https://www.freelancer.com/projects/statistics/Jamovi-Statistics-Expert-Needed
-- I need a Jamovi-savvy statistician to take my raw data, choose and run the appropriate tests, and tr
-
-## F1999 STAR AI Romance Roleplay Scripts
-- found: 2026-12-03 01:31 | USD 15.0-25.0 hourly | bids: 30
-- skills: Audio Services, Fiction, Voice Talent, Creative Writing, Romance Writing, AI Chatbot Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Romance-Roleplay-Scripts
-- Craft five immersive, text-based roleplay chat scripts for an AI companion app. The stories must cen
-
-## F1998 U.S. Sales Partner - Individuals Only. -- 2
-- found: 2026-12-03 01:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Legal, Accounting, Sales, Business Plans, Business Analysis, Sales Promotion
-- url: https://www.freelancer.com/projects/legal/Sales-Partner-Individuals-Only
-- I’m ready to grow our boutique tech agency’s reach across U.S and need a driven individual—no agenci
