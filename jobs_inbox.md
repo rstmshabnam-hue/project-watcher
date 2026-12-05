@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 11:01 Istanbul
+updated: 2026-12-05 13:01 Istanbul
+
+## J517 Lead, Key Accounts, Oncology (Ankara, Turkey)
+- Astellas Pharma | Ankara, Türkiye | LinkedIn remote | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4488944925
+
+## J516 Business Development Executive
+- Gartner | Greater Istanbul | LinkedIn remote | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4455415777
+
+## J515 Support AI Development Specialist (Asian side)
+- Hepsiburada (NASDAQ: HEPS) | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4497510754
+
+## J514 Portföy Yöneticisi (Asian side)
+- Eminevim | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4498884655
+
+## J513 CTP Grafik Elemanı
+- Efora Şirketler Grubu | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4496124149
+
+## J512 Dietitian
+- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4498892449
+
+## J511 B2B Sales Manager
+- Heltia | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
+- url: https://www.linkedin.com/jobs/view/4496122143
 
 ## J510 İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı
 - Plingua Content Studio | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 11:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-05 11:01 Istanbul
 ## J218 Satış ve Pazarlama Temsilcisi - Fransızca
 - Prefekta Container | Istanbul, Türkiye | LinkedIn | found 2026-11-30 19:01
 - url: https://www.linkedin.com/jobs/view/4496355310
-
-## J217 Business Development & Marketing Manager – Diabetes Care
-- Tech Recruit | Istanbul, Türkiye | LinkedIn | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4496340951
-
-## J216 Satış ve İş Geliştirme Müdürü (BDS) (Asian side)
-- Co Print | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4494553005
-
-## J215 Business Development Manager
-- PDA Search & Selection | Istanbul, Türkiye | LinkedIn | found 2026-11-30 17:01
-- url: https://www.linkedin.com/jobs/view/4495937549
-
-## J214 Camera Operator
-- Freedom Finance MENAT | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
-- url: https://www.linkedin.com/jobs/view/4496331934
-
-## J213 Almanca Bilen Satış ve Müşteri İlişkileri Uzmanı (Asian side)
-- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
-- url: https://www.linkedin.com/jobs/view/4494524554
-
-## J212 Satış ve Pazarlama Uzmanı
-- Before Energy | Kayabaşı, Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
-- url: https://www.linkedin.com/jobs/view/4494533157
-
-## J211 Customer Success Partner
-- A.P. Moller - Maersk | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
-- url: https://www.linkedin.com/jobs/view/4496347218
