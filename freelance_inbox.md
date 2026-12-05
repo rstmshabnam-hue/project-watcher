@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 08:31 Istanbul
+updated: 2026-12-05 09:31 Istanbul
+
+## F2753 Scale Sterling Silver Jewellery on Vinted Marketing & Sales Partner – 25% Profit Share
+- found: 2026-12-05 09:31 | GBP 20.0-250.0 fixed | bids: 23
+- skills: Internet Marketing, SEO, Sales, Product Descriptions, Market Research, Content Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Scale-Sterling-Silver-Jewellery-Vinted
+- Looking for a reliable freelancer with e-commerce experience to help market and scale an established
+
+## F2752 Social Media & Web Copy
+- found: 2026-12-05 09:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Social Media Marketing, Brand Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Web-Copy
+- I’m ready to level-up my brand voice across two key areas—our social channels and the core pages tha
+
+## F2751 Elegantes Speisekarten-Layout
+- found: 2026-12-05 09:31 | EUR 8.0-30.0 fixed | bids: 51
+- skills: Graphic Design, Illustrator, Typography, Adobe InDesign, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/menu-design/Elegantes-Speisekarten-Layout
+- Ich suche Unterstützung, um für mein Restaurant ein hochwertiges, elegantes Speisekarten-Layout zu g
+
+## F2750 STAR PDF-to-Word Text Extraction
+- found: 2026-12-05 09:31 | INR 1250.0-2500.0 hourly | bids: 25
+- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Text-Extraction-40851280
+- I have a PDF that needs to be turned into a clean, editable DOCX. Only the text matters—I do not nee
+
+## F2749 Exact Handwriting Transcribed to PDF
+- found: 2026-12-05 09:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Editing, Transcription, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/document-checking/Exact-Handwriting-Transcribed-PDF
+- I have a handwritten document that I need turned into a polished, text-based PDF. Every word and eve
+
+## F2748 Handwritten Pages to Word/PDF
+- found: 2026-12-05 09:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/data-entry/Handwritten-Pages-Word-PDF
+- I have a set of English handwritten pages that need to be re-created in digital form. The handwritin
+
+## F2747 Hotel Network Optimization & Camera Fix
+- found: 2026-12-05 09:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Linux, Cisco, VoIP, Network Administration, Technical Documentation, Network Security
+- url: https://www.freelancer.com/projects/network-engineer/Hotel-Network-Optimization-Camera-Fix
+- Our hotel runs on a MikroTik RouterBOARD 1100AHx4 core router, Ruckus access points, HP PoE switches
+
+## F2746 Information entry in pdf
+- found: 2026-12-05 09:31 | CAD 10.0-30.0 fixed | bids: 22
+- skills: PDF, Electronic Forms, Adobe InDesign, Usability Testing, Adobe LiveCycle Designer, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Interactive-Fillable-PDF-Form-Creation
+- I need a clean, professional-looking PDF form that people can fill out onscreen or print and complet
+
+## F2745 Clinical Study Report Writer
+- found: 2026-12-05 09:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/scientific-writing/Clinical-Study-Report-Writer
+- I need an experienced medical writer to transform clinical information into publication-ready report
+
+## F2744 STAR 500-Product Excel Entry
+- found: 2026-12-05 09:31 | USD 15.0-25.0 hourly | bids: 32
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Product-Excel-Entry
+- I have a list of 500 products spread across several website pages and online catalogues that need to
+
+## F2743 STAR Excel Data Cleaning & Automated MIS
+- found: 2026-12-05 09:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Visual Basic, Data Processing, Excel, Website Testing, Visual Basic for Apps, Excel VBA
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-Automated-MIS
+- My current sales workbook holds raw dumps arriving daily in a single Excel file; the data needs a th
+
+## F2742 International Pharma SEO Lead Generation
+- found: 2026-12-05 09:31 | INR 1500.0-12500.0 fixed | bids: 53
+- skills: Internet Marketing, SEO, Link Building, Marketing, Keyword Research, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/International-Pharma-SEO-Lead-Generation
+- Project Title SEO Expert Required for Pharmaceutical Website – International SEO & B2B Lead Generat
+
+## F2741 Atomical POD Usability Audit
+- found: 2026-12-05 09:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: User Interface / IA, Website Testing, Usability Testing, A/B Testing, Website Optimization, User Experience Research
+- url: https://www.freelancer.com/projects/usability-testing/Atomical-POD-Usability-Audit
+- I would like a fresh set of eyes on Atomical POD (https://atomicalpod.com) to uncover the rough spot
+
+## F2740 Business Development Partner for Cybersecurity Services – 20% Commission
+- found: 2026-12-05 09:31 | USD 50000.0-100000.0 fixed | bids: 0
+- skills: Sales, Market Research, Sales Promotion, Security Sales, Enterprise Sales, Sales Management
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-for-40851301
+- Arvecs is a cybersecurity firm based in, India. We are looking for a business development partner wh
+
+## F2739 Food Truck Menu Design
+- found: 2026-12-05 09:31 | USD 30.0-250.0 fixed | bids: 146
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Menu Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Food-Truck-Menu-Design
+- I need a clean, modern and simple menu board that can be printed large and mounted directly on the s
 
 ## F2738 Promotional Articles & Social Posts
 - found: 2026-12-05 08:31 | INR 750.0-1250.0 hourly | bids: 24
@@ -6159,69 +6249,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Electronics, PLC & SCADA, PCB Layout, Instrumentation, Arduino, Control Engineering
 - url: https://www.freelancer.com/projects/plc/PLC-Programmer-for-Water-System
 - I need a PLC program to control a pump, tank, or water system. Requirements: - Create a new PLC pr
-
-## F1712 Compelling Business Website Copy
-- found: 2026-12-02 08:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/seo-writing/Compelling-Business-Website-Copy
-- I want fresh, persuasive copy for my business website that instantly shows visitors what we do, why 
-
-## F1711 Launch Christmas Influencer Email Blitz
-- found: 2026-12-02 08:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, Shopify, Email Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Launch-Christmas-Influencer-Email-Blitz
-- My Shopify store specializes in quality-checked used iPhones and I’m racing to boost sales during a 
-
-## F1710 STAR PDF-to-Word Conversion -- 2
-- found: 2026-12-02 08:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40846128
-- I have a batch of text-only PDFs that need to be converted into editable Word files. The goal is str
-
-## F1709 300-Page PDF Word Retype
-- found: 2026-12-02 08:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/Page-PDF-Word-Retype
-- I have a 300-page PDF made up of clear, typed text that needs to be recreated in Word. I want the fi
-
-## F1708 PDF-to-Word Conversion & Proofing
-- found: 2026-12-02 08:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Proofreading, Technical Writing, Editing, PDF, Word, Format and Layout
-- url: https://www.freelancer.com/projects/editing/PDF-Word-Conversion-Proofing
-- I need a clean, fully editable Word version of a PDF that consists mostly of plain text pages. Pleas
-
-## F1707 STAR Excel Spreadsheet Data Entry
-- found: 2026-12-02 08:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Processing, Data Entry, Excel, Typing, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-management/Excel-Spreadsheet-Data-Entry-40846092
-- I have a set of records that must be keyed into an existing Excel workbook exactly as they appear in
-
-## F1706 STAR Autodesk Inventor Addon Feature Testing
-- found: 2026-12-02 08:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Software Architecture, Software Testing, Test Automation, C++ Programming, Assembly, x86/x64 Assembler
-- url: https://www.freelancer.com/projects/autodesk-inventor/Autodesk-Inventor-Addon-Feature-Testing
-- I have a proprietary Autodesk Inventor addon whose assembly tools and component-placement helpers mu
-
-## F1705 TikTok Caption Copywriting
-- found: 2026-12-02 08:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Copywriting, Branding, Ghostwriting, Fiction, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/TikTok-Caption-Copywriting
-- I’m looking for a sharp copywriter who can craft punchy, scroll-stopping captions specifically for m
-
-## F1704 STAR AI-Powered Startup Growth Marketer
-- found: 2026-12-02 08:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Facebook Marketing, Slogans, Creative Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/digital-marketing/Powered-Startup-Growth-Marketer
-- Looking for a Creative Digital Marketing Partner – Startup (AI & Growth Focused) We are a growing s
-
-## F1703 STAR AI Cyber Threat Detection System
-- found: 2026-12-02 08:31 | USD 30.0-250.0 fixed | bids: 109
-- skills: Java, Python, CUDA, Machine Learning (ML), Tensorflow, Pytorch
-- url: https://www.freelancer.com/projects/deep-learning/Cyber-Threat-Detection-System
-- I need a cybersecurity-focused machine-learning system that can automatically spot security threats 
-
-## F1702 Christmas Email Campaign for iCell
-- found: 2026-12-02 08:31 | USD 15.0-25.0 hourly | bids: 17
-- skills: Internet Marketing, Marketing, Shopify, Email Marketing, Mailchimp, Marketing Strategy
-- url: https://www.freelancer.com/projects/klaviyo/Christmas-Email-Campaign-for-iCell
-- Job Title: Email Marketing Expert for iCell Christmas Sale Campaign Project Overview - iCell is a 
