@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 15:31 Istanbul
+updated: 2026-12-05 16:31 Istanbul
+
+## F2867 Convert Handwritten PDF to Word
+- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-PDF-Word
+- I have a handwritten PDF that I need turned into a clear, well-organised Word document. Please type 
+
+## F2866 Boost Sign-Ups with SEO & Outreach for B2B beverage website
+- found: 2026-12-05 16:31 | INR 1500.0-12500.0 fixed | bids: 48
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, B2B Marketing
+- url: https://www.freelancer.com/projects/seo/Boost-Sign-Ups-with-SEO
+- I'm looking for an expert to push traffic to land to my website via SEO outreach. The goal is to inc
+
+## F2865 Bookkeeping Accounting Sales Partner India
+- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Accounting, Sales, Intuit QuickBooks, Tax, Market Research, Bookkeeping
+- url: https://www.freelancer.com/projects/sales/Bookkeeping-Accounting-Sales-Partner
+- EraAcc is ready to scale, and I’m looking for a commission-only partner who can consistently win new
+
+## F2864 Hindi Customer Support Representative
+- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Website Design, Customer Support, Customer Service, eBook Design
+- url: https://www.freelancer.com/projects/customer-service/Hindi-Customer-Support-Representative
+- I need a fluent Hindi speaker to take incoming phone calls and resolve day-to-day customer service i
+
+## F2863 Comprehensive Personality Insights Self-Help Book
+- found: 2026-12-05 16:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Proofreading, Writing
+- url: https://www.freelancer.com/projects/writing/Comprehensive-Personality-Insights-Self
+- I need an in-depth self-help book that helps readers identify and understand various personality typ
+
+## F2862 APFC & LT Panel Fabrication Assembly
+- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: CAD/CAM, Manufacturing, Solidworks, Mechanical Engineering, Electrical Engineering, PCB Layout
+- url: https://www.freelancer.com/projects/cad-drafting-review/APFC-Panel-Fabrication-Assembly
+- I have already sourced all switchgear, meters, busbars, sheet-metal bodies and consumables; what I n
+
+## F2861 100k USA C-Suite Email Leads
+- found: 2026-12-05 16:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Data Entry, Leads, Market Research, Email Marketing, Email Handling, Lead Generation
+- url: https://www.freelancer.com/projects/data-collection/USA-Suite-Email-Leads
+- I’m preparing a nationwide outreach campaign and require a clean, verified database of 100,000 email
+
+## F2860 SEO and Organic Traffic on my website.
+- found: 2026-12-05 16:31 | INR 1500.0-12500.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-Organic-Traffic-website
+- I run a travel website and need a results-driven SEO specialist to grow our organic visitor numbers.
+
+## F2859 Forensic Review of Credit Card
+- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Accounting, Report Writing, Finance, Research Writing, Financial Analysis, Legal Writing
+- url: https://www.freelancer.com/projects/financial-analysis/Forensic-Review-Credit-Card
+- To move forward with a credit-card–related legal dispute, I need a qualified forensic accountant to 
+
+## F2858 Creative Writing Piece Needed
+- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Proofreading, Editing, Fiction, Short Stories, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Creative-Writing-Piece-Needed
+- I’m looking for a skilled word-smith to craft an original piece of creative writing for me. I’m open
+
+## F2857 Direct Response Copywriter
+- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Copywriting, Research, Marketing, Advertising, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/advertising/Direct-Response-Copywriter
+- Title: Direct Response Copywriter for Long-Form VSLs, Advertorials & Sales Letters (Supplement / DTC
+
+## F2856 Persuasive Product Copywriting Needed
+- found: 2026-12-05 16:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Marketing, Product Descriptions, Creative Writing, Content Writing, Conversion Rate Optimization, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Persuasive-Product-Copywriting-Needed-40851755
+- I’m looking for a talented copywriter who can create persuasive, benefit-driven product descriptions
+
+## F2855 Design Polished Presentation PDF
+- found: 2026-12-05 16:31 | INR 750.0-1250.0 hourly | bids: 30
+- skills: Graphic Design, Powerpoint, PDF, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/pdf/Design-Polished-Presentation-PDF
+- The goal is to turn my existing material into a clear, visually engaging slide deck and supply it as
+
+## F2854 On-Ground Retail & Wholesale Market Researcher in Nairobi & Mombasa (Textiles & Home Linens)
+- found: 2026-12-05 16:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Photography, Research, Report Writing, Business Analysis, Market Research, Competitor Analysis
+- url: https://www.freelancer.com/projects/field-research/Ground-Retail-Wholesale-Market
+- We are an international home-textile export company looking for an energetic, detail-oriented on-gro
+
+## F2853 Article and Content Writing task, entry level allowed
+- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Research, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Article-Content-Writing-task-entry
+- I’m expanding my blog with a new series of beginner-friendly articles that teach rather than sell. E
+
+## F2852 Health Article Writer Needed
+- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Research, Proofreading, Editing, Article Writing, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/content-writing/Health-Article-Writer-Needed
+- I need concise, evidence-based health articles that translate current medical knowledge into clear, 
+
+## F2851 STAR Agri Retail Counter System Development
+- found: 2026-12-05 16:31 | INR 1500.0-12500.0 fixed | bids: 51
+- skills: Website Design, Graphic Design, Inventory Management, HTML, UI / User Interface, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/backend-development/Agri-Retail-Counter-System-Development
+- I'm looking for a skilled developer to create a comprehensive agri retail counter system. This platf
+
+## F2850 Build High-Performance Linux / Ubuntu Pool Engine ( computer usage )
+- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: C Programming, Linux, Computer Security, Software Architecture, C++ Programming, Ubuntu
+- url: https://www.freelancer.com/projects/c-programming/Build-High-Performance-Linux-Ubuntu
+- Project Overview:We are seeking an experienced, senior-level Linux Systems Engineer / Low-Level Deve
+
+## F2849 Native English writer: inventory of rule-wording tools in English (words like "shall", "unless", "except") - fixed USD 35, 2 days
+- found: 2026-12-05 16:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Proofreading, Research Writing, English Grammar, Linguistics
+- url: https://www.freelancer.com/projects/english-grammar/Native-English-writer-inventory-rule
+- Small, well-defined writing task for a NATIVE English writer with a strong command of formal written
 
 ## F2848 Facebook & IG Sales post
 - found: 2026-12-05 15:31 | USD 30.0-250.0 fixed | bids: 62
@@ -6003,135 +6117,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Poster Design, Adobe Illustrator
 - url: https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design
 - I’m rolling out a limited-time discount on selected menu items and want a single poster that looks a
-
-## F1848 4-Page Brochure, Poster & Card
-- found: 2026-12-02 15:31 | INR 1500.0-12500.0 fixed | bids: 58
-- skills: Graphic Design, Illustrator, Marketing, Branding, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Page-Brochure-Poster-Card
-- I’m looking for a designer who can turn my existing logo, brand colours and product photos into thre
-
-## F1847 PDF Scans to Editable Word - 02/12/2026 06:33 EST
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 43
-- skills: Graphic Design, Data Entry, PDF, Word, OCR, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/PDF-Scans-Editable-Word-EST
-- I have a set of scanned pages and photographed documents that need to be turned into a fully editabl
-
-## F1846 Côte d'Ivoire Employment Certificate Verification
-- found: 2026-12-02 15:31 | USD 10.0-50.0 fixed | bids: 7
-- skills: Data Entry, Research, Proofreading, Compliance, Administrative Support, Legal Assistance
-- url: https://www.freelancer.com/projects/document-checking/Ivoire-Employment-Certificate
-- I need a reliable freelancer for a document verification task. Requirements Attention to detail Idea
-
-## F1845 Xero Account Reconciliation Specialist
-- found: 2026-12-02 15:31 | GBP 10.0-15.0 hourly | bids: 19
-- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Account Management
-- url: https://www.freelancer.com/projects/account-management/Xero-Account-Reconciliation-Specialist
-- I need an expert to reconcile and fix account errors in my Xero accounts for the last two financial 
-
-## F1844 Sales & Non-IT Recruiter Needed
-- found: 2026-12-02 15:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Sales, Human Resources, Finance, Talent Acquisition, Sourcing, Interviewing
-- url: https://www.freelancer.com/projects/sales/Sales-Non-Recruiter-Needed
-- I need a seasoned freelance recruiter to jump straight into filling a pipeline of mid-level Sales an
-
-## F1843 Transcribe Betty Carter Jazz Chord Charts
-- found: 2026-12-02 15:31 | EUR 30.0-90.0 fixed | bids: 0
-- skills: Music, Music Transcription
-- url: https://www.freelancer.com/projects/music/Transcribe-Betty-Carter-Jazz-Chord
-- Hi! I'm looking for an experienced jazz musician/transcriber to prepare two transcriptions from the 
-
-## F1842 Publishable Medical Literature Review
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Research, Medical, Research Writing, Medical Writing, Academic Writing, Data Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Publishable-Medical-Literature-Review
-- I need a complete literature review crafted for submission to a peer-reviewed medical journal. Once 
-
-## F1841 STAR Contact-Focused Landing Page Coding
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 108
-- skills: JavaScript, Website Design, CSS, User Interface / IA, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Contact-Focused-Landing-Page-Coding
-- I need a single-screen landing page coded so that every visual element points visitors toward one ac
-
-## F1840 Market Researcher (Bar Visits) Waterford, Ireland
-- found: 2026-12-02 15:31 | EUR 250.0-300.0 fixed | bids: 4
-- skills: Research, Market Research, Time Management, Survey Research, Data Collection, Field Research
-- url: https://www.freelancer.com/projects/data-collection/Market-Researcher-Bar-Visits-Waterford
-- I am seeking researchers in Waterford, Ireland to conduct market research for a retail audit. The id
-
-## F1839 Recruit 200 UAE Faculty Respondents
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Internet Marketing, Research, Marketing, Research Writing, Recruitment, Market Research
-- url: https://www.freelancer.com/projects/recruitment/Recruit-UAE-Faculty-Respondents
-- I need 200 genuine, fully completed responses to my existing online questionnaire from faculty membe
-
-## F1838 STAR Corporate Manager Contact List 100pcs for test
-- found: 2026-12-02 15:31 | EUR 30.0-250.0 fixed | bids: 49
-- skills: Data Entry, Research, Excel, Leads, Web Search, Lead Generation
-- url: https://www.freelancer.com/projects/research/Corporate-Manager-Contact-List-pcs
-- I need a reliable researcher to build a clean, accurate contact list of decision-makers in Hungary w
-
-## F1837 Business Website Content Copywriting
-- found: 2026-12-02 15:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Business-Website-Content-Copywriting
-- I’m updating my company website and need a talented copywriter to turn our rough notes into clear, e
-
-## F1836 STAR Corporate Manager Contact List 100pcs for test
-- found: 2026-12-02 15:31 | USD 15.0-25.0 hourly | bids: 27
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Market Research
-- url: https://www.freelancer.com/projects/data-entry/Corporate-Manager-Contact-List-pcs
-- I need a reliable researcher to build a clean, accurate contact list of decision-makers in Hungary w
-
-## F1835 Konten Media Sosial Kreatif Harian
-- found: 2026-12-02 15:31 | USD 8.0-15.0 hourly | bids: 7
-- skills: Copywriting, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Konten-Media-Sosial-Kreatif-Harian
-- Saya membutuhkan bantuan untuk menyiapkan rangkaian konten media sosial yang segar, relevan, dan men
-
-## F1834 Beginner How-To Blog Writer
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Copywriting, SEO, Proofreading, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Beginner-How-Blog-Writer
-- I’m putting together a series of helpful how-to articles aimed squarely at readers who are just star
-
-## F1833 Write Picture Book on Kindness
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Illustrator, Editing, Ghostwriting, Illustration, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/creative-writing/Write-Picture-Book-Kindness
-- I have the outline of a warm, engaging picture book aimed at children ages 3–6 and now need the full
-
-## F1832 SEO Website Copywriter Needed
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Website Design, Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/seo-writing/SEO-Website-Copywriter-Needed
-- Project Overview You will receive: A detailed business brief outlining our company, target audienc
-
-## F1831 Ahli Meta Ads Skincare
-- found: 2026-12-02 15:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Copywriting, Internet Marketing, Google Adwords, Slogans, Catch Phrases, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Ahli-Meta-Ads-Skincare
-- Saya mencari digital marketer berpengalaman yang dapat mengambil alih seluruh proses iklan berbayar 
-
-## F1830 Fire code section lookup: map 30 requirements to Saudi Fire Code SBC 801 (IFC-based) — English
-- found: 2026-12-02 15:31 | USD 30.0-60.0 fixed | bids: 9
-- skills: Engineering, Civil Engineering, Building Regulations, Construction Engineering
-- url: https://www.freelancer.com/projects/civil-engineering/Fire-code-section-lookup-map
-- WHO: practising engineers who work with the IFC / NFPA (open to engineers in Pakistan, India and the
-
-## F1829 Electrical code section lookup: map 16 requirements to Saudi Electrical Code SBC 401 (IEC 60364-based) — English
-- found: 2026-12-02 15:31 | USD 30.0-50.0 fixed | bids: 6
-- skills: Engineering, Electrical Engineering, Building Regulations
-- url: https://www.freelancer.com/projects/electrical-engineering/Electrical-code-section-lookup-map
-- WHO: practising engineers who work with IEC 60364 / NEC (open to engineers in Pakistan, India and th
-
-## F1828 Mechanical/plumbing code section lookup: map 23 requirements to Saudi codes SBC 501/701/601 (IMC/IPC/ASHRAE 90.1-based) — English
-- found: 2026-12-02 15:31 | USD 30.0-60.0 fixed | bids: 8
-- skills: Mechanical Engineering, Building Regulations, HVAC, Plumbing
-- url: https://www.freelancer.com/projects/mechanical-engineering/Mechanical-plumbing-code-section-lookup
-- WHO: practising engineers who work with IMC / IPC / ASHRAE 90.1 (open to engineers in Pakistan, Indi
-
-## F1827 Tech Sociology Documentary Scriptwriter Needed
-- found: 2026-12-02 15:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Audio Services, Research, Ghostwriting, Article Writing, Fiction, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Tech-Sociology-Documentary-Scriptwriter
-- We are looking for educational mini-documentaries script writters focused on Tech Sociology( a quiet
