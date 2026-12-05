@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 21:01 Istanbul
+updated: 2026-12-05 23:01 Istanbul
+
+## J541 Game Designer
+- Narsiya Games | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
+- url: https://www.linkedin.com/jobs/view/4497732806
+
+## J540 Physician
+- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
+- url: https://www.linkedin.com/jobs/view/4498890934
+
+## J539 Satış Temsilcisi
+- Dunapack Packaging - Prinzhorn Group | Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
+- url: https://www.linkedin.com/jobs/view/4482882469
+
+## J538 Güneşli Şubesi Özel Bankacılık Müşteri İlişkileri Yöneticisi
+- QNB Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
+- url: https://www.linkedin.com/jobs/view/4496181137
 
 ## J537 Satış danışmanı
 - Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-05 21:01 Istanbul
 ## J242 International Sales Business Development Senior Specialist / Manager - Africa (Asian side)
 - Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
 - url: https://www.linkedin.com/jobs/view/4486820361
-
-## J241 Regional Sales Manager
-- Gotion Inc. | Istanbul, Türkiye | LinkedIn | found 2026-12-01 07:01
-- url: https://www.linkedin.com/jobs/view/4496572392
-
-## J240 İHRACAT BÖLGE SORUMLUSU
-- KM Kayalar Mutfak | Zeytinburnu, Istanbul, Türkiye | LinkedIn | found 2026-12-01 03:01
-- url: https://www.linkedin.com/jobs/view/4496365647
-
-## J239 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-01 03:01
-- url: https://www.linkedin.com/jobs/view/4494583468
-
-## J238 Marketing Manager
-- Skex | Istanbul, Türkiye | LinkedIn | found 2026-12-01 03:01
-- url: https://www.linkedin.com/jobs/view/4494529354

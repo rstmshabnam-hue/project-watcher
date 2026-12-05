@@ -677,52 +677,19 @@
 "li:4489849884": 1796493679,
 "li:4498576874": 1796493679,
 "li:4498898273": 1796493679,
-"li:4496168398": 1796493679
+"li:4496168398": 1796493679,
+"li:4496181137": 1796500873,
+"li:4482882469": 1796500873,
+"li:4489591049": 1796500873,
+"li:4498890934": 1796500873,
+"li:4496186011": 1796500873,
+"li:4495781575": 1796500873,
+"li:4497732806": 1796500873
 },
-"counter": 537,
-"last_run": 1796493679.6865666,
+"counter": 541,
+"last_run": 1796500873.8850844,
 "initialized": true,
 "sent": [
-{
-"num": "J238",
-"title": "Marketing Manager",
-"company": "Skex",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494529354",
-"location": "Istanbul, Türkiye",
-"t": 1796083273,
-"asian": false
-},
-{
-"num": "J239",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494583468",
-"location": "Greater Istanbul",
-"t": 1796083273,
-"asian": false
-},
-{
-"num": "J240",
-"title": "İHRACAT BÖLGE SORUMLUSU",
-"company": "KM Kayalar Mutfak",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496365647",
-"location": "Zeytinburnu, Istanbul, Türkiye",
-"t": 1796083273,
-"asian": false
-},
-{
-"num": "J241",
-"title": "Regional Sales Manager",
-"company": "Gotion Inc.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496572392",
-"location": "Istanbul, Türkiye",
-"t": 1796097669,
-"asian": false
-},
 {
 "num": "J242",
 "title": "International Sales Business Development Senior Specialist / Manager - Africa",
@@ -3681,6 +3648,46 @@
 "url": "https://www.linkedin.com/jobs/view/4496168398",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796493679,
+"asian": false
+},
+{
+"num": "J538",
+"title": "Güneşli Şubesi Özel Bankacılık Müşteri İlişkileri Yöneticisi",
+"company": "QNB Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496181137",
+"location": "Istanbul, Türkiye",
+"t": 1796500873,
+"asian": false
+},
+{
+"num": "J539",
+"title": "Satış Temsilcisi",
+"company": "Dunapack Packaging - Prinzhorn Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482882469",
+"location": "Istanbul, Türkiye",
+"t": 1796500873,
+"asian": false
+},
+{
+"num": "J540",
+"title": "Physician",
+"company": "Phenome Longevity Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498890934",
+"location": "Istanbul, Türkiye",
+"t": 1796500873,
+"asian": false
+},
+{
+"num": "J541",
+"title": "Game Designer",
+"company": "Narsiya Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497732806",
+"location": "Bakirkoy, Istanbul, Türkiye",
+"t": 1796500873,
 "asian": false
 }
 ]
