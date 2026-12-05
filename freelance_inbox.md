@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 11:31 Istanbul
+updated: 2026-12-05 12:31 Istanbul
+
+## F2802 300-Page PDF-to-Word Replica
+- found: 2026-12-05 12:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Page-PDF-Word-Replica
+- I need my 300-page searchable PDF rebuilt in Microsoft Word (.docx). The text can be copied directly
+
+## F2801 Precise PDF-to-Word Conversion
+- found: 2026-12-05 12:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Graphic Design, Data Entry, PDF, Word, Word Processing, Copy Editing
+- url: https://www.freelancer.com/projects/word-processing/Precise-PDF-Word-Conversion-40851508
+- I have a batch of PDFs—mostly plain text—that I need recreated as editable DOCX files. Every heading
+
+## F2800 STAR Build a responsive HTML/CSS landing page for a small business
+- found: 2026-12-05 12:31 | USD 150.0-400.0 fixed | bids: 193
+- skills: JavaScript
+- url: https://www.freelancer.com/projects/javascript/Build-responsive-HTML-CSS-landing-40851514
+- I am looking for an experienced web developer to build a clean, responsive landing page for a small 
+
+## F2799 Electronics Product Description Copywriter
+- found: 2026-12-05 12:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Technical Writing, Article Writing, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/technical-writing/Electronics-Product-Description-40851540
+- I need a skilled English writer to craft engaging product descriptions for a range of technology and
+
+## F2798 300-Page PDF to Word Conversion
+- found: 2026-12-05 12:31 | USD 25.0-50.0 hourly | bids: 19
+- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/word-processing/Page-PDF-Word-Conversion
+- I have a 300-page PDF that needs to live on in Word. The new .docx must remain highly faithful to th
+
+## F2797 Data entry task 1796460888
+- found: 2026-12-05 12:31 | USD 10.0-50.0 fixed | bids: 37
+- skills: JavaScript
+- url: https://www.freelancer.com/projects/javascript/Data-entry-task-40851522
+- Looking for a freelancer to do simple data entry. Must be careful and accurate, please apply with sa
+
+## F2796 STAR 1000 Flipkart Listings for ₹500
+- found: 2026-12-05 12:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Data Processing, SEO, Data Entry, Excel, eCommerce, Web Search
+- url: https://www.freelancer.com/projects/ecommerce/Flipkart-Listings-for
+- I have a bulk upload job on Flipkart: 1,000 entirely new product listings that need to go live quick
+
+## F2795 HOT STAR 1000 Flipkart Listings ₹400 Total
+- found: 2026-12-05 12:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Data Processing, Data Entry, Excel, eCommerce, Product Descriptions, eBay
+- url: https://www.freelancer.com/projects/ecommerce/Flipkart-Listings-Total
+- I have 1,000 completely new products that must be listed on my Flipkart seller account, and I have s
+
+## F2794 STAR Exact PDF Tables to Excel
+- found: 2026-12-05 12:31 | INR 1500.0-12500.0 fixed | bids: 39
+- skills: Python, Data Processing, Data Entry, Excel, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-extraction/Exact-PDF-Tables-Excel
+- I have a batch of text-based PDFs whose tables need to be reproduced in Excel with absolute fidelity
+
+## F2793 HOT STAR Admin Respon Chat Online Shop
+- found: 2026-12-05 12:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Data Entry, Customer Support, Virtual Assistant, Inventory Management, Time Management, Instagram
+- url: https://www.freelancer.com/projects/data-entry/Admin-Respon-Chat-Online-Shop
+- Saya membutuhkan seorang admin yang dapat fokus membalas chat pelanggan di Instagram dan WhatsApp un
+
+## F2792 Fashion & Care Feature Articles
+- found: 2026-12-05 12:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Fashion-Care-Feature-Articles
+- I need a series of promotional articles that spotlight JioMart’s fashion and personal care range. Ea
+
+## F2791 AI Drama Ads Creator: Full-Time (Seedance 2.5)
+- found: 2026-12-05 12:31 | USD 8.0-15.0 hourly | bids: 24
+- skills: Copywriting, Facebook Marketing, Marketing, Ghostwriting, Article Writing, Fiction
+- url: https://www.freelancer.com/projects/content-writing/Drama-Ads-Creator-Full-Time
+- We make AI drama ads for Facebook and Instagram that play like real movie scenes: realistic people, 
+
+## F2790 Scientific Manuscript Natural Rewriting
+- found: 2026-12-05 12:31 | USD 30.0-100.0 fixed | bids: 30
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/academic-writing/Scientific-Manuscript-Natural-Rewriting
+- Description: I am looking for an experienced human editor to review and revise short scientific text
+
+## F2789 STAR Custom Meta AI Agent Setup
+- found: 2026-12-05 12:31 | CAD 30.0-250.0 fixed | bids: 97
+- skills: Python, Software Architecture, Facebook API, Automation, AI Chatbot, ChatGPT AI Integration
+- url: https://www.freelancer.com/projects/ai-agents/Custom-Meta-Agent-Setup
+- Answer customer messages on Facebook and Instagram. Create and schedule posts or ads campaigns. 
 
 ## F2788 STAR PDFs into Word
 - found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 28
@@ -6069,153 +6153,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: JavaScript, Python, Website Design, Node.js, Typescript, Full Stack Development
 - url: https://www.freelancer.com/projects/python/OATHCORD-API-Veri-Entegrasyonu
 - VERDIANTECH ve OATHCORD – Proje Tanıtımı ve Teknik Geliştirme Gereksinimleri 1. VerdianTech Hakkınd
-
-## F1777 Monthly GST & Accounting Support -- 2
-- found: 2026-12-02 11:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Accounting, Finance, Intuit QuickBooks, Compliance, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/bank-reconciliation/Monthly-GST-Accounting-Support
-- I’m looking for an organised accountant who can take charge of my month-to-month compliance and repo
-
-## F1776 Crochet Muffler & Keychains
-- found: 2026-12-02 11:31 | INR 600.0-1000.0 fixed | bids: 9
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, T-Shirts, Creative Writing
-- url: https://www.freelancer.com/projects/pattern-design/Crochet-Muffler-Keychains
-- I want to turn the theme “little things can bring happiness” into tangible crochet creations. Specif
-
-## F1775 UAE Shopify Sales Growth Partner
-- found: 2026-12-02 11:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Internet Marketing, SEO, Google Adwords, Marketing, eCommerce, Shopify
-- url: https://www.freelancer.com/projects/digital-marketing/UAE-Shopify-Sales-Growth-Partner
-- Title: Shopify Sales Partner for UAE Fashion & Home Store (Pay Per Order, Long Term) Description: 
-
-## F1774 Urgent Shopify Influencer Campaign
-- found: 2026-12-02 11:31 | USD 15.0-25.0 hourly | bids: 32
-- skills: Website Design, Shopify Templates, Shopify, Email Marketing, Mailchimp, Shopify Development
-- url: https://www.freelancer.com/projects/email-marketing/Urgent-Shopify-Influencer-Campaign
-- My Christmas sale goes live in a few days and I want to squeeze every last drop out of it through em
-
-## F1773 Modern PDF Product Catalogue Design
-- found: 2026-12-02 11:31 | INR 2000.0-6000.0 fixed | bids: 41
-- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Product Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-PDF-Product-Catalogue-Design
-- I'm looking for a talented designer to create a printable PDF product catalogue for my products. The
-
-## F1772 Recruit U.S. Medical Decision-Makers -- 2
-- found: 2026-12-02 11:31 | USD 2.0-8.0 hourly | bids: 2
-- skills: Research, Medical, Research Writing, Market Research, Business Writing, Data Analysis
-- url: https://www.freelancer.com/projects/research/Recruit-Medical-Decision-Makers
-- Summary We are conducting a paid research study with decision-makers at independent, owner-run medic
-
-## F1771 Fix Microsoft 365 Email Delivery
-- found: 2026-12-02 11:31 | AUD 250.0-750.0 fixed | bids: 51
-- skills: Technical Support, Microsoft Exchange, DNS, Windows Server, Microsoft Outlook, Network Administration
-- url: https://www.freelancer.com/projects/microsoft-365/Fix-Microsoft-Email-Delivery
-- My Microsoft 365 tenant is having a strange deliverability issue: messages addressed to several spec
-
-## F1770 Content Rewriting and document formatting task
-- found: 2026-12-02 11:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Content-Rewriting-document-formatting
-- I have a set of academic / training documents that already contain the right content but still need 
-
-## F1769 Two-Wheeler Delivery Partner Needed
-- found: 2026-12-02 11:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Logistics, Inventory Management, Delivery, Customer Service, Time Management, Supply Chain
-- url: https://www.freelancer.com/projects/logistics-shipping/Two-Wheeler-Delivery-Partner-Needed
-- I’m expanding the logistics wing of Ezyone Sources and need dependable delivery partners who can ope
-
-## F1768 Local Data Collection Coordinator – Thailand (Email Receipt Collection)
-- found: 2026-12-02 11:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Data Entry, Research, Customer Support, Virtual Assistant, Recruitment, Market Research
-- url: https://www.freelancer.com/projects/data-collection/Local-Data-Collection-Coordinator
-- Location: Thailand Work Arrangement: Remote / Freelance Hiring: 3 Freelancers Start: Immediate Proj
-
-## F1767 HOT STAR Local Data Collection Coordinator – India (Email Receipt Collection)
-- found: 2026-12-02 11:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Project Management, Data Entry, Excel, Freelance, Recruitment, Market Research
-- url: https://www.freelancer.com/projects/data-collection/Local-Data-Collection-Coordinator-India
-- Project Type: Fixed Price / Hourly (Open to Proposal) Location: India Work Arrangement: Remote / Fre
-
-## F1766 Local Data Collection Coordinator – Malaysia (Email Receipt Collection)
-- found: 2026-12-02 11:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Data Entry, Recruitment, Market Research, Email Marketing, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-collection/Local-Data-Collection-Coordinator-40846376
-- Project Type: Fixed Price / Hourly (Open to Proposal) Location: Malaysia Work Arrangement: Remote / 
-
-## F1765 Canadian Civil Tech Resume Build
-- found: 2026-12-02 11:31 | CAD 10.0-30.0 fixed | bids: 3
-- skills: Project Management, CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/revit/Canadian-Civil-Tech-Resume-Build
-- I need a sharp, Canadian-style résumé that will get past ATS filters and speak directly to hiring ma
-
-## F1764 STAR Accurate Excel Data Entry
-- found: 2026-12-02 11:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, Typing, Documentation, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Accurate-Excel-Data-Entry-40846371
-- I have a batch of raw information that needs to be keyed directly into an Excel spreadsheet. The job
-
-## F1763 HOT STAR Autodesk Inventor Addon QA Testing
-- found: 2026-12-02 11:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Assembly, Autodesk Inventor, Documentation, Automation
-- url: https://www.freelancer.com/projects/autodesk-inventor/Autodesk-Inventor-Addon-Testing
-- I have a proprietary Autodesk Inventor addon whose assembly tools and component-placement helpers mu
-
-## F1762 HOT STAR Handwritten Gujarati College Worksheets
-- found: 2026-12-02 11:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Graphic Design, Photography, Data Entry, Excel, Word, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Handwritten-Gujarati-College-Worksheets
-- I need beautifully handwritten Gujarati worksheets designed for college-level or adult learners. The
-
-## F1761 Remove Fake Google Review
-- found: 2026-12-02 11:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: SEO, Customer Support, Google Analytics, Content Writing, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/documentation/Remove-Fake-Google-Review
-- A recent one-star comment on my Google Business Profile comes from someone who has never been a cust
-
-## F1760 Social Media Manager and Brand Reviewer, UK Agency, £1,500
-- found: 2026-12-02 11:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Internet Marketing, Data Entry, Link Building, Branding, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Social-Media-Manager-Brand-Reviewer
-- Brand review and social media project for Axarez, a web design and SEO agency in Birmingham, UK. We 
-
-## F1759 Local Service Sales Social Campaign
-- found: 2026-12-02 11:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Instagram Marketing, Content Creation
-- url: https://www.freelancer.com/projects/instagram-marketing/Local-Service-Sales-Social-Campaign
-- I want to turn my Instagram, Facebook, and Google presence into a steady stream of bookings for my l
-
-## F1758 Comprehensive SEO & Marketing Strategy
-- found: 2026-12-02 11:31 | USD 10.0-30.0 fixed | bids: 64
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Comprehensive-SEO-Marketing-Strategy
-- need an experienced hand to lift its visibility and turn that traffic into real-world cleaning booki
-
-## F1757 Indian Womenswear Market Research Consulting
-- found: 2026-12-02 11:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Research, Marketing, Fashion Design, Business Analysis, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Indian-Womenswear-Market-Research
-- I’m building a women’s clothing label aimed squarely at working women who need stylish, office-ready
-
-## F1756 Shopify SEO & Google Ads Specialist for the Italian Market – Long-Term Cooperation
-- found: 2026-12-02 11:31 | USD 30.0-250.0 fixed | bids: 83
-- skills: Internet Marketing, SEO, Link Building, Marketing, Shopify, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Shopify-SEO-Google-Ads-Specialist
-- # Shopify SEO & Google Ads Specialist for the Italian Market – Long-Term Cooperation We are an inte
-
-## F1755 HOT STAR PDF Text & Product Data Entry
-- found: 2026-12-02 11:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Processing, Data Entry, Excel, PDF, Word Processing, Data Extraction
-- url: https://www.freelancer.com/projects/google-sheets/PDF-Text-Product-Data-Entry
-- I have two straightforward data-entry tasks that need the same level of speed and accuracy. First,
-
-## F1754 STAR OATHCORD API ve Veri Entegrasyonu
-- found: 2026-12-02 11:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Python, Node.js, Typescript, Full Stack Development, Backend Development, Frontend Development
-- url: https://www.freelancer.com/projects/full-stack-development/OATHCORD-API-Veri-Entegrasyonu
-- Mevcut OATHCORD projemiz için API entegrasyonu ve veri akışını sağlayabilecek bir Full-Stack Develop
-
-## F1753 AI Document Writer & Editor
-- found: 2026-12-02 11:31 | EUR 12.0-18.0 hourly | bids: 36
-- skills: Copywriting, Technical Writing, Editing, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/ai-content-writing/Document-Writer-Editor
-- I’m looking for a remote assistant who can take raw notes, outlines, or slide skeletons from my AI-f
