@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 06:31 Istanbul
+updated: 2026-12-05 07:31 Istanbul
+
+## F2722 Vintage Photo Restoration -- 2
+- found: 2026-12-05 07:31 | GBP 10.0-20.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/digital-art/Vintage-Photo-Restoration-40851165
+- I need a skilled photo editor to digitally restore an old vintage photograph that has been torn up. 
+
+## F2721 Vintage Photo Restoration
+- found: 2026-12-05 07:31 | GBP 10.0-20.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/digital-art/Vintage-Photo-Restoration
+- I need a skilled photo editor to digitally restore an old vintage photograph that has been torn up. 
+
+## F2720 Bilingual Card Text Update
+- found: 2026-12-05 07:31 | USD 10.0-30.0 fixed | bids: 33
+- skills: Graphic Design, Photoshop, Illustrator, Typography, PDF, Word
+- url: https://www.freelancer.com/projects/word/Bilingual-Card-Text-Update
+- I’ll give you my current, non-official card artwork and the exact Arabic and English copy that needs
+
+## F2719 Re-type Images, Keep Layout
+- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Data Entry, Proofreading, Transcription, Virtual Assistant, PDF, Word
+- url: https://www.freelancer.com/projects/proofreading/type-Images-Keep-Layout
+- I have a batch of page-images—some neatly printed, others handwritten—that I need re-typed into a si
+
+## F2718 STAR Circuit Design for PIR LED Security System
+- found: 2026-12-05 07:31 | CAD 30.0-250.0 fixed | bids: 36
+- skills: Engineering, Electronics, Microcontroller, Electrical Engineering, Arduino, Circuit Design
+- url: https://www.freelancer.com/projects/arduino/Circuit-Design-for-PIR-LED
+- I'm looking for a circuit design using an HC-SR501 PIR Infrared Sensor for home security. The setup 
+
+## F2717 Structural engineer needed
+- found: 2026-12-05 07:31 | AUD 200.0-300.0 fixed | bids: 0
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing
+- url: https://www.freelancer.com/projects/building-designer/Structural-engineer-needed-40851181
+- Structural engineer needed (registered professional engineer - structural, in Victoria, Australia). 
+
+## F2716 FPGA On-Chip Memory Controller
+- found: 2026-12-05 07:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Electronics, Verilog / VHDL, Microcontroller, Digital Design, Circuit Design, FPGA
+- url: https://www.freelancer.com/projects/digital-design/FPGA-Chip-Memory-Controller
+- I need a synthesizable memory block that lives entirely inside the FPGA’s on-chip RAM primitives and
+
+## F2715 STAR Complete Tally Prime Accounting Setup
+- found: 2026-12-05 07:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Data Entry, Accounting, Excel, Inventory Management, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/inventory-management/Complete-Tally-Prime-Accounting-Setup
+- I need help migrating my entire bookkeeping universe into Tally Prime. All sales, purchase, bank, ca
+
+## F2714 Artikel Inspiratif Ibu Pejuang Nafkah
+- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Copywriting, Research, Proofreading, Editing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/article-writing/Artikel-Inspiratif-Ibu-Pejuang-Nafkah
+- Saya membutuhkan sebuah artikel kisah inspiratif dalam bahasa Indonesia yang menceritakan perjuangan
+
+## F2713 Content and Articles writing task Entry level allowed
+- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Content-Articles-writing-task-Entry
+- I’m looking for fresh, well-researched blog articles that teach my audience practical, evidence-base
+
+## F2712 Star Wars Empire-Building Ghostwriter
+- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Ghostwriting, Fiction, Book Writing, Creative Writing, English Grammar
+- url: https://www.freelancer.com/projects/english-grammar/Star-Wars-Empire-Building-Ghostwriter
+- # Experienced Star Wars Fanfiction Ghostwriter Wanted I am looking for an experienced and dedicated
+
+## F2711 Consultant Review of Nonprofit Strategy
+- found: 2026-12-05 07:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Performance Management
+- url: https://www.freelancer.com/projects/consulting/Consultant-Review-Nonprofit-Strategy
+- I have a 350-page strategic plan that sets the direction of a nonprofit for the next 12 months and t
 
 ## F2710 Accurate PDF to Word Conversion
 - found: 2026-12-05 06:31 | USD 15.0-25.0 hourly | bids: 46
@@ -6099,69 +6171,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
 - url: https://www.freelancer.com/projects/web-development/Perfume-Store-commerce-Website
 - I'm looking to develop an e-commerce website for my perfume store. The primary goal is to sell perfu
-
-## F1694 STAR Word Proofing & PDF Conversion
-- found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/proofreading/Word-Proofing-PDF-Conversion
-- I have several Microsoft Word documents that need one focused polish before they can be shared exter
-
-## F1693 STAR Extract Continuous Text From PDFs
-- found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, PDF, Data Cleansing, Data Analysis, Automation
-- url: https://www.freelancer.com/projects/pdf/Extract-Continuous-Text-From-PDFs
-- I need the text lifted out of several clear, digital-native PDFs that already have selectable text. 
-
-## F1692 Recruit U.S. Medical Decision-Makers
-- found: 2026-12-02 06:31 | USD 2.0-8.0 hourly | bids: 3
-- skills: Research, Medical, Research Writing, Market Research, Business Writing, Data Analysis
-- url: https://www.freelancer.com/projects/medical/Recruit-Medical-Decision-Makers
-- Summary We are conducting a paid research study with decision-makers at independent, owner-run medic
-
-## F1691 QuickBooks Invoice PDF Compilation 2 Hours. Review freelancer for future needs long term
-- found: 2026-12-02 06:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Data Entry, Accounting, PDF, Intuit QuickBooks, Time Management, Data Management
-- url: https://www.freelancer.com/projects/pdf/QuickBooks-Invoice-PDF-Compilation-Hours
-- I need a Filipino-speaking freelancer based in the Philippines to jump into our QuickBooks account a
-
-## F1690 STAR Technical SEO, ON-PAGE SEO & Landing Page Expert - www.immeksoftech.com
-- found: 2026-12-02 06:31 | INR 12500.0-37500.0 fixed | bids: 45
-- skills: Website Design, SEO, Link Building, Technical Writing, Content Writing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/seo/Technical-SEO-PAGE-SEO-Landing
-- I NEED AN EXPERT TO WORK WITH TECHNICAL SEO, ON-PAGE OPTIMIZATION, AND LANDING PAGE OPTIMIZATION - w
-
-## F1689 FinTech Cross-Border Payment UI
-- found: 2026-12-02 06:31 | USD 30.0-250.0 fixed | bids: 34
-- skills: Graphic Design, User Interface / IA, Sketch, Figma, Adobe XD, FinTech
-- url: https://www.freelancer.com/projects/figma/FinTech-Cross-Border-Payment
-- I need a complete mobile-first UI design for a cross-border payment platform that lets users manage 
-
-## F1688 Engaging Business Website Copy
-- found: 2026-12-02 06:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Business Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Engaging-Business-Website-Copy
-- I’m refreshing my company’s website and now need crisp, persuasive copy that tells our story, showca
-
-## F1687 Senior Google Ads Expert Required – 1-to-1 Consulting & Campaign Optimisation -- 2
-- found: 2026-12-02 06:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: SEO, Google Adwords, Google Analytics, Search Engine Marketing, Keyword Research, Lead Generation
-- url: https://www.freelancer.com/projects/seo/Senior-Google-Ads-Expert-Required
-- Senior Google Ads Expert Required – 1-to-1 Consulting & Campaign Optimisation Budget: Open to Bids 
-
-## F1686 STAR Build Agentic AI Cyber Defense
-- found: 2026-12-02 06:31 | USD 250.0-750.0 fixed | bids: 67
-- skills: Machine Learning (ML), Simulation, Generative AI, AI Model Development, Reinforcement Learning, Large Language Models (LLMs)
-- url: https://www.freelancer.com/projects/ai-model-development/Build-Agentic-Cyber-Defense
-- CyberShield: E2E Agentic AI-native VLA for Autonomous Cyber Defense Software Key Requirements • 
-
-## F1685 Vector Relief for Metal Stamping die 20mm by 45mm
-- found: 2026-12-02 06:31 | USD 30.0-250.0 fixed | bids: 59
-- skills: Graphic Design, Illustrator, CAD/CAM, Illustration, Adobe Illustrator, Vector Design
-- url: https://www.freelancer.com/projects/vector-design/Vector-Relief-for-Metal-Stamping
-- I have a flat image that I need converted into a precision-clean vector relief, ready for metal die 
-
-## F1684 Family Photo Merging
-- found: 2026-12-02 06:31 | USD 25.0-80.0 fixed | bids: 96
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Adobe Lightroom, Adobe Photoshop
-- url: https://www.freelancer.com/projects/ai-image-generation/Family-Photo-Merging
-- I need six or seven separate family photos combined into one large group photo. The final image shou
