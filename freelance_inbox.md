@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 05:31 Istanbul
+updated: 2026-12-05 06:31 Istanbul
+
+## F2710 Accurate PDF to Word Conversion
+- found: 2026-12-05 06:31 | USD 15.0-25.0 hourly | bids: 46
+- skills: Data Entry, Editing, PDF, Word, Microsoft Office, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Accurate-PDF-Word-Conversion-40851109
+- I need a normal, text-based PDF converted into a fully editable Microsoft Word document. Text accura
+
+## F2709 Instagram Photo Snow Enhancement
+- found: 2026-12-05 06:31 | EUR 20.0-50.0 fixed | bids: 69
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Instagram-Photo-Snow-Enhancement
+- I have a small batch of Instagram shots that need a stronger winter vibe. Each photo already shows t
+
+## F2708 Pet Dog Cat Outreach marketing
+- found: 2026-12-05 06:31 | AUD 10.0-30.0 fixed | bids: 13
+- skills: Internet Marketing, Research, Sales, Marketing, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/business-development/Pet-Dog-Cat-Outreach-marketing
+- We're a dog and cat pet services operation in Perth's northern coastal suburbs, Australia. We're lo
+
+## F2707 Wikipedia Article Creation for Public Figure
+- found: 2026-12-05 06:31 | EUR 30.0-250.0 fixed | bids: 18
+- skills: Research, Social Networking, Editing, Publishing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Article-Creation-for-Public-40851132
+- I'm seeking an experienced Wikipedia editor to create a new article about a public figure. The chall
+
+## F2706 STAR Ayuda aprobación API WhatsApp
+- found: 2026-12-05 06:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Business Analysis, API, Business Strategy, Business Consulting, API Development, API Integration
+- url: https://www.freelancer.com/projects/api/Ayuda-aprobaci-API-WhatsApp
+- Necesito acompañamiento experto para conseguir que Meta apruebe mi uso de la API de WhatsApp Busines
+
+## F2705 Human writer for 5 home-improvement rewrites (700+ words each)
+- found: 2026-12-05 06:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Research, Article Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-writing/Human-writer-for-home-improvement
+- I own a home-improvement content site (DaylifeNecessities.com) and need a human writer to fully rewr
 
 ## F2704 TriNetX Cardiovascular Outcomes Analysis
 - found: 2026-12-05 05:31 | USD 30.0-250.0 fixed | bids: 34
@@ -6129,51 +6165,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Adobe Lightroom, Adobe Photoshop
 - url: https://www.freelancer.com/projects/ai-image-generation/Family-Photo-Merging
 - I need six or seven separate family photos combined into one large group photo. The final image shou
-
-## F1683 Engaging Clinical Case PowerPoint -- 2
-- found: 2026-12-02 05:31 | USD 20.0-100.0 hourly | bids: 17
-- skills: Graphic Design, Photoshop, Powerpoint, Adobe InDesign, Medical Writing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/medical-writing/Engaging-Clinical-Case-PowerPoint
-- I am preparing a clinical case presentation for a class-based assessment and I’d like an experienced
-
-## F1682 Instagram Growth Specialist Needed – Organic Followers for IT Consultancy Brand - FauxDefender
-- found: 2026-12-02 05:31 | AUD 10.0-30.0 fixed | bids: 19
-- skills: Internet Marketing, Facebook Marketing, Marketing, Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Instagram-Growth-Specialist-Needed-40845908
-- I am looking for someone to help grow my Instagram account @Fauxdefender with genuine followers inte
-
-## F1681 Toddler Adventure Story Writer Needed
-- found: 2026-12-02 05:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Toddler-Adventure-Story-Writer-Needed
-- I’m looking for a lively, picture-book–length adventure story aimed at children aged 3–5, starring a
-
-## F1680 STAR Product Inventory Data Entry Support -- 2
-- found: 2026-12-02 05:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Product-Inventory-Data-Entry-Support
-- I need reliable help entering product-inventory details into our system. I will provide product name
-
-## F1679 Astrology Consultation Growth Partner
-- found: 2026-12-02 05:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: SEO, Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing, Content Creation
-- url: https://www.freelancer.com/projects/marketing/Astrology-Consultation-Growth-Partner
-- Business Growth Partner – Earn 10% Commission on Every Conversion! Long-Term Partnership | Work Fro
-
-## F1678 Sweet Countryside Love Story Wanted
-- found: 2026-12-02 05:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Editing, Ghostwriting, Fiction, Book Writing, Short Stories, Creative Writing
-- url: https://www.freelancer.com/projects/romance-writing/Sweet-Countryside-Love-Story-Wanted
-- I’d like a short romantic story that leaves the reader smiling and misty-eyed. Think gentle, heart-w
-
-## F1677 Customer Acquisition Strategy Consultation
-- found: 2026-12-02 05:31 | USD 250.0-750.0 fixed | bids: 8
-- skills: Research, Business Plans, Research Writing, Business Analysis, Google Analytics, Analytics
-- url: https://www.freelancer.com/projects/marketing-strategy/Customer-Acquisition-Strategy
-- I’m in the early stages of growing my business and need clear, practical guidance on how to attract 
-
-## F1676 Beginner Fitness Blog Posts
-- found: 2026-12-02 05:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: SEO, Blog, Ghostwriting, Article Writing, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Fitness-Blog-Posts-40845932
-- I’m building a friendly, motivational blog aimed at people who are just beginning their journey towa
