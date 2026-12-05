@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 17:01 Istanbul
+updated: 2026-12-05 19:01 Istanbul
+
+## J532 Toplu İşler Proje Satış Uzmanı
+- Terra İç Mimarlık ve Mobilya | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 19:01
+- url: https://www.linkedin.com/jobs/view/4498906160
 
 ## J531 Sr.Associate, Surgical Field Sales
 - Alcon | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-05 17:01 Istanbul
 ## J233 E-Ticaret ve Dijital Pazarlama Uzmanı (Asian side)
 - DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
 - url: https://www.linkedin.com/jobs/view/4494533242
-
-## J232 Marketing Manager
-- Wide and Wise | Greater Istanbul | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4495980220
