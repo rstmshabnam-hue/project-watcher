@@ -640,22 +640,13 @@
 "li:4496137266": 1796428877,
 "li:4493657995": 1796428877,
 "li:4498806478": 1796428877,
-"li:4484320443": 1796428877
+"li:4484320443": 1796428877,
+"li:4496144707": 1796436074
 },
-"counter": 505,
-"last_run": 1796428877.599592,
+"counter": 506,
+"last_run": 1796436074.2075977,
 "initialized": true,
 "sent": [
-{
-"num": "J206",
-"title": "E-ticaret Uzmanı",
-"company": "Speed Global Lojistik Hizmetleri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494505862",
-"location": "Istanbul, Türkiye",
-"t": 1796032881,
-"asian": false
-},
 {
 "num": "J207",
 "title": "Ecommerce Specialist",
@@ -3644,6 +3635,16 @@
 "url": "https://www.linkedin.com/jobs/view/4484320443",
 "location": "Istanbul, Türkiye",
 "t": 1796428877,
+"asian": false
+},
+{
+"num": "J506",
+"title": "Account Manager (IBM)",
+"company": "TD SYNNEX Turkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496144707",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796436074,
 "asian": false
 }
 ]

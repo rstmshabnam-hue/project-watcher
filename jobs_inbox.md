@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 03:01 Istanbul
+updated: 2026-12-05 05:01 Istanbul
+
+## J506 Account Manager (IBM)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-05 05:01
+- url: https://www.linkedin.com/jobs/view/4496144707
 
 ## J505 Fas Ülke Müdürü – Satış ve Operasyon
 - Ergunbas Group | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-05 03:01 Istanbul
 ## J207 Ecommerce Specialist
 - NativeMinds | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
 - url: https://www.linkedin.com/jobs/view/4494515583
-
-## J206 E-ticaret Uzmanı
-- Speed Global Lojistik Hizmetleri A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494505862
