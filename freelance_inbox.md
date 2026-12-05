@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 03:31 Istanbul
+updated: 2026-12-05 04:31 Istanbul
+
+## F2700 STAR Full-Page Questionnaire Screenshots Needed
+- found: 2026-12-05 04:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Graphic Design, Project Management, Data Entry, Technical Writing, Report Writing, Word Processing
+- url: https://www.freelancer.com/projects/word-processing/Full-Page-Questionnaire-Screenshots
+- Access to the site will be supplied as soon as the project starts and the task must be finished with
+
+## F2699 Long-term illustrator: redraw cartoon memes in our clean vector style (remote)
+- found: 2026-12-05 04:31 | USD 30.0-250.0 fixed | bids: 72
+- skills: Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Vector Design
+- url: https://www.freelancer.com/projects/caricature-cartoons/Long-term-illustrator-redraw-cartoon
+- Log Off is an app that helps people spend less time on their phones. When someone opens a blocked ap
+
+## F2698 Need New users registrations on new platform
+- found: 2026-12-05 04:31 | CAD 30.0-250.0 fixed | bids: 16
+- skills: Marketing, Social Media Marketing, Digital Marketing, Lead Generation, Influencer Marketing, User Experience Research
+- url: https://www.freelancer.com/projects/user-experience-research/Need-New-users-registrations-new
+- Target Jamaa app users and bring them over to our new. Some of their real users are showing on Googl
 
 ## F2697 Need camera ready artwork for a knife blade and box
 - found: 2026-12-05 03:31 | USD 30.0-250.0 fixed | bids: 95
@@ -6207,39 +6225,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Recruitment, ServiceNow, Microsoft Azure, AI Chatbot, AI Development, AI Agents
 - url: https://www.freelancer.com/projects/recruitment/End-End-Greenhouse-ATS-Setup
 - Project Overview We are looking for an experienced Greenhouse ATS implementation consultant to conf
-
-## F1663 Ecommerce Client Acquisition Partner Needed
-- found: 2026-12-02 03:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Sales, eCommerce, Email Marketing, Customer Service, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Ecommerce-Client-Acquisition-Partner
-- I run a remote team that provides dedicated customer support and virtual-assistant services to onlin
-
-## F1662 Energetic Podcast Intro
-- found: 2026-12-02 03:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Audio Services, Music, Voice Talent, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-over/Energetic-Podcast-Intro
-- I'm seeking a talented voice-over artist and musician to create an engaging intro for my podcast. R
-
-## F1661 Lay Crushed Gravel Path
-- found: 2026-12-02 03:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Project Management, Excavation, Landscaping, General Labor, Construction, Construction Management
-- url: https://www.freelancer.com/projects/landscaping/Lay-Crushed-Gravel-Path
-- I have an existing garden pathway with a well-compacted base that simply needs its final surface. I 
-
-## F1660 Pre-Arrival Grocery & Party Setup
-- found: 2026-12-02 03:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Logistics, Event Planning, Delivery, Shopping, Food Delivery, Customer Service
-- url: https://www.freelancer.com/projects/delivery/Pre-Arrival-Grocery-Party-Setup
-- I need a dependable local in Sevierville, TN to stock our Airbnb before we arrive. The job is straig
-
-## F1659 Remove Unwanted Google Review
-- found: 2026-12-02 03:31 | AUD 50.0-100.0 fixed | bids: 22
-- skills: SEO, Public Relations, Google Analytics, Customer Service, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/google-ads/Remove-Unwanted-Google-Review
-- I need a single, negative Google review taken down from a Business Profile I used to manage. I no lo
-
-## F1658 HOT STAR Entri Data Kontak Dari PDF
-- found: 2026-12-02 03:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Data Entry, Excel, Report Writing, Word, Microsoft Office, Data Extraction
-- url: https://www.freelancer.com/projects/google-sheets/Entri-Data-Kontak-Dari-PDF
-- Saya membutuhkan bantuan untuk menyalin dan merapikan data pelanggan yang saat ini tersimpan dalam d
