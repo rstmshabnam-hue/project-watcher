@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 00:31 Istanbul
+updated: 2026-12-06 01:31 Istanbul
+
+## F2960 Recover Misused Milestone Payment
+- found: 2026-12-06 01:31 | AUD 250.0-750.0 fixed | bids: 3
+- skills: Finance, Safety Consulting
+- url: https://www.freelancer.com/projects/safety-consulting/Recover-Misused-Milestone-Payment
+- I’m am an Australian client with a disability who lost $200 milestone that was never earned. Last 
+
+## F2959 Exact 2-Point Perspective Illustration
+- found: 2026-12-06 01:31 | USD 10.0-30.0 fixed | bids: 42
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Caricature & Cartoons, Digital Art
+- url: https://www.freelancer.com/projects/drawing/Exact-Point-Perspective-Illustration
+- I have 2 reference photo that shows a staircase, a chest, a sign, and a chug. I need that exact sce
+
+## F2958 Pop-Art 8-Page Mini Comic
+- found: 2026-12-06 01:31 | USD 30.0-250.0 fixed | bids: 56
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/procreate/Pop-Art-Page-Mini-Comic
+- I need an eight-page mini comic—including front and back covers—drawn in a bold, vintage pop-art sty
+
+## F2957 Photoshop Height & Poster Enhancement
+- found: 2026-12-06 01:31 | USD 30.0-250.0 fixed | bids: 78
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Height-Poster-Enhancement
+- I have a high-resolution poster featuring one main person. The goal is simple but requires a seasone
+
+## F2956 Polish 2,700-Word Sister Story
+- found: 2026-12-06 01:31 | CAD 30.0-250.0 fixed | bids: 41
+- skills: Proofreading, Editing, Creative Writing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/creative-writing/Polish-Word-Sister-Story
+- I’m ready for a thorough, line-by-line polish of my 2,700-word short story. The piece follows two si
+
+## F2955 Two-Story Office Design in Revit
+- found: 2026-12-06 01:31 | CAD 30.0-250.0 fixed | bids: 35
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Revit
+- url: https://www.freelancer.com/projects/revit/Two-Story-Office-Design-Revit
+- I need a complete, well-documented Revit project for a two-story office building and I only have 30 
 
 ## F2954 Austin-DC Box Truck Driver
 - found: 2026-12-06 00:31 | INR 12500.0-37500.0 fixed | bids: 1
@@ -5745,69 +5781,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Legal, Accounting, Sales, Business Plans, Business Analysis, Sales Promotion
 - url: https://www.freelancer.com/projects/legal/Sales-Partner-Individuals-Only
 - I’m ready to grow our boutique tech agency’s reach across U.S and need a driven individual—no agenci
-
-## F1997 STAR Optimize Existing Business Listings
-- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: SEO, Data Entry, Proofreading, Excel, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Optimize-Existing-Business-Listings
-- We need help configuring and optimizing profiles on our company's existing accounts. You'll work wit
-
-## F1996 Jazz Vocal Transcription
-- found: 2026-12-03 00:31 | EUR 50.0-90.0 fixed | bids: 5
-- skills: Audio Services, Transcription, Music, Audio Production, Audio Editing, Sound Engineering
-- url: https://www.freelancer.com/projects/music-transcription/Jazz-Vocal-Transcription
-- Hi! I'm looking for an experienced jazz transcriber, ideally with vocal jazz experience, to prepare 
-
-## F1995 Apartment Plans, MEP & Rooftop Upgrade
-- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 48
-- skills: CAD/CAM, Building Architecture, Home Design, Electrical Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/cad-drafting-review/Apartment-Plans-MEP-Rooftop-Upgrade
-- I already have the full set of drawings for a small apartment building (1-3 floors) with two L-shape
-
-## F1994 Bold CorelDRAW Aerosol Label
-- found: 2026-12-03 00:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Graphic Design, Illustrator, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/coreldraw/Bold-CorelDRAW-Aerosol-Label
-- This project calls for a bold, colorful label for my new cleaning- and maintenance-grade aerosol can
-
-## F1993 Optimize PDF for Web and Print ! We provide FIGMA's AND UNOPTIMIZED PDFs 16 Web+16 PRINT
-- found: 2026-12-03 00:31 | USD 250.0-750.0 fixed | bids: 122
-- skills: Graphic Design, PDF, Figma, Adobe Photoshop, Print Design
-- url: https://www.freelancer.com/projects/graphic-design/Optimize-PDF-for-Web-Print
-- Optimize PDF for Web and Print ! We provide FIGMA's AND UNOPTIMIZED PDFs FOR WEB: We have XX PDF
-
-## F1992 Hand-Deliver Printed Letter, Helsinki
-- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Report Writing, Logistics, Delivery, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/delivery/Hand-Deliver-Printed-Letter-Helsinki
-- I will email you a 10-page PDF letter that you will print and personally hand over to the named reci
-
-## F1991 Migrate 20 SiteGround Sites
-- found: 2026-12-03 00:31 | CAD 30.0-250.0 fixed | bids: 110
-- skills: Linux, Technical Support, DNS, MySQL, Website Management, Web Hosting
-- url: https://www.freelancer.com/projects/mysql/Migrate-SiteGround-Sites
-- I have twenty live websites sitting inside a single SiteGround account and I’m opening a brand-new S
-
-## F1990 STAR Earn2Trade 100k Account Management -- 2
-- found: 2026-12-03 00:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Excel, Metatrader, Quantum, Risk Management, Financial Analysis, Trading
-- url: https://www.freelancer.com/projects/excel/Earn-Trade-Account-Management
-- I have a fresh US$100,000 Earn2Trade account ready to go. Your mission is to clear the evaluation ph
-
-## F1989 STAR Construction Cost Estimate Excel Template
-- found: 2026-12-03 00:31 | USD 250.0-750.0 fixed | bids: 92
-- skills: Project Management, Data Entry, Accounting, Excel, Finance, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Construction-Cost-Estimate-Excel
-- I need a professional Excel spreadsheet template for construction project cost estimating and budget
-
-## F1988 Holiday Photo Retouching
-- found: 2026-12-03 00:31 | USD 30.0-250.0 fixed | bids: 126
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Visual Arts, Adobe Lightroom
-- url: https://www.freelancer.com/projects/photo-retouching/Holiday-Photo-Retouching
-- # Luxury Holiday Editorial Portrait Collection I have a collection of holiday family portraits that
-
-## F1987 STAR PLC Control for Synchronized Stepper Motors -- 2
-- found: 2026-12-03 00:31 | GBP 20.0-250.0 fixed | bids: 38
-- skills: Engineering, Electronics, PLC & SCADA, Electrical Engineering, Embedded Systems, Control Engineering
-- url: https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper
-- I'm seeking an expert in PLC programming to control two hybrid stepper motors in sync to four differ
