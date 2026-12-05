@@ -63,6 +63,59 @@ PRIORITY = [
 ]
 LOW_BUDGET_FOR_PRIORITY = 3_000_000
 
+# ---- scoring (5 Dec 2026): automation/panel first, plain sites only with a big budget ----
+AUTO = [
+    "ربات", "bot", "بات", "اتوماسیون", "خودکار", "n8n", "make.com", "zapier", "api", "وب سرویس", "اسکریپت",
+    "پایتون", "python", "داشبورد", "پنل", "crm", "erp", "سامانه", "نرم افزار تحت وب", "وب اپ", "web app",
+    "اکسل", "excel", "گوگل شیت", "google sheet", "اسکرپ", "scrap", "چت بات", "chatbot", "یکپارچه سازی",
+    "اتصال", "هوش مصنوعی", "ai", "next", "react", "node", "django", "لاراول", "laravel", "مدیریت موجودی",
+    "حسابداری", "انبارداری", "سیستم مدیریت", "نرم افزار مدیریت", "پرایس", "قیمت گذاری خودکار",
+]
+SITE = [
+    "سایت", "وبسایت", "وب سایت", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی",
+    "فروشگاهی", "مارکت پلیس", "پلتفرم", "پورتال", "سئو", "seo",
+]
+SITE_MIN = 15_000_000   # plain website projects need at least this max budget
+DAILY_MAX = 5           # individual Telegram messages per day; the rest go to the evening digest
+DIGEST_HOUR = 20        # Istanbul time
+
+def _hit(text, ws):
+    return any((has_word(text, w) if len(w) <= 4 else norm(w).strip() in text) for w in ws)
+
+def score(p, why):
+    """3 = automation/panel in title or skills (starred), 2 = worth sending, 0 = drop."""
+    if why == "apply":
+        return 2
+    head = norm(" ".join([p["title"], " ".join(p["skills"])]))
+    body = norm(p["description"])
+    if _hit(head, AUTO):
+        return 3
+    big = to_int(p.get("budget_max")) >= SITE_MIN
+    if _hit(head, SITE) or _hit(body, SITE):
+        return 2 if big else 0
+    if _hit(body, AUTO):
+        return 2
+    return 0
+
+def ist_now():
+    return time.gmtime(time.time() + 3 * 3600)
+
+def digest(cfg, seen):
+    items = seen.get("__digest") or []
+    now = ist_now()
+    today = time.strftime("%Y-%m-%d", now)
+    if not items or now.tm_hour < DIGEST_HOUR or seen.get("__dsent") == today:
+        return
+    lines = ["🗂 بقیه‌ی پروژه‌های امروز (برای پیشنهاد، شماره رو بفرست):", ""]
+    for it in items[:40]:
+        b = to_int(it.get("b"))
+        bud = f" — {b // 1_000_000} م" if b else ""
+        star = "⭐️ " if it.get("p") else ""
+        lines.append(f'{star}#{it["n"]} <a href="{html.escape(it["url"])}">{html.escape(it["title"][:90])}</a>{bud}')
+    send_or_queue(cfg, "\n".join(lines)[:3900], seen)
+    seen["__digest"] = []
+    seen["__dsent"] = today
+
 # study-abroad / apply services -> tagged, allowed from 3M, academic "proposal" words not excluded
 APPLY = [
     "اپلای", "apply", "لیست اساتید", "لیست استاد", "استاد راهنما", "ایمیل به استاد", "مکاتبه با استاد",
@@ -417,6 +470,29 @@ def main():
             if dry:
                 print("REPEAT |", p["title"])
             continue
+        sc = score(p, why)
+        if sc < 2:
+            if dry:
+                print("LOWSCORE |", p["title"])
+            continue
+        pri = sc >= 3
+        today = time.strftime("%Y-%m-%d", ist_now())
+        dc = seen.get("__day") if isinstance(seen.get("__day"), dict) else {}
+        if dc.get("d") != today:
+            dc = {"d": today, "n": 0}
+        if dc["n"] >= DAILY_MAX:
+            num = seen.get("__n", 0) + 1
+            seen["__n"] = num
+            sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
+                                  "d": " ".join(sorted(words(p["description"][:400]))), "p": bool(pri)}
+            seen.setdefault("__digest", []).append({"n": num, "title": p["title"], "url": p["url"],
+                                                    "b": p.get("budget_max", 0), "p": bool(pri)})
+            seen["__day"] = dc
+            if dry:
+                print("DIGEST", p["title"])
+            continue
+        dc["n"] += 1
+        seen["__day"] = dc
         d = None
         try:
             d = draft(p, cfg)
@@ -453,6 +529,7 @@ def main():
         seen["__fails"] = fails
         try:
             weekly(cfg, seen)
+            digest(cfg, seen)
         except Exception as ex:
             errors.append(f"weekly: {ex}")
         bad = [f"{n}: {c}" for n, c in fails.items() if c >= 6]
