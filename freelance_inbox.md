@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 07:31 Istanbul
+updated: 2026-12-05 08:31 Istanbul
+
+## F2738 Promotional Articles & Social Posts
+- found: 2026-12-05 08:31 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Blog, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/seo-writing/Promotional-Articles-Social-Posts
+- I’m looking for a skilled writer who can craft persuasive articles, blog entries, and social-media c
+
+## F2737 Integrate Hidden Words into Artworks
+- found: 2026-12-05 08:31 | AUD 30.0-250.0 fixed | bids: 90
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Image Processing
+- url: https://www.freelancer.com/projects/creative-design/Integrate-Hidden-Words-into-Artworks
+- I have twelve finished Christmas illustrations ready for print and exhibition. For each piece I’ll s
+
+## F2736 Find and Close Clients for Booking Systems and Custom Software | 10% Commission ( US, UK, EU, Aus ,Middle East)
+- found: 2026-12-05 08:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Sales, Market Research, Sales Promotion, Sales Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Find-Close-Clients-for-Booking
+- We are looking for a sales partner who can find and close clients for booking systems, custom softwa
+
+## F2735 Urgent INC-20A DSC Signature
+- found: 2026-12-05 08:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Accounting, Compliance, Financial Services Tax, Tax Compliance, Business Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/accounting/Urgent-INC-DSC-Signature
+- I have already filled Form INC-20A on the MCA portal; it is complete and sitting in “Ready for DSC s
+
+## F2734 Audio Clarity Enhancement for Radio
+- found: 2026-12-05 08:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/audio-editing/Audio-Clarity-Enhancement-for-Radio-40851223
+- I need a skilled audio engineer to improve a radio recording. Requirements: - Reduce background noi
+
+## F2733 Urgent: Institutional Letters of Intent (LOI) for EB-2 NIW – U.S. Business Partnerships
+- found: 2026-12-05 08:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Project Management, Business Analysis, Grant Writing, Market Research, Proposal Writing, Account Management
+- url: https://www.freelancer.com/projects/business-development/Urgent-Institutional-Letters-Intent-LOI
+- URGENT: Institutional Letters of Intent (LOI) – U.S. Business Partnerships I am seeking a consultan
+
+## F2732 Website Copy & Data Entry
+- found: 2026-12-05 08:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Copywriting, Data Entry, Proofreading, CMS, Article Writing, Website Management
+- url: https://www.freelancer.com/projects/seo-writing/Website-Copy-Data-Entry
+- I need reliable help on two fronts. First, I have raw information that must be entered into a spread
+
+## F2731 STAR PDF Data Entry For Projects
+- found: 2026-12-05 08:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, Technical Writing, PDF, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-For-Projects
+- I have a batch of 100 design- or technical-related tasks, each documented in its own PDF. For every 
+
+## F2730 STAR Long-Term Remote Virtual Assistant (7 Hours/Day, Full-Time)
+- found: 2026-12-05 08:31 | USD 2.0-8.0 hourly | bids: 24
+- skills: Data Entry, Excel, Customer Support, Report Writing, Virtual Assistant, Time Management
+- url: https://www.freelancer.com/projects/microsoft-office/Long-Term-Remote-Virtual-Assistant
+- I need a proactive virtual assistant to partner with me 35 hours each week (7 hours a day, Monday–Fr
+
+## F2729 Naikkan Trafik Produk Digital -- 2
+- found: 2026-12-05 08:31 | USD 15.0-25.0 hourly | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Naikkan-Trafik-Produk-Digital
+- Saya mengelola sebuah website toko online yang menjual produk digital—mulai dari file unduhan hingga
+
+## F2728 Remote Executive Assistant Needed
+- found: 2026-12-05 08:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Project Management, Data Entry, Technical Writing, Virtual Assistant, Business Writing, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Executive-Assistant-Needed-40851211
+- I’m looking for an experienced executive assistant who can stay perfectly in sync with my own busine
+
+## F2727 STAR Product Data Entry & Management
+- found: 2026-12-05 08:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Airtable, Google Sheets
+- url: https://www.freelancer.com/projects/data-management/Product-Data-Entry-Management
+- I need someone who can take over the day-to-day input and upkeep of my product and inventory data. T
+
+## F2726 HOT STAR Facebook Outreach VA for Driving Schools
+- found: 2026-12-05 08:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Excel, Facebook Marketing, Virtual Assistant, Google Sheets, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Facebook-Outreach-for-Driving-Schools
+- About Us: We run BookMyDrive.ca, a simple scheduling and management web app built in Manitoba for in
+
+## F2725 STAR Retype Images into PDF
+- found: 2026-12-05 08:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Data Entry, Proofreading, Excel, PDF, Word, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Retype-Images-into-PDF
+- I will send a batch of image files containing printed text that must be re-typed word for word while
+
+## F2724 Handwritten document to PDF
+- found: 2026-12-05 08:31 | INR 1250.0-2500.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-document-PDF
+- I will share a set of scanned handwritten pages that are very clear and easy to read. I need every w
+
+## F2723 Personal AI/ML Mentorship Needed
+- found: 2026-12-05 08:31 | INR 400.0-750.0 hourly | bids: 2
+- skills: Java, Python, Machine Learning (ML), Data Mining, Data Science, NumPy
+- url: https://www.freelancer.com/projects/data-mining/Personal-Mentorship-Needed
+- I’m looking for an experienced AI/ML engineer who can guide me, step by logical step, from my curren
 
 ## F2722 Vintage Photo Restoration -- 2
 - found: 2026-12-05 07:31 | GBP 10.0-20.0 fixed | bids: 53
@@ -6129,45 +6225,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Internet Marketing, Marketing, Shopify, Email Marketing, Mailchimp, Marketing Strategy
 - url: https://www.freelancer.com/projects/klaviyo/Christmas-Email-Campaign-for-iCell
 - Job Title: Email Marketing Expert for iCell Christmas Sale Campaign Project Overview - iCell is a 
-
-## F1701 US-Canada Tax Specialist Needed
-- found: 2026-12-02 07:31 | CAD 750.0-1500.0 fixed | bids: 13
-- skills: Accounting, Intuit QuickBooks, Tax, Tax Law, Tax Compliance, Tax Management Consulting
-- url: https://www.freelancer.com/projects/tax-compliance/Canada-Tax-Specialist-Needed
-- I need a cross-border tax specialist to assist with filing US estate tax due to my spouse's passing.
-
-## F1700 Residential Zoning Compliance Review
-- found: 2026-12-02 07:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Property Law, Real Estate, Property Management, Urban Design, Building Regulations, Urban Planning
-- url: https://www.freelancer.com/projects/property-management/Residential-Zoning-Compliance-Review
-- Hello, I’m hoping you can help with a zoning issue at my property at 23600 SW 209th PL in the Homest
-
-## F1699 HOT STAR Extract Bloomberg Company Data (YOU NEED TO HAVE BLOOMBERG TERMINAL ACCESS)
-- found: 2026-12-02 07:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Finance, Financial Analysis
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Bloomberg-Company-Data-YOU
-- I need a freelancer with active Bloomberg Terminal access to pull detailed company‐level information
-
-## F1698 Hydrating Skincare Launch Social Copy
-- found: 2026-12-02 07:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: Copywriting, Branding, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/branding/Hydrating-Skincare-Launch-Social-Copy
-- I’m gearing up to introduce a new skincare range in India that promises hydration and noticeably smo
-
-## F1697 STAR Local Business Data Entry
-- found: 2026-12-02 07:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Excel, Web Scraping, Web Search, Internet Research, Data Scraping
-- url: https://www.freelancer.com/projects/google-sheets/Local-Business-Data-Entry
-- I need a careful, self-managed assistant to build a clean contact list for local shops and service p
-
-## F1696 Local Footfall GMB Ads running but low visibility
-- found: 2026-12-02 07:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Internet Marketing, Data Entry, Google Adwords, Advertising, Google Analytics, Content Writing
-- url: https://www.freelancer.com/projects/google-ads/Local-Footfall-GMB-Ads-running
-- I have two physical stores and I want to drive more in-person visits from people who already live cl
-
-## F1695 STAR Perfume Store E-commerce Website Development
-- found: 2026-12-02 07:31 | USD 30.0-250.0 fixed | bids: 245
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-development/Perfume-Store-commerce-Website
-- I'm looking to develop an e-commerce website for my perfume store. The primary goal is to sell perfu
