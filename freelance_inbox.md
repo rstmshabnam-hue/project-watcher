@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 22:31 Istanbul
+updated: 2026-12-05 23:31 Istanbul
+
+## F2949 Photoshop Restaurant Scene Enhancement
+- found: 2026-12-05 23:31 | USD 10.0-30.0 fixed | bids: 74
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Restaurant-Scene-Enhancement
+- I have a high-resolution shot of a chef in action doing hibachi style. . Here’s what I need: • R
+
+## F2948 Forensic Fingerprint Research Publication Support
+- found: 2026-12-05 23:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Research, Technical Writing, Research Writing, Medical Writing, Statistical Analysis, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Forensic-Fingerprint-Research
+- **Requirement for Professional Research Paper Writing and Publication Support – Forensic Science** 
+
+## F2947 STAR Long-Term Business Expansion Support
+- found: 2026-12-05 23:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Project Management, Excel, Customer Support, CRM, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/crm/Long-Term-Business-Expansion-Support
+- I’m ready to bring an energetic, self-directed assistant onto the team who sees this as the start of
+
+## F2946 Pan European B2B Email Outreach - Plz text Us.
+- found: 2026-12-05 23:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Leads, Market Research, Email Marketing, Marketing Strategy, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Pan-European-Email-Outreach
+- Freelance Email Marketer – Lead Generation (Europe) We are looking for an experienced freelance ema
+
+## F2945 STAR Power Automate SAP BO Report Monitoring
+- found: 2026-12-05 23:31 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Cloud Computing, Software Development, Business Intelligence, Automation, API Integration, Data Management
+- url: https://www.freelancer.com/projects/power-automate/Power-Automate-SAP-Report-Monitoring
+- We are looking for an experienced Power Automate developer to build an automated monitoring solution
+
+## F2944 Natural Person Addition Photo Editing
+- found: 2026-12-05 23:31 | USD 30.0-250.0 fixed | bids: 87
+- skills: Photoshop, Illustrator, Photoshop Coding, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Person-Addition-Photo-Editing
+- I have a group photo that needs three precise, Photoshop-only adjustments. First, I will supply seve
+
+## F2943 Minimalist Graphic Tee Design
+- found: 2026-12-05 23:31 | USD 8.0-15.0 hourly | bids: 64
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, T-Shirts, Adobe Illustrator
+- url: https://www.freelancer.com/projects/illustration/Minimalist-Graphic-Tee-Design
+- I need a clean, minimalist graphic created for a new t-shirt line. The design should rely on strong 
+
+## F2942 Colorful World Sports Poster
+- found: 2026-12-05 23:31 | USD 250.0-750.0 fixed | bids: 62
+- skills: Illustrator, Typography, Poster Design
+- url: https://www.freelancer.com/projects/poster-design/Colorful-World-Sports-Poster
+- I need a vibrant, modern poster that displays the entire world map and, for every country, highlight
+
+## F2941 STAR AI Content Writing Support
+- found: 2026-12-05 23:31 | USD 250.0-750.0 fixed | bids: 65
+- skills: Ghostwriting, Article Writing, Content Writing, Content Strategy, Content Development, Prompt Engineering
+- url: https://www.freelancer.com/projects/chatgpt/Content-Writing-Support
+- I want to harness AI to lighten my day-to-day writing workload. Writing and content help is the sing
 
 ## F2940 Empathetic listener needed
 - found: 2026-12-05 22:31 | INR 600.0-5000.0 fixed | bids: 11
@@ -5823,81 +5877,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Java, JavaScript, Python, Software Architecture, Web Development, Data Visualization
 - url: https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard
 - I need a dashboard that harnesses artificial intelligence to follow the forex and commodities market
-
-## F1970 Business Directory Research & Review Management
-- found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: SEO, Reviews, Social Media Management, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Business-Directory-Research-Review
-- We are looking for someone to help locate Liberty Capital Group, Inc. across business directories th
-
-## F1969 Fix 40+ Shopify Issues on GOPAC
-- found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 87
-- skills: JavaScript, Website Design, Shopify Templates, Shopify, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/javascript/Fix-Shopify-Issues-GOPAC
-- Our Shopify store, gopacgo.com, went through a full audit and more than forty problem spots surfaced
-
-## F1968 STAR WhatsApp Business Promotion Admin
-- found: 2026-12-02 22:31 | USD 10.0-20.0 fixed | bids: 7
-- skills: Internet Marketing, Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/WhatsApp-Business-Promotion-Admin
-- I need a dedicated Promotor within my WhatsApp Business account who can actively engage potential cu
-
-## F1967 Attorney Needed for Consulting Fee Recovery
-- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Legal, Compliance, Attorney, Litigation, Corporate Law, Contract Management
-- url: https://www.freelancer.com/projects/legal-consultation/Attorney-Needed-for-Consulting-Fee
-- I am an independent consultant in Fairfield CT, not a large corporation, and I am seeking to recover
-
-## F1966 Meta Ads Campaign Setup
-- found: 2026-12-02 22:31 | GBP 10.0-15.0 hourly | bids: 30
-- skills: Facebook Shops, Instagram Ads, Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Campaign-Setup-40847344
-- I'm looking for an experienced Meta Ads specialist who can help set up and manage ad campaigns aimed
-
-## F1965 Meta Ads for Award Nominations
-- found: 2026-12-02 22:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Award-Nominations
-- I need a Meta advertising specialist who can design and run a short-term campaign that drives self-n
-
-## F1964 Website Content Writer needed
-- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, SEO, Research, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/research/Website-Content-Writer-needed
-- Web Content Writer Needed for Website Content Job Description We are looking for an experienced fr
-
-## F1963 Windows VPN Peer Access
-- found: 2026-12-02 22:31 | USD 30.0-250.0 fixed | bids: 64
-- skills: Linux, Web Security, UNIX, Windows Server, VPS, Internet Security
-- url: https://www.freelancer.com/projects/openvpn/Windows-VPN-Peer-Access
-- Project title Windows VPN hub: allow one consultant PC to reach one client PC on TCP 445 and 135, w
-
-## F1962 Meta Ads Award Nominations
-- found: 2026-12-02 22:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Award-Nominations
-- My business awards programme opens for entries shortly, and I need a sharp, conversion-focused Meta 
-
-## F1961 Set Up Employee Emails and Microsoft 365
-- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook, Microsoft Office, Documentation
-- url: https://www.freelancer.com/projects/microsoft-365/Set-Employee-Emails-Microsoft
-- I need an IT specialist to configure separate email accounts for all employees using Windows desktop
-
-## F1960 HOT STAR Support Ticket Email Coordinator
-- found: 2026-12-02 22:31 | INR 400.0-750.0 hourly | bids: 5
-- skills: Data Processing, Data Entry, Customer Support, Time Management, Email Handling, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Support-Ticket-Email-Coordinator
-- I need ongoing, detail-oriented help making sure every support ticket we raise stays visible until i
-
-## F1959 Lead-Focused Cross-Channel Media Buying
-- found: 2026-12-02 22:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Internet Marketing, Google Adwords, Advertising, YouTube, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/google-ads/Lead-Focused-Cross-Channel-Media
-- I’m ready to scale our sales funnel and need an experienced media buyer who can plan, launch, and op
-
-## F1958 Playful Animal Illustration for Box
-- found: 2026-12-02 22:31 | AUD 10.0-30.0 fixed | bids: 69
-- skills: Graphic Design, Photoshop, Illustration, Vector Design, Character Design
-- url: https://www.freelancer.com/projects/character-design/Playful-Animal-Illustration-for-Box
-- I’m updating a product’s packaging and need a vibrant, full-colour illustration placed on the lid of
