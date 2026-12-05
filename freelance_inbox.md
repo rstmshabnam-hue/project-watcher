@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 21:31 Istanbul
+updated: 2026-12-05 22:31 Istanbul
+
+## F2940 Empathetic listener needed
+- found: 2026-12-05 22:31 | INR 600.0-5000.0 fixed | bids: 11
+- skills: Data Entry, Customer Support, Article Writing, Psychology, Personal Development, Life Coaching
+- url: https://www.freelancer.com/projects/counseling-psychology/Non-Judgmental-Listening-Ear-Needed
+- I’m seeking a compassionate listener who can offer me a truly safe, judgment-free space where I can 
+
+## F2939 Meta Ads Lead Generation Campaign
+- found: 2026-12-05 22:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-Lead-Generation-Campaign-40852127
+- I’m ready to scale MicroPlesk (microplesk.com) and need a digital marketer who already knows how to 
+
+## F2938 Security Audit & Virus Removal
+- found: 2026-12-05 22:31 | EUR 12.0-18.0 hourly | bids: 22
+- skills: Web Security, Computer Security, Network Administration, Internet Security, Network Security, Incident Response
+- url: https://www.freelancer.com/projects/security-auditing/Security-Audit-Virus-Removal
+- I suspect something has slipped past our defences. Odd log-ins, sluggish machines and unexplained we
+
+## F2937 Hand-Drawn Fantasy Regional Map -- 2
+- found: 2026-12-05 22:31 | EUR 30.0-250.0 fixed | bids: 51
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Design, Concept Art
+- url: https://www.freelancer.com/projects/creative-design/Hand-Drawn-Fantasy-Regional-Map-40852142
+- I'm looking for an artist to create a detailed regional fantasy map: - Towns, villages, roads, and 
+
+## F2936 Hand-Drawn Fantasy Regional Map
+- found: 2026-12-05 22:31 | EUR 30.0-250.0 fixed | bids: 42
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Design, Concept Art
+- url: https://www.freelancer.com/projects/creative-design/Hand-Drawn-Fantasy-Regional-Map
+- I'm looking for an artist to create a detailed regional fantasy map: - Towns, villages, roads, and 
+
+## F2935 Boost Dental Google Business SEO
+- found: 2026-12-05 22:31 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Boost-Dental-Google-Business-SEO
+- I need an experienced local-SEO specialist to turn my Google Business Profile into a patient-calling
+
+## F2934 STAR Gmail Inbox & Calendar Assistant
+- found: 2026-12-05 22:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Google Sheets
+- url: https://www.freelancer.com/projects/administrative-support/Gmail-Inbox-Calendar-Assistant-40852132
+- I’m looking for a reliable PA to keep my Gmail and Google Calendar running smoothly. The immediate p
+
+## F2933 Build an agentic RAG AI customer support assistant
+- found: 2026-12-05 22:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Prompt Engineering, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), MCP, Agentic AI
+- url: https://www.freelancer.com/projects/devops/Agentic-DevOps-RAG-Assistant-Build
+- I need an AI customer support assistant built with agentic RAG. It answers questions from a store's 
 
 ## F2932 STAR Website & E-commerce Store Design
 - found: 2026-12-05 21:31 | USD 250.0-750.0 fixed | bids: 93
@@ -5853,93 +5901,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Photoshop, Illustration, Vector Design, Character Design
 - url: https://www.freelancer.com/projects/character-design/Playful-Animal-Illustration-for-Box
 - I’m updating a product’s packaging and need a vibrant, full-colour illustration placed on the lid of
-
-## F1957 Brand-Building Content Writer for insta reels
-- found: 2026-12-02 21:31 | INR 400.0-750.0 hourly | bids: 15
-- skills: Copywriting, Branding, Ghostwriting, Creative Writing, Content Writing, Content Creation
-- url: https://www.freelancer.com/projects/branding/Brand-Building-Content-Writer-for
-- I need clear, engaging copy that strengthens my brand’s voice and credibility. Every piece should sh
-
-## F1956 On-Site Employment Verification Bordeaux
-- found: 2026-12-02 21:31 | USD 50.0-70.0 fixed | bids: 0
-- skills: Photography, Project Management, Research, Report Writing, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/field-research/Site-Employment-Verification-Bordeaux
-- I need a reliable freelancer to physically visit at 103b Rue Belleville, 33000 Bordeaux. During the 
-
-## F1955 Job Application Support Needed
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 47
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/career-coaching/Job-Application-Support-Needed
-- I’m ready to move forward in my career but need a hand pulling all the pieces together. I have a dra
-
-## F1954 Engaging Science PPT for Students
-- found: 2026-12-02 21:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Graphic Design, Education & Tutoring, Presentations, Teaching/Lecturing, Educational Research, Visual Design
-- url: https://www.freelancer.com/projects/content-development/Engaging-Science-PPT-for-Students
-- I need a fresh, visually appealing PowerPoint deck that teaches a science-oriented topic to a studen
-
-## F1953 Handwritten Notes Typing ₹10/Page
-- found: 2026-12-02 21:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/pdf/Handwritten-Notes-Typing-Page
-- I have several sets of handwritten notes saved as PDF files that I need transcribed accurately into 
-
-## F1952 Commercial Property Conversion Specialist
-- found: 2026-12-02 21:31 | GBP 10.0-15.0 hourly | bids: 29
-- skills: Project Management, Building Architecture, Home Design, AutoCAD, Interior Design, Drafting
-- url: https://www.freelancer.com/projects/urban-planning/Commercial-Property-Conversion
-- I need someone who can make my ideas a drawing, to UK specifications. Key Requirements: - Detailed 
-
-## F1951 STAR Reliable Part-Time Virtual Assistant
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: Data Entry, Excel, Virtual Assistant, Email Handling
-- url: https://www.freelancer.com/projects/email-handling/Reliable-Part-Time-Virtual-Assistant
-- I need a steady, well-organized virtual assistant who can step in a few hours per week and help me c
-
-## F1950 STAR LinkedIn Outreach Recruiting Annotators
-- found: 2026-12-02 21:31 | GBP 5.0-10.0 hourly | bids: 23
-- skills: Data Entry, Research, Sales, Market Research, Linkedin, Sales Management
-- url: https://www.freelancer.com/projects/linkedin/LinkedIn-Outreach-Recruiting-Annotators
-- Our annotation pipeline needs a steady flow of new reviewers who can spot and correct labeling error
-
-## F1949 Versatile Content Writing & Editing
-- found: 2026-12-02 21:31 | USD 15.0-25.0 hourly | bids: 57
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Versatile-Content-Writing-Editing-40847240
-- My project involves crafting or polishing written material so it reads smoothly, holds attention, an
-
-## F1948 Virtual Assistant for Email & Calendar
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 37
-- skills: Data Entry, Research, Virtual Assistant, Internet Research, Writing, Google Docs
-- url: https://www.freelancer.com/projects/google-docs/Virtual-Assistant-for-Email-Calendar
-- I need an experienced virtual assistant who can keep my digital life running smoothly. The core of t
-
-## F1947 Vietnam & SE Asia Trip Planning
-- found: 2026-12-02 21:31 | USD 2.0-8.0 hourly | bids: 2
-- skills: Research, Social Networking, Travel Writing, Event Planning, Local Job, Local Area Networking
-- url: https://www.freelancer.com/projects/research/Vietnam-Asia-Trip-Planning
-- I’m putting together a multi-stop adventure that starts in Vietnam and branches out to Thailand and 
-
-## F1946 Green Card Exit Legal Consultation
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Immigration Law, Legal Consultation
-- url: https://www.freelancer.com/projects/immigration-law/Green-Card-Exit-Legal-Consultation
-- I need a low-cost lawyer to advise if I can be detained at the airport when leaving the U.S. if I do
-
-## F1945 Shopify UX/UI Designer – Storefront Enhancements & Theme Optimization
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 284
-- skills: JavaScript, CSS, Typography, eCommerce, Shopify, Web Development
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Designer-Storefront-Enhancements
-- Website: https://casacarlini.com Platform: Shopify Current Theme: Horizon Project Type: UX/UI 
-
-## F1944 Streetwear Clothing Design for 2026 Brand
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 76
-- skills: Graphic Design, Fashion Design, T-Shirts, Adobe Photoshop, Print Design
-- url: https://www.freelancer.com/projects/fashion-design/Streetwear-Clothing-Design-for-Brand
-- I’m launching a new 2026-focused brand and need original artwork that will translate perfectly onto 
-
-## F1943 STAR Enhance 1688 Automation System
-- found: 2026-12-02 21:31 | USD 30.0-250.0 fixed | bids: 179
-- skills: Python, NoSQL Couch & Mongo, Node.js, PostgreSQL, Redis, Spark
-- url: https://www.freelancer.com/projects/typescript/Enhance-Automation-System
-- Independent project to develop the "1688 Automation" system. Modifications to an existing project a
