@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 02:31 Istanbul
+updated: 2026-12-05 03:31 Istanbul
+
+## F2697 Need camera ready artwork for a knife blade and box
+- found: 2026-12-05 03:31 | USD 30.0-250.0 fixed | bids: 95
+- skills: Graphic Design, Product Design, Label Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/graphic-design/Need-camera-ready-artwork-for
+- I need camera-ready artwork to send to a factory in China so they can engrave it on a blade and on a
+
+## F2696 Subtle Family Photo Retouching
+- found: 2026-12-05 03:31 | USD 8.0-15.0 hourly | bids: 84
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Subtle-Family-Photo-Retouching
+- I have one cherished family photo that just needs a light, professional touch. I’d like a small sun 
+
+## F2695 EVM Smart Contract Deployment Fix
+- found: 2026-12-05 03:31 | USD 250.0-750.0 fixed | bids: 87
+- skills: JavaScript, Typescript, Blockchain, Ethereum, Solidity, Smart Contracts
+- url: https://www.freelancer.com/projects/solidity/EVM-Smart-Contract-Deployment-Fix
+- My Solidity contract compiles cleanly on some machines but refuses to compile or deploy in our CI pi
 
 ## F2694 تنظيم سحوبات مجانية اجتماعية
 - found: 2026-12-05 02:31 | USD 10.0-30.0 fixed | bids: 10
@@ -6225,81 +6243,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Data Entry, Excel, Report Writing, Word, Microsoft Office, Data Extraction
 - url: https://www.freelancer.com/projects/google-sheets/Entri-Data-Kontak-Dari-PDF
 - Saya membutuhkan bantuan untuk menyalin dan merapikan data pelanggan yang saat ini tersimpan dalam d
-
-## F1657 Neutralize Activated Date-Pit Biochar
-- found: 2026-12-02 02:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Chemical Engineering, Environmental Engineering, Environmental Science
-- url: https://www.freelancer.com/projects/environmental-engineering/Neutralize-Activated-Date-Pit-Biochar
-- I have several kilos of date-pit biochar that was chemically activated with 40 % H₃PO₄. After extens
-
-## F1656 Galway City Immersion Vacation Planning
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Photography, Customer Service
-- url: https://www.freelancer.com/projects/photography/Galway-City-Immersion-Vacation-Planning
-- I'm looking for an immersive vacation experience in Galway, Ireland, in late May 2027. I want to exp
-
-## F1655 Marketing Blog Posts for Pros
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Marketing-Blog-Posts-for-Pros
-- I need fresh, insightful business-and-marketing articles that speak directly to marketing profession
-
-## F1654 Develop Safe Biochar Neutralization Method
-- found: 2026-12-02 02:31 | USD 10000.0-20000.0 fixed | bids: 1
-- skills: Materials Engineering, Chemical Engineering, Water Treatment, Environmental Engineering, Environmental Consulting, Chemistry Tutoring
-- url: https://www.freelancer.com/projects/chemical-engineering/Develop-Safe-Biochar-Neutralization
-- I have a batch of date-pit biochar that was chemically activated with 40 % H₃PO₄. After extensive wa
-
-## F1653 Repair Outlook Inbox Space Error
-- found: 2026-12-02 02:31 | USD 10.0-30.0 fixed | bids: 19
-- skills: Windows Desktop, Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook, Technical Documentation
-- url: https://www.freelancer.com/projects/microsoft-365/Repair-Outlook-Inbox-Space-Error
-- I need someone who can quickly get my Outlook desktop app on Windows working again. Each time I open
-
-## F1652 Compose Health Psychology Literature Review
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Research, Scientific Research, Editing, Research Writing, Medical Writing, Psychology
-- url: https://www.freelancer.com/projects/academic-writing/Compose-Health-Psychology-Literature
-- I need a complete, publication-ready academic paper in the health/psychology/social-science field. F
-
-## F1651 Remote Data/DevOps Application Assistant
-- found: 2026-12-02 02:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Communications, Bid Writing
-- url: https://www.freelancer.com/projects/bid-writing/Remote-Data-DevOps-Application-Assistant
-- Looking for a Job Applier I'm looking for someone to help apply for U.S. remote jobs, mainly in Data
-
-## F1650 STAR Beginner Advertisement Content Writer Needed
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Advertising, Ghostwriting, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/ab-testing/Beginner-Advertisement-Content-Writer
-- I’m launching a new landing page for my professional business services and I need short, punchy copy
-
-## F1649 Global Website Visibility Campaign
-- found: 2026-12-02 02:31 | EUR 30.0-250.0 fixed | bids: 51
-- skills: Internet Marketing, SEO, Link Building, Analytics, Search Engine Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Global-Website-Visibility-Campaign
-- I have just launched a new website and need it to surface prominently in search results across the U
-
-## F1648 Soothing Toddler Bedtime Story
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Proofreading, Ghostwriting, Fiction, Book Writing, Poetry
-- url: https://www.freelancer.com/projects/content-writing/Soothing-Toddler-Bedtime-Story
-- I’m looking for a children’s author to craft a gentle bedtime story for little ones aged 0–3. The ma
-
-## F1647 STAR AI’s Everyday Impact Article
-- found: 2026-12-02 02:31 | USD 15.0-25.0 hourly | bids: 51
-- skills: Research, Ghostwriting, Article Writing, Research Writing, Content Writing, AI Chatbot
-- url: https://www.freelancer.com/projects/research/Everyday-Impact-Article
-- I need a well-researched, clearly written article that explains how artificial intelligence shapes o
-
-## F1646 Sweet Romantic Story Writer Needed
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/romance-writing/Sweet-Romantic-Story-Writer-Needed
-- I’d like a talented storyteller to craft a short, sweet, and heartfelt romance that ends with the co
-
-## F1645 Literature Review for Medical Report
-- found: 2026-12-02 02:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Research, Technical Writing, Report Writing, Research Writing, Medical Writing, Academic Writing
-- url: https://www.freelancer.com/projects/technical-writing/Literature-Review-for-Medical-Report
-- I need an experienced medical writer to develop a rigorous literature review that will serve as the 
