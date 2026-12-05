@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 13:01 Istanbul
+updated: 2026-12-05 15:01 Istanbul
+
+## J523 Sales Executive, Group & Event
+- Fairmont Hotels & Resorts | Istanbul, Türkiye | LinkedIn remote | found 2026-12-05 15:01
+- url: https://www.linkedin.com/jobs/view/4498836273
+
+## J522 Sales Executive
+- MDSap Tech | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-05 15:01
+- url: https://www.linkedin.com/jobs/view/4488964277
+
+## J521 Grafiker / Fotoğrafçı
+- Luniva Medya | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-05 15:01
+- url: https://www.linkedin.com/jobs/view/4498889674
+
+## J520 Uluslararası Satış Pazarlama Görevlisi
+- Sedat Tatar MD FACS Plastic Surgeon | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-05 15:01
+- url: https://www.linkedin.com/jobs/view/4441960686
+
+## J519 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-05 15:01
+- url: https://www.linkedin.com/jobs/view/4497742428
+
+## J518 Servis Satış Uzmanı
+- KONE | Greater Istanbul | LinkedIn | found 2026-12-05 15:01
+- url: https://www.linkedin.com/jobs/view/4482483546
 
 ## J517 Lead, Key Accounts, Oncology (Ankara, Turkey)
 - Astellas Pharma | Ankara, Türkiye | LinkedIn remote | found 2026-12-05 13:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-05 13:01 Istanbul
 ## J224 Key Account Manager Out Of Home
 - Ferrero | Greater Istanbul | LinkedIn | found 2026-11-30 21:01
 - url: https://www.linkedin.com/jobs/view/4488840133
-
-## J223 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-11-30 21:01
-- url: https://www.linkedin.com/jobs/view/4494547918
-
-## J222 Kurumsal Satış Sorumlusu
-- e-Mesai | Kadikoy, Istanbul, Türkiye | LinkedIn remote | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4494540445
-
-## J221 Pazar Geliştirme Uzmanı (İspanyolca)
-- Turkish Aerospace | Kazan, Ankara, Türkiye | LinkedIn remote | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4494544278
-
-## J220 İş Geliştirme ve Kurumsal Satış Yöneticisi
-- Internettescil | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4494537398
-
-## J219 Sales Specialist
-- Datassist | Beyoğlu, Istanbul, Türkiye | LinkedIn remote | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4496335671
-
-## J218 Satış ve Pazarlama Temsilcisi - Fransızca
-- Prefekta Container | Istanbul, Türkiye | LinkedIn | found 2026-11-30 19:01
-- url: https://www.linkedin.com/jobs/view/4496355310

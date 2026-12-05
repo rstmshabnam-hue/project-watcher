@@ -653,72 +653,19 @@
 "li:4498884655": 1796464879,
 "li:4497510754": 1796464879,
 "li:4455415777": 1796464879,
-"li:4488944925": 1796464879
+"li:4488944925": 1796464879,
+"li:4482483546": 1796472077,
+"li:4497742428": 1796472077,
+"li:4441960686": 1796472077,
+"li:4498889674": 1796472077,
+"li:4498514994": 1796472077,
+"li:4488964277": 1796472077,
+"li:4498836273": 1796472077
 },
-"counter": 517,
-"last_run": 1796464879.3600438,
+"counter": 523,
+"last_run": 1796472077.7399364,
 "initialized": true,
 "sent": [
-{
-"num": "J218",
-"title": "Satış ve Pazarlama Temsilcisi - Fransızca",
-"company": "Prefekta Container",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496355310",
-"location": "Istanbul, Türkiye",
-"t": 1796054478,
-"asian": false
-},
-{
-"num": "J219",
-"title": "Sales Specialist",
-"company": "Datassist",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496335671",
-"location": "Beyoğlu, Istanbul, Türkiye",
-"t": 1796054478,
-"asian": false
-},
-{
-"num": "J220",
-"title": "İş Geliştirme ve Kurumsal Satış Yöneticisi",
-"company": "Internettescil",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494537398",
-"location": "İzmir, İzmir, Türkiye",
-"t": 1796054478,
-"asian": false
-},
-{
-"num": "J221",
-"title": "Pazar Geliştirme Uzmanı (İspanyolca)",
-"company": "Turkish Aerospace",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494544278",
-"location": "Kazan, Ankara, Türkiye",
-"t": 1796054478,
-"asian": false
-},
-{
-"num": "J222",
-"title": "Kurumsal Satış Sorumlusu",
-"company": "e-Mesai",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494540445",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1796054478,
-"asian": false
-},
-{
-"num": "J223",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494547918",
-"location": "Greater Istanbul",
-"t": 1796061675,
-"asian": false
-},
 {
 "num": "J224",
 "title": "Key Account Manager Out Of Home",
@@ -3657,6 +3604,66 @@
 "url": "https://www.linkedin.com/jobs/view/4488944925",
 "location": "Ankara, Türkiye",
 "t": 1796464879,
+"asian": false
+},
+{
+"num": "J518",
+"title": "Servis Satış Uzmanı",
+"company": "KONE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482483546",
+"location": "Greater Istanbul",
+"t": 1796472077,
+"asian": false
+},
+{
+"num": "J519",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497742428",
+"location": "Greater Istanbul",
+"t": 1796472077,
+"asian": false
+},
+{
+"num": "J520",
+"title": "Uluslararası Satış Pazarlama Görevlisi",
+"company": "Sedat Tatar MD FACS Plastic Surgeon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4441960686",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796472077,
+"asian": false
+},
+{
+"num": "J521",
+"title": "Grafiker / Fotoğrafçı",
+"company": "Luniva Medya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498889674",
+"location": "Kucukcekmece, Istanbul, Türkiye",
+"t": 1796472077,
+"asian": false
+},
+{
+"num": "J522",
+"title": "Sales Executive",
+"company": "MDSap Tech",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4488964277",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1796472077,
+"asian": false
+},
+{
+"num": "J523",
+"title": "Sales Executive, Group & Event",
+"company": "Fairmont Hotels & Resorts",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498836273",
+"location": "Istanbul, Türkiye",
+"t": 1796472077,
 "asian": false
 }
 ]
