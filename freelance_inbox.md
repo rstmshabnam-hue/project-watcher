@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 13:31 Istanbul
+updated: 2026-12-05 14:32 Istanbul
+
+## F2829 HOT STAR Supplier Reconciliation Project — SAP S/4HANA and ExcelLarix Investments seeks a freelancer for a paid fixed-price project that can be completed remotely. Reconcile one supplier account from January 2023 through November 2026, inclusive, against accounts 
+- found: 2026-12-05 14:32 | USD 10.0-50.0 fixed | bids: 0
+- skills: Data Entry, Accounting, Excel, Finance, SAP, Audit
+- url: https://www.freelancer.com/projects/sap/Supplier-Reconciliation-Project-SAP-HANA
+- Larix Investments seeks a freelancer for a paid fixed-price project that can be completed remotely. 
+
+## F2828 PDF formatting. Information needs to be filled in PDF
+- found: 2026-12-05 14:32 | USD 250.0-750.0 fixed | bids: 70
+- skills: Data Entry, Editing, PDF, Word, Copy Typing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/document-checking/PDF-formatting-Information-needs-filled
+- Summary Its a pdf file needs to be filled . I will provide you with the information. it has 6 pages
+
+## F2827 STAR Mini Anaplan Model Build
+- found: 2026-12-05 14:32 | USD 10.0-30.0 fixed | bids: 9
+- skills: Project Management, Business Analysis, Agile Development, Business Intelligence, Process Automation, Data Visualization
+- url: https://www.freelancer.com/projects/anaplan/Mini-Anaplan-Model-Build
+- I need an anaplan mini project which usually takes like 6 hours only like i think it needs to be a r
+
+## F2826 Flawless Scanned PDF Word Conversion
+- found: 2026-12-05 14:32 | INR 400.0-750.0 hourly | bids: 9
+- skills: Proofreading, Editing, PDF, Word, OCR, ABBYY FineReader
+- url: https://www.freelancer.com/projects/abbyy-finereader/Flawless-Scanned-PDF-Word-Conversion
+- I have a multi-page PDF that exists only as high-resolution scans. I need it reproduced in Microsoft
+
+## F2825 STAR PDF-to-Word Conversion -- 2
+- found: 2026-12-05 14:32 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40851660
+- I have a batch of text-based PDFs where the text is already selectable, and I need each file reprodu
+
+## F2824 HOT STAR PDF-to-Word Typing ₹50 Job
+- found: 2026-12-05 14:32 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Data Entry, Excel, PDF, Word, Word Processing, Typing
+- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Typing-Job-40851663
+- I need the text from one PDF typed into a Word document for a flat ₹50. Please bring over the text o
+
+## F2823 Clarify and Polish Text
+- found: 2026-12-05 14:32 | USD 30.0-250.0 fixed | bids: 11
+- skills: Audio Services, Proofreading, Editing, English Spelling, Copy Editing, Writing
+- url: https://www.freelancer.com/projects/copy-editing/Clarify-Polish-Text
+- I have an existing piece of writing that already says what it needs to say, but the flow still feels
+
+## F2822 On-Site Laptop Deployment Help
+- found: 2026-12-05 14:32 | USD 30.0-250.0 fixed | bids: 5
+- skills: Customer Support, Virtual Assistant, Customer Service, Computer Support
+- url: https://www.freelancer.com/projects/customer-service/Site-Laptop-Deployment-Help
+- I need a reliable, on-the-ground partner who can handle the last-mile work of setting up and physica
+
+## F2821 Monetization Guidance for Product Idea
+- found: 2026-12-05 14:32 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Internet Marketing, Sales, Marketing, Business Analysis, Market Research, Financial Analysis
+- url: https://www.freelancer.com/projects/business-consultant/Monetization-Guidance-for-Product-Idea
+- I have a product-based business idea in mind and my main goal is to understand the different ways it
+
+## F2820 LinkedIn Revamp for Academic Scientist
+- found: 2026-12-05 14:32 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Research, Editing, Linkedin, Content Writing, Writing
+- url: https://www.freelancer.com/projects/content-writing/LinkedIn-Revamp-for-Academic-Scientist
+- I'm seeking an expert to enhance a LinkedIn profile for a scientist. The primary goal is to attract 
+
+## F2819 Deep Villain Voice Actor
+- found: 2026-12-05 14:32 | USD 2.0-8.0 hourly | bids: 0
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-acting/Deep-Villain-Voice-Actor
+- I’m bringing an animated film to life and need a voice that will chill the audience from the very fi
+
+## F2818 Promotional Website Content Writer Needed
+- found: 2026-12-05 14:32 | USD 15.0-25.0 hourly | bids: 27
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Promotional-Website-Content-Writer
+- I need fresh, persuasive copy that spotlights my product and converts visitors into customers. The a
+
+## F2817 STAR Instagram/Facebook Cat Audience Scraper
+- found: 2026-12-05 14:32 | GBP 10.0-20.0 fixed | bids: 27
+- skills: Python, Data Processing, Web Scraping, Software Architecture, Google App Engine, Data Extraction
+- url: https://www.freelancer.com/projects/selenium/Instagram-Facebook-Cat-Audience-Scraper
+- The immediate objective is to capture data from Instagram and Facebook, starting exclusively with ca
+
+## F2816 Craft Engaging Recruitment Content
+- found: 2026-12-05 14:32 | USD 30.0-250.0 fixed | bids: 45
+- skills: Copywriting, Branding, Ghostwriting, Article Writing, Recruitment, Content Writing
+- url: https://www.freelancer.com/projects/recruitment/Craft-Engaging-Recruitment-Content
+- I’m the HR manager of a fast-growing, global AI and software-engineering startup. To keep pace with 
+
+## F2815 STAR AI-Focused Business Website Optimization
+- found: 2026-12-05 14:32 | USD 10.0-30.0 fixed | bids: 70
+- skills: Graphic Design, Copywriting, SEO, Illustrator, Content Writing, Web Development
+- url: https://www.freelancer.com/projects/seo/Focused-Business-Website-Optimization
+- I want my website to speak the language of modern AI so that tools such as ChatGPT-powered search fe
 
 ## F2814 Assistance with Amending UK Tax Returns and Handling Partnership Turnover
 - found: 2026-12-05 13:31 | INR 4000.0-8000.0 fixed | bids: 2
@@ -6039,81 +6129,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Accounting, Finance, Payroll, Inventory Management, Shopify, Financial Analysis
 - url: https://www.freelancer.com/projects/shopify-site/Accountant-for-Commerce-Finance
 - PROFESSIONAL SUMMARY Detail-oriented Accountant and Finance Professional with 3–5 years of experien
-
-## F1808 Engaging Print Ad Design
-- found: 2026-12-02 13:31 | INR 12500.0-37500.0 fixed | bids: 50
-- skills: Graphic Design, Photoshop, Brochure Design, Advertisement Design, Poster Design, Creative Design
-- url: https://www.freelancer.com/projects/advertisement-design/Engaging-Print-Design
-- I'm looking for a creative designer to create a print flyer or poster. The goal is to promote a serv
-
-## F1807 Poster Role Player
-- found: 2026-12-02 13:31 | USD 10.0-30.0 fixed | bids: 31
-- skills: Graphic Design, Copywriting, Photoshop, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Poster-Role-Player
-- I’m looking for someone who can take full ownership of my Instagram feed—everything from planning th
-
-## F1806 Minimalist Educational Workbook & Guide Design
-- found: 2026-12-02 13:31 | USD 250.0-750.0 fixed | bids: 72
-- skills: Graphic Design, Branding, Typography, Adobe InDesign, Corporate Identity, Brochure Design
-- url: https://www.freelancer.com/projects/canva/Minimalist-Educational-Workbook-Guide
-- I’m ready to launch a line of downloadable workbooks and guides for students and teachers and need a
-
-## F1805 Microsoft 365 Email Setup Expert
-- found: 2026-12-02 13:31 | GBP 20.0-250.0 fixed | bids: 40
-- skills: Troubleshooting, Technical Support, Microsoft Exchange, Microsoft, Windows Server, Microsoft Outlook
-- url: https://www.freelancer.com/projects/microsoft-365/Microsoft-Email-Setup-Expert
-- I need assistance with setting up Microsoft 365, particularly Email and Outlook. Key Tasks: - S
-
-## F1804 Warm Morning Coffee Verse
-- found: 2026-12-02 13:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Editing, Ghostwriting, Poetry, Short Stories, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/poetry/Warm-Morning-Coffee-Verse
-- I’m looking to have a brief piece of writing—somewhere between a free-verse poem and reflective pros
-
-## F1803 Crime Romance Novel Ghostwriting
-- found: 2026-12-02 13:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Proofreading, Publishing, Ghostwriting, eBooks, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/creative-writing/Crime-Romance-Novel-Ghostwriting
-- I already have a cast of characters, their intertwined backstories, and a chapter-by-chapter outline
-
-## F1802 Operational Performance and Efficiency Analysis Using Data Envelopment Analysis
-- found: 2026-12-02 13:31 | GBP 20.0-250.0 fixed | bids: 28
-- skills: Statistics, Research Writing, Statistical Analysis, SPSS Statistics, Data Science, Econometrics
-- url: https://www.freelancer.com/projects/data-analysis/Operational-Performance-Efficiency
-- I need a complete, academically-rigorous Data Envelopment Analysis that evaluates how the operationa
-
-## F1801 STAR Excel Data Cleaning & MIS Reports
-- found: 2026-12-02 13:31 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Python, Visual Basic, Data Processing, Data Entry, Excel, SQL
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-MIS-Reports
-- Excel & MIS Reporting / Data Cleaning Project Need a data analyst / MIS specialist to clean, organiz
-
-## F1800 Saudi Day Surgery Feasibility Study
-- found: 2026-12-02 13:31 | USD 750.0-1000.0 fixed | bids: 18
-- skills: Project Management, Business Plans, Business Analysis, Data Analysis, Business Strategy, Financial Modeling
-- url: https://www.freelancer.com/projects/financial-modeling/Saudi-Day-Surgery-Feasibility-Study
-- Project: Feasibility Study for a Day Surgery Expansion in Saudi Arabia We are seeking an experience
-
-## F1799 Articles Promoting Indian Beauty Products
-- found: 2026-12-02 13:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Copywriting, Research, Marketing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Articles-Promoting-Indian-Beauty
-- I need a skilled writer to craft persuasive promotional articles that directly boost sales of a rang
-
-## F1798 HOT STAR Copy Data From PDFs to Sheets
-- found: 2026-12-02 13:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Data Processing, Data Entry, Excel, Word, Data Extraction, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Copy-Data-From-PDFs-Sheets
-- I have a batch of PDFs and a few scanned documents that need to be turned into a clean, well-organiz
-
-## F1797 STAR AI GoHighLevel Workflow Builder
-- found: 2026-12-02 13:31 | USD 30.0-250.0 fixed | bids: 170
-- skills: API Development, Prompt Engineering, AI Chatbot, AI Development, GoHighLevel, AI Integration
-- url: https://www.freelancer.com/projects/go-high-level/GoHighLevel-Workflow-Builder
-- I’m building an AI-powered assistant that sits on top of GoHighLevel and takes over the heavy liftin
-
-## F1796 Product Advertising Brochure Designg
-- found: 2026-12-02 13:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Brochure Design, Poster Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg
-- I have a product line ready to hit the market and I need a striking brochure (or flyer/poster—whiche
