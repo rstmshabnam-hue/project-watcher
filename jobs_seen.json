@@ -644,22 +644,13 @@
 "li:4496144707": 1796436074,
 "li:4498809493": 1796443269,
 "li:4475952300": 1796443269,
-"li:4498594407": 1796450491
+"li:4498594407": 1796450491,
+"li:4498877566": 1796457679
 },
-"counter": 509,
-"last_run": 1796450491.9141593,
+"counter": 510,
+"last_run": 1796457679.8475113,
 "initialized": true,
 "sent": [
-{
-"num": "J210",
-"title": "Anadolu 2 Bölgesi / İşletme Müşteri İlişkileri Yöneticisi",
-"company": "TEB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494519994",
-"location": "Istanbul, Türkiye",
-"t": 1796040084,
-"asian": true
-},
 {
 "num": "J211",
 "title": "Customer Success Partner",
@@ -3648,6 +3639,16 @@
 "url": "https://www.linkedin.com/jobs/view/4498594407",
 "location": "Istanbul, Türkiye",
 "t": 1796450491,
+"asian": false
+},
+{
+"num": "J510",
+"title": "İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı",
+"company": "Plingua Content Studio",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498877566",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796457679,
 "asian": false
 }
 ]

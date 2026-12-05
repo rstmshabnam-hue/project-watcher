@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 09:01 Istanbul
+updated: 2026-12-05 11:01 Istanbul
+
+## J510 İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı
+- Plingua Content Studio | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 11:01
+- url: https://www.linkedin.com/jobs/view/4498877566
 
 ## J509 TikTok Commerce - Mass Acquisition and Incubation Lead
 - TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-05 09:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-05 09:01 Istanbul
 ## J211 Customer Success Partner
 - A.P. Moller - Maersk | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
 - url: https://www.linkedin.com/jobs/view/4496347218
-
-## J210 Anadolu 2 Bölgesi / İşletme Müşteri İlişkileri Yöneticisi (Asian side)
-- TEB | Istanbul, Türkiye | LinkedIn | found 2026-11-30 15:01
-- url: https://www.linkedin.com/jobs/view/4494519994
