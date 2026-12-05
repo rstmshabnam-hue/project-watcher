@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 23:01 Istanbul
+updated: 2026-12-06 01:01 Istanbul
+
+## J543 Product Line Manager Transformers
+- Eaton | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 01:01
+- url: https://www.linkedin.com/jobs/view/4498878870
+
+## J542 Satış Yöneticisi
+- fzlPLUS | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 01:01
+- url: https://www.linkedin.com/jobs/view/4497772206
 
 ## J541 Game Designer
 - Narsiya Games | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-05 23:01 Istanbul
 ## J244 Dijital Pazarlama Uzmanı (Asian side)
 - Eminevim | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
 - url: https://www.linkedin.com/jobs/view/4494829049
-
-## J243 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-01 09:01
-- url: https://www.linkedin.com/jobs/view/4494821296
-
-## J242 International Sales Business Development Senior Specialist / Manager - Africa (Asian side)
-- Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
-- url: https://www.linkedin.com/jobs/view/4486820361

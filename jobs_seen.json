@@ -684,32 +684,14 @@
 "li:4498890934": 1796500873,
 "li:4496186011": 1796500873,
 "li:4495781575": 1796500873,
-"li:4497732806": 1796500873
+"li:4497732806": 1796500873,
+"li:4497772206": 1796508071,
+"li:4498878870": 1796508071
 },
-"counter": 541,
-"last_run": 1796500873.8850844,
+"counter": 543,
+"last_run": 1796508071.9608738,
 "initialized": true,
 "sent": [
-{
-"num": "J242",
-"title": "International Sales Business Development Senior Specialist / Manager - Africa",
-"company": "Yatas Grup",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486820361",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796104888,
-"asian": true
-},
-{
-"num": "J243",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494821296",
-"location": "Greater Istanbul",
-"t": 1796104888,
-"asian": false
-},
 {
 "num": "J244",
 "title": "Dijital Pazarlama Uzmanı",
@@ -3688,6 +3670,26 @@
 "url": "https://www.linkedin.com/jobs/view/4497732806",
 "location": "Bakirkoy, Istanbul, Türkiye",
 "t": 1796500873,
+"asian": false
+},
+{
+"num": "J542",
+"title": "Satış Yöneticisi",
+"company": "fzlPLUS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497772206",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1796508071,
+"asian": false
+},
+{
+"num": "J543",
+"title": "Product Line Manager Transformers",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498878870",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796508071,
 "asian": false
 }
 ]
