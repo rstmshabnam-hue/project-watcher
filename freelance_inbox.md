@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 23:31 Istanbul
+updated: 2026-12-06 00:31 Istanbul
+
+## F2954 Austin-DC Box Truck Driver
+- found: 2026-12-06 00:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Logistics, Shipping, Freight, Supply Chain, Route Optimization
+- url: https://www.freelancer.com/projects/freight/Austin-Box-Truck-Driver
+- I need an experienced box-truck driver who can take a load of general freight from Austin, Texas, st
+
+## F2953 Assemble Four ESP32 LED Prototypes
+- found: 2026-12-06 00:31 | USD 750.0-1500.0 fixed | bids: 22
+- skills: Electronics, Microcontroller, PCB Layout, Arduino, Assembly, Soldering
+- url: https://www.freelancer.com/projects/soldering/Assemble-Four-ESP-LED-Prototypes
+- Build 4 ESP32 prototype units from a complete parts list, wiring guide and code (US-based builder on
+
+## F2952 Clear Conversation Noise Reduction
+- found: 2026-12-06 00:31 | CAD 30.0-250.0 fixed | bids: 16
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Adobe Audition
+- url: https://www.freelancer.com/projects/adobe-audition/Clear-Conversation-Noise-Reduction
+- I have a single audio file captured in a busy setting where stray voices, light music, and a bit of 
+
+## F2951 Meta Ads Pilot for Website Registrations
+- found: 2026-12-06 00:31 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Pilot-for-Website
+- Meta Ads Specialist Required – 10-Day Advertising Pilot We are looking for an experienced Meta Ads 
+
+## F2950 Ghostwrite 1,000-word AI Tools eBook
+- found: 2026-12-06 00:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Copywriting, Technical Writing, Ghostwriting, eBooks, Book Writing, Content Writing
+- url: https://www.freelancer.com/projects/ai-content-writing/Ghostwrite-word-Tools-eBook
+- I’m putting together a concise, 1,000-word mini eBook titled “Top 5 Free AI Tools for Beginners to S
 
 ## F2949 Photoshop Restaurant Scene Enhancement
 - found: 2026-12-05 23:31 | USD 10.0-30.0 fixed | bids: 74
@@ -5781,99 +5811,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Engineering, Electronics, PLC & SCADA, Electrical Engineering, Embedded Systems, Control Engineering
 - url: https://www.freelancer.com/projects/engineering/PLC-Control-for-Synchronized-Stepper
 - I'm seeking an expert in PLC programming to control two hybrid stepper motors in sync to four differ
-
-## F1986 Expert Finance Ghostwriter Needed
-- found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Research, Article Writing, Finance, Research Writing, Book Writing, Financial Analysis
-- url: https://www.freelancer.com/projects/research-writing/Expert-Finance-Ghostwriter-Needed
-- I'm seeking a skilled ghostwriter to create high-level finance materials. The target audience includ
-
-## F1985 60-Page Teacher Guide Layout
-- found: 2026-12-02 23:31 | USD 30.0-250.0 fixed | bids: 163
-- skills: Graphic Design, Typography, PDF, Adobe InDesign, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/adobe-acrobat/Page-Teacher-Guide-Layout
-- I have a 60-page draft of a teacher’s guide, complete with styled templates and all supporting image
-
-## F1984 Personal Life Story Writing
-- found: 2026-12-02 23:31 | GBP 20.0-250.0 fixed | bids: 51
-- skills: Ghostwriting, Article Writing, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/ghostwriting/Personal-Life-Story-Writing
-- I need a skilled writer to craft my personal life story. The narrative should be engaging and reflec
-
-## F1983 CV Reformatting to Word Template
-- found: 2026-12-02 23:31 | USD 10.0-210.0 fixed | bids: 88
-- skills: Proofreading, Editing, Microsoft Word, CV Design
-- url: https://www.freelancer.com/projects/microsoft-word/Reformatting-Word-Template
-- My current CV needs a clean transfer into a Word document template I will supply. The task is purely
-
-## F1982 Urgent Amazon Listing Specialist Needed
-- found: 2026-12-02 23:31 | USD 15.0-25.0 hourly | bids: 40
-- skills: Data Entry, Compliance, Content Writing, Amazon
-- url: https://www.freelancer.com/projects/amazon/Urgent-Amazon-Listing-Specialist-Needed
-- I’m looking for someone EXPERIENCED who can jump in TODAY and create several brand-new product listi
-
-## F1981 English Business Book KDP Formatting
-- found: 2026-12-02 23:31 | EUR 250.0-750.0 fixed | bids: 92
-- skills: PDF, Adobe InDesign, Book Design, Microsoft Word, Print Design
-- url: https://www.freelancer.com/projects/microsoft-word/English-Business-Book-KDP-Formatting
-- I have a 355-page business book, 7" × 10", that I first published in Russian. The Russian edition is
-
-## F1980 Retouch Daughter’s Hair in Photos
-- found: 2026-12-02 23:31 | USD 10.0-30.0 fixed | bids: 111
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
-- url: https://www.freelancer.com/projects/image-processing/Retouch-Daughter-Hair-Photos
-- I have a few photos of my daughter from a recent family photo shoot and her hair needs to be retouch
-
-## F1979 Help Me Find Freelance Projects
-- found: 2026-12-02 23:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Internet Marketing, Project Management, SEO, Data Entry, Research, Lead Generation
-- url: https://www.freelancer.com/projects/project-management/Help-Find-Freelance-Projects
-- I’m ready to move fully into freelance project work and I need someone who can quickly point me to t
-
-## F1978 IT Recruiter / Candidate Interview Specialist
-- found: 2026-12-02 23:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Ghostwriting, Article Writing, Research Writing, Content Writing, Time Management, Public Speaking
-- url: https://www.freelancer.com/projects/career-coaching/Recruiter-Candidate-Interview-Specialist
-- I'm looking for a reliable and professional recruiter to help identify, screen, and interview potent
-
-## F1977 Best Country for IV Facility
-- found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Project Management, Research, Technical Writing, Article Writing, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Best-Country-for-Facility
-- I am moving forward with an IV solution production facility aimed at reliably supplying local hospit
-
-## F1976 STAR VirtualBox Toolchain for ES2832
-- found: 2026-12-02 23:31 | USD 30.0-250.0 fixed | bids: 57
-- skills: Debugging, Software Development, Programming, Scripting, Documentation, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/VirtualBox-Toolchain-for
-- I need a pre-configured VirtualBox image that boots on a Windows 10/11 host and lets me compile, fla
-
-## F1975 People Photo Solid Background Editing -- 2
-- found: 2026-12-02 23:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Graphic Design, Photoshop, Photo Editing, Image Processing, Digital Art, Background Removal
-- url: https://www.freelancer.com/projects/image-processing/People-Photo-Solid-Background-Editing
-- I have a batch of portrait shots that need the current backgrounds removed and replaced with a clean
-
-## F1974 E-Commerce SEO Traffic Boost
-- found: 2026-12-02 23:31 | USD 30.0-100.0 fixed | bids: 30
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Commerce-SEO-Traffic-Boost-fix
-- My online store converts well, yet organic traffic from Google is still below its potential. I want 
-
-## F1973 STAR Build Premium Shopify Fashion Store
-- found: 2026-12-02 23:31 | USD 250.0-750.0 fixed | bids: 303
-- skills: Website Design, SEO, eCommerce, HTML, Shopify, Shopify Development
-- url: https://www.freelancer.com/projects/web-design/Build-Premium-Shopify-Fashion-Store
-- Shopify expert required. Complete fashion & activewear E-commerce website design. Setup & training 
-
-## F1972 STAR AI GIS Election Survey Platform
-- found: 2026-12-02 23:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: AI Text-to-speech, AI Text-to-text, AI Chatbot, AI Model Development, AI Content Creation, AI Development
-- url: https://www.freelancer.com/projects/ai-development/GIS-Election-Survey-Platform
-- Job Title: Looking for AI Developers to Build an AI-Based GIS Survey Platform I am looking for an e
-
-## F1971 STAR AI Forex Trading Dashboard
-- found: 2026-12-02 23:31 | INR 12000.0-25000.0 fixed | bids: 47
-- skills: Java, JavaScript, Python, Software Architecture, Web Development, Data Visualization
-- url: https://www.freelancer.com/projects/web-development/Forex-Trading-Dashboard
-- I need a dashboard that harnesses artificial intelligence to follow the forex and commodities market
