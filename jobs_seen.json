@@ -641,32 +641,14 @@
 "li:4493657995": 1796428877,
 "li:4498806478": 1796428877,
 "li:4484320443": 1796428877,
-"li:4496144707": 1796436074
+"li:4496144707": 1796436074,
+"li:4498809493": 1796443269,
+"li:4475952300": 1796443269
 },
-"counter": 506,
-"last_run": 1796436074.2075977,
+"counter": 508,
+"last_run": 1796443269.7983217,
 "initialized": true,
 "sent": [
-{
-"num": "J207",
-"title": "Ecommerce Specialist",
-"company": "NativeMinds",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494515583",
-"location": "Istanbul, Türkiye",
-"t": 1796032881,
-"asian": false
-},
-{
-"num": "J208",
-"title": "İnsan Kaynakları Sorumlusu",
-"company": "Pierre Cardin Cosmetics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494509752",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796032881,
-"asian": true
-},
 {
 "num": "J209",
 "title": "KIDEMLİ MİMAR (EN AZ 15 YIL TECRÜBELİ)",
@@ -3645,6 +3627,26 @@
 "url": "https://www.linkedin.com/jobs/view/4496144707",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796436074,
+"asian": false
+},
+{
+"num": "J507",
+"title": "Sales Support Expert",
+"company": "DFDS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498809493",
+"location": "Sultanbeyli, Istanbul, Türkiye",
+"t": 1796443269,
+"asian": true
+},
+{
+"num": "J508",
+"title": "Territory Manager - Samsun",
+"company": "Align Technology",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4475952300",
+"location": "Samsun, Samsun, Türkiye",
+"t": 1796443269,
 "asian": false
 }
 ]

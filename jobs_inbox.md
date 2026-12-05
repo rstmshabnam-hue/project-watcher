@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 05:01 Istanbul
+updated: 2026-12-05 07:01 Istanbul
+
+## J508 Territory Manager - Samsun
+- Align Technology | Samsun, Samsun, Türkiye | LinkedIn remote | found 2026-12-05 07:01
+- url: https://www.linkedin.com/jobs/view/4475952300
+
+## J507 Sales Support Expert (Asian side)
+- DFDS | Sultanbeyli, Istanbul, Türkiye | LinkedIn | found 2026-12-05 07:01
+- url: https://www.linkedin.com/jobs/view/4498809493
 
 ## J506 Account Manager (IBM)
 - TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-05 05:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-05 05:01 Istanbul
 ## J209 KIDEMLİ MİMAR (EN AZ 15 YIL TECRÜBELİ)
 - Aartı Planlama Peyzaj Mimarlık İnşaat San. ve Tic.Ltd.Şti. | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
 - url: https://www.linkedin.com/jobs/view/4494501930
-
-## J208 İnsan Kaynakları Sorumlusu (Asian side)
-- Pierre Cardin Cosmetics | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494509752
-
-## J207 Ecommerce Specialist
-- NativeMinds | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494515583
