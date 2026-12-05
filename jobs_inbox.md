@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 01:01 Istanbul
+updated: 2026-12-05 03:01 Istanbul
+
+## J505 Fas Ülke Müdürü – Satış ve Operasyon
+- Ergunbas Group | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
+- url: https://www.linkedin.com/jobs/view/4484320443
+
+## J504 Video Editörü
+- Cengiz Arca Psikiyatri Muayenehanesi | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
+- url: https://www.linkedin.com/jobs/view/4498806478
+
+## J503 Account Manager (Continuous Water Analysis)
+- ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
+- url: https://www.linkedin.com/jobs/view/4493657995
+
+## J502 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-05 03:01
+- url: https://www.linkedin.com/jobs/view/4496137266
+
+## J501 Kıdemli Kurumsal Satış Uzmanı
+- ESL Plus Educational Technologies and Consulting | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
+- url: https://www.linkedin.com/jobs/view/4497570327
+
+## J500 Market Research Senior Consultant
+- NielsenIQ | Greater Istanbul | LinkedIn | found 2026-12-05 03:01
+- url: https://www.linkedin.com/jobs/view/4497532379
 
 ## J499 İş Ortaklıkları ve Saha Satış Uzmanı
 - ThriveUp | Istanbul, Türkiye | LinkedIn | found 2026-12-05 01:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-05 01:01 Istanbul
 ## J206 E-ticaret Uzmanı
 - Speed Global Lojistik Hizmetleri A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
 - url: https://www.linkedin.com/jobs/view/4494505862
-
-## J205 Yurt dışı Yurt içi Satış Yönetici
-- Güneş Tel Çekme Sanayi ve Ticaret Anonim Şirketi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494522067
-
-## J204 Ticari Bankacılık Portföy Yönetmeni (İstanbul/Anadolu Yakası)) (Asian side)
-- QNB Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494511619
-
-## J203 2. El Kamyon Alım Satım Yönetmeni
-- Mercedes-Benz Türk A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4494512769
-
-## J202 Customer Relations Responsible, Account Manager – Cloud Technologies
-- Kartaca | Istanbul, Türkiye | LinkedIn | found 2026-11-30 13:01
-- url: https://www.linkedin.com/jobs/view/4496317710
-
-## J201 Mobile Gaming (Sales)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494298988
-
-## J200 Satış Uzmanı
-- Elizler Enerji | İzmir, Türkiye | LinkedIn remote | found 2026-11-30 11:01
-- url: https://www.linkedin.com/jobs/view/4494297995

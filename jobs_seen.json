@@ -634,72 +634,18 @@
 "li:4496115372": 1796414482,
 "li:4495791705": 1796414482,
 "li:4498556412": 1796414482,
-"li:4496109267": 1796421673
+"li:4496109267": 1796421673,
+"li:4497532379": 1796428877,
+"li:4497570327": 1796428877,
+"li:4496137266": 1796428877,
+"li:4493657995": 1796428877,
+"li:4498806478": 1796428877,
+"li:4484320443": 1796428877
 },
-"counter": 499,
-"last_run": 1796421673.5336323,
+"counter": 505,
+"last_run": 1796428877.599592,
 "initialized": true,
 "sent": [
-{
-"num": "J200",
-"title": "Satış Uzmanı",
-"company": "Elizler Enerji",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494297995",
-"location": "İzmir, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J201",
-"title": "Mobile Gaming (Sales)",
-"company": "Transsion",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494298988",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796025675,
-"asian": false
-},
-{
-"num": "J202",
-"title": "Customer Relations Responsible, Account Manager – Cloud Technologies",
-"company": "Kartaca",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496317710",
-"location": "Istanbul, Türkiye",
-"t": 1796032881,
-"asian": false
-},
-{
-"num": "J203",
-"title": "2. El Kamyon Alım Satım Yönetmeni",
-"company": "Mercedes-Benz Türk A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494512769",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796032881,
-"asian": false
-},
-{
-"num": "J204",
-"title": "Ticari Bankacılık Portföy Yönetmeni (İstanbul/Anadolu Yakası))",
-"company": "QNB Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494511619",
-"location": "Istanbul, Türkiye",
-"t": 1796032881,
-"asian": true
-},
-{
-"num": "J205",
-"title": "Yurt dışı Yurt içi Satış Yönetici",
-"company": "Güneş Tel Çekme Sanayi ve Ticaret Anonim Şirketi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494522067",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796032881,
-"asian": false
-},
 {
 "num": "J206",
 "title": "E-ticaret Uzmanı",
@@ -3638,6 +3584,66 @@
 "url": "https://www.linkedin.com/jobs/view/4496109267",
 "location": "Istanbul, Türkiye",
 "t": 1796421673,
+"asian": false
+},
+{
+"num": "J500",
+"title": "Market Research Senior Consultant",
+"company": "NielsenIQ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497532379",
+"location": "Greater Istanbul",
+"t": 1796428877,
+"asian": false
+},
+{
+"num": "J501",
+"title": "Kıdemli Kurumsal Satış Uzmanı",
+"company": "ESL Plus Educational Technologies and Consulting",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497570327",
+"location": "Istanbul, Türkiye",
+"t": 1796428877,
+"asian": false
+},
+{
+"num": "J502",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496137266",
+"location": "Greater Istanbul",
+"t": 1796428877,
+"asian": false
+},
+{
+"num": "J503",
+"title": "Account Manager (Continuous Water Analysis)",
+"company": "ABB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493657995",
+"location": "Istanbul, Türkiye",
+"t": 1796428877,
+"asian": false
+},
+{
+"num": "J504",
+"title": "Video Editörü",
+"company": "Cengiz Arca Psikiyatri Muayenehanesi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498806478",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1796428877,
+"asian": false
+},
+{
+"num": "J505",
+"title": "Fas Ülke Müdürü – Satış ve Operasyon",
+"company": "Ergunbas Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4484320443",
+"location": "Istanbul, Türkiye",
+"t": 1796428877,
 "asian": false
 }
 ]
