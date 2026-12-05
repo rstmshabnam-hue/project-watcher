@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 19:32 Istanbul
+updated: 2026-12-05 20:31 Istanbul
+
+## F2919 Senior Power Control Hardware Consultant
+- found: 2026-12-05 20:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, PCB Design and Layout
+- url: https://www.freelancer.com/projects/circuit-design/Senior-Power-Control-Hardware-Consultant
+- I’m an embedded developer ready to kick-off a new power- or motor-control device and I want a fresh,
+
+## F2918 PDF to Word Typing ₹50
+- found: 2026-12-05 20:31 | USD 10.0-30.0 fixed | bids: 19
+- skills: PDF, Word, Microsoft Office, Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/pdf/PDF-Word-Typing-40852005
+- I have a PDF made up of plain-text paragraphs and a handful of images and logos. I need every page r
+
+## F2917 PDF to Word Typing ₹50 - 05/12/2026 11:41 EST
+- found: 2026-12-05 20:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: PDF, Word, Microsoft Office, Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-office/PDF-Word-Typing-EST
+- I have a PDF made up of plain-text paragraphs and a handful of images and logos. I need every page r
+
+## F2916 STAR Locate Krohn Family Vital Records
+- found: 2026-12-05 20:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Data Entry, Research, Excel, Transcription, Research Writing, Genealogy
+- url: https://www.freelancer.com/projects/genealogy/Locate-Krohn-Family-Vital-Records
+- I need a skilled genealogical researcher to track down the key vital records for my great-grandparen
+
+## F2915 Type Handwritten Notes into Text
+- found: 2026-12-05 20:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Transcription, Data Management, Content Verification
+- url: https://www.freelancer.com/projects/data-entry/Type-Handwritten-Notes-into-Text-40852021
+- I have a collection of handwritten notes that I need converted into a clean, error-free plain text f
+
+## F2914 Apparel Tech Developer for Casual Wear
+- found: 2026-12-05 20:31 | USD 2.0-8.0 hourly | bids: 4
+- skills: Graphic Design, CAD/CAM, Fashion Design, Product Design, Pattern Making, Textile Engineering
+- url: https://www.freelancer.com/projects/pattern-making/Apparel-Tech-Developer-for-Casual
+- I'm looking for an experienced apparel technical developer to bring my casual everyday wear ideas to
+
+## F2913 STAR Drill Intersect Report Visualisation - More development to existing app
+- found: 2026-12-05 20:31 | AUD 10.0-30.0 fixed | bids: 41
+- skills: Python, Visual Basic, Data Processing, Excel, Software Architecture, Business Intelligence
+- url: https://www.freelancer.com/projects/visual-basic/Drill-Intersect-Report-Visualisation
+- The price is $35 AUD, please DONT ask for more. If you cant do the work for $30, dont apply for the 
+
+## F2912 STAR Complete Shopify Store Setup and Payments
+- found: 2026-12-05 20:31 | INR 600.0-1500.0 fixed | bids: 42
+- skills: Website Design, HTML, Shopify Templates, Shopify, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/payment-gateway-integration/Complete-Shopify-Store-Setup-Payments
+- I need a Shopify professional to build a brand-new store that sells physical products which will be 
+
+## F2911 HOT STAR Urgent Teams App & Copilot Integration
+- found: 2026-12-05 20:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Cloud Computing, Azure, Agile Development, Software Development, OAuth, Continuous Integration
+- url: https://www.freelancer.com/projects/microsoft-graph/Urgent-Teams-App-Copilot-Integration
+- **Urgent: Microsoft Teams App + Copilot Studio Developer (2-Day Project)** I'm building a custom Mi
+
+## F2910 Custom Air-Ticketing CRM Build
+- found: 2026-12-05 20:31 | INR 12500.0-37500.0 fixed | bids: 36
+- skills: Website Design, CRM, Digital Marketing
+- url: https://www.freelancer.com/projects/crm/Custom-Air-Ticketing-CRM-Build
+- I’m looking for a developer who can build a focused air-ticketing CRM that lets my team manage custo
 
 ## F2909 Visual Design for Sharing App
 - found: 2026-12-05 19:32 | USD 15.0-25.0 hourly | bids: 41
@@ -5949,87 +6009,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Lead Generation, AI Chatbot, AI Development, GoHighLevel, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-automation/GoHighLevel-Lead-Follow-Workflow
 - I need an AI-driven workflow built inside my GoHighLevel account that automatically follows up with 
-
-## F1918 Metal Workshop Weld Up Kit Engineering Plan 
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 74
-- skills: CAD/CAM, Mechanical Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Design
-- url: https://www.freelancer.com/projects/autocad/Metal-Workshop-Weld-Kit-Engineering
-- I have a concept for a bolt-together metal building that will serve as a workshop/garage, and I need
-
-## F1917 General Project Assistance Needed
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Project Management, Business Analysis, Agile Development, Creative Writing, Business Writing, Business Strategy
-- url: https://www.freelancer.com/projects/project-management/General-Project-Assistance-Needed-40847067
-- I have a project in mind but haven’t pinned down all the details yet. I’d like to connect with a ver
-
-## F1916 Whimsical Wedding Watercolor
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 77
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Creative Design
-- url: https://www.freelancer.com/projects/watercolor-painting/Whimsical-Wedding-Watercolor
-- I'm looking for a talented watercolor artist to create a whimsical illustration of me and my spouse 
-
-## F1915 Bilingual Pacific Time Recruiting Assistant
-- found: 2026-12-02 19:31 | USD 2.0-8.0 hourly | bids: 7
-- skills: Virtual Assistant, Customer Service, Time Management, Documentation, Talent Acquisition, Interviewing
-- url: https://www.freelancer.com/projects/customer-service/Bilingual-Pacific-Time-Recruiting
-- I’m looking for a sharp, client-facing assistant who can keep our recruiting workflow moving smoothl
-
-## F1914 Bulk Activewear Marketplace Management
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 57
-- skills: Copywriting, Internet Marketing, SEO, Data Entry, Sales, Marketing
-- url: https://www.freelancer.com/projects/ecommerce/Bulk-Activewear-Marketplace-Management
-- I am in need of assistance to sell overstock items from my activewear brand. I would like to turn ou
-
-## F1913 Engine Failure Analysis Report
-- found: 2026-12-02 19:31 | GBP 250.0-750.0 fixed | bids: 27
-- skills: Technical Writing, Report Writing, Legal Writing, Documentation, Data Analysis, Automotive Engineering
-- url: https://www.freelancer.com/projects/automotive-engineering/Engine-Failure-Analysis-Report
-- I need a detailed report to find the root cause of a car engine failure. This report is crucial for 
-
-## F1912 Family Beach Photo Session
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Photography, Photoshop, Illustration, Photo Editing, Image Processing, Event Photography
-- url: https://www.freelancer.com/projects/event-photography/Family-Beach-Photo-Session
-- I'm looking for a talented photographer to capture a beautiful mix of posed and candid family photos
-
-## F1911 Stamped Drawings for Metal Shed
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 57
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/architectural-engineering/Stamped-Drawings-for-Metal-Shed
-- I need stamped drawings for a 14x20x9.4 ft metal shed to obtain a building permit in Ohio. The drawi
-
-## F1910 Discrete Geometry and Graph Theory Proof
-- found: 2026-12-02 19:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Engineering, Proofreading, Matlab and Mathematica, Algorithm, Research Writing, Physics
-- url: https://www.freelancer.com/projects/algorithm/Discrete-Geometry-Graph-Theory-Proof
-- Mathematician Required — Discrete Geometry, Geometric Decomposition and Graph Theory Project Overvi
-
-## F1909 UK Law Proposal Drafting
-- found: 2026-12-02 19:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Legal, Research, Report Writing, Legal Research, Research Writing, Proposal Writing
-- url: https://www.freelancer.com/projects/legal-writing/Law-Proposal-Drafting
-- I have an idea that needs to be turned into a structured UK-law proposal. At this stage the precise 
-
-## F1908 C# OPC DA Data Logger
-- found: 2026-12-02 19:31 | INR 12500.0-37500.0 fixed | bids: 46
-- skills: .NET, C# Programming, Software Architecture, C++ Programming, Software Development, Data Visualization
-- url: https://www.freelancer.com/projects/visual-studio/OPC-Data-Logger
-- I need a small Windows-Forms application written in C# (Visual Studio) that connects to a Kepware OP
-
-## F1907 North American AI Software Marketing
-- found: 2026-12-02 19:31 | USD 8.0-15.0 hourly | bids: 22
-- skills: Internet Marketing, Business Analysis, SaaS
-- url: https://www.freelancer.com/projects/saas/North-American-Software-Marketing
-- I am looking for a motivated and experienced marketing specialist to help me introduce software and 
-
-## F1906 STAR SOC 2 Automation Engineer Needed
-- found: 2026-12-02 19:31 | USD 8.0-15.0 hourly | bids: 86
-- skills: Troubleshooting, Software Development, Programming, Documentation, GitHub, Automation
-- url: https://www.freelancer.com/projects/ai-automation/SOC-Automation-Engineer-Needed
-- Freelance SOC 2 Compliance Automation Engineer SOCiT2U, a US-based startup, seeks an independent fr
-
-## F1905 STAR Excel Data Cleanup & Dashboard
-- found: 2026-12-02 19:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Excel, Microsoft Access, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleanup-Dashboard-40847126
-- I’m handing you a single Excel workbook containing about 1,000 customer-level sales records. Before 
