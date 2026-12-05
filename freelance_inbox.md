@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 12:31 Istanbul
+updated: 2026-12-05 13:31 Istanbul
+
+## F2814 Assistance with Amending UK Tax Returns and Handling Partnership Turnover
+- found: 2026-12-05 13:31 | INR 4000.0-8000.0 fixed | bids: 2
+- skills: Legal, Accounting, Finance, Tax, Tax Law
+- url: https://www.freelancer.com/projects/accounting/Assistance-with-Amending-Tax-Returns
+- I need help from an experienced UK tax professional to amend self-assessment tax returns for the 202
+
+## F2813 Craft a Compelling Master's SOP
+- found: 2026-12-05 13:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Proofreading, Editing, Creative Writing, Academic Writing, Writing
+- url: https://www.freelancer.com/projects/academic-writing/Craft-Compelling-Master-SOP-40851581
+- I need a tailored statement of purpose for my master's degree application. The SOP should primarily 
+
+## F2812 PCB Etching Expert Needed – Fix Over-Etching & Under-Etching in Our Fab (Hourly)
+- found: 2026-12-05 13:31 | INR 1250.0-2500.0 hourly | bids: 4
+- skills: Electrical Engineering, Materials Engineering, Chemical Engineering, Industrial Engineering, Manufacturing Engineering, Quality Engineering
+- url: https://www.freelancer.com/projects/chemical-engineering/PCB-Etching-Expert-Needed-Fix
+- We run a small in-house PCB fabrication unit in India and have an etching problem we need help to di
+
+## F2811 Inspection-Ready HACCP Plan and Forms
+- found: 2026-12-05 13:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Documentation, Risk Assessment, Food Safety, Food Safety Auditing
+- url: https://www.freelancer.com/projects/food-safety/Inspection-Ready-HACCP-Plan-Forms
+- Your post asks for a plan an inspector approves without revisions, referenced to your own clauses, w
+
+## F2810 Transcribe Handwritten Notes to Word
+- found: 2026-12-05 13:31 | INR 1250.0-2500.0 hourly | bids: 9
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Word-40851616
+- I have a collection of handwritten notes and scanned pages that I need reproduced in Microsoft Word.
+
+## F2809 Food Export Brochure Design
+- found: 2026-12-05 13:31 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Digital Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Food-Export-Brochure-Design
+- I need a polished, export-ready brochure that spotlights the food and agricultural products my compa
+
+## F2808 Python Patient Voltage Data Visualization
+- found: 2026-12-05 13:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Python, Software Architecture, Statistics, Machine Learning (ML), Statistical Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/data-visualization/Python-Patient-Voltage-Data
+- I have a collection of patient-monitoring voltage readings that I need turned into clear, insight-ri
+
+## F2807 Scale Sales with Blinkit Ads Expert
+- found: 2026-12-05 13:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Scale-Sales-with-Blinkit-Ads
+- Hiring: Blinkit Ads Specialist – India (Hands-on Experience Required) Job Title: Blinkit Advertisin
+
+## F2806 Brand Awareness Social Media Copywriting
+- found: 2026-12-05 13:31 | USD 15.0-25.0 hourly | bids: 24
+- skills: Copywriting, Branding, Ghostwriting, Copy Typing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/branding/Brand-Awareness-Social-Media-Copywriting
+- I need fresh, on-brand copy for my social channels that consistently reinforces who we are and why w
+
+## F2805 B2B Product Description Copywriting
+- found: 2026-12-05 13:31 | USD 15.0-25.0 hourly | bids: 41
+- skills: Copywriting, Advertising, Product Descriptions, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/advertising/Product-Description-Copywriting-40849764
+- I’m gearing up to launch a new physical product aimed squarely at business buyers and I need a sharp
+
+## F2804 Penulisan Artikel Bisnis Pemasaran
+- found: 2026-12-05 13:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Copywriting, Blog, Article Writing, Content Writing, Business Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Penulisan-Artikel-Bisnis-Pemasaran
+- Saya membutuhkan bantuan untuk membuat artikel bertema bisnis dan pemasaran yang informatif sekaligu
+
+## F2803 AI Platform UX Revamp & Apps
+- found: 2026-12-05 13:31 | USD 30.0-250.0 fixed | bids: 178
+- skills: Website Design, Graphic Design, iPhone, User Interface / IA, UX / User Experience
+- url: https://www.freelancer.com/projects/user-experience-design/Platform-Revamp-Apps
+- I already have an AI-powered services website online, but the user journey still feels clunky and I 
 
 ## F2802 300-Page PDF-to-Word Replica
 - found: 2026-12-05 12:31 | USD 15.0-25.0 hourly | bids: 19
@@ -6045,111 +6117,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Brochure Design, Poster Design
 - url: https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg
 - I have a product line ready to hit the market and I need a striking brochure (or flyer/poster—whiche
-
-## F1795 Daily Jewellery Marketplace Listing Specialist
-- found: 2026-12-02 12:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Copywriting, Data Entry, Photoshop, Content Writing, Digital Marketing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Daily-Jewellery-Marketplace-Listing
-- I run several seller accounts and need help keeping our catalogue of artificial jewellery fresh and 
-
-## F1794 Docx Formatting & Admin Support
-- found: 2026-12-02 12:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Business Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Docx-Formatting-Admin-Support
-- I need an extra set of reliable hands to keep a steady flow of Word files clean, consistent, and pro
-
-## F1793 Meesho Copy & Promo Articles
-- found: 2026-12-02 12:31 | INR 1500.0-12500.0 fixed | bids: 21
-- skills: Blog, Marketing, Article Writing, Product Descriptions, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Meesho-Copy-Promo-Articles
-- I’m looking for a reliable content partner who can handle two related tasks for my Meesho store: 
-
-## F1792 LinkedIn Account Recovery
-- found: 2026-12-02 12:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Customer Support, Technical Writing, Linkedin, Digital Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/consulting/LinkedIn-Account-Recovery
-- My LinkedIn account is currently restricted or locked, and I no longer have access to the email addr
-
-## F1791 Handwritten Notes Transcribed to Word
-- found: 2026-12-02 12:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Proofreading, Editing, Word, Time Management, Typing
-- url: https://www.freelancer.com/projects/typing/Handwritten-Notes-Transcribed-Word-40846486
-- I have a collection of handwritten notes that I need typed accurately into a Microsoft Word document
-
-## F1790 PDF Scans to Editable Word
-- found: 2026-12-02 12:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Graphic Design, Data Entry, PDF, Word, OCR, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/PDF-Scans-Editable-Word
-- I have a set of scanned pages and photographed documents that need to be turned into a fully editabl
-
-## F1789 Create Print-Ready Folded Program
-- found: 2026-12-02 12:31 | USD 10.0-30.0 fixed | bids: 72
-- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/print-design/Create-Print-Ready-Folded-Program
-- Immediate need so I can print today please. Thank you. I have the program laid out as a multiple pag
-
-## F1788 Album Composition for Punk & Soul
-- found: 2026-12-02 12:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
-- url: https://www.freelancer.com/projects/music-production/Album-Composition-for-Punk-Soul
-- I'm seeking a skilled composer to create sheet music for a four-piece band for my album. There are t
-
-## F1787 Third-Party Factory Auditor / Quality Engineer – Chengdu, China (1-day on-site audit)
-- found: 2026-12-02 12:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Research, Manufacturing, Technical Writing, Report Writing, Chemical Engineering, Audit
-- url: https://www.freelancer.com/projects/audit/Third-Party-Factory-Auditor-Quality
-- Description: We are a Saudi-based third-party inspection company. We need an independent auditor bas
-
-## F1786 HOT STAR Admin WhatsApp Pencatat Pesanan
-- found: 2026-12-02 12:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Processing, Data Entry, Excel, Web Search, Order Processing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Admin-WhatsApp-Pencatat-Pesanan
-- Saya membutuhkan seseorang yang sigap membalas chat pelanggan melalui WhatsApp. Fokus utamanya adala
-
-## F1785 SEO Recovery and Domain Viability Audit
-- found: 2026-12-02 12:31 | USD 30.0-250.0 fixed | bids: 127
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-auditing/SEO-Recovery-Domain-Viability-Audit
-- Our site suffered from poor seo rankings after having made hundreds of blog posts. Needing to drill 
-
-## F1784 Strategi Penghasilan Online Sederhana
-- found: 2026-12-02 12:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Copywriting, Data Entry, Article Writing, Web Search, Affiliate Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/business-consultant/Strategi-Penghasilan-Online-Sederhana
-- Saya membutuhkan panduan praktis dan terstruktur agar bisa mulai menghasilkan uang secara online sec
-
-## F1783 HOT STAR Reception & Office Support Specialist
-- found: 2026-12-02 12:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Reception-Office-Support-Specialist
-- I need a reliable in-office receptionist who keeps our small team organised and our front desk runni
-
-## F1782 STAR Excel-Based Toy Warehouse Manager -- 4
-- found: 2026-12-02 12:31 | INR 600.0-750.0 hourly | bids: 9
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Editing, Inventory Management
-- url: https://www.freelancer.com/projects/visual-basic/Excel-Based-Toy-Warehouse-Manager-40846507
-- I’d like a single, well-structured Excel workbook that lets me stay on top of the entire toy warehou
-
-## F1781 STAR Itinerary Data Entry & Structuring
-- found: 2026-12-02 12:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Data Processing, Project Management, Data Entry, Excel, Word, Word Processing
-- url: https://www.freelancer.com/projects/google-sheets/Itinerary-Data-Entry-Structuring
-- I have a batch of day-by-day travel itineraries that need to be transferred from the Word and Excel 
-
-## F1780 Grow Programming YouTube Channel Organically
-- found: 2026-12-02 12:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, Link Building, YouTube, Social Media Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Grow-Programming-YouTube-Channel
-- # YouTube Channel Growth & Monetization Expert Needed I run a YouTube channel focused on programmin
-
-## F1779 India Pvt Ltd Registration Guidance
-- found: 2026-12-02 12:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Entrepreneurship, Compliance, Payment Gateway Integration, Startup Consulting, Business Consulting, Business Plan Writing
-- url: https://www.freelancer.com/projects/business-consultant/India-Pvt-Ltd-Registration-Guidance
-- I need a knowledgeable company-registration specialist to walk me through every document and statuto
-
-## F1778 STAR OATHCORD API ve Veri Entegrasyonu -- 2
-- found: 2026-12-02 12:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: JavaScript, Python, Website Design, Node.js, Typescript, Full Stack Development
-- url: https://www.freelancer.com/projects/python/OATHCORD-API-Veri-Entegrasyonu
-- VERDIANTECH ve OATHCORD – Proje Tanıtımı ve Teknik Geliştirme Gereksinimleri 1. VerdianTech Hakkınd
