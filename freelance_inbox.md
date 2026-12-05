@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-05 16:31 Istanbul
+updated: 2026-12-05 17:31 Istanbul
+
+## F2874 Modern Two-Page Menu Design
+- found: 2026-12-05 17:31 | INR 600.0-1500.0 fixed | bids: 23
+- skills: Graphic Design, Brochure Design, Menu Design, Print Design, CorelDRAW
+- url: https://www.freelancer.com/projects/coreldraw/Modern-Two-Page-Menu-Design
+- I need a clean, contemporary restaurant food menu laid out as a two-page fold, created exclusively i
+
+## F2873 HOT STAR Swap Vaillant Thermostat For Hive
+- found: 2026-12-05 17:31 | GBP 20.0-250.0 fixed | bids: 0
+- skills: Electrical Engineering, Technical Support, Heating Systems, Home Automation, Installation, HVAC
+- url: https://www.freelancer.com/projects/electrical-engineering/Swap-Vaillant-Thermostat-For-Hive
+- I’m replacing the current wireless thermostat on my Vaillant Sustain 28 combi with a new Hive system
+
+## F2872 Executive Personal Assistant for Busy Professional
+- found: 2026-12-05 17:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Project Management, Customer Service, Time Management, Email Handling, Account Management, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Executive-Personal-Assistant-for-Busy
+- Personal assistant needed- Assistance with business and personal life with coordinating appointment
+
+## F2871 STAR Clean Responsive HTML Business Website
+- found: 2026-12-05 17:31 | USD 8.0-15.0 hourly | bids: 155
+- skills: JavaScript, CSS, HTML5, HTML, Bootstrap, Frontend Development
+- url: https://www.freelancer.com/projects/twitter-bootstrap/Clean-Responsive-HTML-Business-Website
+- I need a single-page HTML site that introduces my business in a clear, uncluttered way and looks gre
+
+## F2870 Standardise InDesign Files for EPUB
+- found: 2026-12-05 17:31 | EUR 30.0-250.0 fixed | bids: 65
+- skills: Graphic Design, Adobe InDesign, eBook Design, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/adobe-creative-suite/Standardise-InDesign-Files-for-EPUB
+- InDesign specialist – Harmonisation of 8 illustrated interview files for an e-book (EPUB) EN — I am
+
+## F2869 Article and Blog Writers needed Entry level task
+- found: 2026-12-05 17:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Proofreading, Blog, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Article-Blog-Writers-needed-Entry
+- I’m putting together a small batch of beginner-friendly health and lifestyle blog posts. Every piece
+
+## F2868 STAR Transcribe Contacts to Excel
+- found: 2026-12-05 17:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Processing, Data Entry, Excel, Transcription, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Transcribe-Contacts-Excel
+- I have a batch of paper documents and handwritten notes that contain names, addresses, and other con
 
 ## F2867 Convert Handwritten PDF to Word
 - found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 18
@@ -6009,111 +6051,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Building Architecture, Civil Engineering, Building Regulations, Architecture
 - url: https://www.freelancer.com/projects/architecture/Verify-Saudi-Architectural-Design-40846932
 - Open to architects / urban designers from Pakistan, India and the Philippines. The work is in Englis
-
-## F1866 Event Poster & Flyer Design
-- found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 116
-- skills: Graphic Design, Illustrator, Branding, Adobe InDesign, Poster Design, Flyer Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Event-Poster-Flyer-Design
-- I run an established business and I need a fresh set of print materials—think eye-catching posters a
-
-## F1865 Business Report Proofreading
-- found: 2026-12-02 16:31 | USD 2.0-35.0 hourly | bids: 52
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Business Plans, Business Analysis
-- url: https://www.freelancer.com/projects/copy-editing/Business-Report-Proofreading-40846805
-- I have a business report that is ready in draft form and now requires a careful proofread and light 
-
-## F1864 Natural Photo Editing
-- found: 2026-12-02 16:31 | AUD 30.0-250.0 fixed | bids: 130
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
-- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Editing
-- I need a skilled photo editor to enhance a set of 8 photos. The goal is to achieve a natural and rea
-
-## F1863 Write Heartfelt Picture Book Story
-- found: 2026-12-02 16:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Editing, Ghostwriting, eBooks, Illustration, Fiction, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Write-Heartfelt-Picture-Book-Story
-- I need a warm, engaging picture-book manuscript for children aged 3–6. The heart of the tale will be
-
-## F1862 Format 9,500-Word Private Booklet
-- found: 2026-12-02 16:31 | GBP 10.0-15.0 hourly | bids: 98
-- skills: Graphic Design, Editing, Publishing, PDF, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/publishing/Format-Word-Private-Booklet
-- I have a 9,500-word article that I want to circulate only among family and friends, yet I’d like it 
-
-## F1861 Copyright Registration for Manuscript
-- found: 2026-12-02 16:31 | INR 400.0-750.0 hourly | bids: 1
-- skills: Legal Research, Legal Writing, Copyright, Legal Consultation, Intellectual Property Law
-- url: https://www.freelancer.com/projects/copyright/Copyright-Registration-for-Manuscript
-- I have a completed piece of written work that is ready to be placed on record, and I want the regist
-
-## F1860 Ongoing Luxury Wedding Photo Editing
-- found: 2026-12-02 16:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Ongoing-Luxury-Wedding-Photo-Editing
-- I need a reliable editor who can take entire wedding galleries and give them a cohesive, high-end lo
-
-## F1859 Business Proposal PDF Creation
-- found: 2026-12-02 16:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Graphic Design, Powerpoint, Branding, Typography, Editing, Adobe InDesign
-- url: https://www.freelancer.com/projects/typography/Business-Proposal-PDF-Creation
-- I have all the copy, charts, and branding guidelines ready—I now need them shaped into a polished, c
-
-## F1858 Custom Soyjak Image Creation
-- found: 2026-12-02 16:31 | EUR 8.0-30.0 fixed | bids: 38
-- skills: Illustrator, Illustration, Caricature & Cartoons, Digital Art, Character Design
-- url: https://www.freelancer.com/projects/digital-art/Custom-Soyjak-Image-Creation
-- I'm looking for an artist to convert a photo of a friend of mine into a Soyjak-style image. Require
-
-## F1857 STAR Virtual Assistant for Data Organization
-- found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Data Processing, Project Management, Data Entry, Excel, Virtual Assistant, Microsoft Outlook
-- url: https://www.freelancer.com/projects/microsoft-outlook/Virtual-Assistant-for-Data-Organization
-- I need a reliable virtual assistant who can jump straight into cleaning up and maintaining my digita
-
-## F1856 Professional Proofreading and Editing
-- found: 2026-12-02 16:31 | USD 2.0-35.0 hourly | bids: 38
-- skills: Proofreading, Editing, Content Writing, Word Processing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/copy-editing/Professional-Proofreading-Editing
-- I have a complete draft that now needs a meticulous proof-read to make sure every sentence is clear,
-
-## F1855 Type 10-Page Class Notes PDF
-- found: 2026-12-02 16:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Typing
-- url: https://www.freelancer.com/projects/proofreading/Type-Page-Class-Notes-PDF
-- I will send you scans of ten handwritten class-notes pages and need every word transcribed accuratel
-
-## F1854 Beginner Digital Marketing Mentorship
-- found: 2026-12-02 16:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Marketing, Analytics, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Beginner-Digital-Marketing-Mentorship
-- I need a patient coach who can take me from zero experience to confidently running campaigns for pay
-
-## F1853 White-Label Google & Meta Ads
-- found: 2026-12-02 16:31 | USD 10.0-30.0 fixed | bids: 21
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/google-ads/White-Label-Google-Meta-Ads
-- I run a digital marketing agency specializing in local lead generation for [Niche, e.g., roofing con
-
-## F1852 STAR Female Storytellers for AI Roleplay Chats - 6
-- found: 2026-12-02 16:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Testing / QA, Illustrator, Illustration, Article Writing, Caricature & Cartoons, Content Writing
-- url: https://www.freelancer.com/projects/testing-qa/Female-Storytellers-for-Roleplay-Chats
-- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
-
-## F1851 Human-Centred AI Research Support
-- found: 2026-12-02 16:31 | USD 10.0-50.0 fixed | bids: 48
-- skills: Report Writing, Data Science, Data Analysis, AI Model Development, AI Research, AI Development
-- url: https://www.freelancer.com/projects/ai-research/Human-Centred-Research-Support
-- Hi there, please read the attached document. I need solution of pptx along extra file to understand 
-
-## F1850 Cozy Café BOGO Poster Design
-- found: 2026-12-02 16:31 | USD 10.0-30.0 fixed | bids: 68
-- skills: Graphic Design, Photoshop, Advertisement Design, Poster Design, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design
-- I’m preparing a “buy one drink, get one free” coffee-only promotion and need a graphic designer who 
-
-## F1849 Cozy Cafe Promo Poster Design
-- found: 2026-12-02 16:31 | USD 10.0-30.0 fixed | bids: 57
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Poster Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design
-- I’m rolling out a limited-time discount on selected menu items and want a single poster that looks a
