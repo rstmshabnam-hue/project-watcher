@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-05 19:01 Istanbul
+updated: 2026-12-05 21:01 Istanbul
+
+## J537 Satış danışmanı
+- Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
+- url: https://www.linkedin.com/jobs/view/4496168398
+
+## J536 Management Trainee – CEO Ofisi
+- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
+- url: https://www.linkedin.com/jobs/view/4498898273
+
+## J535 TikTok Commerce - Category Leader
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
+- url: https://www.linkedin.com/jobs/view/4498576874
+
+## J534 Dizi Lansman ve Pazarlama Yöneticisi
+- 97 | Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
+- url: https://www.linkedin.com/jobs/view/4496166611
+
+## J533 Performans Pazarlama Uzmanı (Asian side)
+- RGZ Dijital Reklam Ajansı | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
+- url: https://www.linkedin.com/jobs/view/4495197167
 
 ## J532 Toplu İşler Proje Satış Uzmanı
 - Terra İç Mimarlık ve Mobilya | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 19:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-05 19:01 Istanbul
 ## J238 Marketing Manager
 - Skex | Istanbul, Türkiye | LinkedIn | found 2026-12-01 03:01
 - url: https://www.linkedin.com/jobs/view/4494529354
-
-## J237 Yurtdışı Satış Temsilcisi (Asian side)
-- Foamac Machinery | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-01 01:01
-- url: https://www.linkedin.com/jobs/view/4494573247
-
-## J236 CRM Revenue Intelligence Manager (CRM Gelir Analitiği Yöneticisi)
-- Dr. Cinik Plastic Surgery & Hair Transplant | Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494529505
-
-## J235 Pazarlama Uzmanı (Asian side)
-- Plaza Premium Group | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4496359145
-
-## J234 Marketing Manager
-- Velavit Türkiye | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494525817
-
-## J233 E-Ticaret ve Dijital Pazarlama Uzmanı (Asian side)
-- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-11-30 23:01
-- url: https://www.linkedin.com/jobs/view/4494533242
