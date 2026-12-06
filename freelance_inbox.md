@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 15:33 Istanbul
+updated: 2026-12-06 16:31 Istanbul
+
+## F3131 Remote Software Sales Partner
+- found: 2026-12-06 16:31 | INR 150000.0-250000.0 fixed | bids: 4
+- skills: Sales, Market Research, Email Marketing, Social Media Marketing, Software Sales, Sales Management
+- url: https://www.freelancer.com/projects/sales/Remote-Software-Sales-Partner
+- Hum apne software products aur IT services ke liye new clients acquire karne ke liye ek freelance Bu
+
+## F3130 Website and Marketing Content Writing
+- found: 2026-12-06 16:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/website-design/Website-Marketing-Content-Writing
+- I need clear, engaging writing for website or marketing content. Please create polished copy that co
+
+## F3129 IA name : ORDRE NATIONAL DES CHIRURGIENS-DENTISTES CONSEIL DÉPARTEMENTAL DU GARD IA address : MPLS - 85, allée N. Wiener 30035 Nîmes
+- found: 2026-12-06 16:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, Compliance, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/photography/name-ORDRE-NATIONAL-DES-CHIRURGIENS
+- 1. Site Visit & Photography: Physically visit the institution and take at least 5 to 6 clear, geota
+
+## F3128 Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy.
+- found: 2026-12-06 16:31 | USD 10.0-45.0 fixed | bids: 1
+- skills: Photography, Project Management, Report Writing, Photo Editing, Geolocation, Customer Service
+- url: https://www.freelancer.com/projects/photography/Azienda-Sanitaria-Territoriale-Macerata
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F3127 STAR Full-Time TallyPrime Accountant Needed
+- found: 2026-12-06 16:31 | INR 10000.0-15000.0 fixed | bids: 6
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Account Management
+- url: https://www.freelancer.com/projects/bank-reconciliation/Full-Time-TallyPrime-Accountant-Needed
+- I need a full-time accountant experienced with TallyPrime to manage accounting records for a trading
+
+## F3126 Generate Travel Leads Through Instagram
+- found: 2026-12-06 16:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Internet Marketing, Sales, Marketing, Leads, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Generate-Travel-Leads-Through-Instagram
+- I need a targeted marketing campaign to generate qualified leads for domestic holiday packages. The 
+
+## F3125 Instagram Quote Baaws Text Content Creator Needed For Spiritual Account
+- found: 2026-12-06 16:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Graphic Design, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Instagram-Quote-Baaws-Text-Content
+- Looking for an Instagram Content Creator & Designer I'm looking for a creative and reliable freelan
+
+## F3124 Type Handwritten Notes to PDF
+- found: 2026-12-06 16:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Type-Handwritten-Notes-PDF-40853023
+- I need handwritten notes typed accurately and delivered as a PDF document. Please convert the conten
+
+## F3123 Recover My Mail Account
+- found: 2026-12-06 16:31 | EUR 12.0-18.0 hourly | bids: 8
+- skills: Customer Support, Technical Support, Email Handling, Documentation, Account Management, Customer Experience
+- url: https://www.freelancer.com/projects/account-management/Recover-Mail-Account-40853033
+- I need help recovering access to my own ABV Mail account through legitimate official recovery and ow
+
+## F3122 English textbook reviewer & curriculum specialist for Egyptian secondary grades
+- found: 2026-12-06 16:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Proofreading, Editing, Research Writing, English Grammar, Educational Research, Instructional Design
+- url: https://www.freelancer.com/projects/instructional-design/English-textbook-reviewer-curriculum
+- مطلوب مصريون فقط / Egyptian professionals only We publish Aspire English, an established English bo
+
+## F3121 STAR Bulk Product Data Excel Entry
+- found: 2026-12-06 16:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Bulk-Product-Data-Excel-Entry
+- I have 500 products whose details live only in PDFs, images, or other scanned material. I need every
+
+## F3120 Multilingual Casino Resort SEO
+- found: 2026-12-06 16:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Multilingual-Casino-Resort-SEO
+- I need multilingual SEO support for comphotel.com, with the primary goal of bringing more Google tra
+
+## F3119 Twin Beam LED Headlight Prototype
+- found: 2026-12-06 16:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Graphic Design, Hedra AI
+- url: https://www.freelancer.com/projects/graphic-design/Twin-Beam-LED-Headlight-Prototype
+- Project Title: High-Power Twin Beam LED Headlight System Prototype Development I am looking for an e
+
+## F3118 HOT STAR WhatsApp Lead Generation Campaign
+- found: 2026-12-06 16:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, Sales, Marketing, Advertising, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/lead-generation/WhatsApp-Lead-Generation-Campaign-40853034
+- We are looking for an experienced WhatsApp Marketing Specialist to help us generate leads, run campa
+
+## F3117 SEO, GEO & AEO for TutorMitra
+- found: 2026-12-06 16:31 | INR 600.0-100000.0 fixed | bids: 30
+- skills: SEO, Link Building, Marketing, SEO Auditing, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/SEO-GEO-AEO-for-TutorMitra
+- I need a comprehensive SEO, GEO, and AEO strategy and execution plan for TutorMitra, an established 
+
+## F3116 STAR Official Bank Statement Analysis Tool
+- found: 2026-12-06 16:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Accounting, Finance, Contracts, Patents, Data Analysis, AI Model Development
+- url: https://www.freelancer.com/projects/ai-app-development/Official-Bank-Statement-Analysis-Tool
+- I need help finding an official Perfios AI version or trial for PC to analyze bank statements. The t
+
+## F3115 STAR Build a self powered customer acquisition system
+- found: 2026-12-06 16:31 | USD 250.0-750.0 fixed | bids: 81
+- skills: Python, CRM, Database Administration, Email Developer, B2B Marketing, API Integration
+- url: https://www.freelancer.com/projects/n8n/Build-self-powered-customer-acquisition
+- We are a B2B export company focusing on overseas markets. We want to build our **in‑house full‑chain
 
 ## F3114 Illinois Pre-Employment Vetting
 - found: 2026-12-06 15:33 | USD 10.0-30.0 fixed | bids: 0
