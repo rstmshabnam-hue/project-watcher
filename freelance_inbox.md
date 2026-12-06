@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 09:31 Istanbul
+updated: 2026-12-06 10:31 Istanbul
+
+## F3048 Business Literature Review Analysis
+- found: 2026-12-06 10:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Research, Management, Research Writing, Business Analysis, Business Writing, Economics
+- url: https://www.freelancer.com/projects/academic-research/Business-Literature-Review-Analysis
+- I’m advancing an academic project that hinges on a rigorous, insight-driven literature review within
+
+## F3047 Affiliate Team Recruiter Needed
+- found: 2026-12-06 10:31 | INR 400.0-750.0 hourly | bids: 2
+- skills: Internet Marketing, Affiliate Marketing, Email Marketing, Social Media Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Team-Recruiter-Needed
+- I run an affiliate network and I’m ready to scale it by bringing in a steady flow of motivated new m
+
+## F3046 Dark Cinematic Film Poster (READ)
+- found: 2026-12-06 10:31 | USD 10.0-30.0 fixed | bids: 38
+- skills: Graphic Design, Photoshop, Illustrator, Typography, Illustration, Poster Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Dark-Cinematic-Film-Poster
+- Looking for a creative graphic designer to design a theatrical poster for an independent feature fil
+
+## F3045 Simple PDF-to-Word Typing
+- found: 2026-12-06 10:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/data-entry/Simple-PDF-Word-Typing-40852635
+- I have a batch of PDF and Word files that need to be re-typed into a single Microsoft Word document.
+
+## F3044 Altium PIC Two-Layer PCB Design -- 2
+- found: 2026-12-06 10:31 | USD 12.5-25.0 fixed | bids: 9
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design
+- url: https://www.freelancer.com/projects/circuit-design/Altium-PIC-Two-Layer-PCB-40852646
+- I am working on a compact, two-layer board centered on a Microchip PIC MCU whose main job is signal 
+
+## F3043 Action Thriller Script for Actors
+- found: 2026-12-06 10:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Ghostwriting, Article Writing, Fiction, Creative Writing, Film Production, Script Writing
+- url: https://www.freelancer.com/projects/script-writing/Action-Thriller-Script-for-Actors
+- I’m gearing up to shoot a fast-paced action-thriller that will be performed entirely by real-life ac
+
+## F3042 Local SEO for TVS autoriksha Dealership
+- found: 2026-12-06 10:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/analytics/Local-SEO-for-TVS-autoriksha
+- Experienced Local SEO Specialist Required – One-Time Google Business Profile & Website SEO Optimisat
+
+## F3041 STAR Automate Google Business Posts
+- found: 2026-12-06 10:31 | AUD 15.0-25.0 hourly | bids: 44
+- skills: Digital Marketing, Social Media Management, Content Strategy, Automation, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Automate-Google-Business-Posts
+- I already use GMBResponder.com and need an extra pair of hands to turn it into a “set-and-forget” en
+
+## F3040 Targeted Email & Calendar Assistant
+- found: 2026-12-06 10:31 | USD 15.0-25.0 hourly | bids: 17
+- skills: Project Management, Data Entry, Report Writing, Virtual Assistant, Email Marketing, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Targeted-Email-Calendar-Assistant
+- My inbox has grown too busy for me to keep the quick, personal touch my key contacts expect. I’m loo
+
+## F3039 Fictional & Historical story based Content
+- found: 2026-12-06 10:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Screenwriting, Creative Writing
+- url: https://www.freelancer.com/projects/script-writing/Fictional-Historical-story-based-Content
+- I’m looking for a talented writer who can blend solid research with imaginative storytelling to prod
+
+## F3038 Immediate YouTube Growth Campaign
+- found: 2026-12-06 10:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Immediate-YouTube-Growth-Campaign
+- I run several YouTube channels covering business, education, and technology, and I’m ready to scale 
 
 ## F3037 Attic Inspection Before Home Sale
 - found: 2026-12-06 09:31 | AUD 30.0-250.0 fixed | bids: 6
@@ -5589,105 +5655,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Internet Marketing, Data Entry, Sales, Leads, Email Marketing, Customer Service
 - url: https://www.freelancer.com/projects/customer-service/Find-Clients-For-Email-Support
 - I provide administrative coordination and customer communication, specialising in courteous, timely 
-
-## F2106 Tsunami Focused Disaster Management PPT
-- found: 2026-12-03 09:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Powerpoint, Content Writing
-- url: https://www.freelancer.com/projects/powerpoint/Tsunami-Focused-Disaster-Management-PPT
-- I need a comprehensive PowerPoint presentation on natural disasters, with a major focus on tsunamis.
-
-## F2105 CA Membership & DSC Assistance Needed
-- found: 2026-12-03 09:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Accounting, Intuit QuickBooks, Bookkeeping, Logistics Company, Tax Compliance, Tax Preparation
-- url: https://www.freelancer.com/projects/tax-compliance/Membership-DSC-Assistance-Needed
-- I’m about to file the incorporation paperwork for a new entity and require a practicing Chartered Ac
-
-## F2104 New House Structural Design
-- found: 2026-12-03 09:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Civil Engineering, Structural Engineering, AutoCAD, Building Design, Design Optimization
-- url: https://www.freelancer.com/projects/building-designer/New-House-Structural-Design
-- I’m ready to move from concept sketches to a complete structural package for a brand-new residential
-
-## F2103 Elegant Women's Clothing E-commerce Site
-- found: 2026-12-03 09:31 | INR 12500.0-37500.0 fixed | bids: 114
-- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/user-experience-design/Elegant-Women-Clothing-commerce-Site
-- I'm looking to develop a high-end e-commerce website for selling women's clothing. The site should e
-
-## F2102 Tech Blog Articles for Developers
-- found: 2026-12-03 09:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Research, Blog, Technical Writing, Ghostwriting, Article Writing, Software Development
-- url: https://www.freelancer.com/projects/technical-writing/Tech-Blog-Articles-for-Developers
-- I need a skilled English writer who can turn complex technology and software concepts into engaging 
-
-## F2101 Find a Master Artisan for a 1:12 Scale Ball-Jointed Heirloom Doll (Proof Required)
-- found: 2026-12-03 09:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Product Sourcing, Manufacturing, Arts & Crafts, Supplier Sourcing, Buyer Sourcing, Manufacturing Design
-- url: https://www.freelancer.com/projects/3d-modelling/Find-Master-Artisan-for-Scale
-- We are a luxury heirloom dollhouse brand looking for a skilled studio or individual artisan to make 
-
-## F2100 STAR Elegant Refresh for DwaBarany.pl
-- found: 2026-12-03 09:31 | USD 250.0-750.0 fixed | bids: 69
-- skills: Website Design, Graphic Design, Photoshop, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/graphic-design/Elegant-Refresh-for-DwaBarany
-- My website https://dwa-barany.pl/ needs a full visual makeover so it conveys an elegant, premium atm
-
-## F2099 Engaging TikTok Caption Copywriter
-- found: 2026-12-03 09:31 | USD 750.0-1500.0 fixed | bids: 14
-- skills: Copywriting, Branding, Ghostwriting, Viral Marketing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-TikTok-Caption-Copywriter
-- I’m refreshing my TikTok presence and need short, punchy captions that spark genuine connection with
-
-## F2098 Questionnaire Optimization for Emergency System
-- found: 2026-12-03 09:31 | USD 10.0-30.0 fixed | bids: 16
-- skills: Statistics, Analytics, Statistical Analysis, SPSS Statistics, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-analysis/Questionnaire-Optimization-for-Emergency
-- I need a statistician to validate and improve our questionnaires for a mobile-based emergency coordi
-
-## F2097 STAR Trade Service Lead Generation
-- found: 2026-12-03 09:31 | USD 30.0-250.0 fixed | bids: 43
-- skills: Data Entry, Excel, Sales, CRM, Market Research, Email Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Trade-Service-Lead-Generation
-- I’m looking for hands-on support to find and engage owners of small local businesses, with an initia
-
-## F2096 AN EXPERIENCED ACCOUNTANT
-- found: 2026-12-03 09:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Accounting, Intuit QuickBooks, Payroll, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/EXPERIENCED-ACCOUNTANT
-- *WE ARE HIRING AN ACCOUNTANT!* Are you responsible, detail-oriented and good with numbers? Do you h
-
-## F2095 Field Sales for Rental Software
-- found: 2026-12-03 09:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, Data Entry, Sales, Customer Support, Web Scraping, Sales Promotion
-- url: https://www.freelancer.com/projects/field-sales/Field-Sales-for-Rental-Software
-- We have a ready rental management software for costume / wedding wear / product rental shops (sherwa
-
-## F2094 Urgent Microsoft 365 to Google Migration
-- found: 2026-12-03 09:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Project Management, Technical Support, Network Administration, Data Backup, System Administration, GoDaddy
-- url: https://www.freelancer.com/projects/microsoft-365/Urgent-Microsoft-Google-Migration
-- URGENT: Migrate GoDaddy Microsoft 365 email to Google Workspace We need an experienced Google Work
-
-## F2093 STAR Italian Freelancers Needed - Google Review Outreach Setup
-- found: 2026-12-03 09:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Copywriting, CRM, Email Marketing, Content Writing, Social Media Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/email-marketing/Italian-Freelancers-Needed-Google-Review
-- I want to put in place a smooth, fully-Italian process that nudges my real customers to leave a Goog
-
-## F2092 Indian Product Benefit Blogs
-- found: 2026-12-03 09:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Indian-Product-Benefit-Blogs
-- I need a skilled content writer to craft engaging blog articles that highlight the unique benefits o
-
-## F2091 STAR Paid Google Review service
-- found: 2026-12-03 09:31 | INR 600.0-1000.0 fixed | bids: 10
-- skills: Analytics, Content Writing, Social Media Marketing, Digital Marketing, Marketing Strategy, Twilio
-- url: https://www.freelancer.com/projects/twilio/Paid-Google-Review-service
-- I need help boosting the freshness of my Google Business Profile by driving a steady flow of new rev
-
-## F2090 AI-Powered Ads Specialist for Cleaning Leads
-- found: 2026-12-03 09:31 | AUD 15.0-25.0 hourly | bids: 37
-- skills: Copywriting, Internet Marketing, Google Adwords, Marketing, Advertising, Instagram Marketing
-- url: https://www.freelancer.com/projects/google-ads/Powered-Ads-Specialist-for-Cleaning
-- I'm looking for an experienced Google/Meta ads expert to generate leads for our commercial cleaning 
