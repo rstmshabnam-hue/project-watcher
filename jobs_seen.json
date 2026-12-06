@@ -711,72 +711,18 @@
 "li:4475036958": 1796560259,
 "li:4496402561": 1796560259,
 "li:4496410119": 1796567466,
-"li:4461142176": 1796567466
+"li:4461142176": 1796567466,
+"li:4446783922": 1796574665,
+"li:4498004163": 1796574665,
+"li:4496406084": 1796574665,
+"li:4496196815": 1796574665,
+"li:4496403755": 1796574665,
+"li:4439041228": 1796574665
 },
-"counter": 564,
-"last_run": 1796567466.685444,
+"counter": 570,
+"last_run": 1796574665.3373554,
 "initialized": true,
 "sent": [
-{
-"num": "J265",
-"title": "Growth Manager MENAT+",
-"company": "Spotify",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496716849",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
-{
-"num": "J266",
-"title": "Senior Performance Marketing Executive",
-"company": "Digital House",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494828184",
-"location": "Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
-{
-"num": "J267",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "RE/MAX Referans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494829509",
-"location": "Esenyurt, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
-{
-"num": "J268",
-"title": "E-Ticaret Müdürü",
-"company": "Farmasi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494841019",
-"location": "Çekmeköy, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": true
-},
-{
-"num": "J269",
-"title": "Stratejik Pazarlama Uzmanı",
-"company": "Eminevim",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494821357",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": true
-},
-{
-"num": "J270",
-"title": "Dijital Ürün Pazarlama Kıdemli Uzmanı",
-"company": "Gizli Şirket",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494829874",
-"location": "Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
 {
 "num": "J271",
 "title": "Account Manager (Dell)",
@@ -3715,6 +3661,66 @@
 "url": "https://www.linkedin.com/jobs/view/4496410119",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1796567466,
+"asian": false
+},
+{
+"num": "J565",
+"title": "Country Medical Manager (Oncology)",
+"company": "Daiichi Sankyo Europe GmbH",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4446783922",
+"location": "Greater Istanbul",
+"t": 1796574665,
+"asian": false
+},
+{
+"num": "J566",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Bizlife Danışmanlık",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498004163",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1796574665,
+"asian": false
+},
+{
+"num": "J567",
+"title": "Matematik Öğretmeni",
+"company": "Final Eğitim Kurumları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496406084",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796574665,
+"asian": false
+},
+{
+"num": "J568",
+"title": "Ürün Fotoğrafçısı ve Videograf",
+"company": "Râh Mimarlık ve Sanat Ofisi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496196815",
+"location": "Istanbul, Türkiye",
+"t": 1796574665,
+"asian": false
+},
+{
+"num": "J569",
+"title": "3B Güzergah ve Gabari Simülasyon Uzmanı",
+"company": "PİVOTRA PROJE LOJİSTİĞİ VE AĞIR NAKLİYE SAN. TİC. LTD. ŞTİ.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496403755",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1796574665,
+"asian": true
+},
+{
+"num": "J570",
+"title": "Turkey - Senior Style Advisor",
+"company": "Zegna",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4439041228",
+"location": "Greater Istanbul",
+"t": 1796574665,
 "asian": false
 }
 ]

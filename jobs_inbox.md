@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 17:31 Istanbul
+updated: 2026-12-06 19:31 Istanbul
+
+## J570 Turkey - Senior Style Advisor
+- Zegna | Greater Istanbul | LinkedIn | found 2026-12-06 19:31
+- url: https://www.linkedin.com/jobs/view/4439041228
+
+## J569 3B Güzergah ve Gabari Simülasyon Uzmanı (Asian side)
+- PİVOTRA PROJE LOJİSTİĞİ VE AĞIR NAKLİYE SAN. TİC. LTD. ŞTİ. | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
+- url: https://www.linkedin.com/jobs/view/4496403755
+
+## J568 Ürün Fotoğrafçısı ve Videograf
+- Râh Mimarlık ve Sanat Ofisi | Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
+- url: https://www.linkedin.com/jobs/view/4496196815
+
+## J567 Matematik Öğretmeni
+- Final Eğitim Kurumları | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
+- url: https://www.linkedin.com/jobs/view/4496406084
+
+## J566 Satış ve Pazarlama Uzmanı
+- Bizlife Danışmanlık | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
+- url: https://www.linkedin.com/jobs/view/4498004163
+
+## J565 Country Medical Manager (Oncology)
+- Daiichi Sankyo Europe GmbH | Greater Istanbul | LinkedIn | found 2026-12-06 19:31
+- url: https://www.linkedin.com/jobs/view/4446783922
 
 ## J564 Senior Amazon Marketplace Advertising & Campaign Specialist
 - EcomWhole | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-06 17:31
@@ -1176,27 +1200,3 @@ updated: 2026-12-06 17:31 Istanbul
 ## J271 Account Manager (Dell)
 - TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-01 15:01
 - url: https://www.linkedin.com/jobs/view/4480085676
-
-## J270 Dijital Ürün Pazarlama Kıdemli Uzmanı
-- Gizli Şirket | Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494829874
-
-## J269 Stratejik Pazarlama Uzmanı (Asian side)
-- Eminevim | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494821357
-
-## J268 E-Ticaret Müdürü (Asian side)
-- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494841019
-
-## J267 Dijital Pazarlama Uzmanı
-- RE/MAX Referans | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494829509
-
-## J266 Senior Performance Marketing Executive
-- Digital House | Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494828184
-
-## J265 Growth Manager MENAT+
-- Spotify | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4496716849
