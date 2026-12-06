@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 05:31 Istanbul
+updated: 2026-12-06 06:31 Istanbul
+
+## F2996 Campaña Global Seguridad e Infraestructura
+- found: 2026-12-06 06:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Public Relations, Proposal Writing, Media Relations, Content Creation, Public Speaking, Urban Planning
+- url: https://www.freelancer.com/projects/public-relations/Campa-Global-Seguridad-Infraestructura
+- Quiero lanzar una campaña mundial que aborde de forma conjunta dos problemas críticos: el acoso, la 
+
+## F2995 MEP Construction Drawings – New Cairo
+- found: 2026-12-06 06:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Building Architecture, Home Design, Civil Engineering, AutoCAD, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/mep-design/MEP-Construction-Drawings-New-Cairo
+- First: Mechanical Works (MEP) • Water Supply: Main connection, water tanks, pumps, water heaters (wi
+
+## F2994 Set Up Discretionary Family Trust
+- found: 2026-12-06 06:31 | GBP 250.0-750.0 fixed | bids: 14
+- skills: Legal, Legal Research, Tax Law, Compliance, Legal Writing, Financial Consulting
+- url: https://www.freelancer.com/projects/legal/Set-Discretionary-Family-Trust
+- I’d like expert, start-to-finish help in establishing a new discretionary trust that will protect fa
+
+## F2993 Build Facebook Marketplace Dropshipping Store
+- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: SEO, Order Processing, Inventory Management, Customer Service, Digital Marketing, Product Photography
+- url: https://www.freelancer.com/projects/dropshipping/Build-Facebook-Marketplace-Dropshipping
+- I need a brand-new Facebook Marketplace store created from the ground up. The goal is to stock it wi
+
+## F2992 Fundraiser for Liam’s Education
+- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Grant Writing, Event Planning, Public Relations, Fundraising, Proposal Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/fundraising/Fundraiser-for-Liam-Education
+- Dear Fundraising Consultant, I am looking for an experienced freelance fundraiser who can help me r
+
+## F2991 USA ONLY: test a $1.99 card subscription on our website (32 days, $15)
+- found: 2026-12-06 06:31 | USD 14.0-15.0 fixed | bids: 2
+- skills: Testing / QA, Software Testing, Website Testing, Usability Testing, Payment Processing
+- url: https://www.freelancer.com/projects/payment-processing/USA-ONLY-test-card-subscription
+- USA ONLY: test a $1.99 card subscription on our website (32 days, $15 fixed) MUST (bids that don't 
+
+## F2990 Point Domain to Offline Website
+- found: 2026-12-06 06:31 | AUD 10.0-30.0 fixed | bids: 29
+- skills: Project Management, Software Architecture, Website Management, Web Hosting
+- url: https://www.freelancer.com/projects/website-management/Point-Domain-Offline-Website
+- I have an existing website that is currently offline, and I need the domain name to start resolving 
+
+## F2989 Chess Coaching for Tournament Preparation
+- found: 2026-12-06 06:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Data Analysis, Zoom
+- url: https://www.freelancer.com/projects/zoom/Chess-Coaching-for-Tournament
+- I’m ready to step beyond casual play and into my first rated tournaments, and I need an experienced 
+
+## F2988 Admin Respons Kritik Pelanggan
+- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Data Entry, Customer Support, Customer Service, Email Handling, Social Media Management, Customer Retention
+- url: https://www.freelancer.com/projects/customer-service/Admin-Respons-Kritik-Pelanggan
+- Saya membutuhkan admin yang sigap untuk menangani kritik, saran, dan keluhan pelanggan. Fokus utama 
+
+## F2987 STAR Website Financial Data to Excel
+- found: 2026-12-06 06:31 | INR 2499.0-22000.0 hourly | bids: 19
+- skills: Data Processing, Data Entry, Excel, Microsoft Office, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Website-Financial-Data-Excel
+- I need a dependable pair of hands to pull financial or transaction details—dates, amounts, and refer
+
+## F2986 STAR Business Stats Analysis and Visualization
+- found: 2026-12-06 06:31 | USD 30.0-250.0 fixed | bids: 31
+- skills: Excel, Statistics, Report Writing, Statistical Analysis, SPSS Statistics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Business-Stats-Analysis-Visualization
+- I need help with graduate-level business statistics and quantitative analysis using Excel. The proje
+
+## F2985 STAR Business Stats Analysis and Visualization -- 2
+- found: 2026-12-06 06:31 | USD 30.0-250.0 fixed | bids: 31
+- skills: Excel, Statistics, Report Writing, Statistical Analysis, SPSS Statistics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Business-Stats-Analysis-Visualization-40852414
+- I need help with graduate-level business statistics and quantitative analysis using Excel. The proje
+
+## F2984 STAR Customer Contact Data Entry Project
+- found: 2026-12-06 06:31 | AUD 10.0-30.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, CRM, Web Search, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/Customer-Contact-Data-Entry-Project
+- Each record must include the full set of contact details—name, phone, email, physical address—plus a
+
+## F2983 STAR Suporte - Troubleshooting - Reativar APIs Python no servidor Windows
+- found: 2026-12-06 06:31 | EUR 8.0-30.0 fixed | bids: 36
+- skills: Python, Troubleshooting, Django, Software Architecture, Software Development, Web Development
+- url: https://www.freelancer.com/projects/api-developmet/Suporte-Troubleshooting-Reativar-APIs
+- Procuro Desenvolvedor Python com experiência em desenvolvimento de API e hospedagem local. Não para 
+
+## F2982 STAR Otomasi AI Ringkas Dokumen
+- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Python, Data Processing, Data Entry, Excel, Data Analysis, OpenAI
+- url: https://www.freelancer.com/projects/natural-language-processing/Otomasi-Ringkas-Dokumen
+- Saya ingin memiliki sebuah alur otomatis berbasis kecerdasan buatan yang dapat mengolah beragam doku
 
 ## F2981 Licensed Doctor Note for Allergies
 - found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 7
@@ -5619,93 +5709,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Python, Mac OS, Node.js, Swift, Git, HomeKit
 - url: https://www.freelancer.com/projects/nodejs/Jarvis-Style-Mac-Home-Assistant
 - I want to turn my Apple Mac mini into a voice-activated “Jarvis” that feels as conversational and ca
-
-## F2045 Sales Experts for Personal and Business Loan Campaign.
-- found: 2026-12-03 05:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Marketing, Leads, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/lead-generation/Sales-Experts-for-Personal-Business
-- Global Outsource Solutions, located in Memphis Tennessee. Is seeking several Sales Experts. Your wo
-
-## F2044 Family Photo Skin Tone Correction
-- found: 2026-12-03 05:31 | CAD 30.0-250.0 fixed | bids: 91
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Skin-Tone-Correction
-- I have a full set of family portraits that unfortunately came back with a grey cast and uneven colou
-
-## F2043 Billboard Design with Headshots
-- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 120
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Billboard-Design-with-Headshots
-- I need an image for a billboard done. Background with headshots in front and company logo/info. I ha
-
-## F2042 Resolve Walmart Listing Rejections
-- found: 2026-12-03 05:31 | USD 15.0-25.0 hourly | bids: 29
-- skills: eCommerce, Product Descriptions, eBay, Inventory Management, Audit, Amazon Web Services
-- url: https://www.freelancer.com/projects/account-management/Resolve-Walmart-Listing-Rejections
-- Job Description Toads Pens is looking for a Walmart Marketplace specialist to help us finish and lau
-
-## F2041 Japan-Based Personal Support Assistant
-- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Project Management, Customer Support, Virtual Assistant, Phone Support, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Japan-Based-Personal-Support-Assistant
-- I am looking for someone based in Japan who can provide online support with some of my activities th
-
-## F2040 Polished Cover Letter Writing
-- found: 2026-12-03 05:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Grant Writing, Creative Writing
-- url: https://www.freelancer.com/projects/business-writing/Polished-Cover-Letter-Writing
-- I need a compelling cover letter that clearly communicates my value to prospective employers. I can 
-
-## F2039 Modern Retail Flyer Design
-- found: 2026-12-03 05:31 | CAD 30.0-250.0 fixed | bids: 107
-- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/indesign/Modern-Retail-Flyer-Design
-- I need a single-page retail flyer that spotlights our key products alongside clear, compelling price
-
-## F2038 STAR Complete Static HTML Site Clone
-- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 191
-- skills: JavaScript, Website Design, SEO, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Complete-Static-HTML-Site-Clone
-- I need every page of my current website reproduced as static HTML, CSS, and vanilla JavaScript while
-
-## F2037 Family Property Transfer Deed
-- found: 2026-12-03 05:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Legal, Contracts, Legal Research, Property Law, Real Estate, Compliance
-- url: https://www.freelancer.com/projects/real-estate/Family-Property-Transfer-Deed
-- I need a the recorders forms filled out to a family member or trust in the United States. Requirem
-
-## F2036 Multi-Channel Sales Growth Campaign for an astrology Vastu and fengshui Brand
-- found: 2026-12-03 05:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Internet Marketing, Marketing, Advertising, Public Relations, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Multi-Channel-Sales-Growth-Campaign
-- I’m preparing a focused push to convert more prospects into paying customers and need a marketer who
-
-## F2035 STAR Integrasi & Troubleshoot Barcode Warehouse
-- found: 2026-12-03 05:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: .NET, Data Processing, Data Entry, Training, Excel, Troubleshooting
-- url: https://www.freelancer.com/projects/troubleshooting/Integrasi-Troubleshoot-Barcode-Warehouse
-- INDONESIAN ONLY - TANGERANG SELATAN AREA Saya perlu menghubungkan dua printer Zebra, tiga scanner K
-
-## F2034 Mock Interview Preparation
-- found: 2026-12-03 05:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Interviewing, Public Speaking
-- url: https://www.freelancer.com/projects/public-speaking/Mock-Interview-Preparation
-- I need someone to read a script I created for a mock interview for a class i am in
-
-## F2033 Clear Explanatory Article Needed
-- found: 2026-12-03 05:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Clear-Explanatory-Article-Needed
-- I need a well-structured article that explains a chosen topic in simple, engaging language. I’ll sha
-
-## F2032 Airbnb & NDIS Marketing Strategy
-- found: 2026-12-03 05:31 | AUD 250.0-750.0 fixed | bids: 46
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Airbnb-NDIS-Marketing-Strategy
-- I operate a beachfront home in Christies Beach that doubles as a holiday escape and an NDIS short-te
-
-## F2031 Instagram Facebook Promotional Post Designs
-- found: 2026-12-03 05:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Graphic Design, Banner Design, Photoshop, Illustrator, Branding, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Facebook-Promotional-Post
-- I need a set of striking social-media visuals that will directly promote my products and services on
