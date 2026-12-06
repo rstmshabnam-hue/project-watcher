@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 03:31 Istanbul
+updated: 2026-12-06 04:31 Istanbul
+
+## F2976 Natural Retouch for set of 4 images with an eye swap of one person in one image
+- found: 2026-12-06 04:31 | AUD 30.0-250.0 fixed | bids: 87
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Retouch-for-set-images
+- I have a small batch of photos that need to stay true-to-life, yet polished. Your main tasks are: •
+
+## F2975 Concert Tour T-Shirt Design -- 2
+- found: 2026-12-06 04:31 | USD 30.0-250.0 fixed | bids: 79
+- skills: Graphic Design, Human Review
+- url: https://www.freelancer.com/projects/graphic-design/Concert-Tour-Shirt-Design-40852342
+- I'm looking for a creative T-shirt designer to create a concert tour-style T-shirt. The design shoul
+
+## F2974 Concert Tour T-Shirt Design
+- found: 2026-12-06 04:31 | USD 30.0-250.0 fixed | bids: 70
+- skills: Graphic Design, Human Review
+- url: https://www.freelancer.com/projects/graphic-design/Concert-Tour-Shirt-Design
+- I'm looking for a creative T-shirt designer to create a concert tour-style T-shirt. The design shoul
+
+## F2973 TikTok Shop Indonesia Setup Expert
+- found: 2026-12-06 04:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Customer Support, Freelance, Market Research, Digital Marketing, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Indonesia-Setup-Expert
+- # Hiring: TikTok Shop Setup Specialist – Indonesia (Must Have NIB) **Employment Type:** Freelance /
+
+## F2972 Expert Photoshop Editing for Social Media -- 2
+- found: 2026-12-06 04:31 | USD 30.0-250.0 fixed | bids: 77
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Social Media Marketing, Visual Design
+- url: https://www.freelancer.com/projects/graphic-design/Expert-Photoshop-Editing-for-Social
+- I need a Photoshop specialist who can jump straight into a time-sensitive editing cycle for images t
+
+## F2971 VA Needed: Create 10 Outlook Emails & 10 UK eBay Seller Accounts
+- found: 2026-12-06 04:31 | GBP 10.0-20.0 fixed | bids: 4
+- skills: Data Entry, Virtual Assistant, eBay, Email Marketing, Compliance, Email Handling
+- url: https://www.freelancer.com/projects/account-management/Needed-Create-Outlook-Emails-eBay
+- I need a reliable Virtual Assistant to set up email addresses and inboxes, and then create UK eBay I
+
+## F2970 Client Call Support Specialist
+- found: 2026-12-06 04:31 | CAD 5.0-8.0 hourly | bids: 5
+- skills: Data Entry, Customer Support, Cloud Computing, CRM, Phone Support, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Client-Call-Support-Specialist
+- I need a reliable representative who can pick up incoming calls, reply to follow-up texts, and make 
 
 ## F2969 Polish Content to Native US English
 - found: 2026-12-06 03:31 | USD 2.0-35.0 hourly | bids: 26
@@ -5673,63 +5715,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Copywriting, Internet Marketing, Sales, Google Adwords, Marketing, Shopify
 - url: https://www.freelancer.com/projects/klaviyo/Klaviyo-Luxury-Campaign-for-ktar
 - Klaviyo Email Marketing Specialist | Luxury Fragrance Brand | Immediate Start We are Nēktar, an Aus
-
-## F2024 Australian Provisional Patent Writer Required – Two Product Inventions
-- found: 2026-12-03 03:31 | AUD 30.0-250.0 fixed | bids: 6
-- skills: Legal, Contracts, Legal Research, Patents, Product Design, Legal Writing
-- url: https://www.freelancer.com/projects/contracts/Australian-Provisional-Patent-Writer
-- I have two physical-product inventions documented only as written concepts and rough sketches—no pro
-
-## F2023 High-Impact Luxury Graphics Design
-- found: 2026-12-03 03:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Graphic Design, Branding, Social Media Marketing, Adobe Creative Suite, Web Design
-- url: https://www.freelancer.com/projects/branding/High-Impact-Luxury-Graphics-Design
-- My upcoming promotional push for a new product needs a striking visual suite that feels bold, modern
-
-## F2022 Rapunzel Performer for 18th Birthday
-- found: 2026-12-03 03:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Event Planning, Creative Writing, Costume Design, Acting, Voice Acting, Event Management
-- url: https://www.freelancer.com/projects/acting/Rapunzel-Performer-for-Birthday
-- Looking for someone to play Rapunzel for my daughter's birthday. She is actually turning 18 but want
-
-## F2021 Precise Document Date Editing
-- found: 2026-12-03 03:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/image-processing/Precise-Document-Date-Editing
-- I have a high-resolution photograph of an official document whose visible issue and expiry dates mus
-
-## F2020 Solenoid Coil Control Circuit Design
-- found: 2026-12-03 03:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/control-engineering/Solenoid-Coil-Control-Circuit-Design
-- I'm looking for an experienced circuit designer to create a circuit that operates a solenoid coil at
-
-## F2019 Grow US Social Media Following for Brand Accounts on Instagram and Tiktok
-- found: 2026-12-03 03:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Facebook Marketing, Content Writing, Social Media Marketing, Growth Hacking, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Social-Media-Following-for
-- I launched TikTok, Instagram and X profiles for my brand two weeks ago and, despite posting consiste
-
-## F2018 India Gym Email Database Needed
-- found: 2026-12-03 03:31 | USD 20.0-25.0 fixed | bids: 11
-- skills: Data Entry, Market Research, Email Marketing, Email Handling, Lead Generation, Database Management
-- url: https://www.freelancer.com/projects/email-marketing/India-Gym-Email-Database-Needed
-- If anyone have all gyms emails data list for email marketing from your exiting data list same as bra
-
-## F2017 Eco Bottle Label Copy
-- found: 2026-12-03 03:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Eco-Bottle-Label-Copy
-- I’m finalising the packaging for a 750 ml minimalist, double-wall, vacuum-insulated stainless-steel 
-
-## F2016 Buat Iklan Online Efektif
-- found: 2026-12-03 03:31 | USD 10.0-11.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Google Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Buat-Iklan-Online-Efektif
-- Saya akan mulai menjual produk atau jasa secara online dan butuh bantuan khusus di sisi promosi sert
-
-## F2015 STAR OpenAI-Powered Support Chatbot -- 2
-- found: 2026-12-03 03:31 | USD 750.0-1500.0 fixed | bids: 229
-- skills: JavaScript, Python, NoSQL Couch & Mongo, Node.js, OpenAI, Prompt Engineering
-- url: https://www.freelancer.com/projects/ai-chatbot/OpenAI-Powered-Support-Chatbot
-- I want to create a production-ready chatbot that reliably answers our customer support questions by 
