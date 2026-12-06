@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 17:34 Istanbul
+updated: 2026-12-06 19:01 Istanbul
+
+## F3164 Meta Ads Lead Generation Test
+- found: 2026-12-06 19:01 | EUR 6.0-12.0 hourly | bids: 44
+- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Meta-Ads-Lead-Generation-Test
+- I need an experienced Meta Ads specialist to set up and manage my first advertising test campaign fo
+
+## F3163 STAR WhatsApp Business Support Setup
+- found: 2026-12-06 19:01 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Customer Support, Technical Support, Customer Service, Digital Marketing, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/customer-support/WhatsApp-Business-Support-Setup
+- I need a WhatsApp Business account set up for customer support and inquiries. The setup should inclu
+
+## F3162 HOT STAR Promote Education Site in Large Groups of whatsapp and telegram -- 2
+- found: 2026-12-06 19:01 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Facebook Marketing, Marketing, Education & Tutoring, Viral Marketing, Instagram
+- url: https://www.freelancer.com/projects/internet-marketing/Promote-Education-Site-Large-Groups-40853175
+- Need students and teachers who have good telegram and whatsapp group to post about education site on
+
+## F3161 Update Resume for Estate Planning Paralegal
+- found: 2026-12-06 19:01 | USD 100.0-200.0 fixed | bids: 18
+- skills: Legal Research, Legal Writing, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-writing/Update-Resume-for-Estate-Planning
+- I need my resume updated as soon as possible for an Estate Planning Paralegal role. I have 18 years 
+
+## F3160 Sell Education Marketplace Website, Entire website to be sold
+- found: 2026-12-06 19:01 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Sales, Education & Tutoring, Digital Marketing, Math Tutoring, Chemistry Tutoring, Education Consulting
+- url: https://www.freelancer.com/projects/website-development/Sell-Education-Marketplace-Website
+- I am looking for someone who can sell my website, It's an education based marketplace for students, 
+
+## F3159 Fast reviews for my TripAdvisor accont (Im a tour guide)
+- found: 2026-12-06 19:01 | USD 10.0-30.0 fixed | bids: 15
+- skills: Marketing, Reviews, Content Writing, Social Media Marketing, Customer Service
+- url: https://www.freelancer.com/projects/reviews/Fast-reviews-for-TripAdvisor-accont
+- Need a specialst in Reviews for my TripAdvisor account as a suplier. im a tour guide new on TripAdvi
+
+## F3158 Practical Mandarin Speaking Tutor Needed
+- found: 2026-12-06 19:01 | USD 15.0-25.0 hourly | bids: 0
+- skills: Teaching/Lecturing, Chinese Tutoring, Language Tutoring
+- url: https://www.freelancer.com/projects/chinese-tutoring/Practical-Mandarin-Speaking-Tutor-Needed
+- Looking for a Chinese Language Tutor – Practical Communication & Speaking I am looking for an exper
+
+## F3157 STAR Accurate Data Entry Support
+- found: 2026-12-06 19:01 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Support-40853137
+- I need reliable help with data entry. The work involves entering information accurately, checking fo
+
+## F3156 STAR Convert Scanned Documents to Excel
+- found: 2026-12-06 19:01 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Excel, PDF
+- url: https://www.freelancer.com/projects/excel/Convert-Scanned-Documents-Excel-40853198
+- I need data from paper documents or scanned images accurately entered into an Excel spreadsheet. The
+
+## F3155 Drive More Local Sales Calls
+- found: 2026-12-06 19:01 | CAD 30.0-250.0 fixed | bids: 51
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Drive-More-Local-Sales-Calls
+- I need to promote my website through SEO with a clear focus on generating more enquiries or sales fr
+
+## F3154 STAR BRAZIL DEVELOPERS ONLY – MANDATORY DON'T BID IF YOUR NOT FROM BRAZIL!! VB.NET / ASP.NET WEB FORMS TEST – SENIOR FULL-STACK DEVELOPER
+- found: 2026-12-06 19:01 | GBP 250.0-750.0 fixed | bids: 57
+- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
+- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-MANDATORY-DON
+- # IMPORTANT – MANDATORY TECHNICAL SCREENING TEST – READ BEFORE BIDDING **BRAZIL-BASED DEVELOPERS 
+
+## F3153 looking for students from various streams and college/ schools, to upload high quality notes. students should be high skilled, no AI, NO BOT, NO PLAGIARISM. contributor should be owner -
+- found: 2026-12-06 19:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Engineering, Editing, Education & Tutoring, Civil Engineering, Biology, Physics
+- url: https://www.freelancer.com/projects/engineering/looking-for-students-from-various-40853177
+- looking for students from various streams and college/ schools, to upload high quality notes. studen
+
+## F3152 STAR WhatsApp Business Setup for Startup
+- found: 2026-12-06 19:01 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Customer Support, Customer Service, Digital Marketing, Marketing Strategy, Social Media Management, Automation
+- url: https://www.freelancer.com/projects/automation/WhatsApp-Business-Setup-for-Startup
+- I need help setting up a WhatsApp Business solution for my new startup. Key Requirements: - Automa
+
+## F3151 STAR WhatsApp CRM Automation System Build
+- found: 2026-12-06 19:01 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Web Scraping, CRM
+- url: https://www.freelancer.com/projects/crm/WhatsApp-CRM-Automation-System-Build
+- Freelancer Brief: WhatsApp Cloud API CRM & Operations System Overview Build a WhatsApp Business Clo
 
 ## F3150 Renewable Energy Engineering Design Package and Technical Report for Diploma Graduation Project
 - found: 2026-12-06 17:34 | USD 39.0-78.0 fixed | bids: 19
@@ -5373,105 +5457,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Internet Marketing, Sales, Marketing, Leads, ERP, Account Management
 - url: https://www.freelancer.com/projects/b2b-marketing/Commission-Only-Referral-Partner-for
 - Please read before bidding. This is a commission-only referral partnership. If you introduce a new c
-
-## F2255 HOT STAR Balas Chat WhatsApp Pelanggan
-- found: 2026-12-03 18:31 | USD 8.0-15.0 hourly | bids: 0
-- skills: Customer Support, Report Writing, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/customer-service/Balas-Chat-WhatsApp-Pelanggan-40848832
-- Perlu dukungan harian untuk membalas chat pelanggan di WhatsApp seputar pertanyaan produk dan layana
-
-## F2254 STAR Website/App Development for Fajri
-- found: 2026-12-03 18:31 | USD 250.0-750.0 fixed | bids: 170
-- skills: JavaScript, Website Design, CSS, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-development/Website-App-Development-for-Fajri
-- I’m looking for a developer who can turn the name “Fajri Solehudin” into a polished digital presence
-
-## F2253 NIST Information Security Policy Development
-- found: 2026-12-03 18:31 | USD 15.0-25.0 hourly | bids: 33
-- skills: Technical Writing, Article Writing, Research Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/technical-writing/NIST-Information-Security-Policy
-- I'm seeking an experienced professional to write an NIST-compliant information security policy for m
-
-## F2252 South American Political Events Analysis
-- found: 2026-12-03 18:31 | USD 750.0-1500.0 fixed | bids: 25
-- skills: Research, Report Writing, Content Writing, Qualitative Research, Data Analysis, Political science
-- url: https://www.freelancer.com/projects/research/South-American-Political-Events-Analysis
-- I’m putting together a series of briefs on government decisions, new laws, and major policy shifts u
-
-## F2251 Hindi & English Document Typing
-- found: 2026-12-03 18:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Proofreading, PDF, Word, Copy Typing, Typing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Hindi-English-Document-Typing
-- I have a steady flow of handwritten notes and scanned PDFs/images that need to be accurately re-type
-
-## F2250 Activate & Forward UAE Etisalat SIM
-- found: 2026-12-03 18:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Freelance, Virtual Assistant, Logistics
-- url: https://www.freelancer.com/projects/logistics-shipping/Activate-Forward-UAE-Etisalat-SIM
-- I need a Dubai-based freelancer to register a physical prepaid Etisalat by e& SIM on your own Emirat
-
-## F2249 First-Floor Walkway Structural Calculations -- 2
-- found: 2026-12-03 18:31 | GBP 250.0-750.0 fixed | bids: 42
-- skills: Civil Engineering, Structural Engineering, AutoCAD, Construction Engineering
-- url: https://www.freelancer.com/projects/civil-engineering/First-Floor-Walkway-Structural
-- I need a full set of structural calculations and a concise report for a replacement first-floor walk
-
-## F2248 Spy Film Crowd Photos
-- found: 2026-12-03 18:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: Photography, Photoshop, Illustration, Photo Editing, Public Relations, Visual Arts
-- url: https://www.freelancer.com/projects/image-processing/Spy-Film-Crowd-Photos
-- I’m filling the background of my upcoming spy movie and I need a library of authentic, model-release
-
-## F2247 Student Leads: UK & Europe
-- found: 2026-12-03 18:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Research, Leads, Web Search, Market Research, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Student-Leads-Europe
-- I’m expanding my overseas education service and need a reliable partner who can deliver fresh, accur
-
-## F2246 STAR Copy Web Data into Excel
-- found: 2026-12-03 18:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Mining, Data Scraping
-- url: https://www.freelancer.com/projects/data-mining/Copy-Web-Data-into-Excel
-- I have a set of websites and online directories that need to be mined for specific information. Your
-
-## F2245 HOT STAR Manajemen Akun Media Sosial
-- found: 2026-12-03 18:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Internet Marketing, Data Processing, Data Entry, Excel, Instagram, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Manajemen-Akun-Media-Sosial
-- Saya mencari seorang spesialis media sosial yang dapat benar-benar mengambil alih pengelolaan akun-a
-
-## F2244 STAR Data Entry & Web Copy Refresh
-- found: 2026-12-03 18:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Copywriting, Data Processing, SEO, CMS, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/seo/Data-Entry-Web-Copy-Refresh
-- I need reliable support on two fronts: first, entering a backlog of information into the spreadsheet
-
-## F2243 STAR Data Entry Internee Fresh (US Only) -- 2
-- found: 2026-12-03 18:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Customer Service
-- url: https://www.freelancer.com/projects/data-processing/Data-Entry-Internee-Fresh-Only
-- I need a detail-minded US-based intern to keep the product catalog on my online store accurate and u
-
-## F2242 AI-Powered Document Writer
-- found: 2026-12-03 18:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, PDF, Article Writing, Resumes, Natural Language Processing, AI Model Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Powered-Document-Writer
-- I want to create a small-footprint AI assistant that can both generate fresh documents from brief pr
-
-## F2241 STAR Virtual Assistant Needed - Data Entry, Research & AI Content
-- found: 2026-12-03 18:31 | USD 10.0-100.0 fixed | bids: 41
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/Virtual-Assistant-Needed-Data-Entry
-- Looking for a reliable VA for online data entry, research, and AI-assisted content creation. Must be
-
-## F2240 Content Writer Needed for Multiple Blog Articles
-- found: 2026-12-03 18:31 | USD 250.0-750.0 fixed | bids: 59
-- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Content-Writer-Needed-for-Multiple
-- I’m building a content series that shows business owners and other key decision-makers exactly how t
-
-## F2239 Growth Leader, Full-Stack Developer and SEO Growth Leader all in one person.
-- found: 2026-12-03 18:31 | USD 250.0-750.0 fixed | bids: 180
-- skills: SEO, Google Analytics, Website Management, Node.js, PostgreSQL, Typescript
-- url: https://www.freelancer.com/projects/website-management/Growth-Leader-Full-Stack-Developer
-- Senior Full-Stack Developer, SEO Expert & Website Growth Manager Growth Manager - Long-Term Position
