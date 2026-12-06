@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 02:31 Istanbul
+updated: 2026-12-06 03:31 Istanbul
+
+## F2969 Polish Content to Native US English
+- found: 2026-12-06 03:31 | USD 2.0-35.0 hourly | bids: 26
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/copy-editing/Polish-Content-Native-English
+- I need fresh eyes on a document that will be read by everyday US customers. The grammar is mostly fi
+
+## F2968 Full Website Content Proofread
+- found: 2026-12-06 03:31 | USD 2.0-60.0 hourly | bids: 37
+- skills: Copywriting, Proofreading, Editing, Article Rewriting, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-writing/Full-Website-Content-Proofread
+- I need an eagle-eyed proofreader to give my business website a complete, top-to-bottom review. Beyon
+
+## F2967 Natural Indian Beauty Product Descriptions
+- found: 2026-12-06 03:31 | INR 1250.0-2500.0 hourly | bids: 9
+- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/branding/Natural-Indian-Beauty-Product
+- I’m preparing a new line of authentic Indian beauty products and need clear, engaging product descri
+
+## F2966 Entry level article, content and blog writing task
+- found: 2026-12-06 03:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/seo-writing/Entry-level-article-content-blog
+- I need a reliable writer to produce fresh, engaging articles for publication in the health and lifes
+
+## F2965 Dubai-Based Sourcing & Buying Agent for Authentic Designer Perfume Wholesale
+- found: 2026-12-06 03:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Product Sourcing, Sales, Supplier Sourcing, Logistics, Inventory Management, Market Research
+- url: https://www.freelancer.com/projects/sourcing/Dubai-Based-Sourcing-Buying-Agent
+- I’m looking for someone **living in Dubai** who knows the local designer perfume wholesale market an
 
 ## F2964 CCTV Layout for Home
 - found: 2026-12-06 02:31 | INR 400.0-750.0 hourly | bids: 1
@@ -5703,51 +5733,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: JavaScript, Python, NoSQL Couch & Mongo, Node.js, OpenAI, Prompt Engineering
 - url: https://www.freelancer.com/projects/ai-chatbot/OpenAI-Powered-Support-Chatbot
 - I want to create a production-ready chatbot that reliably answers our customer support questions by 
-
-## F2014 Manhattan Item Pickup Assistant
-- found: 2026-12-03 02:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Freelance, Logistics, Delivery, Customer Service, Time Management, Appointment Setting
-- url: https://www.freelancer.com/projects/delivery/Manhattan-Item-Pickup-Assistant
-- The task is straightforward: meet my contact at a specified Manhattan location, collect a single ite
-
-## F2013 Maryland Barndominium Architectural Plans
-- found: 2026-12-03 02:31 | USD 250.0-750.0 fixed | bids: 68
-- skills: Building Architecture, Home Design, Structural Engineering, AutoCAD, Interior Design, Drafting
-- url: https://www.freelancer.com/projects/building-designer/Maryland-Barndominium-Architectural
-- # Architectural Designer Needed – 50′ × 100′ Barndominium / Pole Barn I am looking for an experienc
-
-## F2012 Affordable Facebook Ads Growth Support
-- found: 2026-12-03 02:31 | AUD 15.0-25.0 hourly | bids: 57
-- skills: Graphic Design, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Affordable-Facebook-Ads-Growth-Support
-- I need someone to help my small business with face book advertising. I will provide creatives. We ar
-
-## F2011 Safety & Quality Training PowerPoints
-- found: 2026-12-03 02:31 | USD 15.0-25.0 hourly | bids: 47
-- skills: Research, Powerpoint, Technical Writing, Research Writing, Training Development, Safety Consulting
-- url: https://www.freelancer.com/projects/training-development/Safety-Quality-Training-PowerPoints
-- I need PowerPoint presentations to train factory, warehouse, or field workers on safety and quality 
-
-## F2010 Long-Term Online Assistant (6~10h/day)
-- found: 2026-12-03 02:31 | USD 2.0-8.0 hourly | bids: 19
-- skills: JavaScript, Linux, PCB Layout, AutoCAD, Real Estate, Construction
-- url: https://www.freelancer.com/projects/pcb-layout/Long-Term-Online-Assistant-day
-- I’m looking for one dependable person to help me out with some simple, day-to-day online tasks on a 
-
-## F2009 Australian CA/CPA Statement Certification
-- found: 2026-12-03 02:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Accounting, Finance, Financial Analysis, Bookkeeping, Xero, Tax Compliance
-- url: https://www.freelancer.com/projects/financial-analysis/Australian-CPA-Statement-Certification
-- My bookkeeping for the last financial year is fully reconciled and sitting in Xero, complete with tr
-
-## F2008 Healthcare recruiter: find radiology techs in Dallas-Fort Worth, paid per verified sign-up
-- found: 2026-12-03 02:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Human Resources, Leads, Web Search, Recruitment, Linkedin, Healthcare Sales
-- url: https://www.freelancer.com/projects/linkedin/Healthcare-recruiter-find-radiology
-- RadCover is a new app in Dallas-Fort Worth (Texas, USA) where hospitals, ERs and imaging centers pos
-
-## F2007 Dropshipping Home Workout Store Setup
-- found: 2026-12-03 02:31 | USD 30.0-250.0 fixed | bids: 135
-- skills: Website Design, SEO, Shopping Cart Integration, eCommerce, eBay, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Dropshipping-Home-Workout-Store-Setup
-- This project covers everything needed to launch a ready-to-sell dropshipping store that centres on h
