@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 00:01 Istanbul
+updated: 2026-12-07 01:01 Istanbul
+
+## F3229 Improve Car Marketplace Listings
+- found: 2026-12-07 01:01 | GBP 10.0-15.0 fixed | bids: 30
+- skills: Copywriting, Internet Marketing, SEO, Sales, Bulk Marketing, Advertising
+- url: https://www.freelancer.com/projects/content-writing/Improve-Car-Marketplace-Listings
+- I need my existing car listings on Facebook Marketplace and Gumtree improved to generate more messag
+
+## F3228 STAR Update Inventory Records Accurately
+- found: 2026-12-07 01:01 | USD 15.0-25.0 hourly | bids: 34
+- skills: Data Processing, Data Entry, Excel, Microsoft Access, Inventory Management, Data Cleansing
+- url: https://www.freelancer.com/projects/inventory-management/Update-Inventory-Records-Accurately
+- I need my inventory and stock records updated from paper records, invoices, and supplier documents. 
+
+## F3227 English Website Content Writer Needed
+- found: 2026-12-07 01:01 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/blog-writing/English-Website-Content-Writer-Needed
+- I need clear, engaging English blog articles and website posts that explain my services or products 
+
+## F3226 Realistic Album Cover Reproduction
+- found: 2026-12-07 01:01 | GBP 250.0-750.0 fixed | bids: 87
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Realistic-Album-Cover-Reproduction
+- I need an album cover recreated with high fidelity to the original. Requirements: - Copy the exact
+
+## F3225 Psychotherapy Center Social Media Marketing
+- found: 2026-12-07 01:01 | USD 15.0-25.0 hourly | bids: 22
+- skills: Copywriting, Facebook Marketing, Analytics, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-creation/Psychotherapy-Center-Social-Media
+- I'm seeking a skilled social media marketer to help increase inquiries for our online therapy appoin
+
+## F3224 Recruiting Applicants to Support Business Growth
+- found: 2026-12-07 01:01 | USD 30.0-250.0 fixed | bids: 9
+- skills: SEO, Sales, Advertising, Market Research, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Recruiting-Applicants-Support-Business
+- I need support to grow and expand my business by finding more customers online across my country. My
+
+## F3223 Family Photo Enhancement
+- found: 2026-12-07 01:01 | USD 30.0-250.0 fixed | bids: 67
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/graphic-design/Family-Photo-Enhancement-40853536
+- I need a family photo edited to look more polished and natural. Requirements: - Improve lighting a
+
+## F3222 STAR Slack Workspace Admin JSON Export Specialist
+- found: 2026-12-07 01:01 | USD 250.0-750.0 fixed | bids: 18
+- skills: Data Processing, Software Development, API, Data Analysis, Data Integration, Slack
+- url: https://www.freelancer.com/projects/slack/Slack-Workspace-Admin-JSON-Export
+- We are seeking software companies, startup founders, developers and Slack workspace administrators w
 
 ## F3221 Merge Couples Into Abbey Road Photo
 - found: 2026-12-07 00:01 | USD 10.0-30.0 fixed | bids: 53
@@ -5235,57 +5283,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Software Architecture, CRM
 - url: https://www.freelancer.com/projects/software-architecture/Brevo-Automation-Specialist-Needed
 - I rely on Brevo (formerly Sendinblue) for all of my CRM and subscriber outreach on multiple web site
-
-## F2349 Vintage Rock Drum Tracks x10
-- found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 12
-- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/music-production/Vintage-Rock-Drum-Tracks
-- I have ten finished song demos that already include guide drums, and I now need those parts recreate
-
-## F2348 Experienced Japa Caretaker Needed
-- found: 2026-12-04 00:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Health, Care Management
-- url: https://www.freelancer.com/projects/care-management/Experienced-Japa-Caretaker-Needed
-- EchoSoul Mom Care (a specialized maternal and newborn care vertical under the EchoSoul brand, known 
-
-## F2347 US-Based Operation Support Specialist
-- found: 2026-12-04 00:31 | USD 5.0-40.0 hourly | bids: 6
-- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, Web Search, Recruitment
-- url: https://www.freelancer.com/projects/social-media-management/Based-Operation-Support-Specialist
-- I’m looking for a dependable U.S.-based virtual assistant to keep our hiring pipeline moving smoothl
-
-## F2346 STAR Quick easy task: Check 500 Amazon Links for broken links
-- found: 2026-12-04 00:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Virtual Assistant, Customer Service
-- url: https://www.freelancer.com/projects/amazon/Quick-easy-task-Check-Amazon
-- I have roughly 500 Amazon product links published on my site and I need a quick, sweep to catch any 
-
-## F2345 Suppress Negative Google Article
-- found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 39
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-creation/Suppress-Negative-Google-Article
-- I need help reducing the visibility of a specific webpage — a companies house result that appears wh
-
-## F2344 Hiring: Freelance Digital Marketing & SEO Specialist – Velaro
-- found: 2026-12-04 00:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Hiring-Freelance-Digital-Marketing-SEO
-- We are looking for an experienced freelancer to grow our footwear ecommerce brand, Velaro. Responsi
-
-## F2343 STAR DocuSign Templates & Security Overhaul
-- found: 2026-12-04 00:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: Branding, Change Management, System Administration, Workflow Automation
-- url: https://www.freelancer.com/projects/workflow-automation/DocuSign-Templates-Security-Overhaul
-- I need you to take full ownership of our DocuSign environment, starting with a complete rebuild of t
-
-## F2342 STAR Updating ASP.NET Web Forms, VB.NET, SQL Server to latest version of web forms - Only Bid if your a senior full stack dev - Don't waste my time FIXED PRICE
-- found: 2026-12-04 00:31 | GBP 250.0-750.0 fixed | bids: 154
-- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
-- url: https://www.freelancer.com/projects/javascript/Updating-ASP-NET-Web-Forms-40849216
-- Full-Stack Developer Needed to Upgrade Existing Website, Backend, Features & Mobile Compatibility #
-
-## F2341 Sports Construction SEO Content Overhaul
-- found: 2026-12-04 00:31 | USD 1500.0-3000.0 fixed | bids: 63
-- skills: SEO, Link Building, Article Writing, Content Writing, SEO Auditing, SEO Writing
-- url: https://www.freelancer.com/projects/keyword-research/Sports-Construction-SEO-Content-Overhaul
-- SEO Content Specialist for Sports Construction Website – 66 Existing Pages + 30 Local SEO Pages Job
