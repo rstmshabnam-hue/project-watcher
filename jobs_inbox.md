@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 03:01 Istanbul
+updated: 2026-12-06 05:01 Istanbul
 
 ## J545 Seyahat Acentesi İş Geliştirme Uzmanı
 - Avenzo Travel Tech | Beyoglu, Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 03:01
