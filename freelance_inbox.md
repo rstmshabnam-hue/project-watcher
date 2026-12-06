@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 23:01 Istanbul
+updated: 2026-12-07 00:01 Istanbul
+
+## F3221 Merge Couples Into Abbey Road Photo
+- found: 2026-12-07 00:01 | USD 10.0-30.0 fixed | bids: 53
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/photo-compositing/Merge-Couples-Into-Abbey-Road
+- I have two photos of different couples walking across Abbey Road in London and need them professiona
+
+## F3220 Copy Images Into Word Accurately
+- found: 2026-12-07 00:01 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Data Entry, Proofreading, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Copy-Images-Into-Word-Accurately
+- I need text copied accurately from images, screenshots, or scanned pages into a Word document. The f
+
+## F3219 Proofread and Polish 5,000 Words
+- found: 2026-12-07 00:01 | CAD 15.0-25.0 hourly | bids: 44
+- skills: Proofreading, Technical Writing, Editing, Article Rewriting, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/microsoft-word/Proofread-Polish-Words
+- I need a 5,000-word document proofread in both PDF and Microsoft Word formats. Please use the Word f
+
+## F3218 Generate High-Intent Quality Leads
+- found: 2026-12-07 00:01 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Marketing, Leads, Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/lead-generation/Generate-High-Intent-Quality-Leads
+- I need to improve lead generation by attracting more qualified prospects who are ready to buy soon. 
+
+## F3217 Enterprise IT Program Manager CV Templates
+- found: 2026-12-07 00:01 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Ghostwriting, Resumes, CV Design
+- url: https://www.freelancer.com/projects/cv-design/Enterprise-Program-Manager-Templates
+- I need 10 polished, editable CV/resume templates for a senior Program Manager with 20+ years of IT i
+
+## F3216 Detailed Microbial Bioethanol Review
+- found: 2026-12-07 00:01 | USD 15.0-25.0 hourly | bids: 23
+- skills: Research, Scientific Research, Biotechnology, Chemical Engineering, Research Writing, Microbiology
+- url: https://www.freelancer.com/projects/biotechnology/Detailed-Microbial-Bioethanol-Review
+- I need a detailed scientific review paper on microbial bioprocessing for bioethanol production from 
+
+## F3215 Convert and Merge Word Files
+- found: 2026-12-07 00:01 | CAD 15.0-25.0 hourly | bids: 29
+- skills: Editing, PDF, Word Processing, Writing, Office 365, Writing Tutoring
+- url: https://www.freelancer.com/projects/pdf/Convert-Merge-Word-Files
+- I need Word files converted to PDF and merged into one final PDF in the same order as the original W
+
+## F3214 Custom Rap Birthday Performance
+- found: 2026-12-07 00:01 | GBP 250.0-750.0 fixed | bids: 1
+- skills: Music, Audio Production, Music Production
+- url: https://www.freelancer.com/projects/music-production/Custom-Rap-Birthday-Performance
+- I need a talented rapper for a big birthday party. Requirements: - Custom rap, focusing on: - Li
+
+## F3213 Custom Rap Birthday Performance -- 2
+- found: 2026-12-07 00:01 | GBP 250.0-750.0 fixed | bids: 2
+- skills: Music, Audio Production, Music Production
+- url: https://www.freelancer.com/projects/music-production/Custom-Rap-Birthday-Performance-40853484
+- I need a talented rapper for a big birthday party. Requirements: - Custom rap, focusing on: - Li
+
+## F3212 HOT STAR Build Secure E-Commerce Backend
+- found: 2026-12-07 00:01 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: JavaScript, Website Design, HTML, Stripe, Payment Gateway Integration, Backend Development
+- url: https://www.freelancer.com/projects/backend-development/Build-Secure-Commerce-Backend
+- E-commerce Backend Development for Custom Website I'm looking for an experienced backend developer
+
+## F3211 STAR Excel Dashboard and PowerPoint Deck
+- found: 2026-12-07 00:01 | USD 2.0-8.0 hourly | bids: 25
+- skills: Data Processing, Data Entry, Excel, Powerpoint, Report Writing, Business Intelligence
+- url: https://www.freelancer.com/projects/data-visualization/Excel-Dashboard-PowerPoint-Deck
+- I need a professional Excel dashboard built from an existing Excel file or spreadsheet, focused on c
+
+## F3210 Link Building Specialist for a Dubai Home Services Website
+- found: 2026-12-07 00:01 | USD 2.0-8.0 hourly | bids: 27
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Link-Building-Specialist-for-Dubai
+- Job title: Link Building Specialist for a Dubai Home Services Website We’re looking for an experien
+
+## F3209 STAR E-commerce Operations Support Executive
+- found: 2026-12-07 00:01 | EUR 30.0-250.0 fixed | bids: 15
+- skills: Data Entry, Product Sourcing, Sales, Customer Support, Order Processing, Inventory Management
+- url: https://www.freelancer.com/projects/customer-support/commerce-Operations-Support-Executive
+- Part-Time E-commerce Operations, Sales & Customer Support Executive Remote | India | Part-Time Contr
+
+## F3208 High-Impact Clothing Sale Ad
+- found: 2026-12-07 00:01 | USD 250.0-750.0 fixed | bids: 93
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Advertisement Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/advertisement-design/High-Impact-Clothing-Sale
+- I am launching a limited-time promotion for my clothing brand and need a social media advertisement 
 
 ## F3207 Laundry Pod Formula & Manufacturing SOP
 - found: 2026-12-06 23:01 | INR 600.0-1500.0 fixed | bids: 0
@@ -5205,57 +5289,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: SEO, Link Building, Article Writing, Content Writing, SEO Auditing, SEO Writing
 - url: https://www.freelancer.com/projects/keyword-research/Sports-Construction-SEO-Content-Overhaul
 - SEO Content Specialist for Sports Construction Website – 66 Existing Pages + 30 Local SEO Pages Job
-
-## F2340 Sheet-Metal Fabrication Drawings Needed
-- found: 2026-12-03 23:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: CAD/CAM, Solidworks, AutoCAD, Manufacturing Design, Product Design, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Sheet-Metal-Fabrication-Drawings-Needed
-- I’m ready to move a new sheet-metal assembly into production and need a seasoned designer to turn my
-
-## F2339 Provide Turnitin Class Enrollment Key
-- found: 2026-12-03 23:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Customer Support, User Interface / IA, Technical Support, Online Writing, Account Management, Administrative Support
-- url: https://www.freelancer.com/projects/account-management/Provide-Turnitin-Class-Enrollment-Key
-- I want to make a Turnitin Accoitn need Enrollment key and class
-
-## F2338 Water Heater Replacement
-- found: 2026-12-03 23:31 | USD 100.0-300.0 fixed | bids: 49
-- skills: Engineering, Mechanical Engineering, Heating Systems, Piping, Plumbing
-- url: https://www.freelancer.com/projects/plumbing/Water-Heater-Replacement-40849148
-- I need a design checked, Current system I have is Lochinvar CWN360 with RJS 120 tank. Current piping
-
-## F2337 Pianist for Office Holiday Event - Dallas, Texas
-- found: 2026-12-03 23:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Music
-- url: https://www.freelancer.com/projects/eventplanning/Pianist-for-Office-Holiday-Event
-- Next Thursday, December 10th, from 6-8 PM our office will hold a festive gathering and the heartbeat
-
-## F2336 Book writing - children's literature and storytelling.
-- found: 2026-12-03 23:31 | USD 10.0-30.0 fixed | bids: 39
-- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Fiction
-- url: https://www.freelancer.com/projects/creative-writing/Book-writing-children-literature
-- Children's Book Writer / Ghostwriter Wanted I am seeking an experienced children's book writer or pr
-
-## F2335 Realistic Book Illustration
-- found: 2026-12-03 23:31 | GBP 250.0-750.0 fixed | bids: 121
-- skills: Illustrator, Illustration
-- url: https://www.freelancer.com/projects/illustration/Realistic-Book-Illustration
-- I'm seeking a skilled illustrator for a book project. The illustrations need to be realistic and pri
-
-## F2334 Instagram Engagement & Follower Boost
-- found: 2026-12-03 23:31 | USD 10.0-30.0 fixed | bids: 26
-- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Engagement-Follower-Boost
-- I need a concentrated push on one Instagram post so it snowballs in likes and shares, then turns tha
-
-## F2333 STAR Sales MIS Trend Analysis Report
-- found: 2026-12-03 23:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Processing, Excel, Statistics, Data Visualization, Data Analysis, Power BI
-- url: https://www.freelancer.com/projects/data-analysis/Sales-MIS-Trend-Analysis-Report
-- I need an experienced analyst-writer to turn raw sales data into a concise MIS that I can review eve
-
-## F2332 U.S. AI Business Growth Partner
-- found: 2026-12-03 23:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Project Management, Sales, Proposal Writing, Software Development, Software Sales, Business Development
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Business-Growth-Partner
-- I’m looking for a partner in the U.S. to help build an AI and software business. I’ve worked in AI f
