@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 21:01 Istanbul
+updated: 2026-12-06 22:01 Istanbul
+
+## F3194 Advanced Algebra Research Support
+- found: 2026-12-06 22:01 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Research, Matlab and Mathematica, Technical Writing, Statistics, Research Writing, Mathematics
+- url: https://www.freelancer.com/projects/geometry/Advanced-Algebra-Research-Support
+- I need support with an advanced mathematics research or technical project focused on algebra, geomet
+
+## F3193 Blackbox Pentest of Single, Fixed IP -- 2
+- found: 2026-12-06 22:01 | USD 30.0-250.0 fixed | bids: 26
+- skills: Web Security, Computer Security, Technical Writing, Penetration Testing, Digital Forensics
+- url: https://www.freelancer.com/projects/web-security/Blackbox-Pentest-Single-Fixed
+- Black-box, unauthenticated pentest against one public static IP.
+
+## F3192 Instagram Photo Editing
+- found: 2026-12-06 22:01 | INR 2000.0-5000.0 fixed | bids: 13
+- skills: Photography, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Instagram-Photo-Editing
+- I'm looking for a skilled photo editor to enhance my Instagram photos for posts. Requirements: - E
+
+## F3191 Boost Local SEO for Zien Solutions
+- found: 2026-12-06 22:01 | USD 99.0-100.0 fixed | bids: 55
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Squarespace
+- url: https://www.freelancer.com/projects/squarespace/Boost-Local-SEO-for-Zien
+- Local SEO Specialist for IT & Cybersecurity Company (Washington DC / Northern VA / MD) – Squarespace
+
+## F3190 Setup Gmail Bisnis Berbasis Domain
+- found: 2026-12-06 22:01 | USD 8.0-15.0 hourly | bids: 12
+- skills: SEO, Branding, Web Hosting, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Setup-Gmail-Bisnis-Berbasis-Domain
+- Saya membutuhkan setup Gmail bisnis untuk mengirim dan menerima email menggunakan domain sendiri. S
+
+## F3189 HOT STAR Financial Analysis and Investment Research Expert
+- found: 2026-12-06 22:01 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Excel, Financial Research, Business Analysis, Financial Analysis, Data Analysis, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-modeling/Financial-Analysis-Investment-Research
+- I turn complex financial data into clear, accurate, and actionable intelligence — with real experien
+
+## F3188 Vectorize AI Christmas T-Shirt Design
+- found: 2026-12-06 22:01 | USD 30.0-250.0 fixed | bids: 108
+- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Adobe Illustrator, Vector Design
+- url: https://www.freelancer.com/projects/vector-design/Vectorize-Christmas-Shirt-Design
+- I need my AI-created Christmas T-shirt design converted into a clean, scalable vector file that can 
 
 ## F3187 Promotional Website Copywriting
 - found: 2026-12-06 21:01 | INR 750.0-1250.0 hourly | bids: 24
@@ -5223,129 +5265,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Data Entry, Excel, Virtual Assistant, Software Testing, Analytics, Internet Research
 - url: https://www.freelancer.com/projects/software-testing/Virtual-Assistant-Tester
 - I run a fast-growing AI software studio and I’m looking for a dependable assistant who is already in
-
-## F2317 Publish Permanent Pakistani Website Backlink
-- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Publish-Permanent-Pakistani-Website
-- Looking for a reliable freelancer to publish a permanent backlink on a well-known, active, high-traf
-
-## F2316 Quitting porn & masturbation
-- found: 2026-12-03 21:31 | INR 600.0-4000.0 fixed | bids: 5
-- skills: Customer Support, Biology, Health, Psychology, Personal Development, Health Planning
-- url: https://www.freelancer.com/projects/personal-development/Quitting-porn-masturbation
-- Help me quit masturbation & pornography ! Be with me throughout this long/short journey until the a
-
-## F2315 STAR Source Ungated Amazon Grocery Supplier
-- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Data Entry, Excel, Web Search, Supplier Sourcing, eBay, Market Research
-- url: https://www.freelancer.com/projects/amazon/Source-Ungated-Amazon-Grocery-Supplier
-- I’m preparing to expand my Amazon catalogue into the Grocery category but want to avoid lengthy unga
-
-## F2314 Local Laptop Support Across Europe
-- found: 2026-12-03 21:31 | GBP 20.0-250.0 fixed | bids: 2
-- skills: Customer Support, Virtual Assistant, Customer Service, Computer Support
-- url: https://www.freelancer.com/projects/customer-service/Local-Laptop-Support-Across-Europe
-- You’ll act as our hands-on IT partner in the United Kingdom, Ireland and Spain, stepping in whenever
-
-## F2313 AutoCAD Assembly Drawing Needed
-- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: Engineering, AutoCAD, Engineering Drawing, Drafting, Mechanical Design
-- url: https://www.freelancer.com/projects/mechanical-design/AutoCAD-Assembly-Drawing-Needed
-- I have a mechanical product that needs to be turned into a clear, professional assembly drawing. You
-
-## F2312 Finalize Industrial ESP32 PCB Design
-- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 20
-- skills: Electronics, Electrical Engineering, PCB Layout, Thermal Analysis, Altium Designer, Audio Engineering
-- url: https://www.freelancer.com/projects/altium-designer/Finalize-Industrial-ESP-PCB-Design
-- We are looking for a skilled Hardware & PCB Design Engineer (Altium Designer) to audit, optimize, an
-
-## F2311 U.S. Liaison for Startup Requirements
-- found: 2026-12-03 21:31 | USD 750.0-1500.0 fixed | bids: 1
-- skills: Copywriting, Project Management, Technical Writing, Report Writing, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/project-management/Liaison-for-Startup-Requirements
-- I’m an experienced software engineer who often fields inquiries from U.S.-based startups looking to 
-
-## F2310 50/50 Partnership Agreement Draft
-- found: 2026-12-03 21:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Legal, Contracts, Legal Research, Legal Writing, Business Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/contract-management/Partnership-Agreement-Draft-40849072
-- I need a comprehensive partnership agreement for two partners starting a new business together with 
-
-## F2309 Secure $1M Entry-Level Job Placement
-- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Human Resources, Employment Law, Customer Service, Talent Acquisition, Construction, Workforce Management
-- url: https://www.freelancer.com/projects/customer-service/Secure-Entry-Level-Job-Placement
-- I’m searching for a recruiter with proven connections who can place me directly into an entry-level 
-
-## F2308 STAR Real Estate Skip Tracing
-- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Data Processing, Data Entry, Research, Excel, Email Handling, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Real-Estate-Skip-Tracing
-- I’m working with a spreadsheet of property addresses and recorded owners and need every owner on tha
-
-## F2307 STAR Dashboard Power BI e Informe
-- found: 2026-12-03 21:31 | USD 10.0-30.0 fixed | bids: 16
-- skills: Visual Basic, Data Processing, Excel, Powerpoint, Business Intelligence, Business Analytics
-- url: https://www.freelancer.com/projects/power-bi/Dashboard-Power-Informe
-- Necesito tener listo en 24 horas un dashboard en Power BI (.pbix) y un informe estratégico de exacta
-
-## F2306 STAR Launch-Ready Shopify Food Store
-- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 253
-- skills: Website Design, SEO, eCommerce, HTML, Shopify Templates, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Launch-Ready-Shopify-Food-Store
-- My Shopify account is open, a theme is installed, and a few demo products sit in the catalogue—but t
-
-## F2305 US-Based Digital Marketing Specialist - Online Reputation & Brand Visibility
-- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Internet Marketing, SEO, Social Media Marketing, Digital Marketing, Content Marketing, Brand Management
-- url: https://www.freelancer.com/projects/digital-marketing/Based-Digital-Marketing-Specialist-40849038
-- # US-Based Digital Marketing Specialist – Online Reputation & Brand Visibility #Job Overview We are
-
-## F2304 Gather 200 Global Form Responses
-- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Data Entry, Market Research, Email Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/data-collection/Gather-Global-Form-Responses
-- I need 200 genuine submissions to my Google Form. The form is open to the general public, so you can
-
-## F2303 200 Pan-India Google Form Responses
-- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Data Processing, Data Entry, Market Research, Data Visualization, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Pan-India-Google-Form-Responses
-- I need 200 genuine Google Form submissions from adults living across India. The target pool is the g
-
-## F2302 STAR Indian Land Mapping on Google Maps
-- found: 2026-12-03 21:31 | GBP 10.0-20.0 fixed | bids: 9
-- skills: Cartography & Maps, Google Earth, Geospatial, Google Maps API, Geographical Information System (GIS), Data Visualization
-- url: https://www.freelancer.com/projects/geographical-information-system/Indian-Land-Mapping-Google-Maps
-- I need an Indian land map accurately drawn on Google Maps. Requirements: - Land boundary with area
-
-## F2301 Retail NLP Maintenance & Patterns
-- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Java, Python, Data Processing, Software Architecture, Machine Learning (ML), Data Mining
-- url: https://www.freelancer.com/projects/natural-language-processing/Retail-NLP-Maintenance-Patterns
-- I need steady, part-time help (about four hours every week) to keep my retail support platforms heal
-
-## F2300 College Varsity Merch Design
-- found: 2026-12-03 21:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-illustrator/College-Varsity-Merch-Design
-- I’m putting together a fresh range of college T-shirts and hoodies and need print-ready artwork in a
-
-## F2299 Sports Jersey Graphic Designer Needed
-- found: 2026-12-03 21:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Graphic Design, Photoshop, Illustrator, Fashion Design, T-Shirts, Corel Draw
-- url: https://www.freelancer.com/projects/corel-draw/Sports-Jersey-Graphic-Designer-Needed
-- I need a designer who can jump straight into creating eye-catching football (soccer) jerseys. The fi
-
-## F2298 Humanize AI-Written History Paper
-- found: 2026-12-03 21:31 | USD 30.0-250.0 fixed | bids: 70
-- skills: Research, Proofreading, Editing, Research Writing, Article Rewriting, History
-- url: https://www.freelancer.com/projects/ai-writing/Humanize-Written-History-Paper
-- I need a research paper on history that was generated by AI to be rewritten in a more human manner. 
-
-## F2297 US SSDI Facebook Lead Generation
-- found: 2026-12-03 21:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Internet Marketing, Sales, Google Adwords, Facebook Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/SSDI-Facebook-Lead-Generation
-- I’m ready to launch new Facebook Instant Form campaigns for the U.S. Social Security Disability Insu
