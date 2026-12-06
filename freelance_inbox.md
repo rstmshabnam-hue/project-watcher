@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 07:31 Istanbul
+updated: 2026-12-06 08:31 Istanbul
+
+## F3017 Pathology Lab Partnership Discussion
+- found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Project Management, Research, Report Writing, Research Writing, Market Research, Healthcare Sales
+- url: https://www.freelancer.com/projects/business-development/Pathology-Lab-Partnership-Discussion
+- I’d like to speak directly with owners or decision-makers of established pathology laboratories abou
+
+## F3016 HVAC Systems Upgrade
+- found: 2026-12-06 08:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Mechanical Engineering, Air Conditioning, Heating Systems, HVAC, Energy Auditing
+- url: https://www.freelancer.com/projects/hvac/HVAC-Systems-Upgrade
+- I need a skilled mechanical engineer to help upgrade my heating and air conditioning systems. The go
+
+## F3015 Vector Patterns for Print & Cut
+- found: 2026-12-06 08:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, SVG, Pattern Design
+- url: https://www.freelancer.com/projects/vector-design/Vector-Patterns-for-Print-Cut
+- I need a skilled vector designer to build a library of intricate patterns that work flawlessly for b
+
+## F3014 Esterification of Citric Acid -- 2
+- found: 2026-12-06 08:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Engineering, Mechanical Engineering, Electrical Engineering, Chemical Engineering, Alchemist
+- url: https://www.freelancer.com/projects/engineering/Esterification-Citric-Acid
+- I need someone based in India who has a laboratory or access to one who can perform the esterificati
+
+## F3013 Precise PDF-to-Word Replication
+- found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Graphic Design, Proofreading, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Precise-PDF-Word-Replication-40852527
+- I have a text-based PDF where all the text is already selectable; there is no scanning or OCR work i
+
+## F3012 STAR IAAP WCAG Audit for SEBI Website
+- found: 2026-12-06 08:31 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: JavaScript, Python, Django, HTML, Accessibility, JAWS
+- url: https://www.freelancer.com/projects/accessibiliy/IAAP-WCAG-Audit-for-SEBI
+- TITLE: IAAP-Certified WCAG 2.1 AA Accessibility Audit of a SEBI-Regulated Website (India) – Report +
+
+## F3011 HOT STAR macOS 15 Packet Tracer Submission
+- found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: System Admin, Computer Security, Troubleshooting, Cisco, Network Administration, Technical Documentation
+- url: https://www.freelancer.com/projects/network-security/macOS-Packet-Tracer-Submission
+- I have a pre-written Cisco Packet Tracer lab waiting in my Mercor Dawn dashboard. What I need is a f
 
 ## F3010 Durable Sustainable Apparel Design
 - found: 2026-12-06 07:31 | INR 600.0-1500.0 fixed | bids: 2
@@ -5649,99 +5691,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Product Sourcing, Supplier Sourcing, Inventory Management, Marketing Strategy, Data Analytics, Transfer Pricing
 - url: https://www.freelancer.com/projects/finance-transformation/Procurement-Transformation-Analytics
 - Project accomplished- Led, Managed and Delivered 1. Direct Procurement & Strategic Sourcing Manageme
-
-## F2069 Professional Freelancer Bio Creation
-- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Copywriting, Proofreading, Editing, Creative Writing, Catch Phrases, Content Writing
-- url: https://www.freelancer.com/projects/editing/Professional-Freelancer-Bio-Creation
-- I’d like a writer who can turn my name—Faizan Uddin—into a compelling, polished narrative I can plac
-
-## F2068 STAR Rockwell Studio 5000 PLC Ladder Programs
-- found: 2026-12-03 07:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: Electronics, Matlab and Mathematica, Electrical Engineering, Mathematics, Debugging, Software Development
-- url: https://www.freelancer.com/projects/automation/Rockwell-Studio-PLC-Ladder-Programs
-- Need experienced Rockwell Studio 5000 programmer to create ladder logic programs for a PLC class. De
-
-## F2067 STAR Handwritten Notes to Word
-- found: 2026-12-03 07:31 | INR 1250.0-2500.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Handwritten-Notes-Word-40847838
-- I have several pages of clear, printed handwritten notes that need to be typed verbatim into Microso
-
-## F2066 300-Page PDF Word Retype
-- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/Page-PDF-Word-Retype
-- I have a 300-page PDF made up of clear, typed text that needs to be recreated in Word. I want the fi
-
-## F2065 Transcribe Meeting Notes to Word
-- found: 2026-12-03 07:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Transcribe-Meeting-Notes-Word
-- I have several pages of handwritten meeting notes that I need typed into a clean, professional-looki
-
-## F2064 CorelDRAW Design Editor Needed
-- found: 2026-12-03 07:31 | INR 1000.0-3500.0 fixed | bids: 13
-- skills: Graphic Design, Photoshop, Illustrator, Editing, Photoshop Design, Design
-- url: https://www.freelancer.com/projects/coreldraw/CorelDRAW-Design-Editor-Needed
-- I need an experienced CorelDRAW designer to edit an existing design. The design requires: - Change
-
-## F2063 LinkedIn & SEO Growth for Fractional Controller -- 2
-- found: 2026-12-03 07:31 | USD 750.0-1500.0 fixed | bids: 51
-- skills: Internet Marketing, SEO, Link Building, Marketing, Linkedin, Marketing Strategy
-- url: https://www.freelancer.com/projects/linkedin/LinkedIn-SEO-Growth-for-Fractional
-- I’m seeking a marketing specialist to build my client base for a newly launched fractional controlle
-
-## F2062 Copywriting Penjualan Website Persuasif
-- found: 2026-12-03 07:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Copywriting-Penjualan-Website-Persuasif
-- Saya membutuhkan tulisan promosi yang benar-benar kreatif untuk halaman penjualan di website kami. F
-
-## F2061 Amazon FBA PPC & Product Research
-- found: 2026-12-03 07:31 | USD 2.0-8.0 hourly | bids: 8
-- skills: Internet Marketing, SEO, Google Adwords, Market Research, PPC Marketing, Data Analytics
-- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-PPC-Product-Research
-- I run a growing Amazon FBA business on the UAE marketplace and I’m ready to hand the reins of all ad
-
-## F2060 STAR Lead Generation & Sales via Email and WhatsApp Campaigns
-- found: 2026-12-03 07:31 | SGD 375.0-750.0 fixed | bids: 21
-- skills: Internet Marketing, SEO, Sales, Marketing, Leads
-- url: https://www.freelancer.com/projects/internet-marketing/Lead-Generation-Sales-via-Email
-- I’m seeking an experienced lead generation expert or sales professional specializing in Email and Wh
-
-## F2059 Retail Store Expansion Strategy
-- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Marketing, Business Analysis, Google Analytics, Market Research, Data Analysis, Business Strategy
-- url: https://www.freelancer.com/projects/business-strategy/Retail-Store-Expansion-Strategy
-- I’ve taken over a long-running retail operation and it’s time to move from simply maintaining sales 
-
-## F2058 Comprehensive E-Commerce SEO Audit
-- found: 2026-12-03 07:31 | USD 30.0-250.0 fixed | bids: 104
-- skills: Internet Marketing, SEO, Link Building, eCommerce, Google Analytics, Usability Testing
-- url: https://www.freelancer.com/projects/conversion-rate-optimization/Comprehensive-Commerce-SEO-Audit
-- I run an online store and need a fresh, expert set of eyes on everything that influences organic tra
-
-## F2057 Spain Email & Calendar Assistant
-- found: 2026-12-03 07:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Report Writing, Virtual Assistant, Customer Service, Time Management, Email Handling, Social Media Management
-- url: https://www.freelancer.com/projects/customer-service/Spain-Email-Calendar-Assistant
-- You will take full ownership of my inbox, calendar, and daily appointment scheduling while giving Sp
-
-## F2056 Maintenance and Remodeling Meta Ads Leads
-- found: 2026-12-03 07:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Facebook Marketing, Advertising, Conversion Rate Optimization, Digital Marketing, Instagram Marketing, Data Analysis
-- url: https://www.freelancer.com/projects/facebook-ads/Maintenance-Remodeling-Meta-Ads-Leads
-- I run a home-repair company that focuses on maintenance , painting, and full-scale remodeling, and I
-
-## F2055 School ERP & Future-Skills Courses Sales Partner
-- found: 2026-12-03 07:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Sales, Customer Support, Market Research, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/School-ERP-Future-Skills-Courses
-- Planrs is a Bengaluru-based EdTech company. We give schools two things in one partnership: Planrs C
-
-## F2054 Part-Time Marketer for Clinic App
-- found: 2026-12-03 07:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Sales, Marketing, Market Research, Digital Marketing, Lead Generation, Appointment Setting
-- url: https://www.freelancer.com/projects/sales/Part-Time-Marketer-for-Clinic
-- ***For people living in and around Electronic City, Bengaluru*** I need a self-driven marketing exec
