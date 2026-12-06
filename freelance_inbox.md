@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 10:31 Istanbul
+updated: 2026-12-06 11:31 Istanbul
+
+## F3063 Biology Lab Inquiry Letter
+- found: 2026-12-06 11:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Research, Medical, Research Writing, Medical Writing, Academic Writing, Writing
+- url: https://www.freelancer.com/projects/medical-research/Biology-Lab-Inquiry-Letter
+- I need a cover letter to contact a biology or medical research lab about joining their research. The
+
+## F3062 Revamp 2,700-Word Polish Story
+- found: 2026-12-06 11:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Proofreading, Editing, Fiction, Creative Writing, Word Processing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Revamp-Word-Polish-Story
+- I will hand you a 2,700-word short story about two sisters, written in Polish. The plot, characters,
+
+## F3061 Poster & Arm Photo Retouching
+- found: 2026-12-06 11:31 | USD 30.0-250.0 fixed | bids: 73
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/image-processing/Poster-Arm-Photo-Retouching
+- I have a high-resolution poster that needs two things: the subject’s arm corrected so it sits natura
+
+## F3060 Poster & Arm Photo Retouching -- 2
+- found: 2026-12-06 11:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/graphic-design/Poster-Arm-Photo-Retouching
+- I have a high-resolution poster that needs two things: the subject’s arm corrected so it sits natura
+
+## F3059 Transcribe Handwritten Notes to Word -- 2
+- found: 2026-12-06 11:31 | INR 1250.0-2500.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/data-entry/Transcribe-Handwritten-Notes-Word-40852699
+- I need my handwritten notes re-typed so they appear exactly the same in digital form. Every word, li
+
+## F3058 PDF to Word Typing ₹100–₹500
+- found: 2026-12-06 11:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/proofreading/PDF-Word-Typing-40852700
+- I have a set of English PDFs made up of clear, typed text. I simply need that text re-entered into M
+
+## F3057 Photo Arm Retouch Needed
+- found: 2026-12-06 11:31 | USD 30.0-250.0 fixed | bids: 54
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photo-Arm-Retouch-Needed
+- I have a single high-resolution portrait where the arm needs professional correction. The goal is to
+
+## F3056 Realistic Pet Portrait
+- found: 2026-12-06 11:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Illustration, Visual Arts, Creative Design, Painting, Art Consulting, Oil Painting
+- url: https://www.freelancer.com/projects/oil-painting/Realistic-Pet-Portrait
+- I need a realistic portrait painting from a photo. The subject will be a boy sailing in Long Island.
+
+## F3055 Jiomart Product Feature Articles
+- found: 2026-12-06 11:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Jiomart-Product-Feature-Articles
+- I’m preparing a series of short promotional articles that spotlight key items on Jiomart, and I want
+
+## F3054 QuarkXPress Book Layout Design
+- found: 2026-12-06 11:31 | AUD 30.0-250.0 fixed | bids: 13
+- skills: QuarkXPress, Book Design
+- url: https://www.freelancer.com/projects/quarkxpress/QuarkXPress-Book-Layout-Design
+- Layout design to my brief, set up of style sheets and master pages, for a paperback book. I will for
+
+## F3053 QuarkXPress Book Layout Design -- 2
+- found: 2026-12-06 11:31 | AUD 30.0-250.0 fixed | bids: 11
+- skills: QuarkXPress, Book Design
+- url: https://www.freelancer.com/projects/quarkxpress/QuarkXPress-Book-Layout-Design-40852678
+- Layout design to my brief, set up of style sheets and master pages, for a paperback book. I will for
+
+## F3052 CRM Setup and South African Manufacturing Market Overview
+- found: 2026-12-06 11:31 | USD 150.0-300.0 fixed | bids: 30
+- skills: Sales, Marketing, CRM, Salesforce.com, Market Research
+- url: https://www.freelancer.com/projects/crm/CRM-Setup-South-African-Manufacturing
+- We are a small business in South Africa starting to prospect and need a freelancer to set up a simpl
+
+## F3051 Engaging Social Media Copywriting
+- found: 2026-12-06 11:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Copywriting, Facebook Marketing, Marketing, Advertising, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/marketing/Engaging-Social-Media-Copywriting
+- I want concise, persuasive marketing copy written specifically for my social-media channels. The goa
+
+## F3050 Tech Blog Insight Writer Needed
+- found: 2026-12-06 11:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Research, Proofreading, Blog, Technical Writing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Tech-Blog-Insight-Writer-Needed
+- I need a reliable English-language writer who can deliver ongoing blog articles centered on technolo
+
+## F3049 STAR Daily Plant Operations Excel Report
+- found: 2026-12-06 11:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Daily-Plant-Operations-Excel-Report
+- I want a single Excel file that lets my supervisors fill out a quick form each shift and automatical
 
 ## F3048 Business Literature Review Analysis
 - found: 2026-12-06 10:31 | USD 30.0-250.0 fixed | bids: 32
@@ -5553,105 +5643,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Internet Marketing, SEO, Data Entry, Product Sourcing, Inventory Management, Market Research
 - url: https://www.freelancer.com/projects/amazon/Amazon-India-Seller-Setup-Management
 - Mujhe poora Amazon India seller account ground-up banana hai. Wholesale / resale model follow karung
-
-## F2123 Pemasaran Media Sosial Produk Fisik
-- found: 2026-12-03 10:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Copywriting, Digital Marketing, Instagram Marketing, Competitor Analysis, Content Creation, Facebook Ads
-- url: https://www.freelancer.com/projects/content-creation/Pemasaran-Media-Sosial-Produk-Fisik
-- Saya ingin meningkatkan penjualan produk fisik saya dengan kampanye media sosial yang terarah dan ko
-
-## F2122 Telegram Betting Lead Generation India
-- found: 2026-12-03 10:31 | INR 75000.0-150000.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Facebook Marketing, Market Research, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Telegram-Betting-Lead-Generation-India
-- Telegram Ads & Digital Marketing Expert – Cricket Betting Leads (India) We are looking for an exper
-
-## F2121 Boutique Scarf Supply Leads Needed
-- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Sales, Market Research, Social Media Marketing, Retail Sales, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/market-research/Boutique-Scarf-Supply-Leads-Needed
-- I produce a steady line of everyday, affordable scarves and stoles and am ready to place them in wom
-
-## F2120 STAR Responsive Consultancy Website Build
-- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 100
-- skills: JavaScript, Website Design, CSS, HTML, Bootstrap, Web Development
-- url: https://www.freelancer.com/projects/html/Responsive-Consultancy-Website-Build
-- I need a modern, fully responsive website that will showcase my professional consultancy agency and 
-
-## F2119 STAR PDFs Into Editable Word
-- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/PDFs-Into-Editable-Word
-- I have a collection of mostly-text PDF documents that I need turned into clean, fully editable Word 
-
-## F2118 Accurate Document Retyping to Plain Text
-- found: 2026-12-03 10:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Proofreading, Editing, Transcription
-- url: https://www.freelancer.com/projects/transcription/Accurate-Document-Retyping-Plain-Text
-- I have a collection of printed pages and scanned images that I need converted into a clean, error-fr
-
-## F2117 600 Genuine YouTube Subscribers Needed
-- found: 2026-12-03 10:31 | INR 3000.0-3001.0 fixed | bids: 10
-- skills: Internet Marketing, Twitter, YouTube, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/digital-marketing/Genuine-YouTube-Subscribers-Needed
-- I need 600 real, human subscribers on my YouTube channel, all of whom are genuinely interested in en
-
-## F2116 AWS Singapore to Hong Kong Migration
-- found: 2026-12-03 10:31 | HKD 6000.0-12000.0 fixed | bids: 46
-- skills: Linux, Cloud Computing, Amazon Web Services, Network Administration, Cloud Security
-- url: https://www.freelancer.com/projects/cloud-security/AWS-Singapore-Hong-Kong-Migration
-- I need a seasoned AWS specialist to move my entire production footprint from the Singapore (ap-south
-
-## F2115 STAR Web-Based E-Commerce Platform – Flash Market
-- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 124
-- skills: JavaScript, Website Design, CSS, User Interface / IA, eCommerce, HTML
-- url: https://www.freelancer.com/projects/web-development/Web-Based-Commerce-Platform-Flash
-- I want to develop a modern, responsive, and user-friendly web-based e-commerce platform called "Flas
-
-## F2114 Meta Suite Setup & Verification
-- found: 2026-12-03 10:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Facebook Marketing, Digital Marketing, Social Media Management, Instagram Marketing, Documentation, Account Management
-- url: https://www.freelancer.com/projects/facebook-marketing/Meta-Suite-Setup-Verification
-- I need an experienced Meta Business Suite specialist to build a brand-new Business Portfolio in Meta
-
-## F2113 HOT STAR Precise PDF-to-Word Conversion
-- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Graphic Design, Data Entry, Proofreading, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/word-processing/Precise-PDF-Word-Conversion-40844749
-- I have a collection of text-only PDFs that I need converted into fully editable Word or, when approp
-
-## F2112 Google Ads Setup for Travel
-- found: 2026-12-03 10:31 | INR 1500.0-12500.0 fixed | bids: 38
-- skills: Google Adwords, PPC Marketing, Keyword Research, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Travel
-- I have a brand-new Google Ads account for my travel company and I want it structured correctly from 
-
-## F2111 Handwritten Notes to Typed PDF
-- found: 2026-12-03 10:31 | INR 1250.0-2500.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/pdf/Handwritten-Notes-Typed-PDF-40848131
-- I have a small batch of handwritten notes—fewer than ten pages—that I need transcribed into a clean,
-
-## F2110 Instagram Product Poster Design
-- found: 2026-12-03 10:31 | INR 12500.0-37500.0 fixed | bids: 48
-- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Poster Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design
-- I’m looking for a designer who can create a striking poster specifically for Instagram to advertise 
-
-## F2109 Academic Review Rewrite & Figure Creation
-- found: 2026-12-03 10:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Graphic Design, Technical Writing, Editing, Ghostwriting, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Review-Rewrite-Figure-Creation
-- I have a completed review spanning materials science, biomedicine, and semiconductor research that s
-
-## F2108 STAR Automated Word Proofread and PDF Conversion
-- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/automation/Automated-Word-Proofread-PDF-Conversion
-- I need a small utility that lets a user upload a Word file—most of the time it will be a letter or o
-
-## F2107 Find Clients For Email Support
-- found: 2026-12-03 10:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Internet Marketing, Data Entry, Sales, Leads, Email Marketing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Find-Clients-For-Email-Support
-- I provide administrative coordination and customer communication, specialising in courteous, timely 
