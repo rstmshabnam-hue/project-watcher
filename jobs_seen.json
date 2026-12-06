@@ -694,22 +694,13 @@
 "li:4496137835": 1796536877,
 "li:4496175540": 1796536877,
 "li:4498934299": 1796536877,
-"li:4481001595": 1796536877
+"li:4481001595": 1796536877,
+"li:4496192731": 1796544074
 },
-"counter": 549,
-"last_run": 1796536877.4867861,
+"counter": 550,
+"last_run": 1796544074.927606,
 "initialized": true,
 "sent": [
-{
-"num": "J250",
-"title": "Key Account Sales Executive",
-"company": "Satürn Spor | On",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496273315",
-"location": "Istanbul, Türkiye",
-"t": 1796112077,
-"asian": false
-},
 {
 "num": "J251",
 "title": "Hamilton Sales Representative",
@@ -3698,6 +3689,16 @@
 "url": "https://www.linkedin.com/jobs/view/4481001595",
 "location": "İzmit, Kocaeli, Türkiye",
 "t": 1796536877,
+"asian": false
+},
+{
+"num": "J550",
+"title": "CEO",
+"company": "A Crawford Mosley High School",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496192731",
+"location": "Istanbul, Türkiye",
+"t": 1796544074,
 "asian": false
 }
 ]

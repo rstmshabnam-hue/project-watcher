@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 09:01 Istanbul
+updated: 2026-12-06 11:01 Istanbul
+
+## J550 CEO
+- A Crawford Mosley High School | Istanbul, Türkiye | LinkedIn | found 2026-12-06 11:01
+- url: https://www.linkedin.com/jobs/view/4496192731
 
 ## J549 Business Development Manager
 - Kidde Global Solutions | İzmit, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-06 09:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-06 09:01 Istanbul
 ## J251 Hamilton Sales Representative
 - Swatch Group | Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
 - url: https://www.linkedin.com/jobs/view/4494815609
-
-## J250 Key Account Sales Executive
-- Satürn Spor | On | Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
-- url: https://www.linkedin.com/jobs/view/4496273315
