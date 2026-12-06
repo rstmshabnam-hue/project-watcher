@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 21:31 Istanbul
+updated: 2026-12-06 23:30 Istanbul
+
+## J573 Gümük İthalat Müşteri Temsilcisi (Asian side)
+- Güneş Gümrük Lojistik Hizmetleri | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 23:30
+- url: https://www.linkedin.com/jobs/view/4496411531
 
 ## J572 Account Manager
 - TrendAI | Ankara, Türkiye | LinkedIn remote | found 2026-12-06 21:31
@@ -1196,7 +1200,3 @@ updated: 2026-12-06 21:31 Istanbul
 ## J274 Bölge Müdürü (Marmara Bölgesi)
 - Spine Entertainment | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/4494841333
-
-## J273 Global Expansion Manager
-- Doğadan | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4496266907

@@ -719,22 +719,14 @@
 "li:4496403755": 1796574665,
 "li:4439041228": 1796574665,
 "li:4498893346": 1796581866,
-"li:4418956903": 1796581866
+"li:4418956903": 1796581866,
+"li:4496411531": 1796589058,
+"li:4496404938": 1796589058
 },
-"counter": 572,
-"last_run": 1796581866.2503393,
+"counter": 573,
+"last_run": 1796589058.6834726,
 "initialized": true,
 "sent": [
-{
-"num": "J273",
-"title": "Global Expansion Manager",
-"company": "Doğadan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496266907",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
 {
 "num": "J274",
 "title": "Bölge Müdürü (Marmara Bölgesi)",
@@ -3724,6 +3716,16 @@
 "location": "Ankara, Türkiye",
 "t": 1796581866,
 "asian": false
+},
+{
+"num": "J573",
+"title": "Gümük İthalat Müşteri Temsilcisi",
+"company": "Güneş Gümrük Lojistik Hizmetleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496411531",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796589058,
+"asian": true
 }
 ]
 }
