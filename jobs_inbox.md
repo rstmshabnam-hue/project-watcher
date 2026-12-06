@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 23:30 Istanbul
+updated: 2026-12-07 01:31 Istanbul
+
+## J578 Marketing Specialist
+- HOME FOR SALE IN TURKEY | Alanya Bucağı, Antalya, Türkiye | LinkedIn remote | found 2026-12-07 01:31
+- url: https://www.linkedin.com/jobs/view/3843089103
+
+## J577 SATIŞ
+- OSTİM OSB İstihdam Ofisi | Greater Ankara | LinkedIn remote | found 2026-12-07 01:31
+- url: https://www.linkedin.com/jobs/view/4498932654
+
+## J576 Sales Support -Import Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 01:31
+- url: https://www.linkedin.com/jobs/view/4498998309
+
+## J575 Fizyoterapist (Asian side)
+- AFA KOZMETİK SAĞLIK DANIŞMANLIK VE TURİZM LİMİTED ŞİRKETİ | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-07 01:31
+- url: https://www.linkedin.com/jobs/view/4496406809
+
+## J574 Marketing Manager / Account Manager (Woven Apparel) (Asian side)
+- Spring Near East | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-07 01:31
+- url: https://www.linkedin.com/jobs/view/4496414549
 
 ## J573 Gümük İthalat Müşteri Temsilcisi (Asian side)
 - Güneş Gümrük Lojistik Hizmetleri | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 23:30
@@ -1180,23 +1200,3 @@ updated: 2026-12-06 23:30 Istanbul
 ## J279 Satış Sorumlusu (Asian side)
 - Kobe Poliüretan | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/3996944926
-
-## J278 SALES ACCOUNT MANAGER
-- Turkcell | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494837331
-
-## J277 Proje ve Pazar Geliştirme
-- Wiak Bakemarkt | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4489742963
-
-## J276 Satış Müdürü
-- English Home | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4496602134
-
-## J275 Business Development Manager — Maritime Catering & Procurement
-- A-GOS | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494861472
-
-## J274 Bölge Müdürü (Marmara Bölgesi)
-- Spine Entertainment | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494841333

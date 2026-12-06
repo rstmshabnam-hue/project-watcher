@@ -721,62 +721,17 @@
 "li:4498893346": 1796581866,
 "li:4418956903": 1796581866,
 "li:4496411531": 1796589058,
-"li:4496404938": 1796589058
+"li:4496404938": 1796589058,
+"li:4496414549": 1796596264,
+"li:4496406809": 1796596264,
+"li:4498998309": 1796596264,
+"li:4498932654": 1796596264,
+"li:3843089103": 1796596264
 },
-"counter": 573,
-"last_run": 1796589058.6834726,
+"counter": 578,
+"last_run": 1796596264.3137662,
 "initialized": true,
 "sent": [
-{
-"num": "J274",
-"title": "Bölge Müdürü (Marmara Bölgesi)",
-"company": "Spine Entertainment",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494841333",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J275",
-"title": "Business Development Manager — Maritime Catering & Procurement",
-"company": "A-GOS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494861472",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J276",
-"title": "Satış Müdürü",
-"company": "English Home",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496602134",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J277",
-"title": "Proje ve Pazar Geliştirme",
-"company": "Wiak Bakemarkt",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489742963",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J278",
-"title": "SALES ACCOUNT MANAGER",
-"company": "Turkcell",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494837331",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
 {
 "num": "J279",
 "title": "Satış Sorumlusu",
@@ -3726,6 +3681,56 @@
 "location": "Ataşehir, Istanbul, Türkiye",
 "t": 1796589058,
 "asian": true
+},
+{
+"num": "J574",
+"title": "Marketing Manager / Account Manager (Woven Apparel)",
+"company": "Spring Near East",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496414549",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796596264,
+"asian": true
+},
+{
+"num": "J575",
+"title": "Fizyoterapist",
+"company": "AFA KOZMETİK SAĞLIK DANIŞMANLIK VE TURİZM LİMİTED ŞİRKETİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496406809",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1796596264,
+"asian": true
+},
+{
+"num": "J576",
+"title": "Sales Support -Import Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498998309",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796596264,
+"asian": false
+},
+{
+"num": "J577",
+"title": "SATIŞ",
+"company": "OSTİM OSB İstihdam Ofisi",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498932654",
+"location": "Greater Ankara",
+"t": 1796596264,
+"asian": false
+},
+{
+"num": "J578",
+"title": "Marketing Specialist",
+"company": "HOME FOR SALE IN TURKEY",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/3843089103",
+"location": "Alanya Bucağı, Antalya, Türkiye",
+"t": 1796596264,
+"asian": false
 }
 ]
 }
