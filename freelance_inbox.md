@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 22:01 Istanbul
+updated: 2026-12-06 23:01 Istanbul
+
+## F3207 Laundry Pod Formula & Manufacturing SOP
+- found: 2026-12-06 23:01 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Manufacturing, Report Writing, Chemical Engineering, Research Writing, Market Research, Technical Documentation
+- url: https://www.freelancer.com/projects/manufacturing/Laundry-Pod-Formula-Manufacturing-SOP
+- Looking for Laundry Pod Formula & Complete Manufacturing SOP We are HYDR, an Indian home-care brand
+
+## F3206 US English Proofreading and Editing
+- found: 2026-12-06 23:01 | USD 2.0-70.0 hourly | bids: 23
+- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/English-Proofreading-Editing
+- I need a US-based proofreader to fully edit written content in US English. The work should go beyond
+
+## F3205 Photo Editing: Group Enhancement
+- found: 2026-12-06 23:01 | USD 10.0-30.0 fixed | bids: 49
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Group-Enhancement
+- I need a photo edited to enhance a group. Requirements: - Remove extra people from the sides. - Ap
+
+## F3204 Photo Editing: Group Enhancement -- 2
+- found: 2026-12-06 23:01 | USD 10.0-30.0 fixed | bids: 65
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Group-Enhancement-40853404
+- I need a photo edited to enhance a group. Requirements: - Remove extra people from the sides. - Ap
+
+## F3203 STAR Manchester Part-Time Job Application Support
+- found: 2026-12-06 23:01 | USD 30.0-250.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Research, Excel, Recruitment, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Manchester-Part-Time-Job-Application
+- I need help finding and applying for suitable part-time jobs in Manchester around my university sche
+
+## F3202 Developmental Editor for Two Books
+- found: 2026-12-06 23:01 | INR 600.0-2000.0 fixed | bids: 7
+- skills: Proofreading, Publishing, Research Writing, Personal Development, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/content-development/Developmental-Editor-for-Two-Books
+- I am preparing my first two non-fiction books for publication and need big-picture editorial feedbac
+
+## F3201 Website Research and Feature Testing
+- found: 2026-12-06 23:01 | SGD 12.0-30.0 fixed | bids: 39
+- skills: Website Design, Research, User Interface / IA, Website Testing, Usability Testing, Competitor Analysis
+- url: https://www.freelancer.com/projects/usability-testing/Website-Research-Feature-Testing
+- I need a small research and testing project completed for a website. Please assess how easy the webs
+
+## F3200 USA-to-Germany Letter Forwarding
+- found: 2026-12-06 23:01 | USD 30.0-250.0 fixed | bids: 0
+- skills: Logistics, International Shipping
+- url: https://www.freelancer.com/projects/international-shipping/USA-Germany-Letter-Forwarding
+- I need a dependable person in the USA to receive occasional personal letters at their address and fo
+
+## F3199 NBFC Cybersecurity Audit Readiness Coordinator
+- found: 2026-12-06 23:01 | INR 1250.0-2500.0 hourly | bids: 1
+- skills: Security, Data Protection
+- url: https://www.freelancer.com/projects/data-protection/NBFC-Cybersecurity-Audit-Readiness
+- Summary About the company Brahma Leasing and Finance Pvt. Ltd. is an NBFC in India seeking a part-ti
+
+## F3198 Remote Device Testing Assistants Needed -- 3
+- found: 2026-12-06 23:01 | USD 250.0-750.0 fixed | bids: 8
+- skills: Data Entry, Testing / QA, Virtual Assistant, Business Plans, Software Testing, Word
+- url: https://www.freelancer.com/projects/data-entry/Remote-Device-Testing-Assistants-Needed-40853452
+- # Remote Device Testing Assistant **Job Type:** Freelance / Part-Time **Work Arrangement:** Remot
+
+## F3197 Real Estate Auction MVP
+- found: 2026-12-06 23:01 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: Web Development, Full Stack Development, MVP Development
+- url: https://www.freelancer.com/projects/web-development/Real-Estate-Auction-MVP
+- PROJECT PROMPT: INDIA REAL ESTATE AUCTION WEBSITE MVP Act as an experienced full-stack developer an
+
+## F3196 STAR Analisis Data Survei Pelanggan
+- found: 2026-12-06 23:01 | USD 50.0-? hourly | bids: 6
+- skills: Data Processing, Data Entry, Excel, Data Analytics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Analisis-Data-Survei-Pelanggan-40853406
+- Saya membutuhkan analisis data pelanggan atau survei yang berasal dari Google Forms atau platform su
+
+## F3195 High-Quality CBD Guest Posts on Niche-Relevant Authority Sites (Men's Journal, 420times, etc.)
+- found: 2026-12-06 23:01 | INR 37500.0-75000.0 fixed | bids: 5
+- skills: Copywriting, Internet Marketing, SEO, Link Building, Marketing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/High-Quality-CBD-Guest-Posts
+- Looking for high-quality guest post placements for CBD brands on highly relevant, niche-authority we
 
 ## F3194 Advanced Algebra Research Support
 - found: 2026-12-06 22:01 | INR 12500.0-37500.0 fixed | bids: 7
@@ -5181,87 +5259,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Project Management, Sales, Proposal Writing, Software Development, Software Sales, Business Development
 - url: https://www.freelancer.com/projects/proposal-bid-writing/Business-Growth-Partner
 - I’m looking for a partner in the U.S. to help build an AI and software business. I’ve worked in AI f
-
-## F2331 Georgia Sovereignty Legal Feasibility Research
-- found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Legal, Legal Research, Patents, Legal Writing, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Georgia-Sovereignty-Legal-Feasibility
-- Project Title International Sovereignty, Princely Recognition, Letters Patent & Establishment of a 
-
-## F2330 Fundraising Brochure Design
-- found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 199
-- skills: Graphic Design, Adobe InDesign, Brochure Design, Fundraising, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/fundraising/Fundraising-Brochure-Design
-- I'm looking for a skilled designer to create an 11x17 bifold fundraising brochure aimed at individua
-
-## F2329 URGENT: B2B High-Ticket Closer ($3k–$20k Deals | 10%–30% Comm)
-- found: 2026-12-03 22:31 | USD 25.0-50.0 hourly | bids: 2
-- skills: Sales, Sales Promotion, Account Management, Sales Management, Customer Retention, Customer Experience
-- url: https://www.freelancer.com/projects/sales-management/URGENT-High-Ticket-Closer-Deals
-- URGENT: B2B High-Ticket Closer ($3k–$20k Deals | 10%–30% Comm) Hiring an experienced B2B closer for
-
-## F2328 E-Commerce Clothing Photo Shoot
-- found: 2026-12-03 22:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Photography, Photoshop, Photo Editing, Post-Production, Adobe Lightroom, Visual Merchandising
-- url: https://www.freelancer.com/projects/product-photography/Commerce-Clothing-Photo-Shoot
-- I need a set of clean, high-resolution product images that will drop straight into the product pages
-
-## F2327 STAR Earn Up to $30/Mo – Run Automated Software on Your Home Computer
-- found: 2026-12-03 22:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Windows Desktop, Data Processing, Virtual Assistant, Technical Support, Desktop Support, Google Chrome
-- url: https://www.freelancer.com/projects/computer-help/Earn-Run-Automated-Software-Your
-- We are seeking reliable individuals willing to run our automated, browser-based research software on
-
-## F2326 Accurate Document Retyping Needed
-- found: 2026-12-03 22:31 | GBP 250.0-750.0 fixed | bids: 41
-- skills: Proofreading, Word, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/typing/Accurate-Document-Retyping-Needed
-- I have a batch of documents that need to be transformed from their current, non-editable state into 
-
-## F2325 Bulk Photo Background Removal
-- found: 2026-12-03 22:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Graphic Design, Photoshop, Photoshop Design, GIMP, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/image-processing/Bulk-Photo-Background-Removal-40849114
-- I have a batch of product and lifestyle photos that need their backgrounds cleanly removed or swappe
-
-## F2324 Aumentar tráfico tiendas físicas Argentina
-- found: 2026-12-03 22:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Aumentar-fico-tiendas-sicas-Argentina
-- Tengo varias tiendas físicas en Argentina y quiero que entren más personas de la zona. Mi prioridad 
-
-## F2323 Load-Bearing Wall Design Needed
-- found: 2026-12-03 22:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: Structural Engineering, Construction Engineering
-- url: https://www.freelancer.com/projects/construction-engineering/Load-Bearing-Wall-Design-Needed
-- I need a professional design for replacing a load-bearing wall with an engineered wood beam. Requi
-
-## F2322 Mobile-First UI/UX Website Refresh
-- found: 2026-12-03 22:31 | INR 1500.0-12500.0 fixed | bids: 40
-- skills: Website Design, Graphic Design, CSS, User Interface / IA, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Mobile-First-Website-Refresh
-- MotherWise.in already serves expecting and new mothers with physiotherapy and lactation support, yet
-
-## F2321 California Form 568 Correction Specialist
-- found: 2026-12-03 22:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Accounting, Tax, Tax Law, Financial Analysis, Bookkeeping, Tax Compliance
-- url: https://www.freelancer.com/projects/cpa-services/California-Form-Correction-Specialist
-- **CPA or Enrolled Agent Needed – California Form 568 Correction for 2024 (State Only)** I am lookin
-
-## F2320 Illustrator Image & Text Updates
-- found: 2026-12-03 22:31 | INR 600.0-1500.0 fixed | bids: 24
-- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Illustrator-Image-Text-Updates
-- I have a single Adobe Illustrator (.ai) files that already contain the core branding and visual styl
-
-## F2319 Turnitin-Safe Paper Paraphrasing
-- found: 2026-12-03 22:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Proofreading, Technical Writing, Editing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Turnitin-Safe-Paper-Paraphrasing
-- I have several flagged passages in my research paper that need to be rewritten so they no longer tri
-
-## F2318 STAR US Virtual Assistant & Tester
-- found: 2026-12-03 22:31 | USD 15.0-25.0 hourly | bids: 8
-- skills: Data Entry, Excel, Virtual Assistant, Software Testing, Analytics, Internet Research
-- url: https://www.freelancer.com/projects/software-testing/Virtual-Assistant-Tester
-- I run a fast-growing AI software studio and I’m looking for a dependable assistant who is already in
