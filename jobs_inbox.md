@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 19:31 Istanbul
+updated: 2026-12-06 21:31 Istanbul
+
+## J572 Account Manager
+- TrendAI | Ankara, Türkiye | LinkedIn remote | found 2026-12-06 21:31
+- url: https://www.linkedin.com/jobs/view/4418956903
+
+## J571 Özel güvenlik
+- Securıtred | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 21:31
+- url: https://www.linkedin.com/jobs/view/4498893346
 
 ## J570 Turkey - Senior Style Advisor
 - Zegna | Greater Istanbul | LinkedIn | found 2026-12-06 19:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-06 19:31 Istanbul
 ## J273 Global Expansion Manager
 - Doğadan | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/4496266907
-
-## J272 Sales Executive
-- Sun & Story Travel DMC | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494828508
-
-## J271 Account Manager (Dell)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4480085676

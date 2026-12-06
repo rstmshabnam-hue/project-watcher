@@ -717,32 +717,14 @@
 "li:4496406084": 1796574665,
 "li:4496196815": 1796574665,
 "li:4496403755": 1796574665,
-"li:4439041228": 1796574665
+"li:4439041228": 1796574665,
+"li:4498893346": 1796581866,
+"li:4418956903": 1796581866
 },
-"counter": 570,
-"last_run": 1796574665.3373554,
+"counter": 572,
+"last_run": 1796581866.2503393,
 "initialized": true,
 "sent": [
-{
-"num": "J271",
-"title": "Account Manager (Dell)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4480085676",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
-{
-"num": "J272",
-"title": "Sales Executive",
-"company": "Sun & Story Travel DMC",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494828508",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
 {
 "num": "J273",
 "title": "Global Expansion Manager",
@@ -3721,6 +3703,26 @@
 "url": "https://www.linkedin.com/jobs/view/4439041228",
 "location": "Greater Istanbul",
 "t": 1796574665,
+"asian": false
+},
+{
+"num": "J571",
+"title": "Özel güvenlik",
+"company": "Securıtred",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498893346",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796581866,
+"asian": false
+},
+{
+"num": "J572",
+"title": "Account Manager",
+"company": "TrendAI",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4418956903",
+"location": "Ankara, Türkiye",
+"t": 1796581866,
 "asian": false
 }
 ]
