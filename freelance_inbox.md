@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 12:31 Istanbul
+updated: 2026-12-06 13:31 Istanbul
+
+## F3093 Handwritten Content Digitization
+- found: 2026-12-06 13:31 | INR 400.0-750.0 hourly | bids: 9
+- skills: Graphic Design, Adobe InDesign, Digital Design, Adobe Illustrator, Adobe Acrobat, Adobe Photoshop
+- url: https://www.freelancer.com/projects/graphic-design/Handwritten-Content-Digitization
+- I have handwritten flowcharts and mind maps I want them converted into print-ready PDFs. The digita
+
+## F3092 STAR Convert Scanned PDFs to Word
+- found: 2026-12-06 13:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Excel, PDF, Word, OCR
+- url: https://www.freelancer.com/projects/data-entry/Convert-Scanned-PDFs-Word
+- I need scanned pages or photos of English documents converted into fully editable Microsoft Word fil
+
+## F3091 Sales-Focused Marketing Content
+- found: 2026-12-06 13:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Content Writing, Content Marketing
+- url: https://www.freelancer.com/projects/advertising/Sales-Focused-Marketing-Content
+- I need compelling marketing or social media content designed to generate more sales or enquiries. Th
+
+## F3090 Company Profile Development for Equipment Rental -- 2
+- found: 2026-12-06 13:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Copywriting, Sales, Marketing, Technical Writing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/technical-writing/Company-Profile-Development-for-40852812
+- I need a professional company profile to introduce my business to new customers in Kuwait. We supply
+
+## F3089 Company Profile Development for Equipment Rental
+- found: 2026-12-06 13:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Sales, Marketing, Technical Writing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/technical-writing/Company-Profile-Development-for
+- I need a professional company profile to introduce my business to new customers in Kuwait. We supply
+
+## F3088 Cricket Prediction Advertisement
+- found: 2026-12-06 13:31 | INR 1000.0-1001.0 fixed | bids: 6
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Advertisement Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/advertisement-design/Cricket-Prediction-Advertisement
+- I need an Advertiser, Marketing, Ad Agency to promote my cricket prediction business. The design sho
+
+## F3087 Business Idea Presentation Design
+- found: 2026-12-06 13:31 | USD 750.0-1500.0 fixed | bids: 69
+- skills: Graphic Design, Project Management, Business Analysis, Marketing Strategy, Data Visualization, Business Strategy
+- url: https://www.freelancer.com/projects/graphic-design/Business-Idea-Presentation-Design
+- I need to create a compelling presentation to pitch a business idea to our company leaders and inter
+
+## F3086 Convert Handwritten Notebooks to Word
+- found: 2026-12-06 13:31 | INR 1250.0-2500.0 hourly | bids: 5
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/word-processing/Convert-Handwritten-Notebooks-Word
+- I need handwritten books or notebooks converted into editable Word documents. Please accurately tran
+
+## F3085 Freelance Marketing Rep
+- found: 2026-12-06 13:31 | SGD 10.0-20.0 hourly | bids: 1
+- skills: Sales, Marketing
+- url: https://www.freelancer.com/projects/sales/Freelance-Marketing-Rep
+- W3LL powered by the Behavioural Rhythm Engine™ (BRE) helps higher education institutions identify we
+
+## F3084 ARTIFICIAL INTELLIGENCE (AI)
+- found: 2026-12-06 13:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Content Writing, AI Content Creation, AI Research, AI Writing, AI Design, AI Development
+- url: https://www.freelancer.com/projects/ai-content-creation/ARTIFICIAL-INTELLIGENCE
+- I need clear, engaging written content or a presentation that gives a general audience a simple intr
 
 ## F3083 Sexy American voice
 - found: 2026-12-06 12:31 | AUD 10.0-30.0 fixed | bids: 1
@@ -5565,111 +5625,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Photoshop, Poster Design
 - url: https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design
 - I want a striking Instagram poster (1080 × 1350 px) that advertises my service with a modern, clean 
-
-## F2156 Children’s Yoga Camp Instructor Needed
-- found: 2026-12-03 12:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Yoga, Event Coordination
-- url: https://www.freelancer.com/projects/yoga/Children-Yoga-Camp-Instructor-Needed
-- Little Yogis – Move · Breathe · Grow is ready for its first 10-day Winter Yoga Camp at Purva Skywood
-
-## F2155 Door and Cabinet Hardware Catalog
-- found: 2026-12-03 12:31 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/catalog-design/Door-Cabinet-Hardware-Catalog
-- I'm seeking a professional to create a comprehensive printable PDF catalog for our door and cabinet 
-
-## F2154 Satellite Vehicle Image Annotation
-- found: 2026-12-03 12:31 | EUR 8.0-30.0 fixed | bids: 12
-- skills: Data Entry, Image Processing, Data Annotation
-- url: https://www.freelancer.com/projects/data-annotation/Satellite-Vehicle-Image-Annotation
-- Satellite Image Annotation – Vehicle Identification and Marking Project Description I am looking f
-
-## F2153 Engaging Middle-Grade Rewrite
-- found: 2026-12-03 12:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Proofreading, Editing, Publishing, Ghostwriting, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/book-writing/Engaging-Middle-Grade-Rewrite
-- I have a complete middle-grade manuscript that needs new energy. My priority is to make the story ir
-
-## F2152 KDP account Setup need indian freelancers only 
-- found: 2026-12-03 12:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Ghostwriting, eBooks, Amazon Kindle, Book Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/book-marketing/KDP-Non-Fiction-Publishing-Setup
-- Freelancer Job Description: Amazon KDP Account Setup – Indian Freelancers Only We are looking for a
-
-## F2151 Classic Mega Man Robot Master Portrait
-- found: 2026-12-03 12:31 | EUR 30.0-250.0 fixed | bids: 80
-- skills: Illustrator, Illustration, Digital Art, Character Design
-- url: https://www.freelancer.com/projects/character-design/Classic-Mega-Man-Robot-Master
-- I'm looking for a talented artist to create a full-body character portrait of a Mega Man Robot Maste
-
-## F2150 Structural Assessment of Roof Issues
-- found: 2026-12-03 12:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Civil Engineering, Structural Engineering, Building Design, Building Surveying, Building Regulations, Construction Management
-- url: https://www.freelancer.com/projects/structural-engineering/Structural-Assessment-Roof-Issues
-- I need a thorough assessment of my house to identify potential structural issues in the roof that ma
-
-## F2149 Patrones Fajas Colombianas 3 Modelos -- 2
-- found: 2026-12-03 12:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Fashion Design, Pattern Making, Textile Engineering, Sewing, Fashion Consulting, Technical Drawing / Tech Pack
-- url: https://www.freelancer.com/projects/fashion-design/Patrones-Fajas-Colombianas-Modelos
-- Soy de Lima, Perú, y mientras curso el programa de Fajas del Instituto Freddy Caro necesito colabora
-
-## F2148 Home Address Verification Visit -- 2
-- found: 2026-12-03 12:31 | USD 10.0-50.0 fixed | bids: 0
-- skills: Photography, Data Entry, Proofreading, Report Writing, Compliance, Customer Service
-- url: https://www.freelancer.com/projects/photography/Home-Address-Verification-Visit
-- Project Details: I need a reliable freelancer for a document verification task. Requirements: - Ver
-
-## F2147 Workshop Rules Handbook Articles
-- found: 2026-12-03 12:31 | USD 8.0-15.0 hourly | bids: 7
-- skills: Copywriting, Ghostwriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Workshop-Rules-Handbook-Articles
-- I’m putting together a concise handbook that clarifies the rules and expectations of our upcoming ad
-
-## F2146 Facebook & Instagram Sales Campaign
-- found: 2026-12-03 12:31 | USD 250.0-750.0 fixed | bids: 62
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Sales-Campaign-40848274
-- I want to generate a steady flow of new customers by running conversion-focused ads on Facebook and 
-
-## F2145 HOT STAR Comprehensive Tally Prime Data Entry
-- found: 2026-12-03 12:31 | INR 400.0-750.0 hourly | bids: 4
-- skills: Data Entry, Accounting, Excel, Finance, Inventory Management, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Comprehensive-Tally-Prime-Data-Entry
-- I need an experienced Tally Prime operator to post a backlog of transactions into my live company fi
-
-## F2144 STAR Daily WhatsApp Follow-Up Logs
-- found: 2026-12-03 12:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Copywriting, Data Processing, Data Entry, Excel, Time Management
-- url: https://www.freelancer.com/projects/data-entry/Daily-WhatsApp-Follow-Logs
-- Each day I need brief WhatsApp follow-ups sent to my existing customers and the outcome logged right
-
-## F2143 Persuasive Product Description Copy
-- found: 2026-12-03 12:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Persuasive-Product-Description-Copy-40848257
-- I’m refreshing my online catalogue and want concise, benefit-driven product descriptions (and the oc
-
-## F2142 Optimize My Google Business Listing
-- found: 2026-12-03 12:31 | INR 600.0-1500.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Marketing, Google Analytics, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Business-Listing
-- I have few flats listed on Airbnbs, I want a Google search engine page with from walkthrough, direct
-
-## F2141 STAR Buat Presentasi Portofolio Desain
-- found: 2026-12-03 12:31 | USD 25.0-50.0 hourly | bids: 11
-- skills: Graphic Design, Data Entry, Excel, PDF, Adobe InDesign, Visual Design
-- url: https://www.freelancer.com/projects/indesign/Buat-Presentasi-Portofolio-Desain
-- Saya ingin merapikan kumpulan karya visual saya menjadi satu dokumen atau presentasi yang terlihat p
-
-## F2140 STAR Verified UK/Australia Construction Leads
-- found: 2026-12-03 12:31 | AUD 30.0-250.0 fixed | bids: 38
-- skills: Data Entry, Excel, Leads, Web Search, Market Research, Data Scraping
-- url: https://www.freelancer.com/projects/market-research/Verified-Australia-Construction-Leads
-- I need a fresh, accurate spreadsheet of construction contractors in the United Kingdom and Australia
-
-## F2139 HOT STAR Audit AI Support Replies
-- found: 2026-12-03 12:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Proofreading, Editing, Customer Service, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Audit-Support-Replies
-- I run an AI-driven help desk and need every automated reply double-checked before it reaches custome
