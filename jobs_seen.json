@@ -686,32 +686,15 @@
 "li:4495781575": 1796500873,
 "li:4497732806": 1796500873,
 "li:4497772206": 1796508071,
-"li:4498878870": 1796508071
+"li:4498878870": 1796508071,
+"li:4496175506": 1796515275,
+"li:4498914349": 1796515275,
+"li:4496161859": 1796515275
 },
-"counter": 543,
-"last_run": 1796508071.9608738,
+"counter": 545,
+"last_run": 1796515275.088743,
 "initialized": true,
 "sent": [
-{
-"num": "J244",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "Eminevim",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494829049",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796104888,
-"asian": true
-},
-{
-"num": "J245",
-"title": "Pazarlama Analitiği Uzmanı",
-"company": "Dünya Katılım Bankası",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487470101",
-"location": "Istanbul, Türkiye",
-"t": 1796104888,
-"asian": false
-},
 {
 "num": "J246",
 "title": "مندوبي مبيعات / مدراء مبيعات / موارد بشرية",
@@ -3690,6 +3673,26 @@
 "url": "https://www.linkedin.com/jobs/view/4498878870",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796508071,
+"asian": false
+},
+{
+"num": "J544",
+"title": "Export Area Sales Manager",
+"company": "Cosmetics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496175506",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796515275,
+"asian": false
+},
+{
+"num": "J545",
+"title": "Seyahat Acentesi İş Geliştirme Uzmanı",
+"company": "Avenzo Travel Tech",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496161859",
+"location": "Beyoglu, Istanbul, Türkiye",
+"t": 1796515275,
 "asian": false
 }
 ]

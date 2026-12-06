@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 01:01 Istanbul
+updated: 2026-12-06 03:01 Istanbul
+
+## J545 Seyahat Acentesi İş Geliştirme Uzmanı
+- Avenzo Travel Tech | Beyoglu, Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 03:01
+- url: https://www.linkedin.com/jobs/view/4496161859
+
+## J544 Export Area Sales Manager
+- Cosmetics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 03:01
+- url: https://www.linkedin.com/jobs/view/4496175506
 
 ## J543 Product Line Manager Transformers
 - Eaton | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 01:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-06 01:01 Istanbul
 ## J246 مندوبي مبيعات / مدراء مبيعات / موارد بشرية
 - FX Globals Academy | Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
 - url: https://www.linkedin.com/jobs/view/4494564945
-
-## J245 Pazarlama Analitiği Uzmanı
-- Dünya Katılım Bankası | Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
-- url: https://www.linkedin.com/jobs/view/4487470101
-
-## J244 Dijital Pazarlama Uzmanı (Asian side)
-- Eminevim | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
-- url: https://www.linkedin.com/jobs/view/4494829049
