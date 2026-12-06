@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 08:31 Istanbul
+updated: 2026-12-06 09:31 Istanbul
+
+## F3037 Attic Inspection Before Home Sale
+- found: 2026-12-06 09:31 | AUD 30.0-250.0 fixed | bids: 6
+- skills: Structural Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/structural-engineering/Attic-Inspection-Before-Home-Sale
+- I'm looking for a thorough inspection of my attic as I prepare to sell my home. I need to ensure the
+
+## F3036 Convert Handwritten Notes to Word
+- found: 2026-12-06 09:31 | INR 1250.0-2500.0 hourly | bids: 8
+- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-Notes-Word-40852539
+- I have a set of handwritten notes in English that I need transcribed into an editable Microsoft Word
+
+## F3035 A5 Print-Ready Book PDF
+- found: 2026-12-06 09:31 | USD 10.0-30.0 fixed | bids: 34
+- skills: PDF, Brochure Design, Book Design, Microsoft Word, Print Design
+- url: https://www.freelancer.com/projects/print-design/Print-Ready-Book-PDF
+- I have a finished manuscript in Microsoft Word that I want turned into a print-ready PDF at A5 trim 
+
+## F3034 Pigmentation Skincare Blog Writer
+- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: SEO, Research, Blog, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/seo/Pigmentation-Skincare-Blog-Writer
+- Job Title: Skincare & Pigmentation Blog Content Writer – Topic Research Job Description We are loo
+
+## F3033 STAR Complete Rewrite of Customer Care and Inter-Departmental Manuals for Energy Company -- 2
+- found: 2026-12-06 09:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Technical Writing, Business Analysis, Energy, Business Writing, Documentation, Process Automation
+- url: https://www.freelancer.com/projects/business-writing/Complete-Rewrite-Customer-Care-Inter
+- I need an experienced business expert to completely rewrite our Customer Care Policy, Procedures, an
+
+## F3032 Recruit 600 Founding Platform Writers
+- found: 2026-12-06 09:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Research, Publishing, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/writing/Recruit-Founding-Platform-Writers
+- # Author Recruitment Specialist Wanted — Recruit 600+ Founding Writers for an Upcoming Webnovel, Fan
+
+## F3031 Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients -- 2
+- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Sales, Digital Marketing, Sales Management, Business Strategy, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Global-Client-Acquisition-Specialist
+- Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients Project 
+
+## F3030 Freelancer Task Description Needed
+- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Copywriting, Photography, Project Management, Technical Writing, Editing, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Freelancer-Task-Description-Needed
+- I'm looking to create a job posting that effectively describes my project to attract the right freel
+
+## F3029 STAR Email Management Virtual Assistant
+- found: 2026-12-06 09:31 | USD 8.0-15.0 hourly | bids: 21
+- skills: Data Processing, Project Management, Data Entry, Excel, Powerpoint, Virtual Assistant
+- url: https://www.freelancer.com/projects/administrative-support/Email-Management-Virtual-Assistant-40852585
+- I’m looking for a detail-oriented virtual assistant who can take full charge of my inbox each workda
+
+## F3028 Carport Removal Inspection
+- found: 2026-12-06 09:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Report Writing, Real Estate, Property Management, Compliance, Building Regulations, Building Engineering
+- url: https://www.freelancer.com/projects/building-inspection/Carport-Removal-Inspection
+- I need a professional to inspect a carport that has been removed. This is required by my mortgage co
+
+## F3027 Off-Page SEO Authority Boost
+- found: 2026-12-06 09:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Off-Page-SEO-Authority-Boost
+- I want to raise my site’s authority through a focused off-page SEO campaign that earns genuine, high
+
+## F3026 STAR PDF to Word Conversion
+- found: 2026-12-06 09:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40852600
+- I need a dependable freelancer to turn a set of mostly text-based PDF files into fully editable Word
+
+## F3025 Nationwide SEO via Blog Content -- Should show live results
+- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Nationwide-SEO-via-Blog-Content
+- I want to turn my website into a steady source of online enquiries by publishing search-focused blog
+
+## F3024 STAR Excel Data Entry and Spreadsheet Organization
+- found: 2026-12-06 09:31 | USD 12.5-25.0 fixed | bids: 17
+- skills: Data Processing, Data Entry, Excel, Word, Web Search
+- url: https://www.freelancer.com/projects/data-entry/Excel-Data-Entry-Spreadsheet-40852568
+- I need reliable data entry into Excel spreadsheets from source files I will provide. The data must b
+
+## F3023 STAR Automated Excel MIS Dashboard
+- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Visual Basic, Data Processing, Excel, Microsoft Access, Data Cleansing, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Automated-Excel-MIS-Dashboard
+- I have a raw sales file that I paste into a single sheet each week. From that one drop-in data set I
+
+## F3022 Heartfelt Personal Letter Drafting
+- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Personal Development, Life Coaching
+- url: https://www.freelancer.com/projects/writing/Heartfelt-Personal-Letter-Drafting
+- I have some important news and emotions I need to put into words for a close friend or family member
+
+## F3021 STAR Accurate PDF Data Entry
+- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Excel, PDF, OCR, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-PDF-Data-Entry-40852589
+- I will provide a collection of project-related PDF files that contain contact information, dates, co
+
+## F3020 STAR Write ChatGPT vs Gemini Introduction - 05/12/2026 02:27 EST
+- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Research, Ghostwriting, Research Writing, AI Chatbot, AI Content Writing, AI Research
+- url: https://www.freelancer.com/projects/ai-chatbot/Write-ChatGPT-Gemini-Introduction-EST
+- Professionals: Organizing information. Developers: Coding assistance. Everyday users: Asking questio
+
+## F3019 STAR AI Ad Copy & Script Strategy
+- found: 2026-12-06 09:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Graphic Design, Copywriting, Google Adwords, Content Writing, Digital Marketing, AI Chatbot Development
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Copy-Script-Strategy
+- I’m gearing up for a performance-driven campaign and I want every word—across Facebook, Instagram, G
+
+## F3018 SEO & AI Visibility for The Moksha
+- found: 2026-12-06 09:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: SEO, Google Analytics, Artificial Intelligence, Keyword Research, Website Optimization, Competitor Analysis
+- url: https://www.freelancer.com/projects/artificial-intelligence/SEO-Visibility-for-The-Moksha
+- **SEO + AI Search Optimization Specialist Needed** **The Moksha Ayurveda (themokshaayurveda.com)**
 
 ## F3017 Pathology Lab Partnership Discussion
 - found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 2
@@ -5571,123 +5691,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Copywriting, Internet Marketing, Google Adwords, Marketing, Advertising, Instagram Marketing
 - url: https://www.freelancer.com/projects/google-ads/Powered-Ads-Specialist-for-Cleaning
 - I'm looking for an experienced Google/Meta ads expert to generate leads for our commercial cleaning 
-
-## F2089 Off-Page SEO Specialist
-- found: 2026-12-03 08:31 | INR 1500.0-12500.0 fixed | bids: 46
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-writing/Off-Page-SEO-Specialist
-- Off-Page SEO Specialist Job Title: Off-Page SEO Specialist Experience: 1–3 Years Employment Type: P
-
-## F2088 Affiliate Marketers for Home Improvement
-- found: 2026-12-03 08:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Marketing, Advertising, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Home-Improvement
-- Affiliate Marketers Wanted – Home Improvement Products | Performance-Based Commission | Long-Term Op
-
-## F2087 SMS-Verified Secure RDP Access Using Cloudflare
-- found: 2026-12-03 08:31 | USD 10.0-30.0 fixed | bids: 29
-- skills: System Admin, Web Security, Windows Server, Network Administration, Encryption, Cloud Security
-- url: https://www.freelancer.com/projects/cloudflare/SMS-Verified-Secure-RDP-Access
-- I would like to setup a secure RDP access by using Cloudflare. I need to setup the SERVER PLUS THE C
-
-## F2086 Handwritten Notes Transcription to Word
-- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Transcription-Word-40847934
-- I have a collection of scanned, handwritten pages that I need faithfully transcribed into a single M
-
-## F2085 Ukraine Passport Photo Retouching
-- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching, Digital Art
-- url: https://www.freelancer.com/projects/photo-retouching/Ukraine-Passport-Photo-Retouching
-- I need a photo professionally edited to meet Ukraine passport photo requirements. Requirements: - F
-
-## F2084 On-Site Document Verification, Colombia
-- found: 2026-12-03 08:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Data Entry, Research, Audit, Compliance, Administrative Support, Legal Assistance
-- url: https://www.freelancer.com/projects/document-checking/Site-Document-Verification-Colombia
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
-
-## F2083 B2B Lead Generation for Fulfillment
-- found: 2026-12-03 08:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Data Entry, Research, Sales, Leads, Market Research, Email Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-for-Fulfillment
-- I need a lead generation specialist to identify qualified B2B prospects for my fulfillment company a
-
-## F2082 Chip-Off SD Card JPEG Recovery
-- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Wireless, Electronics, Microcontroller, Electrical Engineering, Data Extraction, Data Analysis
-- url: https://www.freelancer.com/projects/data-recovery/Chip-Off-Card-JPEG-Recovery
-- My 64 GB SanDisk SDXC suddenly stopped being detected by every camera, phone, and reader I own. The 
-
-## F2081 STAR Bloomberg Financial Data Extraction
-- found: 2026-12-03 08:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: Data Processing, Accounting, Excel, Finance, Business Analysis, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Bloomberg-Financial-Data-Extraction
-- I need someone with active Bloomberg Terminal access to pull a clean set of company financials for m
-
-## F2080 Psychotherapy Practice Digital Growth
-- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 59
-- skills: Internet Marketing, SEO, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Psychotherapy-Practice-Digital-Growth
-- I run a small group psychotherapy practice and I’m ready to expand by attracting a steady flow of ne
-
-## F2079 Exact PDF-to-Google Docs Conversion
-- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 32
-- skills: Graphic Design, Proofreading, PDF, Adobe InDesign, Word, OCR
-- url: https://www.freelancer.com/projects/adobe-acrobat/Exact-PDF-Google-Docs-Conversion
-- I have a 100-page PDF made up almost entirely of plain text and headings, and I need it reproduced i
-
-## F2078 STAR Reliable Data Entry Assistance
-- found: 2026-12-03 08:31 | INR 37500.0-75000.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/data-management/Reliable-Data-Entry-Assistance
-- I have a backlog of information that needs to be digitised and organised. The source material ranges
-
-## F2077 Boost Google Scholar Citations
-- found: 2026-12-03 08:31 | CAD 30.0-250.0 fixed | bids: 48
-- skills: SEO, Research, Technical Writing, Report Writing, Research Writing, Content Strategy
-- url: https://www.freelancer.com/projects/academic-research/Boost-Google-Scholar-Citations
-- My published papers are indexed in Google Scholar, yet the citation count is lagging behind their ac
-
-## F2076 STAR Accurate Product Data Entry
-- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Product-Data-Entry
-- I have a steady stream of Word and other text documents containing product details, prices, and curr
-
-## F2075 Urgent Gmail Account Recovery Assistance -- 2
-- found: 2026-12-03 08:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Technical Support, Account Management, Data Protection, Incident Response
-- url: https://www.freelancer.com/projects/data-protection/Urgent-Gmail-Account-Recovery-Assistance
-- I need urgent help recovering my husband’s Gmail account after the password was changed or rejected 
-
-## F2074 Local Google Ads Lead Boost
-- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Google Adwords, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Local-Google-Ads-Lead-Boost
-- I need a Google Ads campaign built and optimised to drive phone calls and direct messages for the ph
-
-## F2073 Buck Converter PWM Design
-- found: 2026-12-03 08:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Electronics, Testing / QA, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/analog-electronics/Buck-Converter-PWM-Design
-- I need a buck converter design with adjustable output voltage. Requirements: - Dual power supply i
-
-## F2072 STAR ShopEase: Full-Stack E-Commerce Platform
-- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 47
-- skills: Java, MySQL, Docker, Backend Development, Database Management, API Development
-- url: https://www.freelancer.com/projects/java/ShopEase-Full-Stack-Commerce-Platform
-- ShopEase: Full-Stack E-Commerce Platform Java 17, Spring Boot 3, Spring Security (JWT), MySQL 8, Fly
-
-## F2071 Python OpenAI Doc Q&A Assistant
-- found: 2026-12-03 08:31 | USD 250.0-750.0 fixed | bids: 207
-- skills: JavaScript, Python, Django, Software Architecture, Flask, FastAPI
-- url: https://www.freelancer.com/projects/openai/Python-OpenAI-Doc-Assistant
-- I need a small Python application that lets a user upload a document, ask natural-language questions
-
-## F2070 Procurement Transformation and Analytics Expert
-- found: 2026-12-03 08:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Product Sourcing, Supplier Sourcing, Inventory Management, Marketing Strategy, Data Analytics, Transfer Pricing
-- url: https://www.freelancer.com/projects/finance-transformation/Procurement-Transformation-Analytics
-- Project accomplished- Led, Managed and Delivered 1. Direct Procurement & Strategic Sourcing Manageme
