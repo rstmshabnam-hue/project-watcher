@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 15:30 Istanbul
+updated: 2026-12-06 17:31 Istanbul
+
+## J564 Senior Amazon Marketplace Advertising & Campaign Specialist
+- EcomWhole | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-06 17:31
+- url: https://www.linkedin.com/jobs/view/4496410119
 
 ## J563 Satış Elemanı
 - Dartes Bina Güçlendirme | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 15:30
@@ -1196,7 +1200,3 @@ updated: 2026-12-06 15:30 Istanbul
 ## J265 Growth Manager MENAT+
 - Spotify | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
 - url: https://www.linkedin.com/jobs/view/4496716849
-
-## J264 Satış Yöneticisi / Kıdemli Satış Uzmanı
-- Sales Company | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494816566

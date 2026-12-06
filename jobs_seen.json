@@ -709,22 +709,14 @@
 "li:4496405480": 1796560259,
 "li:4497763975": 1796560259,
 "li:4475036958": 1796560259,
-"li:4496402561": 1796560259
+"li:4496402561": 1796560259,
+"li:4496410119": 1796567466,
+"li:4461142176": 1796567466
 },
-"counter": 563,
-"last_run": 1796560259.334244,
+"counter": 564,
+"last_run": 1796567466.685444,
 "initialized": true,
 "sent": [
-{
-"num": "J264",
-"title": "Satış Yöneticisi / Kıdemli Satış Uzmanı",
-"company": "Sales Company",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494816566",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
 {
 "num": "J265",
 "title": "Growth Manager MENAT+",
@@ -3713,6 +3705,16 @@
 "url": "https://www.linkedin.com/jobs/view/4496402561",
 "location": "Istanbul, Türkiye",
 "t": 1796560259,
+"asian": false
+},
+{
+"num": "J564",
+"title": "Senior Amazon Marketplace Advertising & Campaign Specialist",
+"company": "EcomWhole",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496410119",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796567466,
 "asian": false
 }
 ]

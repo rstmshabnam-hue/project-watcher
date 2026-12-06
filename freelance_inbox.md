@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 16:31 Istanbul
+updated: 2026-12-06 17:34 Istanbul
+
+## F3150 Renewable Energy Engineering Design Package and Technical Report for Diploma Graduation Project
+- found: 2026-12-06 17:34 | USD 39.0-78.0 fixed | bids: 19
+- skills: Engineering, Technical Writing, Report Writing, Electrical Engineering, Research Writing
+- url: https://www.freelancer.com/projects/electrical-engineering/Renewable-Energy-Engineering-Design
+- I am a Diploma student at the University of Technology and Applied Sciences in Oman and need an expe
+
+## F3149 the University of Islamic Sciences Mauritania (Université des Sciences Islamiques de Mauritanie), located in Nouakchott, Mauritania.
+- found: 2026-12-06 17:34 | USD 10.0-50.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, Photo Editing, Geolocation, Customer Service
+- url: https://www.freelancer.com/projects/photography/the-University-Islamic-Sciences
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F3148 Starlink Speed Tests in Australia
+- found: 2026-12-06 17:34 | USD 30.0-250.0 fixed | bids: 21
+- skills: Data Entry, Testing / QA, Website Testing, Data Analysis, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-collection/Starlink-Speed-Tests-Australia
+- I need Starlink users based in Australia to run internet speed tests at three points during the day:
+
+## F3147 Pixel-Perfect Document Text Edits
+- found: 2026-12-06 17:34 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Pixel-Perfect-Document-Text-Edits
+- I need precise Photoshop edits to an existing document, specifically changing text, names, dates, or
+
+## F3146 Build nRF9151 Cellular IoT TV Device
+- found: 2026-12-06 17:34 | EUR 30.0-250.0 fixed | bids: 24
+- skills: Wireless, Electronics, Microcontroller, Bluetooth Low Energy (BLE), Audio Processing, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Build-nRF-Cellular-IoT-Device
+- Embedded Hardware & Firmware Engineer – Cellular IoT device (nRF9151), prototype to production in Ch
+
+## F3145 Turn Notes Into Polished Copy
+- found: 2026-12-06 17:34 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Copywriting, Proofreading, Editing, Article Writing, Writing, Content Development
+- url: https://www.freelancer.com/projects/proofreading/Turn-Notes-Into-Polished-Copy
+- I have notes that need to be rewritten into clear, polished, professional copy. Please preserve the 
+
+## F3144 Convert Scanned PDFs to Word
+- found: 2026-12-06 17:34 | EUR 250.0-750.0 fixed | bids: 28
+- skills: Proofreading, Editing
+- url: https://www.freelancer.com/projects/proofreading/Convert-Scanned-PDFs-Word
+- I need scanned PDF pages or image-based text converted into Editable Word documents. Please use accu
+
+## F3143 Instagram Outreach Account
+- found: 2026-12-06 17:34 | USD 10.0-30.0 fixed | bids: 17
+- skills: Internet Marketing, Social Media Marketing, Social Media Management, Instagram Marketing, Influencer Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Outreach-Account
+- I need 5 Instagram accounts created and managed for daily promotional outreach. From each account, s
+
+## F3142 Crop Farm Business Plan
+- found: 2026-12-06 17:34 | USD 30.0-250.0 fixed | bids: 14
+- skills: Business Plans, Finance, Business Analysis, Market Research, Financial Analysis, Financial Planning
+- url: https://www.freelancer.com/projects/business-plan-writing/Crop-Farm-Business-Plan
+- I need a clear, practical farm business plan for a crop farming operation focused on grains and cere
+
+## F3141 Update and Manage TikTok Shop
+- found: 2026-12-06 17:34 | USD 10.0-30.0 fixed | bids: 26
+- skills: SEO, Product Management, Shopify, Customer Service, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/tiktok/Update-Manage-TikTok-Shop
+- I need help updating my TikTok Shop, starting with my business address, contact details, and tax inf
+
+## F3140 Verify My Personal WeChat Account
+- found: 2026-12-06 17:34 | USD 10.0-30.0 fixed | bids: 2
+- skills: Project Management, Customer Support, Compliance, Documentation, Account Management, Customer Experience
+- url: https://www.freelancer.com/projects/account-management/Verify-Personal-WeChat-Account
+- I need help applying for verification of my personal WeChat account, which is registered in another 
+
+## F3139 HOT STAR Email Management Virtual Assistant -- 4
+- found: 2026-12-06 17:34 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Data Processing, Project Management, Data Entry, Excel, Powerpoint, Virtual Assistant
+- url: https://www.freelancer.com/projects/data-processing/Email-Management-Virtual-Assistant-40853096
+- I’m looking for a detail-oriented virtual assistant who can take full charge of my inbox each workda
+
+## F3138 Detailed Christmas Maze Design
+- found: 2026-12-06 17:34 | GBP 10.0-20.0 fixed | bids: 32
+- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Creative Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Detailed-Christmas-Maze-Design
+- I need a printable Christmas maze designed, intended to be a gifthousing a minuate bottle of gin for
+
+## F3137 Humble Biblical T-Shirt Illustration -- 2
+- found: 2026-12-06 17:34 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Graphic Design, Photoshop, Typography, Illustration, T-Shirts, Sketching
+- url: https://www.freelancer.com/projects/typography/Humble-Biblical-Shirt-Illustration
+- I need a detailed, realistic black-and-white sketch for a Christian T-shirt design inspired by Phili
+
+## F3136 Hong Kong Data Centre | On-site Staff Recruitment
+- found: 2026-12-06 17:34 | HKD 500.0-600.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Training, Recruitment, Technical Support, Network Administration
+- url: https://www.freelancer.com/projects/training/project-40853036
+- DATA CENTRE QUALITY TRAINING ON-SITE IN HONG KONG ONLY — NO REMOTE OR ONLINE PARTICIPATION Attend 
+
+## F3135 Hong Kong On-site Workers Needed | HK$500–600/Day | No Remote Work
+- found: 2026-12-06 17:34 | HKD 500.0-600.0 fixed | bids: 0
+- skills: Training, Troubleshooting, Technical Support, Installation, General Labor, Field Technical Support
+- url: https://www.freelancer.com/projects/installation/Hong-Kong-site-Workers-Needed
+- HONG KONG ON-SITE WORK ONLY Please apply ONLY if you meet ALL of the following requirements: • You
+
+## F3134 HOT STAR Entri Data Dokumen Administrasi
+- found: 2026-12-06 17:34 | USD 250.0-750.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Excel, Word, Typing, Google Sheets
+- url: https://www.freelancer.com/projects/microsoft-word/Entri-Data-Dokumen-Administrasi
+- Saya membutuhkan dukungan cepat dan teliti untuk mengetik sekaligus memasukkan data dari berbagai fo
+
+## F3133 Digital Marketing, SEO & Lead Generation Specialist for Tender Aggregator Platform
+- found: 2026-12-06 17:34 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-SEO-Lead-Generation
+- ## Project Overview I am looking for an experienced Digital Marketing and Lead Generation Specialis
+
+## F3132 Budget Custom MIDI Keyboard Design
+- found: 2026-12-06 17:34 | EUR 8.0-30.0 fixed | bids: 4
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/midi/Budget-Custom-MIDI-Keyboard-Design
+- I need a cost-conscious custom keyboard design focused on music production and MIDI control. It shou
 
 ## F3131 Remote Software Sales Partner
 - found: 2026-12-06 16:31 | INR 150000.0-250000.0 fixed | bids: 4
@@ -5361,195 +5475,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: SEO, Google Analytics, Website Management, Node.js, PostgreSQL, Typescript
 - url: https://www.freelancer.com/projects/website-management/Growth-Leader-Full-Stack-Developer
 - Senior Full-Stack Developer, SEO Expert & Website Growth Manager Growth Manager - Long-Term Position
-
-## F2238 USB Isolated ±2.5 V Supply
-- found: 2026-12-03 17:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Electronics, PCB Layout, Circuit Design
-- url: https://www.freelancer.com/projects/electronics/USB-Isolated-Supply
-- I need a compact power module that plugs straight into a standard 5 V USB port and delivers a clean,
-
-## F2237 eBay & Social Shops VA (US Only)
-- found: 2026-12-03 17:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: Internet Marketing, Facebook Marketing, eCommerce, Product Descriptions, eBay, Inventory Management
-- url: https://www.freelancer.com/projects/facebook-marketing/eBay-Social-Shops-Only
-- I run a US-based ecommerce operation and need a fellow US resident to take over the day-to-day creat
-
-## F2236 VAT3 Process Walkthrough Session
-- found: 2026-12-03 17:31 | EUR 8.0-30.0 fixed | bids: 0
-- skills: Research, Accounting, Tax, Tax Compliance, Tax Preparation, Business Consulting
-- url: https://www.freelancer.com/projects/accounting/VAT-Process-Walkthrough-Session
-- I'm looking for a detailed, screen-shared, 90-minute research session on your VAT3 process. Key Ar
-
-## F2235 Exact 300-Page PDF to Word
-- found: 2026-12-03 17:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Proofreading, Technical Writing, Editing, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/editing/Exact-Page-PDF-Word
-- I have a 300-page PDF with clear, selectable text that now needs to live in Microsoft Word. The goal
-
-## F2234 Urgent Marketing Blog Writer
-- found: 2026-12-03 17:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Copywriting, Internet Marketing, SEO, Blog, Marketing, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Urgent-Marketing-Blog-Writer
-- I need an experienced English-language writer who can craft engaging business and marketing blog art
-
-## F2233 350 Survey Responses Needed. Target Group: GEN Z
-- found: 2026-12-03 17:31 | EUR 50.0-100.0 fixed | bids: 18
-- skills: Data Entry, Research, Market Research, Statistical Analysis, Data Analysis, Research and Development
-- url: https://www.freelancer.com/projects/survey-research/Survey-Responses-Needed-Target-Group
-- I need help gathering 350 completed survey responses from university students located in a single, c
-
-## F2232 Semi-Supervised Learning Machine Learning
-- found: 2026-12-03 17:31 | USD 30.0-250.0 fixed | bids: 56
-- skills: Machine Learning (ML), Computer Science, Deep Learning, AI Model Development
-- url: https://www.freelancer.com/projects/machine-learning/Semi-Supervised-Learning-Machine
-- I want to consult an expert in Semi-Supervised Learning SSL Machine Learning. Expert should have imp
-
-## F2231 STAR Tally Prime Workflow Customization
-- found: 2026-12-03 17:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Software Development, Workflow Automation
-- url: https://www.freelancer.com/projects/workflow-automation/Tally-Prime-Workflow-Customization
-- My engineering / fabrication business runs entirely on Tally Prime, and I need a seamless, end-to-en
-
-## F2230 STAR Data Entry Internee Fresh (US Only)
-- found: 2026-12-03 17:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Customer Service
-- url: https://www.freelancer.com/projects/inventory-management/Data-Entry-Internee-Fresh-Only
-- I need a detail-minded US-based intern to keep the product catalog on my online store accurate and u
-
-## F2229 STAR Fast Text Copy-Paste Task
-- found: 2026-12-03 17:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Entry, Excel, Word, Copy Typing, Word Processing, Google Docs
-- url: https://www.freelancer.com/projects/document-checking/Fast-Text-Copy-Paste-Task
-- I need all of the text from a source document moved into a fresh file. The job is straightforward: o
-
-## F2228 STAR Transfer Contact Details to Excel
-- found: 2026-12-03 17:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-cleansing/Transfer-Contact-Details-Excel
-- I have a set of paper forms and other handwritten notes that list people’s names, full postal addres
-
-## F2227 Modern PDF Technical Report - 03/12/2026 09:22 EST
-- found: 2026-12-03 17:31 | INR 2500.0-3000.0 fixed | bids: 13
-- skills: Graphic Design, Photoshop, Illustrator, Branding, eBooks, Adobe InDesign
-- url: https://www.freelancer.com/projects/indesign/Modern-PDF-Technical-Report-EST
-- I’m ready to turn a completed set of text and diagrams into a polished PDF that both presents my tec
-
-## F2226 STAR Audit and revise Shell-and-Tube Heat Exchanger Designs (2 projects)
-- found: 2026-12-03 17:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Excel, Mechanical Engineering, Chemical Engineering, Heating Systems, Thermal Analysis
-- url: https://www.freelancer.com/projects/chemical-engineering/Audit-revise-Shell-Tube-Heat
-- We are looking for an experienced Thermal / Chemical / Mechanical Process Engineer to thoroughly AUD
-
-## F2225 Article on Gaming & Computer Literacy
-- found: 2026-12-03 17:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Copywriting, Research, Technical Writing, Editing, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/content-writing/Article-Gaming-Computer-Literacy
-- I’m commissioning a concise, well-researched piece that explains why both gaming and computer knowle
-
-## F2224 China Sourcing Agent for French Shopify Store (Home & Lifestyle Products)
-- found: 2026-12-03 17:31 | EUR 30.0-250.0 fixed | bids: 25
-- skills: Product Sourcing, Logistics, Market Research, Shopify, Shipping, Import/Export
-- url: https://www.freelancer.com/projects/sourcing/China-Sourcing-Agent-for-French
-- Hello, I'm launching a Shopify store selling to customers in France and I'm looking for a reliable 
-
-## F2223 STAR Build AI GIS Survey Platform
-- found: 2026-12-03 17:31 | USD 30.0-250.0 fixed | bids: 190
-- skills: Python, Django, Cartography & Maps, Geolocation, HTML5, Geospatial
-- url: https://www.freelancer.com/projects/python/Build-GIS-Survey-Platform
-- We are looking to develop a basic web-based survey platform for election research and public opinion
-
-## F2222 AI Search for Novel Drugs
-- found: 2026-12-03 17:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Python, Statistics, Machine Learning (ML), Data Mining, Tensorflow, Pytorch
-- url: https://www.freelancer.com/projects/deep-learning/Search-for-Novel-Drugs
-- I want to build an artificial-intelligence pipeline that can trawl through vast chemical spaces and 
-
-## F2221 STAR AI-Guided Trading Platform & Apps Roadmap
-- found: 2026-12-03 17:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Git, AI Chatbot, AI Model Development, AI Development, Claude (Anthropic), Claude Code
-- url: https://www.freelancer.com/projects/git/Guided-Algo-Trading-Platform-Apps
-- I want to build a complex Algo Trading platform and other stock market related apps using AI. AI wil
-
-## F2220 HOT STAR Referral Partner for Online Services Studio — 25% Commission per Client You Bring
-- found: 2026-12-03 17:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/business-development/Referral-Partner-for-Online-Services
-- About us: We are a small online services studio. We deliver spreadsheet cleanup & reporting, PDF-to-
-
-## F2219 STAR Factory Robot Commissioning
-- found: 2026-12-03 16:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Project Management, Troubleshooting, Mechanical Engineering, Technical Support, Robotics, Technical Documentation
-- url: https://www.freelancer.com/projects/robotics/Factory-Robot-Commissioning
-- I have an Aubo collaborative arm ready to be installed on our production line and need an experience
-
-## F2218 STAR Save website pages - Page 1 redo
-- found: 2026-12-03 16:31 | CAD 10.0-30.0 fixed | bids: 41
-- skills: Data Entry, Web Scraping, HTML, Website Management, Web Development, Web Page Writer
-- url: https://www.freelancer.com/projects/web-scraping/Save-website-pages-Page-redo
-- Save website pages - Page 1 redo Manual web search, no bots. This job is PAGE 1 ONLY for 10 search 
-
-## F2217 Promotional Flyer & Poster Designer
-- found: 2026-12-03 16:31 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Graphic Design, Photoshop, Illustrator, Flyer Design, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Promotional-Flyer-Poster-Designer
-- Looking for a creative Freelance Graphic Designer to transform provided content, images, and brand a
-
-## F2216 International full cycle sales executive
-- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Leads, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/lead-generation/International-full-cycle-sales-executive
-- I need a self-driven international sales executive who can personally take a prospect from cold lead
-
-## F2215 STAR Reverse-Engineer Email Extractor Tool
-- found: 2026-12-03 16:31 | EUR 8.0-30.0 fixed | bids: 60
-- skills: Java, JavaScript, Python, C# Programming, C++ Programming, Software Development
-- url: https://www.freelancer.com/projects/reverse-engineering/Reverse-Engineer-Email-Extractor-Tool
-- I already own a working email-extractor and now need its inner logic replicated in a clean, modern b
-
-## F2214 Cheerful Female Voicemail Greeting
-- found: 2026-12-03 16:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-over/Cheerful-Female-Voicemail-Greeting
-- I need a bright, energetic female voice to record the main welcome greeting for my phone system. The
-
-## F2213 Experience content writer needed for new task entry level allowed
-- found: 2026-12-03 16:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Copywriting, Research, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Experience-content-writer-needed-for
-- I need clear, well-researched blog articles that walk absolute beginners through new topics step by 
-
-## F2212 Craft My Inspiring Life Story
-- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Personal Development, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Craft-Inspiring-Life-Story
-- I want to turn the most challenging season of my life into a 1,500–2,500-word narrative that lifts p
-
-## F2211 Build AI Coding Challenge Environments
-- found: 2026-12-03 16:31 | USD 250.0-750.0 fixed | bids: 97
-- skills: Java, Python, Typescript, Rust, Reinforcement Learning
-- url: https://www.freelancer.com/projects/python/Build-Coding-Challenge-Environments
-- Pay: $50–100 Time per task: 5 hours for trainers and 1.5 hours for reviewers Engagement: Project-ba
-
-## F2210 Polish Marathi AI Content
-- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Copywriting, Proofreading, Ghostwriting, Content Writing, AI Content Creation, AI Content Editing
-- url: https://www.freelancer.com/projects/ai-content-editing/Polish-Marathi-Content
-- I have a stream of Marathi text that is already being produced by ChatGPT, Gemini, and Claude for a 
-
-## F2209 Complete Rocket Project Presentation
-- found: 2026-12-03 16:31 | INR 12500.0-37500.0 fixed | bids: 31
-- skills: Graphic Design, Illustrator, Powerpoint, Illustration, Adobe Illustrator, Adobe XD
-- url: https://www.freelancer.com/projects/adobe-illustrator/Complete-Rocket-Project-Presentation
-- I need my rocket concept turned into a clear, visually engaging slide deck that can stand up in a te
-
-## F2208 Real Estate Listings Virtual Assistant
-- found: 2026-12-03 16:31 | EUR 3.0-5.0 hourly | bids: 19
-- skills: Copywriting, Marketing, Virtual Assistant, Article Writing, Product Descriptions, Photo Editing
-- url: https://www.freelancer.com/projects/real-estate/Real-Estate-Listings-Virtual-Assistant
-- # FREELANCE REAL ESTATE VIRTUAL ASSISTANT García Navarro Real Estate | Costa del Sol, Spain We are 
-
-## F2207 STAR Compelling PowerPoint, Excel Automation & Poster
-- found: 2026-12-03 16:31 | INR 400.0-750.0 hourly | bids: 12
-- skills: Visual Basic, Graphic Design, Data Processing, Excel, Powerpoint, Branding
-- url: https://www.freelancer.com/projects/data-visualization/Compelling-PowerPoint-Excel-Automation
-- I’m preparing for an upcoming client-pitch and I need a slide deck that does far more than look pret
