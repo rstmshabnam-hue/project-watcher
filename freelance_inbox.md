@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 04:31 Istanbul
+updated: 2026-12-06 05:31 Istanbul
+
+## F2981 Licensed Doctor Note for Allergies
+- found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Medical Writing, Legal Writing, Documentation, Medical Research
+- url: https://www.freelancer.com/projects/medical-writing/Licensed-Doctor-Note-for-Allergies
+- I already have documented medical diagnoses confirming that I am allergic to both corn and calcium h
+
+## F2980 Mandamus Petition Draft – H-4 EAD
+- found: 2026-12-06 05:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Legal Research, Legal Writing, Immigration Law, Litigation, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-writing/Mandamus-Petition-Draft-EAD
+- I have an H-4 EAD application that has lingered at USCIS far beyond the posted processing timeline e
+
+## F2979 STAR Urgent Heat Exchanger Design Completion
+- found: 2026-12-06 05:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Engineering, Excel, Powerpoint, Technical Writing, Civil Engineering, Chemical Engineering
+- url: https://www.freelancer.com/projects/chemical-engineering/Urgent-Heat-Exchanger-Design-Completion
+- Project title: Finish and fix shell-and-tube heat exchanger design (Excel + PowerPoint). Urgent, due
+
+## F2978 STAR Email & Research Virtual Assistant
+- found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Data Entry, Excel, Virtual Assistant, Web Search, Market Research, Time Management
+- url: https://www.freelancer.com/projects/google-sheets/Email-Research-Virtual-Assistant
+- My inbox and calendar need daily attention, so I will grant you delegated access to both the moment 
+
+## F2977 Website & Social Media Content
+- found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 30
+- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Website-Social-Media-Content
+- I need fresh, compelling copy that I can publish on my website and share across my social-media chan
 
 ## F2976 Natural Retouch for set of 4 images with an eye swap of one person in one image
 - found: 2026-12-06 04:31 | AUD 30.0-250.0 fixed | bids: 87
@@ -5679,39 +5709,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Banner Design, Photoshop, Illustrator, Branding, Social Media Marketing
 - url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Facebook-Promotional-Post
 - I need a set of striking social-media visuals that will directly promote my products and services on
-
-## F2030 Brisbane Event Photography
-- found: 2026-12-03 04:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Photography, Photo Editing, Image Processing, Photo Retouching, Event Photography
-- url: https://www.freelancer.com/projects/photography/Brisbane-Event-Photography
-- I'm looking for a skilled photographer to capture my daughters 21st Birthday event in Brisbane. Re
-
-## F2029 One-on-One IB Trading Coach
-- found: 2026-12-03 04:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Trading, Trading Bot Development, Forex Trading
-- url: https://www.freelancer.com/projects/trading/One-One-Trading-Coach
-- I want a ONE ON ONE COACH to teach me how to use INTERACTIVE BROKERS for trading (oil, etc) to get 1
-
-## F2028 HOT STAR SAP Bank Reconciliation & Correction
-- found: 2026-12-03 04:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Data Entry, Accounting, Excel, SAP, Financial Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/bank-reconciliation/SAP-Bank-Reconciliation-Correction
-- I need every line on my recent bank statements compared against the corresponding entries in SAP. Wh
-
-## F2027 Shipping SEO Lead Generation
-- found: 2026-12-03 04:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/keyword-research/Shipping-SEO-Lead-Generation
-- I need an SEO partner who can turn Google searches into real-time phone calls from people ready to s
-
-## F2026 STAR Google-Compliant GLP-1 Landing Page
-- found: 2026-12-03 04:31 | USD 250.0-750.0 fixed | bids: 143
-- skills: JavaScript, CSS, HTML, Conversion Rate Optimization, Figma, Adobe XD
-- url: https://www.freelancer.com/projects/web-design/Google-Compliant-GLP-Landing-Page
-- I’m launching paid traffic (Google Ads first, Taboola next) to promote the GLP-1 tele-health offer a
-
-## F2025 Klaviyo Luxury Campaign for Nēktar
-- found: 2026-12-03 04:31 | AUD 30.0-250.0 fixed | bids: 28
-- skills: Copywriting, Internet Marketing, Sales, Google Adwords, Marketing, Shopify
-- url: https://www.freelancer.com/projects/klaviyo/Klaviyo-Luxury-Campaign-for-ktar
-- Klaviyo Email Marketing Specialist | Luxury Fragrance Brand | Immediate Start We are Nēktar, an Aus
