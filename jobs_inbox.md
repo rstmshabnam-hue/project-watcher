@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 13:01 Istanbul
+updated: 2026-12-06 15:30 Istanbul
+
+## J563 Satış Elemanı
+- Dartes Bina Güçlendirme | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4496402561
+
+## J562 Regional Sales Executive-Marmara (West)
+- Sonova Group | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4475036958
+
+## J561 Georgian Freelance Remote Interpreter
+- Tonguepoint | Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4497763975
+
+## J560 Senior Network Specialist
+- Aras Kargo | Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4496405480
+
+## J559 International Sales Specialist (Asian side)
+- Smile Hair Clinic | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4465634112
+
+## J558 Amazon Brand Manager (P&L Owner)
+- EcomWhole | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4496192951
+
+## J557 Otogaz Saha Satış Müdürü
+- Milangaz | Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
+- url: https://www.linkedin.com/jobs/view/4496415017
 
 ## J556 Sr. Sales Manager
 - Supermicro | Greater Ankara | LinkedIn remote | found 2026-12-06 13:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-06 13:01 Istanbul
 ## J264 Satış Yöneticisi / Kıdemli Satış Uzmanı
 - Sales Company | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
 - url: https://www.linkedin.com/jobs/view/4494816566
-
-## J263 B2B Kurumsal Satış Uzmanı
-- Address Booking | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4494832785
-
-## J262 Inside Sales Specialist (IBM)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4490116512
-
-## J261 Inside Sales Specialist (Data AI & Business Applications)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 15:01
-- url: https://www.linkedin.com/jobs/view/4490129168
-
-## J260 Sales & Business Development Executive
-- Keiken Consultancy | Besiktas, Istanbul, Türkiye | LinkedIn remote | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494815975
-
-## J259 Satış Uzmanı
-- Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494822455
-
-## J258 Şişli Şube - Varlıklı Portföy Yönetmeni/Yrd.
-- Türkiye Finans | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494816673
-
-## J257 Financial Controlling & Reporting Manager (Asian side)
-- Patis Food Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494820607

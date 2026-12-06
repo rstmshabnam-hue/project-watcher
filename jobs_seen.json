@@ -702,82 +702,19 @@
 "li:4496407057": 1796551285,
 "li:4465636820": 1796551285,
 "li:4496189888": 1796551285,
-"li:4455975075": 1796551285
+"li:4455975075": 1796551285,
+"li:4496415017": 1796560259,
+"li:4496192951": 1796560259,
+"li:4465634112": 1796560259,
+"li:4496405480": 1796560259,
+"li:4497763975": 1796560259,
+"li:4475036958": 1796560259,
+"li:4496402561": 1796560259
 },
-"counter": 556,
-"last_run": 1796551285.7476711,
+"counter": 563,
+"last_run": 1796560259.334244,
 "initialized": true,
 "sent": [
-{
-"num": "J257",
-"title": "Financial Controlling & Reporting Manager",
-"company": "Patis Food Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494820607",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796119279,
-"asian": true
-},
-{
-"num": "J258",
-"title": "Şişli Şube - Varlıklı Portföy Yönetmeni/Yrd.",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494816673",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796119279,
-"asian": false
-},
-{
-"num": "J259",
-"title": "Satış Uzmanı",
-"company": "Matar Project Marketing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494822455",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796119279,
-"asian": false
-},
-{
-"num": "J260",
-"title": "Sales & Business Development Executive",
-"company": "Keiken Consultancy",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494815975",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1796119279,
-"asian": false
-},
-{
-"num": "J261",
-"title": "Inside Sales Specialist (Data AI & Business Applications)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490129168",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
-{
-"num": "J262",
-"title": "Inside Sales Specialist (IBM)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490116512",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
-{
-"num": "J263",
-"title": "B2B Kurumsal Satış Uzmanı",
-"company": "Address Booking",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494832785",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796126479,
-"asian": false
-},
 {
 "num": "J264",
 "title": "Satış Yöneticisi / Kıdemli Satış Uzmanı",
@@ -3706,6 +3643,76 @@
 "url": "https://www.linkedin.com/jobs/view/4455975075",
 "location": "Greater Ankara",
 "t": 1796551285,
+"asian": false
+},
+{
+"num": "J557",
+"title": "Otogaz Saha Satış Müdürü",
+"company": "Milangaz",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496415017",
+"location": "Istanbul, Türkiye",
+"t": 1796560259,
+"asian": false
+},
+{
+"num": "J558",
+"title": "Amazon Brand Manager (P&L Owner)",
+"company": "EcomWhole",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496192951",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796560259,
+"asian": false
+},
+{
+"num": "J559",
+"title": "International Sales Specialist",
+"company": "Smile Hair Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4465634112",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796560259,
+"asian": true
+},
+{
+"num": "J560",
+"title": "Senior Network Specialist",
+"company": "Aras Kargo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496405480",
+"location": "Istanbul, Türkiye",
+"t": 1796560259,
+"asian": false
+},
+{
+"num": "J561",
+"title": "Georgian Freelance Remote Interpreter",
+"company": "Tonguepoint",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497763975",
+"location": "Istanbul, Türkiye",
+"t": 1796560259,
+"asian": false
+},
+{
+"num": "J562",
+"title": "Regional Sales Executive-Marmara (West)",
+"company": "Sonova Group",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4475036958",
+"location": "Istanbul, Türkiye",
+"t": 1796560259,
+"asian": false
+},
+{
+"num": "J563",
+"title": "Satış Elemanı",
+"company": "Dartes Bina Güçlendirme",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496402561",
+"location": "Istanbul, Türkiye",
+"t": 1796560259,
 "asian": false
 }
 ]

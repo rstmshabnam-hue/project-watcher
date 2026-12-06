@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-06 14:31 Istanbul
+updated: 2026-12-06 15:33 Istanbul
+
+## F3114 Illinois Pre-Employment Vetting
+- found: 2026-12-06 15:33 | USD 10.0-30.0 fixed | bids: 0
+- skills: Website Design, Graphic Design, Photography, Data Processing, Data Entry, Database Administration
+- url: https://www.freelancer.com/projects/photography/Illinois-Pre-Employment-Vetting
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F3113 Engaging Content Writing
+- found: 2026-12-06 15:33 | USD 15.0-25.0 hourly | bids: 50
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Engaging-Content-Writing
+- I need clear, engaging written content that is well structured, easy to read, and suited to my brand
+
+## F3112 Pencil Sketch of Dad’s Legacy
+- found: 2026-12-06 15:33 | USD 250.0-750.0 fixed | bids: 56
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Sketching
+- url: https://www.freelancer.com/projects/2d-drawing/Pencil-Sketch-Dad-Legacy
+- I’d like a detailed pencil-sketched portrait capturing my dad, an equine veterinarian, actively trea
+
+## F3111 STAR Convert Simple PDFs to Text
+- found: 2026-12-06 15:33 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Entry, Excel, PDF, Word, Data Management, Document Checking
+- url: https://www.freelancer.com/projects/text-recognition/Convert-Simple-PDFs-Text
+- I need simple text-based PDF documents accurately converted into plain text files. Please preserve t
+
+## F3110 Find and Close B2B Clients | Booking Systems and Custom Software | 10% Commission ( US, UK, EU, AUS, Middle East )
+- found: 2026-12-06 15:33 | USD 250.0-750.0 fixed | bids: 5
+- skills: Sales, Market Research, Sales Promotion, Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Find-Close-Clients-Booking-Systems
+- We are hiring a sales partner to bring in and close projects for booking systems, custom software or
+
+## F3109 Healthcare Operations Management System
+- found: 2026-12-06 15:33 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Project Management, Business Analysis, Inventory Management, Software Development, Business Intelligence, Web Development
+- url: https://www.freelancer.com/projects/web-development/Healthcare-Operations-Management-System
+- I need a web-based operations management system for a healthcare products supplier serving clinics a
+
+## F3108 Hand Wash & Dishwash Formulation Expert, Shower Gel
+- found: 2026-12-06 15:33 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Manufacturing, Chemical Engineering, Product Design, Market Research, Consumer Products, Research and Development
+- url: https://www.freelancer.com/projects/chemical-engineering/Hand-Wash-Dishwash-Formulation-Expert
+- I need professional formulation support for Spark Clean Solutions, with the initial focus on hand wa
+
+## F3107 Convert Research Notes to Word
+- found: 2026-12-06 15:33 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Data Entry, Proofreading, Technical Writing, Editing, Transcription, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Research-Notes-Word
+- I need handwritten research notes or schoolwork converted accurately into an editable Microsoft Word
+
+## F3106 Convert Handwritten PDFs to Word
+- found: 2026-12-06 15:33 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Convert-Handwritten-PDFs-Word
+- I need handwritten notes from PDF files accurately typed into a Word document. The handwriting is mo
+
+## F3105 STAR Promote Instagram and WhatsApp Channel
+- found: 2026-12-06 15:33 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Promote-Instagram-WhatsApp-Channel
+- I want to promote my Instagram account and WhatsApp channel to build awareness for my brand or perso
+
+## F3104 Tech Product Copywriting Needed
+- found: 2026-12-06 15:33 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Technical Writing, Editing, Article Writing, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Tech-Product-Copywriting-Needed
+- I need clear, engaging product descriptions and sales copy for technology and electronics products. 
+
+## F3103 STAR Analisis Tren Data Campuran - 06/12/2026 07:00 EST
+- found: 2026-12-06 15:33 | USD 15.0-25.0 hourly | bids: 6
+- skills: Python, Data Processing, Excel, SQL, SAS, Data Analytics
+- url: https://www.freelancer.com/projects/data-analysis/Analisis-Tren-Data-Campuran-EST
+- Saya memiliki kumpulan data campuran yang tersimpan di sebuah database dan ingin mengetahui pola ser
+
+## F3102 Cyprus Services Marketplace Platform Development
+- found: 2026-12-06 15:33 | EUR 6.0-12.0 hourly | bids: 115
+- skills: SEO, User Interface / IA, Web Development, Backend Development, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/web-development/Cyprus-Services-Marketplace-Platform
+- PROJECT: Cyprus Online Services Marketplace Development I am looking for an experienced web develop
+
+## F3101 STAR Find Legal Financial AI Alternative
+- found: 2026-12-06 15:33 | USD 30.0-250.0 fixed | bids: 33
+- skills: AI Consulting, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/Find-Legal-Financial-Alternative
+- I need help finding a free or lower-cost legal alternative to https://perfios.ai/?ref_page=home for 
 
 ## F3100 Reverse Engineer Into Source Code
 - found: 2026-12-06 14:31 | USD 10.0-30.0 fixed | bids: 38
@@ -5367,177 +5451,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Visual Basic, Graphic Design, Data Processing, Excel, Powerpoint, Branding
 - url: https://www.freelancer.com/projects/data-visualization/Compelling-PowerPoint-Excel-Automation
 - I’m preparing for an upcoming client-pitch and I need a slide deck that does far more than look pret
-
-## F2206 Themed Doodle Art for Branding
-- found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Graphic Design, Illustrator, Branding, Illustration, Caricature & Cartoons, Creative Design
-- url: https://www.freelancer.com/projects/creative-design/Themed-Doodle-Art-for-Branding
-- I'm looking for an artist to create detailed, themed doodle art to represent my business or brand. T
-
-## F2205 Boost Home Wi-Fi Coverage - 03/12/2026 05:24 EST
-- found: 2026-12-03 15:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Wireless, WiFi, Network Engineering, Wireless Site Survey, Wireless Coverage Assessment, Wireless Network Security Analysis
-- url: https://www.freelancer.com/projects/network-engineer/Boost-Home-Coverage-EST
-- My current router sits near the center of the house, yet the Wi-Fi signal dies as soon as I step int
-
-## F2204 Beauty Product Review Female Models Required
-- found: 2026-12-03 15:31 | GBP 10.0-15.0 hourly | bids: 12
-- skills: Photography, Data Entry, Photo Editing, Fashion Modeling, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Beauty-Product-Review-Female-Models
-- I have a line-up of new beauty and skincare items that need authentic, influencer-style photo review
-
-## F2203 Transcribe Cursive Notes to PDF
-- found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, OCR
-- url: https://www.freelancer.com/projects/transcription/Transcribe-Cursive-Notes-PDF
-- I have a collection of scanned pages written entirely in cursive that need to become a clean, search
-
-## F2202 STAR Virtueller Assistent für Organisation
-- found: 2026-12-03 15:31 | EUR 2.0-6.0 hourly | bids: 9
-- skills: Virtual Assistant, Time Management, Google Sheets, Administrative Support
-- url: https://www.freelancer.com/projects/virtual-assistant/Virtueller-Assistent-Organisation
-- Ich suche einen zuverlässigen virtuellen persönlichen Assistenten, der mir alltägliche Aufgaben abni
-
-## F2201 STAR تكامل سلة وواتساب والبصمة مع Odoo - Odoo Integration Specialist – Salla, WhatsApp Business & ZKTeco F18
-- found: 2026-12-03 15:31 | USD 250.0-750.0 fixed | bids: 71
-- skills: Odoo, API Integration
-- url: https://www.freelancer.com/projects/odoo/Odoo-40848527
-- نحن شركة متخصصة في التصميم الداخلي والأثاث في المملكة العربية السعودية، ونبحث عن متخصص لديه خبرة في 
-
-## F2200 STAR Integrate Facebook Into SaaS Platform
-- found: 2026-12-03 15:31 | AUD 30.0-250.0 fixed | bids: 189
-- skills: JavaScript, Software Architecture, Facebook API, Web Development, API Integration, SaaS Development
-- url: https://www.freelancer.com/projects/api-integration/Integrate-Facebook-Into-SaaS-Platform
-- I’m extending my social-media management app and now need full Facebook Page support built with the 
-
-## F2199 800 White-Hat Backlinks Needed
-- found: 2026-12-03 15:31 | INR 5000.0-6000.0 fixed | bids: 21
-- skills: Internet Marketing, SEO, Link Building, Analytics, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/White-Hat-Backlinks-Needed-40848568
-- **1. What I need from you before you start** - A separate written strategy for each site: source ty
-
-## F2198 STAR Australia & NZ Driver Content Scraping
-- found: 2026-12-03 15:31 | AUD 15.0-25.0 hourly | bids: 114
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Extraction
-- url: https://www.freelancer.com/projects/automation/Australia-Driver-Content-Scraping
-- Web Scraping & Learner Driver Educational Content Extraction We require a web scraping and automati
-
-## F2197 ATS-Optimized DevOps Resume Creation
-- found: 2026-12-03 15:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Linux, Azure, Amazon Web Services, VMware, Network Administration, Docker
-- url: https://www.freelancer.com/projects/devops/ATS-Optimized-DevOps-Resume-Creation
-- I’m ready to move into my next mid-level DevOps role and need a resume that sails through Applicant 
-
-## F2196 G+3 Column Layout Optimization
-- found: 2026-12-03 14:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/building-designer/Column-Layout-Optimization
-- The current G + 3 design carries 26 columns, yet our goal is to bring that count down to roughly 18 
-
-## F2195 STAR Mobile and Tablet Website Optimization
-- found: 2026-12-03 14:31 | GBP 250.0-750.0 fixed | bids: 367
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Mobile-Tablet-Website-Optimization
-- I need a skilled web developer to optimize my website for mobile and tablet devices. The goal is to 
-
-## F2194 Work Frome Home
-- found: 2026-12-03 14:31 | INR 1500.0-12500.0 fixed | bids: 32
-- skills: Internet Marketing, SEO, Link Building
-- url: https://www.freelancer.com/projects/seo/Work-Frome-Home
-- Hi there! I'm looking for a freelancer to help me with my SEO tasks. Specifically, I'm looking for s
-
-## F2193 Realistic Illustration for Print
-- found: 2026-12-03 14:31 | INR 12500.0-37500.0 fixed | bids: 43
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Realistic-Illustration-for-Print
-- I need a talented artist to create realistic illustrations for print design. The artwork will be use
-
-## F2192 Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients
-- found: 2026-12-03 14:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Sales, Digital Marketing, Sales Management, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/sales/Global-Client-Acquisition-Specialist
-- Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients Project 
-
-## F2191 150 Dofollow Link Outreach
-- found: 2026-12-03 14:31 | USD 10.0-30.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Dofollow-Link-Outreach
-- I’m looking for a seasoned outreach specialist who can secure 150 permanent, dofollow backlinks with
-
-## F2190 Family Reunion Fundraising
-- found: 2026-12-03 14:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Fundraising, Social Media Marketing, Crowdfunding
-- url: https://www.freelancer.com/projects/social-media-marketing/Family-Reunion-Fundraising
-- I'm seeking assistance to raise funds for travel costs to reunite my family from another country. 
-
-## F2189 Maximize My Medicaid Plan Benefits -- 2
-- found: 2026-12-03 14:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Research, Technical Writing, Report Writing, Research Writing, Health Planning, Health Care Management
-- url: https://www.freelancer.com/projects/research/Maximize-Medicaid-Plan-Benefits
-- I’m currently uninsured and want to make the most of Medicaid as soon as I’m approved. What I need f
-
-## F2188 Performance Partners for UK Deal Launch
-- found: 2026-12-03 14:31 | EUR 250.0-750.0 fixed | bids: 19
-- skills: Internet Marketing, SEO, Advertising, Affiliate Marketing, Email Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/email-marketing/Performance-Partners-for-Deal-Launch
-- We are an innovative online deal and penny auction platform (bidlydeal.com) preparing for our launch
-
-## F2187 Biotech Partnership Promotion for Oncology Therapy
-- found: 2026-12-03 14:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Internet Marketing, Marketing, Biotechnology, Public Relations, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/biotechnology/Biotech-Partnership-Promotion-for
-- I need a targeted campaign to promote an innovative oncology combination therapy currently in precli
-
-## F2186 India E-commerce Registration & Banking Setup
-- found: 2026-12-03 14:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Legal, Accounting, Contracts, Tax Law, Business Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-consultant/India-commerce-Registration-Banking
-- Requirement: Company Registration for E-commerce Business + Jio Payments Bank Corporate/Current Acco
-
-## F2185 Recover & Reconfigure Meta Ad Account
-- found: 2026-12-03 14:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Customer Support, Advertising, Compliance, Digital Marketing, Social Media Management, Documentation
-- url: https://www.freelancer.com/projects/social-media-management/Recover-Reconfigure-Meta-Account
-- I’m locked out of my previous Meta ad account after I added my wife’s profile to Business Suite and 
-
-## F2184 Worldwide Valuation for Two Vivino Wines
-- found: 2026-12-03 14:31 | EUR 30.0-250.0 fixed | bids: 47
-- skills: Research, Marketing, Report Writing, Business Analysis, Market Research, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Worldwide-Valuation-for-Two-Vivino
-- I have two different wines already listed on Vivino. I will share the direct links, bottle size and 
-
-## F2183 STAR Modern Web Dashboard UI/UX
-- found: 2026-12-03 14:31 | INR 12500.0-37500.0 fixed | bids: 86
-- skills: JavaScript, Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/adobe-xd/Modern-Web-Dashboard
-- I’m building a responsive web dashboard whose primary purpose is to let administrators manage users,
-
-## F2182 STAR RFQ, Pricing and Quotation System
-- found: 2026-12-03 14:31 | HKD 2000.0-6000.0 fixed | bids: 170
-- skills: Project Management, Excel, Software Development, Database Development, Backend Development, Frontend Development
-- url: https://www.freelancer.com/projects/database-development/RFQ-Pricing-Quotation-System
-- - The top table is the part page: P/N and Rev, panel size, units per array, technology, layers, mate
-
-## F2181 Artikel Gaya Hidup Sehat Remaja
-- found: 2026-12-03 14:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Copywriting, Data Entry, Research, Proofreading, Editing, Article Writing
-- url: https://www.freelancer.com/projects/research/Artikel-Gaya-Hidup-Sehat-Remaja
-- Saya ingin satu artikel 500–600 kata bertema manajemen stres dan pentingnya tidur cukup bagi remaja 
-
-## F2180 Floor-wise Electrical & Plumbing Drawings
-- found: 2026-12-03 14:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: CAD/CAM, Building Architecture, Home Design, Electrical Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/2d-drafting/Floor-wise-Electrical-Plumbing-Drawings
-- I already hold complete architectural plans for a G + 3 building; what I now need are separate, floo
-
-## F2179 STAR Remote Research & Data Entry Assistant
-- found: 2026-12-03 14:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Data Entry, Excel, Virtual Assistant, Web Search, Documentation, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Remote-Research-Data-Entry-Assistant
-- I need a reliable remote assistant who can jump straight into online research, turn findings into cl
-
-## F2178 PCB redesign, prototype ordering and testing: RK3588S compute-module board (JLCPCB)
-- found: 2026-12-03 14:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Electronics, Electrical Engineering, Embedded Software, Mechatronics, PCB Layout, Robotics
-- url: https://www.freelancer.com/projects/embedded-systems/PCB-redesign-prototype-ordering-testing
-- We are Smarteye3i Technologies, a DPIIT-recognised assistive-tech startup in India. We need a hardwa
