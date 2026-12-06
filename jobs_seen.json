@@ -689,22 +689,13 @@
 "li:4498878870": 1796508071,
 "li:4496175506": 1796515275,
 "li:4498914349": 1796515275,
-"li:4496161859": 1796515275
+"li:4496161859": 1796515275,
+"li:4496178371": 1796529666
 },
-"counter": 545,
-"last_run": 1796522471.626141,
+"counter": 546,
+"last_run": 1796529666.9697716,
 "initialized": true,
 "sent": [
-{
-"num": "J246",
-"title": "مندوبي مبيعات / مدراء مبيعات / موارد بشرية",
-"company": "FX Globals Academy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494564945",
-"location": "Istanbul, Türkiye",
-"t": 1796104888,
-"asian": false
-},
 {
 "num": "J247",
 "title": "Cryptocurrency Trader",
@@ -3694,6 +3685,16 @@
 "location": "Beyoglu, Istanbul, Türkiye",
 "t": 1796515275,
 "asian": false
+},
+{
+"num": "J546",
+"title": "Satış Yöneticisi",
+"company": "Dağ Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496178371",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1796529666,
+"asian": true
 }
 ]
 }
