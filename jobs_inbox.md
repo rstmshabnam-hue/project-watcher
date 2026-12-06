@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 11:01 Istanbul
+updated: 2026-12-06 13:01 Istanbul
+
+## J556 Sr. Sales Manager
+- Supermicro | Greater Ankara | LinkedIn remote | found 2026-12-06 13:01
+- url: https://www.linkedin.com/jobs/view/4455975075
+
+## J555 Sales Executive
+- FlyWT.com | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 13:01
+- url: https://www.linkedin.com/jobs/view/4496189888
+
+## J554 Brand Manager (Asian side)
+- Smile Hair Clinic | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
+- url: https://www.linkedin.com/jobs/view/4465636820
+
+## J553 E-ticaret Uzman Yardımcı (Asian side)
+- isaleti.com | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
+- url: https://www.linkedin.com/jobs/view/4497736632
+
+## J552 Business Development Emerging Markets
+- Viatris | Greater Istanbul | LinkedIn | found 2026-12-06 13:01
+- url: https://www.linkedin.com/jobs/view/4466348027
+
+## J551 Satış ve İş Geliştirme Uzmanı – Profesyonel Temizlik Ekipmanları
+- Ofis Tedarik Kurumsal Kırtasiye, Temizlik, Gıda ve Bilgisayar Sarf Malzemeleri Tic. Ltd. Şti. | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
+- url: https://www.linkedin.com/jobs/view/4496168799
 
 ## J550 CEO
 - A Crawford Mosley High School | Istanbul, Türkiye | LinkedIn | found 2026-12-06 11:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-06 11:01 Istanbul
 ## J257 Financial Controlling & Reporting Manager (Asian side)
 - Patis Food Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 13:01
 - url: https://www.linkedin.com/jobs/view/4494820607
-
-## J256 Sales Specialist (Asian side)
-- BOEMAR Grup | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494815859
-
-## J255 Satış Operasyon ve Koordinasyon Uzmanı
-- GrowOn Enterprise Solutions and Services | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494827463
-
-## J254 Satış ve Pazarlama Uzmanı
-- Akay Mimarlık | Greater Istanbul | LinkedIn | found 2026-12-01 13:01
-- url: https://www.linkedin.com/jobs/view/4494821445
-
-## J253 Kıdemli Satış Temsilcisi
-- Studio Yazılım Teknoloji | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-01 11:01
-- url: https://www.linkedin.com/jobs/view/4494811872
-
-## J252 Satış Operasyon Uzmanı
-- Workforce İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
-- url: https://www.linkedin.com/jobs/view/4496267629
-
-## J251 Hamilton Sales Representative
-- Swatch Group | Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
-- url: https://www.linkedin.com/jobs/view/4494815609

@@ -695,72 +695,19 @@
 "li:4496175540": 1796536877,
 "li:4498934299": 1796536877,
 "li:4481001595": 1796536877,
-"li:4496192731": 1796544074
+"li:4496192731": 1796544074,
+"li:4496168799": 1796551285,
+"li:4466348027": 1796551285,
+"li:4497736632": 1796551285,
+"li:4496407057": 1796551285,
+"li:4465636820": 1796551285,
+"li:4496189888": 1796551285,
+"li:4455975075": 1796551285
 },
-"counter": 550,
-"last_run": 1796544074.927606,
+"counter": 556,
+"last_run": 1796551285.7476711,
 "initialized": true,
 "sent": [
-{
-"num": "J251",
-"title": "Hamilton Sales Representative",
-"company": "Swatch Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494815609",
-"location": "Istanbul, Türkiye",
-"t": 1796112077,
-"asian": false
-},
-{
-"num": "J252",
-"title": "Satış Operasyon Uzmanı",
-"company": "Workforce İnsan Kaynakları",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496267629",
-"location": "Istanbul, Türkiye",
-"t": 1796112077,
-"asian": false
-},
-{
-"num": "J253",
-"title": "Kıdemli Satış Temsilcisi",
-"company": "Studio Yazılım Teknoloji",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494811872",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1796112077,
-"asian": false
-},
-{
-"num": "J254",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Akay Mimarlık",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494821445",
-"location": "Greater Istanbul",
-"t": 1796119279,
-"asian": false
-},
-{
-"num": "J255",
-"title": "Satış Operasyon ve Koordinasyon Uzmanı",
-"company": "GrowOn Enterprise Solutions and Services",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494827463",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796119279,
-"asian": false
-},
-{
-"num": "J256",
-"title": "Sales Specialist",
-"company": "BOEMAR Grup",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494815859",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796119279,
-"asian": true
-},
 {
 "num": "J257",
 "title": "Financial Controlling & Reporting Manager",
@@ -3699,6 +3646,66 @@
 "url": "https://www.linkedin.com/jobs/view/4496192731",
 "location": "Istanbul, Türkiye",
 "t": 1796544074,
+"asian": false
+},
+{
+"num": "J551",
+"title": "Satış ve İş Geliştirme Uzmanı – Profesyonel Temizlik Ekipmanları",
+"company": "Ofis Tedarik Kurumsal Kırtasiye, Temizlik, Gıda ve Bilgisayar Sarf Malzemeleri Tic. Ltd. Şti.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496168799",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1796551285,
+"asian": false
+},
+{
+"num": "J552",
+"title": "Business Development Emerging Markets",
+"company": "Viatris",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4466348027",
+"location": "Greater Istanbul",
+"t": 1796551285,
+"asian": false
+},
+{
+"num": "J553",
+"title": "E-ticaret Uzman Yardımcı",
+"company": "isaleti.com",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497736632",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796551285,
+"asian": true
+},
+{
+"num": "J554",
+"title": "Brand Manager",
+"company": "Smile Hair Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4465636820",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796551285,
+"asian": true
+},
+{
+"num": "J555",
+"title": "Sales Executive",
+"company": "FlyWT.com",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496189888",
+"location": "Istanbul, Türkiye",
+"t": 1796551285,
+"asian": false
+},
+{
+"num": "J556",
+"title": "Sr. Sales Manager",
+"company": "Supermicro",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4455975075",
+"location": "Greater Ankara",
+"t": 1796551285,
 "asian": false
 }
 ]
