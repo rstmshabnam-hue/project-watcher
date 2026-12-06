@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-06 07:01 Istanbul
+updated: 2026-12-06 09:01 Istanbul
+
+## J549 Business Development Manager
+- Kidde Global Solutions | İzmit, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-06 09:01
+- url: https://www.linkedin.com/jobs/view/4481001595
+
+## J548 Import Specialist -Sales Operation Specialist
+- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 09:01
+- url: https://www.linkedin.com/jobs/view/4498934299
+
+## J547 KUMAŞ & AKSESUAR SATIŞ-MÜŞTERİ TEMSİLCİSİ
+- Leras Tekstil | Gungoren, Istanbul, Türkiye | LinkedIn | found 2026-12-06 09:01
+- url: https://www.linkedin.com/jobs/view/4496175540
 
 ## J546 Satış Yöneticisi (Asian side)
 - Dağ Holding | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-06 07:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-06 07:01 Istanbul
 ## J250 Key Account Sales Executive
 - Satürn Spor | On | Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
 - url: https://www.linkedin.com/jobs/view/4496273315
-
-## J249 Kurumsal Satış ve Pazarlama Yönetmeni
-- INTERLINK Şirketler Grubu | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
-- url: https://www.linkedin.com/jobs/view/4494832062
-
-## J248 Yurt Dışı Franchise Bölge Satış Yöneticisi
-- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-01 11:01
-- url: https://www.linkedin.com/jobs/view/4494812654
-
-## J247 Cryptocurrency Trader
-- AV Offshore | Istanbul, Türkiye | LinkedIn | found 2026-12-01 09:01
-- url: https://www.linkedin.com/jobs/view/4494550995

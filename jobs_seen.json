@@ -690,42 +690,16 @@
 "li:4496175506": 1796515275,
 "li:4498914349": 1796515275,
 "li:4496161859": 1796515275,
-"li:4496178371": 1796529666
+"li:4496178371": 1796529666,
+"li:4496137835": 1796536877,
+"li:4496175540": 1796536877,
+"li:4498934299": 1796536877,
+"li:4481001595": 1796536877
 },
-"counter": 546,
-"last_run": 1796529666.9697716,
+"counter": 549,
+"last_run": 1796536877.4867861,
 "initialized": true,
 "sent": [
-{
-"num": "J247",
-"title": "Cryptocurrency Trader",
-"company": "AV Offshore",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494550995",
-"location": "Istanbul, Türkiye",
-"t": 1796104888,
-"asian": false
-},
-{
-"num": "J248",
-"title": "Yurt Dışı Franchise Bölge Satış Yöneticisi",
-"company": "FLO Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494812654",
-"location": "Istanbul, Türkiye",
-"t": 1796112077,
-"asian": false
-},
-{
-"num": "J249",
-"title": "Kurumsal Satış ve Pazarlama Yönetmeni",
-"company": "INTERLINK Şirketler Grubu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494832062",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796112077,
-"asian": false
-},
 {
 "num": "J250",
 "title": "Key Account Sales Executive",
@@ -3695,6 +3669,36 @@
 "location": "Sancaktepe, Istanbul, Türkiye",
 "t": 1796529666,
 "asian": true
+},
+{
+"num": "J547",
+"title": "KUMAŞ & AKSESUAR SATIŞ-MÜŞTERİ TEMSİLCİSİ",
+"company": "Leras Tekstil",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496175540",
+"location": "Gungoren, Istanbul, Türkiye",
+"t": 1796536877,
+"asian": false
+},
+{
+"num": "J548",
+"title": "Import Specialist -Sales Operation Specialist",
+"company": "Bosforo Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498934299",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796536877,
+"asian": false
+},
+{
+"num": "J549",
+"title": "Business Development Manager",
+"company": "Kidde Global Solutions",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4481001595",
+"location": "İzmit, Kocaeli, Türkiye",
+"t": 1796536877,
+"asian": false
 }
 ]
 }
