@@ -729,22 +729,13 @@
 "li:3843089103": 1796596264,
 "li:4496412790": 1796603461,
 "li:4498948836": 1796603461,
-"li:4494206155": 1796603461
+"li:4494206155": 1796603461,
+"li:4496405627": 1796610663
 },
-"counter": 580,
-"last_run": 1796603461.897564,
+"counter": 581,
+"last_run": 1796610663.4481986,
 "initialized": true,
 "sent": [
-{
-"num": "J281",
-"title": "Dijital Müşteri Kazanımı ve Performans Pazarlama Uzmanı/Yetkilisi",
-"company": "DenizBank",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4474834113",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
 {
 "num": "J282",
 "title": "Google Ads Specialist",
@@ -3733,6 +3724,16 @@
 "url": "https://www.linkedin.com/jobs/view/4498948836",
 "location": "Istanbul, Türkiye",
 "t": 1796603461,
+"asian": false
+},
+{
+"num": "J581",
+"title": "Creative Strategist (Social-First)",
+"company": "Influera",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496405627",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796610663,
 "asian": false
 }
 ]

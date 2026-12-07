@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 03:31 Istanbul
+updated: 2026-12-07 05:31 Istanbul
+
+## J581 Creative Strategist (Social-First)
+- Influera | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 05:31
+- url: https://www.linkedin.com/jobs/view/4496405627
 
 ## J580 Brand Scout
 - Manual Effect | Istanbul, Türkiye | LinkedIn | found 2026-12-07 03:31
@@ -1196,7 +1200,3 @@ updated: 2026-12-07 03:31 Istanbul
 ## J282 Google Ads Specialist
 - GGM Gastro Türkiye | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/4494851886
-
-## J281 Dijital Müşteri Kazanımı ve Performans Pazarlama Uzmanı/Yetkilisi
-- DenizBank | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4474834113
