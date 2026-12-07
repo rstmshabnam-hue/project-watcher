@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 02:01 Istanbul
+updated: 2026-12-07 03:01 Istanbul
+
+## F3242 Proofread 5,000-Word Business Report
+- found: 2026-12-07 03:01 | EUR 12.0-18.0 hourly | bids: 28
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/business-writing/Proofread-Word-Business-Report
+- I need a 5,000-word business document or report proofread using Australian English conventions. Plea
+
+## F3241 Trust-Building Service Page Copy
+- found: 2026-12-07 03:01 | USD 30.0-250.0 fixed | bids: 69
+- skills: Website Design, Graphic Design, Copywriting, Content Writing, Digital Marketing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Trust-Building-Service-Page-Copy
+- I need clear, engaging copy for my services or products pages. The content should explain the busine
+
+## F3240 Single-Storey Extension Permit Plans
+- found: 2026-12-07 03:01 | AUD 250.0-750.0 fixed | bids: 40
+- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Drafting, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Single-Storey-Extension-Permit-Plans
+- I need complete building permit plans for a single-storey extension to an existing property. The dra
+
+## F3239 STAR High-Converting Landing Page Copy
+- found: 2026-12-07 03:01 | USD 10.0-30.0 fixed | bids: 42
+- skills: Website Design, Graphic Design, Copywriting, Advertising, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/High-Converting-Landing-Page-Copy
+- I need persuasive website copy for landing pages used in ads or promotional campaigns. The copy shou
+
+## F3238 Civil Settlement Negotiation Counsel
+- found: 2026-12-07 03:01 | USD 750.0-1500.0 fixed | bids: 5
+- skills: Legal, Legal Research, Risk Management, Legal Writing, Financial Consulting, Conflict Resolution
+- url: https://www.freelancer.com/projects/legal/Civil-Settlement-Negotiation-Counsel
+- I need a civil litigation attorney to handle settlement negotiations with two prominent organization
+
+## F3237 Organic Traffic & Lead Generation Specialist for Audiobook Free Trial ($50 / 2 Weeks)
+- found: 2026-12-07 03:01 | USD 30.0-250.0 fixed | bids: 9
+- skills: Internet Marketing, Link Building, Sales, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Organic-Traffic-Lead-Generation
+- Hi there! I am looking for serious, committed freelancers who truly want to work—specifically proact
+
+## F3236 STAR E-commerce Product Listing Data Entry
+- found: 2026-12-07 03:01 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Accounting, Excel, Product Management, Data Management
+- url: https://www.freelancer.com/projects/data-management/commerce-Product-Listing-Data-Entry
+- E commerce product listing data entry
+
+## F3235 Pentest Keamanan Web ERP
+- found: 2026-12-07 03:01 | USD 50.0-140.0 fixed | bids: 0
+- skills: Web Security, Penetration Testing, Network Security, Risk Assessment, Data Protection, Incident Response
+- url: https://www.freelancer.com/projects/penetration-testing/Pentest-Keamanan-Web-ERP
+- Saya membutuhkan penetration test untuk aplikasi web ERP yang di-fork dari proyek open-source dan te
+
+## F3234 Set Up GTM Phone Call Tracking
+- found: 2026-12-07 03:01 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Google Analytics, Web Services, Web Development, Website Analytics, Website Optimization, Web Application
+- url: https://www.freelancer.com/projects/google-analytics/Set-GTM-Phone-Call-Tracking
+- I need Google Tag Manager and Google tag set up on my website to track phone-call clicks. Visitors t
 
 ## F3233 Create a Healthcare Resume
 - found: 2026-12-07 02:01 | USD 15.0-25.0 hourly | bids: 29
@@ -5205,51 +5259,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Data Entry, Virtual Assistant, Real Estate, Property Management, Customer Service, Time Management
 - url: https://www.freelancer.com/projects/virtual-assistant/Virtual-for-Property-Listings
 - My inbox is overflowing with questions about the residential homes and apartments I currently have o
-
-## F2366 Outdoor English Conversation Walks
-- found: 2026-12-04 02:31 | AUD 10.0-30.0 fixed | bids: 0
-- skills: Music, Event Planning, Public Relations, Personal Development, Life Coaching, Teaching/Lecturing
-- url: https://www.freelancer.com/projects/english-tutoring/Outdoor-English-Conversation-Walks
-- I’m an intermediate English speaker who learns best when the lesson feels like a normal day out. I’d
-
-## F2365 STAR Teach Me Customer Message Workflow
-- found: 2026-12-04 02:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Training, Customer Support, Customer Service, Zendesk, Social Media Management, Documentation
-- url: https://www.freelancer.com/projects/customer-service/Teach-Customer-Message-Workflow
-- I handle a steady flow of customer emails, chat pings, and social-media DMs each day, but I’m missin
-
-## F2364 Instagram Growth Expert Needed
-- found: 2026-12-04 02:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Growth-Expert-Needed-40849297
-- I'm seeking a skilled Instagram growth specialist to help build brand awareness for my company. My g
-
-## F2363 Run Indoor iBwave Simulation
-- found: 2026-12-04 02:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Report Writing, Technical Support, Telecommunications Engineering, Building Design, Data Visualization, Technical Documentation
-- url: https://www.freelancer.com/projects/building-designer/Run-Indoor-iBwave-Simulation
-- I already have a complete iBwave Design file for our building and now need the predictive simulation
-
-## F2362 Publishing Partner for American Book Series
-- found: 2026-12-04 02:31 | USD 10.0-1000.0 fixed | bids: 15
-- skills: Research, Editing, Publishing, Creative Writing, Catch Phrases, Book Marketing
-- url: https://www.freelancer.com/projects/publishing/Publishing-Partner-for-American-Book
-- I have a completed book and a clear vision for a three-book series targeting the American market. I'
-
-## F2361 Fiction Manuscript Developmental Edit
-- found: 2026-12-04 02:31 | CAD 250.0-750.0 fixed | bids: 12
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Creative Writing, Google Docs
-- url: https://www.freelancer.com/projects/creative-writing/Fiction-Manuscript-Developmental-Edit-40849291
-- I’ve completed the draft of a fiction manuscript and now need an experienced developmental editor to
-
-## F2360 Ancient Civilization Documentary Scripts
-- found: 2026-12-04 02:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: Research, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/script-writing/Ancient-Civilization-Documentary-Scripts
-- I run a growing YouTube channel that explores ancient civilizations and empires through an education
-
-## F2359 STAR Mexico City CEO Contact Research
-- found: 2026-12-04 02:31 | USD 10.0-30.0 fixed | bids: 28
-- skills: Data Entry, Research, Leads, Web Search, Lead Generation, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Mexico-City-CEO-Contact-Research
-- Create a contact list of owners/CEOs of companies based in Mexico City and its metropolitan area, fo
