@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 01:01 Istanbul
+updated: 2026-12-08 02:01 Istanbul
+
+## F3611 Test Autodesk Inventor 2025 Addon
+- found: 2026-12-08 02:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Autodesk Inventor, Software Documentation, Autodesk
+- url: https://www.freelancer.com/projects/autodesk/Test-Autodesk-Inventor-Addon
+- I need my Autodesk Inventor addon tested in Inventor 2025. Please install and use the addon, identif
+
+## F3610 Facebook Group Lead Generation
+- found: 2026-12-08 02:01 | USD 30.0-250.0 fixed | bids: 8
+- skills: Data Entry, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Facebook-Group-Lead-Generation
+- I’m looking for someone to publish posts in around 200 Facebook groups. I’ll provide the list of gro
+
+## F3609 Beginner Turn Lecture Notes Into Stories
+- found: 2026-12-08 02:01 | USD 250.0-750.0 fixed | bids: 45
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Beginner-Turn-Lecture-Notes-Into
+- I need lecture notes transformed into a clear, beginner-friendly story that makes the material easie
+
+## F3608 Household VPN Setup Across Devices
+- found: 2026-12-08 02:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Technical Support, Network Administration, Internet Security, Network Security, Network Engineering, VPN
+- url: https://www.freelancer.com/projects/vpn/Household-VPN-Setup-Across-Devices
+- I need a VPN set up for private and secure browsing across several devices in my household. The VPN
+
+## F3607 Garden Office Internet Setup
+- found: 2026-12-08 02:01 | GBP 250.0-750.0 fixed | bids: 4
+- skills: Wireless, Network Administration, Network Security, Network Engineering, Wireless Site Survey, Wireless Coverage Assessment
+- url: https://www.freelancer.com/projects/network-engineer/Garden-Office-Internet-Setup
+- I need a reliable internet connection setup from my house to my garden office, which is located 30 t
+
+## F3606 Residential MEP AutoCAD Layout Design
+- found: 2026-12-08 02:01 | USD 8.0-15.0 hourly | bids: 8
+- skills: Project Management, Building Architecture, Home Design, Mechanical Engineering, Electrical Engineering, Civil Engineering
+- url: https://www.freelancer.com/projects/mechanical-engineering/Residential-MEP-AutoCAD-Layout-Design
+- **Project Title:** Residential MEP Layout Design Using AutoCAD **Project Description:** This proje
+
+## F3605 STAR Insurance Company Financial Analysis
+- found: 2026-12-08 02:01 | USD 8.0-15.0 hourly | bids: 43
+- skills: Accounting, Excel, Financial Research, Insurance, Finance, Business Analysis
+- url: https://www.freelancer.com/projects/financial-modeling/Insurance-Company-Financial-Analysis
+- I need a financial analysis of an insurance company covering the most recent financial year. The wor
+
+## F3604 Pencils for Superhero Comic
+- found: 2026-12-08 02:01 | AUD 250.0-750.0 fixed | bids: 90
+- skills: Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Art Consulting, Art Installation
+- url: https://www.freelancer.com/projects/character-design/Pencils-for-Superhero-Comic
+- I need a penciller for the first issue of a superhero comic book series. The issue is 24 pages, and 
+
+## F3603 Nationwide Machine Control SEO Growth
+- found: 2026-12-08 02:01 | USD 250.0-750.0 fixed | bids: 76
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Nationwide-Machine-Control-SEO-Growth
+- I need to improve my website’s Google rankings nationwide across the United States, with the goal of
+
+## F3602 Find Low-Competition SEO Content Gaps for Swissmath.ch
+- found: 2026-12-08 02:01 | USD 10.0-30.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Find-Low-Competition-SEO-Content
+- I need an SEO gap analysis focused on uncovering new, low-competition content topics that can attrac
+
+## F3601 STAR Excel Reports and Dashboard Automation
+- found: 2026-12-08 02:01 | USD 8.0-15.0 hourly | bids: 55
+- skills: Data Processing, Data Entry, Excel, Excel VBA, Excel Macros, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Reports-Dashboard-Automation
+- I need a professional Excel workbook to organize sales, customer, and invoice data, with automated r
 
 ## F3600 Phoenix Site Plan for Permit
 - found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 100
@@ -5496,51 +5562,3 @@ updated: 2026-12-08 01:01 Istanbul
 - skills: Internet Marketing, Sales, Marketing, CRM, Analytics, Email Marketing
 - url: https://www.freelancer.com/projects/automation/Google-Avvo-Yelp-Review-Outreach
 - I want to turn the appreciation my clients already share privately into public, verifiable reviews o
-
-## F2684 Academic Wikipedia Page Creation
-- found: 2026-12-05 01:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Proofreading, Technical Writing, Article Writing, Research Writing, Wikipedia, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Wikipedia-Page-Creation-40850907
-- I would like a fully compliant Wikipedia article that accurately portrays my academic career, meets 
-
-## F2683 Vintage Garage Mechanic T-Shirt Design
-- found: 2026-12-05 01:31 | USD 250.0-750.0 fixed | bids: 136
-- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Creative Design
-- url: https://www.freelancer.com/projects/illustration/Vintage-Garage-Mechanic-Shirt-Design
-- I'm seeking a creative designer to craft a vintage garage-style T-shirt for mechanics. The design sh
-
-## F2682 Metal Shed Foundation
-- found: 2026-12-05 01:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Civil Engineering, Structural Engineering, Excavation, Heavy Haulage, Building Regulations, Building Engineering
-- url: https://www.freelancer.com/projects/construction-engineering/Metal-Shed-Foundation
-- I need a sturdy foundation for a 1,250 sq ft metal shed, intended for storing cars or pickup trucks.
-
-## F2681 Tarot Deck Prepress Production Setup
-- found: 2026-12-05 01:31 | USD 250.0-750.0 fixed | bids: 84
-- skills: Graphic Design, Print, Adobe InDesign, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-illustrator/Tarot-Deck-Prepress-Production-Setup
-- **Prepress Production Specialist Needed – Tarot Card Deck Manufacturing** I am seeking an experienc
-
-## F2680 Writing, Reports & Customer Support
-- found: 2026-12-05 01:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Report Writing, Research Writing, Business Analysis, Proposal Writing, Content Writing, Customer Service
-- url: https://www.freelancer.com/projects/business-analysis/Writing-Reports-Customer-Support
-- I need a versatile professional who can begin immediately—without an upfront payment—and handle thre
-
-## F2679 STAR Full-Time Lead Generation Assistant
-- found: 2026-12-05 01:31 | CAD 2.0-8.0 hourly | bids: 30
-- skills: Internet Marketing, Sales, Facebook Marketing, Leads, Market Research, Time Management
-- url: https://www.freelancer.com/projects/lead-generation/Full-Time-Lead-Generation-Assistant
-- Full-Time Lead Generation & Business Development Assistant – $600 CAD/Month I am looking for a reli
-
-## F2678 AI Social Content Virtual Assistant
-- found: 2026-12-05 01:31 | EUR 250.0-750.0 fixed | bids: 44
-- skills: Data Entry, Virtual Assistant, Article Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/ai-content-writing/Social-Content-Virtual-Assistant
-- I run a fast-moving content channel and need a proactive virtual assistant who can turn rough ideas 
-
-## F2677 Bilingual Audiobook Narration Duo
-- found: 2026-12-05 01:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Audio Services, Editing, Voice Talent, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/audiobook/Bilingual-Audiobook-Narration-Duo
-- I’ve completed a mostly-English manuscript and now need two real human voices to bring it to life: a
