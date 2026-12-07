@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 07:31 Istanbul
+updated: 2026-12-07 09:31 Istanbul
+
+## J587 Village Salvatore Ferragamo - Client Advisor
+- Beymen Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
+- url: https://www.linkedin.com/jobs/view/4487153239
+
+## J586 Retail Media&Partner Marketing Go-to-Market Senior Specialist
+- MediaMarkt Turkey | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
+- url: https://www.linkedin.com/jobs/view/4496428586
+
+## J585 Tele Satış Müşteri Temsilcisi
+- Waternet Su Hizmetleri | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
+- url: https://www.linkedin.com/jobs/view/4496420837
+
+## J584 ERP Satış ve İş Geliştirme İş Ortağı
+- Klovo Yazılım | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
+- url: https://www.linkedin.com/jobs/view/4496429627
+
+## J583 Business Development Manager
+- Hikvision MEA | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
+- url: https://www.linkedin.com/jobs/view/4496436402
 
 ## J582 Saha Satış Görevlisi
 - Bestlink Yazilim | Aydın, Türkiye | LinkedIn remote | found 2026-12-07 07:31
@@ -1180,23 +1200,3 @@ updated: 2026-12-07 07:31 Istanbul
 ## J288 Open Source Enterprise Sales / Alliances
 - Canonical | Greater Istanbul | LinkedIn remote | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/4489192205
-
-## J287 Full-Cycle Account Executive (TR)
-- Hardal | Türkiye | LinkedIn remote | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4496620162
-
-## J286 Senior Project Executive – Innovation (Market Research) (Asian side)
-- Ipsos Türkiye | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494831016
-
-## J285 B2B SaaS Satış Uzmanı (Hunter)
-- Yolwise | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4496601985
-
-## J284 Kurumsal Müşteri İlişkileri Yöneticisi / Yönetici Yardımcısı (İnovatif Kurumlar)
-- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494812877
-
-## J283 Ticari Pazarlama ve Saha Uygulamaları Müdürü
-- Sütaş Group | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494848978

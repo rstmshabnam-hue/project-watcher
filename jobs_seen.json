@@ -731,62 +731,19 @@
 "li:4498948836": 1796603461,
 "li:4494206155": 1796603461,
 "li:4496405627": 1796610663,
-"li:4496162748": 1796617861
+"li:4496162748": 1796617861,
+"li:4496436402": 1796625073,
+"li:4496429627": 1796625073,
+"li:4496420837": 1796625073,
+"li:4496442010": 1796625073,
+"li:4496428586": 1796625073,
+"li:4487153239": 1796625073,
+"li:4496438186": 1796625073
 },
-"counter": 582,
-"last_run": 1796617861.0717845,
+"counter": 587,
+"last_run": 1796625073.0678113,
 "initialized": true,
 "sent": [
-{
-"num": "J283",
-"title": "Ticari Pazarlama ve Saha Uygulamaları Müdürü",
-"company": "Sütaş Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494848978",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J284",
-"title": "Kurumsal Müşteri İlişkileri Yöneticisi / Yönetici Yardımcısı (İnovatif Kurumlar)",
-"company": "TEB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494812877",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J285",
-"title": "B2B SaaS Satış Uzmanı (Hunter)",
-"company": "Yolwise",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496601985",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
-{
-"num": "J286",
-"title": "Senior Project Executive – Innovation (Market Research)",
-"company": "Ipsos Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494831016",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1796133685,
-"asian": true
-},
-{
-"num": "J287",
-"title": "Full-Cycle Account Executive (TR)",
-"company": "Hardal",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496620162",
-"location": "Türkiye",
-"t": 1796133685,
-"asian": false
-},
 {
 "num": "J288",
 "title": "Open Source Enterprise Sales / Alliances",
@@ -3735,6 +3692,56 @@
 "url": "https://www.linkedin.com/jobs/view/4496162748",
 "location": "Aydın, Türkiye",
 "t": 1796617861,
+"asian": false
+},
+{
+"num": "J583",
+"title": "Business Development Manager",
+"company": "Hikvision MEA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496436402",
+"location": "Istanbul, Türkiye",
+"t": 1796625073,
+"asian": false
+},
+{
+"num": "J584",
+"title": "ERP Satış ve İş Geliştirme İş Ortağı",
+"company": "Klovo Yazılım",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496429627",
+"location": "Istanbul, Türkiye",
+"t": 1796625073,
+"asian": false
+},
+{
+"num": "J585",
+"title": "Tele Satış Müşteri Temsilcisi",
+"company": "Waternet Su Hizmetleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496420837",
+"location": "Istanbul, Türkiye",
+"t": 1796625073,
+"asian": false
+},
+{
+"num": "J586",
+"title": "Retail Media&Partner Marketing Go-to-Market Senior Specialist",
+"company": "MediaMarkt Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496428586",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1796625073,
+"asian": false
+},
+{
+"num": "J587",
+"title": "Village Salvatore Ferragamo - Client Advisor",
+"company": "Beymen Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487153239",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796625073,
 "asian": false
 }
 ]
