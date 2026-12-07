@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 06:02 Istanbul
+updated: 2026-12-07 07:01 Istanbul
+
+## F3275 English Copywriting Support
+- found: 2026-12-07 07:01 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/English-Copywriting-Support
+- I need clear, polished English copy for my business. The writing should be engaging, accurate, and t
+
+## F3274 Direct Response Copywriting
+- found: 2026-12-07 07:01 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Copywriting, Internet Marketing, Marketing, Advertising, Content Writing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/advertising/Direct-Response-Copywriting
+- I need direct response copy that is clear, persuasive, and designed to prompt immediate action. The 
+
+## F3273 YouTube Monetization Strategy
+- found: 2026-12-07 07:01 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-strategy/YouTube-Monetization-Strategy
+- I'm looking for an expert to help me monetize my YouTube channel, primarily through ads. My content 
+
+## F3272 STAR Remote DIY Self-Service DSLR Photo Booth Setup & Configuration
+- found: 2026-12-07 07:01 | USD 10.0-30.0 fixed | bids: 9
+- skills: Photography, Troubleshooting, Technical Support, Customer Experience, Technical Documentation, Automation
+- url: https://www.freelancer.com/projects/photography/Remote-DIY-Self-Service-DSLR
+- I am looking for an experienced freelancer who can remotely set up and configure my DIY Self-Service
+
+## F3271 Build 90+ Marketing Agency Contacts
+- found: 2026-12-07 07:01 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Research, Sales, Marketing, Leads, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Build-Marketing-Agency-Contacts
+- I want to expand my business by forming genuine, mutually beneficial relationships with at least nin
+
+## F3270 Steel Carport Structural Design
+- found: 2026-12-07 07:01 | AUD 250.0-750.0 fixed | bids: 23
+- skills: Civil Engineering, Structural Engineering
+- url: https://www.freelancer.com/projects/structural-engineering/Steel-Carport-Structural-Design
+- I need a complete structural engineering design for a new standalone steel-framed carport intended t
+
+## F3269 FinTech Business Owner | Seeking a Long-Term Business Partner in Japan
+- found: 2026-12-07 07:01 | USD 250.0-750.0 fixed | bids: 1
+- skills: Project Management, Entrepreneurship, Risk Management, Startup Consulting, Financial Consulting, Market Analysis
+- url: https://www.freelancer.com/projects/cryptocurrency/FinTech-Business-Owner-Seeking-Long
+- I'm a FinTech business owner with a strong interest in cryptocurrency, algorithmic trading, trading 
+
+## F3268 Convert Simple PDFs to Editable Files
+- found: 2026-12-07 07:01 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Project Management, PDF, Word, Time Management, Microsoft Office, Data Management
+- url: https://www.freelancer.com/projects/data-management/Convert-Simple-PDFs-Editable-Files
+- I need text-based PDF documents with simple formatting converted accurately into editable Word or Ex
 
 ## F3267 Pharma & Cosmetic Packaging Design
 - found: 2026-12-07 06:02 | INR 1500.0-12500.0 fixed | bids: 2
@@ -5217,93 +5265,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
 - url: https://www.freelancer.com/projects/graphic-design/Professional-Photo-Editing-40849630
 - I need a professional photo edited for a media release. Requirements: - Remove additional people f
-
-## F2398 On-Site Photo Verification, Mazar
-- found: 2026-12-04 06:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Photo Editing, Image Processing, Photo Retouching, Real Estate Photography
-- url: https://www.freelancer.com/projects/photography/Site-Photo-Verification-Mazar
-- I need someone currently in Mazar-e-Sharif to visit a specific business location and capture a clear
-
-## F2397 Global Casino Platform SEO Boost
-- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/digital-marketing/Global-Casino-Platform-SEO-Boost
-- Last week, I launched an online casino gaming platform (https://www.cardmaster.day). I am looking fo
-
-## F2396 Direct Channel to connect.de Needed for Energy Storage Product Review (Individuals / Freelancers / PRs Welcome)
-- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Copywriting, Marketing, Public Relations, Press Releases, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Direct-Channel-connect-Needed-for
-- I’m ready to ship our new energy-storage unit, at my expense, to someone who can guarantee an indepe
-
-## F2395 Annual Compliance For New Pvt Ltd
-- found: 2026-12-04 06:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Accounting, Intuit QuickBooks, Tax, Payroll, Compliance, Bookkeeping
-- url: https://www.freelancer.com/projects/compliance/Annual-Compliance-For-New-Pvt
-- A freshly incorporated private limited company in the food sector needs its entire statutory calenda
-
-## F2394 SaaS Support Specialist Needed
-- found: 2026-12-04 06:31 | USD 8.0-15.0 hourly | bids: 9
-- skills: Training, Customer Support, Troubleshooting, Software Testing, Technical Support, Customer Service
-- url: https://www.freelancer.com/projects/customer-support/SaaS-Support-Specialist-Needed
-- SaaS Customer Support Specialist – Long-Term, On-Demand We are a growing software company looking f
-
-## F2393 Church Sound System Overhaul
-- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, A/V Systems
-- url: https://www.freelancer.com/projects/audio-engineering/Church-Sound-System-Overhaul
-- I'm seeking a skilled audio engineer to fix multiple issues with our church sound system. The system
-
-## F2392 Rs.10 INR per page typing
-- found: 2026-12-04 06:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Data Entry, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/INR-per-page-typing-40849568
-- I will give you image files, and you need to copy type them into word document. i will give you 10 r
-
-## F2391 Konfigurasi Jaringan & IP Kantor
-- found: 2026-12-04 06:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Troubleshooting, Technical Support, DNS, Network Administration, Technical Documentation, Network Security
-- url: https://www.freelancer.com/projects/network-administration/Konfigurasi-Jaringan-Kantor
-- Jaringan kantor saya sering melambat dan koneksi putus-putus. Saya membutuhkan teknisi IT yang bisa:
-
-## F2390 Optimize Amazon Ads Campaign
-- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Internet Marketing, SEO, Google Adwords, Marketing, Keyword Research, Data Analysis
-- url: https://www.freelancer.com/projects/amazon-ads/Optimize-Amazon-Ads-Campaign
-- My Amazon PPC has drifted off course and I’m ready for a fresh set of expert eyes. I need you to div
-
-## F2389 TotallyCOS Azure Pilot — Technical Build Review
-- found: 2026-12-04 06:31 | AUD 30.0-250.0 fixed | bids: 116
-- skills: Python, Cloud Computing, SAP, Azure, Amazon Web Services, PostgreSQL
-- url: https://www.freelancer.com/projects/azure/TotallyCOS-Azure-Pilot-Technical-Build
-- TotallyCOS Pty Ltd is commissioning a fixed-price technical review of TotallyCOS, a Python/FastAPI a
-
-## F2388 STAR I need ui ux designer for jewellery erp system make new like 2027 designer and single window screen ui ux
-- found: 2026-12-04 06:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Website Design, HTML, UX / User Experience, App Design, Figma, UX Research
-- url: https://www.freelancer.com/projects/website-design/need-designer-for-jewellery-erp
-- More details: Which main screen should be designed first for the jewellery ERP system? Dashboard wi
-
-## F2387 Smart Contract Compilation Fix
-- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 110
-- skills: JavaScript, Node.js, Typescript, Blockchain, Ethereum, Solidity
-- url: https://www.freelancer.com/projects/solidity/Smart-Contract-Compilation-Fix
-- My Solidity contract refuses to compile or deploy in my Hardhat/Foundry workflow. I need the exact s
-
-## F2386 Two-Plane Permit-Ready Hangar Home
-- found: 2026-12-04 06:31 | USD 250.0-750.0 fixed | bids: 64
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/architectural-engineering/Two-Plane-Permit-Ready-Hangar
-- I am planning on building a two-storey hangar home in a U.S. jurisdiction known for particularly str
-
-## F2385 Academic Research Paper on AI -- 2
-- found: 2026-12-04 06:31 | USD 15.0-25.0 hourly | bids: 38
-- skills: Research, Technical Writing, Research Writing, Machine Learning (ML), Data Science, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Research-Paper-40849522
-- I need an in-depth research paper on a cutting-edge topic in computer science or using federated lea
-
-## F2384 Scale-Accurate Floor Plan Redraw
-- found: 2026-12-04 06:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Graphic Design, Illustrator, Adobe InDesign, AutoCAD, Adobe Illustrator, 2D Drafting
-- url: https://www.freelancer.com/projects/adobe-illustrator/Scale-Accurate-Floor-Plan-Redraw
-- I will provide a clear PDF image of an existing residential layout and need it meticulously redrawn 
