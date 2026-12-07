@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 07:01 Istanbul
+updated: 2026-12-07 08:01 Istanbul
+
+## F3293 Administration and Sales Marketing Support
+- found: 2026-12-07 08:01 | USD 10.0-30.0 fixed | bids: 11
+- skills: Sales, Marketing, Customer Service, Account Management, Customer Experience, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Administration-Sales-Marketing-Support
+- I need reliable support with administration and sales marketing activities to help keep business ope
+
+## F3292 Research External Email Warning Effectiveness
+- found: 2026-12-07 08:01 | AUD 250.0-750.0 fixed | bids: 50
+- skills: Research, Report Writing, Research Writing, Internet Research, Data Analysis, Risk Assessment
+- url: https://www.freelancer.com/projects/data-analysis/Research-External-Email-Warning
+- We are looking for an independent cybersecurity researcher to answer a deceptively simple question: 
+
+## F3291 HOT STAR Konten Media Sosial Bisnis Simpel
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 5
+- skills: Graphic Design, Data Processing, Data Entry, Excel, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-writing/Konten-Media-Sosial-Bisnis-Simpel
+- Saya membutuhkan bantuan untuk membuat konten media sosial yang ringkas, menarik, dan mudah dipahami
+
+## F3290 Drive Product Sales With Social Ads
+- found: 2026-12-07 08:01 | CAD 750.0-1500.0 fixed | bids: 53
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-Product-Sales-With-Social
+- I need social media content and paid advertising focused on generating more sales for my physical pr
+
+## F3289 Personal Story Blog Writer
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 30
+- skills: Proofreading, Blog, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Personal-Story-Blog-Writer-40853891
+- I need engaging blog posts based on personal stories and life experiences, completed ASAP. The writi
+
+## F3288 Fun Picture Book Adventure
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 43
+- skills: Copywriting, Proofreading, Editing, Publishing, Illustration, Book Writing
+- url: https://www.freelancer.com/projects/creative-writing/Fun-Picture-Book-Adventure
+- I need an original picture book story for children ages 3–6, centered on a child embarking on a fun 
+
+## F3287 Entertainment News Article Writer
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 24
+- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Entertainment-News-Article-Writer
+- I need engaging news or current-events articles focused on entertainment and lifestyle topics. Each 
+
+## F3286 Entertainment News Article Writer -- 2
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 21
+- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Entertainment-News-Article-Writer-40853936
+- I need engaging news or current-events articles focused on entertainment and lifestyle topics. Each 
+
+## F3285 Create a Detailed Blog Article
+- found: 2026-12-07 08:01 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Copywriting, Proofreading, Blog, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Create-Detailed-Blog-Article
+- I need a well-written, detailed article or blog post created from my ideas or topic. The content sho
+
+## F3284 Final Pen Test Report
+- found: 2026-12-07 08:01 | USD 80.0-130.0 fixed | bids: 18
+- skills: Technical Writing, Compliance, Penetration Testing, Network Security, Risk Assessment, Data Protection
+- url: https://www.freelancer.com/projects/penetration-testing/Final-Pen-Test-Report
+- I need a comprehensive final report for a penetration test. The report should cover: - Technical f
+
+## F3283 Corporate Travel Agency Brochure
+- found: 2026-12-07 08:01 | USD 15.0-25.0 hourly | bids: 103
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Content Writing
+- url: https://www.freelancer.com/projects/brochure-design/Corporate-Travel-Agency-Brochure
+- I need a polished corporate brochure that introduces my travel agency and clearly presents our servi
+
+## F3282 Drive Nationwide Website Sales
+- found: 2026-12-07 08:01 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Advertising, Analytics
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Nationwide-Website-Sales
+- I need a full-service digital marketing strategy to promote my website nationwide and generate more 
+
+## F3281 Compliance Check for Patio Installation
+- found: 2026-12-07 08:01 | AUD 250.0-750.0 fixed | bids: 3
+- skills: Compliance, Building Regulations, Building Inspection
+- url: https://www.freelancer.com/projects/compliance/Compliance-Check-for-Patio-Installation
+- I need assistance with compliance for a Spanline patio installation (3.6m x 4.2m) at my home in Bota
+
+## F3280 Kalankuttiya Family Travel Guide
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 13
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Travel Writing
+- url: https://www.freelancer.com/projects/article-writing/Kalankuttiya-Family-Travel-Guide
+- I need a well-structured travel guide dedicated to Kalankuttiya, Anuradhapura, designed expressly fo
+
+## F3279 NCLEX-RN Flashcards for Beginners
+- found: 2026-12-07 08:01 | USD 250.0-750.0 fixed | bids: 39
+- skills: Graphic Design, Medical Writing, Content Writing, Content Strategy, Instructional Design, Visual Design
+- url: https://www.freelancer.com/projects/instructional-design/NCLEX-Flashcards-for-Beginners
+- I need a set of flashcards designed for beginner nursing students. These flashcards should cover var
+
+## F3278 Maharashtra advocate to review succession certificate petition templates (Indian Succession Act, Part X)
+- found: 2026-12-07 08:01 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Legal, Legal Research, Legal Writing, Family Law, Litigation, Legal Analysis
+- url: https://www.freelancer.com/projects/legal/Maharashtra-advocate-review-succession
+- We run Virasetu (virasetu.com), an online service that helps families prepare the paperwork after a 
+
+## F3277 Personal Review Management Support
+- found: 2026-12-07 08:01 | USD 30.0-250.0 fixed | bids: 22
+- skills: Data Entry, Research, Report Writing, Virtual Assistant, Customer Service, Internet Research
+- url: https://www.freelancer.com/projects/social-media-management/Personal-Review-Management-Support
+- Project Description I'm looking for an experienced virtual assistant to help with online review and
+
+## F3276 STAR Integrate PracticeQ EHR with CRM
+- found: 2026-12-07 08:01 | USD 15.0-25.0 hourly | bids: 130
+- skills: Database Administration, Software Development, Database Design, Database Management, API Integration, Data Management
+- url: https://www.freelancer.com/projects/ehr-integration/Integrate-PracticeQ-EHR-with-CRM
+- I need PracticeQ EHR set up with a new CRM and integrated with my existing EHR. The integration shou
 
 ## F3275 English Copywriting Support
 - found: 2026-12-07 07:01 | INR 750.0-1250.0 hourly | bids: 21
@@ -5181,87 +5289,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Accounting, Excel, Finance, Audit, Financial Analysis, Tax Compliance
 - url: https://www.freelancer.com/projects/tax-compliance/GST-ROC-Filings-Loan-Report
 - I’m a practicing CMA who manages a roster of small-to-mid-size businesses and I’m ready to bring in 
-
-## F2412 Professional ATS Resume & CV Writer – Long-Term Collaboration ($1/Resume)
-- found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Research, Proofreading, Technical Writing, Editing, Human Resources, Microsoft Word
-- url: https://www.freelancer.com/projects/technical-writing/Professional-ATS-Resume-Writer-Long
-- I am looking for a professional and detail-oriented Resume and CV Specialist who can prepare customi
-
-## F2411 Urgent End-Of-Lease Deep Clean
-- found: 2026-12-04 07:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: House Cleaning, General Labor, Cleaning & Redrawing
-- url: https://www.freelancer.com/projects/cleaning-redrawing/Urgent-End-Lease-Deep-Clean
-- My one-bedroom flat (bedroom, bathroom and a combined living room/open kitchen) needs an end-of-leas
-
-## F2410 Authentic Local Backlink Outreach
-- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 48
-- skills: SEO, Link Building
-- url: https://www.freelancer.com/projects/seo/Authentic-Local-Backlink-Outreach
-- I manage a portfolio of 20+ contractor websites and I’m ready to scale genuine, authority-building b
-
-## F2409 Precise 300-Page PDF Conversion
-- found: 2026-12-04 07:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Editing, PDF, Word, OCR, Word Processing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Precise-Page-PDF-Conversion
-- I need my 300-page PDF reproduced in Microsoft Word so that every page reads and looks just like the
-
-## F2408 Expert Photoshop Editing for Social Media
-- found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 42
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Social Media Marketing, Visual Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Expert-Photoshop-Editing-for-Social
-- I need a Photoshop specialist who can jump straight into a time-sensitive editing cycle for images t
-
-## F2407 Realistic Photoshop Retouch & Swap
-- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 91
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Realistic-Photoshop-Retouch-Swap
-- I have a set of high-profile images heading straight to large social media pages, so every pixel nee
-
-## F2406 Retail Stand Die-Cut Artwork
-- found: 2026-12-04 07:31 | USD 10.0-30.0 fixed | bids: 52
-- skills: Graphic Design, Illustrator, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Retail-Stand-Die-Cut-Artwork
-- I already have two files ready for you: a blank die-cut template in PDF and the finished artwork sho
-
-## F2405 Amazon FBA PPC & Research
-- found: 2026-12-04 07:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Internet Marketing, Google Adwords, Google Analytics, Search Engine Marketing, PPC Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-PPC-Research
-- I need a data-driven Amazon FBA partner who can handle both sides of the growth equation: first, pin
-
-## F2404 Freelance TikTok Ads Specialist (Dating App / Website User Acquisition)
-- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/tiktok-ads/Freelance-TikTok-Ads-Specialist-Dating
-- Project Overview: We are looking for an experienced TikTok Ads freelancer to launch, manage, and sc
-
-## F2403 Disable Gmail Two-Step Verification
-- found: 2026-12-04 07:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Web Security, Testing / QA, Computer Security, Customer Support, Technical Support, Internet Security
-- url: https://www.freelancer.com/projects/account-management/Disable-Gmail-Two-Step-Verification
-- I need assistance removing two-step verification from my Gmail account. I can’t access the verificat
-
-## F2402 STAR Alibaba Supplier Vetting Assistant Needed
-- found: 2026-12-04 07:31 | AUD 2.0-8.0 hourly | bids: 9
-- skills: Data Entry, Product Sourcing, Market Research, Alibaba, Import/Export, Google Sheets
-- url: https://www.freelancer.com/projects/alibaba/Alibaba-Supplier-Vetting-Assistant
-- TITLE: Alibaba Sourcing Assistant - Supplier Vetting & Shortlisting (Ongoing) DESCRIPTION: We're Ha
-
-## F2401 Especialista en Meta Ads o Google Ads para captar pacientes de psicoterapia online
-- found: 2026-12-04 07:31 | USD 69.0-70.0 fixed | bids: 14
-- skills: Internet Marketing, Advertising, Digital Marketing, Lead Generation, Google Ads
-- url: https://www.freelancer.com/projects/advertising/Especialista-Meta-Ads-Google-Ads
-- Soy psicólogo clínico en Chile. Busco un profesional independiente que me ayude a conseguir contacto
-
-## F2400 Micro project jst edit few stuff to make medical certificate for leave
-- found: 2026-12-04 07:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Graphic Design, Photoshop, PDF, Photo Editing
-- url: https://www.freelancer.com/projects/photoshop/Micro-project-jst-edit-few
-- Need anyone who has basic knowledge of editing and creating a PDF file medical certificate for leave
-
-## F2399 Professional Photo Editing -- 2
-- found: 2026-12-04 07:31 | AUD 10.0-30.0 fixed | bids: 45
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/graphic-design/Professional-Photo-Editing-40849630
-- I need a professional photo edited for a media release. Requirements: - Remove additional people f
