@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 16:02 Istanbul
+updated: 2026-12-07 17:01 Istanbul
+
+## F3463 GST  REGISTRATION Return Filing for Freelancer
+- found: 2026-12-07 17:01 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Accounting, Finance, Intuit QuickBooks, Tax, Tax Preparation
+- url: https://www.freelancer.com/projects/accounting/GST-REGISTRATION-Return-Filing-for
+- I need regular GST REGISTRATION AND INCOME TAX AUDIT,PVT LTD,EXPORT IMPORT ,PARTNERSHIP FIRM REGSTRA
+
+## F3462 Refonte professionnelle de site web Odoo
+- found: 2026-12-07 17:01 | CAD 250.0-750.0 fixed | bids: 77
+- skills: Website Design, Graphic Design, SEO, Photoshop, Content Writing, Odoo
+- url: https://www.freelancer.com/projects/web-design/Refonte-professionnelle-site-web-Odoo
+- Je souhaite améliorer mon site web existant afin de renforcer l’image professionnelle de mon entrepr
+
+## F3461 Tense Short Film Sound Design
+- found: 2026-12-07 17:01 | GBP 20.0-250.0 fixed | bids: 26
+- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Tense-Short-Film-Sound-Design
+- I'm seeking an experienced sound designer for a small concept short film for feature film 2027. The 
+
+## F3460 CCTV Network Isolation Setup
+- found: 2026-12-07 17:01 | USD 30.0-250.0 fixed | bids: 8
+- skills: System Admin, Computer Security, Cisco, Network Administration, Security, CCTV
+- url: https://www.freelancer.com/projects/cctv/CCTV-Network-Isolation-Setup
+- I need a dedicated network setup for our CCTV system to keep it isolated from the main office networ
+
+## F3459 Wikipedia Biography — Existing Draft Review and Submission
+- found: 2026-12-07 17:01 | USD 30.0-250.0 fixed | bids: 23
+- skills: Research, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-creation/Wikipedia-Biography-Existing-Draft
+- Wikipedia Article Submission — Existing Biography and Sources Provided I have an existing biographi
+
+## F3458 Penetration Testing Learning Plan
+- found: 2026-12-07 17:01 | USD 2.0-8.0 hourly | bids: 8
+- skills: Computer Security, Network Administration, Programming, Penetration Testing, Security Systems, Network Security
+- url: https://www.freelancer.com/projects/penetration-testing/Penetration-Testing-Learning-Plan
+- I want to build practical cybersecurity skills and work toward becoming a penetration tester. I have
+
+## F3457 Apparel Catalog Design
+- found: 2026-12-07 17:01 | INR 1000.0-4000.0 fixed | bids: 24
+- skills: Graphic Design, Adobe InDesign, Photoshop Design, Brochure Design, Digital Design, Catalog Design
+- url: https://www.freelancer.com/projects/catalog-design/Apparel-Catalog-Design
+- I need a comprehensive catalog to showcase our full apparel collection to customers. The catalog sho
+
+## F3456 Social Media Marketing Graphics
+- found: 2026-12-07 17:01 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Content Creation, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/visual-design/Social-Media-Marketing-Graphics
+- I need creative social media or marketing graphics that are visually appealing, on-brand, and ready 
+
+## F3455 STAR Build a Modern Online Store
+- found: 2026-12-07 17:01 | USD 250.0-750.0 fixed | bids: 266
+- skills: JavaScript, Website Design, Graphic Design, CSS, Website Testing, HTML
+- url: https://www.freelancer.com/projects/web-design/Build-Modern-Online-Store
+- I need a modern website design or website build for selling products or services online. The website
+
+## F3454 Floor-Wise EMS and Intercom Shop Drawings
+- found: 2026-12-07 17:01 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Engineering, CAD/CAM, Building Architecture, Electrical Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/electrical-engineering/Floor-Wise-EMS-Intercom-Shop
+- I need detailed, floor-wise AutoCAD shop drawings developed from the schematic drawings and floor pl
+
+## F3453 STAR Enhance Tableau Inventory Dashboard
+- found: 2026-12-07 17:01 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Visual Basic, Excel, Tableau, Data Analysis, Data Management
+- url: https://www.freelancer.com/projects/data-management/Enhance-Tableau-Inventory-Dashboard
+- I need to improve the look, usability, and overall management-readiness of an existing in-house Tabl
+
+## F3452 STAR Accurate Contact Data Entry
+- found: 2026-12-07 17:01 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Excel, Web Search, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/typing/Accurate-Contact-Data-Entry
+- I need names, numbers, and contact details entered accurately into an Excel spreadsheet. The work in
+
+## F3451 STAR Base de Datos Repuestos Motos Venezuela
+- found: 2026-12-07 17:01 | USD 80.0-100.0 fixed | bids: 8
+- skills: Data Processing, Engineering, Excel, Automotive, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/database-management/Base-Datos-Repuestos-Motos-Venezuela
+- Se busca mecánico de motocicletas con experiencia en motos chinas vendidas en Venezuela para crear u
+
+## F3450 STAR Owner Financing Seller Outreach Assistant
+- found: 2026-12-07 17:01 | USD 250.0-750.0 fixed | bids: 34
+- skills: Research, Sales, Market Research, Real Estate, Email Marketing, Customer Service
+- url: https://www.freelancer.com/projects/real-estate/Owner-Financing-Seller-Outreach-40854659
+- Title: Real Estate Outreach Assistant: Find Owner-Financing Sellers (US market, part-time, remote) A
+
+## F3449 Write My Honest Life Memoir -- 2
+- found: 2026-12-07 17:01 | USD 500.0-700.0 fixed | bids: 53
+- skills: Research, Ghostwriting, eBooks, Book Writing, Personal Development, Life Coaching
+- url: https://www.freelancer.com/projects/writing/Write-Honest-Life-Memoir
+- I want to turn my life story into a written memoir or autobiography that captures both my career as 
+
+## F3448 Review My VS Code Extension
+- found: 2026-12-07 17:01 | INR 600.0-1000.0 fixed | bids: 7
+- skills: App Developer, AI Model Development, AI Development, VSCode, Agentic AI, AI App Development
+- url: https://www.freelancer.com/projects/ai-app-development/Review-Code-Extension
+- I need you to install my new Visual Studio Code (VS Code) extension, main features and usefulness, a
+
+## F3447 Museum-Ready Article Redesign -- 2
+- found: 2026-12-07 17:01 | USD 30.0-250.0 fixed | bids: 127
+- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/graphic-design/Museum-Ready-Article-Redesign
+- I have a two-page newspaper story that must be re-imagined as a single, museum-quality display piece
 
 ## F3446 Drive SaaS Paid Subscriber Growth
 - found: 2026-12-07 16:02 | INR 12500.0-37500.0 fixed | bids: 20
@@ -5232,90 +5334,3 @@ updated: 2026-12-07 16:02 Istanbul
 - skills: Data Entry, Research, Web Search, Market Research, Time Management, Internet Research
 - url: https://www.freelancer.com/projects/google-sheets/India-Based-Commerce-Research-Assistant
 - # India-Based Research Assistant - Long-Term Remote Project I'm looking for a reliable freelancer b
-
-## F2574 PEB Designer & Quantity Estimator Needed
-- found: 2026-12-04 16:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/quantity-surveying/PEB-Designer-Quantity-Estimator-Needed
-- Freelance PEB designer/Quanity estimator required to work on project to project basis. Should be av
-
-## F2573 Article Editing & Writing Support.
-- found: 2026-12-04 16:31 | USD 20.0-50.0 hourly | bids: 44
-- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/content-writing/Article-Editing-Writing-Support-40850296
-- I have a bank of articles that now need two things at once: the old ones tightened up and brand-new 
-
-## F2572 Tailor CV & Motivation for CS Role
-- found: 2026-12-04 16:31 | EUR 8.0-30.0 fixed | bids: 30
-- skills: Proofreading, Technical Writing, Editing, Resumes, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/customer-service/Tailor-Motivation-for-Role
-- I'm looking for an expert to tailor my CV and motivational letter for a customer service position. 
-
-## F2571 STAR Enterprise Website UI Overhaul
-- found: 2026-12-04 16:31 | INR 600.0-1500.0 fixed | bids: 36
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Sketch
-- url: https://www.freelancer.com/projects/ui-design/Enterprise-Website-Overhaul
-- Our current web application works, but its look and feel no longer measures up to the enterprise-lev
-
-## F2570 STAR Website Data Entry Specialist
-- found: 2026-12-04 16:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Data Entry, Excel, Web Scraping, Web Search, Data Extraction, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Website-Data-Entry-Specialist
-- I need a skilled data entry professional to gather and input information into an online system. You'
-
-## F2569 STAR Executives Social Media Profiling
-- found: 2026-12-04 16:31 | USD 30.0-250.0 fixed | bids: 43
-- skills: Data Entry, Research, Excel, Web Search, Social Media Management, Data Analysis
-- url: https://www.freelancer.com/projects/social-media-management/Executives-Social-Media-Profiling
-- I already have a spreadsheet of professional-services firms; the next step is enriching it with the 
-
-## F2568 STAR Need:  Excel data entry of 500
-Deliverables: [Clean .xlsx file]
-Deadline:  Within 4 days 
-Application requirement: Share 2–3 links or samples of similar work you have done. - 02/12/2026 11:15 EST
-- found: 2026-12-04 16:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Python, Copywriting, Data Entry, Excel, SQL, Powerpoint
-- url: https://www.freelancer.com/projects/copy-typing/Need-Excel-data-entry-Deliverables
-- More details: Is this project for business or personal use? Personal What information should succes
-
-## F2567 Entry level Article Writer needed for new task
-- found: 2026-12-04 16:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/seo-writing/Entry-level-Article-Writer-needed
-- I’m building a steady stream of news-style health and lifestyle content aimed at everyday readers wh
-
-## F2566 HOT STAR Strategi Trading Saham Harian
-- found: 2026-12-04 16:31 | USD 50.0-? hourly | bids: 0
-- skills: Data Entry, Excel, Finance, Risk Management, Investment Research, Trading
-- url: https://www.freelancer.com/projects/trading/Strategi-Trading-Saham-Harian
-- Saya ingin memaksimalkan keuntungan lewat trading saham jangka pendek. Fokus saya sepenuhnya pada pa
-
-## F2565 SEO Authority Growth Partner
-- found: 2026-12-04 16:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/SEO-Authority-Growth-Partner
-- I run an article-submission platform at https://www.alinscribe.com/ and I’m looking for a long-term 
-
-## F2564 Albanian Grid PV Stability Study using DigSilent Power Factory
-- found: 2026-12-04 16:31 | USD 30.0-250.0 fixed | bids: 19
-- skills: Engineering, Electronics, Mechanical Engineering, Electrical Engineering
-- url: https://www.freelancer.com/projects/electrical-engineering/Albanian-Grid-Stability-Study-using
-- I'm looking for an experienced power systems engineer to help me with a dynamic simulation study. Th
-
-## F2563 STAR Automated Nifty & BankNifty Options Bot
-- found: 2026-12-04 16:31 | INR 12500.0-37500.0 fixed | bids: 36
-- skills: C Programming, Python, Software Architecture, C++ Programming, Automation, API Development
-- url: https://www.freelancer.com/projects/api-developmet/Automated-Nifty-BankNifty-Options-Bot
-- I have a rule-based options-buying strategy for both Nifty and Bank Nifty that I currently trigger b
-
-## F2562 STAR BRAZIL DEVELOPERS ONLY – MANDATORY VB.NET / ASP.NET WEB FORMS TEST – SENIOR FULL-STACK DEVELOPER -- 2
-- found: 2026-12-04 16:31 | GBP 250.0-750.0 fixed | bids: 53
-- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
-- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-MANDATORY-NET-40850318
-- # IMPORTANT – MANDATORY TECHNICAL SCREENING TEST – READ BEFORE BIDDING **BRAZIL-BASED DEVELOPERS ON
-
-## F2561 AI E-Book Affiliate Campaign
-- found: 2026-12-04 16:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Internet Marketing, Facebook Marketing, Marketing, Affiliate Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Book-Affiliate-Campaign
-- I’ve recently published an entry-level artificial intelligence guide on Amazon, available in Kindle,
