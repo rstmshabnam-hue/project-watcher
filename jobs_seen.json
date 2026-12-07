@@ -800,32 +800,14 @@
 "li:4496472361": 1796653886,
 "li:4499248466": 1796653886,
 "li:4487163550": 1796653886,
-"li:4490448838": 1796653886
+"li:4490448838": 1796653886,
+"li:4496462927": 1796661065,
+"li:4495731579": 1796661065
 },
-"counter": 646,
-"last_run": 1796653886.8678136,
+"counter": 648,
+"last_run": 1796661065.08254,
 "initialized": true,
 "sent": [
-{
-"num": "J347",
-"title": "Export Area Executive",
-"company": "Kastamonu Entegre",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495192551",
-"location": "Istanbul, Türkiye",
-"t": 1796220077,
-"asian": false
-},
-{
-"num": "J348",
-"title": "International Road Freight Sales Executive",
-"company": "CEVA Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495189742",
-"location": "Istanbul, Türkiye",
-"t": 1796220077,
-"asian": false
-},
 {
 "num": "J349",
 "title": "Satış Uzmanı",
@@ -3804,6 +3786,26 @@
 "url": "https://www.linkedin.com/jobs/view/4490448838",
 "location": "Istanbul, Türkiye",
 "t": 1796653886,
+"asian": false
+},
+{
+"num": "J647",
+"title": "Sales Executive",
+"company": "Esma Dereboy",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496462927",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796661065,
+"asian": false
+},
+{
+"num": "J648",
+"title": "Satış ve Operasyon Sorumlusu",
+"company": "Endakik",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495731579",
+"location": "Istanbul, Türkiye",
+"t": 1796661065,
 "asian": false
 }
 ]

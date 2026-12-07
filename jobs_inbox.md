@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 17:31 Istanbul
+updated: 2026-12-07 19:31 Istanbul
+
+## J648 Satış ve Operasyon Sorumlusu
+- Endakik | Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 19:31
+- url: https://www.linkedin.com/jobs/view/4495731579
+
+## J647 Sales Executive
+- Esma Dereboy | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 19:31
+- url: https://www.linkedin.com/jobs/view/4496462927
 
 ## J646 High Value Sales Representative
 - Lindström | Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 17:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-07 17:31 Istanbul
 ## J349 Satış Uzmanı
 - Salt Analitik Laboratuvar Teknolojileri A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
 - url: https://www.linkedin.com/jobs/view/4495138994
-
-## J348 International Road Freight Sales Executive
-- CEVA Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
-- url: https://www.linkedin.com/jobs/view/4495189742
-
-## J347 Export Area Executive
-- Kastamonu Entegre | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
-- url: https://www.linkedin.com/jobs/view/4495192551
