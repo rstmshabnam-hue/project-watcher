@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 03:01 Istanbul
+updated: 2026-12-07 04:01 Istanbul
+
+## F3248 Canva Presentation and Flyer Refresh
+- found: 2026-12-07 04:01 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Graphic Design, Photoshop, Brochure Design, Flyer Design, Content Creation, Canva
+- url: https://www.freelancer.com/projects/canva/Canva-Presentation-Flyer-Refresh
+- मुझे Canva में मौजूदा प्रेज़ेंटेशन और फ्लायर डिज़ाइन को बेहतर बनवाना है। मुख्य उद्देश्य जानकारी को स
+
+## F3247 Canva Business Presentation Design
+- found: 2026-12-07 04:01 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Graphic Design, Photoshop, Powerpoint, Adobe InDesign, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/canva/Canva-Business-Presentation-Design
+- मुझे Canva में एक साफ, आकर्षक और प्रोफेशनल बिज़नेस या प्रोजेक्ट प्रेज़ेंटेशन डिज़ाइन करवाना है। डिज़
+
+## F3246 Private Finland Prototype Phase 1
+- found: 2026-12-07 04:01 | USD 30.0-250.0 fixed | bids: 13
+- skills: Software Architecture, Embedded Systems, Prototyping, Software Engineering, Embedded C++
+- url: https://www.freelancer.com/projects/embedded-systems/Private-Finland-Prototype-Phase
+- Phase 1 prototype, Finland. Private follow-up project for two freelancers already in discussion with
+
+## F3245 LLM Prompt Engineering Technical Writer
+- found: 2026-12-07 04:01 | SGD 20.0-30.0 hourly | bids: 39
+- skills: Technical Writing, Research Writing, Software Development, English Teaching, Prompt Engineering, AI Writing
+- url: https://www.freelancer.com/projects/prompt-engineering/LLM-Prompt-Engineering-Technical-Writer
+- We’re looking for a freelance technical writer with experience in prompt engineering to turn PDFs an
+
+## F3244 Comprehensive Website Content Overhaul
+- found: 2026-12-07 04:01 | AUD 25.0-50.0 hourly | bids: 113
+- skills: Website Design, Graphic Design, Copywriting, Banner Design, SEO, Website Management
+- url: https://www.freelancer.com/projects/website-management/Comprehensive-Website-Content-Overhaul
+- I'm looking for a skilled freelancer to update my website with the goal of increasing enquiries, cal
+
+## F3243 Build AI Document Intelligence SaaS MVP
+- found: 2026-12-07 04:01 | CAD 750.0-1500.0 fixed | bids: 176
+- skills: Python, Node.js, PostgreSQL, Typescript, Next.js, FastAPI
+- url: https://www.freelancer.com/projects/ai-integration/Build-Document-Intelligence-SaaS-MVP
+- I am looking to build an AI-powered document intelligence platform that allows users to upload docum
 
 ## F3242 Proofread 5,000-Word Business Report
 - found: 2026-12-07 03:01 | EUR 12.0-18.0 hourly | bids: 28
@@ -5229,33 +5265,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Data Entry, Excel, Web Search, Product Descriptions, Product Design, Market Research
 - url: https://www.freelancer.com/projects/digital-marketing/Strategi-Pemasaran-Produk-Digital
 - Saya bertekad meraih pendapatan rata-rata Rp1 juta per hari dengan menjual produk digital secara onl
-
-## F2371 STAR 10 usd max bid - add amazon uk price to spreedsheet for my ebay products
-- found: 2026-12-04 03:32 | USD 10.0-30.0 fixed | bids: 45
-- skills: Data Processing, Data Entry, Excel, Web Scraping, eBay, Data Analysis
-- url: https://www.freelancer.com/projects/web-scraping/usd-max-bid-add-amazon
-- 10 usd max bid - add amazon uk price to spreedsheet for my ebay products I have a spreadsheet that 
-
-## F2370 Repaint Solid-Wood Kitchen Cabinetry
-- found: 2026-12-04 03:32 | GBP 20.0-250.0 fixed | bids: 1
-- skills: Project Management, Interior Design, Painting, Customer Service
-- url: https://www.freelancer.com/projects/painting/Repaint-Solid-Wood-Kitchen-Cabinetry
-- I need a careful hand to refresh my kitchen storage. The four solid-wood cupboard doors, one exposed
-
-## F2369 STAR Excel Purchase Tracker Development
-- found: 2026-12-04 03:32 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Excel, Report Writing, PDF, Excel VBA
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Purchase-Tracker-Development
-- I need an Excel file to efficiently track and manage purchase data. The file should be able to: - T
-
-## F2368 STAR High Volume People Data Scraper
-- found: 2026-12-04 03:32 | USD 250.0-750.0 fixed | bids: 136
-- skills: JavaScript, Python, Data Processing, Web Scraping, Software Architecture, Node.js
-- url: https://www.freelancer.com/projects/scrapy/High-Volume-People-Data-Scraper
-- I have about 100,000 public person-detail URLs from a well-known U.S. people-search site and I want 
-
-## F2367 Virtual PA for Property Listings
-- found: 2026-12-04 03:32 | USD 250.0-750.0 fixed | bids: 18
-- skills: Data Entry, Virtual Assistant, Real Estate, Property Management, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-for-Property-Listings
-- My inbox is overflowing with questions about the residential homes and apartments I currently have o
