@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 20:02 Istanbul
+updated: 2026-12-07 21:01 Istanbul
+
+## F3535 Oud Player for Private Celebration - 07/12/2026 12:14 EST
+- found: 2026-12-07 21:01 | USD 250.0-750.0 fixed | bids: 7
+- skills: Graphic Design, Audio Services, Music, Event Planning, Audio Production, Music Production
+- url: https://www.freelancer.com/projects/audio-production/Oud-Player-for-Private-Celebration
+- I need a skilled oud player to perform live at a private party or celebration. The performance shoul
+
+## F3534 Attract More Pilates Class Clients
+- found: 2026-12-07 21:01 | USD 2.0-8.0 hourly | bids: 27
+- skills: Internet Marketing, Facebook Marketing, Marketing, Branding, Social Media Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/social-media-management/Attract-More-Pilates-Class-Clients
+- I run a boutique Pilates studio in a small village in Switzerland, where the boutique fitness concep
+
+## F3533 Polish a 100-Page Financial Report
+- found: 2026-12-07 21:01 | USD 250.0-750.0 fixed | bids: 155
+- skills: Graphic Design, Branding, PDF, Adobe InDesign, Format and Layout, Annual Report Design
+- url: https://www.freelancer.com/projects/adobe-acrobat/Polish-Page-Financial-Report
+- I need our existing 100-page annual comprehensive financial statement professionally designed and po
+
+## F3532 Add Son to Family Photos
+- found: 2026-12-07 21:01 | USD 30.0-250.0 fixed | bids: 154
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Add-Son-Family-Photos
+- I need my son added naturally into several family photos. I have a photo of him to use, but it first
+
+## F3531 Proactive Personal Assistant Needed
+- found: 2026-12-07 21:01 | USD 8.0-15.0 hourly | bids: 21
+- skills: Data Entry, Research, Customer Support, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Proactive-Personal-Assistant-Needed-40855012
+- Personal Assistant (PA) Experience: No previous experience required – fresh candidates are encourag
+
+## F3530 Handwritten Notes to Word
+- found: 2026-12-07 21:01 | USD 15.0-25.0 hourly | bids: 29
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Handwritten-Notes-Word-40855006
+- I need handwritten notes or letters converted into an editable Microsoft Word document. Please use c
+
+## F3529 Apply to 100 Marketing Jobs
+- found: 2026-12-07 21:01 | USD 10.0-30.0 fixed | bids: 20
+- skills: Data Processing, Data Entry
+- url: https://www.freelancer.com/projects/data-entry/Apply-Marketing-Jobs
+- I need help submitting applications to 100 sales and marketing jobs, with a focus on digital marketi
+
+## F3528 STAR 1stDibs Product Listing Specialist Needed
+- found: 2026-12-07 21:01 | USD 8.0-15.0 hourly | bids: 50
+- skills: Data Processing, Data Entry, Excel, Web Search, Product Descriptions, Inventory Management
+- url: https://www.freelancer.com/projects/shopify-site/stDibs-Product-Listing-Specialist-Needed
+- I’m looking for a responsible, detail-oriented freelancer to manage product listings on our 1stDibs 
+
+## F3527 STAR Knowledge Hub Data Entry Support
+- found: 2026-12-07 21:01 | CAD 10.0-30.0 fixed | bids: 62
+- skills: Copywriting, Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Knowledge-Hub-Data-Entry-Support
+- Data Entry Specialist – Knowledge Hub Application (Copy-Paste Work) We are looking for reliable and
+
+## F3526 STAR Enter Contact Details Into Excel
+- found: 2026-12-07 21:01 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Data Processing, Data Entry, Excel, PDF, Web Search, Data Cleansing
+- url: https://www.freelancer.com/projects/data-annotation/Enter-Contact-Details-Into-Excel
+- I need customer or contact details entered accurately from PDF files or scanned documents into an Ex
+
+## F3525 HOT STAR Asesoría financiera integral en México
+- found: 2026-12-07 21:01 | USD 10.0-30.0 fixed | bids: 2
+- skills: Excel, Financial Planning, Tax Compliance, Tax Preparation, Financial Consulting, Wealth Management
+- url: https://www.freelancer.com/projects/financial-consulting/Asesor-financiera-integral-xico
+- Necesito organizar mis finanzas personales, recibir orientación para elegir inversiones en México y 
+
+## F3524 STAR Invoice Data Entry to Excel
+- found: 2026-12-07 21:01 | EUR 30.0-250.0 fixed | bids: 103
+- skills: Data Processing, Data Entry, Excel, PDF, Data Extraction, Data Management
+- url: https://www.freelancer.com/projects/data-management/Invoice-Data-Entry-Excel-40855003
+- I need numbers from invoices or receipts entered accurately from scanned images or PDF files into an
+
+## F3523 STAR Retype PDF Into Google Docs
+- found: 2026-12-07 21:01 | USD 30.0-250.0 fixed | bids: 57
+- skills: Data Entry, Proofreading, Excel, PDF, Word, Copy Editing
+- url: https://www.freelancer.com/projects/document-checking/Retype-PDF-Into-Google-Docs
+- I need a PDF document accurately retyped into an editable Google Docs file. Please preserve the text
 
 ## F3522 Boost Local Remapping Business
 - found: 2026-12-07 20:02 | GBP 20.0-250.0 fixed | bids: 61
@@ -5370,81 +5448,3 @@ updated: 2026-12-07 20:02 Istanbul
 - skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
 - url: https://www.freelancer.com/projects/google-sheets/Data-Inventory-Entry
 - I’m looking for ongoing help keeping my product, inventory, and order spreadsheets perfectly up to d
-
-## F2627 Detailed Negative-Space SVG Creation
-- found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 97
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, SVG
-- url: https://www.freelancer.com/projects/svg/Detailed-Negative-Space-SVG-Creation
-- I’ll supply a raster image and need it converted into a clean, single-colour SVG that uses negative 
-
-## F2626 Product Promotion Poster & Social Content
-- found: 2026-12-04 20:31 | USD 15.0-25.0 hourly | bids: 47
-- skills: Graphic Design, Photoshop, Illustrator, Brochure Design, Social Media Marketing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Product-Promotion-Poster-Social-Content
-- I need a creative designer to turn my product-and-service offer into eye-catching visuals that I can
-
-## F2625 Facebook & Instagram Ad Content
-- found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 41
-- skills: Copywriting, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-marketing/Facebook-Instagram-Content-40850615
-- I’m looking for a sharp copy-first creative who can jump in immediately and craft high-impact social
-
-## F2624 Abstract Geometric Wall Mural
-- found: 2026-12-04 20:31 | USD 15.0-25.0 hourly | bids: 27
-- skills: Visual Arts, Creative Design, Mural Painting
-- url: https://www.freelancer.com/projects/mural-painting/Abstract-Geometric-Wall-Mural
-- I'm looking for a talented wall mural artist to create a photo-worthy feature wall. The mural should
-
-## F2623 Revise Torsional Vibration Lab Report
-- found: 2026-12-04 20:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Engineering, Matlab and Mathematica, Technical Writing, Mechanical Engineering, Electrical Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/matlab/Revise-Torsional-Vibration-Lab-Report
-- Mechanical / vibration engineer needed to revise a torsional vibration lab report (Word + MATLAB) 
-
-## F2622 STAR Handwritten Images Re-Typed PDF
-- found: 2026-12-04 20:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Data Entry, Excel, PDF, Adobe InDesign, Word, Typing
-- url: https://www.freelancer.com/projects/typing/Handwritten-Images-Typed-PDF
-- I have a set of handwritten page scans that must be re-typed into a clean, searchable PDF. The finis
-
-## F2621 Textes marketing Instagram & Facebook
-- found: 2026-12-04 20:31 | EUR 250.0-750.0 fixed | bids: 19
-- skills: Copywriting, Internet Marketing, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-writing/Textes-marketing-Instagram-Facebook
-- Je recherche un(e) expert(e) capable de rédiger des textes percutants et convaincants spécialement p
-
-## F2620 STAR Image Contact Details Extraction
-- found: 2026-12-04 20:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Extraction, Google Sheets
-- url: https://www.freelancer.com/projects/data-annotation/Image-Contact-Details-Extraction
-- I have a folder of photos that contain business cards and other small documents. From every image, I
-
-## F2619 STAR Recover Backend & Neon Database and order flow
-- found: 2026-12-04 20:31 | USD 10.0-30.0 fixed | bids: 45
-- skills: System Admin, Linux, MySQL, Node.js, PostgreSQL, Ubuntu
-- url: https://www.freelancer.com/projects/digitalocean/Recover-Backend-Neon-Database-order
-- I accidentally destroyed the original Ubuntu droplet on DigitalOcean and spun up a new App Platform 
-
-## F2618 Looking for Strategic Marketing & Brand Leadership Partners for Future AI Chip Venture – ASMD (2030 Vision)
-- found: 2026-12-04 20:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Marketing, Market Research, Growth Hacking, Digital Marketing, Brand Management, Leadership Development
-- url: https://www.freelancer.com/projects/marketing/Looking-for-Strategic-Marketing-Brand
-- ​We are building ASMD (Advanced Semiconductor Microprocessor Design), an ambitious next-generation f
-
-## F2617 STAR AI Sales & Finance Analytics Dashboard
-- found: 2026-12-04 20:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Python, Software Architecture, Statistics, Statistical Analysis, NumPy, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Sales-Finance-Analytics-Dashboard
-- I have a collection of sales and finance datasets that need to be turned into clear, decision-ready 
-
-## F2616 STAR PLC Automation for High-Speed Carton Labeller
-- found: 2026-12-04 20:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Project Management, Electronics, PLC & SCADA, Electrical Engineering, PCB Layout, Documentation
-- url: https://www.freelancer.com/projects/plc/PLC-Automation-for-High-Speed
-- We are looking for an experienced Industrial Automation Engineer to develop a complete PLC and autom
-
-## F2615 STAR Manual QA for ERP Accounting SaaS
-- found: 2026-12-04 20:31 | USD 30.0-250.0 fixed | bids: 53
-- skills: Accounting, Testing / QA, Software Testing, Test Automation, Website Testing, Business Analysis
-- url: https://www.freelancer.com/projects/saas/Manual-for-ERP-Accounting-SaaS
-- # Independent Manual QA Testing – SaaS ERP & Accounting Platform We are looking for an experienced 
