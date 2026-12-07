@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 04:01 Istanbul
+updated: 2026-12-07 05:01 Istanbul
+
+## F3258 Grow Real YouTube Subscribers -- 2
+- found: 2026-12-07 05:01 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, SEO, Social Networking, Facebook Marketing, YouTube, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Grow-Real-YouTube-Subscribers
+- I want to grow my YouTube channel with real, interested subscribers who genuinely engage with my ent
+
+## F3257 IoT TV Listening Prototype Development
+- found: 2026-12-07 05:01 | USD 30.0-250.0 fixed | bids: 55
+- skills: Software Development, MQTT, Internet of Things (IoT), Embedded Systems, Signal Processing, Software Engineering
+- url: https://www.freelancer.com/projects/embedded-systems/IoT-Listening-Prototype-Development
+- Phase 1 prototype in 7 days: a small IoT device on an nRF9151/nRF9160 DK (IR, microphone, OLED, LTE-
+
+## F3256 Hand-Painted Guitar Art
+- found: 2026-12-07 05:01 | USD 250.0-750.0 fixed | bids: 4
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Painting, Art Consulting
+- url: https://www.freelancer.com/projects/art-consulting/Hand-Painted-Guitar-Art
+- I need an artist to hand paint a guitar with a realistic portrait or detailed artwork. The guitar’s 
+
+## F3255 Edit Document Image
+- found: 2026-12-07 05:01 | USD 10.0-30.0 fixed | bids: 53
+- skills: Photoshop, Editing, PDF, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Edit-Document-Image
+- I need a picture of documents edited. You will need to remove or hide numbers, dates, or reference c
+
+## F3254 Event Photo Retouching
+- found: 2026-12-07 05:01 | USD 30.0-250.0 fixed | bids: 64
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Event-Photo-Retouching
+- I need several iPhone photos from an event retouched. The editing should include: - Light skin and 
+
+## F3253 Mosaic Image Cleanup for Christmas Gift
+- found: 2026-12-07 05:01 | USD 30.0-250.0 fixed | bids: 63
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/image-processing/Mosaic-Image-Cleanup-for-Christmas
+- I'm looking for a skilled image editor to clean up a mosaic I created in an app. This is a Christmas
+
+## F3252 Funny Radio Segment Openers
+- found: 2026-12-07 05:01 | AUD 8.0-15.0 hourly | bids: 8
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-acting/Funny-Radio-Segment-Openers
+- I need engaging, funny and playful openers for our radio show segments. Each opener should combine a
+
+## F3251 STAR Autonomous AI Marketing Agent Ecosystem
+- found: 2026-12-07 05:01 | EUR 100.0-250.0 fixed | bids: 69
+- skills: AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Agents, AI Integration
+- url: https://www.freelancer.com/projects/ai-agents/Autonomous-Marketing-Agent-Ecosystem
+- Our goal is to build a fully autonomous marketing department, operated by specialized AI agents capa
+
+## F3250 Refine Art & Six Color Variants -- 2
+- found: 2026-12-07 05:01 | AUD 10.0-30.0 fixed | bids: 33
+- skills: Graphic Design, Photoshop, Illustrator, T-Shirts, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/graphic-design/Refine-Art-Six-Color-Variants
+- I already generated the base artwork with an AI tool and now need an experienced designer to give it
+
+## F3249 Strategic Operations Consultant for Digital Platform
+- found: 2026-12-07 05:01 | USD 250.0-750.0 fixed | bids: 17
+- skills: Business Plans, Legal Research, Business Analysis, Market Research, Risk Management, Financial Planning
+- url: https://www.freelancer.com/projects/business-consultant/Strategic-Operations-Consultant-for
+- # Experienced Business Operations and Strategy Consultant Wanted – International Digital Startup I 
 
 ## F3248 Canva Presentation and Flyer Refresh
 - found: 2026-12-07 04:01 | INR 12500.0-37500.0 fixed | bids: 6
@@ -5247,21 +5307,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Python, .NET, Windows Desktop, C# Programming, Software Architecture, Software Development
 - url: https://www.freelancer.com/projects/python/Automation-Suite
 - I’m looking for an experienced software developer to build a professional Windows desktop applicatio
-
-## F2374 Gaza Medical Student Outreach Support
-- found: 2026-12-04 04:31 | USD 10.0-1000.0 fixed | bids: 9
-- skills: Project Management, Research, Grant Writing, Public Relations, Fundraising, Proposal Writing
-- url: https://www.freelancer.com/projects/fundraising/Gaza-Medical-Student-Outreach-Support
-- Fundraising Outreach Specialist Needed – Connecting a Gaza Medical Student with Charities, NGOs & Ed
-
-## F2373 Premium Timber Flooring Listings
-- found: 2026-12-04 04:31 | AUD 2.0-8.0 hourly | bids: 8
-- skills: Social Networking, Facebook Marketing, Social Media Marketing, Customer Service, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/facebook-marketing/Premium-Timber-Flooring-Listings
-- I’m looking for someone to post timber flooring listings on Facebook Marketplace every day to reach 
-
-## F2372 HOT STAR Strategi Pemasaran Produk Digital
-- found: 2026-12-04 04:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Data Entry, Excel, Web Search, Product Descriptions, Product Design, Market Research
-- url: https://www.freelancer.com/projects/digital-marketing/Strategi-Pemasaran-Produk-Digital
-- Saya bertekad meraih pendapatan rata-rata Rp1 juta per hari dengan menjual produk digital secara onl
