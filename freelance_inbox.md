@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 22:02 Istanbul
+updated: 2026-12-07 23:01 Istanbul
+
+## F3558 Dirt track Stock car T-Shirt Design
+- found: 2026-12-07 23:01 | CAD 30.0-250.0 fixed | bids: 161
+- skills: Graphic Design, Photoshop, Branding, Illustration, Photoshop Design, T-Shirts
+- url: https://www.freelancer.com/projects/print-design/Vintage-NASCAR-Shirt-Design
+- I'm looking for a creative designer to create vintage racing-themed T-shirt designs for Printify, fo
+
+## F3557 US Virtual Office Device Support -- 2
+- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 15
+- skills: Windows Desktop, Troubleshooting, Virtual Assistant, Technical Support, Windows Server, Network Administration
+- url: https://www.freelancer.com/projects/windows/Virtual-Office-Device-Support
+- I need a US-based virtual office manager to support our team with managing laptop and network device
+
+## F3556 SEO for Cellphone Repair Shop
+- found: 2026-12-07 23:01 | USD 10.0-30.0 fixed | bids: 44
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-for-Cellphone-Repair-Shop
+- I need complete on-page and off-page SEO for my cellphone repair shop, focused on improving search r
+
+## F3555 Music Production Tutor Needed
+- found: 2026-12-07 23:01 | USD 8.0-15.0 hourly | bids: 4
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
+- url: https://www.freelancer.com/projects/music-production/Music-Production-Tutor-Needed
+- I'm interested in learning music production but I'm a complete beginner with little to no experience
+
+## F3554 Natural Event Photo Retouching
+- found: 2026-12-07 23:01 | USD 2.0-8.0 hourly | bids: 80
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Natural-Event-Photo-Retouching
+- I need beauty retouching and color improvement for event or family photos. Please keep the edits nat
+
+## F3553 Custom Long Forest Green Bridesmaid Dress
+- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 3
+- skills: Fashion Design, Pattern Making, Fashion Modeling, Sewing, Costume Design, Textile Design
+- url: https://www.freelancer.com/projects/fashion-design/Custom-Long-Forest-Green-Bridesmaid
+- I'm looking for a skilled dressmaker or designer to create a custom long, formal bridesmaid dress in
+
+## F3552 Custom Long Forest Green Bridesmaid Dress -- 2
+- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 3
+- skills: Fashion Design, Pattern Making, Fashion Modeling, Sewing, Costume Design, Textile Design
+- url: https://www.freelancer.com/projects/fashion-design/Custom-Long-Forest-Green-Bridesmaid-40855158
+- I'm looking for a skilled dressmaker or designer to create a custom long, formal bridesmaid dress in
+
+## F3551 Entry level content writers and article writers needed
+- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 9
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-article
+- I need entry-level content and article writers to create health and lifestyle blog articles. The wri
+
+## F3550 STAR Marketplace Seller Outreach Assistant
+- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 24
+- skills: Internet Marketing, Data Entry, Excel, Sales, Marketing, Virtual Assistant
+- url: https://www.freelancer.com/projects/sales/Marketplace-Seller-Outreach-Assistant
+- I need a reliable and responsive person to message sellers on local marketplace apps, ask basic ques
+
+## F3549 STAR Accurate Product Data Entry
+- found: 2026-12-07 23:01 | USD 15.0-25.0 hourly | bids: 46
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Product-Data-Entry-40855150
+- I need approximately 500 product or service records entered and organized from web pages or existing
+
+## F3548 STAR Back Office Data Entry Support
+- found: 2026-12-07 23:01 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/data-annotation/Back-Office-Data-Entry-Support
+- I need reliable back-office support focused on accurate data entry and record updates. The work invo
+
+## F3547 IT & AI Platform Support Specialist
+- found: 2026-12-07 23:01 | USD 15.0-25.0 hourly | bids: 72
+- skills: Python, Business Plans, Technical Support, Business Analysis, Machine Learning (ML), Artificial Intelligence
+- url: https://www.freelancer.com/projects/business-plans/Platform-Support-Specialist
+- - About the Business I'm exploring business opportunities in AI training platforms, particularly in
+
+## F3546 Realistic Mirror Shame Image Redesign
+- found: 2026-12-07 23:01 | AUD 40.0-100.0 fixed | bids: 91
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Image Editing
+- url: https://www.freelancer.com/projects/ai-image-editing/Realistic-Mirror-Shame-Image-Redesign
+- Refer to this picture: https://u.pcloud.link/publink/show?code=XZzhSDJZhweYWqkp6NXS2PN7o8JeyfGDulP7 
 
 ## F3545 IAAP Accessibility Audit for SEBI
 - found: 2026-12-07 22:02 | INR 750.0-1250.0 hourly | bids: 3
@@ -5322,81 +5400,3 @@ updated: 2026-12-07 22:02 Istanbul
 - skills: Software Development, Blockchain, Payment Gateway Integration, Mobile Development, Financial Consulting, App Development
 - url: https://www.freelancer.com/projects/payment-gateway-integration/Digital-Wallet-Setup-Integration
 - I am looking for a freelancer to create and set up a digital wallet. Project Details: The freelanc
-
-## F2658 B2B Software Sales Demo Partner
-- found: 2026-12-04 22:31 | USD 25.0-50.0 hourly | bids: 9
-- skills: Sales, CRM, ERP, Sales Promotion, Software Sales, Account Management
-- url: https://www.freelancer.com/projects/erp/Software-Sales-Demo-Partner
-- Commission-Based Sales & Demo Partner – Retrievia (Software) | Remote Retrievia builds systems tha
-
-## F2657 Simple Renovation Schedule with Critical Path
-- found: 2026-12-04 22:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Project Scheduling, Construction Management
-- url: https://www.freelancer.com/projects/construction-management/Simple-Renovation-Schedule-with-Critical
-- I need a construction schedule for a simple renovation project, highlighting the critical path. The 
-
-## F2656 Immediate Cease-and-Desist Email
-- found: 2026-12-04 22:31 | EUR 8.0-30.0 fixed | bids: 11
-- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Immediate-Cease-Desist-Email
-- I need a professional cease-and-desist email to address harassment. The email should demand the reci
-
-## F2655 Immediate Cease-and-Desist Email -- 2
-- found: 2026-12-04 22:31 | EUR 8.0-30.0 fixed | bids: 8
-- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Immediate-Cease-Desist-Email-40850757
-- I need a professional cease-and-desist email to address harassment. The email should demand the reci
-
-## F2654 Lead-Focused E-Commerce Ad Creatives
-- found: 2026-12-04 22:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Graphic Design, Advertising, Photo Editing, Social Media Marketing, Digital Marketing, Product Photography
-- url: https://www.freelancer.com/projects/advertising/Lead-Focused-Commerce-Creatives
-- Most online businesses struggle to convert basic smartphone photos into ads that people actually cli
-
-## F2653 Rank Etsy Listings for Competitive Keywords
-- found: 2026-12-04 22:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Internet Marketing, SEO, Link Building, Marketing, Conversion Rate Optimization, Etsy
-- url: https://www.freelancer.com/projects/etsy/Rank-Etsy-Listings-for-Competitive
-- Hello, I am looking for an experienced and results-driven Etsy SEO and Ranking Specialist to help r
-
-## F2652 HOT STAR Comprehensive GIS Layer Digitization
-- found: 2026-12-04 22:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Excel, Cartography & Maps, Geolocation, Geospatial, Data Integration, ArcGIS
-- url: https://www.freelancer.com/projects/arcgis/Comprehensive-GIS-Layer-Digitization
-- I need to turn a collection of scanned paper maps, high-resolution satellite or aerial imagery, and 
-
-## F2651 STAR Survey Response Data Entry
-- found: 2026-12-04 22:31 | INR 1250.0-2500.0 hourly | bids: 16
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Survey-Response-Data-Entry-40850741
-- I have a batch of survey responses sitting in an online form/spreadsheet that now needs to live in a
-
-## F2650 STAR Complete Villa Quantity Takeoff
-- found: 2026-12-04 22:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Project Management, Excel, CAD/CAM, Building Architecture, AutoCAD, Building Information Modeling
-- url: https://www.freelancer.com/projects/quantity-surveying/Complete-Villa-Quantity-Takeoff
-- Hello, I am looking to hire a specialized Quantity Surveyor to prepare a complete and accurate Quan
-
-## F2649 STAR Excel Bank Ledger Reconciliation and Cleanup
-- found: 2026-12-04 22:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: Data Processing, Data Entry, Accounting, Excel, Excel Macros, Data Cleansing
-- url: https://www.freelancer.com/projects/data-cleansing/Excel-Bank-Ledger-Reconciliation-Cleanup
-- All of the bank and card activity for the past several months sits in a series of Microsoft Excel wo
-
-## F2648 STAR Complete Villa Quantity Takeoff -- 2
-- found: 2026-12-04 22:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Project Management, Excel, CAD/CAM, Building Architecture, AutoCAD, Building Information Modeling
-- url: https://www.freelancer.com/projects/excel/Complete-Villa-Quantity-Takeoff-fix
-- Hello, I am looking to hire a specialized Quantity Surveyor to prepare a complete and accurate Quan
-
-## F2647 X.com Finance Audience Growth Specialist
-- found: 2026-12-04 22:31 | USD 2.0-8.0 hourly | bids: 12
-- skills: Finance, Market Research, Analytics, Financial Analysis, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/social-media-management/com-Finance-Audience-Growth-Specialist
-- I run a finance-focused X account packed with original charts, trade ideas, and commentary; now I wa
-
-## F2646 STAR Ecosistema IA para Gestión empresa de servicios agropecuarios
-- found: 2026-12-04 22:31 | USD 30.0-250.0 fixed | bids: 66
-- skills: CRM, Data Analysis, Automation, AI Chatbot Development, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-automation/Ecosistema-para-Gesti-empresa-servicios
-- Búsqueda de freelancer especializado en Inteligencia Artificial y automatización empresarial Buscam
