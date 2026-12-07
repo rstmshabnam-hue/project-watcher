@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 23:31 Istanbul
+updated: 2026-12-08 01:30 Istanbul
+
+## J660 Satış ve İş Geliştirme Yöneticisi
+- Trend Enerji Müh.Taah.San.Tic.A.Ş. | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 01:30
+- url: https://www.linkedin.com/jobs/view/4496492796
+
+## J659 Meta Reklam Uzmanı
+- Digico Ajans | Istanbul, Türkiye | LinkedIn | found 2026-12-08 01:30
+- url: https://www.linkedin.com/jobs/view/4496485231
+
+## J658 Meta Reklam Uzmanı
+- Zülal Uçar Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-08 01:30
+- url: https://www.linkedin.com/jobs/view/4496471585
 
 ## J657 Şantiye Şefi
 - Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
@@ -1188,15 +1200,3 @@ updated: 2026-12-07 23:31 Istanbul
 ## J361 Sales Representative – Medical Tourism
 - BLUECARE CLINIC TR | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
 - url: https://www.linkedin.com/jobs/view/4497655846
-
-## J360 Bilgi Teknolojileri Müdürü (IT Manager)
-- Peoplefocus HR | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495199213
-
-## J359 Android Geliştirici
-- Pera | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495183935
-
-## J358 Büyüme Pazarlaması Uzman Yardımcısı / Yöneticisi
-- temizlikciabla | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4483084216

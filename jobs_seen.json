@@ -811,42 +811,15 @@
 "li:4496803507": 1796675468,
 "li:4496498679": 1796675468,
 "li:4496498604": 1796675468,
-"li:4496800675": 1796675468
+"li:4496800675": 1796675468,
+"li:4496471585": 1796682659,
+"li:4496485231": 1796682659,
+"li:4496492796": 1796682659
 },
-"counter": 657,
-"last_run": 1796675468.8729222,
+"counter": 660,
+"last_run": 1796682659.8495903,
 "initialized": true,
 "sent": [
-{
-"num": "J358",
-"title": "Büyüme Pazarlaması Uzman Yardımcısı / Yöneticisi",
-"company": "temizlikciabla",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4483084216",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796227274,
-"asian": false
-},
-{
-"num": "J359",
-"title": "Android Geliştirici",
-"company": "Pera",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495183935",
-"location": "Istanbul, Türkiye",
-"t": 1796227274,
-"asian": false
-},
-{
-"num": "J360",
-"title": "Bilgi Teknolojileri Müdürü (IT Manager)",
-"company": "Peoplefocus HR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495199213",
-"location": "Istanbul, Türkiye",
-"t": 1796227274,
-"asian": false
-},
 {
 "num": "J361",
 "title": "Sales Representative – Medical Tourism",
@@ -3815,6 +3788,36 @@
 "url": "https://www.linkedin.com/jobs/view/4496800675",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796675468,
+"asian": false
+},
+{
+"num": "J658",
+"title": "Meta Reklam Uzmanı",
+"company": "Zülal Uçar Reklam Ajansı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496471585",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1796682659,
+"asian": false
+},
+{
+"num": "J659",
+"title": "Meta Reklam Uzmanı",
+"company": "Digico Ajans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496485231",
+"location": "Istanbul, Türkiye",
+"t": 1796682659,
+"asian": false
+},
+{
+"num": "J660",
+"title": "Satış ve İş Geliştirme Yöneticisi",
+"company": "Trend Enerji Müh.Taah.San.Tic.A.Ş.",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496492796",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796682659,
 "asian": false
 }
 ]
