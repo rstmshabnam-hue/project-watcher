@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 10:02 Istanbul
+updated: 2026-12-07 11:02 Istanbul
+
+## F3351 Pixel-Accurate PDF to Word Conversion
+- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: PDF, Adobe InDesign, Word, OCR, Microsoft Office, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Pixel-Accurate-PDF-Word-Conversion
+- I need a PDF converted into a fully editable Microsoft Word document with exact layout, fonts, and s
+
+## F3350 Colmar Employment Site Verification Visit
+- found: 2026-12-07 11:02 | USD 50.0-70.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, Customer Service, Documentation, Data Collection
+- url: https://www.freelancer.com/projects/site-inspection/Colmar-Employment-Site-Verification
+- Hello, I hope you're doing well. We are looking for a reliable local freelancer to conduct a site 
+
+## F3349 PDF to Editable Word Conversion
+- found: 2026-12-07 11:02 | USD 15.0-25.0 hourly | bids: 22
+- skills: Data Entry, PDF, Word, Microsoft Office, Image Processing, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Editable-Word-Conversion-40854175
+- I need PDF files converted into fully editable Microsoft Word documents. The files will be a mix of 
+
+## F3348 Interactive Social Media Copywriting
+- found: 2026-12-07 11:02 | INR 750.0-1250.0 hourly | bids: 32
+- skills: Copywriting, Twitter, Facebook Marketing, Pinterest, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/brand-management/Interactive-Social-Media-Copywriting
+- I need engaging social media copy designed to increase likes, comments and shares while promoting my
+
+## F3347 Redesign Our Company Brochure
+- found: 2026-12-07 11:02 | INR 1500.0-12500.0 fixed | bids: 64
+- skills: Graphic Design, Photoshop, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Redesign-Our-Company-Brochure
+- I need our existing company brochure redesigned with a completely new layout while retaining the ove
+
+## F3346 Facebook & Instagram Sales Growth
+- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 39
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Sales-Growth
+- I need Facebook and Instagram marketing that helps increase online sales for my services or appointm
+
+## F3345 Grow Yoga Instagram with Reels & Ads
+- found: 2026-12-07 11:02 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Yoga-Instagram-with-Reels
+- Looking for a Freelance Instagram Growth & Performance Marketing Specialist – Pune / Remote I run S
+
+## F3344 Residential Floor Plans & AutoCAD Drawings
+- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Architectural Engineering
+- url: https://www.freelancer.com/projects/2d-drafting/Residential-Floor-Plans-AutoCAD-Drawings
+- I need ongoing support with architectural drafting for homes and apartments, with a primary focus on
+
+## F3343 Premium Packaging Design for Luxury Products
+- found: 2026-12-07 11:02 | INR 37500.0-75000.0 fixed | bids: 27
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw
+- url: https://www.freelancer.com/projects/corel-draw/Premium-Packaging-Design-for-Luxury
+- We are looking for a skilled and creative CDR designers to create premium and elegant packaging for 
+
+## F3342 Vocal Removal for Choir Track
+- found: 2026-12-07 11:02 | GBP 10.0-20.0 fixed | bids: 6
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-editing/Vocal-Removal-for-Choir-Track
+- I need an MP3 track with just the main vocals removed for my school choir. Some faint backing vocals
+
+## F3341 Facebook & Instagram Sales Growth -- 2
+- found: 2026-12-07 11:02 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Internet Marketing, Twitter, Facebook Marketing, Digital Marketing, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/digital-marketing/Facebook-Instagram-Sales-Growth
+- I need Facebook and Instagram marketing to promote my online services or digital products, with the 
+
+## F3340 STAR Accurate Document Data Entry
+- found: 2026-12-07 11:02 | INR 600.0-20000.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Extraction, Data Management
+- url: https://www.freelancer.com/projects/document-checking/Accurate-Document-Data-Entry
+- I need all visible text from paper documents or scanned images entered exactly as written into an on
+
+## F3339 STAR Scanned Document Data Entry
+- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Excel, PDF, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Scanned-Document-Data-Entry-40854184
+- I need text from scanned documents entered into an online form or database. Every document must be t
+
+## F3338 Windows Fee Tracking Application
+- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 52
+- skills: .NET, C# Programming, Software Architecture, Software Testing, WPF, Software Development
+- url: https://www.freelancer.com/projects/dot-net/Windows-Fee-Tracking-Application
+- I need a lightweight but reliable fee-tracking application that runs natively on Windows. The progra
+
+## F3337 STAR Excel Workbook to PDF
+- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Entry, Excel, PDF, Word, Copy Typing, Microsoft Office
+- url: https://www.freelancer.com/projects/data-management/Excel-Workbook-PDF
+- I need an Excel workbook converted into one PDF containing all worksheets. The PDF must preserve the
+
+## F3336 HOT STAR Data Entry Operator
+- found: 2026-12-07 11:02 | INR 400.0-750.0 hourly | bids: 2
+- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Data-Entry-Operator-40854209
+- Dear Project holders, My wife is a cancer patient; I do not want to beg any body for her but at the
+
+## F3335 STAR Gmail and Calendar Assistant
+- found: 2026-12-07 11:02 | USD 10.0-30.0 fixed | bids: 34
+- skills: Project Management, Virtual Assistant, Event Planning, Google APIs, Automation, Workflow Automation
+- url: https://www.freelancer.com/projects/automation/Gmail-Calendar-Assistant
+- I need a targeted assistant to handle both email and calendar tasks using Google Gmail and Google Ca
+
+## F3334 STAR Part-Time Project Assistant
+- found: 2026-12-07 11:02 | USD 250.0-750.0 fixed | bids: 50
+- skills: Project Management, Data Entry, Customer Support, Administrative Support, AI Research, AI Automation
+- url: https://www.freelancer.com/projects/data-entry/Part-Time-Project-Assistant-40854144
+- I need ongoing, part-time computer-based support for my AI projects. The work will mainly involve pr
 
 ## F3333 Ecuador Ministry Site Verification
 - found: 2026-12-07 10:02 | USD 30.0-50.0 fixed | bids: 0
@@ -5223,123 +5331,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
 - url: https://www.freelancer.com/projects/payment-gateway-integration/commerce-Site-for-Radio-Products
 - I'm looking to build an e-commerce website to sell dairy products that require shipping. Key requi
-
-## F2463 Write Informative Beauty Articles (Indian Products)
-- found: 2026-12-04 10:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Research, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/research/Write-Informative-Beauty-Articles-Indian
-- I run a growing Indian beauty and personal-care brand and I’m ready to expand our educational conten
-
-## F2462 Amazon.in Bulk Listing Creation
-- found: 2026-12-04 10:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/amazon/Amazon-Bulk-Listing-Creation
-- I am preparing to publish 100 home-and-kitchen SKUs on Amazon.in and need each listing built from th
-
-## F2461 Exact PDF-to-Word Conversion
-- found: 2026-12-04 10:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Graphic Design, Data Entry, Proofreading, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Exact-PDF-Word-Conversion-40849851
-- I need several PDFs rebuilt in Microsoft Word so that each page looks and reads exactly like the ori
-
-## F2460 Freelance Meta Ads Manager for Real Estate Lead Generation (Gurugram Market)
-- found: 2026-12-04 10:31 | INR 1500.0-12500.0 fixed | bids: 29
-- skills: Internet Marketing, Sales, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Freelance-Meta-Ads-Manager-for
-- We are a real estate advisory and channel partner firm based in Gurugram. We are looking for an expe
-
-## F2459 Christmas BBQ Chef Needed
-- found: 2026-12-04 10:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Event Planning, Customer Service, Time Management, Catering Services, Food Safety
-- url: https://www.freelancer.com/projects/catering-services/Christmas-BBQ-Chef-Needed
-- I’m organising our company Christmas party and have decided on a relaxed BBQ rather than a formal si
-
-## F2458 STAR Luxury Shopify Fashion Store Design
-- found: 2026-12-04 10:31 | INR 5000.0-10000.0 fixed | bids: 70
-- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/shopify-development/Luxury-Shopify-Fashion-Store-Design
-- I’m ready to launch an online store for physical fashion, beauty, and accessory products and need so
-
-## F2457 PDF-to-Word Conversion
-- found: 2026-12-04 10:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Editing, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Conversion-40849901
-- I have a batch of PDFs that are mostly straightforward text documents. I need each one converted int
-
-## F2456 STAR Backdated GST & ITR Filings
-- found: 2026-12-04 10:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Financial Analysis
-- url: https://www.freelancer.com/projects/tax/Backdated-GST-ITR-Filings
-- My company’s GST registration is presently suspended, and the clock is ticking on statutory deadline
-
-## F2455 STAR Shopify Jewellery E-Commerce Build
-- found: 2026-12-04 10:31 | INR 5000.0-9500.0 fixed | bids: 65
-- skills: Website Design, SEO, eCommerce, HTML, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/web-development/Shopify-Jewellery-Commerce-Build
-- I’m ready to move my jewellery brand from concept to checkout and need a full Shopify build that let
-
-## F2454 Energy Storage Social Media Review
-- found: 2026-12-04 10:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Energy-Storage-Social-Media-Review
-- I need a crisp, media-style review of our new home energy-storage system that feels like something y
-
-## F2453 STAR Contact Details Validation & Cleanup
-- found: 2026-12-04 10:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Excel, Microsoft Access, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Contact-Details-Validation-Cleanup
-- I’m handing you access to an existing online spreadsheet/CRM that houses all of our customer contact
-
-## F2452 Business Software Demo and Training
-- found: 2026-12-04 10:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Project Management, Training, Sales, Electrical Engineering, Public Speaking
-- url: https://www.freelancer.com/projects/training/Business-Software-Demo-Training
-- I need a reliable partner who can run live, screen-shared sessions that both introduce and train new
-
-## F2451 STAR Reliable Data Entry Assistance
-- found: 2026-12-04 10:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/data-annotation/Reliable-Data-Entry-Assistance-40849864
-- I have a backlog of information that needs to be digitised and organised. The source material ranges
-
-## F2450 HOT STAR Proyek Input dan Olah Data
-- found: 2026-12-04 10:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Proyek-Input-dan-Olah-Data
-- Saya membutuhkan bantuan untuk menangani pekerjaan input sekaligus pengolahan data. Anda akan meneri
-
-## F2449 Order & Delivery Email Support
-- found: 2026-12-04 10:31 | USD 8.0-15.0 hourly | bids: 24
-- skills: Copywriting, Data Processing, Data Entry, Customer Support, Editing, Virtual Assistant
-- url: https://www.freelancer.com/projects/customer-service/Order-Delivery-Email-Support
-- I receive a steady flow of customer emails that ask specifically about shipping costs and delivery t
-
-## F2448 Adobe Illustrator Poster Layouts
-- found: 2026-12-04 10:31 | INR 600.0-1500.0 fixed | bids: 41
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, SketchUp, Poster Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Adobe-Illustrator-Poster-Layouts
-- I have a fully built SketchUp model ready to go and I need large-format presentation posters laid ou
-
-## F2447 Trendy Clothing Poster Design
-- found: 2026-12-04 10:31 | INR 750.0-1250.0 hourly | bids: 38
-- skills: Graphic Design, Photoshop, Photoshop Design, Poster Design, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Trendy-Clothing-Poster-Design
-- I need a set of eye-catching posters that spotlight my latest clothing line and work equally well on
-
-## F2446 STAR Demo Chatbot AI Toko Online
-- found: 2026-12-04 10:31 | USD 750.0-1500.0 fixed | bids: 34
-- skills: Customer Service, Natural Language Processing, AI Chatbot, Conversational AI, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-automation/Demo-Chatbot-Toko-Online
-- DRAF SKRIP DEMO 5 MENIT: CHATBOT AI LAYANAN PELANGGAN TOKO ONLINE Presenter: Rizky Pratama, PT. DIGI
-
-## F2445 Experienced SEO specialist to review an SEO platform's reports and do SEO tasks for an online art shop
-- found: 2026-12-04 10:31 | USD 250.0-750.0 fixed | bids: 116
-- skills: SEO, Link Building, Google Analytics, SEO Auditing, SEO Writing, Keyword Research
-- url: https://www.freelancer.com/projects/google-analytics/Experienced-SEO-specialist-review-SEO
-- We build AkOOre.com , an SEO and AI-visibility platform. We are looking for an experienced SEO spec
-
-## F2444 STAR Zoho People HR Implementation
-- found: 2026-12-04 10:31 | USD 15.0-25.0 hourly | bids: 60
-- skills: Zoho, Automation
-- url: https://www.freelancer.com/projects/automation/Zoho-People-Implementation
-- I’m ready to roll out Zoho People across an organisation of more than 100 employees and need an expe
