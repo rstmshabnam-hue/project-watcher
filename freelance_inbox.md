@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 00:02 Istanbul
+updated: 2026-12-08 01:01 Istanbul
+
+## F3600 Phoenix Site Plan for Permit
+- found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 100
+- skills: Website Design, Graphic Design, Building Architecture, Civil Engineering, AutoCAD, Building Regulations
+- url: https://www.freelancer.com/projects/building-regulations/Phoenix-Site-Plan-for-Permit
+- I need a detailed site plan for a permit application in Phoenix. The plan is for a new building or a
+
+## F3599 Prem Sharma Content Writing
+- found: 2026-12-08 01:01 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Management, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Prem-Sharma-Content-Writing
+- I need website or social media content written or improved for Prem Sharma. The content should be cl
+
+## F3598 SRA Solicitor
+- found: 2026-12-08 01:01 | GBP 20.0-250.0 fixed | bids: 15
+- skills: Legal
+- url: https://www.freelancer.com/projects/microsoft-word/Letterhead-Integration-Document
+- I need a solicitor to cut and paste a prepared text onto an official solicitor's letterhead. The fin
+
+## F3597 High-Ticket Website Sales Closer
+- found: 2026-12-08 01:01 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Sales, Sales Management, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/High-Ticket-Website-Sales-Closer
+- Freelance Full-Cycle Sales Specialist – Commission Based We are looking for experienced sales profe
+
+## F3596 Camper Van Conversion for Weekend Getaways
+- found: 2026-12-08 01:01 | GBP 20.0-250.0 fixed | bids: 37
+- skills: Project Management, Home Design, Interior Design, Furniture Design, Building, Carpentry
+- url: https://www.freelancer.com/projects/carpentry/Camper-Van-Conversion-for-Weekend
+- I'm looking for a skilled van conversion expert to transform a standard van into a cozy camper van. 
+
+## F3595 ASOS SDG 12 Innovation Poster
+- found: 2026-12-08 01:01 | GBP 10.0-40.0 fixed | bids: 40
+- skills: Research, Poster Design, Marketing Strategy, Academic Writing, Brand Management, Content Development
+- url: https://www.freelancer.com/projects/academic-writing/ASOS-SDG-Innovation-Poster
+- I need an A3 academic poster focused on Responsible Consumption and Production (SDG 12) within ASOS.
+
+## F3594 Editing and Submitting a Compliant Wikipedia Biography
+- found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 43
+- skills: Research, Proofreading, Editing, Article Rewriting, Wikipedia, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Editing-Submitting-Compliant-Wikipedia
+- I have drafted what I believe is a neutral, well-sourced Wikipedia article. I need someone who can s
+
+## F3593 Realistic Portrait From My Photos
+- found: 2026-12-08 01:01 | USD 10.0-30.0 fixed | bids: 48
+- skills: Photoshop, Digital Art
+- url: https://www.freelancer.com/projects/digital-art/Realistic-Portrait-From-Photos
+- I want a realistic portrait drawn from several photos of me taken from different angles. Please use 
+
+## F3592 Beam Material Strength Evaluation
+- found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 60
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Design
+- url: https://www.freelancer.com/projects/construction-engineering/Beam-Material-Strength-Evaluation
+- I need an evaluation of my S12-35 beam material to confirm if it's strong enough to support a hip ra
+
+## F3591 Social Media Setup for Brand
+- found: 2026-12-08 01:01 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Graphic Design, Photoshop, Facebook Marketing, Branding, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Setup-for-Brand
+- I'm looking for an experienced social media specialist to set up our pages on Instagram, Facebook, a
+
+## F3590 Entry-Level Writers and Virtual Assistants
+- found: 2026-12-08 01:01 | USD 50.0-? hourly | bids: 12
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Email Handling
+- url: https://www.freelancer.com/projects/email-handling/Entry-Level-Writers-Virtual-Assistants
+- I need entry-level support with writing articles or blog posts, along with virtual assistant help fo
+
+## F3589 Entry level article and content writers needed
+- found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-article-content-writers
+- I need entry-level writers to create clear, engaging blog articles focused on health and lifestyle t
+
+## F3588 Grow My Amazon Sales Performance with low ad cost
+- found: 2026-12-08 01:01 | CAD 10.0-30.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Product Management, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/amazon/Grow-Amazon-Sales-Performance-with
+- I need an experienced Amazon expert to review and improve my existing products that are already list
+
+## F3587 STAR Build 4 Spreadsheet Server queries against Viewpoint Vista
+- found: 2026-12-08 01:01 | USD 30.0-250.0 fixed | bids: 29
+- skills: Accounting, Excel, Microsoft SQL Server, Spreadsheets
+- url: https://www.freelancer.com/projects/spreadsheets/Build-Spreadsheet-Server-queries-against
+- We're a heavy civil construction contractor running Trimble Viewpoint Vista with insightsoftware Spr
+
+## F3586 Google y Meta Ads para Herramientas Premium
+- found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 18
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Google-Meta-Ads-para-Herramientas
+- IMPORTANTE: Solo se considerarán postulaciones de FREELANCERS RESIDENTES EN ARGENTINA que respondan 
+
+## F3585 Helper Wanted – delivery with DoorSprout – Flexible Schedule Gigs
+- found: 2026-12-08 01:01 | USD 30.0-250.0 fixed | bids: 0
+- skills: Freelance, Web Search, Recruitment, Logistics, Delivery, Customer Service
+- url: https://www.freelancer.com/projects/account-management/Helper-Wanted-delivery-with-DoorSprout
+- Want to earn money with a flexible schedule? Join DoorSprout, an online delivery platform connecting
+
+## F3584 Construction Company Virtual Assistant Needed
+- found: 2026-12-08 01:01 | USD 3.0-5.0 hourly | bids: 12
+- skills: Internet Marketing, Virtual Assistant, Website Management, Customer Service, Internet Research, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Construction-Company-Virtual-Assistant
+- Virtual Assistant for a California Construction Company – Long-Term Cooperation I am looking for a 
+
+## F3583 Book Editor for Daily Journal
+- found: 2026-12-08 01:01 | USD 150.0-400.0 fixed | bids: 18
+- skills: Proofreading, Editing, Creative Writing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Book-Editor-for-Daily-Journal
+- Lovely Publishing & Advertising LLC is seeking an experienced book editor for The 7-Minute Daily Jou
+
+## F3582 USPTO Software Patent Drawings - 07/12/2026 16:44 EST
+- found: 2026-12-08 01:01 | USD 250.0-750.0 fixed | bids: 20
+- skills: CAD/CAM, Patents, AutoCAD, FileMaker, Adobe Illustrator, Technical Drawing / Tech Pack
+- url: https://www.freelancer.com/projects/adobe-illustrator/USPTO-Software-Patent-Drawings-EST
+- I have a patent-pending software innovation and I went with a company who filed it with the USPTO bu
 
 ## F3581 E-Commerce Web App Design
 - found: 2026-12-08 00:02 | EUR 250.0-750.0 fixed | bids: 91
@@ -5430,57 +5544,3 @@ updated: 2026-12-08 00:02 Istanbul
 - skills: Audio Services, Editing, Voice Talent, Audio Production, Audio Editing, Voice Over
 - url: https://www.freelancer.com/projects/audiobook/Bilingual-Audiobook-Narration-Duo
 - I’ve completed a mostly-English manuscript and now need two real human voices to bring it to life: a
-
-## F2676 Realistic Couple Sketch Portrait
-- found: 2026-12-05 00:31 | USD 30.0-250.0 fixed | bids: 79
-- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Art Installation
-- url: https://www.freelancer.com/projects/drawing/Realistic-Couple-Sketch-Portrait
-- I'm seeking a talented artist to create a realistic pencil sketch portrait of a couple. The portrait
-
-## F2675 Realistic Couple Sketch Portrait -- 2
-- found: 2026-12-05 00:31 | USD 30.0-250.0 fixed | bids: 58
-- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Art Installation
-- url: https://www.freelancer.com/projects/drawing/Realistic-Couple-Sketch-Portrait-40850841
-- I'm seeking a talented artist to create a realistic pencil sketch portrait of a couple. The portrait
-
-## F2674 Nursing care
-- found: 2026-12-05 00:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Human Resources, Career Coaching
-- url: https://www.freelancer.com/projects/human-resources/Nursing-care
-- I am a PCL-qualified nurse with a solid 10-year track record in direct patient care and ward managem
-
-## F2673 Photo Composite & Object Insertion
-- found: 2026-12-05 00:31 | USD 3000.0-5000.0 fixed | bids: 41
-- skills: Photoshop, After Effects, Photo Editing, Photoshop Design, Image Processing, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photo-Composite-Object-Insertion
-- I have several images that need precise compositing work. The main task is to take a person or objec
-
-## F2672 Fashion & Beauty Dropship Sourcing
-- found: 2026-12-05 00:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Supplier Sourcing, Logistics, Inventory Management, Shopify, Customer Service, Shipping
-- url: https://www.freelancer.com/projects/dropshipping/Fashion-Beauty-Dropship-Sourcing
-- I run a Shopify store that specializes in fashion accessories, beauty items, and wigs. To keep scali
-
-## F2671 Urgent Facebook Access Recovery
-- found: 2026-12-05 00:31 | GBP 20.0-250.0 fixed | bids: 11
-- skills: Social Media Marketing, Risk Management, Social Media Management, Account Management, Facebook Development, Digital Forensics
-- url: https://www.freelancer.com/projects/facebook-developer/Urgent-Facebook-Access-Recovery
-- I am looking for an experienced cybersecurity specialist who can assist with recovering a Facebook a
-
-## F2670 Remote Support Job Sourcing
-- found: 2026-12-05 00:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Internet Marketing, Data Entry, Research, Leads, Web Search, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Remote-Support-Job-Sourcing
-- I need help tracking down fresh, legitimate openings for a fully-remote customer service position wh
-
-## F2669 STAR USA County Electrical Inspection Directory
-- found: 2026-12-05 00:31 | USD 250.0-750.0 fixed | bids: 59
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Database Development
-- url: https://www.freelancer.com/projects/research/USA-County-Electrical-Inspection
-- I need a comprehensive directory of electrical inspection contacts for every county in the United St
-
-## F2668 SEO for Shipping Leads and Calls - New
-- found: 2026-12-05 00:31 | USD 375.0-750.0 fixed | bids: 47
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/SEO-for-Shipping-Leads-Calls
-- ## Project Overview We are looking for an experienced SEO company or specialist that can guarantee a
