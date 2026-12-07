@@ -1,5 +1,143 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 19:02 Istanbul
+updated: 2026-12-07 20:02 Istanbul
+
+## F3522 Boost Local Remapping Business
+- found: 2026-12-07 20:02 | GBP 20.0-250.0 fixed | bids: 61
+- skills: SEO, Marketing, Advertising, Automotive, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/seo/Boost-Local-Remapping-Business
+- I'm seeking a skilled marketer to help promote my remapping company to local performance car enthusi
+
+## F3521 Digital Corporate Furniture Catalogs
+- found: 2026-12-07 20:02 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Digital Design, Product Photography
+- url: https://www.freelancer.com/projects/digital-design/Digital-Corporate-Furniture-Catalogs
+- I need 5-6 professional digital catalogs for sharing online, covering our full corporate furniture r
+
+## F3520 Tech Media Feature Writing
+- found: 2026-12-07 20:02 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Tech-Media-Feature-Writing
+- I need a compelling tech media feature that promotes my company, product, or service to technology p
+
+## F3519 STAR Build Shopify Printify Store
+- found: 2026-12-07 20:02 | USD 30.0-250.0 fixed | bids: 290
+- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Printify-Store
+- I need a new Shopify store built and connected to Printify for selling a mix of clothing, accessorie
+
+## F3518 Youth Shelter Menu Review
+- found: 2026-12-07 20:02 | CAD 250.0-750.0 fixed | bids: 3
+- skills: Nutrition, Public Health, Food Safety
+- url: https://www.freelancer.com/projects/nutrition/Youth-Shelter-Menu-Review
+- I need someone to review and enhance our menus for a youth shelter catering to ages 14-22. The focus
+
+## F3517 Drive B2B Software Lead Growth
+- found: 2026-12-07 20:02 | EUR 12.0-18.0 hourly | bids: 28
+- skills: Internet Marketing, Sales, Marketing, Leads, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Drive-Software-Lead-Growth
+- I need support growing our B2B software business by generating more qualified sales leads, with a pr
+
+## F3516 Corporate Agreement Drafting in Bangalore
+- found: 2026-12-07 20:02 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Legal, Contracts, Legal Research, Legal Writing, Corporate Law, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/Corporate-Agreement-Drafting-Bangalore
+- I need legal support for my corporate firm in Bangalore, focused on preparing client, vendor, or par
+
+## F3515 Learn Safe Packet Traffic Monitoring
+- found: 2026-12-07 20:02 | USD 2.0-8.0 hourly | bids: 12
+- skills: Linux, Computer Security, Network Administration, Internet Security, Penetration Testing, Virtualization
+- url: https://www.freelancer.com/projects/network-security/Learn-Safe-Packet-Traffic-Monitoring
+- I want practical guidance on connecting an external machine to a server or network environment and v
+
+## F3514 Reduce Garment Stitching Defects
+- found: 2026-12-07 20:02 | INR 75000.0-150000.0 fixed | bids: 0
+- skills: Training, Manufacturing, Sewing, Training Development, Employee Training, Six Sigma
+- url: https://www.freelancer.com/projects/training/Reduce-Garment-Stitching-Defects
+- I need a quality consultant to help reduce stitching defects and garment rejections in our productio
+
+## F3513 B2B Outreach Lead Generation Specialist
+- found: 2026-12-07 20:02 | USD 30.0-250.0 fixed | bids: 7
+- skills: Internet Marketing, Sales, Marketing, Leads, Account Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Outreach-Lead-Generation-Specialist
+- Who we want to reach Target business owners, founders, and marketing decision-makers across industr
+
+## F3512 Beauty Instagram Promotion Post
+- found: 2026-12-07 20:02 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Adobe Illustrator, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Beauty-Instagram-Promotion-Post
+- I need an engaging Instagram post designed to promote a beauty, fashion, or lifestyle product or ser
+
+## F3511 Market Devanahalli rental buildings to Investors
+- found: 2026-12-07 20:02 | USD 250.0-750.0 fixed | bids: 4
+- skills: Internet Marketing, Sales, Marketing, Real Estate, Property Management, Social Media Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Market-Devanahalli-rental-buildings
+- I need end-to-end real estate marketing support to find serious buyers for independent houses or vil
+
+## F3510 Business Website Copywriting Needed
+- found: 2026-12-07 20:02 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Ghostwriting, Article Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/seo-writing/Business-Website-Copywriting-Needed-40852259
+- I’m looking for a skilled copywriter who can craft clear, engaging website or blog content that expl
+
+## F3509 STAR Build a Wolfie Shopify Store
+- found: 2026-12-07 20:02 | USD 250.0-750.0 fixed | bids: 174
+- skills: JavaScript, CSS, HTML
+- url: https://www.freelancer.com/projects/html/Build-Wolfie-Shopify-Store
+- I need a complete Wolfie Shopify store connected to Printify and ready for customers. The store shou
+
+## F3508 Instagram Copy That Drives DMs
+- found: 2026-12-07 20:02 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Content Writing, Social Media Marketing, Digital Marketing, Marketing Strategy, Social Media Management
+- url: https://www.freelancer.com/projects/copywriting/Instagram-Copy-That-Drives-DMs
+- I need engaging Instagram copy designed to encourage more direct messages and start meaningful conve
+
+## F3507 Long-Term Tech Research Assistant
+- found: 2026-12-07 20:02 | USD 30.0-250.0 fixed | bids: 59
+- skills: Research, Technical Writing, Article Writing, Research Writing, Communications, Content Writing
+- url: https://www.freelancer.com/projects/writing/Long-Term-Tech-Research-Assistant
+- I need ongoing support with research, writing, and online tasks related to technology, software, and
+
+## F3506 STAR Simple Data Entry Cover Letter
+- found: 2026-12-07 20:02 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Simple-Data-Entry-Cover-Letter
+- I need a simple and friendly job application cover letter for a data entry job. Please use my backg
+
+## F3505 Optimize Google Ads for Emergency Tyre Calls
+- found: 2026-12-07 20:02 | EUR 30.0-250.0 fixed | bids: 48
+- skills: Internet Marketing, Sales, Google Adwords, Advertising, Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-for-Emergency
+- Google Ads Specialist for 24/7 Mobile Tyre Fitting | Paid 14-Day Trial I run Rapid Mobile Tyres, a 2
+
+## F3504 Google Ads Strategy for Fitness Event
+- found: 2026-12-07 20:02 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Google Adwords, Marketing, Advertising, Google Analytics
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Strategy-for-Fitness
+- I’m looking for someone with hands-on Google Ads experience to help promote a large fitness event ta
+
+## F3503 STAR Collect Daily US Weather Reports
+- found: 2026-12-07 20:02 | USD 30.0-250.0 fixed | bids: 60
+- skills: Data Processing, Data Entry, Excel, Data Mining, Data Collection, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-app-development/Collect-Daily-Weather-Reports
+- I am building AI software to predict future weather across the United States and need weather inform
+
+## F3502 Commercial AI Child Vocal Production
+- found: 2026-12-07 20:02 | USD 30.0-250.0 fixed | bids: 13
+- skills: Sound Design, Audio Editing, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/audio-editing/Commercial-Child-Vocal-Production
+- REQUEST FOR PROPOSAL (RFP): Commercial AI Vocal Conversion (Kindergartener Voices) Project Title: Co
+
+## F3501 Create 30 Proxelion LinkedIn Posts
+- found: 2026-12-07 20:02 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Graphic Design, Internet Marketing, Photoshop, Social Media Marketing, B2B Marketing, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Create-Proxelion-LinkedIn-Posts
+- LinkedIn Content Creator & Graphic Designer – 30 Posts for Proxelion (AI SaaS) We are looking for a
+
+## F3500 STAR AI Model Training and QA Specialists
+- found: 2026-12-07 20:02 | USD 250.0-750.0 fixed | bids: 60
+- skills: Data Management, AI Chatbot, AI Model Development, AI Research, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-model-development/Model-Training-Specialists
+- NextAirbor is a growing tech startup working in AI, software, and automation. We are starting AI mod
 
 ## F3499 Premium Stand-Up Pouch Packaging Design
 - found: 2026-12-07 19:02 | INR 4000.0-4500.0 fixed | bids: 22
@@ -5310,63 +5448,3 @@ updated: 2026-12-07 19:02 Istanbul
 - skills: Accounting, Testing / QA, Software Testing, Test Automation, Website Testing, Business Analysis
 - url: https://www.freelancer.com/projects/saas/Manual-for-ERP-Accounting-SaaS
 - # Independent Manual QA Testing – SaaS ERP & Accounting Platform We are looking for an experienced 
-
-## F2614 Dark-Web Threat Intelligence Research
-- found: 2026-12-04 19:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Research, Technical Writing, Report Writing, Research Writing, Documentation, Risk Assessment
-- url: https://www.freelancer.com/projects/osint/Dark-Web-Threat-Intelligence-Research
-- # Looking to Hire a Dark-Web Intelligence & Cybersecurity Professional I am looking to hire an expe
-
-## F2613 Dynamic Villain Voiceovers Needed
-- found: 2026-12-04 19:31 | INR 2500.0-? hourly | bids: 3
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/audio-editing/Dynamic-Villain-Voiceovers-Needed
-- I’m putting together a series of bite-sized, action-packed audio dramas and need a voice that can in
-
-## F2612 Real-World Business Study Answers
-- found: 2026-12-04 19:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Research, Report Writing, Research Writing, Business Analysis, Business Writing, Business Strategy
-- url: https://www.freelancer.com/projects/research/Real-World-Business-Study-Answers
-- I have a set of specific business-study questions that I will share once we start. What I need from 
-
-## F2611 STAR Fix YouTube Shorts Thumbnails
-- found: 2026-12-04 19:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: SEO, YouTube, Technical Support, Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Fix-YouTube-Shorts-Thumbnails
-- Every time I drop a link to one of my YouTube Shorts in WhatsApp a preview card pops up, but the thu
-
-## F2610 Printable Product Catalogue Design
-- found: 2026-12-04 19:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Graphic Design, Adobe InDesign, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/print-design/Printable-Product-Catalogue-Design-40850566
-- I need a fresh, professionally laid-out product catalogue that customers can flip through in print. 
-
-## F2609 Design Wearable Health Monitor Device
-- found: 2026-12-04 19:31 | USD 750.0-1500.0 fixed | bids: 35
-- skills: Electronics, Microcontroller, PCB Layout, Bluetooth, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/embedded-systems/Design-Wearable-Health-Monitor-Device
-- I’m ready to move from concept to working prototype for a compact wearable that continuously monitor
-
-## F2608 STAR Dubai Virtual Asset Services - Market Research
-- found: 2026-12-04 19:31 | USD 30.0-250.0 fixed | bids: 20
-- skills: Excel, Report Writing, Market Research, Cryptocurrency, Mystery Shopping
-- url: https://www.freelancer.com/projects/market-research/Dubai-Virtual-Asset-Services-Market
-- We need a short, pilot study that shows how a retail customer in Dubai can buy, sell, or trade digit
-
-## F2607 STAR Sales Performance Power BI Dashboard
-- found: 2026-12-04 19:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: SQL, Microsoft Access, Database Administration, Data Warehousing, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/power-bi/Sales-Performance-Power-Dashboard-40850553
-- Our sales data sits in a SQL database and I need an interactive Power BI dashboard that translates t
-
-## F2606 STAR Typing and Data Entry Assistant Needed for Diary
-- found: 2026-12-04 19:31 | USD 250.0-750.0 fixed | bids: 69
-- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, Transcription
-- url: https://www.freelancer.com/projects/microsoft-word/Typing-Data-Entry-Assistant-Needed
-- I have several diaries that have already been scanned into PDF files, and I need every page transcri
-
-## F2605 STAR Development of an Autonomous Production Workflow Orchestration Platform
-- found: 2026-12-04 19:31 | USD 15.0-25.0 hourly | bids: 173
-- skills: Java, XML, Python, C# Programming, Software Architecture, API Development
-- url: https://www.freelancer.com/projects/ai-agent-swarms/Development-Autonomous-Production
-- We are looking to develop an intelligent production orchestration platform that can coordinate compl
