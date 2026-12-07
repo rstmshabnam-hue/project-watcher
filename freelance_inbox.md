@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 09:01 Istanbul
+updated: 2026-12-07 10:02 Istanbul
+
+## F3333 Ecuador Ministry Site Verification
+- found: 2026-12-07 10:02 | USD 30.0-50.0 fixed | bids: 0
+- skills: Photography, Report Writing, Customer Service, Time Management, Documentation, Data Collection
+- url: https://www.freelancer.com/projects/field-research/Ecuador-Ministry-Site-Verification
+- Hello, I hope you're doing well. Employment Vetting We are looking for a reliable local freelancer t
+
+## F3332 STAR Research 15 Polish B2B Training Leads
+- found: 2026-12-07 10:02 | USD 10.0-30.0 fixed | bids: 21
+- skills: Research, Web Search, Business Analysis, Market Research, Data Visualization, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Research-Polish-Training-Leads
+- I need a well-organised spreadsheet identifying 15 Polish companies with international reach that co
+
+## F3331 Accurate PDF to Word Typing
+- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 50
+- skills: Proofreading, Editing, Document Checking
+- url: https://www.freelancer.com/projects/document-checking/Accurate-PDF-Word-Typing-40854048
+- I need PDF files converted into editable Word documents with accurate typing and simple, clean forma
+
+## F3330 Editable Word Document From Images
+- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 46
+- skills: Data Entry, PDF, Word, Photo Editing, Microsoft Office, Image Processing
+- url: https://www.freelancer.com/projects/document-checking/Editable-Word-Document-From-Images
+- I need a mix of scanned pages and phone or camera photos converted into an editable Microsoft Word d
+
+## F3329 STAR WhatsApp Marketing for Xplooreze
+- found: 2026-12-07 10:02 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Sales, Marketing, Advertising, Email Marketing
+- url: https://www.freelancer.com/projects/content-marketing/WhatsApp-Marketing-for-Xplooreze
+- I need WhatsApp marketing support for Xplooreze, an online 1-to-1 tutoring platform. The main goal i
+
+## F3328 Pop Culture Social Media Content Plan
+- found: 2026-12-07 10:02 | CAD 30.0-250.0 fixed | bids: 41
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Pop-Culture-Social-Media-Content
+- I need a comprehensive social media content plan centered around pop culture to grow my followers an
+
+## F3327 Beginner Content Writer Needed for Simple Blog Articles.
+- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 59
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Business Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Content-Writer-Needed-for-40854080
+- I need simple, engaging blog articles focused on business and finance. The content should promote bu
+
+## F3326 Axis Max Life Insurance Plan Advisor Needed
+- found: 2026-12-07 10:02 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Insurance, Financial Consulting
+- url: https://www.freelancer.com/projects/insurance/Axis-Max-Life-Insurance-Plan
+- I need an insurance advisory service that helps individuals and families choose the right insurance 
+
+## F3325 STAR Proofread PDF and Word Documents
+- found: 2026-12-07 10:02 | INR 750.0-2500.0 hourly | bids: 11
+- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, Editing
+- url: https://www.freelancer.com/projects/document-checking/Proofread-PDF-Word-Documents
+- I need spelling mistakes checked in PDF or Word documents. Please review the content carefully and p
+
+## F3324 File a Trademark in Suriname
+- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 1
+- skills: Legal Research, Legal Writing, Trademark, Trademark Registration, Legal Consultation, Intellectual Property Law
+- url: https://www.freelancer.com/projects/trademark/File-Trademark-Suriname
+- I need assistance with filing a new trademark application in Suriname. Please handle the application
+
+## F3323 Engaging Social Media Copywriting
+- found: 2026-12-07 10:02 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Twitter, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/creative-writing/Engaging-Social-Media-Copywriting
+- I need engaging, well-written social media copy that captures attention and encourages my audience t
+
+## F3322 File a Trademark in Morocco
+- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 1
+- skills: Legal, Legal Research, Patents, Legal Writing, Trademark, Legal Consultation
+- url: https://www.freelancer.com/projects/trademark/File-Trademark-Morocco
+- I need assistance filing a new trademark application in Morocco. I want the process handled accurate
+
+## F3321 Register a Trademark in Bosnia
+- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 3
+- skills: Legal Research, Legal Writing, Trademark, Trademark Registration, Legal Assistance, Legal Consultation
+- url: https://www.freelancer.com/projects/trademark/Register-Trademark-Bosnia
+- I need assistance with applying to register a trademark in Bosnia and Herzegovina. Please guide and 
+
+## F3320 PDFs to Editable Word
+- found: 2026-12-07 10:02 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/PDFs-Editable-Word-40854128
+- I need text-based PDFs with selectable text converted into editable Microsoft Word documents. The fi
+
+## F3319 LinkedIn Personal Brand Growth (dont past gtp proposals our budget is low read all and then apply)
+- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 19
+- skills: Graphic Design, Internet Marketing, Linkedin, Creative Writing, Content Writing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/LinkedIn-Personal-Brand-Growth-dont
+- Looking for an experienced LinkedIn Content Marketer / Personal Branding Specialist to manage a tech
+
+## F3318 Complete Project Assistance Needed
+- found: 2026-12-07 10:02 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Project Management, Project Scheduling, Business Analysis, Project Management Office, Business Consulting, Consulting
+- url: https://www.freelancer.com/projects/project-management/Complete-Project-Assistance-Needed
+- I need support to complete my project from start to finish. Please share how you can help, the appro
+
+## F3317 STAR Penataan Arsip Digital Cloud
+- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 7
+- skills: Data Processing, Data Entry, Excel, Web Search, Cloud, Data Management
+- url: https://www.freelancer.com/projects/cloud/Penataan-Arsip-Digital-Cloud
+- Saya membutuhkan sistem pengarsipan data berbasis folder cloud yang tertata, seperti Google Drive at
+
+## F3316 STAR Build In-House Productivity Agent
+- found: 2026-12-07 10:02 | AUD 250.0-750.0 fixed | bids: 199
+- skills: Software Development, Natural Language Processing, AI Chatbot, AI Model Development, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot/Build-House-Productivity-Agent
+- I need an in-house AI agent to streamline my daily email management, task tracking, notes, meeting s
+
+## F3315 AI-Powered Instagram Reel Developer -- 2
+- found: 2026-12-07 10:02 | INR 12500.0-37500.0 fixed | bids: 36
+- skills: AI Content Creation, AI Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Powered-Instagram-Reel-Developer
+- I'm looking for an AI developer to create promotional Instagram Reels from photographs. Requiremen
+
+## F3314 Global B2B Sales Partners Wanted
+- found: 2026-12-07 10:02 | USD 100.0-1000.0 fixed | bids: 10
+- skills: Internet Marketing, Sales, Marketing, Leads, Data Analytics, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Global-Sales-Partners-Wanted
+- We are looking for a commission-based B2B sales and marketing representative to help us acquire new 
 
 ## F3313 Natural Family Photo Retouching
 - found: 2026-12-07 09:01 | INR 12500.0-37500.0 fixed | bids: 27
@@ -5223,117 +5343,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Zoho, Automation
 - url: https://www.freelancer.com/projects/automation/Zoho-People-Implementation
 - I’m ready to roll out Zoho People across an organisation of more than 100 employees and need an expe
-
-## F2443 STAR Email Customer Support Answers
-- found: 2026-12-04 09:31 | USD 2.0-8.0 hourly | bids: 8
-- skills: Customer Support, Technical Writing, Business Plans, Copy Typing, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/customer-service/Email-Customer-Support-Answers
-- I’m looking for a detail-oriented communicator who can jump straight into my shared inbox and handle
-
-## F2442 STAR Product Descriptions & Sales Copy
-- found: 2026-12-04 09:31 | USD 15.0-25.0 hourly | bids: 31
-- skills: Copywriting, Marketing, Product Descriptions, Landing Pages, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Product-Descriptions-Sales-Copy
-- I’m looking for a skilled copywriter to craft persuasive, benefit-driven product descriptions and re
-
-## F2441 Exact 300-Page PDF Word Replica
-- found: 2026-12-04 09:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Graphic Design, Data Entry, Proofreading, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/adobe-acrobat/Exact-Page-PDF-Word-Replica
-- I have a clear, fully selectable 300-page PDF that must be recreated in Microsoft Word, page for pag
-
-## F2440 Precise Document Photoshop Edits
-- found: 2026-12-04 09:31 | GBP 10.0-20.0 fixed | bids: 70
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-photoshop/Precise-Document-Photoshop-Edits
-- I have a single document that needs surgical Photoshop work. The job is to remove, add, or replace s
-
-## F2439 Seamless Grey Root Retouch
-- found: 2026-12-04 09:31 | AUD 10.0-30.0 fixed | bids: 57
-- skills: Photoshop, Photo Editing, Image Processing, Photo Retouching, Adobe Photoshop, Color Grading
-- url: https://www.freelancer.com/projects/image-processing/Seamless-Grey-Root-Retouch
-- I am looking for a skilled professional photo retoucher to correct visible grey roots in a professio
-
-## F2438 STAR Handwritten Notes to Word
-- found: 2026-12-04 09:31 | INR 1250.0-2500.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Excel, Editing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/document-checking/Handwritten-Notes-Word-40849794
-- I need my handwritten notes transferred into a clean, editable Word document. Please type the text c
-
-## F2437 PDF to Word Typing, ₹50
-- found: 2026-12-04 09:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/PDF-Word-Typing-40849774
-- I have a collection of scanned PDF documents that I need accurately re-typed into Microsoft Word. Th
-
-## F2436 STAR Migrate data from Tally 4.7 to Zoho books
-- found: 2026-12-04 09:31 | USD 10.0-30.0 fixed | bids: 34
-- skills: Excel, ERP, Zoho, Tally Definition Language, Data Analysis
-- url: https://www.freelancer.com/projects/zoho/Migrate-data-from-Tally-Zoho
-- I need to migrate all 2026 accounting data from Tally 4.7 to Zoho Books. The data file is approximat
-
-## F2435 Versatile Freelance Support Needed
-- found: 2026-12-04 09:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Copywriting, Project Management, Freelance, Communications, Creative Design, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Versatile-Freelance-Support-Needed-40849757
-- I have several small initiatives in the pipeline but haven’t yet locked in which discipline—design, 
-
-## F2434 STAR Regional Trade Lead Generation
-- found: 2026-12-04 09:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Internet Marketing, Data Entry, Excel, Leads, Market Research, Email Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Regional-Trade-Lead-Generation
-- I need a steady stream of qualified leads for my trade-service business, focused on specific cities 
-
-## F2433 Product Keyword Off-Page SEO Boost -- 2
-- found: 2026-12-04 09:31 | INR 600.0-1500.0 fixed | bids: 40
-- skills: Internet Marketing, SEO, Google Analytics, Content Writing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Product-Keyword-Off-Page-SEO
-- I need a practical, results-oriented off-page SEO campaign built around my core product and service 
-
-## F2432 K-Beauty Wholesale Lead Research DACH
-- found: 2026-12-04 09:31 | EUR 6.0-12.0 hourly | bids: 17
-- skills: Internet Marketing, Data Entry, Research, Leads, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/b2b-marketing/Beauty-Wholesale-Lead-Research-DACH
-- B2B Lead Generation – 500 Potential Wholesale Customers for SEOULORA 1. Project Overview SEOULORA 
-
-## F2431 STAR Remote Gutter Measurement Specialist Needed
-- found: 2026-12-04 09:31 | CAD 2.0-8.0 hourly | bids: 12
-- skills: Project Management, Excel, Building Architecture, Civil Engineering, AutoCAD, Roofing
-- url: https://www.freelancer.com/projects/roofing/Remote-Gutter-Measurement-Specialist
-- Job Title: Remote Roof and Gutter Measurement Specialist – Ongoing Daily Work I am looking for an e
-
-## F2430 STAR LLM Character Fidelity Optimization Engineer
-- found: 2026-12-04 09:31 | USD 250.0-750.0 fixed | bids: 91
-- skills: Artificial Intelligence, API, Manuscripts, Prompt Engineering, Azure OpenAI, AI Content Writing
-- url: https://www.freelancer.com/projects/large-language-models/LLM-Character-Fidelity-Optimization
-- Seeking Advanced LLM Engineer — Character Fidelity, Behavioral Optimization and Model Migration I am
-
-## F2429 STAR Premium Shopify Fashion Store Development
-- found: 2026-12-04 09:31 | INR 12500.0-37500.0 fixed | bids: 105
-- skills: JavaScript, Website Design, Graphic Design, CSS, eCommerce, HTML
-- url: https://www.freelancer.com/projects/shopify-development/Premium-Shopify-Fashion-Store
-- Shopify E-commerce Website Development for a Fashion Clothing Brand Project Description We are loo
-
-## F2428 STAR Python Document Q&A Assistant
-- found: 2026-12-04 09:31 | INR 750.0-1250.0 hourly | bids: 28
-- skills: Python, Linux, Data Processing, Software Architecture, C++ Programming, API Development
-- url: https://www.freelancer.com/projects/openai/Python-Document-Assistant
-- I want a small Python utility that taps into the OpenAI API, ingests a set of documents (typically P
-
-## F2427 Engaging Content Writing Needed
-- found: 2026-12-04 09:31 | USD 15.0-25.0 hourly | bids: 35
-- skills: Research, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/research/Engaging-Content-Writing-Needed-40849771
-- I’m looking for a skilled writer who can deliver original, well-researched text on a topic I’ll shar
-
-## F2426 AI/ML Engineer Needed as Personal Mentor – Practical Training & Projects
-- found: 2026-12-04 09:31 | USD 8.0-15.0 hourly | bids: 17
-- skills: Python, Machine Learning (ML), Data Science, Artificial Intelligence, Neural Networks, Computer Vision
-- url: https://www.freelancer.com/projects/artificial-intelligence/Engineer-Needed-Personal-Mentor
-- Experienced AI/ML Engineer Needed for Long-Term 1-to-1 Mentorship & Real-World Projects Project Typ
-
-## F2425 STAR Setup Gmail Bisnis & Otomasi Penjualan
-- found: 2026-12-04 09:31 | USD 15.0-25.0 hourly | bids: 14
-- skills: Mailchimp, Digital Marketing, Customer Retention, Lead Generation, A/B Testing, Hubspot
-- url: https://www.freelancer.com/projects/ab-testing/Setup-Gmail-Bisnis-Otomasi-Penjualan
-- Saya ingin Gmail bisnis saya benar-benar berperan sebagai mesin pemasaran. Fokus utama saya adalah m
