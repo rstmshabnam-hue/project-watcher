@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 21:31 Istanbul
+updated: 2026-12-07 23:31 Istanbul
+
+## J657 Şantiye Şefi
+- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
+- url: https://www.linkedin.com/jobs/view/4496800675
+
+## J656 Fizyoterapist (Asian side)
+- Palmer&Still Fizik Tedavi ve Rehabilitasyon Merkezi | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
+- url: https://www.linkedin.com/jobs/view/4496498604
+
+## J655 Proje Planlama ve Kontrol Müdürü
+- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
+- url: https://www.linkedin.com/jobs/view/4496498679
+
+## J654 Endüstriyel Planlama ve Operasyon Müdürü
+- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
+- url: https://www.linkedin.com/jobs/view/4496803507
+
+## J653 Entegre Kanatlı Tesisleri Genel Müdürü
+- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
+- url: https://www.linkedin.com/jobs/view/4496804408
+
+## J652 Client Solutions Manager - ChatGPT Ads by Aleph
+- Aleph | Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
+- url: https://www.linkedin.com/jobs/view/4490267282
 
 ## J651 İş Geliştirme ve Koordinasyon Uzmanı (Asian side)
 - Mükyen İnşaat | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-07 21:31
@@ -1176,27 +1200,3 @@ updated: 2026-12-07 21:31 Istanbul
 ## J358 Büyüme Pazarlaması Uzman Yardımcısı / Yöneticisi
 - temizlikciabla | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
 - url: https://www.linkedin.com/jobs/view/4483084216
-
-## J357 Performance Marketing Specialist (Google, TikTok, X)
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495199630
-
-## J356 Senior Sales Operations Analyst
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4489643105
-
-## J355 Satış Destek Uzmanı (Asian side)
-- Logosoft Bilişim Teknolojileri A.Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4493008415
-
-## J354 ımport -Export Specialist-Sales Operation Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4497658835
-
-## J353 DenizFaktoring Kurumsal-Ticari Satış Yönetmeni
-- DenizBank | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4474024685
-
-## J352 Kurumsal Tanıtım ve Pazarlama Yöneticisi - Onkoloji
-- Liv Hospital Group | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495188813
