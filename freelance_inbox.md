@@ -1,5 +1,155 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 11:02 Istanbul
+updated: 2026-12-07 12:02 Istanbul
+
+## F3376 Monthly Social Media Post Designer Needed
+- found: 2026-12-07 12:02 | INR 1500.0-2500.0 fixed | bids: 35
+- skills: Graphic Design, Photoshop, Typography, Social Media Marketing, Canva
+- url: https://www.freelancer.com/projects/social-media-marketing/Monthly-Social-Media-Post-Designer
+- Hi! I'm looking for a creative graphic designer to design 10 social media posts every month (Instagr
+
+## F3375 Beauty Brand Copywriting for India
+- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Copywriting, Branding, Advertising, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/branding/Beauty-Brand-Copywriting-for-India
+- I need compelling copywriting for an Indian beauty brand. The copy should communicate the brand’s va
+
+## F3374 Media Outreach Specialist Needed: Secure Product Review on WinTotal.de (Proven Track Record Required)
+- found: 2026-12-07 12:02 | USD 30.0-250.0 fixed | bids: 11
+- skills: Marketing, Public Relations, Market Research, Digital Marketing, Marketing Strategy, Brand Management
+- url: https://www.freelancer.com/projects/public-relations/Media-Outreach-Specialist-Needed-Secure
+- I need a media outreach specialist or PR professional with direct editorial contacts at WinTotal.de 
+
+## F3373 Technology Content Writers Needed
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 38
+- skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/technical-writing/Technology-Content-Writers-Needed
+- I need skilled English content writers to create clear, engaging blog articles and website posts foc
+
+## F3372 STAR Convert Word Document to PDF
+- found: 2026-12-07 12:02 | INR 1250.0-2500.0 hourly | bids: 18
+- skills: Graphic Design, Data Processing, Data Entry, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/word-processing/Convert-Word-Document-PDF
+- I need one Word document converted into a PDF. The PDF must preserve the original layout exactly, in
+
+## F3371 Convert PDFs to Editable Word
+- found: 2026-12-07 12:02 | USD 10.0-30.0 fixed | bids: 17
+- skills: Data Entry, PDF, Word, Word Processing, Microsoft Office, Data Management
+- url: https://www.freelancer.com/projects/data-entry/Convert-PDFs-Editable-Word-40854257
+- I need normal digital PDFs with selectable text converted into clean, editable Microsoft Word docume
+
+## F3370 Adjust Faces to Camera
+- found: 2026-12-07 12:02 | GBP 10.0-20.0 fixed | bids: 62
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Adjust-Faces-Camera
+- I need a photo edited to make two to three faces look directly at the camera. The adjustments should
+
+## F3369 Convert Complex PDF to Word
+- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Complex-PDF-Word
+- I need a complex PDF converted into a fully editable Microsoft Word document. The final file should 
+
+## F3368 Create Elegant Fashion Promotional Advertisement
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 46
+- skills: Visual Basic, Graphic Design, Internet Marketing, Advertisement Design, Poster Design, Creative Design
+- url: https://www.freelancer.com/projects/advertisement-design/Create-Elegant-Fashion-Promotional
+- Description of My Graphic Design Work – DANII FASHIONS This graphic design project is a promotional
+
+## F3367 Watercolor Restaurant Painting
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 44
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Painting, Art Consulting
+- url: https://www.freelancer.com/projects/painting/Watercolor-Restaurant-Painting
+- I'm looking for a soft watercolor painting of the front of a restaurant where my husband and I first
+
+## F3366 STAR Convert Scanned PDFs to Word
+- found: 2026-12-07 12:02 | USD 15.0-25.0 hourly | bids: 20
+- skills: Excel, PDF, Word, OCR, Adobe Acrobat, Microsoft Word
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Scanned-PDFs-Word-40854265
+- I need scanned documents or photos of pages converted into editable Microsoft Word files. The origin
+
+## F3365 French Audience English Learning Affiliates
+- found: 2026-12-07 12:02 | USD 10.0-50.0 fixed | bids: 4
+- skills: Sales, Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/French-Audience-English-Learning
+- Affiliate Marketers Wanted – English Learning Digital Products (Commission-Based Only) MISS M is lo
+
+## F3364 Admin, Sales and Marketing Support
+- found: 2026-12-07 12:02 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Data Entry, Sales, Marketing, Customer Service, Social Media Management, Lead Generation
+- url: https://www.freelancer.com/projects/administrative-support/Admin-Sales-Marketing-Support
+- I need ongoing support with day-to-day administration, sales activities, and marketing tasks to help
+
+## F3363 Verify SDX B.V. OSINT Evidence
+- found: 2026-12-07 12:02 | EUR 250.0-750.0 fixed | bids: 12
+- skills: Legal Research, Audit, Compliance, Financial Analysis, Data Analysis, Fraud Detection
+- url: https://www.freelancer.com/projects/osint/Verify-SDX-OSINT-Evidence
+- SDX B.V. — English OSINT briefing Public records Item Finding Company SDX B.V., a Dutch private limi
+
+## F3362 Detail-Oriented Project Assistance
+- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Copywriting, Project Management, Data Entry, Research, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/project-management/Detail-Oriented-Project-Assistance
+- I need support with a project that requires accuracy, attention to detail, and reliable delivery. I 
+
+## F3361 Copywriting
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Marketing, Product Descriptions, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing/Copywriting-40854305
+- Copywriting is the art of crafting engaging, persuasive, and high-quality content that speaks to you
+
+## F3360 Connect My Story With Producers
+- found: 2026-12-07 12:02 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Research, Ghostwriting, Article Writing, Research Writing, Screenwriting, Film Production
+- url: https://www.freelancer.com/projects/film-production/Connect-Story-With-Producers
+- I have a drama or romance movie story that I would like to sell, and I need help finding suitable in
+
+## F3359 Elegant Women’s Wellness Book Design
+- found: 2026-12-07 12:02 | AUD 100.0-150.0 fixed | bids: 84
+- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/book-design/Elegant-Women-Wellness-Book-Design
+- ## Book Formatting and Interior Design — Women's Mental Health Book I am looking for an experienced
+
+## F3358 Fix Slow Computer and Peripherals
+- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Troubleshooting, Technical Support, Computer Support, Computer Repair, Performance Tuning, System Administration
+- url: https://www.freelancer.com/projects/pc-repair/Fix-Slow-Computer-Peripherals
+- I need help repairing an existing computer that has become slow, freezes, and displays error message
+
+## F3357 Grow Instagram and Facebook Engagement
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 29
+- skills: Graphic Design, Internet Marketing, Twitter, Facebook Marketing, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Grow-Instagram-Facebook-Engagement
+- We are looking for an experienced Social Media Marketer to manage, grow, and boost engagement on our
+
+## F3356 Product Designer and QA Tester
+- found: 2026-12-07 12:02 | INR 12500.0-37500.0 fixed | bids: 82
+- skills: JavaScript, Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Product-Designer-Tester
+- 1. Design: about 50% of the role Design new features and screens from scratch, from user flows and w
+
+## F3355 Entry Level Blog and content writers needed for new task
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 45
+- skills: Copywriting, Proofreading, Marketing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Blog-content-writers
+- I need entry-level content writers to create clear, engaging blog articles focused on business and m
+
+## F3354 STAR Excel Data Analytics and Accounting Support
+- found: 2026-12-07 12:02 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Accounting, Excel, Business Analysis, Data Analytics
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Analytics-Accounting-Support
+- I need support with data entry and analytics work as the first priority, using data provided in Exce
+
+## F3353 Create a Google Knowledge Panel
+- found: 2026-12-07 12:02 | INR 30000.0-40000.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Marketing, Search Engine Marketing, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/digital-marketing/Create-Google-Knowledge-Panel-40854267
+- I need support creating a new Google Knowledge Panel for a public figure or professional in business
+
+## F3352 Full-Time Remote HR Manager – Hiring & Talent Acquisition
+- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 2
+- skills: J2EE, Advertising, Product Management
+- url: https://www.freelancer.com/projects/j-ee/Full-Time-Remote-Manager-Hiring
+- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
 
 ## F3351 Pixel-Accurate PDF to Word Conversion
 - found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 15
@@ -5205,129 +5355,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Cloud Computing, Machine Learning (ML), Image Processing, Web Development, Data Analysis, Computer Vision
 - url: https://www.freelancer.com/projects/machine-learning/Photo-Culling-Enhancement-App
 - The goal is to build an end-to-end, AI-powered application that streamlines high-volume photo workfl
-
-## F2484 Pre-Hire Employment Verification Yogyakarta
-- found: 2026-12-04 11:31 | USD 10.0-60.0 fixed | bids: 1
-- skills: Photography, Research, Report Writing, Documentation, Local Job, Data Collection
-- url: https://www.freelancer.com/projects/local-job/Pre-Hire-Employment-Verification
-- I need a reliable local professional in Yogyakarta to verify one candidate’s past employment. The sc
-
-## F2483 Handwritten Meeting Notes Transcription
-- found: 2026-12-04 11:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Handwritten-Meeting-Notes-Transcription
-- I have a series of photographed, handwritten meeting notes that need to be turned into a Microsoft W
-
-## F2482 CorelDRAW Stationery Design
-- found: 2026-12-04 11:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Graphic Design, Stationery Design, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw
-- url: https://www.freelancer.com/projects/corel-draw/CorelDRAW-Stationery-Design
-- I'm seeking a skilled designer to create product labels and packaging for stationery items using Cor
-
-## F2481 SEO Freelancer - Linkaufbau und Deutsche Fachpresse-Links für Baubranche
-- found: 2026-12-04 11:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/SEO-Freelancer-Linkaufbau-und-Deutsche
-- Titel: SEO-Freelancer (Deutsch als Muttersprache) für Linkaufbau und Fachpresse – Baubranche Berlin 
-
-## F2480 Commission-Based CA/CS Registration Partner
-- found: 2026-12-04 11:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Legal, Accounting, Contracts, Research Writing, Compliance, Business Consulting
-- url: https://www.freelancer.com/projects/compliance/Commission-Based-Registration-Partner
-- I run a small registration consultancy and would like to build an ongoing tie-up with a qualified Ch
-
-## F2479 STAR To re-design a Travel Website thoroughly
-- found: 2026-12-04 11:31 | INR 100000.0-300000.0 fixed | bids: 65
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Figma
-- url: https://www.freelancer.com/projects/ui-design/design-Travel-Website-thoroughly
-- A complete re-design of our entire travel site—from the first hero image on the homepage to the fina
-
-## F2478 Cloud Threat Monitoring & Response
-- found: 2026-12-04 11:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Web Security, Computer Security, Research Writing, Internet Security, Penetration Testing, Cloud Security
-- url: https://www.freelancer.com/projects/cloud-security/Cloud-Threat-Monitoring-Response
-- I am the founder of a growing cybersecurity startup based in Germany. The current workload has becom
-
-## F2477 Sales-Focused Social Media Copy
-- found: 2026-12-04 11:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Branding, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/copywriting/Sales-Focused-Social-Media-Copy
-- I need an English content writer who can jump straight in and turn my ideas into persuasive social m
-
-## F2476 Windows RDP / VPS Specialist Needed for Procurement & Initial Setup
-- found: 2026-12-04 11:31 | USD 15.0-60.0 fixed | bids: 35
-- skills: System Admin, Linux, Web Security, Cloud Computing, Windows Server, VPS
-- url: https://www.freelancer.com/projects/virtual-private-server/Windows-RDP-VPS-Specialist-Needed
-- I am looking for an experienced Windows Server and Remote Desktop Protocol (RDP) specialist to help 
-
-## F2475 Precise PDF to Word Replica
-- found: 2026-12-04 11:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Graphic Design, Photoshop, Typography, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/Precise-PDF-Word-Replica
-- I have a text-based PDF with fully selectable text and I need a Word (.docx) file that mirrors it pe
-
-## F2474 STAR Meeting Notes Word Formatting
-- found: 2026-12-04 11:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Meeting-Notes-Word-Formatting
-- I have a set of typed meeting notes that need to be turned into a clear, well-structured Word docume
-
-## F2473 SAP BDC Data Pipeline Setup and Data Extraction
-- found: 2026-12-04 11:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: SAP, Data Extraction, Data Integration, Data Architecture, Data Governance, Data Modeling
-- url: https://www.freelancer.com/projects/sap/SAP-BDC-Data-Pipeline-Setup
-- I need a freelancer to set up data pipelines that migrate data from SAP Business Data Cloud (BDC) us
-
-## F2472 Artikel Bisnis & Keuangan Berkualitas
-- found: 2026-12-04 11:31 | USD 50000.0-100000.0 fixed | bids: 0
-- skills: Research, Marketing, Article Writing, Business Analysis, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/content-writing/Artikel-Bisnis-Keuangan-Berkualitas
-- Saya membutuhkan penulis yang mampu membuat artikel atau konten seputar bisnis, pemasaran, dan keuan
-
-## F2471 HOT STAR Asisten Balas Chat Pelanggan
-- found: 2026-12-04 11:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Copywriting, Data Entry, Excel, Customer Support, Product Descriptions, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Asisten-Balas-Chat-Pelanggan-40849956
-- Saya mencari bantuan untuk menangani chat pelanggan setiap hari. Fokus utamanya adalah menjawab pert
-
-## F2470 Promoción de conferencias al público - 04/12/2026 02:19 EST
-- found: 2026-12-04 11:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Promoci-conferencias-blico-EST
-- Quiero impulsar la asistencia a varias conferencias abiertas al público en general y necesito apoyo 
-
-## F2469 Precise PDF to Google Doc
-- found: 2026-12-04 11:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Data Entry, Proofreading, Technical Writing, Editing, Google Docs, Content Creation
-- url: https://www.freelancer.com/projects/google-docs/Precise-PDF-Google-Doc
-- I need a skilled document specialist to recreate a PDF inside Google Docs so that every heading styl
-
-## F2468 Simulink Quadratic Buck-Boost Review
-- found: 2026-12-04 11:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Engineering, Electronics, Matlab and Mathematica, Electrical Engineering, Circuit Design, Signal Processing
-- url: https://www.freelancer.com/projects/matlab/Simulink-Quadratic-Buck-Boost-Review
-- I have already built a quadratic, bidirectional buck-boost converter in MATLAB Simulink for my M.Tec
-
-## F2467 Article Writing & Editing Support
-- found: 2026-12-04 11:31 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Research, Proofreading, Editing, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Article-Writing-Editing-Support
-- I have a batch of professional articles and internal documents that need attention. For some, I only
-
-## F2466 HOT STAR Structural Quantity Takeoff & BOQ Preparation
-- found: 2026-12-04 11:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Project Management, Excel, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/autocad/Structural-Quantity-Takeoff-BOQ
-- I have a full set of structural drawings in both PDF and DWG format and need an accurate quantity ta
-
-## F2465 Social Media Lead Generation
-- found: 2026-12-04 11:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Social-Media-Lead-Generation-40849974
-- I want to turn paid Facebook and Instagram traffic into a steady flow of qualified leads and sales. 
-
-## F2464 STAR E-commerce Site for Dairy Products
-- found: 2026-12-04 11:31 | INR 1500.0-12500.0 fixed | bids: 98
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/payment-gateway-integration/commerce-Site-for-Radio-Products
-- I'm looking to build an e-commerce website to sell dairy products that require shipping. Key requi
