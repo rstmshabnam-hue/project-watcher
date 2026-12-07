@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 19:31 Istanbul
+updated: 2026-12-07 21:31 Istanbul
+
+## J651 İş Geliştirme ve Koordinasyon Uzmanı (Asian side)
+- Mükyen İnşaat | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-07 21:31
+- url: https://www.linkedin.com/jobs/view/4496470499
+
+## J650 Partner Management Specialist - AI Expertise
+- SAP | Greater Istanbul | LinkedIn | found 2026-12-07 21:31
+- url: https://www.linkedin.com/jobs/view/4489742531
+
+## J649 Market Executive (Business Development), Europe
+- Trip.com Group | Greater Istanbul | LinkedIn | found 2026-12-07 21:31
+- url: https://www.linkedin.com/jobs/view/4498499910
 
 ## J648 Satış ve Operasyon Sorumlusu
 - Endakik | Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 19:31
@@ -1188,15 +1200,3 @@ updated: 2026-12-07 19:31 Istanbul
 ## J352 Kurumsal Tanıtım ve Pazarlama Yöneticisi - Onkoloji
 - Liv Hospital Group | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
 - url: https://www.linkedin.com/jobs/view/4495188813
-
-## J351 Solution Sales Manager - Cloud&Security
-- Vodafone | Greater Istanbul | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4487495606
-
-## J350 Export Area Executive (Spanish Speaker)
-- Kastamonu Entegre | Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
-- url: https://www.linkedin.com/jobs/view/4495186753
-
-## J349 Satış Uzmanı
-- Salt Analitik Laboratuvar Teknolojileri A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-02 17:01
-- url: https://www.linkedin.com/jobs/view/4495138994

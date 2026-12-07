@@ -802,42 +802,15 @@
 "li:4487163550": 1796653886,
 "li:4490448838": 1796653886,
 "li:4496462927": 1796661065,
-"li:4495731579": 1796661065
+"li:4495731579": 1796661065,
+"li:4498499910": 1796668263,
+"li:4489742531": 1796668263,
+"li:4496470499": 1796668263
 },
-"counter": 648,
-"last_run": 1796661065.08254,
+"counter": 651,
+"last_run": 1796668263.7582343,
 "initialized": true,
 "sent": [
-{
-"num": "J349",
-"title": "Satış Uzmanı",
-"company": "Salt Analitik Laboratuvar Teknolojileri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495138994",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796220077,
-"asian": false
-},
-{
-"num": "J350",
-"title": "Export Area Executive (Spanish Speaker)",
-"company": "Kastamonu Entegre",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495186753",
-"location": "Istanbul, Türkiye",
-"t": 1796220077,
-"asian": false
-},
-{
-"num": "J351",
-"title": "Solution Sales Manager - Cloud&Security",
-"company": "Vodafone",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487495606",
-"location": "Greater Istanbul",
-"t": 1796227274,
-"asian": false
-},
 {
 "num": "J352",
 "title": "Kurumsal Tanıtım ve Pazarlama Yöneticisi - Onkoloji",
@@ -3807,6 +3780,36 @@
 "location": "Istanbul, Türkiye",
 "t": 1796661065,
 "asian": false
+},
+{
+"num": "J649",
+"title": "Market Executive (Business Development), Europe",
+"company": "Trip.com Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498499910",
+"location": "Greater Istanbul",
+"t": 1796668263,
+"asian": false
+},
+{
+"num": "J650",
+"title": "Partner Management Specialist - AI Expertise",
+"company": "SAP",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489742531",
+"location": "Greater Istanbul",
+"t": 1796668263,
+"asian": false
+},
+{
+"num": "J651",
+"title": "İş Geliştirme ve Koordinasyon Uzmanı",
+"company": "Mükyen İnşaat",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496470499",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796668263,
+"asian": true
 }
 ]
 }
