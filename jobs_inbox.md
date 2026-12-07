@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 01:31 Istanbul
+updated: 2026-12-07 03:31 Istanbul
+
+## J580 Brand Scout
+- Manual Effect | Istanbul, Türkiye | LinkedIn | found 2026-12-07 03:31
+- url: https://www.linkedin.com/jobs/view/4498948836
+
+## J579 Sr. Export Manager
+- ASSA ABLOY Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 03:31
+- url: https://www.linkedin.com/jobs/view/4496412790
 
 ## J578 Marketing Specialist
 - HOME FOR SALE IN TURKEY | Alanya Bucağı, Antalya, Türkiye | LinkedIn remote | found 2026-12-07 01:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-07 01:31 Istanbul
 ## J281 Dijital Müşteri Kazanımı ve Performans Pazarlama Uzmanı/Yetkilisi
 - DenizBank | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/4474834113
-
-## J280 İhracat Satış Uzmanı
-- Tekirdag Flourmills Co Ltd. | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494864169
-
-## J279 Satış Sorumlusu (Asian side)
-- Kobe Poliüretan | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/3996944926

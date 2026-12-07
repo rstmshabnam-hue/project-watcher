@@ -726,32 +726,15 @@
 "li:4496406809": 1796596264,
 "li:4498998309": 1796596264,
 "li:4498932654": 1796596264,
-"li:3843089103": 1796596264
+"li:3843089103": 1796596264,
+"li:4496412790": 1796603461,
+"li:4498948836": 1796603461,
+"li:4494206155": 1796603461
 },
-"counter": 578,
-"last_run": 1796596264.3137662,
+"counter": 580,
+"last_run": 1796603461.897564,
 "initialized": true,
 "sent": [
-{
-"num": "J279",
-"title": "Satış Sorumlusu",
-"company": "Kobe Poliüretan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/3996944926",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796133685,
-"asian": true
-},
-{
-"num": "J280",
-"title": "İhracat Satış Uzmanı",
-"company": "Tekirdag Flourmills Co Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494864169",
-"location": "Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
 {
 "num": "J281",
 "title": "Dijital Müşteri Kazanımı ve Performans Pazarlama Uzmanı/Yetkilisi",
@@ -3730,6 +3713,26 @@
 "url": "https://www.linkedin.com/jobs/view/3843089103",
 "location": "Alanya Bucağı, Antalya, Türkiye",
 "t": 1796596264,
+"asian": false
+},
+{
+"num": "J579",
+"title": "Sr. Export Manager",
+"company": "ASSA ABLOY Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496412790",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796603461,
+"asian": false
+},
+{
+"num": "J580",
+"title": "Brand Scout",
+"company": "Manual Effect",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498948836",
+"location": "Istanbul, Türkiye",
+"t": 1796603461,
 "asian": false
 }
 ]
