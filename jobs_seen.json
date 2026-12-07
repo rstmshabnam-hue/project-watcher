@@ -730,22 +730,13 @@
 "li:4496412790": 1796603461,
 "li:4498948836": 1796603461,
 "li:4494206155": 1796603461,
-"li:4496405627": 1796610663
+"li:4496405627": 1796610663,
+"li:4496162748": 1796617861
 },
-"counter": 581,
-"last_run": 1796610663.4481986,
+"counter": 582,
+"last_run": 1796617861.0717845,
 "initialized": true,
 "sent": [
-{
-"num": "J282",
-"title": "Google Ads Specialist",
-"company": "GGM Gastro Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494851886",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1796133685,
-"asian": false
-},
 {
 "num": "J283",
 "title": "Ticari Pazarlama ve Saha Uygulamaları Müdürü",
@@ -3734,6 +3725,16 @@
 "url": "https://www.linkedin.com/jobs/view/4496405627",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796610663,
+"asian": false
+},
+{
+"num": "J582",
+"title": "Saha Satış Görevlisi",
+"company": "Bestlink Yazilim",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496162748",
+"location": "Aydın, Türkiye",
+"t": 1796617861,
 "asian": false
 }
 ]

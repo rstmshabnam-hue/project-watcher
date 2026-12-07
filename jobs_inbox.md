@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 05:31 Istanbul
+updated: 2026-12-07 07:31 Istanbul
+
+## J582 Saha Satış Görevlisi
+- Bestlink Yazilim | Aydın, Türkiye | LinkedIn remote | found 2026-12-07 07:31
+- url: https://www.linkedin.com/jobs/view/4496162748
 
 ## J581 Creative Strategist (Social-First)
 - Influera | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 05:31
@@ -1196,7 +1200,3 @@ updated: 2026-12-07 05:31 Istanbul
 ## J283 Ticari Pazarlama ve Saha Uygulamaları Müdürü
 - Sütaş Group | Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
 - url: https://www.linkedin.com/jobs/view/4494848978
-
-## J282 Google Ads Specialist
-- GGM Gastro Türkiye | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4494851886
