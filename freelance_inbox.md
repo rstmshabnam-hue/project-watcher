@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 05:01 Istanbul
+updated: 2026-12-07 06:02 Istanbul
+
+## F3267 Pharma & Cosmetic Packaging Design
+- found: 2026-12-07 06:02 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Pharma-Cosmetic-Packaging-Design
+- I need packaging designs for both pharmaceutical medicine and cosmetic product categories. The requi
+
+## F3266 STAR Build Coffee Roastery Marketing Website
+- found: 2026-12-07 06:02 | INR 600.0-1500.0 fixed | bids: 21
+- skills: JavaScript, Website Design, Graphic Design, Copywriting, Data Entry, CSS
+- url: https://www.freelancer.com/projects/copywriting/Build-Coffee-Roastery-Marketing-Website
+- I need a responsive 3-page marketing website for a local coffee roastery, including Home, Services, 
+
+## F3265 Illustrators Needed for Dirt-Track Trading Cards
+- found: 2026-12-07 06:02 | USD 30.0-250.0 fixed | bids: 47
+- skills: Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art, Character Design
+- url: https://www.freelancer.com/projects/character-design/Illustrators-Needed-for-Dirt-Track
+- I’m hiring multiple illustrators for a collectible trading card series inspired by American grassroo
+
+## F3264 Hong Kong Accounting and Tax Filing
+- found: 2026-12-07 06:02 | AUD 250.0-750.0 fixed | bids: 3
+- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-compliance/Hong-Kong-Accounting-Tax-Filing
+- I need a Hong Kong qualified professional accountant to handle bookkeeping, financial statements, an
+
+## F3263 Buku Cerita Anak Penuh Moral
+- found: 2026-12-07 06:02 | USD 250.0-750.0 fixed | bids: 3
+- skills: Graphic Design, Publishing, Illustration, Visual Arts, Creative Writing, Content Creation
+- url: https://www.freelancer.com/projects/creative-writing/Buku-Cerita-Anak-Penuh-Moral
+- Saya ingin membuat buku cerita anak digital berbahasa Indonesia untuk usia 6–8 tahun. Ceritanya meng
+
+## F3262 Drive Corporate Leads and Conversions
+- found: 2026-12-07 06:02 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Internet Marketing, SEO, Sales, Marketing, Leads, Marketing Strategy
+- url: https://www.freelancer.com/projects/lead-generation/Drive-Corporate-Leads-Conversions
+- I need support growing our business pipeline, with the main priority being to find and convert new b
+
+## F3261 Vocal Recording and Production
+- found: 2026-12-07 06:02 | AUD 30.0-250.0 fixed | bids: 7
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton Live
+- url: https://www.freelancer.com/projects/ableton-live/Vocal-Recording-Production
+- I'm looking for an experienced vocal producer to help me record my vocals and integrate them into my
+
+## F3260 Remote Clinic Administration Support
+- found: 2026-12-07 06:02 | AUD 15.0-25.0 hourly | bids: 10
+- skills: Data Entry, Training, Customer Service, Time Management, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Clinic-Administration-Support
+- Remote Administration Contractor | DOCTOR SHAMMI | Melbourne, Australia About the business DOCTOR 
+
+## F3259 Remote Admin and Product Design Support
+- found: 2026-12-07 06:02 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Project Management, Data Entry, Virtual Assistant, Product Design, Customer Service, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Admin-Product-Design-Support
+- I need remote support for administrative work, with a focus on data entry, document organization, cu
 
 ## F3258 Grow Real YouTube Subscribers -- 2
 - found: 2026-12-07 05:01 | INR 600.0-1500.0 fixed | bids: 4
@@ -5253,57 +5307,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: Graphic Design, Illustrator, Adobe InDesign, AutoCAD, Adobe Illustrator, 2D Drafting
 - url: https://www.freelancer.com/projects/adobe-illustrator/Scale-Accurate-Floor-Plan-Redraw
 - I will provide a clear PDF image of an existing residential layout and need it meticulously redrawn 
-
-## F2383 Sales-Focused Social Media Posts
-- found: 2026-12-04 05:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Social Media Marketing, Instagram Marketing, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Sales-Focused-Social-Media-Posts
-- I need fresh, persuasive social-media content that pushes my product’s sales on Instagram, Facebook 
-
-## F2382 Seeking Global IT Partners
-- found: 2026-12-04 05:31 | USD 750.0-1500.0 fixed | bids: 2
-- skills: Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-development/Seeking-Global-Partners
-- I run a growing IT consulting firm and I’m ready to expand internationally by teaming up with like-m
-
-## F2381 Judgment Enforcement & Bank Garnishment
-- found: 2026-12-04 05:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Legal, Legal Research, Compliance, Financial Analysis, Legal Writing, Risk Assessment
-- url: https://www.freelancer.com/projects/legal/Judgment-Enforcement-Bank-Garnishment
-- I hold a state court judgment that was entered by default in my favor and is now in appellate status
-
-## F2380 Original Children’s Storybook Writer
-- found: 2026-12-04 05:31 | USD 8.0-15.0 hourly | bids: 18
-- skills: Copywriting, Editing, Ghostwriting, Fiction, Short Stories, Creative Writing
-- url: https://www.freelancer.com/projects/writing/Original-Children-Storybook-Writer
-- I’m putting together a brand-new picture-book for children aged 3–5 and need a writer who can spin a
-
-## F2379 Boost Local Advocate Google Profile
-- found: 2026-12-04 05:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, SEO Auditing
-- url: https://www.freelancer.com/projects/keyword-research/Boost-Local-Advocate-Google-Profile
-- My law chambers serve clients for family and divorce matters right here in my own neighbourhood of B
-
-## F2378 SEO, Google Search & GEO Content Writing Expert
-- found: 2026-12-04 05:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-writing/SEO-Google-Search-GEO-Content
-- We are looking for an experienced SEO Content Writer and SEO Specialist to develop 20–25 high-qualit
-
-## F2377 admin freelance balas chat
-- found: 2026-12-04 05:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Copywriting, Data Entry, Technical Writing, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/admin-freelance-balas-chat
-- Saya memerlukan sebuah panduan praktis berbahasa Indonesia yang menjelaskan secara rinci cara memili
-
-## F2376 STAR PLC Integration for Machine Coordination
-- found: 2026-12-04 05:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Electronics, Microcontroller, PLC & SCADA, Electrical Engineering, Automation, PLC
-- url: https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination
-- I have a PLC in place but the drives, motors, and attached machines still operate as stand-alone uni
-
-## F2375 STAR AI FC27 Automation Suite
-- found: 2026-12-04 05:31 | USD 250.0-750.0 fixed | bids: 99
-- skills: Python, .NET, Windows Desktop, C# Programming, Software Architecture, Software Development
-- url: https://www.freelancer.com/projects/python/Automation-Suite
-- I’m looking for an experienced software developer to build a professional Windows desktop applicatio
