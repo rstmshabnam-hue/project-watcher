@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 17:01 Istanbul
+updated: 2026-12-07 18:03 Istanbul
+
+## F3480 Black-Box Lab Attack and TLS Defense
+- found: 2026-12-07 18:03 | USD 2.0-8.0 hourly | bids: 12
+- skills: Linux, Computer Security, Network Administration, Internet Security, Penetration Testing, Network Security
+- url: https://www.freelancer.com/projects/network-security/Black-Box-Lab-Attack-TLS
+- Goal 1 (black-box) — Attacker reaches the lab server and captures all client plaintext My setup (is
+
+## F3479 STAR Lime Plaster Showcase Website
+- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 53
+- skills: JavaScript, Website Design, Graphic Design, SEO, CSS, HTML
+- url: https://www.freelancer.com/projects/web-design/Lime-Plaster-Showcase-Website
+- I'm looking for a professional web developer to create a visually appealing and informative website 
+
+## F3478 Redesign Premium 20-Page Oilfield Brochure
+- found: 2026-12-07 18:03 | INR 1500.0-12500.0 fixed | bids: 55
+- skills: Website Design, Graphic Design, Industrial Design, Branding, Adobe InDesign, Corporate Identity
+- url: https://www.freelancer.com/projects/indesign/Redesign-Premium-Page-Oilfield-Brochure
+- We are looking for an experienced freelance graphic designer to redesign our existing 20-page corpor
+
+## F3477 Boost Local Enquiries for uPVC Windows
+- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Local-Enquiries-for-uPVC
+- I'm seeking a skilled marketer to help increase local customer enquiries for my Kanpur-based uPVC wi
+
+## F3476 Boost Local Enquiries for uPVC Windows -- 2
+- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Local-Enquiries-for-uPVC-40854759
+- I'm seeking a skilled marketer to help increase local customer enquiries for my Kanpur-based uPVC wi
+
+## F3475 International Sales Closer
+- found: 2026-12-07 18:03 | USD 150.0-200.0 fixed | bids: 3
+- skills: Sales, Market Research, Sales Account Management, Sales Management, Closer, Business Development
+- url: https://www.freelancer.com/projects/sales/International-Sales-Closer
+- Sales Closer – International Clients We are looking for a professional Sales Closer who can convert
+
+## F3474 STAR Modern Online Store Website Design
+- found: 2026-12-07 18:03 | INR 12500.0-37500.0 fixed | bids: 79
+- skills: Website Design, Graphic Design, eCommerce, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Modern-Online-Store-Website-Design
+- I need a modern, clean, and professional website for an online store or product brand. The design sh
+
+## F3473 STAR Convert PDF to Editable Word
+- found: 2026-12-07 18:03 | INR 1250.0-2500.0 hourly | bids: 18
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40854791
+- I need a normal PDF with selectable text converted into an editable Microsoft Word document. The del
+
+## F3472 Instagram Announcement Post Designs
+- found: 2026-12-07 18:03 | USD 15.0-25.0 hourly | bids: 21
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Social Media Marketing, Instagram
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Announcement-Post-Designs
+- I need beginner-friendly graphic design support to create Instagram social media posts for sharing a
+
+## F3471 Professional Photo Editing
+- found: 2026-12-07 18:03 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Professional-Photo-Editing-40854806
+- I need photo editing support for my images. Please enhance and refine the photos to achieve a clean,
+
+## F3470 Recover Gmail Account Access
+- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Customer Support, Troubleshooting, Technical Support, Helpdesk, Account Management, Security
+- url: https://www.freelancer.com/projects/account-management/Recover-Gmail-Account-Access
+- I need help recovering access to my Gmail (Google) account. I know the email address, but I do not h
+
+## F3469 Vectorize Five T-Shirt Designs
+- found: 2026-12-07 18:03 | EUR 30.0-250.0 fixed | bids: 152
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, T-Shirts, Vectorization
+- url: https://www.freelancer.com/projects/adobe-illustrator/Vectorize-Five-Shirt-Designs
+- Professional Vectorization of 5 T-Shirt Designs – Adobe Illustrator I am looking for an experienced
+
+## F3468 SaaS Marketing Lead
+- found: 2026-12-07 18:03 | USD 10.0-100.0 fixed | bids: 46
+- skills: SEO, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/marketing/SaaS-Marketing-Lead
+- This is a fixed rate project only (not hourly). Fixed rate per month. This is a new appointment boo
+
+## F3467 Pune Field Sales for AI SaaS
+- found: 2026-12-07 18:03 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Sales, Recruitment, Market Research, Field Sales, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Pune-Field-Sales-for-SaaS
+- # Freelance Field Sales & Business Development Executive – AI SaaS Product **Location:** Pune, Maha
+
+## F3466 Pune Field Sales for AI SaaS
+- found: 2026-12-07 18:03 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Sales, Recruitment, Field Sales, Software Sales, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Pune-Field-Sales-for-SaaS-40854751
+- # Freelance Field Sales & Business Development Executive – AI SaaS Product **Location:** Pune, Maha
+
+## F3465 Outreach to get SmartGringo mentioned on Mexico travel and insurance sites (no paid links)
+- found: 2026-12-07 18:03 | USD 8.0-15.0 hourly | bids: 39
+- skills: SEO, Link Building, Public Relations, Market Research, Email Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/link-building/Outreach-get-SmartGringo-mentioned
+- SmartGringo.com is a Mexico travel and insurance resource for Americans and Canadians driving into M
+
+## F3464 Business Development & Client Acquisition Specialist – IT & Software Services
+- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Business-Development-Client-Acquisition
+- # Freelance Business Development & Client Acquisition Specialist – IT & Software Services We are lo
 
 ## F3463 GST  REGISTRATION Return Filing for Freelancer
 - found: 2026-12-07 17:01 | INR 750.0-1250.0 hourly | bids: 6
@@ -5232,105 +5334,3 @@ updated: 2026-12-07 17:01 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Data Analytics, Lead Generation, Google Ads
 - url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Strategy
 - I want to overhaul my marketing so it actually delivers qualified leads. My priority is to attract i
-
-## F2591 Sculpture Photogrammetry Shoot
-- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Photogrammetry
-- url: https://www.freelancer.com/projects/photography/Sculpture-Photogrammetry-Shoot
-- I need a local photographer in Vitry-sur-Seine to capture Jean Dubuffet’s “Chaufferie avec cheminée,
-
-## F2590 Remote Part-Time Consultant – Oil & Gas / Petrochemical Projects (Persian Speaking)
-- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Market Research, Technical Documentation, Process Engineering
-- url: https://www.freelancer.com/projects/process-engineering/Remote-Part-Time-Consultant-Oil
-- **Location:** Remote, based in selected Asian markets **Engagement:** Part-time, project-based, with
-
-## F2589 Small Claims Representation Needed (KENYAN LAWYER)
-- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Legal, Legal Research, Legal Writing, Litigation, Legal Analysis, Legal Consultation
-- url: https://www.freelancer.com/projects/legal/Small-Claims-Representation-Needed
-- I have just been served with a Statement of Claim from the Small Claims Court over an alleged unpaid
-
-## F2588 Photo-to-CorelDRAW Editable Conversion -- 2
-- found: 2026-12-04 17:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Graphic Design, Vector Design, CorelDRAW
-- url: https://www.freelancer.com/projects/coreldraw/Photo-CorelDRAW-Editable-Conversion
-- I have a detailed photo-based artwork that I need rebuilt from the ground up inside CorelDRAW. The f
-
-## F2587 International Website Sales Closer
-- found: 2026-12-04 17:31 | USD 150.0-200.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Sales, Market Research, Sales Management, Closer
-- url: https://www.freelancer.com/projects/sales/International-Website-Sales-Closer-40850388
-- International Sales Closer – Website Development We are looking for an experienced and motivated In
-
-## F2586 Tech Blog Articles Needed
-- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Copywriting, SEO, Blog, Technical Writing, Editing, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Tech-Blog-Articles-Needed
-- I’m looking for a reliable English-language writer who can craft clear, engaging blog articles that 
-
-## F2585 Child Focus and Discipline Coaching
-- found: 2026-12-04 17:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Education & Tutoring, Report Writing, Research Writing, Business Analysis, Life Coaching, Time Management
-- url: https://www.freelancer.com/projects/child-counselling/Child-Focus-Discipline-Coaching
-- I'm looking for a dedicated coach to help my child improve focus, discipline, and study habits. Ke
-
-## F2584 Door Inquiry Task
-- found: 2026-12-04 17:31 | GBP 20.0-250.0 fixed | bids: 5
-- skills: Customer Support, Public Relations, Customer Service, Public Speaking, Conflict Resolution
-- url: https://www.freelancer.com/projects/customer-service/Door-Inquiry-Task
-- I need someone to knock on my old front door and ask a simple question. Requirements: -To discussed
-
-## F2583 Remote Part-Time Consultant – Oil & Gas / Petrochemical Projects (Persian Speaking) - 04/12/2026 09:10 EST
-- found: 2026-12-04 17:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Project Management, Engineering, Research, Technical Writing, Chemical Engineering, Business Analysis
-- url: https://www.freelancer.com/projects/business-analysis/Remote-Part-Time-Consultant-Oil-40850406
-- **Location:** Remote, based in selected Asian markets **Engagement:** Part-time, project-based, with
-
-## F2582 STAR Temu Order Review and Tracking
-- found: 2026-12-04 17:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Data Entry, Excel, Virtual Assistant, Product Descriptions, Market Research, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Temu-Order-Review-Tracking
-- # Temu Shopping Assistant – Product Review, Order Placement & Tracking **Project Description:** I 
-
-## F2581 PDF Scans to Editable Word - 04/12/2026 09:15 EST
-- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Graphic Design, Data Entry, PDF, Word, OCR, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/PDF-Scans-Editable-Word-EST-40850413
-- I have a set of scanned pages and photographed documents that need to be turned into a fully editabl
-
-## F2580 Order & Delivery Email Support
-- found: 2026-12-04 17:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Customer Support, Order Processing, Customer Service, Time Management, Email Handling, Customer Retention
-- url: https://www.freelancer.com/projects/customer-service/Order-Delivery-Email-Support-40850382
-- I need help clearing my inbox whenever customers write in about returns, refunds, or cancellations—t
-
-## F2579 Complete Crusher Plant Fabrication Design
-- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Solidworks, Mechanical Engineering, Manufacturing Design, Product Design, Mining Engineering, DFM (Design for Manufacturing)
-- url: https://www.freelancer.com/projects/mechanical-engineering/Complete-Crusher-Plant-Fabrication
-- Complete Fabrication Design Packages – Jaw, Hammer & Impact Crushers, 4-Deck Screen and Grinding Mil
-
-## F2578 Covered Call Income Strategy Analysis
-- found: 2026-12-04 17:31 | INR 2500.0-? hourly | bids: 0
-- skills: Python, Market Research, Risk Management, Financial Analysis, Statistical Analysis, Financial Modeling
-- url: https://www.freelancer.com/projects/financial-analysis/Covered-Call-Income-Strategy-Analysis
-- I’m holding a basket of large, well-established stocks and want to turn them into a consistent premi
-
-## F2577 Remote Presentation and Document Assistant
-- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Graphic Design, Data Entry, Powerpoint, Word, Business Writing, Canva
-- url: https://www.freelancer.com/projects/canva/Remote-Presentation-Document-Assistant
-- Remote Presentation Design & Business Document Assistant *Project Type: Fixed Price *Budget: $350
-
-## F2576 HOT STAR Storm Drain Level Sheet Creation
-- found: 2026-12-04 17:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Data Entry, Excel, Mechanical Engineering, Civil Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/cad-solidworks/Storm-Drain-Level-Sheet-Creation
-- I need a practical, site-ready level sheet based strictly on my storm-water drainage layout drawing.
-
-## F2575 STAR India-Based E-Commerce Research Assistant
-- found: 2026-12-04 17:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Data Entry, Research, Web Search, Market Research, Time Management, Internet Research
-- url: https://www.freelancer.com/projects/google-sheets/India-Based-Commerce-Research-Assistant
-- # India-Based Research Assistant - Long-Term Remote Project I'm looking for a reliable freelancer b
