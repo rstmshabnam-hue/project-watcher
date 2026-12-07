@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 11:31 Istanbul
+updated: 2026-12-07 13:31 Istanbul
+
+## J606 Ön Büro / Hasta Karşılama Sorumlusu
+- OPC Klinik Ağız ve Diş Sağlığı Polikliniği | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4496444289
+
+## J605 Visa Operations Specialist (Polish Speaker)
+- VFS Global | Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4499225594
+
+## J604 𝗦𝗔𝗟𝗘𝗦 𝗙𝗜𝗡𝗔𝗡𝗖𝗘 𝗦𝗣𝗘𝗖𝗜𝗔𝗟𝗜𝗦𝗧
+- HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4499237520
+
+## J603 Kadın - Banko ve Danışan Karşılama Personeli (Asian side)
+- Formist | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4496427979
+
+## J602 Operasyon Müdür Yardımcısı- İstanbul (Polish Speaker)
+- VFS Global | Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4499228400
+
+## J601 Yurt İçi Satış Uzmanı (Asian side)
+- Yıldız Demir Çelik | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4498088144
+
+## J600 Müşteri İlişkileri Yöneticisi
+- Adecco | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4496433628
+
+## J599 PVC Sales Specialist – General Purpose PVC
+- Wanhua Chemical Group | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4498089717
+
+## J598 Satış Uzmanı (Asian side)
+- IDEA JENERATÖR | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4499230517
+
+## J597 Account Executive/ Account Manager
+- Tag | Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4498421058
+
+## J596 Satış Uzmanı / Satış Yöneticisi
+- Logiworks | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4496449395
+
+## J595 Satış Uzmanı / Satış Yöneticisi
+- ACT Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4496445478
+
+## J594 İş Geliştirme ve Proje Yöneticisi (Asian side)
+- BEKER RECYCLE WASTE MANAGEMENT & VEHICLE RECYCLING | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
+- url: https://www.linkedin.com/jobs/view/4476485719
 
 ## J593 Key Account Manager
 - HUMM Organic | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
@@ -1148,55 +1200,3 @@ updated: 2026-12-07 11:31 Istanbul
 ## J307 Business Development Specialist
 - MARGAD | Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
 - url: https://www.linkedin.com/jobs/view/4494873887
-
-## J306 Business Development Manager
-- PHINIA | Greater Istanbul | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4487950507
-
-## J305 Account Manager
-- SKF Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4494878465
-
-## J304 Mutfak Personeli
-- SERİ STREET FOOD | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4494843941
-
-## J303 Komi ve Demi chef de parti
-- Picca by No8 | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4494837372
-
-## J302 Account Manager
-- Trelleborg Sealing Solutions | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4496285796
-
-## J301 Country Manager - Turkey
-- Pandora | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4494838403
-
-## J300 Ürün Yöneticisi (Product Manager)
-- Mettler-Toledo International, Inc | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4496632111
-
-## J299 Embedded Devices Software Solution Sales - All Roles
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4487454279
-
-## J298 Field Sales Specialist
-- Red Bull | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4488885754
-
-## J297 Satış Gücü Etkinliği Uzmanı
-- Santa Farma Pharmaceuticals | Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4494860423
-
-## J296 Sales Operation -Foreign Trade Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4496756373
-
-## J295 Satış ve Pazarlama Uzmanı
-- KARJEN JENERATÖR | Cekmekoy, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4494873020
-
-## J294 Enterprise Account Executive
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4489185720
