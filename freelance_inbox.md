@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 21:01 Istanbul
+updated: 2026-12-07 22:02 Istanbul
+
+## F3545 IAAP Accessibility Audit for SEBI
+- found: 2026-12-07 22:02 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Research, Technical Writing, Report Writing, Research Writing, Web Design, Accessibility
+- url: https://www.freelancer.com/projects/accessibiliy/IAAP-Accessibility-Audit-for-SEBI-40855036
+- I need a comprehensive accessibility audit of the entire public SEBI website, carried out by an IAAP
+
+## F3544 Beginner Turn Lecture Notes Into Stories
+- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 59
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Beginner-Turn-Lecture-Notes-Into
+- I need my beginner-level lecture notes transformed into a clear, engaging story that makes the mater
+
+## F3543 US Virtual Office Device Support
+- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 16
+- skills: Windows Desktop, Troubleshooting, Virtual Assistant, Technical Support, Windows Server, Network Administration
+- url: https://www.freelancer.com/projects/technical-support/Virtual-Office-Device-Support
+- I need a US-based virtual office manager to support our team with managing laptop and network device
+
+## F3542 Commercial Foundation Plan Needed
+- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 96
+- skills: Engineering, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/engineering/Commercial-Foundation-Plan-Needed
+- I need a professional to create a foundation plan for a small commercial building based on provided 
+
+## F3541 Signup Form First-Impression Test (5-10 minutes)
+- found: 2026-12-07 22:02 | USD 10.0-30.0 fixed | bids: 72
+- skills: Website Design, Graphic Design, Usability Testing, Lead Generation, Web Application, User Experience Research
+- url: https://www.freelancer.com/projects/user-experience-research/Signup-Form-First-Impression-Test
+- I'm looking for a few people to sign up for a new web app and tell me their honest first impression.
+
+## F3540 Enhance Web3 DEX Smart Contracts
+- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 30
+- skills: Blockchain, Ethereum, Technical Documentation, Solidity, Smart Contracts, Hardhat
+- url: https://www.freelancer.com/projects/solidity/Enhance-Web-DEX-Smart-Contracts
+- We are developing an advanced Web3 decentralized exchange (DEX) platform focused on dynamic trading 
+
+## F3539 US Virtual Assistant for Lead Support
+- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 13
+- skills: Data Entry, Customer Support, Virtual Assistant, Customer Service, Time Management, Lead Generation
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Lead-Support
+- I need a virtual assistant located in the United States to help manage day-to-day administrative and
+
+## F3538 Shipyard HQ Design and Next.js Refresh
+- found: 2026-12-07 22:02 | INR 750.0-1250.0 hourly | bids: 51
+- skills: JavaScript, Website Design, CSS, Typescript, Frontend Development, Figma
+- url: https://www.freelancer.com/projects/nextjs/Shipyard-Design-Next-Refresh
+- I run Shipyard HQ (https://shipyardhq.dev/), a live product discovery and launch platform. I’m looki
+
+## F3537 Build My Local Auto Shop Presence
+- found: 2026-12-07 22:02 | USD 15.0-25.0 hourly | bids: 58
+- skills: Internet Marketing, Marketing, Virtual Assistant, Digital Marketing, Google Search
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Local-Auto-Shop-Presence
+- I run a car repair shop and need hands-on help setting up and improving my online presence so I can 
+
+## F3536 STAR Remote Parking Barrier Control System
+- found: 2026-12-07 22:02 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Testing / QA, Electrical Engineering, Circuit Design, Programming, Embedded Systems, Signal Processing
+- url: https://www.freelancer.com/projects/automation/Remote-Parking-Barrier-Control-System
+- I need an automatic remote-control barrier system for a small business or office parking entrance. T
 
 ## F3535 Oud Player for Private Celebration - 07/12/2026 12:14 EST
 - found: 2026-12-07 21:01 | USD 250.0-750.0 fixed | bids: 7
@@ -5340,111 +5400,3 @@ updated: 2026-12-07 21:01 Istanbul
 - skills: CRM, Data Analysis, Automation, AI Chatbot Development, AI Model Development, AI Development
 - url: https://www.freelancer.com/projects/ai-automation/Ecosistema-para-Gesti-empresa-servicios
 - Búsqueda de freelancer especializado en Inteligencia Artificial y automatización empresarial Buscam
-
-## F2645 US Business Representative Needed
-- found: 2026-12-04 21:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Sales, Customer Support, Customer Service, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/business-development/Business-Representative-Needed
-- [US only] English-Speaking Business Representative – No Sales Experience Required
-
-## F2644 California Janitorial Compliance Attorney Needed
-- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Legal, Contracts, Employment Law, Legal Assistance, Legal Consultation
-- url: https://www.freelancer.com/projects/legal/California-Janitorial-Compliance
-- **California Licensed Attorney Needed – Regulatory Compliance, Penalty Mitigation and Business Regis
-
-## F2643 Detailed Product Description Copywriting
-- found: 2026-12-04 21:31 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Copywriting, Proofreading, Technical Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-development/Detailed-Product-Description-Copywriting
-- I need a seasoned copywriter to craft a single, stand-alone business/product description that reads 
-
-## F2642 Single-Owner S-Corp Registration Help
-- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Legal, Accounting, Tax, Business Consulting, Corporate Law
-- url: https://www.freelancer.com/projects/business-consultant/Single-Owner-Corp-Registration-Help
-- I’m ready to formalize my new professional-services venture as an S-Corporation and need a formation
-
-## F2641 Social Media Copywriting for Engagement
-- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Copywriting, Blog, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Copywriting-for-Engagement-40850670
-- Saya sedang menyiapkan rangkaian konten media sosial dan membutuhkan copy yang luwes, ringkas, serta
-
-## F2640 B2B Sales Professionals – Recurring Monthly Commission -- 2
-- found: 2026-12-04 21:31 | GBP 250.0-750.0 fixed | bids: 5
-- skills: Sales, Recruitment, Recruiting Sales, Sales Management, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/recruitment/Sales-Professionals-Recurring-Monthly
-- Freelance Business Development & Sales Professionals Required – UK & USA Attractive Long-Term Remun
-
-## F2639 CAD Conversion with Modifications
-- found: 2026-12-04 21:31 | GBP 10.0-15.0 hourly | bids: 93
-- skills: AutoCAD, CAD Drafting Review
-- url: https://www.freelancer.com/projects/cad-drafting-review/CAD-Conversion-with-Modifications
-- I need a single PDF drawing converted into CAD. I'm also looking for someone who can add or remove p
-
-## F2638 Convert PDF Scans to Word
-- found: 2026-12-04 21:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Editing, PDF, Adobe InDesign, Word, OCR, ABBYY FineReader
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Scans-Word
-- I have a collection of scanned PDFs that need to become fully editable, proof-read Word documents. E
-
-## F2637 Recover Locked Instagram Account
-- found: 2026-12-04 21:31 | CAD 30.0-250.0 fixed | bids: 12
-- skills: Customer Support, Social Media Marketing, Instagram, Social Media Management, Account Management, Security
-- url: https://www.freelancer.com/projects/instagram/Recover-Locked-Instagram-Account-40850692
-- I need help accessing my old Instagram account. I remember the username but can't provide clear pers
-
-## F2636 Sales Partner for Web Projects
-- found: 2026-12-04 21:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Internet Marketing, Sales, Marketing, Advertising, Digital Marketing, Web Development
-- url: https://www.freelancer.com/projects/digital-marketing/Sales-Partner-for-Web-Projects
-- I’m expanding my website development studio and need a motivated sales partner who can bring in proj
-
-## F2635 STAR Tech Job Application Support
-- found: 2026-12-04 21:31 | USD 8.0-15.0 hourly | bids: 9
-- skills: Copywriting, Internet Marketing, Project Management, SEO, Technical Writing, Proposal Writing
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Tech-Job-Application-Support
-- I’m ready to win more projects on this platform but need expert, hands-on help finding the right ope
-
-## F2634 Sales Focused Digital Marketing Campaign -- 2
-- found: 2026-12-04 21:31 | USD 2.0-8.0 hourly | bids: 14
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Creative Design, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Sales-Focused-Digital-Marketing-Campaign-40850694
-- My business is ready for an aggressive digital push that translates directly into more sales. I alre
-
-## F2633 HOT STAR Namibia Scrap Yard Price Scout
-- found: 2026-12-04 21:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Data Entry, Excel, Web Scraping, Report Writing, Web Search
-- url: https://www.freelancer.com/projects/market-research/Namibia-Scrap-Yard-Price-Scout
-- I need on-the-ground confirmation of current ferrite (iron) scrap prices around Walvis Bay. Because 
-
-## F2632 Pipelined CPU Verilog Implementation
-- found: 2026-12-04 21:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Engineering, Verilog / VHDL, Microcontroller, Digital Design, FPGA, Documentation
-- url: https://www.freelancer.com/projects/documentation/Pipelined-CPU-Verilog-Implementation
-- Verilog Developer Needed – Pipelined CPU Design Looking for an experienced Verilog developer to pro
-
-## F2631 Action Feature Screenplay Writer Needed
-- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Editing, Ghostwriting, Fiction, Book Writing, Screenwriting, Creative Writing
-- url: https://www.freelancer.com/projects/screenwriting/Action-Feature-Screenplay-Writer-Needed
-- I’m looking for an experienced screenwriter who can turn my rough concept into a full-length, studio
-
-## F2630 Repeat Purchase Marketing Plan
-- found: 2026-12-04 21:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, CRM, Analytics
-- url: https://www.freelancer.com/projects/marketing-strategy/Repeat-Purchase-Marketing-Plan
-- I’m ready to scale my revenue by getting current customers to buy from me more often, and I need a p
-
-## F2629 STAR Comprehensive Typing & Social Posts
-- found: 2026-12-04 21:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Entry, Excel, Word, Copy Typing, Word Processing, Social Media Management
-- url: https://www.freelancer.com/projects/word-processing/Comprehensive-Typing-Social-Posts
-- I have a batch of material—scanned images, PDFs, and handwritten notes—that all need to be re-typed 
-
-## F2628 STAR Data & Inventory Entry VA
-- found: 2026-12-04 21:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Data-Inventory-Entry
-- I’m looking for ongoing help keeping my product, inventory, and order spreadsheets perfectly up to d
