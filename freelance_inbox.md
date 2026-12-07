@@ -1,5 +1,143 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 23:01 Istanbul
+updated: 2026-12-08 00:02 Istanbul
+
+## F3581 E-Commerce Web App Design
+- found: 2026-12-08 00:02 | EUR 250.0-750.0 fixed | bids: 91
+- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/ui-design/Commerce-Web-App-Design-40855174
+- I need the design for a website or web app focused on selling products or services online. The custo
+
+## F3580 English Product Descriptions for Online Store
+- found: 2026-12-08 00:02 | USD 15.0-25.0 hourly | bids: 23
+- skills: Copywriting, Marketing, Product Descriptions, Creative Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/English-Product-Descriptions-for-Online
+- I need engaging English product descriptions for an online store selling food, beverages, or househo
+
+## F3579 Chimney Breast Support Consultation
+- found: 2026-12-08 00:02 | GBP 250.0-750.0 fixed | bids: 34
+- skills: Structural Engineering, Building Engineering
+- url: https://www.freelancer.com/projects/structural-engineering/Chimney-Breast-Support-Consultation
+- I'm looking for an expert to advise on the best support method for a chimney breast. The goal is to 
+
+## F3578 Shopify Dropshipping Growth for Lithuania
+- found: 2026-12-08 00:02 | EUR 30.0-250.0 fixed | bids: 55
+- skills: SEO, Advertising, Shopify, Digital Marketing, Instagram Marketing, Facebook Ads
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Dropshipping-Growth-for
+- **Shopify Dropshipping Marketing Specialist – Long-Term Cooperation** I am looking for an experienc
+
+## F3577 Restore Blurry CCTV License Plate
+- found: 2026-12-08 00:02 | GBP 20.0-250.0 fixed | bids: 74
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/image-processing/Restore-Blurry-CCTV-License-Plate
+- I need a professional to restore a blurry CCTV image of a license plate. This is needed for an insur
+
+## F3576 Beginner-Friendly Lecture Notes
+- found: 2026-12-08 00:02 | USD 250.0-750.0 fixed | bids: 43
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Friendly-Lecture-Notes
+- I need clear, well-organized lecture notes written for beginners. The content should use simple lang
+
+## F3575 Build OpenZeppelin ERC1155Royalty PR
+- found: 2026-12-08 00:02 | USD 15.0-25.0 hourly | bids: 42
+- skills: Software Development, Blockchain, Ethereum, Open Source, GitHub, Solidity
+- url: https://www.freelancer.com/projects/hard-hat/Build-OpenZeppelin-ERC-Royalty
+- Smart Contract Developer — OpenZeppelin ERC1155Royalty Implementation (Solidity / Open Source PR) C
+
+## F3574 Auto Parts Inventory List Needed
+- found: 2026-12-08 00:02 | USD 30.0-250.0 fixed | bids: 75
+- skills: Data Processing, Data Entry, Microsoft Access, Inventory Management, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/database-management/Auto-Parts-Inventory-List-Needed
+- I need a well-organized auto parts inventory list for a business, focused on passenger cars. Please
+
+## F3573 UAE SMB Lead Generation for Recruitment Business
+- found: 2026-12-08 00:02 | USD 250.0-750.0 fixed | bids: 19
+- skills: Sales, Market Research, Sales Promotion, Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/UAE-SMB-Lead-Generation-for
+- I need support with business development in the UAE, focused on finding small and medium-sized busin
+
+## F3572 Pakistan Virtual Assistant for Legal Follow-Ups
+- found: 2026-12-08 00:02 | USD 10.0-30.0 fixed | bids: 0
+- skills: Data Entry, Customer Support, Virtual Assistant, Phone Support, Customer Service, General Office
+- url: https://www.freelancer.com/projects/legal-assistance/Pakistan-Virtual-Assistant-for-Legal
+- I need a reliable part-time virtual assistant based in Pakistan to support ongoing administrative an
+
+## F3571 Freshers Needed for Social Content
+- found: 2026-12-08 00:02 | USD 250.0-750.0 fixed | bids: 49
+- skills: Facebook Marketing, Branding, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Freshers-Needed-for-Social-Content
+- I need a beginner-level content writer to create engaging social media posts that help build brand a
+
+## F3570 Photo Enhancement and Modification
+- found: 2026-12-08 00:02 | USD 30.0-250.0 fixed | bids: 141
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-Modification
+- I need a photo or image modified. Requirements: - Sharpen the tip of the spade - Change the yellow
+
+## F3569 Recover Disabled Facebook and Instagram Accounts
+- found: 2026-12-08 00:02 | USD 10.0-30.0 fixed | bids: 6
+- skills: Facebook Marketing, Social Media Marketing, Customer Service, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Recover-Disabled-Facebook-Instagram
+- My personal Facebook and Instagram accounts were permanently disabled at the same time. Both platfor
+
+## F3568 STAR Back Office Contact Data Entry
+- found: 2026-12-08 00:02 | USD 250.0-750.0 fixed | bids: 29
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Back-Office-Contact-Data-Entry
+- I need support with back-office data entry focused on customer or contact details. The work involves
+
+## F3567 Entry level content writers and virtual assistants needed
+- found: 2026-12-08 00:02 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Proofreading, Editing, Virtual Assistant, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-virtual
+- I need entry-level writers to create clear, helpful articles, blog posts, and website content focuse
+
+## F3566 Tier III Data Center Layout Review
+- found: 2026-12-08 00:02 | USD 250.0-750.0 fixed | bids: 17
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Compliance, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Tier-III-Data-Center-Layout
+- I need an independent architectural review of a proposed data center floor plan before the design do
+
+## F3565 STAR 200 Fresh USA Sweepstakes Leads
+- found: 2026-12-08 00:02 | USD 30.0-250.0 fixed | bids: 11
+- skills: Internet Marketing, Data Entry, Excel, Bulk Marketing, Leads, Data Analysis
+- url: https://www.freelancer.com/projects/lead-generation/Fresh-USA-Sweepstakes-Leads
+- I need 200 freshly generated, first-hit USA sweepstakes leads delivered within 24 hours. The leads m
+
+## F3564 Growth Operator for Digital Businesses
+- found: 2026-12-08 00:02 | USD 2.0-8.0 hourly | bids: 16
+- skills: Internet Marketing, Project Management, Twitter, Facebook Marketing, Social Media Marketing, Growth Hacking
+- url: https://www.freelancer.com/projects/digital-marketing/Growth-Operator-for-Digital-Businesses
+- Growth Operations Manager / Entrepreneurial Integrator I am an entrepreneur with multiple digital p
+
+## F3563 Optimizar SEO Local y para IA
+- found: 2026-12-08 00:02 | USD 10.0-30.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/seo-auditing/Optimizar-SEO-Local-para
+- Rehice mi sitio web de servicios en julio y, desde entonces, no recibo consultas. Al revisarlo con I
+
+## F3562 TikTok Affiliate Partners for AI Course
+- found: 2026-12-08 00:02 | USD 10.0-30.0 fixed | bids: 1
+- skills: Internet Marketing, Marketing, Affiliate Marketing, Slogans, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/TikTok-Affiliate-Partners-for-Course
+- Affiliate Partner for The Master Academy | AI & Business TikTok Creators The AI Income Blueprint is
+
+## F3561 Hand-Drawn Toddler Book Illustrations
+- found: 2026-12-08 00:02 | GBP 20.0-250.0 fixed | bids: 106
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Concept Art
+- url: https://www.freelancer.com/projects/character-design/Hand-Drawn-Toddler-Book-Illustrations
+- I need original, genuinely hand-drawn illustrations for a children’s book aimed at ages 0–3. The pro
+
+## F3560 Human-Written Side Hustle Blogs
+- found: 2026-12-08 00:02 | INR 600.0-1500.0 fixed | bids: 7
+- skills: SEO, Research, Blog, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo/Human-Written-Side-Hustle-Blogs
+- I need engaging, plagiarism-free, keyword-optimised blog posts for my website about making money onl
+
+## F3559 Manual Quebec Legal Document Collection
+- found: 2026-12-08 00:02 | USD 30.0-250.0 fixed | bids: 15
+- skills: Copywriting, Data Processing, Project Management, Data Entry, Web Scraping, Time Management
+- url: https://www.freelancer.com/projects/data-entry/Manual-Quebec-Legal-Document-Collection
+- I need a reliable freelancer to manually collect the text of 1,050 public documents from a Quebec go
 
 ## F3558 Dirt track Stock car T-Shirt Design
 - found: 2026-12-07 23:01 | CAD 30.0-250.0 fixed | bids: 161
@@ -5346,57 +5484,3 @@ updated: 2026-12-07 23:01 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing
 - url: https://www.freelancer.com/projects/internet-marketing/SEO-for-Shipping-Leads-Calls
 - ## Project Overview We are looking for an experienced SEO company or specialist that can guarantee a
-
-## F2667 Texas PE Go-Kart Site Plan -- 2
-- found: 2026-12-04 23:31 | USD 750.0-1500.0 fixed | bids: 73
-- skills: Project Management, CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Engineering Drawing
-- url: https://www.freelancer.com/projects/cad-drafting-review/Texas-Kart-Site-Plan
-- I have an operating go-kart track that is already designed, but the city has returned its first roun
-
-## F2666 Ongoing Photoshop Editing & Design
-- found: 2026-12-04 23:31 | USD 250.0-750.0 fixed | bids: 150
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Visual Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Ongoing-Photoshop-Editing-Design
-- Daily I handle a steady flow of images that need professional polish—everything from basic retouchin
-
-## F2665 Software OS Marketing Strategy Needed
-- found: 2026-12-04 23:31 | USD 10000.0-20000.0 fixed | bids: 13
-- skills: SEO, Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing
-- url: https://www.freelancer.com/projects/marketing-strategy/Software-Marketing-Strategy-Needed
-- I’m preparing to launch a new operating system that is still in active development, and I want to li
-
-## F2664 Boost My Sales Online
-- found: 2026-12-04 23:31 | USD 15.0-25.0 hourly | bids: 42
-- skills: Internet Marketing, SEO, Marketing, Branding, Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Sales-Online-40850798
-- I want to get more customers and drive sales, and I’m looking for a professional who can map out and
-
-## F2663 US Data Scientists: Junior & Senior
-- found: 2026-12-04 23:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: SQL, Statistics, Data Mining, Statistical Analysis, SPSS Statistics, Data Science
-- url: https://www.freelancer.com/projects/data-science/Data-Scientists-Junior-Senior
-- Hiring: Junior & Senior Data Scientists (US-Based) Location: United States Employment Type: Full-Ti
-
-## F2662 Business Growth Support Assistant
-- found: 2026-12-04 23:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Research, Sales, CRM, Research Writing, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/customer-service/Business-Growth-Support-Assistant
-- I’m ready to take my company into its next phase and need a reliable assistant who can nurture the r
-
-## F2661 STAR Shopify Store Conversion-Focused Redesign
-- found: 2026-12-04 23:31 | USD 8.0-15.0 hourly | bids: 218
-- skills: Website Design, HTML, Shopify Templates, Shopify, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/html/Shopify-Store-Conversion-Focused
-- My current Shopify store is overdue for a strategic makeover that directly lifts sales and conversio
-
-## F2660 STAR Jasa Input & Olah Data
-- found: 2026-12-04 23:31 | USD 8.0-15.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Jasa-Input-Olah-Data
-- Saya memerlukan bantuan untuk melakukan input sekaligus pengolahan data. Fokus pekerjaannya adalah m
-
-## F2659 STAR Digital Wallet Setup and Integration
-- found: 2026-12-04 23:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Software Development, Blockchain, Payment Gateway Integration, Mobile Development, Financial Consulting, App Development
-- url: https://www.freelancer.com/projects/payment-gateway-integration/Digital-Wallet-Setup-Integration
-- I am looking for a freelancer to create and set up a digital wallet. Project Details: The freelanc
