@@ -1,5 +1,137 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-07 14:01 Istanbul
+updated: 2026-12-07 15:01 Istanbul
+
+## F3435 Penulisan Artikel Blog Website
+- found: 2026-12-07 15:01 | USD 250.0-750.0 fixed | bids: 9
+- skills: C Programming, Java, JSP, Copywriting, Report Writing, Article Writing
+- url: https://www.freelancer.com/projects/c-programming/Penulisan-Artikel-Blog-Website
+- Saya membutuhkan penulis untuk membuat artikel blog atau konten website yang informatif, menarik, da
+
+## F3434 Bilingual Webinar Host Needed
+- found: 2026-12-07 15:01 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Training, Instructional Design, Content Creation, Education Consulting, Language Tutoring, Public Speaking
+- url: https://www.freelancer.com/projects/public-speaking/Bilingual-Webinar-Host-Needed
+- I need a confident, engaging webinar anchor to host a training or educational session in both Englis
+
+## F3433 Modern A4 Bi-Fold Company Brochure Design for AQM Oilfield
+- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 59
+- skills: Graphic Design, Branding, Typography, Adobe InDesign, Corporate Identity, Covers & Packaging
+- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-Fold-Company-Brochure-Design
+- =We are looking for an experienced graphic designer to redesign AQM Oilfield’s company brochure into
+
+## F3432 E-commerce Site UI/UX Design
+- found: 2026-12-07 15:01 | INR 12500.0-37500.0 fixed | bids: 87
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Sketch
+- url: https://www.freelancer.com/projects/ui-design/commerce-Site-Design-40854492
+- I'm looking for a skilled UI/UX designer to create an engaging and user-friendly website for my e-co
+
+## F3431 Product Catalogue Design
+- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 41
+- skills: Graphic Design, Photoshop, Adobe InDesign, Covers & Packaging, Brochure Design, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/print-design/Product-Catalogue-Design-40854529
+- I need a professionally designed product catalogue that presents our offerings clearly and attractiv
+
+## F3430 Редактура и верстка книги под ключ
+- found: 2026-12-07 15:01 | EUR 250.0-750.0 fixed | bids: 23
+- skills: Proofreading, Editing, Copy Editing, Print Design
+- url: https://www.freelancer.com/projects/proofreading/project-40854530
+- Мне нужна полная допечатная подготовка русскоязычной книги в жанре популярной психологии / нон-фикшн
+
+## F3429 Outbound Setter for Decision-Makers
+- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Market Research, Email Marketing, Account Management, Lead Generation, Appointment Setting, Business Development
+- url: https://www.freelancer.com/projects/appointment-setting/Outbound-Setter-for-Decision-Makers
+- I need outbound appointment-setting support to connect with business owners and decision-makers in p
+
+## F3428 Equipment Rental Company Profile
+- found: 2026-12-07 15:01 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Graphic Design, Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/article-writing/Equipment-Rental-Company-Profile
+- I need a professional company profile for my equipment rental business, designed for use on our webs
+
+## F3427 Custom CDR Keylines for Inner Boxes
+- found: 2026-12-07 15:01 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Packaging Design, 2D Drawing
+- url: https://www.freelancer.com/projects/coreldraw/Custom-CDR-Keylines-for-Inner
+- I need original CDR keyline designs for 3-ply to 5-ply inner boxes used to package kitchen ceramic a
+
+## F3426 PDF Typo Correction With Revision Note
+- found: 2026-12-07 15:01 | USD 30.0-250.0 fixed | bids: 46
+- skills: Technical Writing, Editing, PDF, Copy Editing, Technical Documentation, Instructional Design
+- url: https://www.freelancer.com/projects/technical-writing/PDF-Typo-Correction-With-Revision
+- I need a typo correction made to an existing PDF, involving text, spelling, or numbers. The updated 
+
+## F3425 Develop Smart Contract
+- found: 2026-12-07 15:01 | USD 10.0-50.0 fixed | bids: 11
+- skills: Blockchain, Ethereum, Solidity, Smart Contracts, DApps, Cryptocurrency
+- url: https://www.freelancer.com/projects/smart-contracts/Develop-Smart-Contract-40854550
+- I need a smart contract developed to create and manage a standard cryptocurrency token on BNB Smart 
+
+## F3424 Hyderabad Farmer & HoReCa Onboarding
+- found: 2026-12-07 15:01 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Marketing, Advertising, Leads, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Hyderabad-Farmer-HoReCa-Onboarding
+- I need a marketing agency to drive simultaneous onboarding of farmers and HoReCa businesses in Hyder
+
+## F3423 Onsite Employment Verification Indonesia
+- found: 2026-12-07 15:01 | USD 10.0-50.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Report Writing, Business Analysis, Compliance
+- url: https://www.freelancer.com/projects/report-writing/Onsite-Employment-Verification-Indonesia
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F3422 Event Services Poster Design
+- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 37
+- skills: Graphic Design, Photoshop, Branding, Poster Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/branding/Event-Services-Poster-Design
+- I need a professional, eye-catching poster designed for an event or exhibition. The poster should pr
+
+## F3421 Beginner-Friendly Data and Content Writing Project
+- found: 2026-12-07 15:01 | GBP 250.0-750.0 fixed | bids: 60
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Data-Content-Writing
+- I need engaging health and lifestyle articles or blog posts designed to bring more visitors to my we
+
+## F3420 Social Media and Lead Generation
+- found: 2026-12-07 15:01 | INR 12500.0-37500.0 fixed | bids: 37
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Social Media Management, Lead Generation
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Lead-Generation-40854504
+- I need support with Social media management as the first priority, alongside a lead-generation strat
+
+## F3419 Boost Google Maps Local Rankings
+- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 60
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Boost-Google-Maps-Local-Rankings
+- I need to improve my already verified Google Business Profile so it ranks higher in Google Maps and 
+
+## F3418 STAR Excel Invoice Data Entry -- 2
+- found: 2026-12-07 15:01 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Excel-Invoice-Data-Entry
+- I need invoice, payment, and financial-record data entered accurately from PDF or scanned documents 
+
+## F3417 Gestionnaire ADV Freelance à Distance
+- found: 2026-12-07 15:01 | USD 2.0-8.0 hourly | bids: 1
+- skills: Data Entry, Virtual Assistant, Web Search, Customer Service, Digital Agency Sales, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Gestionnaire-ADV-Freelance-Distance
+- Gestionnaire ADV – Administration des Ventes (H/F) Intitulé du poste : Gestionnaire ADV / Assistant
+
+## F3416 AI’s Future for Small Businesses
+- found: 2026-12-07 15:01 | CAD 30.0-250.0 fixed | bids: 61
+- skills: Ghostwriting, Article Writing, Research Writing, Business Analysis, Content Writing, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-content-creation/Future-for-Small-Businesses
+- Project Title: Article Writing – The Impact of AI on Small Businesses Project Description: Write a
+
+## F3415 Build Self-Driving Car Prototype
+- found: 2026-12-07 15:01 | USD 15.0-25.0 hourly | bids: 27
+- skills: Machine Learning (ML), Robotics, Data Science, Computer Vision, Deep Learning, Reinforcement Learning
+- url: https://www.freelancer.com/projects/autonomoous-navigation/Build-Self-Driving-Car-Prototype
+- I want to create a real self-driving car prototype that can autonomously follow a custom test track 
+
+## F3414 STAR US-Based AI Tools Operations Assistant
+- found: 2026-12-07 15:01 | USD 250.0-750.0 fixed | bids: 44
+- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/Based-Tools-Operations-Assistant
+- We are looking for a detail-oriented freelancer to help our team set up and run AI tools for our int
 
 ## F3413 DJ Needed: USB-Ready Christmas & New Year Restaurant Music Sets
 - found: 2026-12-07 14:01 | INR 1500.0-12500.0 fixed | bids: 5
@@ -5253,105 +5385,3 @@ Application requirement: Share 2–3 links or samples of similar work you have d
 - skills: JavaScript, JSON, Data Integration, Google Sheets, Automation, API Integration
 - url: https://www.freelancer.com/projects/n8n/Email-Google-Automation
 - I need a compact n8n workflow that springs into action the moment a new email lands in my Gmail inbo
-
-## F2538 STAR Recreate 300-Page PDF in Word
-- found: 2026-12-04 14:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Excel, PDF, Word, Microsoft Office, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Recreate-Page-PDF-Word
-- I have a 300-page PDF whose text is already clear and selectable, so no OCR cleanup is needed. What 
-
-## F2537 Eye-Catching Packaging Design
-- found: 2026-12-04 14:31 | INR 1500.0-12500.0 fixed | bids: 50
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Eye-Catching-Packaging-Design-40850169
-- I'm seeking an experienced graphic designer specializing in packaging. The goal is to create designs
-
-## F2536 Instagram Post Design for Upal.in Launch
-- found: 2026-12-04 14:31 | INR 400.0-750.0 hourly | bids: 25
-- skills: Graphic Design, Copywriting, Branding, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/graphic-design/Instagram-Post-Design-for-Upal
-- I'm looking for a creative Instagram post to announce a new product/service launch from Upal.in. The
-
-## F2535 STAR Personal Portfolio Website Development
-- found: 2026-12-04 14:31 | USD 8.0-15.0 hourly | bids: 99
-- skills: JavaScript, Banner Design, SEO, HTML, Database Programming, Network Administration
-- url: https://www.freelancer.com/projects/web-development/Personal-Portfolio-Website-Development-40850205
-- I want a streamlined personal portfolio site that highlights my software, website, and app projects.
-
-## F2534 Micro-Batch Luxury Perfume Boxes
-- found: 2026-12-04 14:31 | GBP 18.0-36.0 hourly | bids: 64
-- skills: Graphic Design, Manufacturing, Corporate Identity, Covers & Packaging, Product Design, Packaging Design
-- url: https://www.freelancer.com/projects/packaging-design/Micro-Batch-Luxury-Perfume-Boxes
-- My artwork files are finalised and I’m ready to put them on a short run of just five drawer-style sl
-
-## F2533 Recreate 300-Page PDF in Word
-- found: 2026-12-04 14:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Recreate-Page-PDF-Word
-- I have a 300-page PDF that needs to be fully retyped and rebuilt in Microsoft Word, mirroring the or
-
-## F2532 HOT STAR Indeed Job Posting & Candidate Sourcing
-- found: 2026-12-04 14:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Internet Marketing, Data Entry, Excel, Sales, Virtual Assistant, Human Resources
-- url: https://www.freelancer.com/projects/sales/Indeed-Job-Posting-Candidate-Sourcing
-- I need help reaching hourly, entry-level talent on Indeed for fully remote positions in sales / insu
-
-## F2531 STAR Precise Excel Data Input
-- found: 2026-12-04 14:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Precise-Excel-Data-Input
-- I have a set of raw information that must be transcribed into a clean, well-structured Excel workboo
-
-## F2530 STAR Rencana Kerja Tim Terstruktur
-- found: 2026-12-04 14:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Data Processing, Project Management, Data Entry, Excel, Powerpoint, Time Management
-- url: https://www.freelancer.com/projects/project-management/Rencana-Kerja-Tim-Terstruktur
-- Saya membutuhkan dukungan profesional untuk menyusun rencana kerja yang lebih jelas bagi proyek-proy
-
-## F2529 Shopify SEO Optimisation for Auto Parts
-- found: 2026-12-04 14:31 | AUD 30.0-250.0 fixed | bids: 195
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-SEO-Optimisation-for-Auto
-- Project: Complete SEO Audit & Optimisation – Tonal Auto Parts We are looking for an experienced Sho
-
-## F2528 New Audience Needs Research
-- found: 2026-12-04 14:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Research, Google Analytics, Analytics, SPSS Statistics, Qualitative Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/New-Audience-Needs-Research
-- I want to launch an entirely new product or service aimed at a customer segment we have never served
-
-## F2527 STAR E-commerce Site for Solar Kits
-- found: 2026-12-04 14:31 | INR 1500.0-12500.0 fixed | bids: 109
-- skills: Website Design, Graphic Design, SEO, eCommerce, HTML, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/commerce-Site-for-Solar-Kits
-- I'm looking to build a comprehensive e-commerce website dedicated to selling complete solar kits, sp
-
-## F2526 STAR BRAZIL DEVELOPERS ONLY – SENIOR FULL-STACK ASP.NET WEB FORMS / VB.NET DEVELOPER REQUIRED
-- found: 2026-12-04 14:31 | GBP 250.0-750.0 fixed | bids: 83
-- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
-- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-SENIOR-FULL
-- BRAZIL DEVELOPERS ONLY!!!! ## COMPLETE WEBSITE UPGRADE – LAYOUT, FEATURES, FUNCTIONALITY, BUG FIXING
-
-## F2525 Klaviyo Welcome Flow for Fashion
-- found: 2026-12-04 14:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Copywriting, Branding, Analytics, Email Marketing, Conversion Rate Optimization, Marketing Strategy
-- url: https://www.freelancer.com/projects/ab-testing/Klaviyo-Welcome-Flow-for-Fashion
-- I need a complete Klaviyo welcome-series flow built for my fashion label. The flow’s single objectiv
-
-## F2524 Polish AI Home-Improvement Blogs
-- found: 2026-12-04 14:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Content Writing, AI Content Creation, AI Content Editing
-- url: https://www.freelancer.com/projects/ai-content-editing/Polish-Home-Improvement-Blogs
-- I’ll provide AI-assisted drafts for you to edit. Your job is to fact-check the content, remove fille
-
-## F2523 STAR Build an Automated Email Lead Generation System | Instantly, Outlook & Claude
-- found: 2026-12-04 14:31 | EUR 250.0-750.0 fixed | bids: 30
-- skills: Email Marketing, Microsoft Outlook, Lead Generation, B2B Marketing, Claude (Anthropic)
-- url: https://www.freelancer.com/projects/lead-generation/Build-Automated-Email-Lead-Generation
-- Required: hands-on experience using Instantly, Outlook/Microsoft 365 and Claude together. Start your
-
-## F2522 Klaviyo Welcome Email Creation
-- found: 2026-12-04 14:31 | USD 15.0-25.0 hourly | bids: 15
-- skills: Website Design, Graphic Design, Copywriting, Templates, Email Marketing, Mailchimp
-- url: https://www.freelancer.com/projects/email-marketing/Klaviyo-Welcome-Email-Creation
-- I’m ready to launch a single, high-impact welcome email in Klaviyo aimed at people who have joined o
