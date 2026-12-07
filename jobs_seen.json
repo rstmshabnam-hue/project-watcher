@@ -758,142 +758,25 @@
 "li:4499237520": 1796639468,
 "li:4499225594": 1796639468,
 "li:4491575141": 1796639468,
-"li:4496444289": 1796639468
+"li:4496444289": 1796639468,
+"li:4491189456": 1796646671,
+"li:4499255181": 1796646671,
+"li:4499236286": 1796646671,
+"li:4499242783": 1796646671,
+"li:4496450637": 1796646671,
+"li:4492015430": 1796646671,
+"li:4496450078": 1796646671,
+"li:4474879928": 1796646671,
+"li:4496449589": 1796646671,
+"li:4496425892": 1796646671,
+"li:4499257284": 1796646671,
+"li:4496456334": 1796646671,
+"li:4493427386": 1796646671
 },
-"counter": 606,
-"last_run": 1796639468.1453853,
+"counter": 619,
+"last_run": 1796646671.9067574,
 "initialized": true,
 "sent": [
-{
-"num": "J307",
-"title": "Business Development Specialist",
-"company": "MARGAD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494873887",
-"location": "Istanbul, Türkiye",
-"t": 1796148082,
-"asian": false
-},
-{
-"num": "J308",
-"title": "Performance Marketing Specialist",
-"company": "Fevup Brands",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494865628",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1796148082,
-"asian": true
-},
-{
-"num": "J309",
-"title": "Omnichannel Marketing Specialist",
-"company": "Servier",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496778747",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796148082,
-"asian": false
-},
-{
-"num": "J310",
-"title": "Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background)",
-"company": "Beckman Coulter Diagnostics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494860884",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796148082,
-"asian": true
-},
-{
-"num": "J311",
-"title": "Strategic Accounts Management Country Leader Türkiye",
-"company": "Medtronic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496764985",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796148082,
-"asian": false
-},
-{
-"num": "J312",
-"title": "Telecom Account Executive",
-"company": "Canonical",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4489192140",
-"location": "Greater Istanbul",
-"t": 1796148082,
-"asian": false
-},
-{
-"num": "J313",
-"title": "GenAI Business Development Manager-Turkey",
-"company": "Alibaba Cloud",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4487428503",
-"location": "İstanbul, Türkiye",
-"t": 1796148082,
-"asian": false
-},
-{
-"num": "J314",
-"title": "Growth Strategy Lead",
-"company": "Skex",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494882753",
-"location": "Istanbul, Türkiye",
-"t": 1796155365,
-"asian": false
-},
-{
-"num": "J315",
-"title": "Import Specialist-Sales Support Specialist",
-"company": "Bosforo Mühendislik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497065481",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796162474,
-"asian": false
-},
-{
-"num": "J316",
-"title": "General Manager, International Patient Operations",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494894307",
-"location": "Istanbul, Türkiye",
-"t": 1796162474,
-"asian": false
-},
-{
-"num": "J317",
-"title": "TikTok Commerce - Senior Account Manager",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496694633",
-"location": "Istanbul, Türkiye",
-"t": 1796176869,
-"asian": false
-},
-{
-"num": "J318",
-"title": "Business Development Manager (Mobile Gaming)",
-"company": "Transsion",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495152678",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796198502,
-"asian": false
-},
-{
-"num": "J319",
-"title": "Key Account Manager",
-"company": "METRANS Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495156095",
-"location": "Istanbul, Türkiye",
-"t": 1796198502,
-"asian": false
-},
 {
 "num": "J320",
 "title": "Dijital Performans Uzmanı",
@@ -3762,6 +3645,136 @@
 "url": "https://www.linkedin.com/jobs/view/4496444289",
 "location": "Kadikoy, Istanbul, Türkiye",
 "t": 1796639468,
+"asian": false
+},
+{
+"num": "J607",
+"title": "Major Account Manager",
+"company": "Ricoh Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491189456",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J608",
+"title": "Account Manager/Satış Uzmanı - Istanbul",
+"company": "Johnson & Johnson MedTech",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499255181",
+"location": "Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J609",
+"title": "Customer Relations Responsible, Account Manager – Cloud Technologies",
+"company": "Kartaca",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499236286",
+"location": "Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J610",
+"title": "Sales Specialist",
+"company": "Worldline",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499242783",
+"location": "Greater Istanbul",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J611",
+"title": "Sales and Business Development Specialist",
+"company": "Duman Management Consultancy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496450637",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J612",
+"title": "Field Operation Manager, İstanbul European Side (Sales)",
+"company": "Henkel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492015430",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796646671,
+"asian": true
+},
+{
+"num": "J613",
+"title": "Kıdemli Saha Satış ve İş Geliştirme Uzmanı",
+"company": "Boş Masa",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496450078",
+"location": "Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J614",
+"title": "E-Commerce Sales Specialist",
+"company": "MediaMarkt Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4474879928",
+"location": "Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J615",
+"title": "Account Sales Executive - Area Sales",
+"company": "Arçelik Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496449589",
+"location": "Kadıköy, Istanbul, Türkiye",
+"t": 1796646671,
+"asian": true
+},
+{
+"num": "J616",
+"title": "Export Sales Specialist",
+"company": "Maya Textile",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496425892",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J617",
+"title": "Strategic Partnerships Associate",
+"company": "HiCCUP",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499257284",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J618",
+"title": "Business Development Manager",
+"company": "Bayramoğlu Industrial Steel | BASTEEL",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496456334",
+"location": "Nilufer, Bursa, Türkiye",
+"t": 1796646671,
+"asian": false
+},
+{
+"num": "J619",
+"title": "Satış Uzmanı",
+"company": "Multistok Platform",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493427386",
+"location": "Beylikdüzü, Istanbul, Türkiye",
+"t": 1796646671,
 "asian": false
 }
 ]

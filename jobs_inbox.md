@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 13:31 Istanbul
+updated: 2026-12-07 15:31 Istanbul
+
+## J619 Satış Uzmanı
+- Multistok Platform | Beylikdüzü, Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4493427386
+
+## J618 Business Development Manager
+- Bayramoğlu Industrial Steel | BASTEEL | Nilufer, Bursa, Türkiye | LinkedIn remote | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4496456334
+
+## J617 Strategic Partnerships Associate
+- HiCCUP | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4499257284
+
+## J616 Export Sales Specialist
+- Maya Textile | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4496425892
+
+## J615 Account Sales Executive - Area Sales (Asian side)
+- Arçelik Türkiye | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4496449589
+
+## J614 E-Commerce Sales Specialist
+- MediaMarkt Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4474879928
+
+## J613 Kıdemli Saha Satış ve İş Geliştirme Uzmanı
+- Boş Masa | Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4496450078
+
+## J612 Field Operation Manager, İstanbul European Side (Sales) (Asian side)
+- Henkel | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4492015430
+
+## J611 Sales and Business Development Specialist
+- Duman Management Consultancy | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4496450637
+
+## J610 Sales Specialist
+- Worldline | Greater Istanbul | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4499242783
+
+## J609 Customer Relations Responsible, Account Manager – Cloud Technologies
+- Kartaca | Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4499236286
+
+## J608 Account Manager/Satış Uzmanı - Istanbul
+- Johnson & Johnson MedTech | Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4499255181
+
+## J607 Major Account Manager
+- Ricoh Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
+- url: https://www.linkedin.com/jobs/view/4491189456
 
 ## J606 Ön Büro / Hasta Karşılama Sorumlusu
 - OPC Klinik Ağız ve Diş Sağlığı Polikliniği | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
@@ -1148,55 +1200,3 @@ updated: 2026-12-07 13:31 Istanbul
 ## J320 Dijital Performans Uzmanı
 - ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
 - url: https://www.linkedin.com/jobs/view/4497606417
-
-## J319 Key Account Manager
-- METRANS Group | Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
-- url: https://www.linkedin.com/jobs/view/4495156095
-
-## J318 Business Development Manager (Mobile Gaming)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 11:01
-- url: https://www.linkedin.com/jobs/view/4495152678
-
-## J317 TikTok Commerce - Senior Account Manager
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-02 05:01
-- url: https://www.linkedin.com/jobs/view/4496694633
-
-## J316 General Manager, International Patient Operations
-- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-02 01:01
-- url: https://www.linkedin.com/jobs/view/4494894307
-
-## J315 Import Specialist-Sales Support Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-02 01:01
-- url: https://www.linkedin.com/jobs/view/4497065481
-
-## J314 Growth Strategy Lead
-- Skex | Istanbul, Türkiye | LinkedIn | found 2026-12-01 23:02
-- url: https://www.linkedin.com/jobs/view/4494882753
-
-## J313 GenAI Business Development Manager-Turkey
-- Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4487428503
-
-## J312 Telecom Account Executive
-- Canonical | Greater Istanbul | LinkedIn remote | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4489192140
-
-## J311 Strategic Accounts Management Country Leader Türkiye
-- Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4496764985
-
-## J310 Regional Discovery Distribution Manager Export (Biotechnology Product & Application Background) (Asian side)
-- Beckman Coulter Diagnostics | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4494860884
-
-## J309 Omnichannel Marketing Specialist
-- Servier | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4496778747
-
-## J308 Performance Marketing Specialist (Asian side)
-- Fevup Brands | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4494865628
-
-## J307 Business Development Specialist
-- MARGAD | Istanbul, Türkiye | LinkedIn | found 2026-12-01 21:01
-- url: https://www.linkedin.com/jobs/view/4494873887
