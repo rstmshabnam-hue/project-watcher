@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-07 09:31 Istanbul
+updated: 2026-12-07 11:31 Istanbul
+
+## J593 Key Account Manager
+- HUMM Organic | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
+- url: https://www.linkedin.com/jobs/view/4496440370
+
+## J592 Bölge Satış Yöneticisi
+- Kibele Kurumsal Tedarik | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
+- url: https://www.linkedin.com/jobs/view/4495423714
+
+## J591 Business Development (Mobile Gaming)
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
+- url: https://www.linkedin.com/jobs/view/4496442319
+
+## J590 Sales & Marketing Manager
+- FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
+- url: https://www.linkedin.com/jobs/view/4496443106
+
+## J589 Ticari Pazarlama ve Satış Geliştirme Yöneticisi (Asian side)
+- Aytaç Gıda | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
+- url: https://www.linkedin.com/jobs/view/4490130331
+
+## J588 Sales Development and Performance Manager
+- Ekokimya | Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
+- url: https://www.linkedin.com/jobs/view/4493400771
 
 ## J587 Village Salvatore Ferragamo - Client Advisor
 - Beymen Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
@@ -1176,27 +1200,3 @@ updated: 2026-12-07 09:31 Istanbul
 ## J294 Enterprise Account Executive
 - Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
 - url: https://www.linkedin.com/jobs/view/4489185720
-
-## J293 Embedded Devices Software Solution Sales Account Manager
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4487449495
-
-## J292 Kongre İş Geliştirme Müdürü
-- evronas events | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4494869369
-
-## J291 Partner Sales Manager - IHV Alliances
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4489481319
-
-## J290 Silicon Alliances Ecosystem Development Manager
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4489128318
-
-## J289 Business Development Manager (Asian side)
-- DHL Supply Chain | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-01 19:01
-- url: https://www.linkedin.com/jobs/view/4456314494
-
-## J288 Open Source Enterprise Sales / Alliances
-- Canonical | Greater Istanbul | LinkedIn remote | found 2026-12-01 17:01
-- url: https://www.linkedin.com/jobs/view/4489192205
