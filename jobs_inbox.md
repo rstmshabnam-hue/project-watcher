@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 17:31 Istanbul
+updated: 2026-12-08 19:31 Istanbul
+
+## J700 Satış Sorumlusu (Asian side)
+- Astera Career and Consultancy | Ümraniye, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4499874479
+
+## J699 Sales Representative
+- Michael Page | Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4497451129
+
+## J698 TurkishBank Group Organizasyon ve İnsan Kaynakları - CEO
+- TurkishBank Group | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4496869558
+
+## J697 Exeltis Tanıtım Uzmanı (İst. Anadolu) (Asian side)
+- Exeltis Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4480657204
+
+## J696 Store Manager- İstiklal
+- Pandora | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4497423685
+
+## J695 Turkish Menkul Değerler - CFO
+- Turkish Securities | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4476404027
+
+## J694 Kurumsal Müşteri İlişkileri Yöneticisi / Yönetici Yard.
+- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4491136252
+
+## J693 Teknik Satış Yöneticisi
+- Adecco | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4497437474
+
+## J692 Dokuma Müşteri Temsilcisi Yöneticisi (Asian side)
+- Spring Near East | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4497431900
+
+## J691 Channel Business Sales Manager
+- Eaton | Greater Istanbul | LinkedIn | found 2026-12-08 19:31
+- url: https://www.linkedin.com/jobs/view/4445004779
 
 ## J690 Turkey Sales Executive
 - Trenkwalder Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
@@ -1160,43 +1200,3 @@ updated: 2026-12-08 17:31 Istanbul
 ## J401 Sephora Collection Category Manager
 - SEPHORA | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
 - url: https://www.linkedin.com/jobs/view/4497678230
-
-## J400 Product Specialist, Performance Marketing
-- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4494536696
-
-## J399 Growth Specialist (New Grad)
-- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4495468312
-
-## J398 Satış
-- RST Measurement Control Instruments and Automation Services | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4224459090
-
-## J397 Sales Account Manager
-- SESTEK | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4497122603
-
-## J396 Heavy Industry Sales Manager(EU)
-- Inovance | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4497128010
-
-## J395 Kanal Yöneticisi
-- Bilkom | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4495473423
-
-## J394 Sales & Business Development Manager – CIS (Asian side)
-- Jungheinrich Türkiye | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4495477075
-
-## J393 Business Development Manager
-- Workforce İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4497117847
-
-## J392 Logistics Manager
-- Ronesans Endustri Tesisleri | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4498108803
-
-## J391 Ürün Geliştirme ve Yönetimi Müdürü
-- Palmet Finansal Hizmetler A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4495463492
