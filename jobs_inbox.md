@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 03:30 Istanbul
+updated: 2026-12-08 05:31 Istanbul
+
+## J663 Business Development Manager for International Student Recruitment
+- Global University Systems | Greater Istanbul | LinkedIn remote | found 2026-12-08 05:31
+- url: https://www.linkedin.com/jobs/view/4498660995
 
 ## J662 Sales Manager
 - ERK Dynamics | Greater Istanbul | LinkedIn | found 2026-12-08 03:30
@@ -1196,7 +1200,3 @@ updated: 2026-12-08 03:30 Istanbul
 ## J364 Corporate Sales Executive
 - Swissôtel Büyük Efes, İzmir | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-02 19:01
 - url: https://www.linkedin.com/jobs/view/4495409088
-
-## J363 Strategic Accounts Sales Executive
-- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn remote | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495199622
