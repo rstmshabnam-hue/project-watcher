@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 19:01 Istanbul
+updated: 2026-12-08 20:02 Istanbul
+
+## F3859 Gain 80K US Instagram Followers
+- found: 2026-12-08 20:02 | USD 10.0-30.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Gain-Instagram-Followers-40856714
+- I need to grow my Instagram account by 80,000 followers, with the audience mainly coming from the Un
+
+## F3858 Grow GH Generation Marketplace
+- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 73
+- skills: JavaScript, Internet Marketing, Marketing, PostgreSQL, Typescript, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Grow-Generation-Marketplace
+- I need support growing GH Generation, https://ghgeneration.com, an online platform connecting busine
+
+## F3857 I am looking for mechanical engineer
+- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 82
+- skills: CAD/CAM, Mechanical Engineering, Manufacturing Design, Product Design, Engineering Drawing, Technical Documentation
+- url: https://www.freelancer.com/projects/risk-assessment/looking-for-mechanical-engineer
+- I need to improve an existing product or machine so it is safer, easier to use, and simpler or less 
+
+## F3856 STAR Set Up USA Payment Links and accept payment from Amex.american express
+- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 121
+- skills: eCommerce, Payment Gateway Integration, API Integration, Payment Consulting, Payment Processing
+- url: https://www.freelancer.com/projects/payment-gateway-integration/Set-USA-Payment-Links-accept
+- I need a practical solution for generating payment links to receive payments from customers in the U
+
+## F3855 IA Name: Don Carlos Doctors Hospital IA Address: E. Aguinaldo St. Poblacion Sur, Don Carlos, 8712 Bukidnon, Philippines
+- found: 2026-12-08 20:02 | USD 10.0-45.0 fixed | bids: 0
+- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Geolocation
+- url: https://www.freelancer.com/projects/photography/Name-Don-Carlos-Doctors-Hospital
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F3854 Urgent Drone Roof Condition Photography in Harpenden, Herts
+- found: 2026-12-08 20:02 | GBP 20.0-250.0 fixed | bids: 4
+- skills: Photography, Roofing, Drone Piloting
+- url: https://www.freelancer.com/projects/drone-piloting/Urgent-Drone-Roof-Condition-Photography
+- Location: Harpenden, Hertfordshire. I need clear drone photographs of a commercial building roof for
+
+## F3853 Recover Disabled Facebook and Instagram Accounts -- 2
+- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 13
+- skills: Facebook Marketing, Social Media Marketing, Customer Service, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-marketing/Recover-Disabled-Facebook-Instagram
+- Please read carefully befor bid to avoid waste your and my time........ My personal Facebook and In
+
+## F3852 STAR SAP S/4 Supplier Data Cleansing
+- found: 2026-12-08 20:02 | GBP 18.0-36.0 hourly | bids: 22
+- skills: Data Processing, Accounting, Excel, SAP, Database Administration, Data Cleansing
+- url: https://www.freelancer.com/projects/sap/SAP-Supplier-Data-Cleansing
+- I need supplier master records cleaned and prepared for an SAP S/4 data conversion. The work should 
+
+## F3851 Scrape Healthcare Executive Leads -- 2
+- found: 2026-12-08 20:02 | USD 8.0-15.0 hourly | bids: 28
+- skills: Data Processing, Data Entry, Web Scraping, Leads, Word, Data Mining
+- url: https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads
+- I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-size
+
+## F3850 Scrape Healthcare Executive Leads -- 3
+- found: 2026-12-08 20:02 | USD 8.0-15.0 hourly | bids: 27
+- skills: Data Processing, Data Entry, Web Scraping, Leads, Word, Data Mining
+- url: https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads-40856735
+- I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-size
+
+## F3849 Blog Commenting for Brand Awareness
+- found: 2026-12-08 20:02 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Internet Marketing, SEO, Data Entry, Link Building, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/content-writing/Blog-Commenting-for-Brand-Awareness
+- I need help with simple off-page SEO through genuine blog commenting to build awareness for my brand
+
+## F3848 STAR Templatization Demo for Sales Sheets
+- found: 2026-12-08 20:02 | USD 250.0-750.0 fixed | bids: 125
+- skills: Website Design, Graphic Design, Excel, Branding, HTML, Marketing Strategy
+- url: https://www.freelancer.com/projects/sales-management/Templatization-Demo-for-Sales-Sheets
+- I'm looking for an experienced Canva consultant to provide a demo on creating reusable Canva templat
+
+## F3847 Build Industrial AI IoT Intelligence Platform
+- found: 2026-12-08 20:02 | USD 10.0-30.0 fixed | bids: 41
+- skills: Java, Verilog / VHDL, Microcontroller, PCB Layout, Full Stack Development, Computer Vision
+- url: https://www.freelancer.com/projects/computer-vision/Build-Industrial-IoT-Intelligence
+- Industrial AI Vision & IoT Intelligence Platform Project Type: Enterprise-Grade AI, Computer Vision
 
 ## F3846 Calculate Plan Point Distance
 - found: 2026-12-08 19:01 | USD 15.0-25.0 hourly | bids: 0
@@ -5622,87 +5700,3 @@ updated: 2026-12-08 19:01 Istanbul
 - skills: Website Design, CRM, Digital Marketing
 - url: https://www.freelancer.com/projects/crm/Custom-Air-Ticketing-CRM-Build
 - I’m looking for a developer who can build a focused air-ticketing CRM that lets my team manage custo
-
-## F2909 Visual Design for Sharing App
-- found: 2026-12-05 19:32 | USD 15.0-25.0 hourly | bids: 41
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Visual-Design-for-Sharing-App
-- I’m building a customer-facing app where users can create and share their own content, and I need th
-
-## F2908 File Zero-Activity LLC Tax Return
-- found: 2026-12-05 19:32 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Legal, Accounting, Finance, Tax Law, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/tax-preparation/File-Zero-Activity-LLC-Tax
-- I run a single-member LLC registered in the United States that had absolutely no income or operation
-
-## F2907 Memoir Proofreading Needed
-- found: 2026-12-05 19:32 | USD 250.0-750.0 fixed | bids: 49
-- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/writing/Memoir-Proofreading-Needed
-- I need a skilled proofreader for my memoir. The document is in Microsoft Word and should be proofrea
-
-## F2906 300-Page PDF to Word Replica
-- found: 2026-12-05 19:32 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Proofreading, Technical Writing, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Page-PDF-Word-Replica-40851954
-- I need a 300-page PDF meticulously recreated in Microsoft Word so that the new .docx mirrors the ori
-
-## F2905 Edgy College Comedy Set
-- found: 2026-12-05 19:32 | USD 30.0-250.0 fixed | bids: 4
-- skills: Content Creation, Comedy Writing, Public Speaking
-- url: https://www.freelancer.com/projects/comedy-writing/Edgy-College-Comedy-Set
-- I'm looking for a stand-up comedian to create a set for a private college event. The tone should be 
-
-## F2904 Terjemahan Akurat Indonesia-Inggris
-- found: 2026-12-05 19:32 | NZD 20.0-30.0 hourly | bids: 2
-- skills: Troubleshooting, Cooking / Baking
-- url: https://www.freelancer.com/projects/troubleshooting/Terjemahan-Akurat-Indonesia-Inggris
-- Saya memerlukan bantuan menerjemahkan dokumen dari bahasa Indonesia ke bahasa Inggris dengan hasil y
-
-## F2903 Fractional Operations, HR & Sales Head (Business Head) to Manage Team & Growth
-- found: 2026-12-05 19:32 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Human Resources, Recruitment, Digital Marketing, Marketing Strategy, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/business-management/Fractional-Operations-Sales-Head
-- Overview: We are a growing IT, software solutions, and digital services company looking for an exper
-
-## F2902 Supply Chain MBA Project Support
-- found: 2026-12-05 19:32 | USD 30.0-250.0 fixed | bids: 34
-- skills: Project Management, Research, Business Analysis, ERP, Inventory Management, Risk Management
-- url: https://www.freelancer.com/projects/research/Supply-Chain-MBA-Project-Support
-- This is a master’s-level MBA project for the Global Supply Chain Management course. Please follow e
-
-## F2901 STAR Etiquetas y Reportes Integrados UniCenta
-- found: 2026-12-05 19:32 | EUR 100.0-200.0 fixed | bids: 53
-- skills: SQL, Data Visualization, Data Analysis, Data Integration, Automation, Database Management
-- url: https://www.freelancer.com/projects/sql/Etiquetas-Reportes-Integrados-UniCenta
-- Trabajo diariamente con UniCenta y necesito que todo el ciclo – desde la generación de etiquetas con
-
-## F2900 West Bengal Script Copyright Registration
-- found: 2026-12-05 19:32 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Project Management, Legal Research, Legal Writing, Copyright, Legal Consultation, Intellectual Property Law
-- url: https://www.freelancer.com/projects/copyright/West-Bengal-Script-Copyright
-- I have just acquired full rights to a completed film / web-series script from its original writer an
-
-## F2899 STAR Bulk Product Data Entry
-- found: 2026-12-05 19:32 | USD 15.0-25.0 hourly | bids: 33
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-annotation/Bulk-Product-Data-Entry
-- I have a set of PDFs, catalogs, and product sheets containing details for 500 individual items. I ne
-
-## F2898 STAR Customer Contact Data Entry
-- found: 2026-12-05 19:32 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Data Processing, Data Entry, Excel, Google Sheets, Data Management, Data Annotation
-- url: https://www.freelancer.com/projects/data-annotation/Customer-Contact-Data-Entry-40851947
-- I have a backlog of customer and prospect details scattered across emails, PDFs, and a few Word file
-
-## F2897 The Solar Frontier
-- found: 2026-12-05 19:32 | USD 30.0-250.0 fixed | bids: 38
-- skills: Sales, Freelance, Email Marketing, Social Media Marketing, Marketing Strategy, Account Management
-- url: https://www.freelancer.com/projects/business-development/Remote-Project-Assistant-Long-Term
-- Format: Science fiction feature film Genre: Science fiction, space exploration, adventure Core idea:
-
-## F2896 Print-Ready Layout Creation
-- found: 2026-12-05 19:32 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Graphic Design, Illustrator, Typography, Adobe InDesign, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Layout-Creation
-- I'm looking for a skilled layout designer to create print-ready layouts for the following items: - 
