@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 08:01 Istanbul
+updated: 2026-12-08 09:01 Istanbul
+
+## F3683 Polish Business Document Grammar
+- found: 2026-12-08 09:01 | USD 8.0-15.0 hourly | bids: 24
+- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/copy-editing/Polish-Business-Document-Grammar
+- I need a business or professional document proofread in US English. Please correct spelling and gram
+
+## F3682 Virtual CFO for Manufacturing MSMEs
+- found: 2026-12-08 09:01 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Accounting, Finance, Business Analysis, Financial Analysis, Financial Planning, Financial Consulting
+- url: https://www.freelancer.com/projects/accounting/Virtual-CFO-for-Manufacturing-MSMEs
+- Project Title: Virtual CFO & Financial Consultancy Support for Manufacturing MSMEs I am looking for
+
+## F3681 Australian Website Review Posting
+- found: 2026-12-08 09:01 | AUD 10.0-30.0 fixed | bids: 10
+- skills: Data Entry, Email Handling, VPN
+- url: https://www.freelancer.com/projects/data-entry/Australian-Website-Review-Posting
+- I need reviews posted on an Australian website using Gmail accounts. VPN access is required for A
+
+## F3680 Quick Sportsbook UX/UI Review - 08/12/2026 00:23 EST
+- found: 2026-12-08 09:01 | GBP 20.0-250.0 fixed | bids: 38
+- skills: User Interface / IA, Usability Testing, Customer Experience, User Research
+- url: https://www.freelancer.com/projects/customer-experience/Quick-Sportsbook-Review-EST
+- Affiliate marketing company seeks a detail-oriented freelancer to conduct a concise review of an onl
+
+## F3679 Urgent Enterprise Partnership Deal Closing
+- found: 2026-12-08 09:01 | USD 5000.0-10000.0 fixed | bids: 2
+- skills: Sales, Enterprise Sales, Enterprise Sales Management, Sales Management, B2B Marketing
+- url: https://www.freelancer.com/projects/sales/Urgent-Enterprise-Partnership-Deal
+- I need immediate B2B sales outreach and rapid deal closing to secure a strategic partnership. The pr
+
+## F3678 Morocco Trademark Availability Check
+- found: 2026-12-08 09:01 | USD 8.0-15.0 hourly | bids: 4
+- skills: Legal, Contracts, Legal Research, Legal Writing, Trademark, Trademark Registration
+- url: https://www.freelancer.com/projects/contracts/Morocco-Trademark-Availability-Check
+- I need to check whether my trademark name or logo is already taken in Morocco before moving forward.
+
+## F3677 STAR Educational Site Design for AkashBA
+- found: 2026-12-08 09:01 | INR 750.0-1250.0 hourly | bids: 83
+- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-design/Educational-Site-Design-for-AkashBA
+- I’m building AkashBA, a modern educational website aimed at students and other online learners, and 
+
+## F3676 Political Research Paper on Immigration
+- found: 2026-12-08 09:01 | USD 250.0-750.0 fixed | bids: 33
+- skills: Research, Technical Writing, Report Writing, Research Writing, Qualitative Research, Academic Writing
+- url: https://www.freelancer.com/projects/political-science/Political-Research-Paper-Immigration
+- I need a comprehensive research paper on immigrants and their impact on politics. The paper should b
+
+## F3675 Part-Time Social Media Support
+- found: 2026-12-08 09:01 | USD 30.0-250.0 fixed | bids: 63
+- skills: Graphic Design, Social Networking, Twitter, Facebook Marketing, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Support-40855833
+- I need ongoing part-time support with marketing and social media across Instagram and Facebook, Link
+
+## F3674 Grow US Dropshipping Clients
+- found: 2026-12-08 09:01 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Internet Marketing, Sales, Marketing, Advertising, Social Media Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Grow-Dropshipping-Clients
+- I need to grow my dropshipping and e-commerce support service among existing online sellers in the U
+
+## F3673 Chartered Accountant-India Company Registration Support
+- found: 2026-12-08 09:01 | INR 1000.0-30000.0 fixed | bids: 5
+- skills: Accounting, Finance, Payroll, Tax Law, Tax Compliance, Business Consulting
+- url: https://www.freelancer.com/projects/tax-compliance/Chartered-Accountant-India-Company
+- I need a Chartered Accountant or professional accounting firm to support my business registration in
+
+## F3672 Convert Scanned PDF to Word
+- found: 2026-12-08 09:01 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Proofreading, Editing, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40855845
+- I need a scanned, image-based PDF converted into an editable Microsoft Word document. The content is
+
+## F3671 Grow Medical Billing Client Base
+- found: 2026-12-08 09:01 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Market Research, Sales Promotion, Healthcare Sales, Account Management, Sales Management, Customer Strategy
+- url: https://www.freelancer.com/projects/lead-generation/Grow-Medical-Billing-Client-Base
+- I need to grow my US medical billing business by connecting with small private clinics and doctor of
+
+## F3670 SEO Amazon Listing for Auto Parts
+- found: 2026-12-08 09:01 | INR 400.0-750.0 hourly | bids: 0
+- skills: Copywriting, Internet Marketing, SEO, Product Descriptions, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/amazon/SEO-Amazon-Listing-for-Auto
+- I need a complete new Amazon product listing for automotive parts, including a title, bullet points,
+
+## F3669 STAR Enter Customer Details Into Excel
+- found: 2026-12-08 09:01 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Customer-Details-Into-Excel
+- I need customer or contact details entered from documents or images into a well-organized Excel shee
+
+## F3668 STAR Automated Finance MIS Dashboard
+- found: 2026-12-08 09:01 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Visual Basic, Accounting, Finance, Financial Analysis, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/accounting/Automated-Finance-MIS-Dashboard
+- I need an automated Excel MIS dashboard to track finance and expenses, with clear visibility of inco
+
+## F3667 STAR Excel Tutoring for ESPN Football Data Scraping/Cleaning
+- found: 2026-12-08 09:01 | AUD 15.0-25.0 hourly | bids: 58
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Microsoft Office, Data Visualization
+- url: https://www.freelancer.com/projects/data-processing/Excel-Tutoring-for-ESPN-Football
+- I need guidance on copying Euro major leagues (EPL, Bundeslga, Serie A, etc) football match scores, 
+
+## F3666 DPDP Compliance Review for Clinic SaaS
+- found: 2026-12-08 09:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Legal, Compliance, Legal Writing, Data Protection, Legal Review, SaaS
+- url: https://www.freelancer.com/projects/legal/DPDP-Compliance-Review-for-Clinic
+- I run CoreeyCare, a cloud clinic management app for small clinics in India. It handles appointments,
+
+## F3665 Improve My Online Reputation
+- found: 2026-12-08 09:01 | USD 30.0-250.0 fixed | bids: 58
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/analytics/Improve-Online-Reputation
+- I need ongoing personal review management support focused on tracking and improving my online reputa
+
+## F3664 Recreate Business Card in AI
+- found: 2026-12-08 09:01 | INR 600.0-1500.0 fixed | bids: 47
+- skills: Graphic Design, Photoshop, Illustrator, Business Card Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Business-Card-40855781
+- I need my existing business card recreated as a fully editable Adobe Illustrator (.AI) vector file. 
+
+## F3663 HOT STAR Dealership Incentive Automation System -- 2
+- found: 2026-12-08 09:01 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Data Processing, SQL, Data Analysis, Automation, Database Management
+- url: https://www.freelancer.com/projects/data-analysis/Dealership-Incentive-Automation-System
+- # Project Title: Automobile Industry – Manpower Incentive Calculation System (Excel & SQL) ## Proje
 
 ## F3662 Toll Plaza Toilet Site Planning
 - found: 2026-12-08 08:01 | INR 1500.0-12500.0 fixed | bids: 7
@@ -5544,99 +5670,3 @@ updated: 2026-12-08 08:01 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Menu Design
 - url: https://www.freelancer.com/projects/adobe-illustrator/Food-Truck-Menu-Design
 - I need a clean, modern and simple menu board that can be printed large and mounted directly on the s
-
-## F2738 Promotional Articles & Social Posts
-- found: 2026-12-05 08:31 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Blog, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/Promotional-Articles-Social-Posts
-- I’m looking for a skilled writer who can craft persuasive articles, blog entries, and social-media c
-
-## F2737 Integrate Hidden Words into Artworks
-- found: 2026-12-05 08:31 | AUD 30.0-250.0 fixed | bids: 90
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Image Processing
-- url: https://www.freelancer.com/projects/creative-design/Integrate-Hidden-Words-into-Artworks
-- I have twelve finished Christmas illustrations ready for print and exhibition. For each piece I’ll s
-
-## F2736 Find and Close Clients for Booking Systems and Custom Software | 10% Commission ( US, UK, EU, Aus ,Middle East)
-- found: 2026-12-05 08:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Sales, Market Research, Sales Promotion, Sales Account Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Find-Close-Clients-for-Booking
-- We are looking for a sales partner who can find and close clients for booking systems, custom softwa
-
-## F2735 Urgent INC-20A DSC Signature
-- found: 2026-12-05 08:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Accounting, Compliance, Financial Services Tax, Tax Compliance, Business Consulting, Financial Consulting
-- url: https://www.freelancer.com/projects/accounting/Urgent-INC-DSC-Signature
-- I have already filled Form INC-20A on the MCA portal; it is complete and sitting in “Ready for DSC s
-
-## F2734 Audio Clarity Enhancement for Radio
-- found: 2026-12-05 08:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
-- url: https://www.freelancer.com/projects/audio-editing/Audio-Clarity-Enhancement-for-Radio-40851223
-- I need a skilled audio engineer to improve a radio recording. Requirements: - Reduce background noi
-
-## F2733 Urgent: Institutional Letters of Intent (LOI) for EB-2 NIW – U.S. Business Partnerships
-- found: 2026-12-05 08:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Project Management, Business Analysis, Grant Writing, Market Research, Proposal Writing, Account Management
-- url: https://www.freelancer.com/projects/business-development/Urgent-Institutional-Letters-Intent-LOI
-- URGENT: Institutional Letters of Intent (LOI) – U.S. Business Partnerships I am seeking a consultan
-
-## F2732 Website Copy & Data Entry
-- found: 2026-12-05 08:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, Data Entry, Proofreading, CMS, Article Writing, Website Management
-- url: https://www.freelancer.com/projects/seo-writing/Website-Copy-Data-Entry
-- I need reliable help on two fronts. First, I have raw information that must be entered into a spread
-
-## F2731 STAR PDF Data Entry For Projects
-- found: 2026-12-05 08:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Excel, Technical Writing, PDF, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-For-Projects
-- I have a batch of 100 design- or technical-related tasks, each documented in its own PDF. For every 
-
-## F2730 STAR Long-Term Remote Virtual Assistant (7 Hours/Day, Full-Time)
-- found: 2026-12-05 08:31 | USD 2.0-8.0 hourly | bids: 24
-- skills: Data Entry, Excel, Customer Support, Report Writing, Virtual Assistant, Time Management
-- url: https://www.freelancer.com/projects/microsoft-office/Long-Term-Remote-Virtual-Assistant
-- I need a proactive virtual assistant to partner with me 35 hours each week (7 hours a day, Monday–Fr
-
-## F2729 Naikkan Trafik Produk Digital -- 2
-- found: 2026-12-05 08:31 | USD 15.0-25.0 hourly | bids: 12
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Naikkan-Trafik-Produk-Digital
-- Saya mengelola sebuah website toko online yang menjual produk digital—mulai dari file unduhan hingga
-
-## F2728 Remote Executive Assistant Needed
-- found: 2026-12-05 08:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Project Management, Data Entry, Technical Writing, Virtual Assistant, Business Writing, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Executive-Assistant-Needed-40851211
-- I’m looking for an experienced executive assistant who can stay perfectly in sync with my own busine
-
-## F2727 STAR Product Data Entry & Management
-- found: 2026-12-05 08:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Airtable, Google Sheets
-- url: https://www.freelancer.com/projects/data-management/Product-Data-Entry-Management
-- I need someone who can take over the day-to-day input and upkeep of my product and inventory data. T
-
-## F2726 HOT STAR Facebook Outreach VA for Driving Schools
-- found: 2026-12-05 08:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Internet Marketing, Excel, Facebook Marketing, Virtual Assistant, Google Sheets, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Facebook-Outreach-for-Driving-Schools
-- About Us: We run BookMyDrive.ca, a simple scheduling and management web app built in Manitoba for in
-
-## F2725 STAR Retype Images into PDF
-- found: 2026-12-05 08:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Data Entry, Proofreading, Excel, PDF, Word, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Retype-Images-into-PDF
-- I will send a batch of image files containing printed text that must be re-typed word for word while
-
-## F2724 Handwritten document to PDF
-- found: 2026-12-05 08:31 | INR 1250.0-2500.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-document-PDF
-- I will share a set of scanned handwritten pages that are very clear and easy to read. I need every w
-
-## F2723 Personal AI/ML Mentorship Needed
-- found: 2026-12-05 08:31 | INR 400.0-750.0 hourly | bids: 2
-- skills: Java, Python, Machine Learning (ML), Data Mining, Data Science, NumPy
-- url: https://www.freelancer.com/projects/data-mining/Personal-Mentorship-Needed
-- I’m looking for an experienced AI/ML engineer who can guide me, step by logical step, from my curren
