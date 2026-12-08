@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 04:02 Istanbul
+updated: 2026-12-08 05:02 Istanbul
+
+## F3640 Agency Forum Posting SEO Support
+- found: 2026-12-08 05:02 | SGD 30.0-250.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Link Building, Forum Posting, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Agency-Forum-Posting-SEO-Support
+- I need ongoing SEO support for my agency clients, focused mainly on manual forum and profile posting
+
+## F3639 Student Business Guidance Needed
+- found: 2026-12-08 05:02 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Business Analysis, Business Coaching, Entrepreneurship, Business Strategy, Business Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Student-Business-Guidance-Needed
+- Hii, main ek student hu ye life bohot hi kuch sikhata hai . Main padhai k sath business v krna chati
+
+## F3638 Arbitration Representation Needed
+- found: 2026-12-08 05:02 | USD 750.0-1500.0 fixed | bids: 17
+- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Contract Management
+- url: https://www.freelancer.com/projects/legal-consultation/Arbitration-Representation-Needed
+- I need an experienced arbitrator to represent or advise me in a business contract dispute. We are cu
+
+## F3637 Redesign Quality System Site Maps
+- found: 2026-12-08 05:02 | NZD 30.0-250.0 fixed | bids: 73
+- skills: Graphic Design, Editing, Word, Visual Design
+- url: https://www.freelancer.com/projects/word/Redesign-Quality-System-Site-Maps
+- I need four Word document site maps redesigned to a clear, polished, and professional standard for i
+
+## F3636 Combine Documents in Photoshop
+- found: 2026-12-08 05:02 | CAD 10.0-30.0 fixed | bids: 47
+- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Photoshop Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-photoshop/Combine-Documents-Photoshop
+- I need documents converted or combined using Photoshop. The final files should be clean, properly or
+
+## F3635 Urgent CRA Tax Assessment Objection
+- found: 2026-12-08 05:02 | USD 500.0-705.0 fixed | bids: 24
+- skills: Accounting, Finance, Tax, Research Writing, Tax Law, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-compliance/Urgent-CRA-Tax-Assessment-Objection
+- I need urgent help correcting a CRA tax assessment or amount owing that I believe is incorrect. The 
+
+## F3634 Conservatorship Case Preparation -- 2
+- found: 2026-12-08 05:02 | USD 250.0-750.0 fixed | bids: 20
+- skills: Legal, Legal Research, Employment Law, Compliance, Legal Writing, Paralegal Services
+- url: https://www.freelancer.com/projects/legal-consultation/Conservatorship-Case-Preparation
+- I need assistance preparing and filing court forms for a new conservatorship case for an adult with 
+
+## F3633 Fresh Exclusive USA Sweepstakes Leads
+- found: 2026-12-08 05:02 | USD 30.0-250.0 fixed | bids: 5
+- skills: Internet Marketing, Sales, Marketing, Bulk Marketing, Leads, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Fresh-Exclusive-USA-Sweepstakes-Leads
+- Looking for a Reliable Sweepstakes Leads Provider (USA) Who can deliver fresh, first hit USA Sweeps
+
+## F3632 Data collector
+- found: 2026-12-08 05:02 | AUD 30.0-250.0 fixed | bids: 31
+- skills: Data Entry, Data Collection, AI Training Data
+- url: https://www.freelancer.com/projects/ai-training-data/Data-collector
+- We are looking for data collector by doing some tasks via our platform Laptop and mobile are require
+
+## F3631 Engineering Reverse Recruiter Needed
+- found: 2026-12-08 05:02 | USD 30.0-250.0 fixed | bids: 26
+- skills: Engineering, Research, Technical Writing, Mechanical Engineering, Electrical Engineering, Recruitment
+- url: https://www.freelancer.com/projects/engineering/Engineering-Reverse-Recruiter-Needed
+- I am looking for an experienced and reliable job application specialist or reverse recruiter to assi
+
+## F3630 Drive Google Traffic & Reviews to Amazon Organically
+- found: 2026-12-08 05:02 | USD 10.0-30.0 fixed | bids: 17
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Drive-Google-Traffic-Reviews-Amazon
+- I want to grow organic traffic to my Amazon listing for a health, beauty, or personal care product t
+
+## F3629 STAR Shopify E-commerce Store Setup for Ladies Fashion Boutique
+- found: 2026-12-08 05:02 | AUD 500.0-1000.0 fixed | bids: 188
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Shopify
+- url: https://www.freelancer.com/projects/ecommerce/Shopify-commerce-Store-Setup-for
+- We are a ladies fashion boutique with a physical store in Melbourne, Australia, and we need a fully 
+
+## F3628 AI-Inspired Portrait Painting
+- found: 2026-12-08 05:02 | USD 30.0-250.0 fixed | bids: 46
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Painting, AI Art Creation
+- url: https://www.freelancer.com/projects/ai-art-creation/Inspired-Portrait-Painting
+- I'm looking for a talented artist to create a realistic portrait painting inspired by an AI-generate
+
+## F3627 Natural Tamil AI Voice Cloning -- 2
+- found: 2026-12-08 05:02 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, AI Text-to-speech, AI Audio-to-audio
+- url: https://www.freelancer.com/projects/ai-audio-to-audio/Natural-Tamil-Voice-Cloning
+- I need a natural, emotionally expressive Tamil AI voice clone. The voice should sound clear, realist
 
 ## F3626 Affiliate Managers for Prediction Platform
 - found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 12
@@ -5556,21 +5640,3 @@ updated: 2026-12-08 04:02 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Creative Design
 - url: https://www.freelancer.com/projects/digital-art/ARTIST-WANTED-Digital-Coloring-Original
 - ARTIST WANTED: Digital Coloring of Original Artwork (No AI) I'm looking for a talented artist to di
-
-## F2700 STAR Full-Page Questionnaire Screenshots Needed
-- found: 2026-12-05 04:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Graphic Design, Project Management, Data Entry, Technical Writing, Report Writing, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/Full-Page-Questionnaire-Screenshots
-- Access to the site will be supplied as soon as the project starts and the task must be finished with
-
-## F2699 Long-term illustrator: redraw cartoon memes in our clean vector style (remote)
-- found: 2026-12-05 04:31 | USD 30.0-250.0 fixed | bids: 72
-- skills: Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Vector Design
-- url: https://www.freelancer.com/projects/caricature-cartoons/Long-term-illustrator-redraw-cartoon
-- Log Off is an app that helps people spend less time on their phones. When someone opens a blocked ap
-
-## F2698 Need New users registrations on new platform
-- found: 2026-12-05 04:31 | CAD 30.0-250.0 fixed | bids: 16
-- skills: Marketing, Social Media Marketing, Digital Marketing, Lead Generation, Influencer Marketing, User Experience Research
-- url: https://www.freelancer.com/projects/user-experience-research/Need-New-users-registrations-new
-- Target Jamaa app users and bring them over to our new. Some of their real users are showing on Googl
