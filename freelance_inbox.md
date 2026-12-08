@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 11:01 Istanbul
+updated: 2026-12-08 12:02 Istanbul
+
+## F3735 Polish Investor-Facing English Copy
+- found: 2026-12-08 12:02 | USD 100000.0-? fixed | bids: 4
+- skills: Copywriting, Proofreading, Marketing, Editing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Polish-Investor-Facing-English-Copy
+- I need the provided English statement refined for formal work or promotional use. The tone should be
+
+## F3734 Thoughtful Product Review Writing
+- found: 2026-12-08 12:02 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Copywriting, Research Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Thoughtful-Product-Review-Writing
+- I need support writing thoughtful, well-structured product or service reviews that clearly communica
+
+## F3733 Keepsake Card Lifestyle Images
+- found: 2026-12-08 12:02 | USD 10.0-30.0 fixed | bids: 31
+- skills: Graphic Design, Photography, Photoshop, Illustration, Photoshop Design, Creative Design
+- url: https://www.freelancer.com/projects/photography/Keepsake-Card-Lifestyle-Images
+- I need high-quality, square product images for keepsake cards as soon as possible. Each image should
+
+## F3732 SEO Expert for Website Growth
+- found: 2026-12-08 12:02 | INR 1500.0-12500.0 fixed | bids: 82
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, SEO Auditing
+- url: https://www.freelancer.com/projects/seo-auditing/SEO-Expert-for-Website-Growth
+- I need an SEO expert to assess and improve my website’s search engine performance. Please review the
+
+## F3731 NGO Website Content Writer Needed
+- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 23
+- skills: Copywriting, Project Management, SEO, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/seo/NGO-Website-Content-Writer-Needed
+- Freelance Website Content Writer Required – Kolkata We are looking for an experienced freelance con
+
+## F3730 Product or Service Content Writing
+- found: 2026-12-08 12:02 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, Content Creation
+- url: https://www.freelancer.com/projects/content-development/Product-Service-Content-Writing
+- I need content written or improved to clearly explain a product or service. The final copy should be
+
+## F3729 Natural Portrait Photo Retouching - 08/12/2026 03:33 EST
+- found: 2026-12-08 12:02 | USD 250.0-750.0 fixed | bids: 36
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Photo-Retouching-EST-40856088
+- I need portraits or headshots edited to improve lighting, colors, and skin while maintaining a natur
+
+## F3728 PowerPoint Redesign Needed
+- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Graphic Design, Powerpoint
+- url: https://www.freelancer.com/projects/powerpoint/PowerPoint-Redesign-Needed
+- I need my company's PowerPoint presentation rebuilt with my content and design reference. Requireme
+
+## F3727 Convert Handwritten Notes to PDF
+- found: 2026-12-08 12:02 | INR 1250.0-2500.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/document-checking/Convert-Handwritten-Notes-PDF-40856108
+- I need my handwritten notes transcribed into a PDF document with typed text only. Please organize th
+
+## F3726 PDF to Editable Word
+- found: 2026-12-08 12:02 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Entry, Editing, PDF, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Editable-Word-40856117
+- I need a PDF converted into an editable Microsoft Word document. The PDF contains a mix of typed pag
+
+## F3725 Boost Meesho Listings for Orders
+- found: 2026-12-08 12:02 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Boost-Meesho-Listings-for-Orders
+- I need to improve my existing Meesho product listings to generate more orders. The focus will be on 
+
+## F3724 Convert Scanned PDF to Word
+- found: 2026-12-08 12:02 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Graphic Design, Data Processing, PDF, Word, OCR, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40856131
+- I need a scanned, image-based PDF converted into a Word document. Please recreate the text, tables, 
+
+## F3723 Reach 4,000 YouTube Watch Hours
+- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 1
+- skills: SEO, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-strategy/Reach-YouTube-Watch-Hours-40856135
+- I need to complete the 4,000 public watch hours requirement for YouTube monetization using my existi
+
+## F3722 STAR Accurate Product Data Entry
+- found: 2026-12-08 12:02 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/copy-typing/Accurate-Product-Data-Entry
+- I need product data entered accurately and consistently. Please pay close attention to detail, maint
+
+## F3721 Restore MySQL 8.0.42 Write & modify Access
+- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 20
+- skills: MySQL, Database Administration, Database Development, Database Design, Database Management, Data Backup
+- url: https://www.freelancer.com/projects/database-management/Restore-MySQL-Write-modify-Access
+- MySQL 8.0.42 is currently running in read-only mode using force recovery, so I cannot modify or load
+
+## F3720 STAR Copy Paste and Data Entry
+- found: 2026-12-08 12:02 | USD 15.0-25.0 hourly | bids: 32
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Copy-Paste-Data-Entry-40855024
+- I need help with copy-paste tasks, data entry, and typing work. The work may involve copying informa
+
+## F3719 Young Aussie Voiceover for Romance Audiobook
+- found: 2026-12-08 12:02 | AUD 750.0-1500.0 fixed | bids: 7
+- skills: Audio Services, Voice Talent, Commercials, Sound Design, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/voice-acting/Young-Aussie-Voiceover-for-Romance
+- I'm seeking a young female Australian voiceover artist for a romance or young adult audiobook. The n
 
 ## F3718 Brand Awareness Marketing Campaign
 - found: 2026-12-08 11:01 | INR 750.0-1250.0 hourly | bids: 24
@@ -5580,99 +5682,3 @@ updated: 2026-12-08 11:01 Istanbul
 - skills: Python, Software Architecture, Facebook API, Automation, AI Chatbot, ChatGPT AI Integration
 - url: https://www.freelancer.com/projects/ai-agents/Custom-Meta-Agent-Setup
 - Answer customer messages on Facebook and Instagram. Create and schedule posts or ads campaigns. 
-
-## F2788 STAR PDFs into Word
-- found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Copywriting, Data Entry, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/copy-editing/PDFs-into-Word
-- I have several text-based PDFs whose content I need gathered into a single, clean Word document. Bec
-
-## F2787 Premium Gujarati Jiyaru Card Design
-- found: 2026-12-05 11:31 | INR 1500.0-12500.0 fixed | bids: 39
-- skills: Graphic Design, Illustrator, Typography, Adobe InDesign, Brochure Design, Invitation Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Premium-Gujarati-Jiyaru-Card-Design
-- I’m preparing for a Jiyaru ceremony and need a beautifully crafted Gujarati invitation card suitable
-
-## F2786 Accurate PDF-to-Word Re-typing
-- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Editing, PDF, Word, Typing, Microsoft Word
-- url: https://www.freelancer.com/projects/document-checking/Accurate-PDF-Word-typing-40851415
-- I need the text from a small, clearly printed PDF re-typed word-for-word into an editable .docx file
-
-## F2785 Looking for a Female Content Creator for Long-Term Youtube Partnership
-- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: YouTube, Fashion Modeling, Instagram, Content Creation
-- url: https://www.freelancer.com/projects/instagram/Looking-for-Female-Content-Creator
-- I am looking for a creative, confident and enthusiastic female content creator who is interested in 
-
-## F2784 Java Text Analysis Utility - 05/12/2026 02:20 EST -- 2
-- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Java, JavaScript, Python, Software Architecture, Pattern Matching, Software Development
-- url: https://www.freelancer.com/projects/java/Java-Text-Analysis-Utility-EST
-- I need a small, self-contained Java program that can read plain-text input (from a file or a string 
-
-## F2783 Shopify Store Setup for Physical Products
-- found: 2026-12-05 11:31 | INR 1500.0-12500.0 fixed | bids: 56
-- skills: Website Design, eCommerce, Shopify Templates, Shopify, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-for-Physical-40851473
-- I need a Shopify website to sell physical products. Key requirements: - Product search and filters
-
-## F2782 Indian Product Copywriting Boost
-- found: 2026-12-05 11:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Copywriting, Branding, Product Descriptions, Creative Writing, Content Writing, Content Marketing
-- url: https://www.freelancer.com/projects/branding/Indian-Product-Copywriting-Boost
-- I’m looking for a skilled copywriter who can turn our locally made Indian clothing, handmade accesso
-
-## F2781 Type My Handwritten Notes
-- found: 2026-12-05 11:31 | INR 1250.0-2500.0 hourly | bids: 10
-- skills: Data Entry, Editing, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/document-checking/Type-Handwritten-Notes-40851486
-- I have a batch of handwritten notes in English that I need typed into a Word document. I only need t
-
-## F2780 Add Brother to Family Photo
-- found: 2026-12-05 11:31 | AUD 10.0-30.0 fixed | bids: 55
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Add-Brother-Family-Photo
-- I have a lovely family portrait that’s missing one important face—my brother. I’d like you to seamle
-
-## F2779 Plain-Text PDF Re-Typing
-- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Plain-Text-PDF-Typing-40851494
-- I have a batch of PDFs that are almost entirely straight-forward text paragraphs. I need each one re
-
-## F2778 STAR Python Scraper: Business Contacts
-- found: 2026-12-05 11:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: JavaScript, Python, Data Processing, Web Scraping, Software Architecture, Data Extraction
-- url: https://www.freelancer.com/projects/beautifulsoup/Python-Scraper-Business-Contacts
-- I need a clean, well-documented Python script that can visit several websites I will share with you 
-
-## F2777 Conduct One-Hour Embedded Interview
-- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Linux, Computer Security, Technical Writing, Software Development, Jenkins, Continuous Integration
-- url: https://www.freelancer.com/projects/jenkins/Conduct-One-Hour-Embedded-Interview
-- A candidate for a mid-level Embedded Software Developer role needs to be assessed in a single, 60-mi
-
-## F2776 Polish Business Documents
-- found: 2026-12-05 11:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/article-rewriting/Polish-Business-Documents
-- I have a set of business-facing documents and a few customer-oriented emails that need a sharp rewri
-
-## F2775 Create Beginner Trading Curriculum
-- found: 2026-12-05 11:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Ghostwriting, Article Writing, Research Writing, Content Writing, Learning Management Systems (LMS), Training Development
-- url: https://www.freelancer.com/projects/instructional-design/Create-Beginner-Trading-Curriculum
-- I need a full-scale learning program that takes complete beginners from zero knowledge to confident 
-
-## F2774 STAR Data Entry Virtual Assistant Needed
-- found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Data Entry, Excel, Virtual Assistant, Web Search, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Virtual-Assistant-Needed-40851495
-- I need a detail-oriented virtual assistant who can keep my online forms, spreadsheets, and documents
-
-## F2773 Drive 2,000 AI Contest Signups
-- found: 2026-12-05 11:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Internet Marketing, Facebook Marketing, Email Marketing, Social Media Marketing, Search Engine Marketing, Growth Hacking
-- url: https://www.freelancer.com/projects/lead-generation/Drive-Contest-Signups
-- I’m running a national AI talent contest aimed squarely at students and recent graduates, and I need
