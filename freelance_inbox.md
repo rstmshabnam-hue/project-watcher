@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 15:02 Istanbul
+updated: 2026-12-08 16:02 Istanbul
+
+## F3808 Polish Business Document Grammar -- 3
+- found: 2026-12-08 16:02 | USD 8.0-15.0 hourly | bids: 17
+- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Polish-Business-Document-Grammar-40856425
+- I need a business or professional document proofread in US English. Please correct spelling and gram
+
+## F3807 Build Suryoday’s B2B Online Presence
+- found: 2026-12-08 16:02 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Internet Marketing, Research, Sales, Leads, Market Research, Email Marketing
+- url: https://www.freelancer.com/projects/business-development/Build-Suryoday-Online-Presence
+- B2B Lead Generation & Business Development Specialist Suryoday Enterprises | India & International 
+
+## F3806 On-Site Employment Vetting in Tulle
+- found: 2026-12-08 16:02 | USD 40.0-60.0 fixed | bids: 1
+- skills: Photography, Report Writing, Human Resources, Photo Editing, Business Analysis, Data Collection
+- url: https://www.freelancer.com/projects/human-resources/Site-Employment-Vetting-Tulle
+- I need an on-site employment verification visit completed at 5 Rue Dr Faugeron, 19000 Tulle, France.
+
+## F3805 Hair & Beauty Product Descriptions
+- found: 2026-12-08 16:02 | INR 1500.0-12500.0 fixed | bids: 36
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Hair-Beauty-Product-Descriptions
+- I need clear, engaging product descriptions for my hair and beauty products to use on my website or 
+
+## F3804 DL Flyer for Blue Mountains Tours
+- found: 2026-12-08 16:02 | AUD 30.0-250.0 fixed | bids: 144
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/content-creation/Flyer-for-Blue-Mountains-Tours
+- I need a compelling DL flyer that encourages people to book one of my three Sydney to Blue Mountains
+
+## F3803 Beginner-Friendly Lecture Notes
+- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 22
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Typing
+- url: https://www.freelancer.com/projects/writing/Beginner-Friendly-Lecture-Notes-40856423
+- I need clear, well-structured lecture notes designed for beginners. The content should use simple la
+
+## F3802 Write an Engaging Beginner Story
+- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Write-Engaging-Beginner-Story
+- I need a beginner-friendly story written with clear, engaging language and a simple, well-structured
+
+## F3801 Convert PDF to Editable Word
+- found: 2026-12-08 16:02 | INR 1250.0-2500.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Proofreading, Technical Writing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40856438
+- I need a normal PDF with selectable text converted into a fully editable Microsoft Word document. Pl
+
+## F3800 HOT STAR Ketik Ulang PDF ke Word
+- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 2
+- skills: Copywriting, Data Entry, Excel, Report Writing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Ketik-Ulang-PDF-Word-40856449
+- Saya membutuhkan dokumen hasil scan/foto untuk diketik ulang secara manual ke Microsoft Word. Isi te
+
+## F3799 STAR Daily Virtual Assistant Support - 08/12/2026 07:23 EST
+- found: 2026-12-08 16:02 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Research, Excel, Customer Support, Virtual Assistant, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Daily-Virtual-Assistant-Support-EST
+- I need ongoing daily virtual assistant support focused on email and calendar management, along with 
+
+## F3798 Entry level content writers and article writers needed
+- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-article-40856435
+- I need entry-level content and article writers to create news or opinion articles focused on lifesty
+
+## F3797 STAR Virtual Assistant Needed - Check Proposal Carefully
+- found: 2026-12-08 16:02 | USD 2.0-8.0 hourly | bids: 9
+- skills: Project Management, Data Entry, Excel, Virtual Assistant, Web Search, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-Needed-Check-Proposal
+- I am looking for a reliable Virtual Assistant to help with daily administrative tasks. This is a l
+
+## F3796 Fashion E-commerce Launch Manager Needed
+- found: 2026-12-08 16:02 | USD 30.0-250.0 fixed | bids: 37
+- skills: Marketing, Fashion Design, Business Plans, Business Analysis, Market Research, Shopify
+- url: https://www.freelancer.com/projects/fashion-design/Fashion-commerce-Launch-Manager-Needed
+- Looking for a Long-Term Fashion & E-commerce Business Manager — Starting From Zero I am preparing t
 
 ## F3795 Facebook Ads for Trading Software
 - found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 20
@@ -5682,117 +5760,3 @@ updated: 2026-12-08 15:02 Istanbul
 - skills: Proofreading, Research Writing, English Grammar, Linguistics
 - url: https://www.freelancer.com/projects/english-grammar/Native-English-writer-inventory-rule
 - Small, well-defined writing task for a NATIVE English writer with a strong command of formal written
-
-## F2848 Facebook & IG Sales post
-- found: 2026-12-05 15:31 | USD 30.0-250.0 fixed | bids: 62
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Creative Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Facebook-Sales-post
-- I run a local, in-person service business and I need a results-driven social media push that convert
-
-## F2847 Facebook Ads + Coaching
-- found: 2026-12-05 15:31 | AUD 2.0-8.0 hourly | bids: 29
-- skills: Facebook Marketing, Advertising, Ad Planning & Buying, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-Coaching
-- I need a facebook campaign setup and managed I dont have any visuals or ad creatives yet I might als
-
-## F2846 Door Inquiry Task -- 2
-- found: 2026-12-05 15:31 | GBP 20.0-250.0 fixed | bids: 2
-- skills: Customer Support, Public Relations, Customer Service, Public Speaking, Conflict Resolution
-- url: https://www.freelancer.com/projects/customer-support/Door-Inquiry-Task
-- I need a female in England near north London area. to knock on my old front door and ask a simple qu
-
-## F2845 Text PDF to Word Conversion
-- found: 2026-12-05 15:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Editing, PDF, Word, OCR, Word Processing
-- url: https://www.freelancer.com/projects/adobe-acrobat/Text-PDF-Word-Conversion-40851719
-- I have a set of text-based PDFs—each with fully selectable text—that I need moved into Word (.docx) 
-
-## F2844 Create a Captivating Picture Book for Kids
-- found: 2026-12-05 15:31 | AUD 250.0-750.0 fixed | bids: 40
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/caricature-cartoons/Create-Captivating-Picture-Book-for
-- I'm looking for a talented illustrator and writer to create a picture book for young children aged 3
-
-## F2843 Traditional House Elevation Color Palette
-- found: 2026-12-05 15:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Graphic Design, Photoshop, Home Design, Illustration, Interior Design, SketchUp
-- url: https://www.freelancer.com/projects/graphic-design/Traditional-House-Elevation-Color
-- I need a thoughtful color proposal for my home’s front elevation. The vibe I’m after is warm and tra
-
-## F2842 Remote IT & Network Support
-- found: 2026-12-05 15:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: System Admin, Troubleshooting, Cisco, Technical Support, Desktop Support, Windows Server
-- url: https://www.freelancer.com/projects/troubleshooting/Remote-Network-Support
-- I need a dependable technician who can jump in remotely and resolve day-to-day network, Wi-Fi, and i
-
-## F2841 Exact Handwriting Transcription to Word
-- found: 2026-12-05 15:31 | INR 1250.0-2500.0 hourly | bids: 11
-- skills: Data Entry, Proofreading, Transcription, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Exact-Handwriting-Transcription-Word
-- I have a set of clear handwritten pages that I need reproduced in Microsoft Word exactly as they app
-
-## F2840 Herbal Hair Growth Oil Development
-- found: 2026-12-05 15:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Market Research, Label Design, Marketing Strategy, Packaging Design, Product Development
-- url: https://www.freelancer.com/projects/product-development/Herbal-Hair-Growth-Oil-Development
-- I'm seeking an experienced herbal cosmetic formulator to create a specialized hair growth oil. The p
-
-## F2839 Tech Copywriting for Customer Engagement
-- found: 2026-12-05 15:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Article Writing, Creative Writing, Content Writing, Social Media Marketing, Marketing Strategy, SEO Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Tech-Copywriting-for-Customer-Engagement
-- I run a technology-focused service and need fresh words that turn everyday readers into curious, pay
-
-## F2838 Italy Bridge Components Factory Audit
-- found: 2026-12-05 15:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Project Management, Engineering, Manufacturing, Report Writing, ISO9001, Process Validation
-- url: https://www.freelancer.com/projects/factory-audit/Italy-Bridge-Components-Factory-Audit
-- Project Title: On-Site Factory Audit & Technical Assessment in Italy (Bridge Bearings & Expansion J
-
-## F2837 Comprehensive Photo Restoration & Editing
-- found: 2026-12-05 15:31 | INR 75000.0-150000.0 fixed | bids: 6
-- skills: Graphic Design, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/image-processing/Comprehensive-Photo-Restoration-Editing
-- Several treasured photographs need careful digital restoration. Each image shows visible scratches, 
-
-## F2836 Quick $10 Promotional Post
-- found: 2026-12-05 15:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Copywriting, Blog, Article Writing, Content Writing, Content Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/Quick-Promotional-Post
-- I’m after a single, persuasive blog article that shines a light on my product/service and motivates 
-
-## F2835 SMTP Setup & Email Deliverability Specialist (Purchase, DNS Auth & Handover)
-- found: 2026-12-05 15:31 | USD 50.0-150.0 fixed | bids: 1
-- skills: System Admin, Linux, Technical Support, DNS, Web Hosting, Email Marketing
-- url: https://www.freelancer.com/projects/smtp/SMTP-Setup-Email-Deliverability
-- I am looking for an experienced email infrastructure and SMTP specialist to set up a reliable SMTP s
-
-## F2834 STAR Amazon & Flipkart Bulk Listings
-- found: 2026-12-05 15:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Excel, eBay, Inventory Management, Compliance
-- url: https://www.freelancer.com/projects/amazon/Amazon-Flipkart-Bulk-Listings
-- I’m ready to expand my catalogue onto both Amazon and Flipkart and need someone who can turn the pro
-
-## F2833 Run 2D (20X20 cm^2 square cavity) PCM Ansys Fluent solidification Simulation
-- found: 2026-12-05 15:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Engineering, CAD/CAM, Mechanical Engineering, Finite Element Analysis, Thermal Analysis, Simulation
-- url: https://www.freelancer.com/projects/ansys/Run-square-cavity-PCM-Ansys
-- The complete Workbench setup for a transient 2-D phase-change-material study is ready to go—geometry
-
-## F2832 Esteem Projects Pvt Ltd
-- found: 2026-12-05 15:31 | INR 37500.0-75000.0 fixed | bids: 6
-- skills: Project Management, Engineering, Electronics, Electrical Engineering, PCB Layout, Technical Documentation
-- url: https://www.freelancer.com/projects/technical-documentation/Esteem-Projects-Pvt-Ltd
-- I’m midway through detailed engineering on an oil and gas facility and need an experienced instrumen
-
-## F2831 Social Media Copywriting & Ad Captions
-- found: 2026-12-05 15:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Branding, Advertising, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertising/Social-Media-Copywriting-Captions
-- I’m refreshing my marketing channels and need an experienced copywriter to craft engaging social med
-
-## F2830 Edutech Monitor Sales Partner__Commission Basis (India ONLY – Educational Institutions Market) -- 3
-- found: 2026-12-05 15:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Sales, Field Sales, Lead Generation, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/sales/Edutech-Monitor-Sales-Partner-Commission-40851745
-- Sales Partner (Commission) · Field / Remote · India · Uncapped earnings We don't sell school softw
