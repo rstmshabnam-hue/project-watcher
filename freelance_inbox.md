@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 05:02 Istanbul
+updated: 2026-12-08 06:01 Istanbul
+
+## F3646 STAR Shopify Store Refinement
+- found: 2026-12-08 06:01 | USD 30.0-250.0 fixed | bids: 184
+- skills: Website Design, HTML, Shopify Templates, Shopify, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Refinement-40855565
+- I'm looking for a skilled Shopify expert to help finalize and polish my store. Key areas to addres
+
+## F3645 Restore and Sharpen Old Photo
+- found: 2026-12-08 06:01 | USD 25.0-75.0 fixed | bids: 94
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/photo-restoration/Restore-Sharpen-Old-Photo
+- I need a high-resolution scan of an old photo restored to look sharper and clearer. Please reduce bl
+
+## F3644 Bulk Import Wix Products to anothe Wix site
+- found: 2026-12-08 06:01 | AUD 30.0-250.0 fixed | bids: 155
+- skills: SEO, Website Management, Wix, Web Development, Website Optimization, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/seo/Bulk-Import-Wix-Products-anothe
+- i have 2 wix stores, when i export csv product files from 1 site to the other it has an error. Job:
+
+## F3643 Cleaning Staff for rental
+- found: 2026-12-08 06:01 | USD 400.0-750.0 fixed | bids: 0
+- skills: Training, Inventory Management, Housework, House Cleaning, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/house-cleaning/Cleaning-Staff-for-rental
+- I’m accepting applications from motivated individuals ready to work and learn in hotel or short-term
+
+## F3642 Personal Errands and Appointment Assistant
+- found: 2026-12-08 06:01 | USD 250.0-750.0 fixed | bids: 8
+- skills: Research, Customer Support, Virtual Assistant, Research Writing, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Personal-Errands-Appointment-Assistant
+- I need a reliable, trustworthy assistant to help with simple daily errands, personal tasks, organizi
+
+## F3641 STAR Ghostwriter Needed — AI Predictive Maintenance Book for Automotive & Heavy Machinery
+- found: 2026-12-08 06:01 | USD 100.0-300.0 fixed | bids: 45
+- skills: Research, Proofreading, Technical Writing, Editing, Ghostwriting, eBooks
+- url: https://www.freelancer.com/projects/ghostwriting/Ghostwriter-Needed-Predictive
+- Description: I'm publishing a nonfiction book on Amazon: AI Predictive Maintenance Governance Framew
 
 ## F3640 Agency Forum Posting SEO Support
 - found: 2026-12-08 05:02 | SGD 30.0-250.0 fixed | bids: 5
@@ -5616,27 +5652,3 @@ updated: 2026-12-08 05:02 Istanbul
 - skills: Research, Article Writing, Content Writing, SEO Writing
 - url: https://www.freelancer.com/projects/content-writing/Human-writer-for-home-improvement
 - I own a home-improvement content site (DaylifeNecessities.com) and need a human writer to fully rewr
-
-## F2704 TriNetX Cardiovascular Outcomes Analysis
-- found: 2026-12-05 05:31 | USD 30.0-250.0 fixed | bids: 34
-- skills: Statistics, SAS, R Programming Language, Statistical Analysis, SPSS Statistics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/TriNetX-Cardiovascular-Outcomes-Analysis
-- I am an internal-medicine physician planning a retrospective cardiovascular outcomes study using the
-
-## F2703 Professional Email Writing Assistant
-- found: 2026-12-05 05:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: Copywriting, Editing, Virtual Assistant, Resumes, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Professional-Email-Writing-Assistant
-- I’m looking for a sharp virtual assistant who can take the stress out of my inbox. Most of my time i
-
-## F2702 STAR Document Evaluation Platform
-- found: 2026-12-05 05:31 | INR 37500.0-75000.0 fixed | bids: 31
-- skills: Python, Nginx, OCR, PostgreSQL, Typescript, Docker
-- url: https://www.freelancer.com/projects/postgresql/Document-Evaluation-Platform
-- Scope of Work – Document Evaluation Platform Overview We need a freelance full-stack developer to b
-
-## F2701 ARTIST WANTED: Digital Coloring of Original Artwork (No AI)
-- found: 2026-12-05 05:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Creative Design
-- url: https://www.freelancer.com/projects/digital-art/ARTIST-WANTED-Digital-Coloring-Original
-- ARTIST WANTED: Digital Coloring of Original Artwork (No AI) I'm looking for a talented artist to di
