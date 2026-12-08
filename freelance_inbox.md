@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 20:02 Istanbul
+updated: 2026-12-08 21:01 Istanbul
+
+## F3874 Business Blog Articles for Small Businesses
+- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-Blog-Articles-for-Small
+- I need informative blog articles focused on business and marketing topics for small business owners.
+
+## F3873 Economics Research Paper for Publication
+- found: 2026-12-08 21:01 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Research, Proofreading, Report Writing, Article Writing, Research Writing, Economics
+- url: https://www.freelancer.com/projects/academic-writing/Economics-Research-Paper-for-Publication
+- I need an economics research paper written from scratch and prepared for scopus indexed journal with
+
+## F3872 European Lifestyle Content Writers
+- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/European-Lifestyle-Content-Writers
+- I need engaging website or blog articles for readers across Europe, focused on lifestyle, health, or
+
+## F3871 Write a Clear Task Description
+- found: 2026-12-08 21:01 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Copywriting, Project Management, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Write-Clear-Task-Description
+- I need help creating a clear, professional task description for a freelancer project. The final desc
+
+## F3870 Seeking a Songwriter for My Son’s Birthday
+- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 10
+- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Music Management
+- url: https://www.freelancer.com/projects/music-production/Seeking-Songwriter-for-Son-Birthday
+- I’m looking for an experienced songwriter or composer to create a personalized song for my son’s bir
+
+## F3869 STAR Shopify Store Redesign for Increased Sales
+- found: 2026-12-08 21:01 | USD 30.0-250.0 fixed | bids: 316
+- skills: Website Design, eCommerce, HTML, Shopify, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Shopify-Store-Redesign-for-Increased
+- I'm looking for an experienced Shopify developer to remodel my existing website. The goal is to incr
+
+## F3868 Ten-Day Computer Setup Support
+- found: 2026-12-08 21:01 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Troubleshooting, Mac OS, Technical Support, Desktop Support, Helpdesk, Computer Repair
+- url: https://www.freelancer.com/projects/pc-repair/Ten-Day-Computer-Setup-Support
+- I need IT support for 10 days to set up and configure desktop or laptop computers. The work will foc
+
+## F3867 European Mystery Chapter Book
+- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 55
+- skills: Proofreading, Editing, Ghostwriting, eBooks, Illustration, Book Writing
+- url: https://www.freelancer.com/projects/editing/European-Mystery-Chapter-Book
+- I need an engaging chapter book for ages 8–12 centered on a mystery to solve in a European place. Th
+
+## F3866 Online High School Chemistry Tutoring
+- found: 2026-12-08 21:01 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Education & Tutoring, Chemical Engineering, Research Writing, Physics, Academic Writing, Writing
+- url: https://www.freelancer.com/projects/academic-writing/Online-High-School-Chemistry-Tutoring
+- I need online chemistry tutors to support high school students through chat and written explanations
+
+## F3865 Drive Donations Through Digital Marketing
+- found: 2026-12-08 21:01 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Project Management, Facebook Marketing, Fundraising, Social Media Marketing, Search Engine Marketing, Instagram
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Donations-Through-Digital
+- We are looking for a performance-oriented digital marketing agency or independent professional to pa
+
+## F3864 Western Europe Job Description Writer
+- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Advertising, Article Writing, Product Descriptions, Recruitment, Creative Writing
+- url: https://www.freelancer.com/projects/recruitment/Western-Europe-Job-Description-Writer
+- I need engaging job descriptions for Retail, hospitality and service roles across Western Europe. Ea
+
+## F3863 Professional Residential 2D Floor Plans
+- found: 2026-12-08 21:01 | USD 30.0-250.0 fixed | bids: 90
+- skills: Building Architecture, AutoCAD, Interior Design, Building Design, 2D Drawing
+- url: https://www.freelancer.com/projects/2d-drawing/Professional-Residential-Floor-Plans
+- I need professional, accurate 2D floor plans prepared for a residential property. The drawings shoul
+
+## F3862 Build Immigration Firm Wikidata Profile
+- found: 2026-12-08 21:01 | USD 20.0-300.0 fixed | bids: 28
+- skills: Legal, Data Entry, Legal Research, Website Management, Content Writing, Legal Writing
+- url: https://www.freelancer.com/projects/legal-research/Build-Immigration-Firm-Wikidata-Profile
+- I need structured, well-sourced information added to Wikidata for my immigration law firm, with a fo
+
+## F3861 STAR Remote Virtual Assistant for Trustbase
+- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 35
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Time Management, Internet Research
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Virtual-Assistant-for-Trustbase
+- # Remote Virtual Assistant – Trustbase **Employment Type:** Part-Time **Work Arrangement:** Fully
+
+## F3860 STAR Scrape Local Electrical Inspectors
+- found: 2026-12-08 21:01 | AUD 8.0-15.0 hourly | bids: 34
+- skills: Excel, Web Scraping, Web Search, Data Mining, Scrapy, Data Scraping
+- url: https://www.freelancer.com/projects/data-scraping/Scrape-Local-Electrical-Inspectors
+- I need a directory of electrical inspection businesses collected for one specific city or town. For 
 
 ## F3859 Gain 80K US Instagram Followers
 - found: 2026-12-08 20:02 | USD 10.0-30.0 fixed | bids: 5
@@ -5640,63 +5730,3 @@ updated: 2026-12-08 20:02 Istanbul
 - skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Creative Writing, Visual Design
 - url: https://www.freelancer.com/projects/creative-writing/Mars-Odyssey-Story-Visual-Plan
 - I’m an AI developer preparing a science-fiction film that explores our Solar System through the lens
-
-## F2919 Senior Power Control Hardware Consultant
-- found: 2026-12-05 20:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/circuit-design/Senior-Power-Control-Hardware-Consultant
-- I’m an embedded developer ready to kick-off a new power- or motor-control device and I want a fresh,
-
-## F2918 PDF to Word Typing ₹50
-- found: 2026-12-05 20:31 | USD 10.0-30.0 fixed | bids: 19
-- skills: PDF, Word, Microsoft Office, Typing, Microsoft Word
-- url: https://www.freelancer.com/projects/pdf/PDF-Word-Typing-40852005
-- I have a PDF made up of plain-text paragraphs and a handful of images and logos. I need every page r
-
-## F2917 PDF to Word Typing ₹50 - 05/12/2026 11:41 EST
-- found: 2026-12-05 20:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: PDF, Word, Microsoft Office, Typing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-office/PDF-Word-Typing-EST
-- I have a PDF made up of plain-text paragraphs and a handful of images and logos. I need every page r
-
-## F2916 STAR Locate Krohn Family Vital Records
-- found: 2026-12-05 20:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: Data Entry, Research, Excel, Transcription, Research Writing, Genealogy
-- url: https://www.freelancer.com/projects/genealogy/Locate-Krohn-Family-Vital-Records
-- I need a skilled genealogical researcher to track down the key vital records for my great-grandparen
-
-## F2915 Type Handwritten Notes into Text
-- found: 2026-12-05 20:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Proofreading, Transcription, Data Management, Content Verification
-- url: https://www.freelancer.com/projects/data-entry/Type-Handwritten-Notes-into-Text-40852021
-- I have a collection of handwritten notes that I need converted into a clean, error-free plain text f
-
-## F2914 Apparel Tech Developer for Casual Wear
-- found: 2026-12-05 20:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Graphic Design, CAD/CAM, Fashion Design, Product Design, Pattern Making, Textile Engineering
-- url: https://www.freelancer.com/projects/pattern-making/Apparel-Tech-Developer-for-Casual
-- I'm looking for an experienced apparel technical developer to bring my casual everyday wear ideas to
-
-## F2913 STAR Drill Intersect Report Visualisation - More development to existing app
-- found: 2026-12-05 20:31 | AUD 10.0-30.0 fixed | bids: 41
-- skills: Python, Visual Basic, Data Processing, Excel, Software Architecture, Business Intelligence
-- url: https://www.freelancer.com/projects/visual-basic/Drill-Intersect-Report-Visualisation
-- The price is $35 AUD, please DONT ask for more. If you cant do the work for $30, dont apply for the 
-
-## F2912 STAR Complete Shopify Store Setup and Payments
-- found: 2026-12-05 20:31 | INR 600.0-1500.0 fixed | bids: 42
-- skills: Website Design, HTML, Shopify Templates, Shopify, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/payment-gateway-integration/Complete-Shopify-Store-Setup-Payments
-- I need a Shopify professional to build a brand-new store that sells physical products which will be 
-
-## F2911 HOT STAR Urgent Teams App & Copilot Integration
-- found: 2026-12-05 20:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Cloud Computing, Azure, Agile Development, Software Development, OAuth, Continuous Integration
-- url: https://www.freelancer.com/projects/microsoft-graph/Urgent-Teams-App-Copilot-Integration
-- **Urgent: Microsoft Teams App + Copilot Studio Developer (2-Day Project)** I'm building a custom Mi
-
-## F2910 Custom Air-Ticketing CRM Build
-- found: 2026-12-05 20:31 | INR 12500.0-37500.0 fixed | bids: 36
-- skills: Website Design, CRM, Digital Marketing
-- url: https://www.freelancer.com/projects/crm/Custom-Air-Ticketing-CRM-Build
-- I’m looking for a developer who can build a focused air-ticketing CRM that lets my team manage custo
