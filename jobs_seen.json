@@ -822,132 +822,24 @@
 "li:4499830373": 1796725903,
 "li:4499856090": 1796725903,
 "li:4499833408": 1796725903,
-"li:4496424055": 1796725903
+"li:4496424055": 1796725903,
+"li:4499856586": 1796733069,
+"li:4497408455": 1796733069,
+"li:4497424103": 1796733069,
+"li:4497424996": 1796733069,
+"li:4496884031": 1796733069,
+"li:4497408020": 1796733069,
+"li:4496852692": 1796733069,
+"li:4497418653": 1796733069,
+"li:4417702534": 1796733069,
+"li:4499821619": 1796733069,
+"li:4497414816": 1796733069,
+"li:4498488964": 1796733069
 },
-"counter": 667,
-"last_run": 1796725903.7598972,
+"counter": 679,
+"last_run": 1796733069.8903508,
 "initialized": true,
 "sent": [
-{
-"num": "J368",
-"title": "District Commercial Manager",
-"company": "Philip Morris International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495133547",
-"location": "Istanbul, Türkiye",
-"t": 1796234483,
-"asian": false
-},
-{
-"num": "J369",
-"title": "Sales Operations Executive (FMCG)",
-"company": "MINDPICKED",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495412233",
-"location": "Istanbul, Türkiye",
-"t": 1796234483,
-"asian": false
-},
-{
-"num": "J370",
-"title": "Dijital Kampanyalar Uzmanı",
-"company": "AÇEV - Anne Çocuk Eğitim Vakfı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495185975",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1796234483,
-"asian": false
-},
-{
-"num": "J371",
-"title": "B2B Satış ve İş Geliştirme Uzmanı",
-"company": "Oto Stüdyo 360",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495106061",
-"location": "Türkiye",
-"t": 1796234483,
-"asian": false
-},
-{
-"num": "J372",
-"title": "YURT DIŞI KANAL SATIŞ YÖNETİCİSİ - ANKARA - YAZILIM SEKTÖRÜ",
-"company": "Michael Page",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495401156",
-"location": "Ankara, Ankara, Türkiye",
-"t": 1796234483,
-"asian": false
-},
-{
-"num": "J373",
-"title": "BD Specialist – Turkey (Remote)",
-"company": "TradeInt | Trade Intelligence Global",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495195435",
-"location": "Türkiye",
-"t": 1796234483,
-"asian": false
-},
-{
-"num": "J374",
-"title": "Account Executive",
-"company": "BAT",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4488682319",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796241676,
-"asian": false
-},
-{
-"num": "J375",
-"title": "MARKA MÜDÜR YARDIMCISI",
-"company": "Biota Laboratuvarları Kariyer",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495142455",
-"location": "Istanbul, Türkiye",
-"t": 1796241676,
-"asian": false
-},
-{
-"num": "J376",
-"title": "Satış Sorumlusu",
-"company": "İş ve Çözüm Danışmanlık",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495190716",
-"location": "Konya, Konya, Türkiye",
-"t": 1796241676,
-"asian": false
-},
-{
-"num": "J377",
-"title": "İngilizce-Rusça Bilen Medikal Danışman",
-"company": "Lema Dental Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495178999",
-"location": "Istanbul, Türkiye",
-"t": 1796256076,
-"asian": false
-},
-{
-"num": "J378",
-"title": "Inside Sales Specialist (Dell)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4480093356",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796263275,
-"asian": false
-},
-{
-"num": "J379",
-"title": "销售经理",
-"company": "BODUO International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497865821",
-"location": "Istanbul, Türkiye",
-"t": 1796270476,
-"asian": false
-},
 {
 "num": "J380",
 "title": "Marka Müdürü Yardımcısı",
@@ -3826,6 +3718,126 @@
 "url": "https://www.linkedin.com/jobs/view/4496424055",
 "location": "Greater Istanbul",
 "t": 1796725903,
+"asian": false
+},
+{
+"num": "J668",
+"title": "Account Manager",
+"company": "Inforte Bilişim",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499856586",
+"location": "Istanbul, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J669",
+"title": "Account Manager",
+"company": "Devotel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497408455",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796733069,
+"asian": true
+},
+{
+"num": "J670",
+"title": "Key Account Manager - Türkiye",
+"company": "Hasbro",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497424103",
+"location": "Istanbul, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J671",
+"title": "Kilit Müşteri Yöneticisi",
+"company": "Carex Sweden",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497424996",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796733069,
+"asian": true
+},
+{
+"num": "J672",
+"title": "Batı Marmara Ev Dışı Tüketim Müşteri Yöneticisi",
+"company": "Migros Ticaret",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496884031",
+"location": "Beşiktaş, Istanbul, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J673",
+"title": "Qnb First Müşteri İlişkileri Yöneticisi",
+"company": "QNB Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497408020",
+"location": "Bakırköy, Istanbul, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J674",
+"title": "Anadolu 1 Bölgesi / Ticari Müşteri İlişkileri Yöneticisi",
+"company": "TEB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496852692",
+"location": "Istanbul, Türkiye",
+"t": 1796733069,
+"asian": true
+},
+{
+"num": "J675",
+"title": "Satış Destek Uzmanı",
+"company": "Tack TMI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497418653",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J676",
+"title": "Air Freight Business Development Manager",
+"company": "DP World",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4417702534",
+"location": "Greater Istanbul",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J677",
+"title": "Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499821619",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J678",
+"title": "Satış Pozisyonları",
+"company": "Boreas Hotel Trademark Collection by Wyndham",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497414816",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1796733069,
+"asian": false
+},
+{
+"num": "J679",
+"title": "Sales Executive",
+"company": "Kraft Heinz",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498488964",
+"location": "Istanbul, Türkiye",
+"t": 1796733069,
 "asian": false
 }
 ]

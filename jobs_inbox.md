@@ -1,5 +1,53 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 13:31 Istanbul
+updated: 2026-12-08 15:31 Istanbul
+
+## J679 Sales Executive
+- Kraft Heinz | Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4498488964
+
+## J678 Satış Pozisyonları
+- Boreas Hotel Trademark Collection by Wyndham | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4497414816
+
+## J677 Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4499821619
+
+## J676 Air Freight Business Development Manager
+- DP World | Greater Istanbul | LinkedIn remote | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4417702534
+
+## J675 Satış Destek Uzmanı
+- Tack TMI | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4497418653
+
+## J674 Anadolu 1 Bölgesi / Ticari Müşteri İlişkileri Yöneticisi (Asian side)
+- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4496852692
+
+## J673 Qnb First Müşteri İlişkileri Yöneticisi
+- QNB Türkiye | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4497408020
+
+## J672 Batı Marmara Ev Dışı Tüketim Müşteri Yöneticisi
+- Migros Ticaret | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4496884031
+
+## J671 Kilit Müşteri Yöneticisi (Asian side)
+- Carex Sweden | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4497424996
+
+## J670 Key Account Manager - Türkiye
+- Hasbro | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4497424103
+
+## J669 Account Manager (Asian side)
+- Devotel | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4497408455
+
+## J668 Account Manager
+- Inforte Bilişim | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
+- url: https://www.linkedin.com/jobs/view/4499856586
 
 ## J667 Proje Satış ve İş Geliştirme Uzmanı
 - ASEO Design | Greater Istanbul | LinkedIn | found 2026-12-08 13:31
@@ -1152,51 +1200,3 @@ updated: 2026-12-08 13:31 Istanbul
 ## J380 Marka Müdürü Yardımcısı
 - Ajinomoto Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-03 07:01
 - url: https://www.linkedin.com/jobs/view/4495189376
-
-## J379 销售经理
-- BODUO International | Istanbul, Türkiye | LinkedIn | found 2026-12-03 07:01
-- url: https://www.linkedin.com/jobs/view/4497865821
-
-## J378 Inside Sales Specialist (Dell)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 05:01
-- url: https://www.linkedin.com/jobs/view/4480093356
-
-## J377 İngilizce-Rusça Bilen Medikal Danışman
-- Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-03 03:01
-- url: https://www.linkedin.com/jobs/view/4495178999
-
-## J376 Satış Sorumlusu
-- İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-02 23:01
-- url: https://www.linkedin.com/jobs/view/4495190716
-
-## J375 MARKA MÜDÜR YARDIMCISI
-- Biota Laboratuvarları Kariyer | Istanbul, Türkiye | LinkedIn | found 2026-12-02 23:01
-- url: https://www.linkedin.com/jobs/view/4495142455
-
-## J374 Account Executive
-- BAT | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-02 23:01
-- url: https://www.linkedin.com/jobs/view/4488682319
-
-## J373 BD Specialist – Turkey (Remote)
-- TradeInt | Trade Intelligence Global | Türkiye | LinkedIn remote | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4495195435
-
-## J372 YURT DIŞI KANAL SATIŞ YÖNETİCİSİ - ANKARA - YAZILIM SEKTÖRÜ
-- Michael Page | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4495401156
-
-## J371 B2B Satış ve İş Geliştirme Uzmanı
-- Oto Stüdyo 360 | Türkiye | LinkedIn remote | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4495106061
-
-## J370 Dijital Kampanyalar Uzmanı
-- AÇEV - Anne Çocuk Eğitim Vakfı | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4495185975
-
-## J369 Sales Operations Executive (FMCG)
-- MINDPICKED | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4495412233
-
-## J368 District Commercial Manager
-- Philip Morris International | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4495133547
