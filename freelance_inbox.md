@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 22:01 Istanbul
+updated: 2026-12-08 23:01 Istanbul
+
+## F3899 San Jose Employment Verification
+- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 2
+- skills: Website Design, Graphic Design, Photography, Data Processing, Data Entry, Word
+- url: https://www.freelancer.com/projects/photography/San-Jose-Employment-Verification
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- Ve
+
+## F3898 Skincare Label Design
+- found: 2026-12-08 23:01 | INR 1500.0-12500.0 fixed | bids: 33
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Skincare-Label-Design
+- I need a professionally designed label for a skincare product in the beauty or personal care categor
+
+## F3897 TikTok Shop Organic Growth Manager
+- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 50
+- skills: Internet Marketing, SEO, Link Building, Marketing, Affiliate Marketing, Shopify
+- url: https://www.freelancer.com/projects/affiliate-marketing/TikTok-Shop-Organic-Growth-Manager
+- We are an established U.S.-based e-commerce company seeking an experienced TikTok Shop manager to gr
+
+## F3896 Wedding Photo Enhancement
+- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 137
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Enhancement
+- I need a skilled photo editor to enhance wedding photos of the bride. Requirements: - Body and dre
+
+## F3895 Reader Enthusiast 31 - 3
+- found: 2026-12-08 23:01 | USD 10.0-30.0 fixed | bids: 22
+- skills: Proofreading, Editing, Ghostwriting, Research Writing, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/book-writing/Reader-Enthusiast-40856975
+- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
+
+## F3894 STAR Modern Responsive Business Landing Page (Urgent Needed)
+- found: 2026-12-08 23:01 | USD 10.0-30.0 fixed | bids: 64
+- skills: Website Design, Graphic Design, SEO, UX / User Experience, UI / User Interface, Full Stack Development
+- url: https://www.freelancer.com/projects/web-design/Modern-Responsive-Business-Landing-Page
+- I need a polished, modern landing page for a professional or business services company. The page sho
+
+## F3893 STAR Online Form Data Entry
+- found: 2026-12-08 23:01 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Data Processing, Excel, Data Analysis, Data Integration, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-management/Online-Form-Data-Entry-40856936
+- I need help transferring information that currently lives in various online forms into my internal w
+
+## F3892 Buat Profil Portofolio Profesional
+- found: 2026-12-08 23:01 | USD 250.0-750.0 fixed | bids: 2
+- skills: Graphic Design, Data Entry, Content Writing, Digital Marketing, Social Media Management, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Buat-Profil-Portofolio-Profesional
+- Saya ingin mulai menghasilkan uang melalui platform ini dan membutuhkan bantuan untuk membuat profil
+
+## F3891 Referral partner wanted: Shopify retention app, 25% for 6 months
+- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 57
+- skills: Website Design, Internet Marketing, Sales, Marketing, Shopify Templates, Affiliate Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Referral-partner-wanted-Shopify
+- Referral partner wanted: Shopify retention app, 25% for 6 months Deepread (https://apps.shopify.com
+
+## F3890 The Last Heir: a memoir
+- found: 2026-12-08 23:01 | USD 250.0-750.0 fixed | bids: 28
+- skills: Editing, Ghostwriting, Fiction, Screenwriting, Creative Writing, Writing Tutoring
+- url: https://www.freelancer.com/projects/conflict-resolution/The-Last-Heir-memoir
+- I need my published book adapted into a polished limited series pilot script for submission to a stu
+
+## F3889 SEO für besseres Google-Ranking
+- found: 2026-12-08 23:01 | EUR 30.0-250.0 fixed | bids: 56
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/SEO-besseres-Google-Ranking
+- Ich möchte das Suchmaschinenmarketing und Ranking meiner Unternehmenswebsite mit Dienstleistungen ve
+
+## F3888 Publication Facebook sur l’IA Google
+- found: 2026-12-08 23:01 | USD 250.0-750.0 fixed | bids: 25
+- skills: Graphic Design, Social Media Marketing, Content Creation, AI Content Creation, AI Research, AI Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/Publication-Facebook-sur-Google
+- Je souhaite créer une publication Facebook claire et informative à partir de ce sujet sur l’intégrat
+
+## F3887 STAR Profesor de Claude AI y Automatización
+- found: 2026-12-08 23:01 | EUR 12.0-18.0 hourly | bids: 42
+- skills: AI Model Development, AI Development, AI Integration, AI Strategy, AI Training Data
+- url: https://www.freelancer.com/projects/ai-model-development/Profesor-Claude-Automatizaci
+- Busco profesor particular de Claude AI y automatización empresarial 3 horas semanales Soy empresario
 
 ## F3886 Family Photo Refinement
 - found: 2026-12-08 22:01 | USD 10.0-30.0 fixed | bids: 85
@@ -5676,51 +5754,3 @@ updated: 2026-12-08 22:01 Istanbul
 - skills: Ghostwriting, Article Writing, Content Writing, Content Strategy, Content Development, Prompt Engineering
 - url: https://www.freelancer.com/projects/chatgpt/Content-Writing-Support
 - I want to harness AI to lighten my day-to-day writing workload. Writing and content help is the sing
-
-## F2940 Empathetic listener needed
-- found: 2026-12-05 22:31 | INR 600.0-5000.0 fixed | bids: 11
-- skills: Data Entry, Customer Support, Article Writing, Psychology, Personal Development, Life Coaching
-- url: https://www.freelancer.com/projects/counseling-psychology/Non-Judgmental-Listening-Ear-Needed
-- I’m seeking a compassionate listener who can offer me a truly safe, judgment-free space where I can 
-
-## F2939 Meta Ads Lead Generation Campaign
-- found: 2026-12-05 22:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-Lead-Generation-Campaign-40852127
-- I’m ready to scale MicroPlesk (microplesk.com) and need a digital marketer who already knows how to 
-
-## F2938 Security Audit & Virus Removal
-- found: 2026-12-05 22:31 | EUR 12.0-18.0 hourly | bids: 22
-- skills: Web Security, Computer Security, Network Administration, Internet Security, Network Security, Incident Response
-- url: https://www.freelancer.com/projects/security-auditing/Security-Audit-Virus-Removal
-- I suspect something has slipped past our defences. Odd log-ins, sluggish machines and unexplained we
-
-## F2937 Hand-Drawn Fantasy Regional Map -- 2
-- found: 2026-12-05 22:31 | EUR 30.0-250.0 fixed | bids: 51
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Design, Concept Art
-- url: https://www.freelancer.com/projects/creative-design/Hand-Drawn-Fantasy-Regional-Map-40852142
-- I'm looking for an artist to create a detailed regional fantasy map: - Towns, villages, roads, and 
-
-## F2936 Hand-Drawn Fantasy Regional Map
-- found: 2026-12-05 22:31 | EUR 30.0-250.0 fixed | bids: 42
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Design, Concept Art
-- url: https://www.freelancer.com/projects/creative-design/Hand-Drawn-Fantasy-Regional-Map
-- I'm looking for an artist to create a detailed regional fantasy map: - Towns, villages, roads, and 
-
-## F2935 Boost Dental Google Business SEO
-- found: 2026-12-05 22:31 | INR 1500.0-12500.0 fixed | bids: 21
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Dental-Google-Business-SEO
-- I need an experienced local-SEO specialist to turn my Google Business Profile into a patient-calling
-
-## F2934 STAR Gmail Inbox & Calendar Assistant
-- found: 2026-12-05 22:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Google Sheets
-- url: https://www.freelancer.com/projects/administrative-support/Gmail-Inbox-Calendar-Assistant-40852132
-- I’m looking for a reliable PA to keep my Gmail and Google Calendar running smoothly. The immediate p
-
-## F2933 Build an agentic RAG AI customer support assistant
-- found: 2026-12-05 22:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Prompt Engineering, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), MCP, Agentic AI
-- url: https://www.freelancer.com/projects/devops/Agentic-DevOps-RAG-Assistant-Build
-- I need an AI customer support assistant built with agentic RAG. It answers questions from a store's 
