@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 13:03 Istanbul
+updated: 2026-12-08 14:02 Istanbul
+
+## F3778 Natural Portrait Photo Retouching - 08/12/2026 04:52 EST
+- found: 2026-12-08 14:02 | USD 250.0-750.0 fixed | bids: 47
+- skills: Graphic Design, Photo Editing, Photoshop Design, Visual Arts, Photo Retouching, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Photo-Retouching-EST-40856216
+- I need portraits or headshots edited to improve lighting, colors, and skin while maintaining a natur
+
+## F3777 Retail Sales Assistant for Calendars and Diaries Store
+- found: 2026-12-08 14:02 | AUD 25.0-50.0 hourly | bids: 4
+- skills: Sales, Inventory Management, Customer Service, Time Management, Visual Merchandising, Retail Sales
+- url: https://www.freelancer.com/projects/retail-sales/Retail-Sales-Assistant-for-Calendars
+- I'm seeking a sales assistant for our calendars and diaries retail store at Westfield Chermside. Ke
+
+## F3776 Adult Fantasy Adventure Story
+- found: 2026-12-08 14:02 | USD 15.0-25.0 hourly | bids: 24
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/worldbuilding/Adult-Fantasy-Adventure-Story
+- I need an engaging fantasy or adventure story written for adult readers, centered on a battle agains
+
+## F3775 Organize Business Records Remotely
+- found: 2026-12-08 14:02 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Internet Research, Organization Design, Administrative Support, Data Management
+- url: https://www.freelancer.com/projects/administrative-support/Organize-Business-Records-Remotely
+- I need work-from-home administrative support focused on organizing business records such as invoices
+
+## F3774 Email Campaigns and Event Collateral
+- found: 2026-12-08 14:02 | INR 37500.0-75000.0 fixed | bids: 9
+- skills: Graphic Design, Internet Marketing, Research, Marketing, Leads, Email Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Email-Campaigns-Event-Collateral
+- We’re Hiring | Specialist - Marketing(Digital & Physical) (Pune) Looking for a 2+ year B2B marketing
+
+## F3773 Type PDF Text Into Word
+- found: 2026-12-08 14:02 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Type-PDF-Text-Into-Word
+- I need clear, easy-to-read plain text from a PDF typed into a Microsoft Word document. Please preser
+
+## F3772 Magazine Redesign in Adobe Illustrator
+- found: 2026-12-08 14:02 | USD 30.0-250.0 fixed | bids: 138
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/adobe-illustrator/Magazine-Redesign-Adobe-Illustrator
+- I need a magazine designed using Adobe Illustrator, with a reference and previous file source availa
+
+## F3771 Acquire SME Financial Services Clients
+- found: 2026-12-08 14:02 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Sales, Insurance, Market Research, Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Acquire-SME-Financial-Services-Clients
+- I need a relationship manager to identify, approach, and bring in new small and medium-sized busines
+
+## F3770 PDF Text Typed Into Word
+- found: 2026-12-08 14:02 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Text-Typed-Into-Word-40856305
+- I need the text from a PDF typed into a Microsoft Word document exactly as shown. The PDF mainly con
+
+## F3769 STAR Part-Time Document Typing Support
+- found: 2026-12-08 14:02 | INR 37500.0-75000.0 fixed | bids: 12
+- skills: Data Entry, Excel, Word, Copy Typing, Microsoft Office, Typing
+- url: https://www.freelancer.com/projects/typing/Part-Time-Document-Typing-Support
+- I need support with part-time data entry or office work, with a focus on typing and formatting docum
+
+## F3768 Tax Consultant Supervisor
+- found: 2026-12-08 14:02 | USD 100000.0-? fixed | bids: 1
+- skills: Accounting, Finance, Tax, Research Writing, Tax Law, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-compliance/Tax-Consultant-Supervisor
+- Manage end-to-end tax operations, including tax bookkeeping, manual tax calculations, system-based t
+
+## F3767 Poland LLC Email Database Creation
+- found: 2026-12-08 14:02 | USD 10.0-30.0 fixed | bids: 27
+- skills: Data Processing, Data Entry, Web Scraping, Web Search, Data Mining, Database Development
+- url: https://www.freelancer.com/projects/data-extraction/Poland-LLC-Email-Database-Creation
+- I am commissioning the creation of a database of limited liability companies in Poland. The databas
+
+## F3766 STAR Excel Product Data Entry
+- found: 2026-12-08 14:02 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, Typing, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Product-Data-Entry-40856254
+- I need product, inventory, or service information added accurately into an existing Excel or Google 
+
+## F3765 Teach C4 Architecture Design in Miro
+- found: 2026-12-08 14:02 | EUR 8.0-30.0 fixed | bids: 33
+- skills: Java, UML Design, User Interface / IA, Software Architecture, SAP, Enterprise Architecture
+- url: https://www.freelancer.com/projects/enterprise-architecture/Teach-Architecture-Design-Miro
+- Hi, I'm looking for hands-on training in software architecture using the C4 Model and Miro, from fu
+
+## F3764 Bangladesh Land Records Investigation
+- found: 2026-12-08 14:02 | GBP 750.0-1500.0 fixed | bids: 4
+- skills: Data Entry, Research, Report Writing, Legal Research, Property Checks
+- url: https://www.freelancer.com/projects/research/Bangladesh-Land-Records-Investigation
+- Bangladesh Land Records Investigation Specialist — On-Site Research, Habiganj Project Type: Fixed P
 
 ## F3763 Academic Research Assistant
 - found: 2026-12-08 13:03 | INR 1500.0-12500.0 fixed | bids: 14
@@ -5694,75 +5784,3 @@ updated: 2026-12-08 13:03 Istanbul
 - skills: Graphic Design, Copywriting, SEO, Illustrator, Content Writing, Web Development
 - url: https://www.freelancer.com/projects/seo/Focused-Business-Website-Optimization
 - I want my website to speak the language of modern AI so that tools such as ChatGPT-powered search fe
-
-## F2814 Assistance with Amending UK Tax Returns and Handling Partnership Turnover
-- found: 2026-12-05 13:31 | INR 4000.0-8000.0 fixed | bids: 2
-- skills: Legal, Accounting, Finance, Tax, Tax Law
-- url: https://www.freelancer.com/projects/accounting/Assistance-with-Amending-Tax-Returns
-- I need help from an experienced UK tax professional to amend self-assessment tax returns for the 202
-
-## F2813 Craft a Compelling Master's SOP
-- found: 2026-12-05 13:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: Proofreading, Editing, Creative Writing, Academic Writing, Writing
-- url: https://www.freelancer.com/projects/academic-writing/Craft-Compelling-Master-SOP-40851581
-- I need a tailored statement of purpose for my master's degree application. The SOP should primarily 
-
-## F2812 PCB Etching Expert Needed – Fix Over-Etching & Under-Etching in Our Fab (Hourly)
-- found: 2026-12-05 13:31 | INR 1250.0-2500.0 hourly | bids: 4
-- skills: Electrical Engineering, Materials Engineering, Chemical Engineering, Industrial Engineering, Manufacturing Engineering, Quality Engineering
-- url: https://www.freelancer.com/projects/chemical-engineering/PCB-Etching-Expert-Needed-Fix
-- We run a small in-house PCB fabrication unit in India and have an etching problem we need help to di
-
-## F2811 Inspection-Ready HACCP Plan and Forms
-- found: 2026-12-05 13:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Documentation, Risk Assessment, Food Safety, Food Safety Auditing
-- url: https://www.freelancer.com/projects/food-safety/Inspection-Ready-HACCP-Plan-Forms
-- Your post asks for a plan an inspector approves without revisions, referenced to your own clauses, w
-
-## F2810 Transcribe Handwritten Notes to Word
-- found: 2026-12-05 13:31 | INR 1250.0-2500.0 hourly | bids: 9
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Word-40851616
-- I have a collection of handwritten notes and scanned pages that I need reproduced in Microsoft Word.
-
-## F2809 Food Export Brochure Design
-- found: 2026-12-05 13:31 | INR 1500.0-12500.0 fixed | bids: 32
-- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Digital Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Food-Export-Brochure-Design
-- I need a polished, export-ready brochure that spotlights the food and agricultural products my compa
-
-## F2808 Python Patient Voltage Data Visualization
-- found: 2026-12-05 13:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Python, Software Architecture, Statistics, Machine Learning (ML), Statistical Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/data-visualization/Python-Patient-Voltage-Data
-- I have a collection of patient-monitoring voltage readings that I need turned into clear, insight-ri
-
-## F2807 Scale Sales with Blinkit Ads Expert
-- found: 2026-12-05 13:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/Scale-Sales-with-Blinkit-Ads
-- Hiring: Blinkit Ads Specialist – India (Hands-on Experience Required) Job Title: Blinkit Advertisin
-
-## F2806 Brand Awareness Social Media Copywriting
-- found: 2026-12-05 13:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Copywriting, Branding, Ghostwriting, Copy Typing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/branding/Brand-Awareness-Social-Media-Copywriting
-- I need fresh, on-brand copy for my social channels that consistently reinforces who we are and why w
-
-## F2805 B2B Product Description Copywriting
-- found: 2026-12-05 13:31 | USD 15.0-25.0 hourly | bids: 41
-- skills: Copywriting, Advertising, Product Descriptions, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/advertising/Product-Description-Copywriting-40849764
-- I’m gearing up to launch a new physical product aimed squarely at business buyers and I need a sharp
-
-## F2804 Penulisan Artikel Bisnis Pemasaran
-- found: 2026-12-05 13:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Copywriting, Blog, Article Writing, Content Writing, Business Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Penulisan-Artikel-Bisnis-Pemasaran
-- Saya membutuhkan bantuan untuk membuat artikel bertema bisnis dan pemasaran yang informatif sekaligu
-
-## F2803 AI Platform UX Revamp & Apps
-- found: 2026-12-05 13:31 | USD 30.0-250.0 fixed | bids: 178
-- skills: Website Design, Graphic Design, iPhone, User Interface / IA, UX / User Experience
-- url: https://www.freelancer.com/projects/user-experience-design/Platform-Revamp-Apps
-- I already have an AI-powered services website online, but the user journey still feels clunky and I 
