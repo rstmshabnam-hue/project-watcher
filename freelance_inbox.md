@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 18:02 Istanbul
+updated: 2026-12-08 19:01 Istanbul
+
+## F3846 Calculate Plan Point Distance
+- found: 2026-12-08 19:01 | USD 15.0-25.0 hourly | bids: 0
+- skills: AutoCAD, Engineering Drawing, Drafting, Building Design, 2D Drafting, Technical Drawing / Tech Pack
+- url: https://www.freelancer.com/projects/2d-drafting/Calculate-Plan-Point-Distance
+- I need a distance calculated between two points in a drawing or plan. Please provide the measurement
+
+## F3845 Elegant Digital Café Menu Design
+- found: 2026-12-08 19:01 | EUR 8.0-30.0 fixed | bids: 97
+- skills: Graphic Design, Adobe InDesign, Brochure Design, Digital Design, Adobe Illustrator, Figma
+- url: https://www.freelancer.com/projects/menu-design/Elegant-Digital-Caf-Menu-Design
+- I need an elegant and premium layout for a Restaurant or café menu, designed as a Digital PDF or Wha
+
+## F3844 STAR Team Account Balance Spreadsheet
+- found: 2026-12-08 19:01 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Team-Account-Balance-Spreadsheet
+- I need a spreadsheet that a team can use to calculate and organize account substitutions and balance
+
+## F3843 Documentary Narration for Conservation Short Film
+- found: 2026-12-08 19:01 | USD 30.0-250.0 fixed | bids: 2
+- skills: Audio Services, Audio Production, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-over/Documentary-Narration-for-Conservation
+- I need a professional narrator for a short film about conservative efforts in Sierra Leone's Gola ra
+
+## F3842 Child-Friendly Butterfly Poster
+- found: 2026-12-08 19:01 | INR 90000.0-100000.0 hourly | bids: 6
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Poster Design, Infographics
+- url: https://www.freelancer.com/projects/illustration/Child-Friendly-Butterfly-Poster
+- I need a child-friendly poster created from the provided butterfly text. The design should present k
+
+## F3841 Beginner content writers
+- found: 2026-12-08 19:01 | USD 250.0-750.0 fixed | bids: 57
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Beginner-content-writers
+- I need a beginner-friendly content writer to create an original story. The writing should be clear, 
+
+## F3840 Bangkok HR, Payroll and Accounting Support
+- found: 2026-12-08 19:01 | USD 30.0-250.0 fixed | bids: 14
+- skills: Project Management, Accounting, Finance, Research Writing, Payroll, Bookkeeping
+- url: https://www.freelancer.com/projects/payroll/Bangkok-Payroll-Accounting-Support
+- I need ongoing HR, payroll, bookkeeping, accounting, and tax support for a new startup in Bangkok, T
+
+## F3839 Phone Removal Photo Edit -- 2
+- found: 2026-12-08 19:01 | GBP 10.0-20.0 fixed | bids: 61
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Phone-Removal-Photo-Edit-40856680
+- I need a photo edited to remove a phone from a hand. Requirements: - The hand should look natural 
+
+## F3838 Drive Matrimony/Wedding App Installs in Tamil
+- found: 2026-12-08 19:01 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Audio Services, Facebook Marketing, Advertising, Voice Talent, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Matrimony-App-Installs-Tamil
+- I need a Tamil digital marketing campaign for a matrimony and wedding app, focused on generating mor
+
+## F3837 E commerce website & Dynamic Spare-Parts Catalogue Website
+- found: 2026-12-08 19:01 | INR 1500.0-12500.0 fixed | bids: 50
+- skills: SEO, Web Development, Payment Gateway Integration, Catalog Design
+- url: https://www.freelancer.com/projects/web-development/commerce-website-Dynamic-Spare-Parts
+- I’m building an E-commerce website and a web-based catalogue to showcase more than 2,000 machine par
+
+## F3836 HOT STAR Figma SaaS Payment Dashboard Design
+- found: 2026-12-08 19:01 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Figma
+- url: https://www.freelancer.com/projects/figma/Figma-SaaS-Payment-Dashboard-Design
+- I need a modern and colorful Figma UI design for a SaaS payment platform, starting with the Payment 
+
+## F3835 Integrate Peplink Syslog with Cisco
+- found: 2026-12-08 19:01 | INR 750.0-1250.0 hourly | bids: 11
+- skills: System Admin, Linux, Cisco, Network Administration, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/network-security/Integrate-Peplink-Syslog-with-Cisco
+- I need to integrate a Peplink firewall with Cisco Secure Network Analytics so it can receive network
+
+## F3834 Amazon listing images with real model - neck pillow (EU studio)
+- found: 2026-12-08 19:01 | EUR 500.0-1000.0 fixed | bids: 49
+- skills: Graphic Design, Photography, Photoshop, Typography, Product Photography, Amazon Product Launch
+- url: https://www.freelancer.com/projects/graphic-design/Amazon-listing-images-with-real
+- I'm launching an ergonomic neck pillow (butterfly shape) under my brand WachWunder on Amazon.de in J
+
+## F3833 STAR AI Platform Architecture Consultation -
+- found: 2026-12-08 19:01 | USD 10.0-30.0 fixed | bids: 27
+- skills: Java, Website Design, Graphic Design, UML Design, AI Consulting, AI Model Development
+- url: https://www.freelancer.com/projects/java/Platform-Architecture-Consultation
+- We are building a new AI powered sourcing and RFP platform, with development planned for Q1 2027. B
+
+## F3832 STAR Female Beta Testers for AI Fashion App
+- found: 2026-12-08 19:01 | USD 5.0-12.0 hourly | bids: 28
+- skills: User Interface / IA, Fashion Design, Web Development, Fashion Writing, User Experience Research, AI Chatbot
+- url: https://www.freelancer.com/projects/user-experience-research/Female-Beta-Testers-for-Fashion
+- ## Female Beta Testers Wanted – AI Fashion Web App (30 Minutes) I'm looking for 3 female beta teste
 
 ## F3831 looking for etsy expert on partnership
 - found: 2026-12-08 18:02 | USD 10.0-30.0 fixed | bids: 9
@@ -5616,129 +5706,3 @@ updated: 2026-12-08 18:02 Istanbul
 - skills: Graphic Design, Illustrator, Typography, Adobe InDesign, Brochure Design, Creative Design
 - url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Layout-Creation
 - I'm looking for a skilled layout designer to create print-ready layouts for the following items: - 
-
-## F2895 Engaging Blog Article Creation
-- found: 2026-12-05 18:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Editing, Ghostwriting, Article Writing, Article Rewriting, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Article-Creation-40851876
-- I need a well-crafted blog or website article written from scratch. The final piece should read smoo
-
-## F2894 Urgent GYSS Support Needed
-- found: 2026-12-05 18:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Troubleshooting, Technical Support, Software Development, Technical Documentation, System Analysis, IT Project Management
-- url: https://www.freelancer.com/projects/troubleshooting/Urgent-GYSS-Support-Needed
-- I’m having trouble with a system I only know as “GYSS.” Right now I can’t even pin down whether it’s
-
-## F2893 Photo Background Removal Expert Needed
-- found: 2026-12-05 18:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/image-processing/Photo-Background-Removal-Expert-Needed
-- I’m putting together a small “Hko friend” set of images and need a skilled photo editor who can clea
-
-## F2892 High School Math Blog Writer
-- found: 2026-12-05 18:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Mathematics, Content Writing, Academic Writing, Blog Writing, SEO Writing, Educational Research
-- url: https://www.freelancer.com/projects/blog-writing/High-School-Math-Blog-Writer
-- I need clear, engaging blog posts that break down high-school–level math concepts step by step. The 
-
-## F2891 Finance Podcast Interview Spotlight
-- found: 2026-12-05 18:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Finance, Public Relations, Digital Marketing, Marketing Strategy, Content Marketing, Brand Management
-- url: https://www.freelancer.com/projects/podcast/Finance-Podcast-Interview-Spotlight
-- I would like to appear as a guest on an established business-focused podcast where the host is comfo
-
-## F2890 Retype 300-Page PDF to Word
-- found: 2026-12-05 18:31 | USD 15.0-25.0 hourly | bids: 37
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Retype-Page-PDF-Word-40851898
-- I have a 300-page PDF made up of scanned pages that contain clean, typed text. I simply need every w
-
-## F2889 Etsy SEO & Sales Boost
-- found: 2026-12-05 18:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/keyword-research/Etsy-SEO-Sales-Boost
-- We are looking for an experienced Etsy freelancer to improve our multi-category digital products sto
-
-## F2888 General Project Consultation
-- found: 2026-12-05 18:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Internet Marketing, Technical Writing, Product Management, Business Consulting, Digital Strategy, User Experience Research
-- url: https://www.freelancer.com/projects/business-consultant/General-Project-Consultation
-- I’m at the very first stage of turning an idea into a real project and need a knowledgeable freelanc
-
-## F2887 STAR PDF Proofreading & Grammar Fixes
-- found: 2026-12-05 18:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Proofreading, Excel, Technical Writing, PDF
-- url: https://www.freelancer.com/projects/data-processing/PDF-Proofreading-Grammar-Fixes
-- I need a careful proofread of a PDF document. Your job is to spot and correct every spelling and gra
-
-## F2886 Support Needed For New Startup
-- found: 2026-12-05 18:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Data Entry, Project Management Office
-- url: https://www.freelancer.com/projects/project-management-office/Support-Needed-For-New-Startup
-- I’m at day one of a brand-new venture and want an experienced, versatile freelancer to help me get t
-
-## F2885 PDF to Word Typing ₹50
-- found: 2026-12-05 18:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Proofreading, Photoshop, PDF, Word, OCR, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Typing-40851921
-- I have a PDF made up of plain-text paragraphs and a handful of images and logos. I need every page r
-
-## F2884 Professional Fiction Trilogy Assessment
-- found: 2026-12-05 18:31 | CAD 250.0-750.0 fixed | bids: 8
-- skills: Proofreading, Marketing, Editing, Publishing, Creative Writing, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Professional-Fiction-Trilogy-Assessment
-- Completed Fiction Trilogy Seeking Professional Assessment, Editing & Formatting Guidance Hello, I ha
-
-## F2883 HOT STAR data entry expert 
-- found: 2026-12-05 18:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search
-- url: https://www.freelancer.com/projects/data-entry/data-entry-expert-40851917
-- i am expert in data entry job , any other online jobs
-
-## F2882 PhD Data Analysis Guidance
-- found: 2026-12-05 18:31 | INR 600.0-3000.0 fixed | bids: 10
-- skills: Research, Research Writing, Business Analysis, Statistical Analysis, Qualitative Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/PhD-Data-Analysis-Guidance
-- I am completing the methodology chapter for my PhD on the socio-economic conditions of religious min
-
-## F2881 Handwritten Notes Typing ₹10/Page
-- found: 2026-12-05 18:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Typing-Page-40847687
-- I have a stack of handwritten class and study notes that must be turned into a clear, neatly formatt
-
-## F2880 School Leadership Etiquette Slide Deck
-- found: 2026-12-05 18:31 | INR 2000.0-4000.0 fixed | bids: 31
-- skills: Graphic Design, Powerpoint, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/google-slides/School-Leadership-Etiquette-Slide-Deck
-- I need a concise yet insightful slide presentation that will be delivered to our school leaders and 
-
-## F2879 Female Co-Planner for South India Trip
-- found: 2026-12-05 18:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Photography, Research, Web Search, Notion
-- url: https://www.freelancer.com/projects/notion/Female-Planner-for-South-India
-- I’m mapping out a delicious, shop-till-you-drop adventure through Bengaluru, Chennai, and Kerala and
-
-## F2878 Trig & Pre-Calc Tutorial Blogs
-- found: 2026-12-05 18:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Matlab and Mathematica, Education & Tutoring, Article Writing, Mathematics, Blog Design, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Trig-Pre-Calc-Tutorial-Blogs
-- Write a series of high-school math blog posts that zero in on trigonometry and pre-calculus. Each ar
-
-## F2877 Make scanned PDFs trollable
-- found: 2026-12-05 18:31 | USD 250.0-750.0 fixed | bids: 59
-- skills: Data Processing, PDF, OCR, Data Extraction, Data Management, Document Checking
-- url: https://www.freelancer.com/projects/data-annotation/Make-scanned-PDFs-trollable
-- Summary I have a large document it's around 1500 pages. It's mostly text typing but the university h
-
-## F2876 STAR ARD Manifest (Agentic Resource Discovery) & AI Readiness / Agentic Web Optimization
-- found: 2026-12-05 18:31 | USD 10.0-30.0 fixed | bids: 60
-- skills: Machine Learning (ML), Web Development, API, Accessibility, AI Agents, AI Agent Swarms
-- url: https://www.freelancer.com/projects/web-development/ARD-Manifest-Agentic-Resource-Discovery
-- Expert Developer Needed – ARD Manifest (Agentic Resource Discovery) & AI Readiness / Agentic Web Opt
-
-## F2875 STAR Secure Automated Document Discovery and Organisation
-- found: 2026-12-05 18:31 | AUD 30.0-250.0 fixed | bids: 47
-- skills: Data Processing, OCR, Data Analysis, Automation
-- url: https://www.freelancer.com/projects/optical-character-recognition/Secure-Automated-Document-Discovery
-- Automated Document Search, Deduplication, Organisation MAXIMUM AUTOMATION | MINIMUM MANUAL WORK | A
