@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 03:01 Istanbul
+updated: 2026-12-08 04:02 Istanbul
+
+## F3626 Affiliate Managers for Prediction Platform
+- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Marketing, Affiliate Marketing, Account Management
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Managers-for-Prediction
+- I need affiliate managers who have direct relationships with active publishers for our prediction ma
+
+## F3625 Natural Portrait Photo Retouching - 07/12/2026 19:03 EST
+- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 44
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Photo-Retouching-EST
+- I need portraits or headshots edited to improve lighting, colors, and skin while maintaining a natur
+
+## F3624 Kickstarter Campaign for Junior Tennis Sets
+- found: 2026-12-08 04:02 | GBP 2.0-5.0 hourly | bids: 25
+- skills: Copywriting, Branding, Advertising, Ghostwriting, Fundraising, Creative Writing
+- url: https://www.freelancer.com/projects/advertising/Kickstarter-Campaign-for-Junior-Tennis
+- I need a compelling Kickstarter.com campaign for a junior tennis racket progression set that include
+
+## F3623 Gentle Bedtime Story for Toddlers
+- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 34
+- skills: Proofreading, Editing, Ghostwriting, eBooks, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers
+- I need an original bedtime story for personal use, written specifically for children ages 0–3. The s
+
+## F3622 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles
+- I need helpful how-to blog articles written for beginners learning the topic. Each article should ex
+
+## F3621 California-Licensed Structural Engineering Partner for Light-Gauge Steel Residential Project
+- found: 2026-12-08 04:02 | USD 500.0-1000.0 fixed | bids: 19
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/California-Licensed-Structural
+- We are seeking a California-licensed Civil or Structural Engineer with experience in three-story col
+
+## F3620 Contract Typing
+- found: 2026-12-08 04:02 | USD 30.0-250.0 fixed | bids: 39
+- skills: Proofreading, Word, Copy Typing, Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Contract-Typing
+- I need a legal contract typed exactly as it appears on paper or scan. The final document should be d
+
+## F3619 IT Website Updates and Fixes
+- found: 2026-12-08 04:02 | AUD 25.0-50.0 hourly | bids: 149
+- skills: Website Testing, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/web-development/Website-Updates-Fixes
+- IT upgrades to edit website for online sales
+
+## F3618 Hong Kong Profits Tax Filing
+- found: 2026-12-08 04:02 | HKD 2000.0-6000.0 fixed | bids: 1
+- skills: Accounting, Intuit QuickBooks, Tax, Financial Analysis, Bookkeeping, Tax Compliance
+- url: https://www.freelancer.com/projects/certified-public-accountant/Hong-Kong-Profits-Tax-Filing
+- I need a Hong Kong-based Certified Public Accountant who is a current HKICPA member to prepare my co
+
+## F3617 Recover Personal Instagram Account
+- found: 2026-12-08 04:02 | USD 10.0-50.0 fixed | bids: 0
+- skills: Customer Support, Technical Support, Social Media Marketing, Instagram, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/account-management/Recover-Personal-Instagram-Account
+- I need help recovering access to my personal Instagram account through Instagram’s official account-
 
 ## F3616 Print-ready artwork from approved layouts: large menu board, A4 brochure and large sticker (InDesign) -- 2
 - found: 2026-12-08 03:01 | AUD 15.0-25.0 hourly | bids: 91
@@ -5514,21 +5574,3 @@ updated: 2026-12-08 03:01 Istanbul
 - skills: Marketing, Social Media Marketing, Digital Marketing, Lead Generation, Influencer Marketing, User Experience Research
 - url: https://www.freelancer.com/projects/user-experience-research/Need-New-users-registrations-new
 - Target Jamaa app users and bring them over to our new. Some of their real users are showing on Googl
-
-## F2697 Need camera ready artwork for a knife blade and box
-- found: 2026-12-05 03:31 | USD 30.0-250.0 fixed | bids: 95
-- skills: Graphic Design, Product Design, Label Design, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/graphic-design/Need-camera-ready-artwork-for
-- I need camera-ready artwork to send to a factory in China so they can engrave it on a blade and on a
-
-## F2696 Subtle Family Photo Retouching
-- found: 2026-12-05 03:31 | USD 8.0-15.0 hourly | bids: 84
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Subtle-Family-Photo-Retouching
-- I have one cherished family photo that just needs a light, professional touch. I’d like a small sun 
-
-## F2695 EVM Smart Contract Deployment Fix
-- found: 2026-12-05 03:31 | USD 250.0-750.0 fixed | bids: 87
-- skills: JavaScript, Typescript, Blockchain, Ethereum, Solidity, Smart Contracts
-- url: https://www.freelancer.com/projects/solidity/EVM-Smart-Contract-Deployment-Fix
-- My Solidity contract compiles cleanly on some machines but refuses to compile or deploy in our CI pi
