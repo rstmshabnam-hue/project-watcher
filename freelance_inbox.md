@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 23:01 Istanbul
+updated: 2026-12-09 00:01 Istanbul
+
+## F3910 Children's Event Photography
+- found: 2026-12-09 00:01 | GBP 20.0-250.0 fixed | bids: 0
+- skills: Photography, Photoshop, Photo Editing, Event Planning, Adobe Lightroom, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Children-Event-Photography
+- I'm seeking a skilled photographer for a large children's event. Key Focus Areas: - Natural photos
+
+## F3909 75th Birthday Photoshoot
+- found: 2026-12-09 00:01 | USD 30.0-250.0 fixed | bids: 49
+- skills: Photoshop, Photo Editing
+- url: https://www.freelancer.com/projects/photoshop/Birthday-Photoshoot-40856999
+- I'm looking for a photographer to capture my mother's 75th birthday celebration. The shoot will take
+
+## F3908 Qualified Online Store B2B Leads
+- found: 2026-12-09 00:01 | USD 15.0-25.0 hourly | bids: 18
+- skills: Internet Marketing, Sales, Marketing, Leads, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Qualified-Online-Store-Leads
+- I need qualified B2B leads for online stores and brands. The leads should be relevant businesses tha
+
+## F3907 STAR Build Business Contact List
+- found: 2026-12-09 00:01 | USD 10.0-30.0 fixed | bids: 56
+- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Business Analysis
+- url: https://www.freelancer.com/projects/data-collection/Build-Business-Contact-List
+- I need a well-organized list of companies and stores specializing in camping equipment. The list sho
+
+## F3906 Memoir Enhancement Specialist
+- found: 2026-12-09 00:01 | GBP 20.0-250.0 fixed | bids: 48
+- skills: Proofreading, Editing, Research Writing, Creative Writing, Writing, Writing Tutoring
+- url: https://www.freelancer.com/projects/memoir-writing/Memoir-Enhancement-Specialist
+- I'm seeking a skilled editor to enhance my personal memoir draft. This memoir is intended for a wide
+
+## F3905 LLC Startup Tax Compliance Support
+- found: 2026-12-09 00:01 | USD 10.0-30.0 fixed | bids: 7
+- skills: Accounting, Tax, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-compliance/LLC-Startup-Tax-Compliance-Support
+- I need support with accounting review and US tax compliance for a US-based startup registered as a L
+
+## F3904 Unlock Provider-Locked Router
+- found: 2026-12-09 00:01 | INR 750.0-1250.0 hourly | bids: 1
+- skills: System Admin, Wireless, Computer Security, Cisco, Technical Support, Network Administration
+- url: https://www.freelancer.com/projects/network-security/Unlock-Provider-Locked-Router
+- I need my personally owned router unlocked from its network provider restriction. I have written per
+
+## F3903 Develop a Powerful Memoir
+- found: 2026-12-09 00:01 | USD 250.0-750.0 fixed | bids: 20
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Develop-Powerful-Memoir
+- I have the main idea and memories for a memoir centered on a major life event or challenge. I need s
+
+## F3902 Drive Students to My Tech Tutoring
+- found: 2026-12-09 00:01 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Internet Marketing, SEO, Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Students-Tech-Tutoring
+- I am looking for a motivated and results-driven digital marketer, affiliate marketer or lead generat
+
+## F3901 STAR Improve My BigCommere Online Store
+- found: 2026-12-09 00:01 | USD 8.0-15.0 hourly | bids: 161
+- skills: Website Design, Data Processing, Data Entry, Shopping Cart Integration, eCommerce, HTML
+- url: https://www.freelancer.com/projects/data-entry/Improve-BigCommere-Online-Store
+- I need someone to modifiy and to upload data from spreadsheets to a Bigcommerce store.
+
+## F3900 STAR AI Lead Generation Marketing Program
+- found: 2026-12-09 00:01 | CAD 15.0-25.0 hourly | bids: 79
+- skills: Internet Marketing, Sales, Marketing, Leads, AI Chatbot Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Lead-Generation-Marketing-Program
+- I need a marketing manager to design and operate an AI-agent-powered marketing program focused on ge
 
 ## F3899 San Jose Employment Verification
 - found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 2
@@ -5700,57 +5766,3 @@ updated: 2026-12-08 23:01 Istanbul
 - skills: Copywriting, Technical Writing, Ghostwriting, eBooks, Book Writing, Content Writing
 - url: https://www.freelancer.com/projects/ai-content-writing/Ghostwrite-word-Tools-eBook
 - I’m putting together a concise, 1,000-word mini eBook titled “Top 5 Free AI Tools for Beginners to S
-
-## F2949 Photoshop Restaurant Scene Enhancement
-- found: 2026-12-05 23:31 | USD 10.0-30.0 fixed | bids: 74
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Restaurant-Scene-Enhancement
-- I have a high-resolution shot of a chef in action doing hibachi style. . Here’s what I need: • R
-
-## F2948 Forensic Fingerprint Research Publication Support
-- found: 2026-12-05 23:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Research, Technical Writing, Research Writing, Medical Writing, Statistical Analysis, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Forensic-Fingerprint-Research
-- **Requirement for Professional Research Paper Writing and Publication Support – Forensic Science** 
-
-## F2947 STAR Long-Term Business Expansion Support
-- found: 2026-12-05 23:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Project Management, Excel, Customer Support, CRM, Data Analysis, Lead Generation
-- url: https://www.freelancer.com/projects/crm/Long-Term-Business-Expansion-Support
-- I’m ready to bring an energetic, self-directed assistant onto the team who sees this as the start of
-
-## F2946 Pan European B2B Email Outreach - Plz text Us.
-- found: 2026-12-05 23:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Leads, Market Research, Email Marketing, Marketing Strategy, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Pan-European-Email-Outreach
-- Freelance Email Marketer – Lead Generation (Europe) We are looking for an experienced freelance ema
-
-## F2945 STAR Power Automate SAP BO Report Monitoring
-- found: 2026-12-05 23:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Cloud Computing, Software Development, Business Intelligence, Automation, API Integration, Data Management
-- url: https://www.freelancer.com/projects/power-automate/Power-Automate-SAP-Report-Monitoring
-- We are looking for an experienced Power Automate developer to build an automated monitoring solution
-
-## F2944 Natural Person Addition Photo Editing
-- found: 2026-12-05 23:31 | USD 30.0-250.0 fixed | bids: 87
-- skills: Photoshop, Illustrator, Photoshop Coding, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Person-Addition-Photo-Editing
-- I have a group photo that needs three precise, Photoshop-only adjustments. First, I will supply seve
-
-## F2943 Minimalist Graphic Tee Design
-- found: 2026-12-05 23:31 | USD 8.0-15.0 hourly | bids: 64
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, T-Shirts, Adobe Illustrator
-- url: https://www.freelancer.com/projects/illustration/Minimalist-Graphic-Tee-Design
-- I need a clean, minimalist graphic created for a new t-shirt line. The design should rely on strong 
-
-## F2942 Colorful World Sports Poster
-- found: 2026-12-05 23:31 | USD 250.0-750.0 fixed | bids: 62
-- skills: Illustrator, Typography, Poster Design
-- url: https://www.freelancer.com/projects/poster-design/Colorful-World-Sports-Poster
-- I need a vibrant, modern poster that displays the entire world map and, for every country, highlight
-
-## F2941 STAR AI Content Writing Support
-- found: 2026-12-05 23:31 | USD 250.0-750.0 fixed | bids: 65
-- skills: Ghostwriting, Article Writing, Content Writing, Content Strategy, Content Development, Prompt Engineering
-- url: https://www.freelancer.com/projects/chatgpt/Content-Writing-Support
-- I want to harness AI to lighten my day-to-day writing workload. Writing and content help is the sing
