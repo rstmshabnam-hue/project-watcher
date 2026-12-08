@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 21:01 Istanbul
+updated: 2026-12-08 22:01 Istanbul
+
+## F3886 Family Photo Refinement
+- found: 2026-12-08 22:01 | USD 10.0-30.0 fixed | bids: 85
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Family-Photo-Refinement
+- I'm seeking a skilled photo editor to enhance some family photos. The main tasks include: - Adjusti
+
+## F3885 Beginner Story Writing Lecture Notes
+- found: 2026-12-08 22:01 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Proofreading, Education & Tutoring, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Story-Writing-Lecture-Notes
+- I need clear, engaging lecture notes on beginner-level story writing. The material should explain co
+
+## F3884 Funny Birthday Message Needed
+- found: 2026-12-08 22:01 | USD 2.0-8.0 hourly | bids: 9
+- skills: Copywriting, Creative Writing, Content Writing, Social Media Copy
+- url: https://www.freelancer.com/projects/creative-writing/Funny-Birthday-Message-Needed
+- I need a funny and playful birthday congratulations message for a coworker or classmate. It should f
+
+## F3883 ATS-Optimised Banking CV Rewrite
+- found: 2026-12-08 22:01 | GBP 20.0-250.0 fixed | bids: 64
+- skills: Copywriting, Engineering, Proofreading, Editing, Article Rewriting, Resumes
+- url: https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite
+- I need my CV professionally rewritten and formatted in Microsoft Word, with the main focus on bankin
+
+## F3882 Targeted Business Contact List Research
+- found: 2026-12-08 22:01 | AUD 10.0-30.0 fixed | bids: 36
+- skills: Research, Leads, Market Research, Email Marketing, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-collection/Targeted-Business-Contact-List-Research
+- I need accurate, targeted business email and contact lists for specific countries and business categ
+
+## F3881 SPSS Survey Regression Analysis
+- found: 2026-12-08 22:01 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Statistics, Report Writing, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/SPSS-Survey-Regression-Analysis
+- I need SPSS analysis of survey or questionnaire responses, focused on regression or prediction analy
+
+## F3880 STAR Lead Generation and Data Research
+- found: 2026-12-08 22:01 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Data-Research-40856861
+- I need support with lead generation, web research, and accurate data entry. For each lead, collect t
+
+## F3879 STAR Standardize ERP Inventory Master Data
+- found: 2026-12-08 22:01 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, Business Analysis, ERP, Inventory Management
+- url: https://www.freelancer.com/projects/inventory-management/Standardize-ERP-Inventory-Master-Data
+- ERP Item Master Data Standardization and Inventory Classification We are a poultry manufacturing an
+
+## F3878 STAR Excel Formatting Cleanup for Professional Report
+- found: 2026-12-08 22:01 | CAD 30.0-250.0 fixed | bids: 101
+- skills: Data Processing, Data Entry, Excel, Microsoft Office, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Excel-Formatting-Cleanup-for
+- I need an Excel spreadsheet formatted for a report. The cleanup should include: - Consistent fonts,
+
+## F3877 Shopify Jewelry Growth & Sales Expert
+- found: 2026-12-08 22:01 | CAD 30.0-250.0 fixed | bids: 135
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Jewelry-Growth-Sales-Expert
+- # Shopify Growth Specialist – E-commerce Sales, SEO & Google Merchant Center I am looking for an ex
+
+## F3876 STAR Build a Profitable Dropshipping Business
+- found: 2026-12-08 22:01 | USD 250.0-750.0 fixed | bids: 112
+- skills: Product Sourcing, eCommerce, Shopify, Digital Marketing, Marketing Strategy, Dropshipping
+- url: https://www.freelancer.com/projects/ecommerce/Build-Profitable-Dropshipping-Business
+- I want to create and run a dropshipping business that can generate a minimum of $12k profit per mont
+
+## F3875 Secure Website Audit and Production Deployment
+- found: 2026-12-08 22:01 | USD 10.0-30.0 fixed | bids: 67
+- skills: Web Security, Computer Security, MySQL, Internet Security, Penetration Testing, Web Development
+- url: https://www.freelancer.com/projects/penetration-testing/Secure-Website-Audit-Production
+- Website Security Audit, Vulnerability Assessment & Production Deployment Project Overview I am loo
 
 ## F3874 Business Blog Articles for Small Businesses
 - found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 46
@@ -5652,81 +5724,3 @@ updated: 2026-12-08 21:01 Istanbul
 - skills: Prompt Engineering, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), MCP, Agentic AI
 - url: https://www.freelancer.com/projects/devops/Agentic-DevOps-RAG-Assistant-Build
 - I need an AI customer support assistant built with agentic RAG. It answers questions from a store's 
-
-## F2932 STAR Website & E-commerce Store Design
-- found: 2026-12-05 21:31 | USD 250.0-750.0 fixed | bids: 93
-- skills: Website Design, Graphic Design, CSS, eCommerce, HTML, UI / User Interface
-- url: https://www.freelancer.com/projects/css/Website-commerce-Store-Design
-- خلّي منتجات شركتك معروضة أونلاين والطلب في خطوات بسيطة صمّم موقع باسم شركتك يعرض منتجاتك بالصور والأ
-
-## F2931 Malay Course Tester Needed
-- found: 2026-12-05 21:31 | USD 10.0-12.0 fixed | bids: 12
-- skills: Testing / QA, Website Testing, eLearning, Courses, Educational Research, User Experience Research
-- url: https://www.freelancer.com/projects/user-experience-research/Malay-Course-Tester-Needed
-- Project: Malay Language Course Tester & Reviewer I'm looking for someone enthusiastic, with some fr
-
-## F2930 Vocal Edit and Choir tunning
-- found: 2026-12-05 21:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Vocal-Edit-Choir-tunning
-- I’m handing over a set of raw vocal takes that need two things: solid pitch correction and the creat
-
-## F2929 California-Licensed Architect or Engineer for Window Plan Revision in Newark, CA
-- found: 2026-12-05 21:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/architectural-engineering/California-Licensed-Architect-Engineer
-- I’m hiring a California-licensed Architect/Engineer to revise approved residential plans in Newark, 
-
-## F2928 Meta Ads expert for Portraits
-- found: 2026-12-05 21:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Internet Marketing, Advertising, Market Research, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-expert-for-Portraits
-- I run a small digital-art shop that specialises in custom-made portraits, and I’m ready to see how w
-
-## F2927 Pregnancy Photo Touch-Ups
-- found: 2026-12-05 21:31 | GBP 20.0-250.0 fixed | bids: 82
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Pregnancy-Photo-Touch-Ups
-- I'm looking for a skilled photo editor to enhance my pregnancy photos. The edits should be polished 
-
-## F2926 Recruit Small Business Analytics Affiliates
-- found: 2026-12-05 21:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Google Adwords, Advertising, Affiliate Marketing, Analytics
-- url: https://www.freelancer.com/projects/affiliate-marketing/Recruit-Small-Business-Analytics
-- KrunchIQ Affiliate Partners Wanted | Earn 5% on Qualified Referrals KrunchIQ, operated by Lambda Cru
-
-## F2925 HOT STAR Ongoing Tally & GST Bookkeeping
-- found: 2026-12-05 21:31 | INR 400.0-750.0 hourly | bids: 4
-- skills: Data Entry, Accounting, Excel, Inventory Management, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/inventory-management/Ongoing-Tally-GST-Bookkeeping
-- I run a manufacturing operation that relies on precise stock tracking and job-work costing, and I’m 
-
-## F2924 STAR Startup Accelerator Leads Research
-- found: 2026-12-05 21:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: Research, Excel, Data Analysis, Google Sheets, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/business-development/Startup-Accelerator-Leads-Research
-- I need a well-qualified list of startup accelerators and incubator programs that actively invest in 
-
-## F2923 STAR Contact Details Data Entry
-- found: 2026-12-05 21:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Contact-Details-Data-Entry-40852052
-- I have a batch of names that must be paired with their phone numbers and entered neatly into either 
-
-## F2922 Niat yakin di jalani
-- found: 2026-12-05 21:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Copywriting, Data Entry, Editing, Article Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Niat-yakin-jalani
-- Saya ingin Anda menulis sebuah tulisan motivasi bertema “Berjuang sampai akhir” khusus untuk pekerja
-
-## F2921 BARTER GATEWAY
-- found: 2026-12-05 21:31 | INR 750.0-1250.0 hourly | bids: 37
-- skills: Web Development, Payment Gateway Integration, Security, Lead Generation, Database Management
-- url: https://www.freelancer.com/projects/payment-gateway-integration/BARTER-GATEWAY
-- I need a focused payment and receipt module that lets customers settle their service fees directly o
-
-## F2920 Mars Odyssey Story & Visual Plan
-- found: 2026-12-05 21:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Creative Writing, Visual Design
-- url: https://www.freelancer.com/projects/creative-writing/Mars-Odyssey-Story-Visual-Plan
-- I’m an AI developer preparing a science-fiction film that explores our Solar System through the lens
