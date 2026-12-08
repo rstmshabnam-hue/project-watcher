@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 05:31 Istanbul
+updated: 2026-12-08 07:32 Istanbul
 
 ## J663 Business Development Manager for International Student Recruitment
 - Global University Systems | Greater Istanbul | LinkedIn remote | found 2026-12-08 05:31
