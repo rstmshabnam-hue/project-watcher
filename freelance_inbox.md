@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 17:02 Istanbul
+updated: 2026-12-08 18:02 Istanbul
+
+## F3831 looking for etsy expert on partnership
+- found: 2026-12-08 18:02 | USD 10.0-30.0 fixed | bids: 9
+- skills: Virtual Assistant, Etsy
+- url: https://www.freelancer.com/projects/etsy/looking-for-etsy-expert-partnership-40856537
+- I need help setting up and improving my Etsy shop with the main goal of getting more visits and sale
+
+## F3830 Water Handling Machine Design
+- found: 2026-12-08 18:02 | GBP 10.0-15.0 hourly | bids: 55
+- skills: Engineering, Manufacturing, Solidworks, Mechanical Engineering, Product Design, Prototyping
+- url: https://www.freelancer.com/projects/mechanical-design/Water-Handling-Machine-Design
+- I'm looking for an engineer to design a specialized machine that moves water at pressure. This is fo
+
+## F3829 Court Representation for Inheritance Dispute
+- found: 2026-12-08 18:02 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Property Law, Family Law, Criminal Law
+- url: https://www.freelancer.com/projects/property-law/Court-Representation-for-Inheritance
+- I have OS suit in the Coimbatore Court. I am looking for a fresh/ 1-2-year advocate to present my c
+
+## F3828 Freelance Website Sales Partner Needed
+- found: 2026-12-08 18:02 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Sales, Digital Marketing, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales-management/Freelance-Website-Sales-Partner-Needed
+- HRZ NEXORA ( OPC ) PVT. LTD. Hiring: Freelance Sales & Business Development Partner Work Type: Rem
+
+## F3827 Polish My Proposal or Report
+- found: 2026-12-08 18:02 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Proofreading, Technical Writing, Report Writing, Content Writing, Business Writing, Copy Editing
+- url: https://www.freelancer.com/projects/proofreading/Polish-Proposal-Report
+- I need help improving a written proposal or report so it is clearer, more professional, and easy to 
+
+## F3826 STAR Plan Residential Door Manufacturing Workflow
+- found: 2026-12-08 18:02 | INR 150000.0-250000.0 fixed | bids: 8
+- skills: Project Management, Accounting, Manufacturing, Mechanical Engineering, Supply Chain, Zoho Creator
+- url: https://www.freelancer.com/projects/manufacturing/Plan-Residential-Door-Manufacturing
+- I need a complete plan for a wood frame and residential door manufacturing unit, covering the full p
+
+## F3825 Run Embase and Scopus Searches
+- found: 2026-12-08 18:02 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Research, Scientific Research, Medical Research
+- url: https://www.freelancer.com/projects/research/Run-Embase-Scopus-Searches
+- Title: Information specialist / medical librarian — run two pre-written database searches (Embase, S
+
+## F3824 Expert Migration Assistance Needed
+- found: 2026-12-08 18:02 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Linux, Project Management, Cloud Computing, Technical Support, Web Hosting, Infrastructure Architecture
+- url: https://www.freelancer.com/projects/consulting/Expert-Migration-Assistance-Needed
+- I currently host approximately 10 separate accounts on ScalaHosting using SPanel. I have purchased 
+
+## F3823 Specjaliści marketingu dla BRUK SA
+- found: 2026-12-08 18:02 | EUR 8.0-30.0 fixed | bids: 14
+- skills: Graphic Design, Copywriting, Internet Marketing, SEO, Link Building, Content Writing
+- url: https://www.freelancer.com/projects/graphic-design/Specjali-marketingu-dla-BRUK
+- Szukamy kreatywnych, samodzielnych i zaangażowanych specjalistów, którzy pomogą nam rozwijać markę B
+
+## F3822 STAR Scan-to-Sheet Data Entry
+- found: 2026-12-08 18:02 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Data Processing, Data Entry, Excel, Word, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/data-annotation/Scan-Sheet-Data-Entry
+- I need accurate data entry from PDFs or scanned documents into Google Sheets. Please capture all lin
+
+## F3821 Doodle-Style AI Image Painting
+- found: 2026-12-08 18:02 | GBP 20.0-250.0 fixed | bids: 73
+- skills: Photoshop, Illustrator, Illustration, Painting, AI Art Creation, AI Design
+- url: https://www.freelancer.com/projects/ai-art-creation/Doodle-Style-Image-Painting
+- I need an AI-generated image turned into a medium-sized painting (A3). Requirements: - Painting St
+
+## F3820 Create 20 BFSI Audio Podcast Scripts - hindi
+- found: 2026-12-08 18:02 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Copywriting, Audio Services, Voice Talent, Content Writing, Audio Editing, Podcast Writing
+- url: https://www.freelancer.com/projects/podcast-writing/Create-BFSI-Podcast-Scripts
+- I need 20 engaging audio podcast scripts, each approximately 3 minutes long, to promote BFSI product
 
 ## F3819 Persuasive Beauty Product Descriptions
 - found: 2026-12-08 17:02 | USD 250.0-750.0 fixed | bids: 45
@@ -5670,45 +5742,3 @@ updated: 2026-12-08 17:02 Istanbul
 - skills: Data Processing, OCR, Data Analysis, Automation
 - url: https://www.freelancer.com/projects/optical-character-recognition/Secure-Automated-Document-Discovery
 - Automated Document Search, Deduplication, Organisation MAXIMUM AUTOMATION | MINIMUM MANUAL WORK | A
-
-## F2874 Modern Two-Page Menu Design
-- found: 2026-12-05 17:31 | INR 600.0-1500.0 fixed | bids: 23
-- skills: Graphic Design, Brochure Design, Menu Design, Print Design, CorelDRAW
-- url: https://www.freelancer.com/projects/coreldraw/Modern-Two-Page-Menu-Design
-- I need a clean, contemporary restaurant food menu laid out as a two-page fold, created exclusively i
-
-## F2873 HOT STAR Swap Vaillant Thermostat For Hive
-- found: 2026-12-05 17:31 | GBP 20.0-250.0 fixed | bids: 0
-- skills: Electrical Engineering, Technical Support, Heating Systems, Home Automation, Installation, HVAC
-- url: https://www.freelancer.com/projects/electrical-engineering/Swap-Vaillant-Thermostat-For-Hive
-- I’m replacing the current wireless thermostat on my Vaillant Sustain 28 combi with a new Hive system
-
-## F2872 Executive Personal Assistant for Busy Professional
-- found: 2026-12-05 17:31 | USD 30.0-250.0 fixed | bids: 37
-- skills: Project Management, Customer Service, Time Management, Email Handling, Account Management, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Executive-Personal-Assistant-for-Busy
-- Personal assistant needed- Assistance with business and personal life with coordinating appointment
-
-## F2871 STAR Clean Responsive HTML Business Website
-- found: 2026-12-05 17:31 | USD 8.0-15.0 hourly | bids: 155
-- skills: JavaScript, CSS, HTML5, HTML, Bootstrap, Frontend Development
-- url: https://www.freelancer.com/projects/twitter-bootstrap/Clean-Responsive-HTML-Business-Website
-- I need a single-page HTML site that introduces my business in a clear, uncluttered way and looks gre
-
-## F2870 Standardise InDesign Files for EPUB
-- found: 2026-12-05 17:31 | EUR 30.0-250.0 fixed | bids: 65
-- skills: Graphic Design, Adobe InDesign, eBook Design, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/adobe-creative-suite/Standardise-InDesign-Files-for-EPUB
-- InDesign specialist – Harmonisation of 8 illustrated interview files for an e-book (EPUB) EN — I am
-
-## F2869 Article and Blog Writers needed Entry level task
-- found: 2026-12-05 17:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Proofreading, Blog, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Article-Blog-Writers-needed-Entry
-- I’m putting together a small batch of beginner-friendly health and lifestyle blog posts. Every piece
-
-## F2868 STAR Transcribe Contacts to Excel
-- found: 2026-12-05 17:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Processing, Data Entry, Excel, Transcription, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Transcribe-Contacts-Excel
-- I have a batch of paper documents and handwritten notes that contain names, addresses, and other con
