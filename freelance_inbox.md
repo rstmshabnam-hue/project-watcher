@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 16:02 Istanbul
+updated: 2026-12-08 17:02 Istanbul
+
+## F3819 Persuasive Beauty Product Descriptions
+- found: 2026-12-08 17:02 | USD 250.0-750.0 fixed | bids: 45
+- skills: Copywriting, Sales, Marketing, Advertising, Product Descriptions, Creative Writing
+- url: https://www.freelancer.com/projects/seo-writing/Persuasive-Beauty-Product-Descriptions
+- I need English product descriptions for beauty and personal care items. Each description should use 
+
+## F3818 Home Lab Server Security Training
+- found: 2026-12-08 17:02 | USD 2.0-8.0 hourly | bids: 12
+- skills: Linux, Web Security, Computer Security, Windows Server, Risk Management, Internet Security
+- url: https://www.freelancer.com/projects/windows-server/Home-Lab-Server-Security-Training
+- I want to learn ethical hacking safely within my own computer or home lab, with a focus on finding a
+
+## F3817 Convert Handwritten Notes to PDF -- 2
+- found: 2026-12-08 17:02 | INR 1250.0-2500.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Content Writing
+- url: https://www.freelancer.com/projects/transcription/Convert-Handwritten-Notes-PDF-40856490
+- I need my handwritten notes transcribed into an exact typed copy, preserving the original wording, s
+
+## F3816 Jazz Christmas Show Promotion
+- found: 2026-12-08 17:02 | GBP 5.0-10.0 hourly | bids: 21
+- skills: Twitter, Facebook Marketing, Marketing, Advertising, Event Planning, Google Plus
+- url: https://www.freelancer.com/projects/event-management/Jazz-Christmas-Show-Promotion
+- I'm looking for someone to help promote and sell tickets for my Jazz Christmas show. Key tasks inc
+
+## F3815 Wikipedia Page Creation for Company
+- found: 2026-12-08 17:02 | USD 250.0-750.0 fixed | bids: 31
+- skills: Research, Technical Writing, Article Writing, WIKI, Wikipedia, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Page-Creation-for-Company-40856521
+- I'm seeking an experienced Wikipedia editor to create a company page. The goal is to comprehensively
+
+## F3814 Scrape Healthcare Executive Leads
+- found: 2026-12-08 17:02 | USD 8.0-15.0 hourly | bids: 40
+- skills: Data Processing, Data Entry, Web Scraping, Leads, Word, Data Mining
+- url: https://www.freelancer.com/projects/data-collection/Scrape-Healthcare-Executive-Leads
+- I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-size
+
+## F3813 Boost Local Google Reviews
+- found: 2026-12-08 17:02 | USD 10.0-30.0 fixed | bids: 27
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Email Marketing
+- url: https://www.freelancer.com/projects/google-ads/Boost-Local-Google-Reviews-40856485
+- I want to improve my shop’s Google presence by getting more genuine customer reviews, helping build 
+
+## F3812 GCP Data Migration Specialist
+- found: 2026-12-08 17:02 | INR 37500.0-75000.0 fixed | bids: 12
+- skills: Java, Big Data Sales, Hadoop, Map Reduce, Google Cloud Platform, ETL
+- url: https://www.freelancer.com/projects/google-cloud-platform/GCP-Data-Migration-Specialist-40856501
+- I need a Data Migration Specialist to support a critical data modernization program for a global con
+
+## F3811 Canadian SEO Training and Growth Expert
+- found: 2026-12-08 17:02 | CAD 30.0-250.0 fixed | bids: 54
+- skills: Internet Marketing, SEO, Link Building, Training, Marketing, Google Analytics
+- url: https://www.freelancer.com/projects/training/Canadian-SEO-Training-Growth-Expert
+- SEO Expert Required – Google Business Profile, Website SEO & Team Training We are looking for an ex
+
+## F3810 STAR SEC Filing Data Extraction Python Scripts
+- found: 2026-12-08 17:02 | USD 2.0-8.0 hourly | bids: 91
+- skills: Python, Web Scraping, Data Mining, R Programming Language, Data Extraction, API Development
+- url: https://www.freelancer.com/projects/web-scraping/SEC-Filing-Data-Extraction-Python
+- I am looking for someone to generate code that derives data tables from scraping SEC files of the US
+
+## F3809 STAR Scrape Targeted Job Title Leads
+- found: 2026-12-08 17:02 | EUR 30.0-250.0 fixed | bids: 60
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Mining, Google Maps API
+- url: https://www.freelancer.com/projects/data-scraping/Scrape-Targeted-Job-Title-Leads
+- Hi, I am looking for an experienced scraping & Excel specialist to build a clean, verified lead lis
 
 ## F3808 Polish Business Document Grammar -- 3
 - found: 2026-12-08 16:02 | USD 8.0-15.0 hourly | bids: 17
@@ -5646,117 +5712,3 @@ updated: 2026-12-08 16:02 Istanbul
 - skills: Data Processing, Data Entry, Excel, Transcription, Data Cleansing, Data Analysis
 - url: https://www.freelancer.com/projects/data-management/Transcribe-Contacts-Excel
 - I have a batch of paper documents and handwritten notes that contain names, addresses, and other con
-
-## F2867 Convert Handwritten PDF to Word
-- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-PDF-Word
-- I have a handwritten PDF that I need turned into a clear, well-organised Word document. Please type 
-
-## F2866 Boost Sign-Ups with SEO & Outreach for B2B beverage website
-- found: 2026-12-05 16:31 | INR 1500.0-12500.0 fixed | bids: 48
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, B2B Marketing
-- url: https://www.freelancer.com/projects/seo/Boost-Sign-Ups-with-SEO
-- I'm looking for an expert to push traffic to land to my website via SEO outreach. The goal is to inc
-
-## F2865 Bookkeeping Accounting Sales Partner India
-- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Accounting, Sales, Intuit QuickBooks, Tax, Market Research, Bookkeeping
-- url: https://www.freelancer.com/projects/sales/Bookkeeping-Accounting-Sales-Partner
-- EraAcc is ready to scale, and I’m looking for a commission-only partner who can consistently win new
-
-## F2864 Hindi Customer Support Representative
-- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Website Design, Customer Support, Customer Service, eBook Design
-- url: https://www.freelancer.com/projects/customer-service/Hindi-Customer-Support-Representative
-- I need a fluent Hindi speaker to take incoming phone calls and resolve day-to-day customer service i
-
-## F2863 Comprehensive Personality Insights Self-Help Book
-- found: 2026-12-05 16:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Proofreading, Writing
-- url: https://www.freelancer.com/projects/writing/Comprehensive-Personality-Insights-Self
-- I need an in-depth self-help book that helps readers identify and understand various personality typ
-
-## F2862 APFC & LT Panel Fabrication Assembly
-- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: CAD/CAM, Manufacturing, Solidworks, Mechanical Engineering, Electrical Engineering, PCB Layout
-- url: https://www.freelancer.com/projects/cad-drafting-review/APFC-Panel-Fabrication-Assembly
-- I have already sourced all switchgear, meters, busbars, sheet-metal bodies and consumables; what I n
-
-## F2861 100k USA C-Suite Email Leads
-- found: 2026-12-05 16:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Data Entry, Leads, Market Research, Email Marketing, Email Handling, Lead Generation
-- url: https://www.freelancer.com/projects/data-collection/USA-Suite-Email-Leads
-- I’m preparing a nationwide outreach campaign and require a clean, verified database of 100,000 email
-
-## F2860 SEO and Organic Traffic on my website.
-- found: 2026-12-05 16:31 | INR 1500.0-12500.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/keyword-research/SEO-Organic-Traffic-website
-- I run a travel website and need a results-driven SEO specialist to grow our organic visitor numbers.
-
-## F2859 Forensic Review of Credit Card
-- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Accounting, Report Writing, Finance, Research Writing, Financial Analysis, Legal Writing
-- url: https://www.freelancer.com/projects/financial-analysis/Forensic-Review-Credit-Card
-- To move forward with a credit-card–related legal dispute, I need a qualified forensic accountant to 
-
-## F2858 Creative Writing Piece Needed
-- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Proofreading, Editing, Fiction, Short Stories, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Creative-Writing-Piece-Needed
-- I’m looking for a skilled word-smith to craft an original piece of creative writing for me. I’m open
-
-## F2857 Direct Response Copywriter
-- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Copywriting, Research, Marketing, Advertising, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/advertising/Direct-Response-Copywriter
-- Title: Direct Response Copywriter for Long-Form VSLs, Advertorials & Sales Letters (Supplement / DTC
-
-## F2856 Persuasive Product Copywriting Needed
-- found: 2026-12-05 16:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Marketing, Product Descriptions, Creative Writing, Content Writing, Conversion Rate Optimization, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Persuasive-Product-Copywriting-Needed-40851755
-- I’m looking for a talented copywriter who can create persuasive, benefit-driven product descriptions
-
-## F2855 Design Polished Presentation PDF
-- found: 2026-12-05 16:31 | INR 750.0-1250.0 hourly | bids: 30
-- skills: Graphic Design, Powerpoint, PDF, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/pdf/Design-Polished-Presentation-PDF
-- The goal is to turn my existing material into a clear, visually engaging slide deck and supply it as
-
-## F2854 On-Ground Retail & Wholesale Market Researcher in Nairobi & Mombasa (Textiles & Home Linens)
-- found: 2026-12-05 16:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Photography, Research, Report Writing, Business Analysis, Market Research, Competitor Analysis
-- url: https://www.freelancer.com/projects/field-research/Ground-Retail-Wholesale-Market
-- We are an international home-textile export company looking for an energetic, detail-oriented on-gro
-
-## F2853 Article and Content Writing task, entry level allowed
-- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Research, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Article-Content-Writing-task-entry
-- I’m expanding my blog with a new series of beginner-friendly articles that teach rather than sell. E
-
-## F2852 Health Article Writer Needed
-- found: 2026-12-05 16:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Research, Proofreading, Editing, Article Writing, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/content-writing/Health-Article-Writer-Needed
-- I need concise, evidence-based health articles that translate current medical knowledge into clear, 
-
-## F2851 STAR Agri Retail Counter System Development
-- found: 2026-12-05 16:31 | INR 1500.0-12500.0 fixed | bids: 51
-- skills: Website Design, Graphic Design, Inventory Management, HTML, UI / User Interface, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/backend-development/Agri-Retail-Counter-System-Development
-- I'm looking for a skilled developer to create a comprehensive agri retail counter system. This platf
-
-## F2850 Build High-Performance Linux / Ubuntu Pool Engine ( computer usage )
-- found: 2026-12-05 16:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: C Programming, Linux, Computer Security, Software Architecture, C++ Programming, Ubuntu
-- url: https://www.freelancer.com/projects/c-programming/Build-High-Performance-Linux-Ubuntu
-- Project Overview:We are seeking an experienced, senior-level Linux Systems Engineer / Low-Level Deve
-
-## F2849 Native English writer: inventory of rule-wording tools in English (words like "shall", "unless", "except") - fixed USD 35, 2 days
-- found: 2026-12-05 16:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Proofreading, Research Writing, English Grammar, Linguistics
-- url: https://www.freelancer.com/projects/english-grammar/Native-English-writer-inventory-rule
-- Small, well-defined writing task for a NATIVE English writer with a strong command of formal written
