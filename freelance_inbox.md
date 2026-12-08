@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 10:01 Istanbul
+updated: 2026-12-08 11:01 Istanbul
+
+## F3718 Brand Awareness Marketing Campaign
+- found: 2026-12-08 11:01 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Brand-Awareness-Marketing-Campaign-40855999
+- I need creative marketing support focused on increasing awareness of my brand or business. This may 
+
+## F3717 Yurt Dışı E-Ticaret Yönetimi
+- found: 2026-12-08 11:01 | USD 250.0-750.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, eCommerce, Product Descriptions, eBay, Product Management
+- url: https://www.freelancer.com/projects/ecommerce/Yurt-Ticaret-netimi
+- Amazon, Etsy, eBay ve Shopify vb. mağazalarımızın günlük operasyonlarını yönetecek deneyimli bir çal
+
+## F3716 Build High-Volume Email Platform
+- found: 2026-12-08 11:01 | USD 750.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Email Developer, Server
+- url: https://www.freelancer.com/projects/server/Build-High-Volume-Email-Platform
+- I need a fully functional email blasting server capable of sending more than 50,000 promotional emai
+
+## F3715 Pre-Employment Verification -- 2
+- found: 2026-12-08 11:01 | USD 10.0-50.0 fixed | bids: 1
+- skills: Photography, Project Management, Research, Report Writing, Compliance, Documentation
+- url: https://www.freelancer.com/projects/report-writing/Pre-Employment-Verification
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F3714 Create Written Content
+- found: 2026-12-08 11:01 | USD 250.0-750.0 fixed | bids: 53
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Create-Written-Content
+- I need written document or content created for my project. Please deliver clear, well-written conten
+
+## F3713 Beauty Product Description Writing
+- found: 2026-12-08 11:01 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Beauty-Product-Description-Writing-40856016
+- I need clear, engaging product descriptions for beauty and personal care items. Each description sho
+
+## F3712 Polish Marketing and Social Media Copy
+- found: 2026-12-08 11:01 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Copywriting, Marketing, Content Writing, Digital Marketing, Social Media Management, SEO Writing
+- url: https://www.freelancer.com/projects/copywriting/Polish-Marketing-Social-Media-Copy
+- I need help writing or editing clear, engaging marketing and social media text. The content should b
+
+## F3711 SEO Article Rewrite for Visibility
+- found: 2026-12-08 11:01 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: SEO, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/article-rewriting/SEO-Article-Rewrite-for-Visibility
+- I need existing articles rewritten to improve search engine visibility while keeping the content cle
+
+## F3710 Industrial Electrical Diagram Drafting
+- found: 2026-12-08 11:01 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Engineering, CAD/CAM, Electrical Engineering, AutoCAD, Engineering Drawing, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Industrial-Electrical-Diagram-Drafting
+- I need accurate electrical drafting for industrial or machinery electrical diagrams. The drawings sh
+
+## F3709 Produce a Sleep Hypnosis Track
+- found: 2026-12-08 11:01 | EUR 30.0-250.0 fixed | bids: 5
+- skills: Audio Services, Music, Final Cut Pro, Sound Design, Audio Production, Ableton Live
+- url: https://www.freelancer.com/projects/music-production/Produce-Sleep-Hypnosis-Track
+- I need an original 20 to 25-minute hypnosis music track designed for deep relaxation and sleep. I ha
+
+## F3708 Vintage-Inspired Graphic Tee Design
+- found: 2026-12-08 11:01 | GBP 20.0-250.0 fixed | bids: 90
+- skills: Graphic Design, Photoshop, Typography, Fashion Design, Illustration, Visual Arts
+- url: https://www.freelancer.com/projects/adobe-illustrator/Vintage-Inspired-Graphic-Tee-Design
+- I'm seeking a talented graphic designer to create a vintage or retro-style graphic tee. The design s
+
+## F3707 Vintage-Inspired Graphic Tee Design -- 2
+- found: 2026-12-08 11:01 | GBP 20.0-250.0 fixed | bids: 72
+- skills: Graphic Design, Photoshop, Typography, Fashion Design, Illustration, Visual Arts
+- url: https://www.freelancer.com/projects/adobe-illustrator/Vintage-Inspired-Graphic-Tee-Design-40856036
+- I'm seeking a talented graphic designer to create a vintage or retro-style graphic tee. The design s
+
+## F3706 Luxury Skincare Product Copy
+- found: 2026-12-08 11:01 | USD 30.0-250.0 fixed | bids: 19
+- skills: Copywriting, Marketing, Branding, Article Writing, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Luxury-Skincare-Product-Copy
+- I need polished, original product descriptions for skincare listings with a luxury and premium tone.
+
+## F3705 STAR Local SEO for Coded Website
+- found: 2026-12-08 11:01 | GBP 20.0-250.0 fixed | bids: 186
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, HTML
+- url: https://www.freelancer.com/projects/keyword-research/Local-SEO-for-Coded-Website
+- I'm looking for a web developer who can look at my coded website to see if it is ready for deploymen
+
+## F3704 STAR Consistent Product Variation Data Entry
+- found: 2026-12-08 11:01 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Consistent-Product-Variation-Data-Entry
+- I need product variation data entered accurately into a spreadsheet such as Excel or Google Sheets. 
+
+## F3703 STAR Medical Records Reviewing (Summarizing) AI Platform
+- found: 2026-12-08 11:01 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: Medical Writing, Machine Learning (ML), Natural Language Processing, AI Text-to-text, Natural Language Generation, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-chatbot/Medical-Records-Reviewing-Summarizing
+- I want a personal AI-powered app or website that lets me upload medical records and generate clear, 
 
 ## F3702 Polish Business Document Grammar -- 2
 - found: 2026-12-08 10:01 | USD 8.0-15.0 hourly | bids: 10
@@ -5580,117 +5676,3 @@ updated: 2026-12-08 10:01 Istanbul
 - skills: Internet Marketing, Facebook Marketing, Email Marketing, Social Media Marketing, Search Engine Marketing, Growth Hacking
 - url: https://www.freelancer.com/projects/lead-generation/Drive-Contest-Signups
 - I’m running a national AI talent contest aimed squarely at students and recent graduates, and I need
-
-## F2772 PDF-to-Word Conversion
-- found: 2026-12-05 10:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Entry, Editing, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/editing/PDF-Word-Conversion-40851325
-- I have a batch of text-based PDFs (all in English) that need to be converted into fully editable Wor
-
-## F2771 Handwritten PDF to Structured Word
-- found: 2026-12-05 10:31 | INR 1250.0-2500.0 hourly | bids: 15
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/word-processing/Handwritten-PDF-Structured-Word
-- I have a multi-page PDF containing my handwritten notes and I need every page turned into a clean, e
-
-## F2770 Indian Beauty Brand Copywriting
-- found: 2026-12-05 10:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, Marketing, Branding, Ghostwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/branding/Indian-Beauty-Brand-Copywriting
-- I run a natural Indian beauty line and need a skilled copywriter who can capture the essence of our 
-
-## F2769 Company Incorporation & Annual Filings
-- found: 2026-12-05 10:31 | INR 2500.0-? hourly | bids: 7
-- skills: Accounting, Powerpoint, Finance, ERP, Zoho, Compliance
-- url: https://www.freelancer.com/projects/corporate-law/Company-Incorporation-Annual-Filings
-- I’m an accountant with four years of hands-on experience handling books, GST registration, ITR filli
-
-## F2768 Engaging Business Website Copywriting
-- found: 2026-12-05 10:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Copywriting, SEO, Branding, Product Descriptions, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/content-strategy/Engaging-Business-Website-Copywriting
-- I’m rebuilding my business site and need fresh, persuasive copy that quickly explains what we do, bu
-
-## F2767 Java Text Analysis Utility -- 2
-- found: 2026-12-05 10:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Java, JavaScript, Python, Software Architecture, Pattern Matching, Software Development
-- url: https://www.freelancer.com/projects/lucene/Java-Text-Analysis-Utility
-- I need a small, self-contained Java program that can read plain-text input (from a file or a string 
-
-## F2766 HOT STAR HLK/WHQL Minifilter Certification Expert for Win Kernel Driver
-- found: 2026-12-05 10:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Windows Desktop, Testing / QA, Software Testing, Test Automation, Azure, Windows Server
-- url: https://www.freelancer.com/projects/test-automation/HLK-WHQL-Minifilter-Certification-Expert
-- Title: Windows HLK/WHQL Certification Specialist — Kernel Driver Project type: Fixed-price, milesto
-
-## F2765 Gioia Qualitative Manuscript Revision
-- found: 2026-12-05 10:31 | AUD 30.0-250.0 fixed | bids: 29
-- skills: Proofreading, Editing, Qualitative Research, Academic Writing, Data Analysis, Writing Tutoring
-- url: https://www.freelancer.com/projects/academic-writing/Gioia-Qualitative-Manuscript-Revision
-- I need targeted help to bring my qualitative manuscript up to publishable standard after supervisor 
-
-## F2764 Swing Crypto Strategy Development
-- found: 2026-12-05 10:31 | USD 50.0-? hourly | bids: 5
-- skills: Risk Management, Financial Analysis, Documentation, Market Analysis, Backtesting, Cryptocurrency
-- url: https://www.freelancer.com/projects/cryptocurrency/Swing-Crypto-Strategy-Development
-- I’m looking to have a clear, rules-based swing-trading strategy for cryptocurrencies designed from t
-
-## F2763 HOT STAR Ongoing ROC Compliance Management
-- found: 2026-12-05 10:31 | INR 1250.0-2500.0 hourly | bids: 3
-- skills: Data Entry, Accounting, Excel, Finance, Compliance, Business Consulting
-- url: https://www.freelancer.com/projects/compliance/Ongoing-ROC-Compliance-Management
-- I have spent the last four years preparing and filing ROC forms myself, so I understand the process 
-
-## F2762 Acquire Global B2B Analytics Clients
-- found: 2026-12-05 10:31 | USD 10.0-15.0 fixed | bids: 1
-- skills: Business Analysis, Market Research, Data Analytics, Analytics Sales, Technology Sales, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Acquire-Global-Analytics-Clients
-- We need a proactive business development consultant who can independently find, engage, and close in
-
-## F2761 Architectural, Structural & MEP Construction Drawings for G+3 Boutique Hotel – AutoCAD
-- found: 2026-12-05 10:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: CAD/CAM, Building Architecture, Home Design, Electrical Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/cad-cam/Architectural-Structural-MEP-40851387
-- **Project: Nilgiri Homestay / Boutique Hotel – Jaipur, India** We are developing a G+3 boutique hot
-
-## F2760 Gmail Two-Step Recovery Assistance
-- found: 2026-12-05 10:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Customer Support, Troubleshooting, Technical Support, Account Management, Privacy Compliance
-- url: https://www.freelancer.com/projects/technical-support/Gmail-Two-Step-Recovery-Assistance
-- I need a Google-account-recovery professional to guide me through Google’s official process and get 
-
-## F2759 Indian State Election Report
-- found: 2026-12-05 10:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Copywriting, Research, Report Writing, Research Writing, Public Relations, Market Research
-- url: https://www.freelancer.com/projects/academic-writing/Indian-State-Election-Report
-- I need a well-researched, engaging report that dives deep into a recent Indian state election, unpac
-
-## F2758 Short Story Writers Wanted – Creative Writing Project.
-- found: 2026-12-05 10:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/proofreading/Short-Story-Writers-Wanted-Creative
-- I’m putting together a collection of mystery-and-suspense shorts with a distinctly dark, serious ton
-
-## F2757 Targeted SEO for Trading Site
-- found: 2026-12-05 10:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Internet Marketing, SEO, Link Building, Market Research, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Targeted-SEO-for-Trading-Site
-- EagleEyeSignals.com delivers market-driven trading signals alongside strategy guides and timely upda
-
-## F2756 Build Global Migration Education Platform
-- found: 2026-12-05 10:31 | USD 250.0-750.0 fixed | bids: 133
-- skills: UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Global-Migration-Education
-- # Freelance Website Developer & UI/UX Designer – Law of Migrants **Location:** India – Remote **E
-
-## F2755 Freelance AI Blog Writer – 6 Human-Written Posts per Month (Ongoing)
-- found: 2026-12-05 10:31 | INR 9000.0-12000.0 fixed | bids: 14
-- skills: Technical Writing, Article Writing, Content Writing, Artificial Intelligence, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/article-writing/Freelance-Blog-Writer-Human-Written
-- ToolTruth AI (tooltruthai.com) tracks what AI tools really cost, how they compare and how to cancel 
-
-## F2754 Freelance AI Blog Writer – 6 Human-Written Posts per Month (Ongoing)
-- found: 2026-12-05 10:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Technical Writing, Article Writing, Content Writing, Artificial Intelligence, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/technical-writing/Freelance-Blog-Writer-Human-Written
-- ToolTruth AI (tooltruthai.com) tracks what AI tools really cost, how they compare and how to cancel 
