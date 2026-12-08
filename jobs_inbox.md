@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 01:30 Istanbul
+updated: 2026-12-08 03:30 Istanbul
+
+## J662 Sales Manager
+- ERK Dynamics | Greater Istanbul | LinkedIn | found 2026-12-08 03:30
+- url: https://www.linkedin.com/jobs/view/4496808350
+
+## J661 Sales Manager Cocoa (Asian side)
+- Barry Callebaut Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-08 03:30
+- url: https://www.linkedin.com/jobs/view/4498618102
 
 ## J660 Satış ve İş Geliştirme Yöneticisi
 - Trend Enerji Müh.Taah.San.Tic.A.Ş. | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 01:30
@@ -1192,11 +1200,3 @@ updated: 2026-12-08 01:30 Istanbul
 ## J363 Strategic Accounts Sales Executive
 - Pluxee Türkiye | Istanbul, Türkiye | LinkedIn remote | found 2026-12-02 19:01
 - url: https://www.linkedin.com/jobs/view/4495199622
-
-## J362 Translator
-- Nove Group | Greater Istanbul | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495190354
-
-## J361 Sales Representative – Medical Tourism
-- BLUECARE CLINIC TR | Istanbul, Türkiye | LinkedIn | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4497655846

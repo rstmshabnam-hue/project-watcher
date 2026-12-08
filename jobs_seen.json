@@ -814,32 +814,14 @@
 "li:4496800675": 1796675468,
 "li:4496471585": 1796682659,
 "li:4496485231": 1796682659,
-"li:4496492796": 1796682659
+"li:4496492796": 1796682659,
+"li:4498618102": 1796689859,
+"li:4496808350": 1796689859
 },
-"counter": 660,
-"last_run": 1796682659.8495903,
+"counter": 662,
+"last_run": 1796689859.5593472,
 "initialized": true,
 "sent": [
-{
-"num": "J361",
-"title": "Sales Representative – Medical Tourism",
-"company": "BLUECARE CLINIC TR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497655846",
-"location": "Istanbul, Türkiye",
-"t": 1796227274,
-"asian": false
-},
-{
-"num": "J362",
-"title": "Translator",
-"company": "Nove Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495190354",
-"location": "Greater Istanbul",
-"t": 1796227274,
-"asian": false
-},
 {
 "num": "J363",
 "title": "Strategic Accounts Sales Executive",
@@ -3818,6 +3800,26 @@
 "url": "https://www.linkedin.com/jobs/view/4496492796",
 "location": "Sariyer, Istanbul, Türkiye",
 "t": 1796682659,
+"asian": false
+},
+{
+"num": "J661",
+"title": "Sales Manager Cocoa",
+"company": "Barry Callebaut Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498618102",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796689859,
+"asian": true
+},
+{
+"num": "J662",
+"title": "Sales Manager",
+"company": "ERK Dynamics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496808350",
+"location": "Greater Istanbul",
+"t": 1796689859,
 "asian": false
 }
 ]
