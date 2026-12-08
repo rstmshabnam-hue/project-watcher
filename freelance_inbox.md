@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 01:01 Istanbul
+updated: 2026-12-09 02:01 Istanbul
+
+## F3935 HOT STAR Bilingual WhatsApp Sales Closer
+- found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 4
+- skills: Sales, Customer Service, Sales Promotion, Sales Account Management, Sales Management, Customer Retention
+- url: https://www.freelancer.com/projects/sales/Bilingual-WhatsApp-Sales-Closer
+- I need a WhatsApp closer who can communicate confidently in Spanish and English and turn new leads i
+
+## F3934 Beginner-Friendly How-To Blog Writer Needed
+- found: 2026-12-09 02:01 | USD 15.0-25.0 hourly | bids: 19
+- skills: Copywriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/content-writing/Beginner-Friendly-How-Blog-Writer
+- Dear Client, Thank you for posting this project. I would love to help you create helpful how-to blo
+
+## F3933 HOT STAR 1000 Poin Project
+- found: 2026-12-09 02:01 | USD 250.0-750.0 fixed | bids: 5
+- skills: Project Management, Data Entry, Research, Excel, Content Writing, Documentation
+- url: https://www.freelancer.com/projects/project-management/Poin-Project
+- I need assistance with a project related to 1000 poin. Please share how you can help and what delive
+
+## F3932 Experienced General Assistant Needed Brazil
+- found: 2026-12-09 02:01 | USD 10.0-30.0 fixed | bids: 3
+- skills: Project Management, Business Analysis, Customer Service, Time Management, Organizational Change Management, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Experienced-General-Assistant-Needed-40857128
+- We are in the process of building and growing our own business, and we are looking for a highly moti
+
+## F3931 Experienced US-Based General Business Assistant
+- found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 7
+- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Experienced-Based-General-Business
+- We are in the process of building and growing our own business, and we are looking for a highly moti
+
+## F3930 STAR Ecommerce Store Improvement
+- found: 2026-12-09 02:01 | USD 250.0-750.0 fixed | bids: 223
+- skills: Website Design, Shopping Cart Integration, eCommerce, Usability Testing, HTML, Website Optimization
+- url: https://www.freelancer.com/projects/usability-testing/Ecommerce-Store-Improvement
+- I need assistance in improving my existing online store. The main focus is on enhancing the store de
+
+## F3929 Grow Bene’s Empire – Brand Awareness & Social Media Marketing
+- found: 2026-12-09 02:01 | GBP 30.0-50.0 fixed | bids: 42
+- skills: Internet Marketing, Facebook Marketing, Market Research, Shopify, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Bene-Empire-Brand-Awareness
+- I need a practical digital marketing strategy to grow the popularity, brand awareness and online vis
+
+## F3928 Nutrition Knowledge and Energy Availability Study
+- found: 2026-12-09 02:01 | EUR 8.0-30.0 fixed | bids: 23
+- skills: Research, Report Writing, Research Writing, Business Analysis, Nutrition, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Nutrition-Knowledge-Energy-Availability
+- Research Proposal: 2800 words Headings include: Title, Background and rationale, Research question a
+
+## F3927 Trafficker Digital para Agencia
+- found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 17
+- skills: Advertising, CRM, Market Research, Analytics, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Trafficker-Digital-para-Agencia
+- ¡Estamos buscando Trafficker Digital! Buscamos un especialista en tráfico pago con experiencia comp
+
+## F3926 Social Media Basketball Camp Poster
+- found: 2026-12-09 02:01 | CAD 30.0-250.0 fixed | bids: 117
+- skills: Graphic Design, Photoshop, Facebook Marketing, Poster Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Basketball-Camp-Poster
+- I need an eye-catching online poster to promote my basketball camp on Instagram or Facebook. The des
+
+## F3925 Insightful Human Beta Reading for "Sun Across The Floorboards" Manuscript
+- found: 2026-12-09 02:01 | CAD 250.0-750.0 fixed | bids: 88
+- skills: Proofreading, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Novel-Analysis-Assessment
+- I’m seeking a professional beta reader or book coach to provide thoughtful and honest feedback on my
 
 ## F3924 Transform Family Photo Background
 - found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 98
@@ -5784,39 +5850,3 @@ updated: 2026-12-09 01:01 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Search Engine Marketing
 - url: https://www.freelancer.com/projects/keyword-research/SEO-Boost-for-Ayurveda-Clinic
 - I want themokshaayurveda.com to appear at the very top of Google when potential patients in Kathmand
-
-## F2960 Recover Misused Milestone Payment
-- found: 2026-12-06 01:31 | AUD 250.0-750.0 fixed | bids: 3
-- skills: Finance, Safety Consulting
-- url: https://www.freelancer.com/projects/safety-consulting/Recover-Misused-Milestone-Payment
-- I’m am an Australian client with a disability who lost $200 milestone that was never earned. Last 
-
-## F2959 Exact 2-Point Perspective Illustration
-- found: 2026-12-06 01:31 | USD 10.0-30.0 fixed | bids: 42
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Caricature & Cartoons, Digital Art
-- url: https://www.freelancer.com/projects/drawing/Exact-Point-Perspective-Illustration
-- I have 2 reference photo that shows a staircase, a chest, a sign, and a chug. I need that exact sce
-
-## F2958 Pop-Art 8-Page Mini Comic
-- found: 2026-12-06 01:31 | USD 30.0-250.0 fixed | bids: 56
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/procreate/Pop-Art-Page-Mini-Comic
-- I need an eight-page mini comic—including front and back covers—drawn in a bold, vintage pop-art sty
-
-## F2957 Photoshop Height & Poster Enhancement
-- found: 2026-12-06 01:31 | USD 30.0-250.0 fixed | bids: 78
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Height-Poster-Enhancement
-- I have a high-resolution poster featuring one main person. The goal is simple but requires a seasone
-
-## F2956 Polish 2,700-Word Sister Story
-- found: 2026-12-06 01:31 | CAD 30.0-250.0 fixed | bids: 41
-- skills: Proofreading, Editing, Creative Writing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/creative-writing/Polish-Word-Sister-Story
-- I’m ready for a thorough, line-by-line polish of my 2,700-word short story. The piece follows two si
-
-## F2955 Two-Story Office Design in Revit
-- found: 2026-12-06 01:31 | CAD 30.0-250.0 fixed | bids: 35
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Revit
-- url: https://www.freelancer.com/projects/revit/Two-Story-Office-Design-Revit
-- I need a complete, well-documented Revit project for a two-story office building and I only have 30 
