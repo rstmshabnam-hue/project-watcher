@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 19:31 Istanbul
+updated: 2026-12-08 21:31 Istanbul
+
+## J709 Çimento Kimyasalları Satış Yöneticisi
+- Polisan Yapıkim | Dilovası, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4499823242
+
+## J708 Brand Manager – Marketplaces & Creator Partnerships
+- MARGAD | Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4497477289
+
+## J707 Kurumsal Yapay Zekâ Pazarlama Yöneticisi
+- Dtec AI Network | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4497437989
+
+## J706 Retail Environment Manager (Trade Marketing)
+- Colgate-Palmolive | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4482937988
+
+## J705 DTC Growth Manager – Meta, Google & TikTok Ads
+- MARGAD | Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4497477305
+
+## J704 Satış Uzmanı / Sales Specialist
+- Boğaziçi Kart Sistemleri | Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4496888732
+
+## J703 Satış Operasyon Planlama Uzmanı
+- MR DIY Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4497449984
+
+## J702 Ticari Operasyonlar ve İş Ortaklıkları Uzmanı (Asian side)
+- Mimeda | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4497452039
+
+## J701 Recurring & Digital Services Offer Category Management, Senior Specialist
+- Schneider Electric | Greater Istanbul | LinkedIn | found 2026-12-08 21:31
+- url: https://www.linkedin.com/jobs/view/4499025620
 
 ## J700 Satış Sorumlusu (Asian side)
 - Astera Career and Consultancy | Ümraniye, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 19:31
@@ -1164,39 +1200,3 @@ updated: 2026-12-08 19:31 Istanbul
 ## J410 Kurumsal Satış Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4495495585
-
-## J409 Account Specialist (Asian side)
-- DT Cloud | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4498177153
-
-## J408 Sales Process Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4498147897
-
-## J407 Kurumsal Satış ve Pazarlama Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 15:01
-- url: https://www.linkedin.com/jobs/view/4495475650
-
-## J406 Sales Specialist (Digital Pathology & AI)
-- Wide and Wise | Ankara, Türkiye | LinkedIn remote | found 2026-12-03 15:01
-- url: https://www.linkedin.com/jobs/view/4497115829
-
-## J405 Dijital Pazarlama Uzmanı
-- ADS Tıbbi Cihazlar A.Ş. / ADS Medical Systems Inc. | Istanbul, Türkiye | LinkedIn | found 2026-12-03 15:01
-- url: https://www.linkedin.com/jobs/view/4498149232
-
-## J404 Antrepo Satış Uzmanı (Asian side)
-- Makaroğlu Lojistik & Antrepo | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-03 15:01
-- url: https://www.linkedin.com/jobs/view/4495472124
-
-## J403 Account Executive - Portfolio - Istanbul
-- Cisco | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 15:01
-- url: https://www.linkedin.com/jobs/view/4498155059
-
-## J402 Territory Manager
-- Getinge | Greater Istanbul | LinkedIn | found 2026-12-03 15:01
-- url: https://www.linkedin.com/jobs/view/4462504595
-
-## J401 Sephora Collection Category Manager
-- SEPHORA | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 13:01
-- url: https://www.linkedin.com/jobs/view/4497678230

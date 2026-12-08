@@ -856,102 +856,21 @@
 "li:4480657204": 1796747481,
 "li:4496869558": 1796747481,
 "li:4497451129": 1796747481,
-"li:4499874479": 1796747481
+"li:4499874479": 1796747481,
+"li:4499025620": 1796754678,
+"li:4497452039": 1796754678,
+"li:4497449984": 1796754678,
+"li:4496888732": 1796754678,
+"li:4497477305": 1796754678,
+"li:4482937988": 1796754678,
+"li:4497437989": 1796754678,
+"li:4497477289": 1796754678,
+"li:4499823242": 1796754678
 },
-"counter": 700,
-"last_run": 1796747481.6110787,
+"counter": 709,
+"last_run": 1796754678.7820544,
 "initialized": true,
 "sent": [
-{
-"num": "J401",
-"title": "Sephora Collection Category Manager",
-"company": "SEPHORA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497678230",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796292087,
-"asian": false
-},
-{
-"num": "J402",
-"title": "Territory Manager",
-"company": "Getinge",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4462504595",
-"location": "Greater Istanbul",
-"t": 1796299287,
-"asian": false
-},
-{
-"num": "J403",
-"title": "Account Executive - Portfolio - Istanbul",
-"company": "Cisco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498155059",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796299287,
-"asian": false
-},
-{
-"num": "J404",
-"title": "Antrepo Satış Uzmanı",
-"company": "Makaroğlu Lojistik & Antrepo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495472124",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1796299287,
-"asian": true
-},
-{
-"num": "J405",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "ADS Tıbbi Cihazlar A.Ş. / ADS Medical Systems Inc.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498149232",
-"location": "Istanbul, Türkiye",
-"t": 1796299287,
-"asian": false
-},
-{
-"num": "J406",
-"title": "Sales Specialist (Digital Pathology & AI)",
-"company": "Wide and Wise",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497115829",
-"location": "Ankara, Türkiye",
-"t": 1796299287,
-"asian": false
-},
-{
-"num": "J407",
-"title": "Kurumsal Satış ve Pazarlama Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495475650",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796299287,
-"asian": false
-},
-{
-"num": "J408",
-"title": "Sales Process Specialist",
-"company": "Bosforo Mühendislik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498147897",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
-{
-"num": "J409",
-"title": "Account Specialist",
-"company": "DT Cloud",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498177153",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1796306486,
-"asian": true
-},
 {
 "num": "J410",
 "title": "Kurumsal Satış Uzmanı",
@@ -3861,6 +3780,96 @@
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1796747481,
 "asian": true
+},
+{
+"num": "J701",
+"title": "Recurring & Digital Services Offer Category Management, Senior Specialist",
+"company": "Schneider Electric",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499025620",
+"location": "Greater Istanbul",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J702",
+"title": "Ticari Operasyonlar ve İş Ortaklıkları Uzmanı",
+"company": "Mimeda",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497452039",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796754678,
+"asian": true
+},
+{
+"num": "J703",
+"title": "Satış Operasyon Planlama Uzmanı",
+"company": "MR DIY Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497449984",
+"location": "Istanbul, Türkiye",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J704",
+"title": "Satış Uzmanı / Sales Specialist",
+"company": "Boğaziçi Kart Sistemleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496888732",
+"location": "Istanbul, Türkiye",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J705",
+"title": "DTC Growth Manager – Meta, Google & TikTok Ads",
+"company": "MARGAD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497477305",
+"location": "Istanbul, Türkiye",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J706",
+"title": "Retail Environment Manager (Trade Marketing)",
+"company": "Colgate-Palmolive",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482937988",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J707",
+"title": "Kurumsal Yapay Zekâ Pazarlama Yöneticisi",
+"company": "Dtec AI Network",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497437989",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J708",
+"title": "Brand Manager – Marketplaces & Creator Partnerships",
+"company": "MARGAD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497477289",
+"location": "Istanbul, Türkiye",
+"t": 1796754678,
+"asian": false
+},
+{
+"num": "J709",
+"title": "Çimento Kimyasalları Satış Yöneticisi",
+"company": "Polisan Yapıkim",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499823242",
+"location": "Dilovası, Kocaeli, Türkiye",
+"t": 1796754678,
+"asian": false
 }
 ]
 }
