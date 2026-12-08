@@ -1,6 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 11:31 Istanbul
-note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
+updated: 2026-12-08 13:31 Istanbul
+
+## J667 Proje Satış ve İş Geliştirme Uzmanı
+- ASEO Design | Greater Istanbul | LinkedIn | found 2026-12-08 13:31
+- url: https://www.linkedin.com/jobs/view/4496424055
+
+## J666 Tendering, Bid & Contract Management Executive (Asian side)
+- AFG Çelik Yapı ve Kimya | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-08 13:31
+- url: https://www.linkedin.com/jobs/view/4499833408
+
+## J665 Acente Kıdemli Uzmanı (Asian side)
+- TatilBudur | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 13:31
+- url: https://www.linkedin.com/jobs/view/4499830373
 
 ## J664 International Area Sales Manager
 - Kopaş Kozmetik | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-08 09:31
@@ -1189,15 +1200,3 @@ note: no site answered: fetch_linkedin 'business development OR partnerships OR 
 ## J368 District Commercial Manager
 - Philip Morris International | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
 - url: https://www.linkedin.com/jobs/view/4495133547
-
-## J367 NKA & E-Commerce Sales Manager
-- Danone | Istanbul, Türkiye | LinkedIn | found 2026-12-02 21:01
-- url: https://www.linkedin.com/jobs/view/4497653081
-
-## J366 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495179986
-
-## J365 Satış ve İş Geliştirme Uzmanı (EdTech)
-- Motivo | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495195309
