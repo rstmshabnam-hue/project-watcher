@@ -1,5 +1,6 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 09:31 Istanbul
+updated: 2026-12-08 11:31 Istanbul
+note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
 
 ## J664 International Area Sales Manager
 - Kopaş Kozmetik | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-08 09:31
