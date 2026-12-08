@@ -865,32 +865,16 @@
 "li:4482937988": 1796754678,
 "li:4497437989": 1796754678,
 "li:4497477289": 1796754678,
-"li:4499823242": 1796754678
+"li:4499823242": 1796754678,
+"li:4490103503": 1796761890,
+"li:4497475324": 1796761890,
+"li:4465203416": 1796761890,
+"li:4496870722": 1796761890
 },
-"counter": 709,
-"last_run": 1796754678.7820544,
+"counter": 711,
+"last_run": 1796761890.9399493,
 "initialized": true,
 "sent": [
-{
-"num": "J410",
-"title": "Kurumsal Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495495585",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
-{
-"num": "J411",
-"title": "Dijital Pazarlama Yöneticisi",
-"company": "ARCON Kozmetik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4480653603",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
 {
 "num": "J412",
 "title": "Senior Product Marketing Manager",
@@ -3869,6 +3853,26 @@
 "url": "https://www.linkedin.com/jobs/view/4499823242",
 "location": "Dilovası, Kocaeli, Türkiye",
 "t": 1796754678,
+"asian": false
+},
+{
+"num": "J710",
+"title": "Away From Home - Senior Key Account Manager",
+"company": "PepsiCo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497475324",
+"location": "Greater Istanbul",
+"t": 1796761890,
+"asian": false
+},
+{
+"num": "J711",
+"title": "Senior Account Manager, Field Sales",
+"company": "Analog Devices",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4465203416",
+"location": "Greater Istanbul",
+"t": 1796761890,
 "asian": false
 }
 ]

@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 21:31 Istanbul
+updated: 2026-12-08 23:31 Istanbul
+
+## J711 Senior Account Manager, Field Sales
+- Analog Devices | Greater Istanbul | LinkedIn | found 2026-12-08 23:31
+- url: https://www.linkedin.com/jobs/view/4465203416
+
+## J710 Away From Home - Senior Key Account Manager
+- PepsiCo | Greater Istanbul | LinkedIn | found 2026-12-08 23:31
+- url: https://www.linkedin.com/jobs/view/4497475324
 
 ## J709 Çimento Kimyasalları Satış Yöneticisi
 - Polisan Yapıkim | Dilovası, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-08 21:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-08 21:31 Istanbul
 ## J412 Senior Product Marketing Manager
 - Canonical | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4489644236
-
-## J411 Dijital Pazarlama Yöneticisi
-- ARCON Kozmetik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4480653603
-
-## J410 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495495585
