@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 07:01 Istanbul
+updated: 2026-12-08 08:01 Istanbul
+
+## F3662 Toll Plaza Toilet Site Planning
+- found: 2026-12-08 08:01 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Landscape Design
+- url: https://www.freelancer.com/projects/landscape-design/Toll-Plaza-Toilet-Site-Planning
+- I need a complete site plan for toll plaza toilet facilities, covering the toilet building layout, p
+
+## F3661 Source Laptops and Interactive Screens
+- found: 2026-12-08 08:01 | GBP 250.0-750.0 fixed | bids: 4
+- skills: Product Sourcing, Logistics, Inventory Management, Market Research, Procurement, Supply Chain
+- url: https://www.freelancer.com/projects/procurement/Source-Laptops-Interactive-Screens
+- Preferred Brand: Lenovo / ASUS / Equivalent Preferred Product: ThinkBook or equivalent 16-inch seri
+
+## F3660 Photoshop Expert for Retouching
+- found: 2026-12-08 08:01 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Expert-for-Retouching
+- I'm looking for a Photoshop expert to enhance and retouch photos. Key tasks include: - Removing un
+
+## F3659 Recreate Complete Surgical Cautery Pencil
+- found: 2026-12-08 08:01 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Engineering, Mechanical Engineering, Electrical Engineering, Prototyping, Biomedical Engineering, Risk Assessment
+- url: https://www.freelancer.com/projects/biomedical-engineering/Recreate-Complete-Surgical-Cautery
+- I need a biomedical consultant to help recreate a complete surgical cautery pencil as a medical devi
+
+## F3658 HOT STAR Update Facebook Payout Account Name
+- found: 2026-12-08 08:01 | USD 10.0-30.0 fixed | bids: 1
+- skills: Facebook Marketing, Facebook API, Account Management, Facebook Product Catalog, Facebook Development
+- url: https://www.freelancer.com/projects/facebook-api/Update-Facebook-Payout-Account-Name
+- I need help changing the account holder name on my Facebook payout account. This relates to my Faceb
+
+## F3657 Handwritten Documents to Word
+- found: 2026-12-08 08:01 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Documents-Word
+- I need handwritten forms, letters, or reports transcribed accurately into editable Microsoft Word do
+
+## F3656 CRA Lien and Tax Debt Help Lawyer
+- found: 2026-12-08 08:01 | USD 750.0-1000.0 fixed | bids: 8
+- skills: Accounting, Finance, Tax, Tax Law, Tax Compliance, Tax Management Consulting
+- url: https://www.freelancer.com/projects/legal-consultation/CRA-Lien-Tax-Debt-Help
+- I need experienced guidance on a CRA tax matter involving GST/HST or payroll tax. The CRA is adding 
+
+## F3655 STAR Enter Invoice Line Items in Excel
+- found: 2026-12-08 08:01 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Invoice-Line-Items-Excel
+- I need bills and invoices from scanned PDFs or photos entered accurately into Excel. Please capture 
+
+## F3654 STAR Rapikan Data Excel Tidak Seragam
+- found: 2026-12-08 08:01 | USD 10.0-30.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Excel, Word, Excel Macros, Data Cleansing
+- url: https://www.freelancer.com/projects/data-cleansing/Rapikan-Data-Excel-Tidak-Seragam
+- Saya membutuhkan bantuan untuk mengolah dan merapikan data di Excel, terutama data dengan nama, alam
+
+## F3653 Create Business Knowledge Panel
+- found: 2026-12-08 08:01 | INR 37500.0-75000.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Marketing, Google Analytics, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Create-Business-Knowledge-Panel
+- I need a Google Knowledge Panel created for my business or organization. The panel should clearly pr
+
+## F3652 STAR Music Plugin Q&A Automation
+- found: 2026-12-08 08:01 | USD 250.0-750.0 fixed | bids: 68
+- skills: Audio Services, Music, Sound Design, Audio Production, Automation, Audio Engineering
+- url: https://www.freelancer.com/projects/audio-engineering/Music-Plugin-Automation
+- I need an automated question-and-answer solution for music production, focused initially on audio ef
 
 ## F3651 Pattaya Hospital Project Verification
 - found: 2026-12-08 07:01 | USD 10.0-40.0 fixed | bids: 0
@@ -5574,75 +5640,3 @@ updated: 2026-12-08 07:01 Istanbul
 - skills: Java, Python, Machine Learning (ML), Data Mining, Data Science, NumPy
 - url: https://www.freelancer.com/projects/data-mining/Personal-Mentorship-Needed
 - I’m looking for an experienced AI/ML engineer who can guide me, step by logical step, from my curren
-
-## F2722 Vintage Photo Restoration -- 2
-- found: 2026-12-05 07:31 | GBP 10.0-20.0 fixed | bids: 53
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/digital-art/Vintage-Photo-Restoration-40851165
-- I need a skilled photo editor to digitally restore an old vintage photograph that has been torn up. 
-
-## F2721 Vintage Photo Restoration
-- found: 2026-12-05 07:31 | GBP 10.0-20.0 fixed | bids: 53
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/digital-art/Vintage-Photo-Restoration
-- I need a skilled photo editor to digitally restore an old vintage photograph that has been torn up. 
-
-## F2720 Bilingual Card Text Update
-- found: 2026-12-05 07:31 | USD 10.0-30.0 fixed | bids: 33
-- skills: Graphic Design, Photoshop, Illustrator, Typography, PDF, Word
-- url: https://www.freelancer.com/projects/word/Bilingual-Card-Text-Update
-- I’ll give you my current, non-official card artwork and the exact Arabic and English copy that needs
-
-## F2719 Re-type Images, Keep Layout
-- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Data Entry, Proofreading, Transcription, Virtual Assistant, PDF, Word
-- url: https://www.freelancer.com/projects/proofreading/type-Images-Keep-Layout
-- I have a batch of page-images—some neatly printed, others handwritten—that I need re-typed into a si
-
-## F2718 STAR Circuit Design for PIR LED Security System
-- found: 2026-12-05 07:31 | CAD 30.0-250.0 fixed | bids: 36
-- skills: Engineering, Electronics, Microcontroller, Electrical Engineering, Arduino, Circuit Design
-- url: https://www.freelancer.com/projects/arduino/Circuit-Design-for-PIR-LED
-- I'm looking for a circuit design using an HC-SR501 PIR Infrared Sensor for home security. The setup 
-
-## F2717 Structural engineer needed
-- found: 2026-12-05 07:31 | AUD 200.0-300.0 fixed | bids: 0
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing
-- url: https://www.freelancer.com/projects/building-designer/Structural-engineer-needed-40851181
-- Structural engineer needed (registered professional engineer - structural, in Victoria, Australia). 
-
-## F2716 FPGA On-Chip Memory Controller
-- found: 2026-12-05 07:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Electronics, Verilog / VHDL, Microcontroller, Digital Design, Circuit Design, FPGA
-- url: https://www.freelancer.com/projects/digital-design/FPGA-Chip-Memory-Controller
-- I need a synthesizable memory block that lives entirely inside the FPGA’s on-chip RAM primitives and
-
-## F2715 STAR Complete Tally Prime Accounting Setup
-- found: 2026-12-05 07:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Data Entry, Accounting, Excel, Inventory Management, Financial Analysis, Tax Compliance
-- url: https://www.freelancer.com/projects/inventory-management/Complete-Tally-Prime-Accounting-Setup
-- I need help migrating my entire bookkeeping universe into Tally Prime. All sales, purchase, bank, ca
-
-## F2714 Artikel Inspiratif Ibu Pejuang Nafkah
-- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Copywriting, Research, Proofreading, Editing, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/article-writing/Artikel-Inspiratif-Ibu-Pejuang-Nafkah
-- Saya membutuhkan sebuah artikel kisah inspiratif dalam bahasa Indonesia yang menceritakan perjuangan
-
-## F2713 Content and Articles writing task Entry level allowed
-- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Content-Articles-writing-task-Entry
-- I’m looking for fresh, well-researched blog articles that teach my audience practical, evidence-base
-
-## F2712 Star Wars Empire-Building Ghostwriter
-- found: 2026-12-05 07:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Ghostwriting, Fiction, Book Writing, Creative Writing, English Grammar
-- url: https://www.freelancer.com/projects/english-grammar/Star-Wars-Empire-Building-Ghostwriter
-- # Experienced Star Wars Fanfiction Ghostwriter Wanted I am looking for an experienced and dedicated
-
-## F2711 Consultant Review of Nonprofit Strategy
-- found: 2026-12-05 07:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Performance Management
-- url: https://www.freelancer.com/projects/consulting/Consultant-Review-Nonprofit-Strategy
-- I have a 350-page strategic plan that sets the direction of a nonprofit for the next 12 months and t
