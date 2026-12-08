@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 06:01 Istanbul
+updated: 2026-12-08 07:01 Istanbul
+
+## F3651 Pattaya Hospital Project Verification
+- found: 2026-12-08 07:01 | USD 10.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, PDF, Word, Geolocation, Communications
+- url: https://www.freelancer.com/projects/photography/Pattaya-Hospital-Project-Verification
+- 1- Task is to visit CSS Medical Co., Ltd. (Pattaya City Hospital Project), Pattaya City Hospital IA
+
+## F3650 Global Ride-Share App Growth
+- found: 2026-12-08 07:01 | USD 15.0-25.0 hourly | bids: 40
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Global-Ride-Share-App-Growth
+- I need a marketing growth strategy and execution plan for a global ride-share/taxi service, with the
+
+## F3649 STAR Shopify Product Uploads From Excel
+- found: 2026-12-08 07:01 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, eCommerce, Web Search, Inventory Management
+- url: https://www.freelancer.com/projects/product-management/Shopify-Product-Uploads-From-Excel
+- I need products uploaded and updated in my Shopify store using data from an Excel file. This will be
+
+## F3648 Growth Marketer & Promoter Needed for Global Mature & Senior Dating Website
+- found: 2026-12-08 07:01 | USD 30.0-125.0 fixed | bids: 25
+- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Growth-Marketer-Promoter-Needed-for
+- I am looking for an experienced, creative digital marketer or social media promoter to build awarene
+
+## F3647 Recruit US IT Contract Engineers
+- found: 2026-12-08 07:01 | USD 250.0-750.0 fixed | bids: 9
+- skills: Human Resources, Talent Acquisition, Interviewing, Workforce Management, Candidate Screening
+- url: https://www.freelancer.com/projects/cloud/Recruit-Contract-Engineers
+- I need support recruiting qualified US-based IT engineers for contract opportunities. The focus is o
 
 ## F3646 STAR Shopify Store Refinement
 - found: 2026-12-08 06:01 | USD 30.0-250.0 fixed | bids: 184
@@ -5616,39 +5646,3 @@ updated: 2026-12-08 06:01 Istanbul
 - skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Performance Management
 - url: https://www.freelancer.com/projects/consulting/Consultant-Review-Nonprofit-Strategy
 - I have a 350-page strategic plan that sets the direction of a nonprofit for the next 12 months and t
-
-## F2710 Accurate PDF to Word Conversion
-- found: 2026-12-05 06:31 | USD 15.0-25.0 hourly | bids: 46
-- skills: Data Entry, Editing, PDF, Word, Microsoft Office, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Accurate-PDF-Word-Conversion-40851109
-- I need a normal, text-based PDF converted into a fully editable Microsoft Word document. Text accura
-
-## F2709 Instagram Photo Snow Enhancement
-- found: 2026-12-05 06:31 | EUR 20.0-50.0 fixed | bids: 69
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Instagram-Photo-Snow-Enhancement
-- I have a small batch of Instagram shots that need a stronger winter vibe. Each photo already shows t
-
-## F2708 Pet Dog Cat Outreach marketing
-- found: 2026-12-05 06:31 | AUD 10.0-30.0 fixed | bids: 13
-- skills: Internet Marketing, Research, Sales, Marketing, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/business-development/Pet-Dog-Cat-Outreach-marketing
-- We're a dog and cat pet services operation in Perth's northern coastal suburbs, Australia. We're lo
-
-## F2707 Wikipedia Article Creation for Public Figure
-- found: 2026-12-05 06:31 | EUR 30.0-250.0 fixed | bids: 18
-- skills: Research, Social Networking, Editing, Publishing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Article-Creation-for-Public-40851132
-- I'm seeking an experienced Wikipedia editor to create a new article about a public figure. The chall
-
-## F2706 STAR Ayuda aprobación API WhatsApp
-- found: 2026-12-05 06:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Business Analysis, API, Business Strategy, Business Consulting, API Development, API Integration
-- url: https://www.freelancer.com/projects/api/Ayuda-aprobaci-API-WhatsApp
-- Necesito acompañamiento experto para conseguir que Meta apruebe mi uso de la API de WhatsApp Busines
-
-## F2705 Human writer for 5 home-improvement rewrites (700+ words each)
-- found: 2026-12-05 06:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Research, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-writing/Human-writer-for-home-improvement
-- I own a home-improvement content site (DaylifeNecessities.com) and need a human writer to fully rewr
