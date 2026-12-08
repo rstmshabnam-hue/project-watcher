@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 14:02 Istanbul
+updated: 2026-12-08 15:02 Istanbul
+
+## F3795 Facebook Ads for Trading Software
+- found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-for-Trading-Software
+- I need a Facebook ad campaign set up and managed through Meta Ads Manager to drive more sales of my 
+
+## F3794 Facebook Ads for Trading Software -- 2
+- found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-for-Trading-Software-40856315
+- I need Facebook ads managed for my trading software business. The main goal is to drive more softwar
+
+## F3793 STAR Professional HTML Email Signature Design
+- found: 2026-12-08 15:02 | USD 10.0-30.0 fixed | bids: 66
+- skills: Website Design, Graphic Design, CSS, Branding, HTML, Email Marketing
+- url: https://www.freelancer.com/projects/branding/Professional-HTML-Email-Signature-Design
+- I need a clean, professional-looking HTML email signature built around our brand colors. The finishe
+
+## F3792 Link-Building Outreach Specialist
+- found: 2026-12-08 15:02 | USD 30.0-250.0 fixed | bids: 59
+- skills: SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Link-Building-Outreach-Specialist
+- I need support with link-building outreach to secure high-quality, relevant backlinks. The work shou
+
+## F3791 Studio-Style Group Photo Editing
+- found: 2026-12-08 15:02 | USD 10.0-30.0 fixed | bids: 75
+- skills: Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching, Background Removal
+- url: https://www.freelancer.com/projects/image-processing/Studio-Style-Group-Photo-Editing
+- I need group photos edited to remove the existing backgrounds and replace them with a black backgrou
+
+## F3790 STAR WhatsApp Bulk Promotion Campaign
+- found: 2026-12-08 15:02 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Internet Marketing, Facebook Marketing, Marketing, Bulk Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/WhatsApp-Bulk-Promotion-Campaign
+- I need promotional WhatsApp messages sent in bulk to new business contacts from a targeted list. I w
+
+## F3789 Find and Close Clients for Booking Systems and Custom Software | 10% Commission ( US, Uk ,EU, Aus, Middle East )
+- found: 2026-12-08 15:02 | USD 250.0-750.0 fixed | bids: 0
+- skills: Sales, Sales Account Management, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Find-Close-Clients-for-Booking-40856361
+- We are looking for a sales partner who can turn genuine business needs into signed projects for book
+
+## F3788 Handwritten Notes to Word
+- found: 2026-12-08 15:02 | INR 1250.0-2500.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Proofreading, Editing, Transcription, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Notes-Word-40856362
+- I need my handwritten English notes typed exactly as written into a Microsoft Word document. Please 
+
+## F3787 Finalize Penetration Test Report -- 2
+- found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Technical Writing, Report Writing, Compliance, Penetration Testing, Documentation, Security
+- url: https://www.freelancer.com/projects/penetration-testing/Finalize-Penetration-Test-Report-40856374
+- I need a polished final penetration test report based on the assessment findings and supporting evid
+
+## F3786 AML Policy Gap Assessment
+- found: 2026-12-08 15:02 | USD 250.0-750.0 fixed | bids: 19
+- skills: Business Analysis, Audit, Compliance, Risk Management, Financial Analysis, Business Consulting
+- url: https://www.freelancer.com/projects/business-analysis/AML-Policy-Gap-Assessment
+- I need an AML gap assessment focused on the policies and procedures of a bank or payment company. Th
+
+## F3785 Bike and Car Background Editing
+- found: 2026-12-08 15:02 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/background-removal/Bike-Car-Background-Editing
+- I need background removal or replacement for 1 to 5 bike or car photos. Please deliver clean, profes
+
+## F3784 Migrate All Odoo Instances, Databases, Filestore & Custom Modules Between VPS Servers
+- found: 2026-12-08 15:02 | USD 10.0-30.0 fixed | bids: 68
+- skills: Python, Linux, Software Architecture, MySQL, VPS, Odoo
+- url: https://www.freelancer.com/projects/odoo/Migrate-All-Odoo-Instances-Databases
+- I need to migrate all of my Odoo instances from the current VPS to a new target VPS with minimal dow
+
+## F3783 Master’s Programme Research Support
+- found: 2026-12-08 15:02 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Project Management, Research, Academic Writing, Data Visualization, Data Analysis, Academic Research
+- url: https://www.freelancer.com/projects/research/Master-Programme-Research-Support
+- I need support identifying suitable master’s programmes in computer science, engineering or technolo
+
+## F3782 STAR Daily Virtual Assistant Support
+- found: 2026-12-08 15:02 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Data Entry, Research, Excel, Customer Support, Virtual Assistant, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Daily-Virtual-Assistant-Support-40856351
+- I need ongoing daily virtual assistant support focused on email and calendar management, along with 
+
+## F3781 STAR SQL to Excel Stock Report
+- found: 2026-12-08 15:02 | AUD 30.0-250.0 fixed | bids: 68
+- skills: Excel, SQL, Microsoft Access, Database Administration, Database Programming, Data Analysis
+- url: https://www.freelancer.com/projects/database-administration/SQL-Excel-Stock-Report
+- I need a SQL database connecting to an excel availability document (I have the the template) that ca
+
+## F3780 Full-Time Remote HR Manager – Hiring & Talent Acquisition -- 2
+- found: 2026-12-08 15:02 | USD 250.0-750.0 fixed | bids: 4
+- skills: J2EE, Advertising, Product Management
+- url: https://www.freelancer.com/projects/j-ee/Full-Time-Remote-Manager-Hiring-40856389
+- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
+
+## F3779 STAR Modern Websites, Google Visibility & AI Automation
+- found: 2026-12-08 15:02 | EUR 250.0-750.0 fixed | bids: 93
+- skills: Data Science, Computer Science, Web Development, Blender, AI Agents, AI Integration
+- url: https://www.freelancer.com/projects/blender/Modern-Websites-Google-Visibility
+- - We help small businesses and trades (craftsmen, local services) get more inquiries online - Websit
 
 ## F3778 Natural Portrait Photo Retouching - 08/12/2026 04:52 EST
 - found: 2026-12-08 14:02 | USD 250.0-750.0 fixed | bids: 47
@@ -5694,93 +5796,3 @@ updated: 2026-12-08 14:02 Istanbul
 - skills: Sales, Field Sales, Lead Generation, B2B Marketing, Business Development
 - url: https://www.freelancer.com/projects/sales/Edutech-Monitor-Sales-Partner-Commission-40851745
 - Sales Partner (Commission) · Field / Remote · India · Uncapped earnings We don't sell school softw
-
-## F2829 HOT STAR Supplier Reconciliation Project — SAP S/4HANA and ExcelLarix Investments seeks a freelancer for a paid fixed-price project that can be completed remotely. Reconcile one supplier account from January 2023 through November 2026, inclusive, against accounts 
-- found: 2026-12-05 14:32 | USD 10.0-50.0 fixed | bids: 0
-- skills: Data Entry, Accounting, Excel, Finance, SAP, Audit
-- url: https://www.freelancer.com/projects/sap/Supplier-Reconciliation-Project-SAP-HANA
-- Larix Investments seeks a freelancer for a paid fixed-price project that can be completed remotely. 
-
-## F2828 PDF formatting. Information needs to be filled in PDF
-- found: 2026-12-05 14:32 | USD 250.0-750.0 fixed | bids: 70
-- skills: Data Entry, Editing, PDF, Word, Copy Typing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/document-checking/PDF-formatting-Information-needs-filled
-- Summary Its a pdf file needs to be filled . I will provide you with the information. it has 6 pages
-
-## F2827 STAR Mini Anaplan Model Build
-- found: 2026-12-05 14:32 | USD 10.0-30.0 fixed | bids: 9
-- skills: Project Management, Business Analysis, Agile Development, Business Intelligence, Process Automation, Data Visualization
-- url: https://www.freelancer.com/projects/anaplan/Mini-Anaplan-Model-Build
-- I need an anaplan mini project which usually takes like 6 hours only like i think it needs to be a r
-
-## F2826 Flawless Scanned PDF Word Conversion
-- found: 2026-12-05 14:32 | INR 400.0-750.0 hourly | bids: 9
-- skills: Proofreading, Editing, PDF, Word, OCR, ABBYY FineReader
-- url: https://www.freelancer.com/projects/abbyy-finereader/Flawless-Scanned-PDF-Word-Conversion
-- I have a multi-page PDF that exists only as high-resolution scans. I need it reproduced in Microsoft
-
-## F2825 STAR PDF-to-Word Conversion -- 2
-- found: 2026-12-05 14:32 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40851660
-- I have a batch of text-based PDFs where the text is already selectable, and I need each file reprodu
-
-## F2824 HOT STAR PDF-to-Word Typing ₹50 Job
-- found: 2026-12-05 14:32 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Data Entry, Excel, PDF, Word, Word Processing, Typing
-- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Typing-Job-40851663
-- I need the text from one PDF typed into a Word document for a flat ₹50. Please bring over the text o
-
-## F2823 Clarify and Polish Text
-- found: 2026-12-05 14:32 | USD 30.0-250.0 fixed | bids: 11
-- skills: Audio Services, Proofreading, Editing, English Spelling, Copy Editing, Writing
-- url: https://www.freelancer.com/projects/copy-editing/Clarify-Polish-Text
-- I have an existing piece of writing that already says what it needs to say, but the flow still feels
-
-## F2822 On-Site Laptop Deployment Help
-- found: 2026-12-05 14:32 | USD 30.0-250.0 fixed | bids: 5
-- skills: Customer Support, Virtual Assistant, Customer Service, Computer Support
-- url: https://www.freelancer.com/projects/customer-service/Site-Laptop-Deployment-Help
-- I need a reliable, on-the-ground partner who can handle the last-mile work of setting up and physica
-
-## F2821 Monetization Guidance for Product Idea
-- found: 2026-12-05 14:32 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Internet Marketing, Sales, Marketing, Business Analysis, Market Research, Financial Analysis
-- url: https://www.freelancer.com/projects/business-consultant/Monetization-Guidance-for-Product-Idea
-- I have a product-based business idea in mind and my main goal is to understand the different ways it
-
-## F2820 LinkedIn Revamp for Academic Scientist
-- found: 2026-12-05 14:32 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Research, Editing, Linkedin, Content Writing, Writing
-- url: https://www.freelancer.com/projects/content-writing/LinkedIn-Revamp-for-Academic-Scientist
-- I'm seeking an expert to enhance a LinkedIn profile for a scientist. The primary goal is to attract 
-
-## F2819 Deep Villain Voice Actor
-- found: 2026-12-05 14:32 | USD 2.0-8.0 hourly | bids: 0
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-acting/Deep-Villain-Voice-Actor
-- I’m bringing an animated film to life and need a voice that will chill the audience from the very fi
-
-## F2818 Promotional Website Content Writer Needed
-- found: 2026-12-05 14:32 | USD 15.0-25.0 hourly | bids: 27
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Promotional-Website-Content-Writer
-- I need fresh, persuasive copy that spotlights my product and converts visitors into customers. The a
-
-## F2817 STAR Instagram/Facebook Cat Audience Scraper
-- found: 2026-12-05 14:32 | GBP 10.0-20.0 fixed | bids: 27
-- skills: Python, Data Processing, Web Scraping, Software Architecture, Google App Engine, Data Extraction
-- url: https://www.freelancer.com/projects/selenium/Instagram-Facebook-Cat-Audience-Scraper
-- The immediate objective is to capture data from Instagram and Facebook, starting exclusively with ca
-
-## F2816 Craft Engaging Recruitment Content
-- found: 2026-12-05 14:32 | USD 30.0-250.0 fixed | bids: 45
-- skills: Copywriting, Branding, Ghostwriting, Article Writing, Recruitment, Content Writing
-- url: https://www.freelancer.com/projects/recruitment/Craft-Engaging-Recruitment-Content
-- I’m the HR manager of a fast-growing, global AI and software-engineering startup. To keep pace with 
-
-## F2815 STAR AI-Focused Business Website Optimization
-- found: 2026-12-05 14:32 | USD 10.0-30.0 fixed | bids: 70
-- skills: Graphic Design, Copywriting, SEO, Illustrator, Content Writing, Web Development
-- url: https://www.freelancer.com/projects/seo/Focused-Business-Website-Optimization
-- I want my website to speak the language of modern AI so that tools such as ChatGPT-powered search fe
