@@ -869,22 +869,15 @@
 "li:4490103503": 1796761890,
 "li:4497475324": 1796761890,
 "li:4465203416": 1796761890,
-"li:4496870722": 1796761890
+"li:4496870722": 1796761890,
+"li:4500054015": 1796769063,
+"li:4496890054": 1796769063,
+"li:4499860312": 1796769063
 },
-"counter": 711,
-"last_run": 1796761890.9399493,
+"counter": 712,
+"last_run": 1796769063.9910064,
 "initialized": true,
 "sent": [
-{
-"num": "J412",
-"title": "Senior Product Marketing Manager",
-"company": "Canonical",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489644236",
-"location": "Greater Istanbul",
-"t": 1796306486,
-"asian": false
-},
 {
 "num": "J413",
 "title": "Sosyal Medya ve Grafik & Tasarım Sorumlusu",
@@ -3873,6 +3866,16 @@
 "url": "https://www.linkedin.com/jobs/view/4465203416",
 "location": "Greater Istanbul",
 "t": 1796761890,
+"asian": false
+},
+{
+"num": "J712",
+"title": "Co-Founder",
+"company": "InterFrac Executive Network and Services",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496890054",
+"location": "Beşiktaş, Istanbul, Türkiye",
+"t": 1796769063,
 "asian": false
 }
 ]

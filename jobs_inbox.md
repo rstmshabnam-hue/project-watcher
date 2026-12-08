@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 23:31 Istanbul
+updated: 2026-12-09 01:31 Istanbul
+
+## J712 Co-Founder
+- InterFrac Executive Network and Services | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-09 01:31
+- url: https://www.linkedin.com/jobs/view/4496890054
 
 ## J711 Senior Account Manager, Field Sales
 - Analog Devices | Greater Istanbul | LinkedIn | found 2026-12-08 23:31
@@ -1196,7 +1200,3 @@ updated: 2026-12-08 23:31 Istanbul
 ## J413 Sosyal Medya ve Grafik & Tasarım Sorumlusu
 - Efsy Coffee | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4495461636
-
-## J412 Senior Product Marketing Manager
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4489644236
