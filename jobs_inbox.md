@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 07:32 Istanbul
+updated: 2026-12-08 09:31 Istanbul
+
+## J664 International Area Sales Manager
+- Kopaş Kozmetik | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-08 09:31
+- url: https://www.linkedin.com/jobs/view/4494632924
 
 ## J663 Business Development Manager for International Student Recruitment
 - Global University Systems | Greater Istanbul | LinkedIn remote | found 2026-12-08 05:31
@@ -1196,7 +1200,3 @@ updated: 2026-12-08 07:32 Istanbul
 ## J365 Satış ve İş Geliştirme Uzmanı (EdTech)
 - Motivo | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-02 19:01
 - url: https://www.linkedin.com/jobs/view/4495195309
-
-## J364 Corporate Sales Executive
-- Swissôtel Büyük Efes, İzmir | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-02 19:01
-- url: https://www.linkedin.com/jobs/view/4495409088

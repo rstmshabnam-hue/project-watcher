@@ -817,22 +817,13 @@
 "li:4496492796": 1796682659,
 "li:4498618102": 1796689859,
 "li:4496808350": 1796689859,
-"li:4498660995": 1796697062
+"li:4498660995": 1796697062,
+"li:4494632924": 1796711468
 },
-"counter": 663,
-"last_run": 1796704337.0082314,
+"counter": 664,
+"last_run": 1796711468.1156754,
 "initialized": true,
 "sent": [
-{
-"num": "J364",
-"title": "Corporate Sales Executive",
-"company": "Swissôtel Büyük Efes, İzmir",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495409088",
-"location": "İzmir, İzmir, Türkiye",
-"t": 1796227274,
-"asian": false
-},
 {
 "num": "J365",
 "title": "Satış ve İş Geliştirme Uzmanı (EdTech)",
@@ -3821,6 +3812,16 @@
 "url": "https://www.linkedin.com/jobs/view/4498660995",
 "location": "Greater Istanbul",
 "t": 1796697062,
+"asian": false
+},
+{
+"num": "J664",
+"title": "International Area Sales Manager",
+"company": "Kopaş Kozmetik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494632924",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1796711468,
 "asian": false
 }
 ]
