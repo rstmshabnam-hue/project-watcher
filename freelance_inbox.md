@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 00:01 Istanbul
+updated: 2026-12-09 01:01 Istanbul
+
+## F3924 Transform Family Photo Background
+- found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 98
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Transform-Family-Photo-Background
+- I need to update a family photo by changing its background and overall look to a natural outdoor lak
+
+## F3923 Counselling Psychologist Responsibilities Guide
+- found: 2026-12-09 01:01 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Research, Report Writing, Article Writing, Research Writing, Life Coaching, Counseling Psychology
+- url: https://www.freelancer.com/projects/counseling-psychology/Counselling-Psychologist
+- Main responsibilities of a Counselling Psychologists * Active Listening & Creating a Safe Spac: Li
+
+## F3922 Convert Image to EPS for Printing
+- found: 2026-12-09 01:01 | AUD 30.0-250.0 fixed | bids: 135
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/image-processing/Convert-Image-EPS-for-Printing
+- I need an image converted to a high-resolution print-ready file for large-format printing. The final
+
+## F3921 Convert Image to EPS for Printing -- 2
+- found: 2026-12-09 01:01 | AUD 30.0-250.0 fixed | bids: 109
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/image-processing/Convert-Image-EPS-for-Printing-40857047
+- I need an image converted to a high-resolution print-ready file for large-format printing. The final
+
+## F3920 Customer Support for Console Repairs
+- found: 2026-12-09 01:01 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Customer Support, Technical Support, Email Marketing, Customer Service, Time Management, Email Handling
+- url: https://www.freelancer.com/projects/customer-service/Customer-Support-for-Console-Repairs
+- I need ongoing remote customer support for a UK console repair company, focused on replying to custo
+
+## F3919 Microsoft Word Resume Fix
+- found: 2026-12-09 01:01 | GBP 250.0-750.0 fixed | bids: 99
+- skills: Graphic Design, Typography, Editing, Word, Resumes, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Microsoft-Word-Resume-Fix-40857058
+- I need help fixing my resume/CV in Microsoft Word. The document needs adjustments in the following 
+
+## F3918 Daily Instagram Content Creation
+- found: 2026-12-09 01:01 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Graphic Design, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Content-Creation-40857063
+- I need 4 daily Instagram posts created to promote digital products or online services. This should i
+
+## F3917 Fun Animal Adventure Book
+- found: 2026-12-09 01:01 | USD 250.0-750.0 fixed | bids: 48
+- skills: Editing, Ghostwriting, eBooks, Illustration, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Fun-Animal-Adventure-Book
+- I need an engaging children’s book written for Ages 3–5, centered on A fun adventure starring A curi
+
+## F3916 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-09 01:01 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40857067
+- I need helpful how-to blog articles written for beginners with little experience. Each article shoul
+
+## F3915 Newborn Photo Edit and Bow Addition -- 2
+- found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 24
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Newborn-Photo-Edit-Bow-Addition-40857086
+- I'm looking for a skilled photo editor to enhance a newborn photo. The goal is to achieve a soft and
+
+## F3914 Newborn Photo Edit and Bow Addition
+- found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 64
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Newborn-Photo-Edit-Bow-Addition
+- I'm looking for a skilled photo editor to enhance a newborn photo. The goal is to achieve a soft and
+
+## F3913 Build and Validate MNQ Pine Strategy
+- found: 2026-12-09 01:01 | USD 250.0-750.0 fixed | bids: 32
+- skills: Financial Markets, Risk Management, Statistical Analysis, Pine Script, Trading, Backtesting
+- url: https://www.freelancer.com/projects/pine-script/Build-Validate-MNQ-Pine-Strategy
+- TITLE: Pine Script Strategy for MNQ Futures – Build, Backtest and Tune I need a TradingView Pine Sc
+
+## F3912 STAR Accurate Google Sheets Data Entry
+- found: 2026-12-09 01:01 | USD 15.0-25.0 hourly | bids: 57
+- skills: Data Processing, Data Entry, Research, Excel, Internet Research, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Google-Sheets-Data-Entry-40857089
+- I need ongoing help transferring research, survey, or document details into an existing Google Sheet
+
+## F3911 STAR neurodocs
+- found: 2026-12-09 01:01 | USD 15.0-25.0 hourly | bids: 32
+- skills: Natural Language Processing, Large Language Model, AI Chatbot Development, AI Model Development, AI Content Creation, AI App Development
+- url: https://www.freelancer.com/projects/large-language-model/neurodocs
+- I need an AI study buddy application powered by an LLM and RAG workflow. The first version should fo
 
 ## F3910 Children's Event Photography
 - found: 2026-12-09 00:01 | GBP 20.0-250.0 fixed | bids: 0
@@ -5736,33 +5820,3 @@ updated: 2026-12-09 00:01 Istanbul
 - skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Revit
 - url: https://www.freelancer.com/projects/revit/Two-Story-Office-Design-Revit
 - I need a complete, well-documented Revit project for a two-story office building and I only have 30 
-
-## F2954 Austin-DC Box Truck Driver
-- found: 2026-12-06 00:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Logistics, Shipping, Freight, Supply Chain, Route Optimization
-- url: https://www.freelancer.com/projects/freight/Austin-Box-Truck-Driver
-- I need an experienced box-truck driver who can take a load of general freight from Austin, Texas, st
-
-## F2953 Assemble Four ESP32 LED Prototypes
-- found: 2026-12-06 00:31 | USD 750.0-1500.0 fixed | bids: 22
-- skills: Electronics, Microcontroller, PCB Layout, Arduino, Assembly, Soldering
-- url: https://www.freelancer.com/projects/soldering/Assemble-Four-ESP-LED-Prototypes
-- Build 4 ESP32 prototype units from a complete parts list, wiring guide and code (US-based builder on
-
-## F2952 Clear Conversation Noise Reduction
-- found: 2026-12-06 00:31 | CAD 30.0-250.0 fixed | bids: 16
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Adobe Audition
-- url: https://www.freelancer.com/projects/adobe-audition/Clear-Conversation-Noise-Reduction
-- I have a single audio file captured in a busy setting where stray voices, light music, and a bit of 
-
-## F2951 Meta Ads Pilot for Website Registrations
-- found: 2026-12-06 00:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Pilot-for-Website
-- Meta Ads Specialist Required – 10-Day Advertising Pilot We are looking for an experienced Meta Ads 
-
-## F2950 Ghostwrite 1,000-word AI Tools eBook
-- found: 2026-12-06 00:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Copywriting, Technical Writing, Ghostwriting, eBooks, Book Writing, Content Writing
-- url: https://www.freelancer.com/projects/ai-content-writing/Ghostwrite-word-Tools-eBook
-- I’m putting together a concise, 1,000-word mini eBook titled “Top 5 Free AI Tools for Beginners to S
