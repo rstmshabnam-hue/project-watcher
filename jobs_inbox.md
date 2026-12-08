@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-08 15:31 Istanbul
+updated: 2026-12-08 17:31 Istanbul
+
+## J690 Turkey Sales Executive
+- Trenkwalder Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4497435811
+
+## J689 App Measurement Specialist, Large Customer Sales (English, Turkish)
+- Google | Greater Istanbul | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4490406569
+
+## J688 海外市场总监
+- 适创科技 | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4497413392
+
+## J687 İhracat Bölge Satış Yöneticisi (Arapça)
+- Bien Yapı Ürünleri | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4499869631
+
+## J686 Kredi ve Mevduat Yatırım Ürünleri Pazarlama ve Analiz Müdürü
+- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4491396031
+
+## J685 Marketing Manager (Food Supplements / OTC)
+- Workforce İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4498692282
+
+## J684 Dijital Pazarlama ve İçerik Üreticisi (Asian side)
+- İLKEN EĞİTİM VE TEKNOLOJİ A.Ş. | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4496867881
+
+## J683 Ticari Kartlar Pazarlama Portföy Yöneticisi
+- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4491134291
+
+## J682 E-Commerce Manager (Asian side)
+- Einhell Turkey Dış Tic. Aş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4442828255
+
+## J681 Growth Executive
+- Edenred Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4498688516
+
+## J680 Dijital Pazarlama Uzmanı
+- Mrc Group Dijital Pazarlama | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
+- url: https://www.linkedin.com/jobs/view/4492617617
 
 ## J679 Sales Executive
 - Kraft Heinz | Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 15:31
@@ -1156,47 +1200,3 @@ updated: 2026-12-08 15:31 Istanbul
 ## J391 Ürün Geliştirme ve Yönetimi Müdürü
 - Palmet Finansal Hizmetler A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
 - url: https://www.linkedin.com/jobs/view/4495463492
-
-## J390 Müşteri İlişkileri Yönetimi Uzmanı
-- Elmor Tesisat Malzemeleri Tic. A.Ş. | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4498113030
-
-## J389 Senior OEM Remote Sales Representative
-- Schneider Electric | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4495469298
-
-## J388 Bayi ve Satış Kanalı Yönetimi Uzmanı
-- WeHRacademy | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4495467284
-
-## J387 Senior Sales Executive
-- ARMAKSA | Greater Istanbul | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4495470027
-
-## J386 Eczacı (Key Account Manager)
-- NBT İlaç | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4498105855
-
-## J385 Key Account Manager- Gratis
-- Confidential Global Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4498123449
-
-## J384 Key Account Manager- Watsons
-- Confidential Global Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 11:01
-- url: https://www.linkedin.com/jobs/view/4498112688
-
-## J383 Financial Analyst
-- Rhombus Pharma | Istanbul, Türkiye | LinkedIn | found 2026-12-03 09:01
-- url: https://www.linkedin.com/jobs/view/4497117345
-
-## J382 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-03 09:01
-- url: https://www.linkedin.com/jobs/view/4495465134
-
-## J381 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-03 07:01
-- url: https://www.linkedin.com/jobs/view/4495442204
-
-## J380 Marka Müdürü Yardımcısı
-- Ajinomoto Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-03 07:01
-- url: https://www.linkedin.com/jobs/view/4495189376

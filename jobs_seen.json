@@ -834,122 +834,24 @@
 "li:4417702534": 1796733069,
 "li:4499821619": 1796733069,
 "li:4497414816": 1796733069,
-"li:4498488964": 1796733069
+"li:4498488964": 1796733069,
+"li:4492617617": 1796740273,
+"li:4498688516": 1796740273,
+"li:4499812794": 1796740273,
+"li:4442828255": 1796740273,
+"li:4491134291": 1796740273,
+"li:4496867881": 1796740273,
+"li:4498692282": 1796740273,
+"li:4491396031": 1796740273,
+"li:4499869631": 1796740273,
+"li:4497413392": 1796740273,
+"li:4490406569": 1796740273,
+"li:4497435811": 1796740273
 },
-"counter": 679,
-"last_run": 1796733069.8903508,
+"counter": 690,
+"last_run": 1796740273.7271218,
 "initialized": true,
 "sent": [
-{
-"num": "J380",
-"title": "Marka Müdürü Yardımcısı",
-"company": "Ajinomoto Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495189376",
-"location": "Istanbul, Türkiye",
-"t": 1796270476,
-"asian": false
-},
-{
-"num": "J381",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495442204",
-"location": "Greater Istanbul",
-"t": 1796270476,
-"asian": false
-},
-{
-"num": "J382",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495465134",
-"location": "Greater Istanbul",
-"t": 1796277683,
-"asian": false
-},
-{
-"num": "J383",
-"title": "Financial Analyst",
-"company": "Rhombus Pharma",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497117345",
-"location": "Istanbul, Türkiye",
-"t": 1796277683,
-"asian": false
-},
-{
-"num": "J384",
-"title": "Key Account Manager- Watsons",
-"company": "Confidential Global Company",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498112688",
-"location": "Istanbul, Türkiye",
-"t": 1796284874,
-"asian": false
-},
-{
-"num": "J385",
-"title": "Key Account Manager- Gratis",
-"company": "Confidential Global Company",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498123449",
-"location": "Istanbul, Türkiye",
-"t": 1796284874,
-"asian": false
-},
-{
-"num": "J386",
-"title": "Eczacı (Key Account Manager)",
-"company": "NBT İlaç",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498105855",
-"location": "Istanbul, Türkiye",
-"t": 1796284874,
-"asian": false
-},
-{
-"num": "J387",
-"title": "Senior Sales Executive",
-"company": "ARMAKSA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495470027",
-"location": "Greater Istanbul",
-"t": 1796284874,
-"asian": false
-},
-{
-"num": "J388",
-"title": "Bayi ve Satış Kanalı Yönetimi Uzmanı",
-"company": "WeHRacademy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495467284",
-"location": "Istanbul, Türkiye",
-"t": 1796284874,
-"asian": false
-},
-{
-"num": "J389",
-"title": "Senior OEM Remote Sales Representative",
-"company": "Schneider Electric",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495469298",
-"location": "Istanbul, Türkiye",
-"t": 1796284874,
-"asian": false
-},
-{
-"num": "J390",
-"title": "Müşteri İlişkileri Yönetimi Uzmanı",
-"company": "Elmor Tesisat Malzemeleri Tic. A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498113030",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1796284874,
-"asian": false
-},
 {
 "num": "J391",
 "title": "Ürün Geliştirme ve Yönetimi Müdürü",
@@ -3838,6 +3740,116 @@
 "url": "https://www.linkedin.com/jobs/view/4498488964",
 "location": "Istanbul, Türkiye",
 "t": 1796733069,
+"asian": false
+},
+{
+"num": "J680",
+"title": "Dijital Pazarlama Uzmanı",
+"company": "Mrc Group Dijital Pazarlama",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492617617",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J681",
+"title": "Growth Executive",
+"company": "Edenred Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498688516",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J682",
+"title": "E-Commerce Manager",
+"company": "Einhell Turkey Dış Tic. Aş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4442828255",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796740273,
+"asian": true
+},
+{
+"num": "J683",
+"title": "Ticari Kartlar Pazarlama Portföy Yöneticisi",
+"company": "Akbank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491134291",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J684",
+"title": "Dijital Pazarlama ve İçerik Üreticisi",
+"company": "İLKEN EĞİTİM VE TEKNOLOJİ A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496867881",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1796740273,
+"asian": true
+},
+{
+"num": "J685",
+"title": "Marketing Manager (Food Supplements / OTC)",
+"company": "Workforce İnsan Kaynakları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498692282",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J686",
+"title": "Kredi ve Mevduat Yatırım Ürünleri Pazarlama ve Analiz Müdürü",
+"company": "TEB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491396031",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J687",
+"title": "İhracat Bölge Satış Yöneticisi (Arapça)",
+"company": "Bien Yapı Ürünleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499869631",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J688",
+"title": "海外市场总监",
+"company": "适创科技",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497413392",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J689",
+"title": "App Measurement Specialist, Large Customer Sales (English, Turkish)",
+"company": "Google",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490406569",
+"location": "Greater Istanbul",
+"t": 1796740273,
+"asian": false
+},
+{
+"num": "J690",
+"title": "Turkey Sales Executive",
+"company": "Trenkwalder Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497435811",
+"location": "Istanbul, Türkiye",
+"t": 1796740273,
 "asian": false
 }
 ]
