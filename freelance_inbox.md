@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 09:01 Istanbul
+updated: 2026-12-08 10:01 Istanbul
+
+## F3702 Polish Business Document Grammar -- 2
+- found: 2026-12-08 10:01 | USD 8.0-15.0 hourly | bids: 10
+- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Polish-Business-Document-Grammar
+- I need a business or professional document proofread in US English. Please correct spelling and gram
+
+## F3701 STAR Convert Text PDFs to Word
+- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40855868
+- I need mostly text-based PDF documents converted into clean, editable Microsoft Word files. The prio
+
+## F3700 Cooking Utensils Photography
+- found: 2026-12-08 10:01 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/product-photography/Cooking-Utensils-Photography
+- I'm looking for a skilled product photographer to capture high-quality images of cooking utensils in
+
+## F3699 Boost KDP Sales With Amazon Ads
+- found: 2026-12-08 10:01 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Boost-KDP-Sales-With-Amazon
+- I need help increasing sales for my Amazon KDP book through Amazon Ads. The focus is on setting up a
+
+## F3698 STAR Build Romantic Responsive Wedding Website
+- found: 2026-12-08 10:01 | INR 750.0-1250.0 hourly | bids: 99
+- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, Frontend Development
+- url: https://www.freelancer.com/projects/javascript/Build-Romantic-Responsive-Wedding
+- Romantic Wedding Website – A Journey of Love **Project Overview** A beautifully designed, elegant,
+
+## F3697 Modern PDF Product Catalogue Design
+- found: 2026-12-08 10:01 | INR 1500.0-12500.0 fixed | bids: 42
+- skills: Graphic Design, Illustrator, Branding, Adobe InDesign, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-PDF-Product-Catalogue-Design-40855917
+- I need a professional to create a clean and modern product catalogue in printable PDF format. Requ
+
+## F3696 Build Brand Awareness on Social Media
+- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Twitter, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Brand-Awareness-Social-Media
+- I need a digital marketing strategy focused on building brand awareness through social media. The w
+
+## F3695 Grow Instagram Brand Awareness -- 2
+- found: 2026-12-08 10:01 | USD 2.0-8.0 hourly | bids: 24
+- skills: Internet Marketing, Twitter, Social Media Marketing, Social Media Management, Brand Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-strategy/Grow-Instagram-Brand-Awareness
+- I want to grow my Instagram followers and engagement to build stronger brand awareness. The focus s
+
+## F3694 Convert PDF Tables to Word
+- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Graphic Design, Data Processing, Data Entry, PDF, Adobe InDesign, Word
+- url: https://www.freelancer.com/projects/data-entry/Convert-PDF-Tables-Word
+- I need a clear digital PDF with selectable text typed into a Word document. The document includes te
+
+## F3693 Natural Product Listing Descriptions(Indian)
+- found: 2026-12-08 10:01 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Copywriting, Marketing, Branding, Advertising, Product Descriptions, Creative Writing
+- url: https://www.freelancer.com/projects/seo-writing/Natural-Product-Listing-Descriptions
+- I need engaging product descriptions for online listings promoting local Indian beauty, wellness, an
+
+## F3692 Investor Outreach for Trading Fund
+- found: 2026-12-08 10:01 | INR 400.0-750.0 hourly | bids: 0
+- skills: Research, Sales, Leads, Business Analysis, Market Research, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/Investor-Outreach-for-Trading-Fund
+- I need support identifying and engaging high-net-worth individuals in India who may be interested in
+
+## F3691 STAR Build Saudi BNPL Financial Model
+- found: 2026-12-08 10:01 | USD 30.0-250.0 fixed | bids: 32
+- skills: Excel, Financial Research, Business Plans, Finance, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-modeling/Build-Saudi-BNPL-Financial-Model
+- a Saudi Arabian Buy Now, Pay Later (BNPL) fintech startup preparing for SAMA regulatory licensing. 
+
+## F3690 Gmail and Calendar Assistant
+- found: 2026-12-08 10:01 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Project Management, Data Entry, Customer Service, Time Management, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Gmail-Calendar-Assistant
+- I need ongoing assistance managing my Google Gmail and Google Calendar. You will help keep my inbox 
+
+## F3689 Diagnose Google AI Overview Citations
+- found: 2026-12-08 10:01 | USD 250.0-750.0 fixed | bids: 42
+- skills: SEO, Research, Technical Writing, Article Writing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/content-strategy/Diagnose-Google-Overview-Citations
+- I need to understand why Google AI Overviews rarely cite Calilio’s content, even though many of our 
+
+## F3688 Brown Monocarton Box Dieline Design
+- found: 2026-12-08 10:01 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Brown-Monocarton-Box-Dieline-Design
+- I need a production-ready dieline for a brown monocarton box that will hold a single retail product.
+
+## F3687 Website Copy for Agency Growth
+- found: 2026-12-08 10:01 | USD 50.0-100.0 fixed | bids: 36
+- skills: Copywriting, SEO, Branding, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/digital-marketing/Website-Copy-for-Agency-Growth
+- I need compelling, 100% original, human-written website copy for an established multi-branch agency 
+
+## F3686 Enroll Beginners in Python Classes
+- found: 2026-12-08 10:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, Social Media Marketing, Digital Marketing, Content Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/Enroll-Beginners-Python-Classes
+- I need help securing 4 initial student enrollments for my online Python class, aimed at complete beg
+
+## F3685 STAR IRCTC Tatkal Booking Software Like Gaddar, OceanPro Etc.
+- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Software Development, Selenium, Automation
+- url: https://www.freelancer.com/projects/selenium/IRCTC-Tatkal-Booking-Software-Like
+- # Project Title **Experienced Developer Required – Advanced IRCTC Tatkal Booking Assistance Softwar
+
+## F3684 STAR Advanced Excel Solutions – Dashboards, Automation, Data Analysis & Business Reporting
+- found: 2026-12-08 10:01 | INR 1250.0-2500.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Microsoft Access, Inventory Management, Financial Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Advanced-Excel-Solutions-Dashboards
+- I need a customized Excel solution that turns my existing business data into clear, practical dashbo
 
 ## F3683 Polish Business Document Grammar
 - found: 2026-12-08 09:01 | USD 8.0-15.0 hourly | bids: 24
@@ -5580,93 +5694,3 @@ updated: 2026-12-08 09:01 Istanbul
 - skills: Technical Writing, Article Writing, Content Writing, Artificial Intelligence, Blog Writing, SEO Writing
 - url: https://www.freelancer.com/projects/technical-writing/Freelance-Blog-Writer-Human-Written
 - ToolTruth AI (tooltruthai.com) tracks what AI tools really cost, how they compare and how to cancel 
-
-## F2753 Scale Sterling Silver Jewellery on Vinted Marketing & Sales Partner – 25% Profit Share
-- found: 2026-12-05 09:31 | GBP 20.0-250.0 fixed | bids: 23
-- skills: Internet Marketing, SEO, Sales, Product Descriptions, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Scale-Sterling-Silver-Jewellery-Vinted
-- Looking for a reliable freelancer with e-commerce experience to help market and scale an established
-
-## F2752 Social Media & Web Copy
-- found: 2026-12-05 09:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Social Media Marketing, Brand Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Web-Copy
-- I’m ready to level-up my brand voice across two key areas—our social channels and the core pages tha
-
-## F2751 Elegantes Speisekarten-Layout
-- found: 2026-12-05 09:31 | EUR 8.0-30.0 fixed | bids: 51
-- skills: Graphic Design, Illustrator, Typography, Adobe InDesign, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/menu-design/Elegantes-Speisekarten-Layout
-- Ich suche Unterstützung, um für mein Restaurant ein hochwertiges, elegantes Speisekarten-Layout zu g
-
-## F2750 STAR PDF-to-Word Text Extraction
-- found: 2026-12-05 09:31 | INR 1250.0-2500.0 hourly | bids: 25
-- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/word-processing/PDF-Word-Text-Extraction-40851280
-- I have a PDF that needs to be turned into a clean, editable DOCX. Only the text matters—I do not nee
-
-## F2749 Exact Handwriting Transcribed to PDF
-- found: 2026-12-05 09:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Editing, Transcription, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/document-checking/Exact-Handwriting-Transcribed-PDF
-- I have a handwritten document that I need turned into a polished, text-based PDF. Every word and eve
-
-## F2748 Handwritten Pages to Word/PDF
-- found: 2026-12-05 09:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Handwritten-Pages-Word-PDF
-- I have a set of English handwritten pages that need to be re-created in digital form. The handwritin
-
-## F2747 Hotel Network Optimization & Camera Fix
-- found: 2026-12-05 09:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Linux, Cisco, VoIP, Network Administration, Technical Documentation, Network Security
-- url: https://www.freelancer.com/projects/network-engineer/Hotel-Network-Optimization-Camera-Fix
-- Our hotel runs on a MikroTik RouterBOARD 1100AHx4 core router, Ruckus access points, HP PoE switches
-
-## F2746 Information entry in pdf
-- found: 2026-12-05 09:31 | CAD 10.0-30.0 fixed | bids: 22
-- skills: PDF, Electronic Forms, Adobe InDesign, Usability Testing, Adobe LiveCycle Designer, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Interactive-Fillable-PDF-Form-Creation
-- I need a clean, professional-looking PDF form that people can fill out onscreen or print and complet
-
-## F2745 Clinical Study Report Writer
-- found: 2026-12-05 09:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/scientific-writing/Clinical-Study-Report-Writer
-- I need an experienced medical writer to transform clinical information into publication-ready report
-
-## F2744 STAR 500-Product Excel Entry
-- found: 2026-12-05 09:31 | USD 15.0-25.0 hourly | bids: 32
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Product-Excel-Entry
-- I have a list of 500 products spread across several website pages and online catalogues that need to
-
-## F2743 STAR Excel Data Cleaning & Automated MIS
-- found: 2026-12-05 09:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Visual Basic, Data Processing, Excel, Website Testing, Visual Basic for Apps, Excel VBA
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-Automated-MIS
-- My current sales workbook holds raw dumps arriving daily in a single Excel file; the data needs a th
-
-## F2742 International Pharma SEO Lead Generation
-- found: 2026-12-05 09:31 | INR 1500.0-12500.0 fixed | bids: 53
-- skills: Internet Marketing, SEO, Link Building, Marketing, Keyword Research, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/International-Pharma-SEO-Lead-Generation
-- Project Title SEO Expert Required for Pharmaceutical Website – International SEO & B2B Lead Generat
-
-## F2741 Atomical POD Usability Audit
-- found: 2026-12-05 09:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: User Interface / IA, Website Testing, Usability Testing, A/B Testing, Website Optimization, User Experience Research
-- url: https://www.freelancer.com/projects/usability-testing/Atomical-POD-Usability-Audit
-- I would like a fresh set of eyes on Atomical POD (https://atomicalpod.com) to uncover the rough spot
-
-## F2740 Business Development Partner for Cybersecurity Services – 20% Commission
-- found: 2026-12-05 09:31 | USD 50000.0-100000.0 fixed | bids: 0
-- skills: Sales, Market Research, Sales Promotion, Security Sales, Enterprise Sales, Sales Management
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-for-40851301
-- Arvecs is a cybersecurity firm based in, India. We are looking for a business development partner wh
-
-## F2739 Food Truck Menu Design
-- found: 2026-12-05 09:31 | USD 30.0-250.0 fixed | bids: 146
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Adobe Illustrator, Menu Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Food-Truck-Menu-Design
-- I need a clean, modern and simple menu board that can be printed large and mounted directly on the s
