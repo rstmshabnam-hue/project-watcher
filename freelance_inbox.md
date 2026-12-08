@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-08 02:01 Istanbul
+updated: 2026-12-08 03:01 Istanbul
+
+## F3616 Print-ready artwork from approved layouts: large menu board, A4 brochure and large sticker (InDesign) -- 2
+- found: 2026-12-08 03:01 | AUD 15.0-25.0 hourly | bids: 91
+- skills: Graphic Design, Print, Corporate Identity, Brochure Design, Flyer Design
+- url: https://www.freelancer.com/projects/graphic-design/Print-ready-artwork-from-approved-40855389
+- We are an Australian food company. Needing summer campaign is designed. We need an experienced print
+
+## F3615 Build Brand Trust Through Social Content
+- found: 2026-12-08 03:01 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Graphic Design, Copywriting, Facebook Marketing, Branding, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social
+- I need engaging social media content that builds trust and awareness for my brand across Instagram a
+
+## F3614 Restore and Enhance Old Photos
+- found: 2026-12-08 03:01 | CAD 10.0-30.0 fixed | bids: 62
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/photo-restoration/Restore-Enhance-Old-Photos
+- Photo restoration. How would the vintage photo look if it wasn't a picture of it being held but rath
+
+## F3613 STAR Statistical Analysis and Excel Expert
+- found: 2026-12-08 03:01 | USD 30.0-250.0 fixed | bids: 59
+- skills: Excel, Statistics, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Statistical-Analysis-Excel-Expert
+- I need help with a school project using survey data. You will calculate mean, median, mode, and cond
+
+## F3612 STAR Complete Product Data Spreadsheet
+- found: 2026-12-08 03:01 | EUR 12.0-18.0 hourly | bids: 61
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Complete-Product-Data-Spreadsheet
+- I need accurate product data entered into a spreadsheet such as Excel or Google Sheets. Each product
 
 ## F3611 Test Autodesk Inventor 2025 Addon
 - found: 2026-12-08 02:01 | INR 600.0-1500.0 fixed | bids: 1
@@ -5502,63 +5532,3 @@ updated: 2026-12-08 02:01 Istanbul
 - skills: JavaScript, Typescript, Blockchain, Ethereum, Solidity, Smart Contracts
 - url: https://www.freelancer.com/projects/solidity/EVM-Smart-Contract-Deployment-Fix
 - My Solidity contract compiles cleanly on some machines but refuses to compile or deploy in our CI pi
-
-## F2694 تنظيم سحوبات مجانية اجتماعية
-- found: 2026-12-05 02:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Graphic Design, Social Media Marketing, Instagram, Digital Marketing, Social Media Management, Content Strategy
-- url: https://www.freelancer.com/projects/social-media-marketing/project-40850970
-- سأطلق سلسلة من السحوبات المجانية على صفحاتي في إنستغرام وتيك توك وفيسبوك بهدف زيادة التفاعل وعدد الم
-
-## F2693 eBay Store Setup & Listings
-- found: 2026-12-05 02:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: SEO, eCommerce, Product Descriptions, eBay, Inventory Management, Market Research
-- url: https://www.freelancer.com/projects/dropshipping/eBay-Store-Setup-Listings
-- I already have an eBay seller account, but it’s still in its default state. I’d like an eBay dropshi
-
-## F2692 E-commerce Website for Jewellery Sales
-- found: 2026-12-05 02:31 | GBP 10.0-10000.0 fixed | bids: 190
-- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, eCommerce, UX / User Experience
-- url: https://www.freelancer.com/projects/web-development/commerce-Website-for-Jewellery-Sales
-- I'm seeking an experienced web developer to create a user-friendly e-commerce website for my jewelle
-
-## F2691 Analyze ‘Lost Soul’ Presidency Book
-- found: 2026-12-05 02:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Editing, Ghostwriting, Article Writing, Research Writing, History, Writing
-- url: https://www.freelancer.com/projects/book-review/Analyze-Lost-Soul-Presidency-Book
-- I’d like a thoughtful book review of Stephen F. Knott’s ​The Lost Soul of the American Presidency​. 
-
-## F2690 Sales-Driven Social Copywriting
-- found: 2026-12-05 02:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, SEO, Article Writing, Email Marketing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Sales-Driven-Social-Copywriting
-- I need an English copywriter who can jump straight into producing persuasive content that converts r
-
-## F2689 South Asia Geopolitics Research Reports
-- found: 2026-12-05 02:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Research, Technical Writing, Report Writing, Research Writing, Qualitative Research, Academic Writing
-- url: https://www.freelancer.com/projects/conflict-resolution/South-Asia-Geopolitics-Research-Reports
-- I commission standalone, remote-based research projects that unpack current geopolitical and interna
-
-## F2688 Help integrate off-the-shelf battery/inverter modules into a custom portable power station (12V, 700W)
-- found: 2026-12-05 02:31 | EUR 12.0-18.0 hourly | bids: 31
-- skills: Project Management, Electronics, Microcontroller, Electrical Engineering, PCB Layout, Technical Documentation
-- url: https://www.freelancer.com/projects/technical-documentation/Help-integrate-off-the-shelf
-- I'm building a custom-enclosure portable power station (personal project, not commercial) and need h
-
-## F2687 STAR Kommo CRM Integrations Repair
-- found: 2026-12-05 02:31 | GBP 20.0-250.0 fixed | bids: 90
-- skills: CRM, Facebook API, API, Data Integration, Google Sheets, Technical Documentation
-- url: https://www.freelancer.com/projects/api/Kommo-CRM-Integrations-Repair
-- I use Kommo as the main CRM and right now the integrations with Facebook / Instagram, Google Sheets 
-
-## F2686 PR Specialist Required – 7 Guaranteed Article Placements in US Retirement Publications
-- found: 2026-12-05 02:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Article Writing, Public Relations, Digital Marketing, Editorial Writing
-- url: https://www.freelancer.com/projects/public-relations/Specialist-Required-Guaranteed-Article
-- # PR Specialist Required – 7 Guaranteed Article Placements in US Retirement Publications **Fixed bu
-
-## F2685 STAR Google/Avvo/Yelp Review Outreach
-- found: 2026-12-05 02:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Internet Marketing, Sales, Marketing, CRM, Analytics, Email Marketing
-- url: https://www.freelancer.com/projects/automation/Google-Avvo-Yelp-Review-Outreach
-- I want to turn the appreciation my clients already share privately into public, verifiable reviews o
