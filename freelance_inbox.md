@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 02:01 Istanbul
+updated: 2026-12-09 03:02 Istanbul
+
+## F3940 General Assistant for Business Growth in Brazil
+- found: 2026-12-09 03:02 | USD 30.0-250.0 fixed | bids: 8
+- skills: Project Management, Business Analysis, Customer Service, Business Strategy, Administrative Support, Business Consulting
+- url: https://www.freelancer.com/projects/administrative-support/General-Assistant-for-Business-Growth
+- We are in the process of building and growing our own business, and we are looking for a highly moti
+
+## F3939 Adobe InDesign Publication Layout Expert
+- found: 2026-12-09 03:02 | USD 250.0-750.0 fixed | bids: 88
+- skills: Graphic Design, Adobe InDesign, Brochure Design, Adobe Creative Suite, Magazine Design, Editorial Design
+- url: https://www.freelancer.com/projects/editorial-design/Adobe-InDesign-Publication-Layout-Expert
+- Immediate Need – Adobe InDesign Designer for Publication Layout (Up to 100 Pages) We need an experi
+
+## F3938 Selective Wedding Photo Editing
+- found: 2026-12-09 03:02 | USD 10.0-30.0 fixed | bids: 51
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Selective-Wedding-Photo-Editing
+- I need a skilled photo editor to enhance selected wedding photos. Requirements: - Edit only chosen
+
+## F3937 Selective Wedding Photo Editing -- 2
+- found: 2026-12-09 03:02 | USD 10.0-30.0 fixed | bids: 41
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Selective-Wedding-Photo-Editing-40857193
+- I need a skilled photo editor to enhance selected wedding photos. Requirements: - Edit only chosen
+
+## F3936 Social Content for Lead Generation
+- found: 2026-12-09 03:02 | USD 10.0-30.0 fixed | bids: 20
+- skills: Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Instagram, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Content-for-Lead-Generation
+- I need ongoing social media management for Instagram, Facebook, and Tik tok, including content creat
 
 ## F3935 HOT STAR Bilingual WhatsApp Sales Closer
 - found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 4
@@ -5826,27 +5856,3 @@ updated: 2026-12-09 02:01 Istanbul
 - skills: Product Sourcing, Sales, Supplier Sourcing, Logistics, Inventory Management, Market Research
 - url: https://www.freelancer.com/projects/sourcing/Dubai-Based-Sourcing-Buying-Agent
 - I’m looking for someone **living in Dubai** who knows the local designer perfume wholesale market an
-
-## F2964 CCTV Layout for Home
-- found: 2026-12-06 02:31 | INR 400.0-750.0 hourly | bids: 1
-- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Security Systems
-- url: https://www.freelancer.com/projects/2d-drafting/CCTV-Layout-for-Home
-- I need a detailed CCTV drawing for a home or apartment building. The drawing should include: - Full
-
-## F2963 Proofread My English Document
-- found: 2026-12-06 02:31 | USD 2.0-35.0 hourly | bids: 25
-- skills: Proofreading, Editing, Word Processing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Proofread-English-Document
-- I need a careful set of eyes on my English document. Your task is to catch every grammar, punctuatio
-
-## F2962 Java /Kafka-KDB+ Trading App Deployment
-- found: 2026-12-06 02:31 | USD 30.0-250.0 fixed | bids: 70
-- skills: Java, JavaScript, J2EE, Risk Management, Docker, Microservices
-- url: https://www.freelancer.com/projects/docker/Java-Kafka-KDB-Trading-App
-- I need a compact trading application built around Apache Kafka for event streaming and kdb+ for high
-
-## F2961 SEO Boost for Ayurveda Clinic
-- found: 2026-12-06 02:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Search Engine Marketing
-- url: https://www.freelancer.com/projects/keyword-research/SEO-Boost-for-Ayurveda-Clinic
-- I want themokshaayurveda.com to appear at the very top of Google when potential patients in Kathmand
