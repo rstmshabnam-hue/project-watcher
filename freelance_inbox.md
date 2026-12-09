@@ -1,5 +1,179 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 10:01 Istanbul
+updated: 2026-12-09 11:01 Istanbul
+
+## F4037 Brainstorm Profitable Multi-Domain Business Ideas
+- found: 2026-12-09 11:01 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Business Plans, Business Analysis, Market Research, Entrepreneurship, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/business-development/Brainstorm-Profitable-Multi-Domain
+- I have to build a business with 4 domains- Uttarpradeshweb.com eguruindia.com earlyadopters.com Mer
+
+## F4036 Science Health Research Paper
+- found: 2026-12-09 11:01 | USD 30.0-250.0 fixed | bids: 27
+- skills: Academic Writing, Health Care Management
+- url: https://www.freelancer.com/projects/academic-writing/Science-Health-Research-Paper
+- Research question: In adults receiving cisplatin-based chemotherapy, how much does adding low-dose o
+
+## F4035 STAR Elegant Jewellery Website Design
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 62
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, eCommerce, HTML
+- url: https://www.freelancer.com/projects/web-design/Elegant-Jewellery-Website-Design
+- I need a luxury and elegant website for my jewellery business. The site should reflect the high-end 
+
+## F4034 STAR Elegant Jewellery Website Design -- 2
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 62
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, eCommerce, HTML
+- url: https://www.freelancer.com/projects/web-design/Elegant-Jewellery-Website-Design-40857733
+- I need a luxury and elegant website for my jewellery business. The site should reflect the high-end 
+
+## F4033 Home Energy Efficiency Content
+- found: 2026-12-09 11:01 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Research, Technical Writing, Home Design, Content Writing, Environmental Consulting, Content Creation
+- url: https://www.freelancer.com/projects/content-writing/Home-Energy-Efficiency-Content
+- I need clear, practical energy-saving content or research focused on helping homeowners and families
+
+## F4032 Pet Marketplace Growth Mentor Needed
+- found: 2026-12-09 11:01 | USD 30.0-250.0 fixed | bids: 18
+- skills: Internet Marketing, Marketing, Market Research, Digital Marketing, Marketing Strategy, Startup Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Pet-Marketplace-Growth-Mentor-Needed
+- Mobay Rabbitz is an online pet marketplace connecting pet owners with pet products, pets, and profes
+
+## F4031 Improve Word Document Structure
+- found: 2026-12-09 11:01 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Improve-Word-Document-Structure
+- I need an existing Microsoft Word document fixed and improved, with attention to tables, headings, a
+
+## F4030 Complete Remaining Restaurant Permit Drawings & MEP Engineering – California
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, PCB Layout, AutoCAD, Mechanical Design
+- url: https://www.freelancer.com/projects/cad-cam/Complete-Remaining-Restaurant-Permit
+- I am looking for an experienced professional to complete the remaining permit drawings and engineeri
+
+## F4029 Convert Handwritten Documents to Word
+- found: 2026-12-09 11:01 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Documents-Word
+- I need handwritten documents accurately typed and converted into editable Microsoft Word files. Plea
+
+## F4028 Pattaya Bilingual OSINT Background Check
+- found: 2026-12-09 11:01 | USD 30.0-250.0 fixed | bids: 4
+- skills: Research, Report Writing, Legal Research, Data Analysis, Fact Checking, Risk Assessment
+- url: https://www.freelancer.com/projects/osint/Pattaya-Bilingual-OSINT-Background-Check
+- I need a bilingual OSINT specialist in Pattaya to conduct background checks and due diligence on an 
+
+## F4027 Versatile Business Growth Assistant
+- found: 2026-12-09 11:01 | USD 30.0-250.0 fixed | bids: 13
+- skills: Project Management, Research, Virtual Assistant, Business Analysis, Market Research, Internet Research
+- url: https://www.freelancer.com/projects/administrative-support/Versatile-Business-Growth-Assistant
+- # Job Description: General Assistant ## About the Role We are in the process of establishing, deve
+
+## F4026 Convert Handwritten Notes to Word
+- found: 2026-12-09 11:01 | INR 1250.0-2500.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40857793
+- I need my handwritten notes converted into an editable Microsoft Word document. Please type the cont
+
+## F4025 Ubuntu Server Setup with Thin Clients -- 2
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: System Admin, Linux, Windows Server, Network Administration, Virtualization, Documentation
+- url: https://www.freelancer.com/projects/network-security/Ubuntu-Server-Setup-with-Thin-40857791
+- I need an experienced freelancer to set up an Ubuntu server that will provide remote desktop access 
+
+## F4024 Ubuntu Server Setup with Thin Clients
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: System Admin, Linux, Windows Server, Network Administration, Virtualization, Documentation
+- url: https://www.freelancer.com/projects/network-security/Ubuntu-Server-Setup-with-Thin
+- I need an experienced freelancer to set up an Ubuntu server that will provide remote desktop access 
+
+## F4023 Engaging Tech Blog Writer Needed
+- found: 2026-12-09 11:01 | USD 250.0-750.0 fixed | bids: 34
+- skills: Blog, Technical Writing, Editing, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Tech-Blog-Writer-Needed-40857789
+- I need English blog articles focused on technology and software for everyday users. The content shou
+
+## F4022 Secure NinjaTrader DLL Licensing
+- found: 2026-12-09 11:01 | INR 600.0-1500.0 fixed | bids: 3
+- skills: C Programming, .NET, C# Programming, Software Architecture, C++ Programming, Agile Development
+- url: https://www.freelancer.com/projects/dot-net/Secure-NinjaTrader-DLL-Licensing
+- I need to protect my NinjaTrader DLL using Agile.NET so clients cannot easily open, copy, or reuse i
+
+## F4021 Write Beginner-Friendly Lecture Notes
+- found: 2026-12-09 11:01 | USD 250.0-750.0 fixed | bids: 0
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/writing/Write-Beginner-Friendly-Lecture-Notes
+- I need clear, beginner-friendly lecture notes written in simple, easy-to-understand language. The no
+
+## F4020 STAR Secure Full Meta App Permissions
+- found: 2026-12-09 11:01 | USD 30.0-250.0 fixed | bids: 50
+- skills: Facebook Marketing, Compliance, Facebook API, Instagram API, Social Media Management, API Integration
+- url: https://www.freelancer.com/projects/facebook-api/Secure-Full-Meta-App-Permissions
+- I need help preparing and submitting my app for Meta App Review and obtaining the required permissio
+
+## F4019 STAR Data Entry Sprint
+- found: 2026-12-09 11:01 | USD 18.0-23.5 fixed | bids: 18
+- skills: Data Entry
+- url: https://www.freelancer.com/projects/data-entry/Data-Entry-Sprint
+- Data Entry Sprint. Nobid proof D: tidy a small spreadsheet.
+
+## F4018 STAR Upload Excel Products to Shopify
+- found: 2026-12-09 11:01 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Data Processing, Data Entry, Excel, eCommerce, Inventory Management, Product Management
+- url: https://www.freelancer.com/projects/data-entry/Upload-Excel-Products-Shopify
+- I need my products uploaded to Shopify from an Excel file. The products include options such as size
+
+## F4017 STAR Data Entry Internee Fresh (US Only) -- 3
+- found: 2026-12-09 11:01 | USD 10.0-30.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Customer Service
+- url: https://www.freelancer.com/projects/data-processing/Data-Entry-Internee-Fresh-Only-40857724
+- I need a detail-minded US-based intern to keep the product catalog on my online store accurate and u
+
+## F4016 Drive Direct Bookings for Avadale -- 2
+- found: 2026-12-09 11:01 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Direct-Bookings-for-Avadale
+- I need a long-term digital marketing partner to manage and scale the online presence of Avadale Reso
+
+## F4015 Remote SEO Specialists for Service Websites
+- found: 2026-12-09 11:01 | USD 8.0-15.0 hourly | bids: 79
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/analytics/Remote-SEO-Specialists-for-Service
+- I need 5–10 experienced, independent SEO Specialists for ongoing 100% remote work on service-based b
+
+## F4014 Innovative Water Technology Website Design
+- found: 2026-12-09 11:01 | HKD 2000.0-6000.0 fixed | bids: 224
+- skills: Web Development, Web Design
+- url: https://www.freelancer.com/projects/web-design/Innovative-Water-Technology-Website
+- 1. Project Overview We are looking for an experienced freelance website designer and developer to de
+
+## F4013 HOT STAR PLC Touchscreen Integration
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Electrical Engineering, Machine Learning (ML), Robotics, Embedded Systems, Control Engineering, Automation
+- url: https://www.freelancer.com/projects/plc/PLC-Touchscreen-Integration
+- I need a PLC solution for a manufacturing or assembly machine that connects the machine controls to 
+
+## F4012 Brand Name Ideas for a Women's Preventive Healthcare Service in Tier 2 & 3 India
+- found: 2026-12-09 11:01 | INR 5000.0-10000.0 fixed | bids: 10
+- skills: Branding, Creative Writing
+- url: https://www.freelancer.com/projects/branding/Brand-Name-Ideas-for-Women
+- We are building a preventive healthcare service for women in Tier 2 and Tier 3 cities of India. Our 
+
+## F4011 Media Research Paper on AI
+- found: 2026-12-09 11:01 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Media-Research-Paper
+- I need a comprehensive research paper written on the topic of "AI Answer Engines and Regional Publis
+
+## F4010 HVAC and Plumbing Field Experts Needed
+- found: 2026-12-09 11:01 | USD 15.0-25.0 hourly | bids: 0
+- skills: Project Management, Troubleshooting, Technical Support, Customer Service, Installation, Technical Documentation
+- url: https://www.freelancer.com/projects/hvac/HVAC-Plumbing-Field-Experts-Needed
+- Paid Project for HVAC Technicians and Plumbers FileMarket AI is looking for HVAC technicians and pl
+
+## F4009 STAR AI Workforce Automation Implementation Partner
+- found: 2026-12-09 11:01 | USD 250.0-750.0 fixed | bids: 58
+- skills: Website Design, Business Coaching, Business Consulting, Automation, Business Plan Writing, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/Workforce-Automation-Implementation
+- Project Title AI Automation Specialists & Business Implementation Partners Needed Budget: $250–$75
 
 ## F4008 STAR Website Promosi Slot Online
 - found: 2026-12-09 10:01 | USD 250.0-750.0 fixed | bids: 60
@@ -5760,69 +5934,3 @@ updated: 2026-12-09 10:01 Istanbul
 - skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
 - url: https://www.freelancer.com/projects/data-analysis/Daily-Plant-Operations-Excel-Report
 - I want a single Excel file that lets my supervisors fill out a quick form each shift and automatical
-
-## F3048 Business Literature Review Analysis
-- found: 2026-12-06 10:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Research, Management, Research Writing, Business Analysis, Business Writing, Economics
-- url: https://www.freelancer.com/projects/academic-research/Business-Literature-Review-Analysis
-- I’m advancing an academic project that hinges on a rigorous, insight-driven literature review within
-
-## F3047 Affiliate Team Recruiter Needed
-- found: 2026-12-06 10:31 | INR 400.0-750.0 hourly | bids: 2
-- skills: Internet Marketing, Affiliate Marketing, Email Marketing, Social Media Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Team-Recruiter-Needed
-- I run an affiliate network and I’m ready to scale it by bringing in a steady flow of motivated new m
-
-## F3046 Dark Cinematic Film Poster (READ)
-- found: 2026-12-06 10:31 | USD 10.0-30.0 fixed | bids: 38
-- skills: Graphic Design, Photoshop, Illustrator, Typography, Illustration, Poster Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Dark-Cinematic-Film-Poster
-- Looking for a creative graphic designer to design a theatrical poster for an independent feature fil
-
-## F3045 Simple PDF-to-Word Typing
-- found: 2026-12-06 10:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Simple-PDF-Word-Typing-40852635
-- I have a batch of PDF and Word files that need to be re-typed into a single Microsoft Word document.
-
-## F3044 Altium PIC Two-Layer PCB Design -- 2
-- found: 2026-12-06 10:31 | USD 12.5-25.0 fixed | bids: 9
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design
-- url: https://www.freelancer.com/projects/circuit-design/Altium-PIC-Two-Layer-PCB-40852646
-- I am working on a compact, two-layer board centered on a Microchip PIC MCU whose main job is signal 
-
-## F3043 Action Thriller Script for Actors
-- found: 2026-12-06 10:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Ghostwriting, Article Writing, Fiction, Creative Writing, Film Production, Script Writing
-- url: https://www.freelancer.com/projects/script-writing/Action-Thriller-Script-for-Actors
-- I’m gearing up to shoot a fast-paced action-thriller that will be performed entirely by real-life ac
-
-## F3042 Local SEO for TVS autoriksha Dealership
-- found: 2026-12-06 10:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing
-- url: https://www.freelancer.com/projects/analytics/Local-SEO-for-TVS-autoriksha
-- Experienced Local SEO Specialist Required – One-Time Google Business Profile & Website SEO Optimisat
-
-## F3041 STAR Automate Google Business Posts
-- found: 2026-12-06 10:31 | AUD 15.0-25.0 hourly | bids: 44
-- skills: Digital Marketing, Social Media Management, Content Strategy, Automation, Content Creation
-- url: https://www.freelancer.com/projects/social-media-management/Automate-Google-Business-Posts
-- I already use GMBResponder.com and need an extra pair of hands to turn it into a “set-and-forget” en
-
-## F3040 Targeted Email & Calendar Assistant
-- found: 2026-12-06 10:31 | USD 15.0-25.0 hourly | bids: 17
-- skills: Project Management, Data Entry, Report Writing, Virtual Assistant, Email Marketing, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Targeted-Email-Calendar-Assistant
-- My inbox has grown too busy for me to keep the quick, personal touch my key contacts expect. I’m loo
-
-## F3039 Fictional & Historical story based Content
-- found: 2026-12-06 10:31 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Proofreading, Ghostwriting, Fiction, Book Writing, Screenwriting, Creative Writing
-- url: https://www.freelancer.com/projects/script-writing/Fictional-Historical-story-based-Content
-- I’m looking for a talented writer who can blend solid research with imaginative storytelling to prod
-
-## F3038 Immediate YouTube Growth Campaign
-- found: 2026-12-06 10:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Immediate-YouTube-Growth-Campaign
-- I run several YouTube channels covering business, education, and technology, and I’m ready to scale 
