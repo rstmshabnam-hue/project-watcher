@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 01:01 Istanbul
+updated: 2026-12-10 02:01 Istanbul
+
+## F4244 Writing Support Needed
+- found: 2026-12-10 02:01 | USD 30.0-250.0 fixed | bids: 55
+- skills: Proofreading, Editing, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/writing/Writing-Support-Needed
+- I need help with a writing task. Please create clear, polished, and engaging content based on the de
+
+## F4243 Ghabbour automotive Source Truck Parts Suppliers Egypt China
+- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 11
+- skills: Product Sourcing, Manufacturing, Supplier Sourcing, Market Research, Procurement, Sourcing
+- url: https://www.freelancer.com/projects/sourcing/Ghabbour-automotive-Source-Truck-Parts
+- I need a sourcing expert to identify trusted suppliers in Egypt and China for engine and mechanical 
+
+## F4242 Natural Photo Editing for Diverse Subjects
+- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 97
+- skills: Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Editing-for-Diverse
+- I need a skilled photo editor to process a large number of raw photos. The subjects include birds, a
+
+## F4241 B2B Roofing Marketing Service Sales Closer Needed
+- found: 2026-12-10 02:01 | GBP 250.0-750.0 fixed | bids: 7
+- skills: Sales, Appointment Setting
+- url: https://www.freelancer.com/projects/b2b-marketing/Roofing-Marketing-Service-Sales-Closer
+- Part-Time Remote B2B Sales Closer (US Roofing Niche) – $10/hr Base + High Commission Project Descrip
+
+## F4240 STAR Accurate Data Entry From Scans -- 2
+- found: 2026-12-10 02:01 | USD 15.0-25.0 hourly | bids: 21
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Management
+- url: https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-From-Scans
+- I need help with basic data entry and typing from handwritten notes or scanned documents. The work m
+
+## F4239 Entry level content writer and blog writers needed
+- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Blog, Marketing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40858897
+- I need entry-level content writers to create website blog posts focused on business and marketing to
+
+## F4238 STAR Optimize Ollama for Fast Coding
+- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 68
+- skills: CUDA, Machine Learning (ML), Tensorflow, Deep Learning, AI Model Integration, Model Deployment
+- url: https://www.freelancer.com/projects/machine-learning/Optimize-Ollama-for-Fast-Coding
+- I need to optimize my local Ollama setup for faster coding assistance and code completion in a custo
+
+## F4237 Print-Ready Product Labels
+- found: 2026-12-10 02:01 | AUD 250.0-750.0 fixed | bids: 134
+- skills: Graphic Design, Illustrator, Corporate Identity, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Product-Labels
+- I'm looking for a skilled designer to prepare print-ready product labels for packaging. I have an AI
+
+## F4236 PR: Expert Quotes and Features in Home and Lifestyle Magazines -- 2
+- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 23
+- skills: Building Architecture, Home Design, Interior Design, Public Relations, Press Releases, Content Marketing
+- url: https://www.freelancer.com/projects/building-architecture/Expert-Quotes-Features-Home-Lifestyle-40858884
+- PR / earned media: get a residential interior designer quoted and featured in major national home an
 
 ## F4235 Algeria Onsite Company Verification
 - found: 2026-12-10 01:01 | USD 15.0-25.0 hourly | bids: 2
@@ -6036,51 +6090,3 @@ updated: 2026-12-10 01:01 Istanbul
 - skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Creative Design
 - url: https://www.freelancer.com/projects/adobe-illustrator/Humorous-Outdoor-Themed-Shirt-Designs
 - I'm looking for a talented designer to create funny or playful T-shirt images. The themes should rev
-
-## F3229 Improve Car Marketplace Listings
-- found: 2026-12-07 01:01 | GBP 10.0-15.0 fixed | bids: 30
-- skills: Copywriting, Internet Marketing, SEO, Sales, Bulk Marketing, Advertising
-- url: https://www.freelancer.com/projects/content-writing/Improve-Car-Marketplace-Listings
-- I need my existing car listings on Facebook Marketplace and Gumtree improved to generate more messag
-
-## F3228 STAR Update Inventory Records Accurately
-- found: 2026-12-07 01:01 | USD 15.0-25.0 hourly | bids: 34
-- skills: Data Processing, Data Entry, Excel, Microsoft Access, Inventory Management, Data Cleansing
-- url: https://www.freelancer.com/projects/inventory-management/Update-Inventory-Records-Accurately
-- I need my inventory and stock records updated from paper records, invoices, and supplier documents. 
-
-## F3227 English Website Content Writer Needed
-- found: 2026-12-07 01:01 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/blog-writing/English-Website-Content-Writer-Needed
-- I need clear, engaging English blog articles and website posts that explain my services or products 
-
-## F3226 Realistic Album Cover Reproduction
-- found: 2026-12-07 01:01 | GBP 250.0-750.0 fixed | bids: 87
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Realistic-Album-Cover-Reproduction
-- I need an album cover recreated with high fidelity to the original. Requirements: - Copy the exact
-
-## F3225 Psychotherapy Center Social Media Marketing
-- found: 2026-12-07 01:01 | USD 15.0-25.0 hourly | bids: 22
-- skills: Copywriting, Facebook Marketing, Analytics, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-creation/Psychotherapy-Center-Social-Media
-- I'm seeking a skilled social media marketer to help increase inquiries for our online therapy appoin
-
-## F3224 Recruiting Applicants to Support Business Growth
-- found: 2026-12-07 01:01 | USD 30.0-250.0 fixed | bids: 9
-- skills: SEO, Sales, Advertising, Market Research, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Recruiting-Applicants-Support-Business
-- I need support to grow and expand my business by finding more customers online across my country. My
-
-## F3223 Family Photo Enhancement
-- found: 2026-12-07 01:01 | USD 30.0-250.0 fixed | bids: 67
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/graphic-design/Family-Photo-Enhancement-40853536
-- I need a family photo edited to look more polished and natural. Requirements: - Improve lighting a
-
-## F3222 STAR Slack Workspace Admin JSON Export Specialist
-- found: 2026-12-07 01:01 | USD 250.0-750.0 fixed | bids: 18
-- skills: Data Processing, Software Development, API, Data Analysis, Data Integration, Slack
-- url: https://www.freelancer.com/projects/slack/Slack-Workspace-Admin-JSON-Export
-- We are seeking software companies, startup founders, developers and Slack workspace administrators w
