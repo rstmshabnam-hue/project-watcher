@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 08:01 Istanbul
+updated: 2026-12-09 09:01 Istanbul
+
+## F3997 STAR Migrate 9,000 PDF Policy Records
+- found: 2026-12-09 09:01 | USD 250.0-750.0 fixed | bids: 42
+- skills: Data Processing, Data Entry, Excel, PDF, Data Analytics, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Migrate-PDF-Policy-Records
+- I need key information extracted from approximately 9,000 policy and guideline PDF files and entered
+
+## F3996 Surat Textile Sourcing for Premium Scarves
+- found: 2026-12-09 09:01 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Project Management, Product Sourcing, Manufacturing, Fashion Design, Supplier Sourcing, Market Research
+- url: https://www.freelancer.com/projects/market-research/Surat-Textile-Sourcing-for-Premium
+- Looking for an experienced Surat-based textile sourcing freelancer to identify reliable fabric manuf
+
+## F3995 Chennai Textile Sourcing Specialist Needed
+- found: 2026-12-09 09:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Project Management, Product Sourcing, Manufacturing, Supplier Sourcing, Market Research, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Chennai-Textile-Sourcing-Specialist
+- Looking for a reliable Chennai-based freelancer to assist with fabric sourcing, market research and 
+
+## F3994 Convert Handwritten Documents to Word
+- found: 2026-12-09 09:01 | INR 400.0-750.0 hourly | bids: 4
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Convert-Handwritten-Documents-Word
+- I need handwritten documents in English typed accurately into editable Microsoft Word files. Please 
+
+## F3993 Transcribe Handwritten Notes to Word
+- found: 2026-12-09 09:01 | INR 1250.0-2500.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Proofreading, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/word-processing/Transcribe-Handwritten-Notes-Word-40857577
+- I need handwritten notes accurately transcribed into an Editable Word document. Please match the han
+
+## F3992 Professional Business Brochure Design
+- found: 2026-12-09 09:01 | CAD 10.0-30.0 fixed | bids: 78
+- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator, Visual Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Professional-Business-Brochure-Design
+- We are looking for a creative and experienced graphic designer to design a modern, professional, and
+
+## F3991 Modern Wix Website Redesign
+- found: 2026-12-09 09:01 | AUD 250.0-750.0 fixed | bids: 254
+- skills: Website Design, SEO, Wix, Web Development, Website Optimization, Visual Design
+- url: https://www.freelancer.com/projects/wix/Modern-Wix-Website-Redesign
+- Important – Communication Requirements All communication regarding this project must take place excl
+
+## F3990 HOT STAR Blast WhatsApp Pelanggan Lama
+- found: 2026-12-09 09:01 | USD 15.0-25.0 hourly | bids: 0
+- skills: Copywriting, Internet Marketing, Data Entry, Excel, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/copywriting/Blast-WhatsApp-Pelanggan-Lama
+- Saya membutuhkan kampanye blast WhatsApp untuk mengajak pelanggan lama membeli kembali melalui penaw
+
+## F3989 Monthly Google Ads Account Management
+- found: 2026-12-09 09:01 | INR 1500.0-12500.0 fixed | bids: 53
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Monthly-Google-Ads-Account-Management
+- I need ongoing monthly management of my Google Ads account, with the main goal of generating more we
+
+## F3988 STAR Live NSE Options Excel Tool using Python
+- found: 2026-12-09 09:01 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Python, Visual Basic, Excel, Excel VBA, Excel Macros, Data Visualization
+- url: https://www.freelancer.com/projects/excel-macros/Live-NSE-Options-Excel-Tool
+- I need a live Excel file that fetches NSE option-chain data for NIFTY and BANKNIFTY and calculates k
+
+## F3987 China Textile Sourcing Agent Needed
+- found: 2026-12-09 09:01 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Product Sourcing, Manufacturing, Fashion Design, Supplier Sourcing, Market Research, Sourcing
+- url: https://www.freelancer.com/projects/sourcing/China-Textile-Sourcing-Agent-Needed
+- Looking for an experienced China-based textile sourcing agent, preferably located in Keqiao, Shaoxin
 
 ## F3986 Polish Business Document Grammar -- 4
 - found: 2026-12-09 08:01 | USD 8.0-15.0 hourly | bids: 16
@@ -5814,45 +5880,3 @@ updated: 2026-12-09 08:01 Istanbul
 - skills: SEO, Google Analytics, Artificial Intelligence, Keyword Research, Website Optimization, Competitor Analysis
 - url: https://www.freelancer.com/projects/artificial-intelligence/SEO-Visibility-for-The-Moksha
 - **SEO + AI Search Optimization Specialist Needed** **The Moksha Ayurveda (themokshaayurveda.com)**
-
-## F3017 Pathology Lab Partnership Discussion
-- found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Project Management, Research, Report Writing, Research Writing, Market Research, Healthcare Sales
-- url: https://www.freelancer.com/projects/business-development/Pathology-Lab-Partnership-Discussion
-- I’d like to speak directly with owners or decision-makers of established pathology laboratories abou
-
-## F3016 HVAC Systems Upgrade
-- found: 2026-12-06 08:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Mechanical Engineering, Air Conditioning, Heating Systems, HVAC, Energy Auditing
-- url: https://www.freelancer.com/projects/hvac/HVAC-Systems-Upgrade
-- I need a skilled mechanical engineer to help upgrade my heating and air conditioning systems. The go
-
-## F3015 Vector Patterns for Print & Cut
-- found: 2026-12-06 08:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, SVG, Pattern Design
-- url: https://www.freelancer.com/projects/vector-design/Vector-Patterns-for-Print-Cut
-- I need a skilled vector designer to build a library of intricate patterns that work flawlessly for b
-
-## F3014 Esterification of Citric Acid -- 2
-- found: 2026-12-06 08:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Engineering, Mechanical Engineering, Electrical Engineering, Chemical Engineering, Alchemist
-- url: https://www.freelancer.com/projects/engineering/Esterification-Citric-Acid
-- I need someone based in India who has a laboratory or access to one who can perform the esterificati
-
-## F3013 Precise PDF-to-Word Replication
-- found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Graphic Design, Proofreading, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Precise-PDF-Word-Replication-40852527
-- I have a text-based PDF where all the text is already selectable; there is no scanning or OCR work i
-
-## F3012 STAR IAAP WCAG Audit for SEBI Website
-- found: 2026-12-06 08:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: JavaScript, Python, Django, HTML, Accessibility, JAWS
-- url: https://www.freelancer.com/projects/accessibiliy/IAAP-WCAG-Audit-for-SEBI
-- TITLE: IAAP-Certified WCAG 2.1 AA Accessibility Audit of a SEBI-Regulated Website (India) – Report +
-
-## F3011 HOT STAR macOS 15 Packet Tracer Submission
-- found: 2026-12-06 08:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: System Admin, Computer Security, Troubleshooting, Cisco, Network Administration, Technical Documentation
-- url: https://www.freelancer.com/projects/network-security/macOS-Packet-Tracer-Submission
-- I have a pre-written Cisco Packet Tracer lab waiting in my Mercor Dawn dashboard. What I need is a f
