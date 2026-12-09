@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 20:02 Istanbul
+updated: 2026-12-09 21:02 Istanbul
+
+## F4182 Meta Lead Generation Ads
+- found: 2026-12-09 21:02 | USD 30.0-250.0 fixed | bids: 89
+- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Lead-Generation-Ads-40858562
+- I need Meta ads set up and managed to generate more leads or enquiries for my business. The campaig
+
+## F4181 Set Up Xero Accounting Correctly
+- found: 2026-12-09 21:02 | GBP 20.0-250.0 fixed | bids: 44
+- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Financial Planning
+- url: https://www.freelancer.com/projects/accounting/Set-Xero-Accounting-Correctly
+- I need my Xero account set up correctly for an online store or service business. This includes confi
+
+## F4180 Sea Turtle Boat Wrap Illustration
+- found: 2026-12-09 21:02 | USD 30.0-250.0 fixed | bids: 150
+- skills: Graphic Design, Illustrator, Illustration, Creative Design, Digital Art, 2D Drawing
+- url: https://www.freelancer.com/projects/vector-design/Sea-Turtle-Boat-Wrap-Illustration
+- I need a seascape illustration featuring sea turtles for a tourist boat wrap. The artwork should vis
+
+## F4179 Performance-Based Affiliate Marketer for PaidBloom — Earn 30% Per Paid Subscription
+- found: 2026-12-09 21:02 | USD 50.0-51.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Performance-Based-Affiliate-Marketer-for
+- PaidBloom is a workspace for content creators to plan content, track brand-deal approvals and get pa
+
+## F4178 Social Media Post Design
+- found: 2026-12-09 21:02 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Graphic Design, Photoshop, Illustrator, Facebook Marketing, Branding, Social Media Marketing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Social-Media-Post-Design-40858615
+- I'm looking for a skilled graphic designer to create engaging social media posts. The primary goal o
+
+## F4177 Polish 15 Graduation Photos
+- found: 2026-12-09 21:02 | USD 10.0-30.0 fixed | bids: 64
+- skills: Photography, Photoshop, Editing, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Polish-Graduation-Photos
+- I need professional editing for 15 personal graduation photos so they are ready to post as soon as p
+
+## F4176 Virtual Assistant – Long-Term Data Entry Support
+- found: 2026-12-09 21:02 | USD 10.0-30.0 fixed | bids: 63
+- skills: Data Processing, Data Entry, Virtual Assistant, CRM, Time Management, Documentation
+- url: https://www.freelancer.com/projects/data-entry/Virtual-Assistant-Long-Term-Data
+- We are looking for a reliable virtual assistant for long-term administrative support and manual data
+
+## F4175 Entry level content writer and blog writers needed
+- found: 2026-12-09 21:02 | USD 250.0-750.0 fixed | bids: 99
+- skills: Copywriting, SEO, Proofreading, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40858557
+- I need entry-level content writers to create blog posts for my business website. The main goal is to
+
+## F4174 Prepare EIN Form SS-4
+- found: 2026-12-09 21:02 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Legal, Accounting, Tax, Business Writing, Business Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/accounting/Prepare-EIN-Form
+- I need a complete Form SS-4 prepared for my Wyoming LLC so I can apply for an EIN as a non-US reside
 
 ## F4173 Looking for a contributor for software business
 - found: 2026-12-09 20:02 | USD 15.0-25.0 hourly | bids: 14
@@ -5970,87 +6024,3 @@ updated: 2026-12-09 20:02 Istanbul
 - skills: Python, Web Scraping, Software Architecture, Data Mining, Email Marketing, Data Analysis
 - url: https://www.freelancer.com/projects/sendgrid/Add-SendGrid-Crypto-Bot-Alerts
 - I need to add email notification functionality to my existing cryptocurrency trading analysis bot. T
-
-## F3178 Review CA Foundation Inter accounts & Law Material
-- found: 2026-12-06 20:01 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Accounting, Editing, Corporate Law, Content Development
-- url: https://www.freelancer.com/projects/accounting/Review-Foundation-Inter-accounts-Law
-- I need my CA Inter Law and Accounts study material to be prepared, with priority given to the CA Fou
-
-## F3177 Social Media Ads That Convert
-- found: 2026-12-06 20:01 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Graphic Design, Photoshop, Facebook Marketing, Advertisement Design, Social Media Marketing, Content Creation
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Social-Media-Ads-That-Convert
-- I need engaging social media posts and ads designed to promote my products or services on Instagram 
-
-## F3176 Freight Dispatcher / Carrier Caller — Must Already Have Drivers — $3-$6/hr
-- found: 2026-12-06 20:01 | USD 3.0-6.0 hourly | bids: 0
-- skills: Data Entry, Sales, Logistics, Market Research, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/logistics-shipping/Freight-Dispatcher-Carrier-Caller-Must
-- Freight Dispatcher / Carrier Caller — Must Already Have Drivers — $3-$6/hr J.B.'s Freight Logistics
-
-## F3175 R&B Indie Producers Wanted
-- found: 2026-12-06 20:01 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
-- url: https://www.freelancer.com/projects/music-production/Indie-Producers-Wanted
-- # Looking for R&B & Indie Music Producers Project Title: Seeking Talented R&B / Indie Music Produce
-
-## F3174 STAR Connect With Cebu TikTok Agencies
-- found: 2026-12-06 20:01 | USD 30.0-250.0 fixed | bids: 23
-- skills: Data Entry, Excel, Leads, Web Search, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Connect-With-Cebu-TikTok-Agencies
-- I need help identifying and contacting TikTok agencies, companies, or groups in Cebu, Philippines th
-
-## F3173 STAR QuickBooks Expense Data Entry
-- found: 2026-12-06 20:01 | USD 2.0-8.0 hourly | bids: 26
-- skills: Data Processing, Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis
-- url: https://www.freelancer.com/projects/data-entry/QuickBooks-Expense-Data-Entry
-- I need bills, expenses, and bank transactions from paper receipts and invoices entered directly into
-
-## F3172 Revit MEP Coordination and Calculations
-- found: 2026-12-06 20:01 | USD 30.0-250.0 fixed | bids: 14
-- skills: Project Management, Mechanical Engineering, Electrical Engineering, Structural Engineering, Heating Systems, Revit
-- url: https://www.freelancer.com/projects/revit/Revit-MEP-Coordination-Calculations
-- Hi, I am looking for someone who can review and complete my building-services calculations and mode
-
-## F3171 STAR PDF Document Data Entry
-- found: 2026-12-06 20:01 | USD 250.0-750.0 fixed | bids: 69
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Data Collection
-- url: https://www.freelancer.com/projects/data-management/PDF-Document-Data-Entry-40853236
-- I need text from PDF files accurately entered into a spreadsheet. Please transfer the relevant docum
-
-## F3170 Website Optimization and SEO Growth
-- found: 2026-12-06 20:01 | USD 10.0-30.0 fixed | bids: 60
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Web Development
-- url: https://www.freelancer.com/projects/google-website-optimizer/Website-Optimization-SEO-Growth
-- I am looking for an experienced web developer and SEO specialist to make a few improvements to my ex
-
-## F3169 Java Institutional Order Flow Platform
-- found: 2026-12-06 20:01 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Java, JavaScript
-- url: https://www.freelancer.com/projects/java/Java-Institutional-Order-Flow-Platform
-- PROJECT TITLE Ultimate Advanced Order Flow Trading Platform – Java Development with Institutional In
-
-## F3168 Modern Minimalist Product Poster Design - 06/12/2026 11:41 EST
-- found: 2026-12-06 20:01 | USD 10000.0-20000.0 fixed | bids: 18
-- skills: Graphic Design, Photoshop, Photoshop Design, Poster Design, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-Minimalist-Product-Poster-Design-40853261
-- I need a set of eye-catching posters that advertise my product with a clean, modern, minimalist aest
-
-## F3167 Fine Art Portrait Upscaling Retouching
-- found: 2026-12-06 20:01 | GBP 20.0-250.0 fixed | bids: 44
-- skills: Photoshop, Photo Editing, Image Processing, Photo Restoration, Photo Retouching, Adobe Photoshop
-- url: https://www.freelancer.com/projects/ai-image-editing/Fine-Art-Portrait-Upscaling-Retouching
-- Upscale and retouch a photo for a large fine art print I'd like to print this photo at 18 × 22.5 in
-
-## F3166 HOT STAR Japan FinTech Business Partnership
-- found: 2026-12-06 20:01 | USD 250.0-750.0 fixed | bids: 2
-- skills: Market Research, Business Strategy, Trading, Investment Management, Financial Consulting, FinTech
-- url: https://www.freelancer.com/projects/fintech/Japan-FinTech-Business-Partnership
-- I am a FinTech business owner focused on financial technology, cryptocurrency, and trading automatio
-
-## F3165 Adobe Journey Optimizer Onboarding Journeys
-- found: 2026-12-06 20:01 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Analytics, Documentation, Adobe Experience Manager
-- url: https://www.freelancer.com/projects/adobe-experience-manager/Adobe-Journey-Optimizer-Onboarding
-- I need customer journey solutions designed and implemented in Adobe Journey Optimizer (AJO), with a 
