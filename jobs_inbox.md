@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 09:31 Istanbul
+updated: 2026-12-09 11:31 Istanbul
+
+## J733 Export Sales Executive (Asian side)
+- Besler | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4497929312
+
+## J732 Export Sales - FMCG
+- The Kinder Clean Group B.V. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4499837284
+
+## J731 İhracat Satış Sorumlusu
+- Batci Cosmetic | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4497929857
+
+## J730 Pazarlama Uzmanı
+- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4497946042
+
+## J729 Marketing Specialist (ITCG)
+- Canon EMEA | Greater Istanbul | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4500232664
+
+## J728 Senior Product Specialist, Performance Marketing
+- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4497926560
+
+## J727 Satış Yöneticisi
+- MRC OLUKLU MUKAVVA AMBALAJ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4500235696
+
+## J726 Sales Specialist (Retail)
+- Canon EMEA | Greater Istanbul | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4500236521
+
+## J725 Kurumsal Satış Müdürü (Asian side)
+- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4497917701
+
+## J724 Commercial Account Manager
+- ASUS | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4499307950
+
+## J723 Mining & Rotary Motion Leader (Asian side)
+- FUCHS Lubricants Türkiye | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
+- url: https://www.linkedin.com/jobs/view/4497939160
 
 ## J722 Dijital Marka Yöneticisi
 - Beymen Group | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
@@ -1156,47 +1200,3 @@ updated: 2026-12-09 09:31 Istanbul
 ## J434 Home Appliance Account Manager - Turkey
 - Molex | Türkiye | LinkedIn remote | found 2026-12-03 21:01
 - url: https://www.linkedin.com/jobs/view/4488696731
-
-## J433 Major Account Manager - Public Finance Sector
-- Palo Alto Networks | Greater Istanbul | LinkedIn remote | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4479444631
-
-## J432 Sales Executive, Corporate
-- Fairmont Hotels & Resorts | Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4472161327
-
-## J431 International Markets Product Manager
-- DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4495488625
-
-## J430 AI Marketing Operations Specialist
-- Hotel Linkage | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4497303923
-
-## J429 Trade Marketing E-Commerce Channel Manager
-- Ferrero | Greater Istanbul | LinkedIn | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4482463885
-
-## J428 Inside Sales Representative - Türkiye
-- Palo Alto Networks | Greater Istanbul | LinkedIn | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4442824686
-
-## J427 Revenue Growth Management Lead/Manager, Consumer Products
-- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
-- url: https://www.linkedin.com/jobs/view/4489202653
-
-## J426 Senior Dijital Medya Planlamacı
-- Digital House | Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
-- url: https://www.linkedin.com/jobs/view/4495700038
-
-## J425 Kurumsal Satış Sorumlusu
-- Zero Second® | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
-- url: https://www.linkedin.com/jobs/view/4495491437
-
-## J424 KEY ACCOUNT MANAGER
-- Kozmoklinik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-03 19:01
-- url: https://www.linkedin.com/jobs/view/4495492754
-
-## J423 General Manager
-- Fever | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4488266241
