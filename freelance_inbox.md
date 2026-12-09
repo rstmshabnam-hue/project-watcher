@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 04:01 Istanbul
+updated: 2026-12-09 05:01 Istanbul
+
+## F3961 Watercolor Wedding Invitation Artist
+- found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 58
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Design, Painting
+- url: https://www.freelancer.com/projects/caricature-cartoons/Watercolor-Wedding-Invitation-Artist
+- I'm looking for a skilled artist to add watercolor embellishments to an old wedding invitation. Re
+
+## F3960 B2B Product Page SEO Growth
+- found: 2026-12-09 05:01 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Product-Page-SEO-Growth
+- I need SEO services for my B2B business, focused on helping specific products rank higher in search 
+
+## F3959 Local Competitor Market Research
+- found: 2026-12-09 05:01 | AUD 250.0-750.0 fixed | bids: 44
+- skills: Research, Marketing, Business Analysis, Market Research, Data Analysis, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/Local-Competitor-Market-Research
+- I need research on the top competitors in my local market to support my business development strateg
+
+## F3958 Complete Amazon Listing for Electronics
+- found: 2026-12-09 05:01 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Sales, Product Descriptions, eBay, Amazon Web Services, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Complete-Amazon-Listing-for-Electronics
+- I need a complete Amazon product listing for an electronics, tools, or accessories product, created 
+
+## F3957 Add Ring to Finger Photo
+- found: 2026-12-09 05:01 | USD 10.0-11.0 fixed | bids: 48
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Add-Ring-Finger-Photo
+- I need the ring from the first uploaded picture realistically added onto a finger in the second pict
+
+## F3956 Europe Budget Travel Guide Writer
+- found: 2026-12-09 05:01 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Ghostwriting, Article Writing, Travel Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Europe-Budget-Travel-Guide-Writer
+- I need engaging, practical travel guides for European cities and countries, written specifically for
+
+## F3955 Gentle Bedtime Story for Toddlers
+- found: 2026-12-09 05:01 | USD 250.0-750.0 fixed | bids: 26
+- skills: Editing, Ghostwriting, Illustration, Article Writing, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers-40857312
+- I need a soothing bedtime story written for children ages 1–3. The story should use simple, age-appr
+
+## F3954 Health and Lifestyle Article Writing
+- found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 27
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Health-Lifestyle-Article-Writing
+- I need a well-written blog post or article focused on a health or lifestyle topic. The content shoul
+
+## F3953 Flyers and Ads That Drive Sales
+- found: 2026-12-09 05:01 | CAD 15.0-25.0 hourly | bids: 87
+- skills: Graphic Design, Photoshop, Advertisement Design, Flyer Design, Social Media Marketing, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/social-media-marketing/Flyers-Ads-That-Drive-Sales
+- I need engaging flyer designs and ad creatives to help promote my physical product or shop and bring
+
+## F3952 Google Business Profile Setup
+- found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Website Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Google-Business-Profile-Setup-40857322
+- I need help creating a Google Business Profile (GBP) for a Rank to Rent website targeting a differen
+
+## F3951 Taxi Dispatcher for Booking Calls Billingual Spanish
+- found: 2026-12-09 05:01 | USD 2.0-8.0 hourly | bids: 9
+- skills: Customer Support, Customer Service, Call Center
+- url: https://www.freelancer.com/projects/customer-service/Taxi-Dispatcher-for-Booking-Calls
+- I need a call center agent to handle appointment booking calls as a taxi service dispatcher. You wil
 
 ## F3950 Build a Sonic Devastator Device
 - found: 2026-12-09 04:01 | USD 30.0-250.0 fixed | bids: 27
@@ -5844,45 +5910,3 @@ updated: 2026-12-09 04:01 Istanbul
 - skills: Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/social-media-marketing/Website-Social-Media-Content
 - I need fresh, compelling copy that I can publish on my website and share across my social-media chan
-
-## F2976 Natural Retouch for set of 4 images with an eye swap of one person in one image
-- found: 2026-12-06 04:31 | AUD 30.0-250.0 fixed | bids: 87
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Retouch-for-set-images
-- I have a small batch of photos that need to stay true-to-life, yet polished. Your main tasks are: •
-
-## F2975 Concert Tour T-Shirt Design -- 2
-- found: 2026-12-06 04:31 | USD 30.0-250.0 fixed | bids: 79
-- skills: Graphic Design, Human Review
-- url: https://www.freelancer.com/projects/graphic-design/Concert-Tour-Shirt-Design-40852342
-- I'm looking for a creative T-shirt designer to create a concert tour-style T-shirt. The design shoul
-
-## F2974 Concert Tour T-Shirt Design
-- found: 2026-12-06 04:31 | USD 30.0-250.0 fixed | bids: 70
-- skills: Graphic Design, Human Review
-- url: https://www.freelancer.com/projects/graphic-design/Concert-Tour-Shirt-Design
-- I'm looking for a creative T-shirt designer to create a concert tour-style T-shirt. The design shoul
-
-## F2973 TikTok Shop Indonesia Setup Expert
-- found: 2026-12-06 04:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Customer Support, Freelance, Market Research, Digital Marketing, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Indonesia-Setup-Expert
-- # Hiring: TikTok Shop Setup Specialist – Indonesia (Must Have NIB) **Employment Type:** Freelance /
-
-## F2972 Expert Photoshop Editing for Social Media -- 2
-- found: 2026-12-06 04:31 | USD 30.0-250.0 fixed | bids: 77
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Social Media Marketing, Visual Design
-- url: https://www.freelancer.com/projects/graphic-design/Expert-Photoshop-Editing-for-Social
-- I need a Photoshop specialist who can jump straight into a time-sensitive editing cycle for images t
-
-## F2971 VA Needed: Create 10 Outlook Emails & 10 UK eBay Seller Accounts
-- found: 2026-12-06 04:31 | GBP 10.0-20.0 fixed | bids: 4
-- skills: Data Entry, Virtual Assistant, eBay, Email Marketing, Compliance, Email Handling
-- url: https://www.freelancer.com/projects/account-management/Needed-Create-Outlook-Emails-eBay
-- I need a reliable Virtual Assistant to set up email addresses and inboxes, and then create UK eBay I
-
-## F2970 Client Call Support Specialist
-- found: 2026-12-06 04:31 | CAD 5.0-8.0 hourly | bids: 5
-- skills: Data Entry, Customer Support, Cloud Computing, CRM, Phone Support, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Client-Call-Support-Specialist
-- I need a reliable representative who can pick up incoming calls, reply to follow-up texts, and make 
