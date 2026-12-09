@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 16:01 Istanbul
+updated: 2026-12-09 17:02 Istanbul
+
+## F4127 STAR Sensor-Based Motor Control Firmware
+- found: 2026-12-09 17:02 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: C Programming, Electronics, Microcontroller, Arduino, Embedded Systems, Motor Control
+- url: https://www.freelancer.com/projects/embedded-systems/Sensor-Based-Motor-Control-Firmware
+- I need embedded firmware that reads sensor inputs and controls motors or other moving parts automati
+
+## F4126 Wikipedia Biography Creation
+- found: 2026-12-09 17:02 | CAD 30.0-250.0 fixed | bids: 33
+- skills: Research, Proofreading, Editing, Ghostwriting, Article Writing, Wikipedia
+- url: https://www.freelancer.com/projects/writing/Wikipedia-Biography-Creation-40858254
+- I need a professional to write and submit a Wikipedia biography for a researcher. The subject has si
+
+## F4125 Wedding Photo Editing
+- found: 2026-12-09 17:02 | GBP 20.0-250.0 fixed | bids: 100
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Editing-40858264
+- I need a skilled photo editor to add my deceased father to two wedding photos. Requirements: - Add
+
+## F4124 Wedding Photo Editing -- 2
+- found: 2026-12-09 17:02 | GBP 20.0-250.0 fixed | bids: 82
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Editing-40858265
+- I need a skilled photo editor to add my deceased father to two wedding photos. Requirements: - Add
+
+## F4123 Educational English Blog Articles
+- found: 2026-12-09 17:02 | USD 250.0-750.0 fixed | bids: 36
+- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Educational-English-Blog-Articles
+- I need well-written English blog articles that teach readers about a topic in a clear, engaging, and
+
+## F4122 Content Writing and Editing Help
+- found: 2026-12-09 17:02 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/proofreading/Content-Writing-Editing-Help
+- I need help writing or improving content. Please create clear, polished, and engaging copy based on 
+
+## F4121 Generate Qualified Excavation Leads
+- found: 2026-12-09 17:02 | USD 30.0-250.0 fixed | bids: 36
+- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Social Media Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Generate-Qualified-Excavation-Leads
+- Facebook & Instagram Lead Generation Specialist – Excavation Company We are Carolina Dozer, an esta
+
+## F4120 Draft 7-Eleven Termination Letter
+- found: 2026-12-09 17:02 | USD 8.0-15.0 hourly | bids: 31
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Draft-Eleven-Termination-Letter
+- I need a formal termination letter from 7-Eleven addressed to me as an employee. The letter should c
+
+## F4119 Home-Based Fashion Models
+- found: 2026-12-09 17:02 | USD 250.0-750.0 fixed | bids: 13
+- skills: Graphic Design, Photography, Data Entry, Photoshop, Fashion Modeling
+- url: https://www.freelancer.com/projects/fashion-modeling/Home-Based-Fashion-Models-40858296
+- we need female models to photograph casual everyday dresses from home. we will send the dresses and 
+
+## F4118 Concert Audio Greeting Card
+- found: 2026-12-09 17:02 | USD 30.0-250.0 fixed | bids: 8
+- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Concert-Audio-Greeting-Card
+- I'm looking to create a special audio greeting card for gifting concert tickets. The card should fea
+
+## F4117 US-Based Technical Assistant Needed
+- found: 2026-12-09 17:02 | USD 250.0-750.0 fixed | bids: 16
+- skills: Data Entry, Virtual Assistant, Technical Support, Website Testing, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/data-entry/Based-Technical-Assistant-Needed
+- I need a reliable, US-based technical assistant to support my growing technology business on a long-
+
+## F4116 Lead Generation Marketing Strategy in education industry in Rajasthan India
+- found: 2026-12-09 17:02 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Internet Marketing, Marketing, Education & Tutoring, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/marketing-strategy/Lead-Generation-Marketing-Strategy
+- I need a practical marketing strategy focused on generating more leads and sales from everyday consu
+
+## F4115 STAR Data Entry & Copy-Paste Virtual Assistant with AI Experience
+- found: 2026-12-09 17:02 | USD 10.0-100.0 fixed | bids: 92
+- skills: Copywriting, Data Processing, Data Entry, Excel, Virtual Assistant, Content Writing
+- url: https://www.freelancer.com/projects/chatgpt/Data-Entry-Copy-Paste-Virtual
+- We are looking for a reliable Virtual Assistant for ongoing data entry, copy-paste, web research, an
+
+## F4114 Non-Fiction Book Cover Design
+- found: 2026-12-09 17:02 | USD 30.0-250.0 fixed | bids: 110
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Adobe Illustrator
+- url: https://www.freelancer.com/projects/book-cover-design/Non-Fiction-Book-Cover-Design-40858283
+- # Book Cover Design Brief ## 1. Book information **Title:** Teoría del votante **Subtitle:** Lo q
+
+## F4113 Multi-Camera Movement Detection & Face Recognition System
+- found: 2026-12-09 17:02 | INR 45000.0-70000.0 fixed | bids: 22
+- skills: Python, Cloud Computing, Face Recognition, Artificial Intelligence, OpenCV, Computer Vision
+- url: https://www.freelancer.com/projects/computer-vision/Multi-Camera-Movement-Detection-Face
+- We are looking for an experienced Computer Vision & AI Engineer to build a cloud-based movement dete
 
 ## F4112 LLP Filing Form 3 & Form 5
 - found: 2026-12-09 16:01 | INR 600.0-1500.0 fixed | bids: 0
@@ -5886,105 +5976,3 @@ updated: 2026-12-09 16:01 Istanbul
 - skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
 - url: https://www.freelancer.com/projects/midi/Budget-Custom-MIDI-Keyboard-Design
 - I need a cost-conscious custom keyboard design focused on music production and MIDI control. It shou
-
-## F3131 Remote Software Sales Partner
-- found: 2026-12-06 16:31 | INR 150000.0-250000.0 fixed | bids: 4
-- skills: Sales, Market Research, Email Marketing, Social Media Marketing, Software Sales, Sales Management
-- url: https://www.freelancer.com/projects/sales/Remote-Software-Sales-Partner
-- Hum apne software products aur IT services ke liye new clients acquire karne ke liye ek freelance Bu
-
-## F3130 Website and Marketing Content Writing
-- found: 2026-12-06 16:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, Content Creation
-- url: https://www.freelancer.com/projects/website-design/Website-Marketing-Content-Writing
-- I need clear, engaging writing for website or marketing content. Please create polished copy that co
-
-## F3129 IA name : ORDRE NATIONAL DES CHIRURGIENS-DENTISTES CONSEIL DÉPARTEMENTAL DU GARD IA address : MPLS - 85, allée N. Wiener 30035 Nîmes
-- found: 2026-12-06 16:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, Compliance, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/photography/name-ORDRE-NATIONAL-DES-CHIRURGIENS
-- 1. Site Visit & Photography: Physically visit the institution and take at least 5 to 6 clear, geota
-
-## F3128 Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy.
-- found: 2026-12-06 16:31 | USD 10.0-45.0 fixed | bids: 1
-- skills: Photography, Project Management, Report Writing, Photo Editing, Geolocation, Customer Service
-- url: https://www.freelancer.com/projects/photography/Azienda-Sanitaria-Territoriale-Macerata
-- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
-
-## F3127 STAR Full-Time TallyPrime Accountant Needed
-- found: 2026-12-06 16:31 | INR 10000.0-15000.0 fixed | bids: 6
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Account Management
-- url: https://www.freelancer.com/projects/bank-reconciliation/Full-Time-TallyPrime-Accountant-Needed
-- I need a full-time accountant experienced with TallyPrime to manage accounting records for a trading
-
-## F3126 Generate Travel Leads Through Instagram
-- found: 2026-12-06 16:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Internet Marketing, Sales, Marketing, Leads, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Generate-Travel-Leads-Through-Instagram
-- I need a targeted marketing campaign to generate qualified leads for domestic holiday packages. The 
-
-## F3125 Instagram Quote Baaws Text Content Creator Needed For Spiritual Account
-- found: 2026-12-06 16:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Graphic Design, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Instagram-Quote-Baaws-Text-Content
-- Looking for an Instagram Content Creator & Designer I'm looking for a creative and reliable freelan
-
-## F3124 Type Handwritten Notes to PDF
-- found: 2026-12-06 16:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Type-Handwritten-Notes-PDF-40853023
-- I need handwritten notes typed accurately and delivered as a PDF document. Please convert the conten
-
-## F3123 Recover My Mail Account
-- found: 2026-12-06 16:31 | EUR 12.0-18.0 hourly | bids: 8
-- skills: Customer Support, Technical Support, Email Handling, Documentation, Account Management, Customer Experience
-- url: https://www.freelancer.com/projects/account-management/Recover-Mail-Account-40853033
-- I need help recovering access to my own ABV Mail account through legitimate official recovery and ow
-
-## F3122 English textbook reviewer & curriculum specialist for Egyptian secondary grades
-- found: 2026-12-06 16:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Proofreading, Editing, Research Writing, English Grammar, Educational Research, Instructional Design
-- url: https://www.freelancer.com/projects/instructional-design/English-textbook-reviewer-curriculum
-- مطلوب مصريون فقط / Egyptian professionals only We publish Aspire English, an established English bo
-
-## F3121 STAR Bulk Product Data Excel Entry
-- found: 2026-12-06 16:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Bulk-Product-Data-Excel-Entry
-- I have 500 products whose details live only in PDFs, images, or other scanned material. I need every
-
-## F3120 Multilingual Casino Resort SEO
-- found: 2026-12-06 16:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Multilingual-Casino-Resort-SEO
-- I need multilingual SEO support for comphotel.com, with the primary goal of bringing more Google tra
-
-## F3119 Twin Beam LED Headlight Prototype
-- found: 2026-12-06 16:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Graphic Design, Hedra AI
-- url: https://www.freelancer.com/projects/graphic-design/Twin-Beam-LED-Headlight-Prototype
-- Project Title: High-Power Twin Beam LED Headlight System Prototype Development I am looking for an e
-
-## F3118 HOT STAR WhatsApp Lead Generation Campaign
-- found: 2026-12-06 16:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Internet Marketing, Sales, Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/lead-generation/WhatsApp-Lead-Generation-Campaign-40853034
-- We are looking for an experienced WhatsApp Marketing Specialist to help us generate leads, run campa
-
-## F3117 SEO, GEO & AEO for TutorMitra
-- found: 2026-12-06 16:31 | INR 600.0-100000.0 fixed | bids: 30
-- skills: SEO, Link Building, Marketing, SEO Auditing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/SEO-GEO-AEO-for-TutorMitra
-- I need a comprehensive SEO, GEO, and AEO strategy and execution plan for TutorMitra, an established 
-
-## F3116 STAR Official Bank Statement Analysis Tool
-- found: 2026-12-06 16:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Accounting, Finance, Contracts, Patents, Data Analysis, AI Model Development
-- url: https://www.freelancer.com/projects/ai-app-development/Official-Bank-Statement-Analysis-Tool
-- I need help finding an official Perfios AI version or trial for PC to analyze bank statements. The t
-
-## F3115 STAR Build a self powered customer acquisition system
-- found: 2026-12-06 16:31 | USD 250.0-750.0 fixed | bids: 81
-- skills: Python, CRM, Database Administration, Email Developer, B2B Marketing, API Integration
-- url: https://www.freelancer.com/projects/n8n/Build-self-powered-customer-acquisition
-- We are a B2B export company focusing on overseas markets. We want to build our **in‑house full‑chain
