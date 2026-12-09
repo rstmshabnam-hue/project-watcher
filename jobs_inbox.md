@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 21:31 Istanbul
+updated: 2026-12-09 23:31 Istanbul
+
+## J774 Senior Patisserie Chef - Innovation Center
+- Puratos | Greater Istanbul | LinkedIn | found 2026-12-09 23:31
+- url: https://www.linkedin.com/jobs/view/4465550408
+
+## J773 Business Development & Marketing Specialist
+- Gini Talent | Istanbul, Türkiye | LinkedIn | found 2026-12-09 23:31
+- url: https://www.linkedin.com/jobs/view/4500451132
 
 ## J772 Meta Ads Executive - Türkiye
 - Growth Agency | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-09 21:31 Istanbul
 ## J475 Away-from-Home Channel Execution Lead
 - PepsiCo | Greater Istanbul | LinkedIn | found 2026-12-04 19:01
 - url: https://www.linkedin.com/jobs/view/4496105471
-
-## J474 Export-Import Specialist -Sales Operation Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4498559152
-
-## J473 Sales Manager
-- Omterra | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 17:01
-- url: https://www.linkedin.com/jobs/view/4497529217

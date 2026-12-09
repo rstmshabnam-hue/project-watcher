@@ -939,32 +939,14 @@
 "li:4497946071": 1796841067,
 "li:4500286656": 1796841067,
 "li:4499371632": 1796841067,
-"li:4499372517": 1796841067
+"li:4499372517": 1796841067,
+"li:4500451132": 1796848269,
+"li:4465550408": 1796848269
 },
-"counter": 772,
-"last_run": 1796841067.073472,
+"counter": 774,
+"last_run": 1796848269.658103,
 "initialized": true,
 "sent": [
-{
-"num": "J473",
-"title": "Sales Manager",
-"company": "Omterra",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497529217",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796392881,
-"asian": false
-},
-{
-"num": "J474",
-"title": "Export-Import Specialist -Sales Operation Specialist",
-"company": "Bosforo Mühendislik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498559152",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
 {
 "num": "J475",
 "title": "Away-from-Home Channel Execution Lead",
@@ -3943,6 +3925,26 @@
 "url": "https://www.linkedin.com/jobs/view/4499372517",
 "location": "Istanbul, Türkiye",
 "t": 1796841067,
+"asian": false
+},
+{
+"num": "J773",
+"title": "Business Development & Marketing Specialist",
+"company": "Gini Talent",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500451132",
+"location": "Istanbul, Türkiye",
+"t": 1796848269,
+"asian": false
+},
+{
+"num": "J774",
+"title": "Senior Patisserie Chef - Innovation Center",
+"company": "Puratos",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4465550408",
+"location": "Greater Istanbul",
+"t": 1796848269,
 "asian": false
 }
 ]
