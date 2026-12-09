@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 09:01 Istanbul
+updated: 2026-12-09 10:01 Istanbul
+
+## F4008 STAR Website Promosi Slot Online
+- found: 2026-12-09 10:01 | USD 250.0-750.0 fixed | bids: 60
+- skills: Website Design, Graphic Design, Internet Marketing, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-design/Website-Promosi-Slot-Online
+- Saya membutuhkan website informasi dan promosi resmi untuk judi/slot online. Website ini berfokus pa
+
+## F4007 STAR E-Commerce Training From Scratch
+- found: 2026-12-09 10:01 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Website Design, Shopping Cart Integration, eCommerce, Inventory Management, HTML, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Commerce-Training-From-Scratch
+- **Title: Looking for an E-commerce Expert / Personal Trainer** I am a complete beginner and want to
+
+## F4006 Tech Pack for Casual Apparel
+- found: 2026-12-09 10:01 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Graphic Design, Fashion Design, Covers & Packaging, T-Shirts, Pattern Making, Textile Engineering
+- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Tech-Pack-for-Casual-Apparel
+- I need a complete, production-ready tech pack for a clothing item in the Polo T-shirt category.I hav
+
+## F4005 Condo Lien Analysis & Challenge
+- found: 2026-12-09 10:01 | USD 250.0-750.0 fixed | bids: 6
+- skills: Legal, Property Law, Real Estate, Compliance, Legal Analysis
+- url: https://www.freelancer.com/projects/compliance/Condo-Lien-Analysis-Challenge
+- I need help analyzing a Chapter 183A condo lien of $89,000, specifically challenging inappropriate f
+
+## F4004 Write Local Indian Product Articles
+- found: 2026-12-09 10:01 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Copywriting, Article Writing, Research Writing, Article Rewriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/research-writing/Write-Local-Indian-Product-Articles
+- I need clear, engaging articles that help people in India learn about local Indian products. The con
+
+## F4003 Create Engaging Written Content
+- found: 2026-12-09 10:01 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Create-Engaging-Written-Content
+- I need clear, engaging written content that is well structured, easy to read, and tailored to my req
+
+## F4002 Degree Verification Support
+- found: 2026-12-09 10:01 | USD 40.0-50.0 fixed | bids: 5
+- skills: Research, Proofreading, Compliance, Administrative Support, Data Management, Document Checking
+- url: https://www.freelancer.com/projects/document-checking/Degree-Verification-Support
+- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
+
+## F4001 HOT STAR Part-Time Product Support Assistant
+- found: 2026-12-09 10:01 | INR 8000.0-10000.0 fixed | bids: 1
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Technical Support, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Part-Time-Product-Support-Assistant
+- we are offering a part-time position focused on answering online questions about products or service
+
+## F4000 HOT STAR Cybersecurity Project Price Benchmarking
+- found: 2026-12-09 10:01 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Project Management, Excel, Matlab and Mathematica, Statistics, Mathematics, Financial Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Cybersecurity-Project-Price-Benchmarking
+- I will provide all the required info to create price benchmarks for global location or specific cybe
+
+## F3999 Optimize Google Maps Store Ads
+- found: 2026-12-09 10:01 | INR 600.0-1500.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Google Adwords, Google Analytics, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Maps-Store-Ads
+- I need my existing Google Maps or local ad campaign reviewed and tweaked because my store is not app
+
+## F3998 STAR AI-Powered Recruitment Workflow Automation
+- found: 2026-12-09 10:01 | EUR 250.0-750.0 fixed | bids: 9
+- skills: Data Processing, Artificial Intelligence, Data Management, Data Protection, AI Chatbot, AI Model Development
+- url: https://www.freelancer.com/projects/workflow-automation/Powered-Recruitment-Workflow-Automation
+- Freelancer project title Build an AI Recruitment Workflow Using an Existing ATS | WhatsApp, CV Parsi
 
 ## F3997 STAR Migrate 9,000 PDF Policy Records
 - found: 2026-12-09 09:01 | USD 250.0-750.0 fixed | bids: 42
@@ -5760,123 +5826,3 @@ updated: 2026-12-09 09:01 Istanbul
 - skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Analytics, Social Media Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Immediate-YouTube-Growth-Campaign
 - I run several YouTube channels covering business, education, and technology, and I’m ready to scale 
-
-## F3037 Attic Inspection Before Home Sale
-- found: 2026-12-06 09:31 | AUD 30.0-250.0 fixed | bids: 6
-- skills: Structural Engineering, Building Inspection
-- url: https://www.freelancer.com/projects/structural-engineering/Attic-Inspection-Before-Home-Sale
-- I'm looking for a thorough inspection of my attic as I prepare to sell my home. I need to ensure the
-
-## F3036 Convert Handwritten Notes to Word
-- found: 2026-12-06 09:31 | INR 1250.0-2500.0 hourly | bids: 8
-- skills: Data Entry, Transcription, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-Notes-Word-40852539
-- I have a set of handwritten notes in English that I need transcribed into an editable Microsoft Word
-
-## F3035 A5 Print-Ready Book PDF
-- found: 2026-12-06 09:31 | USD 10.0-30.0 fixed | bids: 34
-- skills: PDF, Brochure Design, Book Design, Microsoft Word, Print Design
-- url: https://www.freelancer.com/projects/print-design/Print-Ready-Book-PDF
-- I have a finished manuscript in Microsoft Word that I want turned into a print-ready PDF at A5 trim 
-
-## F3034 Pigmentation Skincare Blog Writer
-- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: SEO, Research, Blog, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/seo/Pigmentation-Skincare-Blog-Writer
-- Job Title: Skincare & Pigmentation Blog Content Writer – Topic Research Job Description We are loo
-
-## F3033 STAR Complete Rewrite of Customer Care and Inter-Departmental Manuals for Energy Company -- 2
-- found: 2026-12-06 09:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Technical Writing, Business Analysis, Energy, Business Writing, Documentation, Process Automation
-- url: https://www.freelancer.com/projects/business-writing/Complete-Rewrite-Customer-Care-Inter
-- I need an experienced business expert to completely rewrite our Customer Care Policy, Procedures, an
-
-## F3032 Recruit 600 Founding Platform Writers
-- found: 2026-12-06 09:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Research, Publishing, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/writing/Recruit-Founding-Platform-Writers
-- # Author Recruitment Specialist Wanted — Recruit 600+ Founding Writers for an Upcoming Webnovel, Fan
-
-## F3031 Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients -- 2
-- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Sales, Digital Marketing, Sales Management, Business Strategy, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Global-Client-Acquisition-Specialist
-- Global Client Acquisition Specialist Required – Find 10 Paying Website Development Clients Project 
-
-## F3030 Freelancer Task Description Needed
-- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Copywriting, Photography, Project Management, Technical Writing, Editing, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Freelancer-Task-Description-Needed
-- I'm looking to create a job posting that effectively describes my project to attract the right freel
-
-## F3029 STAR Email Management Virtual Assistant
-- found: 2026-12-06 09:31 | USD 8.0-15.0 hourly | bids: 21
-- skills: Data Processing, Project Management, Data Entry, Excel, Powerpoint, Virtual Assistant
-- url: https://www.freelancer.com/projects/administrative-support/Email-Management-Virtual-Assistant-40852585
-- I’m looking for a detail-oriented virtual assistant who can take full charge of my inbox each workda
-
-## F3028 Carport Removal Inspection
-- found: 2026-12-06 09:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Report Writing, Real Estate, Property Management, Compliance, Building Regulations, Building Engineering
-- url: https://www.freelancer.com/projects/building-inspection/Carport-Removal-Inspection
-- I need a professional to inspect a carport that has been removed. This is required by my mortgage co
-
-## F3027 Off-Page SEO Authority Boost
-- found: 2026-12-06 09:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Off-Page-SEO-Authority-Boost
-- I want to raise my site’s authority through a focused off-page SEO campaign that earns genuine, high
-
-## F3026 STAR PDF to Word Conversion
-- found: 2026-12-06 09:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Entry, Excel, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Conversion-40852600
-- I need a dependable freelancer to turn a set of mostly text-based PDF files into fully editable Word
-
-## F3025 Nationwide SEO via Blog Content -- Should show live results
-- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Nationwide-SEO-via-Blog-Content
-- I want to turn my website into a steady source of online enquiries by publishing search-focused blog
-
-## F3024 STAR Excel Data Entry and Spreadsheet Organization
-- found: 2026-12-06 09:31 | USD 12.5-25.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Excel, Word, Web Search
-- url: https://www.freelancer.com/projects/data-entry/Excel-Data-Entry-Spreadsheet-40852568
-- I need reliable data entry into Excel spreadsheets from source files I will provide. The data must b
-
-## F3023 STAR Automated Excel MIS Dashboard
-- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Visual Basic, Data Processing, Excel, Microsoft Access, Data Cleansing, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Automated-Excel-MIS-Dashboard
-- I have a raw sales file that I paste into a single sheet each week. From that one drop-in data set I
-
-## F3022 Heartfelt Personal Letter Drafting
-- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Personal Development, Life Coaching
-- url: https://www.freelancer.com/projects/writing/Heartfelt-Personal-Letter-Drafting
-- I have some important news and emotions I need to put into words for a close friend or family member
-
-## F3021 STAR Accurate PDF Data Entry
-- found: 2026-12-06 09:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Entry, Excel, PDF, OCR, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-PDF-Data-Entry-40852589
-- I will provide a collection of project-related PDF files that contain contact information, dates, co
-
-## F3020 STAR Write ChatGPT vs Gemini Introduction - 05/12/2026 02:27 EST
-- found: 2026-12-06 09:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Research, Ghostwriting, Research Writing, AI Chatbot, AI Content Writing, AI Research
-- url: https://www.freelancer.com/projects/ai-chatbot/Write-ChatGPT-Gemini-Introduction-EST
-- Professionals: Organizing information. Developers: Coding assistance. Everyday users: Asking questio
-
-## F3019 STAR AI Ad Copy & Script Strategy
-- found: 2026-12-06 09:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Graphic Design, Copywriting, Google Adwords, Content Writing, Digital Marketing, AI Chatbot Development
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Copy-Script-Strategy
-- I’m gearing up for a performance-driven campaign and I want every word—across Facebook, Instagram, G
-
-## F3018 SEO & AI Visibility for The Moksha
-- found: 2026-12-06 09:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: SEO, Google Analytics, Artificial Intelligence, Keyword Research, Website Optimization, Competitor Analysis
-- url: https://www.freelancer.com/projects/artificial-intelligence/SEO-Visibility-for-The-Moksha
-- **SEO + AI Search Optimization Specialist Needed** **The Moksha Ayurveda (themokshaayurveda.com)**
