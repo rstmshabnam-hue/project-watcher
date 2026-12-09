@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 17:02 Istanbul
+updated: 2026-12-09 18:02 Istanbul
+
+## F4147 HOT STAR Bimbingan Microsoft PowerPoint Dasar
+- found: 2026-12-09 18:02 | USD 30.0-250.0 fixed | bids: 3
+- skills: Data Entry, Training, Excel, Powerpoint, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/training/Bimbingan-Microsoft-PowerPoint-Dasar
+- Saya ingin dibimbing dengan baik untuk belajar menggunakan Microsoft PowerPoint, terutama untuk memb
+
+## F4146 Permit-Ready Ground Solar Layout for Virginia
+- found: 2026-12-09 18:02 | USD 375.0-750.0 fixed | bids: 77
+- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/Permit-Ready-Ground-Solar-Layout
+- I already have a full site survey and accurate plot measurements for my property; what I’m missing i
+
+## F4145 STAR Accurate PDF-to-Word Typing
+- found: 2026-12-09 18:02 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Accurate-PDF-Word-Typing-40858327
+- I need printed documents or PDFs typed accurately into clean, well-formatted Microsoft Word document
+
+## F4144 Website and Business Content Writing
+- found: 2026-12-09 18:02 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Proofreading, Editing, Article Writing, Article Rewriting, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/content-development/Website-Business-Content-Writing
+- I need clear, polished writing or editing support for website or business content. The content shoul
+
+## F4143 Elegant Company Profile PDF Redesign
+- found: 2026-12-09 18:02 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Graphic Design, Photoshop, PDF, Adobe InDesign, Corporate Identity, Brochure Design
+- url: https://www.freelancer.com/projects/pdf/Elegant-Company-Profile-PDF-Redesign
+- I need my company profile redesigned into a beautiful, polished PDF that helps win new clients and g
+
+## F4142 USA USPS Shipping Assistance
+- found: 2026-12-09 18:02 | USD 10.0-30.0 fixed | bids: 3
+- skills: Logistics, Order Processing, Inventory Management, Delivery, Customer Service, Shipping
+- url: https://www.freelancer.com/projects/shipping/USA-USPS-Shipping-Assistance
+- I need help with shipping clothing or shoes within the USA. I will send the items already packed, al
+
+## F4141 Stripe/PayPal Peptide Eligibility Review
+- found: 2026-12-09 18:02 | USD 30.0-250.0 fixed | bids: 37
+- skills: Compliance, Stripe, Payment Gateway Integration, Business Consulting, Financial Consulting, Payment Consulting
+- url: https://www.freelancer.com/projects/payment-consulting/Stripe-PayPal-Peptide-Eligibility-Review
+- I need help determining whether my peptide-related products can be sold through Stripe or PayPal und
+
+## F4140 STAR Project Search Specialist
+- found: 2026-12-09 18:02 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Project Management, Data Entry, Research, Excel, Internet Research, Data Analysis
+- url: https://www.freelancer.com/projects/project-management/Project-Search-Specialist
+- I'm looking for a skilled freelancer to help me find and organize suitable projects. Key Tasks: - 
+
+## F4139 Restore Faint Audio and Transcribe
+- found: 2026-12-09 18:02 | USD 250.0-750.0 fixed | bids: 30
+- skills: Audio Services, Transcription, Copy Typing, Audio Production, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Restore-Faint-Audio-Transcribe
+- I have voice conversation or interview recordings with very faint or partly missing speech. I need t
+
+## F4138 ZapTech Security Solution -- 2
+- found: 2026-12-09 18:02 | USD 250.0-750.0 fixed | bids: 19
+- skills: Project Management, Accounting, Sales, Software Architecture, Business Analysis, ERP
+- url: https://www.freelancer.com/projects/erp/ZapTech-Security-Solution
+- I have four ready-to-deploy, customizable business software solutions and want to form a joint ventu
+
+## F4137 MLRO Support for Offshore iGaming
+- found: 2026-12-09 18:02 | USD 250.0-750.0 fixed | bids: 7
+- skills: Financial Research, Compliance, Risk Management, Financial Analysis, Financial Services Tax, Anti Money Laundering
+- url: https://www.freelancer.com/projects/compliance/MLRO-Support-for-Offshore-iGaming
+- I need an experienced MLRO to support our online casino iGaming clients operating under Curacao and 
+
+## F4136 Los Angeles USPS Shipping Help
+- found: 2026-12-09 18:02 | USD 10.0-30.0 fixed | bids: 0
+- skills: Logistics, Delivery, Customer Service, Shipping, Freight, Parcel Delivery
+- url: https://www.freelancer.com/projects/shipping/Los-Angeles-USPS-Shipping-Help
+- I need help with a trial USPS shipment in Los Angeles, California. I will provide a prepaid USPS shi
+
+## F4135 STAR Sponsorship Referral Management Web App
+- found: 2026-12-09 18:02 | EUR 60.0-90.0 fixed | bids: 183
+- skills: Software Architecture, MySQL, HTML, Web Development, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/web-development/Sponsorship-Referral-Management-Web-App
+- We are a medium-sized but growing club based in Bamberg, Germany, and are looking for a simple, web-
+
+## F4134 Verify Google Business Profile Setup USA Local only
+- found: 2026-12-09 18:02 | USD 30.0-250.0 fixed | bids: 56
+- skills: SEO, Google Analytics, Market Research, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo/Verify-Google-Business-Profile-Setup
+- I need one verified Google Business Profile set up for my home repair or trade service business, whi
+
+## F4133 STAR Fix Asterisk AgentCallbackLogin Errors
+- found: 2026-12-09 18:02 | INR 12500.0-37500.0 fixed | bids: 35
+- skills: Linux, Troubleshooting, Asterisk PBX, VoIP, Debugging, Node.js
+- url: https://www.freelancer.com/projects/api-developmet/Fix-Asterisk-AgentCallbackLogin-Errors
+- I need help troubleshooting and fixing an Asterisk agent login issue in my Node.js application. The 
+
+## F4132 Ongoing S-Corp Tax and Payroll Support
+- found: 2026-12-09 18:02 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Tax, Tax Compliance, Tax Preparation
+- url: https://www.freelancer.com/projects/tax-preparation/Ongoing-Corp-Tax-Payroll-Support
+- I need ongoing bookkeeping and tax support for my S-corporation, including payroll and payroll tax f
+
+## F4131 Boost Shopping Ads and CRO
+- found: 2026-12-09 18:02 | USD 200.0-250.0 fixed | bids: 60
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Boost-Shopping-Ads-CRO
+- I need ongoing marketing support to increase online sales through Google Shopping and Meta Ads, comb
+
+## F4130 STAR Launch UK AI Automation Business
+- found: 2026-12-09 18:02 | GBP 750.0-1500.0 fixed | bids: 103
+- skills: Automation, AI Chatbot, AI Content Creation, AI Integration, AI Automation, AI App Development
+- url: https://www.freelancer.com/projects/ai-automation/Launch-Automation-Business
+- I want to launch a UK-based AI side business providing automated replies for emails, customer enquir
+
+## F4129 Design Modular Humanoid Robot PCBs
+- found: 2026-12-09 18:02 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: PCB Layout, Robotics, Arduino, Raspberry Pi, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Design-Modular-Humanoid-Robot-PCBs
+- # PCB Design Engineer Required for Humanoid Robot – Embedded Systems & Robotics ## Project Overview
+
+## F4128 STAR Expert Adobe Photoshop Automation Specialist – Multi-Output Batch Droplets for High-Res 48-Bit Art Scans
+- found: 2026-12-09 18:02 | AUD 250.0-350.0 fixed | bids: 82
+- skills: JavaScript, Graphic Design, Photoshop, Photo Editing, Image Processing, Scripting
+- url: https://www.freelancer.com/projects/photoshop/Expert-Adobe-Photoshop-Automation
+- IMPORTANT – READ BEFORE BIDDING: Start your proposal with the word PROPHOTO and answer the technical
 
 ## F4127 STAR Sensor-Based Motor Control Firmware
 - found: 2026-12-09 17:02 | INR 12500.0-37500.0 fixed | bids: 14
@@ -5862,117 +5982,3 @@ updated: 2026-12-09 17:02 Istanbul
 - skills: Web Scraping, CRM
 - url: https://www.freelancer.com/projects/crm/WhatsApp-CRM-Automation-System-Build
 - Freelancer Brief: WhatsApp Cloud API CRM & Operations System Overview Build a WhatsApp Business Clo
-
-## F3150 Renewable Energy Engineering Design Package and Technical Report for Diploma Graduation Project
-- found: 2026-12-06 17:34 | USD 39.0-78.0 fixed | bids: 19
-- skills: Engineering, Technical Writing, Report Writing, Electrical Engineering, Research Writing
-- url: https://www.freelancer.com/projects/electrical-engineering/Renewable-Energy-Engineering-Design
-- I am a Diploma student at the University of Technology and Applied Sciences in Oman and need an expe
-
-## F3149 the University of Islamic Sciences Mauritania (Université des Sciences Islamiques de Mauritanie), located in Nouakchott, Mauritania.
-- found: 2026-12-06 17:34 | USD 10.0-50.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, Photo Editing, Geolocation, Customer Service
-- url: https://www.freelancer.com/projects/photography/the-University-Islamic-Sciences
-- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
-
-## F3148 Starlink Speed Tests in Australia
-- found: 2026-12-06 17:34 | USD 30.0-250.0 fixed | bids: 21
-- skills: Data Entry, Testing / QA, Website Testing, Data Analysis, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-collection/Starlink-Speed-Tests-Australia
-- I need Starlink users based in Australia to run internet speed tests at three points during the day:
-
-## F3147 Pixel-Perfect Document Text Edits
-- found: 2026-12-06 17:34 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Pixel-Perfect-Document-Text-Edits
-- I need precise Photoshop edits to an existing document, specifically changing text, names, dates, or
-
-## F3146 Build nRF9151 Cellular IoT TV Device
-- found: 2026-12-06 17:34 | EUR 30.0-250.0 fixed | bids: 24
-- skills: Wireless, Electronics, Microcontroller, Bluetooth Low Energy (BLE), Audio Processing, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/Build-nRF-Cellular-IoT-Device
-- Embedded Hardware & Firmware Engineer – Cellular IoT device (nRF9151), prototype to production in Ch
-
-## F3145 Turn Notes Into Polished Copy
-- found: 2026-12-06 17:34 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Copywriting, Proofreading, Editing, Article Writing, Writing, Content Development
-- url: https://www.freelancer.com/projects/proofreading/Turn-Notes-Into-Polished-Copy
-- I have notes that need to be rewritten into clear, polished, professional copy. Please preserve the 
-
-## F3144 Convert Scanned PDFs to Word
-- found: 2026-12-06 17:34 | EUR 250.0-750.0 fixed | bids: 28
-- skills: Proofreading, Editing
-- url: https://www.freelancer.com/projects/proofreading/Convert-Scanned-PDFs-Word
-- I need scanned PDF pages or image-based text converted into Editable Word documents. Please use accu
-
-## F3143 Instagram Outreach Account
-- found: 2026-12-06 17:34 | USD 10.0-30.0 fixed | bids: 17
-- skills: Internet Marketing, Social Media Marketing, Social Media Management, Instagram Marketing, Influencer Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Instagram-Outreach-Account
-- I need 5 Instagram accounts created and managed for daily promotional outreach. From each account, s
-
-## F3142 Crop Farm Business Plan
-- found: 2026-12-06 17:34 | USD 30.0-250.0 fixed | bids: 14
-- skills: Business Plans, Finance, Business Analysis, Market Research, Financial Analysis, Financial Planning
-- url: https://www.freelancer.com/projects/business-plan-writing/Crop-Farm-Business-Plan
-- I need a clear, practical farm business plan for a crop farming operation focused on grains and cere
-
-## F3141 Update and Manage TikTok Shop
-- found: 2026-12-06 17:34 | USD 10.0-30.0 fixed | bids: 26
-- skills: SEO, Product Management, Shopify, Customer Service, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/tiktok/Update-Manage-TikTok-Shop
-- I need help updating my TikTok Shop, starting with my business address, contact details, and tax inf
-
-## F3140 Verify My Personal WeChat Account
-- found: 2026-12-06 17:34 | USD 10.0-30.0 fixed | bids: 2
-- skills: Project Management, Customer Support, Compliance, Documentation, Account Management, Customer Experience
-- url: https://www.freelancer.com/projects/account-management/Verify-Personal-WeChat-Account
-- I need help applying for verification of my personal WeChat account, which is registered in another 
-
-## F3139 HOT STAR Email Management Virtual Assistant -- 4
-- found: 2026-12-06 17:34 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Data Processing, Project Management, Data Entry, Excel, Powerpoint, Virtual Assistant
-- url: https://www.freelancer.com/projects/data-processing/Email-Management-Virtual-Assistant-40853096
-- I’m looking for a detail-oriented virtual assistant who can take full charge of my inbox each workda
-
-## F3138 Detailed Christmas Maze Design
-- found: 2026-12-06 17:34 | GBP 10.0-20.0 fixed | bids: 32
-- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Detailed-Christmas-Maze-Design
-- I need a printable Christmas maze designed, intended to be a gifthousing a minuate bottle of gin for
-
-## F3137 Humble Biblical T-Shirt Illustration -- 2
-- found: 2026-12-06 17:34 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Graphic Design, Photoshop, Typography, Illustration, T-Shirts, Sketching
-- url: https://www.freelancer.com/projects/typography/Humble-Biblical-Shirt-Illustration
-- I need a detailed, realistic black-and-white sketch for a Christian T-shirt design inspired by Phili
-
-## F3136 Hong Kong Data Centre | On-site Staff Recruitment
-- found: 2026-12-06 17:34 | HKD 500.0-600.0 fixed | bids: 5
-- skills: Data Processing, Data Entry, Training, Recruitment, Technical Support, Network Administration
-- url: https://www.freelancer.com/projects/training/project-40853036
-- DATA CENTRE QUALITY TRAINING ON-SITE IN HONG KONG ONLY — NO REMOTE OR ONLINE PARTICIPATION Attend 
-
-## F3135 Hong Kong On-site Workers Needed | HK$500–600/Day | No Remote Work
-- found: 2026-12-06 17:34 | HKD 500.0-600.0 fixed | bids: 0
-- skills: Training, Troubleshooting, Technical Support, Installation, General Labor, Field Technical Support
-- url: https://www.freelancer.com/projects/installation/Hong-Kong-site-Workers-Needed
-- HONG KONG ON-SITE WORK ONLY Please apply ONLY if you meet ALL of the following requirements: • You
-
-## F3134 HOT STAR Entri Data Dokumen Administrasi
-- found: 2026-12-06 17:34 | USD 250.0-750.0 fixed | bids: 5
-- skills: Data Processing, Data Entry, Excel, Word, Typing, Google Sheets
-- url: https://www.freelancer.com/projects/microsoft-word/Entri-Data-Dokumen-Administrasi
-- Saya membutuhkan dukungan cepat dan teliti untuk mengetik sekaligus memasukkan data dari berbagai fo
-
-## F3133 Digital Marketing, SEO & Lead Generation Specialist for Tender Aggregator Platform
-- found: 2026-12-06 17:34 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-SEO-Lead-Generation
-- ## Project Overview I am looking for an experienced Digital Marketing and Lead Generation Specialis
-
-## F3132 Budget Custom MIDI Keyboard Design
-- found: 2026-12-06 17:34 | EUR 8.0-30.0 fixed | bids: 4
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/midi/Budget-Custom-MIDI-Keyboard-Design
-- I need a cost-conscious custom keyboard design focused on music production and MIDI control. It shou
