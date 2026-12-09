@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 21:02 Istanbul
+updated: 2026-12-09 22:01 Istanbul
+
+## F4197 Compile Dad's Life Stories
+- found: 2026-12-09 22:01 | USD 15.0-25.0 hourly | bids: 33
+- skills: Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing, Writing
+- url: https://www.freelancer.com/projects/writing/Compile-Dad-Life-Stories
+- I'm seeking a skilled storyteller to interview my dad and turn his memories into a collection of sho
+
+## F4196 HOT STAR URGENT: Same-Day US EIN Filing (Form SS-4) for Wyoming LLC - Non-US Resident
+- found: 2026-12-09 22:01 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Data Entry, Accounting, Excel, PDF, Tax, Copy Typing
+- url: https://www.freelancer.com/projects/tax/URGENT-Same-Day-EIN-Filing
+- I need a US EIN issued TODAY (same-day delivery) for my newly formed Wyoming LLC as a non-US residen
+
+## F4195 Write Clear, Engaging Content
+- found: 2026-12-09 22:01 | USD 30.0-250.0 fixed | bids: 55
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content
+- I need well-written content that is clear, engaging, and tailored to my requirements. Please create 
+
+## F4194 Trauma Counseling Social Media Content
+- found: 2026-12-09 22:01 | USD 250.0-750.0 fixed | bids: 79
+- skills: Graphic Design, Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Trauma-Counseling-Social-Media-Content
+- I need engaging content for Instagram and Facebook to build a local following for my counseling prac
+
+## F4193 Compliant Sci-Fi Review Outreach
+- found: 2026-12-09 22:01 | USD 30.0-250.0 fixed | bids: 26
+- skills: Research, eBooks, Email Marketing, Social Media Marketing, Digital Marketing, Book Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Compliant-Sci-Review-Outreach
+- I need compliant outreach for two dystopian climate-fiction novels, with the initial focus on scienc
+
+## F4192 Build Sonic Devastator Device
+- found: 2026-12-09 22:01 | USD 30.0-250.0 fixed | bids: 38
+- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Sound Design
+- url: https://www.freelancer.com/projects/sound-design/Build-Sonic-Devastator-Device
+- I want to build a physical “Megaphone of pain” inspired by https://cdm.link/sonic-devastator-megapho
+
+## F4191 Professional Resume Writing
+- found: 2026-12-09 22:01 | USD 15.0-25.0 hourly | bids: 33
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Resumes
+- url: https://www.freelancer.com/projects/editing/Professional-Resume-Writing-40858662
+- I need writing or design work focused on creating a polished resume, cover letter, or professional p
+
+## F4190 Design 13-Page Industrial Company Profile
+- found: 2026-12-09 22:01 | USD 10.0-30.0 fixed | bids: 22
+- skills: Graphic Design, Illustrator, PDF, Adobe InDesign, Brochure Design, Infographics
+- url: https://www.freelancer.com/projects/adobe-illustrator/Design-Page-Industrial-Company-Profile
+- I need a clean, modern, professional 13-page PDF company profile for Mateen Enterprises, focused on 
+
+## F4189 STAR Modern Responsive Business Website
+- found: 2026-12-09 22:01 | EUR 2.0-6.0 hourly | bids: 150
+- skills: JavaScript, Website Design, CSS, HTML, Web Development, Frontend Development
+- url: https://www.freelancer.com/projects/web-development/Modern-Responsive-Business-Website-40858682
+- I need a simple, modern, and responsive website for my business, built with HTML, CSS, and JavaScrip
+
+## F4188 Social Media Graphics for Marketing Campaign
+- found: 2026-12-09 22:01 | USD 250.0-750.0 fixed | bids: 133
+- skills: Graphic Design, Banner Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-photoshop/Social-Media-Graphics-for-Marketing
+- I'm looking for a graphic designer to help create a few social media graphics for an upcoming market
+
+## F4187 Dramatic Play Production Pitch
+- found: 2026-12-09 22:01 | USD 250.0-750.0 fixed | bids: 38
+- skills: Project Management, Proposal Writing, Creative Writing, Public Speaking, Business Development, Script Writing
+- url: https://www.freelancer.com/projects/business-development/Dramatic-Play-Production-Pitch
+- I'm seeking a skilled pitch specialist to help me get my finished drama script produced. Key Requi
+
+## F4186 STAR Connect AI Tools for Internal Operations
+- found: 2026-12-09 22:01 | EUR 750.0-1500.0 fixed | bids: 173
+- skills: Data Processing, Data Entry, Email Marketing, Automation, Data Management, AI Integration
+- url: https://www.freelancer.com/projects/ai-integration/Connect-Tools-for-Internal-Operations
+- I need help setting up and connecting AI tools to streamline internal operations, starting with repo
+
+## F4185 AI Photo Cleanup -- 2
+- found: 2026-12-09 22:01 | USD 30.0-250.0 fixed | bids: 88
+- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Adobe Lightroom, Adobe Photoshop
+- url: https://www.freelancer.com/projects/ai-image-editing/Photo-Cleanup-40858675
+- I'm looking for an editor to make my AI-generated profile picture look natural. Requirements: - Re
+
+## F4184 AI Photo Cleanup
+- found: 2026-12-09 22:01 | USD 30.0-250.0 fixed | bids: 95
+- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Adobe Lightroom, Adobe Photoshop
+- url: https://www.freelancer.com/projects/ai-image-editing/Photo-Cleanup
+- I'm looking for an editor to make my AI-generated profile picture look natural. Requirements: - Re
+
+## F4183 Image-to-AutoCAD Floor Plan Converter
+- found: 2026-12-09 22:01 | INR 3000.0-5000.0 fixed | bids: 11
+- skills: Python, Visual Basic, .NET, C# Programming, AutoCAD, OCR
+- url: https://www.freelancer.com/projects/python/Image-AutoCAD-Floor-Plan-Converter
+- I need a software developer to build a custom Image-to-AutoCAD Floor Plan Reconstruction Tool. The 
 
 ## F4182 Meta Lead Generation Ads
 - found: 2026-12-09 21:02 | USD 30.0-250.0 fixed | bids: 89
@@ -5970,57 +6060,3 @@ updated: 2026-12-09 21:02 Istanbul
 - skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Adobe Illustrator, Vector Design
 - url: https://www.freelancer.com/projects/vector-design/Vectorize-Christmas-Shirt-Design
 - I need my AI-created Christmas T-shirt design converted into a clean, scalable vector file that can 
-
-## F3187 Promotional Website Copywriting
-- found: 2026-12-06 21:01 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/Promotional-Website-Copywriting-40853298
-- I need clear, persuasive content for a promotional website. The copy should be engaging, easy to rea
-
-## F3186 Re-type PDF into Clean Text
-- found: 2026-12-06 21:01 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Proofreading, PDF, Word, Machine Learning (ML), OCR
-- url: https://www.freelancer.com/projects/data-entry/type-PDF-into-Clean-Text
-- I have a scanned/PDF document that I need converted into a plain-text file. All wording must stay ex
-
-## F3185 Generate Real Estate Investor Leads
-- found: 2026-12-06 21:01 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Leads, Market Research, Real Estate
-- url: https://www.freelancer.com/projects/lead-generation/Generate-Real-Estate-Investor-Leads
-- I need genuine, qualified leads for our real estate business, with an initial focus on investors loo
-
-## F3184 STAR Customer Contact Data Entry
-- found: 2026-12-06 21:01 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Customer-Contact-Data-Entry-40853277
-- I need accurate customer and contact details extracted from PDF or Word files and entered into a str
-
-## F3183 STAR Build Lead Capture Generator
-- found: 2026-12-06 21:01 | INR 750.0-1250.0 hourly | bids: 40
-- skills: Web Development, Backend Development, Frontend Development, Database Management, API Development, Data Management
-- url: https://www.freelancer.com/projects/web-development/Build-Lead-Capture-Generator
-- I need a lead or customer data generator that captures details submitted through forms on my website
-
-## F3182 STAR Interactive Excel Sales Dashboard
-- found: 2026-12-06 21:01 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Interactive-Excel-Sales-Dashboard-40853312
-- I need an interactive, professional Excel dashboard built from retail sales data. The work includes 
-
-## F3181 Drive Nationwide Service Leads
-- found: 2026-12-06 21:01 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Drive-Nationwide-Service-Leads
-- I need Meta and Google Ads campaigns focused on generating more sales or qualified leads for my prof
-
-## F3180 Ownezzy – Complete SEO Growth, Backlink Building & Google Ranking Optimization
-- found: 2026-12-06 21:01 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Ownezzy-Complete-SEO-Growth-Backlink
-- I want to build a comprehensive SEO strategy for my SaaS platform, Ownezzy (https://ownezzy.com/), t
-
-## F3179 STAR Add SendGrid Crypto Bot Alerts
-- found: 2026-12-06 21:01 | USD 30.0-250.0 fixed | bids: 56
-- skills: Python, Web Scraping, Software Architecture, Data Mining, Email Marketing, Data Analysis
-- url: https://www.freelancer.com/projects/sendgrid/Add-SendGrid-Crypto-Bot-Alerts
-- I need to add email notification functionality to my existing cryptocurrency trading analysis bot. T
