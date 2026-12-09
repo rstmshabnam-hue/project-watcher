@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 05:01 Istanbul
+updated: 2026-12-09 06:01 Istanbul
+
+## F3968 Facebook Ads Account Management
+- found: 2026-12-09 06:01 | USD 15.0-25.0 hourly | bids: 35
+- skills: Internet Marketing, Facebook Marketing, Advertising, Compliance, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/account-management/Facebook-Ads-Account-Management
+- I need support running ads for my registered business through the business’s own Facebook ad account
+
+## F3967 Canadian QuickBooks Bookkeeper & Accountant Needed
+- found: 2026-12-09 06:01 | CAD 10.0-30.0 fixed | bids: 7
+- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Tax Compliance
+- url: https://www.freelancer.com/projects/financial-analysis/Canadian-QuickBooks-Bookkeeper
+- I run a service-based business and need a bookkeeper who can keep our QuickBooks Online file in perf
+
+## F3966 European Wellness Blog Content
+- found: 2026-12-09 06:01 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Blog, Article Writing, Health, Nutrition, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/European-Wellness-Blog-Content
+- I need engaging blog articles focused on healthy eating and nutrition for readers interested in Euro
+
+## F3965 Trade Show Partnership Representative
+- found: 2026-12-09 06:01 | USD 250.0-750.0 fixed | bids: 0
+- skills: Product Sourcing, Sales, Event Planning, Market Research, Brand Management, Business Strategy
+- url: https://www.freelancer.com/projects/sales/Trade-Show-Partnership-Representative
+- I need a part-time representative to attend a trade show on my behalf and identify high-quality heal
+
+## F3964 Drive Wearable Air Purifier Sales
+- found: 2026-12-09 06:01 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Internet Marketing, Facebook Marketing, Advertising, Ad Planning & Buying, Instagram Ads, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-Wearable-Air-Purifier-Sales
+- I need Instagram and Facebook ad campaigns that drive sales of my wearable air purifier through my A
+
+## F3963 Google Ads για Επισκευές Συσκευών
+- found: 2026-12-09 06:01 | USD 250.0-750.0 fixed | bids: 28
+- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, PPC Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-40857338
+- Θέλω να αναλάβετε τη δημιουργία και διαχείριση καμπανιών Google Ads για ατομική επιχείρηση επισκευής
+
+## F3962 Grow Google Reviews for Fitness Brand
+- found: 2026-12-09 06:01 | AUD 250.0-750.0 fixed | bids: 41
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Google-Reviews-for-Fitness
+- Hiring: Google Reviews Growth Specialist – 8 Gym Locations Job Type: Freelance / Project-Based Lo
 
 ## F3961 Watercolor Wedding Invitation Artist
 - found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 58
@@ -5880,33 +5922,3 @@ updated: 2026-12-09 05:01 Istanbul
 - skills: Python, Data Processing, Data Entry, Excel, Data Analysis, OpenAI
 - url: https://www.freelancer.com/projects/natural-language-processing/Otomasi-Ringkas-Dokumen
 - Saya ingin memiliki sebuah alur otomatis berbasis kecerdasan buatan yang dapat mengolah beragam doku
-
-## F2981 Licensed Doctor Note for Allergies
-- found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Medical Writing, Legal Writing, Documentation, Medical Research
-- url: https://www.freelancer.com/projects/medical-writing/Licensed-Doctor-Note-for-Allergies
-- I already have documented medical diagnoses confirming that I am allergic to both corn and calcium h
-
-## F2980 Mandamus Petition Draft – H-4 EAD
-- found: 2026-12-06 05:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Legal Research, Legal Writing, Immigration Law, Litigation, Legal Consultation
-- url: https://www.freelancer.com/projects/legal-writing/Mandamus-Petition-Draft-EAD
-- I have an H-4 EAD application that has lingered at USCIS far beyond the posted processing timeline e
-
-## F2979 STAR Urgent Heat Exchanger Design Completion
-- found: 2026-12-06 05:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Engineering, Excel, Powerpoint, Technical Writing, Civil Engineering, Chemical Engineering
-- url: https://www.freelancer.com/projects/chemical-engineering/Urgent-Heat-Exchanger-Design-Completion
-- Project title: Finish and fix shell-and-tube heat exchanger design (Excel + PowerPoint). Urgent, due
-
-## F2978 STAR Email & Research Virtual Assistant
-- found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Data Entry, Excel, Virtual Assistant, Web Search, Market Research, Time Management
-- url: https://www.freelancer.com/projects/google-sheets/Email-Research-Virtual-Assistant
-- My inbox and calendar need daily attention, so I will grant you delegated access to both the moment 
-
-## F2977 Website & Social Media Content
-- found: 2026-12-06 05:31 | USD 30.0-250.0 fixed | bids: 30
-- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Website-Social-Media-Content
-- I need fresh, compelling copy that I can publish on my website and share across my social-media chan
