@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 06:01 Istanbul
+updated: 2026-12-09 07:01 Istanbul
+
+## F3978 Promote Ghumoopedia Travel Social Profiles
+- found: 2026-12-09 07:01 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Promote-Ghumoopedia-Travel-Social
+- I need to promote the social media profiles for my travel website, ghumoopedia.in, with the main aim
+
+## F3977 Boost Ozzy Tribute Band Followers
+- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 25
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Management, Brand Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Ozzy-Tribute-Band-Followers
+- I'm seeking an experienced social media growth specialist to increase our real, relevant followers o
+
+## F3976 Boost Ozzy Tribute Band Followers -- 2
+- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 26
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Management, Brand Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Ozzy-Tribute-Band-Followers-40857405
+- I'm seeking an experienced social media growth specialist to increase our real, relevant followers o
+
+## F3975 Second Story Addition
+- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 22
+- skills: Building Architecture, Home Design, Civil Engineering, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/structural-engineering/Second-Story-Addition
+- I'm looking to add a second story to my home. The new space will need to include: - Three or more b
+
+## F3974 Romantic Realism Couple Painting -- 2
+- found: 2026-12-09 07:01 | USD 50.0-400.0 fixed | bids: 33
+- skills: Graphic Design, Illustrator, Illustration, Painting, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/painting/Romantic-Realism-Couple-Painting-40857450
+- I'm seeking a talented artist to create a realistic painting of a young couple in a crowded bus. The
+
+## F3973 Romantic Realism Couple Painting
+- found: 2026-12-09 07:01 | USD 50.0-400.0 fixed | bids: 23
+- skills: Graphic Design, Illustrator, Illustration, Painting, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/painting/Romantic-Realism-Couple-Painting
+- I'm seeking a talented artist to create a realistic painting of a young couple in a crowded bus. The
+
+## F3972 STAR PDF Data Entry to Spreadsheets
+- found: 2026-12-09 07:01 | USD 10.0-30.0 fixed | bids: 31
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/PDF-Data-Entry-Spreadsheets
+- I need accurate data entry support to copy text from PDF files into Excel or Google Sheets. The work
+
+## F3971 Embedded Firmware Development Specialist
+- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 79
+- skills: C Programming, Electronics, Microcontroller, Electrical Engineering, C++ Programming, RTOS
+- url: https://www.freelancer.com/projects/embedded-systems/Embedded-Firmware-Development-Specialist
+- I need support designing, developing, and improving embedded software and firmware for hardware devi
+
+## F3970 Satire Coach for Student Podcast
+- found: 2026-12-09 07:01 | USD 10.0-30.0 fixed | bids: 5
+- skills: Illustration, Fiction, Voice Talent, Creative Writing, Public Speaking
+- url: https://www.freelancer.com/projects/public-speaking/Satire-Coach-for-Student-Podcast
+- **Project Title: Comedy and Satire Coach for a University News Podcast — Urgent** We are a group of
+
+## F3969 STAR Simple AI PDF Chatbot Development
+- found: 2026-12-09 07:01 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: JavaScript, Python, CSS, HTML, Flask, FastAPI
+- url: https://www.freelancer.com/projects/ai-chatbot/Simple-PDF-Chatbot-Development
+- Looking for a Developer to Build a Simple AI PDF Chatbot I’m looking for a developer who can build 
 
 ## F3968 Facebook Ads Account Management
 - found: 2026-12-09 06:01 | USD 15.0-25.0 hourly | bids: 35
@@ -5832,93 +5892,3 @@ updated: 2026-12-09 06:01 Istanbul
 - skills: Technical Drawing / Tech Pack, Prompt Engineering, ChatGPT, Prompt Writing, AI Chatbot Development, AI Writing
 - url: https://www.freelancer.com/projects/ai-chatbot-development/Preserve-Character-Fidelity-Across
 - Needed: A harness engineer With knowledge of ChatGPT 5.6 and 6.2. I am a writer, who has written my
-
-## F2996 Campaña Global Seguridad e Infraestructura
-- found: 2026-12-06 06:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Public Relations, Proposal Writing, Media Relations, Content Creation, Public Speaking, Urban Planning
-- url: https://www.freelancer.com/projects/public-relations/Campa-Global-Seguridad-Infraestructura
-- Quiero lanzar una campaña mundial que aborde de forma conjunta dos problemas críticos: el acoso, la 
-
-## F2995 MEP Construction Drawings – New Cairo
-- found: 2026-12-06 06:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Building Architecture, Home Design, Civil Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/mep-design/MEP-Construction-Drawings-New-Cairo
-- First: Mechanical Works (MEP) • Water Supply: Main connection, water tanks, pumps, water heaters (wi
-
-## F2994 Set Up Discretionary Family Trust
-- found: 2026-12-06 06:31 | GBP 250.0-750.0 fixed | bids: 14
-- skills: Legal, Legal Research, Tax Law, Compliance, Legal Writing, Financial Consulting
-- url: https://www.freelancer.com/projects/legal/Set-Discretionary-Family-Trust
-- I’d like expert, start-to-finish help in establishing a new discretionary trust that will protect fa
-
-## F2993 Build Facebook Marketplace Dropshipping Store
-- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: SEO, Order Processing, Inventory Management, Customer Service, Digital Marketing, Product Photography
-- url: https://www.freelancer.com/projects/dropshipping/Build-Facebook-Marketplace-Dropshipping
-- I need a brand-new Facebook Marketplace store created from the ground up. The goal is to stock it wi
-
-## F2992 Fundraiser for Liam’s Education
-- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Grant Writing, Event Planning, Public Relations, Fundraising, Proposal Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/fundraising/Fundraiser-for-Liam-Education
-- Dear Fundraising Consultant, I am looking for an experienced freelance fundraiser who can help me r
-
-## F2991 USA ONLY: test a $1.99 card subscription on our website (32 days, $15)
-- found: 2026-12-06 06:31 | USD 14.0-15.0 fixed | bids: 2
-- skills: Testing / QA, Software Testing, Website Testing, Usability Testing, Payment Processing
-- url: https://www.freelancer.com/projects/payment-processing/USA-ONLY-test-card-subscription
-- USA ONLY: test a $1.99 card subscription on our website (32 days, $15 fixed) MUST (bids that don't 
-
-## F2990 Point Domain to Offline Website
-- found: 2026-12-06 06:31 | AUD 10.0-30.0 fixed | bids: 29
-- skills: Project Management, Software Architecture, Website Management, Web Hosting
-- url: https://www.freelancer.com/projects/website-management/Point-Domain-Offline-Website
-- I have an existing website that is currently offline, and I need the domain name to start resolving 
-
-## F2989 Chess Coaching for Tournament Preparation
-- found: 2026-12-06 06:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: Data Analysis, Zoom
-- url: https://www.freelancer.com/projects/zoom/Chess-Coaching-for-Tournament
-- I’m ready to step beyond casual play and into my first rated tournaments, and I need an experienced 
-
-## F2988 Admin Respons Kritik Pelanggan
-- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Data Entry, Customer Support, Customer Service, Email Handling, Social Media Management, Customer Retention
-- url: https://www.freelancer.com/projects/customer-service/Admin-Respons-Kritik-Pelanggan
-- Saya membutuhkan admin yang sigap untuk menangani kritik, saran, dan keluhan pelanggan. Fokus utama 
-
-## F2987 STAR Website Financial Data to Excel
-- found: 2026-12-06 06:31 | INR 2499.0-22000.0 hourly | bids: 19
-- skills: Data Processing, Data Entry, Excel, Microsoft Office, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Website-Financial-Data-Excel
-- I need a dependable pair of hands to pull financial or transaction details—dates, amounts, and refer
-
-## F2986 STAR Business Stats Analysis and Visualization
-- found: 2026-12-06 06:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Excel, Statistics, Report Writing, Statistical Analysis, SPSS Statistics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Business-Stats-Analysis-Visualization
-- I need help with graduate-level business statistics and quantitative analysis using Excel. The proje
-
-## F2985 STAR Business Stats Analysis and Visualization -- 2
-- found: 2026-12-06 06:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Excel, Statistics, Report Writing, Statistical Analysis, SPSS Statistics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Business-Stats-Analysis-Visualization-40852414
-- I need help with graduate-level business statistics and quantitative analysis using Excel. The proje
-
-## F2984 STAR Customer Contact Data Entry Project
-- found: 2026-12-06 06:31 | AUD 10.0-30.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, CRM, Web Search, Data Cleansing
-- url: https://www.freelancer.com/projects/google-sheets/Customer-Contact-Data-Entry-Project
-- Each record must include the full set of contact details—name, phone, email, physical address—plus a
-
-## F2983 STAR Suporte - Troubleshooting - Reativar APIs Python no servidor Windows
-- found: 2026-12-06 06:31 | EUR 8.0-30.0 fixed | bids: 36
-- skills: Python, Troubleshooting, Django, Software Architecture, Software Development, Web Development
-- url: https://www.freelancer.com/projects/api-developmet/Suporte-Troubleshooting-Reativar-APIs
-- Procuro Desenvolvedor Python com experiência em desenvolvimento de API e hospedagem local. Não para 
-
-## F2982 STAR Otomasi AI Ringkas Dokumen
-- found: 2026-12-06 06:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Python, Data Processing, Data Entry, Excel, Data Analysis, OpenAI
-- url: https://www.freelancer.com/projects/natural-language-processing/Otomasi-Ringkas-Dokumen
-- Saya ingin memiliki sebuah alur otomatis berbasis kecerdasan buatan yang dapat mengolah beragam doku
