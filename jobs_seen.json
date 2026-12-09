@@ -872,42 +872,15 @@
 "li:4496870722": 1796761890,
 "li:4500054015": 1796769063,
 "li:4496890054": 1796769063,
-"li:4499860312": 1796769063
+"li:4499860312": 1796769063,
+"li:4499833480": 1796776267,
+"li:4497482243": 1796776267,
+"li:4497414805": 1796776267
 },
-"counter": 712,
-"last_run": 1796769063.9910064,
+"counter": 715,
+"last_run": 1796776267.2582622,
 "initialized": true,
 "sent": [
-{
-"num": "J413",
-"title": "Sosyal Medya ve Grafik & Tasarım Sorumlusu",
-"company": "Efsy Coffee",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495461636",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
-{
-"num": "J414",
-"title": "E-Ticaret Marketplace Uzmanı",
-"company": "BEEO Arı Ürünleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495402345",
-"location": "Sancaktepe, Istanbul, Türkiye",
-"t": 1796306486,
-"asian": true
-},
-{
-"num": "J415",
-"title": "Regional Export Manager -Europe & CIS",
-"company": "ixirHR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495490129",
-"location": "Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
 {
 "num": "J416",
 "title": "Sales Manager - Türkiye, Lubricant Additives BU",
@@ -3876,6 +3849,36 @@
 "url": "https://www.linkedin.com/jobs/view/4496890054",
 "location": "Beşiktaş, Istanbul, Türkiye",
 "t": 1796769063,
+"asian": false
+},
+{
+"num": "J713",
+"title": "Partner Account Manager",
+"company": "Secude Cyber Security",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499833480",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796776267,
+"asian": true
+},
+{
+"num": "J714",
+"title": "Sales Executive – Digital Marketing Agency",
+"company": "LEVELUP",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497482243",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796776267,
+"asian": false
+},
+{
+"num": "J715",
+"title": "Export Sales Specialist",
+"company": "İnceler Medikal",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497414805",
+"location": "Ankara, Türkiye",
+"t": 1796776267,
 "asian": false
 }
 ]

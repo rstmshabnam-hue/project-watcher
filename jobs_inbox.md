@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 01:31 Istanbul
+updated: 2026-12-09 03:31 Istanbul
+
+## J715 Export Sales Specialist
+- İnceler Medikal | Ankara, Türkiye | LinkedIn remote | found 2026-12-09 03:31
+- url: https://www.linkedin.com/jobs/view/4497414805
+
+## J714 Sales Executive – Digital Marketing Agency
+- LEVELUP | Atasehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 03:31
+- url: https://www.linkedin.com/jobs/view/4497482243
+
+## J713 Partner Account Manager (Asian side)
+- Secude Cyber Security | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-09 03:31
+- url: https://www.linkedin.com/jobs/view/4499833480
 
 ## J712 Co-Founder
 - InterFrac Executive Network and Services | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-09 01:31
@@ -1188,15 +1200,3 @@ updated: 2026-12-09 01:31 Istanbul
 ## J416 Sales Manager - Türkiye, Lubricant Additives BU
 - LANXESS | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4497185050
-
-## J415 Regional Export Manager -Europe & CIS
-- ixirHR | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495490129
-
-## J414 E-Ticaret Marketplace Uzmanı (Asian side)
-- BEEO Arı Ürünleri | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495402345
-
-## J413 Sosyal Medya ve Grafik & Tasarım Sorumlusu
-- Efsy Coffee | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495461636
