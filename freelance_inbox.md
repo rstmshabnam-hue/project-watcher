@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 19:01 Istanbul
+updated: 2026-12-09 20:02 Istanbul
+
+## F4173 Looking for a contributor for software business
+- found: 2026-12-09 20:02 | USD 15.0-25.0 hourly | bids: 14
+- skills: Project Management, Business Plans, Article Writing, Business Analysis, Business Writing, Account Management
+- url: https://www.freelancer.com/projects/business-management/Looking-for-contributor-for-software
+- I am seeking a business partner to help manage the daily operations of an online store or digital bu
+
+## F4172 Africa Sales Lead Generation Support
+- found: 2026-12-09 20:02 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Sales, Leads, Market Research, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Africa-Sales-Lead-Generation-Support
+- I need support generating qualified sales leads and assisting with outreach for a physical product o
+
+## F4171 Grow Targeted TikTok Campaign Followers
+- found: 2026-12-09 20:02 | USD 10.0-30.0 fixed | bids: 18
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/tiktok/Grow-Targeted-TikTok-Campaign-Followers
+- I need to increase TikTok followers for a specific campaign promoting a product or service launch. T
+
+## F4170 Intel i5 Office PC Quote Comparison
+- found: 2026-12-09 20:02 | USD 10.0-30.0 fixed | bids: 7
+- skills: Market Research, Technical Documentation
+- url: https://www.freelancer.com/projects/technical-documentation/Intel-Office-Quote-Comparison
+- need two clear purchasing quotes so I can decide whether to refresh our small office build with Inte
+
+## F4169 STAR Shopify Store Redesign -- 2
+- found: 2026-12-09 20:02 | USD 250.0-750.0 fixed | bids: 316
+- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/website-design/Shopify-Store-Redesign-40858537
+- I'm looking to give my Shopify store a fresh, new look. The primary focus of this project will be up
+
+## F4168 Amazon Store Virtual Assistant
+- found: 2026-12-09 20:02 | USD 10.0-30.0 fixed | bids: 17
+- skills: Internet Marketing, Data Entry, Virtual Assistant, Amazon Web Services, Customer Service, Social Media Management
+- url: https://www.freelancer.com/projects/amazon/Amazon-Store-Virtual-Assistant
+- I need a USA-based Virtual Assistant to support the day-to-day growth of my Amazon e-commerce stores
+
+## F4167 STAR Accurate PDF to Excel Conversion
+- found: 2026-12-09 20:02 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Accurate-PDF-Excel-Conversion-40858499
+- I need PDF data entered into an Excel file with the layout matched closely to the original documents
+
+## F4166 STAR Smartsheet Project Management Dashboard Setup
+- found: 2026-12-09 20:02 | USD 2.0-8.0 hourly | bids: 48
+- skills: Project Management, Excel, CRM, Data Integration, Automation, Workflow Automation
+- url: https://www.freelancer.com/projects/excel/Smartsheet-Project-Management-Dashboard
+- I have 3 project managers using multiple Smartsheet and Excel files to track tasks, project timeline
+
+## F4165 STAR Account Assistant Support Needed
+- found: 2026-12-09 20:02 | USD 30.0-250.0 fixed | bids: 30
+- skills: Data Processing, Data Entry, Accounting, Excel, Virtual Assistant, Customer Service
+- url: https://www.freelancer.com/projects/accounting/Account-Assistant-Support-Needed
+- I need ongoing virtual assistant support focused on account administration for clients or operations
+
+## F4164 Social Campaign for Quality Leads
+- found: 2026-12-09 20:02 | USD 250.0-750.0 fixed | bids: 63
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, English Grammar, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Social-Campaign-for-Quality-Leads
+- We need a social media marketing campaign to promote a nominations offer and drive sign-ups, leads, 
+
+## F4163 US Electrician Research Participants Needed
+- found: 2026-12-09 20:02 | USD 15.0-25.0 hourly | bids: 7
+- skills: Data Processing, Research, Electrical Engineering, Robotics, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/electrical-engineering/Electrician-Research-Participants-Needed
+- FileMarket AI Data Labs is looking for US-based electricians and field service technicians who make 
+
+## F4162 STAR Custom Business Management Software Development
+- found: 2026-12-09 20:02 | INR 12500.0-37500.0 fixed | bids: 52
+- skills: JavaScript, Python, SQL, CSS, HTML, Software Development
+- url: https://www.freelancer.com/projects/software-development/Custom-Business-Management-Software-40858512
+- Proposal: Custom Business Management Software Development Project Overview I propose to develop a 
 
 ## F4161 Wellness Retreat PDF Design
 - found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 16
@@ -5982,87 +6054,3 @@ updated: 2026-12-09 19:01 Istanbul
 - skills: Analytics, Documentation, Adobe Experience Manager
 - url: https://www.freelancer.com/projects/adobe-experience-manager/Adobe-Journey-Optimizer-Onboarding
 - I need customer journey solutions designed and implemented in Adobe Journey Optimizer (AJO), with a 
-
-## F3164 Meta Ads Lead Generation Test
-- found: 2026-12-06 19:01 | EUR 6.0-12.0 hourly | bids: 44
-- skills: Copywriting, Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Meta-Ads-Lead-Generation-Test
-- I need an experienced Meta Ads specialist to set up and manage my first advertising test campaign fo
-
-## F3163 STAR WhatsApp Business Support Setup
-- found: 2026-12-06 19:01 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Customer Support, Technical Support, Customer Service, Digital Marketing, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/customer-support/WhatsApp-Business-Support-Setup
-- I need a WhatsApp Business account set up for customer support and inquiries. The setup should inclu
-
-## F3162 HOT STAR Promote Education Site in Large Groups of whatsapp and telegram -- 2
-- found: 2026-12-06 19:01 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Marketing, Education & Tutoring, Viral Marketing, Instagram
-- url: https://www.freelancer.com/projects/internet-marketing/Promote-Education-Site-Large-Groups-40853175
-- Need students and teachers who have good telegram and whatsapp group to post about education site on
-
-## F3161 Update Resume for Estate Planning Paralegal
-- found: 2026-12-06 19:01 | USD 100.0-200.0 fixed | bids: 18
-- skills: Legal Research, Legal Writing, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-writing/Update-Resume-for-Estate-Planning
-- I need my resume updated as soon as possible for an Estate Planning Paralegal role. I have 18 years 
-
-## F3160 Sell Education Marketplace Website, Entire website to be sold
-- found: 2026-12-06 19:01 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Sales, Education & Tutoring, Digital Marketing, Math Tutoring, Chemistry Tutoring, Education Consulting
-- url: https://www.freelancer.com/projects/website-development/Sell-Education-Marketplace-Website
-- I am looking for someone who can sell my website, It's an education based marketplace for students, 
-
-## F3159 Fast reviews for my TripAdvisor accont (Im a tour guide)
-- found: 2026-12-06 19:01 | USD 10.0-30.0 fixed | bids: 15
-- skills: Marketing, Reviews, Content Writing, Social Media Marketing, Customer Service
-- url: https://www.freelancer.com/projects/reviews/Fast-reviews-for-TripAdvisor-accont
-- Need a specialst in Reviews for my TripAdvisor account as a suplier. im a tour guide new on TripAdvi
-
-## F3158 Practical Mandarin Speaking Tutor Needed
-- found: 2026-12-06 19:01 | USD 15.0-25.0 hourly | bids: 0
-- skills: Teaching/Lecturing, Chinese Tutoring, Language Tutoring
-- url: https://www.freelancer.com/projects/chinese-tutoring/Practical-Mandarin-Speaking-Tutor-Needed
-- Looking for a Chinese Language Tutor – Practical Communication & Speaking I am looking for an exper
-
-## F3157 STAR Accurate Data Entry Support
-- found: 2026-12-06 19:01 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Support-40853137
-- I need reliable help with data entry. The work involves entering information accurately, checking fo
-
-## F3156 STAR Convert Scanned Documents to Excel
-- found: 2026-12-06 19:01 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Excel, PDF
-- url: https://www.freelancer.com/projects/excel/Convert-Scanned-Documents-Excel-40853198
-- I need data from paper documents or scanned images accurately entered into an Excel spreadsheet. The
-
-## F3155 Drive More Local Sales Calls
-- found: 2026-12-06 19:01 | CAD 30.0-250.0 fixed | bids: 51
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Drive-More-Local-Sales-Calls
-- I need to promote my website through SEO with a clear focus on generating more enquiries or sales fr
-
-## F3154 STAR BRAZIL DEVELOPERS ONLY – MANDATORY DON'T BID IF YOUR NOT FROM BRAZIL!! VB.NET / ASP.NET WEB FORMS TEST – SENIOR FULL-STACK DEVELOPER
-- found: 2026-12-06 19:01 | GBP 250.0-750.0 fixed | bids: 57
-- skills: JavaScript, .NET, CSS, HTML, Database Administration, ASP.NET
-- url: https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-MANDATORY-DON
-- # IMPORTANT – MANDATORY TECHNICAL SCREENING TEST – READ BEFORE BIDDING **BRAZIL-BASED DEVELOPERS 
-
-## F3153 looking for students from various streams and college/ schools, to upload high quality notes. students should be high skilled, no AI, NO BOT, NO PLAGIARISM. contributor should be owner -
-- found: 2026-12-06 19:01 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Engineering, Editing, Education & Tutoring, Civil Engineering, Biology, Physics
-- url: https://www.freelancer.com/projects/engineering/looking-for-students-from-various-40853177
-- looking for students from various streams and college/ schools, to upload high quality notes. studen
-
-## F3152 STAR WhatsApp Business Setup for Startup
-- found: 2026-12-06 19:01 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Customer Support, Customer Service, Digital Marketing, Marketing Strategy, Social Media Management, Automation
-- url: https://www.freelancer.com/projects/automation/WhatsApp-Business-Setup-for-Startup
-- I need help setting up a WhatsApp Business solution for my new startup. Key Requirements: - Automa
-
-## F3151 STAR WhatsApp CRM Automation System Build
-- found: 2026-12-06 19:01 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Web Scraping, CRM
-- url: https://www.freelancer.com/projects/crm/WhatsApp-CRM-Automation-System-Build
-- Freelancer Brief: WhatsApp Cloud API CRM & Operations System Overview Build a WhatsApp Business Clo
