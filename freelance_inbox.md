@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 22:01 Istanbul
+updated: 2026-12-09 23:01 Istanbul
+
+## F4204 Partnership Dissolution Assistance
+- found: 2026-12-09 23:01 | USD 250.0-750.0 fixed | bids: 35
+- skills: Legal, Accounting, Business Analysis, Financial Analysis, Financial Planning, Business Consulting
+- url: https://www.freelancer.com/projects/legal/Partnership-Dissolution-Assistance
+- I need help with dividing assets, debts, and responsibilities for ending a business partnership. K
+
+## F4203 Estratega B2b senior para propuesta comercial y de marketing
+- found: 2026-12-09 23:01 | USD 750.0-1500.0 fixed | bids: 9
+- skills: CRM, Market Research, Proposal Writing, Digital Marketing, Marketing Strategy, Content Strategy
+- url: https://www.freelancer.com/projects/b2b-marketing/Estratega-senior-para-propuesta
+- Sobre el proyecto Agencia de marketing digital en México busca un estratega senior para apoyarnos a 
+
+## F4202 Format Word Book for Kindle
+- found: 2026-12-09 23:01 | GBP 20.0-250.0 fixed | bids: 64
+- skills: eBooks, Amazon Kindle, ePub, eBook Design, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/ebook-design/Format-Word-Book-for-Kindle
+- I need my approximately 85-page Word document converted into a KDP-ready EPUB file for Kindle. The b
+
+## F4201 **Instagram News Content Creator & Poster Designer (Toronto | Long-Term | Remote)**
+- found: 2026-12-09 23:01 | CAD 250.0-750.0 fixed | bids: 81
+- skills: Graphic Design, Photoshop, Poster Design, Content Writing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-News-Content-Creator-Poster
+- **About Us** We're a fast-growing Instagram news page covering Toronto, the GTA and Canada. We share
+
+## F4200 STAR Streamline Task Planning and Tracking
+- found: 2026-12-09 23:01 | USD 2.0-95.0 hourly | bids: 50
+- skills: Project Management, Business Analysis, Risk Management, Time Management, Process Automation, Agile Project Management
+- url: https://www.freelancer.com/projects/project-management/Streamline-Task-Planning-Tracking
+- I need support improving task planning and tracking within an existing business or work project. The
+
+## F4199 Resume and Cover Letter Support
+- found: 2026-12-09 23:01 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Proofreading, Editing, Research Writing, Resumes, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Resume-Cover-Letter-Support
+- I need help writing or editing a resume or cover letter. The final document should be clear, profess
+
+## F4198 Menu Update with New Prices and Items
+- found: 2026-12-09 23:01 | USD 15.0-25.0 hourly | bids: 65
+- skills: Graphic Design, PDF, Adobe Acrobat, Menu Design, Adobe Photoshop
+- url: https://www.freelancer.com/projects/pdf/Menu-Update-with-New-Prices
+- I need assistance to update my current menu. The current menu is in PDF or image format, and I requi
 
 ## F4197 Compile Dad's Life Stories
 - found: 2026-12-09 22:01 | USD 15.0-25.0 hourly | bids: 33
@@ -6018,45 +6060,3 @@ updated: 2026-12-09 22:01 Istanbul
 - skills: Copywriting, Internet Marketing, SEO, Link Building, Marketing, Content Writing
 - url: https://www.freelancer.com/projects/content-writing/High-Quality-CBD-Guest-Posts
 - Looking for high-quality guest post placements for CBD brands on highly relevant, niche-authority we
-
-## F3194 Advanced Algebra Research Support
-- found: 2026-12-06 22:01 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Research, Matlab and Mathematica, Technical Writing, Statistics, Research Writing, Mathematics
-- url: https://www.freelancer.com/projects/geometry/Advanced-Algebra-Research-Support
-- I need support with an advanced mathematics research or technical project focused on algebra, geomet
-
-## F3193 Blackbox Pentest of Single, Fixed IP -- 2
-- found: 2026-12-06 22:01 | USD 30.0-250.0 fixed | bids: 26
-- skills: Web Security, Computer Security, Technical Writing, Penetration Testing, Digital Forensics
-- url: https://www.freelancer.com/projects/web-security/Blackbox-Pentest-Single-Fixed
-- Black-box, unauthenticated pentest against one public static IP.
-
-## F3192 Instagram Photo Editing
-- found: 2026-12-06 22:01 | INR 2000.0-5000.0 fixed | bids: 13
-- skills: Photography, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Instagram-Photo-Editing
-- I'm looking for a skilled photo editor to enhance my Instagram photos for posts. Requirements: - E
-
-## F3191 Boost Local SEO for Zien Solutions
-- found: 2026-12-06 22:01 | USD 99.0-100.0 fixed | bids: 55
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Squarespace
-- url: https://www.freelancer.com/projects/squarespace/Boost-Local-SEO-for-Zien
-- Local SEO Specialist for IT & Cybersecurity Company (Washington DC / Northern VA / MD) – Squarespace
-
-## F3190 Setup Gmail Bisnis Berbasis Domain
-- found: 2026-12-06 22:01 | USD 8.0-15.0 hourly | bids: 12
-- skills: SEO, Branding, Web Hosting, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Setup-Gmail-Bisnis-Berbasis-Domain
-- Saya membutuhkan setup Gmail bisnis untuk mengirim dan menerima email menggunakan domain sendiri. S
-
-## F3189 HOT STAR Financial Analysis and Investment Research Expert
-- found: 2026-12-06 22:01 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Excel, Financial Research, Business Analysis, Financial Analysis, Data Analysis, Financial Modeling
-- url: https://www.freelancer.com/projects/financial-modeling/Financial-Analysis-Investment-Research
-- I turn complex financial data into clear, accurate, and actionable intelligence — with real experien
-
-## F3188 Vectorize AI Christmas T-Shirt Design
-- found: 2026-12-06 22:01 | USD 30.0-250.0 fixed | bids: 108
-- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Adobe Illustrator, Vector Design
-- url: https://www.freelancer.com/projects/vector-design/Vectorize-Christmas-Shirt-Design
-- I need my AI-created Christmas T-shirt design converted into a clean, scalable vector file that can 
