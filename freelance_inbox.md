@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 07:01 Istanbul
+updated: 2026-12-09 08:01 Istanbul
+
+## F3986 Polish Business Document Grammar -- 4
+- found: 2026-12-09 08:01 | USD 8.0-15.0 hourly | bids: 16
+- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Polish-Business-Document-Grammar-40857476
+- I need a business or professional document proofread in US English. Please correct spelling and gram
+
+## F3985 Drive Air Purifier Sales
+- found: 2026-12-09 08:01 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Internet Marketing, Marketing, Advertising, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Air-Purifier-Sales
+- I need engaging Instagram content and ad campaigns that drive sales for my live Amazon and Flipkart 
+
+## F3984 Gospel Choir or Soul singer needed
+- found: 2026-12-09 08:01 | AUD 10.0-30.0 fixed | bids: 4
+- skills: Music, Voice Talent
+- url: https://www.freelancer.com/projects/music/Gospel-Choir-Soul-singer-needed
+- I need backing vocals or choir harmonies for a song recording, with a traditional gospel choir sound
+
+## F3983 Commercial Debt Defense Attorney Needed
+- found: 2026-12-09 08:01 | USD 250.0-750.0 fixed | bids: 2
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Business Consulting
+- url: https://www.freelancer.com/projects/litigation-expert/Commercial-Debt-Defense-Attorney-Needed
+- I am seeking limited-scope assistance for a small commercial collection defense case with a claimed 
+
+## F3982 Engaging Technology Product Descriptions
+- found: 2026-12-09 08:01 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Copywriting, Marketing, Advertising, Technical Writing, Ghostwriting, Product Descriptions
+- url: https://www.freelancer.com/projects/advertising/Engaging-Technology-Product-Descriptions
+- I need compelling product descriptions for technology products that make customers feel excited to b
+
+## F3981 Create Dairy Plant P&ID Visio Files
+- found: 2026-12-09 08:01 | USD 8.0-15.0 hourly | bids: 17
+- skills: Engineering, Mechanical Engineering, AutoCAD, Engineering Drawing, Microsoft Visio, Process Engineering
+- url: https://www.freelancer.com/projects/microsoft-visio/Create-Dairy-Plant-Visio-Files
+- Project Overview: I need a freelancer experienced in Microsoft Visio Desktop and Piping and Instrume
+
+## F3980 Affiliates & Traffic Partners Wanted: Bring FTDs to a Creator-Built Prediction Market (CPA / Rev Share / Hybrid
+- found: 2026-12-09 08:01 | USD 250.0-750.0 fixed | bids: 10
+- skills: Internet Marketing, Marketing, Conversion Rate Optimization, Trading, Lead Generation, Influencer Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Affiliates-Traffic-Partners-Wanted-Bring
+- We're launching a new prediction market platform built for influencers and creators to create and ru
+
+## F3979 STAR Autonomous Drone World Model Development
+- found: 2026-12-09 08:01 | USD 250.0-750.0 fixed | bids: 41
+- skills: Machine Learning (ML), Robotics, Drones, Robotic Process Automation, Computer Vision, Deep Learning
+- url: https://www.freelancer.com/projects/autonomous-ai/Autonomous-Drone-World-Model-Development
+- Decentralized, E2E Physical AI-Native WM autonomous drone swarm
 
 ## F3978 Promote Ghumoopedia Travel Social Profiles
 - found: 2026-12-09 07:01 | INR 1500.0-12500.0 fixed | bids: 14
@@ -5808,87 +5856,3 @@ updated: 2026-12-09 07:01 Istanbul
 - skills: System Admin, Computer Security, Troubleshooting, Cisco, Network Administration, Technical Documentation
 - url: https://www.freelancer.com/projects/network-security/macOS-Packet-Tracer-Submission
 - I have a pre-written Cisco Packet Tracer lab waiting in my Mercor Dawn dashboard. What I need is a f
-
-## F3010 Durable Sustainable Apparel Design
-- found: 2026-12-06 07:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Graphic Design, Illustrator, Fashion Design, T-Shirts, Pattern Making, Textile Engineering
-- url: https://www.freelancer.com/projects/adobe-illustrator/Durable-Sustainable-Apparel-Design
-- I’m developing a small line of mens clothing—mainly dresses, tops, and pants—and I want every piece 
-
-## F3009 Polish My Existing Resume
-- found: 2026-12-06 07:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Copywriting, Technical Writing, Editing, Resumes, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/content-writing/Polish-Existing-Resume
-- I already have a resume drafted in Microsoft Word, but it isn’t landing me the interviews I want. I’
-
-## F3008 Copolymer Texture Additive Formulation
-- found: 2026-12-06 07:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Chemical Engineering, Technical Documentation, Product Development, Process Engineering, Materials Science
-- url: https://www.freelancer.com/projects/chemical-engineering/Copolymer-Texture-Additive-Formulation
-- I need a reliable formulation for an inert copolymer additive that produces a decorative texture whe
-
-## F3007 Heartwarming Romance Novel Cover Design
-- found: 2026-12-06 07:31 | USD 250.0-750.0 fixed | bids: 76
-- skills: Graphic Design, Illustrator, Illustration, Visual Arts, Creative Design, Digital Art
-- url: https://www.freelancer.com/projects/book-cover-design/Heartwarming-Romance-Novel-Cover-Design
-- I'm seeking a talented artist to create a sweet and heartwarming book cover for my romance novel. 
-
-## F3006 Accurate PDF-Word Conversion
-- found: 2026-12-06 07:31 | INR 1250.0-2500.0 hourly | bids: 10
-- skills: Data Entry, PDF, Adobe InDesign, Word, OCR, Word Processing
-- url: https://www.freelancer.com/projects/adobe-acrobat/Accurate-PDF-Word-Conversion-40852455
-- I need several PDFs turned into clean, fully editable Word documents. Each file should open in Word 
-
-## F3005 Driving School Facebook Outreach VA
-- found: 2026-12-06 07:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Internet Marketing, Facebook Marketing, Virtual Assistant, Social Media Marketing, Customer Service, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Driving-School-Facebook-Outreach
-- I need a detail-oriented virtual assistant to take full ownership of our Facebook outreach so we can
-
-## F3004 Intense Sound Effects for Play
-- found: 2026-12-06 07:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Intense-Sound-Effects-for-Play
-- I'm looking for a sound effects specialist to create realistic and intense sounds for a chase scene 
-
-## F3003 Certify BBQ Hut Plans
-- found: 2026-12-06 07:31 | AUD 250.0-750.0 fixed | bids: 16
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Certification, Building Design
-- url: https://www.freelancer.com/projects/construction-management/Certify-BBQ-Hut-Plans
-- I need structural safety sign-off for my outdoor BBQ hut plans. The hut is primarily made of a steel
-
-## F3002 Complex PDF to Word Conversion
-- found: 2026-12-06 07:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Graphic Design, Data Entry, Technical Writing, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/adobe-acrobat/Complex-PDF-Word-Conversion
-- I have several PDFs with intricate layouts—forms, multi-column tables, embedded images, charts, and 
-
-## F3001 STAR Minimalist Landing Page for Digital Product
-- found: 2026-12-06 07:31 | CAD 30.0-250.0 fixed | bids: 77
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Minimalist-Landing-Page-for-Digital
-- I want a sleek, whitespace-driven landing page that puts my digital product front and center and gui
-
-## F3000 Academic Book or Article Editor
-- found: 2026-12-06 07:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Proofreading, Technical Writing, Editing, English Spelling, English Grammar, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Book-Article-Editor
-- I have a manuscript that will be submitted for school / workplace evaluation and I need it to read a
-
-## F2999 STAR JioMart Skincare Listing Proofreading
-- found: 2026-12-06 07:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, PDF
-- url: https://www.freelancer.com/projects/excel/JioMart-Skincare-Listing-Proofreading
-- I want every existing skincare listing in my JioMart catalogue to read exactly the way it appears on
-
-## F2998 1-Month SEO Boost Needed
-- found: 2026-12-06 07:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, SEO Auditing
-- url: https://www.freelancer.com/projects/keyword-research/Month-SEO-Boost-Needed
-- My health and fitness blog already has dozens of posts on general wellness and healthy living, yet o
-
-## F2997 STAR Preserve Character Fidelity Across ChatGPT Versions
-- found: 2026-12-06 07:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Technical Drawing / Tech Pack, Prompt Engineering, ChatGPT, Prompt Writing, AI Chatbot Development, AI Writing
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Preserve-Character-Fidelity-Across
-- Needed: A harness engineer With knowledge of ChatGPT 5.6 and 6.2. I am a writer, who has written my
