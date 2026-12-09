@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 13:02 Istanbul
+updated: 2026-12-09 14:02 Istanbul
+
+## F4084 Professional Industrial Product Label Design
+- found: 2026-12-09 14:02 | INR 1500.0-12500.0 fixed | bids: 45
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Corel Draw
+- url: https://www.freelancer.com/projects/corel-draw/Professional-Industrial-Product-Label
+- I need a clean and professional product label designed in CorelDRAW for a household or industrial pr
+
+## F4083 STAR Convert Word Document to PDF
+- found: 2026-12-09 14:02 | INR 400.0-750.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/data-processing/Convert-Word-Document-PDF
+- I need one Word or text document converted to a PDF. Please keep the layout exactly as it is, with n
+
+## F4082 Sistem Catatan Keuangan Usaha
+- found: 2026-12-09 14:02 | USD 15.0-25.0 hourly | bids: 20
+- skills: Accounting, User Interface / IA, Financial Analysis, Web Development, Financial Software Development, Database Management
+- url: https://www.freelancer.com/projects/app-development/Sistem-Catatan-Keuangan-Usaha
+- Saya ingin membuat sistem pencatatan uang untuk pemilik usaha kecil dengan nama Uang10000jt. Sistem
+
+## F4081 Software Tutor for Work or School
+- found: 2026-12-09 14:02 | USD 250.0-750.0 fixed | bids: 49
+- skills: Technical Writing, Education & Tutoring, User Interface / IA, Technical Support, Software Development, Instructional Design
+- url: https://www.freelancer.com/projects/tutoring/Software-Tutor-for-Work-School
+- I need tutoring for a specific software program used for work or school. Please provide clear, pract
+
+## F4080 19$ tasks
+- found: 2026-12-09 14:02 | USD 10.0-30.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop
+- url: https://www.freelancer.com/projects/graphic-design/tasks-40857979
+- More details: What kind of task do you need help with? Website or technical help What type of writi
+
+## F4079 Soft Feminine Canva Journal Template
+- found: 2026-12-09 14:02 | AUD 30.0-250.0 fixed | bids: 123
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Digital Design, Creative Design
+- url: https://www.freelancer.com/projects/canva/Soft-Feminine-Canva-Journal-Template
+- I'm looking for 4 editable B5 journal templates on Canva or another mutually agreed platform, that c
+
+## F4078 Beginner Content Writers
+- found: 2026-12-09 14:02 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-40858016
+- I need beginner content writers for ongoing writing work. Strong English, clear communication, and t
+
+## F4077 Beginner Lecture Content Writing
+- found: 2026-12-09 14:02 | USD 250.0-750.0 fixed | bids: 58
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Beginner-Lecture-Content-Writing
+- I need clear, engaging content for a beginner-level lecture. The material should be easy to understa
+
+## F4076 Write Engaging Anupamaa Spoiler Articles
+- found: 2026-12-09 14:02 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/article-writing/Write-Engaging-Anupamaa-Spoiler-Articles
+- Anupamaa spoiler alert: Anuj and Anu part ways for the child of Samar. Will Dimpy ever forgive Anuj?
+
+## F4075 Structural Calculations for Balustrade
+- found: 2026-12-09 14:02 | GBP 250.0-750.0 fixed | bids: 26
+- skills: Building Architecture, Structural Engineering, AutoCAD, Engineering Drawing, Building Design, Building Regulations
+- url: https://www.freelancer.com/projects/building-regulations/Structural-Calculations-for-Balustrade
+- ​We are fabricating and installing 12 replacement external glass and stainless steel balustrades on 
+
+## F4074 Structural Calculations for Balustrade -- 2
+- found: 2026-12-09 14:02 | GBP 250.0-750.0 fixed | bids: 27
+- skills: Building Architecture, Structural Engineering, AutoCAD, Engineering Drawing, Building Design, Building Regulations
+- url: https://www.freelancer.com/projects/building-regulations/Structural-Calculations-for-Balustrade-40858033
+- ​We are fabricating and installing 12 replacement external glass and stainless steel balustrades on 
+
+## F4073 E-Module Tester & Reviewer
+- found: 2026-12-09 14:02 | USD 10.0-11.0 fixed | bids: 7
+- skills: Testing / QA, Language Tutoring, User Experience Research, Content Development
+- url: https://www.freelancer.com/projects/user-experience-research/Module-Tester-Reviewer
+- The entire process should take less than one hour. I'm looking for someone with a good understandin
 
 ## F4072 STAR Admin Chat Pelanggan Multikanal
 - found: 2026-12-09 13:02 | USD 15.0-25.0 hourly | bids: 14
@@ -5874,63 +5946,3 @@ updated: 2026-12-09 13:02 Istanbul
 - skills: Graphic Design, Illustrator, User Interface / IA, UX / User Experience, UI / User Interface, User Story Writing
 - url: https://www.freelancer.com/projects/ui-design/Design-Document-Platform
 - I need a creative, experienced UI/UX designer to create an intuitive, modern, and professional exper
-
-## F3093 Handwritten Content Digitization
-- found: 2026-12-06 13:31 | INR 400.0-750.0 hourly | bids: 9
-- skills: Graphic Design, Adobe InDesign, Digital Design, Adobe Illustrator, Adobe Acrobat, Adobe Photoshop
-- url: https://www.freelancer.com/projects/graphic-design/Handwritten-Content-Digitization
-- I have handwritten flowcharts and mind maps I want them converted into print-ready PDFs. The digita
-
-## F3092 STAR Convert Scanned PDFs to Word
-- found: 2026-12-06 13:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Proofreading, Excel, PDF, Word, OCR
-- url: https://www.freelancer.com/projects/data-entry/Convert-Scanned-PDFs-Word
-- I need scanned pages or photos of English documents converted into fully editable Microsoft Word fil
-
-## F3091 Sales-Focused Marketing Content
-- found: 2026-12-06 13:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Marketing, Advertising, Ghostwriting, Content Writing, Content Marketing
-- url: https://www.freelancer.com/projects/advertising/Sales-Focused-Marketing-Content
-- I need compelling marketing or social media content designed to generate more sales or enquiries. Th
-
-## F3090 Company Profile Development for Equipment Rental -- 2
-- found: 2026-12-06 13:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Copywriting, Sales, Marketing, Technical Writing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/technical-writing/Company-Profile-Development-for-40852812
-- I need a professional company profile to introduce my business to new customers in Kuwait. We supply
-
-## F3089 Company Profile Development for Equipment Rental
-- found: 2026-12-06 13:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Copywriting, Sales, Marketing, Technical Writing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/technical-writing/Company-Profile-Development-for
-- I need a professional company profile to introduce my business to new customers in Kuwait. We supply
-
-## F3088 Cricket Prediction Advertisement
-- found: 2026-12-06 13:31 | INR 1000.0-1001.0 fixed | bids: 6
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Advertisement Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertisement-design/Cricket-Prediction-Advertisement
-- I need an Advertiser, Marketing, Ad Agency to promote my cricket prediction business. The design sho
-
-## F3087 Business Idea Presentation Design
-- found: 2026-12-06 13:31 | USD 750.0-1500.0 fixed | bids: 69
-- skills: Graphic Design, Project Management, Business Analysis, Marketing Strategy, Data Visualization, Business Strategy
-- url: https://www.freelancer.com/projects/graphic-design/Business-Idea-Presentation-Design
-- I need to create a compelling presentation to pitch a business idea to our company leaders and inter
-
-## F3086 Convert Handwritten Notebooks to Word
-- found: 2026-12-06 13:31 | INR 1250.0-2500.0 hourly | bids: 5
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/word-processing/Convert-Handwritten-Notebooks-Word
-- I need handwritten books or notebooks converted into editable Word documents. Please accurately tran
-
-## F3085 Freelance Marketing Rep
-- found: 2026-12-06 13:31 | SGD 10.0-20.0 hourly | bids: 1
-- skills: Sales, Marketing
-- url: https://www.freelancer.com/projects/sales/Freelance-Marketing-Rep
-- W3LL powered by the Behavioural Rhythm Engine™ (BRE) helps higher education institutions identify we
-
-## F3084 ARTIFICIAL INTELLIGENCE (AI)
-- found: 2026-12-06 13:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Content Writing, AI Content Creation, AI Research, AI Writing, AI Design, AI Development
-- url: https://www.freelancer.com/projects/ai-content-creation/ARTIFICIAL-INTELLIGENCE
-- I need clear, engaging written content or a presentation that gives a general audience a simple intr
