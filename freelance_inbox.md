@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 03:02 Istanbul
+updated: 2026-12-09 04:01 Istanbul
+
+## F3950 Build a Sonic Devastator Device
+- found: 2026-12-09 04:01 | USD 30.0-250.0 fixed | bids: 27
+- skills: Electronics, Circuit Design, Sound Design, Audio Production, Programming, Embedded Systems
+- url: https://www.freelancer.com/projects/electronics/Build-Sonic-Devastator-Device
+- I want a physical custom-built Sonic Devastator that produces powerful sound effects such as blasts,
+
+## F3949 Watercolor Children’s Book Illustrations
+- found: 2026-12-09 04:01 | NZD 250.0-750.0 fixed | bids: 90
+- skills: Illustrator, Illustration, Character Design
+- url: https://www.freelancer.com/projects/character-design/Watercolor-Children-Book-Illustrations-40857218
+- I need illustrations for a children’s picture book with a Sri Lankan background aimed at ages 5–8. 
+
+## F3948 Christmas caricaturist
+- found: 2026-12-09 04:01 | AUD 15.0-25.0 hourly | bids: 19
+- skills: Illustration, Caricature & Cartoons
+- url: https://www.freelancer.com/projects/illustration/Christmas-Buffet-Catering
+- I'm planning a family Christmas celebration and need help with food and drinks. Requirements: - Bu
+
+## F3947 Legal Form Preparation for Court Filing - 08/12/2026 19:35 EST
+- found: 2026-12-09 04:01 | USD 750.0-1500.0 fixed | bids: 18
+- skills: Legal, Contracts, Legal Research, Property Law, Litigation, Legal Assistance
+- url: https://www.freelancer.com/projects/contracts/Legal-Form-Preparation-for-Court
+- I need assistance with legal forms for a court case involving a former trustee. The case is related 
+
+## F3946 Roofing Local Citation SEO Submissions
+- found: 2026-12-09 04:01 | USD 10.0-30.0 fixed | bids: 21
+- skills: Internet Marketing, Link Building, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Roofing-Local-Citation-SEO-Submissions
+- I need local map and citation listings created for my roofing website to support Search Engine Optim
+
+## F3945 Handheld Ultrasonic Directional Speaker
+- found: 2026-12-09 04:01 | USD 10.0-30.0 fixed | bids: 9
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Product Design, Acoustical Engineering
+- url: https://www.freelancer.com/projects/audio-engineering/Handheld-Ultrasonic-Directional-Speaker
+- I need a handheld parametric ultrasonic sound gun that modulates audio onto an approximately 40 kHz 
+
+## F3944 Resize EPS File to Spec
+- found: 2026-12-09 04:01 | AUD 10.0-30.0 fixed | bids: 60
+- skills: Illustrator, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Resize-EPS-File-Spec
+- I need an EPS file resized to exact dimensions. Requirements: - Resize the entire design to specif
+
+## F3943 Boost Bubble Tea Google Maps Rankings
+- found: 2026-12-09 04:01 | USD 250.0-750.0 fixed | bids: 56
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Boost-Bubble-Tea-Google-Maps
+- We are Honey Talk, a bubble tea, specialty matcha, and coffee shop located in Fort Worth, Texas, USA
+
+## F3942 STAR Boost Google Business Profile Visibility
+- found: 2026-12-09 04:01 | GBP 10.0-100.0 fixed | bids: 63
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Google Maps API, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Boost-Google-Business-Profile-Visibility
+- I need to improve my Google Business Profile visibility in Google Search and Maps across a wider reg
+
+## F3941 STAR Dynamic Website Monitoring Scraper
+- found: 2026-12-09 04:01 | USD 20.0-100.0 fixed | bids: 124
+- skills: Python, Web Scraping, Typescript, Automation, Database Management, Data Collection
+- url: https://www.freelancer.com/projects/database-management/Dynamic-Website-Monitoring-Scraper
+- I need a Python-based web scraping solution to monitor websites for changes or updates. The scraper 
 
 ## F3940 General Assistant for Business Growth in Brazil
 - found: 2026-12-09 03:02 | USD 30.0-250.0 fixed | bids: 8
@@ -5826,33 +5886,3 @@ updated: 2026-12-09 03:02 Istanbul
 - skills: Data Entry, Customer Support, Cloud Computing, CRM, Phone Support, Customer Service
 - url: https://www.freelancer.com/projects/customer-service/Client-Call-Support-Specialist
 - I need a reliable representative who can pick up incoming calls, reply to follow-up texts, and make 
-
-## F2969 Polish Content to Native US English
-- found: 2026-12-06 03:31 | USD 2.0-35.0 hourly | bids: 26
-- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/copy-editing/Polish-Content-Native-English
-- I need fresh eyes on a document that will be read by everyday US customers. The grammar is mostly fi
-
-## F2968 Full Website Content Proofread
-- found: 2026-12-06 03:31 | USD 2.0-60.0 hourly | bids: 37
-- skills: Copywriting, Proofreading, Editing, Article Rewriting, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-writing/Full-Website-Content-Proofread
-- I need an eagle-eyed proofreader to give my business website a complete, top-to-bottom review. Beyon
-
-## F2967 Natural Indian Beauty Product Descriptions
-- found: 2026-12-06 03:31 | INR 1250.0-2500.0 hourly | bids: 9
-- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/branding/Natural-Indian-Beauty-Product
-- I’m preparing a new line of authentic Indian beauty products and need clear, engaging product descri
-
-## F2966 Entry level article, content and blog writing task
-- found: 2026-12-06 03:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/seo-writing/Entry-level-article-content-blog
-- I need a reliable writer to produce fresh, engaging articles for publication in the health and lifes
-
-## F2965 Dubai-Based Sourcing & Buying Agent for Authentic Designer Perfume Wholesale
-- found: 2026-12-06 03:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Product Sourcing, Sales, Supplier Sourcing, Logistics, Inventory Management, Market Research
-- url: https://www.freelancer.com/projects/sourcing/Dubai-Based-Sourcing-Buying-Agent
-- I’m looking for someone **living in Dubai** who knows the local designer perfume wholesale market an
