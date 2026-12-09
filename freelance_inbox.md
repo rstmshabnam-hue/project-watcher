@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 18:02 Istanbul
+updated: 2026-12-09 19:01 Istanbul
+
+## F4161 Wellness Retreat PDF Design
+- found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/content-development/Wellness-Retreat-PDF-Design
+- I'm seeking a professional designer to create an exceptional PDF for my upcoming wellness retreats. 
+
+## F4160 Beginner Lecture Notes Writing
+- found: 2026-12-09 19:01 | USD 250.0-750.0 fixed | bids: 56
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/content-writing/Beginner-Lecture-Notes-Writing
+- I need clear, well-structured beginner-level lecture notes written in simple language. The content s
+
+## F4159 Indian Beauty & Fashion Article Writer
+- found: 2026-12-09 19:01 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Article Writing, Creative Writing, Content Writing, Blog Writing, SEO Writing, Fashion Writing
+- url: https://www.freelancer.com/projects/article-writing/Indian-Beauty-Fashion-Article-Writer
+- I need engaging articles on beauty tips and skincare routines for Indian women interested in traditi
+
+## F4158 Doorway Expansion with Beam Calculations
+- found: 2026-12-09 19:01 | GBP 250.0-750.0 fixed | bids: 59
+- skills: Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Regulations, Construction Management
+- url: https://www.freelancer.com/projects/building-designer/Doorway-Expansion-with-Beam-Calculations
+- Good Afternoon, I intend to remove the kitchen rear door, & window and brickwork to the right of th
+
+## F4157 Locate 1996 Criminal Court Records
+- found: 2026-12-09 19:01 | GBP 250.0-750.0 fixed | bids: 15
+- skills: Legal, Data Entry, Research, Legal Research, Legal Writing, Database Management
+- url: https://www.freelancer.com/projects/legal-assistance/Locate-Criminal-Court-Records
+- I need assistance in finding old criminal court files from 1996. Requirements: - Provide a copy of
+
+## F4156 Locate 1996 Criminal Court Records -- 2
+- found: 2026-12-09 19:01 | GBP 250.0-750.0 fixed | bids: 24
+- skills: Legal, Data Entry, Research, Legal Research, Legal Writing, Database Management
+- url: https://www.freelancer.com/projects/legal-assistance/Locate-Criminal-Court-Records-40858421
+- I need assistance in finding old criminal court files from 1996. Requirements: - Provide a copy of
+
+## F4155 LinkedIn Branding for Real Estate Expert
+- found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Facebook Marketing, Marketing, Real Estate, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/brand-management/LinkedIn-Branding-for-Real-Estate
+- I need help managing and improving my LinkedIn presence with a strong understanding of the real esta
+
+## F4154 Home-Based Fashion Models -- 2
+- found: 2026-12-09 19:01 | USD 250.0-750.0 fixed | bids: 7
+- skills: Graphic Design, Photography, Data Entry, Photoshop, Fashion Modeling
+- url: https://www.freelancer.com/projects/graphic-design/Home-Based-Fashion-Models-40858462
+- we need female models to photograph casual everyday dresses from home. we will send the dresses and 
+
+## F4153 Experienced India CA: review and file belated ITR-3 (FY 2025-26)
+- found: 2026-12-09 19:01 | INR 7000.0-10000.0 fixed | bids: 1
+- skills: Accounting, Tax Law, Tax Compliance, Tax Reporting, Tax Preparation
+- url: https://www.freelancer.com/projects/tax-preparation/Experienced-India-review-file-belated
+- I need a qualified and experienced Indian Chartered Accountant to review and file my belated ITR-3 f
+
+## F4152 STAR Lead Generation for Home Interiors in Bangalore
+- found: 2026-12-09 19:01 | INR 18750.0-37500.0 fixed | bids: 7
+- skills: Data Entry, Research, Excel, Leads, Internet Research
+- url: https://www.freelancer.com/projects/data-entry/Lead-Generation-for-Home-Interiors
+- I am looking for fresh, qualified homeowner leads for home interior projects in Bangalore, particula
+
+## F4151 Entry-Level SEO Blog Writers Needed
+- found: 2026-12-09 19:01 | USD 8.0-15.0 hourly | bids: 57
+- skills: Copywriting, Data Processing, Data Entry, Article Writing, Research Writing, Word
+- url: https://www.freelancer.com/projects/seo-writing/Entry-Level-SEO-Blog-Writers
+- I need entry-level content writers to create engaging blog posts for a website in the business and m
+
+## F4150 Sustainable Apartment Design and CAD Package
+- found: 2026-12-09 19:01 | USD 10.0-2500.0 fixed | bids: 15
+- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Interior Design, Building Design
+- url: https://www.freelancer.com/projects/building-designer/Sustainable-Apartment-Design-CAD-Package
+- Advanced Apartment Building Design | Sustainable Architecture, Environmental Analysis & AutoCAD Draf
+
+## F4149 Residential Masterplan and Site Layout Design
+- found: 2026-12-09 19:01 | USD 10.0-1200.0 fixed | bids: 14
+- skills: Building Architecture, Home Design, Structural Engineering, AutoCAD, Interior Design, AutoCAD Architecture
+- url: https://www.freelancer.com/projects/urban-planning/Residential-Masterplan-Site-Layout
+- Residential Masterplanning & Urban Planning | Site Development, Land Use Planning & Housing Layout D
+
+## F4148 STAR IICS CAI Chatbot Developer
+- found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Chatbot, API Integration, AI Chatbot Development, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-chatbot-development/IICS-CAI-Chatbot-Developer
+- I need an experienced IICS CAI developer to connect to external api and send the response back , res
 
 ## F4147 HOT STAR Bimbingan Microsoft PowerPoint Dasar
 - found: 2026-12-09 18:02 | USD 30.0-250.0 fixed | bids: 3
