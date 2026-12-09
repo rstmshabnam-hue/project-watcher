@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 11:31 Istanbul
+updated: 2026-12-09 13:31 Istanbul
+
+## J740 Sales Consultant
+- Enexion Group A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4497937805
+
+## J739 Kurumsal Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4497950061
+
+## J738 Business Development & Sales Executive – Digital Services, Life Sciences
+- CONVAL group | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4478254938
+
+## J737 Satış Sorumlusu
+- Kanat Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4497428257
+
+## J736 Export Executive (Asian side)
+- Altıparmak Gıda | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4497932664
+
+## J735 Satış Uzmanı
+- BMS Beton Makine Servis LTD.STI. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4454627628
+
+## J734 Corporate Partnerships And Business Development Manager
+- UNICEF Türkiye Milli Komitesi | Turkish National Committee | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
+- url: https://www.linkedin.com/jobs/view/4497938477
 
 ## J733 Export Sales Executive (Asian side)
 - Besler | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
@@ -1172,31 +1200,3 @@ updated: 2026-12-09 11:31 Istanbul
 ## J441 Dijital Pazarlama Uzmanı
 - Blabro | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
 - url: https://www.linkedin.com/jobs/view/4495766307
-
-## J440 Yapay Zekâ Destekli Dijital Pazarlama ve Büyüme Uzmanı
-- Delta Mobilya | Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
-- url: https://www.linkedin.com/jobs/view/4495736854
-
-## J439 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 03:01
-- url: https://www.linkedin.com/jobs/view/4495750145
-
-## J438 Order Management Specialist (Disability role)
-- Hitachi Energy | Istanbul, Türkiye | LinkedIn | found 2026-12-04 03:01
-- url: https://www.linkedin.com/jobs/view/4427194961
-
-## J437 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 03:01
-- url: https://www.linkedin.com/jobs/view/4495739664
-
-## J436 Coffee Trader
-- Louis Dreyfus Company | Istanbul, Türkiye | LinkedIn | found 2026-12-03 23:01
-- url: https://www.linkedin.com/jobs/view/4488506868
-
-## J435 Account Manager - 2027 Start
-- TikTok | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4489019421
-
-## J434 Home Appliance Account Manager - Turkey
-- Molex | Türkiye | LinkedIn remote | found 2026-12-03 21:01
-- url: https://www.linkedin.com/jobs/view/4488696731
