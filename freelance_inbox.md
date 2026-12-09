@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 23:01 Istanbul
+updated: 2026-12-10 00:02 Istanbul
+
+## F4222 Launch US TikTok Shop Listings
+- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 35
+- skills: SEO, eCommerce, Shopify, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Launch-TikTok-Shop-Listings
+- I need help setting up our US TikTok Shop and creating product listings for our company’s home, kitc
+
+## F4221 Altium Schematic to production board + simulations
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 17
+- skills: Electronics, Electrical Engineering, PCB Layout, Thermal Analysis, Altium Designer, Audio Engineering
+- url: https://www.freelancer.com/projects/electronics/Altium-Schematic-production-board
+- We are looking for a skilled Hardware & PCB Design Engineer (Altium Designer) to audit, optimize, an
+
+## F4220 Semi-Professional Club Headshots
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 85
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Semi-Professional-Club-Headshots
+- I need semi-professional headshots for our club members. Requirements: - Style: Semi-professional 
+
+## F4219 Add Products to US TikTok Shop
+- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 26
+- skills: SEO, eCommerce, Inventory Management, Product Management, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Add-Products-TikTok-Shop
+- I need to add our home, electronics, or other general products to a US TikTok Shop account already a
+
+## F4218 Hip Hop/Rap Brand Awareness Campaign
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 53
+- skills: Graphic Design, Facebook Marketing, Marketing, Advertising, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/graphic-design/Hip-Hop-Rap-Brand-Awareness
+- I'm looking for a creative marketing specialist to help build brand awareness for my hip hop/rap pro
+
+## F4217 Indeed Employer Account Holder
+- found: 2026-12-10 00:02 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: SEO, Advertising, Human Resources, Recruitment, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Support
+- We are looking for a freelancer who has an active Indeed Employer Account and can independently publ
+
+## F4216 Upgrade Four LinkedIn Profiles
+- found: 2026-12-10 00:02 | AUD 10.0-30.0 fixed | bids: 27
+- skills: Copywriting, SEO, Marketing, Branding, Linkedin, Content Writing
+- url: https://www.freelancer.com/projects/linkedin/Upgrade-Four-LinkedIn-Profiles
+- I need four (4) LinkedIn profiles professionally upgraded to help generate more client inquiries and
+
+## F4215 Research Collaborator Needed --- 01 -- 2
+- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 2
+- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
+- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40858786
+- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
+
+## F4214 Find UK Rent-to-Rent Investors
+- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 6
+- skills: Research, Sales, Web Search, Market Research, Real Estate, Property Management
+- url: https://www.freelancer.com/projects/lead-generation/Find-Rent-Rent-Investors
+- I need help identifying and contacting UK-based investors for a range of rent-to-rent property oppor
+
+## F4213 Family Photo Photoshop
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 109
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Family-Photo-Photoshop-40858795
+- I need a photo of my son added to an existing photo of my parents and grandparents. Requirements: 
+
+## F4212 Drive Sacramento Event Ticket Sales
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 28
+- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-Sacramento-Event-Ticket-Sales
+- I need a Facebook and Instagram advertising campaign to promote a weekly spiritual, educational, and
+
+## F4211 STAR Shopify Store for US Currency
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 239
+- skills: Website Design, HTML, Product Management, Shopify Templates, Shopify, Shopify Development
+- url: https://www.freelancer.com/projects/web-design/Shopify-Store-for-Rare-Coins
+- I need a Shopify website built to sell collectible old currency and coins online. The store should f
+
+## F4210 Secure My Debian SSH Server
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 43
+- skills: System Admin, Linux, Ubuntu, Debian, Penetration Testing, Network Security
+- url: https://www.freelancer.com/projects/security-auditing/Secure-Debian-SSH-Server
+- I own the Linux server and want an authorized security assessment focused on my SSH login setup. The
+
+## F4209 How-To Blog Articles for Professionals
+- found: 2026-12-10 00:02 | USD 250.0-750.0 fixed | bids: 13
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/How-Blog-Articles-for-Professionals
+- I need helpful how-to blog articles created for experienced professionals. The content should focus 
+
+## F4208 Business Contact Research Needed
+- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 27
+- skills: Data Entry, Research, Web Search, Internet Research, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Business-Contact-Research-Needed
+- I need support with research and data entry focused on finding accurate business contact details acr
+
+## F4207 Affordable SEO Audit and Optimization
+- found: 2026-12-10 00:02 | INR 400.0-750.0 hourly | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
+- url: https://www.freelancer.com/projects/vite/Affordable-SEO-Audit-Optimization
+- Looking for an Affordable SEO Freelancer – Price Quote Required Hi, I am looking for a beginner or
+
+## F4206 STAR Partnership Financial Records Retrieval
+- found: 2026-12-10 00:02 | USD 250.0-750.0 fixed | bids: 34
+- skills: Data Entry, Accounting, Excel, Finance, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/financial-analysis/Partnership-Financial-Records-Retrieval
+- I need assistance in obtaining specific partnership financial records for review. Required Records
+
+## F4205 STAR Integraciòn API Nextcloud
+- found: 2026-12-10 00:02 | EUR 8.0-30.0 fixed | bids: 53
+- skills: Python, Project Management, Technical Writing, Django, Software Architecture, Agile Development
+- url: https://www.freelancer.com/projects/documentation/Integraci-API-Nextcloud
+- Tengo un proyecto ya publicado y funcional, deseo agregar algunas integraciones a través de API Next
 
 ## F4204 Partnership Dissolution Assistance
 - found: 2026-12-09 23:01 | USD 250.0-750.0 fixed | bids: 35
@@ -5982,81 +6090,3 @@ updated: 2026-12-09 23:01 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Advertisement Design, Social Media Marketing
 - url: https://www.freelancer.com/projects/advertisement-design/High-Impact-Clothing-Sale
 - I am launching a limited-time promotion for my clothing brand and need a social media advertisement 
-
-## F3207 Laundry Pod Formula & Manufacturing SOP
-- found: 2026-12-06 23:01 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Manufacturing, Report Writing, Chemical Engineering, Research Writing, Market Research, Technical Documentation
-- url: https://www.freelancer.com/projects/manufacturing/Laundry-Pod-Formula-Manufacturing-SOP
-- Looking for Laundry Pod Formula & Complete Manufacturing SOP We are HYDR, an Indian home-care brand
-
-## F3206 US English Proofreading and Editing
-- found: 2026-12-06 23:01 | USD 2.0-70.0 hourly | bids: 23
-- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/English-Proofreading-Editing
-- I need a US-based proofreader to fully edit written content in US English. The work should go beyond
-
-## F3205 Photo Editing: Group Enhancement
-- found: 2026-12-06 23:01 | USD 10.0-30.0 fixed | bids: 49
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Group-Enhancement
-- I need a photo edited to enhance a group. Requirements: - Remove extra people from the sides. - Ap
-
-## F3204 Photo Editing: Group Enhancement -- 2
-- found: 2026-12-06 23:01 | USD 10.0-30.0 fixed | bids: 65
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Group-Enhancement-40853404
-- I need a photo edited to enhance a group. Requirements: - Remove extra people from the sides. - Ap
-
-## F3203 STAR Manchester Part-Time Job Application Support
-- found: 2026-12-06 23:01 | USD 30.0-250.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Research, Excel, Recruitment, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Manchester-Part-Time-Job-Application
-- I need help finding and applying for suitable part-time jobs in Manchester around my university sche
-
-## F3202 Developmental Editor for Two Books
-- found: 2026-12-06 23:01 | INR 600.0-2000.0 fixed | bids: 7
-- skills: Proofreading, Publishing, Research Writing, Personal Development, Creative Writing, Copy Editing
-- url: https://www.freelancer.com/projects/content-development/Developmental-Editor-for-Two-Books
-- I am preparing my first two non-fiction books for publication and need big-picture editorial feedbac
-
-## F3201 Website Research and Feature Testing
-- found: 2026-12-06 23:01 | SGD 12.0-30.0 fixed | bids: 39
-- skills: Website Design, Research, User Interface / IA, Website Testing, Usability Testing, Competitor Analysis
-- url: https://www.freelancer.com/projects/usability-testing/Website-Research-Feature-Testing
-- I need a small research and testing project completed for a website. Please assess how easy the webs
-
-## F3200 USA-to-Germany Letter Forwarding
-- found: 2026-12-06 23:01 | USD 30.0-250.0 fixed | bids: 0
-- skills: Logistics, International Shipping
-- url: https://www.freelancer.com/projects/international-shipping/USA-Germany-Letter-Forwarding
-- I need a dependable person in the USA to receive occasional personal letters at their address and fo
-
-## F3199 NBFC Cybersecurity Audit Readiness Coordinator
-- found: 2026-12-06 23:01 | INR 1250.0-2500.0 hourly | bids: 1
-- skills: Security, Data Protection
-- url: https://www.freelancer.com/projects/data-protection/NBFC-Cybersecurity-Audit-Readiness
-- Summary About the company Brahma Leasing and Finance Pvt. Ltd. is an NBFC in India seeking a part-ti
-
-## F3198 Remote Device Testing Assistants Needed -- 3
-- found: 2026-12-06 23:01 | USD 250.0-750.0 fixed | bids: 8
-- skills: Data Entry, Testing / QA, Virtual Assistant, Business Plans, Software Testing, Word
-- url: https://www.freelancer.com/projects/data-entry/Remote-Device-Testing-Assistants-Needed-40853452
-- # Remote Device Testing Assistant **Job Type:** Freelance / Part-Time **Work Arrangement:** Remot
-
-## F3197 Real Estate Auction MVP
-- found: 2026-12-06 23:01 | INR 1500.0-12500.0 fixed | bids: 40
-- skills: Web Development, Full Stack Development, MVP Development
-- url: https://www.freelancer.com/projects/web-development/Real-Estate-Auction-MVP
-- PROJECT PROMPT: INDIA REAL ESTATE AUCTION WEBSITE MVP Act as an experienced full-stack developer an
-
-## F3196 STAR Analisis Data Survei Pelanggan
-- found: 2026-12-06 23:01 | USD 50.0-? hourly | bids: 6
-- skills: Data Processing, Data Entry, Excel, Data Analytics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Analisis-Data-Survei-Pelanggan-40853406
-- Saya membutuhkan analisis data pelanggan atau survei yang berasal dari Google Forms atau platform su
-
-## F3195 High-Quality CBD Guest Posts on Niche-Relevant Authority Sites (Men's Journal, 420times, etc.)
-- found: 2026-12-06 23:01 | INR 37500.0-75000.0 fixed | bids: 5
-- skills: Copywriting, Internet Marketing, SEO, Link Building, Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/High-Quality-CBD-Guest-Posts
-- Looking for high-quality guest post placements for CBD brands on highly relevant, niche-authority we
