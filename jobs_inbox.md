@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 15:31 Istanbul
+updated: 2026-12-09 17:31 Istanbul
+
+## J753 Turkey Technology Support
+- Barclays | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
+- url: https://www.linkedin.com/jobs/view/4477780515
+
+## J752 Persian Sales Specialist
+- TURADENT AĞIZ VE DİŞ SAĞLIĞI MERKEZİ | Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
+- url: https://www.linkedin.com/jobs/view/4497987043
+
+## J751 Senior Sales Specialist - Polyurethanes Raw Materials
+- KTM | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
+- url: https://www.linkedin.com/jobs/view/4497967516
+
+## J750 Technical Sales Specialist
+- ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
+- url: https://www.linkedin.com/jobs/view/4497970642
+
+## J749 Ulusal Ev Dışı Tüketim Satış Yöneticisi
+- Lactalis Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
+- url: https://www.linkedin.com/jobs/view/4497977108
 
 ## J748 İş Geliştirme & Satış Uzmanı
 - Olasılık Labs | Nişantaşı, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 15:31
@@ -1180,23 +1200,3 @@ updated: 2026-12-09 15:31 Istanbul
 ## J454 Regional Sales Manager - Fleet Solutions
 - Continental | Greater Istanbul | LinkedIn | found 2026-12-04 13:01
 - url: https://www.linkedin.com/jobs/view/4486256026
-
-## J453 Lesiure Sales Manager - Hilton Istanbul Bosphorus
-- Hilton | Greater Istanbul | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4490329360
-
-## J452 Senior Sales Executive (Banking & Financial Services)
-- VeriPark | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4497510075
-
-## J451 Performance Marketing Senior Specialist
-- MediaMarkt Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4495787097
-
-## J450 Satış ve Pazarlama Uzmanı
-- Mor Yapım Reklam Ajansı | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4495777729
-
-## J449 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4495792081

@@ -911,62 +911,20 @@
 "li:4497938488": 1796819466,
 "li:4500265368": 1796819466,
 "li:4497961364": 1796819466,
-"li:4497964224": 1796819466
+"li:4497964224": 1796819466,
+"li:4497977108": 1796826669,
+"li:4497965918": 1796826669,
+"li:4497970642": 1796826669,
+"li:4497967516": 1796826669,
+"li:4497987043": 1796826669,
+"li:4500291163": 1796826669,
+"li:4497977417": 1796826669,
+"li:4477780515": 1796826669
 },
-"counter": 748,
-"last_run": 1796819466.9229188,
+"counter": 753,
+"last_run": 1796826669.0958169,
 "initialized": true,
 "sent": [
-{
-"num": "J449",
-"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495792081",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796371274,
-"asian": true
-},
-{
-"num": "J450",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Mor Yapım Reklam Ajansı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495777729",
-"location": "Umraniye, Istanbul, Türkiye",
-"t": 1796371274,
-"asian": false
-},
-{
-"num": "J451",
-"title": "Performance Marketing Senior Specialist",
-"company": "MediaMarkt Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495787097",
-"location": "Istanbul, Türkiye",
-"t": 1796371274,
-"asian": false
-},
-{
-"num": "J452",
-"title": "Senior Sales Executive (Banking & Financial Services)",
-"company": "VeriPark",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497510075",
-"location": "Istanbul, Türkiye",
-"t": 1796371274,
-"asian": false
-},
-{
-"num": "J453",
-"title": "Lesiure Sales Manager - Hilton Istanbul Bosphorus",
-"company": "Hilton",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490329360",
-"location": "Greater Istanbul",
-"t": 1796378484,
-"asian": false
-},
 {
 "num": "J454",
 "title": "Regional Sales Manager - Fleet Solutions",
@@ -3915,6 +3873,56 @@
 "url": "https://www.linkedin.com/jobs/view/4497964224",
 "location": "Nişantaşı, Istanbul, Türkiye",
 "t": 1796819466,
+"asian": false
+},
+{
+"num": "J749",
+"title": "Ulusal Ev Dışı Tüketim Satış Yöneticisi",
+"company": "Lactalis Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497977108",
+"location": "Istanbul, Türkiye",
+"t": 1796826669,
+"asian": false
+},
+{
+"num": "J750",
+"title": "Technical Sales Specialist",
+"company": "ELECTRA IC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497970642",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796826669,
+"asian": false
+},
+{
+"num": "J751",
+"title": "Senior Sales Specialist - Polyurethanes Raw Materials",
+"company": "KTM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497967516",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796826669,
+"asian": false
+},
+{
+"num": "J752",
+"title": "Persian Sales Specialist",
+"company": "TURADENT AĞIZ VE DİŞ SAĞLIĞI MERKEZİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497987043",
+"location": "Istanbul, Türkiye",
+"t": 1796826669,
+"asian": false
+},
+{
+"num": "J753",
+"title": "Turkey Technology Support",
+"company": "Barclays",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477780515",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796826669,
 "asian": false
 }
 ]
