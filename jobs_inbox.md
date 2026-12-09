@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 23:31 Istanbul
+updated: 2026-12-10 01:31 Istanbul
 
 ## J774 Senior Patisserie Chef - Innovation Center
 - Puratos | Greater Istanbul | LinkedIn | found 2026-12-09 23:31
