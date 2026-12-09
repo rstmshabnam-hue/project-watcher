@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 19:31 Istanbul
+updated: 2026-12-09 21:31 Istanbul
+
+## J772 Meta Ads Executive - Türkiye
+- Growth Agency | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4499372517
+
+## J771 Satış ve İş Geliştirme Destek Uzmanı
+- Mplus | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4500286656
+
+## J770 Operations & Back Office Specialist
+- LIQUI MOLY Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4497946071
+
+## J769 SF Pricing&Tender Management Specialist
+- Hellmann Worldwide Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4494045074
+
+## J768 Sales Support Specialist
+- SilkarStone | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4497965575
+
+## J767 Busines Development (Sales Operations) Associate
+- SC Johnson | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4497997810
+
+## J766 International Sales & Operations Specialist
+- PLC Merkezi Elektronik Otomasyon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/3932584910
+
+## J765 İş Ortakları Gelişim Yöneticisi
+- TeamSystem Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
+- url: https://www.linkedin.com/jobs/view/4498179007
 
 ## J764 B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı
 - Meal Box | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
@@ -1168,35 +1200,3 @@ updated: 2026-12-09 19:31 Istanbul
 ## J473 Sales Manager
 - Omterra | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 17:01
 - url: https://www.linkedin.com/jobs/view/4497529217
-
-## J472 Satış ve İş Geliştirme Grup Müdürü
-- ManpowerGroup Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-04 17:01
-- url: https://www.linkedin.com/jobs/view/4496108468
-
-## J471 Service Sales Account Manager
-- Siemens | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4489260989
-
-## J470 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4495799497
-
-## J469 B2B Customer Growth Lead
-- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4495793784
-
-## J468 E-Ticaret ve Dijital Pazarlama Uzmanı (Asian side)
-- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4495783786
-
-## J467 Dijital Pazarlama Uzmanı (Google Ads & Meta Ads)
-- Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4496100154
-
-## J466 Performance Marketing Specialist (Google, TikTok, X)
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4495779887
-
-## J465 Senior Distribution and e-Commerce Field Sales Representative
-- Schneider Electric | Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4486267528

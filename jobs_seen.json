@@ -930,92 +930,21 @@
 "li:4497978909": 1796833869,
 "li:4497963703": 1796833869,
 "li:4500297635": 1796833869,
-"li:4497988218": 1796833869
+"li:4497988218": 1796833869,
+"li:4498179007": 1796841067,
+"li:3932584910": 1796841067,
+"li:4497997810": 1796841067,
+"li:4497965575": 1796841067,
+"li:4494045074": 1796841067,
+"li:4497946071": 1796841067,
+"li:4500286656": 1796841067,
+"li:4499371632": 1796841067,
+"li:4499372517": 1796841067
 },
-"counter": 764,
-"last_run": 1796833869.3004677,
+"counter": 772,
+"last_run": 1796841067.073472,
 "initialized": true,
 "sent": [
-{
-"num": "J465",
-"title": "Senior Distribution and e-Commerce Field Sales Representative",
-"company": "Schneider Electric",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486267528",
-"location": "Istanbul, Türkiye",
-"t": 1796385680,
-"asian": false
-},
-{
-"num": "J466",
-"title": "Performance Marketing Specialist (Google, TikTok, X)",
-"company": "MEDISERA HEALTH TECHNOLOGY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495779887",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796385680,
-"asian": false
-},
-{
-"num": "J467",
-"title": "Dijital Pazarlama Uzmanı (Google Ads & Meta Ads)",
-"company": "Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496100154",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1796385680,
-"asian": false
-},
-{
-"num": "J468",
-"title": "E-Ticaret ve Dijital Pazarlama Uzmanı",
-"company": "DS V-LINE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495783786",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1796385680,
-"asian": true
-},
-{
-"num": "J469",
-"title": "B2B Customer Growth Lead",
-"company": "Pluxee Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495793784",
-"location": "Istanbul, Türkiye",
-"t": 1796385680,
-"asian": false
-},
-{
-"num": "J470",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495799497",
-"location": "Greater Istanbul",
-"t": 1796385680,
-"asian": false
-},
-{
-"num": "J471",
-"title": "Service Sales Account Manager",
-"company": "Siemens",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4489260989",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796385680,
-"asian": false
-},
-{
-"num": "J472",
-"title": "Satış ve İş Geliştirme Grup Müdürü",
-"company": "ManpowerGroup Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496108468",
-"location": "Istanbul, Türkiye",
-"t": 1796392881,
-"asian": false
-},
 {
 "num": "J473",
 "title": "Sales Manager",
@@ -3934,6 +3863,86 @@
 "url": "https://www.linkedin.com/jobs/view/4497988218",
 "location": "Istanbul, Türkiye",
 "t": 1796833869,
+"asian": false
+},
+{
+"num": "J765",
+"title": "İş Ortakları Gelişim Yöneticisi",
+"company": "TeamSystem Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498179007",
+"location": "Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J766",
+"title": "International Sales & Operations Specialist",
+"company": "PLC Merkezi Elektronik Otomasyon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/3932584910",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J767",
+"title": "Busines Development (Sales Operations) Associate",
+"company": "SC Johnson",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497997810",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J768",
+"title": "Sales Support Specialist",
+"company": "SilkarStone",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497965575",
+"location": "Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J769",
+"title": "SF Pricing&Tender Management Specialist",
+"company": "Hellmann Worldwide Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494045074",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J770",
+"title": "Operations & Back Office Specialist",
+"company": "LIQUI MOLY Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497946071",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J771",
+"title": "Satış ve İş Geliştirme Destek Uzmanı",
+"company": "Mplus",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500286656",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1796841067,
+"asian": false
+},
+{
+"num": "J772",
+"title": "Meta Ads Executive - Türkiye",
+"company": "Growth Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499372517",
+"location": "Istanbul, Türkiye",
+"t": 1796841067,
 "asian": false
 }
 ]
