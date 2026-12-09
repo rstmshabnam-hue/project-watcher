@@ -879,42 +879,17 @@
 "li:4497403676": 1796783461,
 "li:4494819433": 1796783461,
 "li:4499087263": 1796790663,
-"li:4499096181": 1796790663
+"li:4499096181": 1796790663,
+"li:4487142869": 1796797864,
+"li:4497922430": 1796797864,
+"li:4488517734": 1796797864,
+"li:4481143152": 1796797864,
+"li:4499821786": 1796797864
 },
-"counter": 719,
-"last_run": 1796790663.110484,
+"counter": 722,
+"last_run": 1796797864.4834244,
 "initialized": true,
 "sent": [
-{
-"num": "J420",
-"title": "Ağ ve Altyapı Uzmanı",
-"company": "PayTR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497182692",
-"location": "Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
-{
-"num": "J421",
-"title": "Bölge Müdürü - İstanbul Avrupa(Kardiyometabolik)",
-"company": "Santa Farma Pharmaceuticals",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495480622",
-"location": "Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
-{
-"num": "J422",
-"title": "Senior Specialist, Senior Financial Controller",
-"company": "Pandora",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495487224",
-"location": "Greater Istanbul",
-"t": 1796306486,
-"asian": false
-},
 {
 "num": "J423",
 "title": "General Manager",
@@ -3883,6 +3858,36 @@
 "url": "https://www.linkedin.com/jobs/view/4499096181",
 "location": "Greater Istanbul",
 "t": 1796790663,
+"asian": false
+},
+{
+"num": "J720",
+"title": "Kıdemli Satış Yöneticisi",
+"company": "Turkcell Global Bilgi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487142869",
+"location": "Beyoğlu, Istanbul, Türkiye",
+"t": 1796797864,
+"asian": false
+},
+{
+"num": "J721",
+"title": "Performance Marketing Specialist",
+"company": "PlufDigital - Digital Growth Partner",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497922430",
+"location": "Istanbul, Türkiye",
+"t": 1796797864,
+"asian": false
+},
+{
+"num": "J722",
+"title": "Dijital Marka Yöneticisi",
+"company": "Beymen Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4488517734",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1796797864,
 "asian": false
 }
 ]

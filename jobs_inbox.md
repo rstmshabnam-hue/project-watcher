@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 07:31 Istanbul
+updated: 2026-12-09 09:31 Istanbul
+
+## J722 Dijital Marka Yöneticisi
+- Beymen Group | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
+- url: https://www.linkedin.com/jobs/view/4488517734
+
+## J721 Performance Marketing Specialist
+- PlufDigital - Digital Growth Partner | Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
+- url: https://www.linkedin.com/jobs/view/4497922430
+
+## J720 Kıdemli Satış Yöneticisi
+- Turkcell Global Bilgi | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
+- url: https://www.linkedin.com/jobs/view/4487142869
 
 ## J719 Team Manager Istanbul
 - Prada | Greater Istanbul | LinkedIn | found 2026-12-09 07:31
@@ -1188,15 +1200,3 @@ updated: 2026-12-09 07:31 Istanbul
 ## J423 General Manager
 - Fever | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4488266241
-
-## J422 Senior Specialist, Senior Financial Controller
-- Pandora | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495487224
-
-## J421 Bölge Müdürü - İstanbul Avrupa(Kardiyometabolik)
-- Santa Farma Pharmaceuticals | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495480622
-
-## J420 Ağ ve Altyapı Uzmanı
-- PayTR | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4497182692
