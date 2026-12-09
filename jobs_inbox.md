@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 05:31 Istanbul
+updated: 2026-12-09 07:31 Istanbul
+
+## J719 Team Manager Istanbul
+- Prada | Greater Istanbul | LinkedIn | found 2026-12-09 07:31
+- url: https://www.linkedin.com/jobs/view/4499096181
+
+## J718 Sales Manager
+- Sangfor Technologies | Istanbul, Türkiye | LinkedIn | found 2026-12-09 07:31
+- url: https://www.linkedin.com/jobs/view/4499087263
 
 ## J717 Export Sales Executive
 - Adecco | Kocaeli, Türkiye | LinkedIn remote | found 2026-12-09 05:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-09 05:31 Istanbul
 ## J420 Ağ ve Altyapı Uzmanı
 - PayTR | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4497182692
-
-## J419 Enterprise Architect (Asian side)
-- Aras Kargo | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495492445
-
-## J418 Market Access Manager
-- Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4495464938
