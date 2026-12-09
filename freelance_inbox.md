@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 15:01 Istanbul
+updated: 2026-12-09 16:01 Istanbul
+
+## F4112 LLP Filing Form 3 & Form 5
+- found: 2026-12-09 16:01 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Accounting, Compliance, Financial Analysis, Financial Planning, Financial Services Tax, Tax Compliance
+- url: https://www.freelancer.com/projects/accounting/LLP-Filing-Form-Form
+- The business needs a change of name and change of primary business function applications. We have th
+
+## F4111 Recruiter for Jaipur Jewelry Manufacturing
+- found: 2026-12-09 16:01 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Human Resources, Recruitment, Compensation and Benefits, Talent Acquisition, Interviewing, Performance Management
+- url: https://www.freelancer.com/projects/recruitment/Recruiter-for-Jaipur-Jewelry
+- I need recruitment support for multiple open positions at my gold and silver jewelry manufacturing s
+
+## F4110 Nigerian and Kenya Influencers needed for Website Traffic
+- found: 2026-12-09 16:01 | USD 15.0-25.0 hourly | bids: 21
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/influencer-marketing/Nigerian-Kenya-Influencers-needed-for
+- I need social media influencers to promote my website and drive relevant traffic, with priority give
+
+## F4109 Social Media Management for Events
+- found: 2026-12-09 16:01 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: Facebook Marketing, Pinterest, Social Media Marketing, Social Media Management, Instagram Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Management-for-Events-40858166
+- I need ongoing social media marketing and management for my event management business, with a focus 
+
+## F4108 Convert Handwritten Notes to Word -- 2
+- found: 2026-12-09 16:01 | INR 1250.0-2500.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/transcription/Convert-Handwritten-Notes-Word-40858179
+- I need my handwritten notes transcribed into an editable Word document. Please type the content exac
+
+## F4107 Remove Backgrounds From Photos
+- found: 2026-12-09 16:01 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Photo Editing, Background Removal
+- url: https://www.freelancer.com/projects/background-removal/Remove-Backgrounds-From-Photos
+- I need the backgrounds removed from 1 to 10 photos and replaced with full transparency. Please provi
+
+## F4106 HOT STAR Microsoft Office Installation on Mac
+- found: 2026-12-09 16:01 | USD 30.0-250.0 fixed | bids: 1
+- skills: Troubleshooting, Mac OS, Microsoft Exchange, Microsoft, Windows Server, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-office/Microsoft-Office-Installation-Mac
+- I need assistance installing Microsoft Word and Excel on my Mac computer. Ideal skills and experie
+
+## F4105 Build B2B/B2C E-Commerce Platform
+- found: 2026-12-09 16:01 | HKD 6000.0-12000.0 fixed | bids: 197
+- skills: Payment Gateway Integration, Web Design, Website Development
+- url: https://www.freelancer.com/projects/website-development/Build-Commerce-Platform
+- Website Enhancement, E-Commerce Development and Payment Gateway Integration # Project overview Th
+
+## F4104 STAR Improve AI Prediction Accuracy -- 2
+- found: 2026-12-09 16:01 | USD 10.0-30.0 fixed | bids: 28
+- skills: Machine Learning (ML), Deep Learning, AI Model Development, AI Development, AI Automation, AI Quality Assurance
+- url: https://www.freelancer.com/projects/ai-model-development/Improve-Prediction-Accuracy
+- I need help fixing and improving existing AI prediction code. The code runs, but the predictions are
+
+## F4103 STAR Comprehensive AI Adoption Strategy
+- found: 2026-12-09 16:01 | INR 250000.0-500000.0 fixed | bids: 21
+- skills: Project Management, User Interface / IA, Data Science, Machine Learning Algorithms, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-strategy/Comprehensive-Adoption-Strategy
+- I need an expert to design a complete AI strategy for my business. The project involves: - Designin
+
+## F4102 Modern Card Show Flyer Design
+- found: 2026-12-09 16:01 | USD 30.0-250.0 fixed | bids: 161
+- skills: Graphic Design, Photoshop, Illustrator, Advertising, Poster Design, Flyer Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-Card-Show-Flyer-Design
+- I'm looking for a talented designer to create a flyer for an upcoming card show. The flyer should ha
+
+## F4101 B2B Sales & Business Development – AI SaaS Product
+- found: 2026-12-09 16:01 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Sales, Account Management, Sales Management, Lead Generation, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/business-development/Sales-Business-Development-SaaS-Product
+- I’m looking for an experienced B2B sales professional to help grow Intuvora, an AI-powered Sales Age
 
 ## F4100 Manage Shopify Store and Meta Ads
 - found: 2026-12-09 15:01 | USD 10.0-30.0 fixed | bids: 41
@@ -5916,87 +5988,3 @@ updated: 2026-12-09 15:01 Istanbul
 - skills: Python, CRM, Database Administration, Email Developer, B2B Marketing, API Integration
 - url: https://www.freelancer.com/projects/n8n/Build-self-powered-customer-acquisition
 - We are a B2B export company focusing on overseas markets. We want to build our **in‑house full‑chain
-
-## F3114 Illinois Pre-Employment Vetting
-- found: 2026-12-06 15:33 | USD 10.0-30.0 fixed | bids: 0
-- skills: Website Design, Graphic Design, Photography, Data Processing, Data Entry, Database Administration
-- url: https://www.freelancer.com/projects/photography/Illinois-Pre-Employment-Vetting
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
-
-## F3113 Engaging Content Writing
-- found: 2026-12-06 15:33 | USD 15.0-25.0 hourly | bids: 50
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Engaging-Content-Writing
-- I need clear, engaging written content that is well structured, easy to read, and suited to my brand
-
-## F3112 Pencil Sketch of Dad’s Legacy
-- found: 2026-12-06 15:33 | USD 250.0-750.0 fixed | bids: 56
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Sketching
-- url: https://www.freelancer.com/projects/2d-drawing/Pencil-Sketch-Dad-Legacy
-- I’d like a detailed pencil-sketched portrait capturing my dad, an equine veterinarian, actively trea
-
-## F3111 STAR Convert Simple PDFs to Text
-- found: 2026-12-06 15:33 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Entry, Excel, PDF, Word, Data Management, Document Checking
-- url: https://www.freelancer.com/projects/text-recognition/Convert-Simple-PDFs-Text
-- I need simple text-based PDF documents accurately converted into plain text files. Please preserve t
-
-## F3110 Find and Close B2B Clients | Booking Systems and Custom Software | 10% Commission ( US, UK, EU, AUS, Middle East )
-- found: 2026-12-06 15:33 | USD 250.0-750.0 fixed | bids: 5
-- skills: Sales, Market Research, Sales Promotion, Account Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Find-Close-Clients-Booking-Systems
-- We are hiring a sales partner to bring in and close projects for booking systems, custom software or
-
-## F3109 Healthcare Operations Management System
-- found: 2026-12-06 15:33 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Project Management, Business Analysis, Inventory Management, Software Development, Business Intelligence, Web Development
-- url: https://www.freelancer.com/projects/web-development/Healthcare-Operations-Management-System
-- I need a web-based operations management system for a healthcare products supplier serving clinics a
-
-## F3108 Hand Wash & Dishwash Formulation Expert, Shower Gel
-- found: 2026-12-06 15:33 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Manufacturing, Chemical Engineering, Product Design, Market Research, Consumer Products, Research and Development
-- url: https://www.freelancer.com/projects/chemical-engineering/Hand-Wash-Dishwash-Formulation-Expert
-- I need professional formulation support for Spark Clean Solutions, with the initial focus on hand wa
-
-## F3107 Convert Research Notes to Word
-- found: 2026-12-06 15:33 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Entry, Proofreading, Technical Writing, Editing, Transcription, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Research-Notes-Word
-- I need handwritten research notes or schoolwork converted accurately into an editable Microsoft Word
-
-## F3106 Convert Handwritten PDFs to Word
-- found: 2026-12-06 15:33 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Convert-Handwritten-PDFs-Word
-- I need handwritten notes from PDF files accurately typed into a Word document. The handwriting is mo
-
-## F3105 STAR Promote Instagram and WhatsApp Channel
-- found: 2026-12-06 15:33 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Promote-Instagram-WhatsApp-Channel
-- I want to promote my Instagram account and WhatsApp channel to build awareness for my brand or perso
-
-## F3104 Tech Product Copywriting Needed
-- found: 2026-12-06 15:33 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Technical Writing, Editing, Article Writing, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Tech-Product-Copywriting-Needed
-- I need clear, engaging product descriptions and sales copy for technology and electronics products. 
-
-## F3103 STAR Analisis Tren Data Campuran - 06/12/2026 07:00 EST
-- found: 2026-12-06 15:33 | USD 15.0-25.0 hourly | bids: 6
-- skills: Python, Data Processing, Excel, SQL, SAS, Data Analytics
-- url: https://www.freelancer.com/projects/data-analysis/Analisis-Tren-Data-Campuran-EST
-- Saya memiliki kumpulan data campuran yang tersimpan di sebuah database dan ingin mengetahui pola ser
-
-## F3102 Cyprus Services Marketplace Platform Development
-- found: 2026-12-06 15:33 | EUR 6.0-12.0 hourly | bids: 115
-- skills: SEO, User Interface / IA, Web Development, Backend Development, Frontend Development, Database Management
-- url: https://www.freelancer.com/projects/web-development/Cyprus-Services-Marketplace-Platform
-- PROJECT: Cyprus Online Services Marketplace Development I am looking for an experienced web develop
-
-## F3101 STAR Find Legal Financial AI Alternative
-- found: 2026-12-06 15:33 | USD 30.0-250.0 fixed | bids: 33
-- skills: AI Consulting, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-automation/Find-Legal-Financial-Alternative
-- I need help finding a free or lower-cost legal alternative to https://perfios.ai/?ref_page=home for 
