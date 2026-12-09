@@ -919,122 +919,23 @@
 "li:4497987043": 1796826669,
 "li:4500291163": 1796826669,
 "li:4497977417": 1796826669,
-"li:4477780515": 1796826669
+"li:4477780515": 1796826669,
+"li:4497971863": 1796833869,
+"li:4493695629": 1796833869,
+"li:4497995226": 1796833869,
+"li:4500269549": 1796833869,
+"li:4497955337": 1796833869,
+"li:4500276053": 1796833869,
+"li:4492012078": 1796833869,
+"li:4497978909": 1796833869,
+"li:4497963703": 1796833869,
+"li:4500297635": 1796833869,
+"li:4497988218": 1796833869
 },
-"counter": 753,
-"last_run": 1796826669.0958169,
+"counter": 764,
+"last_run": 1796833869.3004677,
 "initialized": true,
 "sent": [
-{
-"num": "J454",
-"title": "Regional Sales Manager - Fleet Solutions",
-"company": "Continental",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486256026",
-"location": "Greater Istanbul",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J455",
-"title": "Şube Dışı Kanallar Satış Müdürü",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4485088591",
-"location": "Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J456",
-"title": "Project Sales Manager",
-"company": "Hannover Fairs Turkey & MENA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495776750",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J457",
-"title": "Account Manager, Google Workspace",
-"company": "Global IT International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4482109577",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J458",
-"title": "Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi",
-"company": "Garanti BBVA Leasing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498506321",
-"location": "Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J459",
-"title": "Kurumsal Satış Sorumlusu",
-"company": "Neon Reasürans ve Sigorta Brokerliği A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495776712",
-"location": "Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J460",
-"title": "Import -Export Specialist -Sales Operation Specialist",
-"company": "Bosforo Mühendislik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498519020",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J461",
-"title": "Fındıkzade Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486205499",
-"location": "Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J462",
-"title": "Senior Human Resources Specialist",
-"company": "FLORMAR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495787472",
-"location": "Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J463",
-"title": "Senior Treasury & Risk Trader",
-"company": "FTD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498297864",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796378484,
-"asian": false
-},
-{
-"num": "J464",
-"title": "Used Trucks Sales Executive - Construction",
-"company": "Renault Trucks",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490390073",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796385680,
-"asian": false
-},
 {
 "num": "J465",
 "title": "Senior Distribution and e-Commerce Field Sales Representative",
@@ -3923,6 +3824,116 @@
 "url": "https://www.linkedin.com/jobs/view/4477780515",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796826669,
+"asian": false
+},
+{
+"num": "J754",
+"title": "Partnerships Manager",
+"company": "Pluxee Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497971863",
+"location": "Istanbul, Türkiye",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J755",
+"title": "Senior Business Development Manager - Prime Video Channels , Prime Video",
+"company": "Prime Video & Amazon MGM Studios",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493695629",
+"location": "Greater Istanbul",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J756",
+"title": "Senior Commercial Manager AQURE, EEATR & APAC",
+"company": "Radiometer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497995226",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796833869,
+"asian": true
+},
+{
+"num": "J757",
+"title": "Senior Performance Marketing Executive - E-commerce Brands",
+"company": "Publicis Groupe",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500269549",
+"location": "Istanbul, Türkiye",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J758",
+"title": "Dijital Pazarlama Uzmanı",
+"company": "ERG ELEKTRONİK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497955337",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J759",
+"title": "Senior Performance Marketing Executive",
+"company": "Publicis Groupe Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500276053",
+"location": "Istanbul, Türkiye",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J760",
+"title": "Strategic Account Manager",
+"company": "Check Point Software",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492012078",
+"location": "Greater Istanbul",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J761",
+"title": "Human Resources Group Manager",
+"company": "Farmasi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497978909",
+"location": "Çekmeköy, Istanbul, Türkiye",
+"t": 1796833869,
+"asian": true
+},
+{
+"num": "J762",
+"title": "Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497963703",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J763",
+"title": "Yurtiçi İş Geliştirme Uzmanı",
+"company": "Dünyagöz Hastaneler Grubu",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500297635",
+"location": "Istanbul, Türkiye",
+"t": 1796833869,
+"asian": false
+},
+{
+"num": "J764",
+"title": "B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı",
+"company": "Meal Box",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497988218",
+"location": "Istanbul, Türkiye",
+"t": 1796833869,
 "asian": false
 }
 ]

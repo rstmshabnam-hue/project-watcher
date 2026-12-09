@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 17:31 Istanbul
+updated: 2026-12-09 19:31 Istanbul
+
+## J764 B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı
+- Meal Box | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4497988218
+
+## J763 Yurtiçi İş Geliştirme Uzmanı
+- Dünyagöz Hastaneler Grubu | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4500297635
+
+## J762 Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4497963703
+
+## J761 Human Resources Group Manager (Asian side)
+- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4497978909
+
+## J760 Strategic Account Manager
+- Check Point Software | Greater Istanbul | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4492012078
+
+## J759 Senior Performance Marketing Executive
+- Publicis Groupe Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4500276053
+
+## J758 Dijital Pazarlama Uzmanı
+- ERG ELEKTRONİK | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4497955337
+
+## J757 Senior Performance Marketing Executive - E-commerce Brands
+- Publicis Groupe | Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4500269549
+
+## J756 Senior Commercial Manager AQURE, EEATR & APAC (Asian side)
+- Radiometer | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4497995226
+
+## J755 Senior Business Development Manager - Prime Video Channels , Prime Video
+- Prime Video & Amazon MGM Studios | Greater Istanbul | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4493695629
+
+## J754 Partnerships Manager
+- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
+- url: https://www.linkedin.com/jobs/view/4497971863
 
 ## J753 Turkey Technology Support
 - Barclays | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
@@ -1156,47 +1200,3 @@ updated: 2026-12-09 17:31 Istanbul
 ## J465 Senior Distribution and e-Commerce Field Sales Representative
 - Schneider Electric | Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
 - url: https://www.linkedin.com/jobs/view/4486267528
-
-## J464 Used Trucks Sales Executive - Construction
-- Renault Trucks | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 15:01
-- url: https://www.linkedin.com/jobs/view/4490390073
-
-## J463 Senior Treasury & Risk Trader
-- FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4498297864
-
-## J462 Senior Human Resources Specialist
-- FLORMAR | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4495787472
-
-## J461 Fındıkzade Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4486205499
-
-## J460 Import -Export Specialist -Sales Operation Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4498519020
-
-## J459 Kurumsal Satış Sorumlusu
-- Neon Reasürans ve Sigorta Brokerliği A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4495776712
-
-## J458 Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi
-- Garanti BBVA Leasing | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4498506321
-
-## J457 Account Manager, Google Workspace
-- Global IT International | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4482109577
-
-## J456 Project Sales Manager
-- Hannover Fairs Turkey & MENA | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4495776750
-
-## J455 Şube Dışı Kanallar Satış Müdürü
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4485088591
-
-## J454 Regional Sales Manager - Fleet Solutions
-- Continental | Greater Istanbul | LinkedIn | found 2026-12-04 13:01
-- url: https://www.linkedin.com/jobs/view/4486256026
