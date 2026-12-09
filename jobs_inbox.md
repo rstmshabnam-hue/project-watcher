@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 03:31 Istanbul
+updated: 2026-12-09 05:31 Istanbul
+
+## J717 Export Sales Executive
+- Adecco | Kocaeli, Türkiye | LinkedIn remote | found 2026-12-09 05:31
+- url: https://www.linkedin.com/jobs/view/4494819433
+
+## J716 Dijital Pazarlama Uzmanı & Influncer Marketing & Sosyal Medya Yönetimi (Asian side)
+- Icotech Türkiye | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-09 05:31
+- url: https://www.linkedin.com/jobs/view/4497403676
 
 ## J715 Export Sales Specialist
 - İnceler Medikal | Ankara, Türkiye | LinkedIn remote | found 2026-12-09 03:31
@@ -1192,11 +1200,3 @@ updated: 2026-12-09 03:31 Istanbul
 ## J418 Market Access Manager
 - Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
 - url: https://www.linkedin.com/jobs/view/4495464938
-
-## J417 Forward Deployed Growth Partner, EMEA
-- Hilbert | Greater Istanbul | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4491118262
-
-## J416 Sales Manager - Türkiye, Lubricant Additives BU
-- LANXESS | Istanbul, Türkiye | LinkedIn | found 2026-12-03 17:01
-- url: https://www.linkedin.com/jobs/view/4497185050

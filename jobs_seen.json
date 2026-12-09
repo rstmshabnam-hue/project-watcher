@@ -875,32 +875,14 @@
 "li:4499860312": 1796769063,
 "li:4499833480": 1796776267,
 "li:4497482243": 1796776267,
-"li:4497414805": 1796776267
+"li:4497414805": 1796776267,
+"li:4497403676": 1796783461,
+"li:4494819433": 1796783461
 },
-"counter": 715,
-"last_run": 1796776267.2582622,
+"counter": 717,
+"last_run": 1796783461.8412971,
 "initialized": true,
 "sent": [
-{
-"num": "J416",
-"title": "Sales Manager - Türkiye, Lubricant Additives BU",
-"company": "LANXESS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497185050",
-"location": "Istanbul, Türkiye",
-"t": 1796306486,
-"asian": false
-},
-{
-"num": "J417",
-"title": "Forward Deployed Growth Partner, EMEA",
-"company": "Hilbert",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491118262",
-"location": "Greater Istanbul",
-"t": 1796306486,
-"asian": false
-},
 {
 "num": "J418",
 "title": "Market Access Manager",
@@ -3879,6 +3861,26 @@
 "url": "https://www.linkedin.com/jobs/view/4497414805",
 "location": "Ankara, Türkiye",
 "t": 1796776267,
+"asian": false
+},
+{
+"num": "J716",
+"title": "Dijital Pazarlama Uzmanı & Influncer Marketing & Sosyal Medya Yönetimi",
+"company": "Icotech Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497403676",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1796783461,
+"asian": true
+},
+{
+"num": "J717",
+"title": "Export Sales Executive",
+"company": "Adecco",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494819433",
+"location": "Kocaeli, Türkiye",
+"t": 1796783461,
 "asian": false
 }
 ]
