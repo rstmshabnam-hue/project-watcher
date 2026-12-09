@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-09 13:31 Istanbul
+updated: 2026-12-09 15:31 Istanbul
+
+## J748 İş Geliştirme & Satış Uzmanı
+- Olasılık Labs | Nişantaşı, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4497964224
+
+## J747 Sales Executive
+- FlyWT.com | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4497961364
+
+## J746 Sosyal Medya ve Dijital Pazarlama Uzmanı
+- T-Force Akademi | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4500265368
+
+## J745 İş Zekâsı Uzmanı (Asian side)
+- Tiryaki Agro | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4500236470
+
+## J744 International Business Development Specialist
+- Tanfer Group | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4500268307
+
+## J743 CIS Sales Executive
+- Monitor Group | Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4497954442
+
+## J742 İhracat Satış Temsilcisi
+- Başboğa Çadır Branda | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4497958390
+
+## J741 Local Key Account Manager
+- People for People Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
+- url: https://www.linkedin.com/jobs/view/4497951569
 
 ## J740 Sales Consultant
 - Enexion Group A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
@@ -1168,35 +1200,3 @@ updated: 2026-12-09 13:31 Istanbul
 ## J449 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
 - MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
 - url: https://www.linkedin.com/jobs/view/4495792081
-
-## J448 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- Metropolmed Health Group | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4495775681
-
-## J447 Kurumsal Satış ve Pazarlama Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4495772964
-
-## J446 Business Development Specialist (Dual Citizenship: Turkish & EU)
-- KARUB HOLDİNG | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4495778657
-
-## J445 Sales Manager (International)
-- Doğuş Teknoloji | Istanbul, Türkiye | LinkedIn | found 2026-12-04 11:01
-- url: https://www.linkedin.com/jobs/view/4459153808
-
-## J444 Global Sales Lead
-- Zuzzuu | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 09:01
-- url: https://www.linkedin.com/jobs/view/4498281973
-
-## J443 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-04 09:01
-- url: https://www.linkedin.com/jobs/view/4495784205
-
-## J442 Üye İlişkileri Ticari Gelişim Müdürü (Asian side)
-- SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-04 09:01
-- url: https://www.linkedin.com/jobs/view/4498502231
-
-## J441 Dijital Pazarlama Uzmanı
-- Blabro | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 05:01
-- url: https://www.linkedin.com/jobs/view/4495766307

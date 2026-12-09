@@ -902,92 +902,21 @@
 "li:4497428257": 1796812272,
 "li:4478254938": 1796812272,
 "li:4497950061": 1796812272,
-"li:4497937805": 1796812272
+"li:4497937805": 1796812272,
+"li:4497951569": 1796819466,
+"li:4497958390": 1796819466,
+"li:4497954442": 1796819466,
+"li:4500268307": 1796819466,
+"li:4500236470": 1796819466,
+"li:4497938488": 1796819466,
+"li:4500265368": 1796819466,
+"li:4497961364": 1796819466,
+"li:4497964224": 1796819466
 },
-"counter": 740,
-"last_run": 1796812272.0310142,
+"counter": 748,
+"last_run": 1796819466.9229188,
 "initialized": true,
 "sent": [
-{
-"num": "J441",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "Blabro",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495766307",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796349673,
-"asian": false
-},
-{
-"num": "J442",
-"title": "Üye İlişkileri Ticari Gelişim Müdürü",
-"company": "SETCARD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498502231",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1796364080,
-"asian": true
-},
-{
-"num": "J443",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495784205",
-"location": "Greater Istanbul",
-"t": 1796364080,
-"asian": false
-},
-{
-"num": "J444",
-"title": "Global Sales Lead",
-"company": "Zuzzuu",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498281973",
-"location": "Istanbul, Türkiye",
-"t": 1796364080,
-"asian": false
-},
-{
-"num": "J445",
-"title": "Sales Manager (International)",
-"company": "Doğuş Teknoloji",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4459153808",
-"location": "Istanbul, Türkiye",
-"t": 1796371274,
-"asian": false
-},
-{
-"num": "J446",
-"title": "Business Development Specialist (Dual Citizenship: Turkish & EU)",
-"company": "KARUB HOLDİNG",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495778657",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1796371274,
-"asian": false
-},
-{
-"num": "J447",
-"title": "Kurumsal Satış ve Pazarlama Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495772964",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796371274,
-"asian": false
-},
-{
-"num": "J448",
-"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
-"company": "Metropolmed Health Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495775681",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796371274,
-"asian": true
-},
 {
 "num": "J449",
 "title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
@@ -3906,6 +3835,86 @@
 "url": "https://www.linkedin.com/jobs/view/4497937805",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796812272,
+"asian": false
+},
+{
+"num": "J741",
+"title": "Local Key Account Manager",
+"company": "People for People Executive Search",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497951569",
+"location": "Istanbul, Türkiye",
+"t": 1796819466,
+"asian": false
+},
+{
+"num": "J742",
+"title": "İhracat Satış Temsilcisi",
+"company": "Başboğa Çadır Branda",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497958390",
+"location": "Beyoglu, Istanbul, Türkiye",
+"t": 1796819466,
+"asian": false
+},
+{
+"num": "J743",
+"title": "CIS Sales Executive",
+"company": "Monitor Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497954442",
+"location": "Istanbul, Türkiye",
+"t": 1796819466,
+"asian": false
+},
+{
+"num": "J744",
+"title": "International Business Development Specialist",
+"company": "Tanfer Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500268307",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1796819466,
+"asian": false
+},
+{
+"num": "J745",
+"title": "İş Zekâsı Uzmanı",
+"company": "Tiryaki Agro",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500236470",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796819466,
+"asian": true
+},
+{
+"num": "J746",
+"title": "Sosyal Medya ve Dijital Pazarlama Uzmanı",
+"company": "T-Force Akademi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500265368",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796819466,
+"asian": false
+},
+{
+"num": "J747",
+"title": "Sales Executive",
+"company": "FlyWT.com",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497961364",
+"location": "Istanbul, Türkiye",
+"t": 1796819466,
+"asian": false
+},
+{
+"num": "J748",
+"title": "İş Geliştirme & Satış Uzmanı",
+"company": "Olasılık Labs",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497964224",
+"location": "Nişantaşı, Istanbul, Türkiye",
+"t": 1796819466,
 "asian": false
 }
 ]
