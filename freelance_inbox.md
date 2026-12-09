@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-09 14:02 Istanbul
+updated: 2026-12-09 15:01 Istanbul
+
+## F4100 Manage Shopify Store and Meta Ads
+- found: 2026-12-09 15:01 | USD 10.0-30.0 fixed | bids: 41
+- skills: Website Design, Internet Marketing, Advertising, eCommerce, Shopify, Digital Marketing
+- url: https://www.freelancer.com/projects/product-research/Manage-Shopify-Store-Meta-Ads
+- I need end-to-end management of my Shopify dropshipping store, with a strong focus on identifying go
+
+## F4099 Forensic PDF Comparison Report
+- found: 2026-12-09 15:01 | USD 10.0-30.0 fixed | bids: 43
+- skills: Technical Writing, Editing, Report Writing, PDF, Research Writing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Forensic-PDF-Comparison-Report
+- I need two PDF files forensically compared against each other to identify all changes and explain ho
+
+## F4098 Mental Health Treatment Comparison Review
+- found: 2026-12-09 15:01 | GBP 250.0-750.0 fixed | bids: 43
+- skills: Research, Report Writing, Article Writing, Research Writing, Medical Writing, Statistical Analysis
+- url: https://www.freelancer.com/projects/academic-research/Mental-Health-Treatment-Comparison
+- I'm seeking a comprehensive literature review focused on the effect of a specific medication on cogn
+
+## F4097 CDR File Conversion and Design Alteration
+- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Design, Corel Draw
+- url: https://www.freelancer.com/projects/corel-draw/CDR-File-Conversion-Design-Alteration
+- I need a document or image converted to CDR format. The file requires the following modifications: 
+
+## F4096 CDR File Conversion and Design Alteration -- 2
+- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Design, Corel Draw
+- url: https://www.freelancer.com/projects/corel-draw/CDR-File-Conversion-Design-Alteration-40858109
+- I need a document or image converted to CDR format. The file requires the following modifications: 
+
+## F4095 STAR Modern Professional Website Redesign
+- found: 2026-12-09 15:01 | INR 12500.0-37500.0 fixed | bids: 110
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Modern-Professional-Website-Redesign-40858111
+- I'm seeking an experienced web designer to modernize and professionalize my website. The goal is to 
+
+## F4094 Drive Website Traffic Through Social Media Nigeria and kenya
+- found: 2026-12-09 15:01 | USD 15.0-25.0 hourly | bids: 61
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Website-Traffic-Through-Social
+- I need social media promotion influencers from Nigeria and kenya that brings genuine, relevant visit
+
+## F4093 Type PDF Text Into Word
+- found: 2026-12-09 15:01 | USD 250.0-750.0 fixed | bids: 2
+- skills: Data Entry, Proofreading, PDF, Word, Content Writing, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Type-PDF-Text-Into-Word-40858121
+- I need the text from a PDF accurately typed into an editable Microsoft Word document. Please ensure 
+
+## F4092 North Macedonian Leadership Survey Participants
+- found: 2026-12-09 15:01 | EUR 8.0-30.0 fixed | bids: 7
+- skills: Research, Human Resources, Management, Research Writing, Business Analysis, Qualitative Research
+- url: https://www.freelancer.com/projects/academic-research/North-Macedonian-Leadership-Survey
+- Hello everyone! I am a research student at Amsterdam University of Applied Sciences in the Netherla
+
+## F4091 CISA-Certified Auditor Required for Independent Review & Sign-Off of IT Security Audit Report
+- found: 2026-12-09 15:01 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Report Writing, Audit, Compliance, Risk Assessment
+- url: https://www.freelancer.com/projects/audit/CISA-Certified-Auditor-Required-for
+- DronaShield Cyber Forensics Pvt. Ltd. is looking for an experienced and verifiable CISA-certified pr
+
+## F4090 STAR Build an Online Business Store
+- found: 2026-12-09 15:01 | USD 30.0-250.0 fixed | bids: 123
+- skills: JavaScript, Website Design, Shopping Cart Integration, CSS, eCommerce, HTML
+- url: https://www.freelancer.com/projects/web-design/Build-Online-Business-Store
+- I need a professional business website designed and developed to sell products or services online. T
+
+## F4089 Loft Floor Structural Verification
+- found: 2026-12-09 15:01 | GBP 250.0-750.0 fixed | bids: 31
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Regulations
+- url: https://www.freelancer.com/projects/building-regulations/Loft-Floor-Structural-Verification
+- I need structural calculations for a loft room floor that has already been converted into a bedroom 
+
+## F4088 STAR Accurate PDF-to-Excel Data Entry
+- found: 2026-12-09 15:01 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Accurate-PDF-Excel-Data-Entry-40858069
+- I need data copied accurately from PDF or scanned documents into an Excel spreadsheet. Please preser
+
+## F4087 STAR AI Operations Reports Assistant
+- found: 2026-12-09 15:01 | USD 25.0-50.0 hourly | bids: 77
+- skills: Project Management, Excel, Report Writing, Research Writing, Business Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/ai-content-creation/Operations-Reports-Assistant
+- I need support creating clear, useful business reports and data summaries with AI, focused mainly on
+
+## F4086 STAR AI Fashion Image Editing
+- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, AI Art Creation, AI Image Editing
+- url: https://www.freelancer.com/projects/ai-image-editing/Fashion-Image-Editing
+- I need AI-assisted editing for clothing and fashion product images for my e-commerce website. The fi
+
+## F4085 Fingerprint Deep Learning Reconstruction Model
+- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Python, Machine Learning (ML), Image Processing, Documentation, Pytorch, Computer Vision
+- url: https://www.freelancer.com/projects/deep-learning/Fingerprint-Deep-Learning-Reconstruction-40858119
+- # Project Title: Development of a Deep Learning Model for Fingerprint Image Reconstruction ## IMPOR
 
 ## F4084 Professional Industrial Product Label Design
 - found: 2026-12-09 14:02 | INR 1500.0-12500.0 fixed | bids: 45
@@ -5904,45 +6000,3 @@ updated: 2026-12-09 14:02 Istanbul
 - skills: AI Consulting, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-automation/Find-Legal-Financial-Alternative
 - I need help finding a free or lower-cost legal alternative to https://perfios.ai/?ref_page=home for 
-
-## F3100 Reverse Engineer Into Source Code
-- found: 2026-12-06 14:31 | USD 10.0-30.0 fixed | bids: 38
-- skills: C# Programming, Software Architecture, C++ Programming, Software Development, Programming, Documentation
-- url: https://www.freelancer.com/projects/reverse-engineering/Reverse-Engineer-Into-Source-Code
-- I need an existing product reverse engineered and recreated as clean, usable source code. The final 
-
-## F3099 Grow YouTube Subscribers via Influencers
-- found: 2026-12-06 14:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Grow-YouTube-Subscribers-via-Influencers
-- I need to grow real YouTube subscribers through non-organic channel promotion, specifically by featu
-
-## F3098 Drive More Blinkit Orders
-- found: 2026-12-06 14:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Internet Marketing, Marketing, Advertising, eCommerce, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/ecommerce/Drive-More-Blinkit-Orders
-- I need support with marketing and ecommerce advertising for my personal care and household products 
-
-## F3097 Solar Kits E-Commerce Platform
-- found: 2026-12-06 14:31 | USD 250.0-750.0 fixed | bids: 147
-- skills: Website Design, Graphic Design, Shopping Cart Integration, eCommerce, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/payment-processing/Solar-Kits-Commerce-Platform
-- More details: What is the main purpose of your solar kit online store? Sell ready-made solar kits o
-
-## F3096 Instagram Ads for Healing Class
-- found: 2026-12-06 14:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Copywriting, Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-ads/Instagram-Ads-for-Healing-Class
-- I am conducting a Marma healing and color therapy class and need help running effective Instagram ad
-
-## F3095 Freelancer Required – Google Merchant Center (GMC) Expert
-- found: 2026-12-06 14:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: SEO, Google Adwords, Google Analytics, Digital Marketing, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Freelancer-Required-Google-Merchant
-- I need a manual Google Merchant Center product feed created and uploaded for 50 Electrical Home Appl
-
-## F3094 Design AI Document Platform UX
-- found: 2026-12-06 14:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Graphic Design, Illustrator, User Interface / IA, UX / User Experience, UI / User Interface, User Story Writing
-- url: https://www.freelancer.com/projects/ui-design/Design-Document-Platform
-- I need a creative, experienced UI/UX designer to create an intuitive, modern, and professional exper
