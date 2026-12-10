@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 06:03 Istanbul
+updated: 2026-12-10 07:01 Istanbul
+
+## F4300 Fix AWS SES and Corporate Blocking
+- found: 2026-12-10 07:01 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Linux, Web Security, DNS, Amazon Web Services, Web Hosting, Web Development
+- url: https://www.freelancer.com/projects/network-security/Fix-AWS-SES-Corporate-Blocking
+- I need both website email delivery and corporate network access issues resolved for a new website. 
+
+## F4299 Christmas Card Photo Enhancement
+- found: 2026-12-10 07:01 | USD 30.0-250.0 fixed | bids: 107
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/digital-art/Christmas-Card-Photo-Enhancement-40859177
+- I need assistance to improve the quality of my Christmas picture for a card. Requirements: - Make 
+
+## F4298 Crypto Token/Smart Contract Development
+- found: 2026-12-10 07:01 | INR 5000000.0-? fixed | bids: 15
+- skills: Cryptography, Blockchain, Ethereum, Web Development, Solidity, Smart Contracts
+- url: https://www.freelancer.com/projects/blockchain/Crypto-Token-Smart-Contract-Development
+- I need a skilled crypto developer to create a token or smart contract. The project is intended for a
+
+## F4297 Systematic Review Manuscript Enhancement
+- found: 2026-12-10 07:01 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Research, Proofreading, Editing, Research Writing, Article Rewriting, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Systematic-Review-Manuscript-Enhancement
+- I need a systematic review manuscript improved. Key Areas: - Review Method: Strengthen and refine 
+
+## F4296 Explain Bulleted Lists for Business
+- found: 2026-12-10 07:01 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/business-writing/Explain-Bulleted-Lists-for-Business
+- I need a clear, easy-to-understand explanation of what bulleted lists are for office or business rea
+
+## F4295 Source 10 Trucks Turkey to Kazakhstan
+- found: 2026-12-10 07:01 | USD 750.0-1500.0 fixed | bids: 0
+- skills: Logistics, Heavy Haulage, Cargo Freight, Shipping, Freight, Supply Chain
+- url: https://www.freelancer.com/projects/logistics-shipping/Source-Trucks-Turkey-Kazakhstan
+- I need to arrange 10 Standard covered trailers to transport metal equipment from Aksaray (Turkey) to
+
+## F4294 Meta & Google Ads for Flooring
+- found: 2026-12-10 07:01 | USD 250.0-750.0 fixed | bids: 38
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Meta-Google-Ads-for-Flooring
+- I need ongoing Meta and Google Ads support for an Australian flooring business, starting with a 2-mo
+
+## F4293 Anatomically Inspired Tarot Card Art
+- found: 2026-12-10 07:01 | USD 30.0-250.0 fixed | bids: 45
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Concept Art
+- url: https://www.freelancer.com/projects/2d-drawing/Anatomically-Inspired-Tarot-Card-Art
+- I'm looking for an artist to create a unique set of oracle cards featuring anatomically inspired art
 
 ## F4292 Cervical Cancer NK-Cell Multiomics Analysis
 - found: 2026-12-10 06:03 | USD 10.0-30.0 fixed | bids: 29
