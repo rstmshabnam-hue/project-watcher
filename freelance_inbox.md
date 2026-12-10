@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 22:31 Istanbul
+updated: 2026-12-10 23:31 Istanbul
+
+## F4531 STAR 30 Themed Landing Pages Development
+- found: 2026-12-10 23:31 | CAD 750.0-1500.0 fixed | bids: 304
+- skills: JavaScript, Website Design, Graphic Design, CSS, User Interface / IA, HTML
+- url: https://www.freelancer.com/projects/web-design/Themed-Landing-Pages-Development
+- I need 30 landing pages created to promote different locations, services, or campaigns. All pages wi
+
+## F4530 Create Beginner Lecture Notes
+- found: 2026-12-10 23:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Create-Beginner-Lecture-Notes
+- I need clear, engaging lecture note content for beginners. The material should explain concepts in s
+
+## F4529 Clothing Shop Sales Staff Needed
+- found: 2026-12-10 23:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Sales, Inventory Management, Customer Service, Visual Merchandising, Sales Promotion, Retail Sales
+- url: https://www.freelancer.com/projects/customer-service/Clothing-Shop-Sales-Staff-Needed
+- I need a sales girl or boy to work in my clothing and accessories shop. The role involves helping cu
+
+## F4528 STAR Loki and Daughter Christmas Comic
+- found: 2026-12-10 23:31 | EUR 30.0-250.0 fixed | bids: 88
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, 2D Layout
+- url: https://www.freelancer.com/projects/character-design/Loki-Daughter-Christmas-Comic
+- I'm looking for a talented comic artist to illustrate a one-page comic featuring Loki and his 5-year
+
+## F4527 Apartment Package Monitoring Services( Anyone 18+ living in apt eligible to start immediately)
+- found: 2026-12-10 23:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Social Networking, Marketing, Communications, Customer Service
+- url: https://www.freelancer.com/projects/marketing/Apartment-Package-Monitoring-Services
+- I need people living in apartments or housing communities to become designated package receivers fo
 
 ## F4526 Premium Audio Tour sales Kit Design
 - found: 2026-12-10 22:31 | EUR 8.0-30.0 fixed | bids: 67
@@ -5808,81 +5838,3 @@ updated: 2026-12-10 22:31 Istanbul
 - skills: Copywriting, Data Processing, Project Management, Data Entry, Web Scraping, Time Management
 - url: https://www.freelancer.com/projects/data-entry/Manual-Quebec-Legal-Document-Collection
 - I need a reliable freelancer to manually collect the text of 1,050 public documents from a Quebec go
-
-## F3558 Dirt track Stock car T-Shirt Design
-- found: 2026-12-07 23:01 | CAD 30.0-250.0 fixed | bids: 161
-- skills: Graphic Design, Photoshop, Branding, Illustration, Photoshop Design, T-Shirts
-- url: https://www.freelancer.com/projects/print-design/Vintage-NASCAR-Shirt-Design
-- I'm looking for a creative designer to create vintage racing-themed T-shirt designs for Printify, fo
-
-## F3557 US Virtual Office Device Support -- 2
-- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 15
-- skills: Windows Desktop, Troubleshooting, Virtual Assistant, Technical Support, Windows Server, Network Administration
-- url: https://www.freelancer.com/projects/windows/Virtual-Office-Device-Support
-- I need a US-based virtual office manager to support our team with managing laptop and network device
-
-## F3556 SEO for Cellphone Repair Shop
-- found: 2026-12-07 23:01 | USD 10.0-30.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/SEO-for-Cellphone-Repair-Shop
-- I need complete on-page and off-page SEO for my cellphone repair shop, focused on improving search r
-
-## F3555 Music Production Tutor Needed
-- found: 2026-12-07 23:01 | USD 8.0-15.0 hourly | bids: 4
-- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
-- url: https://www.freelancer.com/projects/music-production/Music-Production-Tutor-Needed
-- I'm interested in learning music production but I'm a complete beginner with little to no experience
-
-## F3554 Natural Event Photo Retouching
-- found: 2026-12-07 23:01 | USD 2.0-8.0 hourly | bids: 80
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Natural-Event-Photo-Retouching
-- I need beauty retouching and color improvement for event or family photos. Please keep the edits nat
-
-## F3553 Custom Long Forest Green Bridesmaid Dress
-- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 3
-- skills: Fashion Design, Pattern Making, Fashion Modeling, Sewing, Costume Design, Textile Design
-- url: https://www.freelancer.com/projects/fashion-design/Custom-Long-Forest-Green-Bridesmaid
-- I'm looking for a skilled dressmaker or designer to create a custom long, formal bridesmaid dress in
-
-## F3552 Custom Long Forest Green Bridesmaid Dress -- 2
-- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 3
-- skills: Fashion Design, Pattern Making, Fashion Modeling, Sewing, Costume Design, Textile Design
-- url: https://www.freelancer.com/projects/fashion-design/Custom-Long-Forest-Green-Bridesmaid-40855158
-- I'm looking for a skilled dressmaker or designer to create a custom long, formal bridesmaid dress in
-
-## F3551 Entry level content writers and article writers needed
-- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 9
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-article
-- I need entry-level content and article writers to create health and lifestyle blog articles. The wri
-
-## F3550 STAR Marketplace Seller Outreach Assistant
-- found: 2026-12-07 23:01 | USD 250.0-750.0 fixed | bids: 24
-- skills: Internet Marketing, Data Entry, Excel, Sales, Marketing, Virtual Assistant
-- url: https://www.freelancer.com/projects/sales/Marketplace-Seller-Outreach-Assistant
-- I need a reliable and responsive person to message sellers on local marketplace apps, ask basic ques
-
-## F3549 STAR Accurate Product Data Entry
-- found: 2026-12-07 23:01 | USD 15.0-25.0 hourly | bids: 46
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Product-Data-Entry-40855150
-- I need approximately 500 product or service records entered and organized from web pages or existing
-
-## F3548 STAR Back Office Data Entry Support
-- found: 2026-12-07 23:01 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/data-annotation/Back-Office-Data-Entry-Support
-- I need reliable back-office support focused on accurate data entry and record updates. The work invo
-
-## F3547 IT & AI Platform Support Specialist
-- found: 2026-12-07 23:01 | USD 15.0-25.0 hourly | bids: 72
-- skills: Python, Business Plans, Technical Support, Business Analysis, Machine Learning (ML), Artificial Intelligence
-- url: https://www.freelancer.com/projects/business-plans/Platform-Support-Specialist
-- - About the Business I'm exploring business opportunities in AI training platforms, particularly in
-
-## F3546 Realistic Mirror Shame Image Redesign
-- found: 2026-12-07 23:01 | AUD 40.0-100.0 fixed | bids: 91
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Image Editing
-- url: https://www.freelancer.com/projects/ai-image-editing/Realistic-Mirror-Shame-Image-Redesign
-- Refer to this picture: https://u.pcloud.link/publink/show?code=XZzhSDJZhweYWqkp6NXS2PN7o8JeyfGDulP7 
