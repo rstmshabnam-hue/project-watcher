@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 21:31 Istanbul
+updated: 2026-12-10 22:31 Istanbul
+
+## F4526 Premium Audio Tour sales Kit Design
+- found: 2026-12-10 22:31 | EUR 8.0-30.0 fixed | bids: 67
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/print-design/Premium-Audio-Tour-sales-Kit
+- I need print-ready graphics for ZenaWalk, my premium audio-guide web app for walking tours in Genoa,
+
+## F4525 Budget Europe City Guide Writing
+- found: 2026-12-10 22:31 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
+- url: https://www.freelancer.com/projects/travel-writing/Budget-Europe-City-Guide-Writing
+- I need complete city guides for European destinations written specifically for budget travelers. Eac
+
+## F4524 STAR Dual-Language Affiliate Marketing Platform Development -- 2
+- found: 2026-12-10 22:31 | USD 250.0-750.0 fixed | bids: 227
+- skills: Website Design, HTML
+- url: https://www.freelancer.com/projects/website-design/Dual-Language-Affiliate-Marketing-40860359
+- I am looking for a talented developer to create a dual-language affiliate marketing platform. The pr
+
+## F4523 Photo Editing: Remove Person
+- found: 2026-12-10 22:31 | USD 50.0-300.0 fixed | bids: 149
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Remove-Person-40860378
+- I need a skilled photo editor to remove a person from two photos and seamlessly rebuild the backgrou
+
+## F4522 Germany-Based Appointment Support Assistant
+- found: 2026-12-10 22:31 | EUR 30.0-250.0 fixed | bids: 6
+- skills: Customer Support, Virtual Assistant, Phone Support, Customer Service, Time Management, Administrative Support
+- url: https://www.freelancer.com/projects/customer-service/Germany-Based-Appointment-Support
+- I need a friendly, reliable person based in Germany to provide part-time remote customer support foc
+
+## F4521 First Auditor and ROC Filings
+- found: 2026-12-10 22:31 | INR 1000.0-2000.0 fixed | bids: 2
+- skills: Accounting, Audit, Financial Analysis, Financial Planning, Tax Compliance, Tax Preparation
+- url: https://www.freelancer.com/projects/accounting/First-Auditor-ROC-Filings
+- I need a practicing Chartered Accountant with an active Certificate of Practice (COP) to act as the 
+
+## F4520 Merge Multiple PF Accounts and withdraw Provident Fund
+- found: 2026-12-10 22:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Accounting, Financial Research, Financial Analysis, Financial Planning, Account Management, Financial Services Tax
+- url: https://www.freelancer.com/projects/account-management/Merge-Multiple-Accounts-withdraw
+- I need help locating and merging my Provident Fund accounts from multiple previous employers. I have
+
+## F4519 STAR PDF Text Data Entry
+- found: 2026-12-10 22:31 | GBP 10.0-15.0 hourly | bids: 64
+- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Text-Data-Entry-40860381
+- I need text from PDF files entered into a spreadsheet exactly as written. Accuracy is essential, inc
+
+## F4518 STAR NinjaTrader 8 Order Flow Strategy
+- found: 2026-12-10 22:31 | EUR 2.0-6.0 hourly | bids: 21
+- skills: C# Programming, Financial Markets, Risk Management, Financial Software Development, Market Analysis, Backtesting
+- url: https://www.freelancer.com/projects/Ninjatrader/NinjaTrader-Order-Flow-Strategy
+- I need an automated trading strategy developed for NinjaTrader 8 using order flow analysis. The stra
+
+## F4517 Local SEO & GBP Growth Partner
+- found: 2026-12-10 22:31 | CAD 250.0-750.0 fixed | bids: 59
+- skills: Internet Marketing, SEO, SEO Auditing
+- url: https://www.freelancer.com/projects/seo-auditing/Local-SEO-GBP-Growth-Partner
+- I am the Managing Director of Dreamland Immigration Law Corp., a Canadian immigration consulting fir
+
+## F4516 Migrate Google Email to Exchange
+- found: 2026-12-10 22:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Cloud Computing, Technical Support, Microsoft Exchange, DNS, Windows Server, Email Handling
+- url: https://www.freelancer.com/projects/cloud-computing/Migrate-Google-Email-Exchange
+- I need to migrate email only from Google Workspace to an Exchange Server hosted by my company. Conta
+
+## F4515 STAR Global Real Estate Intelligence Platform
+- found: 2026-12-10 22:31 | EUR 250.0-750.0 fixed | bids: 211
+- skills: Python, Web Scraping, Software Architecture, PostgreSQL, Software Development, Artificial Intelligence
+- url: https://www.freelancer.com/projects/python/Global-Real-Estate-Intelligence-Platform
+- # Global Real Estate Intelligence Platform (GREI) ## Project Overview I am looking for a skilled a
+
+## F4514 STAR Squarespace Website Audit
+- found: 2026-12-10 22:31 | USD 750.0-1500.0 fixed | bids: 209
+- skills: Website Design, Graphic Design, Internet Marketing, SEO, HTML, Squarespace
+- url: https://www.freelancer.com/projects/Website-Audit/Squarespace-Website-Audit
+- We are seeking an experienced Web Design and Strategy Consultant to conduct a comprehensive audit of
+
+## F4513 STAR Build Worldwide Shopify Dropshipping Store
+- found: 2026-12-10 22:31 | EUR 30.0-250.0 fixed | bids: 60
+- skills: Website Design, eCommerce, HTML, Product Management, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/dropshipping/Build-Worldwide-Shopify-Dropshipping
+- I need a Shopify store built from scratch and ready to start selling products worldwide. The store 
+
+## F4512 STAR Remote AI Platform Data Entry Assistant - US Based Only
+- found: 2026-12-10 22:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Data Entry, Excel, Virtual Assistant, Copy Typing, Time Management, Account Management
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Platform-Data-Entry-Assistant-40860375
+- We are looking for a reliable and detail-oriented Data Entry Assistant to join our growing team work
 
 ## F4511 Lead Business Analyst Resume
 - found: 2026-12-10 21:31 | INR 600.0-1500.0 fixed | bids: 1
@@ -5796,63 +5886,3 @@ updated: 2026-12-10 21:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Image Editing
 - url: https://www.freelancer.com/projects/ai-image-editing/Realistic-Mirror-Shame-Image-Redesign
 - Refer to this picture: https://u.pcloud.link/publink/show?code=XZzhSDJZhweYWqkp6NXS2PN7o8JeyfGDulP7 
-
-## F3545 IAAP Accessibility Audit for SEBI
-- found: 2026-12-07 22:02 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Research, Technical Writing, Report Writing, Research Writing, Web Design, Accessibility
-- url: https://www.freelancer.com/projects/accessibiliy/IAAP-Accessibility-Audit-for-SEBI-40855036
-- I need a comprehensive accessibility audit of the entire public SEBI website, carried out by an IAAP
-
-## F3544 Beginner Turn Lecture Notes Into Stories
-- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 59
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Beginner-Turn-Lecture-Notes-Into
-- I need my beginner-level lecture notes transformed into a clear, engaging story that makes the mater
-
-## F3543 US Virtual Office Device Support
-- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 16
-- skills: Windows Desktop, Troubleshooting, Virtual Assistant, Technical Support, Windows Server, Network Administration
-- url: https://www.freelancer.com/projects/technical-support/Virtual-Office-Device-Support
-- I need a US-based virtual office manager to support our team with managing laptop and network device
-
-## F3542 Commercial Foundation Plan Needed
-- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 96
-- skills: Engineering, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/engineering/Commercial-Foundation-Plan-Needed
-- I need a professional to create a foundation plan for a small commercial building based on provided 
-
-## F3541 Signup Form First-Impression Test (5-10 minutes)
-- found: 2026-12-07 22:02 | USD 10.0-30.0 fixed | bids: 72
-- skills: Website Design, Graphic Design, Usability Testing, Lead Generation, Web Application, User Experience Research
-- url: https://www.freelancer.com/projects/user-experience-research/Signup-Form-First-Impression-Test
-- I'm looking for a few people to sign up for a new web app and tell me their honest first impression.
-
-## F3540 Enhance Web3 DEX Smart Contracts
-- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 30
-- skills: Blockchain, Ethereum, Technical Documentation, Solidity, Smart Contracts, Hardhat
-- url: https://www.freelancer.com/projects/solidity/Enhance-Web-DEX-Smart-Contracts
-- We are developing an advanced Web3 decentralized exchange (DEX) platform focused on dynamic trading 
-
-## F3539 US Virtual Assistant for Lead Support
-- found: 2026-12-07 22:02 | USD 250.0-750.0 fixed | bids: 13
-- skills: Data Entry, Customer Support, Virtual Assistant, Customer Service, Time Management, Lead Generation
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Lead-Support
-- I need a virtual assistant located in the United States to help manage day-to-day administrative and
-
-## F3538 Shipyard HQ Design and Next.js Refresh
-- found: 2026-12-07 22:02 | INR 750.0-1250.0 hourly | bids: 51
-- skills: JavaScript, Website Design, CSS, Typescript, Frontend Development, Figma
-- url: https://www.freelancer.com/projects/nextjs/Shipyard-Design-Next-Refresh
-- I run Shipyard HQ (https://shipyardhq.dev/), a live product discovery and launch platform. I’m looki
-
-## F3537 Build My Local Auto Shop Presence
-- found: 2026-12-07 22:02 | USD 15.0-25.0 hourly | bids: 58
-- skills: Internet Marketing, Marketing, Virtual Assistant, Digital Marketing, Google Search
-- url: https://www.freelancer.com/projects/digital-marketing/Build-Local-Auto-Shop-Presence
-- I run a car repair shop and need hands-on help setting up and improving my online presence so I can 
-
-## F3536 STAR Remote Parking Barrier Control System
-- found: 2026-12-07 22:02 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Testing / QA, Electrical Engineering, Circuit Design, Programming, Embedded Systems, Signal Processing
-- url: https://www.freelancer.com/projects/automation/Remote-Parking-Barrier-Control-System
-- I need an automatic remote-control barrier system for a small business or office parking entrance. T
