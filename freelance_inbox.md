@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 03:01 Istanbul
+updated: 2026-12-10 04:01 Istanbul
+
+## F4272 Editor de Contenidos para Noticias
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 21
+- skills: Copywriting, SEO, Article Writing, Article Rewriting, Content Writing, Content Marketing
+- url: https://www.freelancer.com/projects/content-creation/Editor-Contenidos-para-Noticias
+- Necesito editar y publicar entre 4 y 5 contenidos diarios para un portal de noticias. El trabajo inc
+
+## F4271 EU Institutions Research Paper
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 36
+- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Legal Writing
+- url: https://www.freelancer.com/projects/academic-writing/Institutions-Research-Paper
+- I need a well-researched academic paper or report focused on European Union institutions and laws. T
+
+## F4270 Document Online Harassment Evidence
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 29
+- skills: Data Entry, Research, Report Writing, Internet Research, Documentation, Data Analysis
+- url: https://www.freelancer.com/projects/documentation/Document-Online-Harassment-Evidence
+- I need help documenting online harassment, scams, or threats involving someone, using only lawful, p
+
+## F4269 English Blog Writer Needed
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/English-Blog-Writer-Needed-40858993
+- I need clear, engaging English blog articles that teach beginners who are new to the topic. The writ
+
+## F4268 Newspaper Advertising Sales Specialist
+- found: 2026-12-10 04:01 | USD 15.0-25.0 hourly | bids: 4
+- skills: Internet Marketing, Sales, Marketing, Advertising, Sales Promotion, Account Management
+- url: https://www.freelancer.com/projects/account-management/Newspaper-Advertising-Sales-Specialist
+- I need an experienced sales professional to help find new advertisers for our newspaper. The main go
+
+## F4267 Newspaper Advertising Sales Specialist -- 2
+- found: 2026-12-10 04:01 | USD 15.0-25.0 hourly | bids: 4
+- skills: Internet Marketing, Sales, Marketing, Advertising, Sales Promotion, Account Management
+- url: https://www.freelancer.com/projects/account-management/Newspaper-Advertising-Sales-Specialist-40859002
+- I need an experienced sales professional to help find new advertisers for our newspaper. The main go
+
+## F4266 Europe City Guide Writer Needed
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 26
+- skills: Copywriting, Ghostwriting, Article Writing, Travel Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/travel-writing/Europe-City-Guide-Writer-Needed
+- I need engaging travel and destination articles for a Europe-focused magazine, with a focus on city 
+
+## F4265 Europe City Guide Writer Needed -- 2
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 26
+- skills: Copywriting, Ghostwriting, Article Writing, Travel Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/travel-writing/Europe-City-Guide-Writer-Needed-40859005
+- I need engaging travel and destination articles for a Europe-focused magazine, with a focus on city 
+
+## F4264 Find overseas creators who want custom merch made in China — commission per completed sample order
+- found: 2026-12-10 04:01 | USD 20.0-21.0 fixed | bids: 0
+- skills: Sales, Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Find-overseas-creators-who-want
+- I run a China sourcing service. I need part-timers abroad to find YouTube and TikTok creators (10k–1
+
+## F4263 Long-Term Business Operations Partner | US & Canada
+- found: 2026-12-10 04:01 | USD 15.0-25.0 hourly | bids: 4
+- skills: Project Management, Research, Business Analysis, Market Research, Internet Research, Administrative Support
+- url: https://www.freelancer.com/projects/business-consultant/Long-Term-Business-Operations-Partner
+- I am looking for a reliable, motivated, and professional individual to collaborate with me on variou
+
+## F4262 Contract Dispute Legal Research
+- found: 2026-12-10 04:01 | USD 15.0-25.0 hourly | bids: 17
+- skills: Legal, Contracts, Legal Research, Legal Writing, Research and Development, Litigation
+- url: https://www.freelancer.com/projects/litigation-expert/Contract-Dispute-Legal-Research
+- I need legal research for a breach of contract or unpaid obligations matter. Please identify relevan
+
+## F4261 Boost Local Store Visits via Social Media
+- found: 2026-12-10 04:01 | USD 15.0-25.0 hourly | bids: 33
+- skills: Copywriting, Internet Marketing, Facebook Marketing, Advertising, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Boost-Local-Store-Visits-via
+- I need a comprehensive social media marketing strategy aimed at increasing store visits and product 
+
+## F4260 Entry level English content writer and blog writers needed
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Research, Proofreading, Editing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-English-content-writer
+- I need entry-level English content and blog writers to create business and marketing articles that b
+
+## F4259 Local SEO for Service Website
+- found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 114
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Local-SEO-for-Service-Website
+- I need SEO optimization for my business services website to bring in more visitors from Google and h
+
+## F4258 STAR 업비트 공식 실시간 공지 데이터 연동 및 기술 지원 (장기 협업)
+- found: 2026-12-10 04:01 | USD 30.0-250.0 fixed | bids: 11
+- skills: API, API Development
+- url: https://www.freelancer.com/projects/api/project-40859027
+- 안녕하세요. 업비트(Upbit) 공식 API 및 실시간 데이터 처리 경험이 있는 한국 개발자 또는 전문가를 찾고 있습니다. ## 1. 프로젝트 목적 - 업비트 공식 신규 상장
+
+## F4257 Diggermac Character Voiceovers
+- found: 2026-12-10 04:01 | AUD 250.0-750.0 fixed | bids: 8
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Assistance Devices
+- url: https://www.freelancer.com/projects/voice-acting/Diggermac-Character-Voiceovers
+- I need voice work for my Diggermac series, which includes 52 storybooks, 52 screenplays, and a pilot
+
+## F4256 AI-Driven Mining CAD Software Development
+- found: 2026-12-10 04:01 | AUD 30.0-250.0 fixed | bids: 51
+- skills: Java, Engineering, CAD/CAM, Software Architecture, Software Testing, AutoCAD
+- url: https://www.freelancer.com/projects/cad-cam/Driven-Mining-CAD-Software-Development
+- I'm seeking a skilled software engineer to develop an AI-powered CAD tool for the mining and explora
+
+## F4255 Experienced eBay UK Dropshipping Manager: High-Ticket Products (£100+ Net Profit Per Sale)
+- found: 2026-12-10 04:01 | GBP 20.0-250.0 fixed | bids: 26
+- skills: Electronics, Product Sourcing, Sales, Marketing, eCommerce, eBay
+- url: https://www.freelancer.com/projects/ecommerce/Experienced-eBay-Dropshipping-Manager
+- Oakridge Retail is a UK-based business launching a new general store on eBay UK. We need an experien
+
+## F4254 STAR AI Sales Lead Automation
+- found: 2026-12-10 04:01 | EUR 750.0-1500.0 fixed | bids: 75
+- skills: Internet Marketing, Sales, Marketing, Leads, AI Chatbot, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-automation/Sales-Lead-Automation
+- I need to connect AI tools to improve our sales and lead follow-up workflow. The solution should he
 
 ## F4253 Engaging Informative Article Writing
 - found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 29
@@ -6066,57 +6180,3 @@ updated: 2026-12-10 03:01 Istanbul
 - skills: Python, Node.js, PostgreSQL, Typescript, Next.js, FastAPI
 - url: https://www.freelancer.com/projects/ai-integration/Build-Document-Intelligence-SaaS-MVP
 - I am looking to build an AI-powered document intelligence platform that allows users to upload docum
-
-## F3242 Proofread 5,000-Word Business Report
-- found: 2026-12-07 03:01 | EUR 12.0-18.0 hourly | bids: 28
-- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/business-writing/Proofread-Word-Business-Report
-- I need a 5,000-word business document or report proofread using Australian English conventions. Plea
-
-## F3241 Trust-Building Service Page Copy
-- found: 2026-12-07 03:01 | USD 30.0-250.0 fixed | bids: 69
-- skills: Website Design, Graphic Design, Copywriting, Content Writing, Digital Marketing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Trust-Building-Service-Page-Copy
-- I need clear, engaging copy for my services or products pages. The content should explain the busine
-
-## F3240 Single-Storey Extension Permit Plans
-- found: 2026-12-07 03:01 | AUD 250.0-750.0 fixed | bids: 40
-- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Drafting, Building Design
-- url: https://www.freelancer.com/projects/architectural-engineering/Single-Storey-Extension-Permit-Plans
-- I need complete building permit plans for a single-storey extension to an existing property. The dra
-
-## F3239 STAR High-Converting Landing Page Copy
-- found: 2026-12-07 03:01 | USD 10.0-30.0 fixed | bids: 42
-- skills: Website Design, Graphic Design, Copywriting, Advertising, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/High-Converting-Landing-Page-Copy
-- I need persuasive website copy for landing pages used in ads or promotional campaigns. The copy shou
-
-## F3238 Civil Settlement Negotiation Counsel
-- found: 2026-12-07 03:01 | USD 750.0-1500.0 fixed | bids: 5
-- skills: Legal, Legal Research, Risk Management, Legal Writing, Financial Consulting, Conflict Resolution
-- url: https://www.freelancer.com/projects/legal/Civil-Settlement-Negotiation-Counsel
-- I need a civil litigation attorney to handle settlement negotiations with two prominent organization
-
-## F3237 Organic Traffic & Lead Generation Specialist for Audiobook Free Trial ($50 / 2 Weeks)
-- found: 2026-12-07 03:01 | USD 30.0-250.0 fixed | bids: 9
-- skills: Internet Marketing, Link Building, Sales, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Organic-Traffic-Lead-Generation
-- Hi there! I am looking for serious, committed freelancers who truly want to work—specifically proact
-
-## F3236 STAR E-commerce Product Listing Data Entry
-- found: 2026-12-07 03:01 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Accounting, Excel, Product Management, Data Management
-- url: https://www.freelancer.com/projects/data-management/commerce-Product-Listing-Data-Entry
-- E commerce product listing data entry
-
-## F3235 Pentest Keamanan Web ERP
-- found: 2026-12-07 03:01 | USD 50.0-140.0 fixed | bids: 0
-- skills: Web Security, Penetration Testing, Network Security, Risk Assessment, Data Protection, Incident Response
-- url: https://www.freelancer.com/projects/penetration-testing/Pentest-Keamanan-Web-ERP
-- Saya membutuhkan penetration test untuk aplikasi web ERP yang di-fork dari proyek open-source dan te
-
-## F3234 Set Up GTM Phone Call Tracking
-- found: 2026-12-07 03:01 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Google Analytics, Web Services, Web Development, Website Analytics, Website Optimization, Web Application
-- url: https://www.freelancer.com/projects/google-analytics/Set-GTM-Phone-Call-Tracking
-- I need Google Tag Manager and Google tag set up on my website to track phone-call clicks. Visitors t
