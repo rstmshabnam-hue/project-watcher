@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 20:01 Istanbul
+updated: 2026-12-10 22:01 Istanbul
+
+## J830 Sales Executive - Aegean & South Marmara (Bursa)
+- Vodafone | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-10 22:01
+- url: https://www.linkedin.com/jobs/view/4493057194
+
+## J829 Customer Success Manager
+- Promake | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
+- url: https://www.linkedin.com/jobs/view/4498765629
+
+## J828 Sales & Marketing Manager / Satış ve Pazarlama Müdürü
+- YARS | Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
+- url: https://www.linkedin.com/jobs/view/4498707410
+
+## J827 Avrupa 1 Bölgesi / KOBİ Müşteri İlişkileri Yöneticisi
+- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
+- url: https://www.linkedin.com/jobs/view/4498742694
 
 ## J826 Yurt Dışı Kumaş Satış Uzmanı
 - Aster Textile | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-10 20:01 Istanbul
 ## J531 Sr.Associate, Surgical Field Sales
 - Alcon | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
 - url: https://www.linkedin.com/jobs/view/4462063830
-
-## J530 Marketing Senior Manager (Carbonated Soft Drinks)
-- PepsiCo | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4463499383
-
-## J529 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4496159028
-
-## J528 Dijital Pazarlama Uzmanı
-- VOID | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4498881859
-
-## J527 Senior Account Manager, AWS Türkiye Public Sector Team
-- Amazon Web Services (AWS) | Greater Istanbul | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4455787792

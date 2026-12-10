@@ -997,52 +997,16 @@
 "li:4498754553": 1796922082,
 "li:4458086616": 1796922082,
 "li:4498735733": 1796922082,
-"li:4500803862": 1796922082
+"li:4500803862": 1796922082,
+"li:4498742694": 1796929292,
+"li:4498707410": 1796929292,
+"li:4498765629": 1796929292,
+"li:4493057194": 1796929292
 },
-"counter": 826,
-"last_run": 1796922082.1060603,
+"counter": 830,
+"last_run": 1796929292.004958,
 "initialized": true,
 "sent": [
-{
-"num": "J527",
-"title": "Senior Account Manager, AWS Türkiye Public Sector Team",
-"company": "Amazon Web Services (AWS)",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4455787792",
-"location": "Greater Istanbul",
-"t": 1796479273,
-"asian": false
-},
-{
-"num": "J528",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "VOID",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498881859",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796479273,
-"asian": false
-},
-{
-"num": "J529",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496159028",
-"location": "Greater Istanbul",
-"t": 1796479273,
-"asian": false
-},
-{
-"num": "J530",
-"title": "Marketing Senior Manager (Carbonated Soft Drinks)",
-"company": "PepsiCo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4463499383",
-"location": "Istanbul, Türkiye",
-"t": 1796479273,
-"asian": false
-},
 {
 "num": "J531",
 "title": "Sr.Associate, Surgical Field Sales",
@@ -4001,6 +3965,46 @@
 "url": "https://www.linkedin.com/jobs/view/4500803862",
 "location": "Istanbul, Türkiye",
 "t": 1796922082,
+"asian": false
+},
+{
+"num": "J827",
+"title": "Avrupa 1 Bölgesi / KOBİ Müşteri İlişkileri Yöneticisi",
+"company": "TEB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498742694",
+"location": "Istanbul, Türkiye",
+"t": 1796929292,
+"asian": false
+},
+{
+"num": "J828",
+"title": "Sales & Marketing Manager / Satış ve Pazarlama Müdürü",
+"company": "YARS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498707410",
+"location": "Istanbul, Türkiye",
+"t": 1796929292,
+"asian": false
+},
+{
+"num": "J829",
+"title": "Customer Success Manager",
+"company": "Promake",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498765629",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1796929292,
+"asian": false
+},
+{
+"num": "J830",
+"title": "Sales Executive - Aegean & South Marmara (Bursa)",
+"company": "Vodafone",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493057194",
+"location": "Bursa, Bursa, Türkiye",
+"t": 1796929292,
 "asian": false
 }
 ]
