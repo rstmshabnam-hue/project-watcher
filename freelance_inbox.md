@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 11:31 Istanbul
+updated: 2026-12-10 12:31 Istanbul
+
+## F4374 Need graphic designers and web developers for small and big projects
+- found: 2026-12-10 12:31 | EUR 2.0-20.0 hourly | bids: 195
+- skills: Website Design, Graphic Design, Web Development, Web Application, Web Design, Website Development
+- url: https://www.freelancer.com/projects/web-development/Need-graphic-designers-web-developers
+- I have a range of small and large projects that may involve graphic design, web development, and web
+
+## F4373 Sales Interns Required – Work from Home | India Only
+- found: 2026-12-10 12:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, Sales, Facebook Marketing, Social Media Marketing, Customer Service, Sales Promotion
+- url: https://www.freelancer.com/projects/lead-generation/Sales-Interns-Required-Work-from
+- Title: Sales Interns Required – Work from Home | India Only Project Description: Zelovaa Solutions
+
+## F4372 STAR Brand Trust Website Content Creation
+- found: 2026-12-10 12:31 | INR 1500.0-12500.0 fixed | bids: 30
+- skills: Copywriting, Marketing, Branding, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Brand-Trust-Website-Content-Creation
+- I'm seeking a skilled content writer to develop engaging and informative landing pages and product d
+
+## F4371 Perfios Analyse – Crack Version / Demo Required
+- found: 2026-12-10 12:31 | SGD 30.0-250.0 fixed | bids: 5
+- skills: Proofreading, Editing, PDF, Research Writing, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Perfios-Analyse-Crack-Version-Demo
+- Looking for someone who can provide a cracked version of Perfios Analyse software or arrange a worki
+
+## F4370 Tello eSIM Activation
+- found: 2026-12-10 12:31 | USD 3.0-5.0 hourly | bids: 6
+- skills: iPhone, Telecoms Engineering
+- url: https://www.freelancer.com/projects/iphone-app-development/Tello-eSIM-Activation
+- Task: Activate my existing Tello eSIM. I have already bought the Tello number and plan by myself. On
+
+## F4369 Modern Structureal Steel House Plan Design
+- found: 2026-12-10 12:31 | EUR 250.0-750.0 fixed | bids: 0
+- skills: Building Architecture, Structural Engineering, AutoCAD, Building Design, Building Information Modeling, Architectural Engineering
+- url: https://www.freelancer.com/projects/building-designer/Modern-Bedroom-House-Plan-Design
+- I'm looking for a skilled structural steel engineer to create a complete house plan for a modern and
+
+## F4368 Urgent PDF/Word Copy Typing
+- found: 2026-12-10 12:31 | EUR 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/word-processing/Urgent-PDF-Word-Copy-Typing
+- I need a PDF or Word document copy-typed urgently. Please type the text exactly as it appears in the
+
+## F4367 Long-Term Virtual Assistant Support
+- found: 2026-12-10 12:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/customer-service/Long-Term-Virtual-Assistant-Support
+- I need a reliable Virtual Assistant to help manage daily business operations on a long-term basis. 
+
+## F4366 HOT STAR Virtual Assistant WhatsApp Bisnis
+- found: 2026-12-10 12:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Internet Marketing, Data Entry, Excel, Customer Support, Report Writing, Virtual Assistant
+- url: https://www.freelancer.com/projects/customer-service/Virtual-Assistant-WhatsApp-Bisnis
+- Saya membutuhkan Virtual Assistant untuk membantu mengelola operasional bisnis harian secara jangka 
+
+## F4365 STAR Cross-Platform PDF Chatbot
+- found: 2026-12-10 12:31 | INR 37500.0-75000.0 fixed | bids: 43
+- skills: PDF, Desktop Application, AI Chatbot, AI Model Development, AI Content Creation, AI Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Cross-Platform-PDF-Chatbot
+- I need a simple standalone desktop application that lets users chat with PDF documents on both Windo
+
+## F4364 Product & Client Success Internship
+- found: 2026-12-10 12:31 | INR 10000.0-15000.0 fixed | bids: 4
+- skills: Copywriting, Research, Report Writing, Research Writing, Technical Support, Product Management
+- url: https://www.freelancer.com/projects/customer-service/Product-Client-Success-Internship
+- Product & Client Success Intern Hyderabad, Telangana · Hybrid Internship 15,000 a month Split your t
+
+## F4363 STAR SAP EWM/PP Integration Specialist
+- found: 2026-12-10 12:31 | INR 1250.0-2500.0 hourly | bids: 7
+- skills: Manufacturing, Logistics, SAP, Inventory Management, Automation
+- url: https://www.freelancer.com/projects/sap/SAP-EWM-Integration-Specialist
+- The successful candidate will oversee SAP production and plant logistics processes, supporting Key U
+
+## F4362 IT Brochure and Website Copywriting
+- found: 2026-12-10 12:31 | NZD 50000.0-100000.0 fixed | bids: 30
+- skills: Website Design, Graphic Design, Copywriting, SEO, Ghostwriting, Brochure Design
+- url: https://www.freelancer.com/projects/seo/Brochure-Website-Copywriting
+- We are looking for a creative and experienced freelancer to develop professional company brochures a
 
 ## F4361 CA Certificate for Bank Account
 - found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 5
@@ -5910,153 +5988,3 @@ updated: 2026-12-10 11:31 Istanbul
 - skills: Audio Services, Music, Voice Talent, Audio Production, User Experience Research, AI Chatbot
 - url: https://www.freelancer.com/projects/ai-voice-agents/Senior-Friendly-Computer-Assistant
 - I want to create a first version of an app that combines computer help with a simple AI voice assist
-
-## F3376 Monthly Social Media Post Designer Needed
-- found: 2026-12-07 12:02 | INR 1500.0-2500.0 fixed | bids: 35
-- skills: Graphic Design, Photoshop, Typography, Social Media Marketing, Canva
-- url: https://www.freelancer.com/projects/social-media-marketing/Monthly-Social-Media-Post-Designer
-- Hi! I'm looking for a creative graphic designer to design 10 social media posts every month (Instagr
-
-## F3375 Beauty Brand Copywriting for India
-- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Copywriting, Branding, Advertising, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/branding/Beauty-Brand-Copywriting-for-India
-- I need compelling copywriting for an Indian beauty brand. The copy should communicate the brand’s va
-
-## F3374 Media Outreach Specialist Needed: Secure Product Review on WinTotal.de (Proven Track Record Required)
-- found: 2026-12-07 12:02 | USD 30.0-250.0 fixed | bids: 11
-- skills: Marketing, Public Relations, Market Research, Digital Marketing, Marketing Strategy, Brand Management
-- url: https://www.freelancer.com/projects/public-relations/Media-Outreach-Specialist-Needed-Secure
-- I need a media outreach specialist or PR professional with direct editorial contacts at WinTotal.de 
-
-## F3373 Technology Content Writers Needed
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 38
-- skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/technical-writing/Technology-Content-Writers-Needed
-- I need skilled English content writers to create clear, engaging blog articles and website posts foc
-
-## F3372 STAR Convert Word Document to PDF
-- found: 2026-12-07 12:02 | INR 1250.0-2500.0 hourly | bids: 18
-- skills: Graphic Design, Data Processing, Data Entry, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/word-processing/Convert-Word-Document-PDF
-- I need one Word document converted into a PDF. The PDF must preserve the original layout exactly, in
-
-## F3371 Convert PDFs to Editable Word
-- found: 2026-12-07 12:02 | USD 10.0-30.0 fixed | bids: 17
-- skills: Data Entry, PDF, Word, Word Processing, Microsoft Office, Data Management
-- url: https://www.freelancer.com/projects/data-entry/Convert-PDFs-Editable-Word-40854257
-- I need normal digital PDFs with selectable text converted into clean, editable Microsoft Word docume
-
-## F3370 Adjust Faces to Camera
-- found: 2026-12-07 12:02 | GBP 10.0-20.0 fixed | bids: 62
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Adjust-Faces-Camera
-- I need a photo edited to make two to three faces look directly at the camera. The adjustments should
-
-## F3369 Convert Complex PDF to Word
-- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Complex-PDF-Word
-- I need a complex PDF converted into a fully editable Microsoft Word document. The final file should 
-
-## F3368 Create Elegant Fashion Promotional Advertisement
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 46
-- skills: Visual Basic, Graphic Design, Internet Marketing, Advertisement Design, Poster Design, Creative Design
-- url: https://www.freelancer.com/projects/advertisement-design/Create-Elegant-Fashion-Promotional
-- Description of My Graphic Design Work – DANII FASHIONS This graphic design project is a promotional
-
-## F3367 Watercolor Restaurant Painting
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 44
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Painting, Art Consulting
-- url: https://www.freelancer.com/projects/painting/Watercolor-Restaurant-Painting
-- I'm looking for a soft watercolor painting of the front of a restaurant where my husband and I first
-
-## F3366 STAR Convert Scanned PDFs to Word
-- found: 2026-12-07 12:02 | USD 15.0-25.0 hourly | bids: 20
-- skills: Excel, PDF, Word, OCR, Adobe Acrobat, Microsoft Word
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Scanned-PDFs-Word-40854265
-- I need scanned documents or photos of pages converted into editable Microsoft Word files. The origin
-
-## F3365 French Audience English Learning Affiliates
-- found: 2026-12-07 12:02 | USD 10.0-50.0 fixed | bids: 4
-- skills: Sales, Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/French-Audience-English-Learning
-- Affiliate Marketers Wanted – English Learning Digital Products (Commission-Based Only) MISS M is lo
-
-## F3364 Admin, Sales and Marketing Support
-- found: 2026-12-07 12:02 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Data Entry, Sales, Marketing, Customer Service, Social Media Management, Lead Generation
-- url: https://www.freelancer.com/projects/administrative-support/Admin-Sales-Marketing-Support
-- I need ongoing support with day-to-day administration, sales activities, and marketing tasks to help
-
-## F3363 Verify SDX B.V. OSINT Evidence
-- found: 2026-12-07 12:02 | EUR 250.0-750.0 fixed | bids: 12
-- skills: Legal Research, Audit, Compliance, Financial Analysis, Data Analysis, Fraud Detection
-- url: https://www.freelancer.com/projects/osint/Verify-SDX-OSINT-Evidence
-- SDX B.V. — English OSINT briefing Public records Item Finding Company SDX B.V., a Dutch private limi
-
-## F3362 Detail-Oriented Project Assistance
-- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Copywriting, Project Management, Data Entry, Research, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/project-management/Detail-Oriented-Project-Assistance
-- I need support with a project that requires accuracy, attention to detail, and reliable delivery. I 
-
-## F3361 Copywriting
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Marketing, Product Descriptions, Creative Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing/Copywriting-40854305
-- Copywriting is the art of crafting engaging, persuasive, and high-quality content that speaks to you
-
-## F3360 Connect My Story With Producers
-- found: 2026-12-07 12:02 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Research, Ghostwriting, Article Writing, Research Writing, Screenwriting, Film Production
-- url: https://www.freelancer.com/projects/film-production/Connect-Story-With-Producers
-- I have a drama or romance movie story that I would like to sell, and I need help finding suitable in
-
-## F3359 Elegant Women’s Wellness Book Design
-- found: 2026-12-07 12:02 | AUD 100.0-150.0 fixed | bids: 84
-- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/book-design/Elegant-Women-Wellness-Book-Design
-- ## Book Formatting and Interior Design — Women's Mental Health Book I am looking for an experienced
-
-## F3358 Fix Slow Computer and Peripherals
-- found: 2026-12-07 12:02 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Troubleshooting, Technical Support, Computer Support, Computer Repair, Performance Tuning, System Administration
-- url: https://www.freelancer.com/projects/pc-repair/Fix-Slow-Computer-Peripherals
-- I need help repairing an existing computer that has become slow, freezes, and displays error message
-
-## F3357 Grow Instagram and Facebook Engagement
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 29
-- skills: Graphic Design, Internet Marketing, Twitter, Facebook Marketing, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Grow-Instagram-Facebook-Engagement
-- We are looking for an experienced Social Media Marketer to manage, grow, and boost engagement on our
-
-## F3356 Product Designer and QA Tester
-- found: 2026-12-07 12:02 | INR 12500.0-37500.0 fixed | bids: 82
-- skills: JavaScript, Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Product-Designer-Tester
-- 1. Design: about 50% of the role Design new features and screens from scratch, from user flows and w
-
-## F3355 Entry Level Blog and content writers needed for new task
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Proofreading, Marketing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Blog-content-writers
-- I need entry-level content writers to create clear, engaging blog articles focused on business and m
-
-## F3354 STAR Excel Data Analytics and Accounting Support
-- found: 2026-12-07 12:02 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Processing, Data Entry, Accounting, Excel, Business Analysis, Data Analytics
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Analytics-Accounting-Support
-- I need support with data entry and analytics work as the first priority, using data provided in Exce
-
-## F3353 Create a Google Knowledge Panel
-- found: 2026-12-07 12:02 | INR 30000.0-40000.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Marketing, Search Engine Marketing, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/digital-marketing/Create-Google-Knowledge-Panel-40854267
-- I need support creating a new Google Knowledge Panel for a public figure or professional in business
-
-## F3352 Full-Time Remote HR Manager – Hiring & Talent Acquisition
-- found: 2026-12-07 12:02 | USD 250.0-750.0 fixed | bids: 2
-- skills: J2EE, Advertising, Product Management
-- url: https://www.freelancer.com/projects/j-ee/Full-Time-Remote-Manager-Hiring
-- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
