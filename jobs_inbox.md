@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 22:01 Istanbul
+updated: 2026-12-11 00:01 Istanbul
+
+## J834 Tedarik Zinciri Müdürü
+- Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
+- url: https://www.linkedin.com/jobs/view/4235652266
+
+## J833 Dental Sales Consultants
+- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
+- url: https://www.linkedin.com/jobs/view/4498742999
+
+## J832 Deputy CEO (CFO-O)
+- Turkish Securities | Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
+- url: https://www.linkedin.com/jobs/view/4498762162
+
+## J831 Patient Communication Specialist
+- Dr. Öreroğlu Plastic Surgery Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
+- url: https://www.linkedin.com/jobs/view/4498757274
 
 ## J830 Sales Executive - Aegean & South Marmara (Bursa)
 - Vodafone | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-10 22:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-10 22:01 Istanbul
 ## J535 TikTok Commerce - Category Leader
 - TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
 - url: https://www.linkedin.com/jobs/view/4498576874
-
-## J534 Dizi Lansman ve Pazarlama Yöneticisi
-- 97 | Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
-- url: https://www.linkedin.com/jobs/view/4496166611
-
-## J533 Performans Pazarlama Uzmanı (Asian side)
-- RGZ Dijital Reklam Ajansı | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
-- url: https://www.linkedin.com/jobs/view/4495197167
-
-## J532 Toplu İşler Proje Satış Uzmanı
-- Terra İç Mimarlık ve Mobilya | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 19:01
-- url: https://www.linkedin.com/jobs/view/4498906160
-
-## J531 Sr.Associate, Surgical Field Sales
-- Alcon | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4462063830

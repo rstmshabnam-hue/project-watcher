@@ -1001,52 +1001,17 @@
 "li:4498742694": 1796929292,
 "li:4498707410": 1796929292,
 "li:4498765629": 1796929292,
-"li:4493057194": 1796929292
+"li:4493057194": 1796929292,
+"li:4498757274": 1796936477,
+"li:4498762162": 1796936477,
+"li:4498741719": 1796936477,
+"li:4498742999": 1796936477,
+"li:4235652266": 1796936477
 },
-"counter": 830,
-"last_run": 1796929292.004958,
+"counter": 834,
+"last_run": 1796936477.9813933,
 "initialized": true,
 "sent": [
-{
-"num": "J531",
-"title": "Sr.Associate, Surgical Field Sales",
-"company": "Alcon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4462063830",
-"location": "Istanbul, Türkiye",
-"t": 1796479273,
-"asian": false
-},
-{
-"num": "J532",
-"title": "Toplu İşler Proje Satış Uzmanı",
-"company": "Terra İç Mimarlık ve Mobilya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498906160",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1796486469,
-"asian": false
-},
-{
-"num": "J533",
-"title": "Performans Pazarlama Uzmanı",
-"company": "RGZ Dijital Reklam Ajansı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495197167",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1796493679,
-"asian": true
-},
-{
-"num": "J534",
-"title": "Dizi Lansman ve Pazarlama Yöneticisi",
-"company": "97",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496166611",
-"location": "Istanbul, Türkiye",
-"t": 1796493679,
-"asian": false
-},
 {
 "num": "J535",
 "title": "TikTok Commerce - Category Leader",
@@ -4005,6 +3970,46 @@
 "url": "https://www.linkedin.com/jobs/view/4493057194",
 "location": "Bursa, Bursa, Türkiye",
 "t": 1796929292,
+"asian": false
+},
+{
+"num": "J831",
+"title": "Patient Communication Specialist",
+"company": "Dr. Öreroğlu Plastic Surgery Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498757274",
+"location": "Istanbul, Türkiye",
+"t": 1796936477,
+"asian": false
+},
+{
+"num": "J832",
+"title": "Deputy CEO (CFO-O)",
+"company": "Turkish Securities",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498762162",
+"location": "Istanbul, Türkiye",
+"t": 1796936477,
+"asian": false
+},
+{
+"num": "J833",
+"title": "Dental Sales Consultants",
+"company": "Inci Dis International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498742999",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1796936477,
+"asian": false
+},
+{
+"num": "J834",
+"title": "Tedarik Zinciri Müdürü",
+"company": "Standards and Partners",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4235652266",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796936477,
 "asian": false
 }
 ]
