@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 02:01 Istanbul
+updated: 2026-12-10 03:01 Istanbul
+
+## F4253 Engaging Informative Article Writing
+- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 29
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Informative-Article-Writing
+- I need clear, engaging blog or article writing that teaches or informs general readers. The content 
+
+## F4252 Mississippi Judgment Collection Assistance
+- found: 2026-12-10 03:01 | USD 10.0-30.0 fixed | bids: 3
+- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-consultation/Mississippi-Judgment-Collection
+- I have a final Mississippi judgment for money owed by a person or business and need immediate legal 
+
+## F4251 Same-Day EIN Filing for LLC
+- found: 2026-12-10 03:01 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Data Entry, Accounting, Tax, Contracts, Bookkeeping, Stripe
+- url: https://www.freelancer.com/projects/accounting/Same-Day-EIN-Filing-for
+- I need urgent assistance filing IRS Form SS-4 to obtain a US EIN for my Wyoming LLC as a non-US resi
+
+## F4250 Beginner-Friendly Educational Blog Writing
+- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 30
+- skills: Blog, Technical Writing, Article Writing, Article Rewriting, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Educational-Blog-40858961
+- I need educational blog articles that clearly explain how to use a product or service for Beginners 
+
+## F4249 Simple English Writing Tasks – Open to Beginner Freelancers.
+- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Simple-English-Writing-Tasks-Open
+- I need clear, engaging product descriptions for home and kitchen items. Each description should use 
+
+## F4248 Mental Health Blog for Young Adults
+- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Research, Blog, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Mental-Health-Blog-for-Young
+- I need engaging health and wellness blog articles focused on mental health and self-care for a young
+
+## F4247 Entry level blog writer and content writers needed
+- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writer-content
+- I need entry-level content writers to create blog posts for my website focused on teaching readers a
+
+## F4246 STAR Organize Data and Documents
+- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 55
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Organize-Data-Documents
+- I need administrative support focused on accurate data entry and document organization. You will hel
+
+## F4245 HOT STAR Tally Prime Accounting and Reports
+- found: 2026-12-10 03:01 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Accounting, Excel, Intuit QuickBooks, Audit, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Tally-Prime-Accounting-Reports
+- I need support with Tally Prime entries and reporting for my accounting records. The work includes e
 
 ## F4244 Writing Support Needed
 - found: 2026-12-10 02:01 | USD 30.0-250.0 fixed | bids: 55
@@ -6066,27 +6120,3 @@ updated: 2026-12-10 02:01 Istanbul
 - skills: Google Analytics, Web Services, Web Development, Website Analytics, Website Optimization, Web Application
 - url: https://www.freelancer.com/projects/google-analytics/Set-GTM-Phone-Call-Tracking
 - I need Google Tag Manager and Google tag set up on my website to track phone-call clicks. Visitors t
-
-## F3233 Create a Healthcare Resume
-- found: 2026-12-07 02:01 | USD 15.0-25.0 hourly | bids: 29
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Medical Writing, Resumes
-- url: https://www.freelancer.com/projects/medical-writing/Create-Healthcare-Resume
-- I need a new resume created from scratch for a healthcare or medical role. The final document should
-
-## F3232 Grow Startup Customers Through Outreach
-- found: 2026-12-07 02:01 | USD 15.0-25.0 hourly | bids: 23
-- skills: Sales, Market Research, Email Marketing, Content Marketing, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/email-marketing/Grow-Startup-Customers-Through-Outreach
-- I need support growing my startup’s customer base through effective email and direct outreach aimed 
-
-## F3231 Family Photo Restoration
-- found: 2026-12-07 02:01 | USD 10.0-30.0 fixed | bids: 47
-- skills: Graphic Design, Photoshop, Photoshop Design, Image Consultation, Visual Design
-- url: https://www.freelancer.com/projects/image-consultation/Family-Photo-Restoration
-- I need two photos combined into one. Requirements: - Combine a photo of deceased parents and a son
-
-## F3230 Humorous Outdoor-Themed T-Shirt Designs
-- found: 2026-12-07 02:01 | USD 250.0-750.0 fixed | bids: 69
-- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Creative Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Humorous-Outdoor-Themed-Shirt-Designs
-- I'm looking for a talented designer to create funny or playful T-shirt images. The themes should rev
