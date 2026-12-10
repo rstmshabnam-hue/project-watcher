@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 00:01 Istanbul
+updated: 2026-12-11 02:01 Istanbul
+
+## J836 İhracat Satış Operasyon Uzmanı
+- Nilson Elektrik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 02:01
+- url: https://www.linkedin.com/jobs/view/4498746712
+
+## J835 Yeşil Kahve Satış Müdürü (Türkiye)
+- Pazar Trading | Istanbul, Türkiye | LinkedIn | found 2026-12-11 02:01
+- url: https://www.linkedin.com/jobs/view/4499759675
 
 ## J834 Tedarik Zinciri Müdürü
 - Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-11 00:01 Istanbul
 ## J537 Satış danışmanı
 - Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
 - url: https://www.linkedin.com/jobs/view/4496168398
-
-## J536 Management Trainee – CEO Ofisi
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
-- url: https://www.linkedin.com/jobs/view/4498898273
-
-## J535 TikTok Commerce - Category Leader
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
-- url: https://www.linkedin.com/jobs/view/4498576874

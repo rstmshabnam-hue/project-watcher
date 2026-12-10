@@ -1006,32 +1006,14 @@
 "li:4498762162": 1796936477,
 "li:4498741719": 1796936477,
 "li:4498742999": 1796936477,
-"li:4235652266": 1796936477
+"li:4235652266": 1796936477,
+"li:4499759675": 1796943685,
+"li:4498746712": 1796943685
 },
-"counter": 834,
-"last_run": 1796936477.9813933,
+"counter": 836,
+"last_run": 1796943685.5231125,
 "initialized": true,
 "sent": [
-{
-"num": "J535",
-"title": "TikTok Commerce - Category Leader",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498576874",
-"location": "Istanbul, Türkiye",
-"t": 1796493679,
-"asian": false
-},
-{
-"num": "J536",
-"title": "Management Trainee – CEO Ofisi",
-"company": "MEDISERA HEALTH TECHNOLOGY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498898273",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796493679,
-"asian": false
-},
 {
 "num": "J537",
 "title": "Satış danışmanı",
@@ -4010,6 +3992,26 @@
 "url": "https://www.linkedin.com/jobs/view/4235652266",
 "location": "Sariyer, Istanbul, Türkiye",
 "t": 1796936477,
+"asian": false
+},
+{
+"num": "J835",
+"title": "Yeşil Kahve Satış Müdürü (Türkiye)",
+"company": "Pazar Trading",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499759675",
+"location": "Istanbul, Türkiye",
+"t": 1796943685,
+"asian": false
+},
+{
+"num": "J836",
+"title": "İhracat Satış Operasyon Uzmanı",
+"company": "Nilson Elektrik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498746712",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796943685,
 "asian": false
 }
 ]
