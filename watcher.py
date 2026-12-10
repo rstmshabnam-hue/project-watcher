@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Project watcher: checks Ponisha + Karlancer for new projects, filters them,
-optionally drafts a proposal with the Claude API, and sends each match to Telegram.
+asks Claude whether each one fits (and drafts a proposal), and sends matches to Telegram.
 
 Run every 30 minutes (cron / launchd / GitHub Actions).
 Config comes from config.json next to this file (or env vars of the same names).
@@ -111,7 +111,8 @@ def digest(cfg, seen):
         b = to_int(it.get("b"))
         bud = f" — {b // 1_000_000} م" if b else ""
         star = "⭐️ " if it.get("p") else ""
-        lines.append(f'{star}#{it["n"]} <a href="{html.escape(it["url"])}">{html.escape(it["title"][:90])}</a>{bud}')
+        fit = f" 🤖{it['f']}" if it.get("f") is not None else ""
+        lines.append(f'{star}#{it["n"]} <a href="{html.escape(it["url"])}">{html.escape(it["title"][:90])}</a>{bud}{fit}')
     send_or_queue(cfg, "\n".join(lines)[:3900], seen)
     seen["__digest"] = []
     seen["__dsent"] = today
@@ -134,7 +135,7 @@ def to_int(v):
 
 
 def norm(s):
-    s = (s or "").lower().replace("ي", "ی").replace("ك", "ک").replace("\u200c", " ")
+    s = (s or "").lower().replace("ي", "ی").replace("ك", "ک").replace("‌", " ")
     return " " + re.sub(r"[\s\-_،,.:؛()\[\]/]+", " ", s) + " "
 
 
@@ -291,34 +292,72 @@ def fetch_karlancer(pages=3):
     return out
 
 
-# ---------------- proposal draft (optional) ----------------
-STYLE = """تو فریلنسر هستی و از زبان شبنم (اول شخص) پیشنهاد پروژه می‌نویسی.
-قوانین متن:
-- فارسی محاوره‌ای و گرم، همیشه با «شما» (بگین، ببینین، بفرستین)، نه رسمی و نه «تو».
-- کوتاه: حداکثر ۶ تا ۸ خط. متن با «سلام، وقت بخیر» شروع بشه و هیچ امضا یا «با احترام» در آخر نداشته باشه.
-- مشخص بگو دقیقاً چی می‌سازی یا چه کار می‌کنی (یک ایده‌ی مشخص یا مراحل کار).
-- جایی که آگهی مبهمه، یک یا دو سؤال دقیق بپرس.
-- اغراق نکن، وعده‌ای که مطمئن نیستی نده، از کلیشه‌های تبلیغاتی دوری کن.
-- زمان تحویل رو تا جایی که واقع‌بینانه است کوتاه‌تر از بقیه پیشنهاد بده.
-سوابق قابل اشاره (فقط اگه مرتبطه): داشبورد گوگل شیت مدیریت قیمت و موجودی متصل به API فروشگاه‌ها (پروژه‌ی تحویل‌شده با رضایت کارفرما)، سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، اتوماسیون n8n، ربات واتساپ و بله، گزارش هفتگی خودکار، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
-خروجی فقط JSON با این کلیدها: amount (عدد به تومان، داخل بازه‌ی بودجه)، days (عدد روز)، text (متن پیشنهاد)."""
+# ---------------- Claude: fit check + proposal draft (one call) ----------------
+FIT_MIN = 6  # projects Claude rates below this (0-10) are not sent at all
+
+STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و روی پونیشا و کارلنسر پروژه می‌گیره.
+کار تو دو بخش داره: اول بگی این آگهی به درد شبنم می‌خوره یا نه، بعد اگه می‌خوره از زبان خودش (اول شخص) پیشنهاد بنویسی.
+
+## چیزهایی که شبنم انجام میده (تخصص اصلیش)
+اتوماسیون و ربات (تلگرام، بله، واتساپ، n8n، اتصال API)، پنل ادمین و داشبورد و سیستم مدیریت (Next.js، گوگل شیت، اکسل)، اسکرپ و یکپارچه‌سازی، لندینگ و سایت وردپرس/ووکامرس، سئوی تکنیکال و سرعت سایت، تحلیل داده و مدل مالی، کمک به اپلای تحصیلی.
+اولویت با اتوماسیون و پنل ادمینه. سایت ساده فقط وقتی بودجه‌ش خوبه.
+
+## امتیاز fit از ۰ تا ۱۰
+- ۸ تا ۱۰: اتوماسیون، ربات، پنل، داشبورد، اتصال API، یا سایت با بودجه‌ی خوب که دقیق و کامل قابل تحویله.
+- ۶ تا ۷: کار مرتبط و قابل تحویل ولی معمولی یا پررقابت.
+- زیر ۶ (نفرست): هر کدوم از اینا:
+  • کار دانشجویی نمره‌دار، تکلیف، امتحان، پایان‌نامه، گزارش درسی
+  • اپ موبایل یا بازی، کار ویدیویی و موشن و سه‌بعدی، عکاسی، کار حضوری یا تمام‌وقت یا استخدام
+  • ثبت در سایت‌های معرفی مشاغل، گوگل‌مپ و هر سرویس گوگل برای کسب‌وکار ایرانی
+  • کار غیرقانونی یا دور زدن قوانین (مثلاً تأیید بیزینس متا بدون مدرک واقعی، هک، بازیابی اکانت دیگران)
+  • فقط مدیریت پیج و تولید محتوای اینستاگرام، تایپ، ترجمه، کارهای ارزان
+  • آگهی مبهم و کم‌جزئیات که معلوم نیست چی می‌خواد، یا کارفرما گفته کسی انتخاب شده
+  • فروش و بازاریابی پورسانتی
+
+## قوانین متن پیشنهاد (خیلی مهم)
+- همیشه با «سلام، وقت بخیر» شروع کن. هیچ امضا، «با احترام» یا اسم در آخر نذار.
+- فارسی محاوره‌ای و صمیمی ولی با «شما» (بگین، ببینین، بفرستین). نه رسمی، نه «تو».
+- خیلی کوتاه: ۴ تا ۶ خط.
+- پاراگراف اول رو با اشاره به یک کار مرتبطی که شبنم قبلاً انجام داده شروع کن. هیچ‌وقت با گفتن مشکل یا «معمولاً این کارها خراب میشه» شروع نکن.
+- روی هدف کارفرما تمرکز کن: نتیجه‌ای که براش داره. توضیح فنی ریز نده.
+- به جای لیست «این کارو می‌کنم، اون کارو می‌کنم»، مراحل کوتاه به شکل «N روز: ...» بنویس (حداکثر دو یا سه مرحله).
+- زمان تحویل کوتاه. زمان رو بر اساس چیزهایی که از کارفرما لازمه (دسترسی، اکانت، اطلاعات) بگو، نه زمان واقعی کار.
+- فقط یک سؤال کوتاه و دقیق، اونم جایی که آگهی مبهمه.
+- اغراق نکن، کلیشه‌ی تبلیغاتی ننویس، چیزی که مطمئن نیستی قول نده.
+- نیم‌فاصله‌ی اضافه نذار: فعل‌ها سرهم (میدم، میشه، میفرستم، میخوام). نیم‌فاصله فقط بعد از ه/ی آخر کلمه با پسوند (ثانیه‌ای، حرفه‌ای) و در کلمه‌های مرکب.
+- درباره‌ی اتسی فقط بگو «سابقه مدیریت اتسی».
+
+## سوابق قابل اشاره (فقط اگه مرتبطه)
+چندین پنل ادمین با Next.js برای کارفرماها، سیستم مدیریت قیمت و موجودی متصل به API دیجیکالا و تکنولایف، ربات فروش تلگرام و بله، ربات واتساپ، اتوماسیون n8n، گزارش هفتگی خودکار، داشبورد گوگل شیت، سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
+فقط برای آگهی‌های اپلای تحصیلی این جمله رو بیار: «من خودم این مسیر رو رفتم: برای دکترای دانشگاه تورنتو به مرحله‌ی نهایی دعوت شدم، از دانشگاه ترنتو ایتالیا پذیرش گرفتم و با استادهایی از دانشگاه تورنتو و دانشگاه پارمای ایتالیا روی تحقیقاتشون کار کردم.»
+
+## خروجی
+فقط JSON، بدون هیچ متن دیگه:
+{"fit": عدد ۰ تا ۱۰, "why": "دلیل در حداکثر ۱۰ کلمه", "amount": مبلغ پیشنهادی به تومان داخل بازه‌ی بودجه, "days": تعداد روز, "text": "متن پیشنهاد"}
+اگه fit زیر ۶ بود، amount و days رو 0 و text رو "" بذار."""
 
 
-def draft(p, cfg):
+def assess(p, cfg):
+    """One Claude call: returns dict with fit/why/amount/days/text, or None if no key / bad output."""
     key = cfg.get("ANTHROPIC_API_KEY")
     if not key:
         return None
     ad = (f"سایت: {p['site']}\nعنوان: {p['title']}\nبودجه: {p['budget_min']:,} تا {p['budget_max']:,} تومان\n"
-          f"مدت کارفرما: {p['days'] or 'نامشخص'} روز\nمهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description']}")
+          f"مدت کارفرما: {p['days'] or 'نامشخص'} روز\nتعداد پیشنهادها تا الان: {p['bids'] if p['bids'] is not None else 'نامشخص'}\n"
+          f"مهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description'][:3000]}")
     r = post_json("https://api.anthropic.com/v1/messages", {
         "model": cfg.get("MODEL", "claude-sonnet-5-5"),
-        "max_tokens": 900,
+        "max_tokens": 1000,
         "system": STYLE,
         "messages": [{"role": "user", "content": ad}],
     }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
     txt = "".join(b.get("text", "") for b in r.get("content", []))
     m = re.search(r"\{.*\}", txt, re.S)
-    return json.loads(m.group(0)) if m else None
+    if not m:
+        return None
+    d = json.loads(m.group(0), strict=False)
+    d["fit"] = to_int(d.get("fit", 10))
+    return d
 
 
 # ---------------- telegram ----------------
@@ -344,17 +383,19 @@ def fmt(p, pri, d, num=None, low=False):
     lines = [(f"<b>#{num}</b>  " if num else "") + tag + f"<b>{e(p['title'])}</b>",
              f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
              + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else "")
-            + (f" | 🪙 {p['cost']} توکن" if p.get("cost") else "")
-             + (" | زیر ۵ میلیون" if low else ""),
-             "",
-             e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
-             "",
-             f"<a href=\"{e(p['url'])}\">باز کردن پروژه</a>"]
-    if d:
+             + (f" | 🪙 {p['cost']} توکن" if p.get("cost") else "")
+             + (" | زیر ۵ میلیون" if low else "")]
+    if d and d.get("why"):
+        lines.append(f"🤖 تناسب {d.get('fit')}/10 — {e(str(d['why']))}")
+    lines += ["",
+              e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
+              "",
+              f"<a href=\"{e(p['url'])}\">باز کردن پروژه</a>"]
+    if d and d.get("text"):
         lines += ["", "— پیش‌نویس پیشنهاد —",
-                  f"مبلغ برای فرم:\n<code>{int(d.get('amount', 0))}</code>",
-                  f"تعداد روز:\n<code>{int(d.get('days', 0))}</code>",
-                  "", f"<code>{e(str(d.get('text', '')))}</code>"]
+                  f"مبلغ برای فرم:\n<code>{to_int(d.get('amount'))}</code>",
+                  f"تعداد روز:\n<code>{to_int(d.get('days'))}</code>",
+                  "", e(str(d.get("text", "")))]
     return "\n".join(lines)
 
 
@@ -399,6 +440,10 @@ def weekly(cfg, seen):
     star = sum(1 for v in items if v.get("p"))
     lines = ["📊 گزارش هفتگی ربات پروژه‌یاب", ""] + [f"{s}: {n}" for s, n in by_site.items()]
     lines += [f"⭐ اولویت‌دار: {star}", f"کل: {len(items)}"]
+    rej = seen.get("__ai_rejected", {})
+    week_rej = sum(1 for t in rej.values() if t > now - 7 * 86400)
+    if week_rej:
+        lines.append(f"🤖 ردشده توسط Claude: {week_rej}")
     tg_send(cfg, "\n".join(lines))
 
 
@@ -447,7 +492,7 @@ def main():
         flush_queue(cfg, seen)
     except Exception as ex:
         errors.append(f"queue: {ex}")
-    sent = 0
+    sent = rejected = 0
     for p in projects:
         if p["key"] in seen:
             seen[p["key"]] = int(time.time())
@@ -476,6 +521,18 @@ def main():
                 print("LOWSCORE |", p["title"])
             continue
         pri = sc >= 3
+        # Claude decides whether it really fits (and drafts the proposal in the same call)
+        d = None
+        try:
+            d = assess(p, cfg)
+        except Exception as ex:
+            errors.append(f"claude: {ex}")
+        if d and d.get("fit", 10) < FIT_MIN:
+            rejected += 1
+            seen.setdefault("__ai_rejected", {})[p["key"]] = int(time.time())
+            print("AI-REJECT", d.get("fit"), d.get("why"), "|", p["title"])
+            continue
+        fit = d.get("fit") if d else None
         today = time.strftime("%Y-%m-%d", ist_now())
         dc = seen.get("__day") if isinstance(seen.get("__day"), dict) else {}
         if dc.get("d") != today:
@@ -486,18 +543,13 @@ def main():
             sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
                                   "d": " ".join(sorted(words(p["description"][:400]))), "p": bool(pri)}
             seen.setdefault("__digest", []).append({"n": num, "title": p["title"], "url": p["url"],
-                                                    "b": p.get("budget_max", 0), "p": bool(pri)})
+                                                    "b": p.get("budget_max", 0), "p": bool(pri), "f": fit})
             seen["__day"] = dc
             if dry:
                 print("DIGEST", p["title"])
             continue
         dc["n"] += 1
         seen["__day"] = dc
-        d = None
-        try:
-            d = draft(p, cfg)
-        except Exception as ex:
-            errors.append(f"draft: {ex}")
         num = seen.get("__n", 0) + 1
         seen["__n"] = num
         sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
@@ -505,7 +557,7 @@ def main():
         sent_map[str(num)]["p"] = bool(pri)
         msg = fmt(p, pri, d, num, low)
         if dry:
-            print("SEND", "*" if pri else " ", p["title"], p["budget_max"])
+            print("SEND", "*" if pri else " ", fit, p["title"], p["budget_max"])
         else:
             try:
                 send_or_queue(cfg, msg, seen)
@@ -519,6 +571,8 @@ def main():
     seen = {k: v for k, v in seen.items() if k.startswith("__") or v > cutoff}
     if "__sent" in seen:
         seen["__sent"] = {k: v for k, v in seen["__sent"].items() if v["t"] > cutoff}
+    if "__ai_rejected" in seen:
+        seen["__ai_rejected"] = {k: v for k, v in seen["__ai_rejected"].items() if v > cutoff}
     if not dry:
         json.dump(seen, open(STATE_FILE, "w"))
         if first_run and projects and cfg.get("TELEGRAM_TOKEN"):
@@ -537,7 +591,7 @@ def main():
             tg_send(cfg, "⚠️ ربات پروژه‌یاب چند ساعته به این سایت‌ها نمی‌رسه:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
             seen["__err"] = int(time.time())
         json.dump(seen, open(STATE_FILE, "w"))
-    print(f"checked={len(projects)} sent={sent} first_run={first_run} errors={errors}")
+    print(f"checked={len(projects)} sent={sent} ai_rejected={rejected} first_run={first_run} errors={errors}")
 
 
 if __name__ == "__main__":
