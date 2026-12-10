@@ -941,42 +941,15 @@
 "li:4499371632": 1796841067,
 "li:4499372517": 1796841067,
 "li:4500451132": 1796848269,
-"li:4465550408": 1796848269
+"li:4465550408": 1796848269,
+"li:4491824633": 1796862661,
+"li:4491555985": 1796862661,
+"li:4499388950": 1796862661
 },
-"counter": 774,
-"last_run": 1796855464.2118278,
+"counter": 777,
+"last_run": 1796862661.103678,
 "initialized": true,
 "sent": [
-{
-"num": "J475",
-"title": "Away-from-Home Channel Execution Lead",
-"company": "PepsiCo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496105471",
-"location": "Greater Istanbul",
-"t": 1796400084,
-"asian": false
-},
-{
-"num": "J476",
-"title": "Yazılım Satış Uzmanı (B2B SaaS)",
-"company": "Parola",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496106685",
-"location": "Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
-{
-"num": "J477",
-"title": "B2B Saha Satış ve İş Geliştirme Uzmanı",
-"company": "MATRİX YAZILIM LTD ŞTİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497197834",
-"location": "Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
 {
 "num": "J478",
 "title": "Satış Destek Koordinatörü",
@@ -3945,6 +3918,36 @@
 "url": "https://www.linkedin.com/jobs/view/4465550408",
 "location": "Greater Istanbul",
 "t": 1796848269,
+"asian": false
+},
+{
+"num": "J775",
+"title": "Strategic Account Manager",
+"company": "Check Point Software",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491824633",
+"location": "Greater Istanbul",
+"t": 1796862661,
+"asian": false
+},
+{
+"num": "J776",
+"title": "Özel Bankacılık Müşteri İlişkileri Yöneticisi",
+"company": "Akbank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491555985",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796862661,
+"asian": false
+},
+{
+"num": "J777",
+"title": "TikTok Commerce- Account Manager",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499388950",
+"location": "Istanbul, Türkiye",
+"t": 1796862661,
 "asian": false
 }
 ]

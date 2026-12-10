@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 01:31 Istanbul
+updated: 2026-12-10 03:31 Istanbul
+
+## J777 TikTok Commerce- Account Manager
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-10 03:31
+- url: https://www.linkedin.com/jobs/view/4499388950
+
+## J776 Özel Bankacılık Müşteri İlişkileri Yöneticisi
+- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 03:31
+- url: https://www.linkedin.com/jobs/view/4491555985
+
+## J775 Strategic Account Manager
+- Check Point Software | Greater Istanbul | LinkedIn | found 2026-12-10 03:31
+- url: https://www.linkedin.com/jobs/view/4491824633
 
 ## J774 Senior Patisserie Chef - Innovation Center
 - Puratos | Greater Istanbul | LinkedIn | found 2026-12-09 23:31
@@ -1188,15 +1200,3 @@ updated: 2026-12-10 01:31 Istanbul
 ## J478 Satış Destek Koordinatörü
 - ARFERAS Mühendislik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
 - url: https://www.linkedin.com/jobs/view/4496113493
-
-## J477 B2B Saha Satış ve İş Geliştirme Uzmanı
-- MATRİX YAZILIM LTD ŞTİ | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4497197834
-
-## J476 Yazılım Satış Uzmanı (B2B SaaS)
-- Parola | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4496106685
-
-## J475 Away-from-Home Channel Execution Lead
-- PepsiCo | Greater Istanbul | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4496105471
