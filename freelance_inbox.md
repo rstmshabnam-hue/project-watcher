@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 09:31 Istanbul
+updated: 2026-12-10 10:31 Istanbul
+
+## F4344 Engaging Content Writing Needed
+- found: 2026-12-10 10:31 | INR 750.0-1250.0 hourly | bids: 39
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Engaging-Content-Writing-Needed
+- I need clear, engaging content written for my business. The writing should be well structured, easy 
+
+## F4343 Agrochemical Product Label Design
+- found: 2026-12-10 10:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Product Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Agrochemical-Product-Label-Design
+- I need new label designs created from scratch for a range of agrochemical products, including pestic
+
+## F4342 Monthly Social Media for Playschool
+- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 29
+- skills: Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Monthly-Social-Media-for-Playschool
+- I need ongoing monthly social media management for our playschool and daycare in Ghaziabad, India. T
+
+## F4341 STAR PDFs Into One Word File
+- found: 2026-12-10 10:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDFs-Into-One-Word-File
+- I need digital PDFs with selectable text converted into a single, editable Microsoft Word document. 
+
+## F4340 Website QA Testing Report
+- found: 2026-12-10 10:31 | USD 10.0-30.0 fixed | bids: 41
+- skills: Testing / QA, Website Testing, Usability Testing, User Experience Research, Web Design, Website Audit
+- url: https://www.freelancer.com/projects/web-design/Website-Testing-Report
+- I need a thorough review of my website to identify usability, design, content, and functionality iss
+
+## F4339 Complete Europe City Guides
+- found: 2026-12-10 10:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Travel Writing, Content Writing
+- url: https://www.freelancer.com/projects/travel-writing/Complete-Europe-City-Guides
+- I need engaging, well-researched complete city guides for European destinations, written specificall
+
+## F4338 Melodic/minimal, tech house - Techno Beat Production
+- found: 2026-12-10 10:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
+- url: https://www.freelancer.com/projects/ableton/Melodic-minimal-tech-house-Techno
+- Need people to create ableton/ fl studio song starters, from the library that I provide you. Need 
+
+## F4337 STAR Set Up Claude Pro Team
+- found: 2026-12-10 10:31 | USD 30.0-250.0 fixed | bids: 46
+- skills: AI Consulting, AI Chatbot, AI Model Development, AI Development, AI Agents, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot/Set-Claude-Pro-Team
+- I need to purchase a team seat for claude max or pro if you are running it on your business.
+
+## F4336 Fix Rejected Financial Facebook Ads
+- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Facebook Marketing, Advertising, Ad Planning & Buying, Social Media Marketing, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/facebook-ads/Fix-Rejected-Financial-Facebook-Ads
+- I have a small company in India which is into Fin-Tech. We make charting software and stock market r
+
+## F4335 Singapore Lawyer Document Certification
+- found: 2026-12-10 10:31 | SGD 250.0-750.0 fixed | bids: 0
+- skills: Legal, Legal Research, Employment Law, Corporate Law, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-consultation/Singapore-Lawyer-Document-Certification
+- I need a quotation from a Singapore-licensed lawyer to certify approximately 149 pages of Singapore 
+
+## F4334 HOT STAR Cari Lowongan Admin yang Sesuai
+- found: 2026-12-10 10:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Data Processing, Data Entry, Excel, Web Search, Customer Service, Account Management
+- url: https://www.freelancer.com/projects/administrative-support/Cari-Lowongan-Admin-yang-Sesuai
+- Saya ingin mencari lowongan kerja yang sesuai di bidang administrasi dan layanan pelanggan, dengan f
+
+## F4333 Bill Discounting Platform Advisor
+- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Website Design, Graphic Design, Financial Research, Financial Analysis, Financial Sales, Financial Consulting
+- url: https://www.freelancer.com/projects/financial-consulting/Bill-Discounting-Platform-Advisor
+- I need long-term financial advisory support to enhance my bill discounting website and improve its c
+
+## F4332 Optimize Google Ads for Leads
+- found: 2026-12-10 10:31 | INR 400.0-750.0 hourly | bids: 40
+- skills: Internet Marketing, Google Adwords, Advertising, Search Engine Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-for-Leads-40859440
+- I need support improving my existing Google Ads campaigns to generate more website sales or leads. 
+
+## F4331 Indeed Job Posting Specialist – Must Have Active Indeed Employer Account
+- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Data Entry, Advertising, Virtual Assistant, Human Resources, Recruitment, Classifieds Posting
+- url: https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Specialist-Must-40859460
+- We are looking for an experienced Indeed Job Posting Specialist who has access to an active Indeed E
+
+## F4330 STAR Enter Contact Data Into Spreadsheets
+- found: 2026-12-10 10:31 | USD 2.0-8.0 hourly | bids: 19
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Enter-Contact-Data-Into-Spreadsheets
+- I need names, contact details, and addresses entered accurately into Excel or Google Sheets. Please 
 
 ## F4329 Meta Ads Creatives and Targeting
 - found: 2026-12-10 09:31 | INR 600.0-1500.0 fixed | bids: 31
@@ -5976,123 +6066,3 @@ updated: 2026-12-10 09:31 Istanbul
 - skills: Project Management, Data Entry, Customer Support, Administrative Support, AI Research, AI Automation
 - url: https://www.freelancer.com/projects/data-entry/Part-Time-Project-Assistant-40854144
 - I need ongoing, part-time computer-based support for my AI projects. The work will mainly involve pr
-
-## F3333 Ecuador Ministry Site Verification
-- found: 2026-12-07 10:02 | USD 30.0-50.0 fixed | bids: 0
-- skills: Photography, Report Writing, Customer Service, Time Management, Documentation, Data Collection
-- url: https://www.freelancer.com/projects/field-research/Ecuador-Ministry-Site-Verification
-- Hello, I hope you're doing well. Employment Vetting We are looking for a reliable local freelancer t
-
-## F3332 STAR Research 15 Polish B2B Training Leads
-- found: 2026-12-07 10:02 | USD 10.0-30.0 fixed | bids: 21
-- skills: Research, Web Search, Business Analysis, Market Research, Data Visualization, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Research-Polish-Training-Leads
-- I need a well-organised spreadsheet identifying 15 Polish companies with international reach that co
-
-## F3331 Accurate PDF to Word Typing
-- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 50
-- skills: Proofreading, Editing, Document Checking
-- url: https://www.freelancer.com/projects/document-checking/Accurate-PDF-Word-Typing-40854048
-- I need PDF files converted into editable Word documents with accurate typing and simple, clean forma
-
-## F3330 Editable Word Document From Images
-- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 46
-- skills: Data Entry, PDF, Word, Photo Editing, Microsoft Office, Image Processing
-- url: https://www.freelancer.com/projects/document-checking/Editable-Word-Document-From-Images
-- I need a mix of scanned pages and phone or camera photos converted into an editable Microsoft Word d
-
-## F3329 STAR WhatsApp Marketing for Xplooreze
-- found: 2026-12-07 10:02 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Sales, Marketing, Advertising, Email Marketing
-- url: https://www.freelancer.com/projects/content-marketing/WhatsApp-Marketing-for-Xplooreze
-- I need WhatsApp marketing support for Xplooreze, an online 1-to-1 tutoring platform. The main goal i
-
-## F3328 Pop Culture Social Media Content Plan
-- found: 2026-12-07 10:02 | CAD 30.0-250.0 fixed | bids: 41
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Pop-Culture-Social-Media-Content
-- I need a comprehensive social media content plan centered around pop culture to grow my followers an
-
-## F3327 Beginner Content Writer Needed for Simple Blog Articles.
-- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 59
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Business Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Content-Writer-Needed-for-40854080
-- I need simple, engaging blog articles focused on business and finance. The content should promote bu
-
-## F3326 Axis Max Life Insurance Plan Advisor Needed
-- found: 2026-12-07 10:02 | INR 37500.0-75000.0 fixed | bids: 0
-- skills: Insurance, Financial Consulting
-- url: https://www.freelancer.com/projects/insurance/Axis-Max-Life-Insurance-Plan
-- I need an insurance advisory service that helps individuals and families choose the right insurance 
-
-## F3325 STAR Proofread PDF and Word Documents
-- found: 2026-12-07 10:02 | INR 750.0-2500.0 hourly | bids: 11
-- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, Editing
-- url: https://www.freelancer.com/projects/document-checking/Proofread-PDF-Word-Documents
-- I need spelling mistakes checked in PDF or Word documents. Please review the content carefully and p
-
-## F3324 File a Trademark in Suriname
-- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 1
-- skills: Legal Research, Legal Writing, Trademark, Trademark Registration, Legal Consultation, Intellectual Property Law
-- url: https://www.freelancer.com/projects/trademark/File-Trademark-Suriname
-- I need assistance with filing a new trademark application in Suriname. Please handle the application
-
-## F3323 Engaging Social Media Copywriting
-- found: 2026-12-07 10:02 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Twitter, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/creative-writing/Engaging-Social-Media-Copywriting
-- I need engaging, well-written social media copy that captures attention and encourages my audience t
-
-## F3322 File a Trademark in Morocco
-- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 1
-- skills: Legal, Legal Research, Patents, Legal Writing, Trademark, Legal Consultation
-- url: https://www.freelancer.com/projects/trademark/File-Trademark-Morocco
-- I need assistance filing a new trademark application in Morocco. I want the process handled accurate
-
-## F3321 Register a Trademark in Bosnia
-- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 3
-- skills: Legal Research, Legal Writing, Trademark, Trademark Registration, Legal Assistance, Legal Consultation
-- url: https://www.freelancer.com/projects/trademark/Register-Trademark-Bosnia
-- I need assistance with applying to register a trademark in Bosnia and Herzegovina. Please guide and 
-
-## F3320 PDFs to Editable Word
-- found: 2026-12-07 10:02 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/PDFs-Editable-Word-40854128
-- I need text-based PDFs with selectable text converted into editable Microsoft Word documents. The fi
-
-## F3319 LinkedIn Personal Brand Growth (dont past gtp proposals our budget is low read all and then apply)
-- found: 2026-12-07 10:02 | USD 30.0-250.0 fixed | bids: 19
-- skills: Graphic Design, Internet Marketing, Linkedin, Creative Writing, Content Writing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/LinkedIn-Personal-Brand-Growth-dont
-- Looking for an experienced LinkedIn Content Marketer / Personal Branding Specialist to manage a tech
-
-## F3318 Complete Project Assistance Needed
-- found: 2026-12-07 10:02 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Project Management, Project Scheduling, Business Analysis, Project Management Office, Business Consulting, Consulting
-- url: https://www.freelancer.com/projects/project-management/Complete-Project-Assistance-Needed
-- I need support to complete my project from start to finish. Please share how you can help, the appro
-
-## F3317 STAR Penataan Arsip Digital Cloud
-- found: 2026-12-07 10:02 | USD 250.0-750.0 fixed | bids: 7
-- skills: Data Processing, Data Entry, Excel, Web Search, Cloud, Data Management
-- url: https://www.freelancer.com/projects/cloud/Penataan-Arsip-Digital-Cloud
-- Saya membutuhkan sistem pengarsipan data berbasis folder cloud yang tertata, seperti Google Drive at
-
-## F3316 STAR Build In-House Productivity Agent
-- found: 2026-12-07 10:02 | AUD 250.0-750.0 fixed | bids: 199
-- skills: Software Development, Natural Language Processing, AI Chatbot, AI Model Development, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot/Build-House-Productivity-Agent
-- I need an in-house AI agent to streamline my daily email management, task tracking, notes, meeting s
-
-## F3315 AI-Powered Instagram Reel Developer -- 2
-- found: 2026-12-07 10:02 | INR 12500.0-37500.0 fixed | bids: 36
-- skills: AI Content Creation, AI Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Powered-Instagram-Reel-Developer
-- I'm looking for an AI developer to create promotional Instagram Reels from photographs. Requiremen
-
-## F3314 Global B2B Sales Partners Wanted
-- found: 2026-12-07 10:02 | USD 100.0-1000.0 fixed | bids: 10
-- skills: Internet Marketing, Sales, Marketing, Leads, Data Analytics, B2B Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Global-Sales-Partners-Wanted
-- We are looking for a commission-based B2B sales and marketing representative to help us acquire new 
