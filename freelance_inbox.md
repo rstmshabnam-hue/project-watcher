@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 15:31 Istanbul
+updated: 2026-12-10 16:31 Istanbul
+
+## F4427 Desarrollo de Webs con Claude en máximo 24 horas de entrega cada proyecto y 24 horas para correcciones
+- found: 2026-12-10 16:31 | EUR 30.0-250.0 fixed | bids: 122
+- skills: CSS, Web Development, Lead Generation, Content Management System (CMS), Web Design, Claude Code
+- url: https://www.freelancer.com/projects/web-development/Desarrollo-Webs-con-Claude-ximo
+- Busco un desarrollador con experiencia en Claude para crear páginas web de alta calidad, siguiendo c
+
+## F4426 Facebook & Instagram Lead Generation
+- found: 2026-12-10 16:31 | USD 250.0-750.0 fixed | bids: 59
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/advertising/Facebook-Instagram-Lead-Generation-40859886
+- I need help improving my online marketing to generate more sales or enquiries through Facebook and I
+
+## F4425 Monthly Authority Backlink Building
+- found: 2026-12-10 16:31 | INR 1500.0-12500.0 fixed | bids: 35
+- skills: Internet Marketing, Link Building, Marketing, Digital Marketing, Content Marketing, Content Creation
+- url: https://www.freelancer.com/projects/digital-marketing/Monthly-Authority-Backlink-Building
+- I need ongoing monthly backlink building to strengthen trust and authority for my online business se
+
+## F4424 STAR Not-for-Profit Website Setup
+- found: 2026-12-10 16:31 | EUR 750.0-1500.0 fixed | bids: 318
+- skills: Website Design, Graphic Design, HTML, Website Management, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/web-development/Not-for-Profit-Website-Setup
+- I'm seeking an experienced web developer to create a not-for-profit website. The primary purpose of 
+
+## F4423 Tension regulation 12V LED Circuit Design
+- found: 2026-12-10 16:31 | EUR 250.0-750.0 fixed | bids: 45
+- skills: Electronics, Electrical Engineering, Circuit Design, Embedded Systems, Analog Electronics
+- url: https://www.freelancer.com/projects/embedded-systems/Tension-regulation-LED-Circuit-Design
+- Hi all, I have a power supply of 12V DC I need: 1. Cut down this tension to 3V (300mA) for our Mic
+
+## F4422 Nursing Communication Textbook Writing
+- found: 2026-12-10 16:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Nursing-Communication-Textbook-Writing
+- I need a clear, engaging introductory textbook on communication in nursing for first-year nursing st
+
+## F4421 Industrial Electrical Installation
+- found: 2026-12-10 16:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Project Management, Engineering, Electronics, CAD/CAM, Electrical Engineering, Industrial Engineering
+- url: https://www.freelancer.com/projects/installation/Industrial-Electrical-Installation-40859943
+- I need an experienced electrical engineer for site execution work at an industrial site. The job pri
+
+## F4420 TikTok and X Copywriting
+- found: 2026-12-10 16:31 | USD 8.0-15.0 hourly | bids: 10
+- skills: Copywriting, Article Writing, Article Rewriting, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/article-rewriting/TikTok-Copywriting
+- I need engaging social media copy written specifically for TikTok and X. The content should be tailo
+
+## F4419 SDR Bistatic Radar for Bird Tracking
+- found: 2026-12-10 16:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Wireless, Electronics, Microcontroller, Electrical Engineering, Software Development, Antenna Design
+- url: https://www.freelancer.com/projects/signal-processing/SDR-Bistatic-Radar-for-Bird
+- I need a bistatic radar system built using SDR to track both birds and aircraft, with a focus on det
+
+## F4418 Commission-Based Business Development Partner for a Web & Systems Studio (15% per closed project)
+- found: 2026-12-10 16:31 | CAD 10.0-30.0 fixed | bids: 1
+- skills: Sales, Marketing, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/business-development/Commission-Based-Business-Development-40859922
+- Zozuma Studio builds fixed-price business systems for small businesses. We are engaging 2–3 independ
+
+## F4417 Business Development Partner - 20% commission
+- found: 2026-12-10 16:31 | INR 37500.0-75000.0 fixed | bids: 3
+- skills: .NET, C# Programming, Software Architecture, Account Management, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-commission-40859936
+- I run a proven software engineering team delivering custom software, complex web applications, mobil
+
+## F4416 STAR Python Telegram Multi-Account Automation Tool
+- found: 2026-12-10 16:31 | USD 10.0-30.0 fixed | bids: 59
+- skills: Python, Linux, Software Architecture, VPS, Software Development, Ubuntu
+- url: https://www.freelancer.com/projects/automation/Python-Telegram-Multi-Account-Automation
+- Project Title: Python Telegram Account & Session Automation System ​Project Description: Hi, I am l
+
+## F4415 STAR Pabbly Automation for EdTech Funnel
+- found: 2026-12-10 16:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Sales, Email Marketing, Lead Generation, Automation, Payment Processing, Workflow Automation
+- url: https://www.freelancer.com/projects/email-marketing/Pabbly-Automation-for-EdTech-Funnel
+- Project title (use on both sites) Pabbly Connect Automation Expert – WhatsApp + Email Funnel for EdT
 
 ## F4414 Business Literature Review Writer
 - found: 2026-12-10 15:31 | USD 250.0-750.0 fixed | bids: 31
@@ -5808,69 +5886,3 @@ updated: 2026-12-10 15:31 Istanbul
 - skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Brochure Design, Creative Design
 - url: https://www.freelancer.com/projects/graphic-design/Museum-Ready-Article-Redesign
 - I have a two-page newspaper story that must be re-imagined as a single, museum-quality display piece
-
-## F3446 Drive SaaS Paid Subscriber Growth
-- found: 2026-12-07 16:02 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Social Media Marketing, Growth Hacking
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-SaaS-Paid-Subscriber-Growth
-- I need performance marketing support for my SaaS app, osvioo.com, with the primary goal of increasin
-
-## F3445 Fix Bell Modem Internet Issue
-- found: 2026-12-07 16:02 | CAD 25.0-50.0 hourly | bids: 21
-- skills: Wireless, Electronics, Troubleshooting, Electrical Engineering, Technical Support, VoIP
-- url: https://www.freelancer.com/projects/troubleshooting/Fix-Bell-Modem-Internet-Issue
-- I'm unable to connect to the internet using my Bell modem. The main status light is blue or green, b
-
-## F3444 Convert PDFs to Editable Word
-- found: 2026-12-07 16:02 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Entry, Proofreading, PDF, Word, Content Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDFs-Editable-Word-40854601
-- I need PDF documents converted into editable Microsoft Word files. Please preserve the content accur
-
-## F3443 Luxury Floral Packaging Design -- 2
-- found: 2026-12-07 16:02 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Label Design
-- url: https://www.freelancer.com/projects/packaging-design/Luxury-Floral-Packaging-Design-40854636
-- I'm seeking a talented packaging designer for a nightwear luxury brand. Our brand is defined by bold
-
-## F3442 Luxury Floral Packaging Design
-- found: 2026-12-07 16:02 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Label Design
-- url: https://www.freelancer.com/projects/packaging-design/Luxury-Floral-Packaging-Design
-- I'm seeking a talented packaging designer for a nightwear luxury brand. Our brand is defined by bold
-
-## F3441 STAR Software App Client Support Assistant
-- found: 2026-12-07 16:02 | EUR 30.0-250.0 fixed | bids: 16
-- skills: Customer Support, Virtual Assistant, Technical Support, Order Processing, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/customer-service/Software-App-Client-Support-Assistant
-- I need an experienced Virtual Assistant to provide excellent customer support for our software or ap
-
-## F3440 Hong Kong Accounting and Tax Support
-- found: 2026-12-07 16:02 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Planning
-- url: https://www.freelancer.com/projects/accounting/Hong-Kong-Accounting-Tax-Support
-- I need ongoing monthly accounting support and future Hong Kong tax filings. My business records are 
-
-## F3439 Drive Blinkit Beauty Product Sales
-- found: 2026-12-07 16:02 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Sales, Marketing, Advertising, eCommerce, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Blinkit-Beauty-Product-Sales
-- I need support managing quick commerce advertising on Blinkit to increase sales of personal care and
-
-## F3438 STAR Build GITEX Exhibitor Contact List
-- found: 2026-12-07 16:02 | USD 30.0-250.0 fixed | bids: 37
-- skills: Data Entry, Research, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Build-GITEX-Exhibitor-Contact-List
-- I need a complete Excel spreadsheet of contacts for all exhibitors listed on https://exhibitors.gite
-
-## F3437 STAR Owner-Financing Seller Outreach Assistant
-- found: 2026-12-07 16:02 | USD 250.0-750.0 fixed | bids: 26
-- skills: Data Entry, Excel, Virtual Assistant, Web Search, Real Estate, Email Marketing
-- url: https://www.freelancer.com/projects/real-estate/Owner-Financing-Seller-Outreach
-- Real Estate Outreach Assistant – Find Owner-Financing Sellers - Description: OwnerFinancing.ai is a 
-
-## F3436 Build Self-Driving Car Prototype - 07/12/2026 06:54 EST
-- found: 2026-12-07 16:02 | USD 15.0-25.0 hourly | bids: 35
-- skills: Machine Learning (ML), Robotics, Data Science, Computer Vision, Deep Learning, Reinforcement Learning
-- url: https://www.freelancer.com/projects/autonomoous-navigation/Build-Self-Driving-Car-Prototype-40854563
-- I want to create a real self-driving car prototype that can autonomously follow a custom test track 
