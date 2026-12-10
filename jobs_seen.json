@@ -944,22 +944,14 @@
 "li:4465550408": 1796848269,
 "li:4491824633": 1796862661,
 "li:4491555985": 1796862661,
-"li:4499388950": 1796862661
+"li:4499388950": 1796862661,
+"li:4499382265": 1796871672,
+"li:4497966679": 1796871672
 },
-"counter": 777,
-"last_run": 1796862661.103678,
+"counter": 778,
+"last_run": 1796871672.711392,
 "initialized": true,
 "sent": [
-{
-"num": "J478",
-"title": "Satış Destek Koordinatörü",
-"company": "ARFERAS Mühendislik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496113493",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
 {
 "num": "J479",
 "title": "Performance Marketing Specialist",
@@ -3948,6 +3940,16 @@
 "url": "https://www.linkedin.com/jobs/view/4499388950",
 "location": "Istanbul, Türkiye",
 "t": 1796862661,
+"asian": false
+},
+{
+"num": "J778",
+"title": "Müşteri ilişkileri Satış Sorumlusu",
+"company": "Neta Sertifikasyon",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4497966679",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1796871672,
 "asian": false
 }
 ]

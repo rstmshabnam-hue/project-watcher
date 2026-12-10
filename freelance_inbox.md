@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 05:02 Istanbul
+updated: 2026-12-10 06:03 Istanbul
+
+## F4292 Cervical Cancer NK-Cell Multiomics Analysis
+- found: 2026-12-10 06:03 | USD 10.0-30.0 fixed | bids: 29
+- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/bioinformatics/Cervical-Cancer-Cell-Multiomics-Analysis
+- Bioinformatics Expert for Single-Cell RNA-seq, NK-Cell Dysfunction, and Multi-Dataset Analysis in Ce
+
+## F4291 Replace Male Vocal With Female Vocal
+- found: 2026-12-10 06:03 | USD 30.0-250.0 fixed | bids: 7
+- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Replace-Male-Vocal-With-Female
+- I need a fully mixed song edited by removing the existing male vocal and inserting the female vocal 
+
+## F4290 U.S. Publishing Partner for Book Series
+- found: 2026-12-10 06:03 | USD 10.0-10000.0 fixed | bids: 6
+- skills: Editing, Publishing
+- url: https://www.freelancer.com/projects/publishing/Publishing-Partner-for-Book-Series
+- I have a completed manuscript and a clear vision for a three-book series targeting the U.S. market. 
+
+## F4289 Christmas Day Lunch Helper
+- found: 2026-12-10 06:03 | AUD 250.0-750.0 fixed | bids: 2
+- skills: Event Planning, Customer Service, Time Management, Food Safety, Event Coordination
+- url: https://www.freelancer.com/projects/eventplanning/Christmas-Day-Lunch-Helper
+- I need a reliable person to assist with serving and kitchen duties for a family Christmas lunch for 
+
+## F4288 Source Affordable Resale Cars
+- found: 2026-12-10 06:03 | GBP 10.0-20.0 fixed | bids: 6
+- skills: Sales, Automotive, Business Analysis, Market Research, Sourcing, Automotive Engineering
+- url: https://www.freelancer.com/projects/market-research/Source-Affordable-Resale-Cars
+- I need help finding low-cost everyday cars that I can buy and resell. The vehicles should be sourced
+
+## F4287 Family Photo Face Swap
+- found: 2026-12-10 06:03 | USD 250.0-750.0 fixed | bids: 86
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/graphic-design/Family-Photo-Face-Swap-40859162
+- I'm looking for a skilled photo editor to help enhance some family photos. The task involves swappin
+
+## F4286 Apply for Remote Finance Jobs
+- found: 2026-12-10 06:03 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Accounting, Financial Research, Human Resources, Finance, Recruitment, Account Management
+- url: https://www.freelancer.com/projects/human-resources/Apply-for-Remote-Finance-Jobs
+- I need someone to apply for finance jobs on behalf of 4-5 people for around 4 hours each day. Pleas
+
+## F4285 Fix Shopify Mobile Cart Drawer
+- found: 2026-12-10 06:03 | USD 10.0-20.0 fixed | bids: 125
+- skills: JavaScript, CSS, Shopify Templates, Debugging, Shopify, Web Development
+- url: https://www.freelancer.com/projects/mobile-development/Fix-Shopify-Mobile-Cart-Drawer
+- I need the mobile mini cart (cart drawer) scrolling issue fixed in Shopify. On a customer’s first vi
+
+## F4284 STAR Administrasi, Laporan, dan Gambar Teknis
+- found: 2026-12-10 06:03 | USD 15.0-25.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Excel, Report Writing, Word, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/Administrasi-Laporan-dan-Gambar-Teknis
+- Saya membutuhkan bantuan untuk mengerjakan gabungan administrasi, pengolahan data, penyusunan lapora
+
+## F4283 STAR Handwritten Notes to Excel Data Entry
+- found: 2026-12-10 06:03 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Handwritten-Notes-Excel-Data-Entry-40859139
+- Mujhe paper documents ya handwritten notes se data accurately Excel ya Google Sheet mein enter karwa
+
+## F4282 STAR Automate Customer Email Support
+- found: 2026-12-10 06:03 | USD 250.0-750.0 fixed | bids: 104
+- skills: Customer Support, Email Marketing, Customer Experience, AI Chatbot, AI Model Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-chatbot/Automate-Customer-Email-Support
+- I need to connect AI tools into our internal operations to improve customer support through our emai
+
+## F4281 Recruit California AI Course Participants
+- found: 2026-12-10 06:03 | USD 250.0-750.0 fixed | bids: 32
+- skills: Python, Machine Learning (ML), Data Science, Deep Learning
+- url: https://www.freelancer.com/projects/deep-learning/Recruit-California-Course-Participants
+- I need 5 California residents who have completed a college-level Python programming course to take a
 
 ## F4280 Restore Disabled Facebook Ads Account
 - found: 2026-12-10 05:02 | USD 250.0-750.0 fixed | bids: 32
@@ -6078,117 +6150,3 @@ updated: 2026-12-10 05:02 Istanbul
 - skills: Project Management, PDF, Word, Time Management, Microsoft Office, Data Management
 - url: https://www.freelancer.com/projects/data-management/Convert-Simple-PDFs-Editable-Files
 - I need text-based PDF documents with simple formatting converted accurately into editable Word or Ex
-
-## F3267 Pharma & Cosmetic Packaging Design
-- found: 2026-12-07 06:02 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Pharma-Cosmetic-Packaging-Design
-- I need packaging designs for both pharmaceutical medicine and cosmetic product categories. The requi
-
-## F3266 STAR Build Coffee Roastery Marketing Website
-- found: 2026-12-07 06:02 | INR 600.0-1500.0 fixed | bids: 21
-- skills: JavaScript, Website Design, Graphic Design, Copywriting, Data Entry, CSS
-- url: https://www.freelancer.com/projects/copywriting/Build-Coffee-Roastery-Marketing-Website
-- I need a responsive 3-page marketing website for a local coffee roastery, including Home, Services, 
-
-## F3265 Illustrators Needed for Dirt-Track Trading Cards
-- found: 2026-12-07 06:02 | USD 30.0-250.0 fixed | bids: 47
-- skills: Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art, Character Design
-- url: https://www.freelancer.com/projects/character-design/Illustrators-Needed-for-Dirt-Track
-- I’m hiring multiple illustrators for a collectible trading card series inspired by American grassroo
-
-## F3264 Hong Kong Accounting and Tax Filing
-- found: 2026-12-07 06:02 | AUD 250.0-750.0 fixed | bids: 3
-- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Compliance
-- url: https://www.freelancer.com/projects/tax-compliance/Hong-Kong-Accounting-Tax-Filing
-- I need a Hong Kong qualified professional accountant to handle bookkeeping, financial statements, an
-
-## F3263 Buku Cerita Anak Penuh Moral
-- found: 2026-12-07 06:02 | USD 250.0-750.0 fixed | bids: 3
-- skills: Graphic Design, Publishing, Illustration, Visual Arts, Creative Writing, Content Creation
-- url: https://www.freelancer.com/projects/creative-writing/Buku-Cerita-Anak-Penuh-Moral
-- Saya ingin membuat buku cerita anak digital berbahasa Indonesia untuk usia 6–8 tahun. Ceritanya meng
-
-## F3262 Drive Corporate Leads and Conversions
-- found: 2026-12-07 06:02 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, Sales, Marketing, Leads, Marketing Strategy
-- url: https://www.freelancer.com/projects/lead-generation/Drive-Corporate-Leads-Conversions
-- I need support growing our business pipeline, with the main priority being to find and convert new b
-
-## F3261 Vocal Recording and Production
-- found: 2026-12-07 06:02 | AUD 30.0-250.0 fixed | bids: 7
-- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton Live
-- url: https://www.freelancer.com/projects/ableton-live/Vocal-Recording-Production
-- I'm looking for an experienced vocal producer to help me record my vocals and integrate them into my
-
-## F3260 Remote Clinic Administration Support
-- found: 2026-12-07 06:02 | AUD 15.0-25.0 hourly | bids: 10
-- skills: Data Entry, Training, Customer Service, Time Management, Email Handling, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Clinic-Administration-Support
-- Remote Administration Contractor | DOCTOR SHAMMI | Melbourne, Australia About the business DOCTOR 
-
-## F3259 Remote Admin and Product Design Support
-- found: 2026-12-07 06:02 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Project Management, Data Entry, Virtual Assistant, Product Design, Customer Service, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Admin-Product-Design-Support
-- I need remote support for administrative work, with a focus on data entry, document organization, cu
-
-## F3258 Grow Real YouTube Subscribers -- 2
-- found: 2026-12-07 05:01 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Internet Marketing, SEO, Social Networking, Facebook Marketing, YouTube, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Grow-Real-YouTube-Subscribers
-- I want to grow my YouTube channel with real, interested subscribers who genuinely engage with my ent
-
-## F3257 IoT TV Listening Prototype Development
-- found: 2026-12-07 05:01 | USD 30.0-250.0 fixed | bids: 55
-- skills: Software Development, MQTT, Internet of Things (IoT), Embedded Systems, Signal Processing, Software Engineering
-- url: https://www.freelancer.com/projects/embedded-systems/IoT-Listening-Prototype-Development
-- Phase 1 prototype in 7 days: a small IoT device on an nRF9151/nRF9160 DK (IR, microphone, OLED, LTE-
-
-## F3256 Hand-Painted Guitar Art
-- found: 2026-12-07 05:01 | USD 250.0-750.0 fixed | bids: 4
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Painting, Art Consulting
-- url: https://www.freelancer.com/projects/art-consulting/Hand-Painted-Guitar-Art
-- I need an artist to hand paint a guitar with a realistic portrait or detailed artwork. The guitar’s 
-
-## F3255 Edit Document Image
-- found: 2026-12-07 05:01 | USD 10.0-30.0 fixed | bids: 53
-- skills: Photoshop, Editing, PDF, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Edit-Document-Image
-- I need a picture of documents edited. You will need to remove or hide numbers, dates, or reference c
-
-## F3254 Event Photo Retouching
-- found: 2026-12-07 05:01 | USD 30.0-250.0 fixed | bids: 64
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Event-Photo-Retouching
-- I need several iPhone photos from an event retouched. The editing should include: - Light skin and 
-
-## F3253 Mosaic Image Cleanup for Christmas Gift
-- found: 2026-12-07 05:01 | USD 30.0-250.0 fixed | bids: 63
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/image-processing/Mosaic-Image-Cleanup-for-Christmas
-- I'm looking for a skilled image editor to clean up a mosaic I created in an app. This is a Christmas
-
-## F3252 Funny Radio Segment Openers
-- found: 2026-12-07 05:01 | AUD 8.0-15.0 hourly | bids: 8
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-acting/Funny-Radio-Segment-Openers
-- I need engaging, funny and playful openers for our radio show segments. Each opener should combine a
-
-## F3251 STAR Autonomous AI Marketing Agent Ecosystem
-- found: 2026-12-07 05:01 | EUR 100.0-250.0 fixed | bids: 69
-- skills: AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-agents/Autonomous-Marketing-Agent-Ecosystem
-- Our goal is to build a fully autonomous marketing department, operated by specialized AI agents capa
-
-## F3250 Refine Art & Six Color Variants -- 2
-- found: 2026-12-07 05:01 | AUD 10.0-30.0 fixed | bids: 33
-- skills: Graphic Design, Photoshop, Illustrator, T-Shirts, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/graphic-design/Refine-Art-Six-Color-Variants
-- I already generated the base artwork with an AI tool and now need an experienced designer to give it
-
-## F3249 Strategic Operations Consultant for Digital Platform
-- found: 2026-12-07 05:01 | USD 250.0-750.0 fixed | bids: 17
-- skills: Business Plans, Legal Research, Business Analysis, Market Research, Risk Management, Financial Planning
-- url: https://www.freelancer.com/projects/business-consultant/Strategic-Operations-Consultant-for
-- # Experienced Business Operations and Strategy Consultant Wanted – International Digital Startup I 

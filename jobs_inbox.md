@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 03:31 Istanbul
+updated: 2026-12-10 06:01 Istanbul
+
+## J778 Müşteri ilişkileri Satış Sorumlusu
+- Neta Sertifikasyon | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-10 06:01
+- url: https://www.linkedin.com/jobs/view/4497966679
 
 ## J777 TikTok Commerce- Account Manager
 - TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-10 03:31
@@ -1196,7 +1200,3 @@ updated: 2026-12-10 03:31 Istanbul
 ## J479 Performance Marketing Specialist
 - Ticimax | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
 - url: https://www.linkedin.com/jobs/view/4490713128
-
-## J478 Satış Destek Koordinatörü
-- ARFERAS Mühendislik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4496113493
