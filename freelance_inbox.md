@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 17:31 Istanbul
+updated: 2026-12-10 18:31 Istanbul
+
+## F4457 Redesign A2 Mechanical CAD Drawing
+- found: 2026-12-10 18:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: CAD/CAM, Solidworks, AutoCAD, Product Design, 2D Drawing, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Redesign-Mechanical-CAD-Drawing
+- I need an existing A2-size 2D CAD mechanical part or product drawing redesigned into a clean, accura
+
+## F4456 Virtual Assistant — E-Commerce Product Listings (Rob.XXX / Win Driven)
+- found: 2026-12-10 18:31 | INR 400.0-750.0 hourly | bids: 1
+- skills: SEO, Data Entry, Customer Support, Virtual Assistant, Product Management, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-Commerce-Product
+- More details: Is this project for business or personal use? Personal What information should succes
+
+## F4455 Clarify and Launch My Project
+- found: 2026-12-10 18:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Project Management, Report Writing, Business Plans, Research Writing, Business Analysis, Content Strategy
+- url: https://www.freelancer.com/projects/project-management/Clarify-Launch-Project-40860035
+- I’m at the very first step of turning a rough idea—currently titled “Hello hello hello hello”—into s
+
+## F4454 Engaging Instagram and Facebook Copy
+- found: 2026-12-10 18:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Social Networking, Twitter, Facebook Marketing, Branding, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/branding/Engaging-Instagram-Facebook-Copy
+- I need compelling social media copy for Instagram and Facebook that is designed to increase likes, c
+
+## F4453 LLC Share Purchase Agreement Draft
+- found: 2026-12-10 18:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Contracts, Business Consulting, Corporate Law, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/LLC-Share-Purchase-Agreement-Draft
+- I need a review of business purchase agreement and related documents for buying a share in an LLC (S
+
+## F4452 AutoCAD Floor Plans From Sketch
+- found: 2026-12-10 18:31 | INR 1500.0-12500.0 fixed | bids: 29
+- skills: AutoCAD, 2D Drafting
+- url: https://www.freelancer.com/projects/autocad/AutoCAD-Floor-Plans-From-Sketch
+- I have a sketch or rough layout that needs to be converted into clear, accurate AutoCAD floor plans.
+
+## F4451 Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )
+- found: 2026-12-10 18:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Sales, Market Research, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Sales-Partner-Close-Booking-System
+- We are looking for a sales partner to find and close clients for booking systems, custom software or
+
+## F4450 Build a Physical Product Store
+- found: 2026-12-10 18:31 | EUR 250.0-750.0 fixed | bids: 302
+- skills: JavaScript, Website Design, Graphic Design, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Physical-Product-Store-40860066
+- I need a website developed for selling physical products online. The store should provide a smooth s
+
+## F4449 Hotmart Product Setup Assistance -- 3
+- found: 2026-12-10 18:31 | USD 10.0-30.0 fixed | bids: 35
+- skills: Project Management, Customer Support, eCommerce, Social Media Marketing, Digital Marketing, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/ecommerce/Hotmart-Product-Setup-Assistance-40860069
+- Add Product on Hotmart and generate payment link. English Course for Mexican online. Especially help
+
+## F4448 Part-Time Quality Control Engineer- Sheet Metal Parts Manufacturer
+- found: 2026-12-10 18:31 | INR 400.0-750.0 hourly | bids: 0
+- skills: Audit, Compliance, Risk Management, Documentation, Data Analysis, Six Sigma
+- url: https://www.freelancer.com/projects/documentation/Part-Time-Quality-Control-Engineer
+- About Our Company Sri Mandu Industries is a manufacturing company specialising in sheet metal compo
+
+## F4447 Bulgarian App Review Writing
+- found: 2026-12-10 18:31 | EUR 8.0-30.0 fixed | bids: 16
+- skills: Copywriting, Content Writing, App Store Optimization
+- url: https://www.freelancer.com/projects/content-writing/Bulgarian-App-Review-Writing
+- I need 40 short, natural-sounding Bulgarian reviews for an app: 20 for the App Store and 20 for Goog
+
+## F4446 Drive School Admission Enquiries
+- found: 2026-12-10 18:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Conversion Rate Optimization, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-School-Admission-Enquiries
+- I need a performance marketing expert to run a school admission campaign focused on generating more 
+
+## F4445 Six-Axis Robotic Arm CAD Design
+- found: 2026-12-10 18:31 | USD 10.0-650.0 fixed | bids: 1
+- skills: Electronics, CAD/CAM, Solidworks, Mechanical Engineering, Electrical Engineering, Product Design
+- url: https://www.freelancer.com/projects/mechanical-design/Six-Axis-Robotic-Arm-CAD
+- 6-DOF Robotic Arm | Robotics Engineering, Mechanical Design & SolidWorks CAD Designed a detailed si
+
+## F4444 Lead Generation Assistant for elementcloud
+- found: 2026-12-10 18:31 | EUR 2.0-6.0 hourly | bids: 21
+- skills: Sales, Marketing, CRM, Market Research, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/sales/Lead-Generation-Assistant-for
+- I need a highly motivated, fluent English-speaking marketing and sales assistant to support various 
 
 ## F4443 International Sales Closer Needed
 - found: 2026-12-10 17:31 | USD 150.0-200.0 fixed | bids: 3
@@ -5778,105 +5862,3 @@ updated: 2026-12-10 17:31 Istanbul
 - skills: Data Processing, PDF, Data Extraction, Data Analysis, Automation, Data Management
 - url: https://www.freelancer.com/projects/pdf/Create-Raport-from-Emails
 - Create raport from my emails to pdf file. For every Time I need. Use AI for it. Budget 15 USD.
-
-## F3480 Black-Box Lab Attack and TLS Defense
-- found: 2026-12-07 18:03 | USD 2.0-8.0 hourly | bids: 12
-- skills: Linux, Computer Security, Network Administration, Internet Security, Penetration Testing, Network Security
-- url: https://www.freelancer.com/projects/network-security/Black-Box-Lab-Attack-TLS
-- Goal 1 (black-box) — Attacker reaches the lab server and captures all client plaintext My setup (is
-
-## F3479 STAR Lime Plaster Showcase Website
-- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 53
-- skills: JavaScript, Website Design, Graphic Design, SEO, CSS, HTML
-- url: https://www.freelancer.com/projects/web-design/Lime-Plaster-Showcase-Website
-- I'm looking for a professional web developer to create a visually appealing and informative website 
-
-## F3478 Redesign Premium 20-Page Oilfield Brochure
-- found: 2026-12-07 18:03 | INR 1500.0-12500.0 fixed | bids: 55
-- skills: Website Design, Graphic Design, Industrial Design, Branding, Adobe InDesign, Corporate Identity
-- url: https://www.freelancer.com/projects/indesign/Redesign-Premium-Page-Oilfield-Brochure
-- We are looking for an experienced freelance graphic designer to redesign our existing 20-page corpor
-
-## F3477 Boost Local Enquiries for uPVC Windows
-- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Local-Enquiries-for-uPVC
-- I'm seeking a skilled marketer to help increase local customer enquiries for my Kanpur-based uPVC wi
-
-## F3476 Boost Local Enquiries for uPVC Windows -- 2
-- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Local-Enquiries-for-uPVC-40854759
-- I'm seeking a skilled marketer to help increase local customer enquiries for my Kanpur-based uPVC wi
-
-## F3475 International Sales Closer
-- found: 2026-12-07 18:03 | USD 150.0-200.0 fixed | bids: 3
-- skills: Sales, Market Research, Sales Account Management, Sales Management, Closer, Business Development
-- url: https://www.freelancer.com/projects/sales/International-Sales-Closer
-- Sales Closer – International Clients We are looking for a professional Sales Closer who can convert
-
-## F3474 STAR Modern Online Store Website Design
-- found: 2026-12-07 18:03 | INR 12500.0-37500.0 fixed | bids: 79
-- skills: Website Design, Graphic Design, eCommerce, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Modern-Online-Store-Website-Design
-- I need a modern, clean, and professional website for an online store or product brand. The design sh
-
-## F3473 STAR Convert PDF to Editable Word
-- found: 2026-12-07 18:03 | INR 1250.0-2500.0 hourly | bids: 18
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40854791
-- I need a normal PDF with selectable text converted into an editable Microsoft Word document. The del
-
-## F3472 Instagram Announcement Post Designs
-- found: 2026-12-07 18:03 | USD 15.0-25.0 hourly | bids: 21
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Social Media Marketing, Instagram
-- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Announcement-Post-Designs
-- I need beginner-friendly graphic design support to create Instagram social media posts for sharing a
-
-## F3471 Professional Photo Editing
-- found: 2026-12-07 18:03 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Professional-Photo-Editing-40854806
-- I need photo editing support for my images. Please enhance and refine the photos to achieve a clean,
-
-## F3470 Recover Gmail Account Access
-- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Customer Support, Troubleshooting, Technical Support, Helpdesk, Account Management, Security
-- url: https://www.freelancer.com/projects/account-management/Recover-Gmail-Account-Access
-- I need help recovering access to my Gmail (Google) account. I know the email address, but I do not h
-
-## F3469 Vectorize Five T-Shirt Designs
-- found: 2026-12-07 18:03 | EUR 30.0-250.0 fixed | bids: 152
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, T-Shirts, Vectorization
-- url: https://www.freelancer.com/projects/adobe-illustrator/Vectorize-Five-Shirt-Designs
-- Professional Vectorization of 5 T-Shirt Designs – Adobe Illustrator I am looking for an experienced
-
-## F3468 SaaS Marketing Lead
-- found: 2026-12-07 18:03 | USD 10.0-100.0 fixed | bids: 46
-- skills: SEO, Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/marketing/SaaS-Marketing-Lead
-- This is a fixed rate project only (not hourly). Fixed rate per month. This is a new appointment boo
-
-## F3467 Pune Field Sales for AI SaaS
-- found: 2026-12-07 18:03 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Sales, Recruitment, Market Research, Field Sales, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Pune-Field-Sales-for-SaaS
-- # Freelance Field Sales & Business Development Executive – AI SaaS Product **Location:** Pune, Maha
-
-## F3466 Pune Field Sales for AI SaaS
-- found: 2026-12-07 18:03 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Sales, Recruitment, Field Sales, Software Sales, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Pune-Field-Sales-for-SaaS-40854751
-- # Freelance Field Sales & Business Development Executive – AI SaaS Product **Location:** Pune, Maha
-
-## F3465 Outreach to get SmartGringo mentioned on Mexico travel and insurance sites (no paid links)
-- found: 2026-12-07 18:03 | USD 8.0-15.0 hourly | bids: 39
-- skills: SEO, Link Building, Public Relations, Market Research, Email Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/link-building/Outreach-get-SmartGringo-mentioned
-- SmartGringo.com is a Mexico travel and insurance resource for Americans and Canadians driving into M
-
-## F3464 Business Development & Client Acquisition Specialist – IT & Software Services
-- found: 2026-12-07 18:03 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Business-Development-Client-Acquisition
-- # Freelance Business Development & Client Acquisition Specialist – IT & Software Services We are lo
