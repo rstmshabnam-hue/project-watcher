@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 18:31 Istanbul
+updated: 2026-12-10 19:31 Istanbul
+
+## F4475 Short Verse Narration
+- found: 2026-12-10 19:31 | GBP 20.0-250.0 fixed | bids: 8
+- skills: Voice Talent, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Short-Verse-Narration
+- Female reader with a nice, calm voice needed for a short, one-off personal project. £50 flat fee, bu
+
+## F4474 Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy. -- 2
+- found: 2026-12-10 19:31 | USD 10.0-45.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, Geolocation, Compliance, Customer Service
+- url: https://www.freelancer.com/projects/photography/Azienda-Sanitaria-Territoriale-Macerata-40860113
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F4473 US TikTok Shop Marketing
+- found: 2026-12-10 19:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Marketing, Advertising, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/TikTok-Shop-Marketing
+- We are a US-based LLC looking for an experienced TikTok Shop seller or marketing partner currently b
+
+## F4472 Enrolling primary maths pupils for my tuition
+- found: 2026-12-10 19:31 | GBP 750.0-1500.0 fixed | bids: 32
+- skills: Advertising, Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing
+- url: https://www.freelancer.com/projects/advertising/Enrolling-primary-maths-pupils-for
+- I need to fill 35 places for my online maths tuition for primary school pupils. My main audience is 
+
+## F4471 Site Plan Infrastructure Review
+- found: 2026-12-10 19:31 | USD 10.0-30.0 fixed | bids: 22
+- skills: Project Management, Civil Engineering, Geotechnical Engineering, Environmental Engineering, Urban Planning, Construction Management
+- url: https://www.freelancer.com/projects/civil-engineering/Site-Plan-Infrastructure-Review
+- I need an existing site plan reviewed with a focus on drainage, site access, and utility connections
+
+## F4470 Write Beginner Lecture Notes
+- found: 2026-12-10 19:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/content-writing/Write-Beginner-Lecture-Notes
+- I need clear, beginner-friendly lecture note content that explains the chosen material in simple, ea
+
+## F4469 Enrolling primary maths pupils for my tuition -- 2
+- found: 2026-12-10 19:31 | GBP 1500.0-3000.0 fixed | bids: 19
+- skills: Advertising, Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing
+- url: https://www.freelancer.com/projects/advertising/Enrolling-primary-maths-pupils-for-40860163
+- I need to fill 35 places for my online maths tuition for primary school pupils. My main audience is 
+
+## F4468 STAR Organize Office Projects and Deadlines
+- found: 2026-12-10 19:31 | USD 2.0-40.0 hourly | bids: 46
+- skills: Project Management, Project Scheduling, Time Management, Documentation, Training Development, Agile Project Management
+- url: https://www.freelancer.com/projects/project-management/Organize-Office-Projects-Deadlines
+- I need an entry-level project manager to bring structure to our general business and office projects
+
+## F4467 STAR Enter Product Data From Files
+- found: 2026-12-10 19:31 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/copy-typing/Enter-Product-Data-From-Files
+- I need product or inventory details entered accurately from PDF or Word files into a structured form
+
+## F4466 STAR Sales Data Insights Report
+- found: 2026-12-10 19:31 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Data Processing, Excel, Report Writing, Business Analysis, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Sales-Data-Insights-Report
+- I need my sales or customer data, currently stored in Excel or CSV files, analyzed and turned into a
+
+## F4465 STAR Create Word Survey Registration Document
+- found: 2026-12-10 19:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Entry, Excel, Report Writing, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Create-Word-Survey-Registration-Document
+- I need a Microsoft Word document created from an Excel or CSV file containing survey or registration
+
+## F4464 Stormwater Filter Hydraulic Design and Modeling
+- found: 2026-12-10 19:31 | USD 10.0-250.0 fixed | bids: 6
+- skills: Engineering, Solidworks, Mechanical Engineering, Finite Element Analysis, AutoCAD, Thermal Analysis
+- url: https://www.freelancer.com/projects/computational-fluid-dynamics/Stormwater-Filter-Hydraulic-Design
+- Hydraulic Engineering & Water Resources Modeling | Stormwater Management, CFD, SWMM & FEA Performed
+
+## F4463 STAR Excel Workbook Setup for Resource Management
+- found: 2026-12-10 19:31 | USD 30.0-250.0 fixed | bids: 76
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-management/Excel-Workbook-Setup-for-Resource
+- I need an organized Excel workbook it is called Wyoming Service and Supply Plan for Cody, Casper, an
+
+## F4462 Rank My Website Keyword on Google
+- found: 2026-12-10 19:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-website-optimizer/Rank-Website-Keyword-Google
+- I wants to rank a keyword on google for my current website. I am looking someone who can rank my k
+
+## F4461 STAR Secure Booking Website With Full Ownership
+- found: 2026-12-10 19:31 | INR 12500.0-37500.0 fixed | bids: 52
+- skills: Website Design, Graphic Design, SEO, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-development/Secure-Booking-Website-With-Full
+- I need a new, secure website to replace our previous site, which faced security issues and where we 
+
+## F4460 Convert Existing T-Shirt Design into High-Quality, Print-Ready Vector Artwork
+- found: 2026-12-10 19:31 | USD 10.0-30.0 fixed | bids: 84
+- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Adobe Illustrator
+- url: https://www.freelancer.com/projects/vector-design/Convert-Existing-Shirt-Design-into
+- I am looking for an experienced graphic designer who specializes in vector artwork and apparel print
+
+## F4459 Steel Fabrication FEA and Eurocode Verification
+- found: 2026-12-10 19:31 | USD 10.0-500.0 fixed | bids: 11
+- skills: Python, Solidworks, Mechanical Engineering, Structural Engineering, Finite Element Analysis, AutoCAD
+- url: https://www.freelancer.com/projects/structural-engineering/Steel-Fabrication-FEA-Eurocode
+- Structural FEA & Steel Fabrication Engineering | Abaqus, Eurocode 3 & Python Simulation Performed a
+
+## F4458 HOT STAR KNX Villa Automation Design
+- found: 2026-12-10 19:31 | USD 10.0-1200.0 fixed | bids: 5
+- skills: CAD/CAM, Building Architecture, Electrical Engineering, PCB Layout, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/autocad/KNX-Villa-Automation-Design
+- KNX Smart Home Automation | Building Automation, ELV Systems & Electrical Integration Design Develo
 
 ## F4457 Redesign A2 Mechanical CAD Drawing
 - found: 2026-12-10 18:31 | INR 600.0-1500.0 fixed | bids: 11
@@ -5748,117 +5856,3 @@ updated: 2026-12-10 18:31 Istanbul
 - skills: Data Management, AI Chatbot, AI Model Development, AI Research, AI Development, AI Integration
 - url: https://www.freelancer.com/projects/ai-model-development/Model-Training-Specialists
 - NextAirbor is a growing tech startup working in AI, software, and automation. We are starting AI mod
-
-## F3499 Premium Stand-Up Pouch Packaging Design
-- found: 2026-12-07 19:02 | INR 4000.0-4500.0 fixed | bids: 22
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Product Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Premium-Stand-Pouch-Packaging-Design
-- I need a premium and elegant stand-up pouch packaging design for three product sizes: 50 grams, 100 
-
-## F3498 Estate Agency Marketing Campaign
-- found: 2026-12-07 19:02 | GBP 2.0-5.0 hourly | bids: 58
-- skills: Graphic Design, Copywriting, Marketing, Branding, Advertising, Brochure Design
-- url: https://www.freelancer.com/projects/social-media-marketing/Estate-Agency-Marketing-Campaign
-- I'm looking for a comprehensive marketing campaign for my estate agency. The main goal is to get mor
-
-## F3497 STAR Write a High-Converting Website Sale Listing
-- found: 2026-12-07 19:02 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Copywriting, Product Descriptions, eBay, HTML, Website Management, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Write-High-Converting-Website-Sale
-- I need my existing website sale listing rewritten to present it clearly and attractively to potentia
-
-## F3496 Real Estate Ads for Overseas Buyers
-- found: 2026-12-07 19:02 | USD 30.0-250.0 fixed | bids: 44
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/facebook-ads/Real-Estate-Ads-for-Overseas
-- I need Instagram and Facebook ad campaigns designed to generate qualified buyer leads for new develo
-
-## F3495 Educational Story on Kindness
-- found: 2026-12-07 19:02 | USD 250.0-750.0 fixed | bids: 47
-- skills: Copywriting, Ghostwriting, Book Writing, Creative Writing, Content Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/content-development/Educational-Story-Kindness
-- I need an engaging educational children’s story for ages 2–4 that teaches kindness and sharing. The 
-
-## F3494 Bespoke Glass & Aluminium Stair Balustrade
-- found: 2026-12-07 19:02 | GBP 250.0-750.0 fixed | bids: 19
-- skills: Engineering, Architectural Engineering
-- url: https://www.freelancer.com/projects/architectural-engineering/Bespoke-Glass-Aluminium-Stair-Balustrade
-- I'm looking for a skilled engineer to prove a bespoke frameless glass balustrade with minimal fittin
-
-## F3493 US-Based Operations & Administrative Assistant
-- found: 2026-12-07 19:02 | USD 5.0-40.0 hourly | bids: 7
-- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, Recruitment, Content Writing
-- url: https://www.freelancer.com/projects/social-media-management/Based-Operation-Support-Specialist-40854860
-- I’m looking for a dependable U.S.-based virtual assistant to keep our hiring pipeline moving smoothl
-
-## F3492 Update Transcript Final Course Grade
-- found: 2026-12-07 19:02 | USD 10.0-30.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Proofreading, Transcription, Academic Writing, Administrative Support
-- url: https://www.freelancer.com/projects/academic-writing/Update-Transcript-Final-Course-Grade
-- I need a transcript to be changed to “P” for last row. Taken twice, passed second time but schools 
-
-## F3491 Office Chair Assembly and Delivery
-- found: 2026-12-07 19:02 | USD 30.0-250.0 fixed | bids: 1
-- skills: Logistics, Delivery, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/delivery/Office-Chair-Assembly-Delivery
-- I need someone to pick up and deliver 6 standard desk office chairs. Requirements: - Pick up chair
-
-## F3490 Remote Research & Administrative Assistant – US & Canada Only
-- found: 2026-12-07 19:02 | USD 30.0-250.0 fixed | bids: 7
-- skills: Project Management, Data Entry, Research, Customer Support, Virtual Assistant, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Research-Administrative-Assistant
-- I need a reliable, motivated person currently based in the United States or Canada to support my gro
-
-## F3489 Pre-Employment Vetting Project - Belgrade, Serbia
-- found: 2026-12-07 19:02 | USD 10.0-50.0 fixed | bids: 0
-- skills: Photography, Data Entry, Report Writing, Phone Support, Documentation, Administrative Support
-- url: https://www.freelancer.com/projects/background-research/Pre-Employment-Vetting-Project-Belgrade
-- I need employment verification completed for a candidate based in Belgrade, Serbia. Please conduct t
-
-## F3488 Beginner-Friendly Data and Content Writing Project
-- found: 2026-12-07 19:02 | GBP 250.0-750.0 fixed | bids: 43
-- skills: Copywriting, Ghostwriting, Article Writing, Travel Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Data-Content-Writing-40854844
-- More details: What type of work do you need most? Writing articles or blog posts What topics should
-
-## F3487 Entry level blog writers and article writers needed urgently
-- found: 2026-12-07 19:02 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-article
-- I need entry-level writers to create engaging personal lifestyle stories focused on lifestyle and he
-
-## F3486 STAR Dubai,Singapore,Malaysia and new zealand Architects and Designer practices List
-- found: 2026-12-07 19:02 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Dubai-Singapore-Malaysia-new-zealand
-- I need a verified contact list of country-based architects and interior designer practices covering 
-
-## F3485 STAR Amazon.co.za Bulk Listing Expert Needed
-- found: 2026-12-07 19:02 | USD 150.0-250.0 fixed | bids: 60
-- skills: Data Processing, SEO, Data Entry, Excel, Web Scraping, Product Management
-- url: https://www.freelancer.com/projects/amazon/Amazon-Bulk-Listing-Expert-Needed
-- Amazon Bulk Product Listing Specialist Required – 5000 Products I am looking for an experienced and
-
-## F3484 B2B B2C Marketplace -- 2
-- found: 2026-12-07 19:02 | INR 1500.0-12500.0 fixed | bids: 38
-- skills: .NET, C# Programming, Software Architecture, C++ Programming, ASP.NET
-- url: https://www.freelancer.com/projects/dot-net/Marketplace-40854815
-- Project Title: Development of a B2B & B2C E-Commerce Marketplace. I'm looking for MVP at the best po
-
-## F3483 Drive E-commerce Sales with Meta Ads
-- found: 2026-12-07 19:02 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Internet Marketing, Market Research, Analytics, Social Media Marketing, Digital Marketing, A/B Testing
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-commerce-Sales-with-Meta
-- Hiring: Freelance Meta Ads Specialist – E-commerce Sales Brand: Zeta Commerce Website: https://zeta
-
-## F3482 Virtual Assistance or Data Entry & Research (add skills: QueryTracker, Publishing, Data Entry, Lead Generation, Research
-- found: 2026-12-07 19:02 | USD 250.0-750.0 fixed | bids: 24
-- skills: Data Entry, Research, Publishing, Virtual Assistant, Lead Generation
-- url: https://www.freelancer.com/projects/data-entry/Virtual-Assistance-Data-Entry-Research
-- Job Title QueryTracker & Literary Submission Operations VA — 3-Book Launch Slate (Multi-Account Setu
-
-## F3481 STAR Create Raport from My Emails
-- found: 2026-12-07 19:02 | USD 10.0-30.0 fixed | bids: 62
-- skills: Data Processing, PDF, Data Extraction, Data Analysis, Automation, Data Management
-- url: https://www.freelancer.com/projects/pdf/Create-Raport-from-Emails
-- Create raport from my emails to pdf file. For every Time I need. Use AI for it. Budget 15 USD.
