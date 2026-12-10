@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 16:01 Istanbul
+updated: 2026-12-10 18:01 Istanbul
+
+## J809 Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4498720705
+
+## J808 Senior AI Sales Executive – Turkey
+- Watira.ai | Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4498742409
+
+## J807 Kurumsal Satış ve Pazarlama Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4500833319
+
+## J806 İş Geliştirme Uzmanı (B2B Telefonla Satış)
+- YapıArenası.com | Atasehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4498732957
+
+## J805 Business Development Manager | Turkey
+- Amber | Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4500800185
+
+## J804 İş Geliştirme Uzmanı
+- TURGA LIMITED | Ankara, Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4500807185
+
+## J803 Client Partner – ChatGPT Ads by Aleph
+- Aleph | Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4491861515
+
+## J802 B2B Satış Partneri
+- Psirez Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4498309325
+
+## J801 AI FILMMAKER & VIDEO EDITOR
+- Pre Prodüksiyon | Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4492378902
+
+## J800 Finance Treasury Manager
+- Rayal | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
+- url: https://www.linkedin.com/jobs/view/4500830188
 
 ## J799 HR Business Partner (Asian side)
 - Aksigorta | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-10 16:01 Istanbul
 ## J510 İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı
 - Plingua Content Studio | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 11:01
 - url: https://www.linkedin.com/jobs/view/4498877566
-
-## J509 TikTok Commerce - Mass Acquisition and Incubation Lead
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-05 09:01
-- url: https://www.linkedin.com/jobs/view/4498594407
-
-## J508 Territory Manager - Samsun
-- Align Technology | Samsun, Samsun, Türkiye | LinkedIn remote | found 2026-12-05 07:01
-- url: https://www.linkedin.com/jobs/view/4475952300
-
-## J507 Sales Support Expert (Asian side)
-- DFDS | Sultanbeyli, Istanbul, Türkiye | LinkedIn | found 2026-12-05 07:01
-- url: https://www.linkedin.com/jobs/view/4498809493
-
-## J506 Account Manager (IBM)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-05 05:01
-- url: https://www.linkedin.com/jobs/view/4496144707
-
-## J505 Fas Ülke Müdürü – Satış ve Operasyon
-- Ergunbas Group | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
-- url: https://www.linkedin.com/jobs/view/4484320443
-
-## J504 Video Editörü
-- Cengiz Arca Psikiyatri Muayenehanesi | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
-- url: https://www.linkedin.com/jobs/view/4498806478
-
-## J503 Account Manager (Continuous Water Analysis)
-- ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
-- url: https://www.linkedin.com/jobs/view/4493657995
-
-## J502 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-05 03:01
-- url: https://www.linkedin.com/jobs/view/4496137266
-
-## J501 Kıdemli Kurumsal Satış Uzmanı
-- ESL Plus Educational Technologies and Consulting | Istanbul, Türkiye | LinkedIn | found 2026-12-05 03:01
-- url: https://www.linkedin.com/jobs/view/4497570327
-
-## J500 Market Research Senior Consultant
-- NielsenIQ | Greater Istanbul | LinkedIn | found 2026-12-05 03:01
-- url: https://www.linkedin.com/jobs/view/4497532379

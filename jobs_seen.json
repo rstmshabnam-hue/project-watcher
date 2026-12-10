@@ -968,112 +968,22 @@
 "li:4498370732": 1796907678,
 "li:4498379376": 1796907678,
 "li:4498392013": 1796907678,
-"li:4498374002": 1796907678
+"li:4498374002": 1796907678,
+"li:4500830188": 1796914884,
+"li:4492378902": 1796914884,
+"li:4498309325": 1796914884,
+"li:4491861515": 1796914884,
+"li:4500807185": 1796914884,
+"li:4500800185": 1796914884,
+"li:4498732957": 1796914884,
+"li:4500833319": 1796914884,
+"li:4498742409": 1796914884,
+"li:4498720705": 1796914884
 },
-"counter": 799,
-"last_run": 1796907678.9684668,
+"counter": 809,
+"last_run": 1796914884.5985672,
 "initialized": true,
 "sent": [
-{
-"num": "J500",
-"title": "Market Research Senior Consultant",
-"company": "NielsenIQ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497532379",
-"location": "Greater Istanbul",
-"t": 1796428877,
-"asian": false
-},
-{
-"num": "J501",
-"title": "Kıdemli Kurumsal Satış Uzmanı",
-"company": "ESL Plus Educational Technologies and Consulting",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497570327",
-"location": "Istanbul, Türkiye",
-"t": 1796428877,
-"asian": false
-},
-{
-"num": "J502",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496137266",
-"location": "Greater Istanbul",
-"t": 1796428877,
-"asian": false
-},
-{
-"num": "J503",
-"title": "Account Manager (Continuous Water Analysis)",
-"company": "ABB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493657995",
-"location": "Istanbul, Türkiye",
-"t": 1796428877,
-"asian": false
-},
-{
-"num": "J504",
-"title": "Video Editörü",
-"company": "Cengiz Arca Psikiyatri Muayenehanesi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498806478",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1796428877,
-"asian": false
-},
-{
-"num": "J505",
-"title": "Fas Ülke Müdürü – Satış ve Operasyon",
-"company": "Ergunbas Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4484320443",
-"location": "Istanbul, Türkiye",
-"t": 1796428877,
-"asian": false
-},
-{
-"num": "J506",
-"title": "Account Manager (IBM)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496144707",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796436074,
-"asian": false
-},
-{
-"num": "J507",
-"title": "Sales Support Expert",
-"company": "DFDS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498809493",
-"location": "Sultanbeyli, Istanbul, Türkiye",
-"t": 1796443269,
-"asian": true
-},
-{
-"num": "J508",
-"title": "Territory Manager - Samsun",
-"company": "Align Technology",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4475952300",
-"location": "Samsun, Samsun, Türkiye",
-"t": 1796443269,
-"asian": false
-},
-{
-"num": "J509",
-"title": "TikTok Commerce - Mass Acquisition and Incubation Lead",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498594407",
-"location": "Istanbul, Türkiye",
-"t": 1796450491,
-"asian": false
-},
 {
 "num": "J510",
 "title": "İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı",
@@ -3973,6 +3883,106 @@
 "location": "Ataşehir, Istanbul, Türkiye",
 "t": 1796907678,
 "asian": true
+},
+{
+"num": "J800",
+"title": "Finance Treasury Manager",
+"company": "Rayal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500830188",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J801",
+"title": "AI FILMMAKER & VIDEO EDITOR",
+"company": "Pre Prodüksiyon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492378902",
+"location": "Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J802",
+"title": "B2B Satış Partneri",
+"company": "Psirez Consultancy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498309325",
+"location": "Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J803",
+"title": "Client Partner – ChatGPT Ads by Aleph",
+"company": "Aleph",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4491861515",
+"location": "Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J804",
+"title": "İş Geliştirme Uzmanı",
+"company": "TURGA LIMITED",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500807185",
+"location": "Ankara, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J805",
+"title": "Business Development Manager | Turkey",
+"company": "Amber",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500800185",
+"location": "Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J806",
+"title": "İş Geliştirme Uzmanı (B2B Telefonla Satış)",
+"company": "YapıArenası.com",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498732957",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J807",
+"title": "Kurumsal Satış ve Pazarlama Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500833319",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J808",
+"title": "Senior AI Sales Executive – Turkey",
+"company": "Watira.ai",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498742409",
+"location": "Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
+},
+{
+"num": "J809",
+"title": "Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498720705",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1796914884,
+"asian": false
 }
 ]
 }
