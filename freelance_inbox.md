@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 12:31 Istanbul
+updated: 2026-12-10 13:31 Istanbul
+
+## F4386 Personal Memoir Writing
+- found: 2026-12-10 13:31 | AUD 750.0-1500.0 fixed | bids: 42
+- skills: Proofreading, Editing, Ghostwriting, eBooks, Fiction, Creative Writing
+- url: https://www.freelancer.com/projects/memoir-writing/Personal-Memoir-Writing
+- I'm looking for an experienced ghostwriter to help me articulate and write my life story. The aim is
+
+## F4385 STAR E-commerce Apparel Store Website -- 2
+- found: 2026-12-10 13:31 | INR 12500.0-37500.0 fixed | bids: 73
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-development/commerce-Apparel-Store-Website-40859728
+- I'm looking for a skilled web developer to create a shopfront website for my apparel store. The site
+
+## F4384 STAR E-commerce Apparel Store Website
+- found: 2026-12-10 13:31 | INR 12500.0-37500.0 fixed | bids: 85
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-development/commerce-Apparel-Store-Website
+- I'm looking for a skilled web developer to create a shopfront website for my apparel store. The site
+
+## F4383 Boost eBay Sales and Pricing
+- found: 2026-12-10 13:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: eBay, Alibaba
+- url: https://www.freelancer.com/projects/ebay/Boost-eBay-Sales-Pricing
+- I need help managing my eBay account remotely to increase sales through smarter pricing and promotio
+
+## F4382 Photoshop PSD Editing for Print
+- found: 2026-12-10 13:31 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Digital Design, Visual Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-PSD-Editing-for-Print
+- I need existing PSD files updated in Adobe Photoshop with accurate color management for commercial p
+
+## F4381 Permit-Ready 30x40 Garage Plans
+- found: 2026-12-10 13:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Drafting, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Permit-Ready-Garage-Plans
+- I need complete permit-ready building plans for a 30x40 pole building to be used as a garage for veh
+
+## F4380 STAR TradeStation ORB Strategy Development
+- found: 2026-12-10 13:31 | EUR 2.0-6.0 hourly | bids: 10
+- skills: Financial Markets, Market Research, Risk Management, Data Analysis, Market Analysis, TradeStation
+- url: https://www.freelancer.com/projects/backtesting/TradeStation-ORB-Strategy-Development
+- TradeStation EasyLanguage Automated Trading Strategy Development, I need a custom automated tradin
+
+## F4379 HOT STAR Update Word and PDF Detailse
+- found: 2026-12-10 13:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, PDF
+- url: https://www.freelancer.com/projects/microsoft-word/Update-Word-PDF-Detailse
+- I need accurate corrections made to numbers, names, dates, and other data in both a Microsoft Word f
+
+## F4378 STAR Excel Contact Data Entry
+- found: 2026-12-10 13:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Excel VBA
+- url: https://www.freelancer.com/projects/data-management/Excel-Contact-Data-Entry-40859721
+- I need accurate data entry from Word documents into a clean, well-organized Microsoft Excel spreadsh
+
+## F4377 Professional Murder Mystery Book Cover Designer (No AI)
+- found: 2026-12-10 13:31 | INR 1000.0-1001.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Illustration
+- url: https://www.freelancer.com/projects/book-cover-design/Professional-Murder-Mystery-Book-Cover
+- Professional Murder Mystery Book Cover Designer (No AI) We are looking for a talented and experienc
+
+## F4376 3 PET Jar Sticker Designs (292.1 x 67.65 mm) – Makhana Flavors | 24-Hr Turnaround (CMYK)
+- found: 2026-12-10 13:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/label-design/PET-Jar-Sticker-Designs-Makhana
+- We need 3 wrap-around sticker label designs for our 90g PET jars of roasted makhana (ERA brand). Thi
+
+## F4375 STAR Professional IT Consulting Website Development
+- found: 2026-12-10 13:31 | INR 600.0-1500.0 fixed | bids: 37
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UI / User Interface
+- url: https://www.freelancer.com/projects/web-development/Professional-Consulting-Website-40859744
+- I'm seeking an experienced web developer to create a professional and corporate-style website for my
 
 ## F4374 Need graphic designers and web developers for small and big projects
 - found: 2026-12-10 12:31 | EUR 2.0-20.0 hourly | bids: 195
@@ -5892,99 +5964,3 @@ updated: 2026-12-10 12:31 Istanbul
 - skills: Data Processing, PDF, Data Extraction, Data Analysis, Automation, Data Management
 - url: https://www.freelancer.com/projects/pdf/Create-Raport-from-Email
 - Create Raport from Email to PDF file. Use AI for it. All information should be in raport Budget 20 
-
-## F3392 Social Media Business Advertisement
-- found: 2026-12-07 13:02 | INR 1500.0-12500.0 fixed | bids: 40
-- skills: Graphic Design, Branding, Advertisement Design, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/advertisement-design/Social-Media-Business-Advertisement
-- I need an engaging advertisement for a food, retail, or beauty business that will help make more peo
-
-## F3391 Wikipedia Business Draft Research
-- found: 2026-12-07 13:02 | USD 30.0-250.0 fixed | bids: 28
-- skills: Research, Proofreading, Editing, Article Writing, Wikipedia, Content Writing
-- url: https://www.freelancer.com/projects/research/Wikipedia-Business-Draft-Research
-- **Wikipedia Specialist Required – Established Publishing Company** We are a Hong Kong-based publish
-
-## F3390 Convert Scanned PDF to Word
-- found: 2026-12-07 13:02 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Data Processing, Data Entry, Photoshop, PDF, Word, OCR
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40854369
-- I need a scanned PDF or photo-based document converted into an editable Microsoft Word file. Please 
-
-## F3389 Digital Art - Merging two pictures
-- found: 2026-12-07 13:02 | USD 10.0-30.0 fixed | bids: 102
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/digital-art/Digital-Art-Merging-two-pictures
-- Hi I like this picture of Mickey with a bag but I want some changes to it: * I want the orange handb
-
-## F3388 Flat Roof Dormer Construction Details
-- found: 2026-12-07 13:02 | GBP 10.0-15.0 hourly | bids: 48
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/construction/Flat-Roof-Dormer-Construction-Details
-- I'm seeking comprehensive construction details and a material list for a flat-roof dormer. The prima
-
-## F3387 STAR ChatGPT Coding Support Specialist - 07/12/2026 04:20 EST
-- found: 2026-12-07 13:02 | USD 15.0-25.0 hourly | bids: 71
-- skills: Project Management, Software Development, Coding, ChatGPT, AI Chatbot Development, AI Development
-- url: https://www.freelancer.com/projects/ai-chatbot-development/ChatGPT-Coding-Support-Specialist-EST
-- I need help using ChatGPT effectively to manage coding projects, resolve technology issues, optimize
-
-## F3386 Accurate Handwriting to Word Conversion
-- found: 2026-12-07 13:02 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Microsoft Word
-- url: https://www.freelancer.com/projects/proofreading/Accurate-Handwriting-Word-Conversion
-- I need handwritten content transcribed accurately into an editable Microsoft Word document. Please e
-
-## F3385 STAR Convert PDF to Word
-- found: 2026-12-07 13:02 | INR 1250.0-2500.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/word-processing/Convert-PDF-Word-40854399
-- I need a PDF converted into a Word document. The PDF mainly contains text paragraphs, and the comple
-
-## F3384 Build Instagram Affiliate Media Kit
-- found: 2026-12-07 13:02 | USD 8.0-15.0 hourly | bids: 13
-- skills: Graphic Design, Internet Marketing, Facebook Marketing, Marketing, Affiliate Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Build-Instagram-Affiliate-Media-Kit
-- I need help preparing a strong Instagram profile and professional media kit to apply for affiliate o
-
-## F3383 Convert Complex PDF to Word
-- found: 2026-12-07 13:02 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Proofreading, Technical Writing, Editing, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Complex-PDF-Word-40854403
-- I need a complex PDF converted into a fully editable Microsoft Word document. Please preserve the do
-
-## F3382 Geodome Support Deck plan and footing
-- found: 2026-12-07 13:02 | AUD 250.0-750.0 fixed | bids: 19
-- skills: Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/building-designer/Geodome-Support-Deck-plan-footing
-- I already have an engineered circular deck plan which needs to have footing design added and QLD app
-
-## F3381 Residential Construction Drawings
-- found: 2026-12-07 13:02 | AUD 250.0-750.0 fixed | bids: 34
-- skills: AutoCAD, Drafting, Revit
-- url: https://www.freelancer.com/projects/revit/Residential-Construction-Drawings
-- I need detailed construction-ready drawings for a small residential project. The drawings should inc
-
-## F3380 HOT STAR Professional Property Sales WhatsApp Message
-- found: 2026-12-07 13:02 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Sales, Real Estate, Retail Sales, Business Development
-- url: https://www.freelancer.com/projects/real-estate/Professional-Property-Sales-WhatsApp
-- I need a formal and professional WhatsApp message to contact candidates who applied through Indeed f
-
-## F3379 HOT STAR Independent Recruiter for Core Team Building -- 2
-- found: 2026-12-07 13:02 | INR 75000.0-150000.0 fixed | bids: 4
-- skills: Project Management, Engineering, Sales, Marketing, Human Resources, Recruitment
-- url: https://www.freelancer.com/projects/project-management/Independent-Recruiter-for-Core-Team
-- We’re Hiring an Independent Recruitment Partner to Build Our Core Team We are embarking on an excit
-
-## F3378 STAR AI Social Media Content Writer
-- found: 2026-12-07 13:02 | USD 99.0-100.0 hourly | bids: 37
-- skills: Content Writing, Social Media Marketing, AI Chatbot, AI Content Creation, AI Writing, AI Design
-- url: https://www.freelancer.com/projects/ai-content-creation/Social-Media-Content-Writer
-- I need an AI writing solution focused on creating marketing and social media content. It should gene
-
-## F3377 STAR Senior-Friendly AI Computer Assistant
-- found: 2026-12-07 13:02 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Audio Services, Music, Voice Talent, Audio Production, User Experience Research, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-voice-agents/Senior-Friendly-Computer-Assistant
-- I want to create a first version of an app that combines computer help with a simple AI voice assist
