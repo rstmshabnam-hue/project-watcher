@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 01:31 Istanbul
+updated: 2026-12-11 02:31 Istanbul
+
+## F4567 Correct Name on one Photo
+- found: 2026-12-11 02:31 | EUR 8.0-30.0 fixed | bids: 67
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/graphic-design/Correct-Name-one-Photo
+- I need a name and surname corrected on card on on Photo Please edit the document in Photoshop so the
+
+## F4566 Review Marketing Sample Quality
+- found: 2026-12-11 02:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Copywriting, Content Writing, English Grammar
+- url: https://www.freelancer.com/projects/content-writing/Review-Marketing-Sample-Quality
+- I need a careful review of a marketing or website content sample, with a focus on its quality and fo
+
+## F4565 STAR Repeating On/Off Timer PCB Design
+- found: 2026-12-11 02:31 | USD 250.0-750.0 fixed | bids: 57
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Electronic Design, Circuit Board Layout
+- url: https://www.freelancer.com/projects/embedded-systems/Repeating-Off-Timer-PCB-Design
+- I'm looking for a PCB design for a repeating on/off timer to control a water solenoid valve. The on 
+
+## F4564 Local Hurghada Living Assistant Needed
+- found: 2026-12-11 02:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Market Research, Real Estate, Customer Service, Data Analysis
+- url: https://www.freelancer.com/projects/customer-service/Local-Hurghada-Living-Assistant-Needed
+- Title: Looking for an Honest Local Assistant in Hurghada, Egypt I'm from Poland and planning to spe
+
+## F4563 Clothing Brand Awareness Campaign
+- found: 2026-12-11 02:31 | CAD 10.0-30.0 fixed | bids: 18
+- skills: Internet Marketing, Sales, Facebook Marketing, Social Media Marketing, Instagram Marketing, Brand Marketing
+- url: https://www.freelancer.com/projects/brand-marketing/Clothing-Brand-Awareness-Campaign
+- I'm seeking enthusiastic promoters to increase awareness of my clothing brand, particularly among te
+
+## F4562 STAR Build a Shopify Storefront
+- found: 2026-12-11 02:31 | AUD 15.0-25.0 hourly | bids: 189
+- skills: Website Design, eCommerce, HTML, Product Management, Shopify, Web Development
+- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Storefront
+- I have a product and brand idea and need a Shopify store built for physical products that need shipp
+
+## F4561 WoW Orc Death Knight Portrait
+- found: 2026-12-11 02:31 | EUR 30.0-250.0 fixed | bids: 70
+- skills: Illustrator, Arts & Crafts, Illustration, Digital Art, Oil Painting, Character Design
+- url: https://www.freelancer.com/projects/digital-art/WoW-Orc-Death-Knight-Portrait
+- I need a character portrait of an Orc Death Knight inspired by World of Warcraft. The mood should be
+
+## F4560 Technology Blog Writer Needed
+- found: 2026-12-11 02:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Blog, Technical Writing, Article Writing, Article Rewriting, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/blog-writing/Technology-Blog-Writer-Needed-40860640
+- I need engaging English blog articles about technology and software for everyday users and beginners
+
+## F4559 Beginner Content Writers Needed
+- found: 2026-12-11 02:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Needed
+- I need beginner content writers to create clear, engaging written content. Please have strong gramma
+
+## F4558 Retype PDF Documents into Word
+- found: 2026-12-11 02:31 | USD 30.0-250.0 fixed | bids: 34
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Retype-PDF-Documents-into-Word
+- I need my PDF files accurately retyped and delivered as editable Microsoft Word documents. Please pr
+
+## F4557 Creative Stories That Entertain
+- found: 2026-12-11 02:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Screenwriting, Creative Writing
+- url: https://www.freelancer.com/projects/script-writing/Creative-Stories-That-Entertain
+- I need engaging creative writing designed to entertain readers. The work may involve stories or scri
 
 ## F4556 Prediction Market SMS Email Traffic
 - found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 23
@@ -5670,69 +5736,3 @@ updated: 2026-12-11 01:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
 - url: https://www.freelancer.com/projects/google-sheets/Complete-Product-Data-Spreadsheet
 - I need accurate product data entered into a spreadsheet such as Excel or Google Sheets. Each product
-
-## F3611 Test Autodesk Inventor 2025 Addon
-- found: 2026-12-08 02:01 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Autodesk Inventor, Software Documentation, Autodesk
-- url: https://www.freelancer.com/projects/autodesk/Test-Autodesk-Inventor-Addon
-- I need my Autodesk Inventor addon tested in Inventor 2025. Please install and use the addon, identif
-
-## F3610 Facebook Group Lead Generation
-- found: 2026-12-08 02:01 | USD 30.0-250.0 fixed | bids: 8
-- skills: Data Entry, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Facebook-Group-Lead-Generation
-- I’m looking for someone to publish posts in around 200 Facebook groups. I’ll provide the list of gro
-
-## F3609 Beginner Turn Lecture Notes Into Stories
-- found: 2026-12-08 02:01 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Turn-Lecture-Notes-Into
-- I need lecture notes transformed into a clear, beginner-friendly story that makes the material easie
-
-## F3608 Household VPN Setup Across Devices
-- found: 2026-12-08 02:01 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Technical Support, Network Administration, Internet Security, Network Security, Network Engineering, VPN
-- url: https://www.freelancer.com/projects/vpn/Household-VPN-Setup-Across-Devices
-- I need a VPN set up for private and secure browsing across several devices in my household. The VPN
-
-## F3607 Garden Office Internet Setup
-- found: 2026-12-08 02:01 | GBP 250.0-750.0 fixed | bids: 4
-- skills: Wireless, Network Administration, Network Security, Network Engineering, Wireless Site Survey, Wireless Coverage Assessment
-- url: https://www.freelancer.com/projects/network-engineer/Garden-Office-Internet-Setup
-- I need a reliable internet connection setup from my house to my garden office, which is located 30 t
-
-## F3606 Residential MEP AutoCAD Layout Design
-- found: 2026-12-08 02:01 | USD 8.0-15.0 hourly | bids: 8
-- skills: Project Management, Building Architecture, Home Design, Mechanical Engineering, Electrical Engineering, Civil Engineering
-- url: https://www.freelancer.com/projects/mechanical-engineering/Residential-MEP-AutoCAD-Layout-Design
-- **Project Title:** Residential MEP Layout Design Using AutoCAD **Project Description:** This proje
-
-## F3605 STAR Insurance Company Financial Analysis
-- found: 2026-12-08 02:01 | USD 8.0-15.0 hourly | bids: 43
-- skills: Accounting, Excel, Financial Research, Insurance, Finance, Business Analysis
-- url: https://www.freelancer.com/projects/financial-modeling/Insurance-Company-Financial-Analysis
-- I need a financial analysis of an insurance company covering the most recent financial year. The wor
-
-## F3604 Pencils for Superhero Comic
-- found: 2026-12-08 02:01 | AUD 250.0-750.0 fixed | bids: 90
-- skills: Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Art Consulting, Art Installation
-- url: https://www.freelancer.com/projects/character-design/Pencils-for-Superhero-Comic
-- I need a penciller for the first issue of a superhero comic book series. The issue is 24 pages, and 
-
-## F3603 Nationwide Machine Control SEO Growth
-- found: 2026-12-08 02:01 | USD 250.0-750.0 fixed | bids: 76
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Nationwide-Machine-Control-SEO-Growth
-- I need to improve my website’s Google rankings nationwide across the United States, with the goal of
-
-## F3602 Find Low-Competition SEO Content Gaps for Swissmath.ch
-- found: 2026-12-08 02:01 | USD 10.0-30.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Find-Low-Competition-SEO-Content
-- I need an SEO gap analysis focused on uncovering new, low-competition content topics that can attrac
-
-## F3601 STAR Excel Reports and Dashboard Automation
-- found: 2026-12-08 02:01 | USD 8.0-15.0 hourly | bids: 55
-- skills: Data Processing, Data Entry, Excel, Excel VBA, Excel Macros, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Reports-Dashboard-Automation
-- I need a professional Excel workbook to organize sales, customer, and invoice data, with automated r
