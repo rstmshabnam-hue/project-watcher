@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 14:31 Istanbul
+updated: 2026-12-10 15:31 Istanbul
+
+## F4414 Business Literature Review Writer
+- found: 2026-12-10 15:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Research, Research Writing, Business Analysis, Business Writing, Academic Writing, Business Strategy
+- url: https://www.freelancer.com/projects/academic-writing/Business-Literature-Review-Writer
+- I need a well-structured literature review in Business or economics that compares existing studies a
+
+## F4413 Persian Mystery Shopper Needed
+- found: 2026-12-10 15:31 | EUR 30.0-250.0 fixed | bids: 1
+- skills: Logistics, Mystery Shopping
+- url: https://www.freelancer.com/projects/logistics-shipping/Persian-Mystery-Shopper-Needed
+- I need a native Persian speaker to receive prepaid products, take clear photos of each package befor
+
+## F4412 Drive Dustcard.com Business Sales
+- found: 2026-12-10 15:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Internet Marketing, SEO, Sales, Marketing, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Drive-Dustcard-com-Business-Sales
+- I need marketing support for Dustcard.com focused on generating more customer sign-ups or sales from
+
+## F4411 Optimize Trading Indicator & Strategy
+- found: 2026-12-10 15:31 | USD 250.0-750.0 fixed | bids: 70
+- skills: C Programming, Algorithm, C# Programming, Metatrader, C++ Programming
+- url: https://www.freelancer.com/projects/cplusplus-programming/Optimize-Trading-Indicator-Strategy
+- I need a skilled professional to backtest and optimize my trading indicator and strategy. The curr
+
+## F4410 Elevate Premium Hair Care Shopify Store
+- found: 2026-12-10 15:31 | USD 2.0-8.0 hourly | bids: 171
+- skills: Website Design, Graphic Design, Shopify, Shopify Development
+- url: https://www.freelancer.com/projects/website-design/Elevate-Premium-Hair-Care-Shopify
+- # Shopify Web Designer & Creative Brand Specialist – Premium Hair Care Brand I am looking for a tal
+
+## F4409 Facebook & Instagram Growth Promotion
+- found: 2026-12-10 15:31 | USD 15.0-25.0 hourly | bids: 37
+- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Content Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Facebook-Instagram-Growth-Promotion
+- I need social media promotion focused on Facebook and Instagram to grow my audience and increase eng
+
+## F4408 Advanced Photoshop and Camera Raw Editing
+- found: 2026-12-10 15:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Advanced-Photoshop-Camera-Raw-Editing
+- I need hands-on Adobe Photoshop support for complex, layered files, including careful edits to PDF l
+
+## F4407 Promote lister.fr Across France
+- found: 2026-12-10 15:31 | USD 30.0-250.0 fixed | bids: 49
+- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Promote-lister-Across-France
+- I need to increase awareness and qualified traffic for lister.fr throughout France. The main goal is
+
+## F4406 Legal Amazon Etsy Setup Oman
+- found: 2026-12-10 15:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Etsy
+- url: https://www.freelancer.com/projects/amazon/Legal-Amazon-Etsy-Setup-Oman
+- I need clear, legal guidance on how to sell digital products such as templates or designs on both Am
+
+## F4405 STAR Long-Term Web Scraping Data Team
+- found: 2026-12-10 15:31 | USD 50.0-1000.0 fixed | bids: 92
+- skills: Data Entry, Excel, Web Scraping, Data Mining, Database Development, Data Extraction
+- url: https://www.freelancer.com/projects/data-collection/Long-Term-Web-Scraping-Data
+- I need ongoing support with web scraping, business data collection, data cleaning, and database deve
+
+## F4404 HOT STAR Commission Sales for Analytics Clients
+- found: 2026-12-10 15:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Market Research, Analytics, Data Analytics, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-for-Analytics-Clients
+- I run an analytics company that helps clients solve MIS reporting , analytics , dashboard and busine
+
+## F4403 STAR Excel Data Entry and Cleanup
+- found: 2026-12-10 15:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Data Processing, Data Entry, Excel, Word, Excel VBA, Data Cleansing
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Data-Entry-Cleanup-40859832
+- I need customer or contact details entered, organized, and cleaned up from existing Excel or CSV fil
+
+## F4402 STAR Excel Data Entry Support
+- found: 2026-12-10 15:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Support-40859846
+- I need assistance entering data into an Excel spreadsheet. The work should be completed carefully an
+
+## F4401 Taxonomic Nematode Line Drawings
+- found: 2026-12-10 15:31 | EUR 30.0-250.0 fixed | bids: 48
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Art Consulting, Vector Design
+- url: https://www.freelancer.com/projects/vector-design/Taxonomic-Nematode-Line-Drawings
+- I need publication-quality black-and-white line drawings of a new marine nematode species for a taxo
 
 ## F4400 Document Verification Task - Kinshasa
 - found: 2026-12-10 14:31 | USD 10.0-30.0 fixed | bids: 1
@@ -5790,135 +5874,3 @@ updated: 2026-12-10 14:31 Istanbul
 - skills: Machine Learning (ML), Robotics, Data Science, Computer Vision, Deep Learning, Reinforcement Learning
 - url: https://www.freelancer.com/projects/autonomoous-navigation/Build-Self-Driving-Car-Prototype-40854563
 - I want to create a real self-driving car prototype that can autonomously follow a custom test track 
-
-## F3435 Penulisan Artikel Blog Website
-- found: 2026-12-07 15:01 | USD 250.0-750.0 fixed | bids: 9
-- skills: C Programming, Java, JSP, Copywriting, Report Writing, Article Writing
-- url: https://www.freelancer.com/projects/c-programming/Penulisan-Artikel-Blog-Website
-- Saya membutuhkan penulis untuk membuat artikel blog atau konten website yang informatif, menarik, da
-
-## F3434 Bilingual Webinar Host Needed
-- found: 2026-12-07 15:01 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Training, Instructional Design, Content Creation, Education Consulting, Language Tutoring, Public Speaking
-- url: https://www.freelancer.com/projects/public-speaking/Bilingual-Webinar-Host-Needed
-- I need a confident, engaging webinar anchor to host a training or educational session in both Englis
-
-## F3433 Modern A4 Bi-Fold Company Brochure Design for AQM Oilfield
-- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 59
-- skills: Graphic Design, Branding, Typography, Adobe InDesign, Corporate Identity, Covers & Packaging
-- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-Fold-Company-Brochure-Design
-- =We are looking for an experienced graphic designer to redesign AQM Oilfield’s company brochure into
-
-## F3432 E-commerce Site UI/UX Design
-- found: 2026-12-07 15:01 | INR 12500.0-37500.0 fixed | bids: 87
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Sketch
-- url: https://www.freelancer.com/projects/ui-design/commerce-Site-Design-40854492
-- I'm looking for a skilled UI/UX designer to create an engaging and user-friendly website for my e-co
-
-## F3431 Product Catalogue Design
-- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 41
-- skills: Graphic Design, Photoshop, Adobe InDesign, Covers & Packaging, Brochure Design, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/print-design/Product-Catalogue-Design-40854529
-- I need a professionally designed product catalogue that presents our offerings clearly and attractiv
-
-## F3430 Редактура и верстка книги под ключ
-- found: 2026-12-07 15:01 | EUR 250.0-750.0 fixed | bids: 23
-- skills: Proofreading, Editing, Copy Editing, Print Design
-- url: https://www.freelancer.com/projects/proofreading/project-40854530
-- Мне нужна полная допечатная подготовка русскоязычной книги в жанре популярной психологии / нон-фикшн
-
-## F3429 Outbound Setter for Decision-Makers
-- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Market Research, Email Marketing, Account Management, Lead Generation, Appointment Setting, Business Development
-- url: https://www.freelancer.com/projects/appointment-setting/Outbound-Setter-for-Decision-Makers
-- I need outbound appointment-setting support to connect with business owners and decision-makers in p
-
-## F3428 Equipment Rental Company Profile
-- found: 2026-12-07 15:01 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Graphic Design, Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/article-writing/Equipment-Rental-Company-Profile
-- I need a professional company profile for my equipment rental business, designed for use on our webs
-
-## F3427 Custom CDR Keylines for Inner Boxes
-- found: 2026-12-07 15:01 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Packaging Design, 2D Drawing
-- url: https://www.freelancer.com/projects/coreldraw/Custom-CDR-Keylines-for-Inner
-- I need original CDR keyline designs for 3-ply to 5-ply inner boxes used to package kitchen ceramic a
-
-## F3426 PDF Typo Correction With Revision Note
-- found: 2026-12-07 15:01 | USD 30.0-250.0 fixed | bids: 46
-- skills: Technical Writing, Editing, PDF, Copy Editing, Technical Documentation, Instructional Design
-- url: https://www.freelancer.com/projects/technical-writing/PDF-Typo-Correction-With-Revision
-- I need a typo correction made to an existing PDF, involving text, spelling, or numbers. The updated 
-
-## F3425 Develop Smart Contract
-- found: 2026-12-07 15:01 | USD 10.0-50.0 fixed | bids: 11
-- skills: Blockchain, Ethereum, Solidity, Smart Contracts, DApps, Cryptocurrency
-- url: https://www.freelancer.com/projects/smart-contracts/Develop-Smart-Contract-40854550
-- I need a smart contract developed to create and manage a standard cryptocurrency token on BNB Smart 
-
-## F3424 Hyderabad Farmer & HoReCa Onboarding
-- found: 2026-12-07 15:01 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Marketing, Advertising, Leads, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Hyderabad-Farmer-HoReCa-Onboarding
-- I need a marketing agency to drive simultaneous onboarding of farmers and HoReCa businesses in Hyder
-
-## F3423 Onsite Employment Verification Indonesia
-- found: 2026-12-07 15:01 | USD 10.0-50.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Report Writing, Business Analysis, Compliance
-- url: https://www.freelancer.com/projects/report-writing/Onsite-Employment-Verification-Indonesia
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
-
-## F3422 Event Services Poster Design
-- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 37
-- skills: Graphic Design, Photoshop, Branding, Poster Design, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/branding/Event-Services-Poster-Design
-- I need a professional, eye-catching poster designed for an event or exhibition. The poster should pr
-
-## F3421 Beginner-Friendly Data and Content Writing Project
-- found: 2026-12-07 15:01 | GBP 250.0-750.0 fixed | bids: 60
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Data-Content-Writing
-- I need engaging health and lifestyle articles or blog posts designed to bring more visitors to my we
-
-## F3420 Social Media and Lead Generation
-- found: 2026-12-07 15:01 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Social Media Management, Lead Generation
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Lead-Generation-40854504
-- I need support with Social media management as the first priority, alongside a lead-generation strat
-
-## F3419 Boost Google Maps Local Rankings
-- found: 2026-12-07 15:01 | INR 1500.0-12500.0 fixed | bids: 60
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Google-Maps-Local-Rankings
-- I need to improve my already verified Google Business Profile so it ranks higher in Google Maps and 
-
-## F3418 STAR Excel Invoice Data Entry -- 2
-- found: 2026-12-07 15:01 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Excel-Invoice-Data-Entry
-- I need invoice, payment, and financial-record data entered accurately from PDF or scanned documents 
-
-## F3417 Gestionnaire ADV Freelance à Distance
-- found: 2026-12-07 15:01 | USD 2.0-8.0 hourly | bids: 1
-- skills: Data Entry, Virtual Assistant, Web Search, Customer Service, Digital Agency Sales, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Gestionnaire-ADV-Freelance-Distance
-- Gestionnaire ADV – Administration des Ventes (H/F) Intitulé du poste : Gestionnaire ADV / Assistant
-
-## F3416 AI’s Future for Small Businesses
-- found: 2026-12-07 15:01 | CAD 30.0-250.0 fixed | bids: 61
-- skills: Ghostwriting, Article Writing, Research Writing, Business Analysis, Content Writing, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-content-creation/Future-for-Small-Businesses
-- Project Title: Article Writing – The Impact of AI on Small Businesses Project Description: Write a
-
-## F3415 Build Self-Driving Car Prototype
-- found: 2026-12-07 15:01 | USD 15.0-25.0 hourly | bids: 27
-- skills: Machine Learning (ML), Robotics, Data Science, Computer Vision, Deep Learning, Reinforcement Learning
-- url: https://www.freelancer.com/projects/autonomoous-navigation/Build-Self-Driving-Car-Prototype
-- I want to create a real self-driving car prototype that can autonomously follow a custom test track 
-
-## F3414 STAR US-Based AI Tools Operations Assistant
-- found: 2026-12-07 15:01 | USD 250.0-750.0 fixed | bids: 44
-- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-automation/Based-Tools-Operations-Assistant
-- We are looking for a detail-oriented freelancer to help our team set up and run AI tools for our int
