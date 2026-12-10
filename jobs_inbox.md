@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 10:01 Istanbul
+updated: 2026-12-10 12:01 Istanbul
+
+## J783 Saha Satış Yöneticisi
+- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
+- url: https://www.linkedin.com/jobs/view/4498375947
+
+## J782 Kurumsal Satış Yöneticisi - İklimsa
+- Teknosa | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
+- url: https://www.linkedin.com/jobs/view/4487481646
+
+## J781 Bayi Geliştirme ve Kurumsal Satış Yöneticisi
+- Umran Oto Ekspertiz | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
+- url: https://www.linkedin.com/jobs/view/4498386942
+
+## J780 Strategic Partnerships & Growth Manager
+- Meal Box | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
+- url: https://www.linkedin.com/jobs/view/4498707055
 
 ## J779 Export Sales Regional Executive
 - Assan Panel | Istanbul, Türkiye | LinkedIn | found 2026-12-10 10:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-10 10:01 Istanbul
 ## J484 Commercial Product Specialist - Milking (Asian side)
 - Lely Turkey Software Development | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-04 21:01
 - url: https://www.linkedin.com/jobs/view/4482138842
-
-## J483 Account Manager (B2B Satış)
-- Kargonomi | Istanbul, Türkiye | LinkedIn remote | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4496121173
-
-## J482 Digital Marketing Manager
-- team.blue | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4440044986
-
-## J481 CRM & Lifecycle Marketing Manager
-- PlusMinusOne | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4496103565
-
-## J480 D&R Dijital Pazarlama Yöneticisi
-- D&R | Istanbul, Türkiye | LinkedIn | found 2026-12-04 19:01
-- url: https://www.linkedin.com/jobs/view/4496112415

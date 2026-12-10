@@ -947,52 +947,16 @@
 "li:4499388950": 1796862661,
 "li:4499382265": 1796871672,
 "li:4497966679": 1796871672,
-"li:4500660496": 1796886080
+"li:4500660496": 1796886080,
+"li:4498707055": 1796893274,
+"li:4498386942": 1796893274,
+"li:4487481646": 1796893274,
+"li:4498375947": 1796893274
 },
-"counter": 779,
-"last_run": 1796886080.1892147,
+"counter": 783,
+"last_run": 1796893274.9924748,
 "initialized": true,
 "sent": [
-{
-"num": "J480",
-"title": "D&R Dijital Pazarlama Yöneticisi",
-"company": "D&R",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496112415",
-"location": "Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
-{
-"num": "J481",
-"title": "CRM & Lifecycle Marketing Manager",
-"company": "PlusMinusOne",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496103565",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
-{
-"num": "J482",
-"title": "Digital Marketing Manager",
-"company": "team.blue",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4440044986",
-"location": "Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
-{
-"num": "J483",
-"title": "Account Manager (B2B Satış)",
-"company": "Kargonomi",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496121173",
-"location": "Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
 {
 "num": "J484",
 "title": "Commercial Product Specialist - Milking",
@@ -3951,6 +3915,46 @@
 "url": "https://www.linkedin.com/jobs/view/4500660496",
 "location": "Istanbul, Türkiye",
 "t": 1796886080,
+"asian": false
+},
+{
+"num": "J780",
+"title": "Strategic Partnerships & Growth Manager",
+"company": "Meal Box",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498707055",
+"location": "Istanbul, Türkiye",
+"t": 1796893274,
+"asian": false
+},
+{
+"num": "J781",
+"title": "Bayi Geliştirme ve Kurumsal Satış Yöneticisi",
+"company": "Umran Oto Ekspertiz",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498386942",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796893274,
+"asian": false
+},
+{
+"num": "J782",
+"title": "Kurumsal Satış Yöneticisi - İklimsa",
+"company": "Teknosa",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487481646",
+"location": "Istanbul, Türkiye",
+"t": 1796893274,
+"asian": false
+},
+{
+"num": "J783",
+"title": "Saha Satış Yöneticisi",
+"company": "Pluxee Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498375947",
+"location": "Istanbul, Türkiye",
+"t": 1796893274,
 "asian": false
 }
 ]
