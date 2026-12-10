@@ -1,5 +1,73 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 18:01 Istanbul
+updated: 2026-12-10 20:01 Istanbul
+
+## J826 Yurt Dışı Kumaş Satış Uzmanı
+- Aster Textile | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4500803862
+
+## J825 DIŞ TİCARET & İHRACAT SORUMLUSU
+- OSKAR TURNSTILE | Sultangazi, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4458086616
+
+## J824 Trade Marketing Specialist/Senior Specialist
+- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498754553
+
+## J823 Müşteri Analitiği & Kampanya Yönetimi Yöneticisi (Asian side)
+- Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498760049
+
+## J822 MARKA MÜDÜR YARDIMCISI
+- Biota Laboratuvarları Kariyer | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498752323
+
+## J821 Senior ASO & ASA Manager / Platform
+- AppNation | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4478765524
+
+## J820 Kanal Performans & Kampanya Yönetimi Yöneticisi (Asian side)
+- Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498763015
+
+## J819 Growth Executive
+- Coffy | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498754627
+
+## J818 Growth Marketing Manager
+- BGTS | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498717048
+
+## J817 Growth Specialist
+- Circle Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4500864328
+
+## J816 Trade & Campaigns Executive
+- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4492148685
+
+## J815 Ticaret Uzmanı
+- Alliance Healthcare Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498758691
+
+## J814 Yurt İçi Satış Sorumlusu
+- Pro-FF Endüstriyel Mühendislik | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498745382
+
+## J813 Key Account Specialist - Türkiye
+- Hasbro | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4500842578
+
+## J812 Senior Key Account Manager - Away From Home
+- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4498748706
+
+## J811 Senior Account Manager
+- Kron | Greater Istanbul | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4492081161
+
+## J810 Business Development Manager
+- AIT Worldwide Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
+- url: https://www.linkedin.com/jobs/view/4447907528
 
 ## J809 Satış Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
@@ -1132,71 +1200,3 @@ updated: 2026-12-10 18:01 Istanbul
 ## J527 Senior Account Manager, AWS Türkiye Public Sector Team
 - Amazon Web Services (AWS) | Greater Istanbul | LinkedIn | found 2026-12-05 17:01
 - url: https://www.linkedin.com/jobs/view/4455787792
-
-## J526 Account Manager
-- Yener Gida ve Endustriyel Kimya San. ve Tic. A.S. | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4467359871
-
-## J525 Portfolio Manager
-- Multi Mulk | Global Advisory | Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4498907083
-
-## J524 Business Development Manager (Real Estate)
-- Colife Global | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 17:01
-- url: https://www.linkedin.com/jobs/view/4496115250
-
-## J523 Sales Executive, Group & Event
-- Fairmont Hotels & Resorts | Istanbul, Türkiye | LinkedIn remote | found 2026-12-05 15:01
-- url: https://www.linkedin.com/jobs/view/4498836273
-
-## J522 Sales Executive
-- MDSap Tech | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-05 15:01
-- url: https://www.linkedin.com/jobs/view/4488964277
-
-## J521 Grafiker / Fotoğrafçı
-- Luniva Medya | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-05 15:01
-- url: https://www.linkedin.com/jobs/view/4498889674
-
-## J520 Uluslararası Satış Pazarlama Görevlisi
-- Sedat Tatar MD FACS Plastic Surgeon | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-05 15:01
-- url: https://www.linkedin.com/jobs/view/4441960686
-
-## J519 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-05 15:01
-- url: https://www.linkedin.com/jobs/view/4497742428
-
-## J518 Servis Satış Uzmanı
-- KONE | Greater Istanbul | LinkedIn | found 2026-12-05 15:01
-- url: https://www.linkedin.com/jobs/view/4482483546
-
-## J517 Lead, Key Accounts, Oncology (Ankara, Turkey)
-- Astellas Pharma | Ankara, Türkiye | LinkedIn remote | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4488944925
-
-## J516 Business Development Executive
-- Gartner | Greater Istanbul | LinkedIn remote | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4455415777
-
-## J515 Support AI Development Specialist (Asian side)
-- Hepsiburada (NASDAQ: HEPS) | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4497510754
-
-## J514 Portföy Yöneticisi (Asian side)
-- Eminevim | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4498884655
-
-## J513 CTP Grafik Elemanı
-- Efora Şirketler Grubu | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4496124149
-
-## J512 Dietitian
-- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4498892449
-
-## J511 B2B Sales Manager
-- Heltia | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 13:01
-- url: https://www.linkedin.com/jobs/view/4496122143
-
-## J510 İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı
-- Plingua Content Studio | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 11:01
-- url: https://www.linkedin.com/jobs/view/4498877566

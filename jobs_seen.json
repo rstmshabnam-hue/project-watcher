@@ -978,182 +978,31 @@
 "li:4498732957": 1796914884,
 "li:4500833319": 1796914884,
 "li:4498742409": 1796914884,
-"li:4498720705": 1796914884
+"li:4498720705": 1796914884,
+"li:4447907528": 1796922082,
+"li:4498760231": 1796922082,
+"li:4492081161": 1796922082,
+"li:4498748706": 1796922082,
+"li:4500842578": 1796922082,
+"li:4498745382": 1796922082,
+"li:4498758691": 1796922082,
+"li:4492148685": 1796922082,
+"li:4500864328": 1796922082,
+"li:4498717048": 1796922082,
+"li:4498754627": 1796922082,
+"li:4498763015": 1796922082,
+"li:4478765524": 1796922082,
+"li:4498752323": 1796922082,
+"li:4498760049": 1796922082,
+"li:4498754553": 1796922082,
+"li:4458086616": 1796922082,
+"li:4498735733": 1796922082,
+"li:4500803862": 1796922082
 },
-"counter": 809,
-"last_run": 1796914884.5985672,
+"counter": 826,
+"last_run": 1796922082.1060603,
 "initialized": true,
 "sent": [
-{
-"num": "J510",
-"title": "İş İlanı | Kurumsal Satış ve İş Geliştirme Uzmanı",
-"company": "Plingua Content Studio",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498877566",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796457679,
-"asian": false
-},
-{
-"num": "J511",
-"title": "B2B Sales Manager",
-"company": "Heltia",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496122143",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796464879,
-"asian": false
-},
-{
-"num": "J512",
-"title": "Dietitian",
-"company": "Phenome Longevity Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498892449",
-"location": "Istanbul, Türkiye",
-"t": 1796464879,
-"asian": false
-},
-{
-"num": "J513",
-"title": "CTP Grafik Elemanı",
-"company": "Efora Şirketler Grubu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496124149",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1796464879,
-"asian": false
-},
-{
-"num": "J514",
-"title": "Portföy Yöneticisi",
-"company": "Eminevim",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498884655",
-"location": "Pendik, Istanbul, Türkiye",
-"t": 1796464879,
-"asian": true
-},
-{
-"num": "J515",
-"title": "Support AI Development Specialist",
-"company": "Hepsiburada (NASDAQ: HEPS)",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497510754",
-"location": "Sancaktepe, Istanbul, Türkiye",
-"t": 1796464879,
-"asian": true
-},
-{
-"num": "J516",
-"title": "Business Development Executive",
-"company": "Gartner",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4455415777",
-"location": "Greater Istanbul",
-"t": 1796464879,
-"asian": false
-},
-{
-"num": "J517",
-"title": "Lead, Key Accounts, Oncology (Ankara, Turkey)",
-"company": "Astellas Pharma",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4488944925",
-"location": "Ankara, Türkiye",
-"t": 1796464879,
-"asian": false
-},
-{
-"num": "J518",
-"title": "Servis Satış Uzmanı",
-"company": "KONE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4482483546",
-"location": "Greater Istanbul",
-"t": 1796472077,
-"asian": false
-},
-{
-"num": "J519",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497742428",
-"location": "Greater Istanbul",
-"t": 1796472077,
-"asian": false
-},
-{
-"num": "J520",
-"title": "Uluslararası Satış Pazarlama Görevlisi",
-"company": "Sedat Tatar MD FACS Plastic Surgeon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4441960686",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1796472077,
-"asian": false
-},
-{
-"num": "J521",
-"title": "Grafiker / Fotoğrafçı",
-"company": "Luniva Medya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498889674",
-"location": "Kucukcekmece, Istanbul, Türkiye",
-"t": 1796472077,
-"asian": false
-},
-{
-"num": "J522",
-"title": "Sales Executive",
-"company": "MDSap Tech",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4488964277",
-"location": "Ankara, Ankara, Türkiye",
-"t": 1796472077,
-"asian": false
-},
-{
-"num": "J523",
-"title": "Sales Executive, Group & Event",
-"company": "Fairmont Hotels & Resorts",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498836273",
-"location": "Istanbul, Türkiye",
-"t": 1796472077,
-"asian": false
-},
-{
-"num": "J524",
-"title": "Business Development Manager (Real Estate)",
-"company": "Colife Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496115250",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1796479273,
-"asian": false
-},
-{
-"num": "J525",
-"title": "Portfolio Manager",
-"company": "Multi Mulk | Global Advisory",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498907083",
-"location": "Istanbul, Türkiye",
-"t": 1796479273,
-"asian": false
-},
-{
-"num": "J526",
-"title": "Account Manager",
-"company": "Yener Gida ve Endustriyel Kimya San. ve Tic. A.S.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4467359871",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1796479273,
-"asian": false
-},
 {
 "num": "J527",
 "title": "Senior Account Manager, AWS Türkiye Public Sector Team",
@@ -3982,6 +3831,176 @@
 "url": "https://www.linkedin.com/jobs/view/4498720705",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1796914884,
+"asian": false
+},
+{
+"num": "J810",
+"title": "Business Development Manager",
+"company": "AIT Worldwide Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4447907528",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J811",
+"title": "Senior Account Manager",
+"company": "Kron",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492081161",
+"location": "Greater Istanbul",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J812",
+"title": "Senior Key Account Manager - Away From Home",
+"company": "Sanipak",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498748706",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J813",
+"title": "Key Account Specialist - Türkiye",
+"company": "Hasbro",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500842578",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J814",
+"title": "Yurt İçi Satış Sorumlusu",
+"company": "Pro-FF Endüstriyel Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498745382",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J815",
+"title": "Ticaret Uzmanı",
+"company": "Alliance Healthcare Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498758691",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J816",
+"title": "Trade & Campaigns Executive",
+"company": "Yemeksepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492148685",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J817",
+"title": "Growth Specialist",
+"company": "Circle Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500864328",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J818",
+"title": "Growth Marketing Manager",
+"company": "BGTS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498717048",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J819",
+"title": "Growth Executive",
+"company": "Coffy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498754627",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J820",
+"title": "Kanal Performans & Kampanya Yönetimi Yöneticisi",
+"company": "Adecco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498763015",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": true
+},
+{
+"num": "J821",
+"title": "Senior ASO & ASA Manager / Platform",
+"company": "AppNation",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4478765524",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J822",
+"title": "MARKA MÜDÜR YARDIMCISI",
+"company": "Biota Laboratuvarları Kariyer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498752323",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J823",
+"title": "Müşteri Analitiği & Kampanya Yönetimi Yöneticisi",
+"company": "Adecco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498760049",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": true
+},
+{
+"num": "J824",
+"title": "Trade Marketing Specialist/Senior Specialist",
+"company": "Sanipak",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498754553",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J825",
+"title": "DIŞ TİCARET & İHRACAT SORUMLUSU",
+"company": "OSKAR TURNSTILE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4458086616",
+"location": "Sultangazi, Istanbul, Türkiye",
+"t": 1796922082,
+"asian": false
+},
+{
+"num": "J826",
+"title": "Yurt Dışı Kumaş Satış Uzmanı",
+"company": "Aster Textile",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500803862",
+"location": "Istanbul, Türkiye",
+"t": 1796922082,
 "asian": false
 }
 ]
