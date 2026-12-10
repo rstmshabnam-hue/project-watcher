@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 10:31 Istanbul
+updated: 2026-12-10 11:31 Istanbul
+
+## F4361 CA Certificate for Bank Account
+- found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Accounting, Tax, Tax Law, Bookkeeping, Business Requirement Documentation, Business Consulting
+- url: https://www.freelancer.com/projects/financial-consulting/Certificate-for-Bank-Account
+- I need an MCA certificate from a Chartered Accountant for opening a current account with my bank. Th
+
+## F4360 Dropshipping Assistant for Taobao Product Bundling, Repacking, and Shipping in Mainland China -- 2
+- found: 2026-12-10 11:31 | USD 2.0-8.0 hourly | bids: 2
+- skills: Data Entry, Logistics, Order Processing, Inventory Management, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/data-entry/Dropshipping-Assistant-for-Taobao
+- We are looking for a reliable assistant based in mainland China to help with receiving Taobao goods,
+
+## F4359 Affordable Virtual Office Documentation India
+- found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Legal, Marketing, Contracts, Property Management, Legal Writing, Documentation
+- url: https://www.freelancer.com/projects/documentation/Affordable-Virtual-Office-Documentation
+- # Requirement: Affordable Virtual Office Address & Notarised Agreement – India (Tier-1 Cities) We a
+
+## F4358 Fix Instagram Ads Junk Follows
+- found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-ads/Fix-Instagram-Ads-Junk-Follows
+- Since 13 Nov, every brand-new ad creative using our Instagram profile as the ad identity receives a 
+
+## F4357 Handwritten Notes to Word
+- found: 2026-12-10 11:31 | INR 1250.0-2500.0 hourly | bids: 14
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/word-processing/Handwritten-Notes-Word-40859545
+- I need my handwritten notes transcribed into an editable Word document. Please type the content clea
+
+## F4356 Mental Wellness Product Articles
+- found: 2026-12-10 11:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/marketing/Mental-Wellness-Product-Articles
+- I need persuasive promotional articles for a mental wellness supplement or remedy. The content shoul
+
+## F4355 HOT STAR Johor Bahru Employment Verification Visit
+- found: 2026-12-10 11:31 | USD 40.0-55.0 fixed | bids: 0
+- skills: Photography, Data Entry, Excel, Freelance, Virtual Assistant, Web Search
+- url: https://www.freelancer.com/projects/field-research/Johor-Bahru-Employment-Verification
+- Hello, I hope you're doing well. Employment Vetting We are looking for a reliable local freelancer t
+
+## F4354 Consumer Health Brand Strategy
+- found: 2026-12-10 11:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Marketing, Market Research, Digital Marketing, Content Marketing, Brand Management, Content Strategy
+- url: https://www.freelancer.com/projects/marketing/Consumer-Health-Brand-Strategy
+- I need a clear brand strategy for a health brand focused on purity and single ingredients. The main 
+
+## F4353 Accurate PDF to Word Typing
+- found: 2026-12-10 11:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Entry, Proofreading, PDF, Word, Content Writing, Typing
+- url: https://www.freelancer.com/projects/content-writing/Accurate-PDF-Word-Typing-40859573
+- I need PDF content accurately typed into an editable Microsoft Word document. Please ensure the text
+
+## F4352 Improve Wikipedia Article for AfD
+- found: 2026-12-10 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Research, Editing, Article Writing, Article Rewriting, Wikipedia, Content Strategy
+- url: https://www.freelancer.com/projects/research/Improve-Wikipedia-Article-for-AfD
+- We are looking for an experienced Wikipedia editor and consultant to review an existing Wikipedia ar
+
+## F4351 Pre-Employment Vetting Project, Clermont-Ferrand – France
+- found: 2026-12-10 11:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Sales, Marketing, Virtual Assistant, Phone Support, Communications
+- url: https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Project-Clermont
+- I need support with a pre-employment vetting project in Clermont-Ferrand, France. The work should be
+
+## F4350 STAR B2C Consumer Data for Melbourne and Perth
+- found: 2026-12-10 11:31 | AUD 10.0-30.0 fixed | bids: 17
+- skills: Data Processing, Data Entry, Excel, Leads, Web Search, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Consumer-Data-for-Melbourne-Perth
+- I need a B2C consumer database for selected suburbs across Melbourne and Perth. This must contain in
+
+## F4349 STAR Instagram Lead Research
+- found: 2026-12-10 11:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Data Entry, Research, Excel, Data Mining, Market Research, Instagram
+- url: https://www.freelancer.com/projects/instagram/Instagram-Lead-Research
+- Project Description I am looking for an experienced Instagram research specialist to help me analyz
+
+## F4348 STAR Organize Customer Data Accurately
+- found: 2026-12-10 11:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Organize-Customer-Data-Accurately
+- I need help with accurate data entry and spreadsheet organization for customer names, contact detail
+
+## F4347 STAR Casting Agency Website Development
+- found: 2026-12-10 11:31 | USD 1500.0-3000.0 fixed | bids: 178
+- skills: Website Design, CSS, HTML, Database Programming, Database Development, Web Development
+- url: https://www.freelancer.com/projects/web-development/Casting-Agency-Website-Development
+- I'm looking for an experienced web developer to create a comprehensive website for our casting talen
+
+## F4346 IT Brochure Design & Website Copy
+- found: 2026-12-10 11:31 | INR 1000.0-2500.0 fixed | bids: 26
+- skills: Website Design, Graphic Design, Copywriting, SEO, Brochure Design, Creative Writing
+- url: https://www.freelancer.com/projects/seo/Brochure-Design-Website-Copy
+- We are looking for a creative and experienced freelancer to develop professional company brochures a
+
+## F4345 STAR Senior AI Automation Engineer Needed
+- found: 2026-12-10 11:31 | USD 750.0-1500.0 fixed | bids: 103
+- skills: JavaScript, Python, Cloud Computing, Software Architecture, Docker, AWS Lambda
+- url: https://www.freelancer.com/projects/ai-automation/Senior-Automation-Engineer-Needed
+- Working Timezone: CST (Central Standard Time), 7:00 AM – 5:00 PM. Must maintain strong availability 
 
 ## F4344 Engaging Content Writing Needed
 - found: 2026-12-10 10:31 | INR 750.0-1250.0 hourly | bids: 39
@@ -5958,111 +6060,3 @@ updated: 2026-12-10 10:31 Istanbul
 - skills: J2EE, Advertising, Product Management
 - url: https://www.freelancer.com/projects/j-ee/Full-Time-Remote-Manager-Hiring
 - We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
-
-## F3351 Pixel-Accurate PDF to Word Conversion
-- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: PDF, Adobe InDesign, Word, OCR, Microsoft Office, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Pixel-Accurate-PDF-Word-Conversion
-- I need a PDF converted into a fully editable Microsoft Word document with exact layout, fonts, and s
-
-## F3350 Colmar Employment Site Verification Visit
-- found: 2026-12-07 11:02 | USD 50.0-70.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, Customer Service, Documentation, Data Collection
-- url: https://www.freelancer.com/projects/site-inspection/Colmar-Employment-Site-Verification
-- Hello, I hope you're doing well. We are looking for a reliable local freelancer to conduct a site 
-
-## F3349 PDF to Editable Word Conversion
-- found: 2026-12-07 11:02 | USD 15.0-25.0 hourly | bids: 22
-- skills: Data Entry, PDF, Word, Microsoft Office, Image Processing, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Editable-Word-Conversion-40854175
-- I need PDF files converted into fully editable Microsoft Word documents. The files will be a mix of 
-
-## F3348 Interactive Social Media Copywriting
-- found: 2026-12-07 11:02 | INR 750.0-1250.0 hourly | bids: 32
-- skills: Copywriting, Twitter, Facebook Marketing, Pinterest, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/brand-management/Interactive-Social-Media-Copywriting
-- I need engaging social media copy designed to increase likes, comments and shares while promoting my
-
-## F3347 Redesign Our Company Brochure
-- found: 2026-12-07 11:02 | INR 1500.0-12500.0 fixed | bids: 64
-- skills: Graphic Design, Photoshop, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Redesign-Our-Company-Brochure
-- I need our existing company brochure redesigned with a completely new layout while retaining the ove
-
-## F3346 Facebook & Instagram Sales Growth
-- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 39
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Sales-Growth
-- I need Facebook and Instagram marketing that helps increase online sales for my services or appointm
-
-## F3345 Grow Yoga Instagram with Reels & Ads
-- found: 2026-12-07 11:02 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Yoga-Instagram-with-Reels
-- Looking for a Freelance Instagram Growth & Performance Marketing Specialist – Pune / Remote I run S
-
-## F3344 Residential Floor Plans & AutoCAD Drawings
-- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Architectural Engineering
-- url: https://www.freelancer.com/projects/2d-drafting/Residential-Floor-Plans-AutoCAD-Drawings
-- I need ongoing support with architectural drafting for homes and apartments, with a primary focus on
-
-## F3343 Premium Packaging Design for Luxury Products
-- found: 2026-12-07 11:02 | INR 37500.0-75000.0 fixed | bids: 27
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw
-- url: https://www.freelancer.com/projects/corel-draw/Premium-Packaging-Design-for-Luxury
-- We are looking for a skilled and creative CDR designers to create premium and elegant packaging for 
-
-## F3342 Vocal Removal for Choir Track
-- found: 2026-12-07 11:02 | GBP 10.0-20.0 fixed | bids: 6
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Vocal-Removal-for-Choir-Track
-- I need an MP3 track with just the main vocals removed for my school choir. Some faint backing vocals
-
-## F3341 Facebook & Instagram Sales Growth -- 2
-- found: 2026-12-07 11:02 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Internet Marketing, Twitter, Facebook Marketing, Digital Marketing, Instagram Marketing, Content Creation
-- url: https://www.freelancer.com/projects/digital-marketing/Facebook-Instagram-Sales-Growth
-- I need Facebook and Instagram marketing to promote my online services or digital products, with the 
-
-## F3340 STAR Accurate Document Data Entry
-- found: 2026-12-07 11:02 | INR 600.0-20000.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Extraction, Data Management
-- url: https://www.freelancer.com/projects/document-checking/Accurate-Document-Data-Entry
-- I need all visible text from paper documents or scanned images entered exactly as written into an on
-
-## F3339 STAR Scanned Document Data Entry
-- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Excel, PDF, Copy Typing, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Scanned-Document-Data-Entry-40854184
-- I need text from scanned documents entered into an online form or database. Every document must be t
-
-## F3338 Windows Fee Tracking Application
-- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 52
-- skills: .NET, C# Programming, Software Architecture, Software Testing, WPF, Software Development
-- url: https://www.freelancer.com/projects/dot-net/Windows-Fee-Tracking-Application
-- I need a lightweight but reliable fee-tracking application that runs natively on Windows. The progra
-
-## F3337 STAR Excel Workbook to PDF
-- found: 2026-12-07 11:02 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Entry, Excel, PDF, Word, Copy Typing, Microsoft Office
-- url: https://www.freelancer.com/projects/data-management/Excel-Workbook-PDF
-- I need an Excel workbook converted into one PDF containing all worksheets. The PDF must preserve the
-
-## F3336 HOT STAR Data Entry Operator
-- found: 2026-12-07 11:02 | INR 400.0-750.0 hourly | bids: 2
-- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Data-Entry-Operator-40854209
-- Dear Project holders, My wife is a cancer patient; I do not want to beg any body for her but at the
-
-## F3335 STAR Gmail and Calendar Assistant
-- found: 2026-12-07 11:02 | USD 10.0-30.0 fixed | bids: 34
-- skills: Project Management, Virtual Assistant, Event Planning, Google APIs, Automation, Workflow Automation
-- url: https://www.freelancer.com/projects/automation/Gmail-Calendar-Assistant
-- I need a targeted assistant to handle both email and calendar tasks using Google Gmail and Google Ca
-
-## F3334 STAR Part-Time Project Assistant
-- found: 2026-12-07 11:02 | USD 250.0-750.0 fixed | bids: 50
-- skills: Project Management, Data Entry, Customer Support, Administrative Support, AI Research, AI Automation
-- url: https://www.freelancer.com/projects/data-entry/Part-Time-Project-Assistant-40854144
-- I need ongoing, part-time computer-based support for my AI projects. The work will mainly involve pr
