@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 14:01 Istanbul
+updated: 2026-12-10 16:01 Istanbul
+
+## J799 HR Business Partner (Asian side)
+- Aksigorta | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4498374002
+
+## J798 Müşteri Hizmetleri Temsilcisi - customer representative
+- Delta İzsiz Holding | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4498392013
+
+## J797 Bütçe ve Planlama Müdürü
+- Integral® | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4498379376
+
+## J796 Hair Transplant Aftercare Specialist (Russian & English)
+- HairNeva by DRGO | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4498726551
+
+## J795 Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia
+- Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4500809012
+
+## J794 Export Sales Specialist (English Speaker) (Asian side)
+- Gamak Makina Sanayi A.Ş | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4472708702
+
+## J793 İhracat Yöneticisi
+- Pro HR İnsan Kaynakları ve Danışmanlık Ltd. Şti. | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4492694368
+
+## J792 Key Account Manager (E-Commerce) (Asian side)
+- Henkel | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4492001922
+
+## J791 Turkey: Business Development Manager for International Student Recruitment
+- Global University Systems | Greater Istanbul | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4500814753
+
+## J790 Business Development Manager – Smart Entrance & Security Solutions
+- EZVIZ Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
+- url: https://www.linkedin.com/jobs/view/4498721700
 
 ## J789 Sales Support Specialist (Asian side)
 - Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-10 14:01 Istanbul
 ## J500 Market Research Senior Consultant
 - NielsenIQ | Greater Istanbul | LinkedIn | found 2026-12-05 03:01
 - url: https://www.linkedin.com/jobs/view/4497532379
-
-## J499 İş Ortaklıkları ve Saha Satış Uzmanı
-- ThriveUp | Istanbul, Türkiye | LinkedIn | found 2026-12-05 01:01
-- url: https://www.linkedin.com/jobs/view/4496109267
-
-## J498 B2B Saha Satış Uzmanı
-- Dugun.com | Ankara, Türkiye | LinkedIn remote | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4498556412
-
-## J497 Kurumsal İlişkiler ve Ürün Yönetimi Yetkilisi (Asian side)
-- Bileşim Finansal Teknolojiler ve Ödeme Sistemleri | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4495791705
-
-## J496 Sales Support Specialist (Russian Speaking – 1-Year Fixed-Term Contract) (Asian side)
-- Mitsubishi Electric Türkiye | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4498504067
-
-## J495 Ar-Ge Yöneticisi (Asian side)
-- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4496123871
-
-## J494 Social Media Specialist - Aliée Istanbul
-- PARIS SOCIETY | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4497529981
-
-## J493 Senior E-commerce Specialist
-- Authentic Seconds | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4498577925
-
-## J492 Kurumsal Müşteri Yöneticisi – Finansal Piyasalar
-- RASYONET | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4496100979
-
-## J491 Account Manager
-- Globekom | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4496111232
-
-## J490 Key Account Manager
-- Avery Dennison | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4497336386

@@ -957,112 +957,23 @@
 "li:4498383428": 1796900479,
 "li:4498378614": 1796900479,
 "li:4500809023": 1796900479,
-"li:4499381763": 1796900479
+"li:4499381763": 1796900479,
+"li:4498721700": 1796907678,
+"li:4500814753": 1796907678,
+"li:4492001922": 1796907678,
+"li:4492694368": 1796907678,
+"li:4472708702": 1796907678,
+"li:4500809012": 1796907678,
+"li:4498726551": 1796907678,
+"li:4498370732": 1796907678,
+"li:4498379376": 1796907678,
+"li:4498392013": 1796907678,
+"li:4498374002": 1796907678
 },
-"counter": 789,
-"last_run": 1796900479.357435,
+"counter": 799,
+"last_run": 1796907678.9684668,
 "initialized": true,
 "sent": [
-{
-"num": "J490",
-"title": "Key Account Manager",
-"company": "Avery Dennison",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497336386",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": false
-},
-{
-"num": "J491",
-"title": "Account Manager",
-"company": "Globekom",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496111232",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": false
-},
-{
-"num": "J492",
-"title": "Kurumsal Müşteri Yöneticisi – Finansal Piyasalar",
-"company": "RASYONET",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496100979",
-"location": "Istanbul, Türkiye",
-"t": 1796414482,
-"asian": false
-},
-{
-"num": "J493",
-"title": "Senior E-commerce Specialist",
-"company": "Authentic Seconds",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498577925",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": false
-},
-{
-"num": "J494",
-"title": "Social Media Specialist - Aliée Istanbul",
-"company": "PARIS SOCIETY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497529981",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": false
-},
-{
-"num": "J495",
-"title": "Ar-Ge Yöneticisi",
-"company": "Farmasi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496123871",
-"location": "Çekmeköy, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": true
-},
-{
-"num": "J496",
-"title": "Sales Support Specialist (Russian Speaking – 1-Year Fixed-Term Contract)",
-"company": "Mitsubishi Electric Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498504067",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": true
-},
-{
-"num": "J497",
-"title": "Kurumsal İlişkiler ve Ürün Yönetimi Yetkilisi",
-"company": "Bileşim Finansal Teknolojiler ve Ödeme Sistemleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495791705",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796414482,
-"asian": true
-},
-{
-"num": "J498",
-"title": "B2B Saha Satış Uzmanı",
-"company": "Dugun.com",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498556412",
-"location": "Ankara, Türkiye",
-"t": 1796414482,
-"asian": false
-},
-{
-"num": "J499",
-"title": "İş Ortaklıkları ve Saha Satış Uzmanı",
-"company": "ThriveUp",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496109267",
-"location": "Istanbul, Türkiye",
-"t": 1796421673,
-"asian": false
-},
 {
 "num": "J500",
 "title": "Market Research Senior Consultant",
@@ -3961,6 +3872,106 @@
 "url": "https://www.linkedin.com/jobs/view/4499381763",
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1796900479,
+"asian": true
+},
+{
+"num": "J790",
+"title": "Business Development Manager – Smart Entrance & Security Solutions",
+"company": "EZVIZ Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498721700",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J791",
+"title": "Turkey: Business Development Manager for International Student Recruitment",
+"company": "Global University Systems",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500814753",
+"location": "Greater Istanbul",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J792",
+"title": "Key Account Manager (E-Commerce)",
+"company": "Henkel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492001922",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": true
+},
+{
+"num": "J793",
+"title": "İhracat Yöneticisi",
+"company": "Pro HR İnsan Kaynakları ve Danışmanlık Ltd. Şti.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492694368",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J794",
+"title": "Export Sales Specialist (English Speaker)",
+"company": "Gamak Makina Sanayi A.Ş",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4472708702",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": true
+},
+{
+"num": "J795",
+"title": "Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia",
+"company": "Medtronic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500809012",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J796",
+"title": "Hair Transplant Aftercare Specialist (Russian & English)",
+"company": "HairNeva by DRGO",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498726551",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J797",
+"title": "Bütçe ve Planlama Müdürü",
+"company": "Integral®",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498379376",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J798",
+"title": "Müşteri Hizmetleri Temsilcisi - customer representative",
+"company": "Delta İzsiz Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498392013",
+"location": "Esenyurt, Istanbul, Türkiye",
+"t": 1796907678,
+"asian": false
+},
+{
+"num": "J799",
+"title": "HR Business Partner",
+"company": "Aksigorta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498374002",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1796907678,
 "asian": true
 }
 ]
