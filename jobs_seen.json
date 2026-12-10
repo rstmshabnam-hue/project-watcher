@@ -946,22 +946,13 @@
 "li:4491555985": 1796862661,
 "li:4499388950": 1796862661,
 "li:4499382265": 1796871672,
-"li:4497966679": 1796871672
+"li:4497966679": 1796871672,
+"li:4500660496": 1796886080
 },
-"counter": 778,
-"last_run": 1796878874.647941,
+"counter": 779,
+"last_run": 1796886080.1892147,
 "initialized": true,
 "sent": [
-{
-"num": "J479",
-"title": "Performance Marketing Specialist",
-"company": "Ticimax",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490713128",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796400084,
-"asian": false
-},
 {
 "num": "J480",
 "title": "D&R Dijital Pazarlama Yöneticisi",
@@ -3950,6 +3941,16 @@
 "url": "https://www.linkedin.com/jobs/view/4497966679",
 "location": "İzmir, İzmir, Türkiye",
 "t": 1796871672,
+"asian": false
+},
+{
+"num": "J779",
+"title": "Export Sales Regional Executive",
+"company": "Assan Panel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500660496",
+"location": "Istanbul, Türkiye",
+"t": 1796886080,
 "asian": false
 }
 ]
