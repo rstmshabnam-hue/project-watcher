@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 13:31 Istanbul
+updated: 2026-12-10 14:31 Istanbul
+
+## F4400 Document Verification Task - Kinshasa
+- found: 2026-12-10 14:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Photography, Data Entry, Research, Proofreading, Report Writing, Local Job
+- url: https://www.freelancer.com/projects/research/Document-Verification-Task-Kinshasa
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
+
+## F4399 VR Riot Control Training Simulator
+- found: 2026-12-10 14:31 | INR 600.0-1000.0 fixed | bids: 2
+- skills: Project Management, Freelance, Report Development, Training Development, Simulation, Virtual Reality
+- url: https://www.freelancer.com/projects/virtual-reality/Riot-Control-Training-Simulator
+- I'm seeking a skilled developer to create a virtual reality training project for riot control traini
+
+## F4398 Create a Ready-to-Use Design
+- found: 2026-12-10 14:31 | USD 250.0-750.0 fixed | bids: 68
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Digital Design, Design
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Create-Ready-Use-Design
+- I need a finished design, document, or media file that is ready to use. Please deliver the final fil
+
+## F4397 Recover Hacked Instagram Account
+- found: 2026-12-10 14:31 | EUR 250.0-750.0 fixed | bids: 24
+- skills: Social Networking, Technical Support, Social Media Marketing, Instagram, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/instagram/Recover-Hacked-Instagram-Account-40859768
+- My Instagram account was hacked, and I need help recovering access. I can currently provide the user
+
+## F4396 Website Amendments, slow speed improvements and glitch improvements
+- found: 2026-12-10 14:31 | USD 30.0-250.0 fixed | bids: 216
+- skills: Website Testing, Website Management, Website Build, Website Optimization
+- url: https://www.freelancer.com/projects/website-management/Website-Amendments-slow-speed
+- We are looking for a little help with our website. We love the look of our site and wish to maintai
+
+## F4395 Automotive Connected-Car Project Manager
+- found: 2026-12-10 14:31 | USD 25.0-50.0 hourly | bids: 9
+- skills: Project Management, Automotive, Logistics, Project Scheduling, Risk Management, Automotive Engineering
+- url: https://www.freelancer.com/projects/risk-management/Automotive-Connected-Car-Project-Manager
+- German speaking-Project Manager(Contractual) We are looking for a German-speaking Project Manager t
+
+## F4394 Convert PDFs to Editable Word
+- found: 2026-12-10 14:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, PDF, Word, Word Processing, Microsoft Office, Data Extraction
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Editable-Word-40859785
+- I need text-based PDFs with selectable text converted into editable Microsoft Word documents. Please
+
+## F4393 Verify Business Site in Kuala Ketil
+- found: 2026-12-10 14:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Photography, Research, Report Writing, Research Writing, Business Analysis, Documentation
+- url: https://www.freelancer.com/projects/business-analysis/Verify-Business-Site-Kuala-Ketil
+- I need an on-site visit completed at a business location in Kuala Ketil, Malaysia, to confirm that t
+
+## F4392 Teen Mental Health Article Writing
+- found: 2026-12-10 14:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Psychology, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writing
+- I need engaging mental health articles written specifically for teenagers, focused on coping with st
+
+## F4391 Multi-Company ERP With Codebase Handover with compliance to GCC
+- found: 2026-12-10 14:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Project Management, Accounting, Human Resources, Finance, ERP, Inventory Management
+- url: https://www.freelancer.com/projects/erp/Multi-Company-ERP-With-Codebase
+- I need a complete ERP solution comparable in scope to Microsoft Dynamics or SAP, with full source co
+
+## F4390 STAR Extract PDF Contacts to Spreadsheet
+- found: 2026-12-10 14:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-PDF-Contacts-Spreadsheet
+- I need contact details extracted from PDFs and entered accurately into a spreadsheet. Each person sh
+
+## F4389 STAR Extract Government Public Records
+- found: 2026-12-10 14:31 | INR 12500.0-37500.0 fixed | bids: 44
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Government-Public-Records
+- I need a one-time full download of public records and listings from a government website, delivered 
+
+## F4388 STAR Wi-Fi Faucet Status Monitor
+- found: 2026-12-10 14:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Electronics, Microcontroller, Electrical Engineering, Arduino, Embedded Systems, API Development
+- url: https://www.freelancer.com/projects/firmware-development/Faucet-Status-Monitor
+- I need a complete physical IoT device that detects whether a standard round faucet with a single out
+
+## F4387 STAR AI Training for Office Automation in Person in Kolkata
+- found: 2026-12-10 14:31 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-chatbot/Training-for-Office-Automation
+- I need an experienced AI trainer to deliver practical training for our team of 10 employees on using
 
 ## F4386 Personal Memoir Writing
 - found: 2026-12-10 13:31 | AUD 750.0-1500.0 fixed | bids: 42
@@ -5838,129 +5922,3 @@ updated: 2026-12-10 13:31 Istanbul
 - skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-automation/Based-Tools-Operations-Assistant
 - We are looking for a detail-oriented freelancer to help our team set up and run AI tools for our int
-
-## F3413 DJ Needed: USB-Ready Christmas & New Year Restaurant Music Sets
-- found: 2026-12-07 14:01 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Graphic Design, Music, Event Planning, Sound Design, Creative Writing, Audio Production
-- url: https://www.freelancer.com/projects/music-production/Needed-USB-Ready-Christmas-New
-- DJ / Music Curator Needed: USB-Ready Festive Sets for Novu, Alibaug We need an experienced DJ/music
-
-## F3412 Daily Entertainment Content Creator
-- found: 2026-12-07 14:01 | USD 30.0-250.0 fixed | bids: 7
-- skills: Podcasting, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Daily-Entertainment-Content-Creator
-- I need ongoing daily entertainment content focused on entertainment news and trending updates, with 
-
-## F3411 SEO Services With 150 Monthly Backlinks
-- found: 2026-12-07 14:01 | INR 12500.0-37500.0 fixed | bids: 69
-- skills: SEO, Link Building, Social Media Marketing, Search Engine Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/SEO-Services-With-Monthly-Backlinks
-- I need ongoing on-site and off-site SEO for my website, focused on ranking higher for specific servi
-
-## F3410 Confirm Candidate Interest for Sales Role
-- found: 2026-12-07 14:01 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Sales, Real Estate, Sales Calling
-- url: https://www.freelancer.com/projects/sales/Confirm-Candidate-Interest-for-Sales
-- I need a clear, professional hiring message for the Property Sales Executive position at PROPERTY FL
-
-## F3409 STAR Multi-Network Test Token Software
-- found: 2026-12-07 14:01 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Testing / QA, Software Architecture, Software Testing, Test Automation, Blockchain, Ethereum
-- url: https://www.freelancer.com/projects/blockchain/Multi-Network-Test-Token-Software
-- I need software for legitimate testing on blockchain test networks, supporting ERC20, TRC20, and BEP
-
-## F3408 Solar Installation Engineering Drawings
-- found: 2026-12-07 14:01 | CAD 250.0-750.0 fixed | bids: 0
-- skills: CAD/CAM, Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/structural-engineering/Solar-Installation-Engineering-Drawings
-- I need stamped drawings from a P.Eng for a solar panel installation on a sloped residential roof. Th
-
-## F3407 Custom Superhero Mask for Child
-- found: 2026-12-07 14:01 | GBP 20.0-250.0 fixed | bids: 81
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Costume Design
-- url: https://www.freelancer.com/projects/art-direction-bijutsu-kantoku/Custom-Superhero-Mask-for-Child
-- I'm looking for a talented artist to create a custom superhero mask for a child's costume. Require
-
-## F3406 STAR Provisional Balance Sheet Preparation
-- found: 2026-12-07 14:01 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Planning, Financial Services Tax
-- url: https://www.freelancer.com/projects/financial-consulting/Provisional-Balance-Sheet-Preparation
-- I need a provisional balance sheet for the current financial year to date, intended for Bank loan or
-
-## F3405 Create My LinkedIn Profile
-- found: 2026-12-07 14:01 | USD 10.0-30.0 fixed | bids: 60
-- skills: Personal Development, Linkedin, Content Writing, Digital Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/linkedin/Create-LinkedIn-Profile-40854444
-- I need a new personal LinkedIn profile created using my email address. Please complete the basic pro
-
-## F3404 Microsoft Word Resume Fix
-- found: 2026-12-07 14:01 | USD 10.0-30.0 fixed | bids: 47
-- skills: Graphic Design, Typography, Editing, Word, Resumes, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Microsoft-Word-Resume-Fix
-- I need help fixing my resume/CV in Microsoft Word. The document needs adjustments in the following
-
-## F3403 Image-to-Word Copy Typing
-- found: 2026-12-07 14:01 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Image-Word-Copy-Typing-40854447
-- I need images and screenshots accurately typed into editable Microsoft Word documents. The material 
-
-## F3402 Indian Product Promotion Articles
-- found: 2026-12-07 14:01 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Digital Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/seo-writing/Indian-Product-Promotion-Articles
-- I need product promotion articles for an Indian product that build awareness and trust with everyday
-
-## F3401 Compact ESP32 PCB Gerber Design
-- found: 2026-12-07 14:01 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Electronics, CAD/CAM, Manufacturing, Electrical Engineering, PCB Layout, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/Compact-ESP-PCB-Gerber-Design
-- I need a highly compact ESP32 PCB designed from the component list I will provide. The board must be
-
-## F3400 Convert Word Document to PDF -- 2
-- found: 2026-12-07 14:01 | INR 1250.0-2500.0 hourly | bids: 5
-- skills: Data Processing, Data Entry, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Word-Document-PDF
-- I need a Word document converted into a PDF while preserving the layout and formatting exactly as it
-
-## F3399 Website and Marketing Content Writer
-- found: 2026-12-07 14:01 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Copywriting, Marketing, Branding, Ghostwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/marketing/Website-Marketing-Content-Writer
-- I need clear, engaging content for my website and marketing materials. The writing should communicat
-
-## F3398 Floor-Wise EMS and Lift intercom Drawing
-- found: 2026-12-07 14:01 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: CAD/CAM, Building Architecture, Home Design, Electrical Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/electrical-engineering/Floor-Wise-EMS-Lift-intercom
-- I need detailed floor-wise AutoCAD shop drawings developed from the schematic drawings and floor pla
-
-## F3397 STAR Dashboard Target Penjualan Berbasis Data
-- found: 2026-12-07 14:01 | USD 250.0-750.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Excel, Word, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-visualization/Dashboard-Target-Penjualan-Berbasis-Data
-- Saya membutuhkan laporan dan dashboard berbasis data penjualan dan pelanggan. Fokus utama dashboard 
-
-## F3396 Telecalling Executives for Ghaziabad Realty
-- found: 2026-12-07 14:01 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Sales, Real Estate, Customer Service, Sales Promotion, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/customer-service/Telecalling-Executives-for-Ghaziabad
-- I’m rolling out a pre-launch residential project along NH-24 in Ghaziabad and need a few energetic v
-
-## F3395 STAR Manage Google Workspace Email
-- found: 2026-12-07 14:01 | USD 250.0-750.0 fixed | bids: 39
-- skills: Technical Support, Google Cloud Platform, Google APIs, Network Security, Data Protection, Google Apps Scripts
-- url: https://www.freelancer.com/projects/google-apps-scripts/Manage-Google-Workspace-Email
-- I need ongoing Google Workspace administration for our company email across mastermst.com and master
-
-## F3394 Proactive Virtual & Personal Assistant – Long-Term Hourly Collaboration
-- found: 2026-12-07 14:01 | USD 2.0-8.0 hourly | bids: 9
-- skills: Data Entry, Research, Report Writing, Virtual Assistant, Linkedin, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Proactive-Virtual-Personal-Assistant
-- We are looking for a reliable, organized and proactive Virtual & Personal Assistant for a long-term 
-
-## F3393 STAR Create Raport from Email
-- found: 2026-12-07 14:01 | USD 10.0-30.0 fixed | bids: 59
-- skills: Data Processing, PDF, Data Extraction, Data Analysis, Automation, Data Management
-- url: https://www.freelancer.com/projects/pdf/Create-Raport-from-Email
-- Create Raport from Email to PDF file. Use AI for it. All information should be in raport Budget 20 
