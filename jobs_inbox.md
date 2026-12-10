@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 06:01 Istanbul
+updated: 2026-12-10 08:01 Istanbul
 
 ## J778 Müşteri ilişkileri Satış Sorumlusu
 - Neta Sertifikasyon | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-10 06:01
