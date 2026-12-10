@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-10 12:01 Istanbul
+updated: 2026-12-10 14:01 Istanbul
+
+## J789 Sales Support Specialist (Asian side)
+- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
+- url: https://www.linkedin.com/jobs/view/4499381763
+
+## J788 Satış ve İş Geliştirme Destek Uzmanı
+- Mplus | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
+- url: https://www.linkedin.com/jobs/view/4500809023
+
+## J787 Commercial Associate
+- Kolektif House | Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
+- url: https://www.linkedin.com/jobs/view/4498378614
+
+## J786 District Sales Operations
+- Expeditors | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
+- url: https://www.linkedin.com/jobs/view/4498383428
+
+## J785 Taşıt Tanıma Bölge Müdürü
+- Nanopet Petrol | Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
+- url: https://www.linkedin.com/jobs/view/4498711449
+
+## J784 Demand & Channel Manager
+- BGTS | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
+- url: https://www.linkedin.com/jobs/view/4498713147
 
 ## J783 Saha Satış Yöneticisi
 - Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-10 12:01 Istanbul
 ## J490 Key Account Manager
 - Avery Dennison | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
 - url: https://www.linkedin.com/jobs/view/4497336386
-
-## J489 TikTok Commerce -Mass Acquisition Manager
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4498575902
-
-## J488 Private Banking Segment Manager
-- MINDPICKED | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4496110533
-
-## J487 Ticaret ve Pazarlama Müdürü
-- Mardaş Deniz İşletmeciliği | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4495786968
-
-## J486 Business Development Manager - Battery Energy Storage Systems (BESS)
-- inavitas | Istanbul, Türkiye | LinkedIn | found 2026-12-04 23:01
-- url: https://www.linkedin.com/jobs/view/4496119498
-
-## J485 Growth Marketing Executive - Corporate
-- Vodafone | Greater Istanbul | LinkedIn | found 2026-12-04 21:01
-- url: https://www.linkedin.com/jobs/view/4488944744
-
-## J484 Commercial Product Specialist - Milking (Asian side)
-- Lely Turkey Software Development | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-04 21:01
-- url: https://www.linkedin.com/jobs/view/4482138842
