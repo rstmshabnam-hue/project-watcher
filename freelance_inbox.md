@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 20:32 Istanbul
+updated: 2026-12-10 21:31 Istanbul
+
+## F4511 Lead Business Analyst Resume
+- found: 2026-12-10 21:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Report Writing, Research Writing, Business Analysis, Documentation, Business Strategy, Business Development
+- url: https://www.freelancer.com/projects/documentation/Lead-Business-Analyst-Resume
+- I need a professionally written, ATS-friendly resume tailored for Lead Business Analyst roles in Ind
+
+## F4510 STAR Bangun Toko Online untuk Produk
+- found: 2026-12-10 21:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Website Design, eCommerce, Digital Marketing, Web Development, Website Optimization, App Development
+- url: https://www.freelancer.com/projects/ecommerce/Bangun-Toko-Online-untuk-Produk
+- Saya ingin membuat website atau toko online untuk menjual produk secara online. Saya masih belum yak
+
+## F4509 Finalize Altium schematic to production board
+- found: 2026-12-10 21:31 | CAD 30.0-250.0 fixed | bids: 12
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Thermal Analysis
+- url: https://www.freelancer.com/projects/thermal-analysis/Finalize-Altium-schematic-production
+- We are looking for a skilled Hardware & PCB Design Engineer (Altium Designer) to audit, optimize, an
+
+## F4508 Native American English Proofreader Needed
+- found: 2026-12-10 21:31 | USD 2.0-35.0 hourly | bids: 11
+- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/content-writing/Native-American-English-Proofreader
+- I need a proofreader based in the USA to review my written content and ensure it reads naturally for
+
+## F4507 Reader Enthusiast 31 - 4
+- found: 2026-12-10 21:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Research Writing, Book Writing
+- url: https://www.freelancer.com/projects/writing-tutoring/Reader-Enthusiast
+- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
+
+## F4506 USA Project Manager Needed
+- found: 2026-12-10 21:31 | USD 2.0-99.0 hourly | bids: 13
+- skills: Project Management, Project Scheduling, Risk Management, Time Management, Agile Project Management, Conflict Resolution
+- url: https://www.freelancer.com/projects/project-management/USA-Project-Manager-Needed
+- I need a Project Manager located in the USA to organize operations and communication across teams. P
+
+## F4505 Accounting Coursework Answer Writing
+- found: 2026-12-10 21:31 | GBP 10.0-11.0 fixed | bids: 25
+- skills: Research, Accounting, Financial Research, Finance, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Accounting-Coursework-Answer-Writing
+- I need help writing clear, well-structured answers for an undergraduate accounting and finance cours
+
+## F4504 Strategic Social Media Content Manager
+- found: 2026-12-10 21:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Strategic-Social-Media-Content-Manager
+- . CONTENT STRATEGIST & SOCIAL MEDIA MANAGER Company: MARKETLINK Position: Content Strategist & Soci
+
+## F4503 STAR Data Analyst Internship for College Students
+- found: 2026-12-10 21:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Data Processing, Excel, SQL, Database Administration, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Data-Analyst-Internship-for-College
+- Data Analyst - College Intern Remote (India) · Hyderabad, Telangana Internship 25,000–27,500 a month
+
+## F4502 STAR Google Workspace to Exchange Migration
+- found: 2026-12-10 21:31 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Project Management, Data Entry, Excel, Cloud Computing, Microsoft Access, Technical Support
+- url: https://www.freelancer.com/projects/microsoft-365/Google-Workspace-Exchange-Migration
+- I need help migrating 1 to 25 user accounts from Google Workspace to Microsoft 365 Exchange Online. 
+
+## F4501 STAR Google Workspace to Exchange Migration -- 2
+- found: 2026-12-10 21:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Project Management, Data Entry, Excel, Cloud Computing, Microsoft Access, Technical Support
+- url: https://www.freelancer.com/projects/microsoft-365/Google-Workspace-Exchange-Migration-40860268
+- I need help migrating 1 to 25 user accounts from Google Workspace to Microsoft 365 Exchange Online. 
+
+## F4500 Project Title: GIS / OSINT Specialist Needed to Geolocate a Property in Pennsylvania from a Hand-Drawn Map
+- found: 2026-12-10 21:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Research, Geolocation, Google Earth, GPS, Geographical Information System (GIS), Data Visualization
+- url: https://www.freelancer.com/projects/geolocation/Project-Title-GIS-OSINT-Specialist
+- Project Title: GIS / OSINT Specialist Needed to Geolocate a Property in Pennsylvania from a Hand-Dra
+
+## F4499 Hindi SEO Content Writing
+- found: 2026-12-10 21:31 | INR 1250.0-2500.0 hourly | bids: 8
+- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/article-writing/Hindi-SEO-Content-Writing
+- Mujhe Hindi mein website ya product ke liye SEO-friendly content likhwana hai, jisse website Google 
+
+## F4498 STAR Looking for a Partner to Collaborate on AI Training Industry
+- found: 2026-12-10 21:31 | USD 25.0-50.0 hourly | bids: 60
+- skills: Machine Learning (ML), AI Model Development, AI Research, Large Language Models (LLMs), AI Development, AI Integration
+- url: https://www.freelancer.com/projects/machine-learning/Looking-for-Partner-Collaborate-Training
+- I am looking for a reliable and technically minded partner to collaborate on AI training projects an
+
+## F4497 STAR # Senior Full-Stack Developer – Build Approva SaaS Platform
+- found: 2026-12-10 21:31 | USD 30.0-250.0 fixed | bids: 210
+- skills: Node.js, PostgreSQL, Typescript, Web Development, Full Stack Development, Database Management
+- url: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-Build
+- # Senior Full-Stack Developer – Build Approva SaaS Platform ## Project Description I am seeking an
+
+## F4496 Senior AI/ML Engineer for Production Systems
+- found: 2026-12-10 21:31 | USD 30.0-250.0 fixed | bids: 120
+- skills: Java, Python, Graphic Design, Software Architecture, Machine Learning (ML), Tensorflow
+- url: https://www.freelancer.com/projects/machine-learning/Senior-Engineer-for-Production-Systems
+- We are seeking an experienced Senior AI/ML Engineer or AI development team to design, build, and dep
+
+## F4495 STAR Prompt Engineer - Healthcare SEO Prompt Writer
+- found: 2026-12-10 21:31 | USD 100.0-150.0 fixed | bids: 41
+- skills: SEO, Technical Writing, Article Writing, Medical Writing, HTML, Content Writing
+- url: https://www.freelancer.com/projects/seo/Prompt-Engineer-Healthcare-SEO-Prompt
+- We run a large healthcare and medical-tourism information website with 11 content sections, includin
 
 ## F4494 Develop Asian Cashew Buyer Network
 - found: 2026-12-10 20:32 | GBP 20.0-250.0 fixed | bids: 8
@@ -5754,81 +5856,3 @@ updated: 2026-12-10 20:32 Istanbul
 - skills: Testing / QA, Electrical Engineering, Circuit Design, Programming, Embedded Systems, Signal Processing
 - url: https://www.freelancer.com/projects/automation/Remote-Parking-Barrier-Control-System
 - I need an automatic remote-control barrier system for a small business or office parking entrance. T
-
-## F3535 Oud Player for Private Celebration - 07/12/2026 12:14 EST
-- found: 2026-12-07 21:01 | USD 250.0-750.0 fixed | bids: 7
-- skills: Graphic Design, Audio Services, Music, Event Planning, Audio Production, Music Production
-- url: https://www.freelancer.com/projects/audio-production/Oud-Player-for-Private-Celebration
-- I need a skilled oud player to perform live at a private party or celebration. The performance shoul
-
-## F3534 Attract More Pilates Class Clients
-- found: 2026-12-07 21:01 | USD 2.0-8.0 hourly | bids: 27
-- skills: Internet Marketing, Facebook Marketing, Marketing, Branding, Social Media Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/social-media-management/Attract-More-Pilates-Class-Clients
-- I run a boutique Pilates studio in a small village in Switzerland, where the boutique fitness concep
-
-## F3533 Polish a 100-Page Financial Report
-- found: 2026-12-07 21:01 | USD 250.0-750.0 fixed | bids: 155
-- skills: Graphic Design, Branding, PDF, Adobe InDesign, Format and Layout, Annual Report Design
-- url: https://www.freelancer.com/projects/adobe-acrobat/Polish-Page-Financial-Report
-- I need our existing 100-page annual comprehensive financial statement professionally designed and po
-
-## F3532 Add Son to Family Photos
-- found: 2026-12-07 21:01 | USD 30.0-250.0 fixed | bids: 154
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Add-Son-Family-Photos
-- I need my son added naturally into several family photos. I have a photo of him to use, but it first
-
-## F3531 Proactive Personal Assistant Needed
-- found: 2026-12-07 21:01 | USD 8.0-15.0 hourly | bids: 21
-- skills: Data Entry, Research, Customer Support, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Proactive-Personal-Assistant-Needed-40855012
-- Personal Assistant (PA) Experience: No previous experience required – fresh candidates are encourag
-
-## F3530 Handwritten Notes to Word
-- found: 2026-12-07 21:01 | USD 15.0-25.0 hourly | bids: 29
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Handwritten-Notes-Word-40855006
-- I need handwritten notes or letters converted into an editable Microsoft Word document. Please use c
-
-## F3529 Apply to 100 Marketing Jobs
-- found: 2026-12-07 21:01 | USD 10.0-30.0 fixed | bids: 20
-- skills: Data Processing, Data Entry
-- url: https://www.freelancer.com/projects/data-entry/Apply-Marketing-Jobs
-- I need help submitting applications to 100 sales and marketing jobs, with a focus on digital marketi
-
-## F3528 STAR 1stDibs Product Listing Specialist Needed
-- found: 2026-12-07 21:01 | USD 8.0-15.0 hourly | bids: 50
-- skills: Data Processing, Data Entry, Excel, Web Search, Product Descriptions, Inventory Management
-- url: https://www.freelancer.com/projects/shopify-site/stDibs-Product-Listing-Specialist-Needed
-- I’m looking for a responsible, detail-oriented freelancer to manage product listings on our 1stDibs 
-
-## F3527 STAR Knowledge Hub Data Entry Support
-- found: 2026-12-07 21:01 | CAD 10.0-30.0 fixed | bids: 62
-- skills: Copywriting, Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Knowledge-Hub-Data-Entry-Support
-- Data Entry Specialist – Knowledge Hub Application (Copy-Paste Work) We are looking for reliable and
-
-## F3526 STAR Enter Contact Details Into Excel
-- found: 2026-12-07 21:01 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Data Processing, Data Entry, Excel, PDF, Web Search, Data Cleansing
-- url: https://www.freelancer.com/projects/data-annotation/Enter-Contact-Details-Into-Excel
-- I need customer or contact details entered accurately from PDF files or scanned documents into an Ex
-
-## F3525 HOT STAR Asesoría financiera integral en México
-- found: 2026-12-07 21:01 | USD 10.0-30.0 fixed | bids: 2
-- skills: Excel, Financial Planning, Tax Compliance, Tax Preparation, Financial Consulting, Wealth Management
-- url: https://www.freelancer.com/projects/financial-consulting/Asesor-financiera-integral-xico
-- Necesito organizar mis finanzas personales, recibir orientación para elegir inversiones en México y 
-
-## F3524 STAR Invoice Data Entry to Excel
-- found: 2026-12-07 21:01 | EUR 30.0-250.0 fixed | bids: 103
-- skills: Data Processing, Data Entry, Excel, PDF, Data Extraction, Data Management
-- url: https://www.freelancer.com/projects/data-management/Invoice-Data-Entry-Excel-40855003
-- I need numbers from invoices or receipts entered accurately from scanned images or PDF files into an
-
-## F3523 STAR Retype PDF Into Google Docs
-- found: 2026-12-07 21:01 | USD 30.0-250.0 fixed | bids: 57
-- skills: Data Entry, Proofreading, Excel, PDF, Word, Copy Editing
-- url: https://www.freelancer.com/projects/document-checking/Retype-PDF-Into-Google-Docs
-- I need a PDF document accurately retyped into an editable Google Docs file. Please preserve the text
