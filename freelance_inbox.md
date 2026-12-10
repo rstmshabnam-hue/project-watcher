@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 04:01 Istanbul
+updated: 2026-12-10 05:02 Istanbul
+
+## F4280 Restore Disabled Facebook Ads Account
+- found: 2026-12-10 05:02 | USD 250.0-750.0 fixed | bids: 32
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Restore-Disabled-Facebook-Ads-Account
+- My Facebook advertising account has been disabled, and I have not yet submitted an appeal or review 
+
+## F4279 STAR Fix Facebook Monetization Payout Transfer
+- found: 2026-12-10 05:02 | USD 30.0-250.0 fixed | bids: 21
+- skills: Internet Marketing, Facebook Marketing, Facebook API, Digital Marketing, Social Media Management, Facebook Ads
+- url: https://www.freelancer.com/projects/social-media-management/Fix-Facebook-Monetization-Payout
+- Need an experienced Facebook monetization specialist to fix a payout problem on one Facebook Page. S
+
+## F4278 Product Photo Cleanup and Background Removal - 09/12/2026 20:30 EST
+- found: 2026-12-10 05:02 | USD 15.0-25.0 hourly | bids: 80
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Product-Photo-Cleanup-Background-Removal
+- I need product photos prepared for social media, marketing, and online store use. The main focus is 
+
+## F4277 Online Store Management & Marketing
+- found: 2026-12-10 05:02 | AUD 250.0-750.0 fixed | bids: 81
+- skills: Website Design, Internet Marketing, SEO, Link Building, Marketing, Website Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Online-Store-Management-Marketing
+- I need an experienced professional to manage and market my website which acts as an online store. 
+
+## F4276 Police Reform Policy Analysis Sample
+- found: 2026-12-10 05:02 | USD 30.0-250.0 fixed | bids: 34
+- skills: Research, Proofreading, Editing, Research Writing, Statistical Analysis, Legal Writing
+- url: https://www.freelancer.com/projects/academic-writing/Police-Reform-Policy-Analysis-Sample
+- I need a polished writing sample for my PhD application in crime or criminal justice. The paper shou
+
+## F4275 STAR DevOps CRM Marketing Automation
+- found: 2026-12-10 05:02 | USD 15.0-25.0 hourly | bids: 129
+- skills: Bulk Marketing, CRM, Email Marketing, DevOps, Automation, API Integration
+- url: https://www.freelancer.com/projects/crm/DevOps-CRM-Marketing-Automation
+- I need my DevOps stack set up and my CRM integrated with my bulk marketing applications so campaigns
+
+## F4274 STAR Automated Dropshipping Amazon Store Setup -- 2
+- found: 2026-12-10 05:02 | USD 250.0-750.0 fixed | bids: 97
+- skills: eCommerce, eBay, Amazon Web Services, Amazon, Dropshipping, Automation
+- url: https://www.freelancer.com/projects/ecommerce/Automated-Dropshipping-Amazon-Store
+- I'm looking for a skilled professional to set up a fully automated Amazon dropshipping store. The st
+
+## F4273 STAR n8n Claude Business Automation Setup
+- found: 2026-12-10 05:02 | INR 37500.0-75000.0 fixed | bids: 40
+- skills: Data Processing, Data Entry, Excel, Salesforce.com, Email Marketing, Google Sheets
+- url: https://www.freelancer.com/projects/automation/Claude-Business-Automation-Setup
+- I need an n8n and Claude automation workflow to streamline business tasks and communications. The a
 
 ## F4272 Editor de Contenidos para Noticias
 - found: 2026-12-10 04:01 | USD 250.0-750.0 fixed | bids: 21
@@ -6144,39 +6192,3 @@ updated: 2026-12-10 04:01 Istanbul
 - skills: Business Plans, Legal Research, Business Analysis, Market Research, Risk Management, Financial Planning
 - url: https://www.freelancer.com/projects/business-consultant/Strategic-Operations-Consultant-for
 - # Experienced Business Operations and Strategy Consultant Wanted – International Digital Startup I 
-
-## F3248 Canva Presentation and Flyer Refresh
-- found: 2026-12-07 04:01 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Graphic Design, Photoshop, Brochure Design, Flyer Design, Content Creation, Canva
-- url: https://www.freelancer.com/projects/canva/Canva-Presentation-Flyer-Refresh
-- मुझे Canva में मौजूदा प्रेज़ेंटेशन और फ्लायर डिज़ाइन को बेहतर बनवाना है। मुख्य उद्देश्य जानकारी को स
-
-## F3247 Canva Business Presentation Design
-- found: 2026-12-07 04:01 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Graphic Design, Photoshop, Powerpoint, Adobe InDesign, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/canva/Canva-Business-Presentation-Design
-- मुझे Canva में एक साफ, आकर्षक और प्रोफेशनल बिज़नेस या प्रोजेक्ट प्रेज़ेंटेशन डिज़ाइन करवाना है। डिज़
-
-## F3246 Private Finland Prototype Phase 1
-- found: 2026-12-07 04:01 | USD 30.0-250.0 fixed | bids: 13
-- skills: Software Architecture, Embedded Systems, Prototyping, Software Engineering, Embedded C++
-- url: https://www.freelancer.com/projects/embedded-systems/Private-Finland-Prototype-Phase
-- Phase 1 prototype, Finland. Private follow-up project for two freelancers already in discussion with
-
-## F3245 LLM Prompt Engineering Technical Writer
-- found: 2026-12-07 04:01 | SGD 20.0-30.0 hourly | bids: 39
-- skills: Technical Writing, Research Writing, Software Development, English Teaching, Prompt Engineering, AI Writing
-- url: https://www.freelancer.com/projects/prompt-engineering/LLM-Prompt-Engineering-Technical-Writer
-- We’re looking for a freelance technical writer with experience in prompt engineering to turn PDFs an
-
-## F3244 Comprehensive Website Content Overhaul
-- found: 2026-12-07 04:01 | AUD 25.0-50.0 hourly | bids: 113
-- skills: Website Design, Graphic Design, Copywriting, Banner Design, SEO, Website Management
-- url: https://www.freelancer.com/projects/website-management/Comprehensive-Website-Content-Overhaul
-- I'm looking for a skilled freelancer to update my website with the goal of increasing enquiries, cal
-
-## F3243 Build AI Document Intelligence SaaS MVP
-- found: 2026-12-07 04:01 | CAD 750.0-1500.0 fixed | bids: 176
-- skills: Python, Node.js, PostgreSQL, Typescript, Next.js, FastAPI
-- url: https://www.freelancer.com/projects/ai-integration/Build-Document-Intelligence-SaaS-MVP
-- I am looking to build an AI-powered document intelligence platform that allows users to upload docum
