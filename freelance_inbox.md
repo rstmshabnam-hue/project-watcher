@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-10 16:31 Istanbul
+updated: 2026-12-10 17:31 Istanbul
+
+## F4443 International Sales Closer Needed
+- found: 2026-12-10 17:31 | USD 150.0-200.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Marketing, Leads, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/business-development/International-Sales-Closer-Needed
+- International Sales Closer We are looking for a skilled and results-oriented Sales Closer who can h
+
+## F4442 Enhance eBay Product Listing Photos
+- found: 2026-12-10 17:31 | GBP 2.0-5.0 hourly | bids: 54
+- skills: Graphic Design, Photoshop, Photo Editing, eBay, Content Writing, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Enhance-eBay-Product-Listing-Photos
+- I need existing product photos prepared for eBay listings featuring electronics and household items.
+
+## F4441 Handwritten Documents to Word Conversion
+- found: 2026-12-10 17:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Documents-Word-Conversion
+- I need handwritten English documents converted into editable Microsoft Word files. The source materi
+
+## F4440 STAR Windows Proxy Privacy App Development
+- found: 2026-12-10 17:31 | USD 10.0-30.0 fixed | bids: 33
+- skills: C# Programming, Software Architecture, Software Testing, Windows API, Software Development, Internet Security
+- url: https://www.freelancer.com/projects/software-development/Windows-Proxy-Privacy-App-Development
+- Develop a standalone Windows application with the following essential features: 1. **Proxy Configur
+
+## F4439 Drive Digital Marketing Client Growth
+- found: 2026-12-10 17:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/lead-generation/Drive-Digital-Marketing-Client-Growth
+- I need support building a consistent pipeline of qualified clients for our digital marketing service
+
+## F4438 Convert Handwritten Documents to Word
+- found: 2026-12-10 17:31 | USD 2.0-8.0 hourly | bids: 14
+- skills: Proofreading, PDF, Word, Copy Typing, Content Writing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Documents-Word-40859998
+- I need handwritten English documents transcribed into editable Microsoft Word files. The work must b
+
+## F4437 Business Photo Retouching and Branding
+- found: 2026-12-10 17:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Graphic Design, Photoshop, Marketing, Branding, Photo Editing, Photoshop Design
+- url: https://www.freelancer.com/projects/branding/Business-Photo-Retouching-Branding
+- I need photos edited for professional business or marketing materials. Please retouch and refine the
+
+## F4436 Virtual Assistant — E-Commerce Product Listings (Rob.XXX / Win Driven)
+- found: 2026-12-10 17:31 | USD 4.0-8.0 hourly | bids: 40
+- skills: Data Entry, Virtual Assistant, eCommerce, Product Descriptions, Photo Editing
+- url: https://www.freelancer.com/projects/photo-editing/Virtual-Assistant-Commerce-Product
+- HOURLY POSITION — $4–$8 USD per hour, ongoing part-time work. This is NOT a fixed-price project. We
+
+## F4435 Help Appeal X Account Suspension
+- found: 2026-12-10 17:31 | SGD 30.0-250.0 fixed | bids: 9
+- skills: Editing, Compliance, Legal Writing, Digital Marketing, Account Management, Digital Strategy
+- url: https://www.freelancer.com/projects/compliance/Help-Appeal-Account-Suspension
+- My X account has been suspended for a month under Safety, abuse, or hateful conduct, and my previous
+
+## F4434 Drive Students to My Tech Tutoring -- 2
+- found: 2026-12-10 17:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Internet Marketing, SEO, Marketing, Education & Tutoring, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Drive-Students-Tech-Tutoring
+- I am looking for a motivated and results-driven digital marketer, affiliate marketer or lead generat
+
+## F4433 Entry level content writer and blog writers needed
+- found: 2026-12-10 17:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40860002
+- I need entry-level content and blog writers to create Professional thought-leadership articles focus
+
+## F4432 STAR Categorize Credit Card Expenses
+- found: 2026-12-10 17:31 | USD 10.0-30.0 fixed | bids: 73
+- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Tax Preparation
+- url: https://www.freelancer.com/projects/financial-analysis/Categorize-Credit-Card-Expenses
+- I need my credit card statements reviewed and each expense categorized for tax purposes using basic 
+
+## F4431 STAR Windows Proxy Privacy App Development -- 2
+- found: 2026-12-10 17:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: C# Programming, Software Architecture, Software Testing, Windows API, Software Development, Internet Security
+- url: https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-Privacy-App-Development
+- Develop a standalone Windows application with the following essential features: Important clarifica
+
+## F4430 STAR Contact Data Entry to Spreadsheet
+- found: 2026-12-10 17:31 | USD 250.0-750.0 fixed | bids: 69
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/google-sheets/Contact-Data-Entry-Spreadsheet-40859972
+- I need customer or contact details extracted from PDF files or spreadsheets and entered accurately i
+
+## F4429 Revit BIM Highway Bridge Modeling
+- found: 2026-12-10 17:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Civil Engineering, Structural Engineering, Engineering Drawing, Autodesk Revit, Building Information Modeling
+- url: https://www.freelancer.com/projects/civil-engineering/Revit-BIM-Highway-Bridge-Modeling
+- I need an experienced Autodesk Revit user to complete a university-level BIM modeling project for a 
+
+## F4428 Business Development Manager (BDM) – International Client Acquisition | 20% Commission
+- found: 2026-12-10 17:31 | INR 37500.0-75000.0 fixed | bids: 3
+- skills: Internet Marketing, Research, Sales, Marketing, Software Sales, Account Management
+- url: https://www.freelancer.com/projects/lead-generation/Business-Development-Manager-BDM
+- We are looking for an experienced and result-oriented Business Development Manager (BDM) to help us 
 
 ## F4427 Desarrollo de Webs con Claude en máximo 24 horas de entrega cada proyecto y 24 horas para correcciones
 - found: 2026-12-10 16:31 | EUR 30.0-250.0 fixed | bids: 122
@@ -5784,105 +5880,3 @@ updated: 2026-12-10 16:31 Istanbul
 - skills: Marketing, Lead Generation
 - url: https://www.freelancer.com/projects/lead-generation/Business-Development-Client-Acquisition
 - # Freelance Business Development & Client Acquisition Specialist – IT & Software Services We are lo
-
-## F3463 GST  REGISTRATION Return Filing for Freelancer
-- found: 2026-12-07 17:01 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Accounting, Finance, Intuit QuickBooks, Tax, Tax Preparation
-- url: https://www.freelancer.com/projects/accounting/GST-REGISTRATION-Return-Filing-for
-- I need regular GST REGISTRATION AND INCOME TAX AUDIT,PVT LTD,EXPORT IMPORT ,PARTNERSHIP FIRM REGSTRA
-
-## F3462 Refonte professionnelle de site web Odoo
-- found: 2026-12-07 17:01 | CAD 250.0-750.0 fixed | bids: 77
-- skills: Website Design, Graphic Design, SEO, Photoshop, Content Writing, Odoo
-- url: https://www.freelancer.com/projects/web-design/Refonte-professionnelle-site-web-Odoo
-- Je souhaite améliorer mon site web existant afin de renforcer l’image professionnelle de mon entrepr
-
-## F3461 Tense Short Film Sound Design
-- found: 2026-12-07 17:01 | GBP 20.0-250.0 fixed | bids: 26
-- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Tense-Short-Film-Sound-Design
-- I'm seeking an experienced sound designer for a small concept short film for feature film 2027. The 
-
-## F3460 CCTV Network Isolation Setup
-- found: 2026-12-07 17:01 | USD 30.0-250.0 fixed | bids: 8
-- skills: System Admin, Computer Security, Cisco, Network Administration, Security, CCTV
-- url: https://www.freelancer.com/projects/cctv/CCTV-Network-Isolation-Setup
-- I need a dedicated network setup for our CCTV system to keep it isolated from the main office networ
-
-## F3459 Wikipedia Biography — Existing Draft Review and Submission
-- found: 2026-12-07 17:01 | USD 30.0-250.0 fixed | bids: 23
-- skills: Research, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-creation/Wikipedia-Biography-Existing-Draft
-- Wikipedia Article Submission — Existing Biography and Sources Provided I have an existing biographi
-
-## F3458 Penetration Testing Learning Plan
-- found: 2026-12-07 17:01 | USD 2.0-8.0 hourly | bids: 8
-- skills: Computer Security, Network Administration, Programming, Penetration Testing, Security Systems, Network Security
-- url: https://www.freelancer.com/projects/penetration-testing/Penetration-Testing-Learning-Plan
-- I want to build practical cybersecurity skills and work toward becoming a penetration tester. I have
-
-## F3457 Apparel Catalog Design
-- found: 2026-12-07 17:01 | INR 1000.0-4000.0 fixed | bids: 24
-- skills: Graphic Design, Adobe InDesign, Photoshop Design, Brochure Design, Digital Design, Catalog Design
-- url: https://www.freelancer.com/projects/catalog-design/Apparel-Catalog-Design
-- I need a comprehensive catalog to showcase our full apparel collection to customers. The catalog sho
-
-## F3456 Social Media Marketing Graphics
-- found: 2026-12-07 17:01 | INR 12500.0-37500.0 fixed | bids: 34
-- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Content Creation, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/visual-design/Social-Media-Marketing-Graphics
-- I need creative social media or marketing graphics that are visually appealing, on-brand, and ready 
-
-## F3455 STAR Build a Modern Online Store
-- found: 2026-12-07 17:01 | USD 250.0-750.0 fixed | bids: 266
-- skills: JavaScript, Website Design, Graphic Design, CSS, Website Testing, HTML
-- url: https://www.freelancer.com/projects/web-design/Build-Modern-Online-Store
-- I need a modern website design or website build for selling products or services online. The website
-
-## F3454 Floor-Wise EMS and Intercom Shop Drawings
-- found: 2026-12-07 17:01 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Engineering, CAD/CAM, Building Architecture, Electrical Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/electrical-engineering/Floor-Wise-EMS-Intercom-Shop
-- I need detailed, floor-wise AutoCAD shop drawings developed from the schematic drawings and floor pl
-
-## F3453 STAR Enhance Tableau Inventory Dashboard
-- found: 2026-12-07 17:01 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Visual Basic, Excel, Tableau, Data Analysis, Data Management
-- url: https://www.freelancer.com/projects/data-management/Enhance-Tableau-Inventory-Dashboard
-- I need to improve the look, usability, and overall management-readiness of an existing in-house Tabl
-
-## F3452 STAR Accurate Contact Data Entry
-- found: 2026-12-07 17:01 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, Web Search, Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/typing/Accurate-Contact-Data-Entry
-- I need names, numbers, and contact details entered accurately into an Excel spreadsheet. The work in
-
-## F3451 STAR Base de Datos Repuestos Motos Venezuela
-- found: 2026-12-07 17:01 | USD 80.0-100.0 fixed | bids: 8
-- skills: Data Processing, Engineering, Excel, Automotive, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/database-management/Base-Datos-Repuestos-Motos-Venezuela
-- Se busca mecánico de motocicletas con experiencia en motos chinas vendidas en Venezuela para crear u
-
-## F3450 STAR Owner Financing Seller Outreach Assistant
-- found: 2026-12-07 17:01 | USD 250.0-750.0 fixed | bids: 34
-- skills: Research, Sales, Market Research, Real Estate, Email Marketing, Customer Service
-- url: https://www.freelancer.com/projects/real-estate/Owner-Financing-Seller-Outreach-40854659
-- Title: Real Estate Outreach Assistant: Find Owner-Financing Sellers (US market, part-time, remote) A
-
-## F3449 Write My Honest Life Memoir -- 2
-- found: 2026-12-07 17:01 | USD 500.0-700.0 fixed | bids: 53
-- skills: Research, Ghostwriting, eBooks, Book Writing, Personal Development, Life Coaching
-- url: https://www.freelancer.com/projects/writing/Write-Honest-Life-Memoir
-- I want to turn my life story into a written memoir or autobiography that captures both my career as 
-
-## F3448 Review My VS Code Extension
-- found: 2026-12-07 17:01 | INR 600.0-1000.0 fixed | bids: 7
-- skills: App Developer, AI Model Development, AI Development, VSCode, Agentic AI, AI App Development
-- url: https://www.freelancer.com/projects/ai-app-development/Review-Code-Extension
-- I need you to install my new Visual Studio Code (VS Code) extension, main features and usefulness, a
-
-## F3447 Museum-Ready Article Redesign -- 2
-- found: 2026-12-07 17:01 | USD 30.0-250.0 fixed | bids: 127
-- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/graphic-design/Museum-Ready-Article-Redesign
-- I have a two-page newspaper story that must be re-imagined as a single, museum-quality display piece
