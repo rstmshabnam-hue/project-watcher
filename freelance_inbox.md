@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 00:31 Istanbul
+updated: 2026-12-12 01:34 Istanbul
+
+## F4853 B2B Product Blog Writer
+- found: 2026-12-12 01:34 | EUR 12.0-18.0 hourly | bids: 36
+- skills: Copywriting, Blog, Technical Writing, Article Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/article-writing/Product-Blog-Writer
+- I need engaging English blog articles about our products or services, written to encourage large com
+
+## F4852 Grow Marathi-English Instagram Reels
+- found: 2026-12-12 01:34 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Grow-Marathi-English-Instagram-Reels
+- I need a 30-day organic Instagram content strategy designed to improve Reel reach and views while at
 
 ## F4851 Quality Niche Backlink Building
 - found: 2026-12-12 00:31 | INR 1500.0-12500.0 fixed | bids: 13
@@ -5562,87 +5574,3 @@ updated: 2026-12-12 00:31 Istanbul
 - skills: Proofreading, Creative Writing, Content Writing
 - url: https://www.freelancer.com/projects/creative-writing/Novel-Analysis-Assessment
 - I’m seeking a professional beta reader or book coach to provide thoughtful and honest feedback on my
-
-## F3924 Transform Family Photo Background
-- found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 98
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Transform-Family-Photo-Background
-- I need to update a family photo by changing its background and overall look to a natural outdoor lak
-
-## F3923 Counselling Psychologist Responsibilities Guide
-- found: 2026-12-09 01:01 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Research, Report Writing, Article Writing, Research Writing, Life Coaching, Counseling Psychology
-- url: https://www.freelancer.com/projects/counseling-psychology/Counselling-Psychologist
-- Main responsibilities of a Counselling Psychologists * Active Listening & Creating a Safe Spac: Li
-
-## F3922 Convert Image to EPS for Printing
-- found: 2026-12-09 01:01 | AUD 30.0-250.0 fixed | bids: 135
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/image-processing/Convert-Image-EPS-for-Printing
-- I need an image converted to a high-resolution print-ready file for large-format printing. The final
-
-## F3921 Convert Image to EPS for Printing -- 2
-- found: 2026-12-09 01:01 | AUD 30.0-250.0 fixed | bids: 109
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/image-processing/Convert-Image-EPS-for-Printing-40857047
-- I need an image converted to a high-resolution print-ready file for large-format printing. The final
-
-## F3920 Customer Support for Console Repairs
-- found: 2026-12-09 01:01 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Customer Support, Technical Support, Email Marketing, Customer Service, Time Management, Email Handling
-- url: https://www.freelancer.com/projects/customer-service/Customer-Support-for-Console-Repairs
-- I need ongoing remote customer support for a UK console repair company, focused on replying to custo
-
-## F3919 Microsoft Word Resume Fix
-- found: 2026-12-09 01:01 | GBP 250.0-750.0 fixed | bids: 99
-- skills: Graphic Design, Typography, Editing, Word, Resumes, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Microsoft-Word-Resume-Fix-40857058
-- I need help fixing my resume/CV in Microsoft Word. The document needs adjustments in the following 
-
-## F3918 Daily Instagram Content Creation
-- found: 2026-12-09 01:01 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Graphic Design, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Content-Creation-40857063
-- I need 4 daily Instagram posts created to promote digital products or online services. This should i
-
-## F3917 Fun Animal Adventure Book
-- found: 2026-12-09 01:01 | USD 250.0-750.0 fixed | bids: 48
-- skills: Editing, Ghostwriting, eBooks, Illustration, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Fun-Animal-Adventure-Book
-- I need an engaging children’s book written for Ages 3–5, centered on A fun adventure starring A curi
-
-## F3916 Beginner-Friendly How-To Blog Articles
-- found: 2026-12-09 01:01 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40857067
-- I need helpful how-to blog articles written for beginners with little experience. Each article shoul
-
-## F3915 Newborn Photo Edit and Bow Addition -- 2
-- found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 24
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Newborn-Photo-Edit-Bow-Addition-40857086
-- I'm looking for a skilled photo editor to enhance a newborn photo. The goal is to achieve a soft and
-
-## F3914 Newborn Photo Edit and Bow Addition
-- found: 2026-12-09 01:01 | USD 10.0-30.0 fixed | bids: 64
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Newborn-Photo-Edit-Bow-Addition
-- I'm looking for a skilled photo editor to enhance a newborn photo. The goal is to achieve a soft and
-
-## F3913 Build and Validate MNQ Pine Strategy
-- found: 2026-12-09 01:01 | USD 250.0-750.0 fixed | bids: 32
-- skills: Financial Markets, Risk Management, Statistical Analysis, Pine Script, Trading, Backtesting
-- url: https://www.freelancer.com/projects/pine-script/Build-Validate-MNQ-Pine-Strategy
-- TITLE: Pine Script Strategy for MNQ Futures – Build, Backtest and Tune I need a TradingView Pine Sc
-
-## F3912 STAR Accurate Google Sheets Data Entry
-- found: 2026-12-09 01:01 | USD 15.0-25.0 hourly | bids: 57
-- skills: Data Processing, Data Entry, Research, Excel, Internet Research, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Google-Sheets-Data-Entry-40857089
-- I need ongoing help transferring research, survey, or document details into an existing Google Sheet
-
-## F3911 STAR neurodocs
-- found: 2026-12-09 01:01 | USD 15.0-25.0 hourly | bids: 32
-- skills: Natural Language Processing, Large Language Model, AI Chatbot Development, AI Model Development, AI Content Creation, AI App Development
-- url: https://www.freelancer.com/projects/large-language-model/neurodocs
-- I need an AI study buddy application powered by an LLM and RAG workflow. The first version should fo
