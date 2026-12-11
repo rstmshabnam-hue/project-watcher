@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 18:31 Istanbul
+updated: 2026-12-11 19:31 Istanbul
+
+## F4793 STAR Match Website to Image Mockup
+- found: 2026-12-11 19:31 | INR 600.0-1500.0 fixed | bids: 53
+- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Match-Website-Image-Mockup
+- I need the existing website updated to match the provided PNG or JPG mockup exactly as shown. I need
+
+## F4792 I want to find artists selling modern or abstract paintings and buy their work directly. I welcome paintings from artists of all backgrounds and locations, with a focus on discovering original pieces that match this style. Please share suitable artwork op
+- found: 2026-12-11 19:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Writing, Painting
+- url: https://www.freelancer.com/projects/art-consulting/want-find-artists-selling-modern
+- More details: What kind of modern or abstract paintings are you most interested in? Bold, colorful 
+
+## F4791 STAR Find Motivated Vacant Land Leads
+- found: 2026-12-11 19:31 | USD 30.0-250.0 fixed | bids: 25
+- skills: Research, Excel, Sales, Leads, Market Research, Real Estate
+- url: https://www.freelancer.com/projects/lead-generation/Find-Motivated-Vacant-Land-Leads
+- I need a targeted list of vacant land owners across several selected counties who may be open to sel
+
+## F4790 Change Car Color to Black - Photoshop expert only
+- found: 2026-12-11 19:31 | USD 30.0-250.0 fixed | bids: 164
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Change-Car-Color-Black-Photoshop
+- I need a quick Photoshop edit to change a car from red to black. I also need help refining an edit a
+
+## F4789 Quick phone setup help from someone in the US
+- found: 2026-12-11 19:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Virtual Assistant, Mobile Development
+- url: https://www.freelancer.com/projects/virtual-assistant/Quick-phone-setup-help-from
+- I need a reliable person who is physically in the United States to help with a quick mobile phone se
+
+## F4788 On-site Wi-Fi router setup on Starlink (GL.iNet Flint 3e) – West Hollywood 90069, ~1 hr
+- found: 2026-12-11 19:31 | USD 100.0-250.0 fixed | bids: 17
+- skills: System Admin, Linux, Technical Support, Network Administration, WiFi, Local Area Networking
+- url: https://www.freelancer.com/projects/network-engineer/site-router-setup-Starlink-iNet
+- Looking for an independent network tech for a short on-site job in West Hollywood / Hollywood Hills 
+
+## F4787 Grow Banking Tales on YouTube
+- found: 2026-12-11 19:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Link Building, YouTube, Social Media Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Grow-Banking-Tales-YouTube
+- I need ongoing YouTube growth and SEO support for my channel, Banking Tales by Subham. The main goal
+
+## F4786 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-11 19:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40861879
+- I need clear, helpful how-to blog articles written for beginners who need simple guidance. Each arti
+
+## F4785 Write a Toddler Treasure Adventure
+- found: 2026-12-11 19:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Book Writing
+- url: https://www.freelancer.com/projects/editing/Write-Toddler-Treasure-Adventure
+- I need a fun adventure story for children ages 3–5, centered on finding a lost treasure. The story s
+
+## F4784 STAR Convert Scanned PDFs to Word
+- found: 2026-12-11 19:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Data Entry, Excel, PDF, Word, Image Processing, Data Management
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDFs-Word-40861892
+- I need scanned PDF documents or image-based files converted into fully editable Microsoft Word docum
+
+## F4783 Urgent Photo Edit Needed ASAP
+- found: 2026-12-11 19:31 | USD 10.0-30.0 fixed | bids: 69
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Urgent-Photo-Edit-Needed-ASAP
+- I need a small edit made to a photo and need it completed ASAP, ideally within 15 minutes of awardin
+
+## F4782 Senior Snowflake Data Architect Needed
+- found: 2026-12-11 19:31 | INR 150000.0-250000.0 fixed | bids: 15
+- skills: SQL, Amazon Web Services, Database Administration, Big Data Sales, Database Development, Data Architecture
+- url: https://www.freelancer.com/projects/Snowflake/Senior-Snowflake-Data-Architect-Needed
+- hiring a Technical Architect / Senior Data Architect. Experience required: - 10+ years in Data Engin
+
+## F4781 STAR Build AI-Powered SaaS Platforms
+- found: 2026-12-11 19:31 | INR 1500.0-12500.0 fixed | bids: 29
+- skills: Python, Node.js, Web Development, Full Stack Development, Backend Development, Frontend Development
+- url: https://www.freelancer.com/projects/ai-app-development/Build-Powered-SaaS-Platforms
+- 1. Developed ResQ Vision AI, an AI-powered emergency intelligence platform designed to analyze incid
 
 ## F4780 Convert Scanned PDF to Word
 - found: 2026-12-11 18:31 | USD 2.0-8.0 hourly | bids: 30
@@ -5604,93 +5682,3 @@ updated: 2026-12-11 18:31 Istanbul
 - skills: Java, Verilog / VHDL, Microcontroller, PCB Layout, Full Stack Development, Computer Vision
 - url: https://www.freelancer.com/projects/computer-vision/Build-Industrial-IoT-Intelligence
 - Industrial AI Vision & IoT Intelligence Platform Project Type: Enterprise-Grade AI, Computer Vision
-
-## F3846 Calculate Plan Point Distance
-- found: 2026-12-08 19:01 | USD 15.0-25.0 hourly | bids: 0
-- skills: AutoCAD, Engineering Drawing, Drafting, Building Design, 2D Drafting, Technical Drawing / Tech Pack
-- url: https://www.freelancer.com/projects/2d-drafting/Calculate-Plan-Point-Distance
-- I need a distance calculated between two points in a drawing or plan. Please provide the measurement
-
-## F3845 Elegant Digital Café Menu Design
-- found: 2026-12-08 19:01 | EUR 8.0-30.0 fixed | bids: 97
-- skills: Graphic Design, Adobe InDesign, Brochure Design, Digital Design, Adobe Illustrator, Figma
-- url: https://www.freelancer.com/projects/menu-design/Elegant-Digital-Caf-Menu-Design
-- I need an elegant and premium layout for a Restaurant or café menu, designed as a Digital PDF or Wha
-
-## F3844 STAR Team Account Balance Spreadsheet
-- found: 2026-12-08 19:01 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Team-Account-Balance-Spreadsheet
-- I need a spreadsheet that a team can use to calculate and organize account substitutions and balance
-
-## F3843 Documentary Narration for Conservation Short Film
-- found: 2026-12-08 19:01 | USD 30.0-250.0 fixed | bids: 2
-- skills: Audio Services, Audio Production, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/voice-over/Documentary-Narration-for-Conservation
-- I need a professional narrator for a short film about conservative efforts in Sierra Leone's Gola ra
-
-## F3842 Child-Friendly Butterfly Poster
-- found: 2026-12-08 19:01 | INR 90000.0-100000.0 hourly | bids: 6
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Poster Design, Infographics
-- url: https://www.freelancer.com/projects/illustration/Child-Friendly-Butterfly-Poster
-- I need a child-friendly poster created from the provided butterfly text. The design should present k
-
-## F3841 Beginner content writers
-- found: 2026-12-08 19:01 | USD 250.0-750.0 fixed | bids: 57
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Beginner-content-writers
-- I need a beginner-friendly content writer to create an original story. The writing should be clear, 
-
-## F3840 Bangkok HR, Payroll and Accounting Support
-- found: 2026-12-08 19:01 | USD 30.0-250.0 fixed | bids: 14
-- skills: Project Management, Accounting, Finance, Research Writing, Payroll, Bookkeeping
-- url: https://www.freelancer.com/projects/payroll/Bangkok-Payroll-Accounting-Support
-- I need ongoing HR, payroll, bookkeeping, accounting, and tax support for a new startup in Bangkok, T
-
-## F3839 Phone Removal Photo Edit -- 2
-- found: 2026-12-08 19:01 | GBP 10.0-20.0 fixed | bids: 61
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Phone-Removal-Photo-Edit-40856680
-- I need a photo edited to remove a phone from a hand. Requirements: - The hand should look natural 
-
-## F3838 Drive Matrimony/Wedding App Installs in Tamil
-- found: 2026-12-08 19:01 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Audio Services, Facebook Marketing, Advertising, Voice Talent, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Matrimony-App-Installs-Tamil
-- I need a Tamil digital marketing campaign for a matrimony and wedding app, focused on generating mor
-
-## F3837 E commerce website & Dynamic Spare-Parts Catalogue Website
-- found: 2026-12-08 19:01 | INR 1500.0-12500.0 fixed | bids: 50
-- skills: SEO, Web Development, Payment Gateway Integration, Catalog Design
-- url: https://www.freelancer.com/projects/web-development/commerce-website-Dynamic-Spare-Parts
-- I’m building an E-commerce website and a web-based catalogue to showcase more than 2,000 machine par
-
-## F3836 HOT STAR Figma SaaS Payment Dashboard Design
-- found: 2026-12-08 19:01 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Figma
-- url: https://www.freelancer.com/projects/figma/Figma-SaaS-Payment-Dashboard-Design
-- I need a modern and colorful Figma UI design for a SaaS payment platform, starting with the Payment 
-
-## F3835 Integrate Peplink Syslog with Cisco
-- found: 2026-12-08 19:01 | INR 750.0-1250.0 hourly | bids: 11
-- skills: System Admin, Linux, Cisco, Network Administration, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/network-security/Integrate-Peplink-Syslog-with-Cisco
-- I need to integrate a Peplink firewall with Cisco Secure Network Analytics so it can receive network
-
-## F3834 Amazon listing images with real model - neck pillow (EU studio)
-- found: 2026-12-08 19:01 | EUR 500.0-1000.0 fixed | bids: 49
-- skills: Graphic Design, Photography, Photoshop, Typography, Product Photography, Amazon Product Launch
-- url: https://www.freelancer.com/projects/graphic-design/Amazon-listing-images-with-real
-- I'm launching an ergonomic neck pillow (butterfly shape) under my brand WachWunder on Amazon.de in J
-
-## F3833 STAR AI Platform Architecture Consultation -
-- found: 2026-12-08 19:01 | USD 10.0-30.0 fixed | bids: 27
-- skills: Java, Website Design, Graphic Design, UML Design, AI Consulting, AI Model Development
-- url: https://www.freelancer.com/projects/java/Platform-Architecture-Consultation
-- We are building a new AI powered sourcing and RFP platform, with development planned for Q1 2027. B
-
-## F3832 STAR Female Beta Testers for AI Fashion App
-- found: 2026-12-08 19:01 | USD 5.0-12.0 hourly | bids: 28
-- skills: User Interface / IA, Fashion Design, Web Development, Fashion Writing, User Experience Research, AI Chatbot
-- url: https://www.freelancer.com/projects/user-experience-research/Female-Beta-Testers-for-Fashion
-- ## Female Beta Testers Wanted – AI Fashion Web App (30 Minutes) I'm looking for 3 female beta teste
