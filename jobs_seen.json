@@ -1012,32 +1012,14 @@
 "li:4498719604": 1796950874,
 "li:4499775285": 1796950874,
 "li:4499781209": 1796950874,
-"li:4500804355": 1796965276
+"li:4500804355": 1796965276,
+"li:4498731326": 1796972484,
+"li:4499134040": 1796972484
 },
-"counter": 838,
-"last_run": 1796965276.8406794,
+"counter": 840,
+"last_run": 1796972484.14853,
 "initialized": true,
 "sent": [
-{
-"num": "J539",
-"title": "Satış Temsilcisi",
-"company": "Dunapack Packaging - Prinzhorn Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4482882469",
-"location": "Istanbul, Türkiye",
-"t": 1796500873,
-"asian": false
-},
-{
-"num": "J540",
-"title": "Physician",
-"company": "Phenome Longevity Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498890934",
-"location": "Istanbul, Türkiye",
-"t": 1796500873,
-"asian": false
-},
 {
 "num": "J541",
 "title": "Game Designer",
@@ -4017,6 +3999,26 @@
 "location": "Kartal, Istanbul, Türkiye",
 "t": 1796965276,
 "asian": true
+},
+{
+"num": "J839",
+"title": "İngilizce&Rusça Bilen Medikal Danışman",
+"company": "Lema Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498731326",
+"location": "Istanbul, Türkiye",
+"t": 1796972484,
+"asian": false
+},
+{
+"num": "J840",
+"title": "Account Executive",
+"company": "EDEN GROUP",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499134040",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1796972484,
+"asian": false
 }
 ]
 }

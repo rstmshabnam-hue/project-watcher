@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 08:01 Istanbul
+updated: 2026-12-11 10:01 Istanbul
+
+## J840 Account Executive
+- EDEN GROUP | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-11 10:01
+- url: https://www.linkedin.com/jobs/view/4499134040
+
+## J839 İngilizce&Rusça Bilen Medikal Danışman
+- Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-11 10:01
+- url: https://www.linkedin.com/jobs/view/4498731326
 
 ## J838 Customer Success Manager (Asian side)
 - Trio Mobil | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-11 08:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-11 08:01 Istanbul
 ## J541 Game Designer
 - Narsiya Games | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
 - url: https://www.linkedin.com/jobs/view/4497732806
-
-## J540 Physician
-- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
-- url: https://www.linkedin.com/jobs/view/4498890934
-
-## J539 Satış Temsilcisi
-- Dunapack Packaging - Prinzhorn Group | Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
-- url: https://www.linkedin.com/jobs/view/4482882469
