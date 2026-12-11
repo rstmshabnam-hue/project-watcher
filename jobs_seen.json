@@ -1011,22 +1011,13 @@
 "li:4498746712": 1796943685,
 "li:4498719604": 1796950874,
 "li:4499775285": 1796950874,
-"li:4499781209": 1796950874
+"li:4499781209": 1796950874,
+"li:4500804355": 1796965276
 },
-"counter": 837,
-"last_run": 1796958072.8418794,
+"counter": 838,
+"last_run": 1796965276.8406794,
 "initialized": true,
 "sent": [
-{
-"num": "J538",
-"title": "Güneşli Şubesi Özel Bankacılık Müşteri İlişkileri Yöneticisi",
-"company": "QNB Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496181137",
-"location": "Istanbul, Türkiye",
-"t": 1796500873,
-"asian": false
-},
 {
 "num": "J539",
 "title": "Satış Temsilcisi",
@@ -4016,6 +4007,16 @@
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796950874,
 "asian": false
+},
+{
+"num": "J838",
+"title": "Customer Success Manager",
+"company": "Trio Mobil",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500804355",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1796965276,
+"asian": true
 }
 ]
 }
