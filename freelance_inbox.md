@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 15:31 Istanbul
+updated: 2026-12-11 16:31 Istanbul
+
+## F4747 Create Transfermarkt Player Profile
+- found: 2026-12-11 16:31 | EUR 30.0-250.0 fixed | bids: 25
+- skills: Data Entry, Social Media Management, Content Strategy, SEO Writing, Documentation, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Create-Transfermarkt-Player-Profile
+- I need a publicly accessible Transfermarkt player profile created and successfully published in comp
+
+## F4746 Polish and Master My Rock Track Based off a Reference
+- found: 2026-12-11 16:31 | EUR 30.0-50.0 fixed | bids: 12
+- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-mastering/Polish-Master-Rock-Track-Based
+- I have a rock track that needs professional mixing and mastering, using a provided reference track a
+
+## F4745 Malware Prevention Specialist Needed -- 2
+- found: 2026-12-11 16:31 | INR 150000.0-250000.0 fixed | bids: 5
+- skills: Web Security, Computer Security, Research Writing, Internet Security, Network Security, Data Protection
+- url: https://www.freelancer.com/projects/network-security/Malware-Prevention-Specialist-Needed-40861642
+- I'm seeking an expert to enhance our security against malware threats. Key tasks include: - Revi
+
+## F4744 Malware Prevention Specialist Needed
+- found: 2026-12-11 16:31 | INR 150000.0-250000.0 fixed | bids: 4
+- skills: Web Security, Computer Security, Research Writing, Internet Security, Network Security, Data Protection
+- url: https://www.freelancer.com/projects/network-security/Malware-Prevention-Specialist-Needed
+- I'm seeking an expert to enhance our security against malware threats. Key tasks include: - Revi
+
+## F4743 Convert PDF to Editable Word
+- found: 2026-12-11 16:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Proofreading, Technical Writing, Editing, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40861646
+- I need a PDF converted into an editable Microsoft Word document. Please keep all text accurate and a
+
+## F4742 Convert PDF to Editable Word
+- found: 2026-12-11 16:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Proofreading, Editing, PDF, Word, Content Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40861650
+- I need a normal PDF with selectable text converted into an editable Microsoft Word document. Please 
+
+## F4741 Sensor Control Board Design
+- found: 2026-12-11 16:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, FPGA, Embedded Systems
+- url: https://www.freelancer.com/projects/pcb-design-and-layout/Sensor-Control-Board-Design
+- I need end-to-end development of a custom electronic device that reads sensors and controls outputs.
+
+## F4740 Premium ARTISTIX Backpack Catalogue
+- found: 2026-12-11 16:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-illustrator/Premium-ARTISTIX-Backpack-Catalogue
+- I need a creative graphic designer to create a premium product catalogue for the ARTISTIX laptop bac
+
+## F4739 HOT STAR Pengolahan dan Perapian Data
+- found: 2026-12-11 16:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Pengolahan-dan-Perapian-Data
+- Saya membutuhkan bantuan untuk memasukkan, merapikan, dan mengolah data berdasarkan ide atau arahan 
+
+## F4738 Listă EAN pentru piese auto aftermarket
+- found: 2026-12-11 16:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: Data Processing, Data Entry, Database Development, Data Scraping, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/List-EAN-pentru-piese-auto
+- Dorim să primim o ofertă pentru un set limitat de date de articol TecDoc, destinate exclusiv uzului 
+
+## F4737 STAR Tableau Dashboard Enhancement Project
+- found: 2026-12-11 16:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Python, Excel, SQL, Statistical Analysis, Tableau, Business Intelligence
+- url: https://www.freelancer.com/projects/tableau/Tableau-Dashboard-Enhancements-40861631
+- Our existing Tableau workbooks already pulls data from several systems, but a few high-impact questi
+
+## F4736 Build Solana Token Launchpad Platform
+- found: 2026-12-11 16:31 | USD 30.0-250.0 fixed | bids: 49
+- skills: Java, JavaScript, Node.js, Typescript, Backend Development, Rust
+- url: https://www.freelancer.com/projects/solana/Build-Solana-Token-Launchpad-Platform
+- Project Title: Senior Solana/Web3 Developer — Build Token Launch & Liquidity Management Platform I'
+
+## F4735 Indian Photo Contributors for AI Research
+- found: 2026-12-11 16:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Photography, Photoshop, Illustration, Photo Editing, Data Collection, AI Research
+- url: https://www.freelancer.com/projects/ai-research/Indian-Photo-Contributors-for-Research
+- Indian Participants Required for AI Photo Research Tournament We are looking for Indian participant
 
 ## F4734 Modern Skincare Label Design
 - found: 2026-12-11 15:31 | INR 1500.0-12500.0 fixed | bids: 21
@@ -5556,81 +5634,3 @@ updated: 2026-12-11 15:31 Istanbul
 - skills: Data Entry, Excel, Web Scraping, Web Search, Data Mining, Google Maps API
 - url: https://www.freelancer.com/projects/data-scraping/Scrape-Targeted-Job-Title-Leads
 - Hi, I am looking for an experienced scraping & Excel specialist to build a clean, verified lead lis
-
-## F3808 Polish Business Document Grammar -- 3
-- found: 2026-12-08 16:02 | USD 8.0-15.0 hourly | bids: 17
-- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Polish-Business-Document-Grammar-40856425
-- I need a business or professional document proofread in US English. Please correct spelling and gram
-
-## F3807 Build Suryoday’s B2B Online Presence
-- found: 2026-12-08 16:02 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Internet Marketing, Research, Sales, Leads, Market Research, Email Marketing
-- url: https://www.freelancer.com/projects/business-development/Build-Suryoday-Online-Presence
-- B2B Lead Generation & Business Development Specialist Suryoday Enterprises | India & International 
-
-## F3806 On-Site Employment Vetting in Tulle
-- found: 2026-12-08 16:02 | USD 40.0-60.0 fixed | bids: 1
-- skills: Photography, Report Writing, Human Resources, Photo Editing, Business Analysis, Data Collection
-- url: https://www.freelancer.com/projects/human-resources/Site-Employment-Vetting-Tulle
-- I need an on-site employment verification visit completed at 5 Rue Dr Faugeron, 19000 Tulle, France.
-
-## F3805 Hair & Beauty Product Descriptions
-- found: 2026-12-08 16:02 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Hair-Beauty-Product-Descriptions
-- I need clear, engaging product descriptions for my hair and beauty products to use on my website or 
-
-## F3804 DL Flyer for Blue Mountains Tours
-- found: 2026-12-08 16:02 | AUD 30.0-250.0 fixed | bids: 144
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/content-creation/Flyer-for-Blue-Mountains-Tours
-- I need a compelling DL flyer that encourages people to book one of my three Sydney to Blue Mountains
-
-## F3803 Beginner-Friendly Lecture Notes
-- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 22
-- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Typing
-- url: https://www.freelancer.com/projects/writing/Beginner-Friendly-Lecture-Notes-40856423
-- I need clear, well-structured lecture notes designed for beginners. The content should use simple la
-
-## F3802 Write an Engaging Beginner Story
-- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Write-Engaging-Beginner-Story
-- I need a beginner-friendly story written with clear, engaging language and a simple, well-structured
-
-## F3801 Convert PDF to Editable Word
-- found: 2026-12-08 16:02 | INR 1250.0-2500.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Proofreading, Technical Writing, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40856438
-- I need a normal PDF with selectable text converted into a fully editable Microsoft Word document. Pl
-
-## F3800 HOT STAR Ketik Ulang PDF ke Word
-- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 2
-- skills: Copywriting, Data Entry, Excel, Report Writing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Ketik-Ulang-PDF-Word-40856449
-- Saya membutuhkan dokumen hasil scan/foto untuk diketik ulang secara manual ke Microsoft Word. Isi te
-
-## F3799 STAR Daily Virtual Assistant Support - 08/12/2026 07:23 EST
-- found: 2026-12-08 16:02 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Research, Excel, Customer Support, Virtual Assistant, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Daily-Virtual-Assistant-Support-EST
-- I need ongoing daily virtual assistant support focused on email and calendar management, along with 
-
-## F3798 Entry level content writers and article writers needed
-- found: 2026-12-08 16:02 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-article-40856435
-- I need entry-level content and article writers to create news or opinion articles focused on lifesty
-
-## F3797 STAR Virtual Assistant Needed - Check Proposal Carefully
-- found: 2026-12-08 16:02 | USD 2.0-8.0 hourly | bids: 9
-- skills: Project Management, Data Entry, Excel, Virtual Assistant, Web Search, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-Needed-Check-Proposal
-- I am looking for a reliable Virtual Assistant to help with daily administrative tasks. This is a l
-
-## F3796 Fashion E-commerce Launch Manager Needed
-- found: 2026-12-08 16:02 | USD 30.0-250.0 fixed | bids: 37
-- skills: Marketing, Fashion Design, Business Plans, Business Analysis, Market Research, Shopify
-- url: https://www.freelancer.com/projects/fashion-design/Fashion-commerce-Launch-Manager-Needed
-- Looking for a Long-Term Fashion & E-commerce Business Manager — Starting From Zero I am preparing t
