@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 13:31 Istanbul
+updated: 2026-12-11 14:31 Istanbul
+
+## F4717 STAR Build Freelancer Lead List
+- found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Research, Excel, Leads, Web Search, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Build-Freelancer-Lead-List
+- I need a targeted list of individual professionals and freelancers who could be potential customers 
+
+## F4716 Meta Ads and SMM for Optical Shop
+- found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 38
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Meta-Ads-SMM-for-Optical
+- I need ongoing social media management and Meta Ads for my lens and frame shop, focused on generatin
+
+## F4715 Remote Sales Internship for Finance App
+- found: 2026-12-11 14:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Sales, Marketing, Customer Service, Sales Promotion, HR Sales, Sales Account Management
+- url: https://www.freelancer.com/projects/sales/Remote-Sales-Internship-for-Finance
+- I am offering a 2-month remote, work-from-home Sales Internship for candidates based in India. You w
+
+## F4714 CNC VTL Programming for Round Casting
+- found: 2026-12-11 14:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: CAD/CAM, Solidworks, Manufacturing Design, Product Design, Assembly
+- url: https://www.freelancer.com/projects/solidworks/CNC-VTL-Programming-for-Round
+- I need a CNC VTL machine programmed for machining a round casting. Requirements: - Operations: Fac
+
+## F4713 Recreate Luxury Print-Ready User Manual
+- found: 2026-12-11 14:31 | USD 50.0-150.0 fixed | bids: 110
+- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Luxury-Print-Ready-User
+- Recreate Existing 8-Page Luxury User Manual – Adobe Illustrator / InDesign – Print Ready I am looki
+
+## F4712 Expo Hostess for CDX Stand
+- found: 2026-12-11 14:31 | EUR 12.0-18.0 hourly | bids: 1
+- skills: Public Relations, Customer Service, Lead Generation, Event Management
+- url: https://www.freelancer.com/projects/event-management/Expo-Hostess-for-CDX-Stand
+- I need a friendly, professional host or hostess to support my stand at the CDX Canadian Dairy Expo i
+
+## F4711 HOT STAR Extract PDF Policies into Excel
+- found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-PDF-Policies-into-Excel
+- I need policy information extracted from PDF files and accurately matched to the corresponding recor
+
+## F4710 Scale US & UK Jewellery Sales
+- found: 2026-12-11 14:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Scale-Jewellery-Sales
+- I need support managing and improving paid advertising for my jewellery brand in the US and UK. We h
 
 ## F4709 STAR Long-Term Meesho Jewellery Listings
 - found: 2026-12-11 13:31 | INR 1500.0-12500.0 fixed | bids: 9
@@ -5586,93 +5634,3 @@ updated: 2026-12-11 13:31 Istanbul
 - skills: Data Science, Computer Science, Web Development, Blender, AI Agents, AI Integration
 - url: https://www.freelancer.com/projects/blender/Modern-Websites-Google-Visibility
 - - We help small businesses and trades (craftsmen, local services) get more inquiries online - Websit
-
-## F3778 Natural Portrait Photo Retouching - 08/12/2026 04:52 EST
-- found: 2026-12-08 14:02 | USD 250.0-750.0 fixed | bids: 47
-- skills: Graphic Design, Photo Editing, Photoshop Design, Visual Arts, Photo Retouching, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Photo-Retouching-EST-40856216
-- I need portraits or headshots edited to improve lighting, colors, and skin while maintaining a natur
-
-## F3777 Retail Sales Assistant for Calendars and Diaries Store
-- found: 2026-12-08 14:02 | AUD 25.0-50.0 hourly | bids: 4
-- skills: Sales, Inventory Management, Customer Service, Time Management, Visual Merchandising, Retail Sales
-- url: https://www.freelancer.com/projects/retail-sales/Retail-Sales-Assistant-for-Calendars
-- I'm seeking a sales assistant for our calendars and diaries retail store at Westfield Chermside. Ke
-
-## F3776 Adult Fantasy Adventure Story
-- found: 2026-12-08 14:02 | USD 15.0-25.0 hourly | bids: 24
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/worldbuilding/Adult-Fantasy-Adventure-Story
-- I need an engaging fantasy or adventure story written for adult readers, centered on a battle agains
-
-## F3775 Organize Business Records Remotely
-- found: 2026-12-08 14:02 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Internet Research, Organization Design, Administrative Support, Data Management
-- url: https://www.freelancer.com/projects/administrative-support/Organize-Business-Records-Remotely
-- I need work-from-home administrative support focused on organizing business records such as invoices
-
-## F3774 Email Campaigns and Event Collateral
-- found: 2026-12-08 14:02 | INR 37500.0-75000.0 fixed | bids: 9
-- skills: Graphic Design, Internet Marketing, Research, Marketing, Leads, Email Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Email-Campaigns-Event-Collateral
-- We’re Hiring | Specialist - Marketing(Digital & Physical) (Pune) Looking for a 2+ year B2B marketing
-
-## F3773 Type PDF Text Into Word
-- found: 2026-12-08 14:02 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Type-PDF-Text-Into-Word
-- I need clear, easy-to-read plain text from a PDF typed into a Microsoft Word document. Please preser
-
-## F3772 Magazine Redesign in Adobe Illustrator
-- found: 2026-12-08 14:02 | USD 30.0-250.0 fixed | bids: 138
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/adobe-illustrator/Magazine-Redesign-Adobe-Illustrator
-- I need a magazine designed using Adobe Illustrator, with a reference and previous file source availa
-
-## F3771 Acquire SME Financial Services Clients
-- found: 2026-12-08 14:02 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Sales, Insurance, Market Research, Account Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Acquire-SME-Financial-Services-Clients
-- I need a relationship manager to identify, approach, and bring in new small and medium-sized busines
-
-## F3770 PDF Text Typed Into Word
-- found: 2026-12-08 14:02 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Text-Typed-Into-Word-40856305
-- I need the text from a PDF typed into a Microsoft Word document exactly as shown. The PDF mainly con
-
-## F3769 STAR Part-Time Document Typing Support
-- found: 2026-12-08 14:02 | INR 37500.0-75000.0 fixed | bids: 12
-- skills: Data Entry, Excel, Word, Copy Typing, Microsoft Office, Typing
-- url: https://www.freelancer.com/projects/typing/Part-Time-Document-Typing-Support
-- I need support with part-time data entry or office work, with a focus on typing and formatting docum
-
-## F3768 Tax Consultant Supervisor
-- found: 2026-12-08 14:02 | USD 100000.0-? fixed | bids: 1
-- skills: Accounting, Finance, Tax, Research Writing, Tax Law, Tax Compliance
-- url: https://www.freelancer.com/projects/tax-compliance/Tax-Consultant-Supervisor
-- Manage end-to-end tax operations, including tax bookkeeping, manual tax calculations, system-based t
-
-## F3767 Poland LLC Email Database Creation
-- found: 2026-12-08 14:02 | USD 10.0-30.0 fixed | bids: 27
-- skills: Data Processing, Data Entry, Web Scraping, Web Search, Data Mining, Database Development
-- url: https://www.freelancer.com/projects/data-extraction/Poland-LLC-Email-Database-Creation
-- I am commissioning the creation of a database of limited liability companies in Poland. The databas
-
-## F3766 STAR Excel Product Data Entry
-- found: 2026-12-08 14:02 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Processing, Data Entry, Excel, Typing, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Product-Data-Entry-40856254
-- I need product, inventory, or service information added accurately into an existing Excel or Google 
-
-## F3765 Teach C4 Architecture Design in Miro
-- found: 2026-12-08 14:02 | EUR 8.0-30.0 fixed | bids: 33
-- skills: Java, UML Design, User Interface / IA, Software Architecture, SAP, Enterprise Architecture
-- url: https://www.freelancer.com/projects/enterprise-architecture/Teach-Architecture-Design-Miro
-- Hi, I'm looking for hands-on training in software architecture using the C4 Model and Miro, from fu
-
-## F3764 Bangladesh Land Records Investigation
-- found: 2026-12-08 14:02 | GBP 750.0-1500.0 fixed | bids: 4
-- skills: Data Entry, Research, Report Writing, Legal Research, Property Checks
-- url: https://www.freelancer.com/projects/research/Bangladesh-Land-Records-Investigation
-- Bangladesh Land Records Investigation Specialist — On-Site Research, Habiganj Project Type: Fixed P
