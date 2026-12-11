@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 16:31 Istanbul
+updated: 2026-12-11 17:32 Istanbul
+
+## F4767 Pre-Employment Vetting in Concord
+- found: 2026-12-11 17:32 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Pre-Employment-Vetting-Concord
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F4766 Organización de Meta Business Manager
+- found: 2026-12-11 17:32 | USD 15.0-25.0 hourly | bids: 29
+- skills: Advertising, Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/facebook-ads/Organizaci-Meta-Business-Manager
+- Necesito organizar mi Administrador Comercial de Meta para anunciar un solo negocio o marca. El tra
+
+## F4765 Proofread Hospitality Research Article
+- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Research, Proofreading, Editing, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Proofread-Hospitality-Research-Article
+- I need a hospitality research article proofread in American English. Please focus strictly on correc
+
+## F4764 Convert PDFs to Editable Word
+- found: 2026-12-11 17:32 | USD 10.0-30.0 fixed | bids: 23
+- skills: Data Entry, Proofreading, PDF, Word, Microsoft Office, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDFs-Editable-Word-40861668
+- I need text-based PDFs with selectable text converted into clean, fully editable Microsoft Word (.do
+
+## F4763 International Sales Closer Needed -- 2
+- found: 2026-12-11 17:32 | USD 150.0-200.0 fixed | bids: 1
+- skills: Internet Marketing, Research, Sales, Market Research, Sales Promotion, Account Management
+- url: https://www.freelancer.com/projects/account-management/International-Sales-Closer-Needed
+- Sales Closer – International Clients We are looking for an experienced and results-driven Sales Clo
+
+## F4762 PDF to Word Formatting
+- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Proofreading, Editing, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Formatting-40861701
+- I need a clear printed-text PDF typed into an editable Microsoft Word document. The Word file should
+
+## F4761 Catch Up My Bookkeeping
+- found: 2026-12-11 17:32 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Planning
+- url: https://www.freelancer.com/projects/financial-analysis/Catch-Bookkeeping-40861706
+- I need help bringing my bookkeeping up to date. Please organize and accurately enter my outstanding 
+
+## F4760 Microsoft 365 Account Recovery
+- found: 2026-12-11 17:32 | USD 250.0-750.0 fixed | bids: 20
+- skills: Microsoft Access, Customer Service, Microsoft Office, Account Management, Microsoft 365
+- url: https://www.freelancer.com/projects/microsoft-365/Microsoft-Account-Recovery-40861711
+- I need assistance to regain access to my work/school Microsoft 365 account. I can access the linked 
+
+## F4759 Improve Website Page Content
+- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Copywriting, Proofreading, Editing, Content Writing, Content Strategy, Content Creation
+- url: https://www.freelancer.com/projects/content-writing/Improve-Website-Page-Content
+- I need existing website page content reviewed and improved for clarity, readability, grammar, and ov
+
+## F4758 Farmer-Friendly Bio Product Names
+- found: 2026-12-11 17:32 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Marketing, Branding, Advertising, Product Design, Creative Writing, Agronomy
+- url: https://www.freelancer.com/projects/branding/Farmer-Friendly-Bio-Product-Names
+- I need simple, farmer-friendly English names for a full range of bio-fertilizer and bio-input produc
+
+## F4757 Influencer Recruitment Specialist – US Market – Immediate Start
+- found: 2026-12-11 17:32 | CAD 30.0-250.0 fixed | bids: 6
+- skills: Advertising, Recruitment, Affiliate Marketing, Social Media Marketing, Brand Management, Account Management
+- url: https://www.freelancer.com/projects/influencer-marketing/Influencer-Recruitment-Specialist-Market
+- We are looking for an experienced Influencer recruitment specialist who can start immediately. **Im
+
+## F4756 STAR Excel Contact Data Entry Cleanup
+- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Data Integration
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Contact-Data-Entry-Cleanup
+- I need contact information transferred from existing files such as PDFs or spreadsheets into a clean
+
+## F4755 STAR Build Operational BI Dashboard
+- found: 2026-12-11 17:32 | INR 600.0-1000.0 fixed | bids: 14
+- skills: Data Processing, Excel, Business Intelligence, Data Analytics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/business-intelligence/Build-Operational-Dashboard
+- I need a working BI dashboard built from my existing Excel or CSV business data to monitor operation
+
+## F4754 Create and Promote Job Campaigns
+- found: 2026-12-11 17:32 | EUR 30.0-250.0 fixed | bids: 20
+- skills: Data Processing, Email Marketing, Digital Marketing, Content Marketing, Lead Generation, Administrative Support
+- url: https://www.freelancer.com/projects/content-marketing/Create-Promote-Job-Campaigns
+- I need job campaigns created, posted, and managed for technical and skilled roles. Each campaign can
+
+## F4753 STAR Google Sheets Rental Property Management & Partner Accounting System
+- found: 2026-12-11 17:32 | USD 80.0-100.0 fixed | bids: 63
+- skills: Accounting, Excel, Business Analysis, Database Administration, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Google-Sheets-Rental-Property-Management-40861725
+- Google Sheets Rental Property Management & Partner Accounting System --- Project Description I ne
+
+## F4752 Optimize Astrology App Monetization
+- found: 2026-12-11 17:32 | USD 250.0-750.0 fixed | bids: 12
+- skills: Product Management, Conversion Rate Optimization, Growth Hacking, Consumer Products, Business Strategy, Competitor Analysis
+- url: https://www.freelancer.com/projects/product-development/Optimize-Astrology-App-Monetization
+- Senior Product Strategist – Astrology App, Monetization & Conversion Optimization We are looking fo
+
+## F4751 Natural Light Photo Retouching
+- found: 2026-12-11 17:32 | USD 2.0-8.0 hourly | bids: 41
+- skills: Graphic Design, Photography, Photoshop, Illustrator, Photo Editing, Post-Production
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Light-Photo-Retouching
+- I need professional photo editing and post-production for images captured in a natural light studio.
+
+## F4750 HOT STAR Commission-based B2B Business Development (15%) for IoT, Automation & Robotics company – one person per region (Europe, USA, Middle East, etc.)
+- found: 2026-12-11 17:32 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Linkedin, Email Marketing, Technology Sales, Inside Sales, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/lead-generation/Commission-based-Business-Development-40861667
+- Smartimate Tech Solutions is an Indian engineering company that designs and builds IoT, industrial a
+
+## F4749 Commission-Based Sales Lead for Digital Marketing & Web Development Agency
+- found: 2026-12-11 17:32 | INR 1250.0-2500.0 hourly | bids: 5
+- skills: Internet Marketing, Sales, Facebook Marketing, Branding, Leads, Social Media Marketing
+- url: https://www.freelancer.com/projects/business-development/Commission-Based-Sales-Lead-for
+- About K.Mediahouse K.Mediahouse is a growing digital marketing, creative and technology agency help
+
+## F4748 2-3 Senior Cloud Engineers Required for IT Infrastructures and Operations
+- found: 2026-12-11 17:32 | USD 250.0-750.0 fixed | bids: 35
+- skills: Linux, Cloud Computing, Amazon Web Services, Windows Server, Google Cloud Platform, Amazon App Development
+- url: https://www.freelancer.com/projects/devops/Senior-Cloud-Engineers-for-Operations
+- We need 2-3 Experienced Cloud Engineers with 5 + years of related experience to take charge of our C
 
 ## F4747 Create Transfermarkt Player Profile
 - found: 2026-12-11 16:31 | EUR 30.0-250.0 fixed | bids: 25
@@ -5568,69 +5688,3 @@ updated: 2026-12-11 16:31 Istanbul
 - skills: Copywriting, Audio Services, Voice Talent, Content Writing, Audio Editing, Podcast Writing
 - url: https://www.freelancer.com/projects/podcast-writing/Create-BFSI-Podcast-Scripts
 - I need 20 engaging audio podcast scripts, each approximately 3 minutes long, to promote BFSI product
-
-## F3819 Persuasive Beauty Product Descriptions
-- found: 2026-12-08 17:02 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Sales, Marketing, Advertising, Product Descriptions, Creative Writing
-- url: https://www.freelancer.com/projects/seo-writing/Persuasive-Beauty-Product-Descriptions
-- I need English product descriptions for beauty and personal care items. Each description should use 
-
-## F3818 Home Lab Server Security Training
-- found: 2026-12-08 17:02 | USD 2.0-8.0 hourly | bids: 12
-- skills: Linux, Web Security, Computer Security, Windows Server, Risk Management, Internet Security
-- url: https://www.freelancer.com/projects/windows-server/Home-Lab-Server-Security-Training
-- I want to learn ethical hacking safely within my own computer or home lab, with a focus on finding a
-
-## F3817 Convert Handwritten Notes to PDF -- 2
-- found: 2026-12-08 17:02 | INR 1250.0-2500.0 hourly | bids: 11
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Content Writing
-- url: https://www.freelancer.com/projects/transcription/Convert-Handwritten-Notes-PDF-40856490
-- I need my handwritten notes transcribed into an exact typed copy, preserving the original wording, s
-
-## F3816 Jazz Christmas Show Promotion
-- found: 2026-12-08 17:02 | GBP 5.0-10.0 hourly | bids: 21
-- skills: Twitter, Facebook Marketing, Marketing, Advertising, Event Planning, Google Plus
-- url: https://www.freelancer.com/projects/event-management/Jazz-Christmas-Show-Promotion
-- I'm looking for someone to help promote and sell tickets for my Jazz Christmas show. Key tasks inc
-
-## F3815 Wikipedia Page Creation for Company
-- found: 2026-12-08 17:02 | USD 250.0-750.0 fixed | bids: 31
-- skills: Research, Technical Writing, Article Writing, WIKI, Wikipedia, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Page-Creation-for-Company-40856521
-- I'm seeking an experienced Wikipedia editor to create a company page. The goal is to comprehensively
-
-## F3814 Scrape Healthcare Executive Leads
-- found: 2026-12-08 17:02 | USD 8.0-15.0 hourly | bids: 40
-- skills: Data Processing, Data Entry, Web Scraping, Leads, Word, Data Mining
-- url: https://www.freelancer.com/projects/data-collection/Scrape-Healthcare-Executive-Leads
-- I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-size
-
-## F3813 Boost Local Google Reviews
-- found: 2026-12-08 17:02 | USD 10.0-30.0 fixed | bids: 27
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Email Marketing
-- url: https://www.freelancer.com/projects/google-ads/Boost-Local-Google-Reviews-40856485
-- I want to improve my shop’s Google presence by getting more genuine customer reviews, helping build 
-
-## F3812 GCP Data Migration Specialist
-- found: 2026-12-08 17:02 | INR 37500.0-75000.0 fixed | bids: 12
-- skills: Java, Big Data Sales, Hadoop, Map Reduce, Google Cloud Platform, ETL
-- url: https://www.freelancer.com/projects/google-cloud-platform/GCP-Data-Migration-Specialist-40856501
-- I need a Data Migration Specialist to support a critical data modernization program for a global con
-
-## F3811 Canadian SEO Training and Growth Expert
-- found: 2026-12-08 17:02 | CAD 30.0-250.0 fixed | bids: 54
-- skills: Internet Marketing, SEO, Link Building, Training, Marketing, Google Analytics
-- url: https://www.freelancer.com/projects/training/Canadian-SEO-Training-Growth-Expert
-- SEO Expert Required – Google Business Profile, Website SEO & Team Training We are looking for an ex
-
-## F3810 STAR SEC Filing Data Extraction Python Scripts
-- found: 2026-12-08 17:02 | USD 2.0-8.0 hourly | bids: 91
-- skills: Python, Web Scraping, Data Mining, R Programming Language, Data Extraction, API Development
-- url: https://www.freelancer.com/projects/web-scraping/SEC-Filing-Data-Extraction-Python
-- I am looking for someone to generate code that derives data tables from scraping SEC files of the US
-
-## F3809 STAR Scrape Targeted Job Title Leads
-- found: 2026-12-08 17:02 | EUR 30.0-250.0 fixed | bids: 60
-- skills: Data Entry, Excel, Web Scraping, Web Search, Data Mining, Google Maps API
-- url: https://www.freelancer.com/projects/data-scraping/Scrape-Targeted-Job-Title-Leads
-- Hi, I am looking for an experienced scraping & Excel specialist to build a clean, verified lead lis
