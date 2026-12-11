@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 06:31 Istanbul
+updated: 2026-12-11 07:31 Istanbul
+
+## F4609 Publish Travel Guest Posts
+- found: 2026-12-11 07:31 | USD 10.0-100.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Marketing, Website Management, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Publish-Travel-Guest-Posts
+- I need 10 guest posts published for a travel website. The posts should be placed on relevant, genuin
+
+## F4608 Civil Engineering Textbook
+- found: 2026-12-11 07:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Proofreading, Technical Writing, Editing, Civil Engineering, Research Writing, Mathematics
+- url: https://www.freelancer.com/projects/technical-writing/Civil-Engineering-Textbook
+- Professional Proofreader and Editor for Civil Engineering Textbook I am looking for a detail-orient
+
+## F4607 Beginner-Friendly Website Content Writing
+- found: 2026-12-11 07:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Website-Content
+- I need website or blog content that clearly informs and explains a topic for beginners learning it. 
+
+## F4606 IELTS Writing Practice Website
+- found: 2026-12-11 07:31 | INR 12500.0-37500.0 fixed | bids: 62
+- skills: Website Design, User Interface / IA, Web Development, Backend Development, Frontend Development, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/web-development/IELTS-Writing-Practice-Website
+- I need an IELTS practice website focused first on writing and speaking practice, designed primarily 
+
+## F4605 Engaging Social Media Post Writing
+- found: 2026-12-11 07:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Copywriting, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/copywriting/Engaging-Social-Media-Post-Writing
+- I need writing support for social media posts designed to increase likes, comments, and followers. T
+
+## F4604 Adult Beginner Tense Exercises
+- found: 2026-12-11 07:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Education & Tutoring, Teaching/Lecturing, Educational Research, Instructional Design, Language Tutoring, Writing Tutoring
+- url: https://www.freelancer.com/projects/teaching-lecturing/Adult-Beginner-Tense-Exercises
+- I need practice exercises with answers for adult beginners covering Present Tense, Past Tense, and F
+
+## F4603 Safe Long-Term Investment Guidance
+- found: 2026-12-11 07:31 | USD 15.0-25.0 hourly | bids: 5
+- skills: Risk Management, Financial Analysis, Investment Research, Financial Planning, Investment Management, Financial Consulting
+- url: https://www.freelancer.com/projects/financial-consulting/Safe-Long-Term-Investment-Guidance
+- I have money earned from my salary and want to understand how to invest it safely. My main goal is t
+
+## F4602 Facebook and Instagram Sales Boost
+- found: 2026-12-11 07:31 | CAD 30.0-250.0 fixed | bids: 43
+- skills: Graphic Design, Facebook Marketing, Analytics, Creative Writing, Social Media Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Sales-Boost-40860970
+- I run a small online business called Creative Spark, selling digital printable activity books and ed
+
+## F4601 Urgent Discussion Admin & Research Summary
+- found: 2026-12-11 07:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Data Entry, Research, Technical Writing, Report Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/administrative-support/Urgent-Discussion-Admin-Research-Summary
+- I need support with administrative and research tasks related to discussions. I will provide a list 
+
+## F4600 Rolex Factory Specification Verification Database
+- found: 2026-12-11 07:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Software Development, Database Development, Data Analysis, Data Integration, Data Architecture, Data Management
+- url: https://www.freelancer.com/projects/database-development/Rolex-Factory-Specification-Verification
+- Rolex Originality Verification Database Developer Needed Many sellers replace original dials, bezel
+
+## F4599 STAR Team Lunch Approval Automation
+- found: 2026-12-11 07:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Project Management, Data Entry, Microsoft Office, Documentation, Data Analysis, Database Management
+- url: https://www.freelancer.com/projects/power-automate/Team-Lunch-Approval-Automation
+- I need a Microsoft Forms and Power Automate workflow to manage team lunch requests from submission t
 
 ## F4598 Monetize Books With Amazon Sales
 - found: 2026-12-11 06:31 | USD 15.0-25.0 hourly | bids: 20
@@ -5682,33 +5748,3 @@ updated: 2026-12-11 06:31 Istanbul
 - skills: Audio Services, Music, Sound Design, Audio Production, Automation, Audio Engineering
 - url: https://www.freelancer.com/projects/audio-engineering/Music-Plugin-Automation
 - I need an automated question-and-answer solution for music production, focused initially on audio ef
-
-## F3651 Pattaya Hospital Project Verification
-- found: 2026-12-08 07:01 | USD 10.0-40.0 fixed | bids: 0
-- skills: Photography, Data Entry, PDF, Word, Geolocation, Communications
-- url: https://www.freelancer.com/projects/photography/Pattaya-Hospital-Project-Verification
-- 1- Task is to visit CSS Medical Co., Ltd. (Pattaya City Hospital Project), Pattaya City Hospital IA
-
-## F3650 Global Ride-Share App Growth
-- found: 2026-12-08 07:01 | USD 15.0-25.0 hourly | bids: 40
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Global-Ride-Share-App-Growth
-- I need a marketing growth strategy and execution plan for a global ride-share/taxi service, with the
-
-## F3649 STAR Shopify Product Uploads From Excel
-- found: 2026-12-08 07:01 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, eCommerce, Web Search, Inventory Management
-- url: https://www.freelancer.com/projects/product-management/Shopify-Product-Uploads-From-Excel
-- I need products uploaded and updated in my Shopify store using data from an Excel file. This will be
-
-## F3648 Growth Marketer & Promoter Needed for Global Mature & Senior Dating Website
-- found: 2026-12-08 07:01 | USD 30.0-125.0 fixed | bids: 25
-- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/digital-marketing/Growth-Marketer-Promoter-Needed-for
-- I am looking for an experienced, creative digital marketer or social media promoter to build awarene
-
-## F3647 Recruit US IT Contract Engineers
-- found: 2026-12-08 07:01 | USD 250.0-750.0 fixed | bids: 9
-- skills: Human Resources, Talent Acquisition, Interviewing, Workforce Management, Candidate Screening
-- url: https://www.freelancer.com/projects/cloud/Recruit-Contract-Engineers
-- I need support recruiting qualified US-based IT engineers for contract opportunities. The focus is o
