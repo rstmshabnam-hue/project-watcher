@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 19:31 Istanbul
+updated: 2026-12-11 20:31 Istanbul
+
+## F4804 Business Document Writing Support
+- found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Business-Document-Writing-Support
+- I need help writing or editing a business document or report and delivering it as a finished, polish
+
+## F4803 Organic Growth & SEO Expert Needed on a Monthly Basis (YouTube, Facebook & Instagram)
+- found: 2026-12-11 20:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Social Media Marketing, Instagram
+- url: https://www.freelancer.com/projects/youtube/Organic-Growth-SEO-Expert-Needed
+- Job Title: Social Media Growth & SEO Specialist Job Description: I am looking for an experienced o
+
+## F4802 The Silent Rain Poster Design
+- found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Poster Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/poster-design/The-Silent-Rain-Poster-Design
+- I need an original, professional movie poster for a fictional psychological thriller. The design sho
+
+## F4801 Convert Word to CDR for Diary
+- found: 2026-12-11 20:31 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Graphic Design, Illustrator, Editing, PDF, Adobe InDesign, Adobe Illustrator
+- url: https://www.freelancer.com/projects/coreldraw/Convert-Word-CDR-for-Diary
+- I need a Word document converted into a CorelDRAW (CDR) file. The output should be a print-ready des
+
+## F4800 Remote Recruitment Consultant for Ireland
+- found: 2026-12-11 20:31 | EUR 2.0-6.0 hourly | bids: 11
+- skills: Freelance, Human Resources, CRM, Recruitment, Time Management, Talent Acquisition
+- url: https://www.freelancer.com/projects/recruitment/Remote-Recruitment-Consultant-for
+- About the Role We are seeking a highly motivated, organised and professional Recruitment Consultant
+
+## F4799 Repair Outlook Inbox Space Error -- 2
+- found: 2026-12-11 20:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Windows Desktop, Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook, Technical Documentation
+- url: https://www.freelancer.com/projects/windows/Repair-Outlook-Inbox-Space-Error
+- PLEASE VIEW SCREEN SHOT: I need someone who can quickly get my Outlook desktop app on Windows workin
+
+## F4798 Leadership Outreach Campaign Management
+- found: 2026-12-11 20:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Internet Marketing, Sales, Marketing, CRM, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/lead-generation/Leadership-Outreach-Campaign-Management
+- I need a three-month lead-generation outreach campaign for xpertus.com, focused primarily on prospec
+
+## F4797 Campaña de Reseñas para Google
+- found: 2026-12-11 20:31 | USD 30.0-250.0 fixed | bids: 13
+- skills: SEO, Marketing, Market Research, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/marketing/Campa-Rese-para-Google
+- Necesito diseñar e implementar una campaña piloto para aumentar las reseñas auténticas en Google de 
+
+## F4796 Build Yalo B2B Marketplace Platform
+- found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 74
+- skills: UX / User Experience, MVP Development
+- url: https://www.freelancer.com/projects/mvp-development/Build-Yalo-Marketplace-Platform
+- # Development of Yalo Wholesale – Multi-Vendor B2B Marketplace ## Project Description I am looking
+
+## F4795 Indian Participants for AI Photo Study
+- found: 2026-12-11 20:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Photography, Photoshop, Illustration, Photo Editing, Data Collection, Facial Recognition
+- url: https://www.freelancer.com/projects/ai-research/Indian-Participants-for-Photo-Study
+- Indian Participants Required for AI Photo Research Tournament We are looking for Indian participant
+
+## F4794 STAR Classify 2025 Tax Expenses
+- found: 2026-12-11 20:31 | USD 30.0-250.0 fixed | bids: 25
+- skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Services Tax
+- url: https://www.freelancer.com/projects/accounting/Classify-Tax-Expenses
+- I need a complete, confidential review and classification of my 2025 financial transactions for tax 
 
 ## F4793 STAR Match Website to Image Mockup
 - found: 2026-12-11 19:31 | INR 600.0-1500.0 fixed | bids: 53
@@ -5604,81 +5670,3 @@ updated: 2026-12-11 19:31 Istanbul
 - skills: Excel, Web Scraping, Web Search, Data Mining, Scrapy, Data Scraping
 - url: https://www.freelancer.com/projects/data-scraping/Scrape-Local-Electrical-Inspectors
 - I need a directory of electrical inspection businesses collected for one specific city or town. For 
-
-## F3859 Gain 80K US Instagram Followers
-- found: 2026-12-08 20:02 | USD 10.0-30.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Gain-Instagram-Followers-40856714
-- I need to grow my Instagram account by 80,000 followers, with the audience mainly coming from the Un
-
-## F3858 Grow GH Generation Marketplace
-- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 73
-- skills: JavaScript, Internet Marketing, Marketing, PostgreSQL, Typescript, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Grow-Generation-Marketplace
-- I need support growing GH Generation, https://ghgeneration.com, an online platform connecting busine
-
-## F3857 I am looking for mechanical engineer
-- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 82
-- skills: CAD/CAM, Mechanical Engineering, Manufacturing Design, Product Design, Engineering Drawing, Technical Documentation
-- url: https://www.freelancer.com/projects/risk-assessment/looking-for-mechanical-engineer
-- I need to improve an existing product or machine so it is safer, easier to use, and simpler or less 
-
-## F3856 STAR Set Up USA Payment Links and accept payment from Amex.american express
-- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 121
-- skills: eCommerce, Payment Gateway Integration, API Integration, Payment Consulting, Payment Processing
-- url: https://www.freelancer.com/projects/payment-gateway-integration/Set-USA-Payment-Links-accept
-- I need a practical solution for generating payment links to receive payments from customers in the U
-
-## F3855 IA Name: Don Carlos Doctors Hospital IA Address: E. Aguinaldo St. Poblacion Sur, Don Carlos, 8712 Bukidnon, Philippines
-- found: 2026-12-08 20:02 | USD 10.0-45.0 fixed | bids: 0
-- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Geolocation
-- url: https://www.freelancer.com/projects/photography/Name-Don-Carlos-Doctors-Hospital
-- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
-
-## F3854 Urgent Drone Roof Condition Photography in Harpenden, Herts
-- found: 2026-12-08 20:02 | GBP 20.0-250.0 fixed | bids: 4
-- skills: Photography, Roofing, Drone Piloting
-- url: https://www.freelancer.com/projects/drone-piloting/Urgent-Drone-Roof-Condition-Photography
-- Location: Harpenden, Hertfordshire. I need clear drone photographs of a commercial building roof for
-
-## F3853 Recover Disabled Facebook and Instagram Accounts -- 2
-- found: 2026-12-08 20:02 | USD 30.0-250.0 fixed | bids: 13
-- skills: Facebook Marketing, Social Media Marketing, Customer Service, Digital Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-marketing/Recover-Disabled-Facebook-Instagram
-- Please read carefully befor bid to avoid waste your and my time........ My personal Facebook and In
-
-## F3852 STAR SAP S/4 Supplier Data Cleansing
-- found: 2026-12-08 20:02 | GBP 18.0-36.0 hourly | bids: 22
-- skills: Data Processing, Accounting, Excel, SAP, Database Administration, Data Cleansing
-- url: https://www.freelancer.com/projects/sap/SAP-Supplier-Data-Cleansing
-- I need supplier master records cleaned and prepared for an SAP S/4 data conversion. The work should 
-
-## F3851 Scrape Healthcare Executive Leads -- 2
-- found: 2026-12-08 20:02 | USD 8.0-15.0 hourly | bids: 28
-- skills: Data Processing, Data Entry, Web Scraping, Leads, Word, Data Mining
-- url: https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads
-- I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-size
-
-## F3850 Scrape Healthcare Executive Leads -- 3
-- found: 2026-12-08 20:02 | USD 8.0-15.0 hourly | bids: 27
-- skills: Data Processing, Data Entry, Web Scraping, Leads, Word, Data Mining
-- url: https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads-40856735
-- I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-size
-
-## F3849 Blog Commenting for Brand Awareness
-- found: 2026-12-08 20:02 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Internet Marketing, SEO, Data Entry, Link Building, Content Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/content-writing/Blog-Commenting-for-Brand-Awareness
-- I need help with simple off-page SEO through genuine blog commenting to build awareness for my brand
-
-## F3848 STAR Templatization Demo for Sales Sheets
-- found: 2026-12-08 20:02 | USD 250.0-750.0 fixed | bids: 125
-- skills: Website Design, Graphic Design, Excel, Branding, HTML, Marketing Strategy
-- url: https://www.freelancer.com/projects/sales-management/Templatization-Demo-for-Sales-Sheets
-- I'm looking for an experienced Canva consultant to provide a demo on creating reusable Canva templat
-
-## F3847 Build Industrial AI IoT Intelligence Platform
-- found: 2026-12-08 20:02 | USD 10.0-30.0 fixed | bids: 41
-- skills: Java, Verilog / VHDL, Microcontroller, PCB Layout, Full Stack Development, Computer Vision
-- url: https://www.freelancer.com/projects/computer-vision/Build-Industrial-IoT-Intelligence
-- Industrial AI Vision & IoT Intelligence Platform Project Type: Enterprise-Grade AI, Computer Vision
