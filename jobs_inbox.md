@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 12:01 Istanbul
+updated: 2026-12-11 14:01 Istanbul
+
+## J852 Stratejik & Dijital Pazarlama Müdürü (Asian side)
+- Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
+- url: https://www.linkedin.com/jobs/view/4499144112
+
+## J851 Dijital Pazarlama Yöneticisi (Asian side)
+- CarrefourSA | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
+- url: https://www.linkedin.com/jobs/view/4499148192
+
+## J850 Oluklu Mukavva Satış ve Pazarlama Uzmanı
+- Elif Ambalaj Sanayi ve Ticaret Anonim Şirketi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
+- url: https://www.linkedin.com/jobs/view/4499139574
+
+## J849 Commodity Trader and Administrator
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
+- url: https://www.linkedin.com/jobs/view/4498738925
+
+## J848 Kurumsal İş Geliştirme ve İş Ortaklıkları Yöneticisi
+- elab Laboratories | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
+- url: https://www.linkedin.com/jobs/view/4499147102
 
 ## J847 Business Development Manager
 - Bayramoğlu Industrial Steel | BASTEEL | Bursa, Türkiye | LinkedIn remote | found 2026-12-11 12:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-11 12:01 Istanbul
 ## J553 E-ticaret Uzman Yardımcı (Asian side)
 - isaleti.com | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
 - url: https://www.linkedin.com/jobs/view/4497736632
-
-## J552 Business Development Emerging Markets
-- Viatris | Greater Istanbul | LinkedIn | found 2026-12-06 13:01
-- url: https://www.linkedin.com/jobs/view/4466348027
-
-## J551 Satış ve İş Geliştirme Uzmanı – Profesyonel Temizlik Ekipmanları
-- Ofis Tedarik Kurumsal Kırtasiye, Temizlik, Gıda ve Bilgisayar Sarf Malzemeleri Tic. Ltd. Şti. | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
-- url: https://www.linkedin.com/jobs/view/4496168799
-
-## J550 CEO
-- A Crawford Mosley High School | Istanbul, Türkiye | LinkedIn | found 2026-12-06 11:01
-- url: https://www.linkedin.com/jobs/view/4496192731
-
-## J549 Business Development Manager
-- Kidde Global Solutions | İzmit, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-06 09:01
-- url: https://www.linkedin.com/jobs/view/4481001595
-
-## J548 Import Specialist -Sales Operation Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 09:01
-- url: https://www.linkedin.com/jobs/view/4498934299

@@ -1021,62 +1021,17 @@
 "li:4501303916": 1796979681,
 "li:4501331389": 1796979681,
 "li:4501326498": 1796979681,
-"li:4496452455": 1796979681
+"li:4496452455": 1796979681,
+"li:4499147102": 1796986877,
+"li:4498738925": 1796986877,
+"li:4499139574": 1796986877,
+"li:4499148192": 1796986877,
+"li:4499144112": 1796986877
 },
-"counter": 847,
-"last_run": 1796979681.2609541,
+"counter": 852,
+"last_run": 1796986877.7598739,
 "initialized": true,
 "sent": [
-{
-"num": "J548",
-"title": "Import Specialist -Sales Operation Specialist",
-"company": "Bosforo Mühendislik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498934299",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796536877,
-"asian": false
-},
-{
-"num": "J549",
-"title": "Business Development Manager",
-"company": "Kidde Global Solutions",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4481001595",
-"location": "İzmit, Kocaeli, Türkiye",
-"t": 1796536877,
-"asian": false
-},
-{
-"num": "J550",
-"title": "CEO",
-"company": "A Crawford Mosley High School",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496192731",
-"location": "Istanbul, Türkiye",
-"t": 1796544074,
-"asian": false
-},
-{
-"num": "J551",
-"title": "Satış ve İş Geliştirme Uzmanı – Profesyonel Temizlik Ekipmanları",
-"company": "Ofis Tedarik Kurumsal Kırtasiye, Temizlik, Gıda ve Bilgisayar Sarf Malzemeleri Tic. Ltd. Şti.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496168799",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1796551285,
-"asian": false
-},
-{
-"num": "J552",
-"title": "Business Development Emerging Markets",
-"company": "Viatris",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4466348027",
-"location": "Greater Istanbul",
-"t": 1796551285,
-"asian": false
-},
 {
 "num": "J553",
 "title": "E-ticaret Uzman Yardımcı",
@@ -4026,6 +3981,56 @@
 "location": "Bursa, Türkiye",
 "t": 1796979681,
 "asian": false
+},
+{
+"num": "J848",
+"title": "Kurumsal İş Geliştirme ve İş Ortaklıkları Yöneticisi",
+"company": "elab Laboratories",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499147102",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796986877,
+"asian": false
+},
+{
+"num": "J849",
+"title": "Commodity Trader and Administrator",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498738925",
+"location": "Istanbul, Türkiye",
+"t": 1796986877,
+"asian": false
+},
+{
+"num": "J850",
+"title": "Oluklu Mukavva Satış ve Pazarlama Uzmanı",
+"company": "Elif Ambalaj Sanayi ve Ticaret Anonim Şirketi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499139574",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796986877,
+"asian": false
+},
+{
+"num": "J851",
+"title": "Dijital Pazarlama Yöneticisi",
+"company": "CarrefourSA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499148192",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1796986877,
+"asian": true
+},
+{
+"num": "J852",
+"title": "Stratejik & Dijital Pazarlama Müdürü",
+"company": "Adecco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499144112",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796986877,
+"asian": true
 }
 ]
 }
