@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 12:31 Istanbul
+updated: 2026-12-11 13:31 Istanbul
+
+## F4709 STAR Long-Term Meesho Jewellery Listings
+- found: 2026-12-11 13:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Copywriting, Data Entry, Excel, Product Descriptions, Photo Editing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Long-Term-Meesho-Jewellery-Listings
+- I need regular, long-term product listing support across multiple Meesho accounts for artificial jew
+
+## F4708 STAR E-commerce Site Content Proofreading
+- found: 2026-12-11 13:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Copywriting, Proofreading, Editing, Content Writing, Content Strategy, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/commerce-Site-Content-Proofreading
+- I'm seeking a detail-oriented proofreader to refine the landing pages of my e-commerce website. The 
+
+## F4707 JioMart Beauty Product Content Writer
+- found: 2026-12-11 13:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Copywriting, Branding, Advertising, Article Writing, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/JioMart-Beauty-Product-Content-Writer
+- I need clear, engaging product descriptions for beauty, health, and personal care products listed on
+
+## F4706 Luxury SEO Blog Writer
+- found: 2026-12-11 13:31 | USD 8.0-15.0 hourly | bids: 38
+- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/blog-writing/Luxury-SEO-Blog-Writer
+- I need professionally written English SEO blog articles for US lifestyle and luxury brands, with a f
+
+## F4705 Mentor_MATLAB Embedded Design
+- found: 2026-12-11 13:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Electronics, Matlab and Mathematica, Verilog / VHDL, Microcontroller, Embedded Systems, MATLAB
+- url: https://www.freelancer.com/projects/matlab/Mentor-MATLAB-Embedded-Design
+- ​I am looking for a 1-on-1 mentor or tutor to learn real-time embedded firmware development using MA
+
+## F4704 Meta Ads Manager for DSC Leads
+- found: 2026-12-11 13:31 | INR 600.0-1500.0 fixed | bids: 25
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Manager-for-DSC
+- I need ongoing management of our Facebook and Instagram presence, with a strong focus on generating 
+
+## F4703 STAR Follow Business Procedure Accurately
+- found: 2026-12-11 13:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Project Management, Business Analysis, Compliance, Documentation, Training Development, Business Consulting
+- url: https://www.freelancer.com/projects/business-analysis/Follow-Business-Procedure-Accurately
+- I need assistance following an existing work or business procedure accurately. Please review the pro
+
+## F4702 Remote Finance Job Application Assistance
+- found: 2026-12-11 13:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Accounting, Financial Research, Finance, Recruitment, Financial Analysis, Financial Planning
+- url: https://www.freelancer.com/projects/financial-consulting/Remote-Finance-Job-Application
+- I'm seeking a proactive freelancer to help find and apply for suitable remote or hybrid finance jobs
+
+## F4701 Professional Job Application Bio
+- found: 2026-12-11 13:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Professional-Job-Application-Bio
+- I need a polished professional introduction or bio for a job application that highlights my strong c
+
+## F4700 Promotional Posters and Social Media Cards
+- found: 2026-12-11 13:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Graphic Design, Banner Design, Photoshop, Advertisement Design, Poster Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Promotional-Posters-Social-Media-Cards
+- I need eye-catching poster and advertisement card designs to promote a food, beauty, fashion, or ret
+
+## F4699 STAR Day Trading Chart Analysis Lessons
+- found: 2026-12-11 13:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Excel, Statistics, Mathematics, Risk Management, Financial Analysis, Investment Research
+- url: https://www.freelancer.com/projects/financial-analysis/Day-Trading-Chart-Analysis-Lessons
+- I want to improve my ability to read candlesticks and study day-trading charts so I can better asses
+
+## F4698 Entry level blog writer and content writers needed
+- found: 2026-12-11 13:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Copywriting, Proofreading, Editing, Article Writing, Email Marketing, Creative Writing
+- url: https://www.freelancer.com/projects/email-marketing/Entry-level-blog-writer-content
+- I need an entry-level content writer to create email newsletters focused on business and marketing. 
+
+## F4697 Entry level content writer and blog writers needed
+- found: 2026-12-11 13:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40861454
+- I need entry-level content and blog writers to create articles for news, lifestyle, and general-inte
+
+## F4696 STAR UK WhatsApp Lead Generation Database
+- found: 2026-12-11 13:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Data Entry, Research, Web Scraping, Leads, Web Search, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/WhatsApp-Lead-Generation-Database
+- B2B Lead Generation – 5,000 UK Service-Based Businesses (WhatsApp Numbers Required) I am looking fo
 
 ## F4695 Childcare for 5-Year-Old Girl
 - found: 2026-12-11 12:31 | INR 600.0-1500.0 fixed | bids: 1
@@ -5592,171 +5676,3 @@ updated: 2026-12-11 12:31 Istanbul
 - skills: Data Entry, Research, Report Writing, Legal Research, Property Checks
 - url: https://www.freelancer.com/projects/research/Bangladesh-Land-Records-Investigation
 - Bangladesh Land Records Investigation Specialist — On-Site Research, Habiganj Project Type: Fixed P
-
-## F3763 Academic Research Assistant
-- found: 2026-12-08 13:03 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Data Entry, Research, Technical Writing, Report Writing, Research Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-research/Academic-Research-Assistant
-- I need daily assistance in summarizing and sorting research notes. Key Tasks: - Summarizing and so
-
-## F3762 Indian Beauty & Fashion Article Writer
-- found: 2026-12-08 13:03 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Indian-Beauty-Fashion-Article-Writer
-- I need engaging articles to promote Indian beauty and fashion products to women looking for everyday
-
-## F3761 NGO Website Content Writer Needed -- 2
-- found: 2026-12-08 13:03 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/NGO-Website-Content-Writer-Needed
-- Website developer needed I am looking for an experienced freelance content writer to write professi
-
-## F3760 Defensive Server Security Practice Lab
-- found: 2026-12-08 13:03 | USD 2.0-8.0 hourly | bids: 4
-- skills: Web Security, Computer Security, Network Administration, Internet Security, Penetration Testing, Server
-- url: https://www.freelancer.com/projects/security/Defensive-Server-Security-Practice-Lab
-- i want to learn how to access servers without authorization from an external machine
-
-## F3759 PDFs to Editable Word
-- found: 2026-12-08 13:03 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Editing, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/PDFs-Editable-Word-40856192
-- I need text-only PDF documents converted into editable Microsoft Word files. Please preserve the hea
-
-## F3758 Convert Scanned PDF to Word -- 2
-- found: 2026-12-08 13:03 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Proofreading, Editing, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40856196
-- I need scanned PDF pages or photos of documents converted into a clean, editable Microsoft Word file
-
-## F3757 STAR Purchase Me a Australian Steam Gift Card in exchange for USD -- 2
-- found: 2026-12-08 13:03 | USD 47.0-48.0 fixed | bids: 8
-- skills: Customer Support, Virtual Assistant, Freelancer API, Shopping, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/customer-support/Purchase-Australian-Steam-Gift-Card
-- I need a 65 AUD Steam digital gift card that is valid for the Australia Steam store. You may purchas
-
-## F3756 Transform Project Plan into Approval Deck
-- found: 2026-12-08 13:03 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Graphic Design, Powerpoint, Adobe InDesign, Presentations, Prezi, Adobe Illustrator
-- url: https://www.freelancer.com/projects/visual-design/Transform-Project-Plan-into-Approval
-- I need to transform an existing PowerPoint into a polished, persuasive presentation that helps secur
-
-## F3755 Flipkart Meesho Fashion Promotion Articles
-- found: 2026-12-08 13:03 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Copywriting, Article Writing, Creative Writing, Content Writing, Digital Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Flipkart-Meesho-Fashion-Promotion
-- I need engaging product promotion articles for Flipkart and Meesho fashion and beauty products. The 
-
-## F3754 Hand-Painted Black Pumpkin Graphics
-- found: 2026-12-08 13:03 | SGD 12.0-30.0 fixed | bids: 0
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Painting
-- url: https://www.freelancer.com/projects/2d-drawing/Hand-Painted-Black-Pumpkin-Graphics
-- I need two foam pumpkins hand-painted with different graphic images, using black paint only. The gra
-
-## F3753 STAR Email Deliverability Specialist – SPF, DKIM, DMARC & Inbox Placement
-- found: 2026-12-08 13:03 | USD 2.0-8.0 hourly | bids: 31
-- skills: Technical Support, DNS, Amazon Web Services, Email Marketing, Network Administration, Email Handling
-- url: https://www.freelancer.com/projects/email-marketing/Email-Deliverability-Specialist-SPF-DKIM
-- We are looking for an experienced Email Deliverability Specialist to independently audit our existin
-
-## F3752 Convert Handwritten Notes to Text
-- found: 2026-12-08 13:03 | INR 1250.0-2500.0 hourly | bids: 4
-- skills: Data Processing, Data Entry, Proofreading, Editing, Transcription, Word
-- url: https://www.freelancer.com/projects/document-checking/Convert-Handwritten-Notes-Text
-- I need my handwritten notes transcribed into a plain text document. Please turn them into one contin
-
-## F3751 Hotmart Product Setup Assistance -- 2
-- found: 2026-12-08 13:03 | USD 10.0-30.0 fixed | bids: 29
-- skills: SEO, eCommerce, Product Management, Social Media Marketing, Digital Marketing, Content Creation
-- url: https://www.freelancer.com/projects/ecommerce/Hotmart-Product-Setup-Assistance-40856231
-- Adding Product on Hotmart help. I want to add English Course for Mexican online. I want to generate 
-
-## F3750 Colourful Artwork Catalogue Design
-- found: 2026-12-08 13:03 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Digital Design, Print Design
-- url: https://www.freelancer.com/projects/print-design/Colourful-Artwork-Catalogue-Design
-- I need a colourful and artistic product catalogue or brochure designed for my original hand-drawn ar
-
-## F3749 Find Strategic Investors for Early-Stage Business
-- found: 2026-12-08 13:03 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Financial Analysis, Investment Research, Business Strategy, Lead Generation, Market Analysis, Data Management
-- url: https://www.freelancer.com/projects/lead-generation/Find-Strategic-Investors-for-Early
-- I need support identifying potential private equity investors or strategic business partners for an 
-
-## F3748 Industrial UHF RFID Carrier Board Design (PCB DESIGN)
-- found: 2026-12-08 13:03 | INR 75000.0-150000.0 fixed | bids: 5
-- skills: Electronics, PCB Layout, Circuit Design, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/embedded-systems/Industrial-UHF-RFID-Carrier-Board
-- PCB Design Brief Peripherals SOM-Based Industrial UHF RFID Reader Platform We intend to develop 
-
-## F3747 Hindi Ghost Horror Scripts
-- found: 2026-12-08 13:03 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Audio Services, Fiction, Voice Talent, Screenwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Hindi-Ghost-Horror-Scripts
-- I need original 350–400 word Hindi horror scripts for my YouTube channel, written in simple, natural
-
-## F3746 Google Ads for Local Enquiries
-- found: 2026-12-08 13:03 | AUD 40.0-50.0 fixed | bids: 71
-- skills: Internet Marketing, SEO, Google Adwords, Marketing, Advertising, Analytics
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Local-Enquiries
-- I need 2 Google Ads suburb campaign set up and managed to generate more phone calls or enquiries f
-
-## F3745 SEO Content for Service Pages
-- found: 2026-12-08 13:03 | INR 12500.0-37500.0 fixed | bids: 49
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/SEO-Content-for-Service-Pages
-- I need clear, well-written, search-friendly content for service or product pages. The main goal is t
-
-## F3744 SEO, AEO & GEO Growth Consultant
-- found: 2026-12-08 13:03 | INR 1500.0-12500.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/lead-generation/SEO-AEO-GEO-Growth-Consultant
-- I need a senior, highly experienced SEO, AEO and GEO consultant to guide my in-house SEO team for a 
-
-## F3743 Hindi Horror Scripts for YouTube
-- found: 2026-12-08 13:03 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Audio Services, Proofreading, Ghostwriting, Fiction, Voice Talent, Screenwriting
-- url: https://www.freelancer.com/projects/content-writing/Hindi-Horror-Scripts-for-YouTube
-- I need original Hindi horror story scripts for my YouTube channel, written in simple, natural Hindi 
-
-## F3742 Chicken Shop Packaging & Promo Design
-- found: 2026-12-08 13:03 | USD 10.0-30.0 fixed | bids: 70
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Chicken-Shop-Packaging-Promo-Design
-- I need coordinated designs for my chicken shop: a 10 x 10 cm packaging sticker, an A5 marketing flye
-
-## F3741 Mandatory AI Disclosure for Contests
-- found: 2026-12-08 13:03 | USD 15.0-25.0 hourly | bids: 7
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Auditing, AI Compliance
-- url: https://www.freelancer.com/projects/ai-compliance/Mandatory-Disclosure-for-Contests
-- I require accurate AI-use declarations for all contest entry types. “No AI” means no AI whatsoever.
-
-## F3740 STAR GoHighLevel (GHL) Specialist
-- found: 2026-12-08 13:03 | USD 2.0-8.0 hourly | bids: 83
-- skills: Project Management, CRM, Email Marketing, Stripe, Lead Generation, Automation
-- url: https://www.freelancer.com/projects/go-high-level/GoHighLevel-GHL-Specialist
-- I need an experienced GoHighLevel specialist to build and test an email/SMS webinar automation conne
-
-## F3739 STAR Voice AI Developer | AI Receptionist & Telephone Automation
-- found: 2026-12-08 13:03 | USD 2.0-8.0 hourly | bids: 93
-- skills: Java, Python, CRM, Test Automation, Voice Talent, Artificial Intelligence
-- url: https://www.freelancer.com/projects/artificial-intelligence/Voice-Developer-Receptionist-Telephone
-- We are looking for an experienced Voice AI Developer to build and support intelligent telephone AI s
-
-## F3738 License Industrial CAD Archives for AI
-- found: 2026-12-08 13:03 | USD 5000.0-50000.0 fixed | bids: 16
-- skills: CAD/CAM, Mechanical Engineering, AutoCAD, Manufacturing Design, Autodesk Inventor, CATIA
-- url: https://www.freelancer.com/projects/cad-solidworks/License-Industrial-CAD-Archives-for
-- We are looking to license existing industrial CAD and mechanical engineering datasets for commercial
-
-## F3737 STAR Order Automation System with UI
-- found: 2026-12-08 13:03 | INR 1000.0-3000.0 fixed | bids: 21
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/automation/Order-Automation-System-with
-- I need an automated system to manage customer orders. Currently, my orders come through WhatsApp, em
-
-## F3736 STAR AI Agents and Automation Specialist
-- found: 2026-12-08 13:03 | USD 2.0-8.0 hourly | bids: 119
-- skills: JavaScript, Python, Machine Learning (ML), Artificial Intelligence, API Integration, OpenAI
-- url: https://www.freelancer.com/projects/api-integration/Agents-Automation-Specialist
-- We are a UK-based AI consultancy looking for an experienced developer to build practical AI agents a
