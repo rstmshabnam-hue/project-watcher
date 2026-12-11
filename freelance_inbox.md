@@ -1,5 +1,143 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 07:31 Istanbul
+updated: 2026-12-11 08:31 Istanbul
+
+## F4632 Brand Logo and Posters for Services
+- found: 2026-12-11 08:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Graphic Design, Photoshop, Branding, Poster Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/poster-design/Brand-Logo-Posters-for-Services
+- I need a professional brand logo and poster designs for my service-based business focused on cleanin
+
+## F4631 Product Image Editing for Listings - 10/12/2026 23:22 EST
+- found: 2026-12-11 08:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Product-Image-Editing-for-Listings
+- I need product images edited for use in online shop or product listings. The work includes removing 
+
+## F4630 Field UX Research Survey
+- found: 2026-12-11 08:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Usability Testing, Market Research, Qualitative Research, Data Analysis, Customer Experience, User Experience Research
+- url: https://www.freelancer.com/projects/user-experience-research/Field-Research-Survey
+- I need UX research support for a 2 to 5 day field survey focused on testing how people use an existi
+
+## F4629 Create Meesho Home Product Listings
+- found: 2026-12-11 08:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, SEO, eCommerce, Product Management, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/product-photography/Create-Meesho-Home-Product-Listings
+- I need new Meesho listings created for home and kitchen products. This includes arranging or creatin
+
+## F4628 Commission-Based UAE Client & Referral Partner Acquisition - 10/12/2026 23:34 EST
+- found: 2026-12-11 08:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Internet Marketing, Sales, Market Research, Digital Marketing, Lead Generation, Appointment Setting
+- url: https://www.freelancer.com/projects/appointment-setting/Commission-Based-UAE-Client-Referral-40860994
+- Commission-Based UAE Client & Referral Partner Acquisition I am looking for a commission-based busi
+
+## F4627 Proofread Articles for Accuracy
+- found: 2026-12-11 08:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Entry, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/content-writing/Proofread-Articles-for-Accuracy
+- I need articles or blog posts proofread for spelling and grammar errors. Please carefully review the
+
+## F4626 Social Media Photo Design
+- found: 2026-12-11 08:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Photo-Design
+- I need photo editing support to create polished, engaging images for Instagram, Facebook, or TikTok 
+
+## F4625 Create Four LinkedIn Profiles
+- found: 2026-12-11 08:31 | AUD 10.0-30.0 fixed | bids: 17
+- skills: Copywriting, Branding, Linkedin, Content Writing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/linkedin/Create-Four-LinkedIn-Profiles
+- I need four LinkedIn profiles created. The profiles should be professional, well structured, and rea
+
+## F4624 Launch Amazon Hair Extension Store
+- found: 2026-12-11 08:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Inventory Management, Market Research, Keyword Research, Amazon FBA
+- url: https://www.freelancer.com/projects/amazon-fba/Launch-Amazon-Hair-Extension-Store
+- Amazon FBA & FBM Expert Needed – Hair Extension Brand Launch & Growth About Us The Royal Hair is a
+
+## F4623 Meta Ads for Solar Installation Company
+- found: 2026-12-11 08:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Internet Marketing, Sales, Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-for-Solar-Site
+- I need ongoing support managing hi-ticket Meta lead ads for a solar installation company. The campai
+
+## F4622 Teen Stress and Anxiety Articles
+- found: 2026-12-11 08:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Copywriting, Ghostwriting, Article Writing, Psychology, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Stress-Anxiety-Articles
+- I need engaging mental health awareness articles for teenagers focused on managing stress and anxiet
+
+## F4621 Onsite Employment Verification in Germany
+- found: 2026-12-11 08:31 | USD 10.0-80.0 fixed | bids: 0
+- skills: Photography, Project Management, Data Entry, Research, Report Writing, Business Analysis
+- url: https://www.freelancer.com/projects/report-writing/Onsite-Employment-Verification-Germany
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F4620 Next-Day Gift Card Folder Printing
+- found: 2026-12-11 08:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Graphic Design, Photoshop, Illustrator, Brochure Design, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/print-design/Next-Day-Gift-Card-Folder
+- I need custom printing of gift cards and presentation folders with next-day delivery. Print-ready ar
+
+## F4619 STAR Convert PDF Data Into Excel
+- found: 2026-12-11 08:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Data-Into-Excel
+- I need data from PDF documents entered into an Excel file and organized as a clean table that is eas
+
+## F4618 HOT STAR Tally Financial Statement Preparation
+- found: 2026-12-11 08:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/Tally-Financial-Statement-Preparation
+- I need a Tally-savvy accountant to pull together accurate financial statements from my raw bookkeepi
+
+## F4617 Boost Local Visibility for my Tarot Reader FB page
+- found: 2026-12-11 08:31 | USD 2.0-8.0 hourly | bids: 44
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Boost-Local-Visibility-for-Tarot
+- I need help optimizing my Facebook page to make my tarot reading, astrology, and psychic medium serv
+
+## F4616 STAR Rolex Identification Database & Verification System
+- found: 2026-12-11 08:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Python, Django, MySQL, PostgreSQL, Database Development, Data Analysis
+- url: https://www.freelancer.com/projects/database-development/Rolex-Identification-Database
+- Rolex Serial Number & Model Reference Identification Database Developer I am looking for an experie
+
+## F4615 STAR Broker Terminal Trading Code
+- found: 2026-12-11 08:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Software Development, Financial Analysis, Trading, Financial Software Development, API Development, Financial APIs
+- url: https://www.freelancer.com/projects/api-developmet/Broker-Terminal-Trading-Code
+- I need a trading code developed for a broker terminal such as Zerodha or Dhan. The exact broker plat
+
+## F4614 Minimalist Fiction Book Cover Design -- 2
+- found: 2026-12-11 08:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Typography, Publishing, Illustration, Visual Arts, Book Cover Design, Visual Design
+- url: https://www.freelancer.com/projects/book-cover-design/Minimalist-Fiction-Book-Cover-Design-40860998
+- Estoy por lanzar mi nueva novela de ficción y quiero una portada minimalista que atraiga a los lecto
+
+## F4613 STAR Long-Term OpenAI Capacity Partner
+- found: 2026-12-11 08:31 | USD 8.0-15.0 hourly | bids: 27
+- skills: AI Text-to-speech, AI Audio-to-audio, AI Chatbot Development, AI Content Creation, AI Development, AI Voice Agents
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Long-Term-OpenAI-Capacity-Partner
+- I'm looking for a reliable long-term partner with a steady supply of official AI model resources — G
+
+## F4612 STAR AI Web App Architecture Plan
+- found: 2026-12-11 08:31 | INR 1500.0-12500.0 fixed | bids: 41
+- skills: Website Design, Graphic Design, UML Design, User Interface / IA, API Development, Web Application
+- url: https://www.freelancer.com/projects/ai-app-development/Web-App-Architecture-Plan
+- I need a clear, practical plan for building a customer-facing web app with meaningful AI capabilitie
+
+## F4611 Botanical Tropism Illustration Reference Mockup
+- found: 2026-12-11 08:31 | USD 30.0-250.0 fixed | bids: 67
+- skills: Graphic Design, Typography, Illustration, Visual Arts, Creative Design, Sketching
+- url: https://www.freelancer.com/projects/illustration/Botanical-Tropism-Illustration-Reference
+- You can use this detailed layout and visual blueprint to draw your artwork by hand—or paste it into 
+
+## F4610 Sapphic Office Comedy Book Cover
+- found: 2026-12-11 08:31 | USD 30.0-250.0 fixed | bids: 80
+- skills: Graphic Design, Typography, Illustration, Creative Design, Adobe Illustrator, eBook Design
+- url: https://www.freelancer.com/projects/graphic-design/Sapphic-Office-Comedy-Book-Cover
+- Project Overview I am seeking an experienced fiction book cover designer to create the Kindle e-book
 
 ## F4609 Publish Travel Guest Posts
 - found: 2026-12-11 07:31 | USD 10.0-100.0 fixed | bids: 12
@@ -5682,69 +5820,3 @@ updated: 2026-12-11 07:31 Istanbul
 - skills: Data Processing, SQL, Data Analysis, Automation, Database Management
 - url: https://www.freelancer.com/projects/data-analysis/Dealership-Incentive-Automation-System
 - # Project Title: Automobile Industry – Manpower Incentive Calculation System (Excel & SQL) ## Proje
-
-## F3662 Toll Plaza Toilet Site Planning
-- found: 2026-12-08 08:01 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Landscape Design
-- url: https://www.freelancer.com/projects/landscape-design/Toll-Plaza-Toilet-Site-Planning
-- I need a complete site plan for toll plaza toilet facilities, covering the toilet building layout, p
-
-## F3661 Source Laptops and Interactive Screens
-- found: 2026-12-08 08:01 | GBP 250.0-750.0 fixed | bids: 4
-- skills: Product Sourcing, Logistics, Inventory Management, Market Research, Procurement, Supply Chain
-- url: https://www.freelancer.com/projects/procurement/Source-Laptops-Interactive-Screens
-- Preferred Brand: Lenovo / ASUS / Equivalent Preferred Product: ThinkBook or equivalent 16-inch seri
-
-## F3660 Photoshop Expert for Retouching
-- found: 2026-12-08 08:01 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Expert-for-Retouching
-- I'm looking for a Photoshop expert to enhance and retouch photos. Key tasks include: - Removing un
-
-## F3659 Recreate Complete Surgical Cautery Pencil
-- found: 2026-12-08 08:01 | INR 37500.0-75000.0 fixed | bids: 1
-- skills: Engineering, Mechanical Engineering, Electrical Engineering, Prototyping, Biomedical Engineering, Risk Assessment
-- url: https://www.freelancer.com/projects/biomedical-engineering/Recreate-Complete-Surgical-Cautery
-- I need a biomedical consultant to help recreate a complete surgical cautery pencil as a medical devi
-
-## F3658 HOT STAR Update Facebook Payout Account Name
-- found: 2026-12-08 08:01 | USD 10.0-30.0 fixed | bids: 1
-- skills: Facebook Marketing, Facebook API, Account Management, Facebook Product Catalog, Facebook Development
-- url: https://www.freelancer.com/projects/facebook-api/Update-Facebook-Payout-Account-Name
-- I need help changing the account holder name on my Facebook payout account. This relates to my Faceb
-
-## F3657 Handwritten Documents to Word
-- found: 2026-12-08 08:01 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Documents-Word
-- I need handwritten forms, letters, or reports transcribed accurately into editable Microsoft Word do
-
-## F3656 CRA Lien and Tax Debt Help Lawyer
-- found: 2026-12-08 08:01 | USD 750.0-1000.0 fixed | bids: 8
-- skills: Accounting, Finance, Tax, Tax Law, Tax Compliance, Tax Management Consulting
-- url: https://www.freelancer.com/projects/legal-consultation/CRA-Lien-Tax-Debt-Help
-- I need experienced guidance on a CRA tax matter involving GST/HST or payroll tax. The CRA is adding 
-
-## F3655 STAR Enter Invoice Line Items in Excel
-- found: 2026-12-08 08:01 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Invoice-Line-Items-Excel
-- I need bills and invoices from scanned PDFs or photos entered accurately into Excel. Please capture 
-
-## F3654 STAR Rapikan Data Excel Tidak Seragam
-- found: 2026-12-08 08:01 | USD 10.0-30.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Excel, Word, Excel Macros, Data Cleansing
-- url: https://www.freelancer.com/projects/data-cleansing/Rapikan-Data-Excel-Tidak-Seragam
-- Saya membutuhkan bantuan untuk mengolah dan merapikan data di Excel, terutama data dengan nama, alam
-
-## F3653 Create Business Knowledge Panel
-- found: 2026-12-08 08:01 | INR 37500.0-75000.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Marketing, Google Analytics, Market Research, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Create-Business-Knowledge-Panel
-- I need a Google Knowledge Panel created for my business or organization. The panel should clearly pr
-
-## F3652 STAR Music Plugin Q&A Automation
-- found: 2026-12-08 08:01 | USD 250.0-750.0 fixed | bids: 68
-- skills: Audio Services, Music, Sound Design, Audio Production, Automation, Audio Engineering
-- url: https://www.freelancer.com/projects/audio-engineering/Music-Plugin-Automation
-- I need an automated question-and-answer solution for music production, focused initially on audio ef
