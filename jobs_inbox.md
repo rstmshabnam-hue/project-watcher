@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 16:01 Istanbul
+updated: 2026-12-11 18:01 Istanbul
+
+## J865 Kıdemli SAP SuccessFactors Danışmanı
+- Prodea Bilgi Teknolojileri (Prodea Consulting) | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
+- url: https://www.linkedin.com/jobs/view/4499124661
+
+## J864 Bölge Müdürü-(İstanbul Avrupa-Akut)
+- Santa Farma Pharmaceuticals | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
+- url: https://www.linkedin.com/jobs/view/4499134246
+
+## J863 İnsan Kaynakları Müdürü
+- Reform Sports ® | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
+- url: https://www.linkedin.com/jobs/view/4501371275
+
+## J862 Export Regional Sales Executive
+- Aves A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
+- url: https://www.linkedin.com/jobs/view/4501375183
 
 ## J861 Performance Marketing Executive
 - ROIPUBLIC - ROI Driven Performance & SEO Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-11 16:01 Istanbul
 ## J566 Satış ve Pazarlama Uzmanı
 - Bizlife Danışmanlık | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
 - url: https://www.linkedin.com/jobs/view/4498004163
-
-## J565 Country Medical Manager (Oncology)
-- Daiichi Sankyo Europe GmbH | Greater Istanbul | LinkedIn | found 2026-12-06 19:31
-- url: https://www.linkedin.com/jobs/view/4446783922
-
-## J564 Senior Amazon Marketplace Advertising & Campaign Specialist
-- EcomWhole | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-06 17:31
-- url: https://www.linkedin.com/jobs/view/4496410119
-
-## J563 Satış Elemanı
-- Dartes Bina Güçlendirme | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4496402561
-
-## J562 Regional Sales Executive-Marmara (West)
-- Sonova Group | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4475036958
