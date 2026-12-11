@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 03:31 Istanbul
+updated: 2026-12-11 04:31 Istanbul
+
+## F4581 Grow App Sales on TikTok & YouTube
+- found: 2026-12-11 04:31 | USD 25.0-50.0 hourly | bids: 16
+- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Grow-App-Sales-TikTok-YouTube
+- I need a remote Social Media Marketing Executive/Specialist to help promote our business or producti
+
+## F4580 Remote Social Media Support Specialist
+- found: 2026-12-11 04:31 | USD 25.0-50.0 hourly | bids: 17
+- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Customer Service, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Remote-Social-Media-Support-Specialist
+- I need a Social Media Marketing Executive / Specialist to join my remote team and help grow our app’
+
+## F4579 Telegram and TikTok Promo Copy
+- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: Copywriting, Marketing, Branding, Advertising, Ghostwriting, Creative Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Telegram-TikTok-Promo-Copy
+- I need compelling promotional messages for Telegram and TikTok to promote my marketing or creative s
+
+## F4578 Research Collaborator Needed --- 02 -- 2
+- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
+- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40860756
+- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
+
+## F4577 Oracle SCM Delivery Leadership
+- found: 2026-12-11 04:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Project Management, SQL, Oracle, Research Writing, Business Analysis, Database Administration
+- url: https://www.freelancer.com/projects/project-management/Oracle-SCM-Delivery-Leadership
+- I need support leading and coordinating Oracle SCM work across Inv, P2P, OTI, and OTBI. The work in
+
+## F4576 US Family Travel Email List
+- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Market Research, Email Marketing, Email Handling, Email Developer, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/email-marketing/Family-Travel-Email-List
+- I need a targeted email list of people in the United States who are interested in family and holiday
+
+## F4575 STAR Windows Proxy App Development
+- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 18
+- skills: C# Programming, Software Architecture, Software Testing, Windows API, Software Development, Internet Security
+- url: https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-App-Development
+- Develop a standalone Windows application with the following essential features: Important clarifica
+
+## F4574 Humanize History Documentary Scripts
+- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Editing, Ghostwriting, Article Writing, Fiction, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/ai-writing/Humanize-History-Documentary-Scripts
+- Humanize AI-assisted YouTube documentary scripts (history) - must pass GPTZero. I run a faceless Yo
+
+## F4573 Original Music and Voiceover Production
+- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Audio Services, Sound Design, Audio Production, Audio Editing, Sound Engineering, Voice Over
+- url: https://www.freelancer.com/projects/music-production/Original-Music-Voiceover-Production
+- creating a custom sound ( music or song ) to add to an add, i need music that is not ai ( i dont m
 
 ## F4572 Clinical Documentation Writing Support
 - found: 2026-12-11 03:31 | USD 250.0-750.0 fixed | bids: 24
@@ -5676,63 +5730,3 @@ updated: 2026-12-11 03:31 Istanbul
 - skills: Audio Services, Voice Talent, Sound Design, Audio Production, AI Text-to-speech, AI Audio-to-audio
 - url: https://www.freelancer.com/projects/ai-audio-to-audio/Natural-Tamil-Voice-Cloning
 - I need a natural, emotionally expressive Tamil AI voice clone. The voice should sound clear, realist
-
-## F3626 Affiliate Managers for Prediction Platform
-- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Link Building, Marketing, Affiliate Marketing, Account Management
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Managers-for-Prediction
-- I need affiliate managers who have direct relationships with active publishers for our prediction ma
-
-## F3625 Natural Portrait Photo Retouching - 07/12/2026 19:03 EST
-- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 44
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Photo-Retouching-EST
-- I need portraits or headshots edited to improve lighting, colors, and skin while maintaining a natur
-
-## F3624 Kickstarter Campaign for Junior Tennis Sets
-- found: 2026-12-08 04:02 | GBP 2.0-5.0 hourly | bids: 25
-- skills: Copywriting, Branding, Advertising, Ghostwriting, Fundraising, Creative Writing
-- url: https://www.freelancer.com/projects/advertising/Kickstarter-Campaign-for-Junior-Tennis
-- I need a compelling Kickstarter.com campaign for a junior tennis racket progression set that include
-
-## F3623 Gentle Bedtime Story for Toddlers
-- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 34
-- skills: Proofreading, Editing, Ghostwriting, eBooks, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers
-- I need an original bedtime story for personal use, written specifically for children ages 0–3. The s
-
-## F3622 Beginner-Friendly How-To Blog Articles
-- found: 2026-12-08 04:02 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles
-- I need helpful how-to blog articles written for beginners learning the topic. Each article should ex
-
-## F3621 California-Licensed Structural Engineering Partner for Light-Gauge Steel Residential Project
-- found: 2026-12-08 04:02 | USD 500.0-1000.0 fixed | bids: 19
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/autocad/California-Licensed-Structural
-- We are seeking a California-licensed Civil or Structural Engineer with experience in three-story col
-
-## F3620 Contract Typing
-- found: 2026-12-08 04:02 | USD 30.0-250.0 fixed | bids: 39
-- skills: Proofreading, Word, Copy Typing, Typing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Contract-Typing
-- I need a legal contract typed exactly as it appears on paper or scan. The final document should be d
-
-## F3619 IT Website Updates and Fixes
-- found: 2026-12-08 04:02 | AUD 25.0-50.0 hourly | bids: 149
-- skills: Website Testing, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/web-development/Website-Updates-Fixes
-- IT upgrades to edit website for online sales
-
-## F3618 Hong Kong Profits Tax Filing
-- found: 2026-12-08 04:02 | HKD 2000.0-6000.0 fixed | bids: 1
-- skills: Accounting, Intuit QuickBooks, Tax, Financial Analysis, Bookkeeping, Tax Compliance
-- url: https://www.freelancer.com/projects/certified-public-accountant/Hong-Kong-Profits-Tax-Filing
-- I need a Hong Kong-based Certified Public Accountant who is a current HKICPA member to prepare my co
-
-## F3617 Recover Personal Instagram Account
-- found: 2026-12-08 04:02 | USD 10.0-50.0 fixed | bids: 0
-- skills: Customer Support, Technical Support, Social Media Marketing, Instagram, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/account-management/Recover-Personal-Instagram-Account
-- I need help recovering access to my personal Instagram account through Instagram’s official account-
