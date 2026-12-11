@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 02:01 Istanbul
+updated: 2026-12-11 04:01 Istanbul
+
+## J837 Junior Sales & Marketing Specialist – E-commerce & Marketing
+- EZVIZ Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 04:01
+- url: https://www.linkedin.com/jobs/view/4498719604
 
 ## J836 İhracat Satış Operasyon Uzmanı
 - Nilson Elektrik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 02:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-11 02:01 Istanbul
 ## J538 Güneşli Şubesi Özel Bankacılık Müşteri İlişkileri Yöneticisi
 - QNB Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
 - url: https://www.linkedin.com/jobs/view/4496181137
-
-## J537 Satış danışmanı
-- Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-05 21:01
-- url: https://www.linkedin.com/jobs/view/4496168398

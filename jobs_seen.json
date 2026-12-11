@@ -1008,22 +1008,15 @@
 "li:4498742999": 1796936477,
 "li:4235652266": 1796936477,
 "li:4499759675": 1796943685,
-"li:4498746712": 1796943685
+"li:4498746712": 1796943685,
+"li:4498719604": 1796950874,
+"li:4499775285": 1796950874,
+"li:4499781209": 1796950874
 },
-"counter": 836,
-"last_run": 1796943685.5231125,
+"counter": 837,
+"last_run": 1796950874.444615,
 "initialized": true,
 "sent": [
-{
-"num": "J537",
-"title": "Satış danışmanı",
-"company": "Matar Project Marketing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496168398",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796493679,
-"asian": false
-},
 {
 "num": "J538",
 "title": "Güneşli Şubesi Özel Bankacılık Müşteri İlişkileri Yöneticisi",
@@ -4012,6 +4005,16 @@
 "url": "https://www.linkedin.com/jobs/view/4498746712",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1796943685,
+"asian": false
+},
+{
+"num": "J837",
+"title": "Junior Sales & Marketing Specialist – E-commerce & Marketing",
+"company": "EZVIZ Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498719604",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796950874,
 "asian": false
 }
 ]
