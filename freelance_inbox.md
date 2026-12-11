@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 04:31 Istanbul
+updated: 2026-12-11 05:31 Istanbul
+
+## F4587 Natural Couples Portrait
+- found: 2026-12-11 05:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Photo Editing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Natural-Couples-Portrait
+- Couples picture. We are an older couple new to KCMO and would like to have outdoor pictures in KC. 
+
+## F4586 Build Our Handmade Shop Partnership
+- found: 2026-12-11 05:31 | USD 2.0-8.0 hourly | bids: 36
+- skills: Website Design, Graphic Design, Shopping Cart Integration, eCommerce, Shopify, Social Media Marketing
+- url: https://www.freelancer.com/projects/shopify-site/Build-Our-Handmade-Shop-Partnership
+- We have nearly 3,000 unique handmade novelty items ready to sell and want to build a fun, creative s
+
+## F4585 Engaging Storytelling Content
+- found: 2026-12-11 05:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Blog Writing, Content Creation
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Storytelling-Content
+- I need compelling written content designed to entertain readers or tell a memorable story. The writi
+
+## F4584 STAR Create Professional Office Forms
+- found: 2026-12-11 05:31 | AUD 15.0-25.0 hourly | bids: 39
+- skills: Graphic Design, Data Entry, PDF, Word, HTML, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Create-Professional-Office-Forms
+- I need a secretary create a set of clean, professional office forms and templates for my business. T
+
+## F4583 STAR Sales Revenue Excel Dashboard
+- found: 2026-12-11 05:31 | SGD 30.0-250.0 fixed | bids: 64
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-visualization/Sales-Revenue-Excel-Dashboard
+- I need a comprehensive Excel dashboard to track sales and revenue effectively. The dashboard should 
+
+## F4582 UI designer for a modern desktop email app: 3-5 Figma mockups (paid first round)
+- found: 2026-12-11 05:31 | USD 250.0-500.0 fixed | bids: 101
+- skills: User Interface / IA, UX / User Experience, App Design, UI / User Interface, Prototype Design, Figma
+- url: https://www.freelancer.com/projects/ui-design/designer-for-modern-desktop-email
+- Emaili LLC makes Zackem (zackem.ai), a free email app for Windows and Mac: all of a person's email a
 
 ## F4581 Grow App Sales on TikTok & YouTube
 - found: 2026-12-11 04:31 | USD 25.0-50.0 hourly | bids: 16
@@ -5646,87 +5682,3 @@ updated: 2026-12-11 04:31 Istanbul
 - skills: Research, Proofreading, Technical Writing, Editing, Ghostwriting, eBooks
 - url: https://www.freelancer.com/projects/ghostwriting/Ghostwriter-Needed-Predictive
 - Description: I'm publishing a nonfiction book on Amazon: AI Predictive Maintenance Governance Framew
-
-## F3640 Agency Forum Posting SEO Support
-- found: 2026-12-08 05:02 | SGD 30.0-250.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Link Building, Forum Posting, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Agency-Forum-Posting-SEO-Support
-- I need ongoing SEO support for my agency clients, focused mainly on manual forum and profile posting
-
-## F3639 Student Business Guidance Needed
-- found: 2026-12-08 05:02 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Business Analysis, Business Coaching, Entrepreneurship, Business Strategy, Business Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-consultant/Student-Business-Guidance-Needed
-- Hii, main ek student hu ye life bohot hi kuch sikhata hai . Main padhai k sath business v krna chati
-
-## F3638 Arbitration Representation Needed
-- found: 2026-12-08 05:02 | USD 750.0-1500.0 fixed | bids: 17
-- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Contract Management
-- url: https://www.freelancer.com/projects/legal-consultation/Arbitration-Representation-Needed
-- I need an experienced arbitrator to represent or advise me in a business contract dispute. We are cu
-
-## F3637 Redesign Quality System Site Maps
-- found: 2026-12-08 05:02 | NZD 30.0-250.0 fixed | bids: 73
-- skills: Graphic Design, Editing, Word, Visual Design
-- url: https://www.freelancer.com/projects/word/Redesign-Quality-System-Site-Maps
-- I need four Word document site maps redesigned to a clear, polished, and professional standard for i
-
-## F3636 Combine Documents in Photoshop
-- found: 2026-12-08 05:02 | CAD 10.0-30.0 fixed | bids: 47
-- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Photoshop Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-photoshop/Combine-Documents-Photoshop
-- I need documents converted or combined using Photoshop. The final files should be clean, properly or
-
-## F3635 Urgent CRA Tax Assessment Objection
-- found: 2026-12-08 05:02 | USD 500.0-705.0 fixed | bids: 24
-- skills: Accounting, Finance, Tax, Research Writing, Tax Law, Tax Compliance
-- url: https://www.freelancer.com/projects/tax-compliance/Urgent-CRA-Tax-Assessment-Objection
-- I need urgent help correcting a CRA tax assessment or amount owing that I believe is incorrect. The 
-
-## F3634 Conservatorship Case Preparation -- 2
-- found: 2026-12-08 05:02 | USD 250.0-750.0 fixed | bids: 20
-- skills: Legal, Legal Research, Employment Law, Compliance, Legal Writing, Paralegal Services
-- url: https://www.freelancer.com/projects/legal-consultation/Conservatorship-Case-Preparation
-- I need assistance preparing and filing court forms for a new conservatorship case for an adult with 
-
-## F3633 Fresh Exclusive USA Sweepstakes Leads
-- found: 2026-12-08 05:02 | USD 30.0-250.0 fixed | bids: 5
-- skills: Internet Marketing, Sales, Marketing, Bulk Marketing, Leads, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/Fresh-Exclusive-USA-Sweepstakes-Leads
-- Looking for a Reliable Sweepstakes Leads Provider (USA) Who can deliver fresh, first hit USA Sweeps
-
-## F3632 Data collector
-- found: 2026-12-08 05:02 | AUD 30.0-250.0 fixed | bids: 31
-- skills: Data Entry, Data Collection, AI Training Data
-- url: https://www.freelancer.com/projects/ai-training-data/Data-collector
-- We are looking for data collector by doing some tasks via our platform Laptop and mobile are require
-
-## F3631 Engineering Reverse Recruiter Needed
-- found: 2026-12-08 05:02 | USD 30.0-250.0 fixed | bids: 26
-- skills: Engineering, Research, Technical Writing, Mechanical Engineering, Electrical Engineering, Recruitment
-- url: https://www.freelancer.com/projects/engineering/Engineering-Reverse-Recruiter-Needed
-- I am looking for an experienced and reliable job application specialist or reverse recruiter to assi
-
-## F3630 Drive Google Traffic & Reviews to Amazon Organically
-- found: 2026-12-08 05:02 | USD 10.0-30.0 fixed | bids: 17
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Drive-Google-Traffic-Reviews-Amazon
-- I want to grow organic traffic to my Amazon listing for a health, beauty, or personal care product t
-
-## F3629 STAR Shopify E-commerce Store Setup for Ladies Fashion Boutique
-- found: 2026-12-08 05:02 | AUD 500.0-1000.0 fixed | bids: 188
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Shopify
-- url: https://www.freelancer.com/projects/ecommerce/Shopify-commerce-Store-Setup-for
-- We are a ladies fashion boutique with a physical store in Melbourne, Australia, and we need a fully 
-
-## F3628 AI-Inspired Portrait Painting
-- found: 2026-12-08 05:02 | USD 30.0-250.0 fixed | bids: 46
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Painting, AI Art Creation
-- url: https://www.freelancer.com/projects/ai-art-creation/Inspired-Portrait-Painting
-- I'm looking for a talented artist to create a realistic portrait painting inspired by an AI-generate
-
-## F3627 Natural Tamil AI Voice Cloning -- 2
-- found: 2026-12-08 05:02 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, AI Text-to-speech, AI Audio-to-audio
-- url: https://www.freelancer.com/projects/ai-audio-to-audio/Natural-Tamil-Voice-Cloning
-- I need a natural, emotionally expressive Tamil AI voice clone. The voice should sound clear, realist
