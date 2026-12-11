@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 22:01 Istanbul
+updated: 2026-12-12 00:01 Istanbul
+
+## J884 Sales and Trade Marketing Manager
+- Komili Olive | Istanbul, Türkiye | LinkedIn | found 2026-12-12 00:01
+- url: https://www.linkedin.com/jobs/view/4499135507
+
+## J883 Ticket Gift Satış Yöneticisi
+- Edenred Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-12 00:01
+- url: https://www.linkedin.com/jobs/view/4500145395
 
 ## J882 Trade Marketing & Business Development Executive
 - Safilo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-11 22:01 Istanbul
 ## J585 Tele Satış Müşteri Temsilcisi
 - Waternet Su Hizmetleri | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
 - url: https://www.linkedin.com/jobs/view/4496420837
-
-## J584 ERP Satış ve İş Geliştirme İş Ortağı
-- Klovo Yazılım | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
-- url: https://www.linkedin.com/jobs/view/4496429627
-
-## J583 Business Development Manager
-- Hikvision MEA | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
-- url: https://www.linkedin.com/jobs/view/4496436402
