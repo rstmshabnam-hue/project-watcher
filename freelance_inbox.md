@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 10:31 Istanbul
+updated: 2026-12-11 11:31 Istanbul
+
+## F4684 Remove Unknown Meta Business Email
+- found: 2026-12-11 11:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Technical Support, Instagram Verification
+- url: https://www.freelancer.com/projects/technical-support/Remove-Unknown-Meta-Business-Email
+- I need help removing an unknown email address from my Meta Business account. I am the main admin and
+
+## F4683 Recruitment Assistant (Remote)
+- found: 2026-12-11 11:31 | USD 70.0-80.0 fixed | bids: 6
+- skills: Human Resources, Recruitment, Talent Acquisition, Sourcing
+- url: https://www.freelancer.com/projects/recruitment/Recruitment-Assistant-Remote
+- Overview We are expanding our corporate teams in Singapore and looking for a proactive Remote Recrui
+
+## F4682 Replace 0603 Components on 70 PCBs
+- found: 2026-12-11 11:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Soldering, Circuit Board Layout
+- url: https://www.freelancer.com/projects/circuit-board-layout/Replace-Components-PCBs
+- I need rework completed on approximately 70 PCBs. Each board requires replacement of two SMD 0603 re
+
+## F4681 Meesho Product Promotion Articles
+- found: 2026-12-11 11:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/blog-writing/Meesho-Product-Promotion-Articles
+- I need engaging product promotion articles for Meesho that increase product views and encourage wome
+
+## F4680 Drive Fast Sales Growth
+- found: 2026-12-11 11:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Social Media Marketing, Sales Promotion
+- url: https://www.freelancer.com/projects/sales/Drive-Fast-Sales-Growth
+- drive real growth to my business and get me sales fast. must know what they are doing?
+
+## F4679 HOT STAR Streamline Import Container Dispatch
+- found: 2026-12-11 11:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Processing, Project Management, Data Entry, Excel, Word, Logistics
+- url: https://www.freelancer.com/projects/customer-service/Streamline-Import-Container-Dispatch
+- I need dispatch-ready import coordination packs to prevent container delays, with particular focus o
+
+## F4678 Meta Ads & Performance Marketing Expert Needed -- 3
+- found: 2026-12-11 11:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Facebook Marketing, Marketing, Viral Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/facebook-marketing/Meta-Ads-Performance-Marketing-Expert
+- I’m looking for an experienced **Meta Ads & Performance Marketing Expert** to help scale an e-commer
+
+## F4677 STAR Handwritten Data Entry
+- found: 2026-12-11 11:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Data Entry, Proofreading, Excel, Transcription, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Data-Entry-40861310
+- I need someone to accurately transcribe handwritten documents into Word format. Requirements: - Ex
+
+## F4676 STAR Clean and Organize Spreadsheet Datt
+- found: 2026-12-11 11:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Microsoft Office, Data Analysis, Data Governance
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Organize-Spreadsheet-Datt
+- I need existing Excel or spreadsheet files cleaned up and organized for accuracy, consistency, and e
+
+## F4675 International IT Sales Partners Wanted
+- found: 2026-12-11 11:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Sales, Business Plans, Market Research, Business Intelligence, Technology Sales, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/International-Sales-Partners-Wanted
+- About DBMARES DBMARES Private Limited is an India-based technology company providing database engin
+
+## F4674 Native Voice Samples Needed
+- found: 2026-12-11 11:31 | USD 10.0-20.0 fixed | bids: 0
+- skills: Audio Services, Voice Talent
+- url: https://www.freelancer.com/projects/audio-services/Native-Voice-Samples-Needed
+- Native Speakers Needed – Short English Phrase Voice Recording (ES / UK / DE / PT / JP / KR) This is
+
+## F4673 Build ESP32 AI Companion Robot
+- found: 2026-12-11 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Electronics, Microcontroller, PCB Layout, Robotics, Arduino, Embedded Systems
+- url: https://www.freelancer.com/projects/robotics/Build-ESP-Companion-Robot
+- Freelancer Required – Robotics / Embedded Systems Developer | Adhiraa Robotics Budget: ₹5,000 (Fixe
 
 ## F4672 Engaging Content Writing Needed
 - found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 21
@@ -5724,99 +5796,3 @@ updated: 2026-12-11 10:31 Istanbul
 - skills: Audio Services, Voice Talent, Commercials, Sound Design, Audio Production, Audio Editing
 - url: https://www.freelancer.com/projects/voice-acting/Young-Aussie-Voiceover-for-Romance
 - I'm seeking a young female Australian voiceover artist for a romance or young adult audiobook. The n
-
-## F3718 Brand Awareness Marketing Campaign
-- found: 2026-12-08 11:01 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Brand-Awareness-Marketing-Campaign-40855999
-- I need creative marketing support focused on increasing awareness of my brand or business. This may 
-
-## F3717 Yurt Dışı E-Ticaret Yönetimi
-- found: 2026-12-08 11:01 | USD 250.0-750.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, eCommerce, Product Descriptions, eBay, Product Management
-- url: https://www.freelancer.com/projects/ecommerce/Yurt-Ticaret-netimi
-- Amazon, Etsy, eBay ve Shopify vb. mağazalarımızın günlük operasyonlarını yönetecek deneyimli bir çal
-
-## F3716 Build High-Volume Email Platform
-- found: 2026-12-08 11:01 | USD 750.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Email Developer, Server
-- url: https://www.freelancer.com/projects/server/Build-High-Volume-Email-Platform
-- I need a fully functional email blasting server capable of sending more than 50,000 promotional emai
-
-## F3715 Pre-Employment Verification -- 2
-- found: 2026-12-08 11:01 | USD 10.0-50.0 fixed | bids: 1
-- skills: Photography, Project Management, Research, Report Writing, Compliance, Documentation
-- url: https://www.freelancer.com/projects/report-writing/Pre-Employment-Verification
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
-
-## F3714 Create Written Content
-- found: 2026-12-08 11:01 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Create-Written-Content
-- I need written document or content created for my project. Please deliver clear, well-written conten
-
-## F3713 Beauty Product Description Writing
-- found: 2026-12-08 11:01 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Marketing, Advertising, Ghostwriting, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Beauty-Product-Description-Writing-40856016
-- I need clear, engaging product descriptions for beauty and personal care items. Each description sho
-
-## F3712 Polish Marketing and Social Media Copy
-- found: 2026-12-08 11:01 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Copywriting, Marketing, Content Writing, Digital Marketing, Social Media Management, SEO Writing
-- url: https://www.freelancer.com/projects/copywriting/Polish-Marketing-Social-Media-Copy
-- I need help writing or editing clear, engaging marketing and social media text. The content should b
-
-## F3711 SEO Article Rewrite for Visibility
-- found: 2026-12-08 11:01 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: SEO, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/article-rewriting/SEO-Article-Rewrite-for-Visibility
-- I need existing articles rewritten to improve search engine visibility while keeping the content cle
-
-## F3710 Industrial Electrical Diagram Drafting
-- found: 2026-12-08 11:01 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Engineering, CAD/CAM, Electrical Engineering, AutoCAD, Engineering Drawing, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Industrial-Electrical-Diagram-Drafting
-- I need accurate electrical drafting for industrial or machinery electrical diagrams. The drawings sh
-
-## F3709 Produce a Sleep Hypnosis Track
-- found: 2026-12-08 11:01 | EUR 30.0-250.0 fixed | bids: 5
-- skills: Audio Services, Music, Final Cut Pro, Sound Design, Audio Production, Ableton Live
-- url: https://www.freelancer.com/projects/music-production/Produce-Sleep-Hypnosis-Track
-- I need an original 20 to 25-minute hypnosis music track designed for deep relaxation and sleep. I ha
-
-## F3708 Vintage-Inspired Graphic Tee Design
-- found: 2026-12-08 11:01 | GBP 20.0-250.0 fixed | bids: 90
-- skills: Graphic Design, Photoshop, Typography, Fashion Design, Illustration, Visual Arts
-- url: https://www.freelancer.com/projects/adobe-illustrator/Vintage-Inspired-Graphic-Tee-Design
-- I'm seeking a talented graphic designer to create a vintage or retro-style graphic tee. The design s
-
-## F3707 Vintage-Inspired Graphic Tee Design -- 2
-- found: 2026-12-08 11:01 | GBP 20.0-250.0 fixed | bids: 72
-- skills: Graphic Design, Photoshop, Typography, Fashion Design, Illustration, Visual Arts
-- url: https://www.freelancer.com/projects/adobe-illustrator/Vintage-Inspired-Graphic-Tee-Design-40856036
-- I'm seeking a talented graphic designer to create a vintage or retro-style graphic tee. The design s
-
-## F3706 Luxury Skincare Product Copy
-- found: 2026-12-08 11:01 | USD 30.0-250.0 fixed | bids: 19
-- skills: Copywriting, Marketing, Branding, Article Writing, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Luxury-Skincare-Product-Copy
-- I need polished, original product descriptions for skincare listings with a luxury and premium tone.
-
-## F3705 STAR Local SEO for Coded Website
-- found: 2026-12-08 11:01 | GBP 20.0-250.0 fixed | bids: 186
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, HTML
-- url: https://www.freelancer.com/projects/keyword-research/Local-SEO-for-Coded-Website
-- I'm looking for a web developer who can look at my coded website to see if it is ready for deploymen
-
-## F3704 STAR Consistent Product Variation Data Entry
-- found: 2026-12-08 11:01 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Consistent-Product-Variation-Data-Entry
-- I need product variation data entered accurately into a spreadsheet such as Excel or Google Sheets. 
-
-## F3703 STAR Medical Records Reviewing (Summarizing) AI Platform
-- found: 2026-12-08 11:01 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: Medical Writing, Machine Learning (ML), Natural Language Processing, AI Text-to-text, Natural Language Generation, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-chatbot/Medical-Records-Reviewing-Summarizing
-- I want a personal AI-powered app or website that lets me upload medical records and generate clear, 
