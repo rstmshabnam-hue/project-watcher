@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 14:01 Istanbul
+updated: 2026-12-11 16:01 Istanbul
+
+## J861 Performance Marketing Executive
+- ROIPUBLIC - ROI Driven Performance & SEO Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4499161080
+
+## J860 Product Manager
+- Polifarma İlaç | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4499138011
+
+## J859 Regional Information Technology Manager
+- ARCTURUS CONSULTANCY | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4501320641
+
+## J858 Deneyimli Satış Uzmanı
+- Prometheus Medikal Mühendislik A.Ş. | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4499135119
+
+## J857 Business Development Specialist
+- Silverline Appliances | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4499142936
+
+## J856 Turkey Sales Manager
+- Wayzim Technology Co., Ltd. | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4501093271
+
+## J855 E-ticaret Yurt İçi Satış ve İş Geliştirme Yöneticisi (Asian side)
+- Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4501316959
+
+## J854 Kıdemli Kurumsal Satış Yöneticisi
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4499127805
+
+## J853 İhracat Bölge Müdürü / Yöneticisi
+- Patis Food Group | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
+- url: https://www.linkedin.com/jobs/view/4499139579
 
 ## J852 Stratejik & Dijital Pazarlama Müdürü (Asian side)
 - Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-11 14:01 Istanbul
 ## J562 Regional Sales Executive-Marmara (West)
 - Sonova Group | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 15:30
 - url: https://www.linkedin.com/jobs/view/4475036958
-
-## J561 Georgian Freelance Remote Interpreter
-- Tonguepoint | Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4497763975
-
-## J560 Senior Network Specialist
-- Aras Kargo | Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4496405480
-
-## J559 International Sales Specialist (Asian side)
-- Smile Hair Clinic | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4465634112
-
-## J558 Amazon Brand Manager (P&L Owner)
-- EcomWhole | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4496192951
-
-## J557 Otogaz Saha Satış Müdürü
-- Milangaz | Istanbul, Türkiye | LinkedIn | found 2026-12-06 15:30
-- url: https://www.linkedin.com/jobs/view/4496415017
-
-## J556 Sr. Sales Manager
-- Supermicro | Greater Ankara | LinkedIn remote | found 2026-12-06 13:01
-- url: https://www.linkedin.com/jobs/view/4455975075
-
-## J555 Sales Executive
-- FlyWT.com | Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 13:01
-- url: https://www.linkedin.com/jobs/view/4496189888
-
-## J554 Brand Manager (Asian side)
-- Smile Hair Clinic | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
-- url: https://www.linkedin.com/jobs/view/4465636820
-
-## J553 E-ticaret Uzman Yardımcı (Asian side)
-- isaleti.com | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-06 13:01
-- url: https://www.linkedin.com/jobs/view/4497736632

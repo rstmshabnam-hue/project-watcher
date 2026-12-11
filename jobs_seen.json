@@ -1026,102 +1026,22 @@
 "li:4498738925": 1796986877,
 "li:4499139574": 1796986877,
 "li:4499148192": 1796986877,
-"li:4499144112": 1796986877
+"li:4499144112": 1796986877,
+"li:4499139579": 1796994085,
+"li:4499127805": 1796994085,
+"li:4501316959": 1796994085,
+"li:4501093271": 1796994085,
+"li:4499142936": 1796994085,
+"li:4499135119": 1796994085,
+"li:4501332613": 1796994085,
+"li:4501320641": 1796994085,
+"li:4499138011": 1796994085,
+"li:4499161080": 1796994085
 },
-"counter": 852,
-"last_run": 1796986877.7598739,
+"counter": 861,
+"last_run": 1796994085.2253883,
 "initialized": true,
 "sent": [
-{
-"num": "J553",
-"title": "E-ticaret Uzman Yardımcı",
-"company": "isaleti.com",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497736632",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796551285,
-"asian": true
-},
-{
-"num": "J554",
-"title": "Brand Manager",
-"company": "Smile Hair Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4465636820",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796551285,
-"asian": true
-},
-{
-"num": "J555",
-"title": "Sales Executive",
-"company": "FlyWT.com",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496189888",
-"location": "Istanbul, Türkiye",
-"t": 1796551285,
-"asian": false
-},
-{
-"num": "J556",
-"title": "Sr. Sales Manager",
-"company": "Supermicro",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4455975075",
-"location": "Greater Ankara",
-"t": 1796551285,
-"asian": false
-},
-{
-"num": "J557",
-"title": "Otogaz Saha Satış Müdürü",
-"company": "Milangaz",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496415017",
-"location": "Istanbul, Türkiye",
-"t": 1796560259,
-"asian": false
-},
-{
-"num": "J558",
-"title": "Amazon Brand Manager (P&L Owner)",
-"company": "EcomWhole",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496192951",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796560259,
-"asian": false
-},
-{
-"num": "J559",
-"title": "International Sales Specialist",
-"company": "Smile Hair Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4465634112",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796560259,
-"asian": true
-},
-{
-"num": "J560",
-"title": "Senior Network Specialist",
-"company": "Aras Kargo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496405480",
-"location": "Istanbul, Türkiye",
-"t": 1796560259,
-"asian": false
-},
-{
-"num": "J561",
-"title": "Georgian Freelance Remote Interpreter",
-"company": "Tonguepoint",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497763975",
-"location": "Istanbul, Türkiye",
-"t": 1796560259,
-"asian": false
-},
 {
 "num": "J562",
 "title": "Regional Sales Executive-Marmara (West)",
@@ -4031,6 +3951,96 @@
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1796986877,
 "asian": true
+},
+{
+"num": "J853",
+"title": "İhracat Bölge Müdürü / Yöneticisi",
+"company": "Patis Food Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499139579",
+"location": "Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J854",
+"title": "Kıdemli Kurumsal Satış Yöneticisi",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499127805",
+"location": "Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J855",
+"title": "E-ticaret Yurt İçi Satış ve İş Geliştirme Yöneticisi",
+"company": "Yatas Grup",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501316959",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1796994085,
+"asian": true
+},
+{
+"num": "J856",
+"title": "Turkey Sales Manager",
+"company": "Wayzim Technology Co., Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501093271",
+"location": "Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J857",
+"title": "Business Development Specialist",
+"company": "Silverline Appliances",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499142936",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J858",
+"title": "Deneyimli Satış Uzmanı",
+"company": "Prometheus Medikal Mühendislik A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499135119",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J859",
+"title": "Regional Information Technology Manager",
+"company": "ARCTURUS CONSULTANCY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501320641",
+"location": "Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J860",
+"title": "Product Manager",
+"company": "Polifarma İlaç",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499138011",
+"location": "Kucukcekmece, Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
+},
+{
+"num": "J861",
+"title": "Performance Marketing Executive",
+"company": "ROIPUBLIC - ROI Driven Performance & SEO Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499161080",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1796994085,
+"asian": false
 }
 ]
 }
