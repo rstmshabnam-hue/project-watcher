@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 10:01 Istanbul
+updated: 2026-12-11 12:01 Istanbul
+
+## J847 Business Development Manager
+- Bayramoğlu Industrial Steel | BASTEEL | Bursa, Türkiye | LinkedIn remote | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4496452455
+
+## J846 Kıdemli Satış Uzmanı – Sulama Sistemleri (Asian side)
+- Atlantis Center Pivot | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4501326498
+
+## J845 Yurtdışı Satış Uzmanı (Asian side)
+- Jolly Tur | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4501331389
+
+## J844 Dijital Pazarlama Uzmanı
+- Daikin Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4501303916
+
+## J843 Growth Manager
+- Good Job Games | Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4336577304
+
+## J842 Performance Marketing Manager (Asian side)
+- OneIngage | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4465527573
+
+## J841 Financial Institutions Business Development
+- Ant International | Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
+- url: https://www.linkedin.com/jobs/view/4478429718
 
 ## J840 Account Executive
 - EDEN GROUP | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-11 10:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-11 10:01 Istanbul
 ## J548 Import Specialist -Sales Operation Specialist
 - Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 09:01
 - url: https://www.linkedin.com/jobs/view/4498934299
-
-## J547 KUMAŞ & AKSESUAR SATIŞ-MÜŞTERİ TEMSİLCİSİ
-- Leras Tekstil | Gungoren, Istanbul, Türkiye | LinkedIn | found 2026-12-06 09:01
-- url: https://www.linkedin.com/jobs/view/4496175540
-
-## J546 Satış Yöneticisi (Asian side)
-- Dağ Holding | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-06 07:01
-- url: https://www.linkedin.com/jobs/view/4496178371
-
-## J545 Seyahat Acentesi İş Geliştirme Uzmanı
-- Avenzo Travel Tech | Beyoglu, Istanbul, Türkiye | LinkedIn remote | found 2026-12-06 03:01
-- url: https://www.linkedin.com/jobs/view/4496161859
-
-## J544 Export Area Sales Manager
-- Cosmetics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 03:01
-- url: https://www.linkedin.com/jobs/view/4496175506
-
-## J543 Product Line Manager Transformers
-- Eaton | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 01:01
-- url: https://www.linkedin.com/jobs/view/4498878870
-
-## J542 Satış Yöneticisi
-- fzlPLUS | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 01:01
-- url: https://www.linkedin.com/jobs/view/4497772206
-
-## J541 Game Designer
-- Narsiya Games | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-05 23:01
-- url: https://www.linkedin.com/jobs/view/4497732806

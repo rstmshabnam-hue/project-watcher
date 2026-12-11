@@ -1014,82 +1014,19 @@
 "li:4499781209": 1796950874,
 "li:4500804355": 1796965276,
 "li:4498731326": 1796972484,
-"li:4499134040": 1796972484
+"li:4499134040": 1796972484,
+"li:4478429718": 1796979681,
+"li:4465527573": 1796979681,
+"li:4336577304": 1796979681,
+"li:4501303916": 1796979681,
+"li:4501331389": 1796979681,
+"li:4501326498": 1796979681,
+"li:4496452455": 1796979681
 },
-"counter": 840,
-"last_run": 1796972484.14853,
+"counter": 847,
+"last_run": 1796979681.2609541,
 "initialized": true,
 "sent": [
-{
-"num": "J541",
-"title": "Game Designer",
-"company": "Narsiya Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497732806",
-"location": "Bakirkoy, Istanbul, Türkiye",
-"t": 1796500873,
-"asian": false
-},
-{
-"num": "J542",
-"title": "Satış Yöneticisi",
-"company": "fzlPLUS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497772206",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1796508071,
-"asian": false
-},
-{
-"num": "J543",
-"title": "Product Line Manager Transformers",
-"company": "Eaton",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498878870",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796508071,
-"asian": false
-},
-{
-"num": "J544",
-"title": "Export Area Sales Manager",
-"company": "Cosmetics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496175506",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796515275,
-"asian": false
-},
-{
-"num": "J545",
-"title": "Seyahat Acentesi İş Geliştirme Uzmanı",
-"company": "Avenzo Travel Tech",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496161859",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1796515275,
-"asian": false
-},
-{
-"num": "J546",
-"title": "Satış Yöneticisi",
-"company": "Dağ Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496178371",
-"location": "Sancaktepe, Istanbul, Türkiye",
-"t": 1796529666,
-"asian": true
-},
-{
-"num": "J547",
-"title": "KUMAŞ & AKSESUAR SATIŞ-MÜŞTERİ TEMSİLCİSİ",
-"company": "Leras Tekstil",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496175540",
-"location": "Gungoren, Istanbul, Türkiye",
-"t": 1796536877,
-"asian": false
-},
 {
 "num": "J548",
 "title": "Import Specialist -Sales Operation Specialist",
@@ -4018,6 +3955,76 @@
 "url": "https://www.linkedin.com/jobs/view/4499134040",
 "location": "Sariyer, Istanbul, Türkiye",
 "t": 1796972484,
+"asian": false
+},
+{
+"num": "J841",
+"title": "Financial Institutions Business Development",
+"company": "Ant International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4478429718",
+"location": "Istanbul, Türkiye",
+"t": 1796979681,
+"asian": false
+},
+{
+"num": "J842",
+"title": "Performance Marketing Manager",
+"company": "OneIngage",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4465527573",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1796979681,
+"asian": true
+},
+{
+"num": "J843",
+"title": "Growth Manager",
+"company": "Good Job Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4336577304",
+"location": "Istanbul, Türkiye",
+"t": 1796979681,
+"asian": false
+},
+{
+"num": "J844",
+"title": "Dijital Pazarlama Uzmanı",
+"company": "Daikin Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501303916",
+"location": "Istanbul, Türkiye",
+"t": 1796979681,
+"asian": false
+},
+{
+"num": "J845",
+"title": "Yurtdışı Satış Uzmanı",
+"company": "Jolly Tur",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501331389",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1796979681,
+"asian": true
+},
+{
+"num": "J846",
+"title": "Kıdemli Satış Uzmanı – Sulama Sistemleri",
+"company": "Atlantis Center Pivot",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501326498",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1796979681,
+"asian": true
+},
+{
+"num": "J847",
+"title": "Business Development Manager",
+"company": "Bayramoğlu Industrial Steel | BASTEEL",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496452455",
+"location": "Bursa, Türkiye",
+"t": 1796979681,
 "asian": false
 }
 ]
