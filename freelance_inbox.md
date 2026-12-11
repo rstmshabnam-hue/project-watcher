@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 05:31 Istanbul
+updated: 2026-12-11 06:31 Istanbul
+
+## F4598 Monetize Books With Amazon Sales
+- found: 2026-12-11 06:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Internet Marketing, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Monetize-Books-With-Amazon-Sales
+- I need to increase monetization for my ebook and paperback catalog as quickly as possible, with the 
+
+## F4597 Source Perfios Analyse Access
+- found: 2026-12-11 06:31 | SGD 30.0-250.0 fixed | bids: 10
+- skills: Project Management, Customer Support, Technical Support, Software Development, Financial Consulting
+- url: https://www.freelancer.com/projects/financial-consulting/Source-Perfios-Analyse-Access
+- We are a Malaysian company involved in financial consultancy services and are looking to obtain Perf
+
+## F4596 Lawn Mowing and Backyard Cleanup
+- found: 2026-12-11 06:31 | AUD 15.0-25.0 hourly | bids: 0
+- skills: Gardening, Lawn Mowing
+- url: https://www.freelancer.com/projects/gardening/Lawn-Mowing-Backyard-Cleanup
+- I need ongoing gardening help for a small courtyard or small yard now and every 4-6 months(backyard 
+
+## F4595 Professional Writing Support
+- found: 2026-12-11 06:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/proofreading/Professional-Writing-Support
+- I need clear, polished writing created from my requirements. Please be able to adapt the tone, struc
+
+## F4594 Complete B.Ed Maths Record Book
+- found: 2026-12-11 06:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Research, Proofreading, Education & Tutoring, Report Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Complete-Maths-Record-Book
+- I need my B.Ed Mathematics record book completed from start to finish with complete accuracy. The wo
+
+## F4593 IECC Energy Report for Tenant Build-Out
+- found: 2026-12-11 06:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Compliance, Building Engineering, Energy Auditing
+- url: https://www.freelancer.com/projects/building-engineering/IECC-Energy-Report-for-Tenant
+- I need a Building Energy Report for a retail/restaurant tenant build-out to comply with the IECC ene
+
+## F4592 STAR Copy 500 Products to Etsy
+- found: 2026-12-11 06:31 | CAD 30.0-250.0 fixed | bids: 38
+- skills: Copywriting, Data Entry, Excel, eCommerce, Web Search, Product Descriptions
+- url: https://www.freelancer.com/projects/etsy/Copy-Products-Etsy
+- I need 500+ products copied from online store to Etsy. Each Etsy listing must include all product de
+
+## F4591 STAR Edit and Improve Spreadsheet File
+- found: 2026-12-11 06:31 | USD 10.0-30.0 fixed | bids: 27
+- skills: Data Processing, Data Entry, Excel, Editing, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Edit-Improve-Spreadsheet-File
+- I need help editing a spreadsheet or data file. Please review the file carefully and make the reques
+
+## F4590 Personal or Educational Story Script
+- found: 2026-12-11 06:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/script-writing/Personal-Educational-Story-Script
+- I need an original script or creative story developed from my idea or outline to share a personal or
+
+## F4589 Drive Dubai Grocery Orders
+- found: 2026-12-11 06:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Dubai-Grocery-Orders
+- I need end-to-end digital marketing support for a Dubai-based Farm-to-Home fresh grocery brand, with
+
+## F4588 Install CoolKey on Chromebook for CAC
+- found: 2026-12-11 06:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Web Security, Computer Security, Troubleshooting, Technical Support, Firefox, Technical Documentation
+- url: https://www.freelancer.com/projects/firefox/Install-CoolKey-Chromebook-for-CAC
+- I need help installing CoolKey middleware on my Chromebook and configuring Firefox to trust the PKI 
 
 ## F4587 Natural Couples Portrait
 - found: 2026-12-11 05:31 | USD 30.0-250.0 fixed | bids: 0
@@ -5646,39 +5712,3 @@ updated: 2026-12-11 05:31 Istanbul
 - skills: Human Resources, Talent Acquisition, Interviewing, Workforce Management, Candidate Screening
 - url: https://www.freelancer.com/projects/cloud/Recruit-Contract-Engineers
 - I need support recruiting qualified US-based IT engineers for contract opportunities. The focus is o
-
-## F3646 STAR Shopify Store Refinement
-- found: 2026-12-08 06:01 | USD 30.0-250.0 fixed | bids: 184
-- skills: Website Design, HTML, Shopify Templates, Shopify, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Refinement-40855565
-- I'm looking for a skilled Shopify expert to help finalize and polish my store. Key areas to addres
-
-## F3645 Restore and Sharpen Old Photo
-- found: 2026-12-08 06:01 | USD 25.0-75.0 fixed | bids: 94
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/photo-restoration/Restore-Sharpen-Old-Photo
-- I need a high-resolution scan of an old photo restored to look sharper and clearer. Please reduce bl
-
-## F3644 Bulk Import Wix Products to anothe Wix site
-- found: 2026-12-08 06:01 | AUD 30.0-250.0 fixed | bids: 155
-- skills: SEO, Website Management, Wix, Web Development, Website Optimization, Content Management System (CMS)
-- url: https://www.freelancer.com/projects/seo/Bulk-Import-Wix-Products-anothe
-- i have 2 wix stores, when i export csv product files from 1 site to the other it has an error. Job:
-
-## F3643 Cleaning Staff for rental
-- found: 2026-12-08 06:01 | USD 400.0-750.0 fixed | bids: 0
-- skills: Training, Inventory Management, Housework, House Cleaning, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/house-cleaning/Cleaning-Staff-for-rental
-- I’m accepting applications from motivated individuals ready to work and learn in hotel or short-term
-
-## F3642 Personal Errands and Appointment Assistant
-- found: 2026-12-08 06:01 | USD 250.0-750.0 fixed | bids: 8
-- skills: Research, Customer Support, Virtual Assistant, Research Writing, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Personal-Errands-Appointment-Assistant
-- I need a reliable, trustworthy assistant to help with simple daily errands, personal tasks, organizi
-
-## F3641 STAR Ghostwriter Needed — AI Predictive Maintenance Book for Automotive & Heavy Machinery
-- found: 2026-12-08 06:01 | USD 100.0-300.0 fixed | bids: 45
-- skills: Research, Proofreading, Technical Writing, Editing, Ghostwriting, eBooks
-- url: https://www.freelancer.com/projects/ghostwriting/Ghostwriter-Needed-Predictive
-- Description: I'm publishing a nonfiction book on Amazon: AI Predictive Maintenance Governance Framew
