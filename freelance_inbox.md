@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 20:31 Istanbul
+updated: 2026-12-11 21:31 Istanbul
+
+## F4817 Build a Usable Working Product
+- found: 2026-12-11 21:31 | USD 250.0-750.0 fixed | bids: 137
+- skills: Project Management, Usability Testing, Agile Development, Software Development, Full Stack Development, Backend Development
+- url: https://www.freelancer.com/projects/agile-development/Build-Usable-Working-Product
+- I need a working product that I can use. Please deliver a polished, functional result with the core 
+
+## F4816 STAR Build Automated NinjaTrader Bot
+- found: 2026-12-11 21:31 | CAD 30.0-250.0 fixed | bids: 82
+- skills: C# Programming, Financial Markets, Financial Analysis, Automation, Financial Software Development, NinjaTrader
+- url: https://www.freelancer.com/projects/Ninjatrader/Build-Automated-NinjaTrader-Bot
+- I need a NinjaTrader bot that automatically enters and exits trades based on my existing trading rul
+
+## F4815 11th Grade Carbon Presentation
+- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 145
+- skills: Graphic Design, Powerpoint, Research Writing, Presentations, Content Writing, Teaching/Lecturing
+- url: https://www.freelancer.com/projects/science-tutoring/Grade-Carbon-Presentation
+- I need a PowerPoint presentation for an 11th-grade chemistry course focusing on the element carbon. 
+
+## F4814 Food Microbiology eBook Content Development
+- found: 2026-12-11 21:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Research, Ghostwriting, eBooks, Book Writing, Academic Writing, Scientific Writing
+- url: https://www.freelancer.com/projects/academic-writing/Food-Microbiology-eBook-Content
+- ## Project Title **Development of a Comprehensive Food Technology eBook – Food microbiology Food Pro
+
+## F4813 Food Technology eBook Content Writer
+- found: 2026-12-11 21:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Research, Technical Writing, Ghostwriting, eBooks, Book Writing, Microbiology
+- url: https://www.freelancer.com/projects/technical-writing/Food-Technology-eBook-Content-Writer
+- ## Project Title **Development of a Comprehensive Food Technology eBook – Food Processing, Preservat
+
+## F4812 Joint Custody Paperwork Specialist
+- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Legal, Legal Writing, Paralegal Services, Family Law, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-assistance/Joint-Custody-Paperwork-Specialist
+- I need assistance preparing all necessary court forms to file a joint custody case. Requirements: 
+
+## F4811 Electrical Plans Update for Multi-Family Conversion
+- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 47
+- skills: Electrical Engineering, AutoCAD, Engineering Drawing
+- url: https://www.freelancer.com/projects/electrical-engineering/Electrical-Plans-Update-for-Multi
+- I'm seeking a licensed electrical engineer in Maryland to correct and enhance electrical plans for a
+
+## F4810 Classic Proofreading 
+- found: 2026-12-11 21:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Proofreading, Editing, Publishing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Classic-Proofreading
+- We are currently hiring proofreaders for proofreading Classics titles to ensure accuracy, consistenc
+
+## F4809 Drive Sales Through Social Media
+- found: 2026-12-11 21:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Sales-Through-Social-Media-40862024
+- I need social media marketing focused on generating more sales or enquiries for my business through 
+
+## F4808 Tally Bookkeeping, GST and TDS Returns
+- found: 2026-12-11 21:31 | INR 200.0-1000.0 hourly | bids: 7
+- skills: Data Entry, Accounting, Intuit QuickBooks, Payroll, Audit, Tax Compliance
+- url: https://www.freelancer.com/projects/bank-reconciliation/Tally-Bookkeeping-GST-TDS-Returns
+- I need complete bookkeeping support in Tally, including monthly bookkeeping and bank reconciliation.
+
+## F4807 Teach me Setting Up Google Ads
+- found: 2026-12-11 21:31 | INR 600.0-1000.0 fixed | bids: 10
+- skills: SEO, Google Adwords, Google Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Teach-Setting-Google-Ads
+- I want someone to be on a call with me and teach practically, by setting up how google ads are setup
+
+## F4806 Build Trust for Dubai Endocrinologist
+- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 42
+- skills: Internet Marketing, SEO, Marketing, Google Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Trust-for-Dubai-Endocrinologist
+- I need a digital marketing strategy and ongoing execution to build awareness and trust for an endocr
+
+## F4805 STAR Automated Instagram Advertiser Lead Finder
+- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 82
+- skills: Data Processing, Excel, Web Scraping, Web Development, Data Scraping, Automation
+- url: https://www.freelancer.com/projects/data-scraping/Automated-Instagram-Advertiser-Lead
+- I need an automated tool that continuously discovers Instagram advertisers across a wider region or 
 
 ## F4804 Business Document Writing Support
 - found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 24
@@ -5580,93 +5658,3 @@ updated: 2026-12-11 20:31 Istanbul
 - skills: Web Security, Computer Security, MySQL, Internet Security, Penetration Testing, Web Development
 - url: https://www.freelancer.com/projects/penetration-testing/Secure-Website-Audit-Production
 - Website Security Audit, Vulnerability Assessment & Production Deployment Project Overview I am loo
-
-## F3874 Business Blog Articles for Small Businesses
-- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 46
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Blog-Articles-for-Small
-- I need informative blog articles focused on business and marketing topics for small business owners.
-
-## F3873 Economics Research Paper for Publication
-- found: 2026-12-08 21:01 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Research, Proofreading, Report Writing, Article Writing, Research Writing, Economics
-- url: https://www.freelancer.com/projects/academic-writing/Economics-Research-Paper-for-Publication
-- I need an economics research paper written from scratch and prepared for scopus indexed journal with
-
-## F3872 European Lifestyle Content Writers
-- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/European-Lifestyle-Content-Writers
-- I need engaging website or blog articles for readers across Europe, focused on lifestyle, health, or
-
-## F3871 Write a Clear Task Description
-- found: 2026-12-08 21:01 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Copywriting, Project Management, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Write-Clear-Task-Description
-- I need help creating a clear, professional task description for a freelancer project. The final desc
-
-## F3870 Seeking a Songwriter for My Son’s Birthday
-- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 10
-- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Music Management
-- url: https://www.freelancer.com/projects/music-production/Seeking-Songwriter-for-Son-Birthday
-- I’m looking for an experienced songwriter or composer to create a personalized song for my son’s bir
-
-## F3869 STAR Shopify Store Redesign for Increased Sales
-- found: 2026-12-08 21:01 | USD 30.0-250.0 fixed | bids: 316
-- skills: Website Design, eCommerce, HTML, Shopify, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Shopify-Store-Redesign-for-Increased
-- I'm looking for an experienced Shopify developer to remodel my existing website. The goal is to incr
-
-## F3868 Ten-Day Computer Setup Support
-- found: 2026-12-08 21:01 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Troubleshooting, Mac OS, Technical Support, Desktop Support, Helpdesk, Computer Repair
-- url: https://www.freelancer.com/projects/pc-repair/Ten-Day-Computer-Setup-Support
-- I need IT support for 10 days to set up and configure desktop or laptop computers. The work will foc
-
-## F3867 European Mystery Chapter Book
-- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 55
-- skills: Proofreading, Editing, Ghostwriting, eBooks, Illustration, Book Writing
-- url: https://www.freelancer.com/projects/editing/European-Mystery-Chapter-Book
-- I need an engaging chapter book for ages 8–12 centered on a mystery to solve in a European place. Th
-
-## F3866 Online High School Chemistry Tutoring
-- found: 2026-12-08 21:01 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Education & Tutoring, Chemical Engineering, Research Writing, Physics, Academic Writing, Writing
-- url: https://www.freelancer.com/projects/academic-writing/Online-High-School-Chemistry-Tutoring
-- I need online chemistry tutors to support high school students through chat and written explanations
-
-## F3865 Drive Donations Through Digital Marketing
-- found: 2026-12-08 21:01 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Project Management, Facebook Marketing, Fundraising, Social Media Marketing, Search Engine Marketing, Instagram
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Donations-Through-Digital
-- We are looking for a performance-oriented digital marketing agency or independent professional to pa
-
-## F3864 Western Europe Job Description Writer
-- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Advertising, Article Writing, Product Descriptions, Recruitment, Creative Writing
-- url: https://www.freelancer.com/projects/recruitment/Western-Europe-Job-Description-Writer
-- I need engaging job descriptions for Retail, hospitality and service roles across Western Europe. Ea
-
-## F3863 Professional Residential 2D Floor Plans
-- found: 2026-12-08 21:01 | USD 30.0-250.0 fixed | bids: 90
-- skills: Building Architecture, AutoCAD, Interior Design, Building Design, 2D Drawing
-- url: https://www.freelancer.com/projects/2d-drawing/Professional-Residential-Floor-Plans
-- I need professional, accurate 2D floor plans prepared for a residential property. The drawings shoul
-
-## F3862 Build Immigration Firm Wikidata Profile
-- found: 2026-12-08 21:01 | USD 20.0-300.0 fixed | bids: 28
-- skills: Legal, Data Entry, Legal Research, Website Management, Content Writing, Legal Writing
-- url: https://www.freelancer.com/projects/legal-research/Build-Immigration-Firm-Wikidata-Profile
-- I need structured, well-sourced information added to Wikidata for my immigration law firm, with a fo
-
-## F3861 STAR Remote Virtual Assistant for Trustbase
-- found: 2026-12-08 21:01 | USD 250.0-750.0 fixed | bids: 35
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Time Management, Internet Research
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Virtual-Assistant-for-Trustbase
-- # Remote Virtual Assistant – Trustbase **Employment Type:** Part-Time **Work Arrangement:** Fully
-
-## F3860 STAR Scrape Local Electrical Inspectors
-- found: 2026-12-08 21:01 | AUD 8.0-15.0 hourly | bids: 34
-- skills: Excel, Web Scraping, Web Search, Data Mining, Scrapy, Data Scraping
-- url: https://www.freelancer.com/projects/data-scraping/Scrape-Local-Electrical-Inspectors
-- I need a directory of electrical inspection businesses collected for one specific city or town. For 
