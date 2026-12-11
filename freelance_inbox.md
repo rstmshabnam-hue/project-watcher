@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 14:31 Istanbul
+updated: 2026-12-11 15:31 Istanbul
+
+## F4734 Modern Skincare Label Design
+- found: 2026-12-11 15:31 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/label-design/Modern-Skincare-Label-Design-40861592
+- I need a clean and modern label design for a beauty or skincare product bottle or jar. The design sh
+
+## F4733 Rewrite and Improve Wikitia Page
+- found: 2026-12-11 15:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Research, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Rewrite-Improve-Wikitia-Page
+- I need an existing Wikitia page rewritten and improved throughout. The updated content should be cle
+
+## F4732 Warm Payment Success Subtitle
+- found: 2026-12-11 15:31 | USD 25.0-50.0 hourly | bids: 0
+- skills: Copywriting, Audio Services, Transcription, Music, Voice Talent, Creative Writing
+- url: https://www.freelancer.com/projects/copywriting/Warm-Payment-Success-Subtitle
+- I need a warm and friendly subtitle for a payment screen that clearly lets users know their payment 
+
+## F4731 Convert Text PDF to Word
+- found: 2026-12-11 15:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Graphic Design, Data Processing, Data Entry, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDF-Word
+- I need a text-only PDF converted into an editable Microsoft Word document. Please preserve the text 
+
+## F4730 Build Sonfotrix IT Services Website
+- found: 2026-12-11 15:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Project Management, Customer Support, Cloud Computing, Troubleshooting, Technical Support, Talent Acquisition
+- url: https://www.freelancer.com/projects/business-development/Build-Sonfotrix-Services-Website
+- Sonfotrix Solutions is an IT services and staffing company dedicated to helping businesses find skil
+
+## F4729 Convert PDF to Word Document
+- found: 2026-12-11 15:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Processing, Editing, PDF, Word, Microsoft Office, Data Extraction
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Word-Document-40861549
+- I need a text-based PDF with selectable text converted into a simple, editable Microsoft Word docume
+
+## F4728 US Podcast Duo Voice Recordings
+- found: 2026-12-11 15:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Podcasting
+- url: https://www.freelancer.com/projects/voice-acting/Podcast-Duo-Voice-Recordings
+- I have a paid voice or podcast recording project for podcasters and voice-over artists residing in t
+
+## F4727 Recruiters for Technology Talent
+- found: 2026-12-11 15:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Research, Technical Writing, Report Writing, Human Resources, Research Writing, Talent Acquisition
+- url: https://www.freelancer.com/projects/talent-acquisition/Recruiters-for-Technology-Talent
+- I need recruiters to source and place candidates for technology and software roles across the countr
+
+## F4726 Prepare 2024 German Tax Return
+- found: 2026-12-11 15:31 | AUD 30.0-250.0 fixed | bids: 5
+- skills: Accounting, Tax, Tax Compliance, Tax Accounting, Tax Preparation
+- url: https://www.freelancer.com/projects/tax/Prepare-German-Tax-Return
+- I need my 2024 German tax return prepared and filed through SteuerGo. My income includes a mix of em
+
+## F4725 STAR Policy Data Extraction to Excel
+- found: 2026-12-11 15:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Excel, Data Mining, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Policy-Data-Extraction-Excel
+- I need careful manual extraction of policy details into a clean, structured Excel spreadsheet. Accur
+
+## F4724 Drive Google Orders for Wallets
+- found: 2026-12-11 15:31 | INR 1500.0-12500.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Google-Orders-for-Wallets
+- I need ongoing SEO support for my e-commerce website, getarmande.com, which sells premium-quality le
+
+## F4723 SEO Strategy for Lead Generation -- 3
+- found: 2026-12-11 15:31 | SGD 30.0-250.0 fixed | bids: 107
+- skills: Internet Marketing, SEO, Link Building, Marketing, Conversion Rate Optimization, Keyword Research
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-Strategy-for-Lead-Generation
+- My website needs strategic SEO work aimed at turning organic traffic into qualified phone calls and 
+
+## F4722 STAR Experienced Java Backend API Developer
+- found: 2026-12-11 15:31 | INR 37500.0-75000.0 fixed | bids: 51
+- skills: Java, Software Architecture, Database Management, API Integration, Spring Boot, AI Integration
+- url: https://www.freelancer.com/projects/spring-boot/Experienced-Java-Backend-API-Developer
+- I am looking for an experienced and skilled Java Developer to work on the development of a comprehen
+
+## F4721 DTG Print Placement Tech Packs
+- found: 2026-12-11 15:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Graphic Design, Photoshop, Fashion Design, Photoshop Design, T-Shirts, Pattern Making
+- url: https://www.freelancer.com/projects/adobe-illustrator/DTG-Print-Placement-Tech-Packs
+- Looking for an apparel technical designer (India-based / Pune preferred) to create digital print-pla
+
+## F4720 Remote Technical Recruiter for Startup
+- found: 2026-12-11 15:31 | USD 15.0-25.0 hourly | bids: 15
+- skills: Recruitment, Linkedin, Blockchain, Talent Acquisition, Interviewing, DevOps
+- url: https://www.freelancer.com/projects/recruitment/Remote-Technical-Recruiter-for-Startup
+- # Technical Recruiter – Remote **Job Type:** Freelance / Long-term collaboration **Location:** Re
+
+## F4719 Validate Radio Amplifier PCB Design
+- found: 2026-12-11 15:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Electronics, Testing / QA, PCB Layout, Circuit Design, Wireless Radio Frequency Engineering, Circuit Board Layout
+- url: https://www.freelancer.com/projects/audio-engineering/Validate-Radio-Amplifier-PCB-Design
+- I need a specialist to review, test, and validate an existing PCB design for a radio or communicatio
+
+## F4718 STAR Romance AI Chatbot Storytelling Tester
+- found: 2026-12-11 15:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Ghostwriting, Fiction, Creative Writing, Content Writing, Artificial Intelligence, Articulate Storyline
+- url: https://www.freelancer.com/projects/ai-chatbot/Romance-Chatbot-Storytelling-Tester
+- Female Storyteller – Romance AI Chatbot Testing Job Job Description: I am looking for creative fem
 
 ## F4717 STAR Build Freelancer Lead List
 - found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 15
@@ -5532,105 +5634,3 @@ updated: 2026-12-11 14:31 Istanbul
 - skills: Marketing, Fashion Design, Business Plans, Business Analysis, Market Research, Shopify
 - url: https://www.freelancer.com/projects/fashion-design/Fashion-commerce-Launch-Manager-Needed
 - Looking for a Long-Term Fashion & E-commerce Business Manager — Starting From Zero I am preparing t
-
-## F3795 Facebook Ads for Trading Software
-- found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-for-Trading-Software
-- I need a Facebook ad campaign set up and managed through Meta Ads Manager to drive more sales of my 
-
-## F3794 Facebook Ads for Trading Software -- 2
-- found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-for-Trading-Software-40856315
-- I need Facebook ads managed for my trading software business. The main goal is to drive more softwar
-
-## F3793 STAR Professional HTML Email Signature Design
-- found: 2026-12-08 15:02 | USD 10.0-30.0 fixed | bids: 66
-- skills: Website Design, Graphic Design, CSS, Branding, HTML, Email Marketing
-- url: https://www.freelancer.com/projects/branding/Professional-HTML-Email-Signature-Design
-- I need a clean, professional-looking HTML email signature built around our brand colors. The finishe
-
-## F3792 Link-Building Outreach Specialist
-- found: 2026-12-08 15:02 | USD 30.0-250.0 fixed | bids: 59
-- skills: SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Link-Building-Outreach-Specialist
-- I need support with link-building outreach to secure high-quality, relevant backlinks. The work shou
-
-## F3791 Studio-Style Group Photo Editing
-- found: 2026-12-08 15:02 | USD 10.0-30.0 fixed | bids: 75
-- skills: Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching, Background Removal
-- url: https://www.freelancer.com/projects/image-processing/Studio-Style-Group-Photo-Editing
-- I need group photos edited to remove the existing backgrounds and replace them with a black backgrou
-
-## F3790 STAR WhatsApp Bulk Promotion Campaign
-- found: 2026-12-08 15:02 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Internet Marketing, Facebook Marketing, Marketing, Bulk Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/WhatsApp-Bulk-Promotion-Campaign
-- I need promotional WhatsApp messages sent in bulk to new business contacts from a targeted list. I w
-
-## F3789 Find and Close Clients for Booking Systems and Custom Software | 10% Commission ( US, Uk ,EU, Aus, Middle East )
-- found: 2026-12-08 15:02 | USD 250.0-750.0 fixed | bids: 0
-- skills: Sales, Sales Account Management, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Find-Close-Clients-for-Booking-40856361
-- We are looking for a sales partner who can turn genuine business needs into signed projects for book
-
-## F3788 Handwritten Notes to Word
-- found: 2026-12-08 15:02 | INR 1250.0-2500.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Proofreading, Editing, Transcription, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Notes-Word-40856362
-- I need my handwritten English notes typed exactly as written into a Microsoft Word document. Please 
-
-## F3787 Finalize Penetration Test Report -- 2
-- found: 2026-12-08 15:02 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Technical Writing, Report Writing, Compliance, Penetration Testing, Documentation, Security
-- url: https://www.freelancer.com/projects/penetration-testing/Finalize-Penetration-Test-Report-40856374
-- I need a polished final penetration test report based on the assessment findings and supporting evid
-
-## F3786 AML Policy Gap Assessment
-- found: 2026-12-08 15:02 | USD 250.0-750.0 fixed | bids: 19
-- skills: Business Analysis, Audit, Compliance, Risk Management, Financial Analysis, Business Consulting
-- url: https://www.freelancer.com/projects/business-analysis/AML-Policy-Gap-Assessment
-- I need an AML gap assessment focused on the policies and procedures of a bank or payment company. Th
-
-## F3785 Bike and Car Background Editing
-- found: 2026-12-08 15:02 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/background-removal/Bike-Car-Background-Editing
-- I need background removal or replacement for 1 to 5 bike or car photos. Please deliver clean, profes
-
-## F3784 Migrate All Odoo Instances, Databases, Filestore & Custom Modules Between VPS Servers
-- found: 2026-12-08 15:02 | USD 10.0-30.0 fixed | bids: 68
-- skills: Python, Linux, Software Architecture, MySQL, VPS, Odoo
-- url: https://www.freelancer.com/projects/odoo/Migrate-All-Odoo-Instances-Databases
-- I need to migrate all of my Odoo instances from the current VPS to a new target VPS with minimal dow
-
-## F3783 Master’s Programme Research Support
-- found: 2026-12-08 15:02 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Project Management, Research, Academic Writing, Data Visualization, Data Analysis, Academic Research
-- url: https://www.freelancer.com/projects/research/Master-Programme-Research-Support
-- I need support identifying suitable master’s programmes in computer science, engineering or technolo
-
-## F3782 STAR Daily Virtual Assistant Support
-- found: 2026-12-08 15:02 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Data Entry, Research, Excel, Customer Support, Virtual Assistant, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Daily-Virtual-Assistant-Support-40856351
-- I need ongoing daily virtual assistant support focused on email and calendar management, along with 
-
-## F3781 STAR SQL to Excel Stock Report
-- found: 2026-12-08 15:02 | AUD 30.0-250.0 fixed | bids: 68
-- skills: Excel, SQL, Microsoft Access, Database Administration, Database Programming, Data Analysis
-- url: https://www.freelancer.com/projects/database-administration/SQL-Excel-Stock-Report
-- I need a SQL database connecting to an excel availability document (I have the the template) that ca
-
-## F3780 Full-Time Remote HR Manager – Hiring & Talent Acquisition -- 2
-- found: 2026-12-08 15:02 | USD 250.0-750.0 fixed | bids: 4
-- skills: J2EE, Advertising, Product Management
-- url: https://www.freelancer.com/projects/j-ee/Full-Time-Remote-Manager-Hiring-40856389
-- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
-
-## F3779 STAR Modern Websites, Google Visibility & AI Automation
-- found: 2026-12-08 15:02 | EUR 250.0-750.0 fixed | bids: 93
-- skills: Data Science, Computer Science, Web Development, Blender, AI Agents, AI Integration
-- url: https://www.freelancer.com/projects/blender/Modern-Websites-Google-Visibility
-- - We help small businesses and trades (craftsmen, local services) get more inquiries online - Websit
