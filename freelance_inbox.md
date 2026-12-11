@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 17:32 Istanbul
+updated: 2026-12-11 18:31 Istanbul
+
+## F4780 Convert Scanned PDF to Word
+- found: 2026-12-11 18:31 | USD 2.0-8.0 hourly | bids: 30
+- skills: Data Entry, Transcription, Word, OCR, Microsoft Office, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40861761
+- I need a scanned PDF converted into an editable Microsoft Word document. The document should contain
+
+## F4779 Casual Dining Restaurant Design
+- found: 2026-12-11 18:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Graphic Design, Building Architecture, Home Design, Interior Design, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/building-designer/Casual-Dining-Restaurant-Design
+- I'm looking for an experienced architect to design a warm and rustic casual dining restaurant. The s
+
+## F4778 Social Media Content Writing Support
+- found: 2026-12-11 18:31 | USD 10.0-50.0 hourly | bids: 50
+- skills: Copywriting, Proofreading, Editing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-writing/Social-Media-Content-Writing-Support
+- I need ongoing help creating original, engaging social media posts and captions. Writing new content
+
+## F4777 Secure Your Business Network
+- found: 2026-12-11 18:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Web Security, Computer Security, Network Administration, Internet Security, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/network-security/Secure-Your-Business-Network
+- I need a thorough security assessment of my office or business network to find and fix security weak
+
+## F4776 STI Self-Care Management in Marginalized Communities: Two Person-Centered Interventions
+- found: 2026-12-11 18:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Project Management, Medical Writing, Value Based Healthcare, Health Care Management, Medical Research, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/STI-Self-Care-Management-Marginalized
+- STI Self-Care Management in Marginalized Communities: Two Person-Centered Interventions 1. Backgrou
+
+## F4775 Product Strategy for Growth
+- found: 2026-12-11 18:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Market Research, Product Management, Agile Development, Growth Hacking, Business Strategy, User Experience Research
+- url: https://www.freelancer.com/projects/agile-development/Product-Strategy-for-Growth
+- I need support managing and improving an already launched product. The main focus is planning produc
+
+## F4774 Configure UniFi Cloud Key Network
+- found: 2026-12-11 18:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: System Admin, Linux, Cloud Computing, Cisco, Network Administration, Network Security
+- url: https://www.freelancer.com/projects/cloud-computing/Configure-UniFi-Cloud-Key-Network
+- I need help setting up and connecting a UniFi Cloud Key to manage my network. The Cloud Key should b
+
+## F4773 Google Ads Booking Campaign Setup
+- found: 2026-12-11 18:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Booking-Campaign-Setup
+- I need a Google Ads campaign set up to generate more website sales or bookings, with appointment or 
+
+## F4772 Enter Invoice Data From PDFs
+- found: 2026-12-11 18:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Processing, Data Entry, Accounting, Data Cleansing, Data Management, Data Annotation
+- url: https://www.freelancer.com/projects/accounting/Enter-Invoice-Data-From-PDFs
+- I need accurate accounting data entry for invoices and receipts currently stored as PDF files. For e
+
+## F4771 STAR Hereditary Breast Cancer Data Analysis
+- found: 2026-12-11 18:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Statistics, Statistical Analysis, SPSS Statistics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Hereditary-Breast-Cancer-Data-Analysis
+- I need assistance with converting Google Sheets data to SPSS and performing statistical analysis. 
+
+## F4770 Editable Vector Recreation in Illustrator
+- found: 2026-12-11 18:31 | USD 30.0-250.0 fixed | bids: 145
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Image Processing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Editable-Vector-Recreation-Illustrator
+- I need the following image vector out properly minus the words. This was a job i had someone do and 
+
+## F4769 Academic Satire Podcast Analysis
+- found: 2026-12-11 18:31 | USD 10.0-30.0 fixed | bids: 31
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Satire-Podcast-Analysis
+- I need guidance for a 300-word academic analysis of my group’s satirical news podcast. The work shou
+
+## F4768 STAR Quant Trading System Development
+- found: 2026-12-11 18:31 | INR 75000.0-150000.0 fixed | bids: 40
+- skills: Python, Statistics, Risk Management, Statistical Analysis, SPSS Statistics, API Development
+- url: https://www.freelancer.com/projects/algorithmic-trading/Quant-Trading-System-Development
+- I am looking for an experienced Quantitative Developer / Algorithmic Trading Engineer to build, back
 
 ## F4767 Pre-Employment Vetting in Concord
 - found: 2026-12-11 17:32 | INR 12500.0-37500.0 fixed | bids: 0
@@ -5616,75 +5694,3 @@ updated: 2026-12-11 17:32 Istanbul
 - skills: User Interface / IA, Fashion Design, Web Development, Fashion Writing, User Experience Research, AI Chatbot
 - url: https://www.freelancer.com/projects/user-experience-research/Female-Beta-Testers-for-Fashion
 - ## Female Beta Testers Wanted – AI Fashion Web App (30 Minutes) I'm looking for 3 female beta teste
-
-## F3831 looking for etsy expert on partnership
-- found: 2026-12-08 18:02 | USD 10.0-30.0 fixed | bids: 9
-- skills: Virtual Assistant, Etsy
-- url: https://www.freelancer.com/projects/etsy/looking-for-etsy-expert-partnership-40856537
-- I need help setting up and improving my Etsy shop with the main goal of getting more visits and sale
-
-## F3830 Water Handling Machine Design
-- found: 2026-12-08 18:02 | GBP 10.0-15.0 hourly | bids: 55
-- skills: Engineering, Manufacturing, Solidworks, Mechanical Engineering, Product Design, Prototyping
-- url: https://www.freelancer.com/projects/mechanical-design/Water-Handling-Machine-Design
-- I'm looking for an engineer to design a specialized machine that moves water at pressure. This is fo
-
-## F3829 Court Representation for Inheritance Dispute
-- found: 2026-12-08 18:02 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Property Law, Family Law, Criminal Law
-- url: https://www.freelancer.com/projects/property-law/Court-Representation-for-Inheritance
-- I have OS suit in the Coimbatore Court. I am looking for a fresh/ 1-2-year advocate to present my c
-
-## F3828 Freelance Website Sales Partner Needed
-- found: 2026-12-08 18:02 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Sales, Digital Marketing, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales-management/Freelance-Website-Sales-Partner-Needed
-- HRZ NEXORA ( OPC ) PVT. LTD. Hiring: Freelance Sales & Business Development Partner Work Type: Rem
-
-## F3827 Polish My Proposal or Report
-- found: 2026-12-08 18:02 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Proofreading, Technical Writing, Report Writing, Content Writing, Business Writing, Copy Editing
-- url: https://www.freelancer.com/projects/proofreading/Polish-Proposal-Report
-- I need help improving a written proposal or report so it is clearer, more professional, and easy to 
-
-## F3826 STAR Plan Residential Door Manufacturing Workflow
-- found: 2026-12-08 18:02 | INR 150000.0-250000.0 fixed | bids: 8
-- skills: Project Management, Accounting, Manufacturing, Mechanical Engineering, Supply Chain, Zoho Creator
-- url: https://www.freelancer.com/projects/manufacturing/Plan-Residential-Door-Manufacturing
-- I need a complete plan for a wood frame and residential door manufacturing unit, covering the full p
-
-## F3825 Run Embase and Scopus Searches
-- found: 2026-12-08 18:02 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Research, Scientific Research, Medical Research
-- url: https://www.freelancer.com/projects/research/Run-Embase-Scopus-Searches
-- Title: Information specialist / medical librarian — run two pre-written database searches (Embase, S
-
-## F3824 Expert Migration Assistance Needed
-- found: 2026-12-08 18:02 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Linux, Project Management, Cloud Computing, Technical Support, Web Hosting, Infrastructure Architecture
-- url: https://www.freelancer.com/projects/consulting/Expert-Migration-Assistance-Needed
-- I currently host approximately 10 separate accounts on ScalaHosting using SPanel. I have purchased 
-
-## F3823 Specjaliści marketingu dla BRUK SA
-- found: 2026-12-08 18:02 | EUR 8.0-30.0 fixed | bids: 14
-- skills: Graphic Design, Copywriting, Internet Marketing, SEO, Link Building, Content Writing
-- url: https://www.freelancer.com/projects/graphic-design/Specjali-marketingu-dla-BRUK
-- Szukamy kreatywnych, samodzielnych i zaangażowanych specjalistów, którzy pomogą nam rozwijać markę B
-
-## F3822 STAR Scan-to-Sheet Data Entry
-- found: 2026-12-08 18:02 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Data Processing, Data Entry, Excel, Word, Data Extraction, Google Sheets
-- url: https://www.freelancer.com/projects/data-annotation/Scan-Sheet-Data-Entry
-- I need accurate data entry from PDFs or scanned documents into Google Sheets. Please capture all lin
-
-## F3821 Doodle-Style AI Image Painting
-- found: 2026-12-08 18:02 | GBP 20.0-250.0 fixed | bids: 73
-- skills: Photoshop, Illustrator, Illustration, Painting, AI Art Creation, AI Design
-- url: https://www.freelancer.com/projects/ai-art-creation/Doodle-Style-Image-Painting
-- I need an AI-generated image turned into a medium-sized painting (A3). Requirements: - Painting St
-
-## F3820 Create 20 BFSI Audio Podcast Scripts - hindi
-- found: 2026-12-08 18:02 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Copywriting, Audio Services, Voice Talent, Content Writing, Audio Editing, Podcast Writing
-- url: https://www.freelancer.com/projects/podcast-writing/Create-BFSI-Podcast-Scripts
-- I need 20 engaging audio podcast scripts, each approximately 3 minutes long, to promote BFSI product
