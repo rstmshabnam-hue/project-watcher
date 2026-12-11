@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 20:01 Istanbul
+updated: 2026-12-11 22:01 Istanbul
+
+## J882 Trade Marketing & Business Development Executive
+- Safilo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
+- url: https://www.linkedin.com/jobs/view/4484477812
+
+## J881 Senior Marketing Campaign Specialist
+- Hepsiburada (NASDAQ: HEPS) | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
+- url: https://www.linkedin.com/jobs/view/4500170906
+
+## J880 Growth Specialist (New Grad)
+- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
+- url: https://www.linkedin.com/jobs/view/4499182070
+
+## J879 Ticari Pazarlama Yöneticisi
+- FELLAS FOODS | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
+- url: https://www.linkedin.com/jobs/view/4499136996
+
+## J878 Dijital Pazarlama Uzmanı
+- BB Perakende | Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
+- url: https://www.linkedin.com/jobs/view/4501363624
 
 ## J877 Saha Satış
 - HMS Hotel Software | Denizli, Türkiye | LinkedIn remote | found 2026-12-11 20:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-11 20:01 Istanbul
 ## J583 Business Development Manager
 - Hikvision MEA | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
 - url: https://www.linkedin.com/jobs/view/4496436402
-
-## J582 Saha Satış Görevlisi
-- Bestlink Yazilim | Aydın, Türkiye | LinkedIn remote | found 2026-12-07 07:31
-- url: https://www.linkedin.com/jobs/view/4496162748
-
-## J581 Creative Strategist (Social-First)
-- Influera | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 05:31
-- url: https://www.linkedin.com/jobs/view/4496405627
-
-## J580 Brand Scout
-- Manual Effect | Istanbul, Türkiye | LinkedIn | found 2026-12-07 03:31
-- url: https://www.linkedin.com/jobs/view/4498948836
-
-## J579 Sr. Export Manager
-- ASSA ABLOY Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 03:31
-- url: https://www.linkedin.com/jobs/view/4496412790
-
-## J578 Marketing Specialist
-- HOME FOR SALE IN TURKEY | Alanya Bucağı, Antalya, Türkiye | LinkedIn remote | found 2026-12-07 01:31
-- url: https://www.linkedin.com/jobs/view/3843089103
