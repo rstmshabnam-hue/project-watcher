@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 04:01 Istanbul
+updated: 2026-12-11 06:01 Istanbul
 
 ## J837 Junior Sales & Marketing Specialist – E-commerce & Marketing
 - EZVIZ Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 04:01
