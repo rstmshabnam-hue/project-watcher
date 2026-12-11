@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 11:31 Istanbul
+updated: 2026-12-11 12:31 Istanbul
+
+## F4695 Childcare for 5-Year-Old Girl
+- found: 2026-12-11 12:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Education & Tutoring, Childrens Book Illustration, Child Counselling
+- url: https://www.freelancer.com/projects/child-counselling/Childcare-for-Year-Old-Girl
+- I need childcare support for my 5-year-old daughter from 12 pm to 6 pm. The main responsibility will
+
+## F4694 Premium Heritage Labels for Puja Products
+- found: 2026-12-11 12:31 | INR 1500.0-12500.0 fixed | bids: 31
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Product Design, Creative Design
+- url: https://www.freelancer.com/projects/label-design/Premium-Heritage-Labels-for-Puja
+- I need unique, premium product label designs for diya wicks, camphor, agarbati, naphthalene balls, a
+
+## F4693 Structural Engineer for Chimney Stack Removal
+- found: 2026-12-11 12:31 | GBP 20.0-250.0 fixed | bids: 3
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/building-engineering/Structural-Engineer-for-Chimney-Stack
+- I need a qualified structural engineer to assess the safety of removing a chimney stack located insi
+
+## F4692 Backlinking to Boost Service Rankings
+- found: 2026-12-11 12:31 | AUD 750.0-1500.0 fixed | bids: 96
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Backlinking-Boost-Service-Rankings
+- I need an experienced SEO specialist to create a targeted backlinking campaign. The focus is on impr
+
+## F4691 Correct Fever Leave Application
+- found: 2026-12-11 12:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Grammar, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Correct-Fever-Leave-Application
+- I need my school leave application corrected for grammar and spelling while keeping its original mea
+
+## F4690 American Voice for Podcast
+- found: 2026-12-11 12:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Audio Services, Music, Voice Talent, Audio Production, Voice Over, Audio Engineering
+- url: https://www.freelancer.com/projects/voice-acting/American-Voice-for-Podcast
+- I need an American podcaster or voice-over artist to do a 14-episodes long podcast. You're to pair w
+
+## F4689 STAR PDF Data Entry to Excel
+- found: 2026-12-11 12:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Copy Typing
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40861378
+- I need information from PDF files typed accurately into an Excel spreadsheet. This is a data-entry t
+
+## F4688 Drive Commercial Flooring Quote Requests
+- found: 2026-12-11 12:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Internet Marketing, SEO, Google Adwords, Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Commercial-Flooring-Quote-Requests
+- I need Meta and Google Ads campaigns focused on generating more quote requests for commercial floori
+
+## F4687 STAR Enter Scanned Invoice Data
+- found: 2026-12-11 12:31 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Data Processing, Data Entry, Excel, PDF, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/data-extraction/Enter-Scanned-Invoice-Data
+- I need data extracted from scanned, image-based PDF invoices and entered accurately into Google Shee
+
+## F4686 Edit a 72K-Word Crime Thriller
+- found: 2026-12-11 12:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Proofreading, Editing, Fiction, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Edit-Word-Crime-Thriller
+- Job Title: Hybrid Copy & Light Line Editor for 72,000-Word Crime Thriller (₹30,000 Fixed) Job Descr
+
+## F4685 STAR Automate Internal Admin With AI
+- found: 2026-12-11 12:31 | USD 8.0-15.0 hourly | bids: 123
+- skills: Data Entry, Data Management, AI Model Development, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/Automate-Internal-Admin-With
+- I need an AI workforce automation implementation partner to improve our internal admin and reporting
 
 ## F4684 Remove Unknown Meta Business Email
 - found: 2026-12-11 11:31 | USD 30.0-250.0 fixed | bids: 8
@@ -5694,105 +5760,3 @@ updated: 2026-12-11 11:31 Istanbul
 - skills: JavaScript, Python, Machine Learning (ML), Artificial Intelligence, API Integration, OpenAI
 - url: https://www.freelancer.com/projects/api-integration/Agents-Automation-Specialist
 - We are a UK-based AI consultancy looking for an experienced developer to build practical AI agents a
-
-## F3735 Polish Investor-Facing English Copy
-- found: 2026-12-08 12:02 | USD 100000.0-? fixed | bids: 4
-- skills: Copywriting, Proofreading, Marketing, Editing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Polish-Investor-Facing-English-Copy
-- I need the provided English statement refined for formal work or promotional use. The tone should be
-
-## F3734 Thoughtful Product Review Writing
-- found: 2026-12-08 12:02 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Copywriting, Research Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Thoughtful-Product-Review-Writing
-- I need support writing thoughtful, well-structured product or service reviews that clearly communica
-
-## F3733 Keepsake Card Lifestyle Images
-- found: 2026-12-08 12:02 | USD 10.0-30.0 fixed | bids: 31
-- skills: Graphic Design, Photography, Photoshop, Illustration, Photoshop Design, Creative Design
-- url: https://www.freelancer.com/projects/photography/Keepsake-Card-Lifestyle-Images
-- I need high-quality, square product images for keepsake cards as soon as possible. Each image should
-
-## F3732 SEO Expert for Website Growth
-- found: 2026-12-08 12:02 | INR 1500.0-12500.0 fixed | bids: 82
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, SEO Auditing
-- url: https://www.freelancer.com/projects/seo-auditing/SEO-Expert-for-Website-Growth
-- I need an SEO expert to assess and improve my website’s search engine performance. Please review the
-
-## F3731 NGO Website Content Writer Needed
-- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 23
-- skills: Copywriting, Project Management, SEO, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/seo/NGO-Website-Content-Writer-Needed
-- Freelance Website Content Writer Required – Kolkata We are looking for an experienced freelance con
-
-## F3730 Product or Service Content Writing
-- found: 2026-12-08 12:02 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, Content Creation
-- url: https://www.freelancer.com/projects/content-development/Product-Service-Content-Writing
-- I need content written or improved to clearly explain a product or service. The final copy should be
-
-## F3729 Natural Portrait Photo Retouching - 08/12/2026 03:33 EST
-- found: 2026-12-08 12:02 | USD 250.0-750.0 fixed | bids: 36
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Portrait-Photo-Retouching-EST-40856088
-- I need portraits or headshots edited to improve lighting, colors, and skin while maintaining a natur
-
-## F3728 PowerPoint Redesign Needed
-- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Graphic Design, Powerpoint
-- url: https://www.freelancer.com/projects/powerpoint/PowerPoint-Redesign-Needed
-- I need my company's PowerPoint presentation rebuilt with my content and design reference. Requireme
-
-## F3727 Convert Handwritten Notes to PDF
-- found: 2026-12-08 12:02 | INR 1250.0-2500.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/document-checking/Convert-Handwritten-Notes-PDF-40856108
-- I need my handwritten notes transcribed into a PDF document with typed text only. Please organize th
-
-## F3726 PDF to Editable Word
-- found: 2026-12-08 12:02 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Entry, Editing, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Editable-Word-40856117
-- I need a PDF converted into an editable Microsoft Word document. The PDF contains a mix of typed pag
-
-## F3725 Boost Meesho Listings for Orders
-- found: 2026-12-08 12:02 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Link Building, Marketing, eCommerce, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Boost-Meesho-Listings-for-Orders
-- I need to improve my existing Meesho product listings to generate more orders. The focus will be on 
-
-## F3724 Convert Scanned PDF to Word
-- found: 2026-12-08 12:02 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Graphic Design, Data Processing, PDF, Word, OCR, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40856131
-- I need a scanned, image-based PDF converted into a Word document. Please recreate the text, tables, 
-
-## F3723 Reach 4,000 YouTube Watch Hours
-- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 1
-- skills: SEO, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-strategy/Reach-YouTube-Watch-Hours-40856135
-- I need to complete the 4,000 public watch hours requirement for YouTube monetization using my existi
-
-## F3722 STAR Accurate Product Data Entry
-- found: 2026-12-08 12:02 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/copy-typing/Accurate-Product-Data-Entry
-- I need product data entered accurately and consistently. Please pay close attention to detail, maint
-
-## F3721 Restore MySQL 8.0.42 Write & modify Access
-- found: 2026-12-08 12:02 | INR 600.0-1500.0 fixed | bids: 20
-- skills: MySQL, Database Administration, Database Development, Database Design, Database Management, Data Backup
-- url: https://www.freelancer.com/projects/database-management/Restore-MySQL-Write-modify-Access
-- MySQL 8.0.42 is currently running in read-only mode using force recovery, so I cannot modify or load
-
-## F3720 STAR Copy Paste and Data Entry
-- found: 2026-12-08 12:02 | USD 15.0-25.0 hourly | bids: 32
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Copy-Paste-Data-Entry-40855024
-- I need help with copy-paste tasks, data entry, and typing work. The work may involve copying informa
-
-## F3719 Young Aussie Voiceover for Romance Audiobook
-- found: 2026-12-08 12:02 | AUD 750.0-1500.0 fixed | bids: 7
-- skills: Audio Services, Voice Talent, Commercials, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/voice-acting/Young-Aussie-Voiceover-for-Romance
-- I'm seeking a young female Australian voiceover artist for a romance or young adult audiobook. The n
