@@ -1,5 +1,179 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 09:31 Istanbul
+updated: 2026-12-11 10:31 Istanbul
+
+## F4672 Engaging Content Writing Needed
+- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Engaging-Content-Writing-Needed
+- I need clear, engaging content written for my business. The writing should be well structured, easy 
+
+## F4671 Pre-Employment Vetting in Concord
+- found: 2026-12-11 10:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Customer Service
+- url: https://www.freelancer.com/projects/documentation/Pre-Employment-Vetting-Concord
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F4670 Social Media Content Creation
+- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Graphic Design, Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Social-Media-Content-Creation-40861196
+- I need support creating engaging social media content for my business. The work should include well-
+
+## F4669 Engaging Content Writing
+- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/editing/Engaging-Content-Writing-40861159
+- I need engaging, well-written content that is clear, original, and tailored to my brand’s voice. The
+
+## F4668 Physical Education Report -- 2
+- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Physical-Education-Report-40861228
+- I need assistance writing a comprehensive report for my physical education project. Requirements: 
+
+## F4667 Physical Education Report
+- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Physical-Education-Report
+- I need assistance writing a comprehensive report for my physical education project. Requirements: 
+
+## F4666 Improve Customer Information Design
+- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 25
+- skills: User Interface / IA, Usability Testing, Wireframes, Web Development, Customer Experience, Prototyping
+- url: https://www.freelancer.com/projects/customer-experience/Improve-Customer-Information-Design
+- I need to improve how customers find information or products within my existing product or service. 
+
+## F4665 STAR Isi dan Rangkum Survei Pelanggan
+- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Excel, Web Search, Content Writing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Isi-dan-Rangkum-Survei-Pelanggan
+- Saya membutuhkan bantuan untuk mengisi dan merangkum survei dari pelanggan atau pengguna produk. Sur
+
+## F4664 Sales-Focused Website Content
+- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Sales-Focused-Website-Content
+- I need help writing and editing website pages or blog posts designed to bring in more customers or s
+
+## F4663 Rebuild Six-Page Editable InDesign File
+- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Rebuild-Six-Page-Editable-InDesign
+- I need my six-page design rebuilt as a fully editable Adobe InDesign file. All text, images, colours
+
+## F4662 Teen Mental Health Awareness Articles
+- found: 2026-12-11 10:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Copywriting, Ghostwriting, Article Writing, Research Writing, Psychology, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Awareness-Articles-40861195
+- I need engaging mental health awareness articles written specifically for teenagers aged 16–18. The 
+
+## F4661 STAR Manual QA Testing Support
+- found: 2026-12-11 10:31 | USD 25.0-50.0 hourly | bids: 45
+- skills: Testing / QA, Software Testing, Test Automation, Usability Testing, Test Strategy Writing, Test Plan Writing
+- url: https://www.freelancer.com/projects/test-plan-writing/Manual-Testing-Support
+- I need manual QA testers to help test my product and identify issues before release. Please carry ou
+
+## F4660 Simple English Writing Tasks – Open to Beginner Freelancers.
+- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Simple-English-Writing-Tasks-Open-40861216
+- I need clear, simple blog or article writing focused on Business and marketing. The main goal is to 
+
+## F4659 STAR Instagram & WhatsApp Post Designer -- 2
+- found: 2026-12-11 10:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Graphic Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator, Canva
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-WhatsApp-Post-Designer-40861223
+- I need a talented designer to create engaging posts for Instagram and WhatsApp Status. The primary g
+
+## F4658 STAR Instagram & WhatsApp Post Designer
+- found: 2026-12-11 10:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator, Canva
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-WhatsApp-Post-Designer
+- I need a talented designer to create engaging posts for Instagram and WhatsApp Status. The primary g
+
+## F4657 Edit Children’s Story Naturally -- 2
+- found: 2026-12-11 10:31 | USD 30.0-250.0 fixed | bids: 17
+- skills: Proofreading, Editing, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/proofreading/Edit-Children-Story-Naturally
+- I need native English editing for stories aimed at children aged 6–10. Please improve clarity and 
+
+## F4656 Pre-Employment Verification
+- found: 2026-12-11 10:31 | USD 40.0-60.0 fixed | bids: 7
+- skills: Project Management, Data Entry, Research, Report Writing, Compliance, Customer Service
+- url: https://www.freelancer.com/projects/research/Pre-Employment-Verification-40861217
+- I need a reliable freelancer for a document verification task in Bahrain. Requirements: - Verify th
+
+## F4655 STAR Transfer 500 Products to Etsy
+- found: 2026-12-11 10:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Data Entry, Excel, Web Search, Product Descriptions, Product Management, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Transfer-Products-Etsy
+- I need 500 products copied from an existing online store and published as complete Etsy listings. E
+
+## F4654 CFD Cooling Design for Compressor Rooms
+- found: 2026-12-11 10:31 | SGD 250.0-750.0 fixed | bids: 19
+- skills: Engineering, Solidworks, Mechanical Engineering, Finite Element Analysis, Thermal Analysis, Environmental Engineering
+- url: https://www.freelancer.com/projects/hvac/CFD-Cooling-Design-for-Compressor
+- I need a CFD design to address localized hot spots in air compressor rooms caused by compressor air 
+
+## F4653 Teen Mental Health Article Writer
+- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writer-40861241
+- I need engaging mental health awareness articles written for teenagers aged 13–17. The content shoul
+
+## F4652 Kids Vehicle Coloring Book Design
+- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Book Design
+- url: https://www.freelancer.com/projects/book-design/Kids-Vehicle-Coloring-Book-Design
+- I need a complete coloring book created for children ages 3–6, focused on fun, simple vehicles and m
+
+## F4651 Instagram Comedy Reels Scriptwriter
+- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Ghostwriting, Article Writing, Fiction, Creative Writing, Content Writing, Comedy Writing
+- url: https://www.freelancer.com/projects/comedy-writing/Instagram-Comedy-Reels-Scriptwriter
+- Mujhe Instagram Reels ke liye ek creative comedy writer chahiye jo funny dialogues aur character-bas
+
+## F4650 Improve Google Ads Lead Generation
+- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 30
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/google-ads/Improve-Google-Ads-Lead-Generation
+- I need to improve an existing Google Ads campaign to generate more phone calls or enquiries from peo
+
+## F4649 STAR Invoice Data Entry in Google Sheets
+- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Data Processing, Data Entry, Accounting, Excel, Word, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Invoice-Data-Entry-Google-Sheets
+- I need numerical information from invoices, receipts, or spreadsheets entered accurately into Google
+
+## F4648 STAR Research and Lead Generation
+- found: 2026-12-11 10:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Visualization
+- url: https://www.freelancer.com/projects/lead-generation/Research-Lead-Generation-40861245
+- I need support with web research, lead generation, and accurate data entry. Please collect relevant 
+
+## F4647 STAR Java Full Stack Web Development
+- found: 2026-12-11 10:31 | INR 400.0-500.0 hourly | bids: 54
+- skills: Java, JavaScript, CSS, Cloud Computing, HTML, RESTful
+- url: https://www.freelancer.com/projects/api-developmet/Java-Full-Stack-Web-Development
+- I need a Java full stack developer to build and maintain scalable web applications, with the initial
+
+## F4646 STAR Complete qAnomaly Detection & dashboard
+- found: 2026-12-11 10:31 | INR 1500.0-12500.0 fixed | bids: 39
+- skills: Python, Data Processing, NoSQL Couch & Mongo, Statistical Analysis, NoSQL, Data Visualization
+- url: https://www.freelancer.com/projects/data-processing/Complete-qAnomaly-Detection-dashboard
+- Hi. I have been working with one of the FL recently on a AI use case, which is to detect query anam
+
+## F4645 UI/UX Creative Web Designer Needed to redesign HOMEPAGE! (NO AI)
+- found: 2026-12-11 10:31 | EUR 30.0-250.0 fixed | bids: 40
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Creative-Web-Designer-Needed-redesign
+- (Note: Don't apply if you are not ready to put efforts and time and just trying to take this project
+
+## F4644 STAR Restore Legacy Radio Automation Access
+- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 73
+- skills: C Programming, Troubleshooting, C# Programming, Microsoft Access, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/software-development/Restore-Legacy-Radio-Automation-Access
+- I need help restoring access to a legacy C++ radio automation program from 2009. The original comput
 
 ## F4643 NGO Website Content That Inspires
 - found: 2026-12-11 09:31 | INR 750.0-1250.0 hourly | bids: 18
@@ -5646,117 +5820,3 @@ updated: 2026-12-11 09:31 Istanbul
 - skills: Medical Writing, Machine Learning (ML), Natural Language Processing, AI Text-to-text, Natural Language Generation, AI Chatbot
 - url: https://www.freelancer.com/projects/ai-chatbot/Medical-Records-Reviewing-Summarizing
 - I want a personal AI-powered app or website that lets me upload medical records and generate clear, 
-
-## F3702 Polish Business Document Grammar -- 2
-- found: 2026-12-08 10:01 | USD 8.0-15.0 hourly | bids: 10
-- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Polish-Business-Document-Grammar
-- I need a business or professional document proofread in US English. Please correct spelling and gram
-
-## F3701 STAR Convert Text PDFs to Word
-- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40855868
-- I need mostly text-based PDF documents converted into clean, editable Microsoft Word files. The prio
-
-## F3700 Cooking Utensils Photography
-- found: 2026-12-08 10:01 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/product-photography/Cooking-Utensils-Photography
-- I'm looking for a skilled product photographer to capture high-quality images of cooking utensils in
-
-## F3699 Boost KDP Sales With Amazon Ads
-- found: 2026-12-08 10:01 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Market Research, Digital Marketing
-- url: https://www.freelancer.com/projects/amazon-ads/Boost-KDP-Sales-With-Amazon
-- I need help increasing sales for my Amazon KDP book through Amazon Ads. The focus is on setting up a
-
-## F3698 STAR Build Romantic Responsive Wedding Website
-- found: 2026-12-08 10:01 | INR 750.0-1250.0 hourly | bids: 99
-- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, Frontend Development
-- url: https://www.freelancer.com/projects/javascript/Build-Romantic-Responsive-Wedding
-- Romantic Wedding Website – A Journey of Love **Project Overview** A beautifully designed, elegant,
-
-## F3697 Modern PDF Product Catalogue Design
-- found: 2026-12-08 10:01 | INR 1500.0-12500.0 fixed | bids: 42
-- skills: Graphic Design, Illustrator, Branding, Adobe InDesign, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-PDF-Product-Catalogue-Design-40855917
-- I need a professional to create a clean and modern product catalogue in printable PDF format. Requ
-
-## F3696 Build Brand Awareness on Social Media
-- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Twitter, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Build-Brand-Awareness-Social-Media
-- I need a digital marketing strategy focused on building brand awareness through social media. The w
-
-## F3695 Grow Instagram Brand Awareness -- 2
-- found: 2026-12-08 10:01 | USD 2.0-8.0 hourly | bids: 24
-- skills: Internet Marketing, Twitter, Social Media Marketing, Social Media Management, Brand Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/content-strategy/Grow-Instagram-Brand-Awareness
-- I want to grow my Instagram followers and engagement to build stronger brand awareness. The focus s
-
-## F3694 Convert PDF Tables to Word
-- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Graphic Design, Data Processing, Data Entry, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/data-entry/Convert-PDF-Tables-Word
-- I need a clear digital PDF with selectable text typed into a Word document. The document includes te
-
-## F3693 Natural Product Listing Descriptions(Indian)
-- found: 2026-12-08 10:01 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Copywriting, Marketing, Branding, Advertising, Product Descriptions, Creative Writing
-- url: https://www.freelancer.com/projects/seo-writing/Natural-Product-Listing-Descriptions
-- I need engaging product descriptions for online listings promoting local Indian beauty, wellness, an
-
-## F3692 Investor Outreach for Trading Fund
-- found: 2026-12-08 10:01 | INR 400.0-750.0 hourly | bids: 0
-- skills: Research, Sales, Leads, Business Analysis, Market Research, Sales Management
-- url: https://www.freelancer.com/projects/lead-generation/Investor-Outreach-for-Trading-Fund
-- I need support identifying and engaging high-net-worth individuals in India who may be interested in
-
-## F3691 STAR Build Saudi BNPL Financial Model
-- found: 2026-12-08 10:01 | USD 30.0-250.0 fixed | bids: 32
-- skills: Excel, Financial Research, Business Plans, Finance, Business Analysis, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-modeling/Build-Saudi-BNPL-Financial-Model
-- a Saudi Arabian Buy Now, Pay Later (BNPL) fintech startup preparing for SAMA regulatory licensing. 
-
-## F3690 Gmail and Calendar Assistant
-- found: 2026-12-08 10:01 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Project Management, Data Entry, Customer Service, Time Management, Email Handling, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Gmail-Calendar-Assistant
-- I need ongoing assistance managing my Google Gmail and Google Calendar. You will help keep my inbox 
-
-## F3689 Diagnose Google AI Overview Citations
-- found: 2026-12-08 10:01 | USD 250.0-750.0 fixed | bids: 42
-- skills: SEO, Research, Technical Writing, Article Writing, Google Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/content-strategy/Diagnose-Google-Overview-Citations
-- I need to understand why Google AI Overviews rarely cite Calilio’s content, even though many of our 
-
-## F3688 Brown Monocarton Box Dieline Design
-- found: 2026-12-08 10:01 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Brown-Monocarton-Box-Dieline-Design
-- I need a production-ready dieline for a brown monocarton box that will hold a single retail product.
-
-## F3687 Website Copy for Agency Growth
-- found: 2026-12-08 10:01 | USD 50.0-100.0 fixed | bids: 36
-- skills: Copywriting, SEO, Branding, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/digital-marketing/Website-Copy-for-Agency-Growth
-- I need compelling, 100% original, human-written website copy for an established multi-branch agency 
-
-## F3686 Enroll Beginners in Python Classes
-- found: 2026-12-08 10:01 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Sales, Social Media Marketing, Digital Marketing, Content Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/digital-marketing/Enroll-Beginners-Python-Classes
-- I need help securing 4 initial student enrollments for my online Python class, aimed at complete beg
-
-## F3685 STAR IRCTC Tatkal Booking Software Like Gaddar, OceanPro Etc.
-- found: 2026-12-08 10:01 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Software Development, Selenium, Automation
-- url: https://www.freelancer.com/projects/selenium/IRCTC-Tatkal-Booking-Software-Like
-- # Project Title **Experienced Developer Required – Advanced IRCTC Tatkal Booking Assistance Softwar
-
-## F3684 STAR Advanced Excel Solutions – Dashboards, Automation, Data Analysis & Business Reporting
-- found: 2026-12-08 10:01 | INR 1250.0-2500.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Microsoft Access, Inventory Management, Financial Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Advanced-Excel-Solutions-Dashboards
-- I need a customized Excel solution that turns my existing business data into clear, practical dashbo
