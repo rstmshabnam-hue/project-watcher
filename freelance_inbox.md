@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 22:31 Istanbul
+updated: 2026-12-11 23:31 Istanbul
+
+## F4837 Live-In Assistant — Room, Board & Pay
+- found: 2026-12-11 23:31 | USD 2.0-8.0 hourly | bids: 11
+- skills: Marketing, Publishing, Customer Service, Time Management, Internet Research, Social Media Management
+- url: https://www.freelancer.com/projects/administrative-support/Live-Assistant-Room-Board-Pay
+- Live-In Assistant — Room, Board & Pay We are looking for a full-time, live-in, on-site Office Assis
+
+## F4836 Follow-Up Email Writing Help
+- found: 2026-12-11 23:31 | USD 15.0-25.0 hourly | bids: 24
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Email Marketing, Creative Writing
+- url: https://www.freelancer.com/projects/copywriting/Follow-Email-Writing-Help
+- I need help writing or polishing a clear, professional follow-up email or message. The final deliver
+
+## F4835 Hindi Typing and PDF Conversion Expert
+- found: 2026-12-11 23:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Hindi-Typing-PDF-Conversion-Expert
+- I need a Hindi typing freelancer who can help with document typing and PDF conversion. Project Requ
+
+## F4834 Entry-Level Business Blog Writers
+- found: 2026-12-11 23:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Blog, Marketing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Business-Blog-Writers
+- I need entry-level content writers to create clear, engaging blog posts and articles focused on Busi
+
+## F4833 Beginner-Friendly Tech Blog Writers
+- found: 2026-12-11 23:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Research, Blog, Technical Writing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Tech-Blog-Writers
+- I need entry-level blog and content writers to create clear, helpful how-to and educational articles
+
+## F4832 Self-Hosted Kilo AI Linux Setup
+- found: 2026-12-11 23:31 | USD 30.0-250.0 fixed | bids: 117
+- skills: System Admin, Linux, Software Development, Ubuntu, Debian, DevOps
+- url: https://www.freelancer.com/projects/system-administration/Self-Hosted-Kilo-Linux-Setup
+- I need Kilo AI set up as a self-hosted installation on an Ubuntu or Debian Linux system, installed d
+
+## F4831 Quotex Binary Bot
+- found: 2026-12-11 23:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: C Programming, Python, Algorithm, Software Architecture, C++ Programming
+- url: https://www.freelancer.com/projects/c-programming/Quotex-Binary-Bot
+- I need a highly accurate and reliable Binary Options prediction bot for Quotex. The bot must analyze
 
 ## F4830 Grow Instagram and Facebook Engagement
 - found: 2026-12-11 22:31 | INR 400.0-750.0 hourly | bids: 25
@@ -5586,81 +5628,3 @@ updated: 2026-12-11 22:31 Istanbul
 - skills: Internet Marketing, Sales, Marketing, Leads, AI Chatbot Development, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-chatbot-development/Lead-Generation-Marketing-Program
 - I need a marketing manager to design and operate an AI-agent-powered marketing program focused on ge
-
-## F3899 San Jose Employment Verification
-- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 2
-- skills: Website Design, Graphic Design, Photography, Data Processing, Data Entry, Word
-- url: https://www.freelancer.com/projects/photography/San-Jose-Employment-Verification
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- Ve
-
-## F3898 Skincare Label Design
-- found: 2026-12-08 23:01 | INR 1500.0-12500.0 fixed | bids: 33
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Corel Draw, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Skincare-Label-Design
-- I need a professionally designed label for a skincare product in the beauty or personal care categor
-
-## F3897 TikTok Shop Organic Growth Manager
-- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 50
-- skills: Internet Marketing, SEO, Link Building, Marketing, Affiliate Marketing, Shopify
-- url: https://www.freelancer.com/projects/affiliate-marketing/TikTok-Shop-Organic-Growth-Manager
-- We are an established U.S.-based e-commerce company seeking an experienced TikTok Shop manager to gr
-
-## F3896 Wedding Photo Enhancement
-- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 137
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Enhancement
-- I need a skilled photo editor to enhance wedding photos of the bride. Requirements: - Body and dre
-
-## F3895 Reader Enthusiast 31 - 3
-- found: 2026-12-08 23:01 | USD 10.0-30.0 fixed | bids: 22
-- skills: Proofreading, Editing, Ghostwriting, Research Writing, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/book-writing/Reader-Enthusiast-40856975
-- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
-
-## F3894 STAR Modern Responsive Business Landing Page (Urgent Needed)
-- found: 2026-12-08 23:01 | USD 10.0-30.0 fixed | bids: 64
-- skills: Website Design, Graphic Design, SEO, UX / User Experience, UI / User Interface, Full Stack Development
-- url: https://www.freelancer.com/projects/web-design/Modern-Responsive-Business-Landing-Page
-- I need a polished, modern landing page for a professional or business services company. The page sho
-
-## F3893 STAR Online Form Data Entry
-- found: 2026-12-08 23:01 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Data Processing, Excel, Data Analysis, Data Integration, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-management/Online-Form-Data-Entry-40856936
-- I need help transferring information that currently lives in various online forms into my internal w
-
-## F3892 Buat Profil Portofolio Profesional
-- found: 2026-12-08 23:01 | USD 250.0-750.0 fixed | bids: 2
-- skills: Graphic Design, Data Entry, Content Writing, Digital Marketing, Social Media Management, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Buat-Profil-Portofolio-Profesional
-- Saya ingin mulai menghasilkan uang melalui platform ini dan membutuhkan bantuan untuk membuat profil
-
-## F3891 Referral partner wanted: Shopify retention app, 25% for 6 months
-- found: 2026-12-08 23:01 | USD 30.0-250.0 fixed | bids: 57
-- skills: Website Design, Internet Marketing, Sales, Marketing, Shopify Templates, Affiliate Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Referral-partner-wanted-Shopify
-- Referral partner wanted: Shopify retention app, 25% for 6 months Deepread (https://apps.shopify.com
-
-## F3890 The Last Heir: a memoir
-- found: 2026-12-08 23:01 | USD 250.0-750.0 fixed | bids: 28
-- skills: Editing, Ghostwriting, Fiction, Screenwriting, Creative Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/conflict-resolution/The-Last-Heir-memoir
-- I need my published book adapted into a polished limited series pilot script for submission to a stu
-
-## F3889 SEO für besseres Google-Ranking
-- found: 2026-12-08 23:01 | EUR 30.0-250.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/SEO-besseres-Google-Ranking
-- Ich möchte das Suchmaschinenmarketing und Ranking meiner Unternehmenswebsite mit Dienstleistungen ve
-
-## F3888 Publication Facebook sur l’IA Google
-- found: 2026-12-08 23:01 | USD 250.0-750.0 fixed | bids: 25
-- skills: Graphic Design, Social Media Marketing, Content Creation, AI Content Creation, AI Research, AI Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/Publication-Facebook-sur-Google
-- Je souhaite créer une publication Facebook claire et informative à partir de ce sujet sur l’intégrat
-
-## F3887 STAR Profesor de Claude AI y Automatización
-- found: 2026-12-08 23:01 | EUR 12.0-18.0 hourly | bids: 42
-- skills: AI Model Development, AI Development, AI Integration, AI Strategy, AI Training Data
-- url: https://www.freelancer.com/projects/ai-model-development/Profesor-Claude-Automatizaci
-- Busco profesor particular de Claude AI y automatización empresarial 3 horas semanales Soy empresario
