@@ -1059,42 +1059,15 @@
 "li:4500170906": 1797015677,
 "li:4484477812": 1797015677,
 "li:4500145395": 1797022900,
-"li:4499135507": 1797022900
+"li:4499135507": 1797022900,
+"li:4501536894": 1797030096,
+"li:4499502463": 1797030096,
+"li:4474440805": 1797030096
 },
-"counter": 884,
-"last_run": 1797022900.4428396,
+"counter": 887,
+"last_run": 1797030096.8509634,
 "initialized": true,
 "sent": [
-{
-"num": "J585",
-"title": "Tele Satış Müşteri Temsilcisi",
-"company": "Waternet Su Hizmetleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496420837",
-"location": "Istanbul, Türkiye",
-"t": 1796625073,
-"asian": false
-},
-{
-"num": "J586",
-"title": "Retail Media&Partner Marketing Go-to-Market Senior Specialist",
-"company": "MediaMarkt Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496428586",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1796625073,
-"asian": false
-},
-{
-"num": "J587",
-"title": "Village Salvatore Ferragamo - Client Advisor",
-"company": "Beymen Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487153239",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796625073,
-"asian": false
-},
 {
 "num": "J588",
 "title": "Sales Development and Performance Manager",
@@ -4063,6 +4036,36 @@
 "url": "https://www.linkedin.com/jobs/view/4499135507",
 "location": "Istanbul, Türkiye",
 "t": 1797022900,
+"asian": false
+},
+{
+"num": "J885",
+"title": "Sales Representative",
+"company": "Air Liquide",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501536894",
+"location": "Greater Istanbul",
+"t": 1797030096,
+"asian": false
+},
+{
+"num": "J886",
+"title": "E-Ticaret ve İş Geliştirme Uzmanı",
+"company": "METAPET",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499502463",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797030096,
+"asian": false
+},
+{
+"num": "J887",
+"title": "Service Sales Support Representative (German Speaker)",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4474440805",
+"location": "Greater Istanbul",
+"t": 1797030096,
 "asian": false
 }
 ]

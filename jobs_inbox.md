@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 00:01 Istanbul
+updated: 2026-12-12 02:01 Istanbul
+
+## J887 Service Sales Support Representative (German Speaker)
+- Eaton | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
+- url: https://www.linkedin.com/jobs/view/4474440805
+
+## J886 E-Ticaret ve İş Geliştirme Uzmanı
+- METAPET | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 02:01
+- url: https://www.linkedin.com/jobs/view/4499502463
+
+## J885 Sales Representative
+- Air Liquide | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
+- url: https://www.linkedin.com/jobs/view/4501536894
 
 ## J884 Sales and Trade Marketing Manager
 - Komili Olive | Istanbul, Türkiye | LinkedIn | found 2026-12-12 00:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-12 00:01 Istanbul
 ## J588 Sales Development and Performance Manager
 - Ekokimya | Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
 - url: https://www.linkedin.com/jobs/view/4493400771
-
-## J587 Village Salvatore Ferragamo - Client Advisor
-- Beymen Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
-- url: https://www.linkedin.com/jobs/view/4487153239
-
-## J586 Retail Media&Partner Marketing Go-to-Market Senior Specialist
-- MediaMarkt Turkey | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
-- url: https://www.linkedin.com/jobs/view/4496428586
-
-## J585 Tele Satış Müşteri Temsilcisi
-- Waternet Su Hizmetleri | Istanbul, Türkiye | LinkedIn | found 2026-12-07 09:31
-- url: https://www.linkedin.com/jobs/view/4496420837
