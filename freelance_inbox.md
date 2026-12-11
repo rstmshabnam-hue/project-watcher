@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-11 21:31 Istanbul
+updated: 2026-12-11 22:31 Istanbul
+
+## F4830 Grow Instagram and Facebook Engagement
+- found: 2026-12-11 22:31 | INR 400.0-750.0 hourly | bids: 25
+- skills: Graphic Design, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Grow-Instagram-Facebook-Engagement
+- I need ongoing social media management and digital marketing support to grow a personal brand, creat
+
+## F4829 STAR Accurate Copy Typing Needed
+- found: 2026-12-11 22:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, Word
+- url: https://www.freelancer.com/projects/editing/Accurate-Copy-Typing-Needed
+- New recruit I need copy typing completed accurately from source material. The final document should
+
+## F4828 STAR Build Irisine Multi-Tenant ERP -- 2
+- found: 2026-12-11 22:31 | INR 750.0-1250.0 hourly | bids: 38
+- skills: Django, Software Architecture, MySQL, HTML, Face Recognition, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Irisine-Multi-Tenant-ERP
+- I need a web-based educational management system, Irisine ERP, to automate core institutional operat
+
+## F4827 Create Instagram content
+- found: 2026-12-11 22:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Content Writing, Instagram Marketing, Content Strategy, Content Creation
+- url: https://www.freelancer.com/projects/instagram-marketing/Create-Instagram-content
+- My priority is clear: convert Instagram into a steady source of sales and enquiries for my business.
+
+## F4826 ID Card Design
+- found: 2026-12-11 22:31 | INR 1500.0-12500.0 fixed | bids: 30
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-photoshop/Card-Design
+- I need a Photoshop expert to create a professional membership or visitor ID card design. The final d
+
+## F4825 Microsoft Defender Security Setup
+- found: 2026-12-11 22:31 | USD 15.0-25.0 hourly | bids: 47
+- skills: Azure, Security Systems, Cloud Security, Network Security, Data Protection, Microsoft 365
+- url: https://www.freelancer.com/projects/microsoft-365/Microsoft-Defender-Security-Setup
+- I need help configuring Microsoft Defender security alerts and protection for my Microsoft 365 envir
+
+## F4824 Retype Notes Accurately
+- found: 2026-12-11 22:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Proofreading, Editing, Transcription, Word, Copy Editing, Document Checking
+- url: https://www.freelancer.com/projects/proofreading/Retype-Notes-Accurately
+- I need handwritten notes retyped into a clear, editable digital format. Please carefully transcribe 
+
+## F4823 Clean Up Wedding Chapel Photos
+- found: 2026-12-11 22:31 | CAD 15.0-25.0 hourly | bids: 85
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Clean-Wedding-Chapel-Photos
+- I need wedding photos edited while keeping the existing chapel background intact. Please clean up th
+
+## F4822 Research Collaborator Needed --- 03
+- found: 2026-12-11 22:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
+- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40862092
+- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
+
+## F4821 STAR Large-Scale Product Data Scraping
+- found: 2026-12-11 22:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: JavaScript, Python, Data Entry, Excel, Web Scraping, Data Mining
+- url: https://www.freelancer.com/projects/data-scraping/Large-Scale-Product-Data-Scraping
+- I need product data scraped from brand and retailer websites for https://tavoxe.com/. The goal is to
+
+## F4820 Remote Personal Assistant Needed
+- found: 2026-12-11 22:31 | USD 2.0-8.0 hourly | bids: 48
+- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Personal-Assistant-Needed-40862059
+- I’m looking for a reliable personal assistant who can keep my day running smoothly by taking two res
+
+## F4819 STAR Shopify Bookstore
+- found: 2026-12-11 22:31 | INR 1500.0-12500.0 fixed | bids: 48
+- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Web Development
+- url: https://www.freelancer.com/projects/web-development/Shopify-Bookstore
+- I need a clean, fast, SEO-friendly, and fully mobile-responsive Shopify website for an online bookst
+
+## F4818 STAR URGENT: Shopify Developer Needed (Hourly) for Fashion and Custom Clothing Store, Live by December 23, 2026
+- found: 2026-12-11 22:31 | USD 15.0-25.0 hourly | bids: 179
+- skills: Website Design, Graphic Design, SEO, Google Analytics, HTML, Shopify Templates
+- url: https://www.freelancer.com/projects/payment-gateway-integration/URGENT-Shopify-Developer-Needed-Hourly
+- Project Description I'm launching an online store that sells fashion and custom clothes, and I need
 
 ## F4817 Build a Usable Working Product
 - found: 2026-12-11 21:31 | USD 250.0-750.0 fixed | bids: 137
@@ -5586,75 +5664,3 @@ updated: 2026-12-11 21:31 Istanbul
 - skills: AI Model Development, AI Development, AI Integration, AI Strategy, AI Training Data
 - url: https://www.freelancer.com/projects/ai-model-development/Profesor-Claude-Automatizaci
 - Busco profesor particular de Claude AI y automatización empresarial 3 horas semanales Soy empresario
-
-## F3886 Family Photo Refinement
-- found: 2026-12-08 22:01 | USD 10.0-30.0 fixed | bids: 85
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Family-Photo-Refinement
-- I'm seeking a skilled photo editor to enhance some family photos. The main tasks include: - Adjusti
-
-## F3885 Beginner Story Writing Lecture Notes
-- found: 2026-12-08 22:01 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Proofreading, Education & Tutoring, Ghostwriting, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Story-Writing-Lecture-Notes
-- I need clear, engaging lecture notes on beginner-level story writing. The material should explain co
-
-## F3884 Funny Birthday Message Needed
-- found: 2026-12-08 22:01 | USD 2.0-8.0 hourly | bids: 9
-- skills: Copywriting, Creative Writing, Content Writing, Social Media Copy
-- url: https://www.freelancer.com/projects/creative-writing/Funny-Birthday-Message-Needed
-- I need a funny and playful birthday congratulations message for a coworker or classmate. It should f
-
-## F3883 ATS-Optimised Banking CV Rewrite
-- found: 2026-12-08 22:01 | GBP 20.0-250.0 fixed | bids: 64
-- skills: Copywriting, Engineering, Proofreading, Editing, Article Rewriting, Resumes
-- url: https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite
-- I need my CV professionally rewritten and formatted in Microsoft Word, with the main focus on bankin
-
-## F3882 Targeted Business Contact List Research
-- found: 2026-12-08 22:01 | AUD 10.0-30.0 fixed | bids: 36
-- skills: Research, Leads, Market Research, Email Marketing, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-collection/Targeted-Business-Contact-List-Research
-- I need accurate, targeted business email and contact lists for specific countries and business categ
-
-## F3881 SPSS Survey Regression Analysis
-- found: 2026-12-08 22:01 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Statistics, Report Writing, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/SPSS-Survey-Regression-Analysis
-- I need SPSS analysis of survey or questionnaire responses, focused on regression or prediction analy
-
-## F3880 STAR Lead Generation and Data Research
-- found: 2026-12-08 22:01 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Data-Research-40856861
-- I need support with lead generation, web research, and accurate data entry. For each lead, collect t
-
-## F3879 STAR Standardize ERP Inventory Master Data
-- found: 2026-12-08 22:01 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Processing, Data Entry, Excel, Business Analysis, ERP, Inventory Management
-- url: https://www.freelancer.com/projects/inventory-management/Standardize-ERP-Inventory-Master-Data
-- ERP Item Master Data Standardization and Inventory Classification We are a poultry manufacturing an
-
-## F3878 STAR Excel Formatting Cleanup for Professional Report
-- found: 2026-12-08 22:01 | CAD 30.0-250.0 fixed | bids: 101
-- skills: Data Processing, Data Entry, Excel, Microsoft Office, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Excel-Formatting-Cleanup-for
-- I need an Excel spreadsheet formatted for a report. The cleanup should include: - Consistent fonts,
-
-## F3877 Shopify Jewelry Growth & Sales Expert
-- found: 2026-12-08 22:01 | CAD 30.0-250.0 fixed | bids: 135
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Jewelry-Growth-Sales-Expert
-- # Shopify Growth Specialist – E-commerce Sales, SEO & Google Merchant Center I am looking for an ex
-
-## F3876 STAR Build a Profitable Dropshipping Business
-- found: 2026-12-08 22:01 | USD 250.0-750.0 fixed | bids: 112
-- skills: Product Sourcing, eCommerce, Shopify, Digital Marketing, Marketing Strategy, Dropshipping
-- url: https://www.freelancer.com/projects/ecommerce/Build-Profitable-Dropshipping-Business
-- I want to create and run a dropshipping business that can generate a minimum of $12k profit per mont
-
-## F3875 Secure Website Audit and Production Deployment
-- found: 2026-12-08 22:01 | USD 10.0-30.0 fixed | bids: 67
-- skills: Web Security, Computer Security, MySQL, Internet Security, Penetration Testing, Web Development
-- url: https://www.freelancer.com/projects/penetration-testing/Secure-Website-Audit-Production
-- Website Security Audit, Vulnerability Assessment & Production Deployment Project Overview I am loo
