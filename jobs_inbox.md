@@ -1,5 +1,53 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-11 18:01 Istanbul
+updated: 2026-12-11 20:01 Istanbul
+
+## J877 Saha Satış
+- HMS Hotel Software | Denizli, Türkiye | LinkedIn remote | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499166174
+
+## J876 Sr. Services Business Development Rep, AWS
+- Jobgether | Türkiye | LinkedIn remote | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4500136830
+
+## J875 E-Ticaret Uzmanı (E-İhracat)
+- Cabani Shoes | Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499154774
+
+## J874 Satış Uzmanı
+- Saveas Yazılım | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499156460
+
+## J873 Sales & Trading Specialist – Food Products
+- Marubeni Corporation Istanbul Main Branch | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4491606557
+
+## J872 Franchise Satış Uzmanı
+- Coffy | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4488296185
+
+## J871 E-Ticaret Uzmanı
+- SpeedWA | Eyup, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499154646
+
+## J870 District Sales Executive
+- Expeditors | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499155567
+
+## J869 Ticari Bankacılık Portföy Yönetmeni - Avrupa Yakası
+- Alternatif Bank | Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4488200766
+
+## J868 Senior Sales Executive - Personal Care & Cosmetics
+- Ravago Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499127257
+
+## J867 Regional Account Manager (Neurology-Alexion) (Asian side)
+- Alexion Pharmaceuticals, Inc. | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4346649450
+
+## J866 SMS Account Manager
+- Acorn Telecommunications | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
+- url: https://www.linkedin.com/jobs/view/4499138255
 
 ## J865 Kıdemli SAP SuccessFactors Danışmanı
 - Prodea Bilgi Teknolojileri (Prodea Consulting) | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
@@ -1152,51 +1200,3 @@ updated: 2026-12-11 18:01 Istanbul
 ## J578 Marketing Specialist
 - HOME FOR SALE IN TURKEY | Alanya Bucağı, Antalya, Türkiye | LinkedIn remote | found 2026-12-07 01:31
 - url: https://www.linkedin.com/jobs/view/3843089103
-
-## J577 SATIŞ
-- OSTİM OSB İstihdam Ofisi | Greater Ankara | LinkedIn remote | found 2026-12-07 01:31
-- url: https://www.linkedin.com/jobs/view/4498932654
-
-## J576 Sales Support -Import Specialist
-- Bosforo Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 01:31
-- url: https://www.linkedin.com/jobs/view/4498998309
-
-## J575 Fizyoterapist (Asian side)
-- AFA KOZMETİK SAĞLIK DANIŞMANLIK VE TURİZM LİMİTED ŞİRKETİ | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-07 01:31
-- url: https://www.linkedin.com/jobs/view/4496406809
-
-## J574 Marketing Manager / Account Manager (Woven Apparel) (Asian side)
-- Spring Near East | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-07 01:31
-- url: https://www.linkedin.com/jobs/view/4496414549
-
-## J573 Gümük İthalat Müşteri Temsilcisi (Asian side)
-- Güneş Gümrük Lojistik Hizmetleri | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-06 23:30
-- url: https://www.linkedin.com/jobs/view/4496411531
-
-## J572 Account Manager
-- TrendAI | Ankara, Türkiye | LinkedIn remote | found 2026-12-06 21:31
-- url: https://www.linkedin.com/jobs/view/4418956903
-
-## J571 Özel güvenlik
-- Securıtred | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 21:31
-- url: https://www.linkedin.com/jobs/view/4498893346
-
-## J570 Turkey - Senior Style Advisor
-- Zegna | Greater Istanbul | LinkedIn | found 2026-12-06 19:31
-- url: https://www.linkedin.com/jobs/view/4439041228
-
-## J569 3B Güzergah ve Gabari Simülasyon Uzmanı (Asian side)
-- PİVOTRA PROJE LOJİSTİĞİ VE AĞIR NAKLİYE SAN. TİC. LTD. ŞTİ. | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
-- url: https://www.linkedin.com/jobs/view/4496403755
-
-## J568 Ürün Fotoğrafçısı ve Videograf
-- Râh Mimarlık ve Sanat Ofisi | Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
-- url: https://www.linkedin.com/jobs/view/4496196815
-
-## J567 Matematik Öğretmeni
-- Final Eğitim Kurumları | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
-- url: https://www.linkedin.com/jobs/view/4496406084
-
-## J566 Satış ve Pazarlama Uzmanı
-- Bizlife Danışmanlık | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-06 19:31
-- url: https://www.linkedin.com/jobs/view/4498004163
