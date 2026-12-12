@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 05:01 Istanbul
+updated: 2026-12-12 06:03 Istanbul
+
+## F4870 Writing Project Needed
+- found: 2026-12-12 06:03 | USD 30.0-250.0 fixed | bids: 38
+- skills: Copywriting, Research, Article Writing, Research Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Writing-Project-Needed
+- I need a skilled writer to create clear, engaging content based on my requirements. Please share rel
+
+## F4869 Real Estate Project Presentation
+- found: 2026-12-12 06:03 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Graphic Design, Copywriting, Project Management, Marketing, Ghostwriting, Real Estate
+- url: https://www.freelancer.com/projects/real-estate/Real-Estate-Project-Presentation
+- I need a comprehensive presentation for an upcoming channel partner meet to introduce a new real est
+
+## F4868 Dramatic Photo Color Enhancement
+- found: 2026-12-12 06:03 | USD 10.0-30.0 fixed | bids: 55
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Lighting Design, Visual Design
+- url: https://www.freelancer.com/projects/color-grading/Dramatic-Photo-Color-Enhancement
+- I need my photos edited with a dramatic and artistic look. Please enhance and balance the colors whi
+
+## F4867 STAR Test Project Management Web App
+- found: 2026-12-12 06:03 | GBP 10.0-20.0 fixed | bids: 41
+- skills: Project Management, Testing / QA, Software Testing, Test Automation, Website Testing, Usability Testing
+- url: https://www.freelancer.com/projects/project-management/Test-Project-Management-Web-App
+- I need my project management web app tested within a maximum of 1.5 hours, any time between Wednesda
+
+## F4866 Korean localisation, payment integration and paid acquisition — UK tea brand entering Korea
+- found: 2026-12-12 06:03 | USD 500.0-2000.0 fixed | bids: 67
+- skills: Java, JavaScript, Linux, Amazon Web Services, Node.js, Web Hosting
+- url: https://www.freelancer.com/projects/web-development/Korean-localisation-payment-integration
+- We are a British tea merchant (est. 1897) opening a Seoul trade desk in February 2026. We have an ex
+
+## F4865 STAR Build Secure AI Directory CMS
+- found: 2026-12-12 06:03 | CAD 250.0-750.0 fixed | bids: 149
+- skills: PostgreSQL, Database Management, Content Management System (CMS), Next.js, Supabase
+- url: https://www.freelancer.com/projects/supabase/Build-Secure-Directory-CMS
+- Title: Developer needed: admin dashboard (CMS) and database for an AI tools directory, manageable by
 
 ## F4864 Write Casual Movie Reviews
 - found: 2026-12-12 05:01 | USD 2.0-8.0 hourly | bids: 24
@@ -5376,111 +5412,3 @@ updated: 2026-12-12 05:01 Istanbul
 - skills: JavaScript, Python, CSS, HTML, Flask, FastAPI
 - url: https://www.freelancer.com/projects/ai-chatbot/Simple-PDF-Chatbot-Development
 - Looking for a Developer to Build a Simple AI PDF Chatbot I’m looking for a developer who can build 
-
-## F3968 Facebook Ads Account Management
-- found: 2026-12-09 06:01 | USD 15.0-25.0 hourly | bids: 35
-- skills: Internet Marketing, Facebook Marketing, Advertising, Compliance, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/account-management/Facebook-Ads-Account-Management
-- I need support running ads for my registered business through the business’s own Facebook ad account
-
-## F3967 Canadian QuickBooks Bookkeeper & Accountant Needed
-- found: 2026-12-09 06:01 | CAD 10.0-30.0 fixed | bids: 7
-- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Tax Compliance
-- url: https://www.freelancer.com/projects/financial-analysis/Canadian-QuickBooks-Bookkeeper
-- I run a service-based business and need a bookkeeper who can keep our QuickBooks Online file in perf
-
-## F3966 European Wellness Blog Content
-- found: 2026-12-09 06:01 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Blog, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/European-Wellness-Blog-Content
-- I need engaging blog articles focused on healthy eating and nutrition for readers interested in Euro
-
-## F3965 Trade Show Partnership Representative
-- found: 2026-12-09 06:01 | USD 250.0-750.0 fixed | bids: 0
-- skills: Product Sourcing, Sales, Event Planning, Market Research, Brand Management, Business Strategy
-- url: https://www.freelancer.com/projects/sales/Trade-Show-Partnership-Representative
-- I need a part-time representative to attend a trade show on my behalf and identify high-quality heal
-
-## F3964 Drive Wearable Air Purifier Sales
-- found: 2026-12-09 06:01 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Internet Marketing, Facebook Marketing, Advertising, Ad Planning & Buying, Instagram Ads, Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-Wearable-Air-Purifier-Sales
-- I need Instagram and Facebook ad campaigns that drive sales of my wearable air purifier through my A
-
-## F3963 Google Ads για Επισκευές Συσκευών
-- found: 2026-12-09 06:01 | USD 250.0-750.0 fixed | bids: 28
-- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, PPC Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-40857338
-- Θέλω να αναλάβετε τη δημιουργία και διαχείριση καμπανιών Google Ads για ατομική επιχείρηση επισκευής
-
-## F3962 Grow Google Reviews for Fitness Brand
-- found: 2026-12-09 06:01 | AUD 250.0-750.0 fixed | bids: 41
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Google-Reviews-for-Fitness
-- Hiring: Google Reviews Growth Specialist – 8 Gym Locations Job Type: Freelance / Project-Based Lo
-
-## F3961 Watercolor Wedding Invitation Artist
-- found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 58
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Creative Design, Painting
-- url: https://www.freelancer.com/projects/caricature-cartoons/Watercolor-Wedding-Invitation-Artist
-- I'm looking for a skilled artist to add watercolor embellishments to an old wedding invitation. Re
-
-## F3960 B2B Product Page SEO Growth
-- found: 2026-12-09 05:01 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Product-Page-SEO-Growth
-- I need SEO services for my B2B business, focused on helping specific products rank higher in search 
-
-## F3959 Local Competitor Market Research
-- found: 2026-12-09 05:01 | AUD 250.0-750.0 fixed | bids: 44
-- skills: Research, Marketing, Business Analysis, Market Research, Data Analysis, Business Strategy
-- url: https://www.freelancer.com/projects/business-development/Local-Competitor-Market-Research
-- I need research on the top competitors in my local market to support my business development strateg
-
-## F3958 Complete Amazon Listing for Electronics
-- found: 2026-12-09 05:01 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Sales, Product Descriptions, eBay, Amazon Web Services, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Complete-Amazon-Listing-for-Electronics
-- I need a complete Amazon product listing for an electronics, tools, or accessories product, created 
-
-## F3957 Add Ring to Finger Photo
-- found: 2026-12-09 05:01 | USD 10.0-11.0 fixed | bids: 48
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Add-Ring-Finger-Photo
-- I need the ring from the first uploaded picture realistically added onto a finger in the second pict
-
-## F3956 Europe Budget Travel Guide Writer
-- found: 2026-12-09 05:01 | USD 250.0-750.0 fixed | bids: 23
-- skills: Copywriting, Ghostwriting, Article Writing, Travel Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Europe-Budget-Travel-Guide-Writer
-- I need engaging, practical travel guides for European cities and countries, written specifically for
-
-## F3955 Gentle Bedtime Story for Toddlers
-- found: 2026-12-09 05:01 | USD 250.0-750.0 fixed | bids: 26
-- skills: Editing, Ghostwriting, Illustration, Article Writing, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers-40857312
-- I need a soothing bedtime story written for children ages 1–3. The story should use simple, age-appr
-
-## F3954 Health and Lifestyle Article Writing
-- found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 27
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Health-Lifestyle-Article-Writing
-- I need a well-written blog post or article focused on a health or lifestyle topic. The content shoul
-
-## F3953 Flyers and Ads That Drive Sales
-- found: 2026-12-09 05:01 | CAD 15.0-25.0 hourly | bids: 87
-- skills: Graphic Design, Photoshop, Advertisement Design, Flyer Design, Social Media Marketing, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/social-media-marketing/Flyers-Ads-That-Drive-Sales
-- I need engaging flyer designs and ad creatives to help promote my physical product or shop and bring
-
-## F3952 Google Business Profile Setup
-- found: 2026-12-09 05:01 | USD 30.0-250.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Website Optimization
-- url: https://www.freelancer.com/projects/digital-marketing/Google-Business-Profile-Setup-40857322
-- I need help creating a Google Business Profile (GBP) for a Rank to Rent website targeting a differen
-
-## F3951 Taxi Dispatcher for Booking Calls Billingual Spanish
-- found: 2026-12-09 05:01 | USD 2.0-8.0 hourly | bids: 9
-- skills: Customer Support, Customer Service, Call Center
-- url: https://www.freelancer.com/projects/customer-service/Taxi-Dispatcher-for-Booking-Calls
-- I need a call center agent to handle appointment booking calls as a taxi service dispatcher. You wil

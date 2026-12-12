@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 04:01 Istanbul
+updated: 2026-12-12 06:01 Istanbul
+
+## J890 Şirket Sahibi
+- Rising Star Bangladesh | Istanbul, Türkiye | LinkedIn | found 2026-12-12 06:01
+- url: https://www.linkedin.com/jobs/view/4501341000
+
+## J889 Bölge Satış Sorumlusu
+- Adecco | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-12 06:01
+- url: https://www.linkedin.com/jobs/view/4499169038
+
+## J888 Business Development Manager Central Eurasia
+- Align Technology | Greater Istanbul | LinkedIn | found 2026-12-12 06:01
+- url: https://www.linkedin.com/jobs/view/4478453741
 
 ## J887 Service Sales Support Representative (German Speaker)
 - Eaton | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-12 04:01 Istanbul
 ## J591 Business Development (Mobile Gaming)
 - Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
 - url: https://www.linkedin.com/jobs/view/4496442319
-
-## J590 Sales & Marketing Manager
-- FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
-- url: https://www.linkedin.com/jobs/view/4496443106
-
-## J589 Ticari Pazarlama ve Satış Geliştirme Yöneticisi (Asian side)
-- Aytaç Gıda | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
-- url: https://www.linkedin.com/jobs/view/4490130331
-
-## J588 Sales Development and Performance Manager
-- Ekokimya | Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
-- url: https://www.linkedin.com/jobs/view/4493400771

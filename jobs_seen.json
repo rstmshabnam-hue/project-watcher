@@ -1063,42 +1063,15 @@
 "li:4501536894": 1797030096,
 "li:4499502463": 1797030096,
 "li:4474440805": 1797030096,
-"li:4499155645": 1797037275
+"li:4499155645": 1797037275,
+"li:4478453741": 1797044477,
+"li:4499169038": 1797044477,
+"li:4501341000": 1797044477
 },
-"counter": 887,
-"last_run": 1797037275.2741354,
+"counter": 890,
+"last_run": 1797044477.9376113,
 "initialized": true,
 "sent": [
-{
-"num": "J588",
-"title": "Sales Development and Performance Manager",
-"company": "Ekokimya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493400771",
-"location": "Istanbul, Türkiye",
-"t": 1796632266,
-"asian": false
-},
-{
-"num": "J589",
-"title": "Ticari Pazarlama ve Satış Geliştirme Yöneticisi",
-"company": "Aytaç Gıda",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490130331",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1796632266,
-"asian": true
-},
-{
-"num": "J590",
-"title": "Sales & Marketing Manager",
-"company": "FTD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496443106",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796632266,
-"asian": false
-},
 {
 "num": "J591",
 "title": "Business Development (Mobile Gaming)",
@@ -4067,6 +4040,36 @@
 "url": "https://www.linkedin.com/jobs/view/4474440805",
 "location": "Greater Istanbul",
 "t": 1797030096,
+"asian": false
+},
+{
+"num": "J888",
+"title": "Business Development Manager Central Eurasia",
+"company": "Align Technology",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4478453741",
+"location": "Greater Istanbul",
+"t": 1797044477,
+"asian": false
+},
+{
+"num": "J889",
+"title": "Bölge Satış Sorumlusu",
+"company": "Adecco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499169038",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1797044477,
+"asian": false
+},
+{
+"num": "J890",
+"title": "Şirket Sahibi",
+"company": "Rising Star Bangladesh",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501341000",
+"location": "Istanbul, Türkiye",
+"t": 1797044477,
 "asian": false
 }
 ]
