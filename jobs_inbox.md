@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 08:01 Istanbul
+updated: 2026-12-12 10:01 Istanbul
+
+## J893 Growth, CRM Analyst
+- Trendyol Group | Istanbul, Türkiye | LinkedIn | found 2026-12-12 10:01
+- url: https://www.linkedin.com/jobs/view/4500119582
+
+## J892 CRM & Lifecycle Marketing Specialist
+- PlusMinusOne | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 10:01
+- url: https://www.linkedin.com/jobs/view/4499159435
 
 ## J891 Sales Representative
 - Air Liquide | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-12 08:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-12 08:01 Istanbul
 ## J594 İş Geliştirme ve Proje Yöneticisi (Asian side)
 - BEKER RECYCLE WASTE MANAGEMENT & VEHICLE RECYCLING | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
 - url: https://www.linkedin.com/jobs/view/4476485719
-
-## J593 Key Account Manager
-- HUMM Organic | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
-- url: https://www.linkedin.com/jobs/view/4496440370
-
-## J592 Bölge Satış Yöneticisi
-- Kibele Kurumsal Tedarik | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
-- url: https://www.linkedin.com/jobs/view/4495423714

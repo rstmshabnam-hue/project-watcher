@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 09:02 Istanbul
+updated: 2026-12-12 10:04 Istanbul
+
+## F4913 Develop Reusable LLM Skills for Software Requirements Specifications
+- found: 2026-12-12 10:04 | SGD 250.0-750.0 fixed | bids: 109
+- skills: Technical Writing, Business Analysis, Software Development, Artificial Intelligence, Documentation, Software Engineering
+- url: https://www.freelancer.com/projects/large-language-model/Develop-Reusable-LLM-Skills-for
+- We are seeking an experienced freelancer to develop reusable Large Language Model (LLM) skills for p
+
+## F4912 Jiomart Fashion Product Articles
+- found: 2026-12-12 10:04 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Jiomart-Fashion-Product-Articles
+- I need engaging promotional articles for Jiomart fashion and beauty products, written to help drive 
+
+## F4911 USA-Based Assistance for Random Purchase
+- found: 2026-12-12 10:04 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Project Management, Virtual Assistant, Market Research, Shopping, Customer Service, Administrative Support
+- url: https://www.freelancer.com/projects/customer-service/USA-Based-Assistance-for-Random
+- I need usa person who can complete my task. it was just random purchase from etsy.com . When you pur
+
+## F4910 Desain Kreatif untuk Kebutuhan Bisnis
+- found: 2026-12-12 10:04 | USD 15.0-25.0 hourly | bids: 22
+- skills: Website Design, Graphic Design, Adobe Illustrator, Web Development, Content Creation, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/graphic-design/Desain-Kreatif-untuk-Kebutuhan-Bisnis
+- Saya menawarkan layanan desain grafis dan konten kreatif untuk membantu kebutuhan visual bisnis atau
+
+## F4909 Acquire UAE SME Referral Partners
+- found: 2026-12-12 10:04 | USD 15.0-25.0 hourly | bids: 5
+- skills: Sales, Market Research, Sales Promotion, Account Management, Sales Management, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/Acquire-UAE-SME-Referral-Partners
+- I need support acquiring small and medium-sized business clients and referral partners in the UAE, w
+
+## F4908 Generate Solar Installation Leads
+- found: 2026-12-12 10:04 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Internet Marketing, Sales, Marketing, Advertising, Leads, Social Media Marketing
+- url: https://www.freelancer.com/projects/advertising/Generate-Solar-Installation-Leads
+- I need a Meta Ads campaign for my solar installation company focused on generating more qualified so
+
+## F4907 International Website Sales Closer -- 2
+- found: 2026-12-12 10:04 | USD 100.0-150.0 fixed | bids: 4
+- skills: Sales, Market Research, Sales Promotion, Sales Management, Closer, Lead Generation
+- url: https://www.freelancer.com/projects/sales/International-Website-Sales-Closer-40862632
+- International Sales Closer – Website Development Clients We are looking for a skilled Sales Closer 
+
+## F4906 Bulk Email Marketing Solution
+- found: 2026-12-12 10:04 | USD 30.0-250.0 fixed | bids: 28
+- skills: Bulk Marketing, Interspire, Email Marketing, Email Handling, Email Developer, Digital Marketing
+- url: https://www.freelancer.com/projects/email-developer/Bulk-Email-Marketing-Solution
+- I need a professional, long-term bulk email marketing solution capable of reliably sending approxima
+
+## F4905 Professional Academic Writing Support
+- found: 2026-12-12 10:04 | USD 10.0-80.0 fixed | bids: 28
+- skills: Research, Proofreading, Editing, Report Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Professional-Academic-Writing-Support
+- Looking for a Professional Academic Writing Assistant – Master’s Level I am looking for a highly qu
+
+## F4904 STAR Transfer 500 Products to Etsy
+- found: 2026-12-12 10:04 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Excel, Web Search, eBay, Inventory Management, Etsy
+- url: https://www.freelancer.com/projects/etsy/Transfer-Products-Etsy
+- I need 500 products transferred to my Etsy shop. The work includes creating and publishing accurate 
+
+## F4903 Inspiring NGO Website Content
+- found: 2026-12-12 10:04 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Inspiring-NGO-Website-Content-40862654
+- I need compelling, purpose-driven website content for an NGO that communicates our mission clearly a
+
+## F4902 Drive Facebook and Instagram Messages
+- found: 2026-12-12 10:04 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Creation
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-Facebook-Instagram-Messages
+- I need a Facebook and Instagram campaign focused on generating more messages and enquiries from peop
+
+## F4901 UAE Student Survey Research(Only people based in UAE should apply)
+- found: 2026-12-12 10:04 | USD 8.0-15.0 hourly | bids: 13
+- skills: Graphic Design, Research, Marketing, Leads, Market Research, Internet Research
+- url: https://www.freelancer.com/projects/data-collection/UAE-Student-Survey-Research-Only
+- I need UAE-based students to support an online survey or questionnaire research project focused on e
+
+## F4900 One word r
+- found: 2026-12-12 10:04 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Accounting, Software Architecture, Business Analysis, Financial Analysis, Business Intelligence, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/One-word
+- I need a reliable, easy-to-use application that brings sales and inventory insights into one place. 
+
+## F4899 Integrating Blockchain and Machine Learning technology in cybersecurity for IoMT industry
+- found: 2026-12-12 10:04 | NZD 3.0-10.0 hourly | bids: 12
+- skills: Matlab and Mathematica, Machine Learning (ML), Blockchain, Internet of Things (IoT), MATLAB, MATLAB/Simulink
+- url: https://www.freelancer.com/projects/machine-learning/Integrating-Blockchain-Machine-Learning
+- I need a cybersecurity solution for the Internet of Medical Things (IoMT) industry that integrates b
+
+## F4898 Affiliate Marketers for Qnom Growth
+- found: 2026-12-12 10:04 | USD 10.0-30.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Link Building, eCommerce, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/growth-hacking/Affiliate-Marketers-for-Qnom-Growth
+- Looking for experienced affiliate marketers and growth partners to promote Qnom (https://qnom.induco
+
+## F4897 HOT STAR Female Storytellers for AI Roleplay Chats - 7
+- found: 2026-12-12 10:04 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Testing / QA, Illustrator, Illustration, Article Writing, Caricature & Cartoons, Content Writing
+- url: https://www.freelancer.com/projects/testing-qa/Female-Storytellers-for-Roleplay-Chats-40862634
+- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
+
+## F4896 Actress Needed for Newsreader Audio
+- found: 2026-12-12 10:04 | AUD 30.0-250.0 fixed | bids: 1
+- skills: Voice Talent, Audio Editing, Acting, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Actress-Needed-for-Newsreader-Audio
+- We require an actress to record AUDIO for two short news stories for a short film. The broadcasts ar
+
+## F4895 STAR Set Up Multi-Team Jira Board
+- found: 2026-12-12 10:04 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Project Management, Agile Development, Software Development, Scrum, Agile Project Management, Change Management
+- url: https://www.freelancer.com/projects/project-management/Set-Multi-Team-Jira-Board
+- I need a Jira setup that brings Engineering and Product, Marketing and Sales, and Support and Operat
 
 ## F4894 Recruit Security Guards Across India
 - found: 2026-12-12 09:02 | INR 250.0-500.0 hourly | bids: 1
@@ -5316,69 +5430,3 @@ updated: 2026-12-12 09:02 Istanbul
 - skills: Website Design, Business Coaching, Business Consulting, Automation, Business Plan Writing, AI Automation
 - url: https://www.freelancer.com/projects/ai-automation/Workforce-Automation-Implementation
 - Project Title AI Automation Specialists & Business Implementation Partners Needed Budget: $250–$75
-
-## F4008 STAR Website Promosi Slot Online
-- found: 2026-12-09 10:01 | USD 250.0-750.0 fixed | bids: 60
-- skills: Website Design, Graphic Design, Internet Marketing, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-design/Website-Promosi-Slot-Online
-- Saya membutuhkan website informasi dan promosi resmi untuk judi/slot online. Website ini berfokus pa
-
-## F4007 STAR E-Commerce Training From Scratch
-- found: 2026-12-09 10:01 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Website Design, Shopping Cart Integration, eCommerce, Inventory Management, HTML, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Commerce-Training-From-Scratch
-- **Title: Looking for an E-commerce Expert / Personal Trainer** I am a complete beginner and want to
-
-## F4006 Tech Pack for Casual Apparel
-- found: 2026-12-09 10:01 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Graphic Design, Fashion Design, Covers & Packaging, T-Shirts, Pattern Making, Textile Engineering
-- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Tech-Pack-for-Casual-Apparel
-- I need a complete, production-ready tech pack for a clothing item in the Polo T-shirt category.I hav
-
-## F4005 Condo Lien Analysis & Challenge
-- found: 2026-12-09 10:01 | USD 250.0-750.0 fixed | bids: 6
-- skills: Legal, Property Law, Real Estate, Compliance, Legal Analysis
-- url: https://www.freelancer.com/projects/compliance/Condo-Lien-Analysis-Challenge
-- I need help analyzing a Chapter 183A condo lien of $89,000, specifically challenging inappropriate f
-
-## F4004 Write Local Indian Product Articles
-- found: 2026-12-09 10:01 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Copywriting, Article Writing, Research Writing, Article Rewriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/research-writing/Write-Local-Indian-Product-Articles
-- I need clear, engaging articles that help people in India learn about local Indian products. The con
-
-## F4003 Create Engaging Written Content
-- found: 2026-12-09 10:01 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Create-Engaging-Written-Content
-- I need clear, engaging written content that is well structured, easy to read, and tailored to my req
-
-## F4002 Degree Verification Support
-- found: 2026-12-09 10:01 | USD 40.0-50.0 fixed | bids: 5
-- skills: Research, Proofreading, Compliance, Administrative Support, Data Management, Document Checking
-- url: https://www.freelancer.com/projects/document-checking/Degree-Verification-Support
-- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
-
-## F4001 HOT STAR Part-Time Product Support Assistant
-- found: 2026-12-09 10:01 | INR 8000.0-10000.0 fixed | bids: 1
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Technical Support, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Part-Time-Product-Support-Assistant
-- we are offering a part-time position focused on answering online questions about products or service
-
-## F4000 HOT STAR Cybersecurity Project Price Benchmarking
-- found: 2026-12-09 10:01 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Project Management, Excel, Matlab and Mathematica, Statistics, Mathematics, Financial Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Cybersecurity-Project-Price-Benchmarking
-- I will provide all the required info to create price benchmarks for global location or specific cybe
-
-## F3999 Optimize Google Maps Store Ads
-- found: 2026-12-09 10:01 | INR 600.0-1500.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Google Adwords, Google Analytics, Digital Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Maps-Store-Ads
-- I need my existing Google Maps or local ad campaign reviewed and tweaked because my store is not app
-
-## F3998 STAR AI-Powered Recruitment Workflow Automation
-- found: 2026-12-09 10:01 | EUR 250.0-750.0 fixed | bids: 9
-- skills: Data Processing, Artificial Intelligence, Data Management, Data Protection, AI Chatbot, AI Model Development
-- url: https://www.freelancer.com/projects/workflow-automation/Powered-Recruitment-Workflow-Automation
-- Freelancer project title Build an AI Recruitment Workflow Using an Existing ATS | WhatsApp, CV Parsi
