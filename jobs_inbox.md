@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 12:01 Istanbul
+updated: 2026-12-12 14:01 Istanbul
+
+## J907 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4499548025
+
+## J906 Arapça Bilen Lojistik Satış ve Müşteri Temsilcisi
+- ALS CARGO | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4499556421
+
+## J905 E-Ticaret Uzmanı (Pazaryeri)
+- Cabani Shoes | Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4499154696
+
+## J904 Affiliate Marketing Specialist
+- Roamless | Greater Istanbul | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4501393827
+
+## J903 National Sales Manager - Turkiye
+- WSA – Wonderful Sound for All | Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4500159143
+
+## J902 Kurumsal Satış Müdürü
+- Sistem Yedek Parça Aksesuar ve Otomotiv San. ve Tic. Ltd. Şti. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4499540779
+
+## J901 Technical Sales Manager Utility PV & ESS - Turkiye (Asian side)
+- Sungrow Europe | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
+- url: https://www.linkedin.com/jobs/view/4501362475
 
 ## J900 Waiter - In Room Dining
 - Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-12 12:01 Istanbul
 ## J608 Account Manager/Satış Uzmanı - Istanbul
 - Johnson & Johnson MedTech | Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
 - url: https://www.linkedin.com/jobs/view/4499255181
-
-## J607 Major Account Manager
-- Ricoh Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 15:31
-- url: https://www.linkedin.com/jobs/view/4491189456
-
-## J606 Ön Büro / Hasta Karşılama Sorumlusu
-- OPC Klinik Ağız ve Diş Sağlığı Polikliniği | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4496444289
-
-## J605 Visa Operations Specialist (Polish Speaker)
-- VFS Global | Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4499225594
-
-## J604 𝗦𝗔𝗟𝗘𝗦 𝗙𝗜𝗡𝗔𝗡𝗖𝗘 𝗦𝗣𝗘𝗖𝗜𝗔𝗟𝗜𝗦𝗧
-- HUMAN KAPİTAL İnsan Kaynakları ve Danışmanlık Hiz.Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4499237520
-
-## J603 Kadın - Banko ve Danışan Karşılama Personeli (Asian side)
-- Formist | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4496427979
-
-## J602 Operasyon Müdür Yardımcısı- İstanbul (Polish Speaker)
-- VFS Global | Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4499228400
-
-## J601 Yurt İçi Satış Uzmanı (Asian side)
-- Yıldız Demir Çelik | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4498088144
