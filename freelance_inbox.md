@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 20:31 Istanbul
+updated: 2026-12-12 21:32 Istanbul
+
+## F5045 Trade Show Product Layout Design
+- found: 2026-12-12 21:32 | GBP 10.0-15.0 hourly | bids: 0
+- skills: Decoration, Visual Merchandising
+- url: https://www.freelancer.com/projects/visual-merchandising/Trade-Show-Product-Layout-Design
+- I need an expert in visual merchandising to create a product display layout for an upcoming trade sh
+
+## F5044 Build Chicago Suburbs Local Visibility
+- found: 2026-12-12 21:32 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Build-Chicago-Suburbs-Local-Visibility
+- I need local SEO support for my home or professional service business in the Chicago suburbs, with a
+
+## F5043 Accurate PDF Retyping Needed
+- found: 2026-12-12 21:32 | USD 15.0-25.0 hourly | bids: 53
+- skills: Proofreading, Editing, Transcription, Content Writing
+- url: https://www.freelancer.com/projects/proofreading/Accurate-PDF-Retyping-Needed
+- I need a text-only PDF converted and retyped accurately into an editable document. Please preserve a
+
+## F5042 Launch Social Media Design Business
+- found: 2026-12-12 21:32 | USD 25.0-50.0 hourly | bids: 31
+- skills: Graphic Design, Branding, Visual Arts, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/graphic-design/Launch-Social-Media-Design-Business
+- I want to start an online design service focused on creating social media posts and ads, but I curre
+
+## F5041 Photo Enhancement and De-blurring
+- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 65
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-blurring
+- I need a low-resolution, pixelated photo enhanced and de-blurred. The final image should be high-qua
+
+## F5040 Fix Desktop Boot or Restart Issue
+- found: 2026-12-12 21:32 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Computer Security, Troubleshooting, Technical Support, Desktop Support, Computer Science, Computer Repair
+- url: https://www.freelancer.com/projects/pc-repair/Fix-Desktop-Boot-Restart-Issue
+- My desktop computer will not turn on properly or keeps restarting. I need help diagnosing the cause 
+
+## F5039 Heartbreak Country Song Lyrics
+- found: 2026-12-12 21:32 | EUR 12.0-18.0 hourly | bids: 15
+- skills: Copywriting, Audio Services, Music, Voice Talent, Sound Design, Audio Production
+- url: https://www.freelancer.com/projects/music/Heartbreak-Country-Song-Lyrics
+- I need original lyrics for a love or relationship song centered on heartbreak and sadness. The lyric
+
+## F5038 Technical Backlinks for Coding Website
+- found: 2026-12-12 21:32 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Link Building, Software Development, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/content-writing/Technical-Backlinks-for-Coding-Website
+- I need ongoing backlink support for my programming-focused website, which mainly covers software dev
+
+## F5037 PowerPoint on "A Time to Kill"
+- found: 2026-12-12 21:32 | USD 10.0-30.0 fixed | bids: 23
+- skills: Research, Powerpoint, Editing, Research Writing, Presentations
+- url: https://www.freelancer.com/projects/research/PowerPoint-Time-Kill
+- I need a PowerPoint presentation for a "Policing in America" class comparing the movie "A Time to Ki
+
+## F5036 STAR Organize and Create HR Documents -- 2
+- found: 2026-12-12 21:32 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Excel, Word, Compliance, Business Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Organize-Create-Documents
+- I need support with HR documentation and employee records, including Employee files, joining forms, 
+
+## F5035 Prepare HR Letters and Reports
+- found: 2026-12-12 21:32 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Report Writing, Human Resources, Compliance, Documentation, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Prepare-Letters-Reports
+- I need support with HR documentation and employee record management, with the main focus on preparin
+
+## F5034 Photo Composition with Custom Subjects -- 2
+- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 47
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Composition-with-Custom-Subjects-40863364
+- I need an image edited to include specific people from photos I will provide. Requirements: - Add 
+
+## F5033 Photo Composition with Custom Subjects
+- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 51
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Composition-with-Custom-Subjects
+- I need an image edited to include specific people from photos I will provide. Requirements: - Add 
+
+## F5032 Premium Sportswear E-Commerce Website
+- found: 2026-12-12 21:32 | INR 3000.0-8000.0 fixed | bids: 48
+- skills: Website Design, Graphic Design, Shopping Cart Integration, User Interface / IA, eCommerce, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopping-carts/Premium-Sportswear-Commerce-Website
+- Project Title: Premium E-commerce Website Development for V SHARK Sportswear Brand We are looking f
+
+## F5031 Literary Analysis for Academic Paper
+- found: 2026-12-12 21:32 | EUR 30.0-250.0 fixed | bids: 52
+- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/Literary-Analysis-for-Academic-Paper
+- I need a 20 to 24-page literary analysis section written for my academic paper. The identified varia
+
+## F5030 Hand-Sketched Pet Portrait
+- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 21
+- skills: Illustrator, Illustration, Art Consulting, Art Installation, Drawing Artist, Art Direction (Bijutsu Kantoku)
+- url: https://www.freelancer.com/projects/drawing/Hand-Sketched-Pet-Portrait
+- I need a hand-drawn realistic pencil sketch of my pet based on a photo I will provide. The finished 
+
+## F5029 Local SEO and GEO Growth
+- found: 2026-12-12 21:32 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Local-SEO-GEO-Growth
+- I need to improve a local business website’s visibility in one city or town through both SEO and GEO
 
 ## F5028 Lead Actress for Dramatic Role
 - found: 2026-12-12 20:31 | USD 250.0-750.0 fixed | bids: 2
@@ -5076,57 +5178,3 @@ updated: 2026-12-12 20:31 Istanbul
 - skills: Python, Visual Basic, .NET, C# Programming, AutoCAD, OCR
 - url: https://www.freelancer.com/projects/python/Image-AutoCAD-Floor-Plan-Converter
 - I need a software developer to build a custom Image-to-AutoCAD Floor Plan Reconstruction Tool. The 
-
-## F4182 Meta Lead Generation Ads
-- found: 2026-12-09 21:02 | USD 30.0-250.0 fixed | bids: 89
-- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Lead-Generation-Ads-40858562
-- I need Meta ads set up and managed to generate more leads or enquiries for my business. The campaig
-
-## F4181 Set Up Xero Accounting Correctly
-- found: 2026-12-09 21:02 | GBP 20.0-250.0 fixed | bids: 44
-- skills: Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero, Financial Planning
-- url: https://www.freelancer.com/projects/accounting/Set-Xero-Accounting-Correctly
-- I need my Xero account set up correctly for an online store or service business. This includes confi
-
-## F4180 Sea Turtle Boat Wrap Illustration
-- found: 2026-12-09 21:02 | USD 30.0-250.0 fixed | bids: 150
-- skills: Graphic Design, Illustrator, Illustration, Creative Design, Digital Art, 2D Drawing
-- url: https://www.freelancer.com/projects/vector-design/Sea-Turtle-Boat-Wrap-Illustration
-- I need a seascape illustration featuring sea turtles for a tourist boat wrap. The artwork should vis
-
-## F4179 Performance-Based Affiliate Marketer for PaidBloom — Earn 30% Per Paid Subscription
-- found: 2026-12-09 21:02 | USD 50.0-51.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Performance-Based-Affiliate-Marketer-for
-- PaidBloom is a workspace for content creators to plan content, track brand-deal approvals and get pa
-
-## F4178 Social Media Post Design
-- found: 2026-12-09 21:02 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Graphic Design, Photoshop, Illustrator, Facebook Marketing, Branding, Social Media Marketing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Social-Media-Post-Design-40858615
-- I'm looking for a skilled graphic designer to create engaging social media posts. The primary goal o
-
-## F4177 Polish 15 Graduation Photos
-- found: 2026-12-09 21:02 | USD 10.0-30.0 fixed | bids: 64
-- skills: Photography, Photoshop, Editing, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Polish-Graduation-Photos
-- I need professional editing for 15 personal graduation photos so they are ready to post as soon as p
-
-## F4176 Virtual Assistant – Long-Term Data Entry Support
-- found: 2026-12-09 21:02 | USD 10.0-30.0 fixed | bids: 63
-- skills: Data Processing, Data Entry, Virtual Assistant, CRM, Time Management, Documentation
-- url: https://www.freelancer.com/projects/data-entry/Virtual-Assistant-Long-Term-Data
-- We are looking for a reliable virtual assistant for long-term administrative support and manual data
-
-## F4175 Entry level content writer and blog writers needed
-- found: 2026-12-09 21:02 | USD 250.0-750.0 fixed | bids: 99
-- skills: Copywriting, SEO, Proofreading, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40858557
-- I need entry-level content writers to create blog posts for my business website. The main goal is to
-
-## F4174 Prepare EIN Form SS-4
-- found: 2026-12-09 21:02 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Legal, Accounting, Tax, Business Writing, Business Consulting, Financial Consulting
-- url: https://www.freelancer.com/projects/accounting/Prepare-EIN-Form
-- I need a complete Form SS-4 prepared for my Wyoming LLC so I can apply for an EIN as a non-US reside
