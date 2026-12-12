@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 14:31 Istanbul
+updated: 2026-12-12 15:31 Istanbul
+
+## F4971 Home-Based Modeling ( For Female Models Only )
+- found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Graphic Design, Photography, Photoshop, Fashion Design, Photo Editing, Fashion Modeling
+- url: https://www.freelancer.com/projects/fashion-modeling/Home-Based-Modeling-For-Female
+- Need female models who can complete photo shoots from home. will send the formal or party dresses di
+
+## F4970 Write Effective Customer Sales Emails
+- found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Marketing, Product Descriptions, Email Marketing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/email-marketing/Write-Effective-Customer-Sales-Emails
+- I need clear, persuasive customer or sales emails written to encourage readers to reply or take acti
+
+## F4969 Build Parent Trust on Instagram
+- found: 2026-12-12 15:31 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Graphic Design, Copywriting, Content Writing, Social Media Marketing, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Build-Parent-Trust-Instagram
+- I need engaging Instagram content for my playschool that helps build trust with parents and supports
+
+## F4968 Amazon KDP Ebook Promotion Expert
+- found: 2026-12-12 15:31 | EUR 30.0-250.0 fixed | bids: 41
+- skills: Internet Marketing, Sales, Marketing, eCommerce, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/amazon/Amazon-KDP-Ebook-Promotion-Expert
+- I need a skilled marketing and ecommerce professional with strong Amazon KDP promotion experience to
+
+## F4967 School Permission Form Creation - 12/12/2026 06:39 EST
+- found: 2026-12-12 15:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Content Writing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/School-Permission-Form-Creation-EST
+- I need a clear, professional form for Aashika Shing Solanki in Itarsi Junction, MP, to request schoo
+
+## F4966 Find Online Business Promotion Partners
+- found: 2026-12-12 15:31 | CAD 250.0-750.0 fixed | bids: 17
+- skills: Internet Marketing, Sales, Marketing, Market Research, Affiliate Marketing, Account Management
+- url: https://www.freelancer.com/projects/business-development/Find-Online-Business-Promotion-Partners
+- I am expanding my business through online sales and need support finding suitable business partners 
+
+## F4965 Elegant Digital Wedding Invitation
+- found: 2026-12-12 15:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Illustrator, Invitation Design, Digital Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/digital-design/Elegant-Digital-Wedding-Invitation-40863015
+- I'm looking for a skilled designer to create a traditional digital wedding invitation card with an e
+
+## F4964 Professional Content Writer Needed for Website Articles
+- found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 60
+- skills: Copywriting, Proofreading, Editing, Article Writing, Medical Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Professional-Content-Writer-Needed-for-40863016
+- I need clear, professional website articles that build trust and explain our health and wellness ser
+
+## F4963 Recruiter Needed for MIS Interviews in Bangalore, Read Before Bidding
+- found: 2026-12-12 15:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Human Resources, Recruitment, Linkedin, Talent Acquisition, Technical Recruiter, LinkedIn Recruiting
+- url: https://www.freelancer.com/projects/human-resources/Recruiter-Needed-for-MIS-Interviews
+- PLEASE READ THE FULL DESCRIPTION BEFORE BIDDING. I need support securing interviews for MIS Executi
+
+## F4962 Need Data Engineer Mentor (Marathi) for Interview Prep & Hands-On Projects
+- found: 2026-12-12 15:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Python, SQL, Azure, SAS, Big Data Sales, Hadoop
+- url: https://www.freelancer.com/projects/pyspark/Need-Data-Engineer-Mentor-Marathi
+- Title: Data Engineering Tutor Needed (Marathi-speaking) – PySpark, Airflow, SQL | Interview Prep + R
+
+## F4961 Female Storytellers for AI Roleplay Chats - 8
+- found: 2026-12-12 15:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Illustrator, Ghostwriting, Article Writing, Fiction, Caricature & Cartoons, Creative Writing
+- url: https://www.freelancer.com/projects/illustrator/Female-Storytellers-for-Roleplay-Chats-40863033
+- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
 
 ## F4960 Channel Partner Real Estate Presentation
 - found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 16
@@ -5160,99 +5226,3 @@ updated: 2026-12-12 14:31 Istanbul
 - skills: Sales, Account Management, Sales Management, Lead Generation, B2B Marketing, Business Development
 - url: https://www.freelancer.com/projects/business-development/Sales-Business-Development-SaaS-Product
 - I’m looking for an experienced B2B sales professional to help grow Intuvora, an AI-powered Sales Age
-
-## F4100 Manage Shopify Store and Meta Ads
-- found: 2026-12-09 15:01 | USD 10.0-30.0 fixed | bids: 41
-- skills: Website Design, Internet Marketing, Advertising, eCommerce, Shopify, Digital Marketing
-- url: https://www.freelancer.com/projects/product-research/Manage-Shopify-Store-Meta-Ads
-- I need end-to-end management of my Shopify dropshipping store, with a strong focus on identifying go
-
-## F4099 Forensic PDF Comparison Report
-- found: 2026-12-09 15:01 | USD 10.0-30.0 fixed | bids: 43
-- skills: Technical Writing, Editing, Report Writing, PDF, Research Writing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Forensic-PDF-Comparison-Report
-- I need two PDF files forensically compared against each other to identify all changes and explain ho
-
-## F4098 Mental Health Treatment Comparison Review
-- found: 2026-12-09 15:01 | GBP 250.0-750.0 fixed | bids: 43
-- skills: Research, Report Writing, Article Writing, Research Writing, Medical Writing, Statistical Analysis
-- url: https://www.freelancer.com/projects/academic-research/Mental-Health-Treatment-Comparison
-- I'm seeking a comprehensive literature review focused on the effect of a specific medication on cogn
-
-## F4097 CDR File Conversion and Design Alteration
-- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Design, Corel Draw
-- url: https://www.freelancer.com/projects/corel-draw/CDR-File-Conversion-Design-Alteration
-- I need a document or image converted to CDR format. The file requires the following modifications: 
-
-## F4096 CDR File Conversion and Design Alteration -- 2
-- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Design, Corel Draw
-- url: https://www.freelancer.com/projects/corel-draw/CDR-File-Conversion-Design-Alteration-40858109
-- I need a document or image converted to CDR format. The file requires the following modifications: 
-
-## F4095 STAR Modern Professional Website Redesign
-- found: 2026-12-09 15:01 | INR 12500.0-37500.0 fixed | bids: 110
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Modern-Professional-Website-Redesign-40858111
-- I'm seeking an experienced web designer to modernize and professionalize my website. The goal is to 
-
-## F4094 Drive Website Traffic Through Social Media Nigeria and kenya
-- found: 2026-12-09 15:01 | USD 15.0-25.0 hourly | bids: 61
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Website-Traffic-Through-Social
-- I need social media promotion influencers from Nigeria and kenya that brings genuine, relevant visit
-
-## F4093 Type PDF Text Into Word
-- found: 2026-12-09 15:01 | USD 250.0-750.0 fixed | bids: 2
-- skills: Data Entry, Proofreading, PDF, Word, Content Writing, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Type-PDF-Text-Into-Word-40858121
-- I need the text from a PDF accurately typed into an editable Microsoft Word document. Please ensure 
-
-## F4092 North Macedonian Leadership Survey Participants
-- found: 2026-12-09 15:01 | EUR 8.0-30.0 fixed | bids: 7
-- skills: Research, Human Resources, Management, Research Writing, Business Analysis, Qualitative Research
-- url: https://www.freelancer.com/projects/academic-research/North-Macedonian-Leadership-Survey
-- Hello everyone! I am a research student at Amsterdam University of Applied Sciences in the Netherla
-
-## F4091 CISA-Certified Auditor Required for Independent Review & Sign-Off of IT Security Audit Report
-- found: 2026-12-09 15:01 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Report Writing, Audit, Compliance, Risk Assessment
-- url: https://www.freelancer.com/projects/audit/CISA-Certified-Auditor-Required-for
-- DronaShield Cyber Forensics Pvt. Ltd. is looking for an experienced and verifiable CISA-certified pr
-
-## F4090 STAR Build an Online Business Store
-- found: 2026-12-09 15:01 | USD 30.0-250.0 fixed | bids: 123
-- skills: JavaScript, Website Design, Shopping Cart Integration, CSS, eCommerce, HTML
-- url: https://www.freelancer.com/projects/web-design/Build-Online-Business-Store
-- I need a professional business website designed and developed to sell products or services online. T
-
-## F4089 Loft Floor Structural Verification
-- found: 2026-12-09 15:01 | GBP 250.0-750.0 fixed | bids: 31
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Regulations
-- url: https://www.freelancer.com/projects/building-regulations/Loft-Floor-Structural-Verification
-- I need structural calculations for a loft room floor that has already been converted into a bedroom 
-
-## F4088 STAR Accurate PDF-to-Excel Data Entry
-- found: 2026-12-09 15:01 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Accurate-PDF-Excel-Data-Entry-40858069
-- I need data copied accurately from PDF or scanned documents into an Excel spreadsheet. Please preser
-
-## F4087 STAR AI Operations Reports Assistant
-- found: 2026-12-09 15:01 | USD 25.0-50.0 hourly | bids: 77
-- skills: Project Management, Excel, Report Writing, Research Writing, Business Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/ai-content-creation/Operations-Reports-Assistant
-- I need support creating clear, useful business reports and data summaries with AI, focused mainly on
-
-## F4086 STAR AI Fashion Image Editing
-- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, AI Art Creation, AI Image Editing
-- url: https://www.freelancer.com/projects/ai-image-editing/Fashion-Image-Editing
-- I need AI-assisted editing for clothing and fashion product images for my e-commerce website. The fi
-
-## F4085 Fingerprint Deep Learning Reconstruction Model
-- found: 2026-12-09 15:01 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Python, Machine Learning (ML), Image Processing, Documentation, Pytorch, Computer Vision
-- url: https://www.freelancer.com/projects/deep-learning/Fingerprint-Deep-Learning-Reconstruction-40858119
-- # Project Title: Development of a Deep Learning Model for Fingerprint Image Reconstruction ## IMPOR
