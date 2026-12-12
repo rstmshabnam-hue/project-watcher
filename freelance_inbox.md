@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 00:31 Istanbul
+updated: 2026-12-13 01:31 Istanbul
+
+## F5077 Comprehensive LinkedIn Overhaul
+- found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 25
+- skills: Graphic Design, Copywriting, Marketing, Creative Writing, Content Writing, Social Media Management
+- url: https://www.freelancer.com/projects/graphic-design/Comprehensive-LinkedIn-Overhaul
+- I'm seeking an expert to enhance my LinkedIn profile to help me secure a new job in my current field
+
+## F5076 Book Publicity Campaign for Sales
+- found: 2026-12-13 01:31 | USD 8.0-15.0 hourly | bids: 21
+- skills: Internet Marketing, Research, Marketing, Advertising, Public Relations, Email Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Book-Publicity-Campaign-for-Sales
+- I need a book publicist to create and manage a targeted promotion campaign focused on increasing boo
+
+## F5075 Clone Voice for Remastered Song
+- found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Clone-Voice-for-Remastered-Song
+- I need my previous cloned voice matched and used to create a new singing vocal for a fully mixed, re
+
+## F5074 Digital Forensics for Data Breach
+- found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Research, Computer Security, Technical Writing, Research Writing, Data Analysis, Digital Forensics
+- url: https://www.freelancer.com/projects/digital-forensics/Digital-Forensics-for-Data-Breach
+- Project Description: I am looking for an experienced digital forensics and cybersecurity profession
+
+## F5073 Migrate 9,000 PDFs to SharePoint
+- found: 2026-12-13 01:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Data Entry, Cloud Computing, Sharepoint, PDF, Microsoft, Data Management
+- url: https://www.freelancer.com/projects/microsoft-365/Migrate-PDFs-SharePoint
+- I need to migrate approximately 9,000 PDF policy records from a cloud storage service such as Google
+
+## F5072 STAR Virtual Assistant Needed
+- found: 2026-12-13 01:31 | USD 15.0-25.0 hourly | bids: 33
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search, Data Cleansing
+- url: https://www.freelancer.com/projects/data-collection/Virtual-Assistant-Needed
+- I need help with a quick data-entry task involving copying information from websites and online dire
+
+## F5071 Get More Genuine Google Reviews
+- found: 2026-12-13 01:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Get-More-Genuine-Google-Reviews
+- I need help creating an effective, policy-compliant strategy to encourage more genuine Google review
+
+## F5070 STAR Build Local Hybrid AI Ecosystem
+- found: 2026-12-13 01:31 | USD 15.0-25.0 hourly | bids: 60
+- skills: AI Development, AI Integration, AI Automation, AI Governance, AI Quality Assurance, AI Training Data
+- url: https://www.freelancer.com/projects/ai-automation/Build-Local-Hybrid-Ecosystem
+- I need a local hybrid AI ecosystem designed and implemented to run on one office computer or server.
+
+## F5069 Digital Analytics Strategy Presentation
+- found: 2026-12-13 01:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: CRM, Google Analytics, Analytics, Website Analytics, Data Integration, Data Architecture
+- url: https://www.freelancer.com/projects/google-analytics/Digital-Analytics-Strategy-Presentation
+- I need a technically validated, editable presentation that defines a complete digital measurement st
 
 ## F5068 Shopify Sales Growth Marketing Expert
 - found: 2026-12-13 00:31 | INR 600.0-1500.0 fixed | bids: 6
@@ -4998,81 +5052,3 @@ updated: 2026-12-13 00:31 Istanbul
 - skills: Building Architecture, Home Design, Interior Design, Public Relations, Press Releases, Content Marketing
 - url: https://www.freelancer.com/projects/building-architecture/Expert-Quotes-Features-Home-Lifestyle-40858884
 - PR / earned media: get a residential interior designer quoted and featured in major national home an
-
-## F4235 Algeria Onsite Company Verification
-- found: 2026-12-10 01:01 | USD 15.0-25.0 hourly | bids: 2
-- skills: Legal, Research, Report Writing, Legal Research, Compliance, Legal Consultation
-- url: https://www.freelancer.com/projects/compliance/Algeria-Onsite-Company-Verification
-- I need an onsite verification in Algeria for a company’s registration and legal documents. The purpo
-
-## F4234 US TikTok Shop Verification Representative
-- found: 2026-12-10 01:01 | USD 10.0-30.0 fixed | bids: 3
-- skills: Customer Support, Market Research, Social Media Marketing, Digital Marketing, Account Management, Business Consulting
-- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Verification-Representative-40858833
-- I need a US-based primary representative to help set up and verify our TikTok Shop. The main focus i
-
-## F4233 Authorized SSH Red Team Assessment
-- found: 2026-12-10 01:01 | USD 30.0-250.0 fixed | bids: 19
-- skills: System Admin, Linux, Ubuntu, Network Administration, Penetration Testing, Network Security
-- url: https://www.freelancer.com/projects/security-auditing/Authorized-SSH-Red-Team-Assessment
-- I need an authorized security assessment of my own Debian 12 test server, which runs OpenSSH_9.2p1 D
-
-## F4232 Architectural Drawing Stamping and Submission
-- found: 2026-12-10 01:01 | USD 250.0-750.0 fixed | bids: 43
-- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/architectural-engineering/Architectural-Drawing-Stamping
-- I need an experienced architect to apply their stamp on existing architectural drawings and prepare 
-
-## F4231 Architectural Drawing Stamping and Submission -- 2
-- found: 2026-12-10 01:01 | USD 250.0-750.0 fixed | bids: 26
-- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/architectural-engineering/Architectural-Drawing-Stamping-40858843
-- I need an experienced architect to apply their stamp on existing architectural drawings and prepare 
-
-## F4230 Project Support
-- found: 2026-12-10 01:01 | EUR 30.0-250.0 fixed | bids: 20
-- skills: Customer Support, Technical Support, Administrative Support
-- url: https://www.freelancer.com/projects/customer-support/Project-Support
-- The scope may vary depending on current needs, so please be comfortable handling general remote task
-
-## F4229 Write Clear Engaging Content
-- found: 2026-12-10 01:01 | USD 30.0-250.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/content-creation/Write-Clear-Engaging-Content
-- I need help writing polished, engaging content. Please create clear, well-structured copy that commu
-
-## F4228 Digital PR & Backlink Outreach for a U.S. Bookkeeping Business
-- found: 2026-12-10 01:01 | USD 2.0-8.0 hourly | bids: 20
-- skills: Copywriting, Internet Marketing, SEO, Link Building, Marketing, Public Relations
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Backlink-Outreach-for
-- Morton Bookkeeping Services is seeking an experienced individual to earn relevant editorial backlink
-
-## F4227 File Outstanding Canadian Tax Returns
-- found: 2026-12-10 01:01 | CAD 750.0-1000.0 fixed | bids: 10
-- skills: Accounting, Intuit QuickBooks, Tax, Bookkeeping, Tax Compliance, Financial Accounting
-- url: https://www.freelancer.com/projects/cpa-services/File-Outstanding-Canadian-Tax-Returns
-- I need an experienced Canadian CPA or Chartered Professional Accountant to help bring my outstanding
-
-## F4226 Build Enterprise Engineering Lead Lists
-- found: 2026-12-10 01:01 | USD 30.0-250.0 fixed | bids: 21
-- skills: Sales, Market Research, Lead Generation, ActiveCampaign, Data Management, Apollo
-- url: https://www.freelancer.com/projects/lead-generation/Build-Enterprise-Engineering-Lead-Lists
-- I need a targeted lead generation and go-to-market list built using Apollo.io. The goal is to identi
-
-## F4225 Adult Photo Body Shaping Expert
-- found: 2026-12-10 01:01 | NZD 14.0-30.0 fixed | bids: 10
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Adult-Photo-Body-Shaping-Expert
-- I need photo manipulation for adult content containing nudity. The main focus is body shaping, inclu
-
-## F4224 Travel App Privacy Policy Review
-- found: 2026-12-10 01:01 | GBP 50.0-250.0 fixed | bids: 32
-- skills: Legal, Research, Legal Research, Compliance, Risk Management, Legal Writing
-- url: https://www.freelancer.com/projects/data-protection/Travel-App-Privacy-Policy-Review
-- I need a comprehensive privacy policy and data use review for my travel app. The app collects contac
-
-## F4223 STAR Build 5,000 Verified UK B2B Leads
-- found: 2026-12-10 01:01 | USD 10.0-30.0 fixed | bids: 12
-- skills: Data Entry, Research, Market Research, Email Marketing, Data Scraping, Data Analysis
-- url: https://www.freelancer.com/projects/b2b-marketing/Build-Verified-Leads
-- B2B Lead Generation – 5,000 Verified UK Decision-Makers with Emails and WhatsApp Numbers We are see
