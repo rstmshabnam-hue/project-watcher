@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 15:31 Istanbul
+updated: 2026-12-12 16:31 Istanbul
+
+## F4978 Product Images for Canva Listings
+- found: 2026-12-12 16:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Image Consultation
+- url: https://www.freelancer.com/projects/background-removal/Product-Images-for-Canva-Listings
+- I need product images edited for use in Canva. The work includes removing or replacing backgrounds, 
+
+## F4977 Sales-Focused Social Media Ads
+- found: 2026-12-12 16:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Facebook Marketing, Marketing, Advertisement Design, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/copywriting/Sales-Focused-Social-Media-Ads
+- I need persuasive social media ad copy designed to get more sales. The copy should be clear, engagin
+
+## F4976 High-Converting Enquiry Page Copy
+- found: 2026-12-12 16:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Marketing, Ghostwriting, Content Writing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/conversion-rate-optimization/High-Converting-Enquiry-Page-Copy
+- I need persuasive copywriting for my website’s contact or enquiry page. The main goal is to encourag
+
+## F4975 Convert Scanned PDF to Word
+- found: 2026-12-12 16:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Editing, PDF, Word, OCR
+- url: https://www.freelancer.com/projects/optical-character-recognition/Convert-Scanned-PDF-Word-40863071
+- I need an English scanned or image-based PDF converted into a Microsoft Word document. The main requ
+
+## F4974 Convert PDF Text to Word
+- found: 2026-12-12 16:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Proofreading, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Text-Word-40863085
+- I need a normal PDF with selectable text converted into an editable Microsoft Word document. Please 
+
+## F4973 Clothing Product Description Writer
+- found: 2026-12-12 16:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Copywriting, Editing, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Clothing-Product-Description-Writer
+- I need clear, engaging English product descriptions for clothing and accessories. This is a beginner
+
+## F4972 STAR Build Blackrock Business Database
+- found: 2026-12-12 16:31 | USD 30.0-250.0 fixed | bids: 89
+- skills: Data Processing, Data Entry, Excel, Web Search, Database Development, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Build-Blackrock-Business-Database
+- I need a comprehensive, accurate database of all businesses trading in Blackrock, Dublin, Ireland. T
 
 ## F4971 Home-Based Modeling ( For Female Models Only )
 - found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 17
@@ -5154,75 +5196,3 @@ updated: 2026-12-12 15:31 Istanbul
 - skills: Python, Cloud Computing, Face Recognition, Artificial Intelligence, OpenCV, Computer Vision
 - url: https://www.freelancer.com/projects/computer-vision/Multi-Camera-Movement-Detection-Face
 - We are looking for an experienced Computer Vision & AI Engineer to build a cloud-based movement dete
-
-## F4112 LLP Filing Form 3 & Form 5
-- found: 2026-12-09 16:01 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Accounting, Compliance, Financial Analysis, Financial Planning, Financial Services Tax, Tax Compliance
-- url: https://www.freelancer.com/projects/accounting/LLP-Filing-Form-Form
-- The business needs a change of name and change of primary business function applications. We have th
-
-## F4111 Recruiter for Jaipur Jewelry Manufacturing
-- found: 2026-12-09 16:01 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Human Resources, Recruitment, Compensation and Benefits, Talent Acquisition, Interviewing, Performance Management
-- url: https://www.freelancer.com/projects/recruitment/Recruiter-for-Jaipur-Jewelry
-- I need recruitment support for multiple open positions at my gold and silver jewelry manufacturing s
-
-## F4110 Nigerian and Kenya Influencers needed for Website Traffic
-- found: 2026-12-09 16:01 | USD 15.0-25.0 hourly | bids: 21
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/influencer-marketing/Nigerian-Kenya-Influencers-needed-for
-- I need social media influencers to promote my website and drive relevant traffic, with priority give
-
-## F4109 Social Media Management for Events
-- found: 2026-12-09 16:01 | INR 1500.0-12500.0 fixed | bids: 32
-- skills: Facebook Marketing, Pinterest, Social Media Marketing, Social Media Management, Instagram Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Management-for-Events-40858166
-- I need ongoing social media marketing and management for my event management business, with a focus 
-
-## F4108 Convert Handwritten Notes to Word -- 2
-- found: 2026-12-09 16:01 | INR 1250.0-2500.0 hourly | bids: 10
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/transcription/Convert-Handwritten-Notes-Word-40858179
-- I need my handwritten notes transcribed into an editable Word document. Please type the content exac
-
-## F4107 Remove Backgrounds From Photos
-- found: 2026-12-09 16:01 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Photo Editing, Background Removal
-- url: https://www.freelancer.com/projects/background-removal/Remove-Backgrounds-From-Photos
-- I need the backgrounds removed from 1 to 10 photos and replaced with full transparency. Please provi
-
-## F4106 HOT STAR Microsoft Office Installation on Mac
-- found: 2026-12-09 16:01 | USD 30.0-250.0 fixed | bids: 1
-- skills: Troubleshooting, Mac OS, Microsoft Exchange, Microsoft, Windows Server, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-office/Microsoft-Office-Installation-Mac
-- I need assistance installing Microsoft Word and Excel on my Mac computer. Ideal skills and experie
-
-## F4105 Build B2B/B2C E-Commerce Platform
-- found: 2026-12-09 16:01 | HKD 6000.0-12000.0 fixed | bids: 197
-- skills: Payment Gateway Integration, Web Design, Website Development
-- url: https://www.freelancer.com/projects/website-development/Build-Commerce-Platform
-- Website Enhancement, E-Commerce Development and Payment Gateway Integration # Project overview Th
-
-## F4104 STAR Improve AI Prediction Accuracy -- 2
-- found: 2026-12-09 16:01 | USD 10.0-30.0 fixed | bids: 28
-- skills: Machine Learning (ML), Deep Learning, AI Model Development, AI Development, AI Automation, AI Quality Assurance
-- url: https://www.freelancer.com/projects/ai-model-development/Improve-Prediction-Accuracy
-- I need help fixing and improving existing AI prediction code. The code runs, but the predictions are
-
-## F4103 STAR Comprehensive AI Adoption Strategy
-- found: 2026-12-09 16:01 | INR 250000.0-500000.0 fixed | bids: 21
-- skills: Project Management, User Interface / IA, Data Science, Machine Learning Algorithms, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-strategy/Comprehensive-Adoption-Strategy
-- I need an expert to design a complete AI strategy for my business. The project involves: - Designin
-
-## F4102 Modern Card Show Flyer Design
-- found: 2026-12-09 16:01 | USD 30.0-250.0 fixed | bids: 161
-- skills: Graphic Design, Photoshop, Illustrator, Advertising, Poster Design, Flyer Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Modern-Card-Show-Flyer-Design
-- I'm looking for a talented designer to create a flyer for an upcoming card show. The flyer should ha
-
-## F4101 B2B Sales & Business Development – AI SaaS Product
-- found: 2026-12-09 16:01 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Sales, Account Management, Sales Management, Lead Generation, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/business-development/Sales-Business-Development-SaaS-Product
-- I’m looking for an experienced B2B sales professional to help grow Intuvora, an AI-powered Sales Age
