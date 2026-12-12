@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 01:31 Istanbul
+updated: 2026-12-13 02:31 Istanbul
+
+## F5087 Sci-Fi Book Feedback Needed
+- found: 2026-12-13 02:31 | GBP 18.0-36.0 hourly | bids: 23
+- skills: Proofreading, Editing, Ghostwriting, Research Writing, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/book-writing/Sci-Book-Feedback-Needed
+- I'm seeking an experienced beta reader or developmental editor for my rough first draft of a sci-fi 
+
+## F5086 Local Las Vegas Event Attendee
+- found: 2026-12-13 02:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Photography, Sales, Marketing, Freelance, Event Planning, Customer Service
+- url: https://www.freelancer.com/projects/local-job/Local-Las-Vegas-Event-Attendee
+- I'm seeking a female freelancer to attend a conference in Las Vegas, USA, on behalf of our company. 
+
+## F5085 Family Photo Eye Enhancement
+- found: 2026-12-13 02:31 | USD 10.0-30.0 fixed | bids: 69
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Eye-Enhancement
+- I need a skilled photo editor to open the eyes of one specific person in a family photo. The eyes sh
+
+## F5084 ESP32-S3 firmware + wiring: 4in LVGL touch UI, I2S mic over Wi-Fi, encoder
+- found: 2026-12-13 02:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Electronics, Microcontroller, Embedded Software, Arduino, Debugging, Software Development
+- url: https://www.freelancer.com/projects/firmware-development/ESP-firmware-wiring-LVGL-touch
+- Firmware + simple wiring for an ESP32-S3 handheld voice controller. Ready-made boards, no PCB design
+
+## F5083 Engaging Blog Post Creation - 12/12/2026 17:43 EST
+- found: 2026-12-13 02:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Copywriting, Blog, Ghostwriting, Article Writing, Article Rewriting, Blog Writing
+- url: https://www.freelancer.com/projects/article-rewriting/Engaging-Blog-Post-Creation-EST-40863626
+- I need a reliable writer to craft a series of well-researched, engaging blog posts for my site. Each
+
+## F5082 Dental Acquisition Dispute Resolution
+- found: 2026-12-13 02:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Legal, Legal Research, Research Writing, Financial Analysis, Legal Writing, Mergers and Acquisitions
+- url: https://www.freelancer.com/projects/business-consultant/Dental-Acquisition-Dispute-Resolution
+- I need an experienced legal professional to help resolve a dispute regarding a dental practice acqui
+
+## F5081 STAR QuickBooks Expense Data Entry
+- found: 2026-12-13 02:31 | GBP 250.0-750.0 fixed | bids: 36
+- skills: Data Processing, Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Expense-Data-Entry
+- I need bills, expenses, and bank transactions from paper receipts and invoices entered directly into
+
+## F5080 Improve Shopify Product Page Conversions
+- found: 2026-12-13 02:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Analytics, Shopify, Email Marketing, Conversion Rate Optimization, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/shopify-site/Improve-Shopify-Product-Page-Conversions
+- I need help identifying and fixing why visitors to my Shopify store are leaving without making a pur
+
+## F5079 Surveying And Measuring With Labeling Using Google Earth
+- found: 2026-12-13 02:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Cartography & Maps, Google Earth, Geometry, Aerial Survey, Land Surveying
+- url: https://www.freelancer.com/projects/land-surveying/Surveying-And-Measuring-With-Labeling
+- Looking for someone who can survey and measure the area (trigonometry - degrees and radius) using mi
+
+## F5078 Impulsar Ventas en Redes Sociales
+- found: 2026-12-13 02:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Sales, Customer Service, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Impulsar-Ventas-Redes-Sociales
+- Ejecutivo/a de ventas por comisión | Prospección por mensajes | Remoto, México Tipo: Freelance, 100
 
 ## F5077 Comprehensive LinkedIn Overhaul
 - found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 25
@@ -4998,57 +5058,3 @@ updated: 2026-12-13 01:31 Istanbul
 - skills: Accounting, Excel, Intuit QuickBooks, Audit, Financial Analysis, Bookkeeping
 - url: https://www.freelancer.com/projects/financial-analysis/Tally-Prime-Accounting-Reports
 - I need support with Tally Prime entries and reporting for my accounting records. The work includes e
-
-## F4244 Writing Support Needed
-- found: 2026-12-10 02:01 | USD 30.0-250.0 fixed | bids: 55
-- skills: Proofreading, Editing, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/writing/Writing-Support-Needed
-- I need help with a writing task. Please create clear, polished, and engaging content based on the de
-
-## F4243 Ghabbour automotive Source Truck Parts Suppliers Egypt China
-- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 11
-- skills: Product Sourcing, Manufacturing, Supplier Sourcing, Market Research, Procurement, Sourcing
-- url: https://www.freelancer.com/projects/sourcing/Ghabbour-automotive-Source-Truck-Parts
-- I need a sourcing expert to identify trusted suppliers in Egypt and China for engine and mechanical 
-
-## F4242 Natural Photo Editing for Diverse Subjects
-- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 97
-- skills: Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Editing-for-Diverse
-- I need a skilled photo editor to process a large number of raw photos. The subjects include birds, a
-
-## F4241 B2B Roofing Marketing Service Sales Closer Needed
-- found: 2026-12-10 02:01 | GBP 250.0-750.0 fixed | bids: 7
-- skills: Sales, Appointment Setting
-- url: https://www.freelancer.com/projects/b2b-marketing/Roofing-Marketing-Service-Sales-Closer
-- Part-Time Remote B2B Sales Closer (US Roofing Niche) – $10/hr Base + High Commission Project Descrip
-
-## F4240 STAR Accurate Data Entry From Scans -- 2
-- found: 2026-12-10 02:01 | USD 15.0-25.0 hourly | bids: 21
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Management
-- url: https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-From-Scans
-- I need help with basic data entry and typing from handwritten notes or scanned documents. The work m
-
-## F4239 Entry level content writer and blog writers needed
-- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Blog, Marketing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40858897
-- I need entry-level content writers to create website blog posts focused on business and marketing to
-
-## F4238 STAR Optimize Ollama for Fast Coding
-- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 68
-- skills: CUDA, Machine Learning (ML), Tensorflow, Deep Learning, AI Model Integration, Model Deployment
-- url: https://www.freelancer.com/projects/machine-learning/Optimize-Ollama-for-Fast-Coding
-- I need to optimize my local Ollama setup for faster coding assistance and code completion in a custo
-
-## F4237 Print-Ready Product Labels
-- found: 2026-12-10 02:01 | AUD 250.0-750.0 fixed | bids: 134
-- skills: Graphic Design, Illustrator, Corporate Identity, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Product-Labels
-- I'm looking for a skilled designer to prepare print-ready product labels for packaging. I have an AI
-
-## F4236 PR: Expert Quotes and Features in Home and Lifestyle Magazines -- 2
-- found: 2026-12-10 02:01 | USD 250.0-750.0 fixed | bids: 23
-- skills: Building Architecture, Home Design, Interior Design, Public Relations, Press Releases, Content Marketing
-- url: https://www.freelancer.com/projects/building-architecture/Expert-Quotes-Features-Home-Lifestyle-40858884
-- PR / earned media: get a residential interior designer quoted and featured in major national home an
