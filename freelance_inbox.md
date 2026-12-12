@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 01:34 Istanbul
+updated: 2026-12-12 03:01 Istanbul
+
+## F4859 Build Monthly Niche Backlinks
+- found: 2026-12-12 03:01 | USD 10.0-30.0 fixed | bids: 31
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Build-Monthly-Niche-Backlinks
+- I need a monthly backlink-building service focused on driving more website traffic. The backlinks sh
+
+## F4858 Home-Based Business Permit Acquisition
+- found: 2026-12-12 03:01 | CAD 250.0-750.0 fixed | bids: 11
+- skills: Legal, Project Management, Research, Legal Research, Compliance, Legal Writing
+- url: https://www.freelancer.com/projects/compliance/Home-Based-Business-Permit-Acquisition
+- I need assistance obtaining a permit for my ongoing home-based business operations. Key Requiremen
+
+## F4857 Natural Hair Care Product Copy
+- found: 2026-12-12 03:01 | USD 250.0-750.0 fixed | bids: 49
+- skills: Copywriting, Marketing, Branding, Ghostwriting, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Natural-Hair-Care-Product-Copy
+- I need compelling, natural-sounding product descriptions for Indian hair care products, with a clear
+
+## F4856 Luxury Travel Client Acquisition Partner
+- found: 2026-12-12 03:01 | USD 10000.0-20000.0 fixed | bids: 3
+- skills: Internet Marketing, SEO, Sales, Market Research, Entrepreneurship, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Luxury-Travel-Client-Acquisition-Partner
+- Luxury Client Acquisition & Business Development Partner – 50% Profit Share | Unlimited Earning Pote
+
+## F4855 KDP Memoir Formatting
+- found: 2026-12-12 03:01 | USD 250.0-750.0 fixed | bids: 62
+- skills: Proofreading, Editing, Publishing, Adobe InDesign, Amazon Kindle, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/print-design/KDP-Memoir-Formatting
+- I need two memoirs formatted for Amazon KDP. The texts are in Word documents, and I have complete co
+
+## F4854 STAR Connect AI for Internal Operations
+- found: 2026-12-12 03:01 | CAD 250.0-750.0 fixed | bids: 103
+- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Integration, AI Automation, AI App Development
+- url: https://www.freelancer.com/projects/ai-automation/Connect-for-Internal-Operations
+- I need AI tools connected to our internal operations to streamline customer support and email replie
 
 ## F4853 B2B Product Blog Writer
 - found: 2026-12-12 01:34 | EUR 12.0-18.0 hourly | bids: 36
@@ -5508,69 +5544,3 @@ updated: 2026-12-12 01:34 Istanbul
 - skills: Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Instagram, Digital Marketing
 - url: https://www.freelancer.com/projects/social-media-management/Social-Content-for-Lead-Generation
 - I need ongoing social media management for Instagram, Facebook, and Tik tok, including content creat
-
-## F3935 HOT STAR Bilingual WhatsApp Sales Closer
-- found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 4
-- skills: Sales, Customer Service, Sales Promotion, Sales Account Management, Sales Management, Customer Retention
-- url: https://www.freelancer.com/projects/sales/Bilingual-WhatsApp-Sales-Closer
-- I need a WhatsApp closer who can communicate confidently in Spanish and English and turn new leads i
-
-## F3934 Beginner-Friendly How-To Blog Writer Needed
-- found: 2026-12-09 02:01 | USD 15.0-25.0 hourly | bids: 19
-- skills: Copywriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Friendly-How-Blog-Writer
-- Dear Client, Thank you for posting this project. I would love to help you create helpful how-to blo
-
-## F3933 HOT STAR 1000 Poin Project
-- found: 2026-12-09 02:01 | USD 250.0-750.0 fixed | bids: 5
-- skills: Project Management, Data Entry, Research, Excel, Content Writing, Documentation
-- url: https://www.freelancer.com/projects/project-management/Poin-Project
-- I need assistance with a project related to 1000 poin. Please share how you can help and what delive
-
-## F3932 Experienced General Assistant Needed Brazil
-- found: 2026-12-09 02:01 | USD 10.0-30.0 fixed | bids: 3
-- skills: Project Management, Business Analysis, Customer Service, Time Management, Organizational Change Management, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Experienced-General-Assistant-Needed-40857128
-- We are in the process of building and growing our own business, and we are looking for a highly moti
-
-## F3931 Experienced US-Based General Business Assistant
-- found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 7
-- skills: Project Management, Business Plans, Research Writing, Business Analysis, Business Writing, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Experienced-Based-General-Business
-- We are in the process of building and growing our own business, and we are looking for a highly moti
-
-## F3930 STAR Ecommerce Store Improvement
-- found: 2026-12-09 02:01 | USD 250.0-750.0 fixed | bids: 223
-- skills: Website Design, Shopping Cart Integration, eCommerce, Usability Testing, HTML, Website Optimization
-- url: https://www.freelancer.com/projects/usability-testing/Ecommerce-Store-Improvement
-- I need assistance in improving my existing online store. The main focus is on enhancing the store de
-
-## F3929 Grow Bene’s Empire – Brand Awareness & Social Media Marketing
-- found: 2026-12-09 02:01 | GBP 30.0-50.0 fixed | bids: 42
-- skills: Internet Marketing, Facebook Marketing, Market Research, Shopify, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Bene-Empire-Brand-Awareness
-- I need a practical digital marketing strategy to grow the popularity, brand awareness and online vis
-
-## F3928 Nutrition Knowledge and Energy Availability Study
-- found: 2026-12-09 02:01 | EUR 8.0-30.0 fixed | bids: 23
-- skills: Research, Report Writing, Research Writing, Business Analysis, Nutrition, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Nutrition-Knowledge-Energy-Availability
-- Research Proposal: 2800 words Headings include: Title, Background and rationale, Research question a
-
-## F3927 Trafficker Digital para Agencia
-- found: 2026-12-09 02:01 | USD 30.0-250.0 fixed | bids: 17
-- skills: Advertising, CRM, Market Research, Analytics, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Trafficker-Digital-para-Agencia
-- ¡Estamos buscando Trafficker Digital! Buscamos un especialista en tráfico pago con experiencia comp
-
-## F3926 Social Media Basketball Camp Poster
-- found: 2026-12-09 02:01 | CAD 30.0-250.0 fixed | bids: 117
-- skills: Graphic Design, Photoshop, Facebook Marketing, Poster Design, Social Media Marketing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Basketball-Camp-Poster
-- I need an eye-catching online poster to promote my basketball camp on Instagram or Facebook. The des
-
-## F3925 Insightful Human Beta Reading for "Sun Across The Floorboards" Manuscript
-- found: 2026-12-09 02:01 | CAD 250.0-750.0 fixed | bids: 88
-- skills: Proofreading, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Novel-Analysis-Assessment
-- I’m seeking a professional beta reader or book coach to provide thoughtful and honest feedback on my
