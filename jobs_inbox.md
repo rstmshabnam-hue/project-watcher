@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 10:01 Istanbul
+updated: 2026-12-12 12:01 Istanbul
+
+## J900 Waiter - In Room Dining
+- Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4492433031
+
+## J899 Corporate Performance - Supervisor/Associate Supervisor
+- Milli Reasürans T.A.Ş | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4501331793
+
+## J898 Marangoz
+- ARVEN CONSULTANCY | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4500813264
+
+## J897 Klinik Psikolog/Psikiyatrist
+- Klinik Sekiz Psikoterapi & Danışmanlık | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4486646775
+
+## J896 Romence ve Rusça Bilen Hasta Tercümanı
+- Estelion Wellness Travel Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4499535550
+
+## J895 Senior Sales Manager
+- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4499530785
+
+## J894 Sales Manager
+- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
+- url: https://www.linkedin.com/jobs/view/4499547091
 
 ## J893 Growth, CRM Analyst
 - Trendyol Group | Istanbul, Türkiye | LinkedIn | found 2026-12-12 10:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-12 10:01 Istanbul
 ## J601 Yurt İçi Satış Uzmanı (Asian side)
 - Yıldız Demir Çelik | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
 - url: https://www.linkedin.com/jobs/view/4498088144
-
-## J600 Müşteri İlişkileri Yöneticisi
-- Adecco | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4496433628
-
-## J599 PVC Sales Specialist – General Purpose PVC
-- Wanhua Chemical Group | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4498089717
-
-## J598 Satış Uzmanı (Asian side)
-- IDEA JENERATÖR | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4499230517
-
-## J597 Account Executive/ Account Manager
-- Tag | Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4498421058
-
-## J596 Satış Uzmanı / Satış Yöneticisi
-- Logiworks | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4496449395
-
-## J595 Satış Uzmanı / Satış Yöneticisi
-- ACT Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4496445478
-
-## J594 İş Geliştirme ve Proje Yöneticisi (Asian side)
-- BEKER RECYCLE WASTE MANAGEMENT & VEHICLE RECYCLING | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-07 13:31
-- url: https://www.linkedin.com/jobs/view/4476485719

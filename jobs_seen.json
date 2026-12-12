@@ -1069,82 +1069,20 @@
 "li:4501341000": 1797044477,
 "li:4501549421": 1797051702,
 "li:4499159435": 1797058876,
-"li:4500119582": 1797058876
+"li:4500119582": 1797058876,
+"li:4499526715": 1797066095,
+"li:4499547091": 1797066095,
+"li:4499530785": 1797066095,
+"li:4499535550": 1797066095,
+"li:4486646775": 1797066095,
+"li:4500813264": 1797066095,
+"li:4501331793": 1797066095,
+"li:4492433031": 1797066095
 },
-"counter": 893,
-"last_run": 1797058876.739223,
+"counter": 900,
+"last_run": 1797066095.0282419,
 "initialized": true,
 "sent": [
-{
-"num": "J594",
-"title": "İş Geliştirme ve Proje Yöneticisi",
-"company": "BEKER RECYCLE WASTE MANAGEMENT & VEHICLE RECYCLING",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4476485719",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796639468,
-"asian": true
-},
-{
-"num": "J595",
-"title": "Satış Uzmanı / Satış Yöneticisi",
-"company": "ACT Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496445478",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796639468,
-"asian": false
-},
-{
-"num": "J596",
-"title": "Satış Uzmanı / Satış Yöneticisi",
-"company": "Logiworks",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496449395",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796639468,
-"asian": false
-},
-{
-"num": "J597",
-"title": "Account Executive/ Account Manager",
-"company": "Tag",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498421058",
-"location": "Istanbul, Türkiye",
-"t": 1796639468,
-"asian": false
-},
-{
-"num": "J598",
-"title": "Satış Uzmanı",
-"company": "IDEA JENERATÖR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499230517",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1796639468,
-"asian": true
-},
-{
-"num": "J599",
-"title": "PVC Sales Specialist – General Purpose PVC",
-"company": "Wanhua Chemical Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498089717",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1796639468,
-"asian": false
-},
-{
-"num": "J600",
-"title": "Müşteri İlişkileri Yöneticisi",
-"company": "Adecco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496433628",
-"location": "Esenyurt, Istanbul, Türkiye",
-"t": 1796639468,
-"asian": false
-},
 {
 "num": "J601",
 "title": "Yurt İçi Satış Uzmanı",
@@ -4073,6 +4011,76 @@
 "url": "https://www.linkedin.com/jobs/view/4500119582",
 "location": "Istanbul, Türkiye",
 "t": 1797058876,
+"asian": false
+},
+{
+"num": "J894",
+"title": "Sales Manager",
+"company": "TruKKer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499547091",
+"location": "Istanbul, Türkiye",
+"t": 1797066095,
+"asian": false
+},
+{
+"num": "J895",
+"title": "Senior Sales Manager",
+"company": "TruKKer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499530785",
+"location": "Istanbul, Türkiye",
+"t": 1797066095,
+"asian": false
+},
+{
+"num": "J896",
+"title": "Romence ve Rusça Bilen Hasta Tercümanı",
+"company": "Estelion Wellness Travel Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499535550",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797066095,
+"asian": false
+},
+{
+"num": "J897",
+"title": "Klinik Psikolog/Psikiyatrist",
+"company": "Klinik Sekiz Psikoterapi & Danışmanlık",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486646775",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1797066095,
+"asian": false
+},
+{
+"num": "J898",
+"title": "Marangoz",
+"company": "ARVEN CONSULTANCY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500813264",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797066095,
+"asian": false
+},
+{
+"num": "J899",
+"title": "Corporate Performance - Supervisor/Associate Supervisor",
+"company": "Milli Reasürans T.A.Ş",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501331793",
+"location": "Beşiktaş, Istanbul, Türkiye",
+"t": 1797066095,
+"asian": false
+},
+{
+"num": "J900",
+"title": "Waiter - In Room Dining",
+"company": "Raffles Hotels & Resorts",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492433031",
+"location": "Istanbul, Türkiye",
+"t": 1797066095,
 "asian": false
 }
 ]
