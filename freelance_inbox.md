@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 19:32 Istanbul
+updated: 2026-12-12 20:31 Istanbul
+
+## F5028 Lead Actress for Dramatic Role
+- found: 2026-12-12 20:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Acting, Film Production
+- url: https://www.freelancer.com/projects/acting/Lead-Actress-for-Dramatic-Role
+- $250 a day for seven days filming in SE Michigan. No nudity no physical contact.
+
+## F5027 **Business Development & Partnerships Manager** -- 2
+- found: 2026-12-12 20:31 | INR 75000.0-150000.0 fixed | bids: 1
+- skills: Research, Sales, Web Search, Market Research, Business Development, Strategic Planning
+- url: https://www.freelancer.com/projects/research/Business-Development-Partnerships
+- **WE’RE HIRING | BUSINESS DEVELOPMENT & PARTNERSHIPS** **Global CHD Alliance (GCHD)** is building a
+
+## F5026 **Business Development & Partnerships Manager** -- 3
+- found: 2026-12-12 20:31 | INR 75000.0-150000.0 fixed | bids: 2
+- skills: Research, Sales, Web Search, Market Research, Business Development, Strategic Planning
+- url: https://www.freelancer.com/projects/research/Business-Development-Partnerships-40863296
+- **WE’RE HIRING | BUSINESS DEVELOPMENT & PARTNERSHIPS** **Global CHD Alliance (GCHD)** is building a
+
+## F5025 Drive Donors to Our Spotfund Campaign
+- found: 2026-12-12 20:31 | USD 30.0-250.0 fixed | bids: 20
+- skills: Internet Marketing, SEO, Marketing, Fundraising, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Drive-Donors-Our-Spotfund-Campaign
+- I am raising funds for a children’s haven to support kids who need it most. We already have a well-e
+
+## F5024 Urgent Crowdfunding Outreach Campaign
+- found: 2026-12-12 20:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Fundraising, Email Marketing
+- url: https://www.freelancer.com/projects/crowdfunding/Urgent-Crowdfunding-Outreach-Campaign
+- I have an active Spotfund campaign raising support for a children's haven, with a goal of USD 100k t
+
+## F5023 Clear App Product Descriptions -- 2
+- found: 2026-12-12 20:31 | INR 750.0-1250.0 hourly | bids: 25
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Clear-App-Product-Descriptions
+- I need clear, engaging product descriptions for an online product or app. The copy should explain it
+
+## F5022 Shopify Ad Campaigns for Spring and Summer Launch
+- found: 2026-12-12 20:31 | USD 250.0-500.0 fixed | bids: 104
+- skills: Website Design, Internet Marketing, Google Adwords, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/google-adwords/Shopify-Campaigns-for-Spring-Summer
+- I am looking for a freelancer to run paid ad campaigns on Meta and Instagram to drive online sales f
+
+## F5021 Beginner Lecture Note Storywriting
+- found: 2026-12-12 20:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Copywriting, Proofreading, Editing, Transcription, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Beginner-Lecture-Note-Storywriting
+- I need help creating clear, beginner-friendly storywriting material based on lecture notes. The fina
+
+## F5020 B2B Business Development Specialist Needed to Acquire First Clients for a Cloud & DevOps Services Business
+- found: 2026-12-12 20:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Sales, Cloud Computing, Market Research, Sales Promotion, Sales Management, DevOps
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Specialist-Needed-40863339
+- I'm looking for an experienced business development professional who can help us acquire our first p
+
+## F5019 Find Buyers for My Web App
+- found: 2026-12-12 20:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, Research, Sales, Marketing, Web Search, Market Research
+- url: https://www.freelancer.com/projects/sales/Find-Buyers-for-Web-App
+- I want to sell my recently created web app and need help identifying and approaching potential buyer
+
+## F5018 Trusted Hurghada Local Business Assistant
+- found: 2026-12-12 20:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Project Management, Event Planning, Public Relations, Market Research, Customer Service, Business Strategy
+- url: https://www.freelancer.com/projects/business-consultant/Trusted-Hurghada-Local-Business
+- Looking for a Trustworthy Local Guide and Assistant in Hurghada, Egypt I'm looking for a trustworthy
+
+## F5017 Humorous Face Swap Photo Edit - 12/12/2026 12:21 EST
+- found: 2026-12-12 20:31 | CAD 30.0-250.0 fixed | bids: 111
+- skills: Graphic Design, Photoshop, Photoshop Coding, Photo Editing, Photoshop Design, Creative Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Humorous-Face-Swap-Photo-Edit
+- I'm looking for a creative and skilled Photoshop editor to superimpose faces onto a photo for a fun,
+
+## F5016 Downtown Café Marketing Proposal
+- found: 2026-12-12 20:31 | USD 8.0-15.0 hourly | bids: 41
+- skills: Internet Marketing, Marketing, Advertising, Business Plans, Market Research, Proposal Writing
+- url: https://www.freelancer.com/projects/digital-marketing/Downtown-Caf-Marketing-Proposal
+- Create a Marketing Proposal SCENARIO: Somethin’s Brewin’ Cafe has made it through its first year… an
+
+## F5015 STAR Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software
+- found: 2026-12-12 20:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Python, Database Management, API Development, Streamlit, AI Chatbot Development, AI Model Development
+- url: https://www.freelancer.com/projects/python/Development-ORTHO-DECISION-Powered
+- # Project Title: Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software 
 
 ## F5014 Realistic Four-Person Line Portrait
 - found: 2026-12-12 19:32 | USD 10.0-30.0 fixed | bids: 70
@@ -5046,75 +5130,3 @@ updated: 2026-12-12 19:32 Istanbul
 - skills: Legal, Accounting, Tax, Business Writing, Business Consulting, Financial Consulting
 - url: https://www.freelancer.com/projects/accounting/Prepare-EIN-Form
 - I need a complete Form SS-4 prepared for my Wyoming LLC so I can apply for an EIN as a non-US reside
-
-## F4173 Looking for a contributor for software business
-- found: 2026-12-09 20:02 | USD 15.0-25.0 hourly | bids: 14
-- skills: Project Management, Business Plans, Article Writing, Business Analysis, Business Writing, Account Management
-- url: https://www.freelancer.com/projects/business-management/Looking-for-contributor-for-software
-- I am seeking a business partner to help manage the daily operations of an online store or digital bu
-
-## F4172 Africa Sales Lead Generation Support
-- found: 2026-12-09 20:02 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Sales, Leads, Market Research, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Africa-Sales-Lead-Generation-Support
-- I need support generating qualified sales leads and assisting with outreach for a physical product o
-
-## F4171 Grow Targeted TikTok Campaign Followers
-- found: 2026-12-09 20:02 | USD 10.0-30.0 fixed | bids: 18
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/tiktok/Grow-Targeted-TikTok-Campaign-Followers
-- I need to increase TikTok followers for a specific campaign promoting a product or service launch. T
-
-## F4170 Intel i5 Office PC Quote Comparison
-- found: 2026-12-09 20:02 | USD 10.0-30.0 fixed | bids: 7
-- skills: Market Research, Technical Documentation
-- url: https://www.freelancer.com/projects/technical-documentation/Intel-Office-Quote-Comparison
-- need two clear purchasing quotes so I can decide whether to refresh our small office build with Inte
-
-## F4169 STAR Shopify Store Redesign -- 2
-- found: 2026-12-09 20:02 | USD 250.0-750.0 fixed | bids: 316
-- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/website-design/Shopify-Store-Redesign-40858537
-- I'm looking to give my Shopify store a fresh, new look. The primary focus of this project will be up
-
-## F4168 Amazon Store Virtual Assistant
-- found: 2026-12-09 20:02 | USD 10.0-30.0 fixed | bids: 17
-- skills: Internet Marketing, Data Entry, Virtual Assistant, Amazon Web Services, Customer Service, Social Media Management
-- url: https://www.freelancer.com/projects/amazon/Amazon-Store-Virtual-Assistant
-- I need a USA-based Virtual Assistant to support the day-to-day growth of my Amazon e-commerce stores
-
-## F4167 STAR Accurate PDF to Excel Conversion
-- found: 2026-12-09 20:02 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Accurate-PDF-Excel-Conversion-40858499
-- I need PDF data entered into an Excel file with the layout matched closely to the original documents
-
-## F4166 STAR Smartsheet Project Management Dashboard Setup
-- found: 2026-12-09 20:02 | USD 2.0-8.0 hourly | bids: 48
-- skills: Project Management, Excel, CRM, Data Integration, Automation, Workflow Automation
-- url: https://www.freelancer.com/projects/excel/Smartsheet-Project-Management-Dashboard
-- I have 3 project managers using multiple Smartsheet and Excel files to track tasks, project timeline
-
-## F4165 STAR Account Assistant Support Needed
-- found: 2026-12-09 20:02 | USD 30.0-250.0 fixed | bids: 30
-- skills: Data Processing, Data Entry, Accounting, Excel, Virtual Assistant, Customer Service
-- url: https://www.freelancer.com/projects/accounting/Account-Assistant-Support-Needed
-- I need ongoing virtual assistant support focused on account administration for clients or operations
-
-## F4164 Social Campaign for Quality Leads
-- found: 2026-12-09 20:02 | USD 250.0-750.0 fixed | bids: 63
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, English Grammar, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Social-Campaign-for-Quality-Leads
-- We need a social media marketing campaign to promote a nominations offer and drive sign-ups, leads, 
-
-## F4163 US Electrician Research Participants Needed
-- found: 2026-12-09 20:02 | USD 15.0-25.0 hourly | bids: 7
-- skills: Data Processing, Research, Electrical Engineering, Robotics, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/electrical-engineering/Electrician-Research-Participants-Needed
-- FileMarket AI Data Labs is looking for US-based electricians and field service technicians who make 
-
-## F4162 STAR Custom Business Management Software Development
-- found: 2026-12-09 20:02 | INR 12500.0-37500.0 fixed | bids: 52
-- skills: JavaScript, Python, SQL, CSS, HTML, Software Development
-- url: https://www.freelancer.com/projects/software-development/Custom-Business-Management-Software-40858512
-- Proposal: Custom Business Management Software Development Project Overview I propose to develop a 
