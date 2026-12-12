@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 11:33 Istanbul
+updated: 2026-12-12 12:32 Istanbul
+
+## F4937 STAR Website or Online Store Setup
+- found: 2026-12-12 12:32 | USD 250.0-750.0 fixed | bids: 107
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/ecommerce/Website-Online-Store-Setup
+- I need help getting started with a website or online store. Please guide me through the initial setu
+
+## F4936 English Word Proofread and PDF Conversion
+- found: 2026-12-12 12:32 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/document-checking/English-Word-Proofread-PDF-Conversion
+- I need my English Word documents checked for spelling and grammar errors only, without changing the 
+
+## F4935 PDF and Image Text Typing
+- found: 2026-12-12 12:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Proofreading, Virtual Assistant, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDF-Image-Text-Typing
+- I need text copied accurately from images or PDFs into Microsoft Word documents. Please keep the hea
+
+## F4934 Meesho & JioMart Product Copywriting
+- found: 2026-12-12 12:32 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Meesho-JioMart-Product-Copywriting
+- I need detailed, buyer-focused product descriptions for listings on Meesho and JioMart across clothi
+
+## F4933 Virtual Assistant Needed to Manage Amazon Associates Account – 60% Revenue Share
+- found: 2026-12-12 12:32 | USD 10.0-30.0 fixed | bids: 1
+- skills: Virtual Assistant, Market Research, Affiliate Marketing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Virtual-Assistant-Needed-Manage-Amazon
+- I have an active Amazon Associates account, but due to my other professional commitments and ongoing
+
+## F4932 STAR Property Income and Expense Tracker
+- found: 2026-12-12 12:32 | CAD 20.0-100.0 fixed | bids: 70
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Management
+- url: https://www.freelancer.com/projects/data-management/Property-Income-Expense-Tracker
+- I need a clean, organized Excel spreadsheet to track income and expenses across my properties. The 
+
+## F4931 Genuine Google Business Review Growth
+- found: 2026-12-12 12:32 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Genuine-Google-Business-Review-Growth
+- I need someone who can give 50 google 5 star reviews for my business listing .50 google reviews need
+
+## F4930 Full-Time Remote HR Manager - Hiring & Talent Acquisition
+- found: 2026-12-12 12:32 | USD 250.0-750.0 fixed | bids: 1
+- skills: Verilog / VHDL
+- url: https://www.freelancer.com/projects/verilog-vhdl/Full-Time-Remote-Manager-Hiring
+- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
+
+## F4929 Tamil YouTube Shorts Growth Expert
+- found: 2026-12-12 12:32 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: YouTube, Viral Marketing, Social Media Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Tamil-YouTube-Shorts-Growth-Expert
+- I'm seeking an experienced YouTube growth specialist to scale my Tamil YouTube Shorts from 4M to 10M
+
+## F4928 STAR I am Looking for new job in MIS
+- found: 2026-12-12 12:32 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Excel, SQL, Business Intelligence, Data Extraction, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/business-intelligence/Immediate-Joiner-MIS-Executive
+- Looking to hire a dedicated MIS Executive for your company? I am an Immediate Joiner based in Bengal
+
+## F4927 STAR Set Up Sellbird AI Outreach
+- found: 2026-12-12 12:32 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Automation, AI Integration
+- url: https://www.freelancer.com/projects/ai-automation/Set-Sellbird-Outreach
+- I need Sellbird AI activated and configured on my computer so it can automatically find and email ne
+
+## F4926 Email Campaigns for More Bookings
+- found: 2026-12-12 12:32 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Internet Marketing, Marketing, Email Marketing, Email Handling, Conversion Rate Optimization, Mailchimp
+- url: https://www.freelancer.com/projects/email-campaign/Email-Campaigns-for-More-Bookings
+- I need professional email marketing support to help my services or appointment-based business genera
 
 ## F4925 Send Product Promotion Emails
 - found: 2026-12-12 11:33 | AUD 2.0-8.0 hourly | bids: 20
@@ -5220,111 +5292,3 @@ updated: 2026-12-12 11:33 Istanbul
 - skills: Python, Matlab and Mathematica, Machine Learning (ML), Neural Networks, Image Processing, Pytorch
 - url: https://www.freelancer.com/projects/deep-learning/Fingerprint-Deep-Learning-Reconstruction
 - # Project Title: Development of a Deep Learning-Based Fingerprint Image Reconstruction Model ## Pro
-
-## F4055 Business Marketing Blog Writer Needed
-- found: 2026-12-09 12:01 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Blog, Marketing, Business Plans, Article Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Marketing-Blog-Writer-Needed-40857804
-- I need clear, engaging English blog articles that teach readers about business and marketing topics.
-
-## F4054 Beauty Content Manager for Instagram YouTube
-- found: 2026-12-09 12:01 | INR 600.0-1500.0 fixed | bids: 6
-- skills: YouTube, Instagram, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/social-media-management/Beauty-Content-Manager-for-Instagram
-- I need support managing content for my beauty brand across Instagram and YouTube. The work should ke
-
-## F4053 Convert Handwritten Notes to Word
-- found: 2026-12-09 12:01 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/copy-typing/Convert-Handwritten-Notes-Word-40854599
-- I need handwritten notes accurately copied into an editable Word document. Please transcribe all tex
-
-## F4052 STAR Create Stunning Static Landing Pages
-- found: 2026-12-09 12:01 | INR 1500.0-12500.0 fixed | bids: 88
-- skills: JavaScript, Website Design, Graphic Design, User Interface / IA, HTML, Landing Pages
-- url: https://www.freelancer.com/projects/web-design/Create-Stunning-Static-Landing-Pages
-- I need good-looking static landing pages with a polished, professional design. Please share samples 
-
-## F4051 Court-Ready PDF Metadata Expert
-- found: 2026-12-09 12:01 | USD 30.0-250.0 fixed | bids: 31
-- skills: Technical Writing, Report Writing, Legal Research, Compliance, Legal Writing, Data Analysis
-- url: https://www.freelancer.com/projects/report-writing/Court-Ready-PDF-Metadata-Expert
-- I need an expert to review PDF metadata for court purposes. Requirements: - Analyze PDFs received 
-
-## F4050 STAR Convert Word Document to PDF
-- found: 2026-12-09 12:01 | INR 1250.0-2500.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/data-entry/Convert-Word-Document-PDF-40857855
-- I need one Word or text document converted to a PDF. Please keep the layout exactly as it is, with n
-
-## F4049 SEO improvements for our official website
-- found: 2026-12-09 12:01 | INR 1500.0-12500.0 fixed | bids: 79
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/keyword-research/SEO-improvements-for-our-official
-- I need SEO improvements for our official website to increase visibility for both our specific servic
-
-## F4048 Premium GRC Brochure Catalogue Design
-- found: 2026-12-09 12:01 | INR 1500.0-12500.0 fixed | bids: 37
-- skills: Graphic Design, Adobe InDesign, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/catalog-design/Premium-GRC-Brochure-Catalogue-Design
-- I need a premium, minimal brochure catalogue for my exterior design company. The catalogue will pres
-
-## F4047 Create Construction MS Project Plan
-- found: 2026-12-09 12:01 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Project Management, Engineering, Technical Writing, Research Writing, Project Scheduling, Microsoft Project
-- url: https://www.freelancer.com/projects/microsoft-project/Create-Construction-Project-Plan
-- I need a new Microsoft Project plan for a construction or engineering project. The plan should clear
-
-## F4046 ERPNext Customization and Training
-- found: 2026-12-09 12:01 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Training, Technical Support, ERP, Inventory Management, Sales Management, Change Management
-- url: https://www.freelancer.com/projects/erp/ERPNext-Customization-Training
-- I need an ERPNext expert to customize our existing setup and train our staff. The customization shou
-
-## F4045 Professional Services Lead Research
-- found: 2026-12-09 12:01 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Data Processing, Data Entry, Research, Web Search, Internet Research, Data Analysis
-- url: https://www.freelancer.com/projects/lead-generation/Professional-Services-Lead-Research
-- I need a targeted lead-generation and data-entry project focused on professional service providers. 
-
-## F4044 STAR Excel Data Entry Assistance
-- found: 2026-12-09 12:01 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Microsoft Office, Data Visualization, Data Analysis, Data Management
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Assistance-40857847
-- I need support with Microsoft Office Excel work. The task may involve entering, organizing, and main
-
-## F4043 STAR Improve Excel Records Management
-- found: 2026-12-09 12:01 | USD 50.0-100.0 hourly | bids: 14
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Analysis, Data Management
-- url: https://www.freelancer.com/projects/data-management/Improve-Excel-Records-Management
-- I need help fixing or improving an existing Excel file used to manage customers, staff, or records. 
-
-## F4042 Google Maps Rating Growth Strategy
-- found: 2026-12-09 12:01 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Maps-Rating-Growth-Strategy
-- Mere restaurant ya cafe ki Google Maps rating already 4 stars se zyada hai, aur main ise aur improve
-
-## F4041 Performance Marketing Specialist
-- found: 2026-12-09 12:01 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Internet Marketing, Facebook Marketing, Advertising, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Performance-Marketing-Specialist-40857881
-- I'm looking for a performance marketing expert to help me get more sales and leads. My ideal candida
-
-## F4040 STAR Java Interview Mentor for 30-Day Prep
-- found: 2026-12-09 12:01 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Java, J2EE, SQL, UML Design, Oracle, Microservices
-- url: https://www.freelancer.com/projects/microservices/Java-Interview-Mentor-for-Day
-- **Project Title: Experienced Java Interview Preparation Mentor Required – 3000+ Questions – 30 Days*
-
-## F4039 STAR Organize AI Film Production Data
-- found: 2026-12-09 12:01 | USD 30.0-250.0 fixed | bids: 61
-- skills: Project Management, Excel, Photoshop, Illustrator, Illustration, Data Management
-- url: https://www.freelancer.com/projects/data-management/Organize-Film-Production-Data
-- I need help organizing and maintaining production information for my AI-generated science fiction fi
-
-## F4038 Sales Closer Remoto
-- found: 2026-12-09 12:01 | EUR 250.0-750.0 fixed | bids: 1
-- skills: Sales, Market Research, Customer Service, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Sales-Closer-Remoto
-- Sales Closer – Opportunità commerciali da remoto Siamo alla ricerca di Sales Closer e figure commer
