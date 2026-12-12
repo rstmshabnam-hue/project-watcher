@@ -1108,22 +1108,14 @@
 "li:4411753780": 1797087683,
 "li:4499158990": 1797087683,
 "li:4501390672": 1797087683,
-"li:4500170749": 1797087683
+"li:4500170749": 1797087683,
+"li:4499573211": 1797094896,
+"li:4501719579": 1797094896
 },
-"counter": 929,
-"last_run": 1797087683.1796126,
+"counter": 930,
+"last_run": 1797094896.6151865,
 "initialized": true,
 "sent": [
-{
-"num": "J630",
-"title": "Senior Performance Marketing Executive",
-"company": "OneIngage",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4363240724",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": true
-},
 {
 "num": "J631",
 "title": "Digital Marketing Specialist (Kia Turkey)",
@@ -4112,6 +4104,16 @@
 "url": "https://www.linkedin.com/jobs/view/4500170749",
 "location": "Istanbul, Türkiye",
 "t": 1797087683,
+"asian": false
+},
+{
+"num": "J930",
+"title": "İhracat Satış ve İş Geliştirme Uzmanı",
+"company": "MTB Hidrolik Kırıcı ve Ataşmanları - Hydraulic Breakers",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499573211",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797094896,
 "asian": false
 }
 ]

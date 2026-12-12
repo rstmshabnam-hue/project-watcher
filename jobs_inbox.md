@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 18:01 Istanbul
+updated: 2026-12-12 20:01 Istanbul
+
+## J930 İhracat Satış ve İş Geliştirme Uzmanı
+- MTB Hidrolik Kırıcı ve Ataşmanları - Hydraulic Breakers | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 20:01
+- url: https://www.linkedin.com/jobs/view/4499573211
 
 ## J929 FX Trading Specialist
 - Midas | Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-12 18:01 Istanbul
 ## J631 Digital Marketing Specialist (Kia Turkey)
 - Çelik Motor | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
 - url: https://www.linkedin.com/jobs/view/4496474013
-
-## J630 Senior Performance Marketing Executive (Asian side)
-- OneIngage | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4363240724
