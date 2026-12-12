@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 20:01 Istanbul
+updated: 2026-12-12 22:01 Istanbul
+
+## J934 International Sales Representative for U.S. Immigration Law Firm
+- Colombo & Hurd | Greater Istanbul | LinkedIn | found 2026-12-12 22:01
+- url: https://www.linkedin.com/jobs/view/4501719869
+
+## J933 B2B Sales & Account Manager – CIS Market.
+- FCC Travel & Concierge Services | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 22:01
+- url: https://www.linkedin.com/jobs/view/4499561330
+
+## J932 Sales And Marketing Specialist
+- UNIMED TIBBI VE ANALITIK CIHAZLAR SAN VE TIC LTD | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 22:01
+- url: https://www.linkedin.com/jobs/view/4500555485
+
+## J931 Meta Reklam Yöneticisi
+- Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-12 22:01
+- url: https://www.linkedin.com/jobs/view/4501710521
 
 ## J930 İhracat Satış ve İş Geliştirme Uzmanı
 - MTB Hidrolik Kırıcı ve Ataşmanları - Hydraulic Breakers | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 20:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-12 20:01 Istanbul
 ## J635 Grocery Business Growth Senior Expert
 - Migros One | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
 - url: https://www.linkedin.com/jobs/view/4487468850
-
-## J634 Paid Media (Meta) Uzmanı (Kadın/Erkek)
-- Ben Touch | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4499237208
-
-## J633 Dijital Strateji ve Pazarlama Yöneticisi
-- Gizli Şirket | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496433911
-
-## J632 Dijital Pazarlama Yönetmeni/Uzmanı (Asian side)
-- Albaraka Türk Katılım Bankası A.Ş | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4478440417
-
-## J631 Digital Marketing Specialist (Kia Turkey)
-- Çelik Motor | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496474013

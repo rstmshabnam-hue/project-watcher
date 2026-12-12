@@ -1110,52 +1110,18 @@
 "li:4501390672": 1797087683,
 "li:4500170749": 1797087683,
 "li:4499573211": 1797094896,
-"li:4501719579": 1797094896
+"li:4501719579": 1797094896,
+"li:4501710521": 1797102080,
+"li:4492596794": 1797102080,
+"li:4500555485": 1797102080,
+"li:4492805320": 1797102080,
+"li:4499561330": 1797102080,
+"li:4501719869": 1797102080
 },
-"counter": 930,
-"last_run": 1797094896.6151865,
+"counter": 934,
+"last_run": 1797102080.63952,
 "initialized": true,
 "sent": [
-{
-"num": "J631",
-"title": "Digital Marketing Specialist (Kia Turkey)",
-"company": "Çelik Motor",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496474013",
-"location": "Umraniye, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": false
-},
-{
-"num": "J632",
-"title": "Dijital Pazarlama Yönetmeni/Uzmanı",
-"company": "Albaraka Türk Katılım Bankası A.Ş",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4478440417",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": true
-},
-{
-"num": "J633",
-"title": "Dijital Strateji ve Pazarlama Yöneticisi",
-"company": "Gizli Şirket",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496433911",
-"location": "Istanbul, Türkiye",
-"t": 1796653886,
-"asian": false
-},
-{
-"num": "J634",
-"title": "Paid Media (Meta) Uzmanı (Kadın/Erkek)",
-"company": "Ben Touch",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499237208",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": false
-},
 {
 "num": "J635",
 "title": "Grocery Business Growth Senior Expert",
@@ -4114,6 +4080,46 @@
 "url": "https://www.linkedin.com/jobs/view/4499573211",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797094896,
+"asian": false
+},
+{
+"num": "J931",
+"title": "Meta Reklam Yöneticisi",
+"company": "Reklam Ajansı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501710521",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1797102080,
+"asian": false
+},
+{
+"num": "J932",
+"title": "Sales And Marketing Specialist",
+"company": "UNIMED TIBBI VE ANALITIK CIHAZLAR SAN VE TIC LTD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500555485",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797102080,
+"asian": false
+},
+{
+"num": "J933",
+"title": "B2B Sales & Account Manager – CIS Market.",
+"company": "FCC Travel & Concierge Services",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499561330",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797102080,
+"asian": false
+},
+{
+"num": "J934",
+"title": "International Sales Representative for U.S. Immigration Law Firm",
+"company": "Colombo & Hurd",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501719869",
+"location": "Greater Istanbul",
+"t": 1797102080,
 "asian": false
 }
 ]
