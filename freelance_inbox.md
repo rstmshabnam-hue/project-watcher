@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 13:31 Istanbul
+updated: 2026-12-12 14:31 Istanbul
+
+## F4960 Channel Partner Real Estate Presentation
+- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Copywriting, Sales, Marketing, Ghostwriting, Article Writing, Real Estate
+- url: https://www.freelancer.com/projects/real-estate/Channel-Partner-Real-Estate-Presentation
+- Project Details ₹12,500.00 – 37,500.00 INR I need a comprehensive presentation for an upcoming chan
+
+## F4959 Convert Illustrator Design to CorelDRAW
+- found: 2026-12-12 14:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Convert-Illustrator-Design-CorelDRAW
+- I need my complete Adobe Illustrator design converted into a fully editable CorelDRAW file compatibl
+
+## F4958 SHL Number Pattern Practice Help
+- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Education & Tutoring, Statistics, Chemical Engineering, Mathematics, Learning Management Systems (LMS), Academic Achievement
+- url: https://www.freelancer.com/projects/academic-achievement/SHL-Number-Pattern-Practice-Help
+- I need step-by-step explanations for SHL logical pattern practice questions, with a focus on number 
+
+## F4957 School Permission Form Creation
+- found: 2026-12-12 14:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Content Writing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/School-Permission-Form-Creation
+- I need a clear, professional form for Aashika Shing Solanki in Itarsi Junction, MP, to request schoo
+
+## F4956 Convert Document to Persuasive Format
+- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Proofreading, Powerpoint, Technical Writing, Editing, Word, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Convert-Document-Persuasive-Format
+- I need an existing document converted into a format or style that communicates clearly and persuades
+
+## F4955 Affordable Shampoo and Shower Gel Formula
+- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Engineering, Manufacturing, Mechanical Engineering, Chemical Engineering, Product Design, Mathematics
+- url: https://www.freelancer.com/projects/product-development/Affordable-Shampoo-Shower-Gel-Formula
+- I need product formula development for a matching shampoo and shower gel set with a low-cost approac
+
+## F4954 Engaging Blog Content Writer Needed
+- found: 2026-12-12 14:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Content-Writer-Needed-40862953
+- I'm seeking a skilled content writer to create engaging blog articles. The topics will primarily rev
+
+## F4953 Content Specialist for Blog Articles
+- found: 2026-12-12 14:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Blog, Article Writing, Blog Writing, Content Creation
+- url: https://www.freelancer.com/projects/blog-writing/Content-Specialist-for-Blog-Articles
+- I need a content specialist to write well-researched blog articles for my website. I will initially 
+
+## F4952 Clear Product Description Writer Needed
+- found: 2026-12-12 14:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Copywriting, Technical Writing, Article Writing, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/technical-writing/Clear-Product-Description-Writer-Needed
+- I need well-written product or service descriptions that help customers clearly understand what I of
+
+## F4951 STAR Data Entry and Virtual Assistant
+- found: 2026-12-12 14:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Data Entry, Excel, Virtual Assistant, Web Search, Internet Research, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Data-Entry-Virtual-Assistant-40862942
+- I am looking for a reliable and detail-oriented freelancer to provide professional data entry and vi
+
+## F4950 Johannesburg Parcel Delivery Site Visit
+- found: 2026-12-12 14:31 | USD 40.0-45.0 fixed | bids: 0
+- skills: Photography, Photo Editing, Logistics, Geolocation, Delivery, Customer Service
+- url: https://www.freelancer.com/projects/photography/Johannesburg-Parcel-Delivery-Site-Visit
+- I need an on-site visit in Johannesburg, South Africa to meet someone and deliver a parcel. During 
+
+## F4949 Dubai Endocrinology Digital Growth Strategy
+- found: 2026-12-12 14:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: Internet Marketing, SEO, Facebook Marketing, Google Analytics, Social Media Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Dubai-Endocrinology-Digital-Growth
+- ​Hi! I would be glad to help build a strong, trustworthy online presence for the endocrinology pract
 
 ## F4948 Premium Amazon A+ Ghee Images
 - found: 2026-12-12 13:31 | INR 600.0-1500.0 fixed | bids: 11
@@ -5184,75 +5256,3 @@ updated: 2026-12-12 13:31 Istanbul
 - skills: Python, Machine Learning (ML), Image Processing, Documentation, Pytorch, Computer Vision
 - url: https://www.freelancer.com/projects/deep-learning/Fingerprint-Deep-Learning-Reconstruction-40858119
 - # Project Title: Development of a Deep Learning Model for Fingerprint Image Reconstruction ## IMPOR
-
-## F4084 Professional Industrial Product Label Design
-- found: 2026-12-09 14:02 | INR 1500.0-12500.0 fixed | bids: 45
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Corel Draw
-- url: https://www.freelancer.com/projects/corel-draw/Professional-Industrial-Product-Label
-- I need a clean and professional product label designed in CorelDRAW for a household or industrial pr
-
-## F4083 STAR Convert Word Document to PDF
-- found: 2026-12-09 14:02 | INR 400.0-750.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/data-processing/Convert-Word-Document-PDF
-- I need one Word or text document converted to a PDF. Please keep the layout exactly as it is, with n
-
-## F4082 Sistem Catatan Keuangan Usaha
-- found: 2026-12-09 14:02 | USD 15.0-25.0 hourly | bids: 20
-- skills: Accounting, User Interface / IA, Financial Analysis, Web Development, Financial Software Development, Database Management
-- url: https://www.freelancer.com/projects/app-development/Sistem-Catatan-Keuangan-Usaha
-- Saya ingin membuat sistem pencatatan uang untuk pemilik usaha kecil dengan nama Uang10000jt. Sistem
-
-## F4081 Software Tutor for Work or School
-- found: 2026-12-09 14:02 | USD 250.0-750.0 fixed | bids: 49
-- skills: Technical Writing, Education & Tutoring, User Interface / IA, Technical Support, Software Development, Instructional Design
-- url: https://www.freelancer.com/projects/tutoring/Software-Tutor-for-Work-School
-- I need tutoring for a specific software program used for work or school. Please provide clear, pract
-
-## F4080 19$ tasks
-- found: 2026-12-09 14:02 | USD 10.0-30.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop
-- url: https://www.freelancer.com/projects/graphic-design/tasks-40857979
-- More details: What kind of task do you need help with? Website or technical help What type of writi
-
-## F4079 Soft Feminine Canva Journal Template
-- found: 2026-12-09 14:02 | AUD 30.0-250.0 fixed | bids: 123
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Digital Design, Creative Design
-- url: https://www.freelancer.com/projects/canva/Soft-Feminine-Canva-Journal-Template
-- I'm looking for 4 editable B5 journal templates on Canva or another mutually agreed platform, that c
-
-## F4078 Beginner Content Writers
-- found: 2026-12-09 14:02 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-40858016
-- I need beginner content writers for ongoing writing work. Strong English, clear communication, and t
-
-## F4077 Beginner Lecture Content Writing
-- found: 2026-12-09 14:02 | USD 250.0-750.0 fixed | bids: 58
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Beginner-Lecture-Content-Writing
-- I need clear, engaging content for a beginner-level lecture. The material should be easy to understa
-
-## F4076 Write Engaging Anupamaa Spoiler Articles
-- found: 2026-12-09 14:02 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/article-writing/Write-Engaging-Anupamaa-Spoiler-Articles
-- Anupamaa spoiler alert: Anuj and Anu part ways for the child of Samar. Will Dimpy ever forgive Anuj?
-
-## F4075 Structural Calculations for Balustrade
-- found: 2026-12-09 14:02 | GBP 250.0-750.0 fixed | bids: 26
-- skills: Building Architecture, Structural Engineering, AutoCAD, Engineering Drawing, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/building-regulations/Structural-Calculations-for-Balustrade
-- ​We are fabricating and installing 12 replacement external glass and stainless steel balustrades on 
-
-## F4074 Structural Calculations for Balustrade -- 2
-- found: 2026-12-09 14:02 | GBP 250.0-750.0 fixed | bids: 27
-- skills: Building Architecture, Structural Engineering, AutoCAD, Engineering Drawing, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/building-regulations/Structural-Calculations-for-Balustrade-40858033
-- ​We are fabricating and installing 12 replacement external glass and stainless steel balustrades on 
-
-## F4073 E-Module Tester & Reviewer
-- found: 2026-12-09 14:02 | USD 10.0-11.0 fixed | bids: 7
-- skills: Testing / QA, Language Tutoring, User Experience Research, Content Development
-- url: https://www.freelancer.com/projects/user-experience-research/Module-Tester-Reviewer
-- The entire process should take less than one hour. I'm looking for someone with a good understandin
