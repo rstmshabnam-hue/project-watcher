@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 18:32 Istanbul
+updated: 2026-12-12 19:32 Istanbul
+
+## F5014 Realistic Four-Person Line Portrait
+- found: 2026-12-12 19:32 | USD 10.0-30.0 fixed | bids: 70
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, 2D Drawing, Drawing Artist
+- url: https://www.freelancer.com/projects/drawing/Realistic-Four-Person-Line-Portrait
+- I need one photo of four people transformed into a realistic, fine detailed pencil-style line drawin
+
+## F5013 UI/UX Designer for Property SaaS
+- found: 2026-12-12 19:32 | USD 250.0-750.0 fixed | bids: 132
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Prototyping, Figma
+- url: https://www.freelancer.com/projects/figma/Designer-for-Property-SaaS
+- # Hiring: Experienced UI/UX Designer – Property & Lease Management Web Application We're looking fo
+
+## F5012 Agriculture Professional for Trade Shows
+- found: 2026-12-12 19:32 | USD 10000.0-20000.0 fixed | bids: 0
+- skills: Agronomy, Horticulture
+- url: https://www.freelancer.com/projects/agronomy/Agriculture-Professional-for-Trade-Shows
+- I need an agriculture professional with a Diploma in Agriculture to represent our fertiliser product
+
+## F5011 High-Converting Product Website Copy
+- found: 2026-12-12 19:32 | USD 10.0-30.0 fixed | bids: 32
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/High-Converting-Product-Website-Copy
+- I need sales-focused website content for an online store or product brand. The copy should clearly c
+
+## F5010 Size Industrial Wastewater Gravity Pipe
+- found: 2026-12-12 19:32 | USD 250.0-750.0 fixed | bids: 15
+- skills: Engineering, Mechanical Engineering, Electrical Engineering, Civil Engineering, Chemical Engineering, Industrial Engineering
+- url: https://www.freelancer.com/projects/civil-engineering/Size-Industrial-Wastewater-Gravity-Pipe
+- I need a hydraulic calculation to determine the suitable pipe diameter for an industrial wastewater 
+
+## F5009 Recruiter Needed for MIS Opportunities
+- found: 2026-12-12 19:32 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Data Entry, Research, Human Resources, Recruitment, Talent Acquisition, Technical Recruiter
+- url: https://www.freelancer.com/projects/recruitment/Recruiter-Needed-for-MIS-Opportunities
+- PLEASE READ THE FULL DESCRIPTION BEFORE BIDDING. I am an experienced MIS professional looking for i
+
+## F5008 STAR Convert PDF Tables to Excel
+- found: 2026-12-12 19:32 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Convert-PDF-Tables-Excel-40863229
+- I need data from PDF files converted into an Excel workbook. The PDFs contain tables with rows and c
+
+## F5007 STAR Convert PDF Data to Excel
+- found: 2026-12-12 19:32 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Data-Excel
+- I need data from PDF files accurately converted into an Excel spreadsheet. Please preserve the origi
+
+## F5006 STAR Premium Shopify Store for RC Trendzzz
+- found: 2026-12-12 19:32 | INR 600.0-1500.0 fixed | bids: 20
+- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify, Shopify Development
+- url: https://www.freelancer.com/projects/ecommerce/Premium-Shopify-Store-for-Trendzzz
+- Mujhe RC Trendzzz ke liye ek professional, mobile-friendly Shopify e-commerce website design karwani
+
+## F5005 STAR Recruit and Onboard Care Companions
+- found: 2026-12-12 19:32 | USD 250.0-750.0 fixed | bids: 34
+- skills: Data Entry, Human Resources, Email Marketing, Account Management, Administrative Support, Data Management
+- url: https://www.freelancer.com/projects/administrative-support/Recruit-Onboard-Care-Companions
+- I need support establishing and managing the daily administrative operations of Virtuallee Companion
+
+## F5004 STAR Personal Automated Project Bidding Tool
+- found: 2026-12-12 19:32 | AUD 2.0-8.0 hourly | bids: 36
+- skills: JavaScript, Python, C# Programming, Node.js, Software Development, Web Development
+- url: https://www.freelancer.com/projects/automation/Personal-Automated-Project-Bidding-Tool
+- I want to build a personal automation tool that can submit bids on projects automatically. The syste
+
+## F5003 STAR Enhance SUNILVH Digital Platform
+- found: 2026-12-12 19:32 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Data Entry, Software Development, Web Development, Backend Development, Frontend Development, Automation
+- url: https://www.freelancer.com/projects/automation/Enhance-SUNILVH-Digital-Platform
+- **My Own Project – SUNILVH.com** I'm excited to share my own project, **SUNILVH (https://sunilvh.co
 
 ## F5002 Urgent CorelDRAW Packaging Label Design
 - found: 2026-12-12 18:32 | INR 600.0-1500.0 fixed | bids: 10
@@ -5046,87 +5118,3 @@ updated: 2026-12-12 18:32 Istanbul
 - skills: JavaScript, Python, SQL, CSS, HTML, Software Development
 - url: https://www.freelancer.com/projects/software-development/Custom-Business-Management-Software-40858512
 - Proposal: Custom Business Management Software Development Project Overview I propose to develop a 
-
-## F4161 Wellness Retreat PDF Design
-- found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/content-development/Wellness-Retreat-PDF-Design
-- I'm seeking a professional designer to create an exceptional PDF for my upcoming wellness retreats. 
-
-## F4160 Beginner Lecture Notes Writing
-- found: 2026-12-09 19:01 | USD 250.0-750.0 fixed | bids: 56
-- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Lecture-Notes-Writing
-- I need clear, well-structured beginner-level lecture notes written in simple language. The content s
-
-## F4159 Indian Beauty & Fashion Article Writer
-- found: 2026-12-09 19:01 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Article Writing, Creative Writing, Content Writing, Blog Writing, SEO Writing, Fashion Writing
-- url: https://www.freelancer.com/projects/article-writing/Indian-Beauty-Fashion-Article-Writer
-- I need engaging articles on beauty tips and skincare routines for Indian women interested in traditi
-
-## F4158 Doorway Expansion with Beam Calculations
-- found: 2026-12-09 19:01 | GBP 250.0-750.0 fixed | bids: 59
-- skills: Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Regulations, Construction Management
-- url: https://www.freelancer.com/projects/building-designer/Doorway-Expansion-with-Beam-Calculations
-- Good Afternoon, I intend to remove the kitchen rear door, & window and brickwork to the right of th
-
-## F4157 Locate 1996 Criminal Court Records
-- found: 2026-12-09 19:01 | GBP 250.0-750.0 fixed | bids: 15
-- skills: Legal, Data Entry, Research, Legal Research, Legal Writing, Database Management
-- url: https://www.freelancer.com/projects/legal-assistance/Locate-Criminal-Court-Records
-- I need assistance in finding old criminal court files from 1996. Requirements: - Provide a copy of
-
-## F4156 Locate 1996 Criminal Court Records -- 2
-- found: 2026-12-09 19:01 | GBP 250.0-750.0 fixed | bids: 24
-- skills: Legal, Data Entry, Research, Legal Research, Legal Writing, Database Management
-- url: https://www.freelancer.com/projects/legal-assistance/Locate-Criminal-Court-Records-40858421
-- I need assistance in finding old criminal court files from 1996. Requirements: - Provide a copy of
-
-## F4155 LinkedIn Branding for Real Estate Expert
-- found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Marketing, Real Estate, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/brand-management/LinkedIn-Branding-for-Real-Estate
-- I need help managing and improving my LinkedIn presence with a strong understanding of the real esta
-
-## F4154 Home-Based Fashion Models -- 2
-- found: 2026-12-09 19:01 | USD 250.0-750.0 fixed | bids: 7
-- skills: Graphic Design, Photography, Data Entry, Photoshop, Fashion Modeling
-- url: https://www.freelancer.com/projects/graphic-design/Home-Based-Fashion-Models-40858462
-- we need female models to photograph casual everyday dresses from home. we will send the dresses and 
-
-## F4153 Experienced India CA: review and file belated ITR-3 (FY 2025-26)
-- found: 2026-12-09 19:01 | INR 7000.0-10000.0 fixed | bids: 1
-- skills: Accounting, Tax Law, Tax Compliance, Tax Reporting, Tax Preparation
-- url: https://www.freelancer.com/projects/tax-preparation/Experienced-India-review-file-belated
-- I need a qualified and experienced Indian Chartered Accountant to review and file my belated ITR-3 f
-
-## F4152 STAR Lead Generation for Home Interiors in Bangalore
-- found: 2026-12-09 19:01 | INR 18750.0-37500.0 fixed | bids: 7
-- skills: Data Entry, Research, Excel, Leads, Internet Research
-- url: https://www.freelancer.com/projects/data-entry/Lead-Generation-for-Home-Interiors
-- I am looking for fresh, qualified homeowner leads for home interior projects in Bangalore, particula
-
-## F4151 Entry-Level SEO Blog Writers Needed
-- found: 2026-12-09 19:01 | USD 8.0-15.0 hourly | bids: 57
-- skills: Copywriting, Data Processing, Data Entry, Article Writing, Research Writing, Word
-- url: https://www.freelancer.com/projects/seo-writing/Entry-Level-SEO-Blog-Writers
-- I need entry-level content writers to create engaging blog posts for a website in the business and m
-
-## F4150 Sustainable Apartment Design and CAD Package
-- found: 2026-12-09 19:01 | USD 10.0-2500.0 fixed | bids: 15
-- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Interior Design, Building Design
-- url: https://www.freelancer.com/projects/building-designer/Sustainable-Apartment-Design-CAD-Package
-- Advanced Apartment Building Design | Sustainable Architecture, Environmental Analysis & AutoCAD Draf
-
-## F4149 Residential Masterplan and Site Layout Design
-- found: 2026-12-09 19:01 | USD 10.0-1200.0 fixed | bids: 14
-- skills: Building Architecture, Home Design, Structural Engineering, AutoCAD, Interior Design, AutoCAD Architecture
-- url: https://www.freelancer.com/projects/urban-planning/Residential-Masterplan-Site-Layout
-- Residential Masterplanning & Urban Planning | Site Development, Land Use Planning & Housing Layout D
-
-## F4148 STAR IICS CAI Chatbot Developer
-- found: 2026-12-09 19:01 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Chatbot, API Integration, AI Chatbot Development, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-chatbot-development/IICS-CAI-Chatbot-Developer
-- I need an experienced IICS CAI developer to connect to external api and send the response back , res
