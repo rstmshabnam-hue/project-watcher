@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 16:31 Istanbul
+updated: 2026-12-12 17:31 Istanbul
+
+## F4988 Commercial Property MEP CAD Drawings
+- found: 2026-12-12 17:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Project Management, CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, Civil Engineering
+- url: https://www.freelancer.com/projects/hvac/Commercial-Property-MEP-CAD-Drawings
+- Summary We have pdf for fllor plan and we are seeking a professional do MEP calculation, , load calc
+
+## F4987 STAR Build a Modern Online Store
+- found: 2026-12-12 17:31 | INR 12500.0-37500.0 fixed | bids: 78
+- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/web-development/Build-Modern-Online-Store
+- I need an online store created for my business. The website should provide a smooth, professional sh
+
+## F4986 Modern Responsive Portfolio Website
+- found: 2026-12-12 17:31 | INR 150000.0-250000.0 fixed | bids: 71
+- skills: Website Design, UI / User Interface, Web Development, Web Design
+- url: https://www.freelancer.com/projects/web-design/Modern-Responsive-Portfolio-Website-40863125
+- I need a modern, professional website to showcase my creative work and services. The site must have 
+
+## F4985 Turn My Idea Into a Plan
+- found: 2026-12-12 17:31 | USD 15.0-25.0 hourly | bids: 15
+- skills: Project Management, Business Plans, Business Analysis, Business Requirement Documentation, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/project-management/Turn-Idea-Into-Plan
+- I need help turning my idea into a clear, practical plan, with a focus on how to build or launch it.
+
+## F4984 Municipal AutoCAD House Floor Plan 500 m2
+- found: 2026-12-12 17:31 | USD 10.0-30.0 fixed | bids: 27
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/architecture/Municipal-AutoCAD-House-Floor-Plan
+- I am looking for an experienced AutoCAD drafter to prepare a municipal architectural drawing of a re
+
+## F4983 Convert Scanned PDF to Word
+- found: 2026-12-12 17:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Processing, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/copy-typing/Convert-Scanned-PDF-Word-40863127
+- I need a scanned PDF converted into an editable Microsoft Word document. The PDF mainly contains tex
+
+## F4982 XAML Form Design for Service Requests
+- found: 2026-12-12 17:31 | GBP 250.0-750.0 fixed | bids: 44
+- skills: Wireframes, UI / User Interface, Design, XAML, Prototyping, Visual Design
+- url: https://www.freelancer.com/projects/xaml/XAML-Form-Design-for-Service
+- I need a complete data entry form designed in XAML. This form will be used to capture work or servic
+
+## F4981 XAML Form Design for Service Requests -- 2
+- found: 2026-12-12 17:31 | GBP 250.0-750.0 fixed | bids: 51
+- skills: Wireframes, UI / User Interface, Design, XAML, Prototyping, Visual Design
+- url: https://www.freelancer.com/projects/xaml/XAML-Form-Design-for-Service-40863122
+- I need a complete data entry form designed in XAML. This form will be used to capture work or servic
+
+## F4980 STAR Write a Kid-Friendly AI Article
+- found: 2026-12-12 17:31 | USD 8.0-15.0 hourly | bids: 24
+- skills: Ghostwriting, Article Writing, Article Rewriting, Creative Writing, Content Writing, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-chatbot/Write-Kid-Friendly-Article
+- I need an original, informative, and engaging article of approximately 100 words for primary school 
+
+## F4979 Formal KrushiMitra Quotation PDF
+- found: 2026-12-12 17:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Project Management, PDF, Software Testing, Proposal Writing, Academic Writing, Data Integration
+- url: https://www.freelancer.com/projects/academic-writing/Formal-KrushiMitra-Quotation-PDF
+- I need a professional, formal quotation in PDF format for my agriculture-based academic project, Kru
 
 ## F4978 Product Images for Canva Listings
 - found: 2026-12-12 16:31 | INR 750.0-1250.0 hourly | bids: 21
@@ -5106,93 +5166,3 @@ updated: 2026-12-12 16:31 Istanbul
 - skills: JavaScript, Graphic Design, Photoshop, Photo Editing, Image Processing, Scripting
 - url: https://www.freelancer.com/projects/photoshop/Expert-Adobe-Photoshop-Automation
 - IMPORTANT – READ BEFORE BIDDING: Start your proposal with the word PROPHOTO and answer the technical
-
-## F4127 STAR Sensor-Based Motor Control Firmware
-- found: 2026-12-09 17:02 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: C Programming, Electronics, Microcontroller, Arduino, Embedded Systems, Motor Control
-- url: https://www.freelancer.com/projects/embedded-systems/Sensor-Based-Motor-Control-Firmware
-- I need embedded firmware that reads sensor inputs and controls motors or other moving parts automati
-
-## F4126 Wikipedia Biography Creation
-- found: 2026-12-09 17:02 | CAD 30.0-250.0 fixed | bids: 33
-- skills: Research, Proofreading, Editing, Ghostwriting, Article Writing, Wikipedia
-- url: https://www.freelancer.com/projects/writing/Wikipedia-Biography-Creation-40858254
-- I need a professional to write and submit a Wikipedia biography for a researcher. The subject has si
-
-## F4125 Wedding Photo Editing
-- found: 2026-12-09 17:02 | GBP 20.0-250.0 fixed | bids: 100
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Editing-40858264
-- I need a skilled photo editor to add my deceased father to two wedding photos. Requirements: - Add
-
-## F4124 Wedding Photo Editing -- 2
-- found: 2026-12-09 17:02 | GBP 20.0-250.0 fixed | bids: 82
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Editing-40858265
-- I need a skilled photo editor to add my deceased father to two wedding photos. Requirements: - Add
-
-## F4123 Educational English Blog Articles
-- found: 2026-12-09 17:02 | USD 250.0-750.0 fixed | bids: 36
-- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Educational-English-Blog-Articles
-- I need well-written English blog articles that teach readers about a topic in a clear, engaging, and
-
-## F4122 Content Writing and Editing Help
-- found: 2026-12-09 17:02 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/proofreading/Content-Writing-Editing-Help
-- I need help writing or improving content. Please create clear, polished, and engaging copy based on 
-
-## F4121 Generate Qualified Excavation Leads
-- found: 2026-12-09 17:02 | USD 30.0-250.0 fixed | bids: 36
-- skills: Internet Marketing, Twitter, Facebook Marketing, Advertising, Social Media Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Generate-Qualified-Excavation-Leads
-- Facebook & Instagram Lead Generation Specialist – Excavation Company We are Carolina Dozer, an esta
-
-## F4120 Draft 7-Eleven Termination Letter
-- found: 2026-12-09 17:02 | USD 8.0-15.0 hourly | bids: 31
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Draft-Eleven-Termination-Letter
-- I need a formal termination letter from 7-Eleven addressed to me as an employee. The letter should c
-
-## F4119 Home-Based Fashion Models
-- found: 2026-12-09 17:02 | USD 250.0-750.0 fixed | bids: 13
-- skills: Graphic Design, Photography, Data Entry, Photoshop, Fashion Modeling
-- url: https://www.freelancer.com/projects/fashion-modeling/Home-Based-Fashion-Models-40858296
-- we need female models to photograph casual everyday dresses from home. we will send the dresses and 
-
-## F4118 Concert Audio Greeting Card
-- found: 2026-12-09 17:02 | USD 30.0-250.0 fixed | bids: 8
-- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Concert-Audio-Greeting-Card
-- I'm looking to create a special audio greeting card for gifting concert tickets. The card should fea
-
-## F4117 US-Based Technical Assistant Needed
-- found: 2026-12-09 17:02 | USD 250.0-750.0 fixed | bids: 16
-- skills: Data Entry, Virtual Assistant, Technical Support, Website Testing, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/data-entry/Based-Technical-Assistant-Needed
-- I need a reliable, US-based technical assistant to support my growing technology business on a long-
-
-## F4116 Lead Generation Marketing Strategy in education industry in Rajasthan India
-- found: 2026-12-09 17:02 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Internet Marketing, Marketing, Education & Tutoring, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/marketing-strategy/Lead-Generation-Marketing-Strategy
-- I need a practical marketing strategy focused on generating more leads and sales from everyday consu
-
-## F4115 STAR Data Entry & Copy-Paste Virtual Assistant with AI Experience
-- found: 2026-12-09 17:02 | USD 10.0-100.0 fixed | bids: 92
-- skills: Copywriting, Data Processing, Data Entry, Excel, Virtual Assistant, Content Writing
-- url: https://www.freelancer.com/projects/chatgpt/Data-Entry-Copy-Paste-Virtual
-- We are looking for a reliable Virtual Assistant for ongoing data entry, copy-paste, web research, an
-
-## F4114 Non-Fiction Book Cover Design
-- found: 2026-12-09 17:02 | USD 30.0-250.0 fixed | bids: 110
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Adobe Illustrator
-- url: https://www.freelancer.com/projects/book-cover-design/Non-Fiction-Book-Cover-Design-40858283
-- # Book Cover Design Brief ## 1. Book information **Title:** Teoría del votante **Subtitle:** Lo q
-
-## F4113 Multi-Camera Movement Detection & Face Recognition System
-- found: 2026-12-09 17:02 | INR 45000.0-70000.0 fixed | bids: 22
-- skills: Python, Cloud Computing, Face Recognition, Artificial Intelligence, OpenCV, Computer Vision
-- url: https://www.freelancer.com/projects/computer-vision/Multi-Camera-Movement-Detection-Face
-- We are looking for an experienced Computer Vision & AI Engineer to build a cloud-based movement dete
