@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 06:01 Istanbul
+updated: 2026-12-12 08:01 Istanbul
+
+## J891 Sales Representative
+- Air Liquide | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-12 08:01
+- url: https://www.linkedin.com/jobs/view/4501549421
 
 ## J890 Şirket Sahibi
 - Rising Star Bangladesh | Istanbul, Türkiye | LinkedIn | found 2026-12-12 06:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-12 06:01 Istanbul
 ## J592 Bölge Satış Yöneticisi
 - Kibele Kurumsal Tedarik | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
 - url: https://www.linkedin.com/jobs/view/4495423714
-
-## J591 Business Development (Mobile Gaming)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 11:31
-- url: https://www.linkedin.com/jobs/view/4496442319

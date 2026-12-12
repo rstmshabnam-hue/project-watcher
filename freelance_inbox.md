@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 07:01 Istanbul
+updated: 2026-12-12 08:03 Istanbul
+
+## F4887 Enhance Product Images for Listings
+- found: 2026-12-12 08:03 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Enhance-Product-Images-for-Listings
+- I need product images professionally edited for use in listings. The work includes removing or repla
+
+## F4886 Billing Call Support Assistant
+- found: 2026-12-12 08:03 | USD 10.0-30.0 fixed | bids: 7
+- skills: Customer Support, Customer Service, Customer Retention, Customer Experience, Customer Strategy, Administrative Support
+- url: https://www.freelancer.com/projects/customer-service/Billing-Call-Support-Assistant
+- I need support with a phone call about a billing or insurance matter. I am the patient or account ho
+
+## F4885 Informative Content Writing Project
+- found: 2026-12-12 08:03 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Copywriting, Data Entry
+- url: https://www.freelancer.com/projects/copywriting/Informative-Content-Writing-Project
+- I need writing support for articles, blog posts, or social media content designed to teach or inform
+
+## F4884 Convert PDF to Editable Word
+- found: 2026-12-12 08:03 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Proofreading, Technical Writing, Editing, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40862471
+- I need a mostly typed-text PDF converted into a clean, fully editable Microsoft Word document. Pleas
+
+## F4883 Commission-Based UAE Client & Referral Partner Acquisition - 10/12/2026 23:34 EST
+- found: 2026-12-12 08:03 | USD 15.0-25.0 hourly | bids: 2
+- skills: Internet Marketing, Sales, Market Research, Digital Marketing, Lead Generation, Appointment Setting
+- url: https://www.freelancer.com/projects/internet-marketing/Commission-Based-UAE-Client-Referral-40862486
+- Commission-Based UAE Client & Referral Partner Acquisition I am looking for a commission-based busi
+
+## F4882 Build Clothing Store and Marketing -- 2
+- found: 2026-12-12 08:03 | INR 1500.0-12500.0 fixed | bids: 35
+- skills: Website Design, Internet Marketing, SEO, eCommerce, Digital Marketing, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Clothing-Store-Marketing
+- I need an e-commerce website built for selling clothes online, starting with Men's clothing. The sit
+
+## F4881 HOT STAR Improve Business Workflow Process
+- found: 2026-12-12 08:03 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Project Management, Business Analysis, Agile Development, Business Consulting, Operations Management, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Improve-Business-Workflow-Process
+- I need guidance on improving how work is organized and completed within my business. The goal is to 
+
+## F4880 HOT STAR Tata Motors DCF Financial Model
+- found: 2026-12-12 08:03 | INR 400.0-750.0 hourly | bids: 3
+- skills: Accounting, Excel, Financial Research, Finance, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/financial-modeling/Tata-Motors-DCF-Financial-Model
+- I need an integrated 3-statement financial model and discounted cash flow valuation for Tata Motors 
+
+## F4879 Premium Household Interviews in Lucknow
+- found: 2026-12-12 08:03 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Market Research, Statistical Analysis, Qualitative Research, Data Analysis, Interviewing, Market Analysis
+- url: https://www.freelancer.com/projects/market-research/Premium-Household-Interviews-Lucknow
+- I need in-person market research interviews conducted in Lucknow with premium consumer households to
+
+## F4878 Build AI-Powered EdTech Career development Platform with admin panel , CRM and SEO
+- found: 2026-12-12 08:03 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Web Security, SEO, CRM, Typescript, Web Development, Backend Development
+- url: https://www.freelancer.com/projects/web-development/Build-Powered-EdTech-Career-development
+- # Build CosmoCareer – Complete AI-Powered Education & Career Platform Build a fully functional, pre
 
 ## F4877 Fingerprint Expert Report
 - found: 2026-12-12 07:01 | CAD 25.0-50.0 hourly | bids: 11
@@ -5346,111 +5406,3 @@ updated: 2026-12-12 07:01 Istanbul
 - skills: Product Sourcing, Manufacturing, Fashion Design, Supplier Sourcing, Market Research, Sourcing
 - url: https://www.freelancer.com/projects/sourcing/China-Textile-Sourcing-Agent-Needed
 - Looking for an experienced China-based textile sourcing agent, preferably located in Keqiao, Shaoxin
-
-## F3986 Polish Business Document Grammar -- 4
-- found: 2026-12-09 08:01 | USD 8.0-15.0 hourly | bids: 16
-- skills: Copywriting, Data Entry, Technical Writing, Editing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Polish-Business-Document-Grammar-40857476
-- I need a business or professional document proofread in US English. Please correct spelling and gram
-
-## F3985 Drive Air Purifier Sales
-- found: 2026-12-09 08:01 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Internet Marketing, Marketing, Advertising, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Air-Purifier-Sales
-- I need engaging Instagram content and ad campaigns that drive sales for my live Amazon and Flipkart 
-
-## F3984 Gospel Choir or Soul singer needed
-- found: 2026-12-09 08:01 | AUD 10.0-30.0 fixed | bids: 4
-- skills: Music, Voice Talent
-- url: https://www.freelancer.com/projects/music/Gospel-Choir-Soul-singer-needed
-- I need backing vocals or choir harmonies for a song recording, with a traditional gospel choir sound
-
-## F3983 Commercial Debt Defense Attorney Needed
-- found: 2026-12-09 08:01 | USD 250.0-750.0 fixed | bids: 2
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Business Consulting
-- url: https://www.freelancer.com/projects/litigation-expert/Commercial-Debt-Defense-Attorney-Needed
-- I am seeking limited-scope assistance for a small commercial collection defense case with a claimed 
-
-## F3982 Engaging Technology Product Descriptions
-- found: 2026-12-09 08:01 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Copywriting, Marketing, Advertising, Technical Writing, Ghostwriting, Product Descriptions
-- url: https://www.freelancer.com/projects/advertising/Engaging-Technology-Product-Descriptions
-- I need compelling product descriptions for technology products that make customers feel excited to b
-
-## F3981 Create Dairy Plant P&ID Visio Files
-- found: 2026-12-09 08:01 | USD 8.0-15.0 hourly | bids: 17
-- skills: Engineering, Mechanical Engineering, AutoCAD, Engineering Drawing, Microsoft Visio, Process Engineering
-- url: https://www.freelancer.com/projects/microsoft-visio/Create-Dairy-Plant-Visio-Files
-- Project Overview: I need a freelancer experienced in Microsoft Visio Desktop and Piping and Instrume
-
-## F3980 Affiliates & Traffic Partners Wanted: Bring FTDs to a Creator-Built Prediction Market (CPA / Rev Share / Hybrid
-- found: 2026-12-09 08:01 | USD 250.0-750.0 fixed | bids: 10
-- skills: Internet Marketing, Marketing, Conversion Rate Optimization, Trading, Lead Generation, Influencer Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Affiliates-Traffic-Partners-Wanted-Bring
-- We're launching a new prediction market platform built for influencers and creators to create and ru
-
-## F3979 STAR Autonomous Drone World Model Development
-- found: 2026-12-09 08:01 | USD 250.0-750.0 fixed | bids: 41
-- skills: Machine Learning (ML), Robotics, Drones, Robotic Process Automation, Computer Vision, Deep Learning
-- url: https://www.freelancer.com/projects/autonomous-ai/Autonomous-Drone-World-Model-Development
-- Decentralized, E2E Physical AI-Native WM autonomous drone swarm
-
-## F3978 Promote Ghumoopedia Travel Social Profiles
-- found: 2026-12-09 07:01 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Promote-Ghumoopedia-Travel-Social
-- I need to promote the social media profiles for my travel website, ghumoopedia.in, with the main aim
-
-## F3977 Boost Ozzy Tribute Band Followers
-- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 25
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Management, Brand Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Ozzy-Tribute-Band-Followers
-- I'm seeking an experienced social media growth specialist to increase our real, relevant followers o
-
-## F3976 Boost Ozzy Tribute Band Followers -- 2
-- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 26
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Management, Brand Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Ozzy-Tribute-Band-Followers-40857405
-- I'm seeking an experienced social media growth specialist to increase our real, relevant followers o
-
-## F3975 Second Story Addition
-- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 22
-- skills: Building Architecture, Home Design, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/structural-engineering/Second-Story-Addition
-- I'm looking to add a second story to my home. The new space will need to include: - Three or more b
-
-## F3974 Romantic Realism Couple Painting -- 2
-- found: 2026-12-09 07:01 | USD 50.0-400.0 fixed | bids: 33
-- skills: Graphic Design, Illustrator, Illustration, Painting, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/painting/Romantic-Realism-Couple-Painting-40857450
-- I'm seeking a talented artist to create a realistic painting of a young couple in a crowded bus. The
-
-## F3973 Romantic Realism Couple Painting
-- found: 2026-12-09 07:01 | USD 50.0-400.0 fixed | bids: 23
-- skills: Graphic Design, Illustrator, Illustration, Painting, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/painting/Romantic-Realism-Couple-Painting
-- I'm seeking a talented artist to create a realistic painting of a young couple in a crowded bus. The
-
-## F3972 STAR PDF Data Entry to Spreadsheets
-- found: 2026-12-09 07:01 | USD 10.0-30.0 fixed | bids: 31
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/PDF-Data-Entry-Spreadsheets
-- I need accurate data entry support to copy text from PDF files into Excel or Google Sheets. The work
-
-## F3971 Embedded Firmware Development Specialist
-- found: 2026-12-09 07:01 | USD 250.0-750.0 fixed | bids: 79
-- skills: C Programming, Electronics, Microcontroller, Electrical Engineering, C++ Programming, RTOS
-- url: https://www.freelancer.com/projects/embedded-systems/Embedded-Firmware-Development-Specialist
-- I need support designing, developing, and improving embedded software and firmware for hardware devi
-
-## F3970 Satire Coach for Student Podcast
-- found: 2026-12-09 07:01 | USD 10.0-30.0 fixed | bids: 5
-- skills: Illustration, Fiction, Voice Talent, Creative Writing, Public Speaking
-- url: https://www.freelancer.com/projects/public-speaking/Satire-Coach-for-Student-Podcast
-- **Project Title: Comedy and Satire Coach for a University News Podcast — Urgent** We are a group of
-
-## F3969 STAR Simple AI PDF Chatbot Development
-- found: 2026-12-09 07:01 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: JavaScript, Python, CSS, HTML, Flask, FastAPI
-- url: https://www.freelancer.com/projects/ai-chatbot/Simple-PDF-Chatbot-Development
-- Looking for a Developer to Build a Simple AI PDF Chatbot I’m looking for a developer who can build 

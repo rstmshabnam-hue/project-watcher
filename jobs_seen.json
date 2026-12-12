@@ -1066,22 +1066,13 @@
 "li:4499155645": 1797037275,
 "li:4478453741": 1797044477,
 "li:4499169038": 1797044477,
-"li:4501341000": 1797044477
+"li:4501341000": 1797044477,
+"li:4501549421": 1797051702
 },
-"counter": 890,
-"last_run": 1797044477.9376113,
+"counter": 891,
+"last_run": 1797051702.4288335,
 "initialized": true,
 "sent": [
-{
-"num": "J591",
-"title": "Business Development (Mobile Gaming)",
-"company": "Transsion",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496442319",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796632266,
-"asian": false
-},
 {
 "num": "J592",
 "title": "Bölge Satış Yöneticisi",
@@ -4070,6 +4061,16 @@
 "url": "https://www.linkedin.com/jobs/view/4501341000",
 "location": "Istanbul, Türkiye",
 "t": 1797044477,
+"asian": false
+},
+{
+"num": "J891",
+"title": "Sales Representative",
+"company": "Air Liquide",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501549421",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1797051702,
 "asian": false
 }
 ]
