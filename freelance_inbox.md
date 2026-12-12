@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 03:01 Istanbul
+updated: 2026-12-12 04:03 Istanbul
+
+## F4861 Private Jet Client Connector – 50% Profit Share Per Booked Flight
+- found: 2026-12-12 04:03 | USD 10.0-30.0 fixed | bids: 0
+- skills: Sales, Event Planning, Market Research, Sales Promotion, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Private-Jet-Client-Connector-Profit
+- Private Jet Charter Client Connector – 50% Profit Share Per Booked Flight Oflaherty Jets is a priva
+
+## F4860 FMCG Sauce Packaging Design
+- found: 2026-12-12 04:03 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/packaging-design/FMCG-Sauce-Packaging-Design
+- I'm seeking a creative designer to develop an eye-catching and functional packaging design for my sa
 
 ## F4859 Build Monthly Niche Backlinks
 - found: 2026-12-12 03:01 | USD 10.0-30.0 fixed | bids: 31
@@ -5454,93 +5466,3 @@ updated: 2026-12-12 03:01 Istanbul
 - skills: Customer Support, Customer Service, Call Center
 - url: https://www.freelancer.com/projects/customer-service/Taxi-Dispatcher-for-Booking-Calls
 - I need a call center agent to handle appointment booking calls as a taxi service dispatcher. You wil
-
-## F3950 Build a Sonic Devastator Device
-- found: 2026-12-09 04:01 | USD 30.0-250.0 fixed | bids: 27
-- skills: Electronics, Circuit Design, Sound Design, Audio Production, Programming, Embedded Systems
-- url: https://www.freelancer.com/projects/electronics/Build-Sonic-Devastator-Device
-- I want a physical custom-built Sonic Devastator that produces powerful sound effects such as blasts,
-
-## F3949 Watercolor Children’s Book Illustrations
-- found: 2026-12-09 04:01 | NZD 250.0-750.0 fixed | bids: 90
-- skills: Illustrator, Illustration, Character Design
-- url: https://www.freelancer.com/projects/character-design/Watercolor-Children-Book-Illustrations-40857218
-- I need illustrations for a children’s picture book with a Sri Lankan background aimed at ages 5–8. 
-
-## F3948 Christmas caricaturist
-- found: 2026-12-09 04:01 | AUD 15.0-25.0 hourly | bids: 19
-- skills: Illustration, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/illustration/Christmas-Buffet-Catering
-- I'm planning a family Christmas celebration and need help with food and drinks. Requirements: - Bu
-
-## F3947 Legal Form Preparation for Court Filing - 08/12/2026 19:35 EST
-- found: 2026-12-09 04:01 | USD 750.0-1500.0 fixed | bids: 18
-- skills: Legal, Contracts, Legal Research, Property Law, Litigation, Legal Assistance
-- url: https://www.freelancer.com/projects/contracts/Legal-Form-Preparation-for-Court
-- I need assistance with legal forms for a court case involving a former trustee. The case is related 
-
-## F3946 Roofing Local Citation SEO Submissions
-- found: 2026-12-09 04:01 | USD 10.0-30.0 fixed | bids: 21
-- skills: Internet Marketing, Link Building, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Roofing-Local-Citation-SEO-Submissions
-- I need local map and citation listings created for my roofing website to support Search Engine Optim
-
-## F3945 Handheld Ultrasonic Directional Speaker
-- found: 2026-12-09 04:01 | USD 10.0-30.0 fixed | bids: 9
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Product Design, Acoustical Engineering
-- url: https://www.freelancer.com/projects/audio-engineering/Handheld-Ultrasonic-Directional-Speaker
-- I need a handheld parametric ultrasonic sound gun that modulates audio onto an approximately 40 kHz 
-
-## F3944 Resize EPS File to Spec
-- found: 2026-12-09 04:01 | AUD 10.0-30.0 fixed | bids: 60
-- skills: Illustrator, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Resize-EPS-File-Spec
-- I need an EPS file resized to exact dimensions. Requirements: - Resize the entire design to specif
-
-## F3943 Boost Bubble Tea Google Maps Rankings
-- found: 2026-12-09 04:01 | USD 250.0-750.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Bubble-Tea-Google-Maps
-- We are Honey Talk, a bubble tea, specialty matcha, and coffee shop located in Fort Worth, Texas, USA
-
-## F3942 STAR Boost Google Business Profile Visibility
-- found: 2026-12-09 04:01 | GBP 10.0-100.0 fixed | bids: 63
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Google Maps API, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Boost-Google-Business-Profile-Visibility
-- I need to improve my Google Business Profile visibility in Google Search and Maps across a wider reg
-
-## F3941 STAR Dynamic Website Monitoring Scraper
-- found: 2026-12-09 04:01 | USD 20.0-100.0 fixed | bids: 124
-- skills: Python, Web Scraping, Typescript, Automation, Database Management, Data Collection
-- url: https://www.freelancer.com/projects/database-management/Dynamic-Website-Monitoring-Scraper
-- I need a Python-based web scraping solution to monitor websites for changes or updates. The scraper 
-
-## F3940 General Assistant for Business Growth in Brazil
-- found: 2026-12-09 03:02 | USD 30.0-250.0 fixed | bids: 8
-- skills: Project Management, Business Analysis, Customer Service, Business Strategy, Administrative Support, Business Consulting
-- url: https://www.freelancer.com/projects/administrative-support/General-Assistant-for-Business-Growth
-- We are in the process of building and growing our own business, and we are looking for a highly moti
-
-## F3939 Adobe InDesign Publication Layout Expert
-- found: 2026-12-09 03:02 | USD 250.0-750.0 fixed | bids: 88
-- skills: Graphic Design, Adobe InDesign, Brochure Design, Adobe Creative Suite, Magazine Design, Editorial Design
-- url: https://www.freelancer.com/projects/editorial-design/Adobe-InDesign-Publication-Layout-Expert
-- Immediate Need – Adobe InDesign Designer for Publication Layout (Up to 100 Pages) We need an experi
-
-## F3938 Selective Wedding Photo Editing
-- found: 2026-12-09 03:02 | USD 10.0-30.0 fixed | bids: 51
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Selective-Wedding-Photo-Editing
-- I need a skilled photo editor to enhance selected wedding photos. Requirements: - Edit only chosen
-
-## F3937 Selective Wedding Photo Editing -- 2
-- found: 2026-12-09 03:02 | USD 10.0-30.0 fixed | bids: 41
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Selective-Wedding-Photo-Editing-40857193
-- I need a skilled photo editor to enhance selected wedding photos. Requirements: - Edit only chosen
-
-## F3936 Social Content for Lead Generation
-- found: 2026-12-09 03:02 | USD 10.0-30.0 fixed | bids: 20
-- skills: Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Instagram, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Content-for-Lead-Generation
-- I need ongoing social media management for Instagram, Facebook, and Tik tok, including content creat

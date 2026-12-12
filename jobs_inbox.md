@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 02:01 Istanbul
+updated: 2026-12-12 04:01 Istanbul
 
 ## J887 Service Sales Support Representative (German Speaker)
 - Eaton | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
