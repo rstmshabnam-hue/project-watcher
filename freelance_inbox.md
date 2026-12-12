@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 22:31 Istanbul
+updated: 2026-12-12 23:31 Istanbul
+
+## F5060 Design a Silent Rain Poster
+- found: 2026-12-12 23:31 | CAD 250.0-750.0 fixed | bids: 134
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Poster Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Design-Silent-Rain-Poster
+- I need a striking poster design for “The Silent Rain” that creates a mysterious and suspenseful mood
+
+## F5059 California-Licensed Architect or Engineer for Window Plan Revision in Newark, CA -- 2
+- found: 2026-12-12 23:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/cad-cam/California-Licensed-Architect-Engineer
+- I’m hiring a California-licensed Architect/Engineer to revise approved residential plans in Newark, 
+
+## F5058 STAR Analyze Handwritten Notes and Report
+- found: 2026-12-12 23:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Data Entry, Excel, Editing, Report Writing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Analyze-Handwritten-Notes-Report
+- I need support reviewing a large number of handwritten collected documents, converting them into typ
+
+## F5057 Turn Lecture Notes Into Stories
+- found: 2026-12-12 23:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/writing/Turn-Lecture-Notes-Into-Stories
+- I need my lecture notes transformed into a clear, well-written story that communicates the lesson in
+
+## F5056 Quantitative Trading Strategy with Backtesting and Live Broker Integration for the Indian Market
+- found: 2026-12-12 23:31 | USD 10.0-20.0 fixed | bids: 17
+- skills: Software Testing, MySQL
+- url: https://www.freelancer.com/projects/cplusplus-programming/Quantitative-Trading-Strategy-with
+- I am an experienced Indian stock market trader with an MBA in Finance, looking for an experienced Py
+
+## F5055 STAR AI Transformation for Metal Fabrication
+- found: 2026-12-12 23:31 | AUD 250.0-750.0 fixed | bids: 109
+- skills: Data Analysis, AI Model Development, AI Development, AI Integration, AI Automation, AI Quality Assurance
+- url: https://www.freelancer.com/projects/ai-automation/Transformation-for-Metal-Fabrication
+- I want to implement AI across my metal fabrication business to improve all key operational areas, in
 
 ## F5054 Music Manager for Gigs, Mini Tour, and Practice Space in Louisville, KY
 - found: 2026-12-12 22:31 | USD 175.0-350.0 fixed | bids: 1
@@ -5100,45 +5136,3 @@ updated: 2026-12-12 22:31 Istanbul
 - skills: Python, Project Management, Technical Writing, Django, Software Architecture, Agile Development
 - url: https://www.freelancer.com/projects/documentation/Integraci-API-Nextcloud
 - Tengo un proyecto ya publicado y funcional, deseo agregar algunas integraciones a través de API Next
-
-## F4204 Partnership Dissolution Assistance
-- found: 2026-12-09 23:01 | USD 250.0-750.0 fixed | bids: 35
-- skills: Legal, Accounting, Business Analysis, Financial Analysis, Financial Planning, Business Consulting
-- url: https://www.freelancer.com/projects/legal/Partnership-Dissolution-Assistance
-- I need help with dividing assets, debts, and responsibilities for ending a business partnership. K
-
-## F4203 Estratega B2b senior para propuesta comercial y de marketing
-- found: 2026-12-09 23:01 | USD 750.0-1500.0 fixed | bids: 9
-- skills: CRM, Market Research, Proposal Writing, Digital Marketing, Marketing Strategy, Content Strategy
-- url: https://www.freelancer.com/projects/b2b-marketing/Estratega-senior-para-propuesta
-- Sobre el proyecto Agencia de marketing digital en México busca un estratega senior para apoyarnos a 
-
-## F4202 Format Word Book for Kindle
-- found: 2026-12-09 23:01 | GBP 20.0-250.0 fixed | bids: 64
-- skills: eBooks, Amazon Kindle, ePub, eBook Design, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/ebook-design/Format-Word-Book-for-Kindle
-- I need my approximately 85-page Word document converted into a KDP-ready EPUB file for Kindle. The b
-
-## F4201 **Instagram News Content Creator & Poster Designer (Toronto | Long-Term | Remote)**
-- found: 2026-12-09 23:01 | CAD 250.0-750.0 fixed | bids: 81
-- skills: Graphic Design, Photoshop, Poster Design, Content Writing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Instagram-News-Content-Creator-Poster
-- **About Us** We're a fast-growing Instagram news page covering Toronto, the GTA and Canada. We share
-
-## F4200 STAR Streamline Task Planning and Tracking
-- found: 2026-12-09 23:01 | USD 2.0-95.0 hourly | bids: 50
-- skills: Project Management, Business Analysis, Risk Management, Time Management, Process Automation, Agile Project Management
-- url: https://www.freelancer.com/projects/project-management/Streamline-Task-Planning-Tracking
-- I need support improving task planning and tracking within an existing business or work project. The
-
-## F4199 Resume and Cover Letter Support
-- found: 2026-12-09 23:01 | USD 250.0-750.0 fixed | bids: 51
-- skills: Copywriting, Proofreading, Editing, Research Writing, Resumes, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Resume-Cover-Letter-Support
-- I need help writing or editing a resume or cover letter. The final document should be clear, profess
-
-## F4198 Menu Update with New Prices and Items
-- found: 2026-12-09 23:01 | USD 15.0-25.0 hourly | bids: 65
-- skills: Graphic Design, PDF, Adobe Acrobat, Menu Design, Adobe Photoshop
-- url: https://www.freelancer.com/projects/pdf/Menu-Update-with-New-Prices
-- I need assistance to update my current menu. The current menu is in PDF or image format, and I requi
