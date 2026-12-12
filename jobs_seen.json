@@ -1116,32 +1116,14 @@
 "li:4500555485": 1797102080,
 "li:4492805320": 1797102080,
 "li:4499561330": 1797102080,
-"li:4501719869": 1797102080
+"li:4501719869": 1797102080,
+"li:4491942952": 1797109278,
+"li:4500900011": 1797109278
 },
-"counter": 934,
-"last_run": 1797102080.63952,
+"counter": 936,
+"last_run": 1797109278.4376345,
 "initialized": true,
 "sent": [
-{
-"num": "J635",
-"title": "Grocery Business Growth Senior Expert",
-"company": "Migros One",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487468850",
-"location": "Istanbul, Türkiye",
-"t": 1796653886,
-"asian": false
-},
-{
-"num": "J636",
-"title": "Foreign Trade Expert (Chinese)",
-"company": "ORZAX",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499249589",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": false
-},
 {
 "num": "J637",
 "title": "Yurt Dışı Satış Uzmanı",
@@ -4120,6 +4102,26 @@
 "url": "https://www.linkedin.com/jobs/view/4501719869",
 "location": "Greater Istanbul",
 "t": 1797102080,
+"asian": false
+},
+{
+"num": "J935",
+"title": "Area Sales Responsible",
+"company": "Cargill",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491942952",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797109278,
+"asian": true
+},
+{
+"num": "J936",
+"title": "Creator Growth Manager - TikTok LIVE - Turkey",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500900011",
+"location": "Istanbul, Türkiye",
+"t": 1797109278,
 "asian": false
 }
 ]

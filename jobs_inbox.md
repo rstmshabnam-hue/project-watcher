@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-12 22:01 Istanbul
+updated: 2026-12-13 00:01 Istanbul
+
+## J936 Creator Growth Manager - TikTok LIVE - Turkey
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-13 00:01
+- url: https://www.linkedin.com/jobs/view/4500900011
+
+## J935 Area Sales Responsible (Asian side)
+- Cargill | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-13 00:01
+- url: https://www.linkedin.com/jobs/view/4491942952
 
 ## J934 International Sales Representative for U.S. Immigration Law Firm
 - Colombo & Hurd | Greater Istanbul | LinkedIn | found 2026-12-12 22:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-12 22:01 Istanbul
 ## J637 Yurt Dışı Satış Uzmanı (Asian side)
 - Yıldız Demir Çelik | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
 - url: https://www.linkedin.com/jobs/view/4498454413
-
-## J636 Foreign Trade Expert (Chinese)
-- ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4499249589
-
-## J635 Grocery Business Growth Senior Expert
-- Migros One | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4487468850
