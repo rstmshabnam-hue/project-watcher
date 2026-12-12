@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 12:32 Istanbul
+updated: 2026-12-12 13:31 Istanbul
+
+## F4948 Premium Amazon A+ Ghee Images
+- found: 2026-12-12 13:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Graphic Design, Copywriting, Product Descriptions, eBay, Adobe Illustrator, Product Photography
+- url: https://www.freelancer.com/projects/product-photography/Premium-Amazon-Ghee-Images
+- I need compelling Amazon A+ listing images for a dairy ghee product, with the main focus on communic
+
+## F4947 Intimate Acoustic Romantic Song Production
+- found: 2026-12-12 13:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Mastering, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Intimate-Acoustic-Romantic-Song
+- I'm seeking a skilled music producer and arranger to create a romantic song with a soft, acoustic, a
+
+## F4946 Teen Mental Health Article Writing
+- found: 2026-12-12 13:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writing-40862892
+- I need informative, engaging articles for teenagers about mental health and wellbeing. The content s
+
+## F4945 Grow My Personal Brand
+- found: 2026-12-12 13:31 | USD 15.0-25.0 hourly | bids: 16
+- skills: Twitter, Facebook Marketing, Marketing, Social Media Marketing, Content Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Personal-Brand
+- I need support marketing my personal brand to increase followers and visibility, with a focus on Ins
+
+## F4944 Gold Loan Management Software
+- found: 2026-12-12 13:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Data Entry, Software Development, Financial Software Development, Database Management, Data Management, Software Engineering
+- url: https://www.freelancer.com/projects/database-management/Gold-Loan-Management-Software
+- I'm looking for a developer to create custom software for managing gold loans at a single gold shop.
+
+## F4943 Professional Content Development Specialist Required for Ongoing Projects
+- found: 2026-12-12 13:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Marketing, Email Marketing, Creative Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/email-marketing/Professional-Content-Development
+- I need ongoing support creating marketing emails and sales copy designed to bring past customers bac
+
+## F4942 STAR Excel Contact Data Entry
+- found: 2026-12-12 13:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Word, Excel VBA, Data Cleansing
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Contact-Data-Entry
+- I need accurate data entry from paper documents or scanned images into Microsoft Excel. The informat
+
+## F4941 Need Data collection
+- found: 2026-12-12 13:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Sales, Facebook Marketing, Marketing Strategy, SaaS Sales
+- url: https://www.freelancer.com/projects/saas-sales/Need-Data-collection
+- Data Collection & Question Bank Preparation for Job Portal Project Title: Question Bank Research & 
+
+## F4940 Grow Educational Telegram Channel Visibility
+- found: 2026-12-12 13:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Grow-Educational-Telegram-Channel
+- I need to improve the visibility and organic reach of my Telegram educational channel, which focuses
+
+## F4939 STAR Build Zero-Cost Online Income Plan
+- found: 2026-12-12 13:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Social Media Management, Google Sheets
+- url: https://www.freelancer.com/projects/social-media-management/Build-Zero-Cost-Online-Income
+- **Project Brief: Zero-Investment Online Income** **Objective:** Build a sustainable online income s
+
+## F4938 STAR Meta Business Verification & App Review for WeroChat SaaS
+- found: 2026-12-12 13:31 | USD 30.0-50.0 fixed | bids: 49
+- skills: Compliance, OAuth, Facebook API, Instagram API, API, Technical Documentation
+- url: https://www.freelancer.com/projects/api/Meta-Business-Verification-App-Review
+- Project: Meta App Review + Business Verification for WeroChat SaaS (Tech Provider) ABOUT WeroChat (
 
 ## F4937 STAR Website or Online Store Setup
 - found: 2026-12-12 12:32 | USD 250.0-750.0 fixed | bids: 107
@@ -5190,105 +5256,3 @@ updated: 2026-12-12 12:32 Istanbul
 - skills: Testing / QA, Language Tutoring, User Experience Research, Content Development
 - url: https://www.freelancer.com/projects/user-experience-research/Module-Tester-Reviewer
 - The entire process should take less than one hour. I'm looking for someone with a good understandin
-
-## F4072 STAR Admin Chat Pelanggan Multikanal
-- found: 2026-12-09 13:02 | USD 15.0-25.0 hourly | bids: 14
-- skills: Sales, Facebook Marketing, Customer Support, Order Processing, Customer Service, Social Media Management
-- url: https://www.freelancer.com/projects/chatbot/Admin-Chat-Pelanggan-Multikanal
-- Saya membutuhkan admin chat online untuk menjawab pertanyaan pelanggan terkait produk atau layanan s
-
-## F4071 Handwritten Notes Typed in Word
-- found: 2026-12-09 13:02 | USD 30.0-250.0 fixed | bids: 25
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Typed-Word-40857899
-- I need handwritten documents transcribed into a Microsoft Word document. The handwriting is very cle
-
-## F4070 Convert Handwritten Documents to Word -- 2
-- found: 2026-12-09 13:02 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Data Entry, Proofreading, PDF, Word, Word Processing, Typing
-- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-Documents-Word-40857914
-- I need handwritten documents converted into editable Microsoft Word files. The handwriting is mostly
-
-## F4069 Product Service Article Writer Needed
-- found: 2026-12-09 13:02 | INR 1500.0-12500.0 fixed | bids: 29
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Product-Service-Article-Writer-Needed
-- I need clear, engaging product or service articles that help customers understand what I offer. Each
-
-## F4068 PDFs to Editable Word
-- found: 2026-12-09 13:02 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Data Entry, Editing, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/PDFs-Editable-Word-40857918
-- I need text-based PDFs with selectable text converted into editable Microsoft Word documents. Please
-
-## F4067 Hong Kong Client Representative Needed
-- found: 2026-12-09 13:02 | HKD 65.0-115.0 hourly | bids: 4
-- skills: Project Management, Virtual Assistant, Customer Service, Time Management, Email Handling, Administrative Support
-- url: https://www.freelancer.com/projects/project-management/Hong-Kong-Client-Representative-Needed
-- I need a reliable person based in Hong Kong to act as my main representative for an ongoing, long-te
-
-## F4066 Meesho Beauty Product Promotion Articles
-- found: 2026-12-09 13:02 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Meesho-Beauty-Product-Promotion-Articles
-- I need engaging promotional articles for Meesho health care and beauty care products, written to inc
-
-## F4065 Part-Time Job(only Indian) Chat Support Assistant
-- found: 2026-12-09 13:02 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Customer Support, Virtual Assistant, Technical Support, Customer Service, Customer Retention, Customer Experience
-- url: https://www.freelancer.com/projects/customer-service/Part-Time-Chat-Support-Assistant-40857756
-- I’m offering a flexible part-time position focused on replying to customer support questions through
-
-## F4064 Penyusunan Laporan Keuangan Usaha Dagang
-- found: 2026-12-09 13:02 | USD 15.0-25.0 hourly | bids: 1
-- skills: Accounting, Personal Tax, Tax Compliance, Tax Reporting, Value Added Tax, Corporate Income Tax
-- url: https://www.freelancer.com/projects/accounting/Penyusunan-Laporan-Keuangan-Usaha-Dagang
-- Saya membutuhkan penyusunan laporan keuangan untuk usaha dagang atau toko berdasarkan catatan penjua
-
-## F4063 STAR  Part-Time Data Entry
-- found: 2026-12-09 13:02 | INR 600.0-1500.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Gujarati-Part-Time-Data-Entry
-- We are looking for individuals who are interested in freelance, part-time data entry work. Work Det
-
-## F4062 STAR Analyze Sales Data Patterns
-- found: 2026-12-09 13:02 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Excel, Statistics, Data Mining, Statistical Analysis, Data Science, Data Analytics
-- url: https://www.freelancer.com/projects/data-analysis/Analyze-Sales-Data-Patterns
-- I need a data science analysis of my sales or customer data to understand the patterns behind what d
-
-## F4061 Entry level Conten writers and blog writers needed
-- found: 2026-12-09 13:02 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Conten-writers-blog
-- I need entry-level content and blog writers to create professional, informative articles focused on 
-
-## F4060 Health Research Report Assistance Needed
-- found: 2026-12-09 13:02 | USD 30.0-250.0 fixed | bids: 30
-- skills: Research Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Health-Research-Report-Assistance-Needed
-- It may seem to you that healthcare has been a national topic of debate among political leaders for a
-
-## F4059 STAR Pakistan Archival Genealogy Research
-- found: 2026-12-09 13:02 | USD 50.0-125.0 fixed | bids: 12
-- skills: Data Entry, Research, Excel, Report Writing, Research Writing, Web Search
-- url: https://www.freelancer.com/projects/genealogy/Pakistan-Archival-Genealogy-Research
-- Genealogy Research in Bhakkar / Sibi, Pakistan - Descendants of Qadi Dawood Al-Sindy (d. 981 AH) - F
-
-## F4058 STAR Complete JD Edwards FTA Integration (e-invoicing)
-- found: 2026-12-09 13:02 | INR 75000.0-150000.0 fixed | bids: 16
-- skills: Oracle, ERP, Oracle Retail, Oracle EBS Tech Integration, Oracle Database, Oracle Hyperion
-- url: https://www.freelancer.com/projects/oracle/Complete-Edwards-FTA-Integration
-- I need the remaining Oracle JD Edwards e-invoicing integration work completed for the UAE Federal Ta
-
-## F4057 STAR Set Up AI Content Business with India
-- found: 2026-12-09 13:02 | USD 250.0-750.0 fixed | bids: 87
-- skills: Graphic Design, Marketing, Article Writing, Content Writing, Social Media Marketing, AI Chatbot Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Set-Content-Business-with-India
-- I need help setting up an AI content creation service in India focused on small local businesses. T
-
-## F4056 Fingerprint Deep Learning Reconstruction Model
-- found: 2026-12-09 13:02 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Python, Matlab and Mathematica, Machine Learning (ML), Neural Networks, Image Processing, Pytorch
-- url: https://www.freelancer.com/projects/deep-learning/Fingerprint-Deep-Learning-Reconstruction
-- # Project Title: Development of a Deep Learning-Based Fingerprint Image Reconstruction Model ## Pro
