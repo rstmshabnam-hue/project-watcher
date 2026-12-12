@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 23:31 Istanbul
+updated: 2026-12-13 00:31 Istanbul
+
+## F5068 Shopify Sales Growth Marketing Expert
+- found: 2026-12-13 00:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Sales-Growth-Marketing-Expert
+- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
+
+## F5067 Grow Organic Instagram Brand Awareness
+- found: 2026-12-13 00:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Content Marketing, Brand Management
+- url: https://www.freelancer.com/projects/content-marketing/Grow-Organic-Instagram-Brand-Awareness
+- I need to grow my Instagram following organically to build stronger brand awareness with a broad gen
+
+## F5066 Mental Health Article Writing
+- found: 2026-12-13 00:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Research, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/research/Mental-Health-Article-Writing
+- I need an informative, well-written article focused on mental health and stress management. The arti
+
+## F5065 STAR Typist Needed for Document Entry
+- found: 2026-12-13 00:31 | SGD 20.0-30.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Typist-Needed-for-Document-Entry
+- I need a reliable typist to complete typing work accurately. Please ensure the text is entered caref
+
+## F5064 College Course Prospectus Design
+- found: 2026-12-13 00:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Visual Design
+- url: https://www.freelancer.com/projects/coreldraw/College-Course-Prospectus-Design
+- I need a polished college course prospectus designed as a professional booklet layout using CorelDRA
+
+## F5063 STAR Virtual Assistant for Email Management
+- found: 2026-12-13 00:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/time-management/Virtual-Assistant-for-Email-Management-40863537
+- I need ongoing virtual assistance with managing emails, scheduling appointments, data entry, and org
+
+## F5062 Photo Enhancement: Add People
+- found: 2026-12-13 00:31 | USD 30.0-250.0 fixed | bids: 100
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-Add-People-40863546
+- I need a skilled photo editor to add 4 or more specific real people into a photo. Requirements: - 
+
+## F5061 LLM Data Annotation Specialist Needed
+- found: 2026-12-13 00:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, Data Management, Large Language Model
+- url: https://www.freelancer.com/projects/data-annotation/LLM-Data-Annotation-Specialist-Needed
+- I’m ready to expand our large-language-model program and need a subject-matter expert who can take o
 
 ## F5060 Design a Silent Rain Poster
 - found: 2026-12-12 23:31 | CAD 250.0-750.0 fixed | bids: 134
@@ -5028,111 +5076,3 @@ updated: 2026-12-12 23:31 Istanbul
 - skills: Data Entry, Research, Market Research, Email Marketing, Data Scraping, Data Analysis
 - url: https://www.freelancer.com/projects/b2b-marketing/Build-Verified-Leads
 - B2B Lead Generation – 5,000 Verified UK Decision-Makers with Emails and WhatsApp Numbers We are see
-
-## F4222 Launch US TikTok Shop Listings
-- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 35
-- skills: SEO, eCommerce, Shopify, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/ecommerce/Launch-TikTok-Shop-Listings
-- I need help setting up our US TikTok Shop and creating product listings for our company’s home, kitc
-
-## F4221 Altium Schematic to production board + simulations
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 17
-- skills: Electronics, Electrical Engineering, PCB Layout, Thermal Analysis, Altium Designer, Audio Engineering
-- url: https://www.freelancer.com/projects/electronics/Altium-Schematic-production-board
-- We are looking for a skilled Hardware & PCB Design Engineer (Altium Designer) to audit, optimize, an
-
-## F4220 Semi-Professional Club Headshots
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 85
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Semi-Professional-Club-Headshots
-- I need semi-professional headshots for our club members. Requirements: - Style: Semi-professional 
-
-## F4219 Add Products to US TikTok Shop
-- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 26
-- skills: SEO, eCommerce, Inventory Management, Product Management, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/ecommerce/Add-Products-TikTok-Shop
-- I need to add our home, electronics, or other general products to a US TikTok Shop account already a
-
-## F4218 Hip Hop/Rap Brand Awareness Campaign
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 53
-- skills: Graphic Design, Facebook Marketing, Marketing, Advertising, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/graphic-design/Hip-Hop-Rap-Brand-Awareness
-- I'm looking for a creative marketing specialist to help build brand awareness for my hip hop/rap pro
-
-## F4217 Indeed Employer Account Holder
-- found: 2026-12-10 00:02 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: SEO, Advertising, Human Resources, Recruitment, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Support
-- We are looking for a freelancer who has an active Indeed Employer Account and can independently publ
-
-## F4216 Upgrade Four LinkedIn Profiles
-- found: 2026-12-10 00:02 | AUD 10.0-30.0 fixed | bids: 27
-- skills: Copywriting, SEO, Marketing, Branding, Linkedin, Content Writing
-- url: https://www.freelancer.com/projects/linkedin/Upgrade-Four-LinkedIn-Profiles
-- I need four (4) LinkedIn profiles professionally upgraded to help generate more client inquiries and
-
-## F4215 Research Collaborator Needed --- 01 -- 2
-- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 2
-- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
-- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40858786
-- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
-
-## F4214 Find UK Rent-to-Rent Investors
-- found: 2026-12-10 00:02 | USD 10.0-30.0 fixed | bids: 6
-- skills: Research, Sales, Web Search, Market Research, Real Estate, Property Management
-- url: https://www.freelancer.com/projects/lead-generation/Find-Rent-Rent-Investors
-- I need help identifying and contacting UK-based investors for a range of rent-to-rent property oppor
-
-## F4213 Family Photo Photoshop
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 109
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Family-Photo-Photoshop-40858795
-- I need a photo of my son added to an existing photo of my parents and grandparents. Requirements: 
-
-## F4212 Drive Sacramento Event Ticket Sales
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 28
-- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-Sacramento-Event-Ticket-Sales
-- I need a Facebook and Instagram advertising campaign to promote a weekly spiritual, educational, and
-
-## F4211 STAR Shopify Store for US Currency
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 239
-- skills: Website Design, HTML, Product Management, Shopify Templates, Shopify, Shopify Development
-- url: https://www.freelancer.com/projects/web-design/Shopify-Store-for-Rare-Coins
-- I need a Shopify website built to sell collectible old currency and coins online. The store should f
-
-## F4210 Secure My Debian SSH Server
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 43
-- skills: System Admin, Linux, Ubuntu, Debian, Penetration Testing, Network Security
-- url: https://www.freelancer.com/projects/security-auditing/Secure-Debian-SSH-Server
-- I own the Linux server and want an authorized security assessment focused on my SSH login setup. The
-
-## F4209 How-To Blog Articles for Professionals
-- found: 2026-12-10 00:02 | USD 250.0-750.0 fixed | bids: 13
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/How-Blog-Articles-for-Professionals
-- I need helpful how-to blog articles created for experienced professionals. The content should focus 
-
-## F4208 Business Contact Research Needed
-- found: 2026-12-10 00:02 | USD 30.0-250.0 fixed | bids: 27
-- skills: Data Entry, Research, Web Search, Internet Research, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Business-Contact-Research-Needed
-- I need support with research and data entry focused on finding accurate business contact details acr
-
-## F4207 Affordable SEO Audit and Optimization
-- found: 2026-12-10 00:02 | INR 400.0-750.0 hourly | bids: 15
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
-- url: https://www.freelancer.com/projects/vite/Affordable-SEO-Audit-Optimization
-- Looking for an Affordable SEO Freelancer – Price Quote Required Hi, I am looking for a beginner or
-
-## F4206 STAR Partnership Financial Records Retrieval
-- found: 2026-12-10 00:02 | USD 250.0-750.0 fixed | bids: 34
-- skills: Data Entry, Accounting, Excel, Finance, Financial Analysis, Tax Compliance
-- url: https://www.freelancer.com/projects/financial-analysis/Partnership-Financial-Records-Retrieval
-- I need assistance in obtaining specific partnership financial records for review. Required Records
-
-## F4205 STAR Integraciòn API Nextcloud
-- found: 2026-12-10 00:02 | EUR 8.0-30.0 fixed | bids: 53
-- skills: Python, Project Management, Technical Writing, Django, Software Architecture, Agile Development
-- url: https://www.freelancer.com/projects/documentation/Integraci-API-Nextcloud
-- Tengo un proyecto ya publicado y funcional, deseo agregar algunas integraciones a través de API Next
