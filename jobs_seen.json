@@ -1085,102 +1085,21 @@
 "li:4499154696": 1797073285,
 "li:4499556421": 1797073285,
 "li:4499155271": 1797073285,
-"li:4499548025": 1797073285
+"li:4499548025": 1797073285,
+"li:4477420451": 1797080489,
+"li:4489758396": 1797080489,
+"li:4499568226": 1797080489,
+"li:4499534591": 1797080489,
+"li:4499550677": 1797080489,
+"li:4490707235": 1797080489,
+"li:4501365744": 1797080489,
+"li:4489346612": 1797080489,
+"li:4499159525": 1797080489
 },
-"counter": 907,
-"last_run": 1797073285.479677,
+"counter": 916,
+"last_run": 1797080489.2212281,
 "initialized": true,
 "sent": [
-{
-"num": "J608",
-"title": "Account Manager/Satış Uzmanı - Istanbul",
-"company": "Johnson & Johnson MedTech",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499255181",
-"location": "Istanbul, Türkiye",
-"t": 1796646671,
-"asian": false
-},
-{
-"num": "J609",
-"title": "Customer Relations Responsible, Account Manager – Cloud Technologies",
-"company": "Kartaca",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499236286",
-"location": "Istanbul, Türkiye",
-"t": 1796646671,
-"asian": false
-},
-{
-"num": "J610",
-"title": "Sales Specialist",
-"company": "Worldline",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499242783",
-"location": "Greater Istanbul",
-"t": 1796646671,
-"asian": false
-},
-{
-"num": "J611",
-"title": "Sales and Business Development Specialist",
-"company": "Duman Management Consultancy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496450637",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1796646671,
-"asian": false
-},
-{
-"num": "J612",
-"title": "Field Operation Manager, İstanbul European Side (Sales)",
-"company": "Henkel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492015430",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796646671,
-"asian": true
-},
-{
-"num": "J613",
-"title": "Kıdemli Saha Satış ve İş Geliştirme Uzmanı",
-"company": "Boş Masa",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496450078",
-"location": "Istanbul, Türkiye",
-"t": 1796646671,
-"asian": false
-},
-{
-"num": "J614",
-"title": "E-Commerce Sales Specialist",
-"company": "MediaMarkt Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4474879928",
-"location": "Istanbul, Türkiye",
-"t": 1796646671,
-"asian": false
-},
-{
-"num": "J615",
-"title": "Account Sales Executive - Area Sales",
-"company": "Arçelik Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496449589",
-"location": "Kadıköy, Istanbul, Türkiye",
-"t": 1796646671,
-"asian": true
-},
-{
-"num": "J616",
-"title": "Export Sales Specialist",
-"company": "Maya Textile",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496425892",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796646671,
-"asian": false
-},
 {
 "num": "J617",
 "title": "Strategic Partnerships Associate",
@@ -4090,6 +4009,96 @@
 "location": "Kartal, Istanbul, Türkiye",
 "t": 1797073285,
 "asian": true
+},
+{
+"num": "J908",
+"title": "Field Sales Senior Manager",
+"company": "DP World",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477420451",
+"location": "Istanbul, Türkiye",
+"t": 1797080489,
+"asian": false
+},
+{
+"num": "J909",
+"title": "Senior Key Account Manager (Local Chains)",
+"company": "PepsiCo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489758396",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797080489,
+"asian": false
+},
+{
+"num": "J910",
+"title": "Saha Satış ve Pazarlama Uzmanı",
+"company": "Sadece Web Hizmetleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499568226",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797080489,
+"asian": false
+},
+{
+"num": "J911",
+"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499534591",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797080489,
+"asian": true
+},
+{
+"num": "J912",
+"title": "rehber öğretmen",
+"company": "İstanbul Fenomen Akademi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499550677",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797080489,
+"asian": false
+},
+{
+"num": "J913",
+"title": "Finansal Operasyonlar Müdürü",
+"company": "Rossmann Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490707235",
+"location": "Kadıköy, Istanbul, Türkiye",
+"t": 1797080489,
+"asian": true
+},
+{
+"num": "J914",
+"title": "Buyer | Italian Speaker | Oil & Gas & Energy Projects",
+"company": "Progeco Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501365744",
+"location": "Istanbul, Türkiye",
+"t": 1797080489,
+"asian": false
+},
+{
+"num": "J915",
+"title": "Vadi İstanbul International Branch - Varlıklı Portföy Yönetmeni",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489346612",
+"location": "Istanbul, Türkiye",
+"t": 1797080489,
+"asian": false
+},
+{
+"num": "J916",
+"title": "Eczacı",
+"company": "Forum istanbul eczanesi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499159525",
+"location": "Greater Istanbul",
+"t": 1797080489,
+"asian": false
 }
 ]
 }
