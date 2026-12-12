@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-12 06:03 Istanbul
+updated: 2026-12-12 07:01 Istanbul
+
+## F4877 Fingerprint Expert Report
+- found: 2026-12-12 07:01 | CAD 25.0-50.0 hourly | bids: 11
+- skills: Research, Technical Writing, Report Writing, Legal Research, Research Writing, Legal Writing
+- url: https://www.freelancer.com/projects/legal-writing/Fingerprint-Expert-Report
+- I need a fingerprint expert to write an expert report for a legal case. You will analyze clear finge
+
+## F4876 Explain How a Tech App Works
+- found: 2026-12-12 07:01 | USD 250.0-750.0 fixed | bids: 25
+- skills: Technical Writing, User Interface / IA, Content Writing, Documentation, Instructional Design, User Experience Research
+- url: https://www.freelancer.com/projects/technical-writing/Explain-How-Tech-App-Works
+- I need clear guidance to understand how a technology or software website or app works. Please explai
+
+## F4875 Wedding Photo Culling and Editing
+- found: 2026-12-12 07:01 | GBP 20.0-250.0 fixed | bids: 48
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Culling-Editing-40862439
+- I'm looking for a skilled photo editor to cull and edit my wedding photos to a professional standard
+
+## F4874 Wedding Photo Culling and Editing -- 2
+- found: 2026-12-12 07:01 | GBP 20.0-250.0 fixed | bids: 53
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Culling-Editing-40862440
+- I'm looking for a skilled photo editor to cull and edit my wedding photos to a professional standard
+
+## F4873 Sales Closer for Booking Systems and Custom Software | 10% Commission ( US, UK, EU, USA, Aus, Middle East )
+- found: 2026-12-12 07:01 | USD 250.0-750.0 fixed | bids: 1
+- skills: Internet Marketing, Research, Sales, Marketing, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Booking-Systems
+- We are looking for a proactive sales partner to find and close projects for booking systems, custom 
+
+## F4872 Transcribe Handwritten Notes to Word
+- found: 2026-12-12 07:01 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Word-40862443
+- I need my mostly clear, easy-to-read handwritten English notes transcribed accurately into a Microso
+
+## F4871 Configure OpenCode, Gitea and GitMCP
+- found: 2026-12-12 07:01 | USD 30.0-250.0 fixed | bids: 74
+- skills: System Admin, Linux, Software Architecture, Ubuntu, Git, Open Source
+- url: https://www.freelancer.com/projects/git/Configure-OpenCode-Gitea-GitMCP
+- I need OpenCode, Gitea, and GitMCP set up on my Ubuntu 24.04 computer, with VS Code configured for t
 
 ## F4870 Writing Project Needed
 - found: 2026-12-12 06:03 | USD 30.0-250.0 fixed | bids: 38
