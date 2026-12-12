@@ -1118,42 +1118,15 @@
 "li:4499561330": 1797102080,
 "li:4501719869": 1797102080,
 "li:4491942952": 1797109278,
-"li:4500900011": 1797109278
+"li:4500900011": 1797109278,
+"li:4501722122": 1797116472,
+"li:4499573535": 1797116472,
+"li:4499555934": 1797116472
 },
-"counter": 936,
-"last_run": 1797109278.4376345,
+"counter": 939,
+"last_run": 1797116472.347927,
 "initialized": true,
 "sent": [
-{
-"num": "J637",
-"title": "Yurt Dışı Satış Uzmanı",
-"company": "Yıldız Demir Çelik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498454413",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": true
-},
-{
-"num": "J638",
-"title": "Yurtdışı Satış Pazarlama Sorumlusu",
-"company": "Greenal Aluminum",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496444008",
-"location": "Istanbul, Türkiye",
-"t": 1796653886,
-"asian": false
-},
-{
-"num": "J639",
-"title": "Yurtdışı Satış Uzmanı",
-"company": "Jolly Tur",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499232299",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1796653886,
-"asian": true
-},
 {
 "num": "J640",
 "title": "Satış Sonrası (PCDO) Bölge Müdürü",
@@ -4122,6 +4095,36 @@
 "url": "https://www.linkedin.com/jobs/view/4500900011",
 "location": "Istanbul, Türkiye",
 "t": 1797109278,
+"asian": false
+},
+{
+"num": "J937",
+"title": "Performance Marketing Specialist",
+"company": "Fashion E-commerce Brand",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501722122",
+"location": "Istanbul, Türkiye",
+"t": 1797116472,
+"asian": false
+},
+{
+"num": "J938",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "İntiba Gıda İmalat ve Ticaret Ltd. Şti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499573535",
+"location": "Istanbul, Türkiye",
+"t": 1797116472,
+"asian": false
+},
+{
+"num": "J939",
+"title": "Satış Uzmanı",
+"company": "0912 Design Lab",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499555934",
+"location": "Avcilar, Istanbul, Türkiye",
+"t": 1797116472,
 "asian": false
 }
 ]

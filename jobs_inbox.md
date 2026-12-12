@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 00:01 Istanbul
+updated: 2026-12-13 02:01 Istanbul
+
+## J939 Satış Uzmanı
+- 0912 Design Lab | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
+- url: https://www.linkedin.com/jobs/view/4499555934
+
+## J938 Satış ve Pazarlama Uzmanı
+- İntiba Gıda İmalat ve Ticaret Ltd. Şti | Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
+- url: https://www.linkedin.com/jobs/view/4499573535
+
+## J937 Performance Marketing Specialist
+- Fashion E-commerce Brand | Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
+- url: https://www.linkedin.com/jobs/view/4501722122
 
 ## J936 Creator Growth Manager - TikTok LIVE - Turkey
 - TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-13 00:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-13 00:01 Istanbul
 ## J640 Satış Sonrası (PCDO) Bölge Müdürü
 - TOFAS | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
 - url: https://www.linkedin.com/jobs/view/4496442341
-
-## J639 Yurtdışı Satış Uzmanı (Asian side)
-- Jolly Tur | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4499232299
-
-## J638 Yurtdışı Satış Pazarlama Sorumlusu
-- Greenal Aluminum | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496444008
-
-## J637 Yurt Dışı Satış Uzmanı (Asian side)
-- Yıldız Demir Çelik | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4498454413
