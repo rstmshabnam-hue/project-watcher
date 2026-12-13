@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 08:31 Istanbul
+updated: 2026-12-13 09:32 Istanbul
+
+## F5145 Scholarly Mahabharata Women Research
+- found: 2026-12-13 09:32 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Editing, Article Writing, Research Writing, Content Writing, Writing, Content Verification
+- url: https://www.freelancer.com/projects/writing/Scholarly-Mahabharata-Women-Research
+- I need well-researched, historically and scholarly grounded writing on a broad range of major female
+
+## F5144 Boost Amazon Sales With PPC
+- found: 2026-12-13 09:32 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, PPC Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/amazon-ads/Boost-Amazon-Sales-With-PPC
+- I need help managing Amazon Sponsored Products ads to generate more sales for my existing products. 
+
+## F5143 Collaborative Technical Project Support
+- found: 2026-12-13 09:32 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Project Management, Technical Writing, Technical Support, Risk Management, Time Management, Conflict Resolution
+- url: https://www.freelancer.com/projects/project-management/Collaborative-Technical-Project-Support
+- I need a dependable professional with strong technical skills and proven experience on similar proje
+
+## F5142 Hong Kong Corporate Client Representative
+- found: 2026-12-13 09:32 | INR 400.0-750.0 hourly | bids: 0
+- skills: Project Management, Report Writing, Account Management, Business Development, Negotiation Support
+- url: https://www.freelancer.com/projects/account-management/Hong-Kong-Corporate-Client
+- I need a reliable Hong Kong-based representative to support my business with corporate clients and p
+
+## F5141 Complete Single-Family Home Build
+- found: 2026-12-13 09:32 | USD 30.0-250.0 fixed | bids: 13
+- skills: Project Management, Building Architecture, Home Design, AutoCAD, Building Engineering, Plumbing
+- url: https://www.freelancer.com/projects/construction/Complete-Single-Family-Home-Build
+- I need end-to-end construction services for a new single-family home. The scope includes the complet
+
+## F5140 Organic Secured Income Note Lead Generation
+- found: 2026-12-13 09:32 | USD 30.0-250.0 fixed | bids: 36
+- skills: SEO, Social Media Marketing, Lead Generation, Content Creation, Inbound Marketing, Business Development
+- url: https://www.freelancer.com/projects/inbound-marketing/Organic-Secured-Income-Note-Lead
+- Inbound Marketing Setup and Lead-Generation Assistant Project type: The goal is to create a practic
+
+## F5139 Greyhound Racing Canva Templates
+- found: 2026-12-13 09:32 | AUD 30.0-250.0 fixed | bids: 63
+- skills: Graphic Design, Branding, Social Media Marketing, Canva, Visual Design
+- url: https://www.freelancer.com/projects/canva/Greyhound-Racing-Canva-Templates
+- I need a set of editable Canva templates for greyhound racing events that I can update regularly for
+
+## F5138 SaaS Reviews and Customer Growth
+- found: 2026-12-13 09:32 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Internet Marketing, Facebook Marketing, Reviews, Social Media Marketing, Content Marketing, Customer Strategy
+- url: https://www.freelancer.com/projects/internet-marketing/SaaS-Reviews-Customer-Growth
+- I need a practical marketing and review-generation strategy for my SaaS, focused on helping me get m
+
+## F5137 YouTube Growth Specialist
+- found: 2026-12-13 09:32 | INR 600.0-1500.0 fixed | bids: 5
+- skills: SEO, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo/YouTube-Growth-Specialist-40863949
+- I'm looking for a social media expert to help boost my YouTube presence. The main goal is to get mor
+
+## F5136 EPLAN PLC and Remote I/O Design
+- found: 2026-12-13 09:32 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: CAD/CAM, Electrical Engineering, AutoCAD, Control Engineering, PLC, Control Systems Engineering (PID / MPC)
+- url: https://www.freelancer.com/projects/plc/EPLAN-PLC-Remote-Design
+- I need complete EPLAN drawings for both a PLC panel and a remote I/O panel. I will share similar ref
+
+## F5135 Grow Channel Watch Hours
+- found: 2026-12-13 09:32 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Internet Marketing, Marketing, YouTube, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Grow-Channel-Watch-Hours
+- I need help increasing my channel’s watch hours for monetization through genuine viewer growth and s
+
+## F5134 UAE-Based Recruiter Needed: Remote Jobs in MIS, Data Analyst & Salesforce CRM (Read Fully Before Bidding)
+- found: 2026-12-13 09:32 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Human Resources, Recruitment, Talent Acquisition, Technical Recruiter, Workday Talent & Recruiting, Career Coaching
+- url: https://www.freelancer.com/projects/recruitment/UAE-Based-Recruiter-Needed-Remote
+- ⚠️ PLEASE READ THE FULL PROJECT BEFORE BIDDING. Copy-paste bids and generic replies will be ignored.
+
+## F5133 Modern Multi-Page Brochure Redesign
+- found: 2026-12-13 09:32 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator, Visual Design
+- url: https://www.freelancer.com/projects/print-design/Modern-Multi-Page-Brochure-Redesign
+- I need my multi-page brochure redesigned to look more modern and professional. Please create a polis
 
 ## F5132 Update Online Product Inventory
 - found: 2026-12-13 08:31 | USD 15.0-25.0 hourly | bids: 36
