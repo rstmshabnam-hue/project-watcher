@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 00:31 Istanbul
+updated: 2026-12-14 01:31 Istanbul
+
+## F5332 Teach Street Hypnosis on Zoom
+- found: 2026-12-14 01:31 | USD 8.0-15.0 hourly | bids: 2
+- skills: Training, Event Planning, Psychology, Life Coaching, Public Speaking, Motivational Speaking
+- url: https://www.freelancer.com/projects/public-speaking/Teach-Street-Hypnosis-Zoom
+- I want live 1-on-1 Zoom coaching to learn street hypnosis as a complete beginner. My main goal is to
+
+## F5331 Replace Image with SVG in Document
+- found: 2026-12-14 01:31 | USD 30.0-250.0 fixed | bids: 77
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Illustrator, SVG
+- url: https://www.freelancer.com/projects/svg/Replace-Image-with-SVG-Document
+- I need assistance in replacing an image in a JPEG document with an SVG file on my MacBook Air. Req
+
+## F5330 Casual Reviews for Recent Movies
+- found: 2026-12-14 01:31 | USD 2.0-8.0 hourly | bids: 32
+- skills: Copywriting, Ghostwriting, Article Writing, Reviews, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/blog-writing/Casual-Reviews-for-Recent-Movies
+- I need original, opinion-based movie reviews aimed at general movie fans. The reviews should mainly 
+
+## F5329 Review Food Details for Accuracy
+- found: 2026-12-14 01:31 | EUR 250.0-750.0 fixed | bids: 40
+- skills: Data Processing, Data Entry, Research, Proofreading, Editing, Data Analysis
+- url: https://www.freelancer.com/projects/data-entry/Review-Food-Details-for-Accuracy
+- I need human reviewers to compare food descriptions and photos using the information and images I pr
+
+## F5328 STAR 36-Table Windows Baccarat App | Full Source Code
+- found: 2026-12-14 01:31 | USD 100.0-300.0 fixed | bids: 39
+- skills: Testing / QA, C# Programming, Software Testing, Database Development, Version Control Git, Application Performance Monitoring
+- url: https://www.freelancer.com/projects/database-development/Table-Windows-Baccarat-App-Full
+- Full editable source code and build instructions are required. I must be able to rebuild and maintai
+
+## F5327 Paid Photo Collection Project – Recruit 3–5 Participants
+- found: 2026-12-14 01:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Photography, Photoshop, Illustration, Photo Editing, Recruitment, Market Research
+- url: https://www.freelancer.com/projects/market-research/Paid-Photo-Collection-Project-Recruit
+- We are looking for a reliable freelancer to help recruit 3–5 participants for an international marke
+
+## F5326 STAR Web Data Collection & Automation Engineer
+- found: 2026-12-14 01:31 | USD 10.0-30.0 fixed | bids: 88
+- skills: Python, Web Scraping, Software Architecture, Data Mining, Data Extraction, ETL
+- url: https://www.freelancer.com/projects/api-integration/Web-Data-Collection-Automation-Engineer
+- Experienced Web Automation & Data Extraction Developer I am seeking an experienced developer to eva
+
+## F5325 STAR Secure n8n VPS Deployment
+- found: 2026-12-14 01:31 | USD 30.0-250.0 fixed | bids: 93
+- skills: System Admin, Linux, PostgreSQL, Ubuntu, Docker, Security
+- url: https://www.freelancer.com/projects/docker/Secure-VPS-Deployment
+- TITLE: Secure self-hosted n8n and PostgreSQL on Ubuntu VPS (Docker, VPN-only access) DESCRIPTION: I
 
 ## F5324 Attic Structural Survey for Tank Installation
 - found: 2026-12-14 00:31 | GBP 20.0-250.0 fixed | bids: 17
@@ -4698,63 +4746,3 @@ updated: 2026-12-14 00:31 Istanbul
 - skills: Data Entry, Email Handling, Data Extraction, Account Management, Administrative Support
 - url: https://www.freelancer.com/projects/email-handling/Create-Mailcheck-Seed-Accounts
 - We need 20 new free email accounts. They will work as seed mailboxes in Mailcheck, our inbox placeme
-
-## F4541 Economic Loss Assessment ( Employment with RCMP) - Fixed - Fee. 
-- found: 2026-12-11 00:31 | CAD 250.0-750.0 fixed | bids: 36
-- skills: Research, Accounting, Report Writing, Research Writing, Financial Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Economic-Loss-Assessment-Employment-with
-- (Economic/Labour Loss Professional) Good afternoon, I am seeking to retain a qualified profession
-
-## F4540 STAR U.S. Full-Stack Developer Needed
-- found: 2026-12-11 00:31 | USD 5.0-25.0 hourly | bids: 76
-- skills: JavaScript, CSS, User Interface / IA, HTML, Web Development, Full Stack Development
-- url: https://www.freelancer.com/projects/full-stack-development/Full-Stack-Developer-Needed-40860486
-- I need a U.S. citizen and native English speaker to serve as the client-facing full-stack developer 
-
-## F4539 Persuaded Legal Draft Authoritys
-- found: 2026-12-11 00:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Legal, Contracts, Legal Research, Legal Writing, Family Law, Litigation
-- url: https://www.freelancer.com/projects/legal-consultation/Persuaded-Legal-Draft-Authoritys
-- Searching for an Super Lawyer or Judgememt Authoritys Now I have cleared the path for the Previous J
-
-## F4538 Create health Amazon Listing
-- found: 2026-12-11 00:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Copywriting, SEO, Product Descriptions, eBay, Amazon Web Services, Content Writing
-- url: https://www.freelancer.com/projects/amazon/Create-health-Amazon-Listing
-- I need a complete Amazon product listing for a beauty, health, or personal care product. I will prov
-
-## F4537 Entry level blog writer and content writers needed
-- found: 2026-12-11 00:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Research, Technical Writing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writer-content-40860521
-- I need entry-level blog and content writers to create technology and software product reviews and co
-
-## F4536 Entry level blog writer and content writers needed
-- found: 2026-12-11 00:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Research, Proofreading, Technical Writing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writer-content-40860526
-- I need entry-level blog and content writers to create clear, helpful product or service articles for
-
-## F4535 STAR Pdf to excel
-- found: 2026-12-11 00:31 | GBP 10.0-20.0 fixed | bids: 30
-- skills: Excel, PDF
-- url: https://www.freelancer.com/projects/excel/Pdf-excel-40860531
-- Looking for someone to create excel doc from pdf with 238 pdf pages
-
-## F4534 Academic Manuscript Editing and APA Review
-- found: 2026-12-11 00:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Proofreading, Editing, Research Writing, Article Rewriting, Academic Writing, Copy Editing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Manuscript-Editing-APA-Review
-- Project title Academic Prose Editing: 33,000 Words and APA 7 In-Text Citations Project description I
-
-## F4533 STAR Senior HighLevel implementer: sales system with official WhatsApp API and AI for real estate in Lima
-- found: 2026-12-11 00:31 | USD 1000.0-3000.0 fixed | bids: 100
-- skills: Project Management, CRM, Real Estate, API, Lead Generation, Automation
-- url: https://www.freelancer.com/projects/ai-chatbot/Senior-HighLevel-implementer-sales
-- Inmobiliarica SAC (www.inmobiliarica.com) is a real estate developer in Lima, Peru, with an in-house
-
-## F4532 STAR Digital Agency Sales Growth Partner
-- found: 2026-12-11 00:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Market Research, Email Marketing, Digital Marketing, Social Media Management, Instagram Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/lead-generation/Digital-Agency-Sales-Growth-Partner
-- # Project Title: End-to-End Sales & Growth Partner Required for a Digital Agency (Lead Generation, S
