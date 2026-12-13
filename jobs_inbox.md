@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 10:01 Istanbul
+updated: 2026-12-13 12:01 Istanbul
+
+## J958 Satış Uzmanı
+- Dunapack Packaging - Prinzhorn Group | Eskişehir, Eskişehir, Türkiye | LinkedIn remote | found 2026-12-13 12:01
+- url: https://www.linkedin.com/jobs/view/4477639798
+
+## J957 Teknik Ressam
+- HORAS YANGIN MÜHENDİSLİK DANIŞMANLIK SAN. VE TİC. LTD. ŞTİ. | Eyup, Istanbul, Türkiye | LinkedIn | found 2026-12-13 12:01
+- url: https://www.linkedin.com/jobs/view/4499598298
 
 ## J956 Satış Pazarlama Müdürü
 - İntermix Tel Sanayi A.Ş. | Kocaeli, Türkiye | LinkedIn remote | found 2026-12-13 10:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-13 10:01 Istanbul
 ## J659 Meta Reklam Uzmanı
 - Digico Ajans | Istanbul, Türkiye | LinkedIn | found 2026-12-08 01:30
 - url: https://www.linkedin.com/jobs/view/4496485231
-
-## J658 Meta Reklam Uzmanı
-- Zülal Uçar Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-08 01:30
-- url: https://www.linkedin.com/jobs/view/4496471585
-
-## J657 Şantiye Şefi
-- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
-- url: https://www.linkedin.com/jobs/view/4496800675
