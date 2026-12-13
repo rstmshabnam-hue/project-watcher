@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 14:31 Istanbul
+updated: 2026-12-13 15:31 Istanbul
+
+## F5211 Lecture note Research Paper Editing
+- found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Lecture-note-Research-Paper-Editing
+- I need my lecture notes and research paper professionally edited for clarity, grammar, spelling, pun
+
+## F5210 Research Paper Editing Needed
+- found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Editing-Needed
+- I need a research paper professionally edited for clear, polished academic writing. Please review th
+
+## F5209 Build Paws & Pouch Shopify Store
+- found: 2026-12-13 15:31 | INR 12500.0-37500.0 fixed | bids: 42
+- skills: Website Design, Shopify Templates, Shopify, Payment Gateway Integration, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Build-Paws-Pouch-Shopify-Store
+- I need pawsandpouch.com rebuilt as a polished, fast, and mobile-friendly Shopify store on my current
+
+## F5208 Heart Disease Patient Education
+- found: 2026-12-13 15:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Ghostwriting, Medical, Research Writing, Medical Writing, Content Writing, Medical Research
+- url: https://www.freelancer.com/projects/healthcare-education/Heart-Disease-Patient-Education
+- I need help writing or editing patient education materials focused on heart disease. Ideal skills 
+
+## F5207 Local SEO & GEO Growth
+- found: 2026-12-13 15:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-GEO-Growth
+- I need support improving my local SEO and GEO growth strategy to strengthen visibility in relevant l
+
+## F5206 Colorful 2027 A4 Calendar
+- found: 2026-12-13 15:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Flyer Design
+- url: https://www.freelancer.com/projects/print-design/Colorful-Calendar
+- I need a 2027 monthly calendar designed as a print-ready PDF. The calendar should use a colorful and
+
+## F5205 Convert AZW Book to Editable DOCX
+- found: 2026-12-13 15:31 | USD 10.0-30.0 fixed | bids: 14
+- skills: Publishing, PDF, eBooks, Amazon Kindle, Microsoft Office, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-AZW-Book-Editable-DOCX
+- I need my Amazon book in AZW Document (.azw) format converted into a fully editable Microsoft Word (
+
+## F5204 Commission-Based Business Development Executive for Software Projects
+- found: 2026-12-13 15:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, CRM, Market Research, Proposal Writing, Email Marketing, Communications
+- url: https://www.freelancer.com/projects/business-development/Commission-Based-Business-Development-40864295
+- Business Development Executive / Freelance Bidder Vedaant Software Technology is looking for a skil
+
+## F5203 Develop a Powerful Novel Heroine
+- found: 2026-12-13 15:31 | INR 400.0-750.0 hourly | bids: 3
+- skills: Research Writing, Psychology, Poetry, Creative Writing, Writing Tutoring, Character Design
+- url: https://www.freelancer.com/projects/character-design/Develop-Powerful-Novel-Heroine
+- I am writing a novel and need help developing my main girl character and her mindset. She should be 
+
+## F5202 Promotional Blog Articles for Customers
+- found: 2026-12-13 15:31 | USD 15.0-25.0 hourly | bids: 30
+- skills: Copywriting, Data Processing, Data Entry, Blog, PDF, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Promotional-Blog-Articles-for-Customers
+- I need engaging blog or article content that promotes my product or service to everyday customers. T
+
+## F5201 Transcribe Official Documents to Word
+- found: 2026-12-13 15:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Transcribe-Official-Documents-Word
+- I need handwritten forms, records, or official documents transcribed into editable Microsoft Word fi
+
+## F5200 Multi-Page UI/UX Portfolio PDF
+- found: 2026-12-13 15:31 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: Graphic Design, Photoshop, User Interface / IA, Adobe InDesign, Presentations, UX / User Experience
+- url: https://www.freelancer.com/projects/ui-design/Multi-Page-Portfolio-PDF
+- Professional UI/UX Portfolio Design | 6 Case Studies | Figma & Editorial Design I am an Interaction 
+
+## F5199 Entry level blog writers and content writers needed
+- found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Marketing, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40864297
+- I need entry-level content writers to create clear, engaging blog articles focused on business and m
+
+## F5198 Tally Daily Bookkeeping Support
+- found: 2026-12-13 15:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Data Entry, Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/data-entry/Tally-Daily-Bookkeeping-Support
+- I need help with Tally bookkeeping and accounting, mainly for entering daily sales, purchase, and ex
+
+## F5197 Acquire Truck Owners for Transport App
+- found: 2026-12-13 15:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Acquire-Truck-Owners-for-Transport
+- # Hiring: Digital Marketing Freelancer for Sri Subesh Transport App **Project:** Truck Owner and Tr
+
+## F5196 Professional Personal Biography Writer for only wikipedia
+- found: 2026-12-13 15:31 | USD 30.0-250.0 fixed | bids: 13
+- skills: Research, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/research/Professional-Personal-Biography-Writer
+- I need a well-researched, AI-free personal biography for a high-profile individual’s personal websit
+
+## F5195 Master’s Application Statement Writing
+- found: 2026-12-13 15:31 | EUR 30.0-250.0 fixed | bids: 29
+- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/academic-writing/Master-Application-Statement-Writing
+- Academic Writer Needed for Master’s Application Description: I am looking for an experienced academ
+
+## F5194 HOT STAR Redeem Valid Muse AI Code
+- found: 2026-12-13 15:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: AI Integration, AI App Development, AI Workflow Automation
+- url: https://www.freelancer.com/projects/ai-app-development/Redeem-Valid-Muse-Code
+- I need help redeeming one valid Muse AI code successfully through the official Muse AI website and c
+
+## F5193 B2B Cold Email Campaign for YOSIRIS
+- found: 2026-12-13 15:31 | USD 30.0-250.0 fixed | bids: 34
+- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Cold-Email-Campaign-for-YOSIRIS
+- I am looking for an experienced B2B cold email marketing specialist for YOSIRIS (https://yosiris.co)
 
 ## F5192 Chỉnh Sửa Ảnh Bất Động Sản
 - found: 2026-12-13 14:31 | USD 10.0-30.0 fixed | bids: 7
@@ -4752,87 +4866,3 @@ updated: 2026-12-13 14:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Art Consulting, Vector Design
 - url: https://www.freelancer.com/projects/vector-design/Taxonomic-Nematode-Line-Drawings
 - I need publication-quality black-and-white line drawings of a new marine nematode species for a taxo
-
-## F4400 Document Verification Task - Kinshasa
-- found: 2026-12-10 14:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Photography, Data Entry, Research, Proofreading, Report Writing, Local Job
-- url: https://www.freelancer.com/projects/research/Document-Verification-Task-Kinshasa
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
-
-## F4399 VR Riot Control Training Simulator
-- found: 2026-12-10 14:31 | INR 600.0-1000.0 fixed | bids: 2
-- skills: Project Management, Freelance, Report Development, Training Development, Simulation, Virtual Reality
-- url: https://www.freelancer.com/projects/virtual-reality/Riot-Control-Training-Simulator
-- I'm seeking a skilled developer to create a virtual reality training project for riot control traini
-
-## F4398 Create a Ready-to-Use Design
-- found: 2026-12-10 14:31 | USD 250.0-750.0 fixed | bids: 68
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Digital Design, Design
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Create-Ready-Use-Design
-- I need a finished design, document, or media file that is ready to use. Please deliver the final fil
-
-## F4397 Recover Hacked Instagram Account
-- found: 2026-12-10 14:31 | EUR 250.0-750.0 fixed | bids: 24
-- skills: Social Networking, Technical Support, Social Media Marketing, Instagram, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/instagram/Recover-Hacked-Instagram-Account-40859768
-- My Instagram account was hacked, and I need help recovering access. I can currently provide the user
-
-## F4396 Website Amendments, slow speed improvements and glitch improvements
-- found: 2026-12-10 14:31 | USD 30.0-250.0 fixed | bids: 216
-- skills: Website Testing, Website Management, Website Build, Website Optimization
-- url: https://www.freelancer.com/projects/website-management/Website-Amendments-slow-speed
-- We are looking for a little help with our website. We love the look of our site and wish to maintai
-
-## F4395 Automotive Connected-Car Project Manager
-- found: 2026-12-10 14:31 | USD 25.0-50.0 hourly | bids: 9
-- skills: Project Management, Automotive, Logistics, Project Scheduling, Risk Management, Automotive Engineering
-- url: https://www.freelancer.com/projects/risk-management/Automotive-Connected-Car-Project-Manager
-- German speaking-Project Manager(Contractual) We are looking for a German-speaking Project Manager t
-
-## F4394 Convert PDFs to Editable Word
-- found: 2026-12-10 14:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, PDF, Word, Word Processing, Microsoft Office, Data Extraction
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Editable-Word-40859785
-- I need text-based PDFs with selectable text converted into editable Microsoft Word documents. Please
-
-## F4393 Verify Business Site in Kuala Ketil
-- found: 2026-12-10 14:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Photography, Research, Report Writing, Research Writing, Business Analysis, Documentation
-- url: https://www.freelancer.com/projects/business-analysis/Verify-Business-Site-Kuala-Ketil
-- I need an on-site visit completed at a business location in Kuala Ketil, Malaysia, to confirm that t
-
-## F4392 Teen Mental Health Article Writing
-- found: 2026-12-10 14:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Psychology, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writing
-- I need engaging mental health articles written specifically for teenagers, focused on coping with st
-
-## F4391 Multi-Company ERP With Codebase Handover with compliance to GCC
-- found: 2026-12-10 14:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Project Management, Accounting, Human Resources, Finance, ERP, Inventory Management
-- url: https://www.freelancer.com/projects/erp/Multi-Company-ERP-With-Codebase
-- I need a complete ERP solution comparable in scope to Microsoft Dynamics or SAP, with full source co
-
-## F4390 STAR Extract PDF Contacts to Spreadsheet
-- found: 2026-12-10 14:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Extract-PDF-Contacts-Spreadsheet
-- I need contact details extracted from PDFs and entered accurately into a spreadsheet. Each person sh
-
-## F4389 STAR Extract Government Public Records
-- found: 2026-12-10 14:31 | INR 12500.0-37500.0 fixed | bids: 44
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Government-Public-Records
-- I need a one-time full download of public records and listings from a government website, delivered 
-
-## F4388 STAR Wi-Fi Faucet Status Monitor
-- found: 2026-12-10 14:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Electronics, Microcontroller, Electrical Engineering, Arduino, Embedded Systems, API Development
-- url: https://www.freelancer.com/projects/firmware-development/Faucet-Status-Monitor
-- I need a complete physical IoT device that detects whether a standard round faucet with a single out
-
-## F4387 STAR AI Training for Office Automation in Person in Kolkata
-- found: 2026-12-10 14:31 | INR 1500.0-12500.0 fixed | bids: 21
-- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-chatbot/Training-for-Office-Automation
-- I need an experienced AI trainer to deliver practical training for our team of 10 employees on using
