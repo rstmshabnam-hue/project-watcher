@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 02:31 Istanbul
+updated: 2026-12-13 03:31 Istanbul
+
+## F5095 Irrigation Controller Carrier PCB
+- found: 2026-12-13 03:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Irrigation-Controller-Carrier-PCB
+- I need a carrier PCB for a 4-zone irrigation controller using 24V AC Hunter valves. Moroccan candida
+
+## F5094 Professional Content Writer Needed for Website Articles
+- found: 2026-12-13 03:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Copywriting, SEO, Article Writing, Content Writing, Blog Writing, Keyword Research
+- url: https://www.freelancer.com/projects/content-creation/Professional-Content-Writer-Needed-for
+- I need well-written website articles about my products or services, with a clear focus on bringing m
+
+## F5093 Realistic Portrait Painting
+- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 26
+- skills: Photoshop, Illustrator, Typography, Illustration, Caricature & Cartoons, Painting
+- url: https://www.freelancer.com/projects/painting/Realistic-Portrait-Painting-40863671
+- I'm seeking a talented artist to create a portrait of a person and a cat. The artwork should also in
+
+## F5092 Realistic Portrait Painting -- 2
+- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Photoshop, Illustrator, Typography, Illustration, Caricature & Cartoons, Painting
+- url: https://www.freelancer.com/projects/painting/Realistic-Portrait-Painting-40863672
+- I'm seeking a talented artist to create a portrait of a person and a cat. The artwork should also in
+
+## F5091 Patent Text Review, Drawing Design and Lifter Query Review
+- found: 2026-12-13 03:31 | EUR 125.0-250.0 fixed | bids: 26
+- skills: CAD/CAM, Solidworks, Patents, AutoCAD, Manufacturing Design
+- url: https://www.freelancer.com/projects/autocad/Patent-Text-Review-Drawing-Design
+- We need a freelancer to review drawings against our patent text, design lifting eyes and review the 
+
+## F5090 Refined Sweatshirt Design
+- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 72
+- skills: Graphic Design, Photoshop, Fashion Design, Illustration, T-Shirts, Adobe Illustrator
+- url: https://www.freelancer.com/projects/illustration/Refined-Sweatshirt-Design
+- I'm looking for a talented designer to create a sweatshirt design based on my ideas. Requirements:
+
+## F5089 Diseñador/a web freelance (páginas de una pantalla en Carrd, Google Sites o similar) | Remoto
+- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 75
+- skills: Website Design, Visual Design, Web Design, Framer, Website Development
+- url: https://www.freelancer.com/projects/web-design/Dise-ador-web-freelance-ginas
+- Tipo: Freelance, por proyecto · Ubicación: Remoto, México Pago: $1,200-$1,700MXN por página. Visibl
+
+## F5088 Optimize Solana Scalping Terminal
+- found: 2026-12-13 03:31 | USD 250.0-750.0 fixed | bids: 75
+- skills: Software Testing, Agile Development, Node.js, Software Development, Backend Development, Frontend Development
+- url: https://www.freelancer.com/projects/agile-development/Optimize-Solana-Scalping-Terminal
+- Title: Improve & Optimize Existing Solana Memecoin Scalping Web App / Terminal Job Description: Hi t
 
 ## F5087 Sci-Fi Book Feedback Needed
 - found: 2026-12-13 02:31 | GBP 18.0-36.0 hourly | bids: 23
@@ -5004,57 +5052,3 @@ updated: 2026-12-13 02:31 Istanbul
 - skills: Internet Marketing, Sales, Marketing, Leads, AI Chatbot, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-automation/Sales-Lead-Automation
 - I need to connect AI tools to improve our sales and lead follow-up workflow. The solution should he
-
-## F4253 Engaging Informative Article Writing
-- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 29
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Informative-Article-Writing
-- I need clear, engaging blog or article writing that teaches or informs general readers. The content 
-
-## F4252 Mississippi Judgment Collection Assistance
-- found: 2026-12-10 03:01 | USD 10.0-30.0 fixed | bids: 3
-- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Legal Assistance
-- url: https://www.freelancer.com/projects/legal-consultation/Mississippi-Judgment-Collection
-- I have a final Mississippi judgment for money owed by a person or business and need immediate legal 
-
-## F4251 Same-Day EIN Filing for LLC
-- found: 2026-12-10 03:01 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Data Entry, Accounting, Tax, Contracts, Bookkeeping, Stripe
-- url: https://www.freelancer.com/projects/accounting/Same-Day-EIN-Filing-for
-- I need urgent assistance filing IRS Form SS-4 to obtain a US EIN for my Wyoming LLC as a non-US resi
-
-## F4250 Beginner-Friendly Educational Blog Writing
-- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 30
-- skills: Blog, Technical Writing, Article Writing, Article Rewriting, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Educational-Blog-40858961
-- I need educational blog articles that clearly explain how to use a product or service for Beginners 
-
-## F4249 Simple English Writing Tasks – Open to Beginner Freelancers.
-- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Simple-English-Writing-Tasks-Open
-- I need clear, engaging product descriptions for home and kitchen items. Each description should use 
-
-## F4248 Mental Health Blog for Young Adults
-- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Research, Blog, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Mental-Health-Blog-for-Young
-- I need engaging health and wellness blog articles focused on mental health and self-care for a young
-
-## F4247 Entry level blog writer and content writers needed
-- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writer-content
-- I need entry-level content writers to create blog posts for my website focused on teaching readers a
-
-## F4246 STAR Organize Data and Documents
-- found: 2026-12-10 03:01 | USD 250.0-750.0 fixed | bids: 55
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Organize-Data-Documents
-- I need administrative support focused on accurate data entry and document organization. You will hel
-
-## F4245 HOT STAR Tally Prime Accounting and Reports
-- found: 2026-12-10 03:01 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Accounting, Excel, Intuit QuickBooks, Audit, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/Tally-Prime-Accounting-Reports
-- I need support with Tally Prime entries and reporting for my accounting records. The work includes e
