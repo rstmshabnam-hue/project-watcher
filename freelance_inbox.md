@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 11:32 Istanbul
+updated: 2026-12-13 12:31 Istanbul
+
+## F5177 NGO Website Content That Inspires
+- found: 2026-12-13 12:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Copywriting, Marketing, Ghostwriting, Public Relations, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-development/NGO-Website-Content-That-Inspires
+- I need clear, engaging website content for an NGO focused on raising awareness about our cause among
+
+## F5176 Fingerprint Expert Report Needed
+- found: 2026-12-13 12:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Documentation
+- url: https://www.freelancer.com/projects/forensic-consulting/Fingerprint-Expert-Report-Needed
+- I need a qualified fingerprint expert to prepare a professional report based on the evidence and mat
+
+## F5175 STAR Facebook Page Revamp Specialist
+- found: 2026-12-13 12:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Website Design, Graphic Design, Facebook Marketing, HTML, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/facebook-developer/Facebook-Page-Revamp-Specialist
+- I'm seeking an experienced developer to improve my existing Facebook business page. Your expertise i
+
+## F5174 Shopify Growth Expert Needed
+- found: 2026-12-13 12:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Growth-Expert-Needed
+- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
+
+## F5173 Arrange Financing for Halmahera Solar Project
+- found: 2026-12-13 12:31 | USD 100000.0-? fixed | bids: 3
+- skills: Project Management, Accounting, Financial Research, Finance, Financial Modeling, Risk Assessment
+- url: https://www.freelancer.com/projects/financial-modeling/Arrange-Financing-for-Halmahera-Solar
+- Project Finance Arranger Needed: USD 50M Phased Solar PV Project in Halmahera, Indonesia We are de
+
+## F5172 STAR Data Entry from PDFs
+- found: 2026-12-13 12:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Data-Entry-from-PDFs
+- I need a reliable freelancer to input data from PDFs or scanned documents into an Excel spreadsheet.
+
+## F5171 Licensed medical doctor to review and sign patient guides (ongoing, monthly)
+- found: 2026-12-13 12:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Medical, Medical Writing, Medical Research
+- url: https://www.freelancer.com/projects/medical-writing/Licensed-medical-doctor-review-sign
+- We run metio.io, an information website about medical treatments abroad (dental, hair, cosmetic surg
 
 ## F5170 STAR Buat Toko Online Sederhana
 - found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 28
@@ -4854,105 +4896,3 @@ updated: 2026-12-13 11:32 Istanbul
 - skills: Website Design, Graphic Design, Copywriting, SEO, Ghostwriting, Brochure Design
 - url: https://www.freelancer.com/projects/seo/Brochure-Website-Copywriting
 - We are looking for a creative and experienced freelancer to develop professional company brochures a
-
-## F4361 CA Certificate for Bank Account
-- found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Accounting, Tax, Tax Law, Bookkeeping, Business Requirement Documentation, Business Consulting
-- url: https://www.freelancer.com/projects/financial-consulting/Certificate-for-Bank-Account
-- I need an MCA certificate from a Chartered Accountant for opening a current account with my bank. Th
-
-## F4360 Dropshipping Assistant for Taobao Product Bundling, Repacking, and Shipping in Mainland China -- 2
-- found: 2026-12-10 11:31 | USD 2.0-8.0 hourly | bids: 2
-- skills: Data Entry, Logistics, Order Processing, Inventory Management, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/data-entry/Dropshipping-Assistant-for-Taobao
-- We are looking for a reliable assistant based in mainland China to help with receiving Taobao goods,
-
-## F4359 Affordable Virtual Office Documentation India
-- found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Legal, Marketing, Contracts, Property Management, Legal Writing, Documentation
-- url: https://www.freelancer.com/projects/documentation/Affordable-Virtual-Office-Documentation
-- # Requirement: Affordable Virtual Office Address & Notarised Agreement – India (Tier-1 Cities) We a
-
-## F4358 Fix Instagram Ads Junk Follows
-- found: 2026-12-10 11:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-ads/Fix-Instagram-Ads-Junk-Follows
-- Since 13 Nov, every brand-new ad creative using our Instagram profile as the ad identity receives a 
-
-## F4357 Handwritten Notes to Word
-- found: 2026-12-10 11:31 | INR 1250.0-2500.0 hourly | bids: 14
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/word-processing/Handwritten-Notes-Word-40859545
-- I need my handwritten notes transcribed into an editable Word document. Please type the content clea
-
-## F4356 Mental Wellness Product Articles
-- found: 2026-12-10 11:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/marketing/Mental-Wellness-Product-Articles
-- I need persuasive promotional articles for a mental wellness supplement or remedy. The content shoul
-
-## F4355 HOT STAR Johor Bahru Employment Verification Visit
-- found: 2026-12-10 11:31 | USD 40.0-55.0 fixed | bids: 0
-- skills: Photography, Data Entry, Excel, Freelance, Virtual Assistant, Web Search
-- url: https://www.freelancer.com/projects/field-research/Johor-Bahru-Employment-Verification
-- Hello, I hope you're doing well. Employment Vetting We are looking for a reliable local freelancer t
-
-## F4354 Consumer Health Brand Strategy
-- found: 2026-12-10 11:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Marketing, Market Research, Digital Marketing, Content Marketing, Brand Management, Content Strategy
-- url: https://www.freelancer.com/projects/marketing/Consumer-Health-Brand-Strategy
-- I need a clear brand strategy for a health brand focused on purity and single ingredients. The main 
-
-## F4353 Accurate PDF to Word Typing
-- found: 2026-12-10 11:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Entry, Proofreading, PDF, Word, Content Writing, Typing
-- url: https://www.freelancer.com/projects/content-writing/Accurate-PDF-Word-Typing-40859573
-- I need PDF content accurately typed into an editable Microsoft Word document. Please ensure the text
-
-## F4352 Improve Wikipedia Article for AfD
-- found: 2026-12-10 11:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Research, Editing, Article Writing, Article Rewriting, Wikipedia, Content Strategy
-- url: https://www.freelancer.com/projects/research/Improve-Wikipedia-Article-for-AfD
-- We are looking for an experienced Wikipedia editor and consultant to review an existing Wikipedia ar
-
-## F4351 Pre-Employment Vetting Project, Clermont-Ferrand – France
-- found: 2026-12-10 11:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Sales, Marketing, Virtual Assistant, Phone Support, Communications
-- url: https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Project-Clermont
-- I need support with a pre-employment vetting project in Clermont-Ferrand, France. The work should be
-
-## F4350 STAR B2C Consumer Data for Melbourne and Perth
-- found: 2026-12-10 11:31 | AUD 10.0-30.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Excel, Leads, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Consumer-Data-for-Melbourne-Perth
-- I need a B2C consumer database for selected suburbs across Melbourne and Perth. This must contain in
-
-## F4349 STAR Instagram Lead Research
-- found: 2026-12-10 11:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Data Entry, Research, Excel, Data Mining, Market Research, Instagram
-- url: https://www.freelancer.com/projects/instagram/Instagram-Lead-Research
-- Project Description I am looking for an experienced Instagram research specialist to help me analyz
-
-## F4348 STAR Organize Customer Data Accurately
-- found: 2026-12-10 11:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Organize-Customer-Data-Accurately
-- I need help with accurate data entry and spreadsheet organization for customer names, contact detail
-
-## F4347 STAR Casting Agency Website Development
-- found: 2026-12-10 11:31 | USD 1500.0-3000.0 fixed | bids: 178
-- skills: Website Design, CSS, HTML, Database Programming, Database Development, Web Development
-- url: https://www.freelancer.com/projects/web-development/Casting-Agency-Website-Development
-- I'm looking for an experienced web developer to create a comprehensive website for our casting talen
-
-## F4346 IT Brochure Design & Website Copy
-- found: 2026-12-10 11:31 | INR 1000.0-2500.0 fixed | bids: 26
-- skills: Website Design, Graphic Design, Copywriting, SEO, Brochure Design, Creative Writing
-- url: https://www.freelancer.com/projects/seo/Brochure-Design-Website-Copy
-- We are looking for a creative and experienced freelancer to develop professional company brochures a
-
-## F4345 STAR Senior AI Automation Engineer Needed
-- found: 2026-12-10 11:31 | USD 750.0-1500.0 fixed | bids: 103
-- skills: JavaScript, Python, Cloud Computing, Software Architecture, Docker, AWS Lambda
-- url: https://www.freelancer.com/projects/ai-automation/Senior-Automation-Engineer-Needed
-- Working Timezone: CST (Central Standard Time), 7:00 AM – 5:00 PM. Must maintain strong availability 
