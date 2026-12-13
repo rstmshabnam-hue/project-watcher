@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 05:31 Istanbul
+updated: 2026-12-13 06:31 Istanbul
+
+## F5108 Playful Custom Cat Holiday Card
+- found: 2026-12-13 06:31 | USD 30.0-250.0 fixed | bids: 81
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/photo-editing/Playful-Custom-Cat-Holiday-Card
+- I need a simple, cute and playful cartoon-style holiday card created using my photos. The front cove
+
+## F5107 STAR 3,000-Word Landing Page Copy
+- found: 2026-12-13 06:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Word-Landing-Page-Copy
+- I need a compelling landing page of 3,000+ words written according to my outline.
 
 ## F5106 Ongoing Classifieds ads Finance Ad Posting
 - found: 2026-12-13 05:31 | GBP 20.0-250.0 fixed | bids: 9
@@ -4884,75 +4896,3 @@ updated: 2026-12-13 05:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Concept Art
 - url: https://www.freelancer.com/projects/2d-drawing/Anatomically-Inspired-Tarot-Card-Art
 - I'm looking for an artist to create a unique set of oracle cards featuring anatomically inspired art
-
-## F4292 Cervical Cancer NK-Cell Multiomics Analysis
-- found: 2026-12-10 06:03 | USD 10.0-30.0 fixed | bids: 29
-- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/bioinformatics/Cervical-Cancer-Cell-Multiomics-Analysis
-- Bioinformatics Expert for Single-Cell RNA-seq, NK-Cell Dysfunction, and Multi-Dataset Analysis in Ce
-
-## F4291 Replace Male Vocal With Female Vocal
-- found: 2026-12-10 06:03 | USD 30.0-250.0 fixed | bids: 7
-- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Replace-Male-Vocal-With-Female
-- I need a fully mixed song edited by removing the existing male vocal and inserting the female vocal 
-
-## F4290 U.S. Publishing Partner for Book Series
-- found: 2026-12-10 06:03 | USD 10.0-10000.0 fixed | bids: 6
-- skills: Editing, Publishing
-- url: https://www.freelancer.com/projects/publishing/Publishing-Partner-for-Book-Series
-- I have a completed manuscript and a clear vision for a three-book series targeting the U.S. market. 
-
-## F4289 Christmas Day Lunch Helper
-- found: 2026-12-10 06:03 | AUD 250.0-750.0 fixed | bids: 2
-- skills: Event Planning, Customer Service, Time Management, Food Safety, Event Coordination
-- url: https://www.freelancer.com/projects/eventplanning/Christmas-Day-Lunch-Helper
-- I need a reliable person to assist with serving and kitchen duties for a family Christmas lunch for 
-
-## F4288 Source Affordable Resale Cars
-- found: 2026-12-10 06:03 | GBP 10.0-20.0 fixed | bids: 6
-- skills: Sales, Automotive, Business Analysis, Market Research, Sourcing, Automotive Engineering
-- url: https://www.freelancer.com/projects/market-research/Source-Affordable-Resale-Cars
-- I need help finding low-cost everyday cars that I can buy and resell. The vehicles should be sourced
-
-## F4287 Family Photo Face Swap
-- found: 2026-12-10 06:03 | USD 250.0-750.0 fixed | bids: 86
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/graphic-design/Family-Photo-Face-Swap-40859162
-- I'm looking for a skilled photo editor to help enhance some family photos. The task involves swappin
-
-## F4286 Apply for Remote Finance Jobs
-- found: 2026-12-10 06:03 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Accounting, Financial Research, Human Resources, Finance, Recruitment, Account Management
-- url: https://www.freelancer.com/projects/human-resources/Apply-for-Remote-Finance-Jobs
-- I need someone to apply for finance jobs on behalf of 4-5 people for around 4 hours each day. Pleas
-
-## F4285 Fix Shopify Mobile Cart Drawer
-- found: 2026-12-10 06:03 | USD 10.0-20.0 fixed | bids: 125
-- skills: JavaScript, CSS, Shopify Templates, Debugging, Shopify, Web Development
-- url: https://www.freelancer.com/projects/mobile-development/Fix-Shopify-Mobile-Cart-Drawer
-- I need the mobile mini cart (cart drawer) scrolling issue fixed in Shopify. On a customer’s first vi
-
-## F4284 STAR Administrasi, Laporan, dan Gambar Teknis
-- found: 2026-12-10 06:03 | USD 15.0-25.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Excel, Report Writing, Word, AutoCAD
-- url: https://www.freelancer.com/projects/autocad/Administrasi-Laporan-dan-Gambar-Teknis
-- Saya membutuhkan bantuan untuk mengerjakan gabungan administrasi, pengolahan data, penyusunan lapora
-
-## F4283 STAR Handwritten Notes to Excel Data Entry
-- found: 2026-12-10 06:03 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Handwritten-Notes-Excel-Data-Entry-40859139
-- Mujhe paper documents ya handwritten notes se data accurately Excel ya Google Sheet mein enter karwa
-
-## F4282 STAR Automate Customer Email Support
-- found: 2026-12-10 06:03 | USD 250.0-750.0 fixed | bids: 104
-- skills: Customer Support, Email Marketing, Customer Experience, AI Chatbot, AI Model Development, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-chatbot/Automate-Customer-Email-Support
-- I need to connect AI tools into our internal operations to improve customer support through our emai
-
-## F4281 Recruit California AI Course Participants
-- found: 2026-12-10 06:03 | USD 250.0-750.0 fixed | bids: 32
-- skills: Python, Machine Learning (ML), Data Science, Deep Learning
-- url: https://www.freelancer.com/projects/deep-learning/Recruit-California-Course-Participants
-- I need 5 California residents who have completed a college-level Python programming course to take a
