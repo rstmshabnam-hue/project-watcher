@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 16:01 Istanbul
+updated: 2026-12-13 18:01 Istanbul
+
+## J973 Konuşma Ve Dil Patalojisi Uzmanı (Asian side)
+- Üsküdar Özel Eğitim ve Rehabilitasyon Merkezi | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
+- url: https://www.linkedin.com/jobs/view/4499573554
+
+## J972 翻译员
+- Ningbo Yutong New Materials Technology Co., Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
+- url: https://www.linkedin.com/jobs/view/4498748060
+
+## J971 International Real Estate Sales Consultant
+- Istanbul property hub | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
+- url: https://www.linkedin.com/jobs/view/4499595875
+
+## J970 Buz Pateni Eğitmeni (Asian side)
+- MRF CADDE | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
+- url: https://www.linkedin.com/jobs/view/4499911146
+
+## J969 Sales Manager
+- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
+- url: https://www.linkedin.com/jobs/view/4499597909
+
+## J968 Senior Sales Manager
+- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
+- url: https://www.linkedin.com/jobs/view/4499908448
 
 ## J967 RUSCA DIS TİCARET
 - Ozden Group of Companies | Ankara, Türkiye | LinkedIn remote | found 2026-12-13 16:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-13 16:01 Istanbul
 ## J674 Anadolu 1 Bölgesi / Ticari Müşteri İlişkileri Yöneticisi (Asian side)
 - TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
 - url: https://www.linkedin.com/jobs/view/4496852692
-
-## J673 Qnb First Müşteri İlişkileri Yöneticisi
-- QNB Türkiye | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4497408020
-
-## J672 Batı Marmara Ev Dışı Tüketim Müşteri Yöneticisi
-- Migros Ticaret | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4496884031
-
-## J671 Kilit Müşteri Yöneticisi (Asian side)
-- Carex Sweden | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4497424996
-
-## J670 Key Account Manager - Türkiye
-- Hasbro | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4497424103
-
-## J669 Account Manager (Asian side)
-- Devotel | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4497408455
-
-## J668 Account Manager
-- Inforte Bilişim | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4499856586
