@@ -1165,32 +1165,14 @@
 "li:4500920479": 1797188493,
 "li:4499924038": 1797188493,
 "li:4499907130": 1797188493,
-"li:4450240972": 1797188493
+"li:4450240972": 1797188493,
+"li:4501764990": 1797195678,
+"li:4499906908": 1797195678
 },
-"counter": 980,
-"last_run": 1797188493.2169006,
+"counter": 982,
+"last_run": 1797195678.8604252,
 "initialized": true,
 "sent": [
-{
-"num": "J681",
-"title": "Growth Executive",
-"company": "Edenred Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498688516",
-"location": "Istanbul, Türkiye",
-"t": 1796740273,
-"asian": false
-},
-{
-"num": "J682",
-"title": "E-Commerce Manager",
-"company": "Einhell Turkey Dış Tic. Aş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4442828255",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796740273,
-"asian": true
-},
 {
 "num": "J683",
 "title": "Ticari Kartlar Pazarlama Portföy Yöneticisi",
@@ -4170,6 +4152,26 @@
 "location": "Konya, Konya, Türkiye",
 "t": 1797188493,
 "asian": false
+},
+{
+"num": "J981",
+"title": "bağımsız satış temsilcisi",
+"company": "Özel sektör",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501764990",
+"location": "Istanbul, Türkiye",
+"t": 1797195678,
+"asian": false
+},
+{
+"num": "J982",
+"title": "Satış ve Lojistik Operasyon Sorumlusu",
+"company": "YAŞAM BOYA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499906908",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1797195678,
+"asian": true
 }
 ]
 }

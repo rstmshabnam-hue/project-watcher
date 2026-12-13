@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 22:01 Istanbul
+updated: 2026-12-14 00:01 Istanbul
+
+## J982 Satış ve Lojistik Operasyon Sorumlusu (Asian side)
+- YAŞAM BOYA | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-14 00:01
+- url: https://www.linkedin.com/jobs/view/4499906908
+
+## J981 bağımsız satış temsilcisi
+- Özel sektör | Istanbul, Türkiye | LinkedIn | found 2026-12-14 00:01
+- url: https://www.linkedin.com/jobs/view/4501764990
 
 ## J980 Satış Temsilcisi
 - Dunapack Packaging - Prinzhorn Group | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-13 22:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-13 22:01 Istanbul
 ## J683 Ticari Kartlar Pazarlama Portföy Yöneticisi
 - Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
 - url: https://www.linkedin.com/jobs/view/4491134291
-
-## J682 E-Commerce Manager (Asian side)
-- Einhell Turkey Dış Tic. Aş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4442828255
-
-## J681 Growth Executive
-- Edenred Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4498688516
