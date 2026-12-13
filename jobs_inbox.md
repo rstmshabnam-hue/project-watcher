@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 12:01 Istanbul
+updated: 2026-12-13 14:01 Istanbul
+
+## J964 Field Coach Trainer - Türkiye
+- Tiffany & Co. | Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
+- url: https://www.linkedin.com/jobs/view/4429889804
+
+## J963 Associate Consultant, Ecommerce (New Grad)
+- MARGAD | Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
+- url: https://www.linkedin.com/jobs/view/4499586794
+
+## J962 Strategic HR Partner – TR
+- SwissNexa | Greater Istanbul | LinkedIn | found 2026-12-13 14:01
+- url: https://www.linkedin.com/jobs/view/4501774276
+
+## J961 Board & Family Office Services Leader
+- Advent Nexus | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
+- url: https://www.linkedin.com/jobs/view/4501764536
+
+## J960 Area Sales Manager Poultry EMEA
+- JBT Marel | Greater Istanbul | LinkedIn | found 2026-12-13 14:01
+- url: https://www.linkedin.com/jobs/view/4413104036
+
+## J959 Industry Sales Manager Poultry EMEA
+- JBT Marel | Greater Istanbul | LinkedIn | found 2026-12-13 14:01
+- url: https://www.linkedin.com/jobs/view/4413085677
 
 ## J958 Satış Uzmanı
 - Dunapack Packaging - Prinzhorn Group | Eskişehir, Eskişehir, Türkiye | LinkedIn remote | found 2026-12-13 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-13 12:01 Istanbul
 ## J665 Acente Kıdemli Uzmanı (Asian side)
 - TatilBudur | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 13:31
 - url: https://www.linkedin.com/jobs/view/4499830373
-
-## J664 International Area Sales Manager
-- Kopaş Kozmetik | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-08 09:31
-- url: https://www.linkedin.com/jobs/view/4494632924
-
-## J663 Business Development Manager for International Student Recruitment
-- Global University Systems | Greater Istanbul | LinkedIn remote | found 2026-12-08 05:31
-- url: https://www.linkedin.com/jobs/view/4498660995
-
-## J662 Sales Manager
-- ERK Dynamics | Greater Istanbul | LinkedIn | found 2026-12-08 03:30
-- url: https://www.linkedin.com/jobs/view/4496808350
-
-## J661 Sales Manager Cocoa (Asian side)
-- Barry Callebaut Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-08 03:30
-- url: https://www.linkedin.com/jobs/view/4498618102
-
-## J660 Satış ve İş Geliştirme Yöneticisi
-- Trend Enerji Müh.Taah.San.Tic.A.Ş. | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 01:30
-- url: https://www.linkedin.com/jobs/view/4496492796
-
-## J659 Meta Reklam Uzmanı
-- Digico Ajans | Istanbul, Türkiye | LinkedIn | found 2026-12-08 01:30
-- url: https://www.linkedin.com/jobs/view/4496485231
