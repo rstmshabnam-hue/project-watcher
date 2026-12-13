@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 10:31 Istanbul
+updated: 2026-12-13 11:32 Istanbul
+
+## F5170 STAR Buat Toko Online Sederhana
+- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 28
+- skills: JavaScript, Website Design, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Buat-Toko-Online-Sederhana
+- Saya ingin membuat website toko online sederhana berbasis HTML dan JavaScript. Website perlu menamp
+
+## F5169 STAR Website Bisnis Simple dan Responsif
+- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 27
+- skills: JavaScript, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Website-Bisnis-Simple-dan-Responsif
+- Saya ingin membuat website bisnis atau layanan sederhana menggunakan index.html, CSS, dan JavaScript
+
+## F5168 STAR Website Bisnis Modern Minimalis
+- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 26
+- skills: JavaScript, Website Design, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/javascript/Website-Bisnis-Modern-Minimalis
+- Saya ingin membuat website bisnis atau layanan sederhana yang menarik menggunakan HTML, CSS, dan Jav
+
+## F5167 STAR Landing Page Promosi Sederhana
+- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 24
+- skills: JavaScript, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Landing-Page-Promosi-Sederhana
+- Saya ingin membuat halaman promosi produk atau jasa yang sederhana, menarik, dan mudah digunakan. We
+
+## F5166 Niche Industry Backlinks
+- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 38
+- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Niche-Industry-Backlinks
+- I'm looking for a skilled link builder to help bring more visitors to my website. The goal is to att
+
+## F5165 Pageant Show Coordination
+- found: 2026-12-13 11:32 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Project Management, Marketing, Logistics, Event Planning, Public Relations, Time Management
+- url: https://www.freelancer.com/projects/eventplanning/Pageant-Show-Coordination
+- WE ARE HIRING! | REEL EDITOR & CREATIVE CONTENT SPECIALIST Are you someone who can turn raw content
+
+## F5164 STAR User-Friendly Accountant Portfolio Website
+- found: 2026-12-13 11:32 | INR 600.0-1500.0 fixed | bids: 32
+- skills: JavaScript, Website Design, HTML, Web Development, Website Optimization, Web Design
+- url: https://www.freelancer.com/projects/web-design/User-Friendly-Accountant-Portfolio
+- I need a clean, professional, and user-friendly portfolio website to showcase my work as an Accounta
+
+## F5163 Short Film Sound Design
+- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 16
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Adobe Audition
+- url: https://www.freelancer.com/projects/audio-editing/Short-Film-Sound-Design
+- I'm looking for a skilled sound designer to elevate my short film. The project requires: - Dialogue
+
+## F5162 STAR Clothing Store Website and Social Ads
+- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 103
+- skills: Website Design, Graphic Design, eCommerce, HTML, Product Management, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Clothing-Store-Website-Social-Ads
+- I need an online clothing store website built to sell men’s clothing, women’s clothing, and children
+
+## F5161 Conversion-Focused Product Descriptions
+- found: 2026-12-13 11:32 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Copywriting, Sales, Product Descriptions, Content Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/sales/Conversion-Focused-Product-Descriptions
+- I need compelling product descriptions for my online store product pages. The copy should be clear, 
+
+## F5160 SEO Articles for Customer Questions
+- found: 2026-12-13 11:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/research/SEO-Articles-for-Customer-Questions
+- I need original, engaging, SEO-friendly articles designed to bring more visitors to my website. The 
+
+## F5159 Beginner-Friendly English Article Writing
+- found: 2026-12-13 11:32 | EUR 12.0-18.0 hourly | bids: 39
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-English-Article
+- I need clear, engaging English blog or article content that teaches or explains a topic for Beginner
+
+## F5158 Refine Line Drawing for Print
+- found: 2026-12-13 11:32 | AUD 30.0-250.0 fixed | bids: 78
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Vectorization, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Refine-Line-Drawing-for-Print
+- I have a basic line drawing that needs to be cleaned up and made more visually polished for use in a
+
+## F5157 US/UK Web Design Sales Closer
+- found: 2026-12-13 11:32 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Sales, Leads, Market Research, Sales Management, Business Development
+- url: https://www.freelancer.com/projects/business-development/Web-Design-Sales-Closer
+- I design and build custom websites but prospecting and closing deals in the US and UK is eating up t
+
+## F5156 STAR Enter Contact Data Into Excel
+- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 52
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Data-Into-Excel
+- I need contact information extracted from business cards or scanned documents and entered accurately
+
+## F5155 EdTech Content Writer for Research-Backed Articles
+- found: 2026-12-13 11:32 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/research-writing/EdTech-Content-Writer-for-Research
+- I need original, engaging, and research-backed articles for Metaverse Learn, an EdTech organization 
 
 ## F5154 Wedding Photo Culling and Retouching
 - found: 2026-12-13 10:31 | INR 12500.0-37500.0 fixed | bids: 15
@@ -4860,93 +4956,3 @@ updated: 2026-12-13 10:31 Istanbul
 - skills: JavaScript, Python, Cloud Computing, Software Architecture, Docker, AWS Lambda
 - url: https://www.freelancer.com/projects/ai-automation/Senior-Automation-Engineer-Needed
 - Working Timezone: CST (Central Standard Time), 7:00 AM – 5:00 PM. Must maintain strong availability 
-
-## F4344 Engaging Content Writing Needed
-- found: 2026-12-10 10:31 | INR 750.0-1250.0 hourly | bids: 39
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Engaging-Content-Writing-Needed
-- I need clear, engaging content written for my business. The writing should be well structured, easy 
-
-## F4343 Agrochemical Product Label Design
-- found: 2026-12-10 10:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Product Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Agrochemical-Product-Label-Design
-- I need new label designs created from scratch for a range of agrochemical products, including pestic
-
-## F4342 Monthly Social Media for Playschool
-- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 29
-- skills: Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Monthly-Social-Media-for-Playschool
-- I need ongoing monthly social media management for our playschool and daycare in Ghaziabad, India. T
-
-## F4341 STAR PDFs Into One Word File
-- found: 2026-12-10 10:31 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDFs-Into-One-Word-File
-- I need digital PDFs with selectable text converted into a single, editable Microsoft Word document. 
-
-## F4340 Website QA Testing Report
-- found: 2026-12-10 10:31 | USD 10.0-30.0 fixed | bids: 41
-- skills: Testing / QA, Website Testing, Usability Testing, User Experience Research, Web Design, Website Audit
-- url: https://www.freelancer.com/projects/web-design/Website-Testing-Report
-- I need a thorough review of my website to identify usability, design, content, and functionality iss
-
-## F4339 Complete Europe City Guides
-- found: 2026-12-10 10:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Travel Writing, Content Writing
-- url: https://www.freelancer.com/projects/travel-writing/Complete-Europe-City-Guides
-- I need engaging, well-researched complete city guides for European destinations, written specificall
-
-## F4338 Melodic/minimal, tech house - Techno Beat Production
-- found: 2026-12-10 10:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
-- url: https://www.freelancer.com/projects/ableton/Melodic-minimal-tech-house-Techno
-- Need people to create ableton/ fl studio song starters, from the library that I provide you. Need 
-
-## F4337 STAR Set Up Claude Pro Team
-- found: 2026-12-10 10:31 | USD 30.0-250.0 fixed | bids: 46
-- skills: AI Consulting, AI Chatbot, AI Model Development, AI Development, AI Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot/Set-Claude-Pro-Team
-- I need to purchase a team seat for claude max or pro if you are running it on your business.
-
-## F4336 Fix Rejected Financial Facebook Ads
-- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Facebook Marketing, Advertising, Ad Planning & Buying, Social Media Marketing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/facebook-ads/Fix-Rejected-Financial-Facebook-Ads
-- I have a small company in India which is into Fin-Tech. We make charting software and stock market r
-
-## F4335 Singapore Lawyer Document Certification
-- found: 2026-12-10 10:31 | SGD 250.0-750.0 fixed | bids: 0
-- skills: Legal, Legal Research, Employment Law, Corporate Law, Legal Consultation
-- url: https://www.freelancer.com/projects/legal-consultation/Singapore-Lawyer-Document-Certification
-- I need a quotation from a Singapore-licensed lawyer to certify approximately 149 pages of Singapore 
-
-## F4334 HOT STAR Cari Lowongan Admin yang Sesuai
-- found: 2026-12-10 10:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Data Processing, Data Entry, Excel, Web Search, Customer Service, Account Management
-- url: https://www.freelancer.com/projects/administrative-support/Cari-Lowongan-Admin-yang-Sesuai
-- Saya ingin mencari lowongan kerja yang sesuai di bidang administrasi dan layanan pelanggan, dengan f
-
-## F4333 Bill Discounting Platform Advisor
-- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Website Design, Graphic Design, Financial Research, Financial Analysis, Financial Sales, Financial Consulting
-- url: https://www.freelancer.com/projects/financial-consulting/Bill-Discounting-Platform-Advisor
-- I need long-term financial advisory support to enhance my bill discounting website and improve its c
-
-## F4332 Optimize Google Ads for Leads
-- found: 2026-12-10 10:31 | INR 400.0-750.0 hourly | bids: 40
-- skills: Internet Marketing, Google Adwords, Advertising, Search Engine Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-for-Leads-40859440
-- I need support improving my existing Google Ads campaigns to generate more website sales or leads. 
-
-## F4331 Indeed Job Posting Specialist – Must Have Active Indeed Employer Account
-- found: 2026-12-10 10:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Data Entry, Advertising, Virtual Assistant, Human Resources, Recruitment, Classifieds Posting
-- url: https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Specialist-Must-40859460
-- We are looking for an experienced Indeed Job Posting Specialist who has access to an active Indeed E
-
-## F4330 STAR Enter Contact Data Into Spreadsheets
-- found: 2026-12-10 10:31 | USD 2.0-8.0 hourly | bids: 19
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Enter-Contact-Data-Into-Spreadsheets
-- I need names, contact details, and addresses entered accurately into Excel or Google Sheets. Please 
