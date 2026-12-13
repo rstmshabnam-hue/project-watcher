@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 04:31 Istanbul
+updated: 2026-12-13 05:31 Istanbul
+
+## F5106 Ongoing Classifieds ads Finance Ad Posting
+- found: 2026-12-13 05:31 | GBP 20.0-250.0 fixed | bids: 9
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Classifieds Posting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Ongoing-Classifieds-ads-Finance-Posting
+- I need a USA-based freelancer to post classified ads on Craigsl *st regularly on an ongoing, long-te
+
+## F5105 Drive Facebook and Instagram Enquiries
+- found: 2026-12-13 05:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/facebook-ads/Drive-Facebook-Instagram-Enquiries
+- I need a Facebook and Instagram advertising campaign focused on generating more messages and enquiri
+
+## F5104 Educational Coloring Pages for Kids
+- found: 2026-12-13 05:31 | USD 10.0-30.0 fixed | bids: 43
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Educational-Coloring-Pages-for-Kids
+- I need 20 engaging learning-activity coloring pages designed for children ages 6-10. The pages shoul
+
+## F5103 Adapt StyleCAD shirt pattern for woven back and export DXF
+- found: 2026-12-13 05:31 | AUD 10.0-20.0 fixed | bids: 12
+- skills: CAD/CAM, Fashion Design, AutoCAD, Pattern Making
+- url: https://www.freelancer.com/projects/cad-cam/Convert-StyleCAD-STY-files-into-40863724
+- I have one StyleCAD .STY file (Mens Poplin Shirt.sty) that needs a pattern adjustment and conversion
+
+## F5102 Produce My Cybercrime Story
+- found: 2026-12-13 05:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Technical Writing, Report Writing, Ghostwriting, Research Writing, Screenwriting, Creative Writing
+- url: https://www.freelancer.com/projects/screenwriting/Produce-Cybercrime-Story
+- I have written my personal story about suffering a major financial loss through cybercrime, and I wa
+
+## F5101 Federal and Family Court Appeal Book Preparation
+- found: 2026-12-13 05:31 | AUD 250.0-750.0 fixed | bids: 1
+- skills: Legal, Compliance, Legal Writing, Family Law, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/compliance/Federal-Family-Court-Appeal-Book
+- I need a comprehensive appeal book prepared for both Federal Circuit and Family Courts. All document
+
+## F5100 STAR LoRaWAN Vehicle Tracking Solution
+- found: 2026-12-13 05:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Circuit Design, Embedded Systems, Signal Processing, Technical Documentation, API Development, Firmware Development
+- url: https://www.freelancer.com/projects/firmware-development/LoRaWAN-Vehicle-Tracking-Solution
+- I need an experienced embedded engineer to develop a LoRaWAN-based IoT tracking solution for vehicle
 
 ## F5099 Professional Document Editor
 - found: 2026-12-13 04:31 | EUR 8.0-30.0 fixed | bids: 29
@@ -4914,51 +4956,3 @@ updated: 2026-12-13 04:31 Istanbul
 - skills: Python, Machine Learning (ML), Data Science, Deep Learning
 - url: https://www.freelancer.com/projects/deep-learning/Recruit-California-Course-Participants
 - I need 5 California residents who have completed a college-level Python programming course to take a
-
-## F4280 Restore Disabled Facebook Ads Account
-- found: 2026-12-10 05:02 | USD 250.0-750.0 fixed | bids: 32
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Restore-Disabled-Facebook-Ads-Account
-- My Facebook advertising account has been disabled, and I have not yet submitted an appeal or review 
-
-## F4279 STAR Fix Facebook Monetization Payout Transfer
-- found: 2026-12-10 05:02 | USD 30.0-250.0 fixed | bids: 21
-- skills: Internet Marketing, Facebook Marketing, Facebook API, Digital Marketing, Social Media Management, Facebook Ads
-- url: https://www.freelancer.com/projects/social-media-management/Fix-Facebook-Monetization-Payout
-- Need an experienced Facebook monetization specialist to fix a payout problem on one Facebook Page. S
-
-## F4278 Product Photo Cleanup and Background Removal - 09/12/2026 20:30 EST
-- found: 2026-12-10 05:02 | USD 15.0-25.0 hourly | bids: 80
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-lightroom/Product-Photo-Cleanup-Background-Removal
-- I need product photos prepared for social media, marketing, and online store use. The main focus is 
-
-## F4277 Online Store Management & Marketing
-- found: 2026-12-10 05:02 | AUD 250.0-750.0 fixed | bids: 81
-- skills: Website Design, Internet Marketing, SEO, Link Building, Marketing, Website Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Online-Store-Management-Marketing
-- I need an experienced professional to manage and market my website which acts as an online store. 
-
-## F4276 Police Reform Policy Analysis Sample
-- found: 2026-12-10 05:02 | USD 30.0-250.0 fixed | bids: 34
-- skills: Research, Proofreading, Editing, Research Writing, Statistical Analysis, Legal Writing
-- url: https://www.freelancer.com/projects/academic-writing/Police-Reform-Policy-Analysis-Sample
-- I need a polished writing sample for my PhD application in crime or criminal justice. The paper shou
-
-## F4275 STAR DevOps CRM Marketing Automation
-- found: 2026-12-10 05:02 | USD 15.0-25.0 hourly | bids: 129
-- skills: Bulk Marketing, CRM, Email Marketing, DevOps, Automation, API Integration
-- url: https://www.freelancer.com/projects/crm/DevOps-CRM-Marketing-Automation
-- I need my DevOps stack set up and my CRM integrated with my bulk marketing applications so campaigns
-
-## F4274 STAR Automated Dropshipping Amazon Store Setup -- 2
-- found: 2026-12-10 05:02 | USD 250.0-750.0 fixed | bids: 97
-- skills: eCommerce, eBay, Amazon Web Services, Amazon, Dropshipping, Automation
-- url: https://www.freelancer.com/projects/ecommerce/Automated-Dropshipping-Amazon-Store
-- I'm looking for a skilled professional to set up a fully automated Amazon dropshipping store. The st
-
-## F4273 STAR n8n Claude Business Automation Setup
-- found: 2026-12-10 05:02 | INR 37500.0-75000.0 fixed | bids: 40
-- skills: Data Processing, Data Entry, Excel, Salesforce.com, Email Marketing, Google Sheets
-- url: https://www.freelancer.com/projects/automation/Claude-Business-Automation-Setup
-- I need an n8n and Claude automation workflow to streamline business tasks and communications. The a
