@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 20:31 Istanbul
+updated: 2026-12-13 21:31 Istanbul
+
+## F5285 Transcribe Notes Into Word
+- found: 2026-12-13 21:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/editing/Transcribe-Notes-Into-Word
+- I need handwritten English notes transcribed into a Word document. Please preserve the original layo
+
+## F5284 Transcribe Notes Into Word
+- found: 2026-12-13 21:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-editing/Transcribe-Notes-Into-Word
+- I need handwritten class or meeting notes accurately transcribed into a Microsoft Word document. Ple
+
+## F5283 Promotional Blog Copywriting and Editing
+- found: 2026-12-13 21:31 | USD 15.0-25.0 hourly | bids: 42
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Promotional-Blog-Copywriting-Editing
+- I need a blog or article written and edited to promote my product or service and encourage readers t
+
+## F5282 Promotional Content Writing
+- found: 2026-12-13 21:31 | USD 2.0-8.0 hourly | bids: 24
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Promotional-Content-Writing
+- I need engaging written content for articles, blogs, or social media posts that promotes my product,
+
+## F5281 STAR PLC Safety Rule Checker
+- found: 2026-12-13 21:31 | GBP 20.0-250.0 fixed | bids: 31
+- skills: PLC & SCADA, Electrical Engineering, x86/x64 Assembler, Programming, Technical Documentation, Automation
+- url: https://www.freelancer.com/projects/plc/PLC-Safety-Rule-Checker
+- I need an experienced PLC programmer familiar with IEC 61131-3 (ladder and structured text) to indep
+
+## F5280 Cruise Ship Book Presentation
+- found: 2026-12-13 21:31 | GBP 250.0-750.0 fixed | bids: 84
+- skills: Graphic Design, Copywriting, Marketing, Creative Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/public-speaking/Cruise-Ship-Book-Presentation
+- I need a polished, engaging presentation to help me approach cruise ship companies and secure opport
+
+## F5279 Update a 2D PDF Drawing
+- found: 2026-12-13 21:31 | CAD 10.0-30.0 fixed | bids: 45
+- skills: Graphic Design, PDF, Illustration, AutoCAD, Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/2d-drafting/Update-PDF-Drawing
+- I need an existing 2D drawing, currently in PDF to be modified according to the changes I will provi
+
+## F5278 STAR Build Excel Project Task Tracker
+- found: 2026-12-13 21:31 | USD 30.0-250.0 fixed | bids: 105
+- skills: Visual Basic, Data Processing, Project Management, Microsoft Office, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Build-Excel-Project-Task-Tracker
+- I need an Excel-based project tracker created using the current information available. The tracker s
+
+## F5277 Construction RA Billing and Verification
+- found: 2026-12-13 21:31 | INR 75000.0-150000.0 fixed | bids: 4
+- skills: Project Management, Billing, Construction, Construction Management
+- url: https://www.freelancer.com/projects/construction/Construction-Billing-Verification
+- I need support checking existing client bills and preparing accurate running account (RA) bills for 
+
+## F5276 Affiliate Marketing Expert Needed to Generate Real Sales for HP GoSlim in Serbia
+- found: 2026-12-13 21:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Internet Marketing, Link Building, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Affiliate-Marketing-Expert-Needed
+- I am looking for an experienced Affiliate Marketing and Digital Marketing Specialist to generate gen
+
+## F5275 Painting Company Website & Lead Generation -- 2
+- found: 2026-12-13 21:31 | USD 15.0-25.0 hourly | bids: 77
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/internet-marketing/Painting-Company-Website-Lead-Generation
+- Job Title: Website Designer & Social Media Marketing Specialist – US Painting Company We are a grow
+
+## F5274 Realistic Character Portrait and/or Creature Design
+- found: 2026-12-13 21:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Illustrator, Illustration, Character Illustration, Character Design
+- url: https://www.freelancer.com/projects/illustration/Realistic-Character-Portrait-Creature
+- I need an artist to create realistic character portraits and creature designs for my fantasy, superh
 
 ## F5273 STAR Live Chat Customer Support
 - found: 2026-12-13 20:31 | USD 250.0-750.0 fixed | bids: 18
@@ -4674,117 +4746,3 @@ updated: 2026-12-13 20:31 Istanbul
 - skills: SEO, Technical Writing, Article Writing, Medical Writing, HTML, Content Writing
 - url: https://www.freelancer.com/projects/seo/Prompt-Engineer-Healthcare-SEO-Prompt
 - We run a large healthcare and medical-tourism information website with 11 content sections, includin
-
-## F4494 Develop Asian Cashew Buyer Network
-- found: 2026-12-10 20:32 | GBP 20.0-250.0 fixed | bids: 8
-- skills: Research, Sales, Marketing, Logistics, Market Research, Sourcing
-- url: https://www.freelancer.com/projects/business-development/Develop-Asian-Cashew-Buyer-Network
-- I need support identifying and developing relationships with international buyers for SOH GROUP’s Af
-
-## F4493 Transcribe violin and Bb Tenorsax from "Perfect" - full score, MusicXML
-- found: 2026-12-10 20:32 | EUR 30.0-250.0 fixed | bids: 9
-- skills: Music, Music Transcription
-- url: https://www.freelancer.com/projects/music-transcription/Transcribe-violin-Tenorsax-from-Perfect
-- I need a clean, playable transcription of the violin and tenor saxophone parts from this recording o
-
-## F4492 Growth Marketing Manager for B2B SaaS
-- found: 2026-12-10 20:32 | USD 2.0-8.0 hourly | bids: 27
-- skills: Internet Marketing, SEO, Sales, Testing / QA, Marketing, Website Testing
-- url: https://www.freelancer.com/projects/growth-hacking/Growth-Marketing-Manager-for-SaaS
-- Growth / Marketing Manager — Ohorus Company: Webic Product: Ohorus — B2B SaaS platform for business
-
-## F4491 Accounting & Compliance Service Website
-- found: 2026-12-10 20:32 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Accounting, Finance, Tax, Payroll, Bookkeeping, Tax Compliance
-- url: https://www.freelancer.com/projects/tax-compliance/Accounting-Compliance-Service-Website
-- small businesses, entrepreneurs, LLPs and private limited companies across India. Our services inclu
-
-## F4490 Personal Brand Portfolio Website
-- found: 2026-12-10 20:32 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Internet Marketing, Sales, Digital Marketing
-- url: https://www.freelancer.com/projects/sales/Personal-Brand-Portfolio-Website
-- I need a professional portfolio or personal brand website that showcases my work and makes it easy f
-
-## F4489 HubSpot Website Refresh and Pages
-- found: 2026-12-10 20:32 | INR 37500.0-75000.0 fixed | bids: 59
-- skills: Website Design, Graphic Design, Internet Marketing, SEO, Link Building, Digital Marketing
-- url: https://www.freelancer.com/projects/hubspot/HubSpot-Website-Refresh-Pages
-- I need updates to my HubSpot marketing website that refresh the look and branding, add new pages to 
-
-## F4488 UX/UI Designer for Travel eSIM Homepage Redesign (Desktop, Tablet & Mobile)
-- found: 2026-12-10 20:32 | USD 30.0-250.0 fixed | bids: 142
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Telecom
-- url: https://www.freelancer.com/projects/ui-design/Designer-for-Travel-eSIM-Homepage
-- We are an international travel eSIM provider serving travelers across 195+ destinations. We are rede
-
-## F4487 Social Media Sales Campaign
-- found: 2026-12-10 20:32 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Twitter, Facebook Marketing, Advertising, Google Plus, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/advertising/Social-Media-Sales-Campaign-40858471
-- I need help with social media marketing to increase website sales for my digital products. The work 
-
-## F4486 Kampanye Sosial Media Berbasis Konversi
-- found: 2026-12-10 20:32 | USD 750.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/social-media-marketing/Kampanye-Sosial-Media-Berbasis-Konversi
-- Saya ingin menjalankan kampanye Social Media Marketing selama 30 hari untuk meningkatkan penjualan t
-
-## F4485 Service Business Launch Plan
-- found: 2026-12-10 20:32 | USD 15.0-25.0 hourly | bids: 15
-- skills: Project Management, Market Research, Marketing Strategy, Business Strategy, Business Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-consultant/Service-Business-Launch-Plan
-- I want to start a service-based business or side project and need a clear, practical step-by-step pl
-
-## F4484 Create Notable Figure Wikipedia Page
-- found: 2026-12-10 20:32 | USD 30.0-250.0 fixed | bids: 23
-- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/content-writing/Create-Notable-Figure-Wikipedia-Page
-- I'm looking for an experienced Wikipedia editor to create a new article about a notable public figur
-
-## F4483 Photoshop Product Image Enhancement
-- found: 2026-12-10 20:32 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Graphic Design, Photoshop, Photoshop Coding, Photo Editing, Photoshop Design, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Product-Image-Enhancement
-- I need polished, editable PSD files for product photos and promotional banners. The main focus is im
-
-## F4482 Arrange Acoustic Guitar Tab and Demo
-- found: 2026-12-10 20:32 | USD 30.0-250.0 fixed | bids: 4
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
-- url: https://www.freelancer.com/projects/music-production/Arrange-Acoustic-Guitar-Tab-Demo
-- Title: Arrange 3:11 instrumental for 1 flatpicked acoustic guitar (tab + demo) I have a 3:11 instrum
-
-## F4481 Optimize ASP.NET SQL Server Performance
-- found: 2026-12-10 20:32 | INR 600.0-1500.0 fixed | bids: 20
-- skills: .NET, C# Programming, Database Administration, Database Programming, ASP.NET, Microsoft SQL Server
-- url: https://www.freelancer.com/projects/database-administration/Optimize-ASP-NET-SQL-Server
-- My ASP.NET web application slows down during peak usage, especially when users save new or updated i
-
-## F4480 Authorized Weighbridge Security Assessment
-- found: 2026-12-10 20:32 | INR 37500.0-75000.0 fixed | bids: 5
-- skills: Web Security, Computer Security, Network Administration, Internet Security, Network Security, Wireless Security Audit
-- url: https://www.freelancer.com/projects/security-auditing/Authorized-Weighbridge-Security
-- I need a practical, authorized security assessment of my own weighbridge (Dharam Kanta) in a control
-
-## F4479 STAR PDF Data Entry to Excel
-- found: 2026-12-10 20:32 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40860211
-- I need clear typed-text PDF files converted into accurately organized data in an Excel spreadsheet. 
-
-## F4478 STAR TaskHub: A Production-Grade Project Management Platform (Microservices, Redis, Cloudflare CDN)
-- found: 2026-12-10 20:32 | INR 400.0-750.0 hourly | bids: 18
-- skills: Redis, Web Development, API, Backend Development, Security, Cloudflare
-- url: https://www.freelancer.com/projects/microservices/TaskHub-Production-Grade-Project
-- I design and build scalable backend systems. TaskHub is a live, deployed project and workspace manag
-
-## F4477 Research Paper Writing and Formatting
-- found: 2026-12-10 20:32 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Proofreading, Technical Writing, Mechanical Engineering, Research Writing, Format and Layout, Content Writing
-- url: https://www.freelancer.com/projects/mechanical-engineering/Research-Paper-Writing-Formatting
-- I am looking for research writer who can format my paper from single column format to double column 
-
-## F4476 Digital Marketing/Lead-Gen Partnership: 30%
-- found: 2026-12-10 20:32 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: SEO, Social Networking, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Digital-Marketing-Lead-Gen-Partnership
-- Overview: I am a Software Developer with 6 years of experience specializing in Python, Django/Flask
