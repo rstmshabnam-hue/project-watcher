@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 06:01 Istanbul
+updated: 2026-12-13 08:01 Istanbul
+
+## J950 Satış İş Geliştirme
+- CEMOSOFT | Istanbul, Türkiye | LinkedIn | found 2026-12-13 08:01
+- url: https://www.linkedin.com/jobs/view/4501718562
+
+## J949 EY Türkiye - Cyber Security / Manager
+- EY | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 08:01
+- url: https://www.linkedin.com/jobs/view/4437693365
 
 ## J948 Sosyal Medya Uzmanı (Asian side)
 - Soles Tiny House | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-13 06:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-13 06:01 Istanbul
 ## J651 İş Geliştirme ve Koordinasyon Uzmanı (Asian side)
 - Mükyen İnşaat | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-07 21:31
 - url: https://www.linkedin.com/jobs/view/4496470499
-
-## J650 Partner Management Specialist - AI Expertise
-- SAP | Greater Istanbul | LinkedIn | found 2026-12-07 21:31
-- url: https://www.linkedin.com/jobs/view/4489742531
-
-## J649 Market Executive (Business Development), Europe
-- Trip.com Group | Greater Istanbul | LinkedIn | found 2026-12-07 21:31
-- url: https://www.linkedin.com/jobs/view/4498499910

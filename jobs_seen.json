@@ -1130,32 +1130,14 @@
 "li:4475495308": 1797123675,
 "li:4499552469": 1797123675,
 "li:4501707655": 1797123675,
-"li:4499567759": 1797130875
+"li:4499567759": 1797130875,
+"li:4437693365": 1797138072,
+"li:4501718562": 1797138072
 },
-"counter": 948,
-"last_run": 1797130875.7912707,
+"counter": 950,
+"last_run": 1797138072.4022915,
 "initialized": true,
 "sent": [
-{
-"num": "J649",
-"title": "Market Executive (Business Development), Europe",
-"company": "Trip.com Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498499910",
-"location": "Greater Istanbul",
-"t": 1796668263,
-"asian": false
-},
-{
-"num": "J650",
-"title": "Partner Management Specialist - AI Expertise",
-"company": "SAP",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489742531",
-"location": "Greater Istanbul",
-"t": 1796668263,
-"asian": false
-},
 {
 "num": "J651",
 "title": "İş Geliştirme ve Koordinasyon Uzmanı",
@@ -4135,6 +4117,26 @@
 "location": "Maltepe, Istanbul, Türkiye",
 "t": 1797130875,
 "asian": true
+},
+{
+"num": "J949",
+"title": "EY Türkiye - Cyber Security / Manager",
+"company": "EY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4437693365",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797138072,
+"asian": false
+},
+{
+"num": "J950",
+"title": "Satış İş Geliştirme",
+"company": "CEMOSOFT",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501718562",
+"location": "Istanbul, Türkiye",
+"t": 1797138072,
+"asian": false
 }
 ]
 }
