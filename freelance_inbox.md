@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 15:31 Istanbul
+updated: 2026-12-13 16:31 Istanbul
+
+## F5223 SEO Services With 150 Monthly Backlinks
+- found: 2026-12-13 16:31 | USD 10.0-30.0 fixed | bids: 42
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/SEO-Services-With-Monthly-Backlinks
+- I need ongoing on-site and off-site SEO for my website, focused on ranking higher for specific servi
+
+## F5222 NH Groundwater Protection Plan
+- found: 2026-12-13 16:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Technical Writing, Technical Documentation, Environmental Engineering, Environmental Consulting, Risk Assessment, Project Planning
+- url: https://www.freelancer.com/projects/environmental-consulting/Groundwater-Protection-Plan
+- I need a groundwater protection plan prepared from scratch for a construction or land development pr
+
+## F5221 Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission
+- found: 2026-12-13 16:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Sales, Market Research, Account Management, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Sales-Closer-Australia-Middle-East
+- We are seeking a sales partner to bring in and close projects for booking systems, custom software o
+
+## F5220 STAR Create Investigative Whistleblowing Website Project
+- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 86
+- skills: SEO, HTML, Fundraising, Website Management, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/web-development/Create-Investigative-Whistleblowing
+- I’m hiring someone to turn my case records and interviews into a news-style website hosted on SiteGr
+
+## F5219 Detailed Civil Blueprints for Government Project
+- found: 2026-12-13 16:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/cad-solidworks/Detailed-Civil-Blueprints-for-Government
+- I'm seeking a skilled civil engineer to create comprehensive blueprints for a government site develo
+
+## F5218 Enterprise Consulting Sales Partner -- 2
+- found: 2026-12-13 16:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Project Management, Management, Research Writing, Business Analysis, Enterprise Sales, Management Consulting
+- url: https://www.freelancer.com/projects/consulting/Enterprise-Consulting-Sales-Partner-40864371
+- I need support managing the full client relationship for large companies across any industry, from t
+
+## F5217 SEO Leadership Content for SME Owners and Leaders
+- found: 2026-12-13 16:31 | GBP 10.0-15.0 hourly | bids: 21
+- skills: Copywriting, SEO, Research, Blog, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Leadership-Content-for-SME
+- I need clear, practical, SEO-optimised blog articles for Resources KE Ltd, focused on leadership top
+
+## F5216 HOT STAR US Virtual Assistant for Team Support
+- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Project Management, Data Entry, Excel, Virtual Assistant, Web Search, Asana
+- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Team-Support
+- I need a virtual assistant based in the United States to support my team’s day-to-day operations. Th
+
+## F5215 Virtual Assistant for Calendar Management
+- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Project Management, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management, Administrative Support
+- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-for-Calendar-40864376
+- I need a reliable virtual assistant to support our team primarily with booking calls and managing ca
+
+## F5214 STAR AI Metal Fabrication Quote Generator
+- found: 2026-12-13 16:31 | INR 1500.0-12500.0 fixed | bids: 30
+- skills: Graphic Design, Engineering, CAD/CAM, AutoCAD, Machine Learning (ML), AI Model Development
+- url: https://www.freelancer.com/projects/ai-app-development/Metal-Fabrication-Quote-Generator
+- I need an AI-powered generator for metal fabrication work that can create accurate quotes and materi
+
+## F5213 STAR AI Operations Insights Integration
+- found: 2026-12-13 16:31 | EUR 250.0-750.0 fixed | bids: 105
+- skills: Data Analytics, Data Visualization, Data Analysis, Data Management, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-integration/Operations-Insights-Integration
+- I need an AI solution integrated into our internal operations to create useful reports and insights 
+
+## F5212 Non-China channel partners wanted — up to 50% of project profit
+- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Product Sourcing, Sales, Manufacturing, Supplier Sourcing, Buyer Sourcing, Market Research
+- url: https://www.freelancer.com/projects/supplier-sourcing/Non-China-channel-partners-wanted
+- I'm a China-based procurement specialist with 10+ years in sourcing and supplier development, includ
 
 ## F5211 Lecture note Research Paper Editing
 - found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 23
@@ -4782,87 +4854,3 @@ updated: 2026-12-13 15:31 Istanbul
 - skills: Sales, Email Marketing, Lead Generation, Automation, Payment Processing, Workflow Automation
 - url: https://www.freelancer.com/projects/email-marketing/Pabbly-Automation-for-EdTech-Funnel
 - Project title (use on both sites) Pabbly Connect Automation Expert – WhatsApp + Email Funnel for EdT
-
-## F4414 Business Literature Review Writer
-- found: 2026-12-10 15:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Research, Research Writing, Business Analysis, Business Writing, Academic Writing, Business Strategy
-- url: https://www.freelancer.com/projects/academic-writing/Business-Literature-Review-Writer
-- I need a well-structured literature review in Business or economics that compares existing studies a
-
-## F4413 Persian Mystery Shopper Needed
-- found: 2026-12-10 15:31 | EUR 30.0-250.0 fixed | bids: 1
-- skills: Logistics, Mystery Shopping
-- url: https://www.freelancer.com/projects/logistics-shipping/Persian-Mystery-Shopper-Needed
-- I need a native Persian speaker to receive prepaid products, take clear photos of each package befor
-
-## F4412 Drive Dustcard.com Business Sales
-- found: 2026-12-10 15:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Sales, Marketing, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Drive-Dustcard-com-Business-Sales
-- I need marketing support for Dustcard.com focused on generating more customer sign-ups or sales from
-
-## F4411 Optimize Trading Indicator & Strategy
-- found: 2026-12-10 15:31 | USD 250.0-750.0 fixed | bids: 70
-- skills: C Programming, Algorithm, C# Programming, Metatrader, C++ Programming
-- url: https://www.freelancer.com/projects/cplusplus-programming/Optimize-Trading-Indicator-Strategy
-- I need a skilled professional to backtest and optimize my trading indicator and strategy. The curr
-
-## F4410 Elevate Premium Hair Care Shopify Store
-- found: 2026-12-10 15:31 | USD 2.0-8.0 hourly | bids: 171
-- skills: Website Design, Graphic Design, Shopify, Shopify Development
-- url: https://www.freelancer.com/projects/website-design/Elevate-Premium-Hair-Care-Shopify
-- # Shopify Web Designer & Creative Brand Specialist – Premium Hair Care Brand I am looking for a tal
-
-## F4409 Facebook & Instagram Growth Promotion
-- found: 2026-12-10 15:31 | USD 15.0-25.0 hourly | bids: 37
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Facebook-Instagram-Growth-Promotion
-- I need social media promotion focused on Facebook and Instagram to grow my audience and increase eng
-
-## F4408 Advanced Photoshop and Camera Raw Editing
-- found: 2026-12-10 15:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Advanced-Photoshop-Camera-Raw-Editing
-- I need hands-on Adobe Photoshop support for complex, layered files, including careful edits to PDF l
-
-## F4407 Promote lister.fr Across France
-- found: 2026-12-10 15:31 | USD 30.0-250.0 fixed | bids: 49
-- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promote-lister-Across-France
-- I need to increase awareness and qualified traffic for lister.fr throughout France. The main goal is
-
-## F4406 Legal Amazon Etsy Setup Oman
-- found: 2026-12-10 15:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Etsy
-- url: https://www.freelancer.com/projects/amazon/Legal-Amazon-Etsy-Setup-Oman
-- I need clear, legal guidance on how to sell digital products such as templates or designs on both Am
-
-## F4405 STAR Long-Term Web Scraping Data Team
-- found: 2026-12-10 15:31 | USD 50.0-1000.0 fixed | bids: 92
-- skills: Data Entry, Excel, Web Scraping, Data Mining, Database Development, Data Extraction
-- url: https://www.freelancer.com/projects/data-collection/Long-Term-Web-Scraping-Data
-- I need ongoing support with web scraping, business data collection, data cleaning, and database deve
-
-## F4404 HOT STAR Commission Sales for Analytics Clients
-- found: 2026-12-10 15:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Sales, Market Research, Analytics, Data Analytics, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-for-Analytics-Clients
-- I run an analytics company that helps clients solve MIS reporting , analytics , dashboard and busine
-
-## F4403 STAR Excel Data Entry and Cleanup
-- found: 2026-12-10 15:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Data Processing, Data Entry, Excel, Word, Excel VBA, Data Cleansing
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Data-Entry-Cleanup-40859832
-- I need customer or contact details entered, organized, and cleaned up from existing Excel or CSV fil
-
-## F4402 STAR Excel Data Entry Support
-- found: 2026-12-10 15:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Support-40859846
-- I need assistance entering data into an Excel spreadsheet. The work should be completed carefully an
-
-## F4401 Taxonomic Nematode Line Drawings
-- found: 2026-12-10 15:31 | EUR 30.0-250.0 fixed | bids: 48
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Art Consulting, Vector Design
-- url: https://www.freelancer.com/projects/vector-design/Taxonomic-Nematode-Line-Drawings
-- I need publication-quality black-and-white line drawings of a new marine nematode species for a taxo
