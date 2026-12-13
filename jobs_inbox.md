@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 00:01 Istanbul
+updated: 2026-12-14 02:01 Istanbul
+
+## J987 Eğitmen
+- Referansal | Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
+- url: https://www.linkedin.com/jobs/view/4499911576
+
+## J986 Bilingual Project Contributor (Persian (Farsi) / English)
+- Productive Playhouse | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
+- url: https://www.linkedin.com/jobs/view/4499924649
+
+## J985 Persian (Farsi) Language Project Contributor
+- Productive Playhouse | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
+- url: https://www.linkedin.com/jobs/view/4499922748
+
+## J984 Unlu Mamuller ve Pastacılık Üretim Personeli (Genel ilan)
+- Pelin'in Ekmeği - POZY GIDA A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
+- url: https://www.linkedin.com/jobs/view/4499927094
+
+## J983 Müşteri Hesapları ve Tahsilat Uzmanı / Uzman Yardımcısı
+- Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
+- url: https://www.linkedin.com/jobs/view/4499934099
 
 ## J982 Satış ve Lojistik Operasyon Sorumlusu (Asian side)
 - YAŞAM BOYA | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-14 00:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-14 00:01 Istanbul
 ## J688 海外市场总监
 - 适创科技 | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
 - url: https://www.linkedin.com/jobs/view/4497413392
-
-## J687 İhracat Bölge Satış Yöneticisi (Arapça)
-- Bien Yapı Ürünleri | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4499869631
-
-## J686 Kredi ve Mevduat Yatırım Ürünleri Pazarlama ve Analiz Müdürü
-- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4491396031
-
-## J685 Marketing Manager (Food Supplements / OTC)
-- Workforce İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4498692282
-
-## J684 Dijital Pazarlama ve İçerik Üreticisi (Asian side)
-- İLKEN EĞİTİM VE TEKNOLOJİ A.Ş. | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4496867881
-
-## J683 Ticari Kartlar Pazarlama Portföy Yöneticisi
-- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4491134291
