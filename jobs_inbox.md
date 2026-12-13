@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 02:01 Istanbul
+updated: 2026-12-13 04:01 Istanbul
+
+## J947 Paramedic (Located in Liberia)
+- Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4501707655
+
+## J946 Estetisyen (Asian side)
+- Formist | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4499552469
+
+## J945 Principal Analyst - Metals and Mining Research
+- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4475495308
+
+## J944 Talent Acquisition Partner, Turkey & Egypt
+- Haleon | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4498443987
+
+## J943 İspanyolca Tercüman
+- SAVA CLINIC | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4501737553
+
+## J942 Dokuma Kumaş Satış ve Müşteri Temsilcisi
+- Gülser Tekstil | Güngören, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4499815679
+
+## J941 Freelance İş Geliştirme / Satış Uzmanı
+- İK Kampüsü | İnsan Kaynakları ve Kariyer Danışmanlık Hizmetleri | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4499555935
+
+## J940 Medical Sales Representative
+- Meril | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
+- url: https://www.linkedin.com/jobs/view/4501718153
 
 ## J939 Satış Uzmanı
 - 0912 Design Lab | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-13 02:01 Istanbul
 ## J648 Satış ve Operasyon Sorumlusu
 - Endakik | Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 19:31
 - url: https://www.linkedin.com/jobs/view/4495731579
-
-## J647 Sales Executive
-- Esma Dereboy | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 19:31
-- url: https://www.linkedin.com/jobs/view/4496462927
-
-## J646 High Value Sales Representative
-- Lindström | Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4490448838
-
-## J645 Kurumsal Müşteri Yöneticisi - Konya
-- sahibinden.com | Konya, Türkiye | LinkedIn remote | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4487163550
-
-## J644 Tahsilat Analitiği ve Modelleme Uzmanı
-- ORTAK VARLIK YÖNETİM A.Ş. | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496472361
-
-## J643 Aqua Florya Mağaza Müdür Yardımcısı
-- MANGO | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496454395
-
-## J642 Çorlu Şube - Şb. Girişimci Müşteri İlişkileri Yönetmeni/Yrd.
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496462350
-
-## J641 Palladium Mağaza Müdürü
-- MANGO | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496462127
-
-## J640 Satış Sonrası (PCDO) Bölge Müdürü
-- TOFAS | Istanbul, Türkiye | LinkedIn | found 2026-12-07 17:31
-- url: https://www.linkedin.com/jobs/view/4496442341
