@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 18:01 Istanbul
+updated: 2026-12-13 20:01 Istanbul
+
+## J977 Logistics Operations Specialist (Located in Liberia)
+- Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
+- url: https://www.linkedin.com/jobs/view/4501777108
+
+## J976 Satış Uzmanı
+- Kisbu Group | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
+- url: https://www.linkedin.com/jobs/view/4501772963
+
+## J975 Strategic HR Partner – TR
+- SwissNexa | Greater Istanbul | LinkedIn | found 2026-12-13 20:01
+- url: https://www.linkedin.com/jobs/view/4501776543
+
+## J974 New Ventures Manager
+- InvestGC | Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
+- url: https://www.linkedin.com/jobs/view/4501786175
 
 ## J973 Konuşma Ve Dil Patalojisi Uzmanı (Asian side)
 - Üsküdar Özel Eğitim ve Rehabilitasyon Merkezi | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-13 18:01 Istanbul
 ## J678 Satış Pozisyonları
 - Boreas Hotel Trademark Collection by Wyndham | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-08 15:31
 - url: https://www.linkedin.com/jobs/view/4497414816
-
-## J677 Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4499821619
-
-## J676 Air Freight Business Development Manager
-- DP World | Greater Istanbul | LinkedIn remote | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4417702534
-
-## J675 Satış Destek Uzmanı
-- Tack TMI | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4497418653
-
-## J674 Anadolu 1 Bölgesi / Ticari Müşteri İlişkileri Yöneticisi (Asian side)
-- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4496852692

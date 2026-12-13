@@ -1157,52 +1157,16 @@
 "li:4483480451": 1797174081,
 "li:4499595875": 1797174081,
 "li:4498748060": 1797174081,
-"li:4499573554": 1797174081
+"li:4499573554": 1797174081,
+"li:4501786175": 1797181279,
+"li:4501776543": 1797181279,
+"li:4501772963": 1797181279,
+"li:4501777108": 1797181279
 },
-"counter": 973,
-"last_run": 1797174081.628755,
+"counter": 977,
+"last_run": 1797181279.325382,
 "initialized": true,
 "sent": [
-{
-"num": "J674",
-"title": "Anadolu 1 Bölgesi / Ticari Müşteri İlişkileri Yöneticisi",
-"company": "TEB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496852692",
-"location": "Istanbul, Türkiye",
-"t": 1796733069,
-"asian": true
-},
-{
-"num": "J675",
-"title": "Satış Destek Uzmanı",
-"company": "Tack TMI",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497418653",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1796733069,
-"asian": false
-},
-{
-"num": "J676",
-"title": "Air Freight Business Development Manager",
-"company": "DP World",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4417702534",
-"location": "Greater Istanbul",
-"t": 1796733069,
-"asian": false
-},
-{
-"num": "J677",
-"title": "Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499821619",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796733069,
-"asian": false
-},
 {
 "num": "J678",
 "title": "Satış Pozisyonları",
@@ -4162,6 +4126,46 @@
 "location": "Üsküdar, Istanbul, Türkiye",
 "t": 1797174081,
 "asian": true
+},
+{
+"num": "J974",
+"title": "New Ventures Manager",
+"company": "InvestGC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501786175",
+"location": "Istanbul, Türkiye",
+"t": 1797181279,
+"asian": false
+},
+{
+"num": "J975",
+"title": "Strategic HR Partner – TR",
+"company": "SwissNexa",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501776543",
+"location": "Greater Istanbul",
+"t": 1797181279,
+"asian": false
+},
+{
+"num": "J976",
+"title": "Satış Uzmanı",
+"company": "Kisbu Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501772963",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1797181279,
+"asian": false
+},
+{
+"num": "J977",
+"title": "Logistics Operations Specialist (Located in Liberia)",
+"company": "Avesoro",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501777108",
+"location": "Istanbul, Türkiye",
+"t": 1797181279,
+"asian": false
 }
 ]
 }
