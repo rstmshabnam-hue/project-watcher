@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 23:32 Istanbul
+updated: 2026-12-14 00:31 Istanbul
+
+## F5324 Attic Structural Survey for Tank Installation
+- found: 2026-12-14 00:31 | GBP 20.0-250.0 fixed | bids: 17
+- skills: Building Architecture, Mechanical Engineering, Civil Engineering, Structural Engineering, Building Regulations, Construction Engineering
+- url: https://www.freelancer.com/projects/building-regulations/Attic-Structural-Survey-for-Tank
+- I need a professional to survey my attic and ensure, with the proper paperwork, that the new heating
+
+## F5323 Engagement Photo Editing
+- found: 2026-12-14 00:31 | GBP 20.0-250.0 fixed | bids: 95
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Engagement-Photo-Editing-40864851
+- I need a skilled photo editor to enhance my engagement photos. The edits should maintain a natural, 
+
+## F5322 Load-Bearing Wall Removal Specialist
+- found: 2026-12-14 00:31 | CAD 250.0-750.0 fixed | bids: 27
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/construction-engineering/Load-Bearing-Wall-Removal-Specialist
+- I need an experienced professional to evaluate and potentially remove a wall in my single-family hom
+
+## F5321 SEO Blog Content for New Customers
+- found: 2026-12-14 00:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Blog-Content-for-New
+- I need engaging, SEO-focused blog posts that bring more visitors from search engines and introduce n
+
+## F5320 Fun Adventure Story for Preschoolers
+- found: 2026-12-14 00:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Proofreading, Editing, Ghostwriting, eBooks, Illustration, Book Writing
+- url: https://www.freelancer.com/projects/content-writing/Fun-Adventure-Story-for-Preschoolers
+- I need an engaging children’s book written for Ages 3–5. The story should be a fun adventure with a 
+
+## F5319 India E-Commerce Demand Research
+- found: 2026-12-14 00:31 | INR 999.0-1000.0 hourly | bids: 8
+- skills: Python, Engineering, Research, Electrical Engineering, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/data-analysis/India-Commerce-Demand-Research
+- I need market research focused on customer trends and demand in India’s e-commerce space. The resear
+
+## F5318 Revamp My Action Movie Poster
+- found: 2026-12-14 00:31 | NZD 30.0-250.0 fixed | bids: 76
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Poster Design, Flyer Design
+- url: https://www.freelancer.com/projects/visual-design/Revamp-Action-Movie-Poster
+- I need a stronger, more polished redesign of my existing mock movie poster. You may work from my upl
+
+## F5317 Healthy Eating and Fitness Blog Writer
+- found: 2026-12-14 00:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Blog, Article Writing, Nutrition, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Healthy-Eating-Fitness-Blog-Writer
+- I need engaging blog articles focused on healthy eating and fitness for a European health and wellne
+
+## F5316 Verify Signature Authenticity Comparision
+- found: 2026-12-14 00:31 | USD 10.0-20.0 fixed | bids: 0
+- skills: Research, Forensic Consulting, Document Checking, Image Analysis
+- url: https://www.freelancer.com/projects/forensic-consulting/Verify-Signature-Authenticity
+- I need a handwriting analysis focused on signature verification for a signature contained in a lette
+
+## F5315 Field Data Collectors Needed in Puerto Rico
+- found: 2026-12-14 00:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Data Entry, Research, Market Research, Internet Research, Qualitative Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Field-Data-Collectors-Needed-Puerto
+- We are looking for reliable and proactive Field Data Collectors in Puerto Rico to assist with an ong
+
+## F5314 STAR Bill PDF Scanning and Entry
+- found: 2026-12-14 00:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Accounting, Excel, Software Architecture, PDF
+- url: https://www.freelancer.com/projects/accounting/Bill-PDF-Scanning-Entry
+- I need help scanning bill PDFs and entering the information into a customized accounting software. 
+
+## F5313 HOT STAR Bill PDF Scanning and Entry -- 2
+- found: 2026-12-14 00:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Data Processing, Data Entry, Accounting, Excel, Software Architecture, PDF
+- url: https://www.freelancer.com/projects/accounting/Bill-PDF-Scanning-Entry-40864885
+- I need help scanning bill PDFs and entering the information into a customized accounting software. 
 
 ## F5312 Oracle Linux Python Sunucu Kurulumu
 - found: 2026-12-13 23:32 | USD 10.0-30.0 fixed | bids: 28
@@ -4686,33 +4758,3 @@ updated: 2026-12-13 23:32 Istanbul
 - skills: Market Research, Email Marketing, Digital Marketing, Social Media Management, Instagram Marketing, Content Strategy
 - url: https://www.freelancer.com/projects/lead-generation/Digital-Agency-Sales-Growth-Partner
 - # Project Title: End-to-End Sales & Growth Partner Required for a Digital Agency (Lead Generation, S
-
-## F4531 STAR 30 Themed Landing Pages Development
-- found: 2026-12-10 23:31 | CAD 750.0-1500.0 fixed | bids: 304
-- skills: JavaScript, Website Design, Graphic Design, CSS, User Interface / IA, HTML
-- url: https://www.freelancer.com/projects/web-design/Themed-Landing-Pages-Development
-- I need 30 landing pages created to promote different locations, services, or campaigns. All pages wi
-
-## F4530 Create Beginner Lecture Notes
-- found: 2026-12-10 23:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Create-Beginner-Lecture-Notes
-- I need clear, engaging lecture note content for beginners. The material should explain concepts in s
-
-## F4529 Clothing Shop Sales Staff Needed
-- found: 2026-12-10 23:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Sales, Inventory Management, Customer Service, Visual Merchandising, Sales Promotion, Retail Sales
-- url: https://www.freelancer.com/projects/customer-service/Clothing-Shop-Sales-Staff-Needed
-- I need a sales girl or boy to work in my clothing and accessories shop. The role involves helping cu
-
-## F4528 STAR Loki and Daughter Christmas Comic
-- found: 2026-12-10 23:31 | EUR 30.0-250.0 fixed | bids: 88
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, 2D Layout
-- url: https://www.freelancer.com/projects/character-design/Loki-Daughter-Christmas-Comic
-- I'm looking for a talented comic artist to illustrate a one-page comic featuring Loki and his 5-year
-
-## F4527 Apartment Package Monitoring Services( Anyone 18+ living in apt eligible to start immediately)
-- found: 2026-12-10 23:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Social Networking, Marketing, Communications, Customer Service
-- url: https://www.freelancer.com/projects/marketing/Apartment-Package-Monitoring-Services
-- I need people living in apartments or housing communities to become designated package receivers fo
