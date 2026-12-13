@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 07:31 Istanbul
+updated: 2026-12-13 08:31 Istanbul
+
+## F5132 Update Online Product Inventory
+- found: 2026-12-13 08:31 | USD 15.0-25.0 hourly | bids: 36
+- skills: Data Entry, eCommerce, Inventory Management, Product Management, Data Analysis, Data Management
+- url: https://www.freelancer.com/projects/data-analysis/Update-Online-Product-Inventory
+- I need my online product inventory updated accurately. The work will involve reviewing and updating 
+
+## F5131 STAR Research Business Contacts into Spreadsheet
+- found: 2026-12-13 08:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Research-Business-Contacts-into
+- I need business contact details researched from business websites and entered accurately into a spre
+
+## F5130 MRI Scan Interpretation by Radiologist
+- found: 2026-12-13 08:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Medical, Medical Research
+- url: https://www.freelancer.com/projects/medical-research/MRI-Scan-Interpretation-Radiologist
+- Radiologist to read an MRI Ankle MRI, need to evaluate the subtarsal and calcaneo cuboid joints
+
+## F5129 Technical Fashion Designer for Athletic Brand
+- found: 2026-12-13 08:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Graphic Design, Illustrator, Fashion Design, Product Design, T-Shirts, Pattern Making
+- url: https://www.freelancer.com/projects/garment-construction/Technical-Fashion-Designer-for-Athletic
+- I'm looking for an experienced technical fashion designer to create detailed, factory-ready drawings
+
+## F5128 Local IT Support and Device Setup
+- found: 2026-12-13 08:31 | USD 8.0-15.0 hourly | bids: 3
+- skills: Customer Support, Troubleshooting, Logistics, Technical Support, Network Administration, Account Management
+- url: https://www.freelancer.com/projects/account-management/Local-Support-Device-Setup
+- I need ongoing local IT support to assist our engineering team, with the main focus on providing rem
+
+## F5127 PDF and Image Text Typing
+- found: 2026-12-13 08:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Proofreading, Editing, PDF, Copy Typing, Image Processing, Typing
+- url: https://www.freelancer.com/projects/image-processing/PDF-Image-Text-Typing
+- I need text from PDF and image files typed accurately into an editable format. Please preserve the o
+
+## F5126 Wedding Photo Culling and Editing
+- found: 2026-12-13 08:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photo-Culling-Editing
+- I need a complete wedding photo culling and editing service that preserves all usable images, includ
+
+## F5125 Polish My Personal Statement
+- found: 2026-12-13 08:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Copywriting, Proofreading, Editing, Content Writing, Academic Writing, Copy Editing
+- url: https://www.freelancer.com/projects/editing/Polish-Personal-Statement
+- I need my personal statement improved for grammar, wording, and clarity. The revised version should 
+
+## F5124 Glonexia Trade
+- found: 2026-12-13 08:31 | INR 400.0-750.0 hourly | bids: 7
+- skills: Graphic Design, Accounting, Marketing, Branding, Corporate Identity, Advertisement Design
+- url: https://www.freelancer.com/projects/brand-management/Glonexia-Trade
+- I need company branding and marketing materials for Glonexia Trade Infra Private Limited. The work s
+
+## F5123 Organic Lead Generation for Real Estate Notes
+- found: 2026-12-13 08:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: SEO, Social Media Marketing, Lead Generation, Inbound Marketing
+- url: https://www.freelancer.com/projects/inbound-marketing/Organic-Lead-Generation-for-Real
+- Inbound Marketing Setup and Lead-Generation Assistant Project type: Initial setup followed by optio
+
+## F5122 Informative Blog Writers Needed
+- found: 2026-12-13 08:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Copywriting, Blog, Technical Writing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Informative-Blog-Writers-Needed
+- I need engaging blog or article content designed to teach and inform beginners with little prior kno
+
+## F5121 Bob Ross-Inspired Stream Painting
+- found: 2026-12-13 08:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Visual Arts, Creative Design, Painting, Oil Painting
+- url: https://www.freelancer.com/projects/painting/Bob-Ross-Inspired-Stream-Painting
+- I'm seeking a talented artist to create a Bob Ross-style painting as a gift. The scene should depict
+
+## F5120 NGO Website Content That Inspires Giving
+- found: 2026-12-13 08:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Copywriting, Ghostwriting, Fundraising, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-creation/NGO-Website-Content-That-Inspires
+- I need compelling, donor-focused website content for my NGO that encourages individual donors to con
+
+## F5119 Meta Ads AND Google ads for Service Leads
+- found: 2026-12-13 08:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-AND-Google-ads
+- I need a Meta Ads & Google ads expert to create and manage campaigns that generate more sales or qua
+
+## F5118 Improve Google Business Star Rating
+- found: 2026-12-13 08:31 | INR 250000.0-500000.0 fixed | bids: 4
+- skills: Internet Marketing, SEO, Marketing, Research Writing, Content Strategy, Customer Retention
+- url: https://www.freelancer.com/projects/customer-experience/Improve-Google-Business-Star-Rating
+- I need to improve my Google Business Profile’s overall star rating through genuine reviews from real
+
+## F5117 SaaS Architecture Diagnostic Specialist
+- found: 2026-12-13 08:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Cloud Computing, Software Architecture, PostgreSQL, Next.js, Tailwind CSS, Architecture
+- url: https://www.freelancer.com/projects/saas/SaaS-Architecture-Diagnostic-Specialist
+- Contract SaaS Architect: Independent Architecture Diagnostic (4 weeks) Engagement: Fixed-term contra
 
 ## F5116 STAR Global Professional Networking Platform
 - found: 2026-12-13 07:31 | INR 600.0-1500.0 fixed | bids: 15
@@ -4836,63 +4932,3 @@ updated: 2026-12-13 07:31 Istanbul
 - skills: Cloud Computing, Azure, Salesforce.com, ServiceNow, API Development, Event Management
 - url: https://www.freelancer.com/projects/servicenow/ServiceNow-ITOM-Lead-Technical
 - No of Positions - 2 Candidate Location: Bangalore, India Language Requirements: Hindi and English
-
-## F4310 Convert PDF to Editable Word
-- found: 2026-12-10 08:04 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Processing, Data Entry, PDF, Word, Microsoft Office, Typing
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Editable-Word-40853978
-- I need clear typed-text PDF pages converted into an editable Microsoft Word document. The Word file 
-
-## F4309 STAR Virtual Assistant for Appointment Booking
-- found: 2026-12-10 08:04 | USD 30.0-250.0 fixed | bids: 41
-- skills: Project Management, Data Entry, Excel, Virtual Assistant, Web Search, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Appointment
-- I'm looking for a reliable, organized, and detail-oriented Virtual Assistant to help book online app
-
-## F4308 Create Wikipedia Page for Organization
-- found: 2026-12-10 08:04 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/content-writing/Create-Wikipedia-Page-for-Organization
-- I need a Wikipedia page created for my company or organization. The content must be written in line 
-
-## F4307 Product Quality Inspection
-- found: 2026-12-10 08:04 | GBP 5.0-10.0 hourly | bids: 10
-- skills: Engineering, Manufacturing, Documentation, Process Validation, Technical Documentation, Manufacturing Engineering
-- url: https://www.freelancer.com/projects/manufacturing/Product-Quality-Inspection
-- I need quality inspection support for manufactured products and parts during production. The inspect
-
-## F4306 Graphic Designer
-- found: 2026-12-10 08:04 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Graphic Design, Photoshop, Photoshop Design, Brochure Design, Label Design, Packaging Design
-- url: https://www.freelancer.com/projects/coreldraw/Graphic-Designer
-- Title: Graphic Designer for Bottle Print Design (Photoshop and CorelDRAW) Description: Nayasa Mult
-
-## F4305 STAR Extract 9,000 PDFs Into Excel
-- found: 2026-12-10 08:04 | USD 250.0-750.0 fixed | bids: 68
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Extract-PDFs-Into-Excel
-- I need approximately 9,000 text-based PDFs processed into a clean, quality-checked Excel spreadsheet
-
-## F4304 Google Ads for Claim Responses
-- found: 2026-12-10 08:04 | USD 30.0-250.0 fixed | bids: 90
-- skills: Internet Marketing, SEO, Google Adwords, Search Engine Marketing, Digital Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Claim-Responses
-- I need a Google Ads specialist to build and manage campaigns for a niche administrative service: une
-
-## F4303 Fix Branded Google Ads Visibility
-- found: 2026-12-10 08:04 | USD 30.0-250.0 fixed | bids: 94
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Fix-Branded-Google-Ads-Visibility
-- I need my Google Ads PPC campaign for my own company name diagnosed and fixed. The campaign is marke
-
-## F4302 STAR Website Penjualan Gas Industri Terintegrasi
-- found: 2026-12-10 08:04 | USD 10.0-30.0 fixed | bids: 30
-- skills: JavaScript, PostgreSQL, Web Development, Frontend Development, API Integration, Next.js
-- url: https://www.freelancer.com/projects/api-integration/Website-Penjualan-Gas-Industri
-- # Pengembangan Website Penjualan dan Pemesanan Gas Industri ## 1. Deskripsi Proyek Saya membutuhka
-
-## F4301 Photo Realistic Image Insertion
-- found: 2026-12-10 08:04 | USD 10.0-30.0 fixed | bids: 85
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Realistic-Image-Insertion
-- I need a realistic addition of a specific person into a photo. Requirements: - Insert a specific p
