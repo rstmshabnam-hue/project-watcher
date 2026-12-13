@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 08:01 Istanbul
+updated: 2026-12-13 10:01 Istanbul
+
+## J956 Satış Pazarlama Müdürü
+- İntermix Tel Sanayi A.Ş. | Kocaeli, Türkiye | LinkedIn remote | found 2026-12-13 10:01
+- url: https://www.linkedin.com/jobs/view/4500821795
+
+## J955 Satış - Pazarlama Sorumlusu
+- UG Akademi | Bursa, Türkiye | LinkedIn remote | found 2026-12-13 10:01
+- url: https://www.linkedin.com/jobs/view/4499596354
+
+## J954 Uluslararası Satış ve Pazarlama Uzmanı
+- Semai Aviation | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-13 10:01
+- url: https://www.linkedin.com/jobs/view/4499545178
+
+## J953 MENA Crypto KOL BD Manager
+- LBank | Türkiye | LinkedIn remote | found 2026-12-13 10:01
+- url: https://www.linkedin.com/jobs/view/4500582661
+
+## J952 Romence Satış temsilcisi
+- SAVA CLINIC | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-13 10:01
+- url: https://www.linkedin.com/jobs/view/4500812592
+
+## J951 Satış ve Pazarlama Uzmanı
+- AGROFARMA TARIM GIDA İNŞ SAN TİC LTD ŞTİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 10:01
+- url: https://www.linkedin.com/jobs/view/4499580234
 
 ## J950 Satış İş Geliştirme
 - CEMOSOFT | Istanbul, Türkiye | LinkedIn | found 2026-12-13 08:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-13 08:01 Istanbul
 ## J657 Şantiye Şefi
 - Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
 - url: https://www.linkedin.com/jobs/view/4496800675
-
-## J656 Fizyoterapist (Asian side)
-- Palmer&Still Fizik Tedavi ve Rehabilitasyon Merkezi | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
-- url: https://www.linkedin.com/jobs/view/4496498604
-
-## J655 Proje Planlama ve Kontrol Müdürü
-- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
-- url: https://www.linkedin.com/jobs/view/4496498679
-
-## J654 Endüstriyel Planlama ve Operasyon Müdürü
-- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
-- url: https://www.linkedin.com/jobs/view/4496803507
-
-## J653 Entegre Kanatlı Tesisleri Genel Müdürü
-- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
-- url: https://www.linkedin.com/jobs/view/4496804408
-
-## J652 Client Solutions Manager - ChatGPT Ads by Aleph
-- Aleph | Istanbul, Türkiye | LinkedIn | found 2026-12-07 23:31
-- url: https://www.linkedin.com/jobs/view/4490267282
-
-## J651 İş Geliştirme ve Koordinasyon Uzmanı (Asian side)
-- Mükyen İnşaat | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-07 21:31
-- url: https://www.linkedin.com/jobs/view/4496470499

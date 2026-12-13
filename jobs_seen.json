@@ -1132,72 +1132,18 @@
 "li:4501707655": 1797123675,
 "li:4499567759": 1797130875,
 "li:4437693365": 1797138072,
-"li:4501718562": 1797138072
+"li:4501718562": 1797138072,
+"li:4499580234": 1797145269,
+"li:4500812592": 1797145269,
+"li:4500582661": 1797145269,
+"li:4499545178": 1797145269,
+"li:4499596354": 1797145269,
+"li:4500821795": 1797145269
 },
-"counter": 950,
-"last_run": 1797138072.4022915,
+"counter": 956,
+"last_run": 1797145269.7871642,
 "initialized": true,
 "sent": [
-{
-"num": "J651",
-"title": "İş Geliştirme ve Koordinasyon Uzmanı",
-"company": "Mükyen İnşaat",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496470499",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1796668263,
-"asian": true
-},
-{
-"num": "J652",
-"title": "Client Solutions Manager - ChatGPT Ads by Aleph",
-"company": "Aleph",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490267282",
-"location": "Istanbul, Türkiye",
-"t": 1796675468,
-"asian": false
-},
-{
-"num": "J653",
-"title": "Entegre Kanatlı Tesisleri Genel Müdürü",
-"company": "Hakan Kıran Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496804408",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796675468,
-"asian": false
-},
-{
-"num": "J654",
-"title": "Endüstriyel Planlama ve Operasyon Müdürü",
-"company": "Hakan Kıran Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496803507",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796675468,
-"asian": false
-},
-{
-"num": "J655",
-"title": "Proje Planlama ve Kontrol Müdürü",
-"company": "Hakan Kıran Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496498679",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796675468,
-"asian": false
-},
-{
-"num": "J656",
-"title": "Fizyoterapist",
-"company": "Palmer&Still Fizik Tedavi ve Rehabilitasyon Merkezi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496498604",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796675468,
-"asian": true
-},
 {
 "num": "J657",
 "title": "Şantiye Şefi",
@@ -4136,6 +4082,66 @@
 "url": "https://www.linkedin.com/jobs/view/4501718562",
 "location": "Istanbul, Türkiye",
 "t": 1797138072,
+"asian": false
+},
+{
+"num": "J951",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "AGROFARMA TARIM GIDA İNŞ SAN TİC LTD ŞTİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499580234",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797145269,
+"asian": false
+},
+{
+"num": "J952",
+"title": "Romence Satış temsilcisi",
+"company": "SAVA CLINIC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500812592",
+"location": "Silivri, Istanbul, Türkiye",
+"t": 1797145269,
+"asian": false
+},
+{
+"num": "J953",
+"title": "MENA Crypto KOL BD Manager",
+"company": "LBank",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500582661",
+"location": "Türkiye",
+"t": 1797145269,
+"asian": false
+},
+{
+"num": "J954",
+"title": "Uluslararası Satış ve Pazarlama Uzmanı",
+"company": "Semai Aviation",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499545178",
+"location": "Gebze, Kocaeli, Türkiye",
+"t": 1797145269,
+"asian": false
+},
+{
+"num": "J955",
+"title": "Satış - Pazarlama Sorumlusu",
+"company": "UG Akademi",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499596354",
+"location": "Bursa, Türkiye",
+"t": 1797145269,
+"asian": false
+},
+{
+"num": "J956",
+"title": "Satış Pazarlama Müdürü",
+"company": "İntermix Tel Sanayi A.Ş.",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500821795",
+"location": "Kocaeli, Türkiye",
+"t": 1797145269,
 "asian": false
 }
 ]
