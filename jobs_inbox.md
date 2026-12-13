@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 14:01 Istanbul
+updated: 2026-12-13 16:01 Istanbul
+
+## J967 RUSCA DIS TİCARET
+- Ozden Group of Companies | Ankara, Türkiye | LinkedIn remote | found 2026-12-13 16:01
+- url: https://www.linkedin.com/jobs/view/4498621705
+
+## J966 Sales Representative – New Business, Financial Services
+- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 16:01
+- url: https://www.linkedin.com/jobs/view/4485148318
+
+## J965 Sales Representative, Financial Services
+- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 16:01
+- url: https://www.linkedin.com/jobs/view/4485127499
 
 ## J964 Field Coach Trainer - Türkiye
 - Tiffany & Co. | Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-13 14:01 Istanbul
 ## J668 Account Manager
 - Inforte Bilişim | Istanbul, Türkiye | LinkedIn | found 2026-12-08 15:31
 - url: https://www.linkedin.com/jobs/view/4499856586
-
-## J667 Proje Satış ve İş Geliştirme Uzmanı
-- ASEO Design | Greater Istanbul | LinkedIn | found 2026-12-08 13:31
-- url: https://www.linkedin.com/jobs/view/4496424055
-
-## J666 Tendering, Bid & Contract Management Executive (Asian side)
-- AFG Çelik Yapı ve Kimya | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-08 13:31
-- url: https://www.linkedin.com/jobs/view/4499833408
-
-## J665 Acente Kıdemli Uzmanı (Asian side)
-- TatilBudur | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 13:31
-- url: https://www.linkedin.com/jobs/view/4499830373

@@ -1146,42 +1146,16 @@
 "li:4501764536": 1797159686,
 "li:4501774276": 1797159686,
 "li:4499586794": 1797159686,
-"li:4429889804": 1797159686
+"li:4429889804": 1797159686,
+"li:4477424230": 1797166879,
+"li:4485127499": 1797166879,
+"li:4485148318": 1797166879,
+"li:4498621705": 1797166879
 },
-"counter": 964,
-"last_run": 1797159686.320711,
+"counter": 967,
+"last_run": 1797166879.2740784,
 "initialized": true,
 "sent": [
-{
-"num": "J665",
-"title": "Acente Kıdemli Uzmanı",
-"company": "TatilBudur",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499830373",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796725903,
-"asian": true
-},
-{
-"num": "J666",
-"title": "Tendering, Bid & Contract Management Executive",
-"company": "AFG Çelik Yapı ve Kimya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499833408",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1796725903,
-"asian": true
-},
-{
-"num": "J667",
-"title": "Proje Satış ve İş Geliştirme Uzmanı",
-"company": "ASEO Design",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496424055",
-"location": "Greater Istanbul",
-"t": 1796725903,
-"asian": false
-},
 {
 "num": "J668",
 "title": "Account Manager",
@@ -4150,6 +4124,36 @@
 "url": "https://www.linkedin.com/jobs/view/4429889804",
 "location": "Istanbul, Türkiye",
 "t": 1797159686,
+"asian": false
+},
+{
+"num": "J965",
+"title": "Sales Representative, Financial Services",
+"company": "S&P Global",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4485127499",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797166879,
+"asian": false
+},
+{
+"num": "J966",
+"title": "Sales Representative – New Business, Financial Services",
+"company": "S&P Global",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4485148318",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797166879,
+"asian": false
+},
+{
+"num": "J967",
+"title": "RUSCA DIS TİCARET",
+"company": "Ozden Group of Companies",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498621705",
+"location": "Ankara, Türkiye",
+"t": 1797166879,
 "asian": false
 }
 ]
