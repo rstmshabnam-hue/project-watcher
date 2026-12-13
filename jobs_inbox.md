@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 20:01 Istanbul
+updated: 2026-12-13 22:01 Istanbul
+
+## J980 Satış Temsilcisi
+- Dunapack Packaging - Prinzhorn Group | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-13 22:01
+- url: https://www.linkedin.com/jobs/view/4450240972
+
+## J979 Dijital Pazarlama ve İş Geliştirme Uzmanı
+- Otodexa.ai | Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 22:01
+- url: https://www.linkedin.com/jobs/view/4499907130
+
+## J978 Satış ve Pazarlama Sorumlusu
+- UG Akademi | Bursa, Türkiye | LinkedIn remote | found 2026-12-13 22:01
+- url: https://www.linkedin.com/jobs/view/4499924038
 
 ## J977 Logistics Operations Specialist (Located in Liberia)
 - Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-13 20:01 Istanbul
 ## J681 Growth Executive
 - Edenred Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
 - url: https://www.linkedin.com/jobs/view/4498688516
-
-## J680 Dijital Pazarlama Uzmanı
-- Mrc Group Dijital Pazarlama | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4492617617
-
-## J679 Sales Executive
-- Kraft Heinz | Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4498488964
-
-## J678 Satış Pozisyonları
-- Boreas Hotel Trademark Collection by Wyndham | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-08 15:31
-- url: https://www.linkedin.com/jobs/view/4497414816

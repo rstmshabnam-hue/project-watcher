@@ -1161,42 +1161,16 @@
 "li:4501786175": 1797181279,
 "li:4501776543": 1797181279,
 "li:4501772963": 1797181279,
-"li:4501777108": 1797181279
+"li:4501777108": 1797181279,
+"li:4500920479": 1797188493,
+"li:4499924038": 1797188493,
+"li:4499907130": 1797188493,
+"li:4450240972": 1797188493
 },
-"counter": 977,
-"last_run": 1797181279.325382,
+"counter": 980,
+"last_run": 1797188493.2169006,
 "initialized": true,
 "sent": [
-{
-"num": "J678",
-"title": "Satış Pozisyonları",
-"company": "Boreas Hotel Trademark Collection by Wyndham",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497414816",
-"location": "Ankara, Ankara, Türkiye",
-"t": 1796733069,
-"asian": false
-},
-{
-"num": "J679",
-"title": "Sales Executive",
-"company": "Kraft Heinz",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498488964",
-"location": "Istanbul, Türkiye",
-"t": 1796733069,
-"asian": false
-},
-{
-"num": "J680",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "Mrc Group Dijital Pazarlama",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492617617",
-"location": "Istanbul, Türkiye",
-"t": 1796740273,
-"asian": false
-},
 {
 "num": "J681",
 "title": "Growth Executive",
@@ -4165,6 +4139,36 @@
 "url": "https://www.linkedin.com/jobs/view/4501777108",
 "location": "Istanbul, Türkiye",
 "t": 1797181279,
+"asian": false
+},
+{
+"num": "J978",
+"title": "Satış ve Pazarlama Sorumlusu",
+"company": "UG Akademi",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499924038",
+"location": "Bursa, Türkiye",
+"t": 1797188493,
+"asian": false
+},
+{
+"num": "J979",
+"title": "Dijital Pazarlama ve İş Geliştirme Uzmanı",
+"company": "Otodexa.ai",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499907130",
+"location": "Istanbul, Türkiye",
+"t": 1797188493,
+"asian": false
+},
+{
+"num": "J980",
+"title": "Satış Temsilcisi",
+"company": "Dunapack Packaging - Prinzhorn Group",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4450240972",
+"location": "Konya, Konya, Türkiye",
+"t": 1797188493,
 "asian": false
 }
 ]
