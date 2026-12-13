@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-13 04:01 Istanbul
+updated: 2026-12-13 06:01 Istanbul
+
+## J948 Sosyal Medya Uzmanı (Asian side)
+- Soles Tiny House | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-13 06:01
+- url: https://www.linkedin.com/jobs/view/4499567759
 
 ## J947 Paramedic (Located in Liberia)
 - Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-13 04:01 Istanbul
 ## J649 Market Executive (Business Development), Europe
 - Trip.com Group | Greater Istanbul | LinkedIn | found 2026-12-07 21:31
 - url: https://www.linkedin.com/jobs/view/4498499910
-
-## J648 Satış ve Operasyon Sorumlusu
-- Endakik | Istanbul, Türkiye | LinkedIn remote | found 2026-12-07 19:31
-- url: https://www.linkedin.com/jobs/view/4495731579

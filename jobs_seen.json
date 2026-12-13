@@ -1129,22 +1129,13 @@
 "li:4498443987": 1797123675,
 "li:4475495308": 1797123675,
 "li:4499552469": 1797123675,
-"li:4501707655": 1797123675
+"li:4501707655": 1797123675,
+"li:4499567759": 1797130875
 },
-"counter": 947,
-"last_run": 1797123675.121979,
+"counter": 948,
+"last_run": 1797130875.7912707,
 "initialized": true,
 "sent": [
-{
-"num": "J648",
-"title": "Satış ve Operasyon Sorumlusu",
-"company": "Endakik",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495731579",
-"location": "Istanbul, Türkiye",
-"t": 1796661065,
-"asian": false
-},
 {
 "num": "J649",
 "title": "Market Executive (Business Development), Europe",
@@ -4134,6 +4125,16 @@
 "location": "Istanbul, Türkiye",
 "t": 1797123675,
 "asian": false
+},
+{
+"num": "J948",
+"title": "Sosyal Medya Uzmanı",
+"company": "Soles Tiny House",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499567759",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1797130875,
+"asian": true
 }
 ]
 }
