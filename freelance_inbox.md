@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 09:32 Istanbul
+updated: 2026-12-13 10:31 Istanbul
+
+## F5154 Wedding Photo Culling and Retouching
+- found: 2026-12-13 10:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photo-Culling-Retouching
+- I need a wedding photo editor to cull the full gallery, keeping all usable images while removing dup
+
+## F5153 Supply and Cut PVC Troughs
+- found: 2026-12-13 10:31 | AUD 250.0-750.0 fixed | bids: 18
+- skills: CAD/CAM, Manufacturing, Solidworks, Mechanical Engineering, Logistics, AutoCAD
+- url: https://www.freelancer.com/projects/manufacturing/Supply-Cut-PVC-Troughs
+- I need 11–50 troughs made from 150mm PVC plumbing pipe. Each piece must be cut to 1900mm long and sp
+
+## F5152 Move Heavy Plant Pots on to deck
+- found: 2026-12-13 10:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Housework, Gardening, Moving
+- url: https://www.freelancer.com/projects/moving/Move-Heavy-Plant-Pots-deck
+- I need several large plant pots moved from the yard or ground level back onto my deck, As well as a 
+
+## F5151 Document Symbol Recognition Software
+- found: 2026-12-13 10:31 | AUD 250.0-750.0 fixed | bids: 40
+- skills: Data Processing, PDF, OCR, Software Development, Artificial Intelligence, Image Processing
+- url: https://www.freelancer.com/projects/artificial-intelligence/Document-Symbol-Recognition-Software
+- I'm looking for software that can recognize printed symbols in documents and match them to a predefi
+
+## F5150 Mental Health Stories for Young Adults
+- found: 2026-12-13 10:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Mental-Health-Stories-for-Young
+- I need engaging mental health awareness articles for young adults aged 18–25. The content should use
+
+## F5149 SEO Blog Article Writing
+- found: 2026-12-13 10:31 | GBP 10.0-15.0 hourly | bids: 28
+- skills: SEO, Article Writing, Article Rewriting, Content Writing, Online Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Blog-Article-Writing-40864029
+- I need well-written English blog posts or articles designed to bring more visitors from search engin
+
+## F5148 Find Buyers for China-Sourced Products
+- found: 2026-12-13 10:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Data Entry, Sales, Web Search, Supplier Sourcing, Buyer Sourcing, Market Research
+- url: https://www.freelancer.com/projects/sourcing/Find-Buyers-for-China-Sourced
+- I'm a China-based sourcing specialist with 10+ years in procurement and supplier development, includ
+
+## F5147 Launch Houston Flat Tire Ads
+- found: 2026-12-13 10:31 | USD 30.0-250.0 fixed | bids: 61
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Launch-Houston-Flat-Tire-Ads
+- Jack’s Roadside Heroes is a mobile roadside assistance business serving Houston and surrounding area
+
+## F5146 Google Shopping Ads Setup Specialist
+- found: 2026-12-13 10:31 | CAD 10.0-30.0 fixed | bids: 27
+- skills: Internet Marketing, Google Adwords, Advertising, eCommerce, Google Analytics, Google Adsense
+- url: https://www.freelancer.com/projects/google-ads/Google-Shopping-Ads-Setup-Specialist
+- I am looking for an experienced Google Ads specialist to set up and launch Google Shopping Ads campa
 
 ## F5145 Scholarly Mahabharata Women Research
 - found: 2026-12-13 09:32 | INR 750.0-1250.0 hourly | bids: 11
@@ -4896,117 +4950,3 @@ updated: 2026-12-13 09:32 Istanbul
 - skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
 - url: https://www.freelancer.com/projects/google-sheets/Enter-Contact-Data-Into-Spreadsheets
 - I need names, contact details, and addresses entered accurately into Excel or Google Sheets. Please 
-
-## F4329 Meta Ads Creatives and Targeting
-- found: 2026-12-10 09:31 | INR 600.0-1500.0 fixed | bids: 31
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Ad Planning & Buying, Creative Design
-- url: https://www.freelancer.com/projects/content-creation/Meta-Ads-Creatives-Targeting
-- Are you an experienced Meta Ads freelancer who can create high-converting creatives, impactful ad co
-
-## F4328 Comprehensive Product Brochure Design
-- found: 2026-12-10 09:31 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Digital Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Comprehensive-Product-Brochure-Design
-- I'm looking for a skilled designer to create detailed product brochures for our existing customers. 
-
-## F4327 News Website Backlinks for SEO only news website
-- found: 2026-12-10 09:31 | INR 600.0-1500.0 fixed | bids: 49
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/News-Website-Backlinks-for-SEO
-- I need high-quality backlinks and citations from legitimate news websites to improve search rankings
-
-## F4326 120 Pages - PDF to Word Re-Typing
-- found: 2026-12-10 09:31 | USD 250.0-750.0 fixed | bids: 79
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/data-entry/Pages-PDF-Word-Typing-40859351
-- I need a 120-page PDF retyped into an editable Microsoft Word document. The finished file must match
-
-## F4325 Hiring Freelancer – Wikipedia Page Creator & Editor Expert
-- found: 2026-12-10 09:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Project Management, Research, Editing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Hiring-Freelancer-Wikipedia-Page-Creator
-- We are looking for an experienced Wikipedia Page Creator and Editor with strong knowledge of Wikiped
-
-## F4324 NGO Website Content Writing
-- found: 2026-12-10 09:31 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
-- url: https://www.freelancer.com/projects/Web-Content-Accessibility-Guidelines/NGO-Website-Content-Writing
-- I need clear, compelling website copy for my NGO that communicates our purpose, work, and impact to 
-
-## F4323 Handwritten English Pages to Word
-- found: 2026-12-10 09:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-English-Pages-Word
-- I need mostly clear printed handwritten English documents converted into editable Microsoft Word fil
-
-## F4322 Trust-Building Website Content
-- found: 2026-12-10 09:31 | USD 10.0-30.0 fixed | bids: 39
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Business Writing, SEO Writing
-- url: https://www.freelancer.com/projects/article-writing/Trust-Building-Website-Content
-- I need written content for a website or business that helps build trust through helpful articles or 
-
-## F4321 LinkedIn Business Presentation Design
-- found: 2026-12-10 09:31 | AUD 10.0-30.0 fixed | bids: 24
-- skills: Graphic Design, Facebook Marketing, Powerpoint, Marketing, Branding, Adobe InDesign
-- url: https://www.freelancer.com/projects/content-creation/LinkedIn-Business-Presentation-Design
-- I need four (4) LinkedIn profiles professionally upgraded to help generate more client inquiries and
-
-## F4320 STAR Catch Up My Bookkeeping
-- found: 2026-12-10 09:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/Catch-Bookkeeping
-- I need help catching up on up to 3 months of overdue bookkeeping. I can provide bank and credit card
-
-## F4319 Teen Self-Esteem Article Writing
-- found: 2026-12-10 09:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/creative-writing/Teen-Self-Esteem-Article-Writing
-- I need engaging mental health awareness articles for teenagers, with the first pieces focused on Bui
-
-## F4318 Grow Facebook Page with Real Followers
-- found: 2026-12-10 09:31 | SGD 12.0-30.0 fixed | bids: 8
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Grow-Facebook-Page-with-Real
-- # Facebook Page Followers – 10,000 Followers Required **Project Title:** Deliver 10,000 Facebook Pa
-
-## F4317 HOT STAR Collect MSME Certified Order Copy
-- found: 2026-12-10 09:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, Web Search, Local Job, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Collect-MSME-Certified-Order-Copy
-- I need assistance in Shivaji Nagar, Pune to collect a certified order copy from the MSME office. Ple
-
-## F4316 STAR Update Online Product Inventory
-- found: 2026-12-10 09:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Product Management
-- url: https://www.freelancer.com/projects/inventory-management/Update-Online-Product-Inventory
-- I need a fresh US-based data entry intern to update existing product details and stock levels in our
-
-## F4315 STAR Convert Handwritten Notes to Excel
-- found: 2026-12-10 09:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Word, Data Cleansing, Data Analysis, Data Management
-- url: https://www.freelancer.com/projects/data-management/Convert-Handwritten-Notes-Excel-40859315
-- I need handwritten notes containing numbers, amounts, and dates accurately entered into an Excel spr
-
-## F4314 STAR E-commerce Product Listing Support
-- found: 2026-12-10 09:31 | USD 15.0-25.0 hourly | bids: 46
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Product Management
-- url: https://www.freelancer.com/projects/google-sheets/commerce-Product-Listing-Support
-- I need ongoing help managing product listings and handling basic online store tasks. You will add ne
-
-## F4313 Argumentative Essay on AI and Emotional Bonds
-- found: 2026-12-10 09:31 | USD 10.0-30.0 fixed | bids: 33
-- skills: Research, Report Writing, Ghostwriting, Article Writing, Research Writing, Psychology
-- url: https://www.freelancer.com/projects/ai-ethics/Argumentative-Essay-Emotional-Bonds
-- I need an argumentative essay on the education-related issue of AI imitating human emotions. The ess
-
-## F4312 STAR Shopify Store Redesign
-- found: 2026-12-10 09:31 | USD 10.0-350.0 fixed | bids: 299
-- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify, UI / User Interface
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Store-Redesign-40859342
-- I’m looking for an experienced Shopify website designer to redesign my existing e-commerce store. I 
-
-## F4311 STAR ServiceNow ITOM Lead Technical Consultant- Contractual - Hybrid
-- found: 2026-12-10 09:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Cloud Computing, Azure, Salesforce.com, ServiceNow, API Development, Event Management
-- url: https://www.freelancer.com/projects/servicenow/ServiceNow-ITOM-Lead-Technical
-- No of Positions - 2 Candidate Location: Bangalore, India Language Requirements: Hindi and English
