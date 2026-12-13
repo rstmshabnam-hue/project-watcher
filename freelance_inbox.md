@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 19:32 Istanbul
+updated: 2026-12-13 20:31 Istanbul
+
+## F5273 STAR Live Chat Customer Support
+- found: 2026-12-13 20:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Customer Support, Virtual Assistant, Customer Service, Helpdesk, Customer Experience, Chatbot
+- url: https://www.freelancer.com/projects/customer-service/Live-Chat-Customer-Support-40864611
+- I need support handling live chat conversations with customers. The main focus will be answering pro
+
+## F5272 Calling marketers, finance creators, and trading educators
+- found: 2026-12-13 20:31 | EUR 8.0-10.0 fixed | bids: 5
+- skills: Internet Marketing, Google Adwords, Testing / QA, Software Testing, Finance, Affiliate Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Calling-marketers-finance-creators
+- Most trading bot ideas sound convincing. Testing is what shows whether they hold up. "The Tester De
+
+## F5271 Elevator Website SEO and Theme Migration
+- found: 2026-12-13 20:31 | INR 400.0-750.0 hourly | bids: 30
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, SEO Auditing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-auditing/Elevator-Website-SEO-Theme-Migration
+- I need to improve the SEO performance of my elevator company website and rank higher for local eleva
+
+## F5270 Sell Tea and Spice Products Online
+- found: 2026-12-13 20:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Sales, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Sell-Tea-Spice-Products-Online
+- I manufacture tea, tea blends, and ready-to-mix spices, and I want to grow online sales for both pro
+
+## F5269 Luxury Floral Wrapping Paper Design
+- found: 2026-12-13 20:31 | GBP 20.0-250.0 fixed | bids: 82
+- skills: Graphic Design, Illustration, Adobe Illustrator, Adobe Photoshop, Print Design
+- url: https://www.freelancer.com/projects/print-design/Luxury-Floral-Wrapping-Paper-Design
+- I need a luxury newspaper-style floral wrapping paper design with elegant botanical drawings. The de
+
+## F5268 Microclimate Assessment for New Development
+- found: 2026-12-13 20:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Report Writing, Climate Sciences, Data Analysis, Environmental Engineering, Environmental Consulting, Urban Planning
+- url: https://www.freelancer.com/projects/sustainability/Microclimate-Assessment-for-New
+- I need a microclimate assessment for a new building or development to support a sustainability repor
+
+## F5267 Instagram Influencer Outreach for EarnLeague
+- found: 2026-12-13 20:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/influencer-marketing/Instagram-Influencer-Outreach-for-40864664
+- I need someone to contact a pre-curated list of Instagram influencers of India region through Instag
+
+## F5266 Sell Trademarked E-Commerce Website
+- found: 2026-12-13 20:31 | INR 37500.0-75000.0 fixed | bids: 11
+- skills: Legal, Sales, eCommerce, Contracts, Market Research, Legal Writing
+- url: https://www.freelancer.com/projects/sales/Sell-Trademarked-Commerce-Website
+- I want to sell my e-commerce website, including its trademark, to investors or website acquisition c
+
+## F5265 STAR UK B2B Sales Leader Research
+- found: 2026-12-13 20:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Data Entry, Research, Excel, Leads, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Sales-Leader-Research
+- I need a targeted UK B2B lead list focused on sales and marketing leaders. Each lead must include ac
+
+## F5264 STAR Enter Paper Form Data
+- found: 2026-12-13 20:31 | INR 75000.0-150000.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Paper-Form-Data
+- I need data from paper forms entered accurately into a digital format. Please ensure all information
+
+## F5263 ABA Platform UX and Technical Improvements
+- found: 2026-12-13 20:31 | USD 300.0-500.0 fixed | bids: 170
+- skills: Web Security, Software Architecture, Software Development, UX / User Experience, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/ui-design/ABA-Platform-Technical-Improvements
+- I’ve been working on an ABA therapy management platform for approximately five months and have alrea
+
+## F5262 Market Location Feasibility Research
+- found: 2026-12-13 20:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Research, Report Writing, Business Analysis, Market Research, Data Analysis, Business Consulting
+- url: https://www.freelancer.com/projects/business-analysis/Market-Location-Feasibility-Research
+- I need a research and data report to support a business decision on choosing a new market or locatio
+
+## F5261 Chemistry Educational Content Creation
+- found: 2026-12-13 20:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Graphic Design, Research, Proofreading, Illustration, Content Writing, Image Processing
+- url: https://www.freelancer.com/projects/academic-writing/Chemistry-Educational-Content-Creation
+- I’m developing a set of chemistry learning materials and need a writer-creator who can deliver clear
 
 ## F5260 Recruitment Associate for Insurance Hiring
 - found: 2026-12-13 19:32 | INR 12500.0-37500.0 fixed | bids: 1
@@ -4710,111 +4788,3 @@ updated: 2026-12-13 19:32 Istanbul
 - skills: SEO, Social Networking, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/lead-generation/Digital-Marketing-Lead-Gen-Partnership
 - Overview: I am a Software Developer with 6 years of experience specializing in Python, Django/Flask
-
-## F4475 Short Verse Narration
-- found: 2026-12-10 19:31 | GBP 20.0-250.0 fixed | bids: 8
-- skills: Voice Talent, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Short-Verse-Narration
-- Female reader with a nice, calm voice needed for a short, one-off personal project. £50 flat fee, bu
-
-## F4474 Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy. -- 2
-- found: 2026-12-10 19:31 | USD 10.0-45.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, Geolocation, Compliance, Customer Service
-- url: https://www.freelancer.com/projects/photography/Azienda-Sanitaria-Territoriale-Macerata-40860113
-- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
-
-## F4473 US TikTok Shop Marketing
-- found: 2026-12-10 19:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Internet Marketing, Sales, Marketing, Advertising, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/TikTok-Shop-Marketing
-- We are a US-based LLC looking for an experienced TikTok Shop seller or marketing partner currently b
-
-## F4472 Enrolling primary maths pupils for my tuition
-- found: 2026-12-10 19:31 | GBP 750.0-1500.0 fixed | bids: 32
-- skills: Advertising, Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing
-- url: https://www.freelancer.com/projects/advertising/Enrolling-primary-maths-pupils-for
-- I need to fill 35 places for my online maths tuition for primary school pupils. My main audience is 
-
-## F4471 Site Plan Infrastructure Review
-- found: 2026-12-10 19:31 | USD 10.0-30.0 fixed | bids: 22
-- skills: Project Management, Civil Engineering, Geotechnical Engineering, Environmental Engineering, Urban Planning, Construction Management
-- url: https://www.freelancer.com/projects/civil-engineering/Site-Plan-Infrastructure-Review
-- I need an existing site plan reviewed with a focus on drainage, site access, and utility connections
-
-## F4470 Write Beginner Lecture Notes
-- found: 2026-12-10 19:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/content-writing/Write-Beginner-Lecture-Notes
-- I need clear, beginner-friendly lecture note content that explains the chosen material in simple, ea
-
-## F4469 Enrolling primary maths pupils for my tuition -- 2
-- found: 2026-12-10 19:31 | GBP 1500.0-3000.0 fixed | bids: 19
-- skills: Advertising, Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing
-- url: https://www.freelancer.com/projects/advertising/Enrolling-primary-maths-pupils-for-40860163
-- I need to fill 35 places for my online maths tuition for primary school pupils. My main audience is 
-
-## F4468 STAR Organize Office Projects and Deadlines
-- found: 2026-12-10 19:31 | USD 2.0-40.0 hourly | bids: 46
-- skills: Project Management, Project Scheduling, Time Management, Documentation, Training Development, Agile Project Management
-- url: https://www.freelancer.com/projects/project-management/Organize-Office-Projects-Deadlines
-- I need an entry-level project manager to bring structure to our general business and office projects
-
-## F4467 STAR Enter Product Data From Files
-- found: 2026-12-10 19:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/copy-typing/Enter-Product-Data-From-Files
-- I need product or inventory details entered accurately from PDF or Word files into a structured form
-
-## F4466 STAR Sales Data Insights Report
-- found: 2026-12-10 19:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Data Processing, Excel, Report Writing, Business Analysis, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Sales-Data-Insights-Report
-- I need my sales or customer data, currently stored in Excel or CSV files, analyzed and turned into a
-
-## F4465 STAR Create Word Survey Registration Document
-- found: 2026-12-10 19:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Entry, Excel, Report Writing, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Create-Word-Survey-Registration-Document
-- I need a Microsoft Word document created from an Excel or CSV file containing survey or registration
-
-## F4464 Stormwater Filter Hydraulic Design and Modeling
-- found: 2026-12-10 19:31 | USD 10.0-250.0 fixed | bids: 6
-- skills: Engineering, Solidworks, Mechanical Engineering, Finite Element Analysis, AutoCAD, Thermal Analysis
-- url: https://www.freelancer.com/projects/computational-fluid-dynamics/Stormwater-Filter-Hydraulic-Design
-- Hydraulic Engineering & Water Resources Modeling | Stormwater Management, CFD, SWMM & FEA Performed
-
-## F4463 STAR Excel Workbook Setup for Resource Management
-- found: 2026-12-10 19:31 | USD 30.0-250.0 fixed | bids: 76
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-management/Excel-Workbook-Setup-for-Resource
-- I need an organized Excel workbook it is called Wyoming Service and Supply Plan for Cody, Casper, an
-
-## F4462 Rank My Website Keyword on Google
-- found: 2026-12-10 19:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-website-optimizer/Rank-Website-Keyword-Google
-- I wants to rank a keyword on google for my current website. I am looking someone who can rank my k
-
-## F4461 STAR Secure Booking Website With Full Ownership
-- found: 2026-12-10 19:31 | INR 12500.0-37500.0 fixed | bids: 52
-- skills: Website Design, Graphic Design, SEO, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-development/Secure-Booking-Website-With-Full
-- I need a new, secure website to replace our previous site, which faced security issues and where we 
-
-## F4460 Convert Existing T-Shirt Design into High-Quality, Print-Ready Vector Artwork
-- found: 2026-12-10 19:31 | USD 10.0-30.0 fixed | bids: 84
-- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Adobe Illustrator
-- url: https://www.freelancer.com/projects/vector-design/Convert-Existing-Shirt-Design-into
-- I am looking for an experienced graphic designer who specializes in vector artwork and apparel print
-
-## F4459 Steel Fabrication FEA and Eurocode Verification
-- found: 2026-12-10 19:31 | USD 10.0-500.0 fixed | bids: 11
-- skills: Python, Solidworks, Mechanical Engineering, Structural Engineering, Finite Element Analysis, AutoCAD
-- url: https://www.freelancer.com/projects/structural-engineering/Steel-Fabrication-FEA-Eurocode
-- Structural FEA & Steel Fabrication Engineering | Abaqus, Eurocode 3 & Python Simulation Performed a
-
-## F4458 HOT STAR KNX Villa Automation Design
-- found: 2026-12-10 19:31 | USD 10.0-1200.0 fixed | bids: 5
-- skills: CAD/CAM, Building Architecture, Electrical Engineering, PCB Layout, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/autocad/KNX-Villa-Automation-Design
-- KNX Smart Home Automation | Building Automation, ELV Systems & Electrical Integration Design Develo
