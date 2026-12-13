@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 01:31 Istanbul
+updated: 2026-12-14 02:31 Istanbul
+
+## F5339 Write a 150-Page Document -- 2
+- found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Article Writing
+- url: https://www.freelancer.com/projects/writing/Write-Page-Document-40864957
+- I need a complete 150-page document written. The topic, intended audience, source materials, and pre
+
+## F5338 Colorful Dreamy Album Cover
+- found: 2026-12-14 02:31 | GBP 20.0-250.0 fixed | bids: 87
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/album-design/Colorful-Dreamy-Album-Cover
+- I need an original album cover for my upcoming release with a colorful, artistic visual style that f
+
+## F5337 Answer Mechanics Lien Complaint
+- found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Legal Research, Property Law, Construction, Legal Consultation
+- url: https://www.freelancer.com/projects/property-law/Answer-Mechanics-Lien-Complaint
+- I need an experienced legal professional to file an answer to a mechanics lien complaint on my behal
+
+## F5336 Digitize Saami Ancient Site Maps
+- found: 2026-12-14 02:31 | USD 50.0-70.0 fixed | bids: 27
+- skills: Data Entry, Geospatial, Data Extraction, Data Visualization, Data Management
+- url: https://www.freelancer.com/projects/geospatial/Digitize-Saami-Ancient-Site-Maps
+- I need to digitize approximately 200–300 ancient Saami sites from a map published in a PDF research 
+
+## F5335 Yiwu Sourcing and Export Support
+- found: 2026-12-14 02:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Product Sourcing, Supplier Sourcing, Logistics, Inventory Management, Market Research, Product Management
+- url: https://www.freelancer.com/projects/sourcing/Yiwu-Sourcing-Export-Support
+- You must Live in Yiwu China and know your area in Yiwu to bid on this project. I need end-to-end pro
+
+## F5334 Restore Starlink Roaming Performance
+- found: 2026-12-14 02:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Web Security, Computer Security, Troubleshooting, Technical Support, Network Administration, Internet Security
+- url: https://www.freelancer.com/projects/technical-support/Restore-Starlink-Roaming-Performance
+- I am looking for an experienced Starlink technician or networking specialist to help resolve a roami
+
+## F5333 Israeli Market PPC & SEO Growth Specialist -
+- found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/ppc-marketing/Israeli-Market-PPC-SEO-Growth
+- PPC & SEO Marketing Manager – Israeli Market (Hebrew Language) Project Overview We are looking for
 
 ## F5332 Teach Street Hypnosis on Zoom
 - found: 2026-12-14 01:31 | USD 8.0-15.0 hourly | bids: 2
@@ -4656,93 +4698,3 @@ updated: 2026-12-14 01:31 Istanbul
 - skills: Copywriting, Proofreading, Editing, Ghostwriting, Screenwriting, Creative Writing
 - url: https://www.freelancer.com/projects/script-writing/Creative-Stories-That-Entertain
 - I need engaging creative writing designed to entertain readers. The work may involve stories or scri
-
-## F4556 Prediction Market SMS Email Traffic
-- found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Internet Marketing, Link Building, Email Marketing, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Prediction-Market-SMS-Email-Traffic
-- I need targeted SMS and email traffic for my prediction market platform, with the main goal of drivi
-
-## F4555 Nursery Ventilation System Design
-- found: 2026-12-11 01:31 | GBP 250.0-750.0 fixed | bids: 45
-- skills: CAD/CAM, Building Architecture, Mechanical Engineering, AutoCAD, Building Design, Heating Systems
-- url: https://www.freelancer.com/projects/hvac/Nursery-Ventilation-System-Design
-- We’re building Day kids Nursery at Sutton-UK. It’s a single-storey building of approximately 350 m² 
-
-## F4554 Format 34-Page InDesign Document
-- found: 2026-12-11 01:31 | USD 30.0-250.0 fixed | bids: 118
-- skills: Graphic Design, Typography, PDF, Adobe InDesign, Brochure Design, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/print-design/Format-Page-InDesign-Document
-- I need a new 34-page Adobe InDesign document created from an existing design, then populated with th
-
-## F4553 Family Portraits at Home
-- found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Photography, Photo Editing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Family-Portraits-Home
-- I'm looking for a photographer to capture posed group portraits of my large family at our home. Re
-
-## F4552 Onsite IT Support (EUC) and Network Engineers, Sebes and Cugir, Romania, 1 year
-- found: 2026-12-11 01:31 | USD 8.0-15.0 hourly | bids: 1
-- skills: Windows Desktop, Cisco, Technical Support, Desktop Support, Network Administration, Network Engineering
-- url: https://www.freelancer.com/projects/network-engineer/Onsite-Support-EUC-Network-Engineers
-- We're hiring 3 onsite engineers in Alba county, Romania, for a 1-year full-time engagement starting 
-
-## F4551 Travel Deal Email Campaigns
-- found: 2026-12-11 01:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: Copywriting, Internet Marketing, Marketing, Bulk Marketing, Advertising, Email Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Travel-Deal-Email-Campaigns
-- I need engaging travel marketing emails designed to promote our travel deals and packages. The campa
-
-## F4550 Grow Dental Software Subscriptions
-- found: 2026-12-11 01:31 | GBP 2.0-5.0 hourly | bids: 5
-- skills: Internet Marketing, Sales, Marketing, Leads, Digital Marketing, Account Management
-- url: https://www.freelancer.com/projects/b2b-marketing/Grow-Dental-Software-Subscriptions
-- I need support growing a B2B subscription software business serving independent dental offices. This
-
-## F4549 Virginia PE Utility Plan Review
-- found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Project Management, CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Geotechnical Engineering
-- url: https://www.freelancer.com/projects/environmental-engineering/Virginia-Utility-Plan-Review
-- I need a Virginia-licensed PE civil engineer to review and stamp the prepared utility and stormwater
-
-## F4548 Write Beginner Lecture Notes
-- found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/educational-research/Write-Beginner-Lecture-Notes-40860580
-- I need clear, well-structured lecture note content suitable for beginners. The material should expla
-
-## F4547 Accurate Printed Document Retyping
-- found: 2026-12-11 01:31 | USD 15.0-25.0 hourly | bids: 18
-- skills: Proofreading, PDF, Copy Typing
-- url: https://www.freelancer.com/projects/proofreading/Accurate-Printed-Document-Retyping
-- I need printed documents retyped accurately and delivered as Microsoft Word documents. Please keep t
-
-## F4546 Social Media Content Writers Needed
-- found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Article Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Writers-Needed
-- I need entry-level content writers to create engaging social media posts and captions designed to dr
-
-## F4545 Targeted Sydney Lead List
-- found: 2026-12-11 01:31 | AUD 2.0-8.0 hourly | bids: 10
-- skills: Sales, Leads, Web Search, Email Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/lead-generation/Targeted-Sydney-Lead-List
-- I need a targeted prospecting list for several nearby suburbs in a specific Sydney, NSW area. I need
-
-## F4544 Retype 10-Page Document in Google Docs
-- found: 2026-12-11 01:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Data Entry, Proofreading, Transcription, Virtual Assistant, Content Writing, Typing
-- url: https://www.freelancer.com/projects/data-entry/Retype-Page-Document-Google-Docs
-- I need my 10-page company document retyped from a scanned PDF or image into a Google Docs document. 
-
-## F4543 STAR QA Testing for SaaS Launch
-- found: 2026-12-11 01:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Testing / QA, Test Automation, Website Testing
-- url: https://www.freelancer.com/projects/test-automation/Testing-for-SaaS-Launch
-- Website & SaaS Platform QA Tester Needed – Comprehensive Testing Before Launch Project Overview We
-
-## F4542 Create 20 Mailcheck Seed Accounts
-- found: 2026-12-11 01:31 | EUR 35.0-40.0 fixed | bids: 9
-- skills: Data Entry, Email Handling, Data Extraction, Account Management, Administrative Support
-- url: https://www.freelancer.com/projects/email-handling/Create-Mailcheck-Seed-Accounts
-- We need 20 new free email accounts. They will work as seed mailboxes in Mailcheck, our inbox placeme
