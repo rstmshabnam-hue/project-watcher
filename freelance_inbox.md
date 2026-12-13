@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 06:31 Istanbul
+updated: 2026-12-13 07:31 Istanbul
+
+## F5116 STAR Global Professional Networking Platform
+- found: 2026-12-13 07:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Cloud Computing, User Interface / IA, Web Development, Backend Development, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/web-development/Global-Professional-Networking-Platform
+- I want to create a scalable networking platform that can connect more than 91 million professionals 
+
+## F5115 Construction Progress Invoice Creation
+- found: 2026-12-13 07:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Project Management, Accounting, Financial Analysis, Financial Consulting, Billing, Construction
+- url: https://www.freelancer.com/projects/accounting/Construction-Progress-Invoice-Creation
+- I need help creating clear, accurate invoices for completed construction work. Each invoice should b
+
+## F5114 Create 20 Hyperpop MIDI Loops
+- found: 2026-12-13 07:31 | AUD 30.0-250.0 fixed | bids: 4
+- skills: Audio Services, Music, Audio Production, MIDI, Music Production
+- url: https://www.freelancer.com/projects/music-production/Create-Hyperpop-MIDI-Loops
+- I need 20 unique 4-8 bar MIDI clips to be used in music production. I will provide some hyperpop/bot
+
+## F5113 Set Up My Etsy POD Shop
+- found: 2026-12-13 07:31 | AUD 15.0-25.0 hourly | bids: 73
+- skills: Graphic Design, Copywriting, SEO, Product Descriptions, eBay, Product Design
+- url: https://www.freelancer.com/projects/etsy/Set-Etsy-POD-Shop
+- I need help setting up a new Etsy shop for print-on-demand products. The work should include creati
+
+## F5112 Host Me on Your Business Podcast
+- found: 2026-12-13 07:31 | INR 1250.0-2500.0 hourly | bids: 0
+- skills: Public Relations, Brand Management, Podcasting, Content Creation
+- url: https://www.freelancer.com/projects/podcast/Host-Your-Business-Podcast
+- I would like to appear as a guest on an established business-focused podcast where the host is comfo
+
+## F5111 Bright and Airy Wedding Photo Editing
+- found: 2026-12-13 07:31 | INR 1250.0-2500.0 hourly | bids: 7
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Bright-Airy-Wedding-Photo-Editing
+- I need selected wedding photos professionally edited in a bright, airy and soft style. The final ima
+
+## F5110 Cisco ASA HA and DMZ Setup
+- found: 2026-12-13 07:31 | CAD 30.0-250.0 fixed | bids: 32
+- skills: System Admin, Linux, Cisco, Network Administration, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/network-security/Cisco-ASA-DMZ-Setup
+- I need to configure Cisco ASA 5512 I need a new DMZ security zone created for web servers and two e
+
+## F5109 Finance Podcast Interview Spotlight -- 2
+- found: 2026-12-13 07:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Public Relations, Content Marketing, Brand Management, Podcasting
+- url: https://www.freelancer.com/projects/public-relations/Finance-Podcast-Interview-Spotlight
+- I would like to appear as a guest on an established business-focused podcast where the host is comfo
 
 ## F5108 Playful Custom Cat Holiday Card
 - found: 2026-12-13 06:31 | USD 30.0-250.0 fixed | bids: 81
@@ -4848,51 +4896,3 @@ updated: 2026-12-13 06:31 Istanbul
 - skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
 - url: https://www.freelancer.com/projects/image-processing/Photo-Realistic-Image-Insertion
 - I need a realistic addition of a specific person into a photo. Requirements: - Insert a specific p
-
-## F4300 Fix AWS SES and Corporate Blocking
-- found: 2026-12-10 07:01 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Linux, Web Security, DNS, Amazon Web Services, Web Hosting, Web Development
-- url: https://www.freelancer.com/projects/network-security/Fix-AWS-SES-Corporate-Blocking
-- I need both website email delivery and corporate network access issues resolved for a new website. 
-
-## F4299 Christmas Card Photo Enhancement
-- found: 2026-12-10 07:01 | USD 30.0-250.0 fixed | bids: 107
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/digital-art/Christmas-Card-Photo-Enhancement-40859177
-- I need assistance to improve the quality of my Christmas picture for a card. Requirements: - Make 
-
-## F4298 Crypto Token/Smart Contract Development
-- found: 2026-12-10 07:01 | INR 5000000.0-? fixed | bids: 15
-- skills: Cryptography, Blockchain, Ethereum, Web Development, Solidity, Smart Contracts
-- url: https://www.freelancer.com/projects/blockchain/Crypto-Token-Smart-Contract-Development
-- I need a skilled crypto developer to create a token or smart contract. The project is intended for a
-
-## F4297 Systematic Review Manuscript Enhancement
-- found: 2026-12-10 07:01 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Research, Proofreading, Editing, Research Writing, Article Rewriting, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Systematic-Review-Manuscript-Enhancement
-- I need a systematic review manuscript improved. Key Areas: - Review Method: Strengthen and refine 
-
-## F4296 Explain Bulleted Lists for Business
-- found: 2026-12-10 07:01 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/business-writing/Explain-Bulleted-Lists-for-Business
-- I need a clear, easy-to-understand explanation of what bulleted lists are for office or business rea
-
-## F4295 Source 10 Trucks Turkey to Kazakhstan
-- found: 2026-12-10 07:01 | USD 750.0-1500.0 fixed | bids: 0
-- skills: Logistics, Heavy Haulage, Cargo Freight, Shipping, Freight, Supply Chain
-- url: https://www.freelancer.com/projects/logistics-shipping/Source-Trucks-Turkey-Kazakhstan
-- I need to arrange 10 Standard covered trailers to transport metal equipment from Aksaray (Turkey) to
-
-## F4294 Meta & Google Ads for Flooring
-- found: 2026-12-10 07:01 | USD 250.0-750.0 fixed | bids: 38
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, Market Research, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Meta-Google-Ads-for-Flooring
-- I need ongoing Meta and Google Ads support for an Australian flooring business, starting with a 2-mo
-
-## F4293 Anatomically Inspired Tarot Card Art
-- found: 2026-12-10 07:01 | USD 30.0-250.0 fixed | bids: 45
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Concept Art
-- url: https://www.freelancer.com/projects/2d-drawing/Anatomically-Inspired-Tarot-Card-Art
-- I'm looking for an artist to create a unique set of oracle cards featuring anatomically inspired art
