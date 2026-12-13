@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 17:31 Istanbul
+updated: 2026-12-13 18:31 Istanbul
+
+## F5252 Research Collaborator Needed --- 04
+- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
+- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40864461
+- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
+
+## F5251 Professional UI/UX Portfolio Design | 6 Case Studies | Figma & Editorial Design
+- found: 2026-12-13 18:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Graphic Design, Typography, Product Design, Presentations, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/figma/Professional-Portfolio-Design-Case
+- I am an Interaction Design student seeking an experienced designer to create a premium, professional
+
+## F5250 Enhance Portrait Photo Colors
+- found: 2026-12-13 18:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Photoshop Design, Image Processing, Photo Retouching, Adobe Photoshop
+- url: https://www.freelancer.com/projects/photo-retouching/Enhance-Portrait-Photo-Colors
+- I need photos edited, specifically portraits or family photos. The work should focus on natural colo
+
+## F5249 Research Paper Editing and Proofreading
+- found: 2026-12-13 18:31 | USD 100000.0-? fixed | bids: 6
+- skills: Technical Writing, Editing, Research Writing, English Grammar, Academic Writing, Copy Editing
+- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Editing-Proofreading-40864525
+- I need a professional freelancer to edit and proofread a research paper. The work should include: 
+
+## F5248 Improve Website SEO and Rankings
+- found: 2026-12-13 18:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Improve-Website-SEO-Rankings-40864526
+- I need help improving my website’s SEO to achieve stronger search engine rankings and increase organ
+
+## F5247 Healthcare Medication App Pitch Deck
+- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: Graphic Design, Powerpoint, Market Research
+- url: https://www.freelancer.com/projects/market-research/Healthcare-Medication-App-Pitch-Deck
+- I need a designer to create a polished 21-slide pitch deck for a smart medication reminder app desig
+
+## F5246 STAR FurniHub – Django E-commerce Furniture Platform
+- found: 2026-12-13 18:31 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: JavaScript, Python, CSS, Django, MySQL, HTML
+- url: https://www.freelancer.com/projects/api-developmet/FurniHub-Django-commerce-Furniture
+- I have an existing Django-based furniture e-commerce application called FurniHub. It includes custom
+
+## F5245 Penulisan Dokumen Bisnis Profesional
+- found: 2026-12-13 18:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Technical Writing, Editing, Report Writing, Business Analysis, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-analysis/Penulisan-Dokumen-Bisnis-Profesional
+- Saya membutuhkan bantuan untuk menulis dokumen bisnis atau laporan yang profesional, jelas, dan ters
+
+## F5244 STAR Research 5,000 US Accounting Firms
+- found: 2026-12-13 18:31 | USD 50.0-100.0 fixed | bids: 16
+- skills: Data Entry, Excel, Leads, Web Search, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/data-collection/Research-Accounting-Firms
+- I need a verified B2B lead list of 5,000 mid-size accounting firms located in the United States. Eac
+
+## F5243 STAR Interactive Excel Sales Dashboard
+- found: 2026-12-13 18:31 | USD 250.0-750.0 fixed | bids: 58
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Business Intelligence, Data Visualization
+- url: https://www.freelancer.com/projects/business-intelligence/Interactive-Excel-Sales-Dashboard
+- I need an interactive Excel sales dashboard built from a single Excel sales file. The dashboard shou
+
+## F5242 STAR Need Help Fixing Payment Gateway Integration Issues + Basic CRO & SEO for E-commerce Website
+- found: 2026-12-13 18:31 | USD 30.0-250.0 fixed | bids: 193
+- skills: SEO, eCommerce, HTML, Shopify Templates, Shopify, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/web-development/Need-Help-Fixing-Payment-Gateway
+- Hi, everyone. I'm looking for freelancer who can help me with a few issues and improvements on my we
+
+## F5241 Photo Enhancement with Signature Integration
+- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: Graphic Design, Photoshop, Photoshop Design, Image Consultation, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photo-Enhancement-with-Signature
+- I need a photo edited to include a signature and date. Requirements: - Add signature and date to bo
+
+## F5240 Redeem 50 Muse.ai Codes
+- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Data Processing, Project Management, Data Entry, Customer Support, Virtual Assistant, Customer Service
+- url: https://www.freelancer.com/projects/account-management/Redeem-Muse-Codes
+- Hi I need 50B muse ai token. The website: muse.ai Your job is to use my code and redeem it to you
+
+## F5239 Co-Founder for AI Development Agency
+- found: 2026-12-13 18:31 | USD 15.0-25.0 hourly | bids: 15
+- skills: Project Management, Sales, Entrepreneurship, Business Strategy, Startup Consulting, Business Development
+- url: https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency
+- I’m an AI software engineer with 8 years of experience, bringing strong technical and AI engineering
+
+## F5238 Tier-1 Finance & AI Link Building
+- found: 2026-12-13 18:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Link Building, Finance, Startups, Search Engine Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Tier-Finance-Link-Building
+- Tier-1 (US/UK/CA/AU) White-Hat Backlinks & Guest Posts for Finance & AI Site (finylo.com) I am looki
+
+## F5237 STAR Complete Hospital Management System Setup
+- found: 2026-12-13 18:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Software Testing, Debugging, PostgreSQL, Software Development, Full Stack Development, Database Management
+- url: https://www.freelancer.com/projects/full-stack-development/Complete-Hospital-Management-System
+- Hiring: Full-Stack Developer for Hospital Management Software (HMS) We are looking for an experienc
 
 ## F5236 Create Engaging Written Content
 - found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 40
@@ -4758,99 +4854,3 @@ updated: 2026-12-13 17:31 Istanbul
 - skills: Sales, Marketing, CRM, Market Research, Email Marketing, Content Writing
 - url: https://www.freelancer.com/projects/sales/Lead-Generation-Assistant-for
 - I need a highly motivated, fluent English-speaking marketing and sales assistant to support various 
-
-## F4443 International Sales Closer Needed
-- found: 2026-12-10 17:31 | USD 150.0-200.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Marketing, Leads, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/business-development/International-Sales-Closer-Needed
-- International Sales Closer We are looking for a skilled and results-oriented Sales Closer who can h
-
-## F4442 Enhance eBay Product Listing Photos
-- found: 2026-12-10 17:31 | GBP 2.0-5.0 hourly | bids: 54
-- skills: Graphic Design, Photoshop, Photo Editing, eBay, Content Writing, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Enhance-eBay-Product-Listing-Photos
-- I need existing product photos prepared for eBay listings featuring electronics and household items.
-
-## F4441 Handwritten Documents to Word Conversion
-- found: 2026-12-10 17:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Documents-Word-Conversion
-- I need handwritten English documents converted into editable Microsoft Word files. The source materi
-
-## F4440 STAR Windows Proxy Privacy App Development
-- found: 2026-12-10 17:31 | USD 10.0-30.0 fixed | bids: 33
-- skills: C# Programming, Software Architecture, Software Testing, Windows API, Software Development, Internet Security
-- url: https://www.freelancer.com/projects/software-development/Windows-Proxy-Privacy-App-Development
-- Develop a standalone Windows application with the following essential features: 1. **Proxy Configur
-
-## F4439 Drive Digital Marketing Client Growth
-- found: 2026-12-10 17:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/lead-generation/Drive-Digital-Marketing-Client-Growth
-- I need support building a consistent pipeline of qualified clients for our digital marketing service
-
-## F4438 Convert Handwritten Documents to Word
-- found: 2026-12-10 17:31 | USD 2.0-8.0 hourly | bids: 14
-- skills: Proofreading, PDF, Word, Copy Typing, Content Writing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Documents-Word-40859998
-- I need handwritten English documents transcribed into editable Microsoft Word files. The work must b
-
-## F4437 Business Photo Retouching and Branding
-- found: 2026-12-10 17:31 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Graphic Design, Photoshop, Marketing, Branding, Photo Editing, Photoshop Design
-- url: https://www.freelancer.com/projects/branding/Business-Photo-Retouching-Branding
-- I need photos edited for professional business or marketing materials. Please retouch and refine the
-
-## F4436 Virtual Assistant — E-Commerce Product Listings (Rob.XXX / Win Driven)
-- found: 2026-12-10 17:31 | USD 4.0-8.0 hourly | bids: 40
-- skills: Data Entry, Virtual Assistant, eCommerce, Product Descriptions, Photo Editing
-- url: https://www.freelancer.com/projects/photo-editing/Virtual-Assistant-Commerce-Product
-- HOURLY POSITION — $4–$8 USD per hour, ongoing part-time work. This is NOT a fixed-price project. We
-
-## F4435 Help Appeal X Account Suspension
-- found: 2026-12-10 17:31 | SGD 30.0-250.0 fixed | bids: 9
-- skills: Editing, Compliance, Legal Writing, Digital Marketing, Account Management, Digital Strategy
-- url: https://www.freelancer.com/projects/compliance/Help-Appeal-Account-Suspension
-- My X account has been suspended for a month under Safety, abuse, or hateful conduct, and my previous
-
-## F4434 Drive Students to My Tech Tutoring -- 2
-- found: 2026-12-10 17:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Internet Marketing, SEO, Marketing, Education & Tutoring, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Drive-Students-Tech-Tutoring
-- I am looking for a motivated and results-driven digital marketer, affiliate marketer or lead generat
-
-## F4433 Entry level content writer and blog writers needed
-- found: 2026-12-10 17:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40860002
-- I need entry-level content and blog writers to create Professional thought-leadership articles focus
-
-## F4432 STAR Categorize Credit Card Expenses
-- found: 2026-12-10 17:31 | USD 10.0-30.0 fixed | bids: 73
-- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Tax Preparation
-- url: https://www.freelancer.com/projects/financial-analysis/Categorize-Credit-Card-Expenses
-- I need my credit card statements reviewed and each expense categorized for tax purposes using basic 
-
-## F4431 STAR Windows Proxy Privacy App Development -- 2
-- found: 2026-12-10 17:31 | USD 10.0-30.0 fixed | bids: 21
-- skills: C# Programming, Software Architecture, Software Testing, Windows API, Software Development, Internet Security
-- url: https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-Privacy-App-Development
-- Develop a standalone Windows application with the following essential features: Important clarifica
-
-## F4430 STAR Contact Data Entry to Spreadsheet
-- found: 2026-12-10 17:31 | USD 250.0-750.0 fixed | bids: 69
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/google-sheets/Contact-Data-Entry-Spreadsheet-40859972
-- I need customer or contact details extracted from PDF files or spreadsheets and entered accurately i
-
-## F4429 Revit BIM Highway Bridge Modeling
-- found: 2026-12-10 17:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Civil Engineering, Structural Engineering, Engineering Drawing, Autodesk Revit, Building Information Modeling
-- url: https://www.freelancer.com/projects/civil-engineering/Revit-BIM-Highway-Bridge-Modeling
-- I need an experienced Autodesk Revit user to complete a university-level BIM modeling project for a 
-
-## F4428 Business Development Manager (BDM) – International Client Acquisition | 20% Commission
-- found: 2026-12-10 17:31 | INR 37500.0-75000.0 fixed | bids: 3
-- skills: Internet Marketing, Research, Sales, Marketing, Software Sales, Account Management
-- url: https://www.freelancer.com/projects/lead-generation/Business-Development-Manager-BDM
-- We are looking for an experienced and result-oriented Business Development Manager (BDM) to help us 
