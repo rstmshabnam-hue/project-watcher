@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 16:31 Istanbul
+updated: 2026-12-13 17:31 Istanbul
+
+## F5236 Create Engaging Written Content
+- found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 40
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Create-Engaging-Written-Content
+- I need new written content created, such as articles or social posts. The content should be clear, e
+
+## F5235 Music Academy Legal Policies Drafting
+- found: 2026-12-13 17:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/Music-Academy-Legal-Policies-Drafting
+- I need clear, professionally drafted Privacy Policy and Terms & Conditions for my online music acade
+
+## F5234 Register a Company in Calgary, Canada
+- found: 2026-12-13 17:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Project Management, Accounting, Legal Research, Compliance, Tax Compliance, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Register-Company-Calgary-Canada
+- I need assistance registering a Calgary branch of my existing Nigerian company. The branch will have
+
+## F5233 Design and Send Promotional Emails
+- found: 2026-12-13 17:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Website Design, Graphic Design, Email Marketing, Mailchimp, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/email-campaign/Design-Send-Promotional-Emails
+- I need support creating and sending bulk promotional emails for physical products. The work include
+
+## F5232 Manage My Global Stock Portfolio
+- found: 2026-12-13 17:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Financial Research, Finance, Research Writing, Business Analysis, Risk Management, Financial Analysis
+- url: https://www.freelancer.com/projects/investment-management/Manage-Global-Stock-Portfolio
+- I need support managing my investments with a medium-risk approach that balances protecting my capit
+
+## F5231 Ink and Color 10 Comic Pages
+- found: 2026-12-13 17:31 | GBP 20.0-250.0 fixed | bids: 46
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Comics
+- url: https://www.freelancer.com/projects/character-design/Ink-Color-Comic-Pages
+- Dark Matters — Inking & Color Brief Project: Dark Matters (creator-owned Cold War occult espionage &
+
+## F5230 Social Media Account Removal Support
+- found: 2026-12-13 17:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Internet Marketing, Twitter, Facebook Marketing, Customer Support, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Account-Removal-Support
+- Project Description I am looking for an experienced social media specialist to assist with the perm
+
+## F5229 Secure Grants for Aviation Apprenticeships
+- found: 2026-12-13 17:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Project Management, Research, Grant Writing, Aerospace Engineering, Proposal Writing, Compliance
+- url: https://www.freelancer.com/projects/grant-writing/Secure-Grants-for-Aviation
+- I have developed a plan for an apprenticeship program that prepares young people entering their firs
+
+## F5228 HOT STAR Kelola Data Pelanggan dan Pesanan -- 2
+- found: 2026-12-13 17:31 | USD 15.0-25.0 hourly | bids: 5
+- skills: Data Entry, Excel, Virtual Assistant, Microsoft Office, Data Analysis, Administrative Support
+- url: https://www.freelancer.com/projects/microsoft-office/Kelola-Data-Pelanggan-dan-Pesanan
+- Saya membutuhkan bantuan virtual assistant untuk menangani tugas administrasi harian, khususnya meng
+
+## F5227 STAR Admin Media Sosial dan Data
+- found: 2026-12-13 17:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Data Processing, Data Entry, Excel, Word, Typing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Admin-Media-Sosial-dan-Data-40864391
+- Saya membutuhkan bantuan administrasi untuk mengelola Instagram dan TikTok sekaligus menangani peker
+
+## F5226 B2B Google Ads Marketing Campaign -- 2
+- found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Marketing-Campaign
+- I need a well-planned marketing campaign focused on generating more customers and sales from busines
+
+## F5225 Lead-Discovery Crawler to Find People Wanting to Import from China
+- found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Web Scraping, Data Mining, Web Crawling, Data Analysis, Lead Generation, Data Annotation
+- url: https://www.freelancer.com/projects/web-scraping/Lead-Discovery-Crawler-Find-People
+- Title: Build an AI Lead-Discovery Crawler to Find People Wanting to Import from China (Fixed Price, 
+
+## F5224 STAR Enhance 1688 Automation System -- 2
+- found: 2026-12-13 17:31 | USD 30.0-250.0 fixed | bids: 141
+- skills: Python, NoSQL Couch & Mongo, Node.js, PostgreSQL, Redis, Spark
+- url: https://www.freelancer.com/projects/typescript/Enhance-Automation-System-40864387
+- Independent project to develop the "1688 Automation" system. Modifications to an existing project a
 
 ## F5223 SEO Services With 150 Monthly Backlinks
 - found: 2026-12-13 16:31 | USD 10.0-30.0 fixed | bids: 42
@@ -4776,81 +4854,3 @@ updated: 2026-12-13 16:31 Istanbul
 - skills: Internet Marketing, Research, Sales, Marketing, Software Sales, Account Management
 - url: https://www.freelancer.com/projects/lead-generation/Business-Development-Manager-BDM
 - We are looking for an experienced and result-oriented Business Development Manager (BDM) to help us 
-
-## F4427 Desarrollo de Webs con Claude en máximo 24 horas de entrega cada proyecto y 24 horas para correcciones
-- found: 2026-12-10 16:31 | EUR 30.0-250.0 fixed | bids: 122
-- skills: CSS, Web Development, Lead Generation, Content Management System (CMS), Web Design, Claude Code
-- url: https://www.freelancer.com/projects/web-development/Desarrollo-Webs-con-Claude-ximo
-- Busco un desarrollador con experiencia en Claude para crear páginas web de alta calidad, siguiendo c
-
-## F4426 Facebook & Instagram Lead Generation
-- found: 2026-12-10 16:31 | USD 250.0-750.0 fixed | bids: 59
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/advertising/Facebook-Instagram-Lead-Generation-40859886
-- I need help improving my online marketing to generate more sales or enquiries through Facebook and I
-
-## F4425 Monthly Authority Backlink Building
-- found: 2026-12-10 16:31 | INR 1500.0-12500.0 fixed | bids: 35
-- skills: Internet Marketing, Link Building, Marketing, Digital Marketing, Content Marketing, Content Creation
-- url: https://www.freelancer.com/projects/digital-marketing/Monthly-Authority-Backlink-Building
-- I need ongoing monthly backlink building to strengthen trust and authority for my online business se
-
-## F4424 STAR Not-for-Profit Website Setup
-- found: 2026-12-10 16:31 | EUR 750.0-1500.0 fixed | bids: 318
-- skills: Website Design, Graphic Design, HTML, Website Management, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/web-development/Not-for-Profit-Website-Setup
-- I'm seeking an experienced web developer to create a not-for-profit website. The primary purpose of 
-
-## F4423 Tension regulation 12V LED Circuit Design
-- found: 2026-12-10 16:31 | EUR 250.0-750.0 fixed | bids: 45
-- skills: Electronics, Electrical Engineering, Circuit Design, Embedded Systems, Analog Electronics
-- url: https://www.freelancer.com/projects/embedded-systems/Tension-regulation-LED-Circuit-Design
-- Hi all, I have a power supply of 12V DC I need: 1. Cut down this tension to 3V (300mA) for our Mic
-
-## F4422 Nursing Communication Textbook Writing
-- found: 2026-12-10 16:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Nursing-Communication-Textbook-Writing
-- I need a clear, engaging introductory textbook on communication in nursing for first-year nursing st
-
-## F4421 Industrial Electrical Installation
-- found: 2026-12-10 16:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Project Management, Engineering, Electronics, CAD/CAM, Electrical Engineering, Industrial Engineering
-- url: https://www.freelancer.com/projects/installation/Industrial-Electrical-Installation-40859943
-- I need an experienced electrical engineer for site execution work at an industrial site. The job pri
-
-## F4420 TikTok and X Copywriting
-- found: 2026-12-10 16:31 | USD 8.0-15.0 hourly | bids: 10
-- skills: Copywriting, Article Writing, Article Rewriting, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/article-rewriting/TikTok-Copywriting
-- I need engaging social media copy written specifically for TikTok and X. The content should be tailo
-
-## F4419 SDR Bistatic Radar for Bird Tracking
-- found: 2026-12-10 16:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Wireless, Electronics, Microcontroller, Electrical Engineering, Software Development, Antenna Design
-- url: https://www.freelancer.com/projects/signal-processing/SDR-Bistatic-Radar-for-Bird
-- I need a bistatic radar system built using SDR to track both birds and aircraft, with a focus on det
-
-## F4418 Commission-Based Business Development Partner for a Web & Systems Studio (15% per closed project)
-- found: 2026-12-10 16:31 | CAD 10.0-30.0 fixed | bids: 1
-- skills: Sales, Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/business-development/Commission-Based-Business-Development-40859922
-- Zozuma Studio builds fixed-price business systems for small businesses. We are engaging 2–3 independ
-
-## F4417 Business Development Partner - 20% commission
-- found: 2026-12-10 16:31 | INR 37500.0-75000.0 fixed | bids: 3
-- skills: .NET, C# Programming, Software Architecture, Account Management, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-commission-40859936
-- I run a proven software engineering team delivering custom software, complex web applications, mobil
-
-## F4416 STAR Python Telegram Multi-Account Automation Tool
-- found: 2026-12-10 16:31 | USD 10.0-30.0 fixed | bids: 59
-- skills: Python, Linux, Software Architecture, VPS, Software Development, Ubuntu
-- url: https://www.freelancer.com/projects/automation/Python-Telegram-Multi-Account-Automation
-- Project Title: Python Telegram Account & Session Automation System ​Project Description: Hi, I am l
-
-## F4415 STAR Pabbly Automation for EdTech Funnel
-- found: 2026-12-10 16:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Sales, Email Marketing, Lead Generation, Automation, Payment Processing, Workflow Automation
-- url: https://www.freelancer.com/projects/email-marketing/Pabbly-Automation-for-EdTech-Funnel
-- Project title (use on both sites) Pabbly Connect Automation Expert – WhatsApp + Email Funnel for EdT
