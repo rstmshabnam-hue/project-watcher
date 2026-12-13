@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 22:31 Istanbul
+updated: 2026-12-13 23:32 Istanbul
+
+## F5312 Oracle Linux Python Sunucu Kurulumu
+- found: 2026-12-13 23:32 | USD 10.0-30.0 fixed | bids: 28
+- skills: Python, Linux, Cloud Computing, Software Architecture, Oracle, MySQL
+- url: https://www.freelancer.com/projects/oracle/Oracle-Linux-Python-Sunucu-Kurulumu
+- Oracle Free Tier 12 GB sunucumda Oracle Linux kurulumu ve temel yapılandırmasını istiyorum. Sunucu, 
+
+## F5311 Simple ANSYS Fluent Simulation Urgently
+- found: 2026-12-13 23:32 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Engineering, Matlab and Mathematica, Mechanical Engineering, Finite Element Analysis, Thermal Analysis, Simulation
+- url: https://www.freelancer.com/projects/computational-fluid-dynamics/Simple-ANSYS-Fluent-Simulation-Urgently
+- I need help completing a simple ANSYS Fluent project within 1 hour and 30 minutes. The work should b
+
+## F5310 Social Media Outreach for Brand Growth
+- found: 2026-12-13 23:32 | USD 10.0-30.0 fixed | bids: 18
+- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Social-Media-Outreach-for-Brand
+- I need support with social media outreach and lead generation focused on increasing brand awareness 
+
+## F5309 Family Photo Enhancement
+- found: 2026-12-13 23:32 | USD 30.0-250.0 fixed | bids: 6
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Enhancement-40864799
+- I need a skilled photo editor to touch up a family photo. The goal is to enhance the image while mai
+
+## F5308 Anime Romance Story Outline
+- found: 2026-12-13 23:32 | INR 200.0-10000.0 hourly | bids: 6
+- skills: Illustrator, Illustration, Caricature & Cartoons, Creative Writing, Conflict Resolution, Character Design
+- url: https://www.freelancer.com/projects/anime-manga-marketing-promotion/Anime-Romance-Story-Outline
+- I need a compelling story outline with well-developed characters for an anime-inspired romance and r
+
+## F5307 Attic Weight Capacity Survey
+- found: 2026-12-13 23:32 | GBP 250.0-750.0 fixed | bids: 2
+- skills: Building Architecture, Mechanical Engineering, Civil Engineering, Structural Engineering, Building Design, Construction Engineering
+- url: https://www.freelancer.com/projects/construction-engineering/Attic-Weight-Capacity-Survey
+- I need a professional to survey my attic to ensure it can support the weight of a new hot water cyli
+
+## F5306 Retype 10 Pages Within 24 Hours
+- found: 2026-12-13 23:32 | GBP 20.0-250.0 fixed | bids: 42
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/Retype-Pages-Within-Hours-40864832
+- I need a clear PDF or digital scan of a 10-page document retyped and delivered as a Microsoft Word d
+
+## F5305 Horror Mascot Female Voice Acting
+- found: 2026-12-13 23:32 | USD 30.0-250.0 fixed | bids: 2
+- skills: Voice Talent, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Horror-Mascot-Female-Voice-Acting
+- I need voice acting for a female mascot-horror character with a playful, sweet personality and a sli
+
+## F5304 STAR Restore Spinner U630 SINUMERIK Control
+- found: 2026-12-13 23:32 | USD 750.0-1500.0 fixed | bids: 9
+- skills: Electronics, Troubleshooting, Microcontroller, Electrical Engineering, Technical Support, Arduino
+- url: https://www.freelancer.com/projects/arduino/Restore-Spinner-SINUMERIK-Control
+- I need urgent recovery support for a Spinner U630 (UX-XX30, Serial UT1308, Image 2.11) in Dammam, Sa
+
+## F5303 STAR Shopify Dropshipping Product Research Expert
+- found: 2026-12-13 23:32 | USD 30.0-250.0 fixed | bids: 37
+- skills: Data Entry, Research, Excel, Web Search, Market Research, Shopify
+- url: https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Product-Research-40864810
+- # Shopify Dropshipping Product Research I am looking for an experienced freelancer to conduct in-de
+
+## F5302 STAR Urgent Image-to-Google Doc Retyping
+- found: 2026-12-13 23:32 | EUR 30.0-250.0 fixed | bids: 41
+- skills: Data Entry, Proofreading, Excel, Photoshop, Editing, PDF
+- url: https://www.freelancer.com/projects/google-docs/Urgent-Image-Google-Doc-Retyping
+- I need image files or photos retyped accurately into an editable Google Doc as soon as possible. Ple
+
+## F5301 STAR Connect MCP to AI Chatbot
+- found: 2026-12-13 23:32 | USD 250.0-750.0 fixed | bids: 73
+- skills: API Integration, AI Chatbot, AI Development, AI Voice Agents, AI Integration, Chatbot Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Connect-MCP-Chatbot
+- I need help connecting the MCP server from https://mcp.freelancer.com/mcp to an AI assistant or chat
+
+## F5300 Growth Marketing Strategist / Agency for AI English Learning App (Focus on Paid Subscriptions)
+- found: 2026-12-13 23:32 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/app-store-optimization/Growth-Marketing-Strategist-Agency-for
+- We are looking for an experienced, results-driven Marketing Strategist or Performance Marketing Team
+
+## F5299 STAR Personal Automated Project Bidding Tool needed for frelancer platform
+- found: 2026-12-13 23:32 | AUD 10.0-30.0 fixed | bids: 24
+- skills: JavaScript, Python, C# Programming, Node.js, Software Development, Web Development
+- url: https://www.freelancer.com/projects/javascript/Personal-Automated-Project-Bidding-Tool
+- I want to build a personal automation tool that can submit bids on projects automatically. The syste
 
 ## F5298 Accurate PDF to Word Conversion
 - found: 2026-12-13 22:31 | INR 12500.0-37500.0 fixed | bids: 18
@@ -4632,93 +4716,3 @@ updated: 2026-12-13 22:31 Istanbul
 - skills: Social Networking, Marketing, Communications, Customer Service
 - url: https://www.freelancer.com/projects/marketing/Apartment-Package-Monitoring-Services
 - I need people living in apartments or housing communities to become designated package receivers fo
-
-## F4526 Premium Audio Tour sales Kit Design
-- found: 2026-12-10 22:31 | EUR 8.0-30.0 fixed | bids: 67
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/print-design/Premium-Audio-Tour-sales-Kit
-- I need print-ready graphics for ZenaWalk, my premium audio-guide web app for walking tours in Genoa,
-
-## F4525 Budget Europe City Guide Writing
-- found: 2026-12-10 22:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
-- url: https://www.freelancer.com/projects/travel-writing/Budget-Europe-City-Guide-Writing
-- I need complete city guides for European destinations written specifically for budget travelers. Eac
-
-## F4524 STAR Dual-Language Affiliate Marketing Platform Development -- 2
-- found: 2026-12-10 22:31 | USD 250.0-750.0 fixed | bids: 227
-- skills: Website Design, HTML
-- url: https://www.freelancer.com/projects/website-design/Dual-Language-Affiliate-Marketing-40860359
-- I am looking for a talented developer to create a dual-language affiliate marketing platform. The pr
-
-## F4523 Photo Editing: Remove Person
-- found: 2026-12-10 22:31 | USD 50.0-300.0 fixed | bids: 149
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Remove-Person-40860378
-- I need a skilled photo editor to remove a person from two photos and seamlessly rebuild the backgrou
-
-## F4522 Germany-Based Appointment Support Assistant
-- found: 2026-12-10 22:31 | EUR 30.0-250.0 fixed | bids: 6
-- skills: Customer Support, Virtual Assistant, Phone Support, Customer Service, Time Management, Administrative Support
-- url: https://www.freelancer.com/projects/customer-service/Germany-Based-Appointment-Support
-- I need a friendly, reliable person based in Germany to provide part-time remote customer support foc
-
-## F4521 First Auditor and ROC Filings
-- found: 2026-12-10 22:31 | INR 1000.0-2000.0 fixed | bids: 2
-- skills: Accounting, Audit, Financial Analysis, Financial Planning, Tax Compliance, Tax Preparation
-- url: https://www.freelancer.com/projects/accounting/First-Auditor-ROC-Filings
-- I need a practicing Chartered Accountant with an active Certificate of Practice (COP) to act as the 
-
-## F4520 Merge Multiple PF Accounts and withdraw Provident Fund
-- found: 2026-12-10 22:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Accounting, Financial Research, Financial Analysis, Financial Planning, Account Management, Financial Services Tax
-- url: https://www.freelancer.com/projects/account-management/Merge-Multiple-Accounts-withdraw
-- I need help locating and merging my Provident Fund accounts from multiple previous employers. I have
-
-## F4519 STAR PDF Text Data Entry
-- found: 2026-12-10 22:31 | GBP 10.0-15.0 hourly | bids: 64
-- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Text-Data-Entry-40860381
-- I need text from PDF files entered into a spreadsheet exactly as written. Accuracy is essential, inc
-
-## F4518 STAR NinjaTrader 8 Order Flow Strategy
-- found: 2026-12-10 22:31 | EUR 2.0-6.0 hourly | bids: 21
-- skills: C# Programming, Financial Markets, Risk Management, Financial Software Development, Market Analysis, Backtesting
-- url: https://www.freelancer.com/projects/Ninjatrader/NinjaTrader-Order-Flow-Strategy
-- I need an automated trading strategy developed for NinjaTrader 8 using order flow analysis. The stra
-
-## F4517 Local SEO & GBP Growth Partner
-- found: 2026-12-10 22:31 | CAD 250.0-750.0 fixed | bids: 59
-- skills: Internet Marketing, SEO, SEO Auditing
-- url: https://www.freelancer.com/projects/seo-auditing/Local-SEO-GBP-Growth-Partner
-- I am the Managing Director of Dreamland Immigration Law Corp., a Canadian immigration consulting fir
-
-## F4516 Migrate Google Email to Exchange
-- found: 2026-12-10 22:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Cloud Computing, Technical Support, Microsoft Exchange, DNS, Windows Server, Email Handling
-- url: https://www.freelancer.com/projects/cloud-computing/Migrate-Google-Email-Exchange
-- I need to migrate email only from Google Workspace to an Exchange Server hosted by my company. Conta
-
-## F4515 STAR Global Real Estate Intelligence Platform
-- found: 2026-12-10 22:31 | EUR 250.0-750.0 fixed | bids: 211
-- skills: Python, Web Scraping, Software Architecture, PostgreSQL, Software Development, Artificial Intelligence
-- url: https://www.freelancer.com/projects/python/Global-Real-Estate-Intelligence-Platform
-- # Global Real Estate Intelligence Platform (GREI) ## Project Overview I am looking for a skilled a
-
-## F4514 STAR Squarespace Website Audit
-- found: 2026-12-10 22:31 | USD 750.0-1500.0 fixed | bids: 209
-- skills: Website Design, Graphic Design, Internet Marketing, SEO, HTML, Squarespace
-- url: https://www.freelancer.com/projects/Website-Audit/Squarespace-Website-Audit
-- We are seeking an experienced Web Design and Strategy Consultant to conduct a comprehensive audit of
-
-## F4513 STAR Build Worldwide Shopify Dropshipping Store
-- found: 2026-12-10 22:31 | EUR 30.0-250.0 fixed | bids: 60
-- skills: Website Design, eCommerce, HTML, Product Management, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/dropshipping/Build-Worldwide-Shopify-Dropshipping
-- I need a Shopify store built from scratch and ready to start selling products worldwide. The store 
-
-## F4512 STAR Remote AI Platform Data Entry Assistant - US Based Only
-- found: 2026-12-10 22:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Data Entry, Excel, Virtual Assistant, Copy Typing, Time Management, Account Management
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Platform-Data-Entry-Assistant-40860375
-- We are looking for a reliable and detail-oriented Data Entry Assistant to join our growing team work
