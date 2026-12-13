@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 21:31 Istanbul
+updated: 2026-12-13 22:31 Istanbul
+
+## F5298 Accurate PDF to Word Conversion
+- found: 2026-12-13 22:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Proofreading, Editing, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/copy-editing/Accurate-PDF-Word-Conversion-40864722
+- I need mostly text-based PDF documents converted into editable Microsoft Word files. Text and spelli
+
+## F5297 Personal Psychic Dog Reading
+- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Personal Development, Life Coaching, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Personal-Psychic-Dog-Reading
+- I would like a compassionate psychic reading by email following the passing of my emotional support 
+
+## F5296 Commission Sales Partner Needed
+- found: 2026-12-13 22:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Sales, Human Resources, Market Research, Startups, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/b2b-marketing/Commission-Sales-Partner-Needed-40864743
+- About Verencrest: Verencrest helps US companies build dedicated teams in India. We recruit the peop
+
+## F5295 Senior Full-Stack Developer — SaaS Technical Audit & Launch Readiness
+- found: 2026-12-13 22:31 | EUR 18.0-36.0 hourly | bids: 65
+- skills: PostgreSQL, Stripe, Full Stack Development, Technical Documentation, GitHub, Database Management
+- url: https://www.freelancer.com/projects/database-management/Senior-Full-Stack-Developer-SaaS
+- # Senior Full-Stack Developer — SaaS Technical Audit & Launch Readiness We are the founders of an u
+
+## F5294 Write a 150-Page Lecture Story
+- found: 2026-12-13 22:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Write-Page-Lecture-Story-40864748
+- I need a complete 150-page lecture story written from scratch. The content should be well structured
+
+## F5293 Executive Search Website Copy Refresh
+- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 42
+- skills: Copywriting, Technical Writing, Editing, Content Writing, Content Strategy, Content Development
+- url: https://www.freelancer.com/projects/content-development/Executive-Search-Website-Copy-Refresh
+- I need to update and clean up older website copy for a retained executive search firm. The content s
+
+## F5292 Blockchain Developer for Finance App
+- found: 2026-12-13 22:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Bitcoin, Blockchain, Ethereum, Security, Solidity, Smart Contracts
+- url: https://www.freelancer.com/projects/blockchain/Blockchain-Developer-for-Finance-App
+- I'm looking for a skilled blockchain developer to integrate a trading feature into my finance invest
+
+## F5291 Blockchain Developer for Finance App -- 2
+- found: 2026-12-13 22:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Bitcoin, Blockchain, Ethereum, Security, Solidity, Smart Contracts
+- url: https://www.freelancer.com/projects/blockchain/Blockchain-Developer-for-Finance-App-40864753
+- I'm looking for a skilled blockchain developer to integrate a trading feature into my finance invest
+
+## F5290 Custom Shoulder-Mounted Control Box
+- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Product Design, Prototyping
+- url: https://www.freelancer.com/projects/product-design/Custom-Shoulder-Mounted-Control-Box
+- I need a shoulder-mounted control box for my guitar that allows for volume, tone, and blend control 
+
+## F5289 Real Estate Marketing Setup
+- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 56
+- skills: Internet Marketing, SEO, Link Building, Marketing, Real Estate, Email Marketing
+- url: https://www.freelancer.com/projects/real-estate/Real-Estate-Marketing-Setup
+- I need one person to set up and manage my online marketing for my new-construction real estate busin
+
+## F5288 STAR Analyze Handwritten Notes and Report
+- found: 2026-12-13 22:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Excel, Editing, Report Writing, Copy Typing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/excel/Analyze-Handwritten-Notes-Report
+- I need support reviewing a large number of handwritten collected documents, converting them into typ
+
+## F5287 Retrospective Thyroidectomy Cohort Protocol
+- found: 2026-12-13 22:31 | USD 10.0-30.0 fixed | bids: 22
+- skills: Research, Technical Writing, Medical, Research Writing, Statistical Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Retrospective-Thyroidectomy-Cohort
+- I need a complete research protocol ready for submission to the Sefako Makgatho University Research 
+
+## F5286 IRS EIN Retrieval via PPS Call
+- found: 2026-12-13 22:31 | USD 6.0-10.0 hourly | bids: 1
+- skills: Accounting, Tax, Tax Law, Tax Compliance, Tax Preparation, Financial Consulting
+- url: https://www.freelancer.com/projects/accounting/IRS-EIN-Retrieval-via-PPS
+- 1-Hour Task (Monday, Dec 14): Licensed IRS Enrolled Agent (with active IRS CAF Number) to Call IRS P
 
 ## F5285 Transcribe Notes Into Word
 - found: 2026-12-13 21:31 | USD 250.0-750.0 fixed | bids: 7
@@ -4644,105 +4722,3 @@ updated: 2026-12-13 21:31 Istanbul
 - skills: Data Entry, Excel, Virtual Assistant, Copy Typing, Time Management, Account Management
 - url: https://www.freelancer.com/projects/administrative-support/Remote-Platform-Data-Entry-Assistant-40860375
 - We are looking for a reliable and detail-oriented Data Entry Assistant to join our growing team work
-
-## F4511 Lead Business Analyst Resume
-- found: 2026-12-10 21:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Report Writing, Research Writing, Business Analysis, Documentation, Business Strategy, Business Development
-- url: https://www.freelancer.com/projects/documentation/Lead-Business-Analyst-Resume
-- I need a professionally written, ATS-friendly resume tailored for Lead Business Analyst roles in Ind
-
-## F4510 STAR Bangun Toko Online untuk Produk
-- found: 2026-12-10 21:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Website Design, eCommerce, Digital Marketing, Web Development, Website Optimization, App Development
-- url: https://www.freelancer.com/projects/ecommerce/Bangun-Toko-Online-untuk-Produk
-- Saya ingin membuat website atau toko online untuk menjual produk secara online. Saya masih belum yak
-
-## F4509 Finalize Altium schematic to production board
-- found: 2026-12-10 21:31 | CAD 30.0-250.0 fixed | bids: 12
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Thermal Analysis
-- url: https://www.freelancer.com/projects/thermal-analysis/Finalize-Altium-schematic-production
-- We are looking for a skilled Hardware & PCB Design Engineer (Altium Designer) to audit, optimize, an
-
-## F4508 Native American English Proofreader Needed
-- found: 2026-12-10 21:31 | USD 2.0-35.0 hourly | bids: 11
-- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/content-writing/Native-American-English-Proofreader
-- I need a proofreader based in the USA to review my written content and ensure it reads naturally for
-
-## F4507 Reader Enthusiast 31 - 4
-- found: 2026-12-10 21:31 | USD 10.0-30.0 fixed | bids: 21
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Research Writing, Book Writing
-- url: https://www.freelancer.com/projects/writing-tutoring/Reader-Enthusiast
-- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
-
-## F4506 USA Project Manager Needed
-- found: 2026-12-10 21:31 | USD 2.0-99.0 hourly | bids: 13
-- skills: Project Management, Project Scheduling, Risk Management, Time Management, Agile Project Management, Conflict Resolution
-- url: https://www.freelancer.com/projects/project-management/USA-Project-Manager-Needed
-- I need a Project Manager located in the USA to organize operations and communication across teams. P
-
-## F4505 Accounting Coursework Answer Writing
-- found: 2026-12-10 21:31 | GBP 10.0-11.0 fixed | bids: 25
-- skills: Research, Accounting, Financial Research, Finance, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Accounting-Coursework-Answer-Writing
-- I need help writing clear, well-structured answers for an undergraduate accounting and finance cours
-
-## F4504 Strategic Social Media Content Manager
-- found: 2026-12-10 21:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Strategic-Social-Media-Content-Manager
-- . CONTENT STRATEGIST & SOCIAL MEDIA MANAGER Company: MARKETLINK Position: Content Strategist & Soci
-
-## F4503 STAR Data Analyst Internship for College Students
-- found: 2026-12-10 21:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Data Processing, Excel, SQL, Database Administration, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Data-Analyst-Internship-for-College
-- Data Analyst - College Intern Remote (India) · Hyderabad, Telangana Internship 25,000–27,500 a month
-
-## F4502 STAR Google Workspace to Exchange Migration
-- found: 2026-12-10 21:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Project Management, Data Entry, Excel, Cloud Computing, Microsoft Access, Technical Support
-- url: https://www.freelancer.com/projects/microsoft-365/Google-Workspace-Exchange-Migration
-- I need help migrating 1 to 25 user accounts from Google Workspace to Microsoft 365 Exchange Online. 
-
-## F4501 STAR Google Workspace to Exchange Migration -- 2
-- found: 2026-12-10 21:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Project Management, Data Entry, Excel, Cloud Computing, Microsoft Access, Technical Support
-- url: https://www.freelancer.com/projects/microsoft-365/Google-Workspace-Exchange-Migration-40860268
-- I need help migrating 1 to 25 user accounts from Google Workspace to Microsoft 365 Exchange Online. 
-
-## F4500 Project Title: GIS / OSINT Specialist Needed to Geolocate a Property in Pennsylvania from a Hand-Drawn Map
-- found: 2026-12-10 21:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Research, Geolocation, Google Earth, GPS, Geographical Information System (GIS), Data Visualization
-- url: https://www.freelancer.com/projects/geolocation/Project-Title-GIS-OSINT-Specialist
-- Project Title: GIS / OSINT Specialist Needed to Geolocate a Property in Pennsylvania from a Hand-Dra
-
-## F4499 Hindi SEO Content Writing
-- found: 2026-12-10 21:31 | INR 1250.0-2500.0 hourly | bids: 8
-- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/article-writing/Hindi-SEO-Content-Writing
-- Mujhe Hindi mein website ya product ke liye SEO-friendly content likhwana hai, jisse website Google 
-
-## F4498 STAR Looking for a Partner to Collaborate on AI Training Industry
-- found: 2026-12-10 21:31 | USD 25.0-50.0 hourly | bids: 60
-- skills: Machine Learning (ML), AI Model Development, AI Research, Large Language Models (LLMs), AI Development, AI Integration
-- url: https://www.freelancer.com/projects/machine-learning/Looking-for-Partner-Collaborate-Training
-- I am looking for a reliable and technically minded partner to collaborate on AI training projects an
-
-## F4497 STAR # Senior Full-Stack Developer – Build Approva SaaS Platform
-- found: 2026-12-10 21:31 | USD 30.0-250.0 fixed | bids: 210
-- skills: Node.js, PostgreSQL, Typescript, Web Development, Full Stack Development, Database Management
-- url: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-Build
-- # Senior Full-Stack Developer – Build Approva SaaS Platform ## Project Description I am seeking an
-
-## F4496 Senior AI/ML Engineer for Production Systems
-- found: 2026-12-10 21:31 | USD 30.0-250.0 fixed | bids: 120
-- skills: Java, Python, Graphic Design, Software Architecture, Machine Learning (ML), Tensorflow
-- url: https://www.freelancer.com/projects/machine-learning/Senior-Engineer-for-Production-Systems
-- We are seeking an experienced Senior AI/ML Engineer or AI development team to design, build, and dep
-
-## F4495 STAR Prompt Engineer - Healthcare SEO Prompt Writer
-- found: 2026-12-10 21:31 | USD 100.0-150.0 fixed | bids: 41
-- skills: SEO, Technical Writing, Article Writing, Medical Writing, HTML, Content Writing
-- url: https://www.freelancer.com/projects/seo/Prompt-Engineer-Healthcare-SEO-Prompt
-- We run a large healthcare and medical-tourism information website with 11 content sections, includin
