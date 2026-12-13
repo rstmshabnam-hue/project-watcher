@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 18:31 Istanbul
+updated: 2026-12-13 19:32 Istanbul
+
+## F5260 Recruitment Associate for Insurance Hiring
+- found: 2026-12-13 19:32 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Human Resources, Recruitment, Social Media Marketing, Talent Acquisition, Employee Training, Interviewing
+- url: https://www.freelancer.com/projects/recruitment/Recruitment-Associate-for-Insurance
+- We are looking for a Recruitment Associate to join our team at Life insurance company to manage the 
+
+## F5259 Bright ADHD Planner Etsy Mockups
+- found: 2026-12-13 19:32 | USD 30.0-250.0 fixed | bids: 33
+- skills: Website Design, Graphic Design, Photoshop, User Interface / IA, Etsy, Adobe Illustrator
+- url: https://www.freelancer.com/projects/etsy/Bright-ADHD-Planner-Etsy-Mockups
+- I need a bright and playful cover image plus 9 Etsy-ready mockup images for my undated ADHD digital 
+
+## F5258 Reformat Coloring Book for Kindle
+- found: 2026-12-13 19:32 | USD 30.0-250.0 fixed | bids: 70
+- skills: Publishing, PDF, eBooks, Adobe InDesign, Amazon Kindle, Image Processing
+- url: https://www.freelancer.com/projects/ebook-design/Reformat-Coloring-Book-for-Kindle
+- I need my Amazon-published children’s coloring and activity book reformatted for KDP eBook publicati
+
+## F5257 SEO Technology Content Writer Needed
+- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Technology-Content-Writer-Needed
+- I need engaging English blog posts and articles focused on technology and software. The main goal is
+
+## F5256 Organize Fantasy Story Contest
+- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 11
+- skills: Project Management, Ghostwriting, Book Writing, Creative Writing, Content Writing, Writing Tutoring
+- url: https://www.freelancer.com/projects/event-management/Organize-Fantasy-Story-Contest
+- I need support planning and managing a short story contest open to all ages. The contest should focu
+
+## F5255 Sales Copy for Lead-Generating Emails
+- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Sales, Advertising, Article Writing, Product Descriptions, Email Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Sales-Copy-for-Lead-Generating
+- I need skilled English content writers to create persuasive product descriptions and sales copy for 
+
+## F5254 STAR UK B2B Decision-Maker Lead Research
+- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 23
+- skills: Project Management, Excel, CRM, Market Research, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/market-research/Decision-Maker-Lead-Research
+- # UK B2B Lead Research & Data Sourcing Specialist – 1,500 Companies / 4,500–6,000 Contacts **Projec
+
+## F5253 STAR Handwritten Notes Data Entry
+- found: 2026-12-13 19:32 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Handwritten-Notes-Data-Entry-40864582
+- I need information from handwritten notes or records accurately entered into Google Sheets. Please c
 
 ## F5252 Research Collaborator Needed --- 04
 - found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 6
@@ -4770,87 +4818,3 @@ updated: 2026-12-13 18:31 Istanbul
 - skills: CAD/CAM, Building Architecture, Electrical Engineering, PCB Layout, AutoCAD, Building Design
 - url: https://www.freelancer.com/projects/autocad/KNX-Villa-Automation-Design
 - KNX Smart Home Automation | Building Automation, ELV Systems & Electrical Integration Design Develo
-
-## F4457 Redesign A2 Mechanical CAD Drawing
-- found: 2026-12-10 18:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: CAD/CAM, Solidworks, AutoCAD, Product Design, 2D Drawing, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Redesign-Mechanical-CAD-Drawing
-- I need an existing A2-size 2D CAD mechanical part or product drawing redesigned into a clean, accura
-
-## F4456 Virtual Assistant — E-Commerce Product Listings (Rob.XXX / Win Driven)
-- found: 2026-12-10 18:31 | INR 400.0-750.0 hourly | bids: 1
-- skills: SEO, Data Entry, Customer Support, Virtual Assistant, Product Management, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-Commerce-Product
-- More details: Is this project for business or personal use? Personal What information should succes
-
-## F4455 Clarify and Launch My Project
-- found: 2026-12-10 18:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Project Management, Report Writing, Business Plans, Research Writing, Business Analysis, Content Strategy
-- url: https://www.freelancer.com/projects/project-management/Clarify-Launch-Project-40860035
-- I’m at the very first step of turning a rough idea—currently titled “Hello hello hello hello”—into s
-
-## F4454 Engaging Instagram and Facebook Copy
-- found: 2026-12-10 18:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Social Networking, Twitter, Facebook Marketing, Branding, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/branding/Engaging-Instagram-Facebook-Copy
-- I need compelling social media copy for Instagram and Facebook that is designed to increase likes, c
-
-## F4453 LLC Share Purchase Agreement Draft
-- found: 2026-12-10 18:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Contracts, Business Consulting, Corporate Law, Contract Management
-- url: https://www.freelancer.com/projects/contract-management/LLC-Share-Purchase-Agreement-Draft
-- I need a review of business purchase agreement and related documents for buying a share in an LLC (S
-
-## F4452 AutoCAD Floor Plans From Sketch
-- found: 2026-12-10 18:31 | INR 1500.0-12500.0 fixed | bids: 29
-- skills: AutoCAD, 2D Drafting
-- url: https://www.freelancer.com/projects/autocad/AutoCAD-Floor-Plans-From-Sketch
-- I have a sketch or rough layout that needs to be converted into clear, accurate AutoCAD floor plans.
-
-## F4451 Sales Partner to Close Booking System and Software Clients | 10% Commission ( US, UK, EU, Aus, Middle East )
-- found: 2026-12-10 18:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Sales, Market Research, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sales-Partner-Close-Booking-System
-- We are looking for a sales partner to find and close clients for booking systems, custom software or
-
-## F4450 Build a Physical Product Store
-- found: 2026-12-10 18:31 | EUR 250.0-750.0 fixed | bids: 302
-- skills: JavaScript, Website Design, Graphic Design, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Physical-Product-Store-40860066
-- I need a website developed for selling physical products online. The store should provide a smooth s
-
-## F4449 Hotmart Product Setup Assistance -- 3
-- found: 2026-12-10 18:31 | USD 10.0-30.0 fixed | bids: 35
-- skills: Project Management, Customer Support, eCommerce, Social Media Marketing, Digital Marketing, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/ecommerce/Hotmart-Product-Setup-Assistance-40860069
-- Add Product on Hotmart and generate payment link. English Course for Mexican online. Especially help
-
-## F4448 Part-Time Quality Control Engineer- Sheet Metal Parts Manufacturer
-- found: 2026-12-10 18:31 | INR 400.0-750.0 hourly | bids: 0
-- skills: Audit, Compliance, Risk Management, Documentation, Data Analysis, Six Sigma
-- url: https://www.freelancer.com/projects/documentation/Part-Time-Quality-Control-Engineer
-- About Our Company Sri Mandu Industries is a manufacturing company specialising in sheet metal compo
-
-## F4447 Bulgarian App Review Writing
-- found: 2026-12-10 18:31 | EUR 8.0-30.0 fixed | bids: 16
-- skills: Copywriting, Content Writing, App Store Optimization
-- url: https://www.freelancer.com/projects/content-writing/Bulgarian-App-Review-Writing
-- I need 40 short, natural-sounding Bulgarian reviews for an app: 20 for the App Store and 20 for Goog
-
-## F4446 Drive School Admission Enquiries
-- found: 2026-12-10 18:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Conversion Rate Optimization, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-School-Admission-Enquiries
-- I need a performance marketing expert to run a school admission campaign focused on generating more 
-
-## F4445 Six-Axis Robotic Arm CAD Design
-- found: 2026-12-10 18:31 | USD 10.0-650.0 fixed | bids: 1
-- skills: Electronics, CAD/CAM, Solidworks, Mechanical Engineering, Electrical Engineering, Product Design
-- url: https://www.freelancer.com/projects/mechanical-design/Six-Axis-Robotic-Arm-CAD
-- 6-DOF Robotic Arm | Robotics Engineering, Mechanical Design & SolidWorks CAD Designed a detailed si
-
-## F4444 Lead Generation Assistant for elementcloud
-- found: 2026-12-10 18:31 | EUR 2.0-6.0 hourly | bids: 21
-- skills: Sales, Marketing, CRM, Market Research, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/sales/Lead-Generation-Assistant-for
-- I need a highly motivated, fluent English-speaking marketing and sales assistant to support various 
