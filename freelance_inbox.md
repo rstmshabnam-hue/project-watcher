@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-13 13:31 Istanbul
+updated: 2026-12-13 14:31 Istanbul
+
+## F5192 Chỉnh Sửa Ảnh Bất Động Sản
+- found: 2026-12-13 14:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Photoshop, Photo Editing, Weddings, Real Estate, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-editing/project-40864212
+- Tôi cần chỉnh sửa ảnh bất động sản theo phong cách sáng đẹp, sang trọng để sử dụng trên website hoặc
+
+## F5191 Edit Designs for Social Media
+- found: 2026-12-13 14:31 | USD 15.0-25.0 hourly | bids: 60
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/photo-editing/Edit-Designs-for-Social-Media
+- I need some designs edited for social media or personal sharing. Please make the edits clean, visual
+
+## F5190 YouTube Growth Expert Needed
+- found: 2026-12-13 14:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/YouTube-Growth-Expert-Needed-40864218
+- I'm looking for an expert to organically grow The Footnote Files YouTube channel from 500 to 10,000 
+
+## F5189 B2B Sales Freelancer for Miyaad | Product Demos, Follow-ups & Closing
+- found: 2026-12-13 14:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Sales, Customer Service, Sales Promotion, Sales Account Management, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/b2b-marketing/Sales-Freelancer-for-Miyaad-Product
+- Miyaad helps gyms, tuition centres, studios, and other small businesses manage memberships and renew
+
+## F5188 Close High-Ticket Coaching Sales
+- found: 2026-12-13 14:31 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Sales, Leads, Customer Service, Sales Management, Consulting, Negotiation Support
+- url: https://www.freelancer.com/projects/consulting/Close-High-Ticket-Coaching-Sales
+- We beed high ticket closers for closing high-ticket coaching or consulting services through schedule
+
+## F5187 Research Paper Editing
+- found: 2026-12-13 14:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Grant Writing
+- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Editing
+- I need a skilled editor to refine my research paper for journal submission. I require an advance 
+
+## F5186 Premium Delhi NCR Interior Leads
+- found: 2026-12-13 14:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Advertising, Real Estate, Social Media Marketing, Digital Marketing, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Premium-Delhi-NCR-Interior-Leads
+- I need qualified, genuine leads for premium home-interior projects across Delhi NCR. Each lead shoul
+
+## F5185 HOT STAR Professional Shopify Store Design
+- found: 2026-12-13 14:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Website Design, eCommerce, HTML, Shopify, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Professional-Shopify-Store-Design
+- I need help setting up the design and pages for my Shopify store to give it a more professional look
+
+## F5184 Kids' Clothing Brand Website Development
+- found: 2026-12-13 14:31 | INR 12500.0-37500.0 fixed | bids: 62
+- skills: Website Design, Graphic Design, UX / User Experience
+- url: https://www.freelancer.com/projects/website-design/Kids-Clothing-Brand-Website-Development
+- I'm seeking an experienced web developer to create an online shop for my children's clothing brand. 
+
+## F5183 STAR Telegram Channel Automation Management System
+- found: 2026-12-13 14:31 | USD 30.0-250.0 fixed | bids: 22
+- skills: Cloud Computing, Web Development, Backend Development, Automation, Database Management, API Integration
+- url: https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management
+- I need a Telegram channel automation system with automatic live-stream detection, automatic post pro
 
 ## F5182 Find Official Infinity Stars Audio
 - found: 2026-12-13 13:31 | USD 10.0-30.0 fixed | bids: 1
@@ -4776,75 +4836,3 @@ updated: 2026-12-13 13:31 Istanbul
 - skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-chatbot/Training-for-Office-Automation
 - I need an experienced AI trainer to deliver practical training for our team of 10 employees on using
-
-## F4386 Personal Memoir Writing
-- found: 2026-12-10 13:31 | AUD 750.0-1500.0 fixed | bids: 42
-- skills: Proofreading, Editing, Ghostwriting, eBooks, Fiction, Creative Writing
-- url: https://www.freelancer.com/projects/memoir-writing/Personal-Memoir-Writing
-- I'm looking for an experienced ghostwriter to help me articulate and write my life story. The aim is
-
-## F4385 STAR E-commerce Apparel Store Website -- 2
-- found: 2026-12-10 13:31 | INR 12500.0-37500.0 fixed | bids: 73
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-development/commerce-Apparel-Store-Website-40859728
-- I'm looking for a skilled web developer to create a shopfront website for my apparel store. The site
-
-## F4384 STAR E-commerce Apparel Store Website
-- found: 2026-12-10 13:31 | INR 12500.0-37500.0 fixed | bids: 85
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-development/commerce-Apparel-Store-Website
-- I'm looking for a skilled web developer to create a shopfront website for my apparel store. The site
-
-## F4383 Boost eBay Sales and Pricing
-- found: 2026-12-10 13:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: eBay, Alibaba
-- url: https://www.freelancer.com/projects/ebay/Boost-eBay-Sales-Pricing
-- I need help managing my eBay account remotely to increase sales through smarter pricing and promotio
-
-## F4382 Photoshop PSD Editing for Print
-- found: 2026-12-10 13:31 | INR 1500.0-12500.0 fixed | bids: 40
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Digital Design, Visual Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-PSD-Editing-for-Print
-- I need existing PSD files updated in Adobe Photoshop with accurate color management for commercial p
-
-## F4381 Permit-Ready 30x40 Garage Plans
-- found: 2026-12-10 13:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Drafting, Building Design
-- url: https://www.freelancer.com/projects/architectural-engineering/Permit-Ready-Garage-Plans
-- I need complete permit-ready building plans for a 30x40 pole building to be used as a garage for veh
-
-## F4380 STAR TradeStation ORB Strategy Development
-- found: 2026-12-10 13:31 | EUR 2.0-6.0 hourly | bids: 10
-- skills: Financial Markets, Market Research, Risk Management, Data Analysis, Market Analysis, TradeStation
-- url: https://www.freelancer.com/projects/backtesting/TradeStation-ORB-Strategy-Development
-- TradeStation EasyLanguage Automated Trading Strategy Development, I need a custom automated tradin
-
-## F4379 HOT STAR Update Word and PDF Detailse
-- found: 2026-12-10 13:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, PDF
-- url: https://www.freelancer.com/projects/microsoft-word/Update-Word-PDF-Detailse
-- I need accurate corrections made to numbers, names, dates, and other data in both a Microsoft Word f
-
-## F4378 STAR Excel Contact Data Entry
-- found: 2026-12-10 13:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Excel VBA
-- url: https://www.freelancer.com/projects/data-management/Excel-Contact-Data-Entry-40859721
-- I need accurate data entry from Word documents into a clean, well-organized Microsoft Excel spreadsh
-
-## F4377 Professional Murder Mystery Book Cover Designer (No AI)
-- found: 2026-12-10 13:31 | INR 1000.0-1001.0 fixed | bids: 16
-- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Illustration
-- url: https://www.freelancer.com/projects/book-cover-design/Professional-Murder-Mystery-Book-Cover
-- Professional Murder Mystery Book Cover Designer (No AI) We are looking for a talented and experienc
-
-## F4376 3 PET Jar Sticker Designs (292.1 x 67.65 mm) – Makhana Flavors | 24-Hr Turnaround (CMYK)
-- found: 2026-12-10 13:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/label-design/PET-Jar-Sticker-Designs-Makhana
-- We need 3 wrap-around sticker label designs for our 90g PET jars of roasted makhana (ERA brand). Thi
-
-## F4375 STAR Professional IT Consulting Website Development
-- found: 2026-12-10 13:31 | INR 600.0-1500.0 fixed | bids: 37
-- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UI / User Interface
-- url: https://www.freelancer.com/projects/web-development/Professional-Consulting-Website-40859744
-- I'm seeking an experienced web developer to create a professional and corporate-style website for my
