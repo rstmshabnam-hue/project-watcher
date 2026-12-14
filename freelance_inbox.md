@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 06:31 Istanbul
+updated: 2026-12-14 07:31 Istanbul
+
+## F5383 STEM Research Proposal Development
+- found: 2026-12-14 07:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Research, Scientific Research, Technical Writing, Report Writing, Research Writing, Proposal Writing
+- url: https://www.freelancer.com/projects/academic-writing/STEM-Research-Proposal-Development
+- I need a comprehensive research proposal written for a university application in the STEM field. I w
+
+## F5382 Launch Our Brand on Social Media
+- found: 2026-12-14 07:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Photography, Twitter, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Launch-Our-Brand-Social-Media
+- I need support launching and managing a new product brand on Instagram and Facebook, with the main g
+
+## F5381 Write Clear, Engaging Content
+- found: 2026-12-14 07:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40865309
+- I need help writing polished, engaging content. Please create original copy with clear wording, stro
+
+## F5380 Novel Clarity and Flow Editing
+- found: 2026-12-14 07:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Proofreading, Editing, Publishing, Ghostwriting, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/copy-editing/Novel-Clarity-Flow-Editing
+- I'm looking for an experienced editor to improve my mostly complete novel draft. Key focus areas: 
+
+## F5379 Urgent Photoshop Tasks !!!
+- found: 2026-12-14 07:31 | USD 30.0-250.0 fixed | bids: 49
+- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/graphic-design/Urgent-Photoshop-Tasks
+- **URGENT – Photoshop & Illustrator Production Assistance** I am seeking an experienced graphic desi
+
+## F5378 High-Support Sports Bra Tech Pack Design
+- found: 2026-12-14 07:31 | AUD 250.0-750.0 fixed | bids: 8
+- skills: Graphic Design, CAD/CAM, Fashion Design, Manufacturing Design, Product Design
+- url: https://www.freelancer.com/projects/product-design/High-Support-Sports-Bra-Tech
+- I'm looking for an experienced activewear designer or technical designer who can help bring my custo
+
+## F5377 STAR Enter PDF Invoices in QuickBooks
+- found: 2026-12-14 07:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Accounting, Excel, PDF, Intuit QuickBooks, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Enter-PDF-Invoices-QuickBooks
+- I need invoice data extracted from PDF files and entered accurately into QuickBooks. Each invoice mu
 
 ## F5376 SEO Articles to Grow Traffic
 - found: 2026-12-14 06:31 | USD 15.0-25.0 hourly | bids: 34
@@ -4668,69 +4710,3 @@ updated: 2026-12-14 06:31 Istanbul
 - skills: Project Management, Data Entry, Microsoft Office, Documentation, Data Analysis, Database Management
 - url: https://www.freelancer.com/projects/power-automate/Team-Lunch-Approval-Automation
 - I need a Microsoft Forms and Power Automate workflow to manage team lunch requests from submission t
-
-## F4598 Monetize Books With Amazon Sales
-- found: 2026-12-11 06:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Internet Marketing, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/amazon-ads/Monetize-Books-With-Amazon-Sales
-- I need to increase monetization for my ebook and paperback catalog as quickly as possible, with the 
-
-## F4597 Source Perfios Analyse Access
-- found: 2026-12-11 06:31 | SGD 30.0-250.0 fixed | bids: 10
-- skills: Project Management, Customer Support, Technical Support, Software Development, Financial Consulting
-- url: https://www.freelancer.com/projects/financial-consulting/Source-Perfios-Analyse-Access
-- We are a Malaysian company involved in financial consultancy services and are looking to obtain Perf
-
-## F4596 Lawn Mowing and Backyard Cleanup
-- found: 2026-12-11 06:31 | AUD 15.0-25.0 hourly | bids: 0
-- skills: Gardening, Lawn Mowing
-- url: https://www.freelancer.com/projects/gardening/Lawn-Mowing-Backyard-Cleanup
-- I need ongoing gardening help for a small courtyard or small yard now and every 4-6 months(backyard 
-
-## F4595 Professional Writing Support
-- found: 2026-12-11 06:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/proofreading/Professional-Writing-Support
-- I need clear, polished writing created from my requirements. Please be able to adapt the tone, struc
-
-## F4594 Complete B.Ed Maths Record Book
-- found: 2026-12-11 06:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Research, Proofreading, Education & Tutoring, Report Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Complete-Maths-Record-Book
-- I need my B.Ed Mathematics record book completed from start to finish with complete accuracy. The wo
-
-## F4593 IECC Energy Report for Tenant Build-Out
-- found: 2026-12-11 06:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Compliance, Building Engineering, Energy Auditing
-- url: https://www.freelancer.com/projects/building-engineering/IECC-Energy-Report-for-Tenant
-- I need a Building Energy Report for a retail/restaurant tenant build-out to comply with the IECC ene
-
-## F4592 STAR Copy 500 Products to Etsy
-- found: 2026-12-11 06:31 | CAD 30.0-250.0 fixed | bids: 38
-- skills: Copywriting, Data Entry, Excel, eCommerce, Web Search, Product Descriptions
-- url: https://www.freelancer.com/projects/etsy/Copy-Products-Etsy
-- I need 500+ products copied from online store to Etsy. Each Etsy listing must include all product de
-
-## F4591 STAR Edit and Improve Spreadsheet File
-- found: 2026-12-11 06:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: Data Processing, Data Entry, Excel, Editing, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Edit-Improve-Spreadsheet-File
-- I need help editing a spreadsheet or data file. Please review the file carefully and make the reques
-
-## F4590 Personal or Educational Story Script
-- found: 2026-12-11 06:31 | USD 30.0-250.0 fixed | bids: 19
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/script-writing/Personal-Educational-Story-Script
-- I need an original script or creative story developed from my idea or outline to share a personal or
-
-## F4589 Drive Dubai Grocery Orders
-- found: 2026-12-11 06:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Dubai-Grocery-Orders
-- I need end-to-end digital marketing support for a Dubai-based Farm-to-Home fresh grocery brand, with
-
-## F4588 Install CoolKey on Chromebook for CAC
-- found: 2026-12-11 06:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Web Security, Computer Security, Troubleshooting, Technical Support, Firefox, Technical Documentation
-- url: https://www.freelancer.com/projects/firefox/Install-CoolKey-Chromebook-for-CAC
-- I need help installing CoolKey middleware on my Chromebook and configuring Firefox to trust the PKI 
