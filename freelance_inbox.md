@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 16:31 Istanbul
+updated: 2026-12-14 17:31 Istanbul
+
+## F5527 International Website Sales Closer -- 3
+- found: 2026-12-14 17:31 | USD 100.0-150.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Sales Management, Closer, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales-management/International-Website-Sales-Closer
+- Freelance International Sales Closer – Website Clients We are looking for an experienced Freelance 
+
+## F5526 Remote HR Leader & Assistant
+- found: 2026-12-14 17:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Project Management, Research, Report Writing, Human Resources, Research Writing, Recruitment
+- url: https://www.freelancer.com/projects/human-resources/Remote-Leader-Assistant
+- Cybrexus Technology is an end-to-end technology and business solutions company seeking an experience
+
+## F5525 Sales Partner for Booking Systems and Custom Software | US, UK, EU, Australia, Middle East | 10% Commission
+- found: 2026-12-14 17:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Sales, Sales Promotion, Sales Account Management, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Sales-Partner-for-Booking-Systems-40866077
+- We’re looking for a sales partner to find and close clients who need booking systems, custom softwar
+
+## F5524 Cartoon Digitizing for Hoodies
+- found: 2026-12-14 17:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Embroidery
+- url: https://www.freelancer.com/projects/embroidery/Cartoon-Digitizing-for-Hoodies
+- I need a detailed character or cartoon artwork converted into an embroidery file. The design will be
+
+## F5523 Cartoon Digitizing for Hoodies -- 2
+- found: 2026-12-14 17:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Embroidery
+- url: https://www.freelancer.com/projects/embroidery/Cartoon-Digitizing-for-Hoodies-40866085
+- I need a detailed character or cartoon artwork converted into an embroidery file. The design will be
+
+## F5522 Social Media and Sales Management
+- found: 2026-12-14 17:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Sales Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Sales-Management
+- I need ongoing support managing Instagram and Facebook alongside key sales activities. The work incl
+
+## F5521 Recover Files From BitLocker Drives
+- found: 2026-12-14 17:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Technical Support, Computer Support, Encryption, Data Management, Data Backup, Data Protection
+- url: https://www.freelancer.com/projects/data-recovery/Recover-Files-From-BitLocker-Drives
+- I need help recovering important files from my BitLocker-encrypted D: and E: drives without changing
+
+## F5520 STAR Advanced Excel Formula Creation
+- found: 2026-12-14 17:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Advanced-Excel-Formula-Creation-40866058
+- I'm looking for an expert to create a complex Excel formula. This formula should: - Look up and com
+
+## F5519 Close Sales for DeployCart
+- found: 2026-12-14 17:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Internet Marketing, Sales, eCommerce, Product Descriptions, Affiliate Marketing, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Close-Sales-for-DeployCart
+- We are looking for motivated Sales Partners, Freelancers, and Web Consultants to introduce DeployCar
 
 ## F5518 Business How-To Blog Articles
 - found: 2026-12-14 16:31 | USD 250.0-750.0 fixed | bids: 64
@@ -4626,81 +4680,3 @@ updated: 2026-12-14 16:31 Istanbul
 - skills: Linux, Cloud Computing, Amazon Web Services, Windows Server, Google Cloud Platform, Amazon App Development
 - url: https://www.freelancer.com/projects/devops/Senior-Cloud-Engineers-for-Operations
 - We need 2-3 Experienced Cloud Engineers with 5 + years of related experience to take charge of our C
-
-## F4747 Create Transfermarkt Player Profile
-- found: 2026-12-11 16:31 | EUR 30.0-250.0 fixed | bids: 25
-- skills: Data Entry, Social Media Management, Content Strategy, SEO Writing, Documentation, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Create-Transfermarkt-Player-Profile
-- I need a publicly accessible Transfermarkt player profile created and successfully published in comp
-
-## F4746 Polish and Master My Rock Track Based off a Reference
-- found: 2026-12-11 16:31 | EUR 30.0-50.0 fixed | bids: 12
-- skills: Audio Services, Music, Post-Production, Sound Design, Audio Production, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-mastering/Polish-Master-Rock-Track-Based
-- I have a rock track that needs professional mixing and mastering, using a provided reference track a
-
-## F4745 Malware Prevention Specialist Needed -- 2
-- found: 2026-12-11 16:31 | INR 150000.0-250000.0 fixed | bids: 5
-- skills: Web Security, Computer Security, Research Writing, Internet Security, Network Security, Data Protection
-- url: https://www.freelancer.com/projects/network-security/Malware-Prevention-Specialist-Needed-40861642
-- I'm seeking an expert to enhance our security against malware threats. Key tasks include: - Revi
-
-## F4744 Malware Prevention Specialist Needed
-- found: 2026-12-11 16:31 | INR 150000.0-250000.0 fixed | bids: 4
-- skills: Web Security, Computer Security, Research Writing, Internet Security, Network Security, Data Protection
-- url: https://www.freelancer.com/projects/network-security/Malware-Prevention-Specialist-Needed
-- I'm seeking an expert to enhance our security against malware threats. Key tasks include: - Revi
-
-## F4743 Convert PDF to Editable Word
-- found: 2026-12-11 16:31 | INR 12500.0-37500.0 fixed | bids: 27
-- skills: Proofreading, Technical Writing, Editing, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40861646
-- I need a PDF converted into an editable Microsoft Word document. Please keep all text accurate and a
-
-## F4742 Convert PDF to Editable Word
-- found: 2026-12-11 16:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Proofreading, Editing, PDF, Word, Content Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40861650
-- I need a normal PDF with selectable text converted into an editable Microsoft Word document. Please 
-
-## F4741 Sensor Control Board Design
-- found: 2026-12-11 16:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, FPGA, Embedded Systems
-- url: https://www.freelancer.com/projects/pcb-design-and-layout/Sensor-Control-Board-Design
-- I need end-to-end development of a custom electronic device that reads sensors and controls outputs.
-
-## F4740 Premium ARTISTIX Backpack Catalogue
-- found: 2026-12-11 16:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-illustrator/Premium-ARTISTIX-Backpack-Catalogue
-- I need a creative graphic designer to create a premium product catalogue for the ARTISTIX laptop bac
-
-## F4739 HOT STAR Pengolahan dan Perapian Data
-- found: 2026-12-11 16:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Pengolahan-dan-Perapian-Data
-- Saya membutuhkan bantuan untuk memasukkan, merapikan, dan mengolah data berdasarkan ide atau arahan 
-
-## F4738 Listă EAN pentru piese auto aftermarket
-- found: 2026-12-11 16:31 | USD 30.0-250.0 fixed | bids: 19
-- skills: Data Processing, Data Entry, Database Development, Data Scraping, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/List-EAN-pentru-piese-auto
-- Dorim să primim o ofertă pentru un set limitat de date de articol TecDoc, destinate exclusiv uzului 
-
-## F4737 STAR Tableau Dashboard Enhancement Project
-- found: 2026-12-11 16:31 | INR 1500.0-12500.0 fixed | bids: 27
-- skills: Python, Excel, SQL, Statistical Analysis, Tableau, Business Intelligence
-- url: https://www.freelancer.com/projects/tableau/Tableau-Dashboard-Enhancements-40861631
-- Our existing Tableau workbooks already pulls data from several systems, but a few high-impact questi
-
-## F4736 Build Solana Token Launchpad Platform
-- found: 2026-12-11 16:31 | USD 30.0-250.0 fixed | bids: 49
-- skills: Java, JavaScript, Node.js, Typescript, Backend Development, Rust
-- url: https://www.freelancer.com/projects/solana/Build-Solana-Token-Launchpad-Platform
-- Project Title: Senior Solana/Web3 Developer — Build Token Launch & Liquidity Management Platform I'
-
-## F4735 Indian Photo Contributors for AI Research
-- found: 2026-12-11 16:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Photography, Photoshop, Illustration, Photo Editing, Data Collection, AI Research
-- url: https://www.freelancer.com/projects/ai-research/Indian-Photo-Contributors-for-Research
-- Indian Participants Required for AI Photo Research Tournament We are looking for Indian participant
