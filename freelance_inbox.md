@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 03:31 Istanbul
+updated: 2026-12-14 04:31 Istanbul
+
+## F5352 Immigration Love Story Letter
+- found: 2026-12-14 04:31 | CAD 250.0-750.0 fixed | bids: 18
+- skills: Proofreading, Editing, Personal Development, Creative Writing, Content Writing, English Grammar
+- url: https://www.freelancer.com/projects/content-writing/Immigration-Love-Story-Letter
+- I need a well-written letter to support a visa or residency application that tells my husband’s and 
+
+## F5351 Elegant Luxury Packaging Label Design
+- found: 2026-12-14 04:31 | USD 30.0-250.0 fixed | bids: 17
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Elegant-Luxury-Packaging-Label-Design
+- I'm seeking a skilled designer to create a luxurious and distinguishable label for our high-end prod
+
+## F5350 Cisco ASA DMZ and Proxy Setup
+- found: 2026-12-14 04:31 | CAD 30.0-250.0 fixed | bids: 18
+- skills: System Admin, Computer Security, Cisco, Network Administration, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/network-security/Cisco-ASA-DMZ-Proxy-Setup
+- Configure Cisco ASA 5512 I need a new DMZ security zone created for web servers and two existing se
+
+## F5349 Clinical Data Analysis Manuscript Writing
+- found: 2026-12-14 04:31 | AUD 8.0-15.0 hourly | bids: 26
+- skills: Research, Research Writing, Statistical Analysis, SPSS Statistics, Academic Writing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Clinical-Data-Analysis-Manuscript
+- I need support analyzing Hospital or clinical records and writing a clear, publication-ready manuscr
+
+## F5348 STAR Connect MCP to OpenAI Chatbot
+- found: 2026-12-14 04:31 | USD 250.0-750.0 fixed | bids: 124
+- skills: Cloud Computing, API Integration, OpenAI, AI Chatbot, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-automation/Connect-MCP-OpenAI-Chatbot
+- I need to connect an MCP server to a ChatGPT or OpenAI-based assistant so the chatbot can securely i
+
+## F5347 Urgent Photoshop Background Color Fix
+- found: 2026-12-14 04:31 | USD 30.0-250.0 fixed | bids: 67
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Visual Design
+- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Photoshop-Background-Color-Fix
+- I need a small Photoshop edit completed urgently. One part of the background has a different color t
+
+## F5346 STAR Quiz Automation App
+- found: 2026-12-14 04:31 | USD 10.0-30.0 fixed | bids: 39
+- skills: JavaScript, Python, Web Scraping, Scrapy, BeautifulSoup, Selenium
+- url: https://www.freelancer.com/projects/web-scraping/Quiz-Automation-App
+- I'm looking for a developer to create an automation app that interacts with my browser to complete p
+
+## F5345 B2B & B2G SaaS / CPaaS Copywriter Needed for Global Omnichannel Communication Platform
+- found: 2026-12-14 04:31 | USD 10.0-100.0 fixed | bids: 23
+- skills: Copywriting, SEO, Sales, Technical Writing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo/SaaS-CPaaS-Copywriter-Needed-for
+- We are looking for an experienced, 100% human B2B/B2G SaaS & CPaaS copywriter to write high-converti
 
 ## F5344 STAR Tool Theo Dõi Đơn Giao Hàng
 - found: 2026-12-14 03:31 | USD 15.0-25.0 hourly | bids: 24
@@ -4632,33 +4680,3 @@ updated: 2026-12-14 03:31 Istanbul
 - skills: Audio Services, Sound Design, Audio Production, Audio Editing, Sound Engineering, Voice Over
 - url: https://www.freelancer.com/projects/music-production/Original-Music-Voiceover-Production
 - creating a custom sound ( music or song ) to add to an add, i need music that is not ai ( i dont m
-
-## F4572 Clinical Documentation Writing Support
-- found: 2026-12-11 03:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Report Writing, Medical, Research Writing, Medical Writing, Health Care Management, Scientific Writing
-- url: https://www.freelancer.com/projects/regulatory-writing/Clinical-Documentation-Writing-Support
-- I need medical writing support to create a clear, accurate clinical report or regulatory document fo
-
-## F4571 Offline Searchable Catalogue Archive
-- found: 2026-12-11 03:31 | AUD 30.0-250.0 fixed | bids: 129
-- skills: Website Design, User Interface / IA, Software Development, Database Management, Desktop Application
-- url: https://www.freelancer.com/projects/software-development/Offline-Searchable-Catalogue-Archive
-- I need a complete offline version of the collection catalogue available at https://mycollection.stan
-
-## F4570 Bank-Ready Company Resolution Documents
-- found: 2026-12-11 03:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Business Plans, Legal Research, Corporate Identity, Legal Writing, Account Management, Business Strategy
-- url: https://www.freelancer.com/projects/legal-writing/Bank-Ready-Company-Resolution-Documents
-- I need professional, bank-ready documentation for ChaloTrain Technologies Private Limited to open a 
-
-## F4569 UK Temu Product Research and UK Store Management Expert
-- found: 2026-12-11 03:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Research, Web Search, Supplier Sourcing, Market Research, Internet Research, Dropshipping
-- url: https://www.freelancer.com/projects/dropshipping/Temu-Product-Research-Store-Management
-- I need support identifying winning products and reliable suppliers for my UK Temu dropshipping store
-
-## F4568 Product Image Quality Reviewer
-- found: 2026-12-11 03:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Data Entry, Time Management, Image Processing, Product Photography, AI Image Generation, AI Quality Assurance
-- url: https://www.freelancer.com/projects/ai-image-generation/Product-Image-Quality-Reviewer
-- Title: AI Product Image Checker – Approve/Decline via Telegram (Easy, Remote) Description: I need a
