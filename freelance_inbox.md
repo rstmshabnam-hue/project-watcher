@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 10:31 Istanbul
+updated: 2026-12-14 11:32 Istanbul
+
+## F5427 Suppress Outdated Search Results
+- found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 60
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-creation/Suppress-Outdated-Search-Results
+- I need help reducing the visibility of two outdated articles that are harming my online reputation. 
+
+## F5426 Commission Sales Partner for Agency
+- found: 2026-12-14 11:32 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Sales, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Agency-40865591
+- I’m building a Bangalore-based social media marketing agency and need a commission-only sales partne
+
+## F5425 Lab-Grown Jewelry Photography and Marketing
+- found: 2026-12-14 11:32 | INR 20000.0-75000.0 fixed | bids: 11
+- skills: Graphic Design, Photography, Marketing, Visual Arts, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/photography/Lab-Grown-Jewelry-Photography-Marketing
+- I'm launching a lab-grown jewelry brand featuring a full range of items, and I need help with produc
+
+## F5424 YouTube Monetization Channel Review
+- found: 2026-12-14 11:32 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Internet Marketing, Facebook Marketing, Branding, YouTube, Social Media Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/YouTube-Monetization-Channel-Review
+- I need a detailed review of my YouTube channel to identify why I am not gaining enough subscribers t
+
+## F5423 Seeking Robotics & Deep Reinforcement Learning Expert
+- found: 2026-12-14 11:32 | USD 150.0-200.0 fixed | bids: 54
+- skills: Python, CUDA, C++ Programming, Robotics, Artificial Intelligence, Deep Learning
+- url: https://www.freelancer.com/projects/deep-learning/Seeking-Robotics-Deep-Reinforcement
+- I’m looking for highly skilled individuals with deep expertise in Deep Reinforcement Learning (DRL) 
+
+## F5422 Format Word Documents to Match Sample
+- found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 42
+- skills: Data Entry, Proofreading, Typography, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Format-Word-Documents-Match-Sample
+- I need my Word files formatted to match a sample document. Please improve the overall layout by alig
+
+## F5421 Lithuania Employment Pre-Vetting Verification
+- found: 2026-12-14 11:32 | USD 10.0-60.0 fixed | bids: 0
+- skills: Research, Human Resources, Compliance, Documentation, Local Job, Data Analysis
+- url: https://www.freelancer.com/projects/background-research/Lithuania-Employment-Pre-Vetting
+- pre-vetting emI need a reliable freelancer for a document verification task. Requirements: - Verify
+
+## F5420 Ngaoundere University Verification Task
+- found: 2026-12-14 11:32 | USD 10.0-35.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, PDF, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/field-research/Ngaoundere-University-Verification-Task
+- 1- Task is to visit Issuing Authority: The University Of Ngaoundere Address: Ngaoundere University, 
+
+## F5419 Digital Content and Social Media Management Virtual Assistant Services -- 2
+- found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 29
+- skills: Facebook Marketing, Blog, Marketing, Virtual Assistant, Social Media Marketing
+- url: https://www.freelancer.com/projects/virtual-assistant/Digital-Content-Social-Media-Management
+- The project focuses on virtual assistant services that include digital content creation and social m
+
+## F5418 Create Realistic AI Product Photos
+- found: 2026-12-14 11:32 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Graphic Design, AI Art Creation
+- url: https://www.freelancer.com/projects/ai-image-generation/Create-Realistic-Product-Photos
+- I need realistic AI-generated product photos that present my products professionally and convincingl
+
+## F5417 STAR Build Luxury Shopify Pet Wellness Store
+- found: 2026-12-14 11:32 | USD 750.0-1500.0 fixed | bids: 325
+- skills: Website Design, SEO, Shopping Cart Integration, eCommerce, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Build-Luxury-Shopify-Pet-Wellness
+- We are launching a premium pet wellness brand based in Dubai, UAE, with plans to sell internationall
 
 ## F5416 HOT STAR Nnael Creative&dokumen service -- 2
 - found: 2026-12-14 10:31 | USD 10.0-30.0 fixed | bids: 1
@@ -4464,177 +4530,3 @@ updated: 2026-12-14 10:31 Istanbul
 - skills: Electronics, Microcontroller, PCB Layout, Robotics, Arduino, Embedded Systems
 - url: https://www.freelancer.com/projects/robotics/Build-ESP-Companion-Robot
 - Freelancer Required – Robotics / Embedded Systems Developer | Adhiraa Robotics Budget: ₹5,000 (Fixe
-
-## F4672 Engaging Content Writing Needed
-- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Engaging-Content-Writing-Needed
-- I need clear, engaging content written for my business. The writing should be well structured, easy 
-
-## F4671 Pre-Employment Vetting in Concord
-- found: 2026-12-11 10:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Customer Service
-- url: https://www.freelancer.com/projects/documentation/Pre-Employment-Vetting-Concord
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
-
-## F4670 Social Media Content Creation
-- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Graphic Design, Copywriting, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Social-Media-Content-Creation-40861196
-- I need support creating engaging social media content for my business. The work should include well-
-
-## F4669 Engaging Content Writing
-- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/editing/Engaging-Content-Writing-40861159
-- I need engaging, well-written content that is clear, original, and tailored to my brand’s voice. The
-
-## F4668 Physical Education Report -- 2
-- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Physical-Education-Report-40861228
-- I need assistance writing a comprehensive report for my physical education project. Requirements: 
-
-## F4667 Physical Education Report
-- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Physical-Education-Report
-- I need assistance writing a comprehensive report for my physical education project. Requirements: 
-
-## F4666 Improve Customer Information Design
-- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 25
-- skills: User Interface / IA, Usability Testing, Wireframes, Web Development, Customer Experience, Prototyping
-- url: https://www.freelancer.com/projects/customer-experience/Improve-Customer-Information-Design
-- I need to improve how customers find information or products within my existing product or service. 
-
-## F4665 STAR Isi dan Rangkum Survei Pelanggan
-- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Excel, Web Search, Content Writing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Isi-dan-Rangkum-Survei-Pelanggan
-- Saya membutuhkan bantuan untuk mengisi dan merangkum survei dari pelanggan atau pengguna produk. Sur
-
-## F4664 Sales-Focused Website Content
-- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Sales-Focused-Website-Content
-- I need help writing and editing website pages or blog posts designed to bring in more customers or s
-
-## F4663 Rebuild Six-Page Editable InDesign File
-- found: 2026-12-11 10:31 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Rebuild-Six-Page-Editable-InDesign
-- I need my six-page design rebuilt as a fully editable Adobe InDesign file. All text, images, colours
-
-## F4662 Teen Mental Health Awareness Articles
-- found: 2026-12-11 10:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Copywriting, Ghostwriting, Article Writing, Research Writing, Psychology, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Awareness-Articles-40861195
-- I need engaging mental health awareness articles written specifically for teenagers aged 16–18. The 
-
-## F4661 STAR Manual QA Testing Support
-- found: 2026-12-11 10:31 | USD 25.0-50.0 hourly | bids: 45
-- skills: Testing / QA, Software Testing, Test Automation, Usability Testing, Test Strategy Writing, Test Plan Writing
-- url: https://www.freelancer.com/projects/test-plan-writing/Manual-Testing-Support
-- I need manual QA testers to help test my product and identify issues before release. Please carry ou
-
-## F4660 Simple English Writing Tasks – Open to Beginner Freelancers.
-- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Simple-English-Writing-Tasks-Open-40861216
-- I need clear, simple blog or article writing focused on Business and marketing. The main goal is to 
-
-## F4659 STAR Instagram & WhatsApp Post Designer -- 2
-- found: 2026-12-11 10:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Graphic Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-WhatsApp-Post-Designer-40861223
-- I need a talented designer to create engaging posts for Instagram and WhatsApp Status. The primary g
-
-## F4658 STAR Instagram & WhatsApp Post Designer
-- found: 2026-12-11 10:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop, Illustrator, Social Media Marketing, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-WhatsApp-Post-Designer
-- I need a talented designer to create engaging posts for Instagram and WhatsApp Status. The primary g
-
-## F4657 Edit Children’s Story Naturally -- 2
-- found: 2026-12-11 10:31 | USD 30.0-250.0 fixed | bids: 17
-- skills: Proofreading, Editing, Creative Writing, Copy Editing
-- url: https://www.freelancer.com/projects/proofreading/Edit-Children-Story-Naturally
-- I need native English editing for stories aimed at children aged 6–10. Please improve clarity and 
-
-## F4656 Pre-Employment Verification
-- found: 2026-12-11 10:31 | USD 40.0-60.0 fixed | bids: 7
-- skills: Project Management, Data Entry, Research, Report Writing, Compliance, Customer Service
-- url: https://www.freelancer.com/projects/research/Pre-Employment-Verification-40861217
-- I need a reliable freelancer for a document verification task in Bahrain. Requirements: - Verify th
-
-## F4655 STAR Transfer 500 Products to Etsy
-- found: 2026-12-11 10:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Data Entry, Excel, Web Search, Product Descriptions, Product Management, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Transfer-Products-Etsy
-- I need 500 products copied from an existing online store and published as complete Etsy listings. E
-
-## F4654 CFD Cooling Design for Compressor Rooms
-- found: 2026-12-11 10:31 | SGD 250.0-750.0 fixed | bids: 19
-- skills: Engineering, Solidworks, Mechanical Engineering, Finite Element Analysis, Thermal Analysis, Environmental Engineering
-- url: https://www.freelancer.com/projects/hvac/CFD-Cooling-Design-for-Compressor
-- I need a CFD design to address localized hot spots in air compressor rooms caused by compressor air 
-
-## F4653 Teen Mental Health Article Writer
-- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writer-40861241
-- I need engaging mental health awareness articles written for teenagers aged 13–17. The content shoul
-
-## F4652 Kids Vehicle Coloring Book Design
-- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, Book Design
-- url: https://www.freelancer.com/projects/book-design/Kids-Vehicle-Coloring-Book-Design
-- I need a complete coloring book created for children ages 3–6, focused on fun, simple vehicles and m
-
-## F4651 Instagram Comedy Reels Scriptwriter
-- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Ghostwriting, Article Writing, Fiction, Creative Writing, Content Writing, Comedy Writing
-- url: https://www.freelancer.com/projects/comedy-writing/Instagram-Comedy-Reels-Scriptwriter
-- Mujhe Instagram Reels ke liye ek creative comedy writer chahiye jo funny dialogues aur character-bas
-
-## F4650 Improve Google Ads Lead Generation
-- found: 2026-12-11 10:31 | INR 600.0-1500.0 fixed | bids: 30
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/google-ads/Improve-Google-Ads-Lead-Generation
-- I need to improve an existing Google Ads campaign to generate more phone calls or enquiries from peo
-
-## F4649 STAR Invoice Data Entry in Google Sheets
-- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Data Processing, Data Entry, Accounting, Excel, Word, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Invoice-Data-Entry-Google-Sheets
-- I need numerical information from invoices, receipts, or spreadsheets entered accurately into Google
-
-## F4648 STAR Research and Lead Generation
-- found: 2026-12-11 10:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Visualization
-- url: https://www.freelancer.com/projects/lead-generation/Research-Lead-Generation-40861245
-- I need support with web research, lead generation, and accurate data entry. Please collect relevant 
-
-## F4647 STAR Java Full Stack Web Development
-- found: 2026-12-11 10:31 | INR 400.0-500.0 hourly | bids: 54
-- skills: Java, JavaScript, CSS, Cloud Computing, HTML, RESTful
-- url: https://www.freelancer.com/projects/api-developmet/Java-Full-Stack-Web-Development
-- I need a Java full stack developer to build and maintain scalable web applications, with the initial
-
-## F4646 STAR Complete qAnomaly Detection & dashboard
-- found: 2026-12-11 10:31 | INR 1500.0-12500.0 fixed | bids: 39
-- skills: Python, Data Processing, NoSQL Couch & Mongo, Statistical Analysis, NoSQL, Data Visualization
-- url: https://www.freelancer.com/projects/data-processing/Complete-qAnomaly-Detection-dashboard
-- Hi. I have been working with one of the FL recently on a AI use case, which is to detect query anam
-
-## F4645 UI/UX Creative Web Designer Needed to redesign HOMEPAGE! (NO AI)
-- found: 2026-12-11 10:31 | EUR 30.0-250.0 fixed | bids: 40
-- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Creative-Web-Designer-Needed-redesign
-- (Note: Don't apply if you are not ready to put efforts and time and just trying to take this project
-
-## F4644 STAR Restore Legacy Radio Automation Access
-- found: 2026-12-11 10:31 | USD 250.0-750.0 fixed | bids: 73
-- skills: C Programming, Troubleshooting, C# Programming, Microsoft Access, C++ Programming, Software Development
-- url: https://www.freelancer.com/projects/software-development/Restore-Legacy-Radio-Automation-Access
-- I need help restoring access to a legacy C++ radio automation program from 2009. The original comput
