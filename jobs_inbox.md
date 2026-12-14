@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 08:01 Istanbul
+updated: 2026-12-14 10:01 Istanbul
+
+## J999 Satış ve Pazarlama Temsilcisi
+- UG Akademi | Bursa, Türkiye | LinkedIn remote | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4499927917
+
+## J998 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn remote | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4499932899
+
+## J997 Local Sales Account Specialist - Gebze
+- Gi Group | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4499934818
+
+## J996 Özel Üye İş Yeri Satış Yöneticisi
+- Multinet | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4499159595
+
+## J995 Kilit Müşteri Yöneticisi
+- Bilge İlaç | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4499947405
+
+## J994 Kurumsal Satış Müdürü (Asian side)
+- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4499953020
+
+## J993 Bölge Müdürü
+- Turgut Aydın Holding | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4489735538
+
+## J992 Senior Growth Manager
+- Commencis | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
+- url: https://www.linkedin.com/jobs/view/4489728908
 
 ## J991 Business Specialist
 - Asfg | Istanbul, Türkiye | LinkedIn | found 2026-12-14 08:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-14 08:01 Istanbul
 ## J700 Satış Sorumlusu (Asian side)
 - Astera Career and Consultancy | Ümraniye, Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 19:31
 - url: https://www.linkedin.com/jobs/view/4499874479
-
-## J699 Sales Representative
-- Michael Page | Istanbul, Türkiye | LinkedIn remote | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4497451129
-
-## J698 TurkishBank Group Organizasyon ve İnsan Kaynakları - CEO
-- TurkishBank Group | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4496869558
-
-## J697 Exeltis Tanıtım Uzmanı (İst. Anadolu) (Asian side)
-- Exeltis Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4480657204
-
-## J696 Store Manager- İstiklal
-- Pandora | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4497423685
-
-## J695 Turkish Menkul Değerler - CFO
-- Turkish Securities | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4476404027
-
-## J694 Kurumsal Müşteri İlişkileri Yöneticisi / Yönetici Yard.
-- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4491136252
-
-## J693 Teknik Satış Yöneticisi
-- Adecco | Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4497437474
-
-## J692 Dokuma Müşteri Temsilcisi Yöneticisi (Asian side)
-- Spring Near East | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4497431900

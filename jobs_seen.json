@@ -1181,92 +1181,20 @@
 "li:4499901164": 1797210071,
 "li:4499926584": 1797217271,
 "li:4499921945": 1797224480,
-"li:4499913362": 1797224480
+"li:4499913362": 1797224480,
+"li:4489728908": 1797231683,
+"li:4489735538": 1797231683,
+"li:4499953020": 1797231683,
+"li:4499947405": 1797231683,
+"li:4499159595": 1797231683,
+"li:4499934818": 1797231683,
+"li:4499932899": 1797231683,
+"li:4499927917": 1797231683
 },
-"counter": 991,
-"last_run": 1797224480.8590772,
+"counter": 999,
+"last_run": 1797231683.9665139,
 "initialized": true,
 "sent": [
-{
-"num": "J692",
-"title": "Dokuma Müşteri Temsilcisi Yöneticisi",
-"company": "Spring Near East",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497431900",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796747481,
-"asian": true
-},
-{
-"num": "J693",
-"title": "Teknik Satış Yöneticisi",
-"company": "Adecco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497437474",
-"location": "Istanbul, Türkiye",
-"t": 1796747481,
-"asian": false
-},
-{
-"num": "J694",
-"title": "Kurumsal Müşteri İlişkileri Yöneticisi / Yönetici Yard.",
-"company": "Akbank",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491136252",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796747481,
-"asian": false
-},
-{
-"num": "J695",
-"title": "Turkish Menkul Değerler - CFO",
-"company": "Turkish Securities",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4476404027",
-"location": "Istanbul, Türkiye",
-"t": 1796747481,
-"asian": false
-},
-{
-"num": "J696",
-"title": "Store Manager- İstiklal",
-"company": "Pandora",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497423685",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796747481,
-"asian": false
-},
-{
-"num": "J697",
-"title": "Exeltis Tanıtım Uzmanı (İst. Anadolu)",
-"company": "Exeltis Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4480657204",
-"location": "Istanbul, Türkiye",
-"t": 1796747481,
-"asian": true
-},
-{
-"num": "J698",
-"title": "TurkishBank Group Organizasyon ve İnsan Kaynakları - CEO",
-"company": "TurkishBank Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496869558",
-"location": "Istanbul, Türkiye",
-"t": 1796747481,
-"asian": false
-},
-{
-"num": "J699",
-"title": "Sales Representative",
-"company": "Michael Page",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497451129",
-"location": "Istanbul, Türkiye",
-"t": 1796747481,
-"asian": false
-},
 {
 "num": "J700",
 "title": "Satış Sorumlusu",
@@ -4185,6 +4113,86 @@
 "url": "https://www.linkedin.com/jobs/view/4499913362",
 "location": "Istanbul, Türkiye",
 "t": 1797224480,
+"asian": false
+},
+{
+"num": "J992",
+"title": "Senior Growth Manager",
+"company": "Commencis",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489728908",
+"location": "Istanbul, Türkiye",
+"t": 1797231683,
+"asian": false
+},
+{
+"num": "J993",
+"title": "Bölge Müdürü",
+"company": "Turgut Aydın Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489735538",
+"location": "Istanbul, Türkiye",
+"t": 1797231683,
+"asian": false
+},
+{
+"num": "J994",
+"title": "Kurumsal Satış Müdürü",
+"company": "Gama Sigorta ve Reasürans Brokerliği A. Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499953020",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797231683,
+"asian": true
+},
+{
+"num": "J995",
+"title": "Kilit Müşteri Yöneticisi",
+"company": "Bilge İlaç",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499947405",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797231683,
+"asian": false
+},
+{
+"num": "J996",
+"title": "Özel Üye İş Yeri Satış Yöneticisi",
+"company": "Multinet",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499159595",
+"location": "Istanbul, Türkiye",
+"t": 1797231683,
+"asian": false
+},
+{
+"num": "J997",
+"title": "Local Sales Account Specialist - Gebze",
+"company": "Gi Group",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499934818",
+"location": "Gebze, Kocaeli, Türkiye",
+"t": 1797231683,
+"asian": false
+},
+{
+"num": "J998",
+"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
+"company": "MetropolMed",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499932899",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797231683,
+"asian": true
+},
+{
+"num": "J999",
+"title": "Satış ve Pazarlama Temsilcisi",
+"company": "UG Akademi",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499927917",
+"location": "Bursa, Türkiye",
+"t": 1797231683,
 "asian": false
 }
 ]
