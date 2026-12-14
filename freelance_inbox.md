@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 14:32 Istanbul
+updated: 2026-12-14 15:31 Istanbul
+
+## F5501 Luxury Cinematic Adult Website Copy
+- found: 2026-12-14 15:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Website Design, Copywriting, Marketing, Branding, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Luxury-Cinematic-Adult-Website-Copy
+- I need polished website pages and promotional text for an adult-content brand, written in a luxury a
+
+## F5500 Fully Managed France Email Campaign
+- found: 2026-12-14 15:31 | EUR 30.0-250.0 fixed | bids: 7
+- skills: Bulk Marketing, Email Marketing, Email Handling, Lead Generation, B2B Marketing, Email Campaign
+- url: https://www.freelancer.com/projects/b2b-marketing/Fully-Managed-France-Email-Campaign
+- We are seeking a provider established outside the European Union for a fully managed email campaign 
+
+## F5499 Degree Verification Required
+- found: 2026-12-14 15:31 | USD 40.0-60.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Research, Compliance, Documentation, Data Analysis
+- url: https://www.freelancer.com/projects/data-entry/Degree-Verification-Required
+- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
+
+## F5498 US Female Business Meeting Representative
+- found: 2026-12-14 15:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Market Research, Customer Service, Sales Management, Business Consulting, Public Speaking, Business Development
+- url: https://www.freelancer.com/projects/business-development/Female-Business-Meeting-Representative
+- I need a female representative based in the United states to join an online meeting and speak on my 
+
+## F5497 Recreate version of song
+- found: 2026-12-14 15:31 | AUD 10.0-30.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/music-production/Recreate-Instrumental-for-Practice
+- I need an instrumental-only recreation of a specific song, made as close as possible to the original
+
+## F5496 Claim An Inactive Instagram Username
+- found: 2026-12-14 15:31 | EUR 30.0-250.0 fixed | bids: 12
+- skills: Social Networking, Social Media Marketing, Instagram, Digital Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/instagram/Claim-Inactive-Instagram-Username-40865946
+- I need someone to help me claim an existing username for a new account.
+
+## F5495 Certify Commercial Structural Stability Reports
+- found: 2026-12-14 15:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Civil Engineering, Structural Engineering, Geology, Building Design, Building Engineering, Construction Management
+- url: https://www.freelancer.com/projects/building-engineering/Certify-Commercial-Structural-Stability
+- I need an experienced Freelance Geologist to sign FORM OF SOIL INVESTIGATION REPORT for commercial b
+
+## F5494 STAR Daily Jio Mart Order Entry
+- found: 2026-12-14 15:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-entry/Daily-Jio-Mart-Order-Entry
+- I need daily customer order and delivery information entered from the Jio Mart website or app. For e
+
+## F5493 HOT STAR PDF Data Entry Support
+- found: 2026-12-14 15:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Support
+- I need help with data entry and document work using PDF files or scanned images. The task involves a
+
+## F5492 STAR Enter Contact Details Into Spreadsheet
+- found: 2026-12-14 15:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Details-Into-Spreadsheet-40865926
+- I need customer contact details transcribed from paper forms or handwritten notes into an Excel or C
+
+## F5491 Urgent PDF to Google Docs Typing
+- found: 2026-12-14 15:31 | AUD 250.0-750.0 fixed | bids: 43
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/proofreading/Urgent-PDF-Google-Docs-Typing
+- Note ->> Read the attachment file to know full details about the work. I need plain text copied ac
+
+## F5490 STAR Jio Mart -- Daily Data Entry
+- found: 2026-12-14 15:31 | AUD 250.0-750.0 fixed | bids: 26
+- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
+- url: https://www.freelancer.com/projects/copywriting/Jio-Mart-Daily-Data-Entry
+- Note ->> Read the attachment file to know full details about the work. I need daily entry of JioM
+
+## F5489 STAR Jio Mart _ Daily Data Entry
+- found: 2026-12-14 15:31 | AUD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
+- url: https://www.freelancer.com/projects/copywriting/Jio-Mart-Daily-Data-Entry-40865937
+- Note ->> Read the attachment file to know full details about the work. I need daily entry of JioM
+
+## F5488 STAR Build an Online Store
+- found: 2026-12-14 15:31 | INR 1500.0-12500.0 fixed | bids: 88
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Online-Store-40865956
+- I'm looking for an experienced developer to create an online store for physical products, specifical
+
+## F5487 COBOL Codebase with Version Control Needed
+- found: 2026-12-14 15:31 | USD 3000.0-5000.0 fixed | bids: 9
+- skills: Project Management, Business Analysis, COBOL, Software Development, Git, Database Management
+- url: https://www.freelancer.com/projects/cobol/COBOL-Codebase-with-Version-Control
+- I'm seeking old COBOL codebases for AI training. The codebase should be developed over time and shou
 
 ## F5486 Boost Meesho Product Sales
 - found: 2026-12-14 14:32 | INR 600.0-1500.0 fixed | bids: 13
@@ -4614,51 +4704,3 @@ updated: 2026-12-14 14:32 Istanbul
 - skills: Ghostwriting, Fiction, Creative Writing, Content Writing, Artificial Intelligence, Articulate Storyline
 - url: https://www.freelancer.com/projects/ai-chatbot/Romance-Chatbot-Storytelling-Tester
 - Female Storyteller – Romance AI Chatbot Testing Job Job Description: I am looking for creative fem
-
-## F4717 STAR Build Freelancer Lead List
-- found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Research, Excel, Leads, Web Search, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Build-Freelancer-Lead-List
-- I need a targeted list of individual professionals and freelancers who could be potential customers 
-
-## F4716 Meta Ads and SMM for Optical Shop
-- found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 38
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Meta-Ads-SMM-for-Optical
-- I need ongoing social media management and Meta Ads for my lens and frame shop, focused on generatin
-
-## F4715 Remote Sales Internship for Finance App
-- found: 2026-12-11 14:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Sales, Marketing, Customer Service, Sales Promotion, HR Sales, Sales Account Management
-- url: https://www.freelancer.com/projects/sales/Remote-Sales-Internship-for-Finance
-- I am offering a 2-month remote, work-from-home Sales Internship for candidates based in India. You w
-
-## F4714 CNC VTL Programming for Round Casting
-- found: 2026-12-11 14:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: CAD/CAM, Solidworks, Manufacturing Design, Product Design, Assembly
-- url: https://www.freelancer.com/projects/solidworks/CNC-VTL-Programming-for-Round
-- I need a CNC VTL machine programmed for machining a round casting. Requirements: - Operations: Fac
-
-## F4713 Recreate Luxury Print-Ready User Manual
-- found: 2026-12-11 14:31 | USD 50.0-150.0 fixed | bids: 110
-- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Luxury-Print-Ready-User
-- Recreate Existing 8-Page Luxury User Manual – Adobe Illustrator / InDesign – Print Ready I am looki
-
-## F4712 Expo Hostess for CDX Stand
-- found: 2026-12-11 14:31 | EUR 12.0-18.0 hourly | bids: 1
-- skills: Public Relations, Customer Service, Lead Generation, Event Management
-- url: https://www.freelancer.com/projects/event-management/Expo-Hostess-for-CDX-Stand
-- I need a friendly, professional host or hostess to support my stand at the CDX Canadian Dairy Expo i
-
-## F4711 HOT STAR Extract PDF Policies into Excel
-- found: 2026-12-11 14:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Extract-PDF-Policies-into-Excel
-- I need policy information extracted from PDF files and accurately matched to the corresponding recor
-
-## F4710 Scale US & UK Jewellery Sales
-- found: 2026-12-11 14:31 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Scale-Jewellery-Sales
-- I need support managing and improving paid advertising for my jewellery brand in the US and UK. We h
