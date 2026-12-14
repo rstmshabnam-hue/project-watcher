@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 17:31 Istanbul
+updated: 2026-12-14 18:31 Istanbul
+
+## F5547 DIAMOND Trial Journal Club Slides
+- found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Research, Powerpoint, Report Writing, Research Writing, Medical Writing, Data Analysis
+- url: https://www.freelancer.com/projects/medical-writing/DIAMOND-Trial-Journal-Club-Slides
+- I need a polished PowerPoint presentation for a journal club tomorrow night on the DIAMOND Randomise
+
+## F5546 Product Manager for Software Migration -- 2
+- found: 2026-12-14 18:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Project Management, Business Analysis, Product Management, Agile Development, Software Development, Business Strategy
+- url: https://www.freelancer.com/projects/project-management/Product-Manager-for-Software-Migration
+- I need a product manager to help define and guide the migration of our existing software to a new te
+
+## F5545 Canadian CPA for Urgent CRA Cleanup
+- found: 2026-12-14 18:31 | USD 750.0-1000.0 fixed | bids: 13
+- skills: Accounting, Intuit QuickBooks, Tax, Financial Analysis, Bookkeeping, Personal Tax
+- url: https://www.freelancer.com/projects/tax-compliance/Canadian-CPA-for-Urgent-CRA
+- Job Title: Canadian CPA / Tax Specialist Needed for Multi-Year Corporate Bookkeeping Cleanup, CRA Fi
+
+## F5544 Handwritten Notes Typing Per Page
+- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Typing
+- url: https://www.freelancer.com/projects/typing/Handwritten-Notes-Typing-Per-Page
+- I need handwritten notes typed accurately and delivered as plain text files. The work will be paid a
+
+## F5543 Engaging Instagram/Facebook Graphic Design
+- found: 2026-12-14 18:31 | INR 750.0-1250.0 hourly | bids: 29
+- skills: Graphic Design, Photoshop, Facebook Marketing, Infographics, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Facebook-Graphic
+- I need a professionally designed social media post or ad for use on Instagram or Facebook. The graph
+
+## F5542 1920s Bellhop Uniform Creation
+- found: 2026-12-14 18:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Graphic Design, Photoshop, Fashion Design, Pattern Making, Fashion Modeling, Sewing
+- url: https://www.freelancer.com/projects/costume-design/Bellhop-Uniform-Creation
+- I'm looking for a skilled costume maker to create a 1920s bellhop uniform for theater, film, or perf
+
+## F5541 1920s Bellhop Uniform Creation -- 2
+- found: 2026-12-14 18:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Graphic Design, Photoshop, Fashion Design, Pattern Making, Fashion Modeling, Sewing
+- url: https://www.freelancer.com/projects/costume-design/Bellhop-Uniform-Creation-40866147
+- I'm looking for a skilled costume maker to create a 1920s bellhop uniform for theater, film, or perf
+
+## F5540 Polish Christmas Photos in Photoshop
+- found: 2026-12-14 18:31 | GBP 10.0-20.0 fixed | bids: 77
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Polish-Christmas-Photos-Photoshop
+- I need 2 Christmas photos tidied up in Photoshop. Please improve the lighting, colours, and sharpnes
+
+## F5539 SolidWorks Gym Equipment Design
+- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Solidworks, AutoCAD
+- url: https://www.freelancer.com/projects/solidworks/SolidWorks-Gym-Equipment-Design
+- I need a complete strength machine designed in SolidWorks, ready for manufacturing. Essential requ
+
+## F5538 Career Skills Learning Guide
+- found: 2026-12-14 18:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Data Entry, Education & Tutoring, Business Coaching, Content Writing, Learning Management Systems (LMS), Training Development
+- url: https://www.freelancer.com/projects/career-coaching/Career-Skills-Learning-Guide
+- I need a clear, practical guide focused on job and career skills for students and new graduates. The
+
+## F5537 Amazon Industrial Images and A+ Content
+- found: 2026-12-14 18:31 | GBP 20.0-250.0 fixed | bids: 70
+- skills: Graphic Design, Copywriting, Product Descriptions, eBay, Amazon Web Services, Product Photography
+- url: https://www.freelancer.com/projects/graphic-design/Amazon-Industrial-Images-Content
+- I need Amazon main images and A+ content created for my existing industrial product range. The work 
+
+## F5536 Review UK Statutory Pay Calculators
+- found: 2026-12-14 18:31 | GBP 20.0-250.0 fixed | bids: 1
+- skills: Proofreading, Accounting, Editing, Finance, Payroll, Financial Analysis
+- url: https://www.freelancer.com/projects/payroll/Review-Statutory-Pay-Calculators
+- **Title:** UK qualified accountant needed for a light accuracy review of 4 statutory pay calculator 
+
+## F5535 Engineer Safety Stamp for Framing
+- found: 2026-12-14 18:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Engineering, CAD/CAM, Civil Engineering, AutoCAD, Engineering Drawing, Building Design
+- url: https://www.freelancer.com/projects/building-engineering/Engineer-Safety-Stamp-for-Framing
+- I need a licensed engineer to provide a stamped letter confirming the safety of my garage or shed fr
+
+## F5534 US Business Support Partner Needed
+- found: 2026-12-14 18:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Project Management, Entrepreneurship, Customer Service, Time Management, Account Management, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/Business-Support-Partner-Needed
+- ## US-Based Business Partner Wanted – Flexible Supplemental Income I'm an experienced software deve
+
+## F5533 Type English Printed Documents
+- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Proofreading, Editing, PDF, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/typing/Type-English-Printed-Documents
+- I need printed English documents typed accurately, with clear formatting and careful attention to sp
+
+## F5532 Engaging Script Writer Needed
+- found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 23
+- skills: Copywriting, Ghostwriting, Article Writing, Screenwriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/comedy-writing/Engaging-Script-Writer-Needed
+- Script writer in full of sarcasm for comedy.eg relatable to daily life of every person
+
+## F5531 Boost Digital Product Sales Online
+- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/advertising/Boost-Digital-Product-Sales-Online
+- I need a digital marketing strategy and campaign execution focused on increasing online sales for my
+
+## F5530 STAR Virtual Assistant for Data Management
+- found: 2026-12-14 18:31 | USD 30.0-250.0 fixed | bids: 26
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Virtual-Assistant-for-Data-Management
+- I need reliable, organised support with day-to-day data entry and spreadsheet management, with the m
+
+## F5529 STAR Seeking a Collaborator for AI Training
+- found: 2026-12-14 18:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Technical Writing, AI Model Development, AI Content Creation, AI Research, AI Quality Assurance, AI Strategy
+- url: https://www.freelancer.com/projects/ai-training-data/Seeking-Collaborator-for-Training
+- I'm looking for a reliable and motivated professional based in the United States, United Kingdom, Ca
+
+## F5528 Create 30 LinkedIn Brand Posts
+- found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Copywriting, Facebook Marketing, Branding, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Create-LinkedIn-Brand-Posts
+- LinkedIn Content Creator & Graphic Designer – 30 Posts for Proxelion (AI SaaS) We are looking for a
 
 ## F5527 International Website Sales Closer -- 3
 - found: 2026-12-14 17:31 | USD 100.0-150.0 fixed | bids: 3
@@ -4560,123 +4680,3 @@ updated: 2026-12-14 17:31 Istanbul
 - skills: Python, Statistics, Risk Management, Statistical Analysis, SPSS Statistics, API Development
 - url: https://www.freelancer.com/projects/algorithmic-trading/Quant-Trading-System-Development
 - I am looking for an experienced Quantitative Developer / Algorithmic Trading Engineer to build, back
-
-## F4767 Pre-Employment Vetting in Concord
-- found: 2026-12-11 17:32 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Pre-Employment-Vetting-Concord
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
-
-## F4766 Organización de Meta Business Manager
-- found: 2026-12-11 17:32 | USD 15.0-25.0 hourly | bids: 29
-- skills: Advertising, Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/facebook-ads/Organizaci-Meta-Business-Manager
-- Necesito organizar mi Administrador Comercial de Meta para anunciar un solo negocio o marca. El tra
-
-## F4765 Proofread Hospitality Research Article
-- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Research, Proofreading, Editing, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Proofread-Hospitality-Research-Article
-- I need a hospitality research article proofread in American English. Please focus strictly on correc
-
-## F4764 Convert PDFs to Editable Word
-- found: 2026-12-11 17:32 | USD 10.0-30.0 fixed | bids: 23
-- skills: Data Entry, Proofreading, PDF, Word, Microsoft Office, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDFs-Editable-Word-40861668
-- I need text-based PDFs with selectable text converted into clean, fully editable Microsoft Word (.do
-
-## F4763 International Sales Closer Needed -- 2
-- found: 2026-12-11 17:32 | USD 150.0-200.0 fixed | bids: 1
-- skills: Internet Marketing, Research, Sales, Market Research, Sales Promotion, Account Management
-- url: https://www.freelancer.com/projects/account-management/International-Sales-Closer-Needed
-- Sales Closer – International Clients We are looking for an experienced and results-driven Sales Clo
-
-## F4762 PDF to Word Formatting
-- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Proofreading, Editing, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Word-Formatting-40861701
-- I need a clear printed-text PDF typed into an editable Microsoft Word document. The Word file should
-
-## F4761 Catch Up My Bookkeeping
-- found: 2026-12-11 17:32 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Planning
-- url: https://www.freelancer.com/projects/financial-analysis/Catch-Bookkeeping-40861706
-- I need help bringing my bookkeeping up to date. Please organize and accurately enter my outstanding 
-
-## F4760 Microsoft 365 Account Recovery
-- found: 2026-12-11 17:32 | USD 250.0-750.0 fixed | bids: 20
-- skills: Microsoft Access, Customer Service, Microsoft Office, Account Management, Microsoft 365
-- url: https://www.freelancer.com/projects/microsoft-365/Microsoft-Account-Recovery-40861711
-- I need assistance to regain access to my work/school Microsoft 365 account. I can access the linked 
-
-## F4759 Improve Website Page Content
-- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Copywriting, Proofreading, Editing, Content Writing, Content Strategy, Content Creation
-- url: https://www.freelancer.com/projects/content-writing/Improve-Website-Page-Content
-- I need existing website page content reviewed and improved for clarity, readability, grammar, and ov
-
-## F4758 Farmer-Friendly Bio Product Names
-- found: 2026-12-11 17:32 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Marketing, Branding, Advertising, Product Design, Creative Writing, Agronomy
-- url: https://www.freelancer.com/projects/branding/Farmer-Friendly-Bio-Product-Names
-- I need simple, farmer-friendly English names for a full range of bio-fertilizer and bio-input produc
-
-## F4757 Influencer Recruitment Specialist – US Market – Immediate Start
-- found: 2026-12-11 17:32 | CAD 30.0-250.0 fixed | bids: 6
-- skills: Advertising, Recruitment, Affiliate Marketing, Social Media Marketing, Brand Management, Account Management
-- url: https://www.freelancer.com/projects/influencer-marketing/Influencer-Recruitment-Specialist-Market
-- We are looking for an experienced Influencer recruitment specialist who can start immediately. **Im
-
-## F4756 STAR Excel Contact Data Entry Cleanup
-- found: 2026-12-11 17:32 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Data Integration
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Contact-Data-Entry-Cleanup
-- I need contact information transferred from existing files such as PDFs or spreadsheets into a clean
-
-## F4755 STAR Build Operational BI Dashboard
-- found: 2026-12-11 17:32 | INR 600.0-1000.0 fixed | bids: 14
-- skills: Data Processing, Excel, Business Intelligence, Data Analytics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/business-intelligence/Build-Operational-Dashboard
-- I need a working BI dashboard built from my existing Excel or CSV business data to monitor operation
-
-## F4754 Create and Promote Job Campaigns
-- found: 2026-12-11 17:32 | EUR 30.0-250.0 fixed | bids: 20
-- skills: Data Processing, Email Marketing, Digital Marketing, Content Marketing, Lead Generation, Administrative Support
-- url: https://www.freelancer.com/projects/content-marketing/Create-Promote-Job-Campaigns
-- I need job campaigns created, posted, and managed for technical and skilled roles. Each campaign can
-
-## F4753 STAR Google Sheets Rental Property Management & Partner Accounting System
-- found: 2026-12-11 17:32 | USD 80.0-100.0 fixed | bids: 63
-- skills: Accounting, Excel, Business Analysis, Database Administration, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Google-Sheets-Rental-Property-Management-40861725
-- Google Sheets Rental Property Management & Partner Accounting System --- Project Description I ne
-
-## F4752 Optimize Astrology App Monetization
-- found: 2026-12-11 17:32 | USD 250.0-750.0 fixed | bids: 12
-- skills: Product Management, Conversion Rate Optimization, Growth Hacking, Consumer Products, Business Strategy, Competitor Analysis
-- url: https://www.freelancer.com/projects/product-development/Optimize-Astrology-App-Monetization
-- Senior Product Strategist – Astrology App, Monetization & Conversion Optimization We are looking fo
-
-## F4751 Natural Light Photo Retouching
-- found: 2026-12-11 17:32 | USD 2.0-8.0 hourly | bids: 41
-- skills: Graphic Design, Photography, Photoshop, Illustrator, Photo Editing, Post-Production
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Light-Photo-Retouching
-- I need professional photo editing and post-production for images captured in a natural light studio.
-
-## F4750 HOT STAR Commission-based B2B Business Development (15%) for IoT, Automation & Robotics company – one person per region (Europe, USA, Middle East, etc.)
-- found: 2026-12-11 17:32 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Linkedin, Email Marketing, Technology Sales, Inside Sales, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/lead-generation/Commission-based-Business-Development-40861667
-- Smartimate Tech Solutions is an Indian engineering company that designs and builds IoT, industrial a
-
-## F4749 Commission-Based Sales Lead for Digital Marketing & Web Development Agency
-- found: 2026-12-11 17:32 | INR 1250.0-2500.0 hourly | bids: 5
-- skills: Internet Marketing, Sales, Facebook Marketing, Branding, Leads, Social Media Marketing
-- url: https://www.freelancer.com/projects/business-development/Commission-Based-Sales-Lead-for
-- About K.Mediahouse K.Mediahouse is a growing digital marketing, creative and technology agency help
-
-## F4748 2-3 Senior Cloud Engineers Required for IT Infrastructures and Operations
-- found: 2026-12-11 17:32 | USD 250.0-750.0 fixed | bids: 35
-- skills: Linux, Cloud Computing, Amazon Web Services, Windows Server, Google Cloud Platform, Amazon App Development
-- url: https://www.freelancer.com/projects/devops/Senior-Cloud-Engineers-for-Operations
-- We need 2-3 Experienced Cloud Engineers with 5 + years of related experience to take charge of our C
