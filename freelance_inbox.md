@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 20:31 Istanbul
+updated: 2026-12-14 21:31 Istanbul
+
+## F5601 ICST Paper Structure Review
+- found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/ICST-Paper-Structure-Review
+- I need a thorough review of my ICST paper submission, focused on its overall structure and research 
+
+## F5600 STAR Create Shopify Beauty Product Listing
+- found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 284
+- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Content Writing
+- url: https://www.freelancer.com/projects/product-photography/Create-Shopify-Beauty-Product-Listing
+- I need a complete Shopify product listing created for a beauty, health, or personal care item. I nee
+
+## F5599 Temporary Laptop Management Assistant
+- found: 2026-12-14 21:31 | EUR 30.0-250.0 fixed | bids: 7
+- skills: Project Management, Customer Support, Troubleshooting, Virtual Assistant, Technical Support, Customer Service
+- url: https://www.freelancer.com/projects/computer-help/Temporary-Laptop-Management-Assistant-40866448
+- I need dependable temporary support managing my laptop while ensuring it remains secure, organized, 
+
+## F5598 Online Chess Coach Needed
+- found: 2026-12-14 21:31 | INR 400.0-750.0 hourly | bids: 0
+- skills: Time Management, Tutoring
+- url: https://www.freelancer.com/projects/tutoring/Online-Chess-Coach-Needed
+- ELO League (eloleague.in) is an online chess academy for kids. We are looking for a part-time online
+
+## F5597 Women-Only Resort Event Announcement
+- found: 2026-12-14 21:31 | USD 15.0-25.0 hourly | bids: 29
+- skills: Graphic Design, Copywriting, Advertising, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/advertising/Women-Only-Resort-Event-Announcement
+- Announcement for a women-only resort, featuring dedicated areas for horseback riding, motorcycles, a
+
+## F5596 Write a 140-Page Lecture Note
+- found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Research, Proofreading, Technical Writing, Editing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Write-Page-Lecture-Note
+- I need a complete 140-page lecture note written to a clear, well-structured standard. The subject, t
+
+## F5595 Professional CV Writer Needed – International Teaching CV
+- found: 2026-12-14 21:31 | USD 10.0-30.0 fixed | bids: 36
+- skills: Proofreading, Editing, Content Writing, CV Library, Academic Writing, Education Consulting
+- url: https://www.freelancer.com/projects/education-consulting/Professional-Writer-Needed-International
+- I am looking for an experienced CV writer to create a professional, internationally competitive teac
+
+## F5594 HOT STAR Enrich 30 Million Contact Records
+- found: 2026-12-14 21:31 | USD 15.0-25.0 hourly | bids: 0
+- skills: Data Processing, Project Management, Data Entry, Research, Excel, Asphalt Contractor
+- url: https://www.freelancer.com/projects/data-analysis/Enrich-Million-Contact-Records
+- I need to find or add missing contact details for a dataset of 30,000,000 customer or contact record
+
+## F5593 STAR Excel Expense Dashboard Reporting
+- found: 2026-12-14 21:31 | INR 12500.0-37500.0 fixed | bids: 37
+- skills: Visual Basic, Excel, Microsoft Access, Business Analysis, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Expense-Dashboard-Reporting
+- I need an MIS reporting solution to monitor business expenses and operations using data currently ma
+
+## F5592 ODMS Digital Growth Specialist Needed
+- found: 2026-12-14 21:31 | INR 1500.0-4500.0 fixed | bids: 27
+- skills: Internet Marketing, SEO, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/ODMS-Digital-Growth-Specialist-Needed
+- Job Title: ODMS Business Growth Specialist Role Overview We are looking for a results-oriented ODMS 
+
+## F5591 Acquisition CPI fiable pour jeu mobile à fort potentiel
+- found: 2026-12-14 21:31 | EUR 8.0-30.0 fixed | bids: 2
+- skills: Facebook Marketing, Marketing, Advertising, Viral Marketing, Instagram Marketing, SAP CPI
+- url: https://www.freelancer.com/projects/marketing/Acquisition-CPI-fiable-pour-jeu
+- Bonjour, Dans le cadre du développement commercial de mon jeu mobile de culture générale disponible
+
+## F5590 Brand Naming Research
+- found: 2026-12-14 21:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: SEO, Branding, Market Research, Internet Research, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/branding/Strategic-Brand-Naming-Research
+- I am looking for an experienced brand naming strategist and domain research expert who can research,
+
+## F5589 Performance Marketing Agency Needed: Scale AI Spoken English App (10k to 1M+ Users) with High Trial-to-Paid Conversion
+- found: 2026-12-14 21:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Internet Marketing, Google Adwords, Advertising, Analytics, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/growth-hacking/Performance-Marketing-Agency-Needed
+- We are looking for a serious, results-driven performance marketing agency or growth team to scale Co
 
 ## F5588 Ongoing Photoshop Product Image Design
 - found: 2026-12-14 20:31 | INR 600.0-1500.0 fixed | bids: 11
@@ -4704,69 +4782,3 @@ updated: 2026-12-14 20:31 Istanbul
 - skills: Data Processing, Excel, Web Scraping, Web Development, Data Scraping, Automation
 - url: https://www.freelancer.com/projects/data-scraping/Automated-Instagram-Advertiser-Lead
 - I need an automated tool that continuously discovers Instagram advertisers across a wider region or 
-
-## F4804 Business Document Writing Support
-- found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/business-writing/Business-Document-Writing-Support
-- I need help writing or editing a business document or report and delivering it as a finished, polish
-
-## F4803 Organic Growth & SEO Expert Needed on a Monthly Basis (YouTube, Facebook & Instagram)
-- found: 2026-12-11 20:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Social Media Marketing, Instagram
-- url: https://www.freelancer.com/projects/youtube/Organic-Growth-SEO-Expert-Needed
-- Job Title: Social Media Growth & SEO Specialist Job Description: I am looking for an experienced o
-
-## F4802 The Silent Rain Poster Design
-- found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Poster Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/poster-design/The-Silent-Rain-Poster-Design
-- I need an original, professional movie poster for a fictional psychological thriller. The design sho
-
-## F4801 Convert Word to CDR for Diary
-- found: 2026-12-11 20:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Graphic Design, Illustrator, Editing, PDF, Adobe InDesign, Adobe Illustrator
-- url: https://www.freelancer.com/projects/coreldraw/Convert-Word-CDR-for-Diary
-- I need a Word document converted into a CorelDRAW (CDR) file. The output should be a print-ready des
-
-## F4800 Remote Recruitment Consultant for Ireland
-- found: 2026-12-11 20:31 | EUR 2.0-6.0 hourly | bids: 11
-- skills: Freelance, Human Resources, CRM, Recruitment, Time Management, Talent Acquisition
-- url: https://www.freelancer.com/projects/recruitment/Remote-Recruitment-Consultant-for
-- About the Role We are seeking a highly motivated, organised and professional Recruitment Consultant
-
-## F4799 Repair Outlook Inbox Space Error -- 2
-- found: 2026-12-11 20:31 | USD 10.0-30.0 fixed | bids: 16
-- skills: Windows Desktop, Technical Support, Microsoft Exchange, Microsoft, Microsoft Outlook, Technical Documentation
-- url: https://www.freelancer.com/projects/windows/Repair-Outlook-Inbox-Space-Error
-- PLEASE VIEW SCREEN SHOT: I need someone who can quickly get my Outlook desktop app on Windows workin
-
-## F4798 Leadership Outreach Campaign Management
-- found: 2026-12-11 20:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Internet Marketing, Sales, Marketing, CRM, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/lead-generation/Leadership-Outreach-Campaign-Management
-- I need a three-month lead-generation outreach campaign for xpertus.com, focused primarily on prospec
-
-## F4797 Campaña de Reseñas para Google
-- found: 2026-12-11 20:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: SEO, Marketing, Market Research, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/marketing/Campa-Rese-para-Google
-- Necesito diseñar e implementar una campaña piloto para aumentar las reseñas auténticas en Google de 
-
-## F4796 Build Yalo B2B Marketplace Platform
-- found: 2026-12-11 20:31 | USD 250.0-750.0 fixed | bids: 74
-- skills: UX / User Experience, MVP Development
-- url: https://www.freelancer.com/projects/mvp-development/Build-Yalo-Marketplace-Platform
-- # Development of Yalo Wholesale – Multi-Vendor B2B Marketplace ## Project Description I am looking
-
-## F4795 Indian Participants for AI Photo Study
-- found: 2026-12-11 20:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Photography, Photoshop, Illustration, Photo Editing, Data Collection, Facial Recognition
-- url: https://www.freelancer.com/projects/ai-research/Indian-Participants-for-Photo-Study
-- Indian Participants Required for AI Photo Research Tournament We are looking for Indian participant
-
-## F4794 STAR Classify 2025 Tax Expenses
-- found: 2026-12-11 20:31 | USD 30.0-250.0 fixed | bids: 25
-- skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Services Tax
-- url: https://www.freelancer.com/projects/accounting/Classify-Tax-Expenses
-- I need a complete, confidential review and classification of my 2025 financial transactions for tax 
