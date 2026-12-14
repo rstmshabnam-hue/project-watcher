@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 09:31 Istanbul
+updated: 2026-12-14 10:31 Istanbul
+
+## F5416 HOT STAR Nnael Creative&dokumen service -- 2
+- found: 2026-12-14 10:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Data Entry, Excel, Powerpoint, Word, Content Writing, Marketing Strategy
+- url: https://www.freelancer.com/projects/microsoft-word/Nnael-Creative-dokumen-service
+- Saya membutuhkan dokumen Word yang siap digunakan untuk profil jasa saya, dengan target utama mahasi
+
+## F5415 Resize Label for Print Stickers
+- found: 2026-12-14 10:31 | INR 600.0-1500.0 fixed | bids: 49
+- skills: Graphic Design, Photoshop, PDF, Covers & Packaging, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Resize-Label-for-Print-Stickers
+- I need my current product label resized into a rectangle or square sticker format, with updates to t
+
+## F5414 Health and Wellness Blog Writing
+- found: 2026-12-14 10:31 | INR 2500.0-? hourly | bids: 26
+- skills: Copywriting, Blog, Ghostwriting, Article Writing, Health, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Health-Wellness-Blog-Writing
+- I need clear, beginner-friendly blog articles about health and wellness that teach readers useful in
+
+## F5413 Playful Robotic Voice Creation
+- found: 2026-12-14 10:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Audio Services, Music, Voice Talent, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-acting/Playful-Robotic-Voice-Creation
+- I'm looking for a voice talent to create a voice for our robot character. The voice will be used in 
+
+## F5412 Create Four LinkedIn Profiles $50 Plus Bonus
+- found: 2026-12-14 10:31 | AUD 10.0-30.0 fixed | bids: 18
+- skills: Linkedin, Content Writing, Digital Marketing, Social Media Management, Brand Management, Content Strategy
+- url: https://www.freelancer.com/projects/linkedin/Create-Four-LinkedIn-Profiles-Plus
+- I need four new LinkedIn profiles created from scratch for different job roles or brands. Each profi
+
+## F5411 Professional Freelance Copywriter Needed for an Exciting New Writing Project
+- found: 2026-12-14 10:31 | GBP 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Development
+- url: https://www.freelancer.com/projects/seo-writing/Professional-Freelance-Copywriter-Needed
+- I need engaging blog articles or SEO content designed to teach readers about a topic. The content sh
+
+## F5410 Design Change Records (CAD + Simulation) – Paid Archive Project
+- found: 2026-12-14 10:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Engineering, Solidworks, Mechanical Engineering, Finite Element Analysis, Manufacturing Design, Simulation
+- url: https://www.freelancer.com/projects/cad-solidworks/Design-Change-Records-CAD-Simulation
+- We're looking for mechanical design engineers, CAE/FEA analysts, and engineering teams with archives
+
+## F5409 Nigerian & Kenyan Influencer Traffic Campaign
+- found: 2026-12-14 10:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/influencer-marketing/Nigerian-Kenyan-Influencer-Traffic
+- I need social media influencers in Nigeria and Kenya to promote my website and drive genuine, releva
+
+## F5408 Build Infantiv’s Trusted Brand Strategy
+- found: 2026-12-14 10:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Market Research, Customer Retention, Packaging Design, Product Development, Strategic Planning
+- url: https://www.freelancer.com/projects/market-research/Build-Infantiv-Trusted-Brand-Strategy
+- We are building Infantiv, an emerging Indian baby nutrition, wellness and childcare brand focused on
+
+## F5407 STAR Input PDF ke Word dan Excel
+- found: 2026-12-14 10:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Input-PDF-Word-dan-Excel
+- Saya perlu memindahkan data teks dan angka dari dokumen PDF ke format Word dan Excel. Teks harus dis
 
 ## F5406 STAR Generate E-Commerce Accounting Leads
 - found: 2026-12-14 09:31 | INR 12500.0-37500.0 fixed | bids: 16
@@ -4578,69 +4638,3 @@ updated: 2026-12-14 09:31 Istanbul
 - skills: C Programming, Troubleshooting, C# Programming, Microsoft Access, C++ Programming, Software Development
 - url: https://www.freelancer.com/projects/software-development/Restore-Legacy-Radio-Automation-Access
 - I need help restoring access to a legacy C++ radio automation program from 2009. The original comput
-
-## F4643 NGO Website Content That Inspires
-- found: 2026-12-11 09:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/NGO-Website-Content-That-Inspires
-- I need clear, engaging website content that explains our NGO’s work, mission, and real-world impact 
-
-## F4642 PAN India POS Repair Support
-- found: 2026-12-11 09:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Customer Support, Troubleshooting, Technical Support, Installation, POS development
-- url: https://www.freelancer.com/projects/technical-support/PAN-India-POS-Repair-Support
-- I need reliable PAN India support for POS equipment, including coverage in tier 2, 3 and 4 cities, o
-
-## F4641 Promote Premium Website Design Services -- 2
-- found: 2026-12-11 09:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Internet Marketing, SEO, Marketing, Digital Marketing, Content Marketing, Web Design
-- url: https://www.freelancer.com/projects/web-design/Promote-Premium-Website-Design-Services
-- I need help promoting and sharing my website design business to reach more potential clients. My mai
-
-## F4640 Client-Focused Company Presentation
-- found: 2026-12-11 09:31 | INR 1500.0-12500.0 fixed | bids: 37
-- skills: Graphic Design, Powerpoint, Adobe InDesign, Brochure Design, Content Writing, Canva
-- url: https://www.freelancer.com/projects/adobe-creative-suite/Client-Focused-Company-Presentation
-- I need a comprehensive company presentation designed to introduce our company to potential clients. 
-
-## F4639 Meta Ads for Student Leads
-- found: 2026-12-11 09:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-for-Student-Leads
-- I need Meta advertising campaigns that generate qualified leads from international students in Austr
-
-## F4638 HOT STAR Handwrite Class Notes Neatly
-- found: 2026-12-11 09:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Copywriting, Proofreading, Excel, Editing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Handwrite-Class-Notes-Neatly
-- I need typed class notes or documents copied into clear, neat print handwriting. The handwritten ver
-
-## F4637 Recruit Students for Online Maths Tutoring
-- found: 2026-12-11 09:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Matlab and Mathematica, Algorithm, Statistics, Mathematics
-- url: https://www.freelancer.com/projects/mathematics/Recruit-Students-for-Online-Maths
-- We are recruiting college or university students who are interested in mathematics to participate in
-
-## F4636 STAR Copy editing for Style and Language level 1, 2 & 3
-- found: 2026-12-11 09:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Excel, Web Search
-- url: https://www.freelancer.com/projects/data-entry/Copy-editing-for-Style-Language
-- I need assistance with managing my spreadsheets and entering text data into them. The ideal freelanc
-
-## F4635 Experienced SEO Expert Required for Adult-Oriented Website – Technical SEO and Compliance – 4-Month Project
-- found: 2026-12-11 09:31 | USD 30.0-250.0 fixed | bids: 52
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Compliance
-- url: https://www.freelancer.com/projects/keyword-research/Experienced-SEO-Expert-Required-for
-- I am looking for a highly experienced SEO specialist with previous experience working on adult-orien
-
-## F4634 High-Quality Backlinks for Google Rankings
-- found: 2026-12-11 09:31 | USD 30.0-250.0 fixed | bids: 68
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/High-Quality-Backlinks-for-Google
-- I need high-quality backlinks with strong DA/PA to improve Google rankings for specific blog or arti
-
-## F4633 STAR Claude AI Automation Specialist Needed
-- found: 2026-12-11 09:31 | USD 30.0-250.0 fixed | bids: 103
-- skills: AI Development, AI Integration, AI Automation, AI Workflow Automation
-- url: https://www.freelancer.com/projects/ai-automation/Claude-Automation-Specialist-Needed
-- Looking for someone experienced in AI automation and building AI workflows using Claude. I need hel
