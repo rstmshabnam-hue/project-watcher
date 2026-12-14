@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 22:31 Istanbul
+updated: 2026-12-14 23:31 Istanbul
+
+## F5626 Customer Support and Order Assistant
+- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Data Entry, Customer Support, Customer Service, Time Management, Customer Experience, Administrative Support
+- url: https://www.freelancer.com/projects/customer-service/Customer-Support-Order-Assistant
+- I need help keeping my small online business organized while providing friendly, reliable customer s
+
+## F5625 Website and Product Copywriting
+- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 110
+- skills: Website Design, Copywriting, Ghostwriting, Product Descriptions, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/Website-Product-Copywriting
+- I need clear, engaging website or product text that communicates my message naturally and profession
+
+## F5624 PDF to Revit Shop drawings for CFS walls and FR Enclosures C/W Fire Escapes ,Guardrails and Handrails
+- found: 2026-12-14 23:31 | CAD 30.0-250.0 fixed | bids: 27
+- skills: Structural Engineering, AutoCAD, Autodesk Revit, Revit
+- url: https://www.freelancer.com/projects/structural-engineering/PDF-Revit-Shop-drawings-for
+- We have a full set of architectural drawings in PDF for a 4 plex. Framing members to be detailed in 
+
+## F5623 Screenplay Final Draft Rewrite
+- found: 2026-12-14 23:31 | GBP 250.0-750.0 fixed | bids: 33
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Screenwriting, Creative Writing
+- url: https://www.freelancer.com/projects/screenwriting/Screenplay-Final-Draft-Rewrite
+- I need an experienced screenwriter to transform my sixth draft into a polished final draft. Requir
+
+## F5622 Advanced SQL Conceptual Training Mentor
+- found: 2026-12-14 23:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: SQL, Oracle, MySQL, Database Administration, PostgreSQL, Database Programming
+- url: https://www.freelancer.com/projects/database-management/Advanced-SQL-Conceptual-Training-Mentor
+- Looking for an Advanced SQL Expert to Teach Me SQL in 6 Hours (Deep Conceptual Learning) I am looki
+
+## F5621 Ecommerce Backlink Strategy for Google Rankings
+- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 84
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Ecommerce-Backlink-Strategy-for-Google
+- I need a backlink specialist to improve Google rankings for product or service keywords for my onlin
+
+## F5620 Houston Commercial Property Photography
+- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Photography, Photo Editing, Visual Arts, Image Processing, Digital Marketing, Photo Retouching
+- url: https://www.freelancer.com/projects/photography/Houston-Commercial-Property-Photography
+- Project Brief: Office Exterior Photos Location: Richmond, TX 77406 Purpose: Photos of the front of
 
 ## F5619 Urgent Ohio Software Engineering Consultation
 - found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 55
@@ -4734,81 +4776,3 @@ updated: 2026-12-14 22:31 Istanbul
 - skills: C Programming, Python, Algorithm, Software Architecture, C++ Programming
 - url: https://www.freelancer.com/projects/c-programming/Quotex-Binary-Bot
 - I need a highly accurate and reliable Binary Options prediction bot for Quotex. The bot must analyze
-
-## F4830 Grow Instagram and Facebook Engagement
-- found: 2026-12-11 22:31 | INR 400.0-750.0 hourly | bids: 25
-- skills: Graphic Design, Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Grow-Instagram-Facebook-Engagement
-- I need ongoing social media management and digital marketing support to grow a personal brand, creat
-
-## F4829 STAR Accurate Copy Typing Needed
-- found: 2026-12-11 22:31 | USD 250.0-750.0 fixed | bids: 45
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Editing, Word
-- url: https://www.freelancer.com/projects/editing/Accurate-Copy-Typing-Needed
-- New recruit I need copy typing completed accurately from source material. The final document should
-
-## F4828 STAR Build Irisine Multi-Tenant ERP -- 2
-- found: 2026-12-11 22:31 | INR 750.0-1250.0 hourly | bids: 38
-- skills: Django, Software Architecture, MySQL, HTML, Face Recognition, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Irisine-Multi-Tenant-ERP
-- I need a web-based educational management system, Irisine ERP, to automate core institutional operat
-
-## F4827 Create Instagram content
-- found: 2026-12-11 22:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Content Writing, Instagram Marketing, Content Strategy, Content Creation
-- url: https://www.freelancer.com/projects/instagram-marketing/Create-Instagram-content
-- My priority is clear: convert Instagram into a steady source of sales and enquiries for my business.
-
-## F4826 ID Card Design
-- found: 2026-12-11 22:31 | INR 1500.0-12500.0 fixed | bids: 30
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-photoshop/Card-Design
-- I need a Photoshop expert to create a professional membership or visitor ID card design. The final d
-
-## F4825 Microsoft Defender Security Setup
-- found: 2026-12-11 22:31 | USD 15.0-25.0 hourly | bids: 47
-- skills: Azure, Security Systems, Cloud Security, Network Security, Data Protection, Microsoft 365
-- url: https://www.freelancer.com/projects/microsoft-365/Microsoft-Defender-Security-Setup
-- I need help configuring Microsoft Defender security alerts and protection for my Microsoft 365 envir
-
-## F4824 Retype Notes Accurately
-- found: 2026-12-11 22:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Proofreading, Editing, Transcription, Word, Copy Editing, Document Checking
-- url: https://www.freelancer.com/projects/proofreading/Retype-Notes-Accurately
-- I need handwritten notes retyped into a clear, editable digital format. Please carefully transcribe 
-
-## F4823 Clean Up Wedding Chapel Photos
-- found: 2026-12-11 22:31 | CAD 15.0-25.0 hourly | bids: 85
-- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Clean-Wedding-Chapel-Photos
-- I need wedding photos edited while keeping the existing chapel background intact. Please clean up th
-
-## F4822 Research Collaborator Needed --- 03
-- found: 2026-12-11 22:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
-- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40862092
-- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
-
-## F4821 STAR Large-Scale Product Data Scraping
-- found: 2026-12-11 22:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: JavaScript, Python, Data Entry, Excel, Web Scraping, Data Mining
-- url: https://www.freelancer.com/projects/data-scraping/Large-Scale-Product-Data-Scraping
-- I need product data scraped from brand and retailer websites for https://tavoxe.com/. The goal is to
-
-## F4820 Remote Personal Assistant Needed
-- found: 2026-12-11 22:31 | USD 2.0-8.0 hourly | bids: 48
-- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Personal-Assistant-Needed-40862059
-- I’m looking for a reliable personal assistant who can keep my day running smoothly by taking two res
-
-## F4819 STAR Shopify Bookstore
-- found: 2026-12-11 22:31 | INR 1500.0-12500.0 fixed | bids: 48
-- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Web Development
-- url: https://www.freelancer.com/projects/web-development/Shopify-Bookstore
-- I need a clean, fast, SEO-friendly, and fully mobile-responsive Shopify website for an online bookst
-
-## F4818 STAR URGENT: Shopify Developer Needed (Hourly) for Fashion and Custom Clothing Store, Live by December 23, 2026
-- found: 2026-12-11 22:31 | USD 15.0-25.0 hourly | bids: 179
-- skills: Website Design, Graphic Design, SEO, Google Analytics, HTML, Shopify Templates
-- url: https://www.freelancer.com/projects/payment-gateway-integration/URGENT-Shopify-Developer-Needed-Hourly
-- Project Description I'm launching an online store that sells fashion and custom clothes, and I need
