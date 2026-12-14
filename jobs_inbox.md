@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 02:01 Istanbul
+updated: 2026-12-14 04:01 Istanbul
+
+## J988 İxora Bölge Temsilcisi
+- Ixora | Istanbul, Türkiye | LinkedIn | found 2026-12-14 04:01
+- url: https://www.linkedin.com/jobs/view/4499584690
 
 ## J987 Eğitmen
 - Referansal | Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-14 02:01 Istanbul
 ## J689 App Measurement Specialist, Large Customer Sales (English, Turkish)
 - Google | Greater Istanbul | LinkedIn | found 2026-12-08 17:31
 - url: https://www.linkedin.com/jobs/view/4490406569
-
-## J688 海外市场总监
-- 适创科技 | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4497413392

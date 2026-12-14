@@ -1174,22 +1174,16 @@
 "li:4499933118": 1797202873,
 "li:4499924649": 1797202873,
 "li:4499911576": 1797202873,
-"li:4499935077": 1797202873
+"li:4499935077": 1797202873,
+"li:4500933409": 1797210071,
+"li:4501794683": 1797210071,
+"li:4499584690": 1797210071,
+"li:4499901164": 1797210071
 },
-"counter": 987,
-"last_run": 1797202873.3651037,
+"counter": 988,
+"last_run": 1797210071.1158504,
 "initialized": true,
 "sent": [
-{
-"num": "J688",
-"title": "海外市场总监",
-"company": "适创科技",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497413392",
-"location": "Istanbul, Türkiye",
-"t": 1796740273,
-"asian": false
-},
 {
 "num": "J689",
 "title": "App Measurement Specialist, Large Customer Sales (English, Turkish)",
@@ -4178,6 +4172,16 @@
 "url": "https://www.linkedin.com/jobs/view/4499911576",
 "location": "Istanbul, Türkiye",
 "t": 1797202873,
+"asian": false
+},
+{
+"num": "J988",
+"title": "İxora Bölge Temsilcisi",
+"company": "Ixora",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499584690",
+"location": "Istanbul, Türkiye",
+"t": 1797210071,
 "asian": false
 }
 ]
