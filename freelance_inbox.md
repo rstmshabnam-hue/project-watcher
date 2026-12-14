@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 02:31 Istanbul
+updated: 2026-12-14 03:31 Istanbul
+
+## F5344 STAR Tool Theo Dõi Đơn Giao Hàng
+- found: 2026-12-14 03:31 | USD 15.0-25.0 hourly | bids: 24
+- skills: Data Processing, Web Scraping, Data Scraping, Data Integration, API Development, Data Collection
+- url: https://www.freelancer.com/projects/data-scraping/Tool-Theo-Giao
+- Tôi cần một tool cào dữ liệu đơn hàng từ website của các nhà vận chuyển như Giao Hàng Nhanh, Giao Hà
+
+## F5343 Write Clear, Engaging Content
+- found: 2026-12-14 03:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Write-Clear-Engaging-Content-40865035
+- I need writing support for a project. Please create clear, engaging, and polished content based on m
+
+## F5342 Virtual Assistant for Writing Support
+- found: 2026-12-14 03:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Copywriting, Proofreading, Editing, Virtual Assistant, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/content-writing/Virtual-Assistant-for-Writing-Support
+- I need dependable writing support for website, blog, or marketing content, along with professional c
+
+## F5341 STM32 Schematic and PCB Design
+- found: 2026-12-14 03:31 | CAD 100.0-500.0 fixed | bids: 29
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/stm32/STM-Schematic-PCB-Design
+- ​Technical Specification: Modular Automotive Lighting & Power Control Unit (STM32 or Equivalent) ​No
+
+## F5340 Remote Part-Time Property Manager (AI-savvy, Buildium)
+- found: 2026-12-14 03:31 | USD 10.0-15.0 hourly | bids: 5
+- skills: Data Entry, Accounting, Finance, Audit, Property Management, Customer Service
+- url: https://www.freelancer.com/projects/property-management/Remote-Part-Time-Property-Manager-40865043
+- About us Coast Property Management manages about 130 apartments and houses in Los Angeles and Orange
 
 ## F5339 Write a 150-Page Document -- 2
 - found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 35
@@ -4632,69 +4662,3 @@ updated: 2026-12-14 02:31 Istanbul
 - skills: Data Entry, Time Management, Image Processing, Product Photography, AI Image Generation, AI Quality Assurance
 - url: https://www.freelancer.com/projects/ai-image-generation/Product-Image-Quality-Reviewer
 - Title: AI Product Image Checker – Approve/Decline via Telegram (Easy, Remote) Description: I need a
-
-## F4567 Correct Name on one Photo
-- found: 2026-12-11 02:31 | EUR 8.0-30.0 fixed | bids: 67
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/graphic-design/Correct-Name-one-Photo
-- I need a name and surname corrected on card on on Photo Please edit the document in Photoshop so the
-
-## F4566 Review Marketing Sample Quality
-- found: 2026-12-11 02:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Copywriting, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/content-writing/Review-Marketing-Sample-Quality
-- I need a careful review of a marketing or website content sample, with a focus on its quality and fo
-
-## F4565 STAR Repeating On/Off Timer PCB Design
-- found: 2026-12-11 02:31 | USD 250.0-750.0 fixed | bids: 57
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Electronic Design, Circuit Board Layout
-- url: https://www.freelancer.com/projects/embedded-systems/Repeating-Off-Timer-PCB-Design
-- I'm looking for a PCB design for a repeating on/off timer to control a water solenoid valve. The on 
-
-## F4564 Local Hurghada Living Assistant Needed
-- found: 2026-12-11 02:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: Market Research, Real Estate, Customer Service, Data Analysis
-- url: https://www.freelancer.com/projects/customer-service/Local-Hurghada-Living-Assistant-Needed
-- Title: Looking for an Honest Local Assistant in Hurghada, Egypt I'm from Poland and planning to spe
-
-## F4563 Clothing Brand Awareness Campaign
-- found: 2026-12-11 02:31 | CAD 10.0-30.0 fixed | bids: 18
-- skills: Internet Marketing, Sales, Facebook Marketing, Social Media Marketing, Instagram Marketing, Brand Marketing
-- url: https://www.freelancer.com/projects/brand-marketing/Clothing-Brand-Awareness-Campaign
-- I'm seeking enthusiastic promoters to increase awareness of my clothing brand, particularly among te
-
-## F4562 STAR Build a Shopify Storefront
-- found: 2026-12-11 02:31 | AUD 15.0-25.0 hourly | bids: 189
-- skills: Website Design, eCommerce, HTML, Product Management, Shopify, Web Development
-- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Storefront
-- I have a product and brand idea and need a Shopify store built for physical products that need shipp
-
-## F4561 WoW Orc Death Knight Portrait
-- found: 2026-12-11 02:31 | EUR 30.0-250.0 fixed | bids: 70
-- skills: Illustrator, Arts & Crafts, Illustration, Digital Art, Oil Painting, Character Design
-- url: https://www.freelancer.com/projects/digital-art/WoW-Orc-Death-Knight-Portrait
-- I need a character portrait of an Orc Death Knight inspired by World of Warcraft. The mood should be
-
-## F4560 Technology Blog Writer Needed
-- found: 2026-12-11 02:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Blog, Technical Writing, Article Writing, Article Rewriting, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Technology-Blog-Writer-Needed-40860640
-- I need engaging English blog articles about technology and software for everyday users and beginners
-
-## F4559 Beginner Content Writers Needed
-- found: 2026-12-11 02:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Needed
-- I need beginner content writers to create clear, engaging written content. Please have strong gramma
-
-## F4558 Retype PDF Documents into Word
-- found: 2026-12-11 02:31 | USD 30.0-250.0 fixed | bids: 34
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Retype-PDF-Documents-into-Word
-- I need my PDF files accurately retyped and delivered as editable Microsoft Word documents. Please pr
-
-## F4557 Creative Stories That Entertain
-- found: 2026-12-11 02:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Screenwriting, Creative Writing
-- url: https://www.freelancer.com/projects/script-writing/Creative-Stories-That-Entertain
-- I need engaging creative writing designed to entertain readers. The work may involve stories or scri
