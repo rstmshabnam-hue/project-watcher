@@ -1207,122 +1207,24 @@
 "li:4500955995": 1797238881,
 "li:4501925358": 1797238881,
 "li:4499938856": 1797238881,
-"li:4500968475": 1797238881
+"li:4500968475": 1797238881,
+"li:4499978035": 1797246080,
+"li:4499953149": 1797246080,
+"li:4499956662": 1797246080,
+"li:4499963331": 1797246080,
+"li:4499970222": 1797246080,
+"li:4500963878": 1797246080,
+"li:4500961806": 1797246080,
+"li:4432666189": 1797246080,
+"li:4490187982": 1797246080,
+"li:4499961062": 1797246080,
+"li:4452268172": 1797246080,
+"li:4499958388": 1797246080
 },
-"counter": 1016,
-"last_run": 1797238881.0692039,
+"counter": 1027,
+"last_run": 1797246080.8089802,
 "initialized": true,
 "sent": [
-{
-"num": "J717",
-"title": "Export Sales Executive",
-"company": "Adecco",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494819433",
-"location": "Kocaeli, Türkiye",
-"t": 1796783461,
-"asian": false
-},
-{
-"num": "J718",
-"title": "Sales Manager",
-"company": "Sangfor Technologies",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499087263",
-"location": "Istanbul, Türkiye",
-"t": 1796790663,
-"asian": false
-},
-{
-"num": "J719",
-"title": "Team Manager Istanbul",
-"company": "Prada",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499096181",
-"location": "Greater Istanbul",
-"t": 1796790663,
-"asian": false
-},
-{
-"num": "J720",
-"title": "Kıdemli Satış Yöneticisi",
-"company": "Turkcell Global Bilgi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487142869",
-"location": "Beyoğlu, Istanbul, Türkiye",
-"t": 1796797864,
-"asian": false
-},
-{
-"num": "J721",
-"title": "Performance Marketing Specialist",
-"company": "PlufDigital - Digital Growth Partner",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497922430",
-"location": "Istanbul, Türkiye",
-"t": 1796797864,
-"asian": false
-},
-{
-"num": "J722",
-"title": "Dijital Marka Yöneticisi",
-"company": "Beymen Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4488517734",
-"location": "Sarıyer, Istanbul, Türkiye",
-"t": 1796797864,
-"asian": false
-},
-{
-"num": "J723",
-"title": "Mining & Rotary Motion Leader",
-"company": "FUCHS Lubricants Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497939160",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1796805063,
-"asian": true
-},
-{
-"num": "J724",
-"title": "Commercial Account Manager",
-"company": "ASUS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499307950",
-"location": "Istanbul, Türkiye",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J725",
-"title": "Kurumsal Satış Müdürü",
-"company": "Gama Sigorta ve Reasürans Brokerliği A. Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497917701",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796805063,
-"asian": true
-},
-{
-"num": "J726",
-"title": "Sales Specialist (Retail)",
-"company": "Canon EMEA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500236521",
-"location": "Greater Istanbul",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J727",
-"title": "Satış Yöneticisi",
-"company": "MRC OLUKLU MUKAVVA AMBALAJ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500235696",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796805063,
-"asian": false
-},
 {
 "num": "J728",
 "title": "Senior Product Specialist, Performance Marketing",
@@ -4211,6 +4113,116 @@
 "url": "https://www.linkedin.com/jobs/view/4500968475",
 "location": "Greater Istanbul",
 "t": 1797238881,
+"asian": false
+},
+{
+"num": "J1017",
+"title": "Kurumsal Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499978035",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1018",
+"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499953149",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797246080,
+"asian": true
+},
+{
+"num": "J1019",
+"title": "Operasyon ve İş Geliştirme Uzmanı",
+"company": "Gizli",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499956662",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1020",
+"title": "İhracat Satış Temsilcisi",
+"company": "Clever Polymers Official",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499963331",
+"location": "Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1021",
+"title": "İş Geliştirme ve Satış Yöneticisi",
+"company": "Assessment Systems Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499970222",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1022",
+"title": "Group Sales & Events Executive",
+"company": "Kempinski Hotels",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500963878",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1023",
+"title": "Digital Marketing Supervisor",
+"company": "Coral Travel Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500961806",
+"location": "Greater Istanbul",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1024",
+"title": "Modern Trade Head, PN",
+"company": "Mars",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4432666189",
+"location": "Greater Istanbul",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1025",
+"title": "Pilates Eğitmeni",
+"company": "Pelin Tek Stüdyo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499961062",
+"location": "Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1026",
+"title": "sosyal medya uzmanı",
+"company": "ASF MODA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4452268172",
+"location": "Bagcilar, Istanbul, Türkiye",
+"t": 1797246080,
+"asian": false
+},
+{
+"num": "J1027",
+"title": "Spor Eğitmeni",
+"company": "Fizyoterapist Ahmet Burak Bayır",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499958388",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797246080,
 "asian": false
 }
 ]

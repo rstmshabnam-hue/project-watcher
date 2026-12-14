@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 12:01 Istanbul
+updated: 2026-12-14 14:01 Istanbul
+
+## J1027 Spor Eğitmeni
+- Fizyoterapist Ahmet Burak Bayır | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499958388
+
+## J1026 sosyal medya uzmanı
+- ASF MODA | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4452268172
+
+## J1025 Pilates Eğitmeni
+- Pelin Tek Stüdyo | Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499961062
+
+## J1024 Modern Trade Head, PN
+- Mars | Greater Istanbul | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4432666189
+
+## J1023 Digital Marketing Supervisor
+- Coral Travel Türkiye | Greater Istanbul | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4500961806
+
+## J1022 Group Sales & Events Executive
+- Kempinski Hotels | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4500963878
+
+## J1021 İş Geliştirme ve Satış Yöneticisi
+- Assessment Systems Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499970222
+
+## J1020 İhracat Satış Temsilcisi
+- Clever Polymers Official | Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499963331
+
+## J1019 Operasyon ve İş Geliştirme Uzmanı
+- Gizli | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499956662
+
+## J1018 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499953149
+
+## J1017 Kurumsal Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
+- url: https://www.linkedin.com/jobs/view/4499978035
 
 ## J1016 Business Development Specialist
 - Cornerstone International Group - Türkiye | Greater Istanbul | LinkedIn remote | found 2026-12-14 12:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-14 12:01 Istanbul
 ## J728 Senior Product Specialist, Performance Marketing
 - Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
 - url: https://www.linkedin.com/jobs/view/4497926560
-
-## J727 Satış Yöneticisi
-- MRC OLUKLU MUKAVVA AMBALAJ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4500235696
-
-## J726 Sales Specialist (Retail)
-- Canon EMEA | Greater Istanbul | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4500236521
-
-## J725 Kurumsal Satış Müdürü (Asian side)
-- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4497917701
-
-## J724 Commercial Account Manager
-- ASUS | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4499307950
-
-## J723 Mining & Rotary Motion Leader (Asian side)
-- FUCHS Lubricants Türkiye | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4497939160
-
-## J722 Dijital Marka Yöneticisi
-- Beymen Group | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
-- url: https://www.linkedin.com/jobs/view/4488517734
-
-## J721 Performance Marketing Specialist
-- PlufDigital - Digital Growth Partner | Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
-- url: https://www.linkedin.com/jobs/view/4497922430
-
-## J720 Kıdemli Satış Yöneticisi
-- Turkcell Global Bilgi | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-09 09:31
-- url: https://www.linkedin.com/jobs/view/4487142869
-
-## J719 Team Manager Istanbul
-- Prada | Greater Istanbul | LinkedIn | found 2026-12-09 07:31
-- url: https://www.linkedin.com/jobs/view/4499096181
-
-## J718 Sales Manager
-- Sangfor Technologies | Istanbul, Türkiye | LinkedIn | found 2026-12-09 07:31
-- url: https://www.linkedin.com/jobs/view/4499087263
-
-## J717 Export Sales Executive
-- Adecco | Kocaeli, Türkiye | LinkedIn remote | found 2026-12-09 05:31
-- url: https://www.linkedin.com/jobs/view/4494819433
