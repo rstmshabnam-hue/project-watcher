@@ -1244,72 +1244,18 @@
 "li:4501970571": 1797260487,
 "li:4499991224": 1797260487,
 "li:4468655780": 1797260487,
-"li:4501230568": 1797260487
+"li:4501230568": 1797260487,
+"li:4499994535": 1797267682,
+"li:4499987385": 1797267682,
+"li:4499987890": 1797267682,
+"li:4493615507": 1797267682,
+"li:4498464784": 1797267682,
+"li:4499991896": 1797267682
 },
-"counter": 1049,
-"last_run": 1797260487.6065888,
+"counter": 1055,
+"last_run": 1797267682.1685064,
 "initialized": true,
 "sent": [
-{
-"num": "J750",
-"title": "Technical Sales Specialist",
-"company": "ELECTRA IC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497970642",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796826669,
-"asian": false
-},
-{
-"num": "J751",
-"title": "Senior Sales Specialist - Polyurethanes Raw Materials",
-"company": "KTM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497967516",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796826669,
-"asian": false
-},
-{
-"num": "J752",
-"title": "Persian Sales Specialist",
-"company": "TURADENT AĞIZ VE DİŞ SAĞLIĞI MERKEZİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497987043",
-"location": "Istanbul, Türkiye",
-"t": 1796826669,
-"asian": false
-},
-{
-"num": "J753",
-"title": "Turkey Technology Support",
-"company": "Barclays",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477780515",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796826669,
-"asian": false
-},
-{
-"num": "J754",
-"title": "Partnerships Manager",
-"company": "Pluxee Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497971863",
-"location": "Istanbul, Türkiye",
-"t": 1796833869,
-"asian": false
-},
-{
-"num": "J755",
-"title": "Senior Business Development Manager - Prime Video Channels , Prime Video",
-"company": "Prime Video & Amazon MGM Studios",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493695629",
-"location": "Greater Istanbul",
-"t": 1796833869,
-"asian": false
-},
 {
 "num": "J756",
 "title": "Senior Commercial Manager AQURE, EEATR & APAC",
@@ -4249,6 +4195,66 @@
 "location": "Maltepe, Istanbul, Türkiye",
 "t": 1797260487,
 "asian": true
+},
+{
+"num": "J1050",
+"title": "İş geliştirme ve operasyon yöneticisi",
+"company": "Egosport Spor Hizmetleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499994535",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797267682,
+"asian": false
+},
+{
+"num": "J1051",
+"title": "New Balance Toptan Satış Yöneticisi",
+"company": "Playbook Business Solutions",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499987385",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1797267682,
+"asian": false
+},
+{
+"num": "J1052",
+"title": "Export Sales Support",
+"company": "Hi-paş Plastik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499987890",
+"location": "Istanbul, Türkiye",
+"t": 1797267682,
+"asian": false
+},
+{
+"num": "J1053",
+"title": "Bireysel Kartlar Pazarlama Yöneticisi",
+"company": "Akbank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493615507",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797267682,
+"asian": false
+},
+{
+"num": "J1054",
+"title": "Digital Sales Manager",
+"company": "Adsquad Media",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498464784",
+"location": "Istanbul, Türkiye",
+"t": 1797267682,
+"asian": false
+},
+{
+"num": "J1055",
+"title": "EBYS Satış Yöneticisi",
+"company": "Disun Yazılım Hizmetleri",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4499991896",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1797267682,
+"asian": false
 }
 ]
 }

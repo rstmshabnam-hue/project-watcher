@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 18:01 Istanbul
+updated: 2026-12-14 20:01 Istanbul
+
+## J1055 EBYS Satış Yöneticisi
+- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-14 20:01
+- url: https://www.linkedin.com/jobs/view/4499991896
+
+## J1054 Digital Sales Manager
+- Adsquad Media | Istanbul, Türkiye | LinkedIn remote | found 2026-12-14 20:01
+- url: https://www.linkedin.com/jobs/view/4498464784
+
+## J1053 Bireysel Kartlar Pazarlama Yöneticisi
+- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
+- url: https://www.linkedin.com/jobs/view/4493615507
+
+## J1052 Export Sales Support
+- Hi-paş Plastik | Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
+- url: https://www.linkedin.com/jobs/view/4499987890
+
+## J1051 New Balance Toptan Satış Yöneticisi
+- Playbook Business Solutions | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
+- url: https://www.linkedin.com/jobs/view/4499987385
+
+## J1050 İş geliştirme ve operasyon yöneticisi
+- Egosport Spor Hizmetleri | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
+- url: https://www.linkedin.com/jobs/view/4499994535
 
 ## J1049 Senior Growth Manager (Asian side)
 - Joygame Publishing | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-14 18:01 Istanbul
 ## J756 Senior Commercial Manager AQURE, EEATR & APAC (Asian side)
 - Radiometer | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
 - url: https://www.linkedin.com/jobs/view/4497995226
-
-## J755 Senior Business Development Manager - Prime Video Channels , Prime Video
-- Prime Video & Amazon MGM Studios | Greater Istanbul | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4493695629
-
-## J754 Partnerships Manager
-- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4497971863
-
-## J753 Turkey Technology Support
-- Barclays | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
-- url: https://www.linkedin.com/jobs/view/4477780515
-
-## J752 Persian Sales Specialist
-- TURADENT AĞIZ VE DİŞ SAĞLIĞI MERKEZİ | Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
-- url: https://www.linkedin.com/jobs/view/4497987043
-
-## J751 Senior Sales Specialist - Polyurethanes Raw Materials
-- KTM | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
-- url: https://www.linkedin.com/jobs/view/4497967516
-
-## J750 Technical Sales Specialist
-- ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
-- url: https://www.linkedin.com/jobs/view/4497970642
