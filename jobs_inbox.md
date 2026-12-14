@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 06:01 Istanbul
+updated: 2026-12-14 08:01 Istanbul
+
+## J991 Business Specialist
+- Asfg | Istanbul, Türkiye | LinkedIn | found 2026-12-14 08:01
+- url: https://www.linkedin.com/jobs/view/4499913362
+
+## J990 Kültür Sanat Saha Ekibi
+- World Industry Forum (WIF) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 08:01
+- url: https://www.linkedin.com/jobs/view/4499921945
 
 ## J989 International HR Operations Manager
 - Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 06:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-14 06:01 Istanbul
 ## J692 Dokuma Müşteri Temsilcisi Yöneticisi (Asian side)
 - Spring Near East | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-08 19:31
 - url: https://www.linkedin.com/jobs/view/4497431900
-
-## J691 Channel Business Sales Manager
-- Eaton | Greater Istanbul | LinkedIn | found 2026-12-08 19:31
-- url: https://www.linkedin.com/jobs/view/4445004779
-
-## J690 Turkey Sales Executive
-- Trenkwalder Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-08 17:31
-- url: https://www.linkedin.com/jobs/view/4497435811
