@@ -1189,182 +1189,30 @@
 "li:4499159595": 1797231683,
 "li:4499934818": 1797231683,
 "li:4499932899": 1797231683,
-"li:4499927917": 1797231683
+"li:4499927917": 1797231683,
+"li:4499956379": 1797238881,
+"li:4499962249": 1797238881,
+"li:4499936897": 1797238881,
+"li:4499933985": 1797238881,
+"li:4499948458": 1797238881,
+"li:4499940817": 1797238881,
+"li:4491500764": 1797238881,
+"li:4501926522": 1797238881,
+"li:4499944861": 1797238881,
+"li:4499959237": 1797238881,
+"li:4499946938": 1797238881,
+"li:4499957243": 1797238881,
+"li:4422955641": 1797238881,
+"li:4500965515": 1797238881,
+"li:4500955995": 1797238881,
+"li:4501925358": 1797238881,
+"li:4499938856": 1797238881,
+"li:4500968475": 1797238881
 },
-"counter": 999,
-"last_run": 1797231683.9665139,
+"counter": 1016,
+"last_run": 1797238881.0692039,
 "initialized": true,
 "sent": [
-{
-"num": "J700",
-"title": "Satış Sorumlusu",
-"company": "Astera Career and Consultancy",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499874479",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796747481,
-"asian": true
-},
-{
-"num": "J701",
-"title": "Recurring & Digital Services Offer Category Management, Senior Specialist",
-"company": "Schneider Electric",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499025620",
-"location": "Greater Istanbul",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J702",
-"title": "Ticari Operasyonlar ve İş Ortaklıkları Uzmanı",
-"company": "Mimeda",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497452039",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796754678,
-"asian": true
-},
-{
-"num": "J703",
-"title": "Satış Operasyon Planlama Uzmanı",
-"company": "MR DIY Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497449984",
-"location": "Istanbul, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J704",
-"title": "Satış Uzmanı / Sales Specialist",
-"company": "Boğaziçi Kart Sistemleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496888732",
-"location": "Istanbul, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J705",
-"title": "DTC Growth Manager – Meta, Google & TikTok Ads",
-"company": "MARGAD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497477305",
-"location": "Istanbul, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J706",
-"title": "Retail Environment Manager (Trade Marketing)",
-"company": "Colgate-Palmolive",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4482937988",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J707",
-"title": "Kurumsal Yapay Zekâ Pazarlama Yöneticisi",
-"company": "Dtec AI Network",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497437989",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J708",
-"title": "Brand Manager – Marketplaces & Creator Partnerships",
-"company": "MARGAD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497477289",
-"location": "Istanbul, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J709",
-"title": "Çimento Kimyasalları Satış Yöneticisi",
-"company": "Polisan Yapıkim",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499823242",
-"location": "Dilovası, Kocaeli, Türkiye",
-"t": 1796754678,
-"asian": false
-},
-{
-"num": "J710",
-"title": "Away From Home - Senior Key Account Manager",
-"company": "PepsiCo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497475324",
-"location": "Greater Istanbul",
-"t": 1796761890,
-"asian": false
-},
-{
-"num": "J711",
-"title": "Senior Account Manager, Field Sales",
-"company": "Analog Devices",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4465203416",
-"location": "Greater Istanbul",
-"t": 1796761890,
-"asian": false
-},
-{
-"num": "J712",
-"title": "Co-Founder",
-"company": "InterFrac Executive Network and Services",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496890054",
-"location": "Beşiktaş, Istanbul, Türkiye",
-"t": 1796769063,
-"asian": false
-},
-{
-"num": "J713",
-"title": "Partner Account Manager",
-"company": "Secude Cyber Security",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499833480",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796776267,
-"asian": true
-},
-{
-"num": "J714",
-"title": "Sales Executive – Digital Marketing Agency",
-"company": "LEVELUP",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497482243",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796776267,
-"asian": false
-},
-{
-"num": "J715",
-"title": "Export Sales Specialist",
-"company": "İnceler Medikal",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497414805",
-"location": "Ankara, Türkiye",
-"t": 1796776267,
-"asian": false
-},
-{
-"num": "J716",
-"title": "Dijital Pazarlama Uzmanı & Influncer Marketing & Sosyal Medya Yönetimi",
-"company": "Icotech Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497403676",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1796783461,
-"asian": true
-},
 {
 "num": "J717",
 "title": "Export Sales Executive",
@@ -4193,6 +4041,176 @@
 "url": "https://www.linkedin.com/jobs/view/4499927917",
 "location": "Bursa, Türkiye",
 "t": 1797231683,
+"asian": false
+},
+{
+"num": "J1000",
+"title": "Mobile Gaming Business Development Manager",
+"company": "Transsion",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499956379",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1001",
+"title": "Kurumsal Satış ve İş Geliştirme Müdürü (Özel Güvenlik Hizmetleri)",
+"company": "Gözen Security",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499962249",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1002",
+"title": "İhracat Satış Yöneticisi",
+"company": "Maya Textile",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499936897",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": true
+},
+{
+"num": "J1003",
+"title": "Sales Executive",
+"company": "Token Finansal Teknolojiler",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499933985",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1004",
+"title": "B2B Lead Generation Specialist",
+"company": "Genesis Systems Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499948458",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1005",
+"title": "Kurumsal Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499940817",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1006",
+"title": "Kitchen & Cooking & Tableware Category Executive",
+"company": "METRO Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491500764",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1007",
+"title": "Global Industry Field Sales Specialist",
+"company": "HAUS Centrifuge Technologies",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501926522",
+"location": "Greater Istanbul",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1008",
+"title": "Satış Uzmanı",
+"company": "Matar Project Marketing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499944861",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1009",
+"title": "Güvenlik Kamera Sistemleri Satın Alma ve Ürün Sorumlusu",
+"company": "İdeaas Bilgisayar",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499959237",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1010",
+"title": "Performans Pazarlama ve Dijital Büyüme Uzmanı",
+"company": "Endless Abroad Yurtdışı Eğitim",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499946938",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1011",
+"title": "E-Ticaret ve Dijital Pazarlama Yöneticisi",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499957243",
+"location": "Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1012",
+"title": "Dijital Medya Planlama Uzmanı",
+"company": "Media Republic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4422955641",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1013",
+"title": "TikTok Commerce - Home & Living Category",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500955995",
+"location": "Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1014",
+"title": "Müşteri Analitiği Yöneticisi",
+"company": "Sompo Sigorta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501925358",
+"location": "Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1015",
+"title": "CRM Specialist / Victoria's Secret",
+"company": "Alshaya Group Avrasya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499938856",
+"location": "Istanbul, Türkiye",
+"t": 1797238881,
+"asian": false
+},
+{
+"num": "J1016",
+"title": "Business Development Specialist",
+"company": "Cornerstone International Group - Türkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500968475",
+"location": "Greater Istanbul",
+"t": 1797238881,
 "asian": false
 }
 ]
