@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 20:01 Istanbul
+updated: 2026-12-14 22:01 Istanbul
+
+## J1061 Şantiye Şefi
+- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
+- url: https://www.linkedin.com/jobs/view/4500318311
+
+## J1060 Performance Marketing & User Acquisition Manager
+- Nowa Games | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
+- url: https://www.linkedin.com/jobs/view/4481447741
+
+## J1059 National Air Logistics Strategic Customer Development Specialist
+- Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
+- url: https://www.linkedin.com/jobs/view/4493626866
+
+## J1058 Inside Sales Specialist (Dell)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
+- url: https://www.linkedin.com/jobs/view/4500314701
+
+## J1057 Satış ve İş Geliştirme Uzmanı
+- ADK Teknoloji Hizmetleri A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
+- url: https://www.linkedin.com/jobs/view/4500325047
+
+## J1056 SALES ACCOUNT MANAGER
+- Turkcell | Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
+- url: https://www.linkedin.com/jobs/view/4500317608
 
 ## J1055 EBYS Satış Yöneticisi
 - Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-14 20:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-14 20:01 Istanbul
 ## J762 Satış Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
 - url: https://www.linkedin.com/jobs/view/4497963703
-
-## J761 Human Resources Group Manager (Asian side)
-- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4497978909
-
-## J760 Strategic Account Manager
-- Check Point Software | Greater Istanbul | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4492012078
-
-## J759 Senior Performance Marketing Executive
-- Publicis Groupe Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4500276053
-
-## J758 Dijital Pazarlama Uzmanı
-- ERG ELEKTRONİK | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4497955337
-
-## J757 Senior Performance Marketing Executive - E-commerce Brands
-- Publicis Groupe | Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4500269549
-
-## J756 Senior Commercial Manager AQURE, EEATR & APAC (Asian side)
-- Radiometer | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4497995226
