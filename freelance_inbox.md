@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 21:31 Istanbul
+updated: 2026-12-14 22:31 Istanbul
+
+## F5619 Urgent Ohio Software Engineering Consultation
+- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Project Management, Engineering, Technical Writing, Software Architecture, Electrical Engineering, Agile Development
+- url: https://www.freelancer.com/projects/software-engineering/Urgent-Ohio-Software-Engineering
+- I need immediate technical advice and planning support for a personal project. You must be a U.S. ci
+
+## F5618 STAR Ohio Restaurant Business Research
+- found: 2026-12-14 22:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Research, Excel, Web Search, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Ohio-Restaurant-Business-Research
+- I need comprehensive research on restaurants and food businesses across all of Ohio. Please compile 
+
+## F5617 Reinstate Deactivated Amazon Seller Account
+- found: 2026-12-14 22:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Internet Marketing, Sales, Marketing, Amazon Web Services, Customer Service, Account Management
+- url: https://www.freelancer.com/projects/amazon/Reinstate-Deactivated-Amazon-Seller
+- My Amazon seller account was deactivated for a related-account issue, and Amazon has rejected one or
+
+## F5616 Tourist Map Design
+- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 160
+- skills: Graphic Design, Photoshop, Illustrator, Typography, Illustration, Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Tourist-Map-Design
+- I'm looking for a skilled map/graphic designer to create an engaging stylized map of Port Washington
+
+## F5615 Formal Government Request Letter
+- found: 2026-12-14 22:31 | USD 2.0-8.0 hourly | bids: 26
+- skills: Technical Writing, Editing, Report Writing, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Formal-Government-Request-Letter
+- I need a clear, well-written formal personal request letter addressed to a government office or offi
+
+## F5614 Urgent Ohio Civil Engineer Needed
+- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, Construction Monitoring, AutoCAD
+- url: https://www.freelancer.com/projects/construction-management/Urgent-Ohio-Civil-Engineer-Needed
+- I need a U.S. citizen currently located in Ohio, USA, to provide local civil or structural engineeri
+
+## F5613 Build High-Impact Outbound Marketing Stack (B2B)
+- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: CRM, Analytics, Email Marketing, Marketing Strategy, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Build-High-Impact-Outbound-Marketing
+- I need a freelancer expert to help me set up my outbound marketing stack from the ground up. This is
+
+## F5612 Comprehensive Fashion Brand Presentation
+- found: 2026-12-14 22:31 | GBP 250.0-750.0 fixed | bids: 72
+- skills: Marketing, Branding, Fashion Design, Public Relations, Visual Arts, Creative Writing
+- url: https://www.freelancer.com/projects/branding/Comprehensive-Fashion-Brand-Presentation
+- I'm seeking a detailed and engaging brand presentation for my fashion line. This presentation will b
+
+## F5611 Fashion Product Development and Sourcing
+- found: 2026-12-14 22:31 | GBP 18.0-36.0 hourly | bids: 7
+- skills: Fashion Design, Market Research, Pattern Making, Sourcing, Technical Documentation, Textile Design
+- url: https://www.freelancer.com/projects/fashion-design/Fashion-Product-Development-Sourcing
+- I need support developing and managing a fashion product range covering outerwear, leather goods, ba
+
+## F5610 Appeal has been a waste of time so court order legal action Disabled Meta Accounts
+- found: 2026-12-14 22:31 | AUD 30.0-250.0 fixed | bids: 11
+- skills: Legal, Contracts, Legal Research, Public Relations, Compliance, Legal Writing
+- url: https://www.freelancer.com/projects/legal-assistance/Appeal-Disabled-Meta-Accounts
+- I need legal assistance appealing Meta restrictions affecting both my personal and business accounts
+
+## F5609 STAR Professional Document Editing Support - 14/12/2026 13:30 EST
+- found: 2026-12-14 22:31 | USD 15.0-25.0 hourly | bids: 33
+- skills: Proofreading, Excel, Powerpoint, Technical Writing, Editing, Word
+- url: https://www.freelancer.com/projects/content-writing/Professional-Document-Editing-Support-40866485
+- I need support with typing and document editing for my existing business. The main goal is to turn m
+
+## F5608 STAR Accurate Two-Day Data Entry
+- found: 2026-12-14 22:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Accurate-Two-Day-Data-Entry
+- I have a batch of raw information that must be transferred and organised in a clean spreadsheet with
+
+## F5607 Art Print Vending Machine Design
+- found: 2026-12-14 22:31 | USD 30.0-250.0 fixed | bids: 35
+- skills: Industrial Design, Mechanical Engineering, Product Design, Prototyping, Mechanical Design
+- url: https://www.freelancer.com/projects/mechanical-engineering/Art-Print-Vending-Machine-Design
+- I'm seeking a skilled engineer or designer to create a unique vending machine that dispenses small a
+
+## F5606 STAR Healthcare SEO Copywriter to Create Patient-Focused AI Prompts
+- found: 2026-12-14 22:31 | USD 100.0-125.0 fixed | bids: 44
+- skills: Copywriting, SEO, Article Writing, Medical Writing, HTML, Content Writing
+- url: https://www.freelancer.com/projects/seo/Healthcare-SEO-Copywriter-Create-Patient
+- We run a large healthcare and medical-tourism information website with 11 content sections: treatmen
+
+## F5605 Accredited ISO 27001 Remote Certification Audit
+- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Cloud Computing, Audit, Compliance, Risk Management, Cloud Security, Data Protection
+- url: https://www.freelancer.com/projects/cloud-computing/Accredited-ISO-Remote-Certification
+- ISO 27001:2022 certification audit for a 1-person UK start-up (accredited certification body only, f
+
+## F5604 AI-Powered User Needs Definition
+- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 97
+- skills: Graphic Design, Photoshop, Illustrator, User Experience Research, Product Development, AI Development
+- url: https://www.freelancer.com/projects/user-experience-research/Powered-User-Needs-Definition
+- I'm looking for AI guidance to clearly define features and user needs for a customer-facing product.
+
+## F5603 Airline ops expert: review a simulated disruption-recovery scenario set (3-4 hrs, remote)
+- found: 2026-12-14 22:31 | USD 80.0-150.0 fixed | bids: 7
+- skills: Project Management, Technical Writing, Research Writing, Documentation, Simulation, Aviation
+- url: https://www.freelancer.com/projects/aviation/Airline-ops-expert-review-simulated
+- I'm building a simulation that tests AI systems on airline disruption recovery: ground stops, crew d
+
+## F5602 Patient-Focused Healthcare AI Prompts
+- found: 2026-12-14 22:31 | USD 2.0-8.0 hourly | bids: 30
+- skills: Copywriting, Content Writing, AI Content Creation, AI Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/Patient-Focused-Healthcare-Prompts
+- I need patient-focused AI prompts that help create clear, engaging social media and email content fo
 
 ## F5601 ICST Paper Structure Review
 - found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 49
@@ -4704,81 +4812,3 @@ updated: 2026-12-14 21:31 Istanbul
 - skills: Website Design, Graphic Design, SEO, Google Analytics, HTML, Shopify Templates
 - url: https://www.freelancer.com/projects/payment-gateway-integration/URGENT-Shopify-Developer-Needed-Hourly
 - Project Description I'm launching an online store that sells fashion and custom clothes, and I need
-
-## F4817 Build a Usable Working Product
-- found: 2026-12-11 21:31 | USD 250.0-750.0 fixed | bids: 137
-- skills: Project Management, Usability Testing, Agile Development, Software Development, Full Stack Development, Backend Development
-- url: https://www.freelancer.com/projects/agile-development/Build-Usable-Working-Product
-- I need a working product that I can use. Please deliver a polished, functional result with the core 
-
-## F4816 STAR Build Automated NinjaTrader Bot
-- found: 2026-12-11 21:31 | CAD 30.0-250.0 fixed | bids: 82
-- skills: C# Programming, Financial Markets, Financial Analysis, Automation, Financial Software Development, NinjaTrader
-- url: https://www.freelancer.com/projects/Ninjatrader/Build-Automated-NinjaTrader-Bot
-- I need a NinjaTrader bot that automatically enters and exits trades based on my existing trading rul
-
-## F4815 11th Grade Carbon Presentation
-- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 145
-- skills: Graphic Design, Powerpoint, Research Writing, Presentations, Content Writing, Teaching/Lecturing
-- url: https://www.freelancer.com/projects/science-tutoring/Grade-Carbon-Presentation
-- I need a PowerPoint presentation for an 11th-grade chemistry course focusing on the element carbon. 
-
-## F4814 Food Microbiology eBook Content Development
-- found: 2026-12-11 21:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Research, Ghostwriting, eBooks, Book Writing, Academic Writing, Scientific Writing
-- url: https://www.freelancer.com/projects/academic-writing/Food-Microbiology-eBook-Content
-- ## Project Title **Development of a Comprehensive Food Technology eBook – Food microbiology Food Pro
-
-## F4813 Food Technology eBook Content Writer
-- found: 2026-12-11 21:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Research, Technical Writing, Ghostwriting, eBooks, Book Writing, Microbiology
-- url: https://www.freelancer.com/projects/technical-writing/Food-Technology-eBook-Content-Writer
-- ## Project Title **Development of a Comprehensive Food Technology eBook – Food Processing, Preservat
-
-## F4812 Joint Custody Paperwork Specialist
-- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Legal, Legal Writing, Paralegal Services, Family Law, Legal Assistance
-- url: https://www.freelancer.com/projects/legal-assistance/Joint-Custody-Paperwork-Specialist
-- I need assistance preparing all necessary court forms to file a joint custody case. Requirements: 
-
-## F4811 Electrical Plans Update for Multi-Family Conversion
-- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 47
-- skills: Electrical Engineering, AutoCAD, Engineering Drawing
-- url: https://www.freelancer.com/projects/electrical-engineering/Electrical-Plans-Update-for-Multi
-- I'm seeking a licensed electrical engineer in Maryland to correct and enhance electrical plans for a
-
-## F4810 Classic Proofreading 
-- found: 2026-12-11 21:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Proofreading, Editing, Publishing, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Classic-Proofreading
-- We are currently hiring proofreaders for proofreading Classics titles to ensure accuracy, consistenc
-
-## F4809 Drive Sales Through Social Media
-- found: 2026-12-11 21:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Sales-Through-Social-Media-40862024
-- I need social media marketing focused on generating more sales or enquiries for my business through 
-
-## F4808 Tally Bookkeeping, GST and TDS Returns
-- found: 2026-12-11 21:31 | INR 200.0-1000.0 hourly | bids: 7
-- skills: Data Entry, Accounting, Intuit QuickBooks, Payroll, Audit, Tax Compliance
-- url: https://www.freelancer.com/projects/bank-reconciliation/Tally-Bookkeeping-GST-TDS-Returns
-- I need complete bookkeeping support in Tally, including monthly bookkeeping and bank reconciliation.
-
-## F4807 Teach me Setting Up Google Ads
-- found: 2026-12-11 21:31 | INR 600.0-1000.0 fixed | bids: 10
-- skills: SEO, Google Adwords, Google Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Teach-Setting-Google-Ads
-- I want someone to be on a call with me and teach practically, by setting up how google ads are setup
-
-## F4806 Build Trust for Dubai Endocrinologist
-- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 42
-- skills: Internet Marketing, SEO, Marketing, Google Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Build-Trust-for-Dubai-Endocrinologist
-- I need a digital marketing strategy and ongoing execution to build awareness and trust for an endocr
-
-## F4805 STAR Automated Instagram Advertiser Lead Finder
-- found: 2026-12-11 21:31 | USD 30.0-250.0 fixed | bids: 82
-- skills: Data Processing, Excel, Web Scraping, Web Development, Data Scraping, Automation
-- url: https://www.freelancer.com/projects/data-scraping/Automated-Instagram-Advertiser-Lead
-- I need an automated tool that continuously discovers Instagram advertisers across a wider region or 
