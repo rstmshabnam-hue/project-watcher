@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 18:31 Istanbul
+updated: 2026-12-14 19:32 Istanbul
+
+## F5568 Field Engineer in Portland (Preventive Maintenance)
+- found: 2026-12-14 19:32 | USD 150.0-250.0 fixed | bids: 4
+- skills: Engineering, Mechanical Engineering, Electrical Engineering, Technical Support, Documentation, Technical Documentation
+- url: https://www.freelancer.com/projects/biomedical-engineering/Portland-BMET-for-Preventive-Maintenance
+- Are you a field service engineer or biomedical equipment technician (BMET) in the Portland area? We 
+
+## F5567 STAR Figma Online Store Design
+- found: 2026-12-14 19:32 | INR 1000.0-15000.0 fixed | bids: 28
+- skills: Website Design, Graphic Design, eCommerce, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Figma-Online-Store-Design
+- I need a polished online store website design created in Figma, focused on the home page and product
+
+## F5566 Protect Written Content in UK/EU
+- found: 2026-12-14 19:32 | USD 250.0-750.0 fixed | bids: 22
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Legal Writing, Copyright
+- url: https://www.freelancer.com/projects/article-writing/Protect-Written-Content
+- I need help registering or protecting my written content, such as a book, article, or website text, 
+
+## F5565 STAR India Zee News - Article Writing
+- found: 2026-12-14 19:32 | AUD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Data Entry, Excel, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/research/India-Zee-News-Article-Writing
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need w
+
+## F5564 Drive B2B Manufacturing GTM Strategy
+- found: 2026-12-14 19:32 | INR 2000.0-3000.0 hourly | bids: 3
+- skills: Internet Marketing, Sales, Marketing, Market Research, Marketing Strategy, Account Management
+- url: https://www.freelancer.com/projects/b2b-marketing/Drive-Manufacturing-GTM-Strategy
+- I’m building a reporting product for manufacturing organizations and need support shaping and execut
+
+## F5563 Head of Sales & Business Development -- 2
+- found: 2026-12-14 19:32 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Sales, CRM, Software Development, Digital Marketing, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Head-Sales-Business-Development-40866273
+- Cybrexus Technology is seeking an experienced, ambitious and results-driven Head of Sales and Busine
+
+## F5562 Build My LinkedIn Personal Brand
+- found: 2026-12-14 19:32 | USD 30.0-250.0 fixed | bids: 51
+- skills: Personal Development, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/content-creation/Build-LinkedIn-Personal-Brand
+- I want to build a professional personal brand on LinkedIn that clearly showcases my skills, achievem
+
+## F5561 YouTube Growth Specialist Needed
+- found: 2026-12-14 19:32 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/YouTube-Growth-Specialist-Needed
+- I'm looking for an experienced freelancer to help grow my real subscribers on my YouTube channel. I 
+
+## F5560 Create Beginner Morning Fitness Content
+- found: 2026-12-14 19:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Create-Beginner-Morning-Fitness-Content
+- I need a blog post and Instagram caption focused on easy morning exercises that require no gym equip
+
+## F5559 Systematic Review and Meta-Analysis on Medication Efficacy
+- found: 2026-12-14 19:32 | USD 250.0-750.0 fixed | bids: 52
+- skills: Research, Statistics, Report Writing, Research Writing, Medical Writing, Statistical Analysis
+- url: https://www.freelancer.com/projects/medical-writing/Systematic-Review-Meta-Analysis-40866216
+- I need a systematic review and meta-analysis conducted on the efficacy and safety of one specific me
+
+## F5558 STAR Urgent SBI Bank- Data Entry
+- found: 2026-12-14 19:32 | AUD 250.0-750.0 fixed | bids: 52
+- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
+- url: https://www.freelancer.com/projects/data-management/Urgent-SBI-Bank-Data-Entry
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need cu
+
+## F5557 Tech Product Review Blog Writers
+- found: 2026-12-14 19:32 | USD 250.0-750.0 fixed | bids: 45
+- skills: Research, Blog, Technical Writing, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Tech-Product-Review-Blog-Writers
+- I need entry-level content writers to create clear, engaging blog posts for a website focused on tec
+
+## F5556 STAR Reliance Mart - Daily Data Entry
+- found: 2026-12-14 19:32 | AUD 250.0-750.0 fixed | bids: 66
+- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
+- url: https://www.freelancer.com/projects/data-management/Reliance-Mart-Daily-Data-Entry
+- Note ->> Read the attachment file to know full details about the work. I need daily entry of R
+
+## F5555 STAR Manual QA tester for a WhatsApp logistics bot and web console (Hindi, phone),1 hour a day, 2–3 months
+- found: 2026-12-14 19:32 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Testing / QA, Software Testing, Regression Testing
+- url: https://www.freelancer.com/projects/testing-qa/Manual-tester-for-WhatsApp-logistics
+- We run a road-freight booking service in India. Customers ask for lorries, truck owners and drivers 
+
+## F5554 STAR Set Up Google Workspace Emails
+- found: 2026-12-14 19:32 | USD 10.0-30.0 fixed | bids: 32
+- skills: Account Management, Google Cloud Platform, Google Apps Scripts
+- url: https://www.freelancer.com/projects/account-management/Set-Google-Workspace-Emails
+- I need Google Workspace set up with 1 to 5 new email accounts for my team. The work should include c
+
+## F5553 Commission-Based B2B Growth Sales Partner
+- found: 2026-12-14 19:32 | USD 10.0-30.0 fixed | bids: 1
+- skills: Sales, Marketing, Sales Management, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Commission-Based-Growth-Sales-Partner
+- Commission Sales Partner: Websites, SEO and Marketing (Remote) Continuation is a Rochester, NY grow
+
+## F5552 Head of Marketing Growth Partner
+- found: 2026-12-14 19:32 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Head-Marketing-Growth-Partner
+- Cybrexus Technology is seeking an experienced, innovative and strategically driven Head of Marketing
+
+## F5551 Church Network Configuration
+- found: 2026-12-14 19:32 | USD 30.0-250.0 fixed | bids: 34
+- skills: System Admin, Computer Security, Technical Support, Network Administration, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/network-engineer/Church-Network-Configuration
+- I need an IT technician to configure our existing network with a static IP. We are changing our inte
+
+## F5550 HOT STAR Commission-Based AI Lead Generation
+- found: 2026-12-14 19:32 | EUR 50.0-51.0 fixed | bids: 4
+- skills: Sales, Lead Generation, AI Chatbot, AI Model Development, AI Content Creation, AI Development
+- url: https://www.freelancer.com/projects/lead-generation/Commission-Based-Lead-Generation-40866237
+- I need qualified client leads for Nova Gen AI on a commission-only basis. You will submit potential 
+
+## F5549 Professional Book Cover and Spine
+- found: 2026-12-14 19:32 | GBP 20.0-250.0 fixed | bids: 148
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Book Cover Design
+- url: https://www.freelancer.com/projects/book-cover-design/Professional-Book-Cover-Spine
+- I have a digital image/mockup of my intended cover design and need it professionally recreated for m
+
+## F5548 Grow ASTROGYANI’s Global Digital Presence
+- found: 2026-12-14 19:32 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: SEO, Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Competitor Analysis
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-ASTROGYANI-Global-Digital-Presence
+- # Hiring an Experienced Digital Marketing & Growth Marketing Expert for ASTROGYANI We are looking f
 
 ## F5547 DIAMOND Trial Journal Club Slides
 - found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 9
@@ -4602,81 +4728,3 @@ updated: 2026-12-14 18:31 Istanbul
 - skills: Python, Node.js, Web Development, Full Stack Development, Backend Development, Frontend Development
 - url: https://www.freelancer.com/projects/ai-app-development/Build-Powered-SaaS-Platforms
 - 1. Developed ResQ Vision AI, an AI-powered emergency intelligence platform designed to analyze incid
-
-## F4780 Convert Scanned PDF to Word
-- found: 2026-12-11 18:31 | USD 2.0-8.0 hourly | bids: 30
-- skills: Data Entry, Transcription, Word, OCR, Microsoft Office, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40861761
-- I need a scanned PDF converted into an editable Microsoft Word document. The document should contain
-
-## F4779 Casual Dining Restaurant Design
-- found: 2026-12-11 18:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Graphic Design, Building Architecture, Home Design, Interior Design, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/building-designer/Casual-Dining-Restaurant-Design
-- I'm looking for an experienced architect to design a warm and rustic casual dining restaurant. The s
-
-## F4778 Social Media Content Writing Support
-- found: 2026-12-11 18:31 | USD 10.0-50.0 hourly | bids: 50
-- skills: Copywriting, Proofreading, Editing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-writing/Social-Media-Content-Writing-Support
-- I need ongoing help creating original, engaging social media posts and captions. Writing new content
-
-## F4777 Secure Your Business Network
-- found: 2026-12-11 18:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Web Security, Computer Security, Network Administration, Internet Security, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/network-security/Secure-Your-Business-Network
-- I need a thorough security assessment of my office or business network to find and fix security weak
-
-## F4776 STI Self-Care Management in Marginalized Communities: Two Person-Centered Interventions
-- found: 2026-12-11 18:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Project Management, Medical Writing, Value Based Healthcare, Health Care Management, Medical Research, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/STI-Self-Care-Management-Marginalized
-- STI Self-Care Management in Marginalized Communities: Two Person-Centered Interventions 1. Backgrou
-
-## F4775 Product Strategy for Growth
-- found: 2026-12-11 18:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Market Research, Product Management, Agile Development, Growth Hacking, Business Strategy, User Experience Research
-- url: https://www.freelancer.com/projects/agile-development/Product-Strategy-for-Growth
-- I need support managing and improving an already launched product. The main focus is planning produc
-
-## F4774 Configure UniFi Cloud Key Network
-- found: 2026-12-11 18:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: System Admin, Linux, Cloud Computing, Cisco, Network Administration, Network Security
-- url: https://www.freelancer.com/projects/cloud-computing/Configure-UniFi-Cloud-Key-Network
-- I need help setting up and connecting a UniFi Cloud Key to manage my network. The Cloud Key should b
-
-## F4773 Google Ads Booking Campaign Setup
-- found: 2026-12-11 18:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Booking-Campaign-Setup
-- I need a Google Ads campaign set up to generate more website sales or bookings, with appointment or 
-
-## F4772 Enter Invoice Data From PDFs
-- found: 2026-12-11 18:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Processing, Data Entry, Accounting, Data Cleansing, Data Management, Data Annotation
-- url: https://www.freelancer.com/projects/accounting/Enter-Invoice-Data-From-PDFs
-- I need accurate accounting data entry for invoices and receipts currently stored as PDF files. For e
-
-## F4771 STAR Hereditary Breast Cancer Data Analysis
-- found: 2026-12-11 18:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Statistics, Statistical Analysis, SPSS Statistics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Hereditary-Breast-Cancer-Data-Analysis
-- I need assistance with converting Google Sheets data to SPSS and performing statistical analysis. 
-
-## F4770 Editable Vector Recreation in Illustrator
-- found: 2026-12-11 18:31 | USD 30.0-250.0 fixed | bids: 145
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Image Processing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Editable-Vector-Recreation-Illustrator
-- I need the following image vector out properly minus the words. This was a job i had someone do and 
-
-## F4769 Academic Satire Podcast Analysis
-- found: 2026-12-11 18:31 | USD 10.0-30.0 fixed | bids: 31
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Satire-Podcast-Analysis
-- I need guidance for a 300-word academic analysis of my group’s satirical news podcast. The work shou
-
-## F4768 STAR Quant Trading System Development
-- found: 2026-12-11 18:31 | INR 75000.0-150000.0 fixed | bids: 40
-- skills: Python, Statistics, Risk Management, Statistical Analysis, SPSS Statistics, API Development
-- url: https://www.freelancer.com/projects/algorithmic-trading/Quant-Trading-System-Development
-- I am looking for an experienced Quantitative Developer / Algorithmic Trading Engineer to build, back
