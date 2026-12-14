@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 14:01 Istanbul
+updated: 2026-12-14 16:01 Istanbul
+
+## J1036 İş Geliştirme Uzmanı (Fransızca)
+- Integral® | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499965848
+
+## J1035 Müşteri Yöneticisi (Account Manager)
+- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499969435
+
+## J1034 İhracat Bölge Satış Sorumlusu (Asian side)
+- Medicavet Veterinary Medicine | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499977178
+
+## J1033 Global Trade Specialist
+- Çimsa | Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499970926
+
+## J1032 Bölge Satış Müdürü
+- ORMA A.S. | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499963317
+
+## J1031 Satış Yönetmeni
+- MSC Mediterranean Shipping Company | Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499991092
+
+## J1030 Key-Account-Manager
+- m.a.s consulting Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4501960031
+
+## J1029 Hizmet Çözümleri Satış Yöneticisi
+- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4495158285
+
+## J1028 İş Geliştirme ve Satış Yöneticisi
+- Assessment Systems Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
+- url: https://www.linkedin.com/jobs/view/4499968475
 
 ## J1027 Spor Eğitmeni
 - Fizyoterapist Ahmet Burak Bayır | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-14 14:01 Istanbul
 ## J737 Satış Sorumlusu
 - Kanat Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
 - url: https://www.linkedin.com/jobs/view/4497428257
-
-## J736 Export Executive (Asian side)
-- Altıparmak Gıda | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4497932664
-
-## J735 Satış Uzmanı
-- BMS Beton Makine Servis LTD.STI. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4454627628
-
-## J734 Corporate Partnerships And Business Development Manager
-- UNICEF Türkiye Milli Komitesi | Turkish National Committee | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4497938477
-
-## J733 Export Sales Executive (Asian side)
-- Besler | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4497929312
-
-## J732 Export Sales - FMCG
-- The Kinder Clean Group B.V. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4499837284
-
-## J731 İhracat Satış Sorumlusu
-- Batci Cosmetic | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4497929857
-
-## J730 Pazarlama Uzmanı
-- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4497946042
-
-## J729 Marketing Specialist (ITCG)
-- Canon EMEA | Greater Istanbul | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4500232664
-
-## J728 Senior Product Specialist, Performance Marketing
-- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-09 11:31
-- url: https://www.linkedin.com/jobs/view/4497926560

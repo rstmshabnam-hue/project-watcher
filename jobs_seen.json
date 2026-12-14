@@ -1219,102 +1219,22 @@
 "li:4490187982": 1797246080,
 "li:4499961062": 1797246080,
 "li:4452268172": 1797246080,
-"li:4499958388": 1797246080
+"li:4499958388": 1797246080,
+"li:4499968475": 1797253296,
+"li:4495158285": 1797253296,
+"li:4501960031": 1797253296,
+"li:4499991092": 1797253296,
+"li:4499963317": 1797253296,
+"li:4499970926": 1797253296,
+"li:4499977178": 1797253296,
+"li:4499969435": 1797253296,
+"li:4499965848": 1797253296,
+"li:4499955541": 1797253296
 },
-"counter": 1027,
-"last_run": 1797246080.8089802,
+"counter": 1036,
+"last_run": 1797253296.3546607,
 "initialized": true,
 "sent": [
-{
-"num": "J728",
-"title": "Senior Product Specialist, Performance Marketing",
-"company": "Dream Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497926560",
-"location": "Istanbul, Türkiye",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J729",
-"title": "Marketing Specialist (ITCG)",
-"company": "Canon EMEA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500232664",
-"location": "Greater Istanbul",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J730",
-"title": "Pazarlama Uzmanı",
-"company": "OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497946042",
-"location": "Istanbul, Türkiye",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J731",
-"title": "İhracat Satış Sorumlusu",
-"company": "Batci Cosmetic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497929857",
-"location": "Istanbul, Türkiye",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J732",
-"title": "Export Sales - FMCG",
-"company": "The Kinder Clean Group B.V.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499837284",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796805063,
-"asian": false
-},
-{
-"num": "J733",
-"title": "Export Sales Executive",
-"company": "Besler",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497929312",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1796805063,
-"asian": true
-},
-{
-"num": "J734",
-"title": "Corporate Partnerships And Business Development Manager",
-"company": "UNICEF Türkiye Milli Komitesi | Turkish National Committee",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497938477",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1796812272,
-"asian": false
-},
-{
-"num": "J735",
-"title": "Satış Uzmanı",
-"company": "BMS Beton Makine Servis LTD.STI.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4454627628",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796812272,
-"asian": false
-},
-{
-"num": "J736",
-"title": "Export Executive",
-"company": "Altıparmak Gıda",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497932664",
-"location": "Çekmeköy, Istanbul, Türkiye",
-"t": 1796812272,
-"asian": true
-},
 {
 "num": "J737",
 "title": "Satış Sorumlusu",
@@ -4223,6 +4143,96 @@
 "url": "https://www.linkedin.com/jobs/view/4499958388",
 "location": "Atasehir, Istanbul, Türkiye",
 "t": 1797246080,
+"asian": false
+},
+{
+"num": "J1028",
+"title": "İş Geliştirme ve Satış Yöneticisi",
+"company": "Assessment Systems Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499968475",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1029",
+"title": "Hizmet Çözümleri Satış Yöneticisi",
+"company": "Data Market",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495158285",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1030",
+"title": "Key-Account-Manager",
+"company": "m.a.s consulting Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501960031",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1031",
+"title": "Satış Yönetmeni",
+"company": "MSC Mediterranean Shipping Company",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499991092",
+"location": "Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1032",
+"title": "Bölge Satış Müdürü",
+"company": "ORMA A.S.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499963317",
+"location": "Beşiktaş, Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1033",
+"title": "Global Trade Specialist",
+"company": "Çimsa",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499970926",
+"location": "Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1034",
+"title": "İhracat Bölge Satış Sorumlusu",
+"company": "Medicavet Veterinary Medicine",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499977178",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1797253296,
+"asian": true
+},
+{
+"num": "J1035",
+"title": "Müşteri Yöneticisi (Account Manager)",
+"company": "Data Market",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499969435",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797253296,
+"asian": false
+},
+{
+"num": "J1036",
+"title": "İş Geliştirme Uzmanı (Fransızca)",
+"company": "Integral®",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499965848",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1797253296,
 "asian": false
 }
 ]
