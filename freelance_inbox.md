@@ -1,5 +1,143 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 12:31 Istanbul
+updated: 2026-12-14 13:32 Istanbul
+
+## F5467 Security Journalist for UK Research
+- found: 2026-12-14 13:32 | USD 250.0-750.0 fixed | bids: 9
+- skills: Research, Technical Writing, Report Writing, Article Writing, Content Writing, Journalism
+- url: https://www.freelancer.com/projects/journalist/Security-Journalist-for-Research
+- I need an experienced freelance journalist currently based in the United Kingdom for occasional, ful
+
+## F5466 Hand-Drawn Product Sketch Refinement
+- found: 2026-12-14 13:32 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Graphic Design, Illustrator, Illustration, Concept Design, Sketching, Art Consulting
+- url: https://www.freelancer.com/projects/sketching/Hand-Drawn-Product-Sketch-Refinement
+- I need my product or object sketches professionally redrawn on paper, keeping them almost exactly th
+
+## F5465 Forex Influencer Partnership Campaign
+- found: 2026-12-14 13:32 | EUR 6.0-12.0 hourly | bids: 16
+- skills: Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing, Content Creation
+- url: https://www.freelancer.com/projects/influencer-marketing/Forex-Influencer-Partnership-Campaign
+- We are looking for experienced social media influencers and content creators to help promote our For
+
+## F5464 SMTP Relay Vendor Pricing Quote
+- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 21
+- skills: Bulk Marketing, Interspire, Email Marketing, Email Handling, SMTP, Email Campaign
+- url: https://www.freelancer.com/projects/email-marketing/SMTP-Relay-Vendor-Pricing-Quote
+- I need pricing from SMTP server vendors for sending more than 100,000 marketing emails per month, in
+
+## F5463 Host Engaging Spirituality Podcast Conversations
+- found: 2026-12-14 13:32 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Research, Psychology, Podcasting, Interviewing, Content Creation, Public Speaking
+- url: https://www.freelancer.com/projects/podcast/Host-Engaging-Spirituality-Podcast
+- Podcast Conversation Host – Psychology, Philosophy & Spirituality We are looking for an articulate,
+
+## F5462 Commission-Based Business Development Executive for Software Projects -- 2
+- found: 2026-12-14 13:32 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Sales, CRM, Market Research, Proposal Writing, Email Marketing, Communications
+- url: https://www.freelancer.com/projects/sales/Commission-Based-Business-Development-40865769
+- Business Development Executive / Freelance Bidder Vedaant Software Technology is looking for a skil
+
+## F5461 Minimal Modern Background for Print - 14/12/2026 04:55 EST
+- found: 2026-12-14 13:32 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Creative Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Minimal-Modern-Background-for-Print
+- I'm looking for a new modern and minimal background design to refresh an existing design. The backgr
+
+## F5460 STAR Facebook Business Page Restoration Specialist – Long-Term Partnership
+- found: 2026-12-14 13:32 | USD 20.0-40.0 fixed | bids: 7
+- skills: Facebook Marketing, Technical Support, Facebook API, Facebook Development, Facebook Ads, Facebook Verification
+- url: https://www.freelancer.com/projects/facebook-marketing/Facebook-Business-Page-Restoration
+- We are a digital marketing company seeking an experienced professional to assist with the restoratio
+
+## F5459 Hindi Health Article Writing
+- found: 2026-12-14 13:32 | AUD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Hindi-Health-Article-Writing
+- Note - Read the attachment file also to know full details about the work. Mujhe health aur lifestyl
+
+## F5458 Photo Resizing for Website
+- found: 2026-12-14 13:32 | GBP 10.0-20.0 fixed | bids: 89
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Resizing-for-Website
+- I need a professional to create smaller copies of my photo library for use on my website/online stor
+
+## F5457 Handwritten Notes to Word Typing
+- found: 2026-12-14 13:32 | INR 600.0-700.0 hourly | bids: 3
+- skills: Data Entry, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Word-Typing
+- I need handwritten notes or images converted into editable Microsoft Word documents through accurate
+
+## F5456 EasyEDA Pro PCB Layout Routing
+- found: 2026-12-14 13:32 | USD 10.0-30.0 fixed | bids: 13
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Circuit Board Layout, Embedded Systems
+- url: https://www.freelancer.com/projects/2d-drafting/EasyEDA-Pro-PCB-Layout-Routing
+- I have an existing EasyEDA Pro project with the schematic, component selection, and footprints alrea
+
+## F5455 Dossier profesional de alimentación
+- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 52
+- skills: Graphic Design, Branding, Adobe InDesign, Corporate Identity, Covers & Packaging, Adobe Illustrator
+- url: https://www.freelancer.com/projects/content-development/Dossier-profesional-alimentaci
+- Necesito diseñar un dossier corporativo profesional para una empresa de alimentos especializada en s
+
+## F5454 200 Surveys done from UAE University Faculty Respondents
+- found: 2026-12-14 13:32 | NZD 30.0-250.0 fixed | bids: 1
+- skills: Research, Research Writing, Statistical Analysis, Qualitative Research, Academic Writing, Data Analysis
+- url: https://www.freelancer.com/projects/survey-research/Surveys-done-from-UAE-University
+- I am looking to collect 200 genuine and fully completed responses to an existing online questionnair
+
+## F5453 Dropshipping Assistant for Taobao Product Bundling, Repacking, and Shipping in Mainland China -- 3
+- found: 2026-12-14 13:32 | USD 8.0-15.0 hourly | bids: 0
+- skills: Data Entry, Logistics, Order Processing, Inventory Management, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/data-entry/Dropshipping-Assistant-for-Taobao-40865803
+- We are looking for a reliable assistant based in mainland China to help with receiving Taobao goods,
+
+## F5452 Maryland License Plate Research
+- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Research, Legal Research, Web Search, Market Research
+- url: https://www.freelancer.com/projects/database-management/Maryland-License-Plate-Research
+- I need detailed information for two Maryland license plates. The information should be accurate and 
+
+## F5451 (Qualitative Study) Research Proposal: Exploring the Role of Strategic and Sustainable Leadership in Addressing Talent Retention and Employee Wellbeing Challenges for Technology Organisations in the Saudi Market
+- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 50
+- skills: Project Management, Research, Report Writing, Research Writing, Business Analysis, Market Research
+- url: https://www.freelancer.com/projects/academic-writing/Qualitative-Study-Research-Proposal
+- Research Proposal project: Word Count: 2500 Research Title (Qualitative Study): Exploring the Role
+
+## F5450 STAR PDF Data Entry to Excel
+- found: 2026-12-14 13:32 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40865762
+- I need names, addresses, and contact details extracted accurately from PDFs or images and entered in
+
+## F5449 STAR Part-Time Data Entry Assistant -- 2
+- found: 2026-12-14 13:32 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Part-Time-Data-Entry-Assistant-40865756
+- I need a part-time assistant to help with data entry and admin tasks. The primary task will be enter
+
+## F5448 STAR Urgent Google Doc Data Entry
+- found: 2026-12-14 13:32 | AUD 250.0-750.0 fixed | bids: 40
+- skills: Data Entry, Proofreading, Excel, Blog, Editing, Article Writing
+- url: https://www.freelancer.com/projects/google-docs/Urgent-Google-Doc-Data-Entry
+- Note - Read the attachment file also o know full details about the work. I need text from handwrit
+
+## F5447 STAR App Store and Google play
+- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 113
+- skills: Software Testing, Software Development, Web Services, Web Development, Backend Development, Database Management
+- url: https://www.freelancer.com/projects/web-development/App-Store-Google-play
+- Hi, i have some windows and WPA apps that i need to add also on Apple Store and Play Store for Andro
+
+## F5446 IEEE Journal Article Writers Needed
+- found: 2026-12-14 13:32 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Research, Technical Writing, Report Writing, Research Writing, Artificial Intelligence, Neural Networks
+- url: https://www.freelancer.com/projects/writing/IEEE-Journal-Article-Writers-Needed
+- looking for article writers for IEEE journals non -academic work, we are a consultancy and we are lo
+
+## F5445 STAR B2B WhatsApp Automation Client Acquisition
+- found: 2026-12-14 13:32 | USD 10.0-30.0 fixed | bids: 12
+- skills: Marketing, CRM, Market Research, Social Media Marketing, Digital Marketing, Sales Promotion
+- url: https://www.freelancer.com/projects/b2b-marketing/WhatsApp-Automation-Client-Acquisition
+- Title: B2B Client Acquisition & Onboarding Specialist – WhatsApp Order Automation (5-Client Mileston
 
 ## F5444 STAR Build Targeted Business Contact List
 - found: 2026-12-14 12:31 | USD 15.0-25.0 hourly | bids: 16
@@ -4494,69 +4632,3 @@ updated: 2026-12-14 12:31 Istanbul
 - skills: Data Entry, Research, Web Scraping, Leads, Web Search, Market Research
 - url: https://www.freelancer.com/projects/lead-generation/WhatsApp-Lead-Generation-Database
 - B2B Lead Generation – 5,000 UK Service-Based Businesses (WhatsApp Numbers Required) I am looking fo
-
-## F4695 Childcare for 5-Year-Old Girl
-- found: 2026-12-11 12:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Education & Tutoring, Childrens Book Illustration, Child Counselling
-- url: https://www.freelancer.com/projects/child-counselling/Childcare-for-Year-Old-Girl
-- I need childcare support for my 5-year-old daughter from 12 pm to 6 pm. The main responsibility will
-
-## F4694 Premium Heritage Labels for Puja Products
-- found: 2026-12-11 12:31 | INR 1500.0-12500.0 fixed | bids: 31
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Product Design, Creative Design
-- url: https://www.freelancer.com/projects/label-design/Premium-Heritage-Labels-for-Puja
-- I need unique, premium product label designs for diya wicks, camphor, agarbati, naphthalene balls, a
-
-## F4693 Structural Engineer for Chimney Stack Removal
-- found: 2026-12-11 12:31 | GBP 20.0-250.0 fixed | bids: 3
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/building-engineering/Structural-Engineer-for-Chimney-Stack
-- I need a qualified structural engineer to assess the safety of removing a chimney stack located insi
-
-## F4692 Backlinking to Boost Service Rankings
-- found: 2026-12-11 12:31 | AUD 750.0-1500.0 fixed | bids: 96
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Backlinking-Boost-Service-Rankings
-- I need an experienced SEO specialist to create a targeted backlinking campaign. The focus is on impr
-
-## F4691 Correct Fever Leave Application
-- found: 2026-12-11 12:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Proofreading, Technical Writing, Editing, Content Writing, English Grammar, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Correct-Fever-Leave-Application
-- I need my school leave application corrected for grammar and spelling while keeping its original mea
-
-## F4690 American Voice for Podcast
-- found: 2026-12-11 12:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Audio Services, Music, Voice Talent, Audio Production, Voice Over, Audio Engineering
-- url: https://www.freelancer.com/projects/voice-acting/American-Voice-for-Podcast
-- I need an American podcaster or voice-over artist to do a 14-episodes long podcast. You're to pair w
-
-## F4689 STAR PDF Data Entry to Excel
-- found: 2026-12-11 12:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Copy Typing
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40861378
-- I need information from PDF files typed accurately into an Excel spreadsheet. This is a data-entry t
-
-## F4688 Drive Commercial Flooring Quote Requests
-- found: 2026-12-11 12:31 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Internet Marketing, SEO, Google Adwords, Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Commercial-Flooring-Quote-Requests
-- I need Meta and Google Ads campaigns focused on generating more quote requests for commercial floori
-
-## F4687 STAR Enter Scanned Invoice Data
-- found: 2026-12-11 12:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Excel, PDF, Data Extraction, Google Sheets
-- url: https://www.freelancer.com/projects/data-extraction/Enter-Scanned-Invoice-Data
-- I need data extracted from scanned, image-based PDF invoices and entered accurately into Google Shee
-
-## F4686 Edit a 72K-Word Crime Thriller
-- found: 2026-12-11 12:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Proofreading, Editing, Fiction, Creative Writing, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Edit-Word-Crime-Thriller
-- Job Title: Hybrid Copy & Light Line Editor for 72,000-Word Crime Thriller (₹30,000 Fixed) Job Descr
-
-## F4685 STAR Automate Internal Admin With AI
-- found: 2026-12-11 12:31 | USD 8.0-15.0 hourly | bids: 123
-- skills: Data Entry, Data Management, AI Model Development, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-automation/Automate-Internal-Admin-With
-- I need an AI workforce automation implementation partner to improve our internal admin and reporting
