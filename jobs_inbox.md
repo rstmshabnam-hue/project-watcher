@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 00:01 Istanbul
+updated: 2026-12-15 02:01 Istanbul
 
 ## J1063 Territory Lead - Cardiac Surgery - Turkey
 - Peritia | Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
