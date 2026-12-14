@@ -1229,142 +1229,27 @@
 "li:4499977178": 1797253296,
 "li:4499969435": 1797253296,
 "li:4499965848": 1797253296,
-"li:4499955541": 1797253296
+"li:4499955541": 1797253296,
+"li:4499994077": 1797260487,
+"li:4499984027": 1797260487,
+"li:4500975770": 1797260487,
+"li:4493626452": 1797260487,
+"li:4460358183": 1797260487,
+"li:4499976215": 1797260487,
+"li:4499969761": 1797260487,
+"li:4490197677": 1797260487,
+"li:4499987494": 1797260487,
+"li:4499986431": 1797260487,
+"li:4499992439": 1797260487,
+"li:4501970571": 1797260487,
+"li:4499991224": 1797260487,
+"li:4468655780": 1797260487,
+"li:4501230568": 1797260487
 },
-"counter": 1036,
-"last_run": 1797253296.3546607,
+"counter": 1049,
+"last_run": 1797260487.6065888,
 "initialized": true,
 "sent": [
-{
-"num": "J737",
-"title": "Satış Sorumlusu",
-"company": "Kanat Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497428257",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796812272,
-"asian": false
-},
-{
-"num": "J738",
-"title": "Business Development & Sales Executive – Digital Services, Life Sciences",
-"company": "CONVAL group",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4478254938",
-"location": "Istanbul, Türkiye",
-"t": 1796812272,
-"asian": false
-},
-{
-"num": "J739",
-"title": "Kurumsal Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497950061",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796812272,
-"asian": false
-},
-{
-"num": "J740",
-"title": "Sales Consultant",
-"company": "Enexion Group A.Ş.",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497937805",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796812272,
-"asian": false
-},
-{
-"num": "J741",
-"title": "Local Key Account Manager",
-"company": "People for People Executive Search",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497951569",
-"location": "Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J742",
-"title": "İhracat Satış Temsilcisi",
-"company": "Başboğa Çadır Branda",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497958390",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J743",
-"title": "CIS Sales Executive",
-"company": "Monitor Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497954442",
-"location": "Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J744",
-"title": "International Business Development Specialist",
-"company": "Tanfer Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500268307",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J745",
-"title": "İş Zekâsı Uzmanı",
-"company": "Tiryaki Agro",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500236470",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1796819466,
-"asian": true
-},
-{
-"num": "J746",
-"title": "Sosyal Medya ve Dijital Pazarlama Uzmanı",
-"company": "T-Force Akademi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500265368",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J747",
-"title": "Sales Executive",
-"company": "FlyWT.com",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497961364",
-"location": "Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J748",
-"title": "İş Geliştirme & Satış Uzmanı",
-"company": "Olasılık Labs",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497964224",
-"location": "Nişantaşı, Istanbul, Türkiye",
-"t": 1796819466,
-"asian": false
-},
-{
-"num": "J749",
-"title": "Ulusal Ev Dışı Tüketim Satış Yöneticisi",
-"company": "Lactalis Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497977108",
-"location": "Istanbul, Türkiye",
-"t": 1796826669,
-"asian": false
-},
 {
 "num": "J750",
 "title": "Technical Sales Specialist",
@@ -4234,6 +4119,136 @@
 "location": "Başakşehir, Istanbul, Türkiye",
 "t": 1797253296,
 "asian": false
+},
+{
+"num": "J1037",
+"title": "Sales Account Manager",
+"company": "Bulutistan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499994077",
+"location": "Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1038",
+"title": "Account Manager (Dell)",
+"company": "TD SYNNEX Turkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499984027",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1039",
+"title": "E-Key Account Manager, L’Oréal Dermatological Beauty",
+"company": "L'Oréal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500975770",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1040",
+"title": "Key Account Manager",
+"company": "KONE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493626452",
+"location": "Greater Istanbul",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1041",
+"title": "Senior Account Executive (FINPRO)",
+"company": "Marsh",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4460358183",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1042",
+"title": "Sales Account Manager-Exhibition Sector",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499976215",
+"location": "Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1043",
+"title": "Yurt İçi Satış Sorumlusu",
+"company": "Gizli",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499969761",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1044",
+"title": "Sales Operations & Development Manager",
+"company": "Şölen",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490197677",
+"location": "Bağcılar, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1045",
+"title": "Satış Öncesi Teknoloji Uzmanı",
+"company": "Data Market",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499987494",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1046",
+"title": "Kurumsal Satış Yöneticisi/Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499986431",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1047",
+"title": "Senior Performance Marketing Specialist (Meta & Google)",
+"company": "MEDISERA HEALTH TECHNOLOGY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499992439",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": false
+},
+{
+"num": "J1048",
+"title": "Dijital Pazarlama Kıdemli Uzmanı",
+"company": "Yatas Grup",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501970571",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": true
+},
+{
+"num": "J1049",
+"title": "Senior Growth Manager",
+"company": "Joygame Publishing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499991224",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1797260487,
+"asian": true
 }
 ]
 }

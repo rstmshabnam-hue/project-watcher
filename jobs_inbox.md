@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 16:01 Istanbul
+updated: 2026-12-14 18:01 Istanbul
+
+## J1049 Senior Growth Manager (Asian side)
+- Joygame Publishing | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499991224
+
+## J1048 Dijital Pazarlama Kıdemli Uzmanı (Asian side)
+- Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4501970571
+
+## J1047 Senior Performance Marketing Specialist (Meta & Google)
+- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499992439
+
+## J1046 Kurumsal Satış Yöneticisi/Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499986431
+
+## J1045 Satış Öncesi Teknoloji Uzmanı
+- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499987494
+
+## J1044 Sales Operations & Development Manager
+- Şölen | Bağcılar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4490197677
+
+## J1043 Yurt İçi Satış Sorumlusu
+- Gizli | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499969761
+
+## J1042 Sales Account Manager-Exhibition Sector
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499976215
+
+## J1041 Senior Account Executive (FINPRO)
+- Marsh | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4460358183
+
+## J1040 Key Account Manager
+- KONE | Greater Istanbul | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4493626452
+
+## J1039 E-Key Account Manager, L’Oréal Dermatological Beauty
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4500975770
+
+## J1038 Account Manager (Dell)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499984027
+
+## J1037 Sales Account Manager
+- Bulutistan | Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
+- url: https://www.linkedin.com/jobs/view/4499994077
 
 ## J1036 İş Geliştirme Uzmanı (Fransızca)
 - Integral® | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
@@ -1148,55 +1200,3 @@ updated: 2026-12-14 16:01 Istanbul
 ## J750 Technical Sales Specialist
 - ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
 - url: https://www.linkedin.com/jobs/view/4497970642
-
-## J749 Ulusal Ev Dışı Tüketim Satış Yöneticisi
-- Lactalis Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 17:31
-- url: https://www.linkedin.com/jobs/view/4497977108
-
-## J748 İş Geliştirme & Satış Uzmanı
-- Olasılık Labs | Nişantaşı, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4497964224
-
-## J747 Sales Executive
-- FlyWT.com | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4497961364
-
-## J746 Sosyal Medya ve Dijital Pazarlama Uzmanı
-- T-Force Akademi | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4500265368
-
-## J745 İş Zekâsı Uzmanı (Asian side)
-- Tiryaki Agro | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4500236470
-
-## J744 International Business Development Specialist
-- Tanfer Group | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4500268307
-
-## J743 CIS Sales Executive
-- Monitor Group | Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4497954442
-
-## J742 İhracat Satış Temsilcisi
-- Başboğa Çadır Branda | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4497958390
-
-## J741 Local Key Account Manager
-- People for People Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-09 15:31
-- url: https://www.linkedin.com/jobs/view/4497951569
-
-## J740 Sales Consultant
-- Enexion Group A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4497937805
-
-## J739 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4497950061
-
-## J738 Business Development & Sales Executive – Digital Services, Life Sciences
-- CONVAL group | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4478254938
-
-## J737 Satış Sorumlusu
-- Kanat Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 13:31
-- url: https://www.linkedin.com/jobs/view/4497428257
