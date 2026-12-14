@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 11:32 Istanbul
+updated: 2026-12-14 12:31 Istanbul
+
+## F5444 STAR Build Targeted Business Contact List
+- found: 2026-12-14 12:31 | USD 15.0-25.0 hourly | bids: 16
+- skills: Data Entry, Excel, Leads, Web Search, Business Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/business-analysis/Build-Targeted-Business-Contact-List
+- I need a well-researched spreadsheet of business contacts from a specific industry or niche. The con
+
+## F5443 Pre-Employment Vetting in Toulouse
+- found: 2026-12-14 12:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Data Processing, Project Management, Data Entry, Photoshop
+- url: https://www.freelancer.com/projects/site-inspection/Pre-Employment-Vetting-Toulouse
+- We need 3 things from you: 1-7-8 Geo tagged site visit pictures with signage visible(internal and ex
+
+## F5442 Simple Photo Editing Needed
+- found: 2026-12-14 12:31 | INR 600.0-1500.0 fixed | bids: 29
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Simple-Photo-Editing-Needed
+- I need simple editing completed for one or more photos. Please provide clean, high-quality edited im
+
+## F5441 STAR Mobile Accessories E-Commerce Storefront
+- found: 2026-12-14 12:31 | USD 8.0-15.0 hourly | bids: 212
+- skills: JavaScript, Website Design, CSS, eCommerce, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Mobile-Accessories-Commerce-Storefront
+- Build a responsive e-commerce website and storefront for a retail/mobile accessories business with p
+
+## F5440 Targeted U.S. Loan Company Leads
+- found: 2026-12-14 12:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Internet Marketing, Data Entry, Leads, Market Research, Email Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Targeted-Loan-Company-Leads
+- I need a targeted email lead list of loan companies located anywhere in the United States. Please pr
+
+## F5439 Write 40-Page Lecture Notes
+- found: 2026-12-14 12:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Write-Page-Lecture-Notes
+- I need well-written content for a 40-page set of lecture notes. The material should be clear, organi
+
+## F5438 STAR New Zealand Professional Leads Database
+- found: 2026-12-14 12:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Research, Excel, Leads, Market Research, Lead Generation, Database Management
+- url: https://www.freelancer.com/projects/lead-generation/New-Zealand-Professional-Leads-Database
+- need targeted leads 1. *Engineers* — Civil, structural, mechanical and electrical engineers. Please 
+
+## F5437 Female Massage and Personal Assistant
+- found: 2026-12-14 12:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Data Entry, Research, Virtual Assistant, Web Search
+- url: https://www.freelancer.com/projects/virtual-assistant/Female-Massage-Personal-Assistant
+- I need a female personal assistant in Chennai who can help with errands and daily tasks, along with 
+
+## F5436 Stress and Anxiety Awareness Articles
+- found: 2026-12-14 12:31 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: Copywriting, Ghostwriting, Article Writing, Article Rewriting, Psychology, Creative Writing
+- url: https://www.freelancer.com/projects/copywriting/Stress-Anxiety-Awareness-Articles
+- I need well-written mental health awareness articles focused on Managing stress and anxiety for the 
+
+## F5435 Event Entrance Flyer Distribution
+- found: 2026-12-14 12:31 | AUD 15.0-25.0 hourly | bids: 1
+- skills: Graphic Design, Photoshop, Brochure Design, Flyer Design, Delivery, Pickup
+- url: https://www.freelancer.com/projects/brochure-design/Event-Entrance-Flyer-Distribution
+- I need flyers handed out at an event or venue entrance to everyone passing by. Please actively encou
+
+## F5434 STAR Create a Better Shopify Store Design
+- found: 2026-12-14 12:31 | USD 250.0-750.0 fixed | bids: 310
+- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify, UX / User Experience
+- url: https://www.freelancer.com/projects/web-design/Create-Better-Shopify-Store-Design
+- I want to redesign my Shopify online store with a design that is stronger, more polished, and more e
+
+## F5433 STAR Urgent Full-Stack Application Fix
+- found: 2026-12-14 12:31 | USD 250.0-750.0 fixed | bids: 173
+- skills: Software Testing, Agile Development, Debugging, Software Development, Full Stack Development, Backend Development
+- url: https://www.freelancer.com/projects/full-stack-development/Urgent-Full-Stack-Application-Fix
+- We're looking for an experienced full-stack developer to troubleshoot and resolve a critical issue i
+
+## F5432 STAR Sales Analytics Dashboard and Insights
+- found: 2026-12-14 12:31 | INR 12500.0-37500.0 fixed | bids: 48
+- skills: Python, SQL, MySQL, Database Administration, Statistical Analysis, Data Analytics
+- url: https://www.freelancer.com/projects/data-analysis/Sales-Analytics-Dashboard-Insights
+- I need an end-to-end data analytics project focused on sales and customers, with the main objective 
+
+## F5431 STAR Excel Book Copy Typing
+- found: 2026-12-14 12:31 | AUD 250.0-750.0 fixed | bids: 48
+- skills: Data Processing, Data Entry, Excel, Blog, PDF, Article Writing
+- url: https://www.freelancer.com/projects/data-management/Excel-Book-Copy-Typing
+- I need tables and lists from scanned PDF or image book pages typed accurately into Excel. The Excel 
+
+## F5430 Create Custom Music and Sound
+- found: 2026-12-14 12:31 | AUD 15.0-25.0 hourly | bids: 3
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/audio-editing/Create-Custom-Music-Sound
+- creating a custom sound, music to add to an add, i need music that is not ai (i don't mind sound gro
+
+## F5429 Enhance PDF for Professional Printing
+- found: 2026-12-14 12:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Enhance-PDF-for-Professional-Printing
+- **Project Title: PDF Quality Enhancement & Print-Ready Pamphlet Design** **Project Description:** 
+
+## F5428 Human editor needed: review, fact-check and polish a 2,300-word tech article (24h)
+- found: 2026-12-14 12:31 | USD 10.0-30.0 fixed | bids: 17
+- skills: Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Human-editor-needed-review-fact
+- I have a 2,300-word explainer article for a technology blog. It was drafted with AI assistance and I
 
 ## F5427 Suppress Outdated Search Results
 - found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 60
@@ -4458,75 +4560,3 @@ updated: 2026-12-14 11:32 Istanbul
 - skills: Data Entry, Data Management, AI Model Development, AI Development, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-automation/Automate-Internal-Admin-With
 - I need an AI workforce automation implementation partner to improve our internal admin and reporting
-
-## F4684 Remove Unknown Meta Business Email
-- found: 2026-12-11 11:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Technical Support, Instagram Verification
-- url: https://www.freelancer.com/projects/technical-support/Remove-Unknown-Meta-Business-Email
-- I need help removing an unknown email address from my Meta Business account. I am the main admin and
-
-## F4683 Recruitment Assistant (Remote)
-- found: 2026-12-11 11:31 | USD 70.0-80.0 fixed | bids: 6
-- skills: Human Resources, Recruitment, Talent Acquisition, Sourcing
-- url: https://www.freelancer.com/projects/recruitment/Recruitment-Assistant-Remote
-- Overview We are expanding our corporate teams in Singapore and looking for a proactive Remote Recrui
-
-## F4682 Replace 0603 Components on 70 PCBs
-- found: 2026-12-11 11:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Soldering, Circuit Board Layout
-- url: https://www.freelancer.com/projects/circuit-board-layout/Replace-Components-PCBs
-- I need rework completed on approximately 70 PCBs. Each board requires replacement of two SMD 0603 re
-
-## F4681 Meesho Product Promotion Articles
-- found: 2026-12-11 11:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Meesho-Product-Promotion-Articles
-- I need engaging product promotion articles for Meesho that increase product views and encourage wome
-
-## F4680 Drive Fast Sales Growth
-- found: 2026-12-11 11:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Social Media Marketing, Sales Promotion
-- url: https://www.freelancer.com/projects/sales/Drive-Fast-Sales-Growth
-- drive real growth to my business and get me sales fast. must know what they are doing?
-
-## F4679 HOT STAR Streamline Import Container Dispatch
-- found: 2026-12-11 11:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Processing, Project Management, Data Entry, Excel, Word, Logistics
-- url: https://www.freelancer.com/projects/customer-service/Streamline-Import-Container-Dispatch
-- I need dispatch-ready import coordination packs to prevent container delays, with particular focus o
-
-## F4678 Meta Ads & Performance Marketing Expert Needed -- 3
-- found: 2026-12-11 11:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Facebook Marketing, Marketing, Viral Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/facebook-marketing/Meta-Ads-Performance-Marketing-Expert
-- I’m looking for an experienced **Meta Ads & Performance Marketing Expert** to help scale an e-commer
-
-## F4677 STAR Handwritten Data Entry
-- found: 2026-12-11 11:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Data Entry, Proofreading, Excel, Transcription, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-Data-Entry-40861310
-- I need someone to accurately transcribe handwritten documents into Word format. Requirements: - Ex
-
-## F4676 STAR Clean and Organize Spreadsheet Datt
-- found: 2026-12-11 11:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, Microsoft Office, Data Analysis, Data Governance
-- url: https://www.freelancer.com/projects/data-analysis/Clean-Organize-Spreadsheet-Datt
-- I need existing Excel or spreadsheet files cleaned up and organized for accuracy, consistency, and e
-
-## F4675 International IT Sales Partners Wanted
-- found: 2026-12-11 11:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Sales, Business Plans, Market Research, Business Intelligence, Technology Sales, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/International-Sales-Partners-Wanted
-- About DBMARES DBMARES Private Limited is an India-based technology company providing database engin
-
-## F4674 Native Voice Samples Needed
-- found: 2026-12-11 11:31 | USD 10.0-20.0 fixed | bids: 0
-- skills: Audio Services, Voice Talent
-- url: https://www.freelancer.com/projects/audio-services/Native-Voice-Samples-Needed
-- Native Speakers Needed – Short English Phrase Voice Recording (ES / UK / DE / PT / JP / KR) This is
-
-## F4673 Build ESP32 AI Companion Robot
-- found: 2026-12-11 11:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Electronics, Microcontroller, PCB Layout, Robotics, Arduino, Embedded Systems
-- url: https://www.freelancer.com/projects/robotics/Build-ESP-Companion-Robot
-- Freelancer Required – Robotics / Embedded Systems Developer | Adhiraa Robotics Budget: ₹5,000 (Fixe
