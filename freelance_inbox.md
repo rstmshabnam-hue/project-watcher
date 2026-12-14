@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 07:31 Istanbul
+updated: 2026-12-14 08:31 Istanbul
+
+## F5396 Grow Facebook Followers Strategically
+- found: 2026-12-14 08:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-creation/Grow-Facebook-Followers-Strategically
+- I want to grow my Facebook following by reaching a specific age group or type of customer. The work 
+
+## F5395 Comprehensive ISO Compliance Audit
+- found: 2026-12-14 08:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Technical Writing, Report Writing, Business Plans, Research Writing, Compliance, Risk Management
+- url: https://www.freelancer.com/projects/compliance/Comprehensive-ISO-Compliance-Audit
+- I need an internal audit focused on business processes and compliance. The audit should cover ISO in
+
+## F5394 Write an Engaging Blog Article
+- found: 2026-12-14 08:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Write-Engaging-Blog-Article
+- I need a well-written blog post or article that is clear, engaging, and tailored to the intended aud
+
+## F5393 Targeted Comment Backlink Campaign
+- found: 2026-12-14 08:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Link Building, Market Research, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Targeted-Comment-Backlink-Campaign
+- I need comments posted on a list of specific websites I will provide, each including a backlink to m
+
+## F5392 Import Export Market Research
+- found: 2026-12-14 08:31 | INR 75000.0-150000.0 fixed | bids: 12
+- skills: Research, Marketing, Buyer Sourcing, Business Analysis, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Import-Export-Market-Research
+- I need market research for a trade import-export company focused on industrial materials and equipme
+
+## F5391 Write Engaging New releases Movie Reviews
+- found: 2026-12-14 08:31 | USD 2.0-8.0 hourly | bids: 9
+- skills: Copywriting, Ghostwriting, Article Writing, Screenwriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Write-Engaging-New-releases-Movie
+- I need concise, opinion-based movie evaluations covering a variety of genres and languages, with a s
+
+## F5390 Beginner Business Blog Articles
+- found: 2026-12-14 08:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Copywriting, Blog, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-Blog-Articles
+- I need clear, engaging educational articles focused on business and marketing topics for beginners w
+
+## F5389 Trace My Krio Family Origins
+- found: 2026-12-14 08:31 | GBP 20.0-250.0 fixed | bids: 17
+- skills: Research, Report Writing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/research/Trace-Krio-Family-Origins
+- I need help researching my Krio ancestry in Sierra Leone to identify the names and places my ancesto
+
+## F5388 Startup Financial Model Development
+- found: 2026-12-14 08:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Financial Research, Finance, Business Analysis, Financial Analysis, Financial Planning, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-modeling/Startup-Financial-Model-Development-40865361
+- I need a comprehensive financial model to attract investors for my service-based startup. We're curr
+
+## F5387 STAR Enter Contact Details Into Spreadsheet
+- found: 2026-12-14 08:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Details-Into-Spreadsheet
+- I need contact details from a list or database I will provide entered accurately into a spreadsheet.
+
+## F5386 STAR Email Scraping Specialist Needed
+- found: 2026-12-14 08:31 | AUD 30.0-250.0 fixed | bids: 45
+- skills: Data Entry, Excel, Web Scraping, Data Mining, Data Scraping, Data Collection
+- url: https://www.freelancer.com/projects/data-scraping/Email-Scraping-Specialist-Needed
+- I'm looking for an experienced email scraper to collect general customer support contacts. Require
+
+## F5385 Gujarati Spiritual Audiobook Production
+- found: 2026-12-14 08:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Audio Services, Voice Talent, Audio Production, Audio Editing, Audio Mastering, AI Audio-to-audio
+- url: https://www.freelancer.com/projects/ai-audio-to-audio/Gujarati-Spiritual-Audiobook-Production
+- We are looking for an end-to-end audiobook production service provider or agency to convert approxim
+
+## F5384 STAR Automate and Organise HR Tasks
+- found: 2026-12-14 08:31 | INR 400.0-750.0 hourly | bids: 10
+- skills: Project Management, Report Writing, Research Writing, Business Analysis, Business Writing, Process Automation
+- url: https://www.freelancer.com/projects/automation/Automate-Organise-Tasks
+- I'm looking for an experienced HR professional or automation specialist to help organise and automat
 
 ## F5383 STEM Research Proposal Development
 - found: 2026-12-14 07:31 | INR 600.0-1500.0 fixed | bids: 3
@@ -4644,69 +4722,3 @@ updated: 2026-12-14 07:31 Istanbul
 - skills: Graphic Design, Typography, Illustration, Creative Design, Adobe Illustrator, eBook Design
 - url: https://www.freelancer.com/projects/graphic-design/Sapphic-Office-Comedy-Book-Cover
 - Project Overview I am seeking an experienced fiction book cover designer to create the Kindle e-book
-
-## F4609 Publish Travel Guest Posts
-- found: 2026-12-11 07:31 | USD 10.0-100.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Link Building, Marketing, Website Management, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Publish-Travel-Guest-Posts
-- I need 10 guest posts published for a travel website. The posts should be placed on relevant, genuin
-
-## F4608 Civil Engineering Textbook
-- found: 2026-12-11 07:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Proofreading, Technical Writing, Editing, Civil Engineering, Research Writing, Mathematics
-- url: https://www.freelancer.com/projects/technical-writing/Civil-Engineering-Textbook
-- Professional Proofreader and Editor for Civil Engineering Textbook I am looking for a detail-orient
-
-## F4607 Beginner-Friendly Website Content Writing
-- found: 2026-12-11 07:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Website-Content
-- I need website or blog content that clearly informs and explains a topic for beginners learning it. 
-
-## F4606 IELTS Writing Practice Website
-- found: 2026-12-11 07:31 | INR 12500.0-37500.0 fixed | bids: 62
-- skills: Website Design, User Interface / IA, Web Development, Backend Development, Frontend Development, Content Management System (CMS)
-- url: https://www.freelancer.com/projects/web-development/IELTS-Writing-Practice-Website
-- I need an IELTS practice website focused first on writing and speaking practice, designed primarily 
-
-## F4605 Engaging Social Media Post Writing
-- found: 2026-12-11 07:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Copywriting, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/copywriting/Engaging-Social-Media-Post-Writing
-- I need writing support for social media posts designed to increase likes, comments, and followers. T
-
-## F4604 Adult Beginner Tense Exercises
-- found: 2026-12-11 07:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Education & Tutoring, Teaching/Lecturing, Educational Research, Instructional Design, Language Tutoring, Writing Tutoring
-- url: https://www.freelancer.com/projects/teaching-lecturing/Adult-Beginner-Tense-Exercises
-- I need practice exercises with answers for adult beginners covering Present Tense, Past Tense, and F
-
-## F4603 Safe Long-Term Investment Guidance
-- found: 2026-12-11 07:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Risk Management, Financial Analysis, Investment Research, Financial Planning, Investment Management, Financial Consulting
-- url: https://www.freelancer.com/projects/financial-consulting/Safe-Long-Term-Investment-Guidance
-- I have money earned from my salary and want to understand how to invest it safely. My main goal is t
-
-## F4602 Facebook and Instagram Sales Boost
-- found: 2026-12-11 07:31 | CAD 30.0-250.0 fixed | bids: 43
-- skills: Graphic Design, Facebook Marketing, Analytics, Creative Writing, Social Media Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Sales-Boost-40860970
-- I run a small online business called Creative Spark, selling digital printable activity books and ed
-
-## F4601 Urgent Discussion Admin & Research Summary
-- found: 2026-12-11 07:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Data Entry, Research, Technical Writing, Report Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/administrative-support/Urgent-Discussion-Admin-Research-Summary
-- I need support with administrative and research tasks related to discussions. I will provide a list 
-
-## F4600 Rolex Factory Specification Verification Database
-- found: 2026-12-11 07:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Software Development, Database Development, Data Analysis, Data Integration, Data Architecture, Data Management
-- url: https://www.freelancer.com/projects/database-development/Rolex-Factory-Specification-Verification
-- Rolex Originality Verification Database Developer Needed Many sellers replace original dials, bezel
-
-## F4599 STAR Team Lunch Approval Automation
-- found: 2026-12-11 07:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Project Management, Data Entry, Microsoft Office, Documentation, Data Analysis, Database Management
-- url: https://www.freelancer.com/projects/power-automate/Team-Lunch-Approval-Automation
-- I need a Microsoft Forms and Power Automate workflow to manage team lunch requests from submission t
