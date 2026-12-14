@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 23:31 Istanbul
+updated: 2026-12-15 00:31 Istanbul
+
+## F5638 STAR Washington State Business Documentation
+- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: Project Management, Technical Writing, Business Analysis, Business Writing, Documentation, Process Automation
+- url: https://www.freelancer.com/projects/business-writing/Washington-State-Business-Documentation
+- I need help creating clear, professional business procedures and policies for my Washington State bu
+
+## F5637 Nora fernando - 14/12/2026 15:19 EST
+- found: 2026-12-15 00:31 | EUR 250.0-750.0 fixed | bids: 43
+- skills: Copywriting, Blog, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Nora-fernando-EST
+- I am looking for a writer to create informative and educational articles for my website. The article
+
+## F5636 Test Center Audit Personnel Required in Nagpur, Maharashtra
+- found: 2026-12-15 00:31 | USD 15.0-20.0 hourly | bids: 0
+- skills: Data Entry, English Spelling, Local Job, English Tutoring
+- url: https://www.freelancer.com/projects/data-entry/Test-Center-Audit-Personnel-Required-40866653
+- I need an in-person audit completed at a testing center in Nagpur, Maharashtra. The purpose is to as
+
+## F5635 New Freelancers Welcome – Professional Writing Project Available
+- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/New-Freelancers-Welcome-Professional
+- I need professional business or marketing copy for my company website, with a clear focus on buildin
+
+## F5634 Deliver Three Garden Chairs Tomorrow
+- found: 2026-12-15 00:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Logistics, Delivery, Courier
+- url: https://www.freelancer.com/projects/delivery/Deliver-Three-Garden-Chairs-Tomorrow
+- I need three garden chairs collected from Forest Hill and delivered to Caulfield South tomorrow befo
+
+## F5633 Dramatic Romance Audiobook Narration
+- found: 2026-12-15 00:31 | USD 750.0-1500.0 fixed | bids: 11
+- skills: Audio Services, Voice Talent, Sound Design, Creative Writing, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/audiobook/Dramatic-Romance-Audiobook-Narration
+- I need my young adult romantic comedy audiobook narrated with a dramatic, engaging delivery. The nar
+
+## F5632 Create 40-Page Lecture Notes
+- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Create-Page-Lecture-Notes
+- I need a well-structured set of 40 pages of lecture notes. The content should be clear, accurate, an
+
+## F5631 U.S. B2B Appointment Setting Calls
+- found: 2026-12-15 00:31 | USD 2.0-8.0 hourly | bids: 4
+- skills: Customer Support, Appointment Setting
+- url: https://www.freelancer.com/projects/appointment-setting/Appointment-Setting-Calls
+- I need outbound appointment setting support for a wholesale distributor, contacting targeted U.S. bu
+
+## F5630 STAR Daily Customer Supplier Data Entry
+- found: 2026-12-15 00:31 | USD 15.0-25.0 hourly | bids: 61
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Daily-Customer-Supplier-Data-Entry
+- I need daily data entry support for Reliance Mart. You will enter customer and supplier details from
+
+## F5629 STAR Combine Excel Files Accurately
+- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Combine-Excel-Files-Accurately
+- I need several Excel files combined into one organized spreadsheet. Please consolidate the data care
+
+## F5628 DROPSIL Marketplace Growth Partner
+- found: 2026-12-15 00:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: SEO, Digital Marketing, Brand Management, Amazon
+- url: https://www.freelancer.com/projects/brand-management/DROPSIL-Marketplace-Growth-Partner
+- # DROPSIL – E-commerce Marketplace Management & Sales Growth **Company:** Micrografotec Energy Priv
+
+## F5627 STAR Web Application Penetration Testing
+- found: 2026-12-15 00:31 | AUD 30.0-250.0 fixed | bids: 63
+- skills: Web Security, Testing / QA, Software Testing, Internet Security, Penetration Testing, Cloud Security
+- url: https://www.freelancer.com/projects/penetration-testing/Web-Application-Penetration-Testing-40866646
+- Freelance Penetration Tester – Web App, API, AWS & AI Agent (Prompt Injection) Testing We're an Aus
 
 ## F5626 Customer Support and Order Assistant
 - found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 40
@@ -4734,45 +4806,3 @@ updated: 2026-12-14 23:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Vectorization, Adobe Illustrator
 - url: https://www.freelancer.com/projects/adobe-illustrator/Vectorize-Editable-Illustrator-Artwork
 - Note: Your bid is what Im looking at. There will no negotiation afterwards I will only answer to bid
-
-## F4837 Live-In Assistant — Room, Board & Pay
-- found: 2026-12-11 23:31 | USD 2.0-8.0 hourly | bids: 11
-- skills: Marketing, Publishing, Customer Service, Time Management, Internet Research, Social Media Management
-- url: https://www.freelancer.com/projects/administrative-support/Live-Assistant-Room-Board-Pay
-- Live-In Assistant — Room, Board & Pay We are looking for a full-time, live-in, on-site Office Assis
-
-## F4836 Follow-Up Email Writing Help
-- found: 2026-12-11 23:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Email Marketing, Creative Writing
-- url: https://www.freelancer.com/projects/copywriting/Follow-Email-Writing-Help
-- I need help writing or polishing a clear, professional follow-up email or message. The final deliver
-
-## F4835 Hindi Typing and PDF Conversion Expert
-- found: 2026-12-11 23:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Hindi-Typing-PDF-Conversion-Expert
-- I need a Hindi typing freelancer who can help with document typing and PDF conversion. Project Requ
-
-## F4834 Entry-Level Business Blog Writers
-- found: 2026-12-11 23:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Blog, Marketing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Business-Blog-Writers
-- I need entry-level content writers to create clear, engaging blog posts and articles focused on Busi
-
-## F4833 Beginner-Friendly Tech Blog Writers
-- found: 2026-12-11 23:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Research, Blog, Technical Writing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Tech-Blog-Writers
-- I need entry-level blog and content writers to create clear, helpful how-to and educational articles
-
-## F4832 Self-Hosted Kilo AI Linux Setup
-- found: 2026-12-11 23:31 | USD 30.0-250.0 fixed | bids: 117
-- skills: System Admin, Linux, Software Development, Ubuntu, Debian, DevOps
-- url: https://www.freelancer.com/projects/system-administration/Self-Hosted-Kilo-Linux-Setup
-- I need Kilo AI set up as a self-hosted installation on an Ubuntu or Debian Linux system, installed d
-
-## F4831 Quotex Binary Bot
-- found: 2026-12-11 23:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: C Programming, Python, Algorithm, Software Architecture, C++ Programming
-- url: https://www.freelancer.com/projects/c-programming/Quotex-Binary-Bot
-- I need a highly accurate and reliable Binary Options prediction bot for Quotex. The bot must analyze
