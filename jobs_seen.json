@@ -1256,32 +1256,14 @@
 "li:4500314701": 1797274883,
 "li:4493626866": 1797274883,
 "li:4481447741": 1797274883,
-"li:4500318311": 1797274883
+"li:4500318311": 1797274883,
+"li:4499995101": 1797282078,
+"li:4502237512": 1797282078
 },
-"counter": 1061,
-"last_run": 1797274883.8511033,
+"counter": 1063,
+"last_run": 1797282078.1344125,
 "initialized": true,
 "sent": [
-{
-"num": "J762",
-"title": "Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497963703",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796833869,
-"asian": false
-},
-{
-"num": "J763",
-"title": "Yurtiçi İş Geliştirme Uzmanı",
-"company": "Dünyagöz Hastaneler Grubu",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500297635",
-"location": "Istanbul, Türkiye",
-"t": 1796833869,
-"asian": false
-},
 {
 "num": "J764",
 "title": "B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı",
@@ -4260,6 +4242,26 @@
 "url": "https://www.linkedin.com/jobs/view/4500318311",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797274883,
+"asian": false
+},
+{
+"num": "J1062",
+"title": "Russian Speaking Export Specialist",
+"company": "Filtek Filtre ve Su Arıtma Sistemleri Sanayi A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499995101",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797282078,
+"asian": false
+},
+{
+"num": "J1063",
+"title": "Territory Lead - Cardiac Surgery - Turkey",
+"company": "Peritia",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502237512",
+"location": "Istanbul, Türkiye",
+"t": 1797282078,
 "asian": false
 }
 ]

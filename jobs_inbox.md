@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-14 22:01 Istanbul
+updated: 2026-12-15 00:01 Istanbul
+
+## J1063 Territory Lead - Cardiac Surgery - Turkey
+- Peritia | Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
+- url: https://www.linkedin.com/jobs/view/4502237512
+
+## J1062 Russian Speaking Export Specialist
+- Filtek Filtre ve Su Arıtma Sistemleri Sanayi A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
+- url: https://www.linkedin.com/jobs/view/4499995101
 
 ## J1061 Şantiye Şefi
 - Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-14 22:01 Istanbul
 ## J764 B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı
 - Meal Box | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
 - url: https://www.linkedin.com/jobs/view/4497988218
-
-## J763 Yurtiçi İş Geliştirme Uzmanı
-- Dünyagöz Hastaneler Grubu | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4500297635
-
-## J762 Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4497963703
