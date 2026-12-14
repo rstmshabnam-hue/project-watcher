@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 13:32 Istanbul
+updated: 2026-12-14 14:32 Istanbul
+
+## F5486 Boost Meesho Product Sales
+- found: 2026-12-14 14:32 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Internet Marketing, SEO, Marketing, Advertising, Market Research, Product Management
+- url: https://www.freelancer.com/projects/content-marketing/Boost-Meesho-Product-Sales
+- I need to improve sales and generate more orders for my existing products on Meesho. The work should
+
+## F5485 Quick Legal Review of Freelance Developer Agreement – Australia & India by a qualified Commercial or IP lawyer ONLY
+- found: 2026-12-14 14:32 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Legal, Legal Research, Employment Law, Legal Writing, Legal Assistance, Corporate Law
+- url: https://www.freelancer.com/projects/legal/Quick-Legal-Review-Freelance-Developer
+- **Airtasker Title** Quick Legal Review of Freelance Developer Agreement – Australia & India **Tas
+
+## F5484 Website Content Writing or Editing
+- found: 2026-12-14 14:32 | INR 750.0-1250.0 hourly | bids: 30
+- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/blog-writing/Website-Content-Writing-Editing
+- I need writing or editing support for Website pages or blog posts. The content should be clear, poli
+
+## F5483 Type Handwritten Story Book
+- found: 2026-12-14 14:32 | AUD 250.0-750.0 fixed | bids: 36
+- skills: Data Entry, Proofreading, Blog, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Type-Handwritten-Story-Book
+- Note ->> Read the attachment file to know full details about the work I need my handwritten stor
+
+## F5482 Invoice Follow-Up Call
+- found: 2026-12-14 14:32 | GBP 20.0-250.0 fixed | bids: 4
+- skills: Sales, Phone Support, Customer Service, Account Management, Customer Retention, Customer Strategy
+- url: https://www.freelancer.com/projects/customer-service/Invoice-Follow-Call
+- I need someone to make a phone call to a customer to follow up on an invoice. Requirements: - Use 
+
+## F5481 Invoice Follow-Up Call -- 2
+- found: 2026-12-14 14:32 | GBP 20.0-250.0 fixed | bids: 8
+- skills: Sales, Phone Support, Customer Service, Account Management, Customer Retention, Customer Strategy
+- url: https://www.freelancer.com/projects/customer-service/Invoice-Follow-Call-40865850
+- I need someone to make a phone call to a customer to follow up on an invoice. Requirements: - Use 
+
+## F5480 Investor-Ready Pitch Deck
+- found: 2026-12-14 14:32 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Graphic Design, Marketing, Business Plans, Business Analysis, Market Research, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Investor-Ready-Pitch-Deck
+- I need an engaging pitch deck to raise investment from investors. My business is already operating w
+
+## F5479 Professional Document Content Editing
+- found: 2026-12-14 14:32 | USD 15.0-25.0 hourly | bids: 46
+- skills: Copywriting, Editing, Report Writing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/technical-writing/Professional-Document-Content-Editing
+- I need a business document or report edited and rewritten to make the content stronger. The document
+
+## F5478 Boost Existing Amazon Product Sales
+- found: 2026-12-14 14:32 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Boost-Existing-Amazon-Product-Sales
+- I need help increasing sales for an existing Amazon product through a well-managed Amazon advertisin
+
+## F5477 Shopify Store Development for Physical Products
+- found: 2026-12-14 14:32 | INR 12500.0-37500.0 fixed | bids: 88
+- skills: Website Design, eCommerce, Shopify Templates, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/web-development/Shopify-Store-Development-for-Physical-40865878
+- I'm seeking an experienced Shopify developer to build a new store for me. The store will sell physic
+
+## F5476 Thumbnail design
+- found: 2026-12-14 14:32 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Graphic Design, Photoshop, Brochure Design, Poster Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/poster-design/Thumbnail-design
+- I need a professionally designed printed flyer or poster for an event. The design should clearly fea
+
+## F5475 HOT STAR Ketik Daftar Produk ke Word
+- found: 2026-12-14 14:32 | USD 15.0-25.0 hourly | bids: 4
+- skills: Data Processing, Data Entry, Proofreading, Excel, Word, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Ketik-Daftar-Produk-Word
+- Saya membutuhkan bantuan untuk mengetik daftar data sederhana berupa daftar barang atau produk ke da
+
+## F5474 STAR Enter Contact Details in Excel
+- found: 2026-12-14 14:32 | GBP 10.0-15.0 hourly | bids: 61
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Details-Excel
+- I need names and contact details entered accurately into an Excel spreadsheet. For each person, plea
+
+## F5473 Satirical Local Council Cartoon Scripts
+- found: 2026-12-14 14:32 | AUD 30.0-250.0 fixed | bids: 16
+- skills: Creative Writing, Comedy Writing, Script Writing
+- url: https://www.freelancer.com/projects/script-writing/Satirical-Local-Council-Cartoon-Scripts
+- I need scripts for a series of satirical political cartoons about a local council, with inspiration 
+
+## F5472 Diagnose Google Traffic and CTR Decline
+- found: 2026-12-14 14:32 | INR 12500.0-37500.0 fixed | bids: 52
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, SEO Auditing
+- url: https://www.freelancer.com/projects/seo-auditing/Diagnose-Google-Traffic-CTR-Decline
+- # SEO Expert Required – Google Search Traffic & CTR Dropped by Over 50% We are looking for an exper
+
+## F5471 STAR Jio Mart - Daily Data Entry
+- found: 2026-12-14 14:32 | AUD 250.0-750.0 fixed | bids: 58
+- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
+- url: https://www.freelancer.com/projects/google-sheets/Jio-Mart-Daily-Data-Entry
+- Note ->> Read the attachment file to know full details about the work. I need daily entry of JioM
+
+## F5470 STAR Fix WhatsApp Business Name Verification
+- found: 2026-12-14 14:32 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Troubleshooting, Technical Support, Compliance, Digital Marketing, Account Management, Business Consulting
+- url: https://www.freelancer.com/projects/api-integration/Fix-WhatsApp-Business-Name-Verification
+- Hello, I need your help with my WhatsApp Business API setup. My registered company name is **VEHICL
+
+## F5469 Executive Finance Transformation Presentation Design
+- found: 2026-12-14 14:32 | USD 250.0-750.0 fixed | bids: 69
+- skills: Graphic Design, Presentations
+- url: https://www.freelancer.com/projects/graphic-design/Executive-Finance-Transformation
+- We are looking for a highly creative and experienced presentation designer to develop an exceptional
+
+## F5468 STAR Set Up Email & WhatsApp Automation for a D2C Pet Food Brand (Shopify + Bitespeed)
+- found: 2026-12-14 14:32 | INR 37500.0-75000.0 fixed | bids: 39
+- skills: Copywriting, Internet Marketing, CRM, HTML, Shopify, Email Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Set-Email-WhatsApp-Automation-for
+- We're The Zoomies Store, a D2C pet food and treats brand on Shopify. We're looking for a hands-on re
 
 ## F5467 Security Journalist for UK Research
 - found: 2026-12-14 13:32 | USD 250.0-750.0 fixed | bids: 9
@@ -4548,87 +4662,3 @@ updated: 2026-12-14 13:32 Istanbul
 - skills: Internet Marketing, Google Adwords, Marketing, Advertising, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/google-ads/Scale-Jewellery-Sales
 - I need support managing and improving paid advertising for my jewellery brand in the US and UK. We h
-
-## F4709 STAR Long-Term Meesho Jewellery Listings
-- found: 2026-12-11 13:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Copywriting, Data Entry, Excel, Product Descriptions, Photo Editing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Long-Term-Meesho-Jewellery-Listings
-- I need regular, long-term product listing support across multiple Meesho accounts for artificial jew
-
-## F4708 STAR E-commerce Site Content Proofreading
-- found: 2026-12-11 13:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Copywriting, Proofreading, Editing, Content Writing, Content Strategy, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/commerce-Site-Content-Proofreading
-- I'm seeking a detail-oriented proofreader to refine the landing pages of my e-commerce website. The 
-
-## F4707 JioMart Beauty Product Content Writer
-- found: 2026-12-11 13:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Copywriting, Branding, Advertising, Article Writing, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Beauty-Product-Content-Writer
-- I need clear, engaging product descriptions for beauty, health, and personal care products listed on
-
-## F4706 Luxury SEO Blog Writer
-- found: 2026-12-11 13:31 | USD 8.0-15.0 hourly | bids: 38
-- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Luxury-SEO-Blog-Writer
-- I need professionally written English SEO blog articles for US lifestyle and luxury brands, with a f
-
-## F4705 Mentor_MATLAB Embedded Design
-- found: 2026-12-11 13:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Electronics, Matlab and Mathematica, Verilog / VHDL, Microcontroller, Embedded Systems, MATLAB
-- url: https://www.freelancer.com/projects/matlab/Mentor-MATLAB-Embedded-Design
-- ​I am looking for a 1-on-1 mentor or tutor to learn real-time embedded firmware development using MA
-
-## F4704 Meta Ads Manager for DSC Leads
-- found: 2026-12-11 13:31 | INR 600.0-1500.0 fixed | bids: 25
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Manager-for-DSC
-- I need ongoing management of our Facebook and Instagram presence, with a strong focus on generating 
-
-## F4703 STAR Follow Business Procedure Accurately
-- found: 2026-12-11 13:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Project Management, Business Analysis, Compliance, Documentation, Training Development, Business Consulting
-- url: https://www.freelancer.com/projects/business-analysis/Follow-Business-Procedure-Accurately
-- I need assistance following an existing work or business procedure accurately. Please review the pro
-
-## F4702 Remote Finance Job Application Assistance
-- found: 2026-12-11 13:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Accounting, Financial Research, Finance, Recruitment, Financial Analysis, Financial Planning
-- url: https://www.freelancer.com/projects/financial-consulting/Remote-Finance-Job-Application
-- I'm seeking a proactive freelancer to help find and apply for suitable remote or hybrid finance jobs
-
-## F4701 Professional Job Application Bio
-- found: 2026-12-11 13:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Professional-Job-Application-Bio
-- I need a polished professional introduction or bio for a job application that highlights my strong c
-
-## F4700 Promotional Posters and Social Media Cards
-- found: 2026-12-11 13:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Graphic Design, Banner Design, Photoshop, Advertisement Design, Poster Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Promotional-Posters-Social-Media-Cards
-- I need eye-catching poster and advertisement card designs to promote a food, beauty, fashion, or ret
-
-## F4699 STAR Day Trading Chart Analysis Lessons
-- found: 2026-12-11 13:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Excel, Statistics, Mathematics, Risk Management, Financial Analysis, Investment Research
-- url: https://www.freelancer.com/projects/financial-analysis/Day-Trading-Chart-Analysis-Lessons
-- I want to improve my ability to read candlesticks and study day-trading charts so I can better asses
-
-## F4698 Entry level blog writer and content writers needed
-- found: 2026-12-11 13:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Copywriting, Proofreading, Editing, Article Writing, Email Marketing, Creative Writing
-- url: https://www.freelancer.com/projects/email-marketing/Entry-level-blog-writer-content
-- I need an entry-level content writer to create email newsletters focused on business and marketing. 
-
-## F4697 Entry level content writer and blog writers needed
-- found: 2026-12-11 13:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40861454
-- I need entry-level content and blog writers to create articles for news, lifestyle, and general-inte
-
-## F4696 STAR UK WhatsApp Lead Generation Database
-- found: 2026-12-11 13:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Data Entry, Research, Web Scraping, Leads, Web Search, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/WhatsApp-Lead-Generation-Database
-- B2B Lead Generation – 5,000 UK Service-Based Businesses (WhatsApp Numbers Required) I am looking fo
