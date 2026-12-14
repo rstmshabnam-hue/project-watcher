@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-14 04:31 Istanbul
+updated: 2026-12-14 05:31 Istanbul
+
+## F5366 Realistic Graduation Photo Creation
+- found: 2026-12-14 05:31 | AUD 10.0-30.0 fixed | bids: 32
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Realistic-Graduation-Photo-Creation
+- I need a skilled photo editor to create a realistic picture of me with my grandparents for my gradua
+
+## F5365 Realistic Graduation Photo Creation -- 2
+- found: 2026-12-14 05:31 | AUD 10.0-30.0 fixed | bids: 23
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Realistic-Graduation-Photo-Creation-40865140
+- I need a skilled photo editor to create a realistic picture of me with my grandparents for my gradua
+
+## F5364 STAR Book and T-Shirt Storefront
+- found: 2026-12-14 05:31 | USD 10.0-30.0 fixed | bids: 91
+- skills: Website Design, Graphic Design, Shopping Cart Integration, eCommerce, HTML, Website Management
+- url: https://www.freelancer.com/projects/web-development/Book-Shirt-Storefront
+- I need a website that promotes my books and allows customers to buy products directly online. The st
+
+## F5363 Garden Gate Hardware Repair
+- found: 2026-12-14 05:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Property Management, Handyman, Locksmith, Installation
+- url: https://www.freelancer.com/projects/handyman/Garden-Gate-Hardware-Repair
+- Looking for a locksmith or gate repairer with proven experience to replace both hinges on the buildi
+
+## F5362 Update Paperback and Spiral Covers
+- found: 2026-12-14 05:31 | USD 30.0-250.0 fixed | bids: 60
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Adobe InDesign, Image Processing
+- url: https://www.freelancer.com/projects/pdf/Update-Paperback-Spiral-Covers
+- I need corrections made to my paperback cover using the current PDF cover file. Change the wording f
+
+## F5361 Meta Ads Agency for Lead Generation
+- found: 2026-12-14 05:31 | CAD 15.0-25.0 hourly | bids: 22
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Agency-for-Lead
+- I'm looking for an experienced Meta advertising specialist or agency to manage Facebook and Instagra
+
+## F5360 Writing Project Needed
+- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Writing-Project-Needed-40865190
+- I need a skilled writer to create clear, engaging content based on my requirements. Please provide p
+
+## F5359 Professional Resume Writing
+- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Resumes
+- url: https://www.freelancer.com/projects/content-writing/Professional-Resume-Writing-40865191
+- I need a professionally written resume that presents my experience, skills, and accomplishments clea
+
+## F5358 STAR Long-Term Full-Stack Engineer Partnership
+- found: 2026-12-14 05:31 | EUR 12.0-18.0 hourly | bids: 99
+- skills: JavaScript, NoSQL Couch & Mongo, Amazon Web Services, Node.js, PostgreSQL, Typescript
+- url: https://www.freelancer.com/projects/full-stack-development/Long-Term-Full-Stack-Engineer-40865198
+- We’re expanding our development team and looking to build long-term working relationships with talen
+
+## F5357 App Maintenance and Data Security
+- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Database Administration, Security, Database Design, Database Management, App Development, Data Backup
+- url: https://www.freelancer.com/projects/app-development/App-Maintenance-Data-Security
+- I need ongoing maintenance for my app, with priority given to app features and error fixes. The work
+
+## F5356 Urgent Manual Photoshop Color Fix
+- found: 2026-12-14 05:31 | USD 30.0-250.0 fixed | bids: 60
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Manual-Photoshop-Color-Fix
+- I need a quick, precise Photoshop edit to correct the color of one part of an image so it matches th
+
+## F5355 Urgent Photoshop Background Color Fix
+- found: 2026-12-14 05:31 | USD 30.0-250.0 fixed | bids: 65
+- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Photoshop-Background-Color-Fix-40865146
+- I need an urgent Photoshop edit to correct a background color that does not match the rest of the im
+
+## F5354 STAR Senior Full Stack Developer with over 3 years of experience.
+- found: 2026-12-14 05:31 | USD 3000.0-5000.0 fixed | bids: 81
+- skills: JavaScript, Python, Linux, Test Automation, Node.js, Typescript
+- url: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-with-40865167
+- Experience: 5+ Years Work Type: Remote / Part-Time / Freelance Eligible Locations: Brazil, Ukraine, 
+
+## F5353 Urgent Manual Photoshop Color Correction
+- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Manual-Photoshop-Color-Correction
+- I need a quick, precise Photoshop edit to correct the color of one area in an image so it blends nat
 
 ## F5352 Immigration Love Story Letter
 - found: 2026-12-14 04:31 | CAD 250.0-750.0 fixed | bids: 18
@@ -4626,57 +4710,3 @@ updated: 2026-12-14 04:31 Istanbul
 - skills: User Interface / IA, UX / User Experience, App Design, UI / User Interface, Prototype Design, Figma
 - url: https://www.freelancer.com/projects/ui-design/designer-for-modern-desktop-email
 - Emaili LLC makes Zackem (zackem.ai), a free email app for Windows and Mac: all of a person's email a
-
-## F4581 Grow App Sales on TikTok & YouTube
-- found: 2026-12-11 04:31 | USD 25.0-50.0 hourly | bids: 16
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Grow-App-Sales-TikTok-YouTube
-- I need a remote Social Media Marketing Executive/Specialist to help promote our business or producti
-
-## F4580 Remote Social Media Support Specialist
-- found: 2026-12-11 04:31 | USD 25.0-50.0 hourly | bids: 17
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Customer Service, Social Media Management
-- url: https://www.freelancer.com/projects/customer-service/Remote-Social-Media-Support-Specialist
-- I need a Social Media Marketing Executive / Specialist to join my remote team and help grow our app’
-
-## F4579 Telegram and TikTok Promo Copy
-- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: Copywriting, Marketing, Branding, Advertising, Ghostwriting, Creative Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Telegram-TikTok-Promo-Copy
-- I need compelling promotional messages for Telegram and TikTok to promote my marketing or creative s
-
-## F4578 Research Collaborator Needed --- 02 -- 2
-- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
-- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40860756
-- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
-
-## F4577 Oracle SCM Delivery Leadership
-- found: 2026-12-11 04:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Project Management, SQL, Oracle, Research Writing, Business Analysis, Database Administration
-- url: https://www.freelancer.com/projects/project-management/Oracle-SCM-Delivery-Leadership
-- I need support leading and coordinating Oracle SCM work across Inv, P2P, OTI, and OTBI. The work in
-
-## F4576 US Family Travel Email List
-- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Market Research, Email Marketing, Email Handling, Email Developer, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/email-marketing/Family-Travel-Email-List
-- I need a targeted email list of people in the United States who are interested in family and holiday
-
-## F4575 STAR Windows Proxy App Development
-- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 18
-- skills: C# Programming, Software Architecture, Software Testing, Windows API, Software Development, Internet Security
-- url: https://www.freelancer.com/projects/c-sharp-programming/Windows-Proxy-App-Development
-- Develop a standalone Windows application with the following essential features: Important clarifica
-
-## F4574 Humanize History Documentary Scripts
-- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Editing, Ghostwriting, Article Writing, Fiction, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/ai-writing/Humanize-History-Documentary-Scripts
-- Humanize AI-assisted YouTube documentary scripts (history) - must pass GPTZero. I run a faceless Yo
-
-## F4573 Original Music and Voiceover Production
-- found: 2026-12-11 04:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Audio Services, Sound Design, Audio Production, Audio Editing, Sound Engineering, Voice Over
-- url: https://www.freelancer.com/projects/music-production/Original-Music-Voiceover-Production
-- creating a custom sound ( music or song ) to add to an add, i need music that is not ai ( i dont m
