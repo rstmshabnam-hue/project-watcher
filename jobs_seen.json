@@ -1178,22 +1178,13 @@
 "li:4500933409": 1797210071,
 "li:4501794683": 1797210071,
 "li:4499584690": 1797210071,
-"li:4499901164": 1797210071
+"li:4499901164": 1797210071,
+"li:4499926584": 1797217271
 },
-"counter": 988,
-"last_run": 1797210071.1158504,
+"counter": 989,
+"last_run": 1797217271.68758,
 "initialized": true,
 "sent": [
-{
-"num": "J689",
-"title": "App Measurement Specialist, Large Customer Sales (English, Turkish)",
-"company": "Google",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490406569",
-"location": "Greater Istanbul",
-"t": 1796740273,
-"asian": false
-},
 {
 "num": "J690",
 "title": "Turkey Sales Executive",
@@ -4182,6 +4173,16 @@
 "url": "https://www.linkedin.com/jobs/view/4499584690",
 "location": "Istanbul, Türkiye",
 "t": 1797210071,
+"asian": false
+},
+{
+"num": "J989",
+"title": "International HR Operations Manager",
+"company": "Standards and Partners",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499926584",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797217271,
 "asian": false
 }
 ]
