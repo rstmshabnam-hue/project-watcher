@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 00:31 Istanbul
+updated: 2026-12-15 01:31 Istanbul
+
+## F5651 Christmas Eve Gig Sound Engineer
+- found: 2026-12-15 01:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Audio Services, Music, Sound Design, Audio Production, A/V Systems, Audio Engineering
+- url: https://www.freelancer.com/projects/audio-engineering/Christmas-Eve-Gig-Sound-Engineer
+- I need a skilled sound engineer for a live band performance on Christmas Eve. The engineer will run 
+
+## F5650 Post Financial Deals on RedFlagDeals
+- found: 2026-12-15 01:31 | CAD 15.0-25.0 hourly | bids: 17
+- skills: Copywriting, SEO, Website Management, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Post-Financial-Deals-RedFlagDeals
+- I need credit card and financial services deals posted on the Canadian deal-sharing website RedFlagD
+
+## F5649 Remote Insurance Document Processing Team
+- found: 2026-12-15 01:31 | USD 2.0-8.0 hourly | bids: 20
+- skills: Data Processing, Data Entry, Virtual Assistant, Insurance, Compliance, Administrative Support
+- url: https://www.freelancer.com/projects/data-entry/Remote-Insurance-Document-Processing
+- I need 10 remote users to process insurance applications and related documents. The work will involv
+
+## F5648 Detailed Illinois Floor Plan Drafting
+- found: 2026-12-15 01:31 | USD 30.0-250.0 fixed | bids: 84
+- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Detailed-Illinois-Floor-Plan-Drafting
+- I need an existing reference image converted into a clean, accurate 2D architectural floor plan for 
+
+## F5647 Detailed Illinois Floor Plan Drafting -- 2
+- found: 2026-12-15 01:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/2d-drafting/Detailed-Illinois-Floor-Plan-Drafting-40866754
+- Convert Existing Image into a Detailed Architectural Floor Plan – Illinois I am looking for an expe
+
+## F5646 Experienced SEO Specialist – iGaming, Online Casino & Sweepstakes Industry
+- found: 2026-12-15 01:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Marketing, Brand Management, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Experienced-SEO-Specialist-iGaming
+- I need a comprehensive organic SEO strategy for an emerging U.S.-based social sweepstakes gaming pla
+
+## F5645 Move BBQ South Yarra to Camberwell
+- found: 2026-12-15 01:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Delivery, Moving
+- url: https://www.freelancer.com/projects/delivery/Move-BBQ-South-Yarra-Camberwell
+- I need a standard 4-burner BBQ collected from South Yarra and delivered to Camberwell. I will be av
+
+## F5644 Write Clear, Engaging Content
+- found: 2026-12-15 01:31 | CAD 30.0-250.0 fixed | bids: 22
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40866782
+- I need writing support for a content project. Please create polished, engaging copy with clear gramm
+
+## F5643 STAR Financial Data Accuracy Review - 14/12/2026 16:49 EST
+- found: 2026-12-15 01:31 | USD 15.0-25.0 hourly | bids: 42
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Data Cleansing
+- url: https://www.freelancer.com/projects/accounting/Financial-Data-Accuracy-Review-EST
+- I need administration support to review financial data from Accounting software exports and check fo
+
+## F5642 STAR Website & ERP Product Support Specialist (Part-Time, LA Hours)
+- found: 2026-12-15 01:31 | USD 5.0-8.0 hourly | bids: 25
+- skills: Data Entry, Excel, ERP, Inventory Management, Product Management, Website Management
+- url: https://www.freelancer.com/projects/product-management/Website-ERP-Product-Support-Specialist
+- We're looking for one detail-oriented, proactive team member to handle day-to-day product support fo
+
+## F5641 STAR Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry
+- found: 2026-12-15 01:31 | AUD 250.0-750.0 fixed | bids: 32
+- skills: PLC & SCADA, Electrical Engineering, MQTT, Internet of Things (IoT), Process Automation, Embedded Systems
+- url: https://www.freelancer.com/projects/mqtt/Weintek-HMI-developer-EasyBuilder-Pro
+- We're an Australian HVAC company building the Solamander Controller, a solar thermal energy manageme
+
+## F5640 Google Ads Specialist Needed for Local Veterinary & Surgical Center (Call-Focused Search Campaign)
+- found: 2026-12-15 01:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-Needed-for-40866726
+- We are looking for an experienced Google Ads (PPC) specialist to build and launch a high-converting 
+
+## F5639 Bangalore Data Analyst Interview Referrals
+- found: 2026-12-15 01:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Recruitment, Recruiting Sales, Talent Acquisition, Technical Recruiter, LinkedIn Recruiting
+- url: https://www.freelancer.com/projects/recruitment/Bangalore-Data-Analyst-Interview
+- I am seeking genuine interview referrals for a Data Analyst role with large established companies in
 
 ## F5638 STAR Washington State Business Documentation
 - found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 54
@@ -4722,87 +4800,3 @@ updated: 2026-12-15 00:31 Istanbul
 - skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Instagram Marketing
 - url: https://www.freelancer.com/projects/content-creation/Grow-Marathi-English-Instagram-Reels
 - I need a 30-day organic Instagram content strategy designed to improve Reel reach and views while at
-
-## F4851 Quality Niche Backlink Building
-- found: 2026-12-12 00:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Quality-Niche-Backlink-Building
-- I need ongoing monthly off-page SEO support focused on earning high-quality, relevant backlinks rath
-
-## F4850 Healthcare SEO Prompt Engineering
-- found: 2026-12-12 00:31 | GBP 10.0-15.0 hourly | bids: 61
-- skills: SEO, Ghostwriting, Article Writing, Medical Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/seo/Healthcare-SEO-Prompt-Engineering
-- I need a set of well-crafted prompts that I can use to generate patient-friendly healthcare website 
-
-## F4849 Persuasive Client Proposal Writing
-- found: 2026-12-12 00:31 | EUR 12.0-18.0 hourly | bids: 38
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Report Writing, Grant Writing
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Persuasive-Client-Proposal-Writing
-- I need support writing a polished proposal or bid document designed to win a new client or contract.
-
-## F4848 BCIN Designer for Glass Panel Installation
-- found: 2026-12-12 00:31 | CAD 250.0-750.0 fixed | bids: 1
-- skills: Building Design, Design
-- url: https://www.freelancer.com/projects/design/BCIN-Designer-for-Glass-Panel
-- I'm seeking a BCIN-certified designer to replace a roll-up door in my restaurant with a fixed glass 
-
-## F4847 Detailed Architectural Line Drawing
-- found: 2026-12-12 00:31 | USD 30.0-250.0 fixed | bids: 81
-- skills: Building Architecture, Architectural Rendering, Architectural Visualization, Drawing Artist
-- url: https://www.freelancer.com/projects/architectural-rendering/Detailed-Architectural-Line-Drawing
-- I need a detailed architectural line drawing of a meaningful home or building. The drawing should be
-
-## F4846 STAR Shopify Digital Download Store Setup
-- found: 2026-12-12 00:31 | INR 150000.0-250000.0 fixed | bids: 50
-- skills: Website Design, HTML, Shopify Templates, Shopify, Digital Marketing, Web Development
-- url: https://www.freelancer.com/projects/digital-marketing/Shopify-Digital-Download-Store-Setup
-- I need a Shopify store built to sell downloadable digital products such as ebooks, templates, and pr
-
-## F4845 FileMaker Password Recovery
-- found: 2026-12-12 00:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Microsoft Access, FileMaker, Database Administration, Database Programming, Database Development, Database Design
-- url: https://www.freelancer.com/projects/database-management/FileMaker-Password-Recovery
-- I need help recovering or resetting the password for my FileMaker 7/9 database. I have a backup copy
-
-## F4844 STAR Drive UK B2B Training Traffic
-- found: 2026-12-12 00:31 | GBP 20.0-250.0 fixed | bids: 26
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Drive-Training-Traffic
-- I need genuine, targeted UK traffic to my landing page promoting a free training on using high-value
-
-## F4843 Build a Horse Barn
-- found: 2026-12-12 00:31 | USD 250.0-750.0 fixed | bids: 73
-- skills: Building Architecture, Architectural Engineering
-- url: https://www.freelancer.com/projects/architectural-engineering/Build-Horse-Barn
-- I need a pole barn designed primarily for housing horses and farm use. The barn should be spacious a
-
-## F4842 Content Writing Project
-- found: 2026-12-12 00:31 | USD 15.0-25.0 hourly | bids: 16
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Content-Writing-Project-40862205
-- I need high-quality written content that is clear, engaging, and tailored to my requirements. Please
-
-## F4841 Optimize NinjaTrader 8 Futures Strategy
-- found: 2026-12-12 00:31 | USD 30.0-250.0 fixed | bids: 66
-- skills: C Programming, C# Programming, Software Architecture, Metatrader, C++ Programming, Backtesting
-- url: https://www.freelancer.com/projects/Ninjatrader/Optimize-NinjaTrader-Futures-Strategy
-- I am looking for an experienced NinjaTrader 8 developer to review, troubleshoot, optimize, and compl
-
-## F4840 Enterprise Data Assessment with Charts
-- found: 2026-12-12 00:31 | GBP 20.0-250.0 fixed | bids: 54
-- skills: Statistics, Research Writing, Business Analysis, Statistical Analysis, SPSS Statistics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Enterprise-Data-Assessment-with-Charts
-- I need a data analysis assessment finalized for an enterprise modelling project. The final deliverab
-
-## F4839 Monthly Google Reviews for Salon
-- found: 2026-12-12 00:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Monthly-Google-Reviews-for-Salon
-- Need someone to get 5 star google reviews for a salon monthly
-
-## F4838 Vectorize Editable Illustrator Artwork
-- found: 2026-12-12 00:31 | USD 30.0-250.0 fixed | bids: 138
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Vectorization, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Vectorize-Editable-Illustrator-Artwork
-- Note: Your bid is what Im looking at. There will no negotiation afterwards I will only answer to bid
