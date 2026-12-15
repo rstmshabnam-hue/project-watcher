@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 15:31 Istanbul
+updated: 2026-12-15 16:31 Istanbul
+
+## F5885 Design 100-Page Home Product Catalog
+- found: 2026-12-15 16:31 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: Graphic Design, Photoshop, Corporate Identity, Brochure Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/print-design/Design-Page-Home-Product-Catalog
+- I need a professionally designed brochure of up to 100 pages to serve as a catalog or portfolio for 
+
+## F5884 HVAC Ductwork Design and Certification
+- found: 2026-12-15 16:31 | EUR 30.0-250.0 fixed | bids: 28
+- skills: Engineering, CAD/CAM, Civil Engineering, AutoCAD, Air Conditioning, Heating Systems
+- url: https://www.freelancer.com/projects/hvac/HVAC-Ductwork-Design-Certification
+- I need ductwork designs for air-to-air ducted split and fan coil systems on a case-by-case basis for
+
+## F5883 Creative Writing Editor and Proofreader
+- found: 2026-12-15 16:31 | USD 5.0-25.0 hourly | bids: 37
+- skills: Proofreading, Editing, Article Writing, Creative Writing, Content Writing, English Grammar
+- url: https://www.freelancer.com/projects/content-writing/Creative-Writing-Editor-Proofreader
+- I need ongoing help editing and proofreading creative writing, such as books or stories. The work sh
+
+## F5882 Event Flyer or Poster Design
+- found: 2026-12-15 16:31 | INR 12500.0-37500.0 fixed | bids: 43
+- skills: Graphic Design, Photoshop, Brochure Design, Poster Design, Flyer Design, Digital Design
+- url: https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design
+- I need a visually appealing flyer or poster designed to promote an event or celebration. The design 
+
+## F5881 Brasília Deed Review and Advice Letter - Lawyer needs to be based in Brazil
+- found: 2026-12-15 16:31 | EUR 30.0-250.0 fixed | bids: 7
+- skills: Legal, Contracts, Legal Research, Legal Writing, Contract Management, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Bras-lia-Deed-Review-Advice
+- I need a solicitor in Brasília to review a deed of confirmation before I sign it and provide indepen
+
+## F5880 Nursery M&E Design Review - 15/12/2026 08:21 EST
+- found: 2026-12-15 16:31 | GBP 750.0-1500.0 fixed | bids: 44
+- skills: Graphic Design, Industrial Design, CAD/CAM, Mechanical Engineering, Electrical Engineering, Product Design
+- url: https://www.freelancer.com/projects/building-regulations/Nursery-Design-Review-EST
+- I'm seeking a skilled M&E designer to review and improve an existing design for a nursery project. T
+
+## F5879 Commission-Based Digital Sales Partner
+- found: 2026-12-15 16:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Sales, Market Research, Digital Marketing, SaaS Sales, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Commission-Based-Digital-Sales-Partner-40867997
+- Sales & Business Development Partner Needed – HRZ Nexora Company: HRZ Nexora Pvt. Ltd. Position: Sa
+
+## F5878 Project Requirements to Be Discussed
+- found: 2026-12-15 16:31 | EUR 250.0-750.0 fixed | bids: 28
+- skills: Project Management, Technical Writing, Report Writing, Article Writing, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/article-writing/Project-Requirements-Discussed
+- I have a project in mind and will share the full requirements, scope, and expected deliverables with
+
+## F5877 SMTP Relay Pricing for 200K Emails
+- found: 2026-12-15 16:31 | USD 2.0-8.0 hourly | bids: 5
+- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, SMTP
+- url: https://www.freelancer.com/projects/smtp/SMTP-Relay-Pricing-for-Emails
+- I need quotes directly from SMTP service vendors only. Please do not respond if you are an analyst, 
+
+## F5876 STAR Enter 200 Records into Excel
+- found: 2026-12-15 16:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Enter-Records-into-Excel-40867981
+- I need 200 records entered accurately into an Excel file. Please ensure all information is transcrib
+
+## F5875 HOT STAR Accurate PDF-to-Excel Transfer
+- found: 2026-12-15 16:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Data Processing, Excel, PDF, Word, Data Management
+- url: https://www.freelancer.com/projects/data-processing/Accurate-PDF-Excel-Transfer-40868007
+- I have between one and ten text-based PDF documents that need to be transcribed into a single Excel 
+
+## F5874 Expert SEO Shopify pour EyesPro
+- found: 2026-12-15 16:31 | EUR 30.0-250.0 fixed | bids: 95
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Expert-SEO-Shopify-pour-EyesPro
+- RECHERCHE FREELANCE SEO / RÉFÉRENCEMENT NATUREL – E-COMMERCE Je recherche un spécialiste SEO pour t
+
+## F5873 STAR Real-Time Commodity Data Pipeline
+- found: 2026-12-15 16:31 | USD 250.0-750.0 fixed | bids: 164
+- skills: JavaScript, Python, Excel, Google App Engine, Node.js, Web Development
+- url: https://www.freelancer.com/projects/web-development/Real-Time-Commodity-Data-Pipeline
+- I am looking for an experienced Python or Node.js developer to build a reliable real-time data pipel
 
 ## F5872 Florida Stamp for Home Drawings
 - found: 2026-12-15 15:31 | USD 10.0-30.0 fixed | bids: 3
@@ -5406,69 +5484,3 @@ updated: 2026-12-15 15:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Web Search, Database Development, Data Analysis
 - url: https://www.freelancer.com/projects/data-collection/Build-Blackrock-Business-Database
 - I need a comprehensive, accurate database of all businesses trading in Blackrock, Dublin, Ireland. T
-
-## F4971 Home-Based Modeling ( For Female Models Only )
-- found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Graphic Design, Photography, Photoshop, Fashion Design, Photo Editing, Fashion Modeling
-- url: https://www.freelancer.com/projects/fashion-modeling/Home-Based-Modeling-For-Female
-- Need female models who can complete photo shoots from home. will send the formal or party dresses di
-
-## F4970 Write Effective Customer Sales Emails
-- found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Marketing, Product Descriptions, Email Marketing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/email-marketing/Write-Effective-Customer-Sales-Emails
-- I need clear, persuasive customer or sales emails written to encourage readers to reply or take acti
-
-## F4969 Build Parent Trust on Instagram
-- found: 2026-12-12 15:31 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Graphic Design, Copywriting, Content Writing, Social Media Marketing, Instagram Marketing, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Build-Parent-Trust-Instagram
-- I need engaging Instagram content for my playschool that helps build trust with parents and supports
-
-## F4968 Amazon KDP Ebook Promotion Expert
-- found: 2026-12-12 15:31 | EUR 30.0-250.0 fixed | bids: 41
-- skills: Internet Marketing, Sales, Marketing, eCommerce, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/amazon/Amazon-KDP-Ebook-Promotion-Expert
-- I need a skilled marketing and ecommerce professional with strong Amazon KDP promotion experience to
-
-## F4967 School Permission Form Creation - 12/12/2026 06:39 EST
-- found: 2026-12-12 15:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Graphic Design, Photoshop, Illustrator, PDF, Content Writing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/School-Permission-Form-Creation-EST
-- I need a clear, professional form for Aashika Shing Solanki in Itarsi Junction, MP, to request schoo
-
-## F4966 Find Online Business Promotion Partners
-- found: 2026-12-12 15:31 | CAD 250.0-750.0 fixed | bids: 17
-- skills: Internet Marketing, Sales, Marketing, Market Research, Affiliate Marketing, Account Management
-- url: https://www.freelancer.com/projects/business-development/Find-Online-Business-Promotion-Partners
-- I am expanding my business through online sales and need support finding suitable business partners 
-
-## F4965 Elegant Digital Wedding Invitation
-- found: 2026-12-12 15:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop, Illustrator, Invitation Design, Digital Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/digital-design/Elegant-Digital-Wedding-Invitation-40863015
-- I'm looking for a skilled designer to create a traditional digital wedding invitation card with an e
-
-## F4964 Professional Content Writer Needed for Website Articles
-- found: 2026-12-12 15:31 | USD 250.0-750.0 fixed | bids: 60
-- skills: Copywriting, Proofreading, Editing, Article Writing, Medical Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Professional-Content-Writer-Needed-for-40863016
-- I need clear, professional website articles that build trust and explain our health and wellness ser
-
-## F4963 Recruiter Needed for MIS Interviews in Bangalore, Read Before Bidding
-- found: 2026-12-12 15:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Human Resources, Recruitment, Linkedin, Talent Acquisition, Technical Recruiter, LinkedIn Recruiting
-- url: https://www.freelancer.com/projects/human-resources/Recruiter-Needed-for-MIS-Interviews
-- PLEASE READ THE FULL DESCRIPTION BEFORE BIDDING. I need support securing interviews for MIS Executi
-
-## F4962 Need Data Engineer Mentor (Marathi) for Interview Prep & Hands-On Projects
-- found: 2026-12-12 15:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Python, SQL, Azure, SAS, Big Data Sales, Hadoop
-- url: https://www.freelancer.com/projects/pyspark/Need-Data-Engineer-Mentor-Marathi
-- Title: Data Engineering Tutor Needed (Marathi-speaking) – PySpark, Airflow, SQL | Interview Prep + R
-
-## F4961 Female Storytellers for AI Roleplay Chats - 8
-- found: 2026-12-12 15:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Illustrator, Ghostwriting, Article Writing, Fiction, Caricature & Cartoons, Creative Writing
-- url: https://www.freelancer.com/projects/illustrator/Female-Storytellers-for-Roleplay-Chats-40863033
-- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
