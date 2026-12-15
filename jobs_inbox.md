@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 08:01 Istanbul
+updated: 2026-12-15 10:01 Istanbul
+
+## J1068 Senior Data Center Solutions Sales Representative
+- Schneider Electric | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 10:01
+- url: https://www.linkedin.com/jobs/view/4490802651
+
+## J1067 Dış Ticaret Yöneticisi
+- BERKOSAN | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 10:01
+- url: https://www.linkedin.com/jobs/view/4500384311
+
+## J1066 Retail Media Specialist
+- Akakçe | Istanbul, Türkiye | LinkedIn | found 2026-12-15 10:01
+- url: https://www.linkedin.com/jobs/view/4500390099
 
 ## J1065 MICE Sales Executive - Conrad Istanbul Bosphorus
 - Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-15 06:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-15 08:01 Istanbul
 ## J769 SF Pricing&Tender Management Specialist
 - Hellmann Worldwide Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
 - url: https://www.linkedin.com/jobs/view/4494045074
-
-## J768 Sales Support Specialist
-- SilkarStone | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4497965575
-
-## J767 Busines Development (Sales Operations) Associate
-- SC Johnson | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4497997810
-
-## J766 International Sales & Operations Specialist
-- PLC Merkezi Elektronik Otomasyon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/3932584910

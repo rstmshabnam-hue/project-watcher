@@ -1260,42 +1260,15 @@
 "li:4499995101": 1797282078,
 "li:4502237512": 1797282078,
 "li:4499969393": 1797296479,
-"li:4502200677": 1797303683
+"li:4502200677": 1797303683,
+"li:4500390099": 1797318082,
+"li:4500384311": 1797318082,
+"li:4490802651": 1797318082
 },
-"counter": 1065,
-"last_run": 1797310882.8095937,
+"counter": 1068,
+"last_run": 1797318082.7256882,
 "initialized": true,
 "sent": [
-{
-"num": "J766",
-"title": "International Sales & Operations Specialist",
-"company": "PLC Merkezi Elektronik Otomasyon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/3932584910",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
-{
-"num": "J767",
-"title": "Busines Development (Sales Operations) Associate",
-"company": "SC Johnson",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497997810",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
-{
-"num": "J768",
-"title": "Sales Support Specialist",
-"company": "SilkarStone",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497965575",
-"location": "Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
 {
 "num": "J769",
 "title": "SF Pricing&Tender Management Specialist",
@@ -4264,6 +4237,36 @@
 "url": "https://www.linkedin.com/jobs/view/4502200677",
 "location": "Greater Istanbul",
 "t": 1797303683,
+"asian": false
+},
+{
+"num": "J1066",
+"title": "Retail Media Specialist",
+"company": "Akakçe",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500390099",
+"location": "Istanbul, Türkiye",
+"t": 1797318082,
+"asian": false
+},
+{
+"num": "J1067",
+"title": "Dış Ticaret Yöneticisi",
+"company": "BERKOSAN",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500384311",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797318082,
+"asian": false
+},
+{
+"num": "J1068",
+"title": "Senior Data Center Solutions Sales Representative",
+"company": "Schneider Electric",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4490802651",
+"location": "Istanbul, Türkiye",
+"t": 1797318082,
 "asian": false
 }
 ]
