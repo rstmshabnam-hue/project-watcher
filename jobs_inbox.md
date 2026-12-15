@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 18:01 Istanbul
+updated: 2026-12-15 20:01 Istanbul
 
 ## J1100 2D Game Artist
 - Paper Pigeon Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
