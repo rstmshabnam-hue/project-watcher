@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 04:01 Istanbul
+updated: 2026-12-15 06:01 Istanbul
+
+## J1065 MICE Sales Executive - Conrad Istanbul Bosphorus
+- Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-15 06:01
+- url: https://www.linkedin.com/jobs/view/4502200677
 
 ## J1064 Franchise ve Operasyon Müdürü
 - AJA | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-15 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-15 04:01 Istanbul
 ## J766 International Sales & Operations Specialist
 - PLC Merkezi Elektronik Otomasyon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
 - url: https://www.linkedin.com/jobs/view/3932584910
-
-## J765 İş Ortakları Gelişim Yöneticisi
-- TeamSystem Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4498179007

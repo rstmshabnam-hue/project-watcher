@@ -1259,22 +1259,13 @@
 "li:4500318311": 1797274883,
 "li:4499995101": 1797282078,
 "li:4502237512": 1797282078,
-"li:4499969393": 1797296479
+"li:4499969393": 1797296479,
+"li:4502200677": 1797303683
 },
-"counter": 1064,
-"last_run": 1797296479.051589,
+"counter": 1065,
+"last_run": 1797303683.1045833,
 "initialized": true,
 "sent": [
-{
-"num": "J765",
-"title": "İş Ortakları Gelişim Yöneticisi",
-"company": "TeamSystem Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498179007",
-"location": "Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
 {
 "num": "J766",
 "title": "International Sales & Operations Specialist",
@@ -4263,6 +4254,16 @@
 "url": "https://www.linkedin.com/jobs/view/4499969393",
 "location": "Kadikoy, Istanbul, Türkiye",
 "t": 1797296479,
+"asian": false
+},
+{
+"num": "J1065",
+"title": "MICE Sales Executive - Conrad Istanbul Bosphorus",
+"company": "Hilton",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502200677",
+"location": "Greater Istanbul",
+"t": 1797303683,
 "asian": false
 }
 ]
