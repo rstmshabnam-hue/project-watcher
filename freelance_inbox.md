@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 17:31 Istanbul
+updated: 2026-12-15 18:31 Istanbul
+
+## F5920 Drive Traffic to 4umrah.com
+- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 48
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/brand-management/Drive-Traffic-umrah-com
+- Hi I am looking for a creative social media marketer to promote my website, 4umrah.com. It is a c
+
+## F5919 Brand Assistant for TikTok Shop
+- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 18
+- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Brand-Assistant-for-TikTok-Shop
+- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
+
+## F5918 Grow 4umrah.com Social Presence
+- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 45
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/brand-management/Grow-umrah-com-Social-Presence
+- Hi, I am looking for a creative social media marketer to promote my website, 4umrah.com. It is a c
+
+## F5917 SEO Website and Blog Content
+- found: 2026-12-15 18:31 | INR 750.0-1250.0 hourly | bids: 25
+- skills: Copywriting, SEO, Link Building, Content Writing, Digital Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Website-Blog-Content-40868139
+- I need SEO-focused content for my website and blog. The writing should be clear, engaging, accurate,
+
+## F5916 Brand Assistant for TikTok Shop -- 2
+- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Brand-Assistant-for-TikTok-Shop
+- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
+
+## F5915 Promote Daybox Figma UI Kit
+- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Graphic Design, Internet Marketing, SEO, Link Building, Sales, Marketing
+- url: https://www.freelancer.com/projects/figma/Promote-Daybox-Figma-Kit
+- I’m offering a 40% commission on every sale of daybox., a Calendar App UI Kit for Figma sold through
+
+## F5914 Type Printed Pages Accurately
+- found: 2026-12-15 18:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/transcription/Type-Printed-Pages-Accurately
+- I need printed documents typed accurately and delivered as plain text files. Please ensure the text 
+
+## F5913 Online Door Catalog Creation -- 2
+- found: 2026-12-15 18:31 | INR 1000.0-4000.0 fixed | bids: 14
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161
+- I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share 
+
+## F5912 Online Door Catalog Creation
+- found: 2026-12-15 18:31 | INR 1000.0-4000.0 fixed | bids: 21
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation
+- I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share 
+
+## F5911 Optimize Business Website SEO
+- found: 2026-12-15 18:31 | CAD 30.0-250.0 fixed | bids: 100
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/seo-auditing/Optimize-Business-Website-SEO
+- I need to improve the SEO of all pages on my business or service website to help the site rank bette
+
+## F5910 SofaScore Historical Player Data Editor
+- found: 2026-12-15 18:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Data Processing, Data Entry, Sports, Web Search, Data Analysis, Database Management
+- url: https://www.freelancer.com/projects/data-entry/SofaScore-Historical-Player-Data-Editor
+- SofaScore / Torneo Data Editor Needed – Historical Football Player Data Update I am looking for an e
+
+## F5909 HOT STAR Tally Entry Procedures Setup
+- found: 2026-12-15 18:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Accounting, Excel, Intuit QuickBooks, Bookkeeping, Financial Planning, Financial Accounting
+- url: https://www.freelancer.com/projects/financial-accounting/Tally-Entry-Procedures-Setup
+- I need practical entry formats and procedures set up in Tally for my team to handle daily bookkeepin
+
+## F5908 Entry level blog writers and content writers needed
+- found: 2026-12-15 18:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40868168
+- I need entry-level content writers to create website blog posts focused on business and marketing. T
+
+## F5907 Data Entry and Website Copywriting
+- found: 2026-12-15 18:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Website Design, Copywriting, Data Entry, Ghostwriting, Content Writing, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting
+- I need support with data entry and website copywriting. The work will involve accurately organizing 
+
+## F5906 STAR Apollo.io data extraction with excel vba program
+- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Visual Basic, Data Processing, Excel, Web Scraping, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel/Apollo-data-extraction-with-excel
+- Excel VBA I want to find personal email and mobile numbers from apollo.io website again an excel s
+
+## F5905 Structural Steel Portal Frame – RHS Parallel-Chord Web Truss Design & Engineering
+- found: 2026-12-15 18:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Project Management, Engineering, Civil Engineering, Structural Engineering, Finite Element Analysis, AutoCAD
+- url: https://www.freelancer.com/projects/engineering-drawing/Structural-Steel-Portal-Frame-RHS
+- Structural Steel Portal Frame – RHS Truss Design I need an experienced Structural Engineer to desig
+
+## F5904 STAR Build 100,000 US SMB Contact List
+- found: 2026-12-15 18:31 | USD 100.0-105.0 fixed | bids: 34
+- skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Build-SMB-Contact-List
+- I need a fresh, well-researched list of 100,000 privately-owned companies across the United States t
+
+## F5903 STAR Build Complex LibreOffice Formula
+- found: 2026-12-15 18:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/libreoffice/Build-Complex-LibreOffice-Formula
+- I need a complex formula in LibreOffice Calc (2007) that calculates exact figures from tables stored
+
+## F5902 HOT STAR B2B Sales Partner — Gulf — Website Sales — 25% Commission
+- found: 2026-12-15 18:31 | EUR 250.0-750.0 fixed | bids: 5
+- skills: Digital Marketing, Sales Promotion, Sales Account Management, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales-management/Sales-Partner-Gulf-Website-Sales
+- Studio Mu builds websites, online stores, booking systems and AI automation for Arabic-speaking busi
 
 ## F5901 Self-Help Book Creation
 - found: 2026-12-15 17:31 | INR 1500.0-12500.0 fixed | bids: 22
@@ -5478,63 +5592,3 @@ updated: 2026-12-15 17:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Affiliate Marketing, Social Media Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Grow-Pest-Control-Platform
 - I am looking for an experienced digital marketing and growth specialist to help scale my website, ht
-
-## F4988 Commercial Property MEP CAD Drawings
-- found: 2026-12-12 17:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Project Management, CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, Civil Engineering
-- url: https://www.freelancer.com/projects/hvac/Commercial-Property-MEP-CAD-Drawings
-- Summary We have pdf for fllor plan and we are seeking a professional do MEP calculation, , load calc
-
-## F4987 STAR Build a Modern Online Store
-- found: 2026-12-12 17:31 | INR 12500.0-37500.0 fixed | bids: 78
-- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/web-development/Build-Modern-Online-Store
-- I need an online store created for my business. The website should provide a smooth, professional sh
-
-## F4986 Modern Responsive Portfolio Website
-- found: 2026-12-12 17:31 | INR 150000.0-250000.0 fixed | bids: 71
-- skills: Website Design, UI / User Interface, Web Development, Web Design
-- url: https://www.freelancer.com/projects/web-design/Modern-Responsive-Portfolio-Website-40863125
-- I need a modern, professional website to showcase my creative work and services. The site must have 
-
-## F4985 Turn My Idea Into a Plan
-- found: 2026-12-12 17:31 | USD 15.0-25.0 hourly | bids: 15
-- skills: Project Management, Business Plans, Business Analysis, Business Requirement Documentation, Business Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/project-management/Turn-Idea-Into-Plan
-- I need help turning my idea into a clear, practical plan, with a focus on how to build or launch it.
-
-## F4984 Municipal AutoCAD House Floor Plan 500 m2
-- found: 2026-12-12 17:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/architecture/Municipal-AutoCAD-House-Floor-Plan
-- I am looking for an experienced AutoCAD drafter to prepare a municipal architectural drawing of a re
-
-## F4983 Convert Scanned PDF to Word
-- found: 2026-12-12 17:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Processing, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/copy-typing/Convert-Scanned-PDF-Word-40863127
-- I need a scanned PDF converted into an editable Microsoft Word document. The PDF mainly contains tex
-
-## F4982 XAML Form Design for Service Requests
-- found: 2026-12-12 17:31 | GBP 250.0-750.0 fixed | bids: 44
-- skills: Wireframes, UI / User Interface, Design, XAML, Prototyping, Visual Design
-- url: https://www.freelancer.com/projects/xaml/XAML-Form-Design-for-Service
-- I need a complete data entry form designed in XAML. This form will be used to capture work or servic
-
-## F4981 XAML Form Design for Service Requests -- 2
-- found: 2026-12-12 17:31 | GBP 250.0-750.0 fixed | bids: 51
-- skills: Wireframes, UI / User Interface, Design, XAML, Prototyping, Visual Design
-- url: https://www.freelancer.com/projects/xaml/XAML-Form-Design-for-Service-40863122
-- I need a complete data entry form designed in XAML. This form will be used to capture work or servic
-
-## F4980 STAR Write a Kid-Friendly AI Article
-- found: 2026-12-12 17:31 | USD 8.0-15.0 hourly | bids: 24
-- skills: Ghostwriting, Article Writing, Article Rewriting, Creative Writing, Content Writing, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-chatbot/Write-Kid-Friendly-Article
-- I need an original, informative, and engaging article of approximately 100 words for primary school 
-
-## F4979 Formal KrushiMitra Quotation PDF
-- found: 2026-12-12 17:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Project Management, PDF, Software Testing, Proposal Writing, Academic Writing, Data Integration
-- url: https://www.freelancer.com/projects/academic-writing/Formal-KrushiMitra-Quotation-PDF
-- I need a professional, formal quotation in PDF format for my agriculture-based academic project, Kru
