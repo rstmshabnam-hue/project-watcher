@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 08:31 Istanbul
+updated: 2026-12-15 09:32 Istanbul
+
+## F5749 Manage Agriculture Social Media Daily
+- found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: Facebook Marketing, Marketing, Content Writing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Manage-Agriculture-Social-Media-Daily
+- I need ongoing social media management for our agriculture trading company across Facebook, Instagra
+
+## F5748 Manage Instagram and LinkedIn Presence
+- found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Graphic Design, Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence
+- I need ongoing freelance support to manage my Instagram and LinkedIn presence and build stronger bra
+
+## F5747 STAR Build a Modern Online Store
+- found: 2026-12-15 09:32 | SGD 250.0-750.0 fixed | bids: 211
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Modern-Online-Store-40867333
+- I need a complete online store built with a clean, user-friendly design and a smooth shopping experi
+
+## F5746 Shopify Growth Marketing Expert Needed
+- found: 2026-12-15 09:32 | INR 600.0-1500.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Growth-Marketing-Expert-Needed
+- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
+
+## F5745 Customer Portal
+- found: 2026-12-15 09:32 | INR 2500.0-? hourly | bids: 45
+- skills: MySQL, Database Development
+- url: https://www.freelancer.com/projects/database-development/Customer-Portal
+- I need a customer database website that allows customers to log in and manage their own information 
+
+## F5744 HOT STAR Enter PDF Invoices in QuickBooks
+- found: 2026-12-15 09:32 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Excel, PDF, Intuit QuickBooks, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/bookkeeping/Enter-PDF-Invoices-QuickBooks
+- I need PDF invoices entered into QuickBooks Online. The invoices are stored in a single folder on my
+
+## F5743 Private Lead Follow-Up Email Templates
+- found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Copywriting, Email Marketing, Content Writing, Email Handling, Email Developer, Lead Generation
+- url: https://www.freelancer.com/projects/copywriting/Private-Lead-Follow-Email-Templates
+- This is a private project for Anil focused on writing follow-up email templates for new leads who ha
+
+## F5742 Promote My Service Booking Business
+- found: 2026-12-15 09:32 | USD 15.0-25.0 hourly | bids: 80
+- skills: Website Design, Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Promote-Service-Booking-Business
+- I need help promoting my services to generate extra income. The focus is on attracting customers who
+
+## F5741 Urgent Photoshop Design File Updates
+- found: 2026-12-15 09:32 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Urgent-Photoshop-Design-File-Updates
+- I need urgent Photoshop updates made to an existing design file. The work involves updating text, co
+
+## F5740 STAR Enter PDF Invoices in QuickBooks
+- found: 2026-12-15 09:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, Accounting, Excel, PDF, Intuit QuickBooks, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Enter-PDF-Invoices-QuickBooks-40867273
+- I need invoice data extracted from PDF files and entered accurately into QuickBooks. Each invoice mu
+
+## F5739 Grow Jewelry Brand Social Media
+- found: 2026-12-15 09:32 | USD 30.0-250.0 fixed | bids: 78
+- skills: Graphic Design, Twitter, Facebook Marketing, Visual Design
+- url: https://www.freelancer.com/projects/visual-design/Grow-Jewelry-Brand-Social-Media
+- I need ongoing social media support for my jewelry brand across Instagram, TikTok, Google Business P
+
+## F5738 Curate Fashion Lace Inspirations
+- found: 2026-12-15 09:32 | USD 10.0-30.0 fixed | bids: 13
+- skills: Graphic Design, Research, Fashion Design, Virtual Assistant, Visual Arts, Pinterest
+- url: https://www.freelancer.com/projects/research/Curate-Fashion-Lace-Inspirations
+- I need ongoing, part-time remote support researching and curating current fashion fabrics and lace d
+
+## F5737 Recruitment Partners Needed – Genuine Applicants from Multiple Job Boards (Pay Per Applicant) - LONG TERM PROJECT
+- found: 2026-12-15 09:32 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Data Entry, Human Resources, Leads, Web Search, Recruitment
+- url: https://www.freelancer.com/projects/recruitment/Recruitment-Partners-Needed-Genuine
+- We are looking for reliable recruitment partners, job board specialists and candidate sourcing freel
+
+## F5736 10–15 Minute Voice Study for an Interactive Audio Story ($12)
+- found: 2026-12-15 09:32 | USD 10.0-30.0 fixed | bids: 16
+- skills: Data Entry, Virtual Assistant, Data Collection
+- url: https://www.freelancer.com/projects/data-entry/Minute-Voice-Study-for-Interactive
+- 10–15 minute voice study for an interactive audio story I’m developing an interactive audio story a
+
+## F5735 STAR Private Messaging, Calling & Admin PWA
+- found: 2026-12-15 09:32 | USD 3000.0-5000.0 fixed | bids: 96
+- skills: Backend Development, Encryption, Database Management, API Integration, WebRTC, AI Integration
+- url: https://www.freelancer.com/projects/webrtc/Private-Messaging-Calling-Admin-PWA
+- PRIVATE MESSAGING & CALLING WEB APP — COMPANY-CONTROLLED, ADMIN-MANAGED USERS We need a private, se
+
+## F5734 STAR Collect Original Thailand Malaysia Receipts
+- found: 2026-12-15 09:32 | USD 30.0-250.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Research, Excel, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Collect-Original-Thailand-Malaysia
+- I need original receipts from personal purchases made in Thailand or Malaysia for a receipt collecti
 
 ## F5733 Freelance Recruiter - Operations Manager (Mutual Funds/PMS), Hyderabad - Paid on Joining
 - found: 2026-12-15 08:31 | INR 7000.0-10000.0 fixed | bids: 0
@@ -5034,45 +5130,3 @@ updated: 2026-12-15 08:31 Istanbul
 - skills: Project Management, Agile Development, Software Development, Scrum, Agile Project Management, Change Management
 - url: https://www.freelancer.com/projects/project-management/Set-Multi-Team-Jira-Board
 - I need a Jira setup that brings Engineering and Product, Marketing and Sales, and Support and Operat
-
-## F4894 Recruit Security Guards Across India
-- found: 2026-12-12 09:02 | INR 250.0-500.0 hourly | bids: 1
-- skills: Human Resources, Interviewing, Candidate Screening
-- url: https://www.freelancer.com/projects/candidate-screening/Recruit-Security-Guards-Across-India
-- I need experienced freelance recruiters to support hiring Security Guards and Checkers for client lo
-
-## F4893 Lithium-Ion Charger PCB Prototype
-- found: 2026-12-12 09:02 | USD 250.0-750.0 fixed | bids: 25
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Prototyping
-- url: https://www.freelancer.com/projects/prototyping/Lithium-Ion-Charger-PCB-Prototype
-- I need a lithium-ion battery charger PCB designed and prototyped based on an existing manufacturer u
-
-## F4892 Informative Content Writing Project
-- found: 2026-12-12 09:02 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Copywriting, Data Entry
-- url: https://www.freelancer.com/projects/copywriting/Informative-Content-Writing-Project-40862530
-- I need writing support for articles, blog posts, or social media content designed to teach or inform
-
-## F4891 SaaS Reviews and Customer Growth
-- found: 2026-12-12 09:02 | USD 30.0-250.0 fixed | bids: 33
-- skills: Internet Marketing, Facebook Marketing, Reviews, Social Media Marketing, Content Marketing, Customer Strategy
-- url: https://www.freelancer.com/projects/content-marketing/SaaS-Reviews-Customer-Growth
-- I need a practical marketing and review-generation strategy for my SaaS, focused on helping me get m
-
-## F4890 Bilingual Watch Blog Writer
-- found: 2026-12-12 09:02 | INR 750.0-1250.0 hourly | bids: 14
-- skills: SEO, Research, Blog, Article Writing, Article Rewriting, Market Research
-- url: https://www.freelancer.com/projects/seo/Bilingual-Watch-Blog-Writer
-- I need engaging bilingual content for a watch blog. The articles should be accurate, well researched
-
-## F4889 Research and Data Reports
-- found: 2026-12-12 09:02 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Research, Technical Writing, Report Writing, Research Writing, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Research-Data-Reports
-- I have two projects involving writing, research, or data work. The main focus is to research informa
-
-## F4888 Complete SEO Optimization to Rank My Website on Google's First Page – Target #1 Position3
-- found: 2026-12-12 09:02 | INR 12500.0-37500.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Strategy, Keyword Research
-- url: https://www.freelancer.com/projects/competitor-analysis/Complete-SEO-Optimization-Rank-Website
-- I am looking for an experienced SEO specialist or SEO agency to improve my website's organic Google 
