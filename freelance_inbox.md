@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 18:31 Istanbul
+updated: 2026-12-15 19:31 Istanbul
+
+## F5932 Reinstate Declined Walmart Seller Account
+- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Compliance, Customer Service, Account Management, Sales Management, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/account-management/Reinstate-Declined-Walmart-Seller
+- My Walmart seller application was declined before approval, with no clear reason provided, and I nee
+
+## F5931 Brand Assistant for TikTok Shop -- 3
+- found: 2026-12-15 19:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Brand-Assistant-for-TikTok-Shop-40868206
+- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
+
+## F5930 Repair 2008 Chevy Cobalt Immobilizer
+- found: 2026-12-15 19:31 | USD 50.0-180.0 fixed | bids: 6
+- skills: Electrical Engineering, Automotive, Locksmith, Automotive Engineering
+- url: https://www.freelancer.com/projects/automotive/Repair-Chevy-Cobalt-Immobilizer
+- I need the immobilizer system on my 2008 Chevy Cobalt repaired or replaced after an attempted theft 
+
+## F5929 Facebook Account Recovery Specialist Needed
+- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 18
+- skills: Internet Marketing, Web Security, Facebook Marketing, Customer Support, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/account-management/Facebook-Account-Recovery-Specialist-40868229
+- I need help recovering access to my Facebook account. I no longer have access to my email or phone n
+
+## F5928 Visiting Instructor for Object-Oriented Design (In-Person, Weekly Classes)
+- found: 2026-12-15 19:31 | INR 22500.0-30000.0 fixed | bids: 0
+- skills: Software Architecture, Object Oriented Programming (OOP), Local Job, Teaching/Lecturing
+- url: https://www.freelancer.com/projects/local-job/Visiting-Instructor-for-Object-Oriented
+- We are hiring 2 software engineers to teach practical object-oriented design, in person, to undergra
+
+## F5927 Find Local Secondary School Prospects
+- found: 2026-12-15 19:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Data Entry, Research, CRM, Market Research, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/research/Find-Local-Secondary-School-Prospects
+- I need support identifying strong admission prospects for my school, with a focus on Secondary schoo
+
+## F5926 STAR Fix Meta WhatsApp Team Access
+- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Customer Support, Technical Support, Facebook API, API Integration, Workflow Automation
+- url: https://www.freelancer.com/projects/facebook-api/Fix-Meta-WhatsApp-Team-Access
+- I need help remotely via AnyDesk to fix WhatsApp message visibility for employees in Meta Business S
+
+## F5925 Modern School Prospectus Design
+- found: 2026-12-15 19:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Graphic Design, Corporate Identity, Brochure Design, Flyer Design, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/print-design/Modern-School-Prospectus-Design
+- I need a modern and professional school prospectus designed as a print-ready PDF booklet. The bookl
+
+## F5924 Lead SAP PS S/4HANA Migration
+- found: 2026-12-15 19:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Project Management, Accounting, Oracle, SAP, Procurement
+- url: https://www.freelancer.com/projects/procurement/Lead-SAP-HANA-Migration
+- I need an experienced SAP PS (Project System) freelance consultant to lead the SAP PS work from plan
+
+## F5923 Performance Marketing for Lead Growth
+- found: 2026-12-15 19:31 | AUD 30.0-250.0 fixed | bids: 66
+- skills: Internet Marketing, SEO, Marketing, Advertising, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/lead-generation/Performance-Marketing-for-Lead-Growth
+- I need performance marketing campaigns focused on generating more sales or leads. The work should in
+
+## F5922 Health Machine Website Promotion
+- found: 2026-12-15 19:31 | USD 2.0-8.0 hourly | bids: 51
+- skills: Internet Marketing, SEO, Link Building, Analytics, Email Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/analytics/Health-Machine-Website-Promotion
+- I'm looking to increase website visitors for my health machine site, specifically targeting health p
+
+## F5921 Systematic Review Title/Abstract Screening
+- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 30
+- skills: Medical Research, Public Health
+- url: https://www.freelancer.com/projects/medical-research/Systematic-Review-Title-Abstract
+- I need an independent second reviewer for a registered systematic review (PROSPERO) on operating roo
 
 ## F5920 Drive Traffic to 4umrah.com
 - found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 48
@@ -5508,87 +5580,3 @@ updated: 2026-12-15 18:31 Istanbul
 - skills: Data Entry, Software Development, Web Development, Backend Development, Frontend Development, Automation
 - url: https://www.freelancer.com/projects/automation/Enhance-SUNILVH-Digital-Platform
 - **My Own Project – SUNILVH.com** I'm excited to share my own project, **SUNILVH (https://sunilvh.co
-
-## F5002 Urgent CorelDRAW Packaging Label Design
-- found: 2026-12-12 18:32 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/coreldraw/Urgent-CorelDRAW-Packaging-Label-Design
-- I need a complete new design for a box, pouch, or bottle label created urgently in CorelDRAW. The f
-
-## F5001 STAR Custom Windows Browser for Metaverse Learn
-- found: 2026-12-12 18:32 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: Windows Desktop, C# Programming, Software Architecture, Software Development, Web Services, Web Development
-- url: https://www.freelancer.com/projects/software-development/Custom-Windows-Browser-for-Metaverse
-- I am looking for a developer to build a custom Windows-based browser for Metaverse Learn. The brows
-
-## F5000 Polish Business Documents for Job Applications
-- found: 2026-12-12 18:32 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Polish-Business-Documents-for-Job
-- I need a business or work document rewritten for job applications or recruiters. The content should 
-
-## F4999 Retype PDF or Word Documents
-- found: 2026-12-12 18:32 | USD 30.0-250.0 fixed | bids: 46
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/document-checking/Retype-PDF-Word-Documents
-- I need a PDF or Word document retyped exactly as it is. Please accurately reproduce all text, tables
-
-## F4998 Electronics Product Description Copywriter
-- found: 2026-12-12 18:32 | USD 250.0-750.0 fixed | bids: 46
-- skills: Copywriting, eCommerce, Product Descriptions, eBay, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/ecommerce/Electronics-Product-Description
-- I need clear, engaging product descriptions for electronics and technology products. The main goal i
-
-## F4997 Retype 10 Pages Into Editable PDF
-- found: 2026-12-12 18:32 | USD 30.0-250.0 fixed | bids: 66
-- skills: Graphic Design, Data Entry, PDF, Adobe InDesign, Word, Typing
-- url: https://www.freelancer.com/projects/data-entry/Retype-Pages-Into-Editable-PDF
-- I need a 10-page English document retyped within 24 hours. Please deliver the completed work as an e
-
-## F4996 Aluminium Scrap Contract Specialist
-- found: 2026-12-12 18:32 | USD 8.0-15.0 hourly | bids: 0
-- skills: Legal, Contracts, Legal Research, Patents, Compliance, Legal Writing
-- url: https://www.freelancer.com/projects/compliance/Aluminium-Scrap-Contract-Specialist
-- I need a commodity lawyer to review or draft a contract related to buying or selling aluminium scrap
-
-## F4995 Transfermarkt Admin / Data Editor Required – Market Value & Historical Match Updates
-- found: 2026-12-12 18:32 | USD 500.0-1500.0 fixed | bids: 19
-- skills: Data Processing, Data Entry, Statistics, Market Research, Database Administration, Statistical Analysis
-- url: https://www.freelancer.com/projects/data-management/Transfermarkt-Admin-Data-Editor-Required
-- I’m looking for an experienced Transfermarkt administrator or authorized data editor with direct dat
-
-## F4994 STAR Build an Interactive Excel Sales Dashboard
-- found: 2026-12-12 18:32 | AUD 30.0-50.0 fixed | bids: 46
-- skills: Data Processing, Excel, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-visualization/Build-Interactive-Excel-Sales-Dashboard
-- I need a reusable Excel sales dashboard that I can update by adding rows to a sales table. Please de
-
-## F4993 Full-Time Remote HR Manager - Hiring & Talent Acquisition
-- found: 2026-12-12 18:32 | USD 250.0-750.0 fixed | bids: 0
-- skills: Verilog / VHDL
-- url: https://www.freelancer.com/projects/verilog-vhdl/Full-Time-Remote-Manager-Hiring-40863155
-- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
-
-## F4992 STAR USA Data Entry for Online Systems
-- found: 2026-12-12 18:32 | USD 250.0-750.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Excel, Web Search, Google Sheets, Data Collection
-- url: https://www.freelancer.com/projects/google-sheets/USA-Data-Entry-for-Online
-- I need a reliable, detail-oriented data entry freelancer who currently resides in the United States.
-
-## F4991 QuickBooks Online Plugin Development
-- found: 2026-12-12 18:32 | USD 300.0-600.0 fixed | bids: 20
-- skills: Accounting, Intuit QuickBooks, Bookkeeping, Financial Consulting, Construction Management
-- url: https://www.freelancer.com/projects/financial-consulting/QuickBooks-Online-Plugin-Development
-- This is an accounting consultation, not development. No coding. Please apply only if you have done j
-
-## F4990 AI Behavioural Intrusion Detection System
-- found: 2026-12-12 18:32 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Java, Python, Software Architecture, Machine Learning (ML), SQLite, Flask
-- url: https://www.freelancer.com/projects/anomaly-detection/Behavioural-Intrusion-Detection-System
-- ### AI-Based Behavioural Intrusion Detection System Project Description: An AI-powered cybersecuri
-
-## F4989 Grow AI Pest Control Platform
-- found: 2026-12-12 18:32 | USD 100.0-300.0 fixed | bids: 42
-- skills: Internet Marketing, SEO, Link Building, Marketing, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Pest-Control-Platform
-- I am looking for an experienced digital marketing and growth specialist to help scale my website, ht
