@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 04:31 Istanbul
+updated: 2026-12-15 05:31 Istanbul
+
+## F5691 Anime Character Scene Commission
+- found: 2026-12-15 05:31 | USD 30.0-250.0 fixed | bids: 46
+- skills: Illustrator, Illustration, Digital Painting, Anime Background Art (Haikei)
+- url: https://www.freelancer.com/projects/anime-background-art-haikei/Anime-Character-Scene-Commission
+- I'm looking for an artist to create a full character scene featuring three or more characters in an 
+
+## F5690 Signature Forensic Analysis Expert
+- found: 2026-12-15 05:31 | GBP 100.0-500.0 fixed | bids: 11
+- skills: Research, Technical Writing, Report Writing, Legal Research, Research Writing, Legal Writing
+- url: https://www.freelancer.com/projects/legal-writing/Signature-Forensic-Analysis-Expert
+- I need an expert to prepare a written forensic report for legal use on signature verification. The s
+
+## F5689 Long-Term HR Partner for Green Energy
+- found: 2026-12-15 05:31 | EUR 30.0-250.0 fixed | bids: 4
+- skills: Engineering, Human Resources, Compensation and Benefits, Talent Acquisition, Sourcing, Performance Management
+- url: https://www.freelancer.com/projects/human-resources/Long-Term-Partner-for-Green
+- I need a long-term HR partner to support my green energy startup, starting with hiring and recruitin
+
+## F5688 Remove Negative Google Review
+- found: 2026-12-15 05:31 | AUD 75.0-100.0 fixed | bids: 7
+- skills: SEO, Public Relations, Customer Service, Digital Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/customer-service/Remove-Negative-Google-Review
+- I need a single, negative Google review taken down from a Business Profile I used to manage. I no lo
+
+## F5687 B2B Leads for Web Scraping Services
+- found: 2026-12-15 05:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Python, Web Scraping, Data Mining, Market Research, Email Marketing, Data Analytics
+- url: https://www.freelancer.com/projects/lead-generation/Leads-for-Web-Scraping-Services
+- I am looking for an experienced B2B Lead Generation Specialist to find potential clients who may nee
 
 ## F5686 Kotak Account Eligibility Guidance
 - found: 2026-12-15 04:31 | INR 600.0-1500.0 fixed | bids: 8
@@ -4932,21 +4962,3 @@ updated: 2026-12-15 04:31 Istanbul
 - skills: PostgreSQL, Database Management, Content Management System (CMS), Next.js, Supabase
 - url: https://www.freelancer.com/projects/supabase/Build-Secure-Directory-CMS
 - Title: Developer needed: admin dashboard (CMS) and database for an AI tools directory, manageable by
-
-## F4864 Write Casual Movie Reviews
-- found: 2026-12-12 05:01 | USD 2.0-8.0 hourly | bids: 24
-- skills: Copywriting, Ghostwriting, Article Writing, Reviews, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/writing/Write-Casual-Movie-Reviews
-- I need short, opinion-based movie reviews covering a mix of all movie genres and languages. The writ
-
-## F4863 Venue Electrical Engineering Support
-- found: 2026-12-12 05:01 | USD 250.0-750.0 fixed | bids: 31
-- skills: Engineering, Troubleshooting, Electrical Engineering, Engineering Drawing, Circuit Design, Building Design
-- url: https://www.freelancer.com/projects/troubleshooting/Venue-Electrical-Engineering-Support
-- I need electrical engineering assistance to provide/approve load calculations in a commercial buildi
-
-## F4862 STAR Virtual Assistant for Team Operations
-- found: 2026-12-12 05:01 | USD 250.0-750.0 fixed | bids: 26
-- skills: Project Management, Data Entry, Excel, Virtual Assistant, Web Search, Microsoft Office
-- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Team-Operations
-- Position: Virtual Assistant (VA) Location: Remote – Asia (Philippines, Vietnam, Malaysia, Indonesi
