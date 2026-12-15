@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 21:31 Istanbul
+updated: 2026-12-15 22:31 Istanbul
+
+## F5970 STAR Pengembangan Website atau Aplikasi
+- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: Website Design, Data Entry, Excel, HTML, Web Development, Backend Development
+- url: https://www.freelancer.com/projects/api-developmet/Pengembangan-Website-atau-Aplikasi
+- Saya ingin mengembangkan proyek website atau aplikasi sesuai kebutuhan saya. Saya membutuhkan solusi
+
+## F5969 Creative Portfolio Website on Canva
+- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 224
+- skills: Website Design, Graphic Design, Photoshop, Creative Writing, Canva, Visual Design
+- url: https://www.freelancer.com/projects/canva/Creative-Portfolio-Website-Canva
+- I'm looking for a Canva expert to flip my portfolio presentation into a visually appealing portfolio
+
+## F5968 Employment Lawyer Needed
+- found: 2026-12-15 22:31 | CAD 30.0-250.0 fixed | bids: 13
+- skills: Legal, Legal Research, Employment Law, Legal Writing, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Employment-Lawyer-Needed
+- I need an experienced employment lawyer to help me with my wrongful termination. I was fired without
+
+## F5967 Hiring US based support who can assist me for extra income
+- found: 2026-12-15 22:31 | USD 1500.0-3000.0 fixed | bids: 7
+- skills: Data Entry, Research, Customer Support, Virtual Assistant, Research Writing, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Hiring-based-support-who-can
+- I'm looking for a reliable, US-based individual to assist me with general online tasks and day-to-da
+
+## F5966 Recreate Scanned Book in Word
+- found: 2026-12-15 22:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Entry, Proofreading, Editing, PDF, Adobe InDesign, Word
+- url: https://www.freelancer.com/projects/indesign/Recreate-Scanned-Book-Word
+- I need a scanned book in PDF or image format converted into a fully editable Microsoft Word document
+
+## F5965 Attract Global Free Fire Players
+- found: 2026-12-15 22:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, Social Networking, Facebook Marketing, Advertising, YouTube, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Attract-Global-Free-Fire-Players
+- I organize paid Free Fire tournaments and need help bringing in more players to join my paid matches
+
+## F5964 Shopify Store and Amazon Storefront Development
+- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 231
+- skills: Website Design, eCommerce, Shopify Templates, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Amazon-Storefront
+- I'm looking for an experienced Amazon Storefront and Shopify Website developer. An Amazon Storefron
+
+## F5963 Colombian Bicycle Market Research
+- found: 2026-12-15 22:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Research, Web Search, Business Analysis, Market Research, Internet Research, Documentation
+- url: https://www.freelancer.com/projects/data-collection/Colombian-Bicycle-Market-Research
+- **Local Bicycle Market Research – Colombia** We are exploring business opportunities in the Colombi
+
+## F5962 Image Review and Classification
+- found: 2026-12-15 22:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Data Processing, Data Entry, Image Processing, Data Cleansing, Data Analysis, Data Governance
+- url: https://www.freelancer.com/projects/data-entry/Image-Review-Classification
+- Hello, We are looking for individuals to manually review and classify images into three categories 
+
+## F5961 Product brochure 44 pages
+- found: 2026-12-15 22:31 | GBP 700.0-1100.0 fixed | bids: 158
+- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/print-design/Product-brochure-pages
+- https://dhb.co.uk/media/wysiwyg/brochure/latestbrochure.pdf Need to recreate this for a small budge
+
+## F5960 Ohio Resident Personal Introduction
+- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Report Writing, Article Writing, Research Writing, Event Planning, Content Writing, Customer Service
+- url: https://www.freelancer.com/projects/public-speaking/Ohio-Resident-Personal-Introduction
+- I need to make a personal or professional introduction with a U.S. citizen who currently resides in 
+
+## F5959 STAR Clean and Analyze Research Data
+- found: 2026-12-15 22:31 | USD 8.0-15.0 hourly | bids: 56
+- skills: Python, Excel, Statistics, Data Mining, Statistical Analysis, SPSS Statistics
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Analyze-Research-Data
+- I need support with research, writing, or data analysis, with the immediate focus on turning raw dat
+
+## F5958 AI Blockchain and IoT Suite -- 2
+- found: 2026-12-15 22:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Wireless, Electronics, Microcontroller, Machine Learning (ML), Arduino, Blockchain
+- url: https://www.freelancer.com/projects/blockchain/Blockchain-IoT-Suite-40868521
+- I am rolling out a trio of inter-linked prototypes that tackle pressing urban and environmental chal
 
 ## F5957 Formal Dress Tech Pack Creation
 - found: 2026-12-15 21:31 | USD 30.0-250.0 fixed | bids: 26
@@ -5472,105 +5550,3 @@ updated: 2026-12-15 21:31 Istanbul
 - skills: Project Management, Virtual Assistant, Business Development, AI Consulting, AI Development, AI Automation
 - url: https://www.freelancer.com/projects/virtual-assistant/Assistant-for-Training
 - I am an AI Engineer with over 10 years of experience. As AI grows rapidly, the tasks performed by hu
-
-## F5045 Trade Show Product Layout Design
-- found: 2026-12-12 21:32 | GBP 10.0-15.0 hourly | bids: 0
-- skills: Decoration, Visual Merchandising
-- url: https://www.freelancer.com/projects/visual-merchandising/Trade-Show-Product-Layout-Design
-- I need an expert in visual merchandising to create a product display layout for an upcoming trade sh
-
-## F5044 Build Chicago Suburbs Local Visibility
-- found: 2026-12-12 21:32 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Build-Chicago-Suburbs-Local-Visibility
-- I need local SEO support for my home or professional service business in the Chicago suburbs, with a
-
-## F5043 Accurate PDF Retyping Needed
-- found: 2026-12-12 21:32 | USD 15.0-25.0 hourly | bids: 53
-- skills: Proofreading, Editing, Transcription, Content Writing
-- url: https://www.freelancer.com/projects/proofreading/Accurate-PDF-Retyping-Needed
-- I need a text-only PDF converted and retyped accurately into an editable document. Please preserve a
-
-## F5042 Launch Social Media Design Business
-- found: 2026-12-12 21:32 | USD 25.0-50.0 hourly | bids: 31
-- skills: Graphic Design, Branding, Visual Arts, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/graphic-design/Launch-Social-Media-Design-Business
-- I want to start an online design service focused on creating social media posts and ads, but I curre
-
-## F5041 Photo Enhancement and De-blurring
-- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 65
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-blurring
-- I need a low-resolution, pixelated photo enhanced and de-blurred. The final image should be high-qua
-
-## F5040 Fix Desktop Boot or Restart Issue
-- found: 2026-12-12 21:32 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Computer Security, Troubleshooting, Technical Support, Desktop Support, Computer Science, Computer Repair
-- url: https://www.freelancer.com/projects/pc-repair/Fix-Desktop-Boot-Restart-Issue
-- My desktop computer will not turn on properly or keeps restarting. I need help diagnosing the cause 
-
-## F5039 Heartbreak Country Song Lyrics
-- found: 2026-12-12 21:32 | EUR 12.0-18.0 hourly | bids: 15
-- skills: Copywriting, Audio Services, Music, Voice Talent, Sound Design, Audio Production
-- url: https://www.freelancer.com/projects/music/Heartbreak-Country-Song-Lyrics
-- I need original lyrics for a love or relationship song centered on heartbreak and sadness. The lyric
-
-## F5038 Technical Backlinks for Coding Website
-- found: 2026-12-12 21:32 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Link Building, Software Development, Content Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/content-writing/Technical-Backlinks-for-Coding-Website
-- I need ongoing backlink support for my programming-focused website, which mainly covers software dev
-
-## F5037 PowerPoint on "A Time to Kill"
-- found: 2026-12-12 21:32 | USD 10.0-30.0 fixed | bids: 23
-- skills: Research, Powerpoint, Editing, Research Writing, Presentations
-- url: https://www.freelancer.com/projects/research/PowerPoint-Time-Kill
-- I need a PowerPoint presentation for a "Policing in America" class comparing the movie "A Time to Ki
-
-## F5036 STAR Organize and Create HR Documents -- 2
-- found: 2026-12-12 21:32 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Excel, Word, Compliance, Business Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Organize-Create-Documents
-- I need support with HR documentation and employee records, including Employee files, joining forms, 
-
-## F5035 Prepare HR Letters and Reports
-- found: 2026-12-12 21:32 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Entry, Report Writing, Human Resources, Compliance, Documentation, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Prepare-Letters-Reports
-- I need support with HR documentation and employee record management, with the main focus on preparin
-
-## F5034 Photo Composition with Custom Subjects -- 2
-- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 47
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Composition-with-Custom-Subjects-40863364
-- I need an image edited to include specific people from photos I will provide. Requirements: - Add 
-
-## F5033 Photo Composition with Custom Subjects
-- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 51
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Composition-with-Custom-Subjects
-- I need an image edited to include specific people from photos I will provide. Requirements: - Add 
-
-## F5032 Premium Sportswear E-Commerce Website
-- found: 2026-12-12 21:32 | INR 3000.0-8000.0 fixed | bids: 48
-- skills: Website Design, Graphic Design, Shopping Cart Integration, User Interface / IA, eCommerce, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/shopping-carts/Premium-Sportswear-Commerce-Website
-- Project Title: Premium E-commerce Website Development for V SHARK Sportswear Brand We are looking f
-
-## F5031 Literary Analysis for Academic Paper
-- found: 2026-12-12 21:32 | EUR 30.0-250.0 fixed | bids: 52
-- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
-- url: https://www.freelancer.com/projects/academic-writing/Literary-Analysis-for-Academic-Paper
-- I need a 20 to 24-page literary analysis section written for my academic paper. The identified varia
-
-## F5030 Hand-Sketched Pet Portrait
-- found: 2026-12-12 21:32 | GBP 10.0-20.0 fixed | bids: 21
-- skills: Illustrator, Illustration, Art Consulting, Art Installation, Drawing Artist, Art Direction (Bijutsu Kantoku)
-- url: https://www.freelancer.com/projects/drawing/Hand-Sketched-Pet-Portrait
-- I need a hand-drawn realistic pencil sketch of my pet based on a photo I will provide. The finished 
-
-## F5029 Local SEO and GEO Growth
-- found: 2026-12-12 21:32 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Local-SEO-GEO-Growth
-- I need to improve a local business website’s visibility in one city or town through both SEO and GEO
