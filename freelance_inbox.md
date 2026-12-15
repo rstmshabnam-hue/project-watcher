@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 11:31 Istanbul
+updated: 2026-12-15 12:31 Istanbul
+
+## F5805 Political Thriller Character Design Art
+- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/character-design/Political-Thriller-Character-Design-Art
+- I have an early outline for a political crime thriller that I plan to develop into a self-published 
+
+## F5804 Residential Master Plan from Sketches
+- found: 2026-12-15 12:31 | GBP 20.0-250.0 fixed | bids: 2
+- skills: Building Architecture, Home Design, Interior Design, Landscape Design, Adobe Illustrator, AutoCAD Architecture
+- url: https://www.freelancer.com/projects/2d-drafting/Residential-Master-Plan-from-Sketches
+- I need my 2D sketches developed into a clear, polished residential property or housing layout master
+
+## F5803 STAR Modern E-Commerce Website Design
+- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 149
+- skills: Website Design, Graphic Design, Google Adsense, HTML, Content Writing, UI / User Interface
+- url: https://www.freelancer.com/projects/content-management-system/Modern-Commerce-Website-Design
+- I need a professional, modern website or web page design focused on selling products online. The des
+
+## F5802 Research Paper Development for Journal Submission
+- found: 2026-12-15 12:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Research, Scientific Research, Technical Writing, Research Writing, Academic Writing, Data Analysis
+- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Development-for-Journal
+- I need a skilled scientific researcher to write a research paper from scratch, aimed at journal publ
+
+## F5801 Word Document Typing & Editing
+- found: 2026-12-15 12:31 | AUD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Data Entry, Editing, Article Writing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Typing-Editing
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need c
+
+## F5800 Jiomart Meesho Product Promotion Articles
+- found: 2026-12-15 12:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Copywriting, Blog, Article Writing, Content Writing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/blog-writing/Jiomart-Meesho-Product-Promotion
+- I need engaging promotional articles for Jiomart and Meesho fashion and beauty products, with the ma
+
+## F5799 Onsite Education Document Verification
+- found: 2026-12-15 12:31 | USD 10.0-100.0 fixed | bids: 0
+- skills: Project Management, Research, Report Writing, Audit, Compliance, Documentation
+- url: https://www.freelancer.com/projects/report-writing/Onsite-Education-Document-Verification
+- I need education or employment documents verified onsite in Mauritania. The work involves visiting t
+
+## F5798 Environmental Waste Awareness Plan
+- found: 2026-12-15 12:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Marketing, Business Plans, Research Writing, Business Analysis, Public Relations, Environmental Consulting
+- url: https://www.freelancer.com/projects/business-analysis/Environmental-Waste-Awareness-Plan
+- I need a clear, practical environmental awareness plan focused on waste management. The plan should 
+
+## F5797 Online B.Sc. Agriculture Tutor Needed -- 2
+- found: 2026-12-15 12:31 | INR 1250.0-2500.0 hourly | bids: 0
+- skills: Education & Tutoring, Research Writing, Agronomy, Teaching/Lecturing, Horticulture
+- url: https://www.freelancer.com/projects/agronomy/Online-Agriculture-Tutor-Needed
+- I need engaging online classes focused primarily on helping students understand a mix of all B.Sc. A
+
+## F5796 Deploy Next.js App on EC2
+- found: 2026-12-15 12:31 | USD 100.0-200.0 fixed | bids: 194
+- skills: JavaScript, Linux, Cloud Computing, Amazon Web Services, Node.js, Web Services
+- url: https://www.freelancer.com/projects/nextjs/Deploy-Next-App
+- I need to complete the final deployment of my Next.js website on a single AWS EC2 server. The applic
+
+## F5795 Class 11 Accountancy Tutoring and 12th also
+- found: 2026-12-15 12:31 | INR 2500.0-? hourly | bids: 4
+- skills: Accounting, Accounting Tutoring
+- url: https://www.freelancer.com/projects/accounting-tutoring/Class-Accountancy-Tutoring-also
+- I need step-by-step tutoring for Class 11 and 12 accountancy, starting from the basics of journal en
+
+## F5794 Convert PDFs to One Word File
+- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-One-Word-File
+- I need text-based PDFs with selectable text converted into a single Microsoft Word document. The del
+
+## F5793 Edit Indian Wedding Photo Galleries
+- found: 2026-12-15 12:31 | USD 15.0-25.0 hourly | bids: 70
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Edit-Indian-Wedding-Photo-Galleries
+- I need complete Indian wedding photo galleries edited consistently, covering dress-up photos, ceremo
+
+## F5792 Social Media Marketing for Customer Growth
+- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Social-Media-Marketing-for-Customer
+- I will give 70 percent of project and keep 30 percent and all work I will do myself your work will b
+
+## F5791 STAR Enter Customer Details From Emails
+- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Customer-Details-From-Emails
+- I need customer or contact details accurately entered and updated from emails or message inboxes int
+
+## F5790 STAR Daily Sales Data Entry
+- found: 2026-12-15 12:31 | AUD 250.0-750.0 fixed | bids: 26
+- skills: Copywriting, Data Entry, Excel, PDF, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/data-management/Daily-Sales-Data-Entry
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need d
+
+## F5789 Dustcard UK Outreach Email Pilot
+- found: 2026-12-15 12:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Data Entry, Bulk Marketing, CRM, Leads, Email Marketing, Email Handling
+- url: https://www.freelancer.com/projects/lead-generation/Dustcard-Outreach-Email-Pilot
+- Email outreach for Dustcard, UK first, email only. List: UK limited companies (Ltd/LLP) that plan sh
+
+## F5788 HOT STAR Input Data Foto ke Excel
+- found: 2026-12-15 12:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Input-Data-Foto-Excel
+- Saya membutuhkan data entry untuk mengetik ulang teks dari foto dokumen ke dalam file Excel. Data ha
+
+## F5787 STAR Patient-Focused Healthcare AI Prompts
+- found: 2026-12-15 12:31 | GBP 150.0-250.0 fixed | bids: 58
+- skills: Content Strategy, SEO Writing, Content Creation, AI Chatbot Development, AI Content Creation, AI Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/Patient-Focused-Healthcare-Prompts-40867628
+- I need patient-focused AI prompts for healthcare marketing teams, with a strong emphasis on speciali
 
 ## F5786 Website Content Writing or Editing
 - found: 2026-12-15 11:31 | INR 750.0-1250.0 hourly | bids: 0
@@ -5166,75 +5280,3 @@ updated: 2026-12-15 11:31 Istanbul
 - skills: Internet Marketing, Marketing, Email Marketing, Email Handling, Conversion Rate Optimization, Mailchimp
 - url: https://www.freelancer.com/projects/email-campaign/Email-Campaigns-for-More-Bookings
 - I need professional email marketing support to help my services or appointment-based business genera
-
-## F4925 Send Product Promotion Emails
-- found: 2026-12-12 11:33 | AUD 2.0-8.0 hourly | bids: 20
-- skills: Internet Marketing, Marketing, Bulk Marketing, Email Marketing, Email Handling, Email Developer
-- url: https://www.freelancer.com/projects/email-campaign/Send-Product-Promotion-Emails
-- I will provide an email list in PDF format and need the addresses used to send a promotional email c
-
-## F4924 3 bespoke powerpoint templates required
-- found: 2026-12-12 11:33 | GBP 10.0-20.0 fixed | bids: 72
-- skills: Graphic Design, Copywriting, Adobe InDesign, Brochure Design, Resumes, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/bespoke-powerpoint-templates-required
-- require 3 powerpoint presentations designed. First home page/cover page should be more comprehensiv
-
-## F4923 STAR Handwrite 50 Envelope Addresses
-- found: 2026-12-12 11:33 | USD 250.0-750.0 fixed | bids: 26
-- skills: Data Entry, Proofreading, Excel, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/customer-service/Handwrite-Envelope-Addresses
-- I need up to 50 standard envelopes addressed by hand in clear and simple print. I will provide the r
-
-## F4922 Business Plan for International Bidding Platform Targeting Upper-Class Market
-- found: 2026-12-12 11:33 | USD 10.0-30.0 fixed | bids: 16
-- skills: Marketing, Business Plans, Business Analysis, Market Research, Business Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/business-analysis/Business-Plan-for-International-Bidding
-- I am seeking an experienced business consultant to help me develop a comprehensive business plan for
-
-## F4921 Nairobi Local Business Liaison Needed
-- found: 2026-12-12 11:33 | USD 8.0-15.0 hourly | bids: 3
-- skills: Project Management, Marketing, Human Resources, Recruitment, Real Estate, Customer Service
-- url: https://www.freelancer.com/projects/business-development/Nairobi-Local-Business-Liaison-Needed
-- We need to recruit a remote worker in Nairobi, Kenya (yes, you must be in this city). We hope you me
-
-## F4920 Create DPDP ROPAs and DFDs
-- found: 2026-12-12 11:33 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Compliance, Documentation, Data Analysis, Data Architecture, Data Governance, Data Modeling
-- url: https://www.freelancer.com/projects/documentation/Create-DPDP-ROPAs-DFDs
-- I need comprehensive Records of Processing Activities (ROPAs) and data flow diagrams (DFDs) for my o
-
-## F4919 STAR PDF Data Entry to Excel
-- found: 2026-12-12 11:33 | USD 8.0-15.0 hourly | bids: 18
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-annotation/PDF-Data-Entry-Excel-40862749
-- I need data from PDF files or scanned images entered accurately into an Excel spreadsheet. Please en
-
-## F4918 Fix My XLR Sound Issues -- 2
-- found: 2026-12-12 11:33 | GBP 20.0-250.0 fixed | bids: 3
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-engineering/Fix-XLR-Sound-Issues-40862763
-- I'm looking for someone to troubleshoot and fix my XLR setup on my PC. I'm experiencing audio issues
-
-## F4917 Fix My XLR Sound Issues
-- found: 2026-12-12 11:33 | GBP 20.0-250.0 fixed | bids: 2
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-engineering/Fix-XLR-Sound-Issues
-- I'm looking for someone to troubleshoot and fix my XLR setup on my PC. I'm experiencing audio issues
-
-## F4916 STAR Automate Excel Sales Data Sync
-- found: 2026-12-12 11:33 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Data Integration
-- url: https://www.freelancer.com/projects/data-integration/Automate-Excel-Sales-Data-Sync
-- I need to link two Excel files so the upload file automatically receives daily sales data from the m
-
-## F4915 STAR Deploy NetSentinel NOC Platform -- 2
-- found: 2026-12-12 11:33 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Python, Linux, Software Architecture, Nginx, Ubuntu, Debian
-- url: https://www.freelancer.com/projects/docker/Deploy-NetSentinel-NOC-Platform
-- I need the NetSentinel NOC Dashboard deployed and configured on a server inside our office or data c
-
-## F4914 STAR EMERGENCY ENHANCEMENT OF ROAD SAFETY
-- found: 2026-12-12 11:33 | INR 1250.0-2500.0 hourly | bids: 18
-- skills: Python, SQL, Ghostwriting, Database Programming, SQLite, Backend Development
-- url: https://www.freelancer.com/projects/backend-development/EMERGENCY-ENHANCEMENT-ROAD-SAFETY
-- Since the screenshot shows a project brief box ("Tell us what you need done") on Freelancer.com with
