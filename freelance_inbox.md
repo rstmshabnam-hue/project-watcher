@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 23:31 Istanbul
+updated: 2026-12-16 00:31 Istanbul
+
+## F5990 Typeform Survey Design for Audience Research
+- found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 58
+- skills: User Interface / IA, Usability Testing, Market Research, Design, Qualitative Research, Data Analysis
+- url: https://www.freelancer.com/projects/typeform/Typeform-Survey-Design-for-Audience
+- I'm looking for a skilled Typeform designer to create a survey aimed at researching a target audienc
+
+## F5989 Company Secretary: NGO Statutory Filings -- 2
+- found: 2026-12-16 00:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Legal, Compliance, Legal Writing, Corporate Law, Secretarial
+- url: https://www.freelancer.com/projects/compliance/Company-Secretary-NGO-Statutory-Filings-40867547
+- I run a recently formed non-profit and need a qualified Company Secretary check that every ROC, FEMA
+
+## F5988 Polymarket Arbitration Assistance
+- found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Contract Management
+- url: https://www.freelancer.com/projects/legal-consultation/Polymarket-Arbitration-Assistance
+- I'm seeking help to prepare and submit an arbitration claim against Polymarket. The dispute involves
+
+## F5987 Turn Complex Ideas Into Action
+- found: 2026-12-16 00:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Project Management, Project Scheduling, Business Analysis, Risk Management, Business Consulting, Project Planning
+- url: https://www.freelancer.com/projects/project-management/Turn-Complex-Ideas-Into-Action
+- I need help turning complex, abstract ideas into a clear project plan with practical, progressive st
+
+## F5986 Trademark Renewal in Israel
+- found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Trademark, Trademark Registration
+- url: https://www.freelancer.com/projects/trademark/Trademark-Renewal-Israel
+- I need assistance to renew my valid trademark in Israel before it expires. The current owner is a co
+
+## F5985 Cincinnati Interior Decorating and DIY Assistant
+- found: 2026-12-16 00:31 | USD 22.0-30.0 hourly | bids: 5
+- skills: Project Management, Interior Design, Furniture Design, Painting, Sewing, Home Organization
+- url: https://www.freelancer.com/projects/project-management/Cincinnati-Creative-Home-Project
+- I'm looking for a creative, resourceful, and hands-on person in Cincinnati to help me bring a variet
+
+## F5984 Server Incident Forensic Investigation
+- found: 2026-12-16 00:31 | USD 750.0-1500.0 fixed | bids: 15
+- skills: Computer Security, Technical Writing, Report Writing, Research Writing, Data Analysis, Digital Forensics
+- url: https://www.freelancer.com/projects/digital-forensics/Server-Incident-Forensic-Investigation
+- I need an experienced digital forensics firm to review data from one of our servers to help us under
+
+## F5983 STAR Employee Contact Data Web Scraping
+- found: 2026-12-16 00:31 | INR 400.0-750.0 hourly | bids: 15
+- skills: Python, Data Entry, Excel, Web Scraping, Data Mining, Scrapy
+- url: https://www.freelancer.com/projects/data-extraction/Employee-Contact-Data-Web-Scraping
+- Web Scraping & Data Extraction Specialist Required for Employee Contact Information I am looking for
+
+## F5982 Manual QA Testing for Markdown SaaS
+- found: 2026-12-16 00:31 | EUR 30.0-250.0 fixed | bids: 90
+- skills: Testing / QA, Software Testing, Usability Testing, SaaS, Web Testing
+- url: https://www.freelancer.com/projects/saas/Manual-Testing-for-Markdown-SaaS
+- I need a QA engineer for the first round of testing of an SaaS platform which manages kind of Markdo
+
+## F5981 Growth Marketer for Agency Client Acquisition
+- found: 2026-12-16 00:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Growth-Marketer-for-Agency-Client
+- # Hiring: Growth Marketing & Client Acquisition Freelancer — Yansh Digital **Immediate start requir
 
 ## F5980 Proactive Virtual Assistant for Outreach
 - found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 26
@@ -5520,39 +5580,3 @@ updated: 2026-12-15 23:31 Istanbul
 - skills: Python, Statistics, Statistical Analysis, SPSS Statistics, Data Management, Large Language Model
 - url: https://www.freelancer.com/projects/data-annotation/LLM-Data-Annotation-Specialist-Needed
 - I’m ready to expand our large-language-model program and need a subject-matter expert who can take o
-
-## F5060 Design a Silent Rain Poster
-- found: 2026-12-12 23:31 | CAD 250.0-750.0 fixed | bids: 134
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Poster Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Design-Silent-Rain-Poster
-- I need a striking poster design for “The Silent Rain” that creates a mysterious and suspenseful mood
-
-## F5059 California-Licensed Architect or Engineer for Window Plan Revision in Newark, CA -- 2
-- found: 2026-12-12 23:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/cad-cam/California-Licensed-Architect-Engineer
-- I’m hiring a California-licensed Architect/Engineer to revise approved residential plans in Newark, 
-
-## F5058 STAR Analyze Handwritten Notes and Report
-- found: 2026-12-12 23:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Data Entry, Excel, Editing, Report Writing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Analyze-Handwritten-Notes-Report
-- I need support reviewing a large number of handwritten collected documents, converting them into typ
-
-## F5057 Turn Lecture Notes Into Stories
-- found: 2026-12-12 23:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/writing/Turn-Lecture-Notes-Into-Stories
-- I need my lecture notes transformed into a clear, well-written story that communicates the lesson in
-
-## F5056 Quantitative Trading Strategy with Backtesting and Live Broker Integration for the Indian Market
-- found: 2026-12-12 23:31 | USD 10.0-20.0 fixed | bids: 17
-- skills: Software Testing, MySQL
-- url: https://www.freelancer.com/projects/cplusplus-programming/Quantitative-Trading-Strategy-with
-- I am an experienced Indian stock market trader with an MBA in Finance, looking for an experienced Py
-
-## F5055 STAR AI Transformation for Metal Fabrication
-- found: 2026-12-12 23:31 | AUD 250.0-750.0 fixed | bids: 109
-- skills: Data Analysis, AI Model Development, AI Development, AI Integration, AI Automation, AI Quality Assurance
-- url: https://www.freelancer.com/projects/ai-automation/Transformation-for-Metal-Fabrication
-- I want to implement AI across my metal fabrication business to improve all key operational areas, in
