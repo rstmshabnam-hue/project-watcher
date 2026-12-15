@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 00:00 Istanbul
+updated: 2026-12-16 02:00 Istanbul
 
 ## J1118 EBYS Satış Uzmanı
 - Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-16 00:00
