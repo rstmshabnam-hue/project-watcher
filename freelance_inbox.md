@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 01:31 Istanbul
+updated: 2026-12-16 02:31 Istanbul
+
+## F6017 Campaña Social para Vender App
+- found: 2026-12-16 02:31 | EUR 250.0-750.0 fixed | bids: 25
+- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing, Facebook Ads
+- url: https://www.freelancer.com/projects/digital-marketing/Campa-Social-para-Vender-App
+- Quiero crear una campaña de marketing en redes sociales para impulsar las compras o suscripciones de
+
+## F6016 Ohio Local Business Marketing
+- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Research, Marketing, Business Analysis, Market Research, Delivery, Pickup
+- url: https://www.freelancer.com/projects/marketing/Ohio-Local-Business-Marketing
+- I need support building local business work in Ohio, with a focus on Marketing and customer outreach
+
+## F6015 Business Blog Writer Needed
+- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Copywriting, SEO, Blog, Marketing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-Blog-Writer-Needed
+- I need engaging blog posts focused on Business and marketing, written to bring more visitors to my w
+
+## F6014 Conversion-Focused Blog Content Writing
+- found: 2026-12-16 02:31 | USD 15.0-25.0 hourly | bids: 36
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Conversion-Focused-Blog-Content-Writing
+- I need new website content in the form of blog posts, articles, or guides designed to encourage read
+
+## F6013 Athlete/ Executive Development Client Acquisition Partner
+- found: 2026-12-16 02:31 | CAD 10.0-30.0 fixed | bids: 3
+- skills: Sales, Marketing, Business Plans, Market Research, Digital Marketing, Account Management
+- url: https://www.freelancer.com/projects/business-development/Athlete-Executive-Development-Client
+- P4 – Platinum Power Play Performance™ is seeking experienced Strategic Business Development & Client
+
+## F6012 SEO optimized Website Hosted on GoDaddy
+- found: 2026-12-16 02:31 | USD 30.0-250.0 fixed | bids: 166
+- skills: Website Design, Internet Marketing, SEO, Link Building, Website Management, Web Development
+- url: https://www.freelancer.com/projects/web-design/SEO-optimized-Website-Hosted-GoDaddy
+- I need a professional, SEO-optimized website hosted on GoDaddy to showcase my business and services.
+
+## F6011 Convert Images and Documents to PDF
+- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Data Entry, Photoshop, PDF, Word, Photo Editing, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Convert-Images-Documents-PDF
+- I need a mix of photos or scanned images and typed documents converted into one combined PDF file. P
+
+## F6010 STAR Subscription Service Website Development
+- found: 2026-12-16 02:31 | USD 8.0-15.0 hourly | bids: 126
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, Website Management, UX / User Experience
+- url: https://www.freelancer.com/projects/backend-development/Subscription-Service-Website-Development-40868751
+- I need a website built for a subscription service focused on delivering physical products. Essenti
+
+## F6009 Concrete Slab Specifications for Gazebo
+- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Civil Engineering, Structural Engineering
+- url: https://www.freelancer.com/projects/civil-engineering/Concrete-Slab-Specifications-for-Gazebo
+- I need detailed specifications for pouring a concrete slab to support a 24 x 12 wooden gazebo (no wa
+
+## F6008 Amazon Sponsored Products Campaign Management
+- found: 2026-12-16 02:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Amazon-Sponsored-Products-Campaign-40868772
+- I need help improving Amazon sales performance by setting up and managing new Sponsored Products ads
+
+## F6007 Residente de Obra - Obra TEMPORAL (2 semanas)
+- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Construction Management, Architecture
+- url: https://www.freelancer.com/projects/architecture/Residente-Obra-Obra-TEMPORAL-semanas
+- Immersiva Lab es una empresa enfocada en la construcción, diseño y consultoría acústica arquitectoni
 
 ## F6006 Remote Chat Support Assistance
 - found: 2026-12-16 01:31 | USD 15.0-25.0 hourly | bids: 37
@@ -5574,57 +5640,3 @@ updated: 2026-12-16 01:31 Istanbul
 - skills: Sales, Customer Service, Sales Management, Lead Generation, Business Development
 - url: https://www.freelancer.com/projects/sales/Impulsar-Ventas-Redes-Sociales
 - Ejecutivo/a de ventas por comisión | Prospección por mensajes | Remoto, México Tipo: Freelance, 100
-
-## F5077 Comprehensive LinkedIn Overhaul
-- found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 25
-- skills: Graphic Design, Copywriting, Marketing, Creative Writing, Content Writing, Social Media Management
-- url: https://www.freelancer.com/projects/graphic-design/Comprehensive-LinkedIn-Overhaul
-- I'm seeking an expert to enhance my LinkedIn profile to help me secure a new job in my current field
-
-## F5076 Book Publicity Campaign for Sales
-- found: 2026-12-13 01:31 | USD 8.0-15.0 hourly | bids: 21
-- skills: Internet Marketing, Research, Marketing, Advertising, Public Relations, Email Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Book-Publicity-Campaign-for-Sales
-- I need a book publicist to create and manage a targeted promotion campaign focused on increasing boo
-
-## F5075 Clone Voice for Remastered Song
-- found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Clone-Voice-for-Remastered-Song
-- I need my previous cloned voice matched and used to create a new singing vocal for a fully mixed, re
-
-## F5074 Digital Forensics for Data Breach
-- found: 2026-12-13 01:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Research, Computer Security, Technical Writing, Research Writing, Data Analysis, Digital Forensics
-- url: https://www.freelancer.com/projects/digital-forensics/Digital-Forensics-for-Data-Breach
-- Project Description: I am looking for an experienced digital forensics and cybersecurity profession
-
-## F5073 Migrate 9,000 PDFs to SharePoint
-- found: 2026-12-13 01:31 | USD 15.0-25.0 hourly | bids: 27
-- skills: Data Entry, Cloud Computing, Sharepoint, PDF, Microsoft, Data Management
-- url: https://www.freelancer.com/projects/microsoft-365/Migrate-PDFs-SharePoint
-- I need to migrate approximately 9,000 PDF policy records from a cloud storage service such as Google
-
-## F5072 STAR Virtual Assistant Needed
-- found: 2026-12-13 01:31 | USD 15.0-25.0 hourly | bids: 33
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search, Data Cleansing
-- url: https://www.freelancer.com/projects/data-collection/Virtual-Assistant-Needed
-- I need help with a quick data-entry task involving copying information from websites and online dire
-
-## F5071 Get More Genuine Google Reviews
-- found: 2026-12-13 01:31 | USD 10.0-30.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Get-More-Genuine-Google-Reviews
-- I need help creating an effective, policy-compliant strategy to encourage more genuine Google review
-
-## F5070 STAR Build Local Hybrid AI Ecosystem
-- found: 2026-12-13 01:31 | USD 15.0-25.0 hourly | bids: 60
-- skills: AI Development, AI Integration, AI Automation, AI Governance, AI Quality Assurance, AI Training Data
-- url: https://www.freelancer.com/projects/ai-automation/Build-Local-Hybrid-Ecosystem
-- I need a local hybrid AI ecosystem designed and implemented to run on one office computer or server.
-
-## F5069 Digital Analytics Strategy Presentation
-- found: 2026-12-13 01:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: CRM, Google Analytics, Analytics, Website Analytics, Data Integration, Data Architecture
-- url: https://www.freelancer.com/projects/google-analytics/Digital-Analytics-Strategy-Presentation
-- I need a technically validated, editable presentation that defines a complete digital measurement st
