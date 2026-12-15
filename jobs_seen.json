@@ -1278,112 +1278,22 @@
 "li:4494010780": 1797332466,
 "li:4489725478": 1797332466,
 "li:4500397229": 1797332466,
-"li:4500395978": 1797332466
+"li:4500395978": 1797332466,
+"li:4493799335": 1797339673,
+"li:4502637772": 1797339673,
+"li:4500382649": 1797339673,
+"li:4500393121": 1797339673,
+"li:4070630212": 1797339673,
+"li:4500389829": 1797339673,
+"li:4501448038": 1797339673,
+"li:4500734065": 1797339673,
+"li:4500719529": 1797339673,
+"li:4500336542": 1797339673
 },
-"counter": 1081,
-"last_run": 1797332466.4364314,
+"counter": 1091,
+"last_run": 1797339673.8963428,
 "initialized": true,
 "sent": [
-{
-"num": "J782",
-"title": "Kurumsal Satış Yöneticisi - İklimsa",
-"company": "Teknosa",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487481646",
-"location": "Istanbul, Türkiye",
-"t": 1796893274,
-"asian": false
-},
-{
-"num": "J783",
-"title": "Saha Satış Yöneticisi",
-"company": "Pluxee Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498375947",
-"location": "Istanbul, Türkiye",
-"t": 1796893274,
-"asian": false
-},
-{
-"num": "J784",
-"title": "Demand & Channel Manager",
-"company": "BGTS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498713147",
-"location": "Sarıyer, Istanbul, Türkiye",
-"t": 1796900479,
-"asian": false
-},
-{
-"num": "J785",
-"title": "Taşıt Tanıma Bölge Müdürü",
-"company": "Nanopet Petrol",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498711449",
-"location": "Istanbul, Türkiye",
-"t": 1796900479,
-"asian": false
-},
-{
-"num": "J786",
-"title": "District Sales Operations",
-"company": "Expeditors",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498383428",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796900479,
-"asian": false
-},
-{
-"num": "J787",
-"title": "Commercial Associate",
-"company": "Kolektif House",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498378614",
-"location": "Istanbul, Türkiye",
-"t": 1796900479,
-"asian": false
-},
-{
-"num": "J788",
-"title": "Satış ve İş Geliştirme Destek Uzmanı",
-"company": "Mplus",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500809023",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1796900479,
-"asian": false
-},
-{
-"num": "J789",
-"title": "Sales Support Specialist",
-"company": "Carrier",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499381763",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796900479,
-"asian": true
-},
-{
-"num": "J790",
-"title": "Business Development Manager – Smart Entrance & Security Solutions",
-"company": "EZVIZ Inc.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498721700",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796907678,
-"asian": false
-},
-{
-"num": "J791",
-"title": "Turkey: Business Development Manager for International Student Recruitment",
-"company": "Global University Systems",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500814753",
-"location": "Greater Istanbul",
-"t": 1796907678,
-"asian": false
-},
 {
 "num": "J792",
 "title": "Key Account Manager (E-Commerce)",
@@ -4282,6 +4192,106 @@
 "url": "https://www.linkedin.com/jobs/view/4500395978",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1797332466,
+"asian": false
+},
+{
+"num": "J1082",
+"title": "Account Manager",
+"company": "OLIVER | The Brandtech Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493799335",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1083",
+"title": "International Trade & Business Development Specialist",
+"company": "Samiar caviar",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502637772",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1084",
+"title": "Sales Coordinator",
+"company": "Dentakay Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500382649",
+"location": "Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1085",
+"title": "E-ticaret Uzmanı",
+"company": "Beaulife",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500393121",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1086",
+"title": "Özbekçe CRM ve Satış Uzmanı",
+"company": "Hisar Hospital Intercontinental",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4070630212",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": true
+},
+{
+"num": "J1087",
+"title": "Podolog",
+"company": "ALL FOR CLINICS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500389829",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1088",
+"title": "Gürcüce Tercüman",
+"company": "Amerikan Hastanesi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501448038",
+"location": "Zeytinburnu, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1089",
+"title": "Principal SAP CO/PS Consultant",
+"company": "Solvia Digital Solutions",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500734065",
+"location": "Istanbul, Türkiye",
+"t": 1797339673,
+"asian": false
+},
+{
+"num": "J1090",
+"title": "Satış Birimi ve Performans Pazarlama Yöneticisi (Sağlık Turizmi)",
+"company": "Apera Health Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500719529",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797339673,
+"asian": true
+},
+{
+"num": "J1091",
+"title": "After sales service manager",
+"company": "Fagor Profesyonel Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500336542",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797339673,
 "asian": false
 }
 ]

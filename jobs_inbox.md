@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 14:01 Istanbul
+updated: 2026-12-15 16:01 Istanbul
+
+## J1091 After sales service manager
+- Fagor Profesyonel Türkiye | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4500336542
+
+## J1090 Satış Birimi ve Performans Pazarlama Yöneticisi (Sağlık Turizmi) (Asian side)
+- Apera Health Group | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4500719529
+
+## J1089 Principal SAP CO/PS Consultant
+- Solvia Digital Solutions | Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4500734065
+
+## J1088 Gürcüce Tercüman
+- Amerikan Hastanesi | Zeytinburnu, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4501448038
+
+## J1087 Podolog
+- ALL FOR CLINICS | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4500389829
+
+## J1086 Özbekçe CRM ve Satış Uzmanı (Asian side)
+- Hisar Hospital Intercontinental | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4070630212
+
+## J1085 E-ticaret Uzmanı
+- Beaulife | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4500393121
+
+## J1084 Sales Coordinator
+- Dentakay Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4500382649
+
+## J1083 International Trade & Business Development Specialist
+- Samiar caviar | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4502637772
+
+## J1082 Account Manager
+- OLIVER | The Brandtech Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
+- url: https://www.linkedin.com/jobs/view/4493799335
 
 ## J1081 Kurumsal Satış Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-15 14:01 Istanbul
 ## J792 Key Account Manager (E-Commerce) (Asian side)
 - Henkel | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
 - url: https://www.linkedin.com/jobs/view/4492001922
-
-## J791 Turkey: Business Development Manager for International Student Recruitment
-- Global University Systems | Greater Istanbul | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4500814753
-
-## J790 Business Development Manager – Smart Entrance & Security Solutions
-- EZVIZ Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4498721700
-
-## J789 Sales Support Specialist (Asian side)
-- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
-- url: https://www.linkedin.com/jobs/view/4499381763
-
-## J788 Satış ve İş Geliştirme Destek Uzmanı
-- Mplus | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
-- url: https://www.linkedin.com/jobs/view/4500809023
-
-## J787 Commercial Associate
-- Kolektif House | Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
-- url: https://www.linkedin.com/jobs/view/4498378614
-
-## J786 District Sales Operations
-- Expeditors | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
-- url: https://www.linkedin.com/jobs/view/4498383428
-
-## J785 Taşıt Tanıma Bölge Müdürü
-- Nanopet Petrol | Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
-- url: https://www.linkedin.com/jobs/view/4498711449
-
-## J784 Demand & Channel Manager
-- BGTS | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 14:01
-- url: https://www.linkedin.com/jobs/view/4498713147
-
-## J783 Saha Satış Yöneticisi
-- Pluxee Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
-- url: https://www.linkedin.com/jobs/view/4498375947
-
-## J782 Kurumsal Satış Yöneticisi - İklimsa
-- Teknosa | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
-- url: https://www.linkedin.com/jobs/view/4487481646
