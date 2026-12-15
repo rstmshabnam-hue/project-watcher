@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 16:01 Istanbul
+updated: 2026-12-15 18:01 Istanbul
+
+## J1100 2D Game Artist
+- Paper Pigeon Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4500393178
+
+## J1099 IT Enterprise Solutions Manager (Asian side)
+- Aras Kargo | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4500719771
+
+## J1098 Uluslararası Satış Uzmanı
+- CVCheckup İnsan Kaynakları ve Kariyer Danışmanlık Hizmetleri | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4500733493
+
+## J1097 Supplier Development Manager
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4492430086
+
+## J1096 PROJE SATIŞ MÜDÜRÜ
+- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4500722317
+
+## J1095 Mimari Satış Yöneticisi
+- Mento HR | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4500701231
+
+## J1094 International Markets Area Manager
+- DEVA Holding A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4489772763
+
+## J1093 Mobile Gaming Sales Manager
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4500716644
+
+## J1092 Kurumsal Satış ve İş Geliştirme Müdürü(Özel Güvenlik Hizmetleri)
+- Gözen Security | Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
+- url: https://www.linkedin.com/jobs/view/4414814708
 
 ## J1091 After sales service manager
 - Fagor Profesyonel Türkiye | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-15 16:01 Istanbul
 ## J801 AI FILMMAKER & VIDEO EDITOR
 - Pre Prodüksiyon | Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
 - url: https://www.linkedin.com/jobs/view/4492378902
-
-## J800 Finance Treasury Manager
-- Rayal | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4500830188
-
-## J799 HR Business Partner (Asian side)
-- Aksigorta | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4498374002
-
-## J798 Müşteri Hizmetleri Temsilcisi - customer representative
-- Delta İzsiz Holding | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4498392013
-
-## J797 Bütçe ve Planlama Müdürü
-- Integral® | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4498379376
-
-## J796 Hair Transplant Aftercare Specialist (Russian & English)
-- HairNeva by DRGO | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4498726551
-
-## J795 Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia
-- Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4500809012
-
-## J794 Export Sales Specialist (English Speaker) (Asian side)
-- Gamak Makina Sanayi A.Ş | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4472708702
-
-## J793 İhracat Yöneticisi
-- Pro HR İnsan Kaynakları ve Danışmanlık Ltd. Şti. | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4492694368
-
-## J792 Key Account Manager (E-Commerce) (Asian side)
-- Henkel | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 16:01
-- url: https://www.linkedin.com/jobs/view/4492001922
