@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 00:31 Istanbul
+updated: 2026-12-16 01:31 Istanbul
+
+## F6006 Remote Chat Support Assistance
+- found: 2026-12-16 01:31 | USD 15.0-25.0 hourly | bids: 37
+- skills: Customer Support, Virtual Assistant, Technical Support, Customer Service, Helpdesk, Account Management
+- url: https://www.freelancer.com/projects/customer-service/Remote-Chat-Support-Assistance
+- I need reliable remote workers for a simple part-time, work-from-home customer support role. This op
+
+## F6005 Daily Instagram Promotional Content
+- found: 2026-12-16 01:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Graphic Design, Social Media Marketing, Adobe Illustrator, Social Media Management, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Promotional-Content
+- I need one Instagram post created and published every day to promote my services. Each post should 
+
+## F6004 STAR Design Distance-Controlled Pump System
+- found: 2026-12-16 01:31 | USD 30.0-250.0 fixed | bids: 48
+- skills: C Programming, Engineering, Electronics, Microcontroller, Electrical Engineering, Embedded Systems
+- url: https://www.freelancer.com/projects/control-engineering/Design-Distance-Controlled-Pump-System
+- I need a closed-loop control system that uses a distance sensor to control a pump.
+
+## F6003 Bevel Gear Drawings for Manufacturing -- 2
+- found: 2026-12-16 01:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: CAD/CAM, Manufacturing, Solidworks, AutoCAD, Product Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Bevel-Gear-Drawings-for-Manufacturing-40868703
+- I need precise 2D drawings with dimensions for bevel gears. These drawings will be used for manufact
+
+## F6002 Bevel Gear Drawings for Manufacturing
+- found: 2026-12-16 01:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: CAD/CAM, Manufacturing, Solidworks, AutoCAD, Product Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Bevel-Gear-Drawings-for-Manufacturing
+- I need precise 2D drawings with dimensions for bevel gears. These drawings will be used for manufact
+
+## F6001 Ohio Equipment Pickup and Storage
+- found: 2026-12-16 01:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Logistics, Inventory Management, Customer Service, Packing & Shipping, Freight, Supply Chain
+- url: https://www.freelancer.com/projects/logistics-shipping/Ohio-Equipment-Pickup-Storage
+- I need business equipment or inventory picked up in Ohio, packed securely, and stored safely. The i
+
+## F6000 Beginner Content Writing Support
+- found: 2026-12-16 01:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writing-Support
+- I need help with beginner-level content writing. Please create clear, well-structured, engaging cont
+
+## F5999 Long-Term Structural Design Engineer Needed
+- found: 2026-12-16 01:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Autodesk Revit, Building Design
+- url: https://www.freelancer.com/projects/autodesk-revit/Long-Term-Structural-Design-Engineer
+- I am looking for a competent, affordable and reliable individual structural engineer for a long-term
+
+## F5998 Forex Gold Trading Signals
+- found: 2026-12-16 01:31 | USD 2.0-8.0 hourly | bids: 4
+- skills: Financial Markets, Market Research, Risk Management, Financial Analysis, Investment Research, Market Analysis
+- url: https://www.freelancer.com/projects/forex-trading/Forex-Gold-Trading-Signals
+- I need forex market updates focused on trading signals and entry ideas for Gold and US dollar pairs.
+
+## F5997 STAR Shopify Integrated Print-On-Demand App Development -- 2
+- found: 2026-12-16 01:31 | INR 12500.0-37500.0 fixed | bids: 44
+- skills: Website Design, HTML, Shopify Templates, Shopify, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Integrated-Print-Demand-App
+- I need a print-on-demand website that integrates seamlessly with other Shopify store and can also be
+
+## F5996 Validate AI Data Analysis Responses
+- found: 2026-12-16 01:31 | USD 6.0-10.0 hourly | bids: 33
+- skills: Data Science, Data Visualization, Data Analysis, Data Management, AI Research, AI Auditing
+- url: https://www.freelancer.com/projects/ai-auditing/Validate-Data-Analysis-Responses
+- I need AI-generated responses reviewed and assessed using a rubric I will provide. The work will cov
+
+## F5995 AI Health and Wellbeing Business Plan
+- found: 2026-12-16 01:31 | GBP 10.0-20.0 fixed | bids: 33
+- skills: Report Writing, Business Plans, Business Analysis, Market Research, Business Writing, Business Plan Writing
+- url: https://www.freelancer.com/projects/business-plan-writing/Health-Wellbeing-Business-Plan
+- I have a vision to build an AI company with the potential to create meaningful positive impact. I wa
+
+## F5994 Adapt existing book cover art into KDP paperback wraps + ebook covers
+- found: 2026-12-16 01:31 | NZD 30.0-250.0 fixed | bids: 123
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, eBook Design
+- url: https://www.freelancer.com/projects/book-cover-design/Adapt-existing-book-cover-art
+- I have existing front cover art for my mystery novel "Cracked: Found Family" (pen name: Wolftotem). 
+
+## F5993 Saudi Private School Education Experts
+- found: 2026-12-16 01:31 | USD 5.0-10.0 hourly | bids: 4
+- skills: Training, Branding, Education & Tutoring, Risk Management, Learning Management Systems (LMS), Educational Research
+- url: https://www.freelancer.com/projects/education-tutoring/Saudi-Private-School-Education-Experts
+- We are looking for qualified professionals to collaborate with private schools in Saudi Arabia in th
+
+## F5992 Epic Fanfiction Concepts and Manuscripts
+- found: 2026-12-16 01:31 | USD 30.0-250.0 fixed | bids: 25
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Screenwriting
+- url: https://www.freelancer.com/projects/worldbuilding/Epic-Fanfiction-Concepts-Manuscripts
+- # Creative Fanfiction Writer Wanted – Story Ideas, Outlines & Unpublished Manuscripts I am looking 
+
+## F5991 Review Children’s Coloring Storybook Unicorn and Friends Visiting Great Wall During Lunar New Year
+- found: 2026-12-16 01:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Proofreading, Editing, Creative Writing, Content Writing, Book Review, Language Tutoring
+- url: https://www.freelancer.com/projects/ai-content-creation/Review-Children-Coloring-Storybook
+- I need a culturally knowledgeable review of 49 lines from a children’s coloring storybook about visi
 
 ## F5990 Typeform Survey Design for Audience Research
 - found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 58
@@ -5532,51 +5628,3 @@ updated: 2026-12-16 00:31 Istanbul
 - skills: CRM, Google Analytics, Analytics, Website Analytics, Data Integration, Data Architecture
 - url: https://www.freelancer.com/projects/google-analytics/Digital-Analytics-Strategy-Presentation
 - I need a technically validated, editable presentation that defines a complete digital measurement st
-
-## F5068 Shopify Sales Growth Marketing Expert
-- found: 2026-12-13 00:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Sales-Growth-Marketing-Expert
-- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
-
-## F5067 Grow Organic Instagram Brand Awareness
-- found: 2026-12-13 00:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Content Marketing, Brand Management
-- url: https://www.freelancer.com/projects/content-marketing/Grow-Organic-Instagram-Brand-Awareness
-- I need to grow my Instagram following organically to build stronger brand awareness with a broad gen
-
-## F5066 Mental Health Article Writing
-- found: 2026-12-13 00:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Research, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/research/Mental-Health-Article-Writing
-- I need an informative, well-written article focused on mental health and stress management. The arti
-
-## F5065 STAR Typist Needed for Document Entry
-- found: 2026-12-13 00:31 | SGD 20.0-30.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Typist-Needed-for-Document-Entry
-- I need a reliable typist to complete typing work accurately. Please ensure the text is entered caref
-
-## F5064 College Course Prospectus Design
-- found: 2026-12-13 00:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Visual Design
-- url: https://www.freelancer.com/projects/coreldraw/College-Course-Prospectus-Design
-- I need a polished college course prospectus designed as a professional booklet layout using CorelDRA
-
-## F5063 STAR Virtual Assistant for Email Management
-- found: 2026-12-13 00:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/time-management/Virtual-Assistant-for-Email-Management-40863537
-- I need ongoing virtual assistance with managing emails, scheduling appointments, data entry, and org
-
-## F5062 Photo Enhancement: Add People
-- found: 2026-12-13 00:31 | USD 30.0-250.0 fixed | bids: 100
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-Add-People-40863546
-- I need a skilled photo editor to add 4 or more specific real people into a photo. Requirements: - 
-
-## F5061 LLM Data Annotation Specialist Needed
-- found: 2026-12-13 00:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Python, Statistics, Statistical Analysis, SPSS Statistics, Data Management, Large Language Model
-- url: https://www.freelancer.com/projects/data-annotation/LLM-Data-Annotation-Specialist-Needed
-- I’m ready to expand our large-language-model program and need a subject-matter expert who can take o
