@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 02:31 Istanbul
+updated: 2026-12-15 03:31 Istanbul
+
+## F5670 Engaging Social Media Content
+- found: 2026-12-15 03:31 | USD 15.0-25.0 hourly | bids: 53
+- skills: Graphic Design, Copywriting, Social Networking, Twitter, Facebook Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Engaging-Social-Media-Content-40866837
+- I need social media posts and captions designed to increase followers and engagement. The content sh
+
+## F5669 General Writing Support Needed
+- found: 2026-12-15 03:31 | USD 30.0-250.0 fixed | bids: 45
+- skills: Copywriting, Technical Writing, Editing, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/General-Writing-Support-Needed
+- I need assistance with a writing project. The scope and requirements will be shared once the project
+
+## F5668 STAR Construction Website With Local SEO
+- found: 2026-12-15 03:31 | USD 250.0-750.0 fixed | bids: 238
+- skills: Website Design, Graphic Design, SEO, CSS, HTML, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/web-design/Construction-Website-With-Local-SEO
+- I need a professional, conversion-focused website for my construction, landscaping, and grading comp
+
+## F5667 Vocaloid Song
+- found: 2026-12-15 03:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Music, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Upbeat-Vocaloid-Pop-Song
+- I need help writing lyrics for a vocaloid song. Requirements: Can write lyrics. Ideal Skills: Can 
+
+## F5666 Canadian Flooring SEO Research & Content
+- found: 2026-12-15 03:31 | CAD 250.0-750.0 fixed | bids: 81
+- skills: SEO, Market Research, Content Writing, Content Marketing, Content Strategy, Blog Writing
+- url: https://www.freelancer.com/projects/seo/Canadian-Flooring-SEO-Research-Content
+- Freelancer.com Project Brief: SEO Research and Content This document lists the agreed deliverables, 
+
+## F5665 STAR Hotel Onboarding & Content Specialist
+- found: 2026-12-15 03:31 | AUD 8.0-15.0 hourly | bids: 32
+- skills: Data Entry, Research, Editing, Website Management, Content Writing, Writing
+- url: https://www.freelancer.com/projects/content-writing/Hotel-Onboarding-Content-Specialist
+- We are a growing international travel platform looking for a reliable, organised and detail-oriented
+
+## F5664 STAR Smart Education Automation System
+- found: 2026-12-15 03:31 | USD 10.0-30.0 fixed | bids: 28
+- skills: Data Processing, Project Management, Data Entry, Excel, Web Search, Database Management
+- url: https://www.freelancer.com/projects/app-development/Sistem-Automasi-Pendidikan-Pintar
+- I want to build a Smart Education Automation System for schools. Key features I need: 1. Automatic 
 
 ## F5663 Amazon KDP EPUB Formatting
 - found: 2026-12-15 02:31 | USD 250.0-750.0 fixed | bids: 77
@@ -4824,39 +4866,3 @@ updated: 2026-12-15 02:31 Istanbul
 - skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
 - url: https://www.freelancer.com/projects/packaging-design/FMCG-Sauce-Packaging-Design
 - I'm seeking a creative designer to develop an eye-catching and functional packaging design for my sa
-
-## F4859 Build Monthly Niche Backlinks
-- found: 2026-12-12 03:01 | USD 10.0-30.0 fixed | bids: 31
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Build-Monthly-Niche-Backlinks
-- I need a monthly backlink-building service focused on driving more website traffic. The backlinks sh
-
-## F4858 Home-Based Business Permit Acquisition
-- found: 2026-12-12 03:01 | CAD 250.0-750.0 fixed | bids: 11
-- skills: Legal, Project Management, Research, Legal Research, Compliance, Legal Writing
-- url: https://www.freelancer.com/projects/compliance/Home-Based-Business-Permit-Acquisition
-- I need assistance obtaining a permit for my ongoing home-based business operations. Key Requiremen
-
-## F4857 Natural Hair Care Product Copy
-- found: 2026-12-12 03:01 | USD 250.0-750.0 fixed | bids: 49
-- skills: Copywriting, Marketing, Branding, Ghostwriting, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/Natural-Hair-Care-Product-Copy
-- I need compelling, natural-sounding product descriptions for Indian hair care products, with a clear
-
-## F4856 Luxury Travel Client Acquisition Partner
-- found: 2026-12-12 03:01 | USD 10000.0-20000.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, Sales, Market Research, Entrepreneurship, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Luxury-Travel-Client-Acquisition-Partner
-- Luxury Client Acquisition & Business Development Partner – 50% Profit Share | Unlimited Earning Pote
-
-## F4855 KDP Memoir Formatting
-- found: 2026-12-12 03:01 | USD 250.0-750.0 fixed | bids: 62
-- skills: Proofreading, Editing, Publishing, Adobe InDesign, Amazon Kindle, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/print-design/KDP-Memoir-Formatting
-- I need two memoirs formatted for Amazon KDP. The texts are in Word documents, and I have complete co
-
-## F4854 STAR Connect AI for Internal Operations
-- found: 2026-12-12 03:01 | CAD 250.0-750.0 fixed | bids: 103
-- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Integration, AI Automation, AI App Development
-- url: https://www.freelancer.com/projects/ai-automation/Connect-for-Internal-Operations
-- I need AI tools connected to our internal operations to streamline customer support and email replie
