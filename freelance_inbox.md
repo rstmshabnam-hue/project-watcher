@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 20:31 Istanbul
+updated: 2026-12-15 21:31 Istanbul
+
+## F5957 Formal Dress Tech Pack Creation
+- found: 2026-12-15 21:31 | USD 30.0-250.0 fixed | bids: 26
+- skills: Fashion Design, Illustration, Pattern Making, Fashion Consulting, Fashion Writing, Garment Construction
+- url: https://www.freelancer.com/projects/garment-construction/Formal-Dress-Tech-Pack-Creation
+- I'm seeking an experienced fashion tech pack specialist to create a comprehensive tech pack for a fo
+
+## F5956 Writing Needed
+- found: 2026-12-15 21:31 | USD 30.0-250.0 fixed | bids: 55
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/writing/Writing-Needed
+- I need help with a writing task. Please provide clear, polished, and well-structured content based o
+
+## F5955 STAR Investor Pitch for SafeGuard
+- found: 2026-12-15 21:31 | CAD 250.0-750.0 fixed | bids: 68
+- skills: Market Research, Proposal Writing, Email Marketing, Content Writing, Business Writing, Marketing Strategy
+- url: https://www.freelancer.com/projects/business-writing/Investor-Pitch-for-SafeGuard
+- I need a polished investor-facing licensing pitch email and one-page overview for SafeGuard, a plug-
+
+## F5954 Chimney Removal Drawings - 15/12/2026 13:27 EST
+- found: 2026-12-15 21:31 | USD 100.0-500.0 fixed | bids: 61
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Architectural Engineering
+- url: https://www.freelancer.com/projects/2d-drafting/Chimney-Removal-Drawings-EST
+- I need detailed construction drawings for a chimney removal project. The chimney will be removed dow
+
+## F5953 Short Film Stand-In Needed
+- found: 2026-12-15 21:31 | GBP 20.0-250.0 fixed | bids: 1
+- skills: Acting, Film Production
+- url: https://www.freelancer.com/projects/acting/Short-Film-Stand-Needed
+- I need a stand-in for a short film shoot on December 20th in Crystal Palace. The role involves appea
+
+## F5952 US-Based Operations & Administrative Assistant -- 2
+- found: 2026-12-15 21:31 | USD 5.0-40.0 hourly | bids: 5
+- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, Recruitment, Content Writing
+- url: https://www.freelancer.com/projects/project-management/Based-Operations-Administrative
+- I’m looking for a dependable U.S.-based virtual assistant to keep our hiring pipeline moving smoothl
+
+## F5951 Entry level blog writers and content writers needed
+- found: 2026-12-15 21:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40868407
+- I need entry-level content writers to create blog posts for a website focused on business and market
+
+## F5950 STAR Accurate Excel Data Entry - 15/12/2026 12:41 EST
+- found: 2026-12-15 21:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Excel, Data Management, Data Annotation
+- url: https://www.freelancer.com/projects/data-annotation/Accurate-Excel-Data-Entry-EST
+- I need accurate data entry from Images or handwritten notes into a clean, well-formatted Excel sprea
+
+## F5949 HOT STAR Experienced iGaming Risk Management Executive – Sportsbook, Betting Exchange & Casino | Long-Term
+- found: 2026-12-15 21:31 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Business Analysis, Risk Management, Google Sheets, Fraud Detection, Operations Management
+- url: https://www.freelancer.com/projects/risk-management/Experienced-iGaming-Risk-Management
+- We are looking to hire an experienced iGaming Risk Management Executive for a long-term engagement w
+
+## F5948 Collect Dermatology Photos for AI
+- found: 2026-12-15 21:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Photography, Medical Research, Data Collection, Data Management, Public Health, Data Annotation
+- url: https://www.freelancer.com/projects/medical-research/Collect-Dermatology-Photos-for
+- I need help collecting high-quality skin condition photo sets for an AI dataset. This project is sui
+
+## F5947 Custom Hand-Painted Realistic Oil Painting – Elegant Wine and Fruit Still Life
+- found: 2026-12-15 21:31 | USD 150.0-450.0 fixed | bids: 15
+- skills: Arts & Crafts, Visual Arts, Painting, Oil Painting
+- url: https://www.freelancer.com/projects/painting/Custom-Hand-Painted-Realistic-Oil
+- I am seeking a highly skilled fine artist to create an original, hand-painted oil painting based on 
 
 ## F5946 Secure Remote Technical PM Interviews
 - found: 2026-12-15 20:31 | INR 400.0-750.0 hourly | bids: 3
@@ -5508,87 +5574,3 @@ updated: 2026-12-15 20:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
 - url: https://www.freelancer.com/projects/content-writing/Local-SEO-GEO-Growth
 - I need to improve a local business website’s visibility in one city or town through both SEO and GEO
-
-## F5028 Lead Actress for Dramatic Role
-- found: 2026-12-12 20:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Acting, Film Production
-- url: https://www.freelancer.com/projects/acting/Lead-Actress-for-Dramatic-Role
-- $250 a day for seven days filming in SE Michigan. No nudity no physical contact.
-
-## F5027 **Business Development & Partnerships Manager** -- 2
-- found: 2026-12-12 20:31 | INR 75000.0-150000.0 fixed | bids: 1
-- skills: Research, Sales, Web Search, Market Research, Business Development, Strategic Planning
-- url: https://www.freelancer.com/projects/research/Business-Development-Partnerships
-- **WE’RE HIRING | BUSINESS DEVELOPMENT & PARTNERSHIPS** **Global CHD Alliance (GCHD)** is building a
-
-## F5026 **Business Development & Partnerships Manager** -- 3
-- found: 2026-12-12 20:31 | INR 75000.0-150000.0 fixed | bids: 2
-- skills: Research, Sales, Web Search, Market Research, Business Development, Strategic Planning
-- url: https://www.freelancer.com/projects/research/Business-Development-Partnerships-40863296
-- **WE’RE HIRING | BUSINESS DEVELOPMENT & PARTNERSHIPS** **Global CHD Alliance (GCHD)** is building a
-
-## F5025 Drive Donors to Our Spotfund Campaign
-- found: 2026-12-12 20:31 | USD 30.0-250.0 fixed | bids: 20
-- skills: Internet Marketing, SEO, Marketing, Fundraising, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Drive-Donors-Our-Spotfund-Campaign
-- I am raising funds for a children’s haven to support kids who need it most. We already have a well-e
-
-## F5024 Urgent Crowdfunding Outreach Campaign
-- found: 2026-12-12 20:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Fundraising, Email Marketing
-- url: https://www.freelancer.com/projects/crowdfunding/Urgent-Crowdfunding-Outreach-Campaign
-- I have an active Spotfund campaign raising support for a children's haven, with a goal of USD 100k t
-
-## F5023 Clear App Product Descriptions -- 2
-- found: 2026-12-12 20:31 | INR 750.0-1250.0 hourly | bids: 25
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Clear-App-Product-Descriptions
-- I need clear, engaging product descriptions for an online product or app. The copy should explain it
-
-## F5022 Shopify Ad Campaigns for Spring and Summer Launch
-- found: 2026-12-12 20:31 | USD 250.0-500.0 fixed | bids: 104
-- skills: Website Design, Internet Marketing, Google Adwords, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/google-adwords/Shopify-Campaigns-for-Spring-Summer
-- I am looking for a freelancer to run paid ad campaigns on Meta and Instagram to drive online sales f
-
-## F5021 Beginner Lecture Note Storywriting
-- found: 2026-12-12 20:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Copywriting, Proofreading, Editing, Transcription, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Lecture-Note-Storywriting
-- I need help creating clear, beginner-friendly storywriting material based on lecture notes. The fina
-
-## F5020 B2B Business Development Specialist Needed to Acquire First Clients for a Cloud & DevOps Services Business
-- found: 2026-12-12 20:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Sales, Cloud Computing, Market Research, Sales Promotion, Sales Management, DevOps
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Specialist-Needed-40863339
-- I'm looking for an experienced business development professional who can help us acquire our first p
-
-## F5019 Find Buyers for My Web App
-- found: 2026-12-12 20:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, Research, Sales, Marketing, Web Search, Market Research
-- url: https://www.freelancer.com/projects/sales/Find-Buyers-for-Web-App
-- I want to sell my recently created web app and need help identifying and approaching potential buyer
-
-## F5018 Trusted Hurghada Local Business Assistant
-- found: 2026-12-12 20:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Project Management, Event Planning, Public Relations, Market Research, Customer Service, Business Strategy
-- url: https://www.freelancer.com/projects/business-consultant/Trusted-Hurghada-Local-Business
-- Looking for a Trustworthy Local Guide and Assistant in Hurghada, Egypt I'm looking for a trustworthy
-
-## F5017 Humorous Face Swap Photo Edit - 12/12/2026 12:21 EST
-- found: 2026-12-12 20:31 | CAD 30.0-250.0 fixed | bids: 111
-- skills: Graphic Design, Photoshop, Photoshop Coding, Photo Editing, Photoshop Design, Creative Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Humorous-Face-Swap-Photo-Edit
-- I'm looking for a creative and skilled Photoshop editor to superimpose faces onto a photo for a fun,
-
-## F5016 Downtown Café Marketing Proposal
-- found: 2026-12-12 20:31 | USD 8.0-15.0 hourly | bids: 41
-- skills: Internet Marketing, Marketing, Advertising, Business Plans, Market Research, Proposal Writing
-- url: https://www.freelancer.com/projects/digital-marketing/Downtown-Caf-Marketing-Proposal
-- Create a Marketing Proposal SCENARIO: Somethin’s Brewin’ Cafe has made it through its first year… an
-
-## F5015 STAR Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software
-- found: 2026-12-12 20:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Python, Database Management, API Development, Streamlit, AI Chatbot Development, AI Model Development
-- url: https://www.freelancer.com/projects/python/Development-ORTHO-DECISION-Powered
-- # Project Title: Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software 
