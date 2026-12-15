@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 10:31 Istanbul
+updated: 2026-12-15 11:31 Istanbul
+
+## F5786 Website Content Writing or Editing
+- found: 2026-12-15 11:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/website-design/Website-Content-Writing-Editing
+- I need writing or editing support for Website pages or blog posts. The content should be clear, poli
+
+## F5785 SEO Website and Blog Content
+- found: 2026-12-15 11:31 | INR 750.0-1250.0 hourly | bids: 46
+- skills: Copywriting, SEO, Article Writing, Content Writing, Content Strategy, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Website-Blog-Content
+- I need well-written, SEO-focused content for my website and blog. The content should be clear, engag
+
+## F5784 Learn Freelancer Bidding for Social Media
+- found: 2026-12-15 11:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Twitter, Facebook Marketing, Research Writing, Proposal Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Learn-Freelancer-Bidding-for-Social
+- I want guidance on using the Freelancer app to find work and submit bids, with a focus on social med
+
+## F5783 Chess Membership Social Media Ads
+- found: 2026-12-15 11:31 | USD 10.0-30.0 fixed | bids: 40
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/facebook-ads/Chess-Membership-Social-Media-Ads
+- I need a social media advertising campaign focused on generating more sales or enquiries for my ches
+
+## F5782 High-Protein Snack Development
+- found: 2026-12-15 11:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Nutrition, Market Research, Product Development, Food Safety
+- url: https://www.freelancer.com/projects/nutrition/High-Protein-Snack-Development
+- I'm looking for an experienced food scientist to help develop a high-protein snack or bar. The prima
+
+## F5781 Kenya & Nigeria Influencers needed to promote a website traffic
+- found: 2026-12-15 11:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/influencer-marketing/Kenya-Nigeria-Influencers-needed-promote
+- I need influencers based in Kenya and Nigeria to promote my website platform and help drive genuine 
+
+## F5780 SEO Business Content Writing
+- found: 2026-12-15 11:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: SEO, Research, Article Writing, Article Rewriting, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/seo-writing/SEO-Business-Content-Writing-40867497
+- I need original, high-quality, SEO-friendly articles for my business and finance website and blog. T
+
+## F5779 New Freelancers Welcome – Professional Writing Project Available".
+- found: 2026-12-15 11:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Business Writing, SEO Writing
+- url: https://www.freelancer.com/projects/business-writing/New-Freelancers-Welcome-Professional-40867499
+- I need professional website or business content focused on generating more customer enquiries. The w
+
+## F5778 Natural Fibre Activewear Design Partner -- 2
+- found: 2026-12-15 11:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: CAD/CAM, Fashion Design, Product Design, Pattern Making, Textile Engineering, Fashion Consulting
+- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Natural-Fibre-Activewear-Design-Partner
+- I am building a natural fibre activewear brand and looking for an experienced fashion designer to he
+
+## F5777 Realistic Fiction Book Cover Art
+- found: 2026-12-15 11:31 | AUD 30.0-250.0 fixed | bids: 84
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Book Cover Design, 2D Drawing
+- url: https://www.freelancer.com/projects/book-cover-design/Realistic-Fiction-Book-Cover-Art
+- I need a talented artist to create a realistic book cover, including the back cover, for my fiction 
+
+## F5776 Business or Investment Valuation Model
+- found: 2026-12-15 11:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Accounting, Finance, Business Analysis, Financial Analysis, Financial Planning, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-modeling/Business-Investment-Valuation-Model
+- I need a business or financial model built to value a business or investment. The model should be cl
+
+## F5775 LinkedIn Employer Brand Content Strategist
+- found: 2026-12-15 11:31 | INR 37500.0-75000.0 fixed | bids: 10
+- skills: Copywriting, SEO, Linkedin, Digital Marketing, Social Media Management, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/LinkedIn-Employer-Brand-Content
+- Title: Employer Brand & Content Strategist (LinkedIn) – Full-time Freelance, Long-term About us iTS
+
+## F5774 STAR Build a Data Dashboard
+- found: 2026-12-15 11:31 | USD 8.0-10.0 hourly | bids: 23
+- skills: Data Processing, Report Writing, Business Intelligence, Data Analytics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-visualization/Build-Data-Dashboard-40867506
+- I need a report or dashboard built from my data to present information clearly and make it easier to
+
+## F5773 Test South African Website Payments
+- found: 2026-12-15 11:31 | USD 10.0-15.0 fixed | bids: 7
+- skills: Website Testing, User Experience Research, Payment Processing
+- url: https://www.freelancer.com/projects/website-testing/Test-South-African-Website-Payments
+- I need the payment functionality of my e-commerce website tested by someone who is physically locate
+
+## F5772 4-Layer ESP32 Hardware Optimization & Thermal Simulation (Current: 95% Schematic)
+- found: 2026-12-15 11:31 | CAD 30.0-250.0 fixed | bids: 12
+- skills: Industrial Design, Electrical Engineering, Embedded Systems, Thermal Analysis
+- url: https://www.freelancer.com/projects/embedded-systems/Layer-ESP-Hardware-Optimization-Thermal-40867513
+- 4-Layer ESP32 Hardware Optimization & Thermal Simulation (Current: 95% Schematic) =================
+
+## F5771 System Integration Map & Build Cost Estimate — MK1 Food Synthesizer + Aquacore + PyroCore (+ Mk4)
+- found: 2026-12-15 11:31 | AUD 100.0-500.0 fixed | bids: 18
+- skills: Project Management, Mechanical Engineering, Electrical Engineering, Manufacturing Design, Systems Engineering, Bill of Materials (BOM) Analysis
+- url: https://www.freelancer.com/projects/mechanical-engineering/System-Integration-Map-Build-Cost
+- I have an open-source hardware ecosystem with four systems: 1. MK1 Food Synthesizer — mechanical de
+
+## F5770 STAR Ongoing Data Entry & Admin Support
+- found: 2026-12-15 11:31 | USD 10.0-30.0 fixed | bids: 40
+- skills: Data Processing, Data Entry, Excel, Web Search, Google Sheets, Lead Generation
+- url: https://www.freelancer.com/projects/google-sheets/Ongoing-Data-Entry-Admin-Support
+- Small recurring data and admin tasks for Lower Bills AI (home savings company, Phoenix AZ). Paid per
+
+## F5769 Bank Digitalization Index from 3,300 annual reports (text mining + PCA)
+- found: 2026-12-15 11:31 | USD 100.0-250.0 fixed | bids: 98
+- skills: Python, Statistics, Data Mining, Data Extraction, Data Analysis, Natural Language Processing
+- url: https://www.freelancer.com/projects/data-mining/Bank-Digitalization-Index-from-annual
+- I need a Bank Digitalization Index (BDI) built from about 3,300 bank annual reports (bank-year obser
+
+## F5768 Commission Sales Partner for EdTech Platform
+- found: 2026-12-15 11:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Sales, Digital Marketing, Sales Promotion, Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-EdTech
+- We're an EdTech company (Poorit Technologies) looking for a commission-only sales partner/agent in I
+
+## F5767 STAR Shopping Research Automation & Monthly Subscription service
+- found: 2026-12-15 11:31 | USD 30.0-250.0 fixed | bids: 80
+- skills: Python, Data Processing, Excel, Web Scraping, Keyword Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Shopping-Research-Automation-Monthly
+- Job Title: Product Research & Data Collection Automation Expert 1. Overview We are looking for a fre
 
 ## F5766 Sydney Business Decision-Maker Survey
 - found: 2026-12-15 10:31 | NZD 14.0-30.0 fixed | bids: 9
