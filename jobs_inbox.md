@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 12:01 Istanbul
+updated: 2026-12-15 14:01 Istanbul
+
+## J1081 Kurumsal Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4500395978
+
+## J1080 Kurumsal Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4500397229
+
+## J1079 Satış ve İş Geliştirme Uzmanı
+- Mars Logistics | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4489725478
+
+## J1078 Senior Client Partner
+- Aleph | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4494010780
+
+## J1077 Account Executive, Commercial Accounts
+- Veeam Software | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4469608240
+
+## J1076 Sr. Sales Manager
+- Supermicro | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/3518851424
+
+## J1075 Pazarlama Yöneticisi
+- Akyaşam Yönetim Hizmetleri A.Ş. | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4501226156
+
+## J1074 CRM Kampanyalar ve Segment Yönetimi Uzmanı
+- Setur | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4500397218
+
+## J1073 Satış Yöneticisi
+- iCredible Technologies, Inc. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4499568555
+
+## J1072 Sales Manager Personal & Home Care (Türkiye)
+- Barentz | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4502629976
+
+## J1071 National Key Account Manager - FMCG
+- Servet | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
+- url: https://www.linkedin.com/jobs/view/4502647244
 
 ## J1070 Kurumsal Satış Müdürü (Asian side)
 - Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 12:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-15 12:01 Istanbul
 ## J782 Kurumsal Satış Yöneticisi - İklimsa
 - Teknosa | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
 - url: https://www.linkedin.com/jobs/view/4487481646
-
-## J781 Bayi Geliştirme ve Kurumsal Satış Yöneticisi
-- Umran Oto Ekspertiz | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
-- url: https://www.linkedin.com/jobs/view/4498386942
-
-## J780 Strategic Partnerships & Growth Manager
-- Meal Box | Istanbul, Türkiye | LinkedIn | found 2026-12-10 12:01
-- url: https://www.linkedin.com/jobs/view/4498707055
-
-## J779 Export Sales Regional Executive
-- Assan Panel | Istanbul, Türkiye | LinkedIn | found 2026-12-10 10:01
-- url: https://www.linkedin.com/jobs/view/4500660496
-
-## J778 Müşteri ilişkileri Satış Sorumlusu
-- Neta Sertifikasyon | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-10 06:01
-- url: https://www.linkedin.com/jobs/view/4497966679
-
-## J777 TikTok Commerce- Account Manager
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-10 03:31
-- url: https://www.linkedin.com/jobs/view/4499388950
-
-## J776 Özel Bankacılık Müşteri İlişkileri Yöneticisi
-- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 03:31
-- url: https://www.linkedin.com/jobs/view/4491555985
-
-## J775 Strategic Account Manager
-- Check Point Software | Greater Istanbul | LinkedIn | found 2026-12-10 03:31
-- url: https://www.linkedin.com/jobs/view/4491824633
-
-## J774 Senior Patisserie Chef - Innovation Center
-- Puratos | Greater Istanbul | LinkedIn | found 2026-12-09 23:31
-- url: https://www.linkedin.com/jobs/view/4465550408
-
-## J773 Business Development & Marketing Specialist
-- Gini Talent | Istanbul, Türkiye | LinkedIn | found 2026-12-09 23:31
-- url: https://www.linkedin.com/jobs/view/4500451132
-
-## J772 Meta Ads Executive - Türkiye
-- Growth Agency | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4499372517
-
-## J771 Satış ve İş Geliştirme Destek Uzmanı
-- Mplus | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4500286656

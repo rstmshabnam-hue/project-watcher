@@ -1265,122 +1265,25 @@
 "li:4500384311": 1797318082,
 "li:4490802651": 1797318082,
 "li:4501442090": 1797325299,
-"li:4500389383": 1797325299
+"li:4500389383": 1797325299,
+"li:4502647244": 1797332466,
+"li:4502629976": 1797332466,
+"li:4499568555": 1797332466,
+"li:4502655129": 1797332466,
+"li:4502210612": 1797332466,
+"li:4500397218": 1797332466,
+"li:4501226156": 1797332466,
+"li:3518851424": 1797332466,
+"li:4469608240": 1797332466,
+"li:4494010780": 1797332466,
+"li:4489725478": 1797332466,
+"li:4500397229": 1797332466,
+"li:4500395978": 1797332466
 },
-"counter": 1070,
-"last_run": 1797325299.2845647,
+"counter": 1081,
+"last_run": 1797332466.4364314,
 "initialized": true,
 "sent": [
-{
-"num": "J771",
-"title": "Satış ve İş Geliştirme Destek Uzmanı",
-"company": "Mplus",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500286656",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
-{
-"num": "J772",
-"title": "Meta Ads Executive - Türkiye",
-"company": "Growth Agency",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499372517",
-"location": "Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
-{
-"num": "J773",
-"title": "Business Development & Marketing Specialist",
-"company": "Gini Talent",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500451132",
-"location": "Istanbul, Türkiye",
-"t": 1796848269,
-"asian": false
-},
-{
-"num": "J774",
-"title": "Senior Patisserie Chef - Innovation Center",
-"company": "Puratos",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4465550408",
-"location": "Greater Istanbul",
-"t": 1796848269,
-"asian": false
-},
-{
-"num": "J775",
-"title": "Strategic Account Manager",
-"company": "Check Point Software",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491824633",
-"location": "Greater Istanbul",
-"t": 1796862661,
-"asian": false
-},
-{
-"num": "J776",
-"title": "Özel Bankacılık Müşteri İlişkileri Yöneticisi",
-"company": "Akbank",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491555985",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796862661,
-"asian": false
-},
-{
-"num": "J777",
-"title": "TikTok Commerce- Account Manager",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499388950",
-"location": "Istanbul, Türkiye",
-"t": 1796862661,
-"asian": false
-},
-{
-"num": "J778",
-"title": "Müşteri ilişkileri Satış Sorumlusu",
-"company": "Neta Sertifikasyon",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497966679",
-"location": "İzmir, İzmir, Türkiye",
-"t": 1796871672,
-"asian": false
-},
-{
-"num": "J779",
-"title": "Export Sales Regional Executive",
-"company": "Assan Panel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500660496",
-"location": "Istanbul, Türkiye",
-"t": 1796886080,
-"asian": false
-},
-{
-"num": "J780",
-"title": "Strategic Partnerships & Growth Manager",
-"company": "Meal Box",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498707055",
-"location": "Istanbul, Türkiye",
-"t": 1796893274,
-"asian": false
-},
-{
-"num": "J781",
-"title": "Bayi Geliştirme ve Kurumsal Satış Yöneticisi",
-"company": "Umran Oto Ekspertiz",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498386942",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796893274,
-"asian": false
-},
 {
 "num": "J782",
 "title": "Kurumsal Satış Yöneticisi - İklimsa",
@@ -4270,6 +4173,116 @@
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1797325299,
 "asian": true
+},
+{
+"num": "J1071",
+"title": "National Key Account Manager - FMCG",
+"company": "Servet",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502647244",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1072",
+"title": "Sales Manager Personal & Home Care (Türkiye)",
+"company": "Barentz",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502629976",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1073",
+"title": "Satış Yöneticisi",
+"company": "iCredible Technologies, Inc.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499568555",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1074",
+"title": "CRM Kampanyalar ve Segment Yönetimi Uzmanı",
+"company": "Setur",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500397218",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1075",
+"title": "Pazarlama Yöneticisi",
+"company": "Akyaşam Yönetim Hizmetleri A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501226156",
+"location": "Esenyurt, Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1076",
+"title": "Sr. Sales Manager",
+"company": "Supermicro",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/3518851424",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1077",
+"title": "Account Executive, Commercial Accounts",
+"company": "Veeam Software",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4469608240",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1078",
+"title": "Senior Client Partner",
+"company": "Aleph",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494010780",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1079",
+"title": "Satış ve İş Geliştirme Uzmanı",
+"company": "Mars Logistics",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4489725478",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1080",
+"title": "Kurumsal Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500397229",
+"location": "Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
+},
+{
+"num": "J1081",
+"title": "Kurumsal Satış Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500395978",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797332466,
+"asian": false
 }
 ]
 }
