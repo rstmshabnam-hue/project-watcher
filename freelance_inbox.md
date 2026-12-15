@@ -1,5 +1,179 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 14:31 Istanbul
+updated: 2026-12-15 15:31 Istanbul
+
+## F5872 Florida Stamp for Home Drawings
+- found: 2026-12-15 15:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Graphic Design, CAD/CAM, Building Architecture, AutoCAD, Building Design, Building Regulations
+- url: https://www.freelancer.com/projects/architectural-engineering/Florida-Stamp-for-Home-Drawings
+- I need my architectural drawings for a single-family home or addition reviewed and stamped by a Flor
+
+## F5871 Set Up SAP FICO Configuration -- 2
+- found: 2026-12-15 15:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Accounting, Finance, Intuit QuickBooks, Payroll, Financial Accounting
+- url: https://www.freelancer.com/projects/financial-accounting/Set-SAP-FICO-Configuration
+- I need SAP FICO configured for a new service or consulting business. The setup should cover Financia
+
+## F5870 Pre-Employment Vetting in Sanary-sur-Mer
+- found: 2026-12-15 15:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Photography, Report Writing, Geolocation, Compliance, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/documentation/Pre-Employment-Vetting-Sanary-sur
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F5869 Drive Clothing Sales With Instagram Ads
+- found: 2026-12-15 15:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Creative Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/instagram-ads/Drive-Clothing-Sales-With-Instagram
+- I need help generating sales for my new clothing brand, with the main focus on driving customers to 
+
+## F5868 Digital Marketing Campaign Support
+- found: 2026-12-15 15:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: SEO, Analytics, Email Marketing, Social Media Marketing, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Campaign-Support
+- I need support with digital marketing to strengthen my online presence and help grow my business. Pl
+
+## F5867 Shopify Growth Marketing Expert Needed -- 2
+- found: 2026-12-15 15:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Market Research
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Growth-Marketing-Expert-Needed-40867894
+- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
+
+## F5866 Legal Agreement Drafting
+- found: 2026-12-15 15:31 | EUR 30.0-250.0 fixed | bids: 27
+- skills: Legal, Contracts, Legal Research, Property Law, Legal Writing, Legal Assistance
+- url: https://www.freelancer.com/projects/contract-management/Legal-Agreement-Drafting
+- I need a legal professional to prepare a Move-Out, Deposit Retention, and Indemnity Agreement. This 
+
+## F5865 InDesign Photo Book Layout
+- found: 2026-12-15 15:31 | EUR 750.0-1500.0 fixed | bids: 104
+- skills: Graphic Design, Photoshop, Adobe InDesign
+- url: https://www.freelancer.com/projects/indesign/InDesign-Photo-Book-Layout
+- I need a clean and modern page layout for an illustrated book. I have already put the illustrations 
+
+## F5864 Corporate Catering Sales in Bangalore
+- found: 2026-12-15 15:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Internet Marketing, Sales, Marketing, Leads, Account Management, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Corporate-Catering-Sales-Bangalore
+- I need a proactive salesperson to grow my corporate catering business in Bangalore, with a clear foc
+
+## F5863 Grow Shopify Sales and Traffic
+- found: 2026-12-15 15:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Facebook Marketing, eCommerce, Market Research, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Grow-Shopify-Sales-Traffic
+- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
+
+## F5862 HOT STAR Kopaonik Institution Visit Verification
+- found: 2026-12-15 15:31 | USD 40.0-45.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Excel, Building Architecture, Web Search
+- url: https://www.freelancer.com/projects/photography/Kopaonik-Institution-Visit-Verification
+- I need an in-person to visit the assigned institution in Kopaonik, Serbia,. During the visit, take a
+
+## F5861 Build 10,000 Aliyun Supplier Emails
+- found: 2026-12-15 15:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Data Entry, Leads, Web Search, Email Marketing, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Build-Aliyun-Supplier-Emails
+- I need a verified list of 10,000 business email contacts powered by Aliyun for China-based suppliers
+
+## F5860 STAR Build Physical Products Online Store
+- found: 2026-12-15 15:31 | INR 1500.0-12500.0 fixed | bids: 83
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Shopify, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/website-development/Build-Physical-Products-Online-Store
+- I need a complete e-commerce website for selling physical products. The store should provide a smoot
+
+## F5859 STAR Design Travel CRM Sales Dashboard
+- found: 2026-12-15 15:31 | INR 1500.0-12500.0 fixed | bids: 49
+- skills: Graphic Design, HTML, UX / User Experience, UI / User Interface, Figma, Web Design
+- url: https://www.freelancer.com/projects/figma/Design-Travel-CRM-Sales-Dashboard
+- I need a Figma designer to shape the CRM and sales dashboard for a B2B travel platform, with travel 
+
+## F5858 SEO Tutoring for Website Growth
+- found: 2026-12-15 15:31 | INR 400.0-750.0 hourly | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/google-analytics/SEO-Tutoring-for-Website-Growth
+- I need practical SEO tutoring from someone with proven blogging experience. I have an intermediate l
+
+## F5857 Santiago: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 2
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Santiago-McDonald-Price-Wage-Field
+- Live in Santiago, Chile? We’re looking for one local person to visit a McDonald’s in Santiago for th
+
+## F5856 Medellín: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Medell-McDonald-Price-Wage-Field
+- Live in Medellín, Colombia? We’re looking for one local person to visit a McDonald’s in Medellín for
+
+## F5855 Bogotá: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Bogot-McDonald-Price-Wage-Field
+- Live in Bogotá, Colombia? We’re looking for one local person to visit a McDonald’s in Bogotá for the
+
+## F5854 Puerto Montt: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Puerto-Montt-McDonald-Price-Wage
+- Live in Puerto Montt, Chile? We’re looking for one local person to visit a McDonald’s in Puerto Mont
+
+## F5853 Guayaquil: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Guayaquil-McDonald-Price-Wage-Field
+- Live in Guayaquil, Ecuador? We’re looking for one local person to visit a McDonald’s in Guayaquil fo
+
+## F5852 San José: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/San-Jos-McDonald-Price-Wage
+- Live in San José, Costa Rica? We’re looking for one local person to visit a McDonald’s in San José f
+
+## F5851 Alajuela: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/photography/Alajuela-McDonald-Price-Wage-Field
+- Live in Alajuela, Costa Rica? We’re looking for one local person to visit a McDonald’s in Alajuela f
+
+## F5850 Lima: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Lima-McDonald-Price-Wage-Field
+- Live in Lima, Peru? We’re looking for one local person to visit a McDonald’s in Lima for the McWages
+
+## F5849 Quito: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Quito-McDonald-Price-Wage-Field
+- Live in Quito, Ecuador? We’re looking for one local person to visit a McDonald’s in Quito for the Mc
+
+## F5848 Caracas: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Caracas-McDonald-Price-Wage-Field
+- Live in Caracas, Venezuela? We’re looking for one local person to visit a McDonald’s in Caracas for 
+
+## F5847 Maracaibo: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 1
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/field-research/Maracaibo-McDonald-Price-Wage-Field
+- Live in Maracaibo, Venezuela? We’re looking for one local person to visit a McDonald’s in Maracaibo 
+
+## F5846 Maldonado: McDonald’s Price and Wage Field Visit
+- found: 2026-12-15 15:31 | USD 14.0-15.0 fixed | bids: 0
+- skills: Photography, Data Collection, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/photography/Maldonado-McDonald-Price-Wage-Field
+- Live in Maldonado, Uruguay? We’re looking for one local person to visit a McDonald’s in Maldonado fo
+
+## F5845 Hindi Content Writing – ₹0.30 Per Word | 100% Original Content
+- found: 2026-12-15 15:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Copywriting, SEO, Technical Writing, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Hindi-Content-Writing-Per-Word
+- मुझे तकनीक, मोबाइल और गैजेट्स विषयों पर 100% मौलिक हिंदी ब्लॉग या आर्टिकल चाहिए, जिनका मुख्य उद्देश्
+
+## F5844 Flat Vector Portrait Illustration Series
+- found: 2026-12-15 15:31 | EUR 30.0-250.0 fixed | bids: 106
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/vector-design/Flat-Vector-Portrait-Illustration-Series
+- m looking for an illustrator for a small series of portrait illustrations in one consistent style. 
 
 ## F5843 Mississauga Medical Centre Verification
 - found: 2026-12-15 14:31 | USD 40.0-55.0 fixed | bids: 0
@@ -5298,75 +5472,3 @@ updated: 2026-12-15 14:31 Istanbul
 - skills: Illustrator, Ghostwriting, Article Writing, Fiction, Caricature & Cartoons, Creative Writing
 - url: https://www.freelancer.com/projects/illustrator/Female-Storytellers-for-Roleplay-Chats-40863033
 - Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
-
-## F4960 Channel Partner Real Estate Presentation
-- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Copywriting, Sales, Marketing, Ghostwriting, Article Writing, Real Estate
-- url: https://www.freelancer.com/projects/real-estate/Channel-Partner-Real-Estate-Presentation
-- Project Details ₹12,500.00 – 37,500.00 INR I need a comprehensive presentation for an upcoming chan
-
-## F4959 Convert Illustrator Design to CorelDRAW
-- found: 2026-12-12 14:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Packaging Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Convert-Illustrator-Design-CorelDRAW
-- I need my complete Adobe Illustrator design converted into a fully editable CorelDRAW file compatibl
-
-## F4958 SHL Number Pattern Practice Help
-- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Education & Tutoring, Statistics, Chemical Engineering, Mathematics, Learning Management Systems (LMS), Academic Achievement
-- url: https://www.freelancer.com/projects/academic-achievement/SHL-Number-Pattern-Practice-Help
-- I need step-by-step explanations for SHL logical pattern practice questions, with a focus on number 
-
-## F4957 School Permission Form Creation
-- found: 2026-12-12 14:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Graphic Design, Photoshop, Illustrator, PDF, Content Writing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/School-Permission-Form-Creation
-- I need a clear, professional form for Aashika Shing Solanki in Itarsi Junction, MP, to request schoo
-
-## F4956 Convert Document to Persuasive Format
-- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Proofreading, Powerpoint, Technical Writing, Editing, Word, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Convert-Document-Persuasive-Format
-- I need an existing document converted into a format or style that communicates clearly and persuades
-
-## F4955 Affordable Shampoo and Shower Gel Formula
-- found: 2026-12-12 14:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Engineering, Manufacturing, Mechanical Engineering, Chemical Engineering, Product Design, Mathematics
-- url: https://www.freelancer.com/projects/product-development/Affordable-Shampoo-Shower-Gel-Formula
-- I need product formula development for a matching shampoo and shower gel set with a low-cost approac
-
-## F4954 Engaging Blog Content Writer Needed
-- found: 2026-12-12 14:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Content-Writer-Needed-40862953
-- I'm seeking a skilled content writer to create engaging blog articles. The topics will primarily rev
-
-## F4953 Content Specialist for Blog Articles
-- found: 2026-12-12 14:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Blog, Article Writing, Blog Writing, Content Creation
-- url: https://www.freelancer.com/projects/blog-writing/Content-Specialist-for-Blog-Articles
-- I need a content specialist to write well-researched blog articles for my website. I will initially 
-
-## F4952 Clear Product Description Writer Needed
-- found: 2026-12-12 14:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Copywriting, Technical Writing, Article Writing, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/technical-writing/Clear-Product-Description-Writer-Needed
-- I need well-written product or service descriptions that help customers clearly understand what I of
-
-## F4951 STAR Data Entry and Virtual Assistant
-- found: 2026-12-12 14:31 | USD 15.0-25.0 hourly | bids: 27
-- skills: Data Entry, Excel, Virtual Assistant, Web Search, Internet Research, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Data-Entry-Virtual-Assistant-40862942
-- I am looking for a reliable and detail-oriented freelancer to provide professional data entry and vi
-
-## F4950 Johannesburg Parcel Delivery Site Visit
-- found: 2026-12-12 14:31 | USD 40.0-45.0 fixed | bids: 0
-- skills: Photography, Photo Editing, Logistics, Geolocation, Delivery, Customer Service
-- url: https://www.freelancer.com/projects/photography/Johannesburg-Parcel-Delivery-Site-Visit
-- I need an on-site visit in Johannesburg, South Africa to meet someone and deliver a parcel. During 
-
-## F4949 Dubai Endocrinology Digital Growth Strategy
-- found: 2026-12-12 14:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: Internet Marketing, SEO, Facebook Marketing, Google Analytics, Social Media Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Dubai-Endocrinology-Digital-Growth
-- ​Hi! I would be glad to help build a strong, trustworthy online presence for the endocrinology pract
