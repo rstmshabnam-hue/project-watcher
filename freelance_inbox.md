@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 12:31 Istanbul
+updated: 2026-12-15 13:31 Istanbul
+
+## F5818 Ethical Social Media Page Removal
+- found: 2026-12-15 13:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Internet Marketing, Customer Support, Compliance, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Ethical-Social-Media-Page-Removal
+- Social Media Page Removal Specialist Needed Project Description I am looking for an experienced so
+
+## F5817 STAR Build Physical Products E-Commerce Website
+- found: 2026-12-15 13:31 | INR 12500.0-37500.0 fixed | bids: 143
+- skills: Website Design, Web Security, Shopping Cart Integration, eCommerce, HTML, Product Management
+- url: https://www.freelancer.com/projects/web-development/Build-Physical-Products-Commerce-Website
+- I need an e-commerce website for selling physical products that require shipping. The site should pr
+
+## F5816 PDF Text Document Re-Typing
+- found: 2026-12-15 13:31 | AUD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Article Writing
+- url: https://www.freelancer.com/projects/data-entry/PDF-Text-Document-Typing-40867653
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need a
+
+## F5815 Mystery Guest Hotel Audit Evaluators
+- found: 2026-12-15 13:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Photography, Data Entry, Research, Customer Support, Report Writing, Virtual Assistant
+- url: https://www.freelancer.com/projects/field-research/Mystery-Guest-Hotel-Audit-Evaluators
+- Mystery Guest Hotel Audit – Local Field Evaluators Needed (3-Star & 4-Star Hotels) ​Project Descript
+
+## F5814 Paraphrase PLC Ladder Report
+- found: 2026-12-15 13:31 | USD 10.0-15.0 fixed | bids: 20
+- skills: Engineering, Electronics, Technical Writing, Electrical Engineering, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/engineering/Paraphrase-PLC-Ladder-Report
+- I need my 13-15 page Electrical Engineering report on PLC Ladder fully paraphrased by 17-12-2026. Th
+
+## F5813 Headhunt UK Face-to-Face Fundraisers
+- found: 2026-12-15 13:31 | GBP 2.0-5.0 hourly | bids: 5
+- skills: Sales, Human Resources, Market Research, Fundraising, Sales Promotion, Account Management
+- url: https://www.freelancer.com/projects/fundraising/Headhunt-Face-Face-Fundraisers
+- I need support sourcing and headhunting experienced UK-based charity and non-profit fundraisers for 
+
+## F5812 Sales-Focused Product Description Writer
+- found: 2026-12-15 13:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Copywriting, Sales, Marketing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/sales/Sales-Focused-Product-Description-Writer
+- I need engaging product or service descriptions designed to increase sales. I will provide key featu
+
+## F5811 Administrative and Digital Marketing Support
+- found: 2026-12-15 13:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Data Entry, Email Marketing, Customer Service, Email Handling, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/administrative-support/Administrative-Digital-Marketing-Support
+- I need dependable, organized support with day-to-day administrative work and general business operat
+
+## F5810 STAR Jio Mart - Copy Typing Data Entry
+- found: 2026-12-15 13:31 | AUD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Data Entry, Excel, Blog, PDF, Article Writing
+- url: https://www.freelancer.com/projects/transcription/Jio-Mart-Copy-Typing-Data
+- I need product names and details from images or scanned pages accurately typed into a digital file f
+
+## F5809 Launch B2B Google Search Campaign
+- found: 2026-12-15 13:31 | INR 12500.0-37500.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Launch-Google-Search-Campaign-40867633
+- I need my first Google Search Ads campaign set up and managed with direct conversions as the primary
+
+## F5808 India-Based Google Workspace Billing & UPI Support – Small Recurring Task
+- found: 2026-12-15 13:31 | EUR 6.0-12.0 hourly | bids: 6
+- skills: Data Entry, Accounting, Finance, Payroll, Payment Gateway Integration, Financial Services Tax
+- url: https://www.freelancer.com/projects/payment-processing/Monthly-Google-Workspace-Payment-Help
+- We are looking for a reliable individual based in India to assist with a simple Google Workspace bil
+
+## F5807 Boost UAE AML Search Rankings
+- found: 2026-12-15 13:31 | INR 600.0-1500.0 fixed | bids: 25
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Content Writing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/content-writing/Boost-UAE-AML-Search-Rankings
+- I need measurable SEO, AEO, and GEO improvements for my AML firm within the first month, with the ma
+
+## F5806 STAR AI Automation Strategy architect
+- found: 2026-12-15 13:31 | USD 250.0-750.0 fixed | bids: 99
+- skills: Business Analysis, Business Consulting, Automation, AI Consulting, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-automation/Automation-Strategy-architect
+- AI Solutions Architect / AI Automation Consultant We are looking for an experienced AI Solutions Ar
 
 ## F5805 Political Thriller Character Design Art
 - found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 21
@@ -5208,75 +5286,3 @@ updated: 2026-12-15 12:31 Istanbul
 - skills: Compliance, OAuth, Facebook API, Instagram API, API, Technical Documentation
 - url: https://www.freelancer.com/projects/api/Meta-Business-Verification-App-Review
 - Project: Meta App Review + Business Verification for WeroChat SaaS (Tech Provider) ABOUT WeroChat (
-
-## F4937 STAR Website or Online Store Setup
-- found: 2026-12-12 12:32 | USD 250.0-750.0 fixed | bids: 107
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/ecommerce/Website-Online-Store-Setup
-- I need help getting started with a website or online store. Please guide me through the initial setu
-
-## F4936 English Word Proofread and PDF Conversion
-- found: 2026-12-12 12:32 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/document-checking/English-Word-Proofread-PDF-Conversion
-- I need my English Word documents checked for spelling and grammar errors only, without changing the 
-
-## F4935 PDF and Image Text Typing
-- found: 2026-12-12 12:32 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Proofreading, Virtual Assistant, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDF-Image-Text-Typing
-- I need text copied accurately from images or PDFs into Microsoft Word documents. Please keep the hea
-
-## F4934 Meesho & JioMart Product Copywriting
-- found: 2026-12-12 12:32 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Meesho-JioMart-Product-Copywriting
-- I need detailed, buyer-focused product descriptions for listings on Meesho and JioMart across clothi
-
-## F4933 Virtual Assistant Needed to Manage Amazon Associates Account – 60% Revenue Share
-- found: 2026-12-12 12:32 | USD 10.0-30.0 fixed | bids: 1
-- skills: Virtual Assistant, Market Research, Affiliate Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Virtual-Assistant-Needed-Manage-Amazon
-- I have an active Amazon Associates account, but due to my other professional commitments and ongoing
-
-## F4932 STAR Property Income and Expense Tracker
-- found: 2026-12-12 12:32 | CAD 20.0-100.0 fixed | bids: 70
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Management
-- url: https://www.freelancer.com/projects/data-management/Property-Income-Expense-Tracker
-- I need a clean, organized Excel spreadsheet to track income and expenses across my properties. The 
-
-## F4931 Genuine Google Business Review Growth
-- found: 2026-12-12 12:32 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-ads/Genuine-Google-Business-Review-Growth
-- I need someone who can give 50 google 5 star reviews for my business listing .50 google reviews need
-
-## F4930 Full-Time Remote HR Manager - Hiring & Talent Acquisition
-- found: 2026-12-12 12:32 | USD 250.0-750.0 fixed | bids: 1
-- skills: Verilog / VHDL
-- url: https://www.freelancer.com/projects/verilog-vhdl/Full-Time-Remote-Manager-Hiring
-- We are a growing tech company looking for a dedicated full-time HR Manager to handle end-to-end hiri
-
-## F4929 Tamil YouTube Shorts Growth Expert
-- found: 2026-12-12 12:32 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: YouTube, Viral Marketing, Social Media Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Tamil-YouTube-Shorts-Growth-Expert
-- I'm seeking an experienced YouTube growth specialist to scale my Tamil YouTube Shorts from 4M to 10M
-
-## F4928 STAR I am Looking for new job in MIS
-- found: 2026-12-12 12:32 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Excel, SQL, Business Intelligence, Data Extraction, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/business-intelligence/Immediate-Joiner-MIS-Executive
-- Looking to hire a dedicated MIS Executive for your company? I am an Immediate Joiner based in Bengal
-
-## F4927 STAR Set Up Sellbird AI Outreach
-- found: 2026-12-12 12:32 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Automation, AI Integration
-- url: https://www.freelancer.com/projects/ai-automation/Set-Sellbird-Outreach
-- I need Sellbird AI activated and configured on my computer so it can automatically find and email ne
-
-## F4926 Email Campaigns for More Bookings
-- found: 2026-12-12 12:32 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Internet Marketing, Marketing, Email Marketing, Email Handling, Conversion Rate Optimization, Mailchimp
-- url: https://www.freelancer.com/projects/email-campaign/Email-Campaigns-for-More-Bookings
-- I need professional email marketing support to help my services or appointment-based business genera
