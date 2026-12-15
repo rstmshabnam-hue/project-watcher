@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 05:31 Istanbul
+updated: 2026-12-15 06:31 Istanbul
+
+## F5696 Verify Jakarta School Fees
+- found: 2026-12-15 06:31 | SGD 25.0-50.0 fixed | bids: 10
+- skills: Data Entry, Documentation, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-collection/Verify-Jakarta-School-Fees
+- I need verified fee information for shortlisted Jakarta KB/TK/SD schools for the 2027/2028 academic 
+
+## F5695 Medical Courier Contract Development
+- found: 2026-12-15 06:31 | USD 8.0-15.0 hourly | bids: 1
+- skills: Sales, Medical, Logistics, Procurement, Healthcare Sales, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Medical-Courier-Contract-Development
+- I need help growing my medical courier business by winning new B2B delivery contracts with hospitals
+
+## F5694 Mobile Drug Testing Collector Queensland
+- found: 2026-12-15 06:31 | GBP 250.0-750.0 fixed | bids: 5
+- skills: Training, Logistics, Compliance, Risk Management, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/compliance/Mobile-Drug-Testing-Collector-Queensland
+- I need mobile urine specimen collection services for pre-employment drug testing at multiple locatio
+
+## F5693 Part-time Online Teachers: Cambridge Lower Secondary and IGCSE
+- found: 2026-12-15 06:31 | USD 2.0-8.0 hourly | bids: 2
+- skills: Education & Tutoring, Mathematics, Teaching/Lecturing, Instructional Design, English Teaching, Science Tutoring
+- url: https://www.freelancer.com/projects/education-tutoring/Part-time-Online-Teachers-Cambridge
+- Times have changed. Schools have not. We are a new online secondary school closing that gap, and we 
+
+## F5692 Edit Text in Scanned PDF
+- found: 2026-12-15 06:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Photoshop, PDF, Photo Editing, Adobe Acrobat, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-acrobat/Edit-Text-Scanned-PDF
+- I need text added or removed in a scanned PDF covering 2 to 5 pages. The edits must blend seamlessly
 
 ## F5691 Anime Character Scene Commission
 - found: 2026-12-15 05:31 | USD 30.0-250.0 fixed | bids: 46
@@ -4926,39 +4956,3 @@ updated: 2026-12-15 05:31 Istanbul
 - skills: System Admin, Linux, Software Architecture, Ubuntu, Git, Open Source
 - url: https://www.freelancer.com/projects/git/Configure-OpenCode-Gitea-GitMCP
 - I need OpenCode, Gitea, and GitMCP set up on my Ubuntu 24.04 computer, with VS Code configured for t
-
-## F4870 Writing Project Needed
-- found: 2026-12-12 06:03 | USD 30.0-250.0 fixed | bids: 38
-- skills: Copywriting, Research, Article Writing, Research Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Writing-Project-Needed
-- I need a skilled writer to create clear, engaging content based on my requirements. Please share rel
-
-## F4869 Real Estate Project Presentation
-- found: 2026-12-12 06:03 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Graphic Design, Copywriting, Project Management, Marketing, Ghostwriting, Real Estate
-- url: https://www.freelancer.com/projects/real-estate/Real-Estate-Project-Presentation
-- I need a comprehensive presentation for an upcoming channel partner meet to introduce a new real est
-
-## F4868 Dramatic Photo Color Enhancement
-- found: 2026-12-12 06:03 | USD 10.0-30.0 fixed | bids: 55
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Lighting Design, Visual Design
-- url: https://www.freelancer.com/projects/color-grading/Dramatic-Photo-Color-Enhancement
-- I need my photos edited with a dramatic and artistic look. Please enhance and balance the colors whi
-
-## F4867 STAR Test Project Management Web App
-- found: 2026-12-12 06:03 | GBP 10.0-20.0 fixed | bids: 41
-- skills: Project Management, Testing / QA, Software Testing, Test Automation, Website Testing, Usability Testing
-- url: https://www.freelancer.com/projects/project-management/Test-Project-Management-Web-App
-- I need my project management web app tested within a maximum of 1.5 hours, any time between Wednesda
-
-## F4866 Korean localisation, payment integration and paid acquisition — UK tea brand entering Korea
-- found: 2026-12-12 06:03 | USD 500.0-2000.0 fixed | bids: 67
-- skills: Java, JavaScript, Linux, Amazon Web Services, Node.js, Web Hosting
-- url: https://www.freelancer.com/projects/web-development/Korean-localisation-payment-integration
-- We are a British tea merchant (est. 1897) opening a Seoul trade desk in February 2026. We have an ex
-
-## F4865 STAR Build Secure AI Directory CMS
-- found: 2026-12-12 06:03 | CAD 250.0-750.0 fixed | bids: 149
-- skills: PostgreSQL, Database Management, Content Management System (CMS), Next.js, Supabase
-- url: https://www.freelancer.com/projects/supabase/Build-Secure-Directory-CMS
-- Title: Developer needed: admin dashboard (CMS) and database for an AI tools directory, manageable by
