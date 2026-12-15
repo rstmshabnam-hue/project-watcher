@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 20:01 Istanbul
+updated: 2026-12-15 22:01 Istanbul
+
+## J1109 Account Manager
+- Omya | Türkiye | LinkedIn remote | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4502642778
+
+## J1108 Principal Account Manager (Digital Solutions/Software Sales) - Turkiye
+- Honeywell Technologies | Türkiye | LinkedIn remote | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4494111335
+
+## J1107 BÖLGE SATIŞ SORUMLUSU (Asian side)
+- IDEA MAKINA IMALAT SAN.VE TIC.LTD.STI.#IDEA JENERATÖR | Tuzla, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4502656781
+
+## J1106 Regional Sales Executive - Construction Industry
+- Deka Careers & Coaching | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4502694391
+
+## J1105 Hasta Danışmanı
+- Elit İstanbul Tıp Merkezi Florya İstanbul | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4500743040
+
+## J1104 Organized Retail Channel Sales Manager
+- Burda Bebek | Greater Istanbul | LinkedIn | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4500759168
+
+## J1103 Franchise ve Operasyon Müdürü
+- AJA | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4502697514
+
+## J1102 Aviation Manager
+- FlyWT.com | Istanbul, Türkiye | LinkedIn | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4502692858
+
+## J1101 Regional Sales & Marketing Manager
+- Atlas Copco Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 22:01
+- url: https://www.linkedin.com/jobs/view/4501816165
 
 ## J1100 2D Game Artist
 - Paper Pigeon Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 18:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-15 20:01 Istanbul
 ## J810 Business Development Manager
 - AIT Worldwide Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
 - url: https://www.linkedin.com/jobs/view/4447907528
-
-## J809 Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4498720705
-
-## J808 Senior AI Sales Executive – Turkey
-- Watira.ai | Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4498742409
-
-## J807 Kurumsal Satış ve Pazarlama Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4500833319
-
-## J806 İş Geliştirme Uzmanı (B2B Telefonla Satış)
-- YapıArenası.com | Atasehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4498732957
-
-## J805 Business Development Manager | Turkey
-- Amber | Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4500800185
-
-## J804 İş Geliştirme Uzmanı
-- TURGA LIMITED | Ankara, Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4500807185
-
-## J803 Client Partner – ChatGPT Ads by Aleph
-- Aleph | Istanbul, Türkiye | LinkedIn remote | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4491861515
-
-## J802 B2B Satış Partneri
-- Psirez Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4498309325
-
-## J801 AI FILMMAKER & VIDEO EDITOR
-- Pre Prodüksiyon | Istanbul, Türkiye | LinkedIn | found 2026-12-10 18:01
-- url: https://www.linkedin.com/jobs/view/4492378902

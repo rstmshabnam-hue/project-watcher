@@ -1298,102 +1298,21 @@
 "li:4500733493": 1797346865,
 "li:4500719771": 1797346865,
 "li:4500393178": 1797346865,
-"li:4492636549": 1797354072
+"li:4492636549": 1797354072,
+"li:4501816165": 1797361271,
+"li:4502692858": 1797361271,
+"li:4502697514": 1797361271,
+"li:4500759168": 1797361271,
+"li:4500743040": 1797361271,
+"li:4502694391": 1797361271,
+"li:4502656781": 1797361271,
+"li:4494111335": 1797361271,
+"li:4502642778": 1797361271
 },
-"counter": 1100,
-"last_run": 1797354072.5134344,
+"counter": 1109,
+"last_run": 1797361271.2797303,
 "initialized": true,
 "sent": [
-{
-"num": "J801",
-"title": "AI FILMMAKER & VIDEO EDITOR",
-"company": "Pre Prodüksiyon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492378902",
-"location": "Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J802",
-"title": "B2B Satış Partneri",
-"company": "Psirez Consultancy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498309325",
-"location": "Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J803",
-"title": "Client Partner – ChatGPT Ads by Aleph",
-"company": "Aleph",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4491861515",
-"location": "Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J804",
-"title": "İş Geliştirme Uzmanı",
-"company": "TURGA LIMITED",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500807185",
-"location": "Ankara, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J805",
-"title": "Business Development Manager | Turkey",
-"company": "Amber",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500800185",
-"location": "Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J806",
-"title": "İş Geliştirme Uzmanı (B2B Telefonla Satış)",
-"company": "YapıArenası.com",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498732957",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J807",
-"title": "Kurumsal Satış ve Pazarlama Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500833319",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J808",
-"title": "Senior AI Sales Executive – Turkey",
-"company": "Watira.ai",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498742409",
-"location": "Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
-{
-"num": "J809",
-"title": "Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498720705",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1796914884,
-"asian": false
-},
 {
 "num": "J810",
 "title": "Business Development Manager",
@@ -4302,6 +4221,96 @@
 "url": "https://www.linkedin.com/jobs/view/4500393178",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797346865,
+"asian": false
+},
+{
+"num": "J1101",
+"title": "Regional Sales & Marketing Manager",
+"company": "Atlas Copco Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501816165",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1102",
+"title": "Aviation Manager",
+"company": "FlyWT.com",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502692858",
+"location": "Istanbul, Türkiye",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1103",
+"title": "Franchise ve Operasyon Müdürü",
+"company": "AJA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502697514",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1104",
+"title": "Organized Retail Channel Sales Manager",
+"company": "Burda Bebek",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500759168",
+"location": "Greater Istanbul",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1105",
+"title": "Hasta Danışmanı",
+"company": "Elit İstanbul Tıp Merkezi Florya İstanbul",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500743040",
+"location": "Bakırköy, Istanbul, Türkiye",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1106",
+"title": "Regional Sales Executive - Construction Industry",
+"company": "Deka Careers & Coaching",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502694391",
+"location": "Istanbul, Türkiye",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1107",
+"title": "BÖLGE SATIŞ SORUMLUSU",
+"company": "IDEA MAKINA IMALAT SAN.VE TIC.LTD.STI.#IDEA JENERATÖR",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502656781",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1797361271,
+"asian": true
+},
+{
+"num": "J1108",
+"title": "Principal Account Manager (Digital Solutions/Software Sales) - Turkiye",
+"company": "Honeywell Technologies",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4494111335",
+"location": "Türkiye",
+"t": 1797361271,
+"asian": false
+},
+{
+"num": "J1109",
+"title": "Account Manager",
+"company": "Omya",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502642778",
+"location": "Türkiye",
+"t": 1797361271,
 "asian": false
 }
 ]
