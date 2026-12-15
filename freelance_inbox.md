@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 22:31 Istanbul
+updated: 2026-12-15 23:31 Istanbul
+
+## F5980 Proactive Virtual Assistant for Outreach
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Internet Marketing, Project Management, Research, Virtual Assistant, Customer Service, Internet Research
+- url: https://www.freelancer.com/projects/administrative-support/Proactive-Virtual-Assistant-for-Outreach
+- Virtual Assistant – Email Management & Business Outreach I am looking for a reliable, organized, an
+
+## F5979 Substack Growth Optimization
+- found: 2026-12-15 23:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: Internet Marketing, SEO, Link Building, Email Marketing, Growth Hacking, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Substack-Growth-Optimization
+- I'm seeking assistance to grow my Substack, primarily to get more free subscribers. My content focus
+
+## F5978 Secure Storage for Small Gadgets
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Logistics, Inventory Management, Delivery, Customer Service, Packing & Shipping, Shipping
+- url: https://www.freelancer.com/projects/logistics-shipping/Secure-Storage-for-Small-Gadgets
+- I need a U.S.-based person to safely store my small electronics, such as phones, tablets, or cameras
+
+## F5977 Stamped Outdoor Bathroom Blueprint
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Building Design, Construction
+- url: https://www.freelancer.com/projects/construction/Stamped-Outdoor-Bathroom-Blueprint
+- I need an engineered, stamped, permit-ready blueprint for a small standalone outdoor bathroom buildi
+
+## F5976 Ohio Business Operations Associate Needed
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Project Management, Data Entry, Research, Report Writing, Business Analysis, Market Research
+- url: https://www.freelancer.com/projects/business-development/Ohio-Business-Operations-Associate
+- Job Description: Business Operations & Development Associate Location: Ohio, USA Employment Type: Fu
+
+## F5975 CAD Drawings for Adaptive Reuse Project
+- found: 2026-12-15 23:31 | CAD 30.0-250.0 fixed | bids: 44
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/architectural-engineering/CAD-Drawings-for-Adaptive-Reuse
+- I need comprehensive CAD drawings and a detailed schedule for an adaptive reuse project with a build
+
+## F5974 HOT STAR Buat Profil Freelance Admin -- 2
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Web Search, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Buat-Profil-Freelance-Admin
+- Saya baru memulai karier sebagai freelancer dan membutuhkan bantuan untuk membuat profil serta porto
+
+## F5973 Entry level content writers and blog writers needed
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40868583
+- I need entry-level content writers to create clear, engaging blog articles focused on business and m
+
+## F5972 Type Handwritten Notes Accurately
+- found: 2026-12-15 23:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Copywriting, Data Entry, Proofreading, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/proofreading/Type-Handwritten-Notes-Accurately-40868551
+- I need my handwritten notes from paper notebooks or loose sheets typed into a clean, editable docume
+
+## F5971 BLUEBOOK.COM SCRAPE
+- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Python, Web Scraping, Software Architecture, Data Mining, Scrapy, Data Extraction
+- url: https://www.freelancer.com/projects/scrapy/BLUEBOOK-COM-SCRAPE
+- I need a complete scrape of thebluebook.com that covers masonry, concrete, paving, demolition and la
 
 ## F5970 STAR Pengembangan Website atau Aplikasi
 - found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 51
@@ -5496,57 +5556,3 @@ updated: 2026-12-15 22:31 Istanbul
 - skills: Data Analysis, AI Model Development, AI Development, AI Integration, AI Automation, AI Quality Assurance
 - url: https://www.freelancer.com/projects/ai-automation/Transformation-for-Metal-Fabrication
 - I want to implement AI across my metal fabrication business to improve all key operational areas, in
-
-## F5054 Music Manager for Gigs, Mini Tour, and Practice Space in Louisville, KY
-- found: 2026-12-12 22:31 | USD 175.0-350.0 fixed | bids: 1
-- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production
-- url: https://www.freelancer.com/projects/audio-production/Music-Manager-for-Gigs-Mini
-- I am an original music artist based in Louisville, Kentucky, looking for a music manager to book 1 t
-
-## F5053 Convert Handwritten Notes to Word
-- found: 2026-12-12 22:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Data Entry, Transcription, PDF, Word, Word Processing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40863464
-- I need a handwritten English document converted into an editable Microsoft Word document. The conten
-
-## F5052 Inspiring NGO Website Content
-- found: 2026-12-12 22:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/article-writing/Inspiring-NGO-Website-Content
-- I need compelling website content that motivates people to become volunteers and supporters of our N
-
-## F5051 Optimize Shopify Store Conversions -- 2
-- found: 2026-12-12 22:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: eCommerce, Shopify, Conversion Rate Optimization, Shopify Development
-- url: https://www.freelancer.com/projects/conversion-rate-optimization/Optimize-Shopify-Store-Conversions
-- I need to improve my Shopify store so more visitors become paying customers. My store sells Clothing
-
-## F5050 Transform Lecture Notes Into Stories
-- found: 2026-12-12 22:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/creative-writing/Transform-Lecture-Notes-Into-Stories
-- I need my lecture notes rewritten into a clear, engaging story format while preserving the original 
-
-## F5049 Sales Funnel for Career Training
-- found: 2026-12-12 22:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Internet Marketing, Facebook Marketing, Marketing, Market Research, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Sales-Funnel-for-Career-Training
-- I need a digital marketing strategist to build a sales funnel that increases direct registrations fo
-
-## F5048 STAR Convert PDF Data to Excel
-- found: 2026-12-12 22:31 | USD 250.0-750.0 fixed | bids: 70
-- skills: Data Entry, Excel, PDF, Data Cleansing, Data Extraction, Data Management
-- url: https://www.freelancer.com/projects/data-entry/Convert-PDF-Data-Excel
-- I need data from PDF files accurately converted into an Excel spreadsheet. Please preserve the origi
-
-## F5047 Google Local Guide Account Setup
-- found: 2026-12-12 22:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Google App Engine, Google Analytics, Account Management, Google Cloud Platform, Google Firebase, Google APIs
-- url: https://www.freelancer.com/projects/account-management/Google-Local-Guide-Account-Setup
-- I need help creating and preparing normal Google accounts to participate in the Google Local Guides 
-
-## F5046 STAR Assistant for AI Training
-- found: 2026-12-12 22:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Project Management, Virtual Assistant, Business Development, AI Consulting, AI Development, AI Automation
-- url: https://www.freelancer.com/projects/virtual-assistant/Assistant-for-Training
-- I am an AI Engineer with over 10 years of experience. As AI grows rapidly, the tasks performed by hu
