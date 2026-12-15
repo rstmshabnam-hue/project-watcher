@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 06:31 Istanbul
+updated: 2026-12-15 07:31 Istanbul
+
+## F5713 Technical Consultation – Meta Advertising Policy Compliance in India We are an Indian wellness brand offering AYUSH-licensed cannabis-derived formulations. We seek technical consultation from an experienced Meta advertising professional to identify a sust
+- found: 2026-12-15 07:31 | INR 1500.0-3000.0 fixed | bids: 2
+- skills: SEO, Advertising, Market Research, Compliance, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/advertising/Technical-Consultation-Meta-Advertising
+- We are an Indian wellness brand offering AYUSH-licensed cannabis-derived formulations. We seek tech
+
+## F5712 Fully Managed France Email Campaign
+- found: 2026-12-15 07:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Bulk Marketing, Email Marketing, Email Handling, Lead Generation, B2B Marketing, Email Campaign
+- url: https://www.freelancer.com/projects/bulk-marketing/Fully-Managed-France-Email-Campaign
+- We are seeking a provider established outside the European Union for a fully managed email campaign 
+
+## F5711 Daily Factory Visits in Santo Domingo
+- found: 2026-12-15 07:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Product Sourcing, Logistics, Inventory Management, Market Research, Product Management, Customer Service
+- url: https://www.freelancer.com/projects/field-sales/Daily-Factory-Visits-Santo-Domingo
+- I need a field visitor based in Santo Domingo, Ecuador, to visit factories every day and support my 
+
+## F5710 Convert PDF to Editable Word
+- found: 2026-12-15 07:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Graphic Design, Data Entry, Proofreading, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40867144
+- I need a text-based PDF converted into a Microsoft Word document while keeping the same layout, font
+
+## F5709 HR Admin and Recruitment Support
+- found: 2026-12-15 07:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Data Entry, Recruitment, Time Management, Microsoft Office, Documentation, Administrative Support
+- url: https://www.freelancer.com/projects/recruitment/Admin-Recruitment-Support
+- We are looking for an HR Admin who has the following skills: - Relevant HR or administrative experie
+
+## F5708 UX/UI Design for Lead-Gen Website
+- found: 2026-12-15 07:31 | INR 12500.0-37500.0 fixed | bids: 62
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Conversion Rate Optimization, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Design-for-Lead-Gen-Website
+- I'm looking for a skilled UX/UI designer to create a website that will help me attract more leads an
+
+## F5707 Watercolor Illustrations for Chapter Book
+- found: 2026-12-15 07:31 | USD 30.0-250.0 fixed | bids: 74
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/book-cover-design/Watercolor-Illustrations-for-Chapter
+- I need new and updated illustrations for the second edition of my children’s chapter book for ages 7
+
+## F5706 CAP437 Helideck Procedures and DGCA Certification
+- found: 2026-12-15 07:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Technical Writing, Compliance, Safety Consulting, Aviation
+- url: https://www.freelancer.com/projects/aviation/CAP-Helideck-Procedures-DGCA
+- We need to prepare a CS FUHAI Vessel helideck platform upgrade, for all the procedure need to meet C
+
+## F5705 Printable E-Card and Envelope PDF Creation
+- found: 2026-12-15 07:31 | USD 10.0-30.0 fixed | bids: 70
+- skills: Graphic Design, Illustrator, PDF, Adobe InDesign, Digital Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Printable-Card-Envelope-PDF-Creation
+- I need a 5 x 7 inch e-card and matching envelope turned into a printable PDF. I will provide the art
+
+## F5704 HeyRanks Promotion Specialist
+- found: 2026-12-15 07:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/HeyRanks-Promotion-Specialist
+- I need a marketing expert to promote heyranks.com with the goal of converting visitors into paying c
+
+## F5703 HOT STAR Hiring For Operations Mnager in PMS and MF
+- found: 2026-12-15 07:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Project Management, Accounting, Excel, Finance, Compliance, Financial Analysis
+- url: https://www.freelancer.com/projects/operations-management/Operations-Manager-for-PMS-Mutual
+- I need one experienced Operations Manager to oversee operations for both PMS and mutual funds. The 
+
+## F5702 Watermark Removal Expert Needed
+- found: 2026-12-15 07:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Watermark-Removal-Expert-Needed
+- I need a skilled photo editor to remove several watermarks or labels from my photos. I own the photo
+
+## F5701 STAR Proofread Product Listing Content
+- found: 2026-12-15 07:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, PDF
+- url: https://www.freelancer.com/projects/content-writing/Proofread-Product-Listing-Content
+- I need existing product listings or catalog data proofread and corrected for spelling, grammar, and 
+
+## F5700 STAR Convert Scanned Contacts to Excel
+- found: 2026-12-15 07:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Analysis
+- url: https://www.freelancer.com/projects/copy-typing/Convert-Scanned-Contacts-Excel
+- I need scanned PDFs or image files converted into a clean Excel sheet. The files contain names, cont
+
+## F5699 Grow Google Reviews for Service Business
+- found: 2026-12-15 07:31 | USD 40.0-50.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Marketing, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Grow-Google-Reviews-for-Service
+- I need support increasing genuine Google reviews for my professional service business to help build 
+
+## F5698 STAR Agentic RAG Interview Preparation
+- found: 2026-12-15 07:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Natural Language Processing, AI Agents, RAG Pipelines
+- url: https://www.freelancer.com/projects/natural-language-processing/Agentic-RAG-Interview-Preparation
+- I need a well-designed, interview-ready complex RAG pipeline for searching company documents and pol
+
+## F5697 STAR eBay Automotive Parts Growth Specialist | Shopify | 300,000+ Products
+- found: 2026-12-15 07:31 | AUD 250.0-350.0 fixed | bids: 26
+- skills: SEO, Sales, eCommerce, Automotive, eBay, Market Research
+- url: https://www.freelancer.com/projects/automotive/eBay-Automotive-Parts-Growth-Specialist
+- About Us Exotic Auto Parts is an established UK-based international supplier specialising in genuine
 
 ## F5696 Verify Jakarta School Fees
 - found: 2026-12-15 06:31 | SGD 25.0-50.0 fixed | bids: 10
@@ -4914,45 +5016,3 @@ updated: 2026-12-15 06:31 Istanbul
 - skills: Web Security, SEO, CRM, Typescript, Web Development, Backend Development
 - url: https://www.freelancer.com/projects/web-development/Build-Powered-EdTech-Career-development
 - # Build CosmoCareer – Complete AI-Powered Education & Career Platform Build a fully functional, pre
-
-## F4877 Fingerprint Expert Report
-- found: 2026-12-12 07:01 | CAD 25.0-50.0 hourly | bids: 11
-- skills: Research, Technical Writing, Report Writing, Legal Research, Research Writing, Legal Writing
-- url: https://www.freelancer.com/projects/legal-writing/Fingerprint-Expert-Report
-- I need a fingerprint expert to write an expert report for a legal case. You will analyze clear finge
-
-## F4876 Explain How a Tech App Works
-- found: 2026-12-12 07:01 | USD 250.0-750.0 fixed | bids: 25
-- skills: Technical Writing, User Interface / IA, Content Writing, Documentation, Instructional Design, User Experience Research
-- url: https://www.freelancer.com/projects/technical-writing/Explain-How-Tech-App-Works
-- I need clear guidance to understand how a technology or software website or app works. Please explai
-
-## F4875 Wedding Photo Culling and Editing
-- found: 2026-12-12 07:01 | GBP 20.0-250.0 fixed | bids: 48
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Culling-Editing-40862439
-- I'm looking for a skilled photo editor to cull and edit my wedding photos to a professional standard
-
-## F4874 Wedding Photo Culling and Editing -- 2
-- found: 2026-12-12 07:01 | GBP 20.0-250.0 fixed | bids: 53
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Culling-Editing-40862440
-- I'm looking for a skilled photo editor to cull and edit my wedding photos to a professional standard
-
-## F4873 Sales Closer for Booking Systems and Custom Software | 10% Commission ( US, UK, EU, USA, Aus, Middle East )
-- found: 2026-12-12 07:01 | USD 250.0-750.0 fixed | bids: 1
-- skills: Internet Marketing, Research, Sales, Marketing, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Booking-Systems
-- We are looking for a proactive sales partner to find and close projects for booking systems, custom 
-
-## F4872 Transcribe Handwritten Notes to Word
-- found: 2026-12-12 07:01 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Word-40862443
-- I need my mostly clear, easy-to-read handwritten English notes transcribed accurately into a Microso
-
-## F4871 Configure OpenCode, Gitea and GitMCP
-- found: 2026-12-12 07:01 | USD 30.0-250.0 fixed | bids: 74
-- skills: System Admin, Linux, Software Architecture, Ubuntu, Git, Open Source
-- url: https://www.freelancer.com/projects/git/Configure-OpenCode-Gitea-GitMCP
-- I need OpenCode, Gitea, and GitMCP set up on my Ubuntu 24.04 computer, with VS Code configured for t
