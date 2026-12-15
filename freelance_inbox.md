@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 09:32 Istanbul
+updated: 2026-12-15 10:31 Istanbul
+
+## F5766 Sydney Business Decision-Maker Survey
+- found: 2026-12-15 10:31 | NZD 14.0-30.0 fixed | bids: 9
+- skills: Internet Marketing, Research, Business Analysis, Market Research, Data Analysis, Survey Research
+- url: https://www.freelancer.com/projects/survey-research/Sydney-Business-Decision-Maker-Survey
+- I need 70 completed online survey responses from business decision-makers based in Sydney (50) & Can
+
+## F5765 Watercolor Ganesha Kids’ Book Art
+- found: 2026-12-15 10:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Art Consulting
+- url: https://www.freelancer.com/projects/character-design/Watercolor-Ganesha-Kids-Book-Art
+- I need a complete set of illustrations for a children’s book themed around Ganesha. The artwork shou
+
+## F5764 Copywriting Website yang Menarik
+- found: 2026-12-15 10:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Website Design, Branding, Advertising, Product Descriptions, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/content-marketing/Copywriting-Website-yang-Menarik
+- Saya membutuhkan teks promosi atau iklan untuk digunakan di website atau halaman penjualan. Konten h
+
+## F5763 Hair Specimen Collection in Bucharest
+- found: 2026-12-15 10:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Human Resources, Logistics, Customer Service, Documentation, Health Care Management, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Hair-Specimen-Collection-Bucharest
+- I need hair specimen collection services in Bucharest, Romania, to support pre-employment drug testi
+
+## F5762 Personal Assistant Manager Wanted
+- found: 2026-12-15 10:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Project Management, Data Entry, Customer Support, Customer Service, Time Management, Account Management
+- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-Manager-Wanted
+- Personal assistant manager Day to night assistant
+
+## F5761 Expert Wilcom Embroidery Digitizer Needed
+- found: 2026-12-15 10:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Graphic Design, Embroidery, Textile Design
+- url: https://www.freelancer.com/projects/textile-design/Expert-Wilcom-Embroidery-Digitizer
+- We are looking for a highly skilled and reliable Embroidery Digitizer proficient in Wilcom Embroider
+
+## F5760 Convert PDF to Editable Word
+- found: 2026-12-15 10:31 | AUD 250.0-750.0 fixed | bids: 65
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40867427
+- Note ->>> Indian freelancer Read the attachment file (-Bid selection criteria-) to know full details
+
+## F5759 Beginner lecture note story writing
+- found: 2026-12-15 10:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Beginner-lecture-note-story-writing
+- I need lecture notes rewritten into clear, beginner-friendly stories that make the material easier t
+
+## F5758 Facebook Content Removal
+- found: 2026-12-15 10:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Social Media Copy
+- url: https://www.freelancer.com/projects/social-media-management/Facebook-Content-Removal
+- I need help removing false, abusive, or damaging content posted about me on a personal Facebook prof
+
+## F5757 Business Email Copywriters Needed
+- found: 2026-12-15 10:31 | GBP 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Email Marketing, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/email-marketing/Business-Email-Copywriters-Needed
+- I need independent copywriters to create original business communication for customer-facing needs. 
+
+## F5756 Customer Support for Physical Products
+- found: 2026-12-15 10:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Customer Support, Phone Support, Customer Retention, Customer Experience
+- url: https://www.freelancer.com/projects/customer-experience/Customer-Support-for-Physical-Products
+- I need ongoing customer support for customers using our physical products. You will handle enquiries
+
+## F5755 NGO Darpan Profile Update Assistance
+- found: 2026-12-15 10:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Project Management, Data Entry, Research, Technical Writing, Report Writing, Compliance
+- url: https://www.freelancer.com/projects/documentation/NGO-Darpan-Profile-Update-Assistance
+- Project Title: NGO Darpan Portal – Profile Update, Documentation & Compliance Assistance Location: 
+
+## F5754 STAR Insta Mart Product - Data Entry
+- found: 2026-12-15 10:31 | AUD 250.0-750.0 fixed | bids: 67
+- skills: Copywriting, Data Processing, SEO, Data Entry, Excel, Blog
+- url: https://www.freelancer.com/projects/google-sheets/Insta-Mart-Product-Data-Entry
+- Note ->> Indian freelancer Read the attachment file ((Bid selection criteria) to know full details a
+
+## F5753 Procad Designer for Warp Knit Tapes
+- found: 2026-12-15 10:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Graphic Design, CAD/CAM, Manufacturing Design, Technical Documentation, Textile Design, Pattern Design
+- url: https://www.freelancer.com/projects/textile-design/Procad-Designer-for-Warp-Knit
+- We are a textile manufacturing factory operating Karl Mayer warp knitting machines, and we are looki
+
+## F5752 STAR Need Help with Payment Gateway Fixes + CRO + SEO for E-commerce Website
+- found: 2026-12-15 10:31 | USD 50.0-500.0 fixed | bids: 128
+- skills: Website Design, SEO, eCommerce, HTML, Shopify, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/shopify-development/Need-Help-with-Payment-Gateway
+- Hi everyone, I'm looking for an experienced freelancer to help fix some issues and improve my exist
+
+## F5751 STAR AI Product Catalog Creation
+- found: 2026-12-15 10:31 | INR 12500.0-37500.0 fixed | bids: 31
+- skills: Data Entry, AI Model Development, AI Development, AI Integration, AI Automation, AI Training Data
+- url: https://www.freelancer.com/projects/ai-development/Product-Catalog-Creation
+- I need an AI-powered system to catalog products displayed in a physical location. Requirements: - 
+
+## F5750 STAR AI Product Catalog Creation -- 2
+- found: 2026-12-15 10:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Data Entry, AI Model Development, AI Development, AI Integration, AI Automation, AI Training Data
+- url: https://www.freelancer.com/projects/ai-development/Product-Catalog-Creation-40867410
+- I need an AI-powered system to catalog products displayed in a physical location. Requirements: - 
 
 ## F5749 Manage Agriculture Social Media Daily
 - found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 32
@@ -5016,117 +5118,3 @@ updated: 2026-12-15 09:32 Istanbul
 - skills: Python, SQL, Ghostwriting, Database Programming, SQLite, Backend Development
 - url: https://www.freelancer.com/projects/backend-development/EMERGENCY-ENHANCEMENT-ROAD-SAFETY
 - Since the screenshot shows a project brief box ("Tell us what you need done") on Freelancer.com with
-
-## F4913 Develop Reusable LLM Skills for Software Requirements Specifications
-- found: 2026-12-12 10:04 | SGD 250.0-750.0 fixed | bids: 109
-- skills: Technical Writing, Business Analysis, Software Development, Artificial Intelligence, Documentation, Software Engineering
-- url: https://www.freelancer.com/projects/large-language-model/Develop-Reusable-LLM-Skills-for
-- We are seeking an experienced freelancer to develop reusable Large Language Model (LLM) skills for p
-
-## F4912 Jiomart Fashion Product Articles
-- found: 2026-12-12 10:04 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Jiomart-Fashion-Product-Articles
-- I need engaging promotional articles for Jiomart fashion and beauty products, written to help drive 
-
-## F4911 USA-Based Assistance for Random Purchase
-- found: 2026-12-12 10:04 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Project Management, Virtual Assistant, Market Research, Shopping, Customer Service, Administrative Support
-- url: https://www.freelancer.com/projects/customer-service/USA-Based-Assistance-for-Random
-- I need usa person who can complete my task. it was just random purchase from etsy.com . When you pur
-
-## F4910 Desain Kreatif untuk Kebutuhan Bisnis
-- found: 2026-12-12 10:04 | USD 15.0-25.0 hourly | bids: 22
-- skills: Website Design, Graphic Design, Adobe Illustrator, Web Development, Content Creation, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/graphic-design/Desain-Kreatif-untuk-Kebutuhan-Bisnis
-- Saya menawarkan layanan desain grafis dan konten kreatif untuk membantu kebutuhan visual bisnis atau
-
-## F4909 Acquire UAE SME Referral Partners
-- found: 2026-12-12 10:04 | USD 15.0-25.0 hourly | bids: 5
-- skills: Sales, Market Research, Sales Promotion, Account Management, Sales Management, Business Strategy
-- url: https://www.freelancer.com/projects/business-development/Acquire-UAE-SME-Referral-Partners
-- I need support acquiring small and medium-sized business clients and referral partners in the UAE, w
-
-## F4908 Generate Solar Installation Leads
-- found: 2026-12-12 10:04 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Internet Marketing, Sales, Marketing, Advertising, Leads, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertising/Generate-Solar-Installation-Leads
-- I need a Meta Ads campaign for my solar installation company focused on generating more qualified so
-
-## F4907 International Website Sales Closer -- 2
-- found: 2026-12-12 10:04 | USD 100.0-150.0 fixed | bids: 4
-- skills: Sales, Market Research, Sales Promotion, Sales Management, Closer, Lead Generation
-- url: https://www.freelancer.com/projects/sales/International-Website-Sales-Closer-40862632
-- International Sales Closer – Website Development Clients We are looking for a skilled Sales Closer 
-
-## F4906 Bulk Email Marketing Solution
-- found: 2026-12-12 10:04 | USD 30.0-250.0 fixed | bids: 28
-- skills: Bulk Marketing, Interspire, Email Marketing, Email Handling, Email Developer, Digital Marketing
-- url: https://www.freelancer.com/projects/email-developer/Bulk-Email-Marketing-Solution
-- I need a professional, long-term bulk email marketing solution capable of reliably sending approxima
-
-## F4905 Professional Academic Writing Support
-- found: 2026-12-12 10:04 | USD 10.0-80.0 fixed | bids: 28
-- skills: Research, Proofreading, Editing, Report Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Professional-Academic-Writing-Support
-- Looking for a Professional Academic Writing Assistant – Master’s Level I am looking for a highly qu
-
-## F4904 STAR Transfer 500 Products to Etsy
-- found: 2026-12-12 10:04 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Excel, Web Search, eBay, Inventory Management, Etsy
-- url: https://www.freelancer.com/projects/etsy/Transfer-Products-Etsy
-- I need 500 products transferred to my Etsy shop. The work includes creating and publishing accurate 
-
-## F4903 Inspiring NGO Website Content
-- found: 2026-12-12 10:04 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Inspiring-NGO-Website-Content-40862654
-- I need compelling, purpose-driven website content for an NGO that communicates our mission clearly a
-
-## F4902 Drive Facebook and Instagram Messages
-- found: 2026-12-12 10:04 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Creation
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-Facebook-Instagram-Messages
-- I need a Facebook and Instagram campaign focused on generating more messages and enquiries from peop
-
-## F4901 UAE Student Survey Research(Only people based in UAE should apply)
-- found: 2026-12-12 10:04 | USD 8.0-15.0 hourly | bids: 13
-- skills: Graphic Design, Research, Marketing, Leads, Market Research, Internet Research
-- url: https://www.freelancer.com/projects/data-collection/UAE-Student-Survey-Research-Only
-- I need UAE-based students to support an online survey or questionnaire research project focused on e
-
-## F4900 One word r
-- found: 2026-12-12 10:04 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Accounting, Software Architecture, Business Analysis, Financial Analysis, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/One-word
-- I need a reliable, easy-to-use application that brings sales and inventory insights into one place. 
-
-## F4899 Integrating Blockchain and Machine Learning technology in cybersecurity for IoMT industry
-- found: 2026-12-12 10:04 | NZD 3.0-10.0 hourly | bids: 12
-- skills: Matlab and Mathematica, Machine Learning (ML), Blockchain, Internet of Things (IoT), MATLAB, MATLAB/Simulink
-- url: https://www.freelancer.com/projects/machine-learning/Integrating-Blockchain-Machine-Learning
-- I need a cybersecurity solution for the Internet of Medical Things (IoMT) industry that integrates b
-
-## F4898 Affiliate Marketers for Qnom Growth
-- found: 2026-12-12 10:04 | USD 10.0-30.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Link Building, eCommerce, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/growth-hacking/Affiliate-Marketers-for-Qnom-Growth
-- Looking for experienced affiliate marketers and growth partners to promote Qnom (https://qnom.induco
-
-## F4897 HOT STAR Female Storytellers for AI Roleplay Chats - 7
-- found: 2026-12-12 10:04 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Testing / QA, Illustrator, Illustration, Article Writing, Caricature & Cartoons, Content Writing
-- url: https://www.freelancer.com/projects/testing-qa/Female-Storytellers-for-Roleplay-Chats-40862634
-- Romance Conversation with AI bot for human data and AI training. I am hiring 10 freelancers to do 
-
-## F4896 Actress Needed for Newsreader Audio
-- found: 2026-12-12 10:04 | AUD 30.0-250.0 fixed | bids: 1
-- skills: Voice Talent, Audio Editing, Acting, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Actress-Needed-for-Newsreader-Audio
-- We require an actress to record AUDIO for two short news stories for a short film. The broadcasts ar
-
-## F4895 STAR Set Up Multi-Team Jira Board
-- found: 2026-12-12 10:04 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Project Management, Agile Development, Software Development, Scrum, Agile Project Management, Change Management
-- url: https://www.freelancer.com/projects/project-management/Set-Multi-Team-Jira-Board
-- I need a Jira setup that brings Engineering and Product, Marketing and Sales, and Support and Operat
