@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 22:01 Istanbul
+updated: 2026-12-16 00:00 Istanbul
+
+## J1118 EBYS Satış Uzmanı
+- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4500773454
+
+## J1117 Satış Yönetmeni
+- Horoz Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4500377336
+
+## J1116 Growth Marketing Specialist (Short-Form Video & CRM)
+- Fielse | Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4486655171
+
+## J1115 Pazarlama Uzmanı
+- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4500754131
+
+## J1114 E-Commerce Executive
+- Shangri-La Group | Greater Istanbul | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4494113861
+
+## J1113 Marketing Executive (Asian side)
+- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4501823105
+
+## J1112 Digital Marketing Manager
+- Shangri-La Group | Greater Istanbul | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4494120681
+
+## J1111 Growth Specialist
+- Circle Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4502698744
+
+## J1110 Saha Satış Bölge Sorumlusu
+- PTS Worldwide Express | Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
+- url: https://www.linkedin.com/jobs/view/4311954282
 
 ## J1109 Account Manager
 - Omya | Türkiye | LinkedIn remote | found 2026-12-15 22:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-15 22:01 Istanbul
 ## J819 Growth Executive
 - Coffy | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
 - url: https://www.linkedin.com/jobs/view/4498754627
-
-## J818 Growth Marketing Manager
-- BGTS | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498717048
-
-## J817 Growth Specialist
-- Circle Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4500864328
-
-## J816 Trade & Campaigns Executive
-- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4492148685
-
-## J815 Ticaret Uzmanı
-- Alliance Healthcare Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498758691
-
-## J814 Yurt İçi Satış Sorumlusu
-- Pro-FF Endüstriyel Mühendislik | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498745382
-
-## J813 Key Account Specialist - Türkiye
-- Hasbro | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4500842578
-
-## J812 Senior Key Account Manager - Away From Home
-- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498748706
-
-## J811 Senior Account Manager
-- Kron | Greater Istanbul | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4492081161
-
-## J810 Business Development Manager
-- AIT Worldwide Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4447907528
