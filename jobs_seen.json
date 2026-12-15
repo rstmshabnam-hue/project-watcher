@@ -1263,32 +1263,14 @@
 "li:4502200677": 1797303683,
 "li:4500390099": 1797318082,
 "li:4500384311": 1797318082,
-"li:4490802651": 1797318082
+"li:4490802651": 1797318082,
+"li:4501442090": 1797325299,
+"li:4500389383": 1797325299
 },
-"counter": 1068,
-"last_run": 1797318082.7256882,
+"counter": 1070,
+"last_run": 1797325299.2845647,
 "initialized": true,
 "sent": [
-{
-"num": "J769",
-"title": "SF Pricing&Tender Management Specialist",
-"company": "Hellmann Worldwide Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494045074",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
-{
-"num": "J770",
-"title": "Operations & Back Office Specialist",
-"company": "LIQUI MOLY Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4497946071",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796841067,
-"asian": false
-},
 {
 "num": "J771",
 "title": "Satış ve İş Geliştirme Destek Uzmanı",
@@ -4268,6 +4250,26 @@
 "location": "Istanbul, Türkiye",
 "t": 1797318082,
 "asian": false
+},
+{
+"num": "J1069",
+"title": "EDT Kanalı Satış Yöneticisi",
+"company": "Doğanay",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501442090",
+"location": "Istanbul, Türkiye",
+"t": 1797325299,
+"asian": false
+},
+{
+"num": "J1070",
+"title": "Kurumsal Satış Müdürü",
+"company": "Gama Sigorta ve Reasürans Brokerliği A. Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500389383",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797325299,
+"asian": true
 }
 ]
 }

@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 10:01 Istanbul
+updated: 2026-12-15 12:01 Istanbul
+
+## J1070 Kurumsal Satış Müdürü (Asian side)
+- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 12:01
+- url: https://www.linkedin.com/jobs/view/4500389383
+
+## J1069 EDT Kanalı Satış Yöneticisi
+- Doğanay | Istanbul, Türkiye | LinkedIn | found 2026-12-15 12:01
+- url: https://www.linkedin.com/jobs/view/4501442090
 
 ## J1068 Senior Data Center Solutions Sales Representative
 - Schneider Electric | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 10:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-15 10:01 Istanbul
 ## J771 Satış ve İş Geliştirme Destek Uzmanı
 - Mplus | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
 - url: https://www.linkedin.com/jobs/view/4500286656
-
-## J770 Operations & Back Office Specialist
-- LIQUI MOLY Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4497946071
-
-## J769 SF Pricing&Tender Management Specialist
-- Hellmann Worldwide Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
-- url: https://www.linkedin.com/jobs/view/4494045074
