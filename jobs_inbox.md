@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 06:01 Istanbul
+updated: 2026-12-15 08:01 Istanbul
 
 ## J1065 MICE Sales Executive - Conrad Istanbul Bosphorus
 - Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-15 06:01
