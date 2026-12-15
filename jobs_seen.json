@@ -1258,22 +1258,13 @@
 "li:4481447741": 1797274883,
 "li:4500318311": 1797274883,
 "li:4499995101": 1797282078,
-"li:4502237512": 1797282078
+"li:4502237512": 1797282078,
+"li:4499969393": 1797296479
 },
-"counter": 1063,
-"last_run": 1797289274.3887165,
+"counter": 1064,
+"last_run": 1797296479.051589,
 "initialized": true,
 "sent": [
-{
-"num": "J764",
-"title": "B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı",
-"company": "Meal Box",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497988218",
-"location": "Istanbul, Türkiye",
-"t": 1796833869,
-"asian": false
-},
 {
 "num": "J765",
 "title": "İş Ortakları Gelişim Yöneticisi",
@@ -4262,6 +4253,16 @@
 "url": "https://www.linkedin.com/jobs/view/4502237512",
 "location": "Istanbul, Türkiye",
 "t": 1797282078,
+"asian": false
+},
+{
+"num": "J1064",
+"title": "Franchise ve Operasyon Müdürü",
+"company": "AJA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499969393",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1797296479,
 "asian": false
 }
 ]

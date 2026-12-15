@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-15 02:01 Istanbul
+updated: 2026-12-15 04:01 Istanbul
+
+## J1064 Franchise ve Operasyon Müdürü
+- AJA | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-15 04:01
+- url: https://www.linkedin.com/jobs/view/4499969393
 
 ## J1063 Territory Lead - Cardiac Surgery - Turkey
 - Peritia | Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-15 02:01 Istanbul
 ## J765 İş Ortakları Gelişim Yöneticisi
 - TeamSystem Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-09 21:31
 - url: https://www.linkedin.com/jobs/view/4498179007
-
-## J764 B2B İş Geliştirme ve Kurumsal Ortaklıklar Uzmanı
-- Meal Box | Istanbul, Türkiye | LinkedIn remote | found 2026-12-09 19:31
-- url: https://www.linkedin.com/jobs/view/4497988218
