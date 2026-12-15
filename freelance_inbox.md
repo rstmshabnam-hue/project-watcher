@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-15 19:31 Istanbul
+updated: 2026-12-15 20:31 Istanbul
+
+## F5946 Secure Remote Technical PM Interviews
+- found: 2026-12-15 20:31 | INR 400.0-750.0 hourly | bids: 3
+- skills: Project Management, Research, Technical Writing, Research Writing, Recruitment, Resumes
+- url: https://www.freelancer.com/projects/project-management/Secure-Remote-Technical-Interviews
+- I need support securing interviews for remote IT/software Technical Project Manager roles in India. 
+
+## F5945 Handwrite and Scan Sample Tax Forms
+- found: 2026-12-15 20:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Print, PDF, General Office, Document Checking
+- url: https://www.freelancer.com/projects/pdf/Handwrite-Scan-Sample-Tax-Forms
+- I will provide approximately 30 pages: around 15 completed sample tax forms and 15 corresponding bla
+
+## F5944 Gmail Lead Outreach and Delivery Testing
+- found: 2026-12-15 20:31 | AUD 10.0-30.0 fixed | bids: 9
+- skills: Data Entry, Bulk Marketing, Email Marketing, Email Handling, Lead Generation, Data Collection
+- url: https://www.freelancer.com/projects/lead-generation/Gmail-Lead-Outreach-Delivery-Testing
+- Hiring: Email List Provider – Daily Requirement I am looking for a reliable person or supplier who 
+
+## F5943 Upgrade Word 2003 Document Links
+- found: 2026-12-15 20:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Data Entry, Technical Writing, Editing, Word, Microsoft, Word Processing
+- url: https://www.freelancer.com/projects/word-processing/Upgrade-Word-Document-Links
+- I need to upgrade the type of links in my Word 2003 documents.
+
+## F5942 Battery Replacement - Enterprise, OR
+- found: 2026-12-15 20:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Product Sourcing, Electrical Engineering, Technical Support, Time Management, Field Technical Support
+- url: https://www.freelancer.com/projects/electrical-engineering/Battery-Replacement-Enterprise
+- We're looking for reliable field technicians across the continental US (all except Hawaii and Alaska
+
+## F5941 HOT STAR Accurate Excel Data Entry
+- found: 2026-12-15 20:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Data Entry, Excel, Data Management, Data Annotation
+- url: https://www.freelancer.com/projects/data-annotation/Accurate-Excel-Data-Entry
+- I need accurate data entry from Images or handwritten notes into a clean, well-formatted Excel sprea
+
+## F5940 Descriptions beauté optimisées e-commerce
+- found: 2026-12-15 20:31 | USD 15.0-25.0 hourly | bids: 16
+- skills: Copywriting, Product Descriptions, Content Writing, Digital Marketing, Keyword Research, Content Creation
+- url: https://www.freelancer.com/projects/content-writing/Descriptions-beaut-optimis-commerce
+- Je souhaite faire rédiger des descriptions de produits de beauté et de bien-être pour mon site de ve
+
+## F5939 STAR Pembukuan Transaksi Bisnis Rapi
+- found: 2026-12-15 20:31 | USD 2.0-8.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Accounting, Excel, Word, Financial Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Pembukuan-Transaksi-Bisnis-Rapi
+- Saya membutuhkan bantuan untuk pencatatan transaksi dan pembukuan bisnis secara rapi dan akurat meng
+
+## F5938 ERPNext v16 Technical Audit
+- found: 2026-12-15 20:31 | USD 250.0-750.0 fixed | bids: 181
+- skills: JavaScript, Python, Software Architecture, Software Testing, MariaDB, Git
+- url: https://www.freelancer.com/projects/erpnext/ERPNext-Technical-Audit
+- We are seeking a senior ERPNext/Frappe developer to conduct an independent technical audit of our ex
+
+## F5937 Open-Source Data Engineering Mentor Needed
+- found: 2026-12-15 20:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: Python, SQL, Hadoop, Data Warehousing, ETL, PySpark
+- url: https://www.freelancer.com/projects/apache-spark/Open-Source-Data-Engineering-Mentor
+- Title: Data Engineering Mentor: teach me to build an open-source data warehouse (Spark, Hive, NiFi, 
+
+## F5936 HOT STAR B2B Sales Closer for Travel Agency API Partnerships
+- found: 2026-12-15 20:31 | USD 49.0-50.0 fixed | bids: 2
+- skills: Sales, CRM, Account Management, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Travel-Agency
+- Mapster is looking for a remote B2B sales closer to sign travel agencies that already sell passenger
+
+## F5935 Fix Gmail Integration with Outlook
+- found: 2026-12-15 20:31 | CAD 250.0-750.0 fixed | bids: 44
+- skills: Troubleshooting, Technical Support, Microsoft Exchange, Microsoft, Windows Server, Microsoft Outlook
+- url: https://www.freelancer.com/projects/troubleshooting/Fix-Gmail-Integration-with-Outlook
+- I need assistance adding my Gmail account to the New Outlook for Windows on my Windows computer. I'm
+
+## F5934 Transport SEO Growth Campaign company that has strong logistics and transport experience background
+- found: 2026-12-15 20:31 | USD 200.0-35000.0 fixed | bids: 74
+- skills: Internet Marketing, SEO, Link Building, Marketing, Logistics, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Transport-SEO-Growth-Campaign-company
+- Note will pay when out perform 1 to 5 percent of competitors with real shipping customers visits ca
+
+## F5933 Full-Time AI Response Reviewers
+- found: 2026-12-15 20:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: AI Content Editing, AI Content Writing
+- url: https://www.freelancer.com/projects/ai-content-editing/Full-Time-Response-Reviewers
+- I’m building a long-term remote collaboration with reliable, motivated, and trustworthy individuals 
 
 ## F5932 Reinstate Declined Walmart Seller Account
 - found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 10
@@ -5508,75 +5592,3 @@ updated: 2026-12-15 19:31 Istanbul
 - skills: Python, Database Management, API Development, Streamlit, AI Chatbot Development, AI Model Development
 - url: https://www.freelancer.com/projects/python/Development-ORTHO-DECISION-Powered
 - # Project Title: Development of ORTHO-DECISION – AI-Powered Orthodontic Treatment Planning Software 
-
-## F5014 Realistic Four-Person Line Portrait
-- found: 2026-12-12 19:32 | USD 10.0-30.0 fixed | bids: 70
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, 2D Drawing, Drawing Artist
-- url: https://www.freelancer.com/projects/drawing/Realistic-Four-Person-Line-Portrait
-- I need one photo of four people transformed into a realistic, fine detailed pencil-style line drawin
-
-## F5013 UI/UX Designer for Property SaaS
-- found: 2026-12-12 19:32 | USD 250.0-750.0 fixed | bids: 132
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Prototyping, Figma
-- url: https://www.freelancer.com/projects/figma/Designer-for-Property-SaaS
-- # Hiring: Experienced UI/UX Designer – Property & Lease Management Web Application We're looking fo
-
-## F5012 Agriculture Professional for Trade Shows
-- found: 2026-12-12 19:32 | USD 10000.0-20000.0 fixed | bids: 0
-- skills: Agronomy, Horticulture
-- url: https://www.freelancer.com/projects/agronomy/Agriculture-Professional-for-Trade-Shows
-- I need an agriculture professional with a Diploma in Agriculture to represent our fertiliser product
-
-## F5011 High-Converting Product Website Copy
-- found: 2026-12-12 19:32 | USD 10.0-30.0 fixed | bids: 32
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/High-Converting-Product-Website-Copy
-- I need sales-focused website content for an online store or product brand. The copy should clearly c
-
-## F5010 Size Industrial Wastewater Gravity Pipe
-- found: 2026-12-12 19:32 | USD 250.0-750.0 fixed | bids: 15
-- skills: Engineering, Mechanical Engineering, Electrical Engineering, Civil Engineering, Chemical Engineering, Industrial Engineering
-- url: https://www.freelancer.com/projects/civil-engineering/Size-Industrial-Wastewater-Gravity-Pipe
-- I need a hydraulic calculation to determine the suitable pipe diameter for an industrial wastewater 
-
-## F5009 Recruiter Needed for MIS Opportunities
-- found: 2026-12-12 19:32 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Data Entry, Research, Human Resources, Recruitment, Talent Acquisition, Technical Recruiter
-- url: https://www.freelancer.com/projects/recruitment/Recruiter-Needed-for-MIS-Opportunities
-- PLEASE READ THE FULL DESCRIPTION BEFORE BIDDING. I am an experienced MIS professional looking for i
-
-## F5008 STAR Convert PDF Tables to Excel
-- found: 2026-12-12 19:32 | INR 12500.0-37500.0 fixed | bids: 34
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/Convert-PDF-Tables-Excel-40863229
-- I need data from PDF files converted into an Excel workbook. The PDFs contain tables with rows and c
-
-## F5007 STAR Convert PDF Data to Excel
-- found: 2026-12-12 19:32 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Data-Excel
-- I need data from PDF files accurately converted into an Excel spreadsheet. Please preserve the origi
-
-## F5006 STAR Premium Shopify Store for RC Trendzzz
-- found: 2026-12-12 19:32 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Website Design, Graphic Design, eCommerce, HTML, Shopify, Shopify Development
-- url: https://www.freelancer.com/projects/ecommerce/Premium-Shopify-Store-for-Trendzzz
-- Mujhe RC Trendzzz ke liye ek professional, mobile-friendly Shopify e-commerce website design karwani
-
-## F5005 STAR Recruit and Onboard Care Companions
-- found: 2026-12-12 19:32 | USD 250.0-750.0 fixed | bids: 34
-- skills: Data Entry, Human Resources, Email Marketing, Account Management, Administrative Support, Data Management
-- url: https://www.freelancer.com/projects/administrative-support/Recruit-Onboard-Care-Companions
-- I need support establishing and managing the daily administrative operations of Virtuallee Companion
-
-## F5004 STAR Personal Automated Project Bidding Tool
-- found: 2026-12-12 19:32 | AUD 2.0-8.0 hourly | bids: 36
-- skills: JavaScript, Python, C# Programming, Node.js, Software Development, Web Development
-- url: https://www.freelancer.com/projects/automation/Personal-Automated-Project-Bidding-Tool
-- I want to build a personal automation tool that can submit bids on projects automatically. The syste
-
-## F5003 STAR Enhance SUNILVH Digital Platform
-- found: 2026-12-12 19:32 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Data Entry, Software Development, Web Development, Backend Development, Frontend Development, Automation
-- url: https://www.freelancer.com/projects/automation/Enhance-SUNILVH-Digital-Platform
-- **My Own Project – SUNILVH.com** I'm excited to share my own project, **SUNILVH (https://sunilvh.co
