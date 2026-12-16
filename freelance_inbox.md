@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 04:31 Istanbul
+updated: 2026-12-16 05:31 Istanbul
+
+## F6048 Cancer Treatment Literature Review
+- found: 2026-12-16 05:31 | EUR 12.0-18.0 hourly | bids: 24
+- skills: Research, Scientific Research, Biotechnology, Research Writing, Medical Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Cancer-Treatment-Literature-Review
+- I need a research-based literature review focused on current cancer treatments and emerging therapie
+
+## F6047 Office- und Kundenkommunikation DEUTSCHSPRACHIG
+- found: 2026-12-16 05:31 | EUR 6.0-12.0 hourly | bids: 10
+- skills: Customer Support, Virtual Assistant, Customer Service, Time Management, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Office-und-Kundenkommunikation
+- Ich suche zuverlässige Unterstützung für Kundenkommunikation und administrative Aufgaben auf Freelan
+
+## F6046 Casual Movie Review Writers Needed
+- found: 2026-12-16 05:31 | USD 2.0-8.0 hourly | bids: 29
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/writing/Casual-Movie-Review-Writers-Needed
+- I will provide a list of movies for you to review. Each review should be written in English and give
+
+## F6045 Copenhagen Supermarket Product Photography
+- found: 2026-12-16 05:31 | USD 50.0-60.0 fixed | bids: 0
+- skills: Photography, Marketing, Photo Editing, Market Research, Image Processing, Product Photography
+- url: https://www.freelancer.com/projects/photography/Copenhagen-Supermarket-Product
+- I need product photos taken in supermarkets across Copenhagen to support marketing and market resear
+
+## F6044 UAE Consultancy Website and Marketing
+- found: 2026-12-16 05:31 | USD 250.0-750.0 fixed | bids: 148
+- skills: Website Design, Graphic Design, Internet Marketing, SEO, Branding, Content Strategy
+- url: https://www.freelancer.com/projects/web-design/UAE-Consultancy-Website-Marketing
+- I need a professional marketing expert and website designer to create a credible, polished online pr
+
+## F6043 Recruit Delivery Staff
+- found: 2026-12-16 05:31 | USD 8.0-15.0 hourly | bids: 3
+- skills: Research, Human Resources, Research Writing, Market Research, Delivery, Customer Service
+- url: https://www.freelancer.com/projects/human-resources/Recruit-Delivery-Staff
+- Hi, We are currently looking to recruit the right candidates to work at our company's branch office
+
+## F6042 Facebook & X Ads Lead Generation--
+- found: 2026-12-16 05:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Internet Marketing, Facebook Marketing, Advertising, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-Lead-Generation-40868925
+- I need an experienced digital advertising specialist based in India or Pakistan to create, manage, a
+
+## F6041 Women’s Fashion Tech Pack Design
+- found: 2026-12-16 05:31 | INR 10000.0-25000.0 fixed | bids: 3
+- skills: Graphic Design, Fashion Design, Product Design, Pattern Making, Textile Design, Fashion Consulting
+- url: https://www.freelancer.com/projects/garment-construction/Women-Fashion-Tech-Pack-Design
+- I'm seeking an experienced designer to create detailed tech packs for my upcoming women's clothing c
+
+## F6040 Women’s Fashion Tech Pack Design -- 2
+- found: 2026-12-16 05:31 | INR 10000.0-25000.0 fixed | bids: 5
+- skills: Graphic Design, Fashion Design, Product Design, Pattern Making, Textile Design, Fashion Consulting
+- url: https://www.freelancer.com/projects/garment-construction/Women-Fashion-Tech-Pack-Design-40868934
+- I'm seeking an experienced designer to create detailed tech packs for my upcoming women's clothing c
+
+## F6039 GSTR-9 Reconciliation and Filing
+- found: 2026-12-16 05:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Accounting, Finance, Intuit QuickBooks, Tax, Audit, Financial Analysis
+- url: https://www.freelancer.com/projects/tax/GSTR-Reconciliation-Filing
+- I need the annual GSTR-9 completed for FY 2025-26, with a thorough reconciliation of my books agains
+
+## F6038 STAR Wisconsin Counties Electrical Inspectors Directory- 72 Counties in Wisconsin so just 72 Listings Maximum
+- found: 2026-12-16 05:31 | USD 10.0-30.0 fixed | bids: 26
+- skills: Data Entry, Research, Excel, Web Search, Database Development, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Wisconsin-Counties-Electrical-Inspectors
+- I need a complete directory of Chief Electrical Inspectors and their agencies for counties across Wi
+
+## F6037 Adult Horror Comic Creation
+- found: 2026-12-16 05:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Illustrator, Illustration, Concept Design, Caricature & Cartoons, Concept Art, Manga
+- url: https://www.freelancer.com/projects/character-design/Adult-Horror-Comic-Creation
+- I need a complete horror comic book created from start to finish for an adult audience. This include
+
+## F6036 STAR Automate Sales and Order Tracking
+- found: 2026-12-16 05:31 | USD 10.0-30.0 fixed | bids: 66
+- skills: Data Processing, Data Entry, Excel, Software Architecture, Pattern Matching, Tiling
+- url: https://www.freelancer.com/projects/automation/Automate-Sales-Order-Tracking
+- I need help automating key parts of my business, starting with sales, orders, and invoices. My immed
 
 ## F6035 Write 40 pages storybook
 - found: 2026-12-16 04:31 | USD 250.0-750.0 fixed | bids: 41
@@ -5616,27 +5694,3 @@ updated: 2026-12-16 04:31 Istanbul
 - skills: Circuit Design, Embedded Systems, Signal Processing, Technical Documentation, API Development, Firmware Development
 - url: https://www.freelancer.com/projects/firmware-development/LoRaWAN-Vehicle-Tracking-Solution
 - I need an experienced embedded engineer to develop a LoRaWAN-based IoT tracking solution for vehicle
-
-## F5099 Professional Document Editor
-- found: 2026-12-13 04:31 | EUR 8.0-30.0 fixed | bids: 29
-- skills: Proofreading, Technical Writing, Editing, Research Writing, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/legal-writing/Professional-Document-Editor
-- Hello are you able to edit this kind of document and make it look seamless?
-
-## F5098 Online Professor Application Support
-- found: 2026-12-13 04:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: Data Entry, Proofreading, Editing, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Online-Professor-Application-Support
-- I need help submitting applications for online course instructor positions. I will send you job link
-
-## F5097 Remove Private Nude Photos From Google
-- found: 2026-12-13 04:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Web Security, SEO, Compliance, Internet Security, SEO Auditing, Digital Forensics
-- url: https://www.freelancer.com/projects/content-moderation/Remove-Private-Nude-Photos-From
-- I need help removing private nude photos of me that appear in Google Images search results. I have t
-
-## F5096 Natural Movie Review Writing
-- found: 2026-12-13 04:31 | GBP 2.0-5.0 hourly | bids: 16
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Natural-Movie-Review-Writing
-- I need detailed, human-sounding reviews for American and British movies from a list I will provide. 
