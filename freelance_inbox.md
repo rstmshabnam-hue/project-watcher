@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 21:31 Istanbul
+updated: 2026-12-16 22:31 Istanbul
+
+## F6309 Project Details Needed
+- found: 2026-12-16 22:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Project Management, Business Analysis, Consulting
+- url: https://www.freelancer.com/projects/project-management/Project-Details-Needed-40870217
+- I need help with a project, but the requirements have not yet been defined. Please share your propos
+
+## F6308 Diagnose Engine, Fuel or Cooling Issue
+- found: 2026-12-16 22:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Troubleshooting, Mechanical Engineering, Automotive, Technical Support, Automotive Engineering
+- url: https://www.freelancer.com/projects/automotive/Diagnose-Engine-Fuel-Cooling-Issue
+- I need help diagnosing a technical vehicle problem involving the engine, fuel, or cooling system. Th
+
+## F6307 HOT STAR ACCA Review for UK Pay Calculators
+- found: 2026-12-16 22:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Accounting, Excel, Finance, Research Writing, Payroll, Financial Analysis
+- url: https://www.freelancer.com/projects/payroll/ACCA-Review-for-Pay-Calculators
+- **Revised job post: ACCA reviewer for UK pay calculators** **Title:** ACCA accountant needed to rev
+
+## F6306 STAR Improve Wix Wearables Sales Conversion
+- found: 2026-12-16 22:31 | INR 600.0-1500.0 fixed | bids: 34
+- skills: Website Design, Internet Marketing, SEO, eCommerce, HTML, Content Writing
+- url: https://www.freelancer.com/projects/wix/Improve-Wix-Wearables-Sales-Conversion
+- I need immediate updates and minor enhancements to my live Wix smart wearables website to help turn 
+
+## F6305 Battery-Powered High-Voltage PWM Design
+- found: 2026-12-16 22:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Documentation
+- url: https://www.freelancer.com/projects/electronic-design/Battery-Powered-High-Voltage-PWM
+- I need a complete electronic schematic, simulation, and PCB design for a battery-powered stimulation
+
+## F6304 Convert Handwritten Notes Into PDFs
+- found: 2026-12-16 22:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Graphic Design, Data Entry, Proofreading, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Convert-Handwritten-Notes-Into-PDFs
+- I need my handwritten essays or notes converted into clean, polished PDF files. The finished documen
+
+## F6303 Create Authentic Movie Reviews
+- found: 2026-12-16 22:31 | USD 2.0-8.0 hourly | bids: 11
+- skills: Copywriting, Editing, Article Writing, Screenwriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Create-Authentic-Movie-Reviews
+- I will provide a list of movies for you to review. Each review should be written in English and give
+
+## F6302 US Political Prediction Market Analyst
+- found: 2026-12-16 22:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Research, Freelance, Public Relations, Market Research, Statistical Analysis, Journalism
+- url: https://www.freelancer.com/projects/market-research/Political-Prediction-Market-Analyst
+- We are a small, independent team active on prediction markets (Polymarket) with an experience of ove
+
+## F6301 Realistic Group Photo Face Editing
+- found: 2026-12-16 22:31 | USD 10.0-30.0 fixed | bids: 91
+- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Realistic-Group-Photo-Face-Editing
+- I need faces added to a group photo using the reference pictures I provide. The final image must hav
+
+## F6300 STAR Vendedores a comisión para chatbot de WhatsApp con IA (Nexum Bot)
+- found: 2026-12-16 22:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Sales, Lead Generation, B2B Marketing, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-chatbot/Vendedores-comisi-para-chatbot-WhatsApp
+- Vendedores a comisión para Nexum Bot, chatbot de WhatsApp con IA para pymes (Argentina y Latam). Nex
 
 ## F6299 Results-Driven Marketing Manager Needed
 - found: 2026-12-16 21:31 | INR 12500.0-37500.0 fixed | bids: 8
@@ -6084,75 +6144,3 @@ updated: 2026-12-16 21:31 Istanbul
 - skills: Accounting, Tax, Tax Law, Tax Compliance, Tax Preparation, Financial Consulting
 - url: https://www.freelancer.com/projects/accounting/IRS-EIN-Retrieval-via-PPS
 - 1-Hour Task (Monday, Dec 14): Licensed IRS Enrolled Agent (with active IRS CAF Number) to Call IRS P
-
-## F5285 Transcribe Notes Into Word
-- found: 2026-12-13 21:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/editing/Transcribe-Notes-Into-Word
-- I need handwritten English notes transcribed into a Word document. Please preserve the original layo
-
-## F5284 Transcribe Notes Into Word
-- found: 2026-12-13 21:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-editing/Transcribe-Notes-Into-Word
-- I need handwritten class or meeting notes accurately transcribed into a Microsoft Word document. Ple
-
-## F5283 Promotional Blog Copywriting and Editing
-- found: 2026-12-13 21:31 | USD 15.0-25.0 hourly | bids: 42
-- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Promotional-Blog-Copywriting-Editing
-- I need a blog or article written and edited to promote my product or service and encourage readers t
-
-## F5282 Promotional Content Writing
-- found: 2026-12-13 21:31 | USD 2.0-8.0 hourly | bids: 24
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Promotional-Content-Writing
-- I need engaging written content for articles, blogs, or social media posts that promotes my product,
-
-## F5281 STAR PLC Safety Rule Checker
-- found: 2026-12-13 21:31 | GBP 20.0-250.0 fixed | bids: 31
-- skills: PLC & SCADA, Electrical Engineering, x86/x64 Assembler, Programming, Technical Documentation, Automation
-- url: https://www.freelancer.com/projects/plc/PLC-Safety-Rule-Checker
-- I need an experienced PLC programmer familiar with IEC 61131-3 (ladder and structured text) to indep
-
-## F5280 Cruise Ship Book Presentation
-- found: 2026-12-13 21:31 | GBP 250.0-750.0 fixed | bids: 84
-- skills: Graphic Design, Copywriting, Marketing, Creative Writing, Content Writing, Content Creation
-- url: https://www.freelancer.com/projects/public-speaking/Cruise-Ship-Book-Presentation
-- I need a polished, engaging presentation to help me approach cruise ship companies and secure opport
-
-## F5279 Update a 2D PDF Drawing
-- found: 2026-12-13 21:31 | CAD 10.0-30.0 fixed | bids: 45
-- skills: Graphic Design, PDF, Illustration, AutoCAD, Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/2d-drafting/Update-PDF-Drawing
-- I need an existing 2D drawing, currently in PDF to be modified according to the changes I will provi
-
-## F5278 STAR Build Excel Project Task Tracker
-- found: 2026-12-13 21:31 | USD 30.0-250.0 fixed | bids: 105
-- skills: Visual Basic, Data Processing, Project Management, Microsoft Office, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Build-Excel-Project-Task-Tracker
-- I need an Excel-based project tracker created using the current information available. The tracker s
-
-## F5277 Construction RA Billing and Verification
-- found: 2026-12-13 21:31 | INR 75000.0-150000.0 fixed | bids: 4
-- skills: Project Management, Billing, Construction, Construction Management
-- url: https://www.freelancer.com/projects/construction/Construction-Billing-Verification
-- I need support checking existing client bills and preparing accurate running account (RA) bills for 
-
-## F5276 Affiliate Marketing Expert Needed to Generate Real Sales for HP GoSlim in Serbia
-- found: 2026-12-13 21:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Internet Marketing, Link Building, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Affiliate-Marketing-Expert-Needed
-- I am looking for an experienced Affiliate Marketing and Digital Marketing Specialist to generate gen
-
-## F5275 Painting Company Website & Lead Generation -- 2
-- found: 2026-12-13 21:31 | USD 15.0-25.0 hourly | bids: 77
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/internet-marketing/Painting-Company-Website-Lead-Generation
-- Job Title: Website Designer & Social Media Marketing Specialist – US Painting Company We are a grow
-
-## F5274 Realistic Character Portrait and/or Creature Design
-- found: 2026-12-13 21:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Illustrator, Illustration, Character Illustration, Character Design
-- url: https://www.freelancer.com/projects/illustration/Realistic-Character-Portrait-Creature
-- I need an artist to create realistic character portraits and creature designs for my fantasy, superh
