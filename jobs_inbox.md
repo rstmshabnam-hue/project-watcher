@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 00:00 Istanbul
+updated: 2026-12-17 02:00 Istanbul
+
+## J1180 Sales Account Executive (Western Marmara Region)
+- MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-17 02:00
+- url: https://www.linkedin.com/jobs/view/4501163998
+
+## J1179 Regional Account Sales Manager – Akdeniz Region
+- Siemens | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-17 02:00
+- url: https://www.linkedin.com/jobs/view/4477581980
+
+## J1178 Account Executive EMEA — Renewable Energy (Wind, Solar & Grid)
+- Jobgether | Türkiye | LinkedIn remote | found 2026-12-17 02:00
+- url: https://www.linkedin.com/jobs/view/4502185247
+
+## J1177 Enterprise Account Executive
+- Jobgether | Türkiye | LinkedIn remote | found 2026-12-17 02:00
+- url: https://www.linkedin.com/jobs/view/4502185239
+
+## J1176 Senior Business Development & Product Development Manager
+- Oculas Virtual Manufacturing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 02:00
+- url: https://www.linkedin.com/jobs/view/4501610784
 
 ## J1175 Ticari Pazarlama Müdürü (Asian side)
 - Carex Sweden | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
@@ -1180,23 +1200,3 @@ updated: 2026-12-17 00:00 Istanbul
 ## J881 Senior Marketing Campaign Specialist
 - Hepsiburada (NASDAQ: HEPS) | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
 - url: https://www.linkedin.com/jobs/view/4500170906
-
-## J880 Growth Specialist (New Grad)
-- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
-- url: https://www.linkedin.com/jobs/view/4499182070
-
-## J879 Ticari Pazarlama Yöneticisi
-- FELLAS FOODS | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
-- url: https://www.linkedin.com/jobs/view/4499136996
-
-## J878 Dijital Pazarlama Uzmanı
-- BB Perakende | Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
-- url: https://www.linkedin.com/jobs/view/4501363624
-
-## J877 Saha Satış
-- HMS Hotel Software | Denizli, Türkiye | LinkedIn remote | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499166174
-
-## J876 Sr. Services Business Development Rep, AWS
-- Jobgether | Türkiye | LinkedIn remote | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4500136830

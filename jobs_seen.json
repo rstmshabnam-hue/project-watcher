@@ -1380,62 +1380,18 @@
 "li:4502118428": 1797454857,
 "li:4501154900": 1797454857,
 "li:4501196174": 1797454857,
-"li:4501188237": 1797454857
+"li:4501188237": 1797454857,
+"li:4501610784": 1797462059,
+"li:4502185239": 1797462059,
+"li:4502185247": 1797462059,
+"li:4477581980": 1797462059,
+"li:4501163998": 1797462059,
+"li:4503086690": 1797462059
 },
-"counter": 1175,
-"last_run": 1797454857.9999135,
+"counter": 1180,
+"last_run": 1797462059.113542,
 "initialized": true,
 "sent": [
-{
-"num": "J876",
-"title": "Sr. Services Business Development Rep, AWS",
-"company": "Jobgether",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500136830",
-"location": "Türkiye",
-"t": 1797008483,
-"asian": false
-},
-{
-"num": "J877",
-"title": "Saha Satış",
-"company": "HMS Hotel Software",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499166174",
-"location": "Denizli, Türkiye",
-"t": 1797008483,
-"asian": false
-},
-{
-"num": "J878",
-"title": "Dijital Pazarlama Uzmanı",
-"company": "BB Perakende",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501363624",
-"location": "Istanbul, Türkiye",
-"t": 1797015677,
-"asian": false
-},
-{
-"num": "J879",
-"title": "Ticari Pazarlama Yöneticisi",
-"company": "FELLAS FOODS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499136996",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797015677,
-"asian": false
-},
-{
-"num": "J880",
-"title": "Growth Specialist (New Grad)",
-"company": "Agave Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499182070",
-"location": "Istanbul, Türkiye",
-"t": 1797015677,
-"asian": false
-},
 {
 "num": "J881",
 "title": "Senior Marketing Campaign Specialist",
@@ -4385,6 +4341,56 @@
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1797454857,
 "asian": true
+},
+{
+"num": "J1176",
+"title": "Senior Business Development & Product Development Manager",
+"company": "Oculas Virtual Manufacturing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501610784",
+"location": "Istanbul, Türkiye",
+"t": 1797462059,
+"asian": false
+},
+{
+"num": "J1177",
+"title": "Enterprise Account Executive",
+"company": "Jobgether",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502185239",
+"location": "Türkiye",
+"t": 1797462059,
+"asian": false
+},
+{
+"num": "J1178",
+"title": "Account Executive EMEA — Renewable Energy (Wind, Solar & Grid)",
+"company": "Jobgether",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502185247",
+"location": "Türkiye",
+"t": 1797462059,
+"asian": false
+},
+{
+"num": "J1179",
+"title": "Regional Account Sales Manager – Akdeniz Region",
+"company": "Siemens",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4477581980",
+"location": "Antalya, Antalya, Türkiye",
+"t": 1797462059,
+"asian": false
+},
+{
+"num": "J1180",
+"title": "Sales Account Executive (Western Marmara Region)",
+"company": "MINDPICKED",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501163998",
+"location": "Istanbul, Türkiye",
+"t": 1797462059,
+"asian": false
 }
 ]
 }
