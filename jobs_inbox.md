@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 12:01 Istanbul
+updated: 2026-12-16 14:01 Istanbul
+
+## J1144 National Air Logistics Aerospace & Defence Product Manager
+- Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
+- url: https://www.linkedin.com/jobs/view/4493681749
+
+## J1143 Key Account Specialist
+- Kraft Heinz | Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
+- url: https://www.linkedin.com/jobs/view/4494331624
+
+## J1142 Strategic Key Account Executive
+- KOROZO GROUP | Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
+- url: https://www.linkedin.com/jobs/view/4501146827
+
+## J1141 Kurumsal Satış Müdürü
+- A11 Hotels | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
+- url: https://www.linkedin.com/jobs/view/4490446734
+
+## J1140 Pazarlama Müdürü / Yönetmeni
+- Akdeniz Finans Faktoring A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
+- url: https://www.linkedin.com/jobs/view/4501141503
+
+## J1139 Satış ve Pazarlama Yöneticisi
+- Woodpeckers | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
+- url: https://www.linkedin.com/jobs/view/4329252802
 
 ## J1138 Territory Manager - Istanbul Europe
 - Align Technology | Greater Istanbul | LinkedIn remote | found 2026-12-16 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-16 12:01 Istanbul
 ## J845 Yurtdışı Satış Uzmanı (Asian side)
 - Jolly Tur | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
 - url: https://www.linkedin.com/jobs/view/4501331389
-
-## J844 Dijital Pazarlama Uzmanı
-- Daikin Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4501303916
-
-## J843 Growth Manager
-- Good Job Games | Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4336577304
-
-## J842 Performance Marketing Manager (Asian side)
-- OneIngage | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4465527573
-
-## J841 Financial Institutions Business Development
-- Ant International | Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4478429718
-
-## J840 Account Executive
-- EDEN GROUP | Sariyer, Istanbul, Türkiye | LinkedIn remote | found 2026-12-11 10:01
-- url: https://www.linkedin.com/jobs/view/4499134040
-
-## J839 İngilizce&Rusça Bilen Medikal Danışman
-- Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-11 10:01
-- url: https://www.linkedin.com/jobs/view/4498731326
