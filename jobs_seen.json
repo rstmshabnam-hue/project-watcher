@@ -1325,52 +1325,16 @@
 "li:4500393105": 1797382859,
 "li:4503013664": 1797397266,
 "li:4501120216": 1797397266,
-"li:4499394177": 1797397266
+"li:4499394177": 1797397266,
+"li:4501130271": 1797404458,
+"li:4454181500": 1797404458,
+"li:4501891478": 1797404458,
+"li:4501119455": 1797404458
 },
-"counter": 1126,
-"last_run": 1797397266.4093246,
+"counter": 1130,
+"last_run": 1797404458.9992106,
 "initialized": true,
 "sent": [
-{
-"num": "J827",
-"title": "Avrupa 1 Bölgesi / KOBİ Müşteri İlişkileri Yöneticisi",
-"company": "TEB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498742694",
-"location": "Istanbul, Türkiye",
-"t": 1796929292,
-"asian": false
-},
-{
-"num": "J828",
-"title": "Sales & Marketing Manager / Satış ve Pazarlama Müdürü",
-"company": "YARS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498707410",
-"location": "Istanbul, Türkiye",
-"t": 1796929292,
-"asian": false
-},
-{
-"num": "J829",
-"title": "Customer Success Manager",
-"company": "Promake",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498765629",
-"location": "Sarıyer, Istanbul, Türkiye",
-"t": 1796929292,
-"asian": false
-},
-{
-"num": "J830",
-"title": "Sales Executive - Aegean & South Marmara (Bursa)",
-"company": "Vodafone",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493057194",
-"location": "Bursa, Bursa, Türkiye",
-"t": 1796929292,
-"asian": false
-},
 {
 "num": "J831",
 "title": "Patient Communication Specialist",
@@ -4330,6 +4294,46 @@
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1797397266,
 "asian": true
+},
+{
+"num": "J1127",
+"title": "Satış Yöneticisi/Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501130271",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797404458,
+"asian": false
+},
+{
+"num": "J1128",
+"title": "Performance Marketing Executive",
+"company": "Shule Bags",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4454181500",
+"location": "Istanbul, Türkiye",
+"t": 1797404458,
+"asian": false
+},
+{
+"num": "J1129",
+"title": "Digital Marketing Specialist",
+"company": "Wide and Wise",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501891478",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1797404458,
+"asian": false
+},
+{
+"num": "J1130",
+"title": "Mass Segment Marketing and Strategy Management Specialist",
+"company": "QNB Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501119455",
+"location": "Istanbul, Türkiye",
+"t": 1797404458,
+"asian": false
 }
 ]
 }

@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 08:01 Istanbul
+updated: 2026-12-16 10:00 Istanbul
+
+## J1130 Mass Segment Marketing and Strategy Management Specialist
+- QNB Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
+- url: https://www.linkedin.com/jobs/view/4501119455
+
+## J1129 Digital Marketing Specialist
+- Wide and Wise | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
+- url: https://www.linkedin.com/jobs/view/4501891478
+
+## J1128 Performance Marketing Executive
+- Shule Bags | Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
+- url: https://www.linkedin.com/jobs/view/4454181500
+
+## J1127 Satış Yöneticisi/Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
+- url: https://www.linkedin.com/jobs/view/4501130271
 
 ## J1126 Sales Support Specialist (Asian side)
 - Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-16 08:01 Istanbul
 ## J831 Patient Communication Specialist
 - Dr. Öreroğlu Plastic Surgery Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
 - url: https://www.linkedin.com/jobs/view/4498757274
-
-## J830 Sales Executive - Aegean & South Marmara (Bursa)
-- Vodafone | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-10 22:01
-- url: https://www.linkedin.com/jobs/view/4493057194
-
-## J829 Customer Success Manager
-- Promake | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
-- url: https://www.linkedin.com/jobs/view/4498765629
-
-## J828 Sales & Marketing Manager / Satış ve Pazarlama Müdürü
-- YARS | Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
-- url: https://www.linkedin.com/jobs/view/4498707410
-
-## J827 Avrupa 1 Bölgesi / KOBİ Müşteri İlişkileri Yöneticisi
-- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
-- url: https://www.linkedin.com/jobs/view/4498742694
