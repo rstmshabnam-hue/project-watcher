@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 02:00 Istanbul
+updated: 2026-12-16 04:00 Istanbul
+
+## J1123 Office Administration, Sales & Customer Service Coordinator (Automotive Aftermarket)
+- Keiken Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
+- url: https://www.linkedin.com/jobs/view/4500393105
+
+## J1122 Sales Specialist (Asian side)
+- Otreka | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
+- url: https://www.linkedin.com/jobs/view/4500718944
+
+## J1121 Sales Operations Support Specialist
+- VPROF-IT (VK BİLGİ TEKNOLOJİLERİ ANONİM ŞİRKETİ) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
+- url: https://www.linkedin.com/jobs/view/4500735467
+
+## J1120 Senior Sales and Account Management Specialist
+- Remed Assistance | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
+- url: https://www.linkedin.com/jobs/view/4500709893
+
+## J1119 Supplier Development Manager
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
+- url: https://www.linkedin.com/jobs/view/4492417330
 
 ## J1118 EBYS Satış Uzmanı
 - Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-16 00:00
@@ -1180,23 +1200,3 @@ updated: 2026-12-16 02:00 Istanbul
 ## J824 Trade Marketing Specialist/Senior Specialist
 - Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
 - url: https://www.linkedin.com/jobs/view/4498754553
-
-## J823 Müşteri Analitiği & Kampanya Yönetimi Yöneticisi (Asian side)
-- Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498760049
-
-## J822 MARKA MÜDÜR YARDIMCISI
-- Biota Laboratuvarları Kariyer | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498752323
-
-## J821 Senior ASO & ASA Manager / Platform
-- AppNation | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4478765524
-
-## J820 Kanal Performans & Kampanya Yönetimi Yöneticisi (Asian side)
-- Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498763015
-
-## J819 Growth Executive
-- Coffy | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498754627

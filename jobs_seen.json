@@ -1317,62 +1317,17 @@
 "li:4500717475": 1797368456,
 "li:4486655171": 1797368456,
 "li:4500377336": 1797368456,
-"li:4500773454": 1797368456
+"li:4500773454": 1797368456,
+"li:4492417330": 1797382859,
+"li:4500709893": 1797382859,
+"li:4500735467": 1797382859,
+"li:4500718944": 1797382859,
+"li:4500393105": 1797382859
 },
-"counter": 1118,
-"last_run": 1797375657.415324,
+"counter": 1123,
+"last_run": 1797382859.1465757,
 "initialized": true,
 "sent": [
-{
-"num": "J819",
-"title": "Growth Executive",
-"company": "Coffy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498754627",
-"location": "Istanbul, Türkiye",
-"t": 1796922082,
-"asian": false
-},
-{
-"num": "J820",
-"title": "Kanal Performans & Kampanya Yönetimi Yöneticisi",
-"company": "Adecco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498763015",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796922082,
-"asian": true
-},
-{
-"num": "J821",
-"title": "Senior ASO & ASA Manager / Platform",
-"company": "AppNation",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4478765524",
-"location": "Istanbul, Türkiye",
-"t": 1796922082,
-"asian": false
-},
-{
-"num": "J822",
-"title": "MARKA MÜDÜR YARDIMCISI",
-"company": "Biota Laboratuvarları Kariyer",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498752323",
-"location": "Istanbul, Türkiye",
-"t": 1796922082,
-"asian": false
-},
-{
-"num": "J823",
-"title": "Müşteri Analitiği & Kampanya Yönetimi Yöneticisi",
-"company": "Adecco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498760049",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796922082,
-"asian": true
-},
 {
 "num": "J824",
 "title": "Trade Marketing Specialist/Senior Specialist",
@@ -4321,6 +4276,56 @@
 "url": "https://www.linkedin.com/jobs/view/4500773454",
 "location": "İzmir, İzmir, Türkiye",
 "t": 1797368456,
+"asian": false
+},
+{
+"num": "J1119",
+"title": "Supplier Development Manager",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492417330",
+"location": "Istanbul, Türkiye",
+"t": 1797382859,
+"asian": false
+},
+{
+"num": "J1120",
+"title": "Senior Sales and Account Management Specialist",
+"company": "Remed Assistance",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500709893",
+"location": "Istanbul, Türkiye",
+"t": 1797382859,
+"asian": false
+},
+{
+"num": "J1121",
+"title": "Sales Operations Support Specialist",
+"company": "VPROF-IT (VK BİLGİ TEKNOLOJİLERİ ANONİM ŞİRKETİ)",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500735467",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797382859,
+"asian": false
+},
+{
+"num": "J1122",
+"title": "Sales Specialist",
+"company": "Otreka",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500718944",
+"location": "Pendik, Istanbul, Türkiye",
+"t": 1797382859,
+"asian": true
+},
+{
+"num": "J1123",
+"title": "Office Administration, Sales & Customer Service Coordinator (Automotive Aftermarket)",
+"company": "Keiken Consultancy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500393105",
+"location": "Istanbul, Türkiye",
+"t": 1797382859,
 "asian": false
 }
 ]
