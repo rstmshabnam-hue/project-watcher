@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 06:31 Istanbul
+updated: 2026-12-16 07:31 Istanbul
+
+## F6072 Photoshop Panty Line Removal
+- found: 2026-12-16 07:31 | USD 30.0-250.0 fixed | bids: 88
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Panty-Line-Removal
+- I need a skilled Photoshop editor to remove panty lines from an image. Requirements: - Edit the ma
+
+## F6071 Photoshop Panty Line Removal -- 2
+- found: 2026-12-16 07:31 | USD 30.0-250.0 fixed | bids: 61
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Panty-Line-Removal-40869002
+- I need a skilled Photoshop editor to remove panty lines from an image. Requirements: - Edit the ma
+
+## F6070 STAR Startup Cash Flow Financial Model
+- found: 2026-12-16 07:31 | USD 15.0-25.0 hourly | bids: 50
+- skills: Accounting, Excel, Business Analysis, Risk Management, Financial Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/excel/Startup-Cash-Flow-Financial-Model
+- I need a practical financial model for a growing startup with regular revenue, focused on internal p
+
+## F6069 Convert Text PDF to Word
+- found: 2026-12-16 07:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Proofreading, Technical Writing, Editing, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDF-Word-40869022
+- I need a text-based PDF, where the text can already be selected, converted into a fully editable Mic
+
+## F6068 Professional Content Writer Needed
+- found: 2026-12-16 07:31 | USD 20000.0-50000.0 fixed | bids: 7
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Professional-Content-Writer-Needed
+- I am looking for a reliable writer to help me create clear, professional, and well-organized content
+
+## F6067 Trust-Building Blog Content Writer
+- found: 2026-12-16 07:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Blog, Editing, Article Writing, Article Rewriting, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Trust-Building-Blog-Content-Writer
+- I need original, engaging blog articles that help my existing customers with useful advice while bui
+
+## F6066 Redesign Multi-Role Property Management SaaS
+- found: 2026-12-16 07:31 | USD 1500.0-3000.0 fixed | bids: 74
+- skills: Figma, Visual Design, Web Design
+- url: https://www.freelancer.com/projects/figma/Redesign-Multi-Role-Property-Management
+- # UI/UX Designer Needed for Property & Lease Management SaaS Platform (Premlea) **Important: UI/UX 
+
+## F6065 High end Company profile and pitch dec
+- found: 2026-12-16 07:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Graphic Design, Branding, Corporate Identity, Proposal Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/High-end-Company-profile-pitch
+- More details: What is the main goal of the company profile and pitch deck? Win new clients or sales
+
+## F6064 Multi-Channel Immigration Ads Strategy
+- found: 2026-12-16 07:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Multi-Channel-Immigration-Ads-Strategy
+- (I DO NOT NEED ONLY THE PLAN I NEED A EXECUTION PARTNER IF YOU ARE GOING TO ASK ME TO AWARD PROJECT 
+
+## F6063 STAR Automate WhatsApp Sales Orders
+- found: 2026-12-16 07:31 | USD 2.0-8.0 hourly | bids: 30
+- skills: Customer Support, Customer Experience, Automation, Chatbot, API Integration, Chatbot Integration
+- url: https://www.freelancer.com/projects/api-integration/Automate-WhatsApp-Sales-Orders
+- I need to automate the capture of new sales and orders that currently arrive through phone calls, em
+
+## F6062 HOT STAR Pre-Approved Meta Apps Needed
+- found: 2026-12-16 07:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Facebook Marketing, Social Media Marketing, Facebook API, Social Media Management, Facebook Development, Social Media Copy
+- url: https://www.freelancer.com/projects/facebook-api/Pre-Approved-Meta-Apps-Needed
+- I need 5 pre-approved Meta apps for managing Facebook Pages and ads. Each app must already have the 
+
+## F6061 STAR Input Data Produk dan Kontak -- 2
+- found: 2026-12-16 07:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, Web Search, Typing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Input-Data-Produk-dan-Kontak
+- Saya membutuhkan bantuan untuk memasukkan atau mengetik daftar produk, nama, atau kontak ke Google S
+
+## F6060 STAR Manage Shared Claude Project Memory
+- found: 2026-12-16 07:31 | USD 10.0-30.0 fixed | bids: 32
+- skills: AI Chatbot Development, AI Model Development, AI Development, AI Agents, AI Integration, AI Compliance
+- url: https://www.freelancer.com/projects/ai-model-development/Manage-Shared-Claude-Project-Memory
+- I need an AI technical advisor to help set up and manage shared Claude access across my team, with a
 
 ## F6059 I need someone to host Experience Tours in Southern France
 - found: 2026-12-16 06:31 | GBP 10.0-15.0 hourly | bids: 3
@@ -5706,15 +5784,3 @@ updated: 2026-12-16 06:31 Istanbul
 - skills: Public Relations, Content Marketing, Brand Management, Podcasting
 - url: https://www.freelancer.com/projects/public-relations/Finance-Podcast-Interview-Spotlight
 - I would like to appear as a guest on an established business-focused podcast where the host is comfo
-
-## F5108 Playful Custom Cat Holiday Card
-- found: 2026-12-13 06:31 | USD 30.0-250.0 fixed | bids: 81
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/photo-editing/Playful-Custom-Cat-Holiday-Card
-- I need a simple, cute and playful cartoon-style holiday card created using my photos. The front cove
-
-## F5107 STAR 3,000-Word Landing Page Copy
-- found: 2026-12-13 06:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Word-Landing-Page-Copy
-- I need a compelling landing page of 3,000+ words written according to my outline.
