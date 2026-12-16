@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 16:31 Istanbul
+updated: 2026-12-16 17:31 Istanbul
+
+## F6243 File Personal ITR
+- found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Accounting, Tax, Tax Law, Tax Compliance, Tax Risk Management, Financial Accounting
+- url: https://www.freelancer.com/projects/accounting/File-Personal-ITR
+- I need my ITR filed for income earned through a travel agency or tour package business. My income is
+
+## F6242 STAR Professional Webflow Website Refresh
+- found: 2026-12-16 17:31 | USD 30.0-250.0 fixed | bids: 273
+- skills: Website Design, Graphic Design, CSS, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Professional-Webflow-Website-Refresh
+- I need my Webflow website updated with a stronger visual design and improved layout. The goal is to 
+
+## F6241 Job Application Virtual Assistant Needed
+- found: 2026-12-16 17:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Data Entry, Virtual Assistant, Research Writing, Resumes, Linkedin, Customer Service
+- url: https://www.freelancer.com/projects/linkedin/Job-Application-Virtual-Assistant-Needed
+- Job Title: Virtual Assistant for Job Applications (100 Applications/Day) Budget: $100 Fixed Price 
+
+## F6240 Urgent Photoshop Text and Image Updates
+- found: 2026-12-16 17:31 | USD 8.0-15.0 hourly | bids: 67
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Content Writing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Urgent-Photoshop-Text-Image-Updates
+- I need urgent updates made to existing Photoshop design files. The work includes replacing text or w
+
+## F6239 STAR Type Scanned PDFs Into Word
+- found: 2026-12-16 17:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Type-Scanned-PDFs-Into-Word-40869878
+- I need scanned PDF pages typed accurately into a Microsoft Word document. Please capture the text on
+
+## F6238 Test Center Audit Personnel Required in Hamburg, Germany
+- found: 2026-12-16 17:31 | USD 20.0-25.0 hourly | bids: 0
+- skills: Testing / QA, English Grammar, Local Job, English Tutoring
+- url: https://www.freelancer.com/projects/testing-qa/Hamburg-Test-Center-Supervision-Audit
+- We are looking for someone to perform an in-person audit at a testing center in Hamburg. This audit
+
+## F6237 Meta Ads Specialist for App Promotion
+- found: 2026-12-16 17:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Internet Marketing, Facebook Marketing, Advertising, Creative Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-Specialist-for-App
+- I'm seeking a Meta ads expert to drive app installs and promote virtual items or in-app currency pur
+
+## F6236 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-16 17:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Article Writing, Product Descriptions, Creative Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/are-looking-for-skilled-English
+- I need skilled English content writers to create compelling product descriptions and sales copy that
+
+## F6235 Edgy Corporate Comedy Writer
+- found: 2026-12-16 17:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Ghostwriting, Article Writing, Corporate Identity, Event Planning, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/comedy-writing/Edgy-Corporate-Comedy-Writer
+- I'm looking for a skilled comedy writer to craft playful yet professional jokes for a corporate even
+
+## F6234 Wikipedia Profile Rewriting Expert Needed – Urgent
+- found: 2026-12-16 17:31 | AUD 8.0-15.0 hourly | bids: 5
+- skills: Research, Proofreading, Editing, Article Writing, Article Rewriting, WIKI
+- url: https://www.freelancer.com/projects/content-writing/Title-Wikipedia-Profile-Rewriting-Expert
+- I am looking for an experienced freelancer to rewrite an existing Wikipedia profile within a short d
+
+## F6233 Part-Time Lead Follow-Up in Kolkata
+- found: 2026-12-16 17:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Marketing, Leads, Email Marketing, Appointment Setting
+- url: https://www.freelancer.com/projects/email-marketing/Part-Time-Lead-Follow-Kolkata
+- I need part-time backend marketing support in Kolkata to manage persistent phone and email follow-up
+
+## F6232 Customer Support Virtual Assistant Needed
+- found: 2026-12-16 17:31 | USD 2.0-8.0 hourly | bids: 0
+- skills: Data Entry, Customer Support, Virtual Assistant, CRM, Technical Support, Order Processing
+- url: https://www.freelancer.com/projects/crm/Customer-Support-Virtual-Assistant
+- We are looking for a reliable, friendly, and detail-oriented Customer Support Virtual Assistant to a
+
+## F6231 Entry level content writers and blog writers needed
+- found: 2026-12-16 17:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40869891
+- I need entry-level content writers to create blog posts for my website. The articles should teach re
+
+## F6230 Looking for an Experienced SEO Expert to Improve Website Rankings and Increase Organic Traffic
+- found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Writing
+- url: https://www.freelancer.com/projects/google-website-optimizer/Looking-for-Experienced-SEO-Expert
+- We are looking for a skilled and experienced SEO Expert who can help improve our website's Google ra
+
+## F6229 Multilingual Content Editors for AI
+- found: 2026-12-16 17:31 | CAD 25.0-50.0 hourly | bids: 53
+- skills: Copywriting, Proofreading, Editing, Article Rewriting, Content Writing, Content Development
+- url: https://www.freelancer.com/projects/ai-content-editing/Multilingual-Content-Editors-for
+- I need multilingual freelancers to edit articles, guides, and web content for a generative AI projec
+
+## F6228 STAR Complete AI Developer Account KYC
+- found: 2026-12-16 17:31 | USD 10.0-30.0 fixed | bids: 27
+- skills: Account Management, API Development, AI Model Development, AI Development, AI Agents, AI Integration
+- url: https://www.freelancer.com/projects/ai-development/Complete-Developer-Account-KYC
+- I need help finishing the setup of an AI developer or API service account, with the main focus on co
+
+## F6227 Drive Growth for Career-Tech Platform
+- found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: SEO, Affiliate Marketing, Social Media Marketing, Digital Marketing, SaaS Sales, Content Creation
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Growth-for-Career-Tech
+- # Freelance Digital Marketing & Growth Specialist **Company:** NxtPack (MBM Solutions) **Work mode
 
 ## F6226 International Sales Closer Needed -- 3
 - found: 2026-12-16 16:31 | USD 100.0-150.0 fixed | bids: 4
@@ -6018,75 +6120,3 @@ updated: 2026-12-16 16:31 Istanbul
 - skills: Python, NoSQL Couch & Mongo, Node.js, PostgreSQL, Redis, Spark
 - url: https://www.freelancer.com/projects/typescript/Enhance-Automation-System-40864387
 - Independent project to develop the "1688 Automation" system. Modifications to an existing project a
-
-## F5223 SEO Services With 150 Monthly Backlinks
-- found: 2026-12-13 16:31 | USD 10.0-30.0 fixed | bids: 42
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/SEO-Services-With-Monthly-Backlinks
-- I need ongoing on-site and off-site SEO for my website, focused on ranking higher for specific servi
-
-## F5222 NH Groundwater Protection Plan
-- found: 2026-12-13 16:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Technical Writing, Technical Documentation, Environmental Engineering, Environmental Consulting, Risk Assessment, Project Planning
-- url: https://www.freelancer.com/projects/environmental-consulting/Groundwater-Protection-Plan
-- I need a groundwater protection plan prepared from scratch for a construction or land development pr
-
-## F5221 Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission
-- found: 2026-12-13 16:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Sales, Market Research, Account Management, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sales-Closer-Australia-Middle-East
-- We are seeking a sales partner to bring in and close projects for booking systems, custom software o
-
-## F5220 STAR Create Investigative Whistleblowing Website Project
-- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 86
-- skills: SEO, HTML, Fundraising, Website Management, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/web-development/Create-Investigative-Whistleblowing
-- I’m hiring someone to turn my case records and interviews into a news-style website hosted on SiteGr
-
-## F5219 Detailed Civil Blueprints for Government Project
-- found: 2026-12-13 16:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/cad-solidworks/Detailed-Civil-Blueprints-for-Government
-- I'm seeking a skilled civil engineer to create comprehensive blueprints for a government site develo
-
-## F5218 Enterprise Consulting Sales Partner -- 2
-- found: 2026-12-13 16:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Project Management, Management, Research Writing, Business Analysis, Enterprise Sales, Management Consulting
-- url: https://www.freelancer.com/projects/consulting/Enterprise-Consulting-Sales-Partner-40864371
-- I need support managing the full client relationship for large companies across any industry, from t
-
-## F5217 SEO Leadership Content for SME Owners and Leaders
-- found: 2026-12-13 16:31 | GBP 10.0-15.0 hourly | bids: 21
-- skills: Copywriting, SEO, Research, Blog, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Leadership-Content-for-SME
-- I need clear, practical, SEO-optimised blog articles for Resources KE Ltd, focused on leadership top
-
-## F5216 HOT STAR US Virtual Assistant for Team Support
-- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Project Management, Data Entry, Excel, Virtual Assistant, Web Search, Asana
-- url: https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Team-Support
-- I need a virtual assistant based in the United States to support my team’s day-to-day operations. Th
-
-## F5215 Virtual Assistant for Calendar Management
-- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Project Management, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management, Administrative Support
-- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-for-Calendar-40864376
-- I need a reliable virtual assistant to support our team primarily with booking calls and managing ca
-
-## F5214 STAR AI Metal Fabrication Quote Generator
-- found: 2026-12-13 16:31 | INR 1500.0-12500.0 fixed | bids: 30
-- skills: Graphic Design, Engineering, CAD/CAM, AutoCAD, Machine Learning (ML), AI Model Development
-- url: https://www.freelancer.com/projects/ai-app-development/Metal-Fabrication-Quote-Generator
-- I need an AI-powered generator for metal fabrication work that can create accurate quotes and materi
-
-## F5213 STAR AI Operations Insights Integration
-- found: 2026-12-13 16:31 | EUR 250.0-750.0 fixed | bids: 105
-- skills: Data Analytics, Data Visualization, Data Analysis, Data Management, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-integration/Operations-Insights-Integration
-- I need an AI solution integrated into our internal operations to create useful reports and insights 
-
-## F5212 Non-China channel partners wanted — up to 50% of project profit
-- found: 2026-12-13 16:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Product Sourcing, Sales, Manufacturing, Supplier Sourcing, Buyer Sourcing, Market Research
-- url: https://www.freelancer.com/projects/supplier-sourcing/Non-China-channel-partners-wanted
-- I'm a China-based procurement specialist with 10+ years in sourcing and supplier development, includ
