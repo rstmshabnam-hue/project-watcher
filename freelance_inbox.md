@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 00:31 Istanbul
+updated: 2026-12-17 01:31 Istanbul
+
+## F6343 Lawsuit Response Draft Needed
+- found: 2026-12-17 01:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Legal, Legal Research, Employment Law, Legal Writing, Litigation, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-consultation/Lawsuit-Response-Draft-Needed
+- I need help writing a response to a lawsuit I've just received. The case is regarding a money or unp
+
+## F6342 Reconcile QuickBooks Online Accounts
+- found: 2026-12-17 01:31 | CAD 250.0-750.0 fixed | bids: 41
+- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/financial-analysis/Reconcile-QuickBooks-Online-Accounts
+- I need my QuickBooks Online bookkeeping brought fully up to date for year-end. This includes reconci
+
+## F6341 Variable 24V 150A Power Supply Circuit
+- found: 2026-12-17 01:31 | GBP 20.0-250.0 fixed | bids: 27
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Signal Processing
+- url: https://www.freelancer.com/projects/analog-electronics/Variable-Power-Supply-Circuit
+- I need a circuit design using TIP3055 output power transistors for a 20V, 150A power supply. The cir
+
+## F6340 Move Cubby House to Bondi
+- found: 2026-12-17 01:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Delivery, Moving, Freight
+- url: https://www.freelancer.com/projects/delivery/Move-Cubby-House-Bondi
+- I need a wooden cubby house picked up from Annandale and transported to Bondi. It must be moved full
+
+## F6339 STAR Starshipit Shipping Dispatch Assistant
+- found: 2026-12-17 01:31 | AUD 2.0-8.0 hourly | bids: 15
+- skills: Data Entry, Logistics, Order Processing, Inventory Management, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/shipping/Starshipit-Shipping-Dispatch-Assistant
+- I need ongoing support managing daily e-commerce orders in Starshipit for shipments You will revie
+
+## F6338 STAR Excel Formula Repair
+- found: 2026-12-17 01:31 | AUD 25.0-50.0 hourly | bids: 65
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Data Visualization
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Formula-Repair-40870418
+- I need help with my Microsoft Excel spreadsheets. Some of the existing formulas need to be fixed bec
+
+## F6337 Windows Vision OCR Monitoring App
+- found: 2026-12-17 01:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: C Programming, C# Programming, Software Architecture, C++ Programming, OCR, Image Processing
+- url: https://www.freelancer.com/projects/opencv/Windows-Vision-OCR-Monitoring-App
+- Windows Desktop Software Development – C++, OpenCV, Real-Time Image Recognition & OCR I am looking f
+
+## F6336 US Outlook Expert for AI Training
+- found: 2026-12-17 01:31 | EUR 18.0-36.0 hourly | bids: 7
+- skills: Project Management, Training, Microsoft Outlook, Time Management, Technology Consulting, Consulting
+- url: https://www.freelancer.com/projects/microsoft-outlook/Outlook-Expert-for-Training
+- I’m sourcing qualified US-based Microsoft Outlook professionals for a fully remote, part-time AI tra
 
 ## F6335 Write Clear, Engaging Content
 - found: 2026-12-17 00:31 | USD 30.0-250.0 fixed | bids: 49
@@ -6066,75 +6114,3 @@ updated: 2026-12-17 00:31 Istanbul
 - skills: System Admin, Linux, PostgreSQL, Ubuntu, Docker, Security
 - url: https://www.freelancer.com/projects/docker/Secure-VPS-Deployment
 - TITLE: Secure self-hosted n8n and PostgreSQL on Ubuntu VPS (Docker, VPN-only access) DESCRIPTION: I
-
-## F5324 Attic Structural Survey for Tank Installation
-- found: 2026-12-14 00:31 | GBP 20.0-250.0 fixed | bids: 17
-- skills: Building Architecture, Mechanical Engineering, Civil Engineering, Structural Engineering, Building Regulations, Construction Engineering
-- url: https://www.freelancer.com/projects/building-regulations/Attic-Structural-Survey-for-Tank
-- I need a professional to survey my attic and ensure, with the proper paperwork, that the new heating
-
-## F5323 Engagement Photo Editing
-- found: 2026-12-14 00:31 | GBP 20.0-250.0 fixed | bids: 95
-- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Engagement-Photo-Editing-40864851
-- I need a skilled photo editor to enhance my engagement photos. The edits should maintain a natural, 
-
-## F5322 Load-Bearing Wall Removal Specialist
-- found: 2026-12-14 00:31 | CAD 250.0-750.0 fixed | bids: 27
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/construction-engineering/Load-Bearing-Wall-Removal-Specialist
-- I need an experienced professional to evaluate and potentially remove a wall in my single-family hom
-
-## F5321 SEO Blog Content for New Customers
-- found: 2026-12-14 00:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Blog-Content-for-New
-- I need engaging, SEO-focused blog posts that bring more visitors from search engines and introduce n
-
-## F5320 Fun Adventure Story for Preschoolers
-- found: 2026-12-14 00:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Proofreading, Editing, Ghostwriting, eBooks, Illustration, Book Writing
-- url: https://www.freelancer.com/projects/content-writing/Fun-Adventure-Story-for-Preschoolers
-- I need an engaging children’s book written for Ages 3–5. The story should be a fun adventure with a 
-
-## F5319 India E-Commerce Demand Research
-- found: 2026-12-14 00:31 | INR 999.0-1000.0 hourly | bids: 8
-- skills: Python, Engineering, Research, Electrical Engineering, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/data-analysis/India-Commerce-Demand-Research
-- I need market research focused on customer trends and demand in India’s e-commerce space. The resear
-
-## F5318 Revamp My Action Movie Poster
-- found: 2026-12-14 00:31 | NZD 30.0-250.0 fixed | bids: 76
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Poster Design, Flyer Design
-- url: https://www.freelancer.com/projects/visual-design/Revamp-Action-Movie-Poster
-- I need a stronger, more polished redesign of my existing mock movie poster. You may work from my upl
-
-## F5317 Healthy Eating and Fitness Blog Writer
-- found: 2026-12-14 00:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Copywriting, Blog, Article Writing, Nutrition, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Healthy-Eating-Fitness-Blog-Writer
-- I need engaging blog articles focused on healthy eating and fitness for a European health and wellne
-
-## F5316 Verify Signature Authenticity Comparision
-- found: 2026-12-14 00:31 | USD 10.0-20.0 fixed | bids: 0
-- skills: Research, Forensic Consulting, Document Checking, Image Analysis
-- url: https://www.freelancer.com/projects/forensic-consulting/Verify-Signature-Authenticity
-- I need a handwriting analysis focused on signature verification for a signature contained in a lette
-
-## F5315 Field Data Collectors Needed in Puerto Rico
-- found: 2026-12-14 00:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Data Entry, Research, Market Research, Internet Research, Qualitative Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Field-Data-Collectors-Needed-Puerto
-- We are looking for reliable and proactive Field Data Collectors in Puerto Rico to assist with an ong
-
-## F5314 STAR Bill PDF Scanning and Entry
-- found: 2026-12-14 00:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Accounting, Excel, Software Architecture, PDF
-- url: https://www.freelancer.com/projects/accounting/Bill-PDF-Scanning-Entry
-- I need help scanning bill PDFs and entering the information into a customized accounting software. 
-
-## F5313 HOT STAR Bill PDF Scanning and Entry -- 2
-- found: 2026-12-14 00:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Data Processing, Data Entry, Accounting, Excel, Software Architecture, PDF
-- url: https://www.freelancer.com/projects/accounting/Bill-PDF-Scanning-Entry-40864885
-- I need help scanning bill PDFs and entering the information into a customized accounting software. 
