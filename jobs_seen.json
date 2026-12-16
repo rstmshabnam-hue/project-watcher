@@ -1355,42 +1355,16 @@
 "li:4503064724": 1797426072,
 "li:4490857053": 1797426072,
 "li:4341171331": 1797426072,
-"li:4486427247": 1797426072
+"li:4486427247": 1797426072,
+"li:4494189155": 1797433261,
+"li:4501899930": 1797433261,
+"li:4501184085": 1797433261,
+"li:4501183315": 1797433261
 },
-"counter": 1153,
-"last_run": 1797426072.0401795,
+"counter": 1156,
+"last_run": 1797433261.567085,
 "initialized": true,
 "sent": [
-{
-"num": "J854",
-"title": "Kıdemli Kurumsal Satış Yöneticisi",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499127805",
-"location": "Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
-{
-"num": "J855",
-"title": "E-ticaret Yurt İçi Satış ve İş Geliştirme Yöneticisi",
-"company": "Yatas Grup",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501316959",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796994085,
-"asian": true
-},
-{
-"num": "J856",
-"title": "Turkey Sales Manager",
-"company": "Wayzim Technology Co., Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501093271",
-"location": "Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
 {
 "num": "J857",
 "title": "Business Development Specialist",
@@ -4359,6 +4333,36 @@
 "url": "https://www.linkedin.com/jobs/view/4486427247",
 "location": "Ortaköy, Istanbul, Türkiye",
 "t": 1797426072,
+"asian": false
+},
+{
+"num": "J1154",
+"title": "Sales Account Manager - EMEA Polymers",
+"company": "Chevron Phillips Chemical Company",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494189155",
+"location": "Greater Istanbul",
+"t": 1797433261,
+"asian": false
+},
+{
+"num": "J1155",
+"title": "Customer Success Manager (Fluent Russian)",
+"company": "S&P Global",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501899930",
+"location": "Greater Istanbul",
+"t": 1797433261,
+"asian": false
+},
+{
+"num": "J1156",
+"title": "YURTDIŞI İHRACAT-İTHALAT OPERASYON SORUMLUSU",
+"company": "SERVOMATİK ELEKTRONİK SİSTEMLER SAN.ve TİC. LTD. ŞTİ.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501183315",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1797433261,
 "asian": false
 }
 ]

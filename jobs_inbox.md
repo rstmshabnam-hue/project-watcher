@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 16:01 Istanbul
+updated: 2026-12-16 18:01 Istanbul
+
+## J1156 YURTDIŞI İHRACAT-İTHALAT OPERASYON SORUMLUSU
+- SERVOMATİK ELEKTRONİK SİSTEMLER SAN.ve TİC. LTD. ŞTİ. | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-16 18:01
+- url: https://www.linkedin.com/jobs/view/4501183315
+
+## J1155 Customer Success Manager (Fluent Russian)
+- S&P Global | Greater Istanbul | LinkedIn | found 2026-12-16 18:01
+- url: https://www.linkedin.com/jobs/view/4501899930
+
+## J1154 Sales Account Manager - EMEA Polymers
+- Chevron Phillips Chemical Company | Greater Istanbul | LinkedIn | found 2026-12-16 18:01
+- url: https://www.linkedin.com/jobs/view/4494189155
 
 ## J1153 Senior Financial Planning, Reporting & Analysis Manager
 - Viatris | Ortaköy, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-16 16:01 Istanbul
 ## J857 Business Development Specialist
 - Silverline Appliances | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
 - url: https://www.linkedin.com/jobs/view/4499142936
-
-## J856 Turkey Sales Manager
-- Wayzim Technology Co., Ltd. | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4501093271
-
-## J855 E-ticaret Yurt İçi Satış ve İş Geliştirme Yöneticisi (Asian side)
-- Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4501316959
-
-## J854 Kıdemli Kurumsal Satış Yöneticisi
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4499127805
