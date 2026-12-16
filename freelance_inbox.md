@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 22:31 Istanbul
+updated: 2026-12-16 23:31 Istanbul
+
+## F6324 Launch Aerospace 5-Axis Programming Service -- 2
+- found: 2026-12-16 23:31 | INR 1250.0-2500.0 hourly | bids: 4
+- skills: CAD/CAM, Aerospace Engineering, Manufacturing Strategy, CNC Programming, Technical Documentation, Mastercam
+- url: https://www.freelancer.com/projects/cnc-programming/Launch-Aerospace-Axis-Programming
+- I want to launch a CNC 5-axis programming service focused on aerospace or other high-precision parts
+
+## F6323 Deploy ASP.NET Core Website Online
+- found: 2026-12-16 23:31 | INR 2500.0-4500.0 fixed | bids: 24
+- skills: .NET, Cloud Computing, C# Programming, MySQL, Database Administration, Web Hosting
+- url: https://www.freelancer.com/projects/dot-net-core/Deploy-ASP-NET-Core-Website
+- I have a complete ASP.NET Core 8.0 (C#) web application and MySQL database backup packaged in a .zip
+
+## F6322 STAR Newborn and family Photography Ads Campaign with landing page (landing page is already created)
+- found: 2026-12-16 23:31 | GBP 20.0-250.0 fixed | bids: 58
+- skills: Internet Marketing, Advertising, Leads, Landing Pages, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Newborn-family-Photography-Ads-Campaign
+- I need a targeted advertising campaign to generate more newborn and family photography bookings in m
+
+## F6321 Founding Team Recruitment & Business Development Manager for CITRINE MANAGEMENT
+- found: 2026-12-16 23:31 | INR 5000.0-30000.0 fixed | bids: 3
+- skills: Project Management, Research, Human Resources, Research Writing, Recruitment, Social Media Marketing
+- url: https://www.freelancer.com/projects/business-development/Founding-Team-Recruitment-Business
+- CITRINE MANAGEMENT is looking for an experienced Team Building & Business Development Manager to hel
+
+## F6320 CSI SAFE Parking Slab Model and design
+- found: 2026-12-16 23:31 | CAD 35.0-50.0 fixed | bids: 22
+- skills: Structural Engineering, Finite Element Analysis, AutoCAD, Engineering Drawing
+- url: https://www.freelancer.com/projects/structural-engineering/CSI-SAFE-Parking-Slab-Model
+- I need one specific parking slab level modeled in CSI SAFE using my existing template, which already
+
+## F6319 Watercolor Hotel Painting
+- found: 2026-12-16 23:31 | USD 10.0-30.0 fixed | bids: 14
+- skills: Graphic Design, Illustrator, Arts & Crafts, Illustration, Caricature & Cartoons, Painting
+- url: https://www.freelancer.com/projects/painting/Watercolor-Hotel-Painting
+- I'm looking for a talented artist to create a special watercolor painting as a gift for a hotel. R
+
+## F6318 Website Sales Specialist Needed
+- found: 2026-12-16 23:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Link Building, Marketing, Advertising
+- url: https://www.freelancer.com/projects/internet-marketing/Website-Sales-Specialist-Needed-40870316
+- I'm looking for an experienced sales professional to help sell my website. I'm willing to share 10% 
+
+## F6317 Daily Tally ERP 9 Accounting
+- found: 2026-12-16 23:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Compliance
+- url: https://www.freelancer.com/projects/accounting/Daily-Tally-ERP-Accounting
+- I need daily accounting support in Tally ERP 9 for my existing company data. The work includes enter
+
+## F6316 UK TikTok Manager for Music Artist
+- found: 2026-12-16 23:31 | GBP 10.0-20.0 fixed | bids: 3
+- skills: Social Media Marketing, Digital Marketing, Social Media Management, TikTok, Influencer Marketing, Tiktok Ads
+- url: https://www.freelancer.com/projects/social-media-management/TikTok-Manager-for-Music-Artist
+- This is for my client. Project Title: UK-Based TikTok Manager for Independent Music Artist (Pre-Ed
+
+## F6315 USA TikTok Manager for Music Artist
+- found: 2026-12-16 23:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Digital Marketing, Social Media Management, Brand Management, TikTok, Content Creation, Influencer Marketing
+- url: https://www.freelancer.com/projects/social-media-management/USA-TikTok-Manager-for-Music
+- This is for my client. Project Title: USA-Based TikTok Manager for Independent Music Artist (Pre-Ed
+
+## F6314 STAR Spreadsheet Management and Fast Data Entry
+- found: 2026-12-16 23:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, Word, Data Scraping, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Spreadsheet-Management-Fast-Data-Entry
+- I need help managing spreadsheets and completing data entry accurately with fast typing. The work ma
+
+## F6313 Team Picture Edit
+- found: 2026-12-16 23:31 | USD 10.0-30.0 fixed | bids: 70
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Team-Picture-Edit
+- I need to add two coworkers to an existing team picture using their individual photos. The backgroun
+
+## F6312 STAR AI WhatsApp Customer Support System
+- found: 2026-12-16 23:31 | USD 25.0-50.0 hourly | bids: 120
+- skills: Natural Language Processing, AI Chatbot, AI Content Creation, AI Development, AI Voice Agents, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot/WhatsApp-Customer-Support-System
+- I need an AI-enabled customer support system focused on WhatsApp or text messages. The system should
+
+## F6311 Physics Researchers for AI Training
+- found: 2026-12-16 23:31 | USD 29.0-30.0 hourly | bids: 29
+- skills: Python, Statistics, Physics, Statistical Analysis, Data Science, AI (Artificial Intelligence) HW/SW
+- url: https://www.freelancer.com/projects/ai-hw-sw/Physics-Researchers-for-Training
+- Research Physics SME | AI Training Data | India Only | Up to US$30/hour OttoMate is looking for fre
+
+## F6310 Looking for a Professional Cybersecurity & Ethical Hacking Mentor – 1-on-1 Practical Training
+- found: 2026-12-16 23:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Python, Linux, Web Security, Computer Security, Internet Security, Penetration Testing
+- url: https://www.freelancer.com/projects/penetration-testing/Looking-for-Professional-Cybersecurity
+- I am looking for an experienced Cybersecurity Professional / Ethical Hacker who can personally teach
 
 ## F6309 Project Details Needed
 - found: 2026-12-16 22:31 | INR 750.0-1250.0 hourly | bids: 3
@@ -6066,81 +6156,3 @@ updated: 2026-12-16 22:31 Istanbul
 - skills: JavaScript, Python, C# Programming, Node.js, Software Development, Web Development
 - url: https://www.freelancer.com/projects/javascript/Personal-Automated-Project-Bidding-Tool
 - I want to build a personal automation tool that can submit bids on projects automatically. The syste
-
-## F5298 Accurate PDF to Word Conversion
-- found: 2026-12-13 22:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Proofreading, Editing, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/copy-editing/Accurate-PDF-Word-Conversion-40864722
-- I need mostly text-based PDF documents converted into editable Microsoft Word files. Text and spelli
-
-## F5297 Personal Psychic Dog Reading
-- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Personal Development, Life Coaching, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Personal-Psychic-Dog-Reading
-- I would like a compassionate psychic reading by email following the passing of my emotional support 
-
-## F5296 Commission Sales Partner Needed
-- found: 2026-12-13 22:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Sales, Human Resources, Market Research, Startups, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/b2b-marketing/Commission-Sales-Partner-Needed-40864743
-- About Verencrest: Verencrest helps US companies build dedicated teams in India. We recruit the peop
-
-## F5295 Senior Full-Stack Developer — SaaS Technical Audit & Launch Readiness
-- found: 2026-12-13 22:31 | EUR 18.0-36.0 hourly | bids: 65
-- skills: PostgreSQL, Stripe, Full Stack Development, Technical Documentation, GitHub, Database Management
-- url: https://www.freelancer.com/projects/database-management/Senior-Full-Stack-Developer-SaaS
-- # Senior Full-Stack Developer — SaaS Technical Audit & Launch Readiness We are the founders of an u
-
-## F5294 Write a 150-Page Lecture Story
-- found: 2026-12-13 22:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Write-Page-Lecture-Story-40864748
-- I need a complete 150-page lecture story written from scratch. The content should be well structured
-
-## F5293 Executive Search Website Copy Refresh
-- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 42
-- skills: Copywriting, Technical Writing, Editing, Content Writing, Content Strategy, Content Development
-- url: https://www.freelancer.com/projects/content-development/Executive-Search-Website-Copy-Refresh
-- I need to update and clean up older website copy for a retained executive search firm. The content s
-
-## F5292 Blockchain Developer for Finance App
-- found: 2026-12-13 22:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Bitcoin, Blockchain, Ethereum, Security, Solidity, Smart Contracts
-- url: https://www.freelancer.com/projects/blockchain/Blockchain-Developer-for-Finance-App
-- I'm looking for a skilled blockchain developer to integrate a trading feature into my finance invest
-
-## F5291 Blockchain Developer for Finance App -- 2
-- found: 2026-12-13 22:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Bitcoin, Blockchain, Ethereum, Security, Solidity, Smart Contracts
-- url: https://www.freelancer.com/projects/blockchain/Blockchain-Developer-for-Finance-App-40864753
-- I'm looking for a skilled blockchain developer to integrate a trading feature into my finance invest
-
-## F5290 Custom Shoulder-Mounted Control Box
-- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Product Design, Prototyping
-- url: https://www.freelancer.com/projects/product-design/Custom-Shoulder-Mounted-Control-Box
-- I need a shoulder-mounted control box for my guitar that allows for volume, tone, and blend control 
-
-## F5289 Real Estate Marketing Setup
-- found: 2026-12-13 22:31 | USD 30.0-250.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Link Building, Marketing, Real Estate, Email Marketing
-- url: https://www.freelancer.com/projects/real-estate/Real-Estate-Marketing-Setup
-- I need one person to set up and manage my online marketing for my new-construction real estate busin
-
-## F5288 STAR Analyze Handwritten Notes and Report
-- found: 2026-12-13 22:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Excel, Editing, Report Writing, Copy Typing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/excel/Analyze-Handwritten-Notes-Report
-- I need support reviewing a large number of handwritten collected documents, converting them into typ
-
-## F5287 Retrospective Thyroidectomy Cohort Protocol
-- found: 2026-12-13 22:31 | USD 10.0-30.0 fixed | bids: 22
-- skills: Research, Technical Writing, Medical, Research Writing, Statistical Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Retrospective-Thyroidectomy-Cohort
-- I need a complete research protocol ready for submission to the Sefako Makgatho University Research 
-
-## F5286 IRS EIN Retrieval via PPS Call
-- found: 2026-12-13 22:31 | USD 6.0-10.0 hourly | bids: 1
-- skills: Accounting, Tax, Tax Law, Tax Compliance, Tax Preparation, Financial Consulting
-- url: https://www.freelancer.com/projects/accounting/IRS-EIN-Retrieval-via-PPS
-- 1-Hour Task (Monday, Dec 14): Licensed IRS Enrolled Agent (with active IRS CAF Number) to Call IRS P
