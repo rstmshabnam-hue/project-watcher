@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 13:31 Istanbul
+updated: 2026-12-16 14:31 Istanbul
+
+## F6193 Pre-Employment Vetting in Cypress
+- found: 2026-12-16 14:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, Photo Editing, Compliance, Customer Service
+- url: https://www.freelancer.com/projects/documentation/Pre-Employment-Vetting-Cypress
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F6192 Government Certified Textile Assessors
+- found: 2026-12-16 14:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Fashion Design, Textile Design
+- url: https://www.freelancer.com/projects/textile-design/Government-Certified-Textile-Assessors
+- I am recruiting qualified textile professionals to work as Government Certified Garment/Textile Asse
+
+## F6191 Find Local Website Design Clients
+- found: 2026-12-16 14:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Website Design, Internet Marketing, SEO, Sales, Leads, Customer Service
+- url: https://www.freelancer.com/projects/lead-generation/Find-Local-Website-Design-Clients
+- I need help generating qualified leads for website design projects, focusing on local shops and serv
+
+## F6190 Legal review and signed Stripe opinion
+- found: 2026-12-16 14:31 | GBP 250.0-750.0 fixed | bids: 7
+- skills: Legal, Contracts, Legal Research, Legal Writing, Payment Processing, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-consultation/Legal-review-signed-Stripe-opinion
+- Subject — Fixed-fee proposal request for RouteBid legal review and signed Stripe opinion Dear Solic
+
+## F6189 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-16 14:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Article Writing, Email Marketing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/are-looking-for-skilled-English
+- I need skilled English content writers to create engaging social media posts and email content focus
+
+## F6188 Instagram Influencer for Course Promotion
+- found: 2026-12-16 14:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Internet Marketing, Facebook Marketing, Marketing, Affiliate Marketing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/influencer-marketing/Instagram-Influencer-for-Course
+- I need an Instagram influencer with their own active account and an audience of business and entrepr
+
+## F6187 Pre-Employment Verification France
+- found: 2026-12-16 14:31 | USD 10.0-100.0 fixed | bids: 3
+- skills: Data Processing, Data Entry, Research, Report Writing, Compliance, Documentation
+- url: https://www.freelancer.com/projects/research/Pre-Employment-Verification-France
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F6186 STAR Accurate Data Entry Support
+- found: 2026-12-16 14:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/spreadsheets/Accurate-Data-Entry-Support
+- I need help with simple data entry tasks involving text from documents, forms, or images. The work i
+
+## F6185 Meta Ads Lead Quality Consultation
+- found: 2026-12-16 14:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: SEO, Advertising, Analytics, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Lead-Quality-Consultation
+- I need a one-on-one paid consultation focused on improving the quality of leads from my Meta Ads cam
+
+## F6184 STAR PDF Report Creation
+- found: 2026-12-16 14:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Data Entry, Excel, Report Writing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/report-writing/PDF-Report-Creation
+- I need an Excel-based report or summary converted into a polished, client-ready PDF. The final PDF s
+
+## F6183 STAR Enter 200 Contact Records in Excel
+- found: 2026-12-16 14:31 | INR 750.0-1250.0 hourly | bids: 22
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Enter-Contact-Records-Excel
+- I need 200 contact-detail records entered accurately into an Excel file. Each record should include 
+
+## F6182 Google Ads Specialist for Product Business
+- found: 2026-12-16 14:31 | INR 12500.0-37500.0 fixed | bids: 46
+- skills: Internet Marketing, Sales, Google Adwords, Advertising, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-for-Product
+- I'm seeking an experienced Google Ads expert to help increase phone calls and enquiries for my produ
+
+## F6181 Validate AI Chart Analysis Responses
+- found: 2026-12-16 14:31 | INR 1500.0-12500.0 fixed | bids: 30
+- skills: Data Analytics, Data Visualization, Data Analysis, Data Management, AI Model Development, AI Research
+- url: https://www.freelancer.com/projects/data-analysis/Validate-Chart-Analysis-Responses
+- I need AI-generated data analysis responses reviewed for charts, trends, and summaries. Each respons
+
+## F6180 Rewrite Keystroke Authentication Specification
+- found: 2026-12-16 14:31 | EUR 250.0-750.0 fixed | bids: 54
+- skills: Python, Data Processing, Technical Writing, Ghostwriting, Research Writing, LaTeX
+- url: https://www.freelancer.com/projects/data-processing/Rewrite-Keystroke-Authentication
+- I need a technical specification of approximately 500 words reviewed and manually rewritten in clear
 
 ## F6179 Prepare Glasgow Sheriff Court Productions
 - found: 2026-12-16 13:31 | GBP 250.0-750.0 fixed | bids: 23
@@ -5982,33 +6066,3 @@ updated: 2026-12-16 13:31 Istanbul
 - skills: Cloud Computing, Web Development, Backend Development, Automation, Database Management, API Integration
 - url: https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management
 - I need a Telegram channel automation system with automatic live-stream detection, automatic post pro
-
-## F5182 Find Official Infinity Stars Audio
-- found: 2026-12-13 13:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Audio Services, Sound Design, Audio Production, Audio Processing, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-services/Find-Official-Infinity-Stars-Audio
-- I need help finding an " official "way to listen to the complete Pocket FM audio series “Infinity St
-
-## F5181 Teen Health Awareness Handout
-- found: 2026-12-13 13:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Teen-Health-Awareness-Handout
-- I need a written handout or article on health awareness for Teenagers aged 17–19, written in a simpl
-
-## F5180 Nutrition Drink Powder Formulation – Food Technologist Required
-- found: 2026-12-13 13:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Nutrition, Research and Development, Product Development, Food Safety
-- url: https://www.freelancer.com/projects/product-development/Nutrition-Drink-Powder-Formulation-Food
-- Project Description We are Hyperdry Solutions Pvt. Ltd., a Kolkata-based food processing startup loo
-
-## F5179 JioMart Beauty Product Descriptions
-- found: 2026-12-13 13:31 | INR 1500.0-12500.0 fixed | bids: 29
-- skills: Copywriting, Editing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Beauty-Product-Descriptions-40864180
-- I need clear, accurate product descriptions for individual JioMart listings in the beauty, fashion, 
-
-## F5178 Beginner Reading Lessons Available
-- found: 2026-12-13 13:31 | USD 250.0-750.0 fixed | bids: 8
-- skills: Education & Tutoring, English Grammar, Academic Writing, Teaching/Lecturing, Academic Achievement, Academic Advising
-- url: https://www.freelancer.com/projects/education-tutoring/Beginner-Reading-Lessons-Available
-- I offer personalized reading lessons for beginners who know little or no reading. Each session is ma
