@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 20:31 Istanbul
+updated: 2026-12-16 21:31 Istanbul
+
+## F6299 Results-Driven Marketing Manager Needed
+- found: 2026-12-16 21:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Results-Driven-Marketing-Manager-Needed
+- # WE ARE HIRING! ## MARKETING MANAGER **On Behalf of Our Client Company** **WORKING OPTIONS: REMOTE
+
+## F6298 Product Description Copywriting
+- found: 2026-12-16 21:31 | USD 100.0-1200.0 fixed | bids: 12
+- skills: Copywriting, Product Descriptions, eBay, Content Writing, Marketing Strategy, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Product-Description-Copywriting
+- I need product descriptions written in clear, persuasive English, with the goal of helping generate 
+
+## F6297 Animal Adventure Picture Book
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 69
+- skills: Copywriting, Editing, Publishing, Illustration, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Animal-Adventure-Picture-Book
+- I need an engaging children’s book written for Ages 3–5, centered on a fun adventure starring an ani
+
+## F6296 Beginner-Friendly How-To Blog Writer
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Blog, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Writer-40870174
+- I need clear, helpful how-to articles written for beginners who need simple guidance. Each post shou
+
+## F6295 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Article Writing, Product Descriptions, Creative Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40870173
+- I need skilled English content writers to create detailed, informative product descriptions for clot
+
+## F6294 New Freelancers Welcome – Professional Writing Project Available
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/New-Freelancers-Welcome-Professional
+- I need professionally written blog or article content that promotes my product, service, or business
+
+## F6293 Handwritten Notes to PDF Typing
+- found: 2026-12-16 21:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Proofreading, Transcription, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/proofreading/Handwritten-Notes-PDF-Typing
+- I need handwritten notes typed into a PDF document. Please reproduce the content accurately and matc
+
+## F6292 Timber Piling Repair Evaluation
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Engineering Drawing, Building Engineering, Construction Engineering
+- url: https://www.freelancer.com/projects/construction-engineering/Timber-Piling-Repair-Evaluation
+- I need an experienced structural engineer to review our timber piling repair plan. The piles are sup
+
+## F6291 Operations Partner for Online Business -- 2
+- found: 2026-12-16 21:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Customer Support, Customer Service, Digital Marketing, Operations Management, Business Development, Business Management
+- url: https://www.freelancer.com/projects/customer-service/Operations-Partner-for-Online-Business
+- I need a reliable business partner to help run the daily operations of my online store or digital bu
+
+## F6290 SEO Growth for PersonalityPeek
+- found: 2026-12-16 21:31 | AUD 250.0-750.0 fixed | bids: 102
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-Growth-for-PersonalityPeek
+- I need an expert SEO team to take https://personalitypeek.com/ to the next level with a strategy tai
+
+## F6289 Test Tello eSIM Data Speeds
+- found: 2026-12-16 21:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Troubleshooting, Virtual Assistant, Telecommunications Engineering, General Labor, Local Job, Mobile Development
+- url: https://www.freelancer.com/projects/mobile-development/Test-Tello-eSIM-Data-Speeds
+- Mobile Internet Speed Testing with Tello eSIM in the USA I'm looking for someone in the United Stat
+
+## F6288 Entry level content writers and blog writers needed
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40870204
+- I need entry-level content writers to create informative website blog posts about business and marke
+
+## F6287 STAR Netflix Dashboard
+- found: 2026-12-16 21:31 | INR 1500.0-2000.0 fixed | bids: 16
+- skills: Data Processing, SQL, Microsoft, Business Intelligence, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/power-bi/Netflix-Dashboard
+- I need an interactive Microsoft Power BI dashboard that analyzes Netflix’s content library, with a p
+
+## F6286 STAR ZTE H1601P Persistent Firmware Customization
+- found: 2026-12-16 21:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: Python, Linux, Software Architecture, Shell Script, Scripting, Network Engineering
+- url: https://www.freelancer.com/projects/network-engineer/ZTE-Persistent-Firmware-Customization
+- We are an Internet Service Provider (ISP) looking for an experienced Embedded Linux / Network Engine
+
+## F6285 LaTeX Teaching Materials Development -- 2
+- found: 2026-12-16 21:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Matlab and Mathematica, Education & Tutoring, LaTeX, Mathematics, Physics
+- url: https://www.freelancer.com/projects/mathematics/LaTeX-Teaching-Materials-Development
+- I need LaTeX content for school-level teaching materials. The materials should be engaging and educa
+
+## F6284 HOT STAR Factory Robot Hardware Integration
+- found: 2026-12-16 21:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Electronics, Microcontroller, Solidworks, PLC & SCADA, Electrical Engineering, PCB Layout
+- url: https://www.freelancer.com/projects/robotics/Factory-Robot-Hardware-Integration
+- I need a robotics hardware designer and integrator to develop a robot system for a factory or wareho
+
+## F6283 Source Verified Wholesale Electronics Suppliers
+- found: 2026-12-16 21:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Electronics, Product Sourcing, Manufacturing, Product Descriptions, Supplier Sourcing, Inventory Management
+- url: https://www.freelancer.com/projects/supplier-verification/Source-Verified-Wholesale-Electronics
+- I am looking for an experienced and reliable product sourcing agent who can connect me directly with
+
+## F6282 STAR SharePoint Client Portal Automation
+- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 136
+- skills: .NET, Excel, C# Programming, Sharepoint, PDF, Microsoft SQL Server
+- url: https://www.freelancer.com/projects/power-automate/SharePoint-Client-Portal-Automation
+- Project Request: Client Document Portal in SharePoint We need a SharePoint structure that supports 
 
 ## F6281 Compare Beauty Product Prices
 - found: 2026-12-16 20:31 | INR 750.0-1250.0 hourly | bids: 10
@@ -6048,81 +6156,3 @@ updated: 2026-12-16 20:31 Istanbul
 - skills: Illustrator, Illustration, Character Illustration, Character Design
 - url: https://www.freelancer.com/projects/illustration/Realistic-Character-Portrait-Creature
 - I need an artist to create realistic character portraits and creature designs for my fantasy, superh
-
-## F5273 STAR Live Chat Customer Support
-- found: 2026-12-13 20:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Customer Support, Virtual Assistant, Customer Service, Helpdesk, Customer Experience, Chatbot
-- url: https://www.freelancer.com/projects/customer-service/Live-Chat-Customer-Support-40864611
-- I need support handling live chat conversations with customers. The main focus will be answering pro
-
-## F5272 Calling marketers, finance creators, and trading educators
-- found: 2026-12-13 20:31 | EUR 8.0-10.0 fixed | bids: 5
-- skills: Internet Marketing, Google Adwords, Testing / QA, Software Testing, Finance, Affiliate Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Calling-marketers-finance-creators
-- Most trading bot ideas sound convincing. Testing is what shows whether they hold up. "The Tester De
-
-## F5271 Elevator Website SEO and Theme Migration
-- found: 2026-12-13 20:31 | INR 400.0-750.0 hourly | bids: 30
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-auditing/Elevator-Website-SEO-Theme-Migration
-- I need to improve the SEO performance of my elevator company website and rank higher for local eleva
-
-## F5270 Sell Tea and Spice Products Online
-- found: 2026-12-13 20:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Sales, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Sell-Tea-Spice-Products-Online
-- I manufacture tea, tea blends, and ready-to-mix spices, and I want to grow online sales for both pro
-
-## F5269 Luxury Floral Wrapping Paper Design
-- found: 2026-12-13 20:31 | GBP 20.0-250.0 fixed | bids: 82
-- skills: Graphic Design, Illustration, Adobe Illustrator, Adobe Photoshop, Print Design
-- url: https://www.freelancer.com/projects/print-design/Luxury-Floral-Wrapping-Paper-Design
-- I need a luxury newspaper-style floral wrapping paper design with elegant botanical drawings. The de
-
-## F5268 Microclimate Assessment for New Development
-- found: 2026-12-13 20:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Report Writing, Climate Sciences, Data Analysis, Environmental Engineering, Environmental Consulting, Urban Planning
-- url: https://www.freelancer.com/projects/sustainability/Microclimate-Assessment-for-New
-- I need a microclimate assessment for a new building or development to support a sustainability repor
-
-## F5267 Instagram Influencer Outreach for EarnLeague
-- found: 2026-12-13 20:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Instagram-Influencer-Outreach-for-40864664
-- I need someone to contact a pre-curated list of Instagram influencers of India region through Instag
-
-## F5266 Sell Trademarked E-Commerce Website
-- found: 2026-12-13 20:31 | INR 37500.0-75000.0 fixed | bids: 11
-- skills: Legal, Sales, eCommerce, Contracts, Market Research, Legal Writing
-- url: https://www.freelancer.com/projects/sales/Sell-Trademarked-Commerce-Website
-- I want to sell my e-commerce website, including its trademark, to investors or website acquisition c
-
-## F5265 STAR UK B2B Sales Leader Research
-- found: 2026-12-13 20:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Data Entry, Research, Excel, Leads, Market Research, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Sales-Leader-Research
-- I need a targeted UK B2B lead list focused on sales and marketing leaders. Each lead must include ac
-
-## F5264 STAR Enter Paper Form Data
-- found: 2026-12-13 20:31 | INR 75000.0-150000.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Paper-Form-Data
-- I need data from paper forms entered accurately into a digital format. Please ensure all information
-
-## F5263 ABA Platform UX and Technical Improvements
-- found: 2026-12-13 20:31 | USD 300.0-500.0 fixed | bids: 170
-- skills: Web Security, Software Architecture, Software Development, UX / User Experience, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/ui-design/ABA-Platform-Technical-Improvements
-- I’ve been working on an ABA therapy management platform for approximately five months and have alrea
-
-## F5262 Market Location Feasibility Research
-- found: 2026-12-13 20:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Research, Report Writing, Business Analysis, Market Research, Data Analysis, Business Consulting
-- url: https://www.freelancer.com/projects/business-analysis/Market-Location-Feasibility-Research
-- I need a research and data report to support a business decision on choosing a new market or locatio
-
-## F5261 Chemistry Educational Content Creation
-- found: 2026-12-13 20:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Graphic Design, Research, Proofreading, Illustration, Content Writing, Image Processing
-- url: https://www.freelancer.com/projects/academic-writing/Chemistry-Educational-Content-Creation
-- I’m developing a set of chemistry learning materials and need a writer-creator who can deliver clear
