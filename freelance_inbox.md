@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 11:31 Istanbul
+updated: 2026-12-16 12:31 Istanbul
+
+## F6161 Experienced Etsy SEO Specialist – Digital Listings Optimisation & Sales Growth
+- found: 2026-12-16 12:31 | INR 600.0-1500.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Marketing, Etsy, Digital Marketing
+- url: https://www.freelancer.com/projects/etsy/Experienced-Etsy-SEO-Specialist-Digital
+- We are looking for an experienced Etsy SEO Specialist to optimise 60–70 digital product listings in 
+
+## F6160 High School Chemistry Experiment Reports
+- found: 2026-12-16 12:31 | USD 100.0-300.0 fixed | bids: 17
+- skills: Technical Writing, Report Writing, Chemical Engineering, Research Writing, Data Analysis, Scientific Writing
+- url: https://www.freelancer.com/projects/scientific-writing/High-School-Chemistry-Experiment-Reports
+- I need original chemistry experiments conducted for inclusion in new high school teaching materials.
+
+## F6159 Environmental Waste Awareness Plan
+- found: 2026-12-16 12:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Business Plans, Article Writing, Research Writing, Business Analysis, Public Relations, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Environmental-Waste-Awareness-Plan
+- I need a clear, practical environmental waste awareness plan that can be used to encourage more resp
+
+## F6158 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-16 12:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40869454
+- I need clear, helpful how-to blog articles written for beginners who are new to the topic. Each arti
+
+## F6157 STAR Convert English PDFs to Word
+- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-English-PDFs-Word-40869458
+- I need text-only PDF documents converted into editable Microsoft Word files. The content is in Engli
+
+## F6156 Medical Billing and Claims Support
+- found: 2026-12-16 12:31 | USD 1500.0-3000.0 fixed | bids: 5
+- skills: Medical, Chemical Engineering, Research Writing, Medical Writing, Healthcare Sales, Billing
+- url: https://www.freelancer.com/projects/medical-coding/Medical-Billing-Claims-Support
+- Looking for revenue cycle management remote work to support medical billing and claim submission for
+
+## F6155 Modern Exhibition Wallpaper Design
+- found: 2026-12-16 12:31 | INR 600.0-1500.0 fixed | bids: 39
+- skills: Graphic Design, Banner Design, Photoshop, Branding, Creative Design, Canva
+- url: https://www.freelancer.com/projects/creative-design/Modern-Exhibition-Wallpaper-Design
+- I'm looking for a creative designer to create an exhibition background wallpaper. The wallpaper shou
+
+## F6154 UK Property CGT Calculation
+- found: 2026-12-16 12:31 | EUR 250.0-750.0 fixed | bids: 13
+- skills: Accounting, Finance, Intuit QuickBooks, Payroll, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/financial-analysis/Property-CGT-Calculation
+- I need assistance calculating capital gains tax for a property that I partially rented out and parti
+
+## F6153 Freelance DOAJ Indexing Consultant
+- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Research, Editing, Publishing, Compliance, Academic Writing, Content Strategy
+- url: https://www.freelancer.com/projects/compliance/Freelance-DOAJ-Indexing-Consultant
+- We need to prepare and submit a new DOAJ application for our journal. All required journal details a
+
+## F6152 Hindi E-Commerce Content Writing
+- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Digital Marketing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Hindi-Commerce-Content-Writing-40869488
+- I need Hindi content for an e-commerce business. The writing should be clear, engaging, and suited t
+
+## F6151 Create Company Wikipedia Page
+- found: 2026-12-16 12:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Copywriting, Research, Editing, Article Writing, Research Writing, Wikipedia
+- url: https://www.freelancer.com/projects/content-writing/Create-Company-Wikipedia-Page-40869501
+- I need a Wikipedia page for my company to serve as a neutral reference for customers and media. This
+
+## F6150 Odoo 19 Accounting and Data Support
+- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Python, Accounting, SAP, ERP, Inventory Management, Odoo
+- url: https://www.freelancer.com/projects/odoo/Odoo-Accounting-Data-Support
+- I need ongoing support with Odoo 19, with the main focus on accounting setup, reporting, and resolvi
+
+## F6149 LinkedIn Employer Brand Strategy
+- found: 2026-12-16 12:31 | USD 750.0-1500.0 fixed | bids: 22
+- skills: Copywriting, Ghostwriting, Article Writing, Linkedin, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/article-writing/LinkedIn-Employer-Brand-Strategy
+- I need a LinkedIn employer brand content strategy focused on attracting more job applicants, particu
+
+## F6148 Commercial Plumbing Takeoff Portfolio
+- found: 2026-12-16 12:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Building Architecture, PDF, Home Design, AutoCAD, Interior Design, Demolition
+- url: https://www.freelancer.com/projects/plumbing/Commercial-Plumbing-Takeoff-Portfolio
+- I need to review your experience with commercial plumbing estimating, with a strong preference for r
+
+## F6147 Handwritten English to Google Docs
+- found: 2026-12-16 12:31 | INR 1250.0-2500.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Proofreading, Transcription, OCR, Content Writing
+- url: https://www.freelancer.com/projects/transcription/Handwritten-English-Google-Docs
+- I need handwritten English documents accurately transcribed into editable text and delivered in a Go
+
+## F6146 STAR QA Automation for Reliable Software Delivery
+- found: 2026-12-16 12:31 | INR 250000.0-500000.0 fixed | bids: 29
+- skills: Java, Python, Testing / QA, Test Automation, Typescript, Selenium
+- url: https://www.freelancer.com/projects/selenium/Automation-for-Reliable-Software
+- Experienced QA Automation Engineer specialising in Playwright, Selenium, TypeScript, Python, UI Auto
 
 ## F6145 Lead-Generating Social Media Content
 - found: 2026-12-16 11:31 | INR 1500.0-12500.0 fixed | bids: 27
@@ -5850,99 +5946,3 @@ updated: 2026-12-16 11:31 Istanbul
 - skills: Medical, Medical Writing, Medical Research
 - url: https://www.freelancer.com/projects/medical-writing/Licensed-medical-doctor-review-sign
 - We run metio.io, an information website about medical treatments abroad (dental, hair, cosmetic surg
-
-## F5170 STAR Buat Toko Online Sederhana
-- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 28
-- skills: JavaScript, Website Design, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Buat-Toko-Online-Sederhana
-- Saya ingin membuat website toko online sederhana berbasis HTML dan JavaScript. Website perlu menamp
-
-## F5169 STAR Website Bisnis Simple dan Responsif
-- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 27
-- skills: JavaScript, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Website-Bisnis-Simple-dan-Responsif
-- Saya ingin membuat website bisnis atau layanan sederhana menggunakan index.html, CSS, dan JavaScript
-
-## F5168 STAR Website Bisnis Modern Minimalis
-- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 26
-- skills: JavaScript, Website Design, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/javascript/Website-Bisnis-Modern-Minimalis
-- Saya ingin membuat website bisnis atau layanan sederhana yang menarik menggunakan HTML, CSS, dan Jav
-
-## F5167 STAR Landing Page Promosi Sederhana
-- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 24
-- skills: JavaScript, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Landing-Page-Promosi-Sederhana
-- Saya ingin membuat halaman promosi produk atau jasa yang sederhana, menarik, dan mudah digunakan. We
-
-## F5166 Niche Industry Backlinks
-- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 38
-- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Niche-Industry-Backlinks
-- I'm looking for a skilled link builder to help bring more visitors to my website. The goal is to att
-
-## F5165 Pageant Show Coordination
-- found: 2026-12-13 11:32 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Project Management, Marketing, Logistics, Event Planning, Public Relations, Time Management
-- url: https://www.freelancer.com/projects/eventplanning/Pageant-Show-Coordination
-- WE ARE HIRING! | REEL EDITOR & CREATIVE CONTENT SPECIALIST Are you someone who can turn raw content
-
-## F5164 STAR User-Friendly Accountant Portfolio Website
-- found: 2026-12-13 11:32 | INR 600.0-1500.0 fixed | bids: 32
-- skills: JavaScript, Website Design, HTML, Web Development, Website Optimization, Web Design
-- url: https://www.freelancer.com/projects/web-design/User-Friendly-Accountant-Portfolio
-- I need a clean, professional, and user-friendly portfolio website to showcase my work as an Accounta
-
-## F5163 Short Film Sound Design
-- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 16
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Adobe Audition
-- url: https://www.freelancer.com/projects/audio-editing/Short-Film-Sound-Design
-- I'm looking for a skilled sound designer to elevate my short film. The project requires: - Dialogue
-
-## F5162 STAR Clothing Store Website and Social Ads
-- found: 2026-12-13 11:32 | USD 250.0-750.0 fixed | bids: 103
-- skills: Website Design, Graphic Design, eCommerce, HTML, Product Management, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Clothing-Store-Website-Social-Ads
-- I need an online clothing store website built to sell men’s clothing, women’s clothing, and children
-
-## F5161 Conversion-Focused Product Descriptions
-- found: 2026-12-13 11:32 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Copywriting, Sales, Product Descriptions, Content Writing, SEO Writing, Content Creation
-- url: https://www.freelancer.com/projects/sales/Conversion-Focused-Product-Descriptions
-- I need compelling product descriptions for my online store product pages. The copy should be clear, 
-
-## F5160 SEO Articles for Customer Questions
-- found: 2026-12-13 11:32 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/research/SEO-Articles-for-Customer-Questions
-- I need original, engaging, SEO-friendly articles designed to bring more visitors to my website. The 
-
-## F5159 Beginner-Friendly English Article Writing
-- found: 2026-12-13 11:32 | EUR 12.0-18.0 hourly | bids: 39
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-English-Article
-- I need clear, engaging English blog or article content that teaches or explains a topic for Beginner
-
-## F5158 Refine Line Drawing for Print
-- found: 2026-12-13 11:32 | AUD 30.0-250.0 fixed | bids: 78
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Vectorization, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Refine-Line-Drawing-for-Print
-- I have a basic line drawing that needs to be cleaned up and made more visually polished for use in a
-
-## F5157 US/UK Web Design Sales Closer
-- found: 2026-12-13 11:32 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Sales, Leads, Market Research, Sales Management, Business Development
-- url: https://www.freelancer.com/projects/business-development/Web-Design-Sales-Closer
-- I design and build custom websites but prospecting and closing deals in the US and UK is eating up t
-
-## F5156 STAR Enter Contact Data Into Excel
-- found: 2026-12-13 11:32 | USD 30.0-250.0 fixed | bids: 52
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Data-Into-Excel
-- I need contact information extracted from business cards or scanned documents and entered accurately
-
-## F5155 EdTech Content Writer for Research-Backed Articles
-- found: 2026-12-13 11:32 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/research-writing/EdTech-Content-Writer-for-Research
-- I need original, engaging, and research-backed articles for Metaverse Learn, an EdTech organization 
