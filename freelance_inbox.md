@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 02:31 Istanbul
+updated: 2026-12-16 03:31 Istanbul
+
+## F6028 Ecommerce sale for new product
+- found: 2026-12-16 03:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Analytics, PPC Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Ecommerce-sale-for-new-product
+- I need help improving sales for products that are already listed on Amazon through well-managed Spon
+
+## F6027 Realistic Photo Replacement
+- found: 2026-12-16 03:31 | USD 30.0-250.0 fixed | bids: 94
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Realistic-Photo-Replacement
+- I need an image editing expert to replace a person in a photo with another person from a different i
+
+## F6026 Write a Kindness Picture Book
+- found: 2026-12-16 03:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/book-writing/Write-Kindness-Picture-Book
+- I need an original picture book for children ages 3–6 that teaches the importance of being kind to o
+
+## F6025 Father-Daughter Dance Portrait -- 2
+- found: 2026-12-16 03:31 | USD 30.0-250.0 fixed | bids: 97
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/photo-editing/Father-Daughter-Dance-Portrait-40868795
+- I'm seeking a talented artist to create a memorial-style portrait from a father-and-daughter dance p
+
+## F6024 Father-Daughter Dance Portrait
+- found: 2026-12-16 03:31 | USD 30.0-250.0 fixed | bids: 88
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/photo-editing/Father-Daughter-Dance-Portrait
+- I'm seeking a talented artist to create a memorial-style portrait from a father-and-daughter dance p
+
+## F6023 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-16 03:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40868805
+- I need clear, engaging how-to and educational articles written for Beginners with little experience.
+
+## F6022 STAR Complete SAP Adobe Invoice Form
+- found: 2026-12-16 03:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Adobe InDesign, SAP, Adobe Illustrator, Data Integration, Adobe Acrobat, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-acrobat/Complete-SAP-Adobe-Invoice-Form
+- I need an SAP Adobe Form for an invoice or billing document completed within one day. The form shoul
+
+## F6021 Document and Article Writing
+- found: 2026-12-16 03:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Document-Article-Writing
+- I need clear, well-written documents and articles based on the topics and requirements I provide. Th
+
+## F6020 Virtual Assistant for Research Data
+- found: 2026-12-16 03:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Data Entry, Virtual Assistant, Google Docs, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Virtual-Assistant-for-Research-Data
+- I need support with online research and data entry. The work involves collecting information from do
+
+## F6019 Boost Online Service Sales--
+- found: 2026-12-16 03:31 | AUD 10.0-30.0 fixed | bids: 20
+- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Boost-Online-Service-Sales-40868821
+- I need a focused online marketing strategy and campaign setup to increase sales for my services. Th
+
+## F6018 Looking for a Long-Term Business Partner – US or Europe
+- found: 2026-12-16 03:31 | USD 25.0-50.0 hourly | bids: 10
+- skills: Project Management, Sales, Customer Support, Technical Support, Market Research, Software Development
+- url: https://www.freelancer.com/projects/customer-service/Looking-for-Long-Term-Business
+- I’m expanding my AI and software development business internationally and want to build a long-term,
 
 ## F6017 Campaña Social para Vender App
 - found: 2026-12-16 02:31 | EUR 250.0-750.0 fixed | bids: 25
@@ -5580,63 +5646,3 @@ updated: 2026-12-16 02:31 Istanbul
 - skills: Software Testing, Agile Development, Node.js, Software Development, Backend Development, Frontend Development
 - url: https://www.freelancer.com/projects/agile-development/Optimize-Solana-Scalping-Terminal
 - Title: Improve & Optimize Existing Solana Memecoin Scalping Web App / Terminal Job Description: Hi t
-
-## F5087 Sci-Fi Book Feedback Needed
-- found: 2026-12-13 02:31 | GBP 18.0-36.0 hourly | bids: 23
-- skills: Proofreading, Editing, Ghostwriting, Research Writing, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/book-writing/Sci-Book-Feedback-Needed
-- I'm seeking an experienced beta reader or developmental editor for my rough first draft of a sci-fi 
-
-## F5086 Local Las Vegas Event Attendee
-- found: 2026-12-13 02:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Photography, Sales, Marketing, Freelance, Event Planning, Customer Service
-- url: https://www.freelancer.com/projects/local-job/Local-Las-Vegas-Event-Attendee
-- I'm seeking a female freelancer to attend a conference in Las Vegas, USA, on behalf of our company. 
-
-## F5085 Family Photo Eye Enhancement
-- found: 2026-12-13 02:31 | USD 10.0-30.0 fixed | bids: 69
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Eye-Enhancement
-- I need a skilled photo editor to open the eyes of one specific person in a family photo. The eyes sh
-
-## F5084 ESP32-S3 firmware + wiring: 4in LVGL touch UI, I2S mic over Wi-Fi, encoder
-- found: 2026-12-13 02:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Electronics, Microcontroller, Embedded Software, Arduino, Debugging, Software Development
-- url: https://www.freelancer.com/projects/firmware-development/ESP-firmware-wiring-LVGL-touch
-- Firmware + simple wiring for an ESP32-S3 handheld voice controller. Ready-made boards, no PCB design
-
-## F5083 Engaging Blog Post Creation - 12/12/2026 17:43 EST
-- found: 2026-12-13 02:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Article Rewriting, Blog Writing
-- url: https://www.freelancer.com/projects/article-rewriting/Engaging-Blog-Post-Creation-EST-40863626
-- I need a reliable writer to craft a series of well-researched, engaging blog posts for my site. Each
-
-## F5082 Dental Acquisition Dispute Resolution
-- found: 2026-12-13 02:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Legal, Legal Research, Research Writing, Financial Analysis, Legal Writing, Mergers and Acquisitions
-- url: https://www.freelancer.com/projects/business-consultant/Dental-Acquisition-Dispute-Resolution
-- I need an experienced legal professional to help resolve a dispute regarding a dental practice acqui
-
-## F5081 STAR QuickBooks Expense Data Entry
-- found: 2026-12-13 02:31 | GBP 250.0-750.0 fixed | bids: 36
-- skills: Data Processing, Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Expense-Data-Entry
-- I need bills, expenses, and bank transactions from paper receipts and invoices entered directly into
-
-## F5080 Improve Shopify Product Page Conversions
-- found: 2026-12-13 02:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Analytics, Shopify, Email Marketing, Conversion Rate Optimization, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/shopify-site/Improve-Shopify-Product-Page-Conversions
-- I need help identifying and fixing why visitors to my Shopify store are leaving without making a pur
-
-## F5079 Surveying And Measuring With Labeling Using Google Earth
-- found: 2026-12-13 02:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Cartography & Maps, Google Earth, Geometry, Aerial Survey, Land Surveying
-- url: https://www.freelancer.com/projects/land-surveying/Surveying-And-Measuring-With-Labeling
-- Looking for someone who can survey and measure the area (trigonometry - degrees and radius) using mi
-
-## F5078 Impulsar Ventas en Redes Sociales
-- found: 2026-12-13 02:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Sales, Customer Service, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Impulsar-Ventas-Redes-Sociales
-- Ejecutivo/a de ventas por comisión | Prospección por mensajes | Remoto, México Tipo: Freelance, 100
