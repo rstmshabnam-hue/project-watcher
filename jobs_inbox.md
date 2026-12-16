@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 22:01 Istanbul
+updated: 2026-12-17 00:00 Istanbul
+
+## J1175 Ticari Pazarlama Müdürü (Asian side)
+- Carex Sweden | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4501188237
+
+## J1174 Growth Specialist (New Grad)
+- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4501196174
+
+## J1173 Digital Marketing Specialist
+- Kervan Gıda | Beylikdüzü, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4501154900
+
+## J1172 Digital Performance marketing
+- 593 EMarketing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4501165294
+
+## J1171 ACCOUNT MANAGEMENT EXECUTIVE
+- Allianz Trade in Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4503095735
+
+## J1170 Account Manager
+- TP-Link Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4503043886
+
+## J1169 Account Manager B2C (Istanbul - Anadolu) (Asian side)
+- Michelin | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4502175061
+
+## J1168 Sales Account Manager – BMS & Controls
+- Johnson Controls | Greater Istanbul | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4493066114
+
+## J1167 Account Manager Rubber
+- Univar Solutions | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4486847694
+
+## J1166 İş Geliştirme ve Kurumsal Satış Yöneticisi
+- LuvaHr | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4423689230
+
+## J1165 Sales Manager Birkenstock Türkiye
+- Bravo Consulting: Retail & Luxury HR Consulting & Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4503099966
+
+## J1164 Retail & E-Commerce Manager – Mother & Baby Care
+- Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4501167915
+
+## J1163 Avitum Business Development Manager / Business Development Manager, Jr
+- B. Braun Group | Greater Istanbul | LinkedIn | found 2026-12-17 00:00
+- url: https://www.linkedin.com/jobs/view/4477979625
 
 ## J1162 Fizyoterapist
 - Özel hastane | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
@@ -1148,55 +1200,3 @@ updated: 2026-12-16 22:01 Istanbul
 ## J876 Sr. Services Business Development Rep, AWS
 - Jobgether | Türkiye | LinkedIn remote | found 2026-12-11 20:01
 - url: https://www.linkedin.com/jobs/view/4500136830
-
-## J875 E-Ticaret Uzmanı (E-İhracat)
-- Cabani Shoes | Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499154774
-
-## J874 Satış Uzmanı
-- Saveas Yazılım | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499156460
-
-## J873 Sales & Trading Specialist – Food Products
-- Marubeni Corporation Istanbul Main Branch | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4491606557
-
-## J872 Franchise Satış Uzmanı
-- Coffy | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4488296185
-
-## J871 E-Ticaret Uzmanı
-- SpeedWA | Eyup, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499154646
-
-## J870 District Sales Executive
-- Expeditors | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499155567
-
-## J869 Ticari Bankacılık Portföy Yönetmeni - Avrupa Yakası
-- Alternatif Bank | Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4488200766
-
-## J868 Senior Sales Executive - Personal Care & Cosmetics
-- Ravago Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499127257
-
-## J867 Regional Account Manager (Neurology-Alexion) (Asian side)
-- Alexion Pharmaceuticals, Inc. | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4346649450
-
-## J866 SMS Account Manager
-- Acorn Telecommunications | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 20:01
-- url: https://www.linkedin.com/jobs/view/4499138255
-
-## J865 Kıdemli SAP SuccessFactors Danışmanı
-- Prodea Bilgi Teknolojileri (Prodea Consulting) | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
-- url: https://www.linkedin.com/jobs/view/4499124661
-
-## J864 Bölge Müdürü-(İstanbul Avrupa-Akut)
-- Santa Farma Pharmaceuticals | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
-- url: https://www.linkedin.com/jobs/view/4499134246
-
-## J863 İnsan Kaynakları Müdürü
-- Reform Sports ® | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
-- url: https://www.linkedin.com/jobs/view/4501371275
