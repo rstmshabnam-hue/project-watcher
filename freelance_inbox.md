@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 01:31 Istanbul
+updated: 2026-12-17 02:31 Istanbul
+
+## F6352 Horse Racing Backing Strategy Analysis
+- found: 2026-12-17 02:31 | AUD 30.0-250.0 fixed | bids: 34
+- skills: Machine Learning (ML), Data Mining, Statistical Analysis, Data Science, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Horse-Racing-Backing-Strategy-Analysis
+- horse racing backing top three rated horses using rated prices if horses start at 3.50 or better rac
+
+## F6351 STAR Deploy Loveable Landing Page to Shopify
+- found: 2026-12-17 02:31 | USD 30.0-250.0 fixed | bids: 207
+- skills: JavaScript, Website Design, HTML, Shopify Templates, Shopify, Web Development
+- url: https://www.freelancer.com/projects/web-development/Deploy-Loveable-Landing-Page-Shopify
+- I have a landing page built on the LOVEABLE platform and the source files are ready. I need it deplo
+
+## F6350 Craft Workshop Marketing Specialist
+- found: 2026-12-17 02:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: Graphic Design, Copywriting, Photoshop, Facebook Marketing, Advertising, Poster Design
+- url: https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist
+- I'm looking for a marketing expert to help boost sign-ups for my crafts workshop, targeting adults i
+
+## F6349 Write a Content Storytelling Lecture
+- found: 2026-12-17 02:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-development/Write-Content-Storytelling-Lecture
+- I need a well-written lecture on content storytelling. The material should explain the topic clearly
+
+## F6348 Complete Bulk Email Infrastructure Setup | Self-Hosted SMTP, Server & High Deliverability
+- found: 2026-12-17 02:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: Linux, Project Management, DNS, VPS, Email Marketing, Email Handling
+- url: https://www.freelancer.com/projects/smtp/Complete-Bulk-Email-Infrastructure-Setup
+- We are looking for an experienced email infrastructure and deliverability specialist to recommend an
+
+## F6347 STAR Data Analyst Resume Preparation
+- found: 2026-12-17 02:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Python, Excel, SQL, Data Analysis, Power BI, ChatGPT
+- url: https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation
+- I am pursuing a BCA with an A++ aggregate and need help with resume and job preparation for data ana
+
+## F6346 Packaging design: counter display box + 2 product cards for a city audio-tour brand (Genoa, Italy)
+- found: 2026-12-17 02:31 | EUR 30.0-250.0 fixed | bids: 73
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/graphic-design/Packaging-design-counter-display-box
+- About the project ZenaWalk is an audio-guide web app for self-guided walking tours of Genoa, Italy. 
+
+## F6345 STAR AI Integration & Automation Partner
+- found: 2026-12-17 02:31 | USD 750.0-1500.0 fixed | bids: 86
+- skills: Data Processing, AI Research, AI Model Integration, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-integration/Integration-Automation-Partner
+- Summary I'm looking for a developer with experience in AI integrations, data processing, and workflo
+
+## F6344 STAR AI Marketing Automation for Four Websites
+- found: 2026-12-17 02:31 | USD 250.0-750.0 fixed | bids: 114
+- skills: SEO, API Integration, OpenAI, ChatGPT, AI Automation
+- url: https://www.freelancer.com/projects/seo/Marketing-Automation-for-Four-Websites
+- We are a UK-based construction group looking for an experienced AI automation developer and digital 
 
 ## F6343 Lawsuit Response Draft Needed
 - found: 2026-12-17 01:31 | USD 250.0-750.0 fixed | bids: 28
@@ -6066,51 +6120,3 @@ updated: 2026-12-17 01:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Digital Marketing
 - url: https://www.freelancer.com/projects/ppc-marketing/Israeli-Market-PPC-SEO-Growth
 - PPC & SEO Marketing Manager – Israeli Market (Hebrew Language) Project Overview We are looking for
-
-## F5332 Teach Street Hypnosis on Zoom
-- found: 2026-12-14 01:31 | USD 8.0-15.0 hourly | bids: 2
-- skills: Training, Event Planning, Psychology, Life Coaching, Public Speaking, Motivational Speaking
-- url: https://www.freelancer.com/projects/public-speaking/Teach-Street-Hypnosis-Zoom
-- I want live 1-on-1 Zoom coaching to learn street hypnosis as a complete beginner. My main goal is to
-
-## F5331 Replace Image with SVG in Document
-- found: 2026-12-14 01:31 | USD 30.0-250.0 fixed | bids: 77
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Illustrator, SVG
-- url: https://www.freelancer.com/projects/svg/Replace-Image-with-SVG-Document
-- I need assistance in replacing an image in a JPEG document with an SVG file on my MacBook Air. Req
-
-## F5330 Casual Reviews for Recent Movies
-- found: 2026-12-14 01:31 | USD 2.0-8.0 hourly | bids: 32
-- skills: Copywriting, Ghostwriting, Article Writing, Reviews, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Casual-Reviews-for-Recent-Movies
-- I need original, opinion-based movie reviews aimed at general movie fans. The reviews should mainly 
-
-## F5329 Review Food Details for Accuracy
-- found: 2026-12-14 01:31 | EUR 250.0-750.0 fixed | bids: 40
-- skills: Data Processing, Data Entry, Research, Proofreading, Editing, Data Analysis
-- url: https://www.freelancer.com/projects/data-entry/Review-Food-Details-for-Accuracy
-- I need human reviewers to compare food descriptions and photos using the information and images I pr
-
-## F5328 STAR 36-Table Windows Baccarat App | Full Source Code
-- found: 2026-12-14 01:31 | USD 100.0-300.0 fixed | bids: 39
-- skills: Testing / QA, C# Programming, Software Testing, Database Development, Version Control Git, Application Performance Monitoring
-- url: https://www.freelancer.com/projects/database-development/Table-Windows-Baccarat-App-Full
-- Full editable source code and build instructions are required. I must be able to rebuild and maintai
-
-## F5327 Paid Photo Collection Project – Recruit 3–5 Participants
-- found: 2026-12-14 01:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Photography, Photoshop, Illustration, Photo Editing, Recruitment, Market Research
-- url: https://www.freelancer.com/projects/market-research/Paid-Photo-Collection-Project-Recruit
-- We are looking for a reliable freelancer to help recruit 3–5 participants for an international marke
-
-## F5326 STAR Web Data Collection & Automation Engineer
-- found: 2026-12-14 01:31 | USD 10.0-30.0 fixed | bids: 88
-- skills: Python, Web Scraping, Software Architecture, Data Mining, Data Extraction, ETL
-- url: https://www.freelancer.com/projects/api-integration/Web-Data-Collection-Automation-Engineer
-- Experienced Web Automation & Data Extraction Developer I am seeking an experienced developer to eva
-
-## F5325 STAR Secure n8n VPS Deployment
-- found: 2026-12-14 01:31 | USD 30.0-250.0 fixed | bids: 93
-- skills: System Admin, Linux, PostgreSQL, Ubuntu, Docker, Security
-- url: https://www.freelancer.com/projects/docker/Secure-VPS-Deployment
-- TITLE: Secure self-hosted n8n and PostgreSQL on Ubuntu VPS (Docker, VPN-only access) DESCRIPTION: I
