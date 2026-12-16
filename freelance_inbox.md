@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 17:31 Istanbul
+updated: 2026-12-16 18:31 Istanbul
+
+## F6254 Kenmare Nursing Home Verification Visit -- 2
+- found: 2026-12-16 18:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Research, Report Writing, Article Writing, Research Writing, Public Relations, Customer Service
+- url: https://www.freelancer.com/projects/research/Kenmare-Nursing-Home-Verification-Visit
+- I'm looking for a reliable freelancer based in or near Killaha East, County Kerry, Ireland to carry 
+
+## F6253 Grow Retail SaaS Customer Leads
+- found: 2026-12-16 18:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Website Design, Internet Marketing, Sales, Marketing, Growth Hacking, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Retail-SaaS-Customer-Leads
+- We are looking for an experienced digital marketer or growth specialist to promote our Retail Store 
+
+## F6252 Build Local Appliance Service Partnerships
+- found: 2026-12-16 18:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Market Research, Account Management, Sales Management, Lead Generation, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/business-development/Build-Local-Appliance-Service
+- I want to establish tie-ups with reliable local home appliance service partners. I will provide cust
+
+## F6251 Scale Website to 10 Million Users
+- found: 2026-12-16 18:31 | USD 15.0-25.0 hourly | bids: 32
+- skills: Internet Marketing, SEO, Link Building, Marketing, Growth Hacking, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Scale-Website-Million-Users
+- I want to grow my website or online store to reach 10 million users or customers. I need a clear, pr
+
+## F6250 Monthly Parent Newsletter Creation
+- found: 2026-12-16 18:31 | USD 250.0-750.0 fixed | bids: 97
+- skills: Graphic Design, Copywriting, Adobe InDesign, Article Writing, Email Marketing, Content Writing
+- url: https://www.freelancer.com/projects/email-marketing/Monthly-Parent-Newsletter-Creation
+- I'm seeking a skilled content creator to design a monthly parent newsletter. The newsletter aims to 
+
+## F6249 PDFs into One Word File
+- found: 2026-12-16 18:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, PDF, Word, Microsoft, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/PDFs-into-One-Word-File-40869963
+- I need text-based PDFs with selectable text converted into a single Microsoft Word document. The out
+
+## F6248 TikTok Business Center Setup
+- found: 2026-12-16 18:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Internet Marketing, Google Adwords, Advertising, Google Analytics, Ad Planning & Buying, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/TikTok-Business-Center-Setup
+- I need a TikTok Business Center and ad account set up from scratch using a genuine US residential IP
+
+## F6247 Django Security Review Before Launch
+- found: 2026-12-16 18:31 | EUR 30.0-250.0 fixed | bids: 120
+- skills: Python, Web Security, Django, PostgreSQL, Penetration Testing, Data Protection
+- url: https://www.freelancer.com/projects/web-security/Django-Security-Review-Before-Launch
+- Independent security review of a Django web platform (fixed price, 29 December) I am looking for an
+
+## F6246 Senior Altium HDI & Flex PCB Layout
+- found: 2026-12-16 18:31 | INR 75000.0-150000.0 fixed | bids: 9
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, DFM (Design for Manufacturing), Flex Circuit Design
+- url: https://www.freelancer.com/projects/audio-engineering/Senior-Altium-HDI-Flex-PCB
+- Senior Altium PCB Layout Engineer | Two-Step HDI, Fine-Pitch BGA and Flex We’re looking for a senior
+
+## F6245 SEO for my travel website.
+- found: 2026-12-16 18:31 | INR 1500.0-12500.0 fixed | bids: 77
+- skills: SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-for-travel-website
+- I need SEO work for my website to increase organic traffic from Google / AI and attract clients/cust
+
+## F6244 Hand-Drawn Construction Worker Illustrations
+- found: 2026-12-16 18:31 | USD 250.0-750.0 fixed | bids: 115
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/ai-art-creation/Hand-Drawn-Construction-Worker
+- I need 12 AI-generated construction worker characters redrawn by hand. The final art style should be
 
 ## F6243 File Personal ITR
 - found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 1
@@ -6042,81 +6108,3 @@ updated: 2026-12-16 17:31 Istanbul
 - skills: Software Testing, Debugging, PostgreSQL, Software Development, Full Stack Development, Database Management
 - url: https://www.freelancer.com/projects/full-stack-development/Complete-Hospital-Management-System
 - Hiring: Full-Stack Developer for Hospital Management Software (HMS) We are looking for an experienc
-
-## F5236 Create Engaging Written Content
-- found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 40
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Create-Engaging-Written-Content
-- I need new written content created, such as articles or social posts. The content should be clear, e
-
-## F5235 Music Academy Legal Policies Drafting
-- found: 2026-12-13 17:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Contract Management
-- url: https://www.freelancer.com/projects/contract-management/Music-Academy-Legal-Policies-Drafting
-- I need clear, professionally drafted Privacy Policy and Terms & Conditions for my online music acade
-
-## F5234 Register a Company in Calgary, Canada
-- found: 2026-12-13 17:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Project Management, Accounting, Legal Research, Compliance, Tax Compliance, Business Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Register-Company-Calgary-Canada
-- I need assistance registering a Calgary branch of my existing Nigerian company. The branch will have
-
-## F5233 Design and Send Promotional Emails
-- found: 2026-12-13 17:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Website Design, Graphic Design, Email Marketing, Mailchimp, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/email-campaign/Design-Send-Promotional-Emails
-- I need support creating and sending bulk promotional emails for physical products. The work include
-
-## F5232 Manage My Global Stock Portfolio
-- found: 2026-12-13 17:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Financial Research, Finance, Research Writing, Business Analysis, Risk Management, Financial Analysis
-- url: https://www.freelancer.com/projects/investment-management/Manage-Global-Stock-Portfolio
-- I need support managing my investments with a medium-risk approach that balances protecting my capit
-
-## F5231 Ink and Color 10 Comic Pages
-- found: 2026-12-13 17:31 | GBP 20.0-250.0 fixed | bids: 46
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Comics
-- url: https://www.freelancer.com/projects/character-design/Ink-Color-Comic-Pages
-- Dark Matters — Inking & Color Brief Project: Dark Matters (creator-owned Cold War occult espionage &
-
-## F5230 Social Media Account Removal Support
-- found: 2026-12-13 17:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Internet Marketing, Twitter, Facebook Marketing, Customer Support, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Account-Removal-Support
-- Project Description I am looking for an experienced social media specialist to assist with the perm
-
-## F5229 Secure Grants for Aviation Apprenticeships
-- found: 2026-12-13 17:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Project Management, Research, Grant Writing, Aerospace Engineering, Proposal Writing, Compliance
-- url: https://www.freelancer.com/projects/grant-writing/Secure-Grants-for-Aviation
-- I have developed a plan for an apprenticeship program that prepares young people entering their firs
-
-## F5228 HOT STAR Kelola Data Pelanggan dan Pesanan -- 2
-- found: 2026-12-13 17:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Data Entry, Excel, Virtual Assistant, Microsoft Office, Data Analysis, Administrative Support
-- url: https://www.freelancer.com/projects/microsoft-office/Kelola-Data-Pelanggan-dan-Pesanan
-- Saya membutuhkan bantuan virtual assistant untuk menangani tugas administrasi harian, khususnya meng
-
-## F5227 STAR Admin Media Sosial dan Data
-- found: 2026-12-13 17:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Data Processing, Data Entry, Excel, Word, Typing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Admin-Media-Sosial-dan-Data-40864391
-- Saya membutuhkan bantuan administrasi untuk mengelola Instagram dan TikTok sekaligus menangani peker
-
-## F5226 B2B Google Ads Marketing Campaign -- 2
-- found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Marketing-Campaign
-- I need a well-planned marketing campaign focused on generating more customers and sales from busines
-
-## F5225 Lead-Discovery Crawler to Find People Wanting to Import from China
-- found: 2026-12-13 17:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Web Scraping, Data Mining, Web Crawling, Data Analysis, Lead Generation, Data Annotation
-- url: https://www.freelancer.com/projects/web-scraping/Lead-Discovery-Crawler-Find-People
-- Title: Build an AI Lead-Discovery Crawler to Find People Wanting to Import from China (Fixed Price, 
-
-## F5224 STAR Enhance 1688 Automation System -- 2
-- found: 2026-12-13 17:31 | USD 30.0-250.0 fixed | bids: 141
-- skills: Python, NoSQL Couch & Mongo, Node.js, PostgreSQL, Redis, Spark
-- url: https://www.freelancer.com/projects/typescript/Enhance-Automation-System-40864387
-- Independent project to develop the "1688 Automation" system. Modifications to an existing project a
