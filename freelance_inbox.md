@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 10:31 Istanbul
+updated: 2026-12-16 11:31 Istanbul
+
+## F6145 Lead-Generating Social Media Content
+- found: 2026-12-16 11:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Lead-Generating-Social-Media-Content-40869361
+- I need social media support focused on generating more leads or sales through both Instagram and Fac
+
+## F6144 Business Finance Report Writing
+- found: 2026-12-16 11:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Research, Financial Research, Report Writing, Finance, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/business-writing/Business-Finance-Report-Writing-40869400
+- I need help writing a business and management essay or report focused on finance and business perfor
+
+## F6143 JioMart Product Promotion Articles
+- found: 2026-12-16 11:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/marketing/JioMart-Product-Promotion-Articles
+- I need engaging promotional articles for JioMart that encourage product sales among families doing r
+
+## F6142 Logistics Diploma Assessment Support
+- found: 2026-12-16 11:31 | AUD 30.0-250.0 fixed | bids: 20
+- skills: Project Management, Education & Tutoring, Logistics, Learning Management Systems (LMS), Academic Writing, Training Development
+- url: https://www.freelancer.com/projects/logistics-shipping/Logistics-Diploma-Assessment-Support
+- I need support completing 14 remaining logistics diploma units. I can provide the assessment questio
+
+## F6141 Pet clothing manufacturer
+- found: 2026-12-16 11:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Hair Styles, Special Effects (SFX) Makeup and Prosthetics
+- url: https://www.freelancer.com/projects/hair-styles/Pet-clothing-manufacturer
+- I need someone to help me find low moq starting custom made pet clothing manufacturer in india
+
+## F6140 Multi-Brand E-commerce Growth Manager
+- found: 2026-12-16 11:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Marketing, Market Research, Customer Service, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Multi-Brand-commerce-Growth-Manager
+- E-commerce & Social Media Management. 50 to 70 usd a month total. Objective: Manage, optimise and
+
+## F6139 Meta Peptide Lead Ads Manager
+- found: 2026-12-16 11:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Peptide-Lead-Ads-Manager
+- I need Meta (Facebook and Instagram) ads managed for peptide-related campaigns, with the main goal o
+
+## F6138 Retype Handwritten Notes to Word
+- found: 2026-12-16 11:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Proofreading, Editing, Transcription, Copy Editing
+- url: https://www.freelancer.com/projects/transcription/Retype-Handwritten-Notes-Word
+- I need handwritten notes accurately retyped into a Word document. Please type the text only, without
+
+## F6137 Secure SAP Ariba Supplier Invitations
+- found: 2026-12-16 11:31 | EUR 750.0-1500.0 fixed | bids: 11
+- skills: Sales, Supplier Sourcing, SAP, Market Research, Procurement, Lead Generation
+- url: https://www.freelancer.com/projects/sap/Secure-SAP-Ariba-Supplier-Invitations
+- Pilot mode: 750-1500 now, later up to 20-30K or commission based, however you prefer. I need you to 
+
+## F6136 Create My Professional Resume
+- found: 2026-12-16 11:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Resumes, Creative Writing
+- url: https://www.freelancer.com/projects/technical-writing/Create-Professional-Resume
+- I need a new professional resume written from scratch to support my job search. Please create a clea
+
+## F6135 Tableau KPI Scorecard for a Small Food Brand
+- found: 2026-12-16 11:31 | USD 25.0-50.0 hourly | bids: 22
+- skills: Business Analysis, Tableau, Business Intelligence, Data Visualization, Data Analysis, Visual Design
+- url: https://www.freelancer.com/projects/tableau/Tableau-KPI-Scorecard-for-Small
+- We need a Tableau developer to build a visually polished KPI scorecard for a small food business tha
+
+## F6134 STAR Long-Term Recruitment Applicant Sourcing
+- found: 2026-12-16 11:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Data Entry, Research, Excel, Human Resources, Web Search, Recruitment
+- url: https://www.freelancer.com/projects/recruitment/Long-Term-Recruitment-Applicant-Sourcing
+- I need ongoing recruitment support to source genuine, interested applicants from LinkedIn, Indeed, a
+
+## F6133 STAR 招投标文件与表格整理制作,文案写作
+- found: 2026-12-16 11:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Data Entry, Excel, Editing, Report Writing, Word
+- url: https://www.freelancer.com/projects/data-entry/project-40869380
+- **可承接的工作** - 招投标文件制作：资格审查表、评审打分表、投标方案、报价与资质材料整理； - 各类表格与文档排版：Excel 台账、清单、汇总表，Word 公文及说明材料； - 资料整理与文
+
+## F6132 STAR Transportation Operations Virtual Assistant
+- found: 2026-12-16 11:31 | USD 15.0-25.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Logistics, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Transportation-Operations-Virtual
+- US based Transportation & Operations Virtual Assistant Position: Transportation & Operations Virtua
+
+## F6131 STAR Daily Customer Data Entry
+- found: 2026-12-16 11:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Copywriting, Data Processing, Data Entry, Excel, Web Search, Typing
+- url: https://www.freelancer.com/projects/google-sheets/Daily-Customer-Data-Entry-40869409
+- I need customer details entered into Google Sheets each day. The information to record includes each
+
+## F6130 STAR Convert Excel Workbook to PDF
+- found: 2026-12-16 11:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, PDF, Microsoft Office, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Convert-Excel-Workbook-PDF
+- I need an Excel file converted into a simple PDF that includes the data only, without preserving the
+
+## F6129 STAR Tally LAN Desktop Integration
+- found: 2026-12-16 11:31 | INR 600.0-1500.0 fixed | bids: 25
+- skills: Python, .NET, C# Programming, Software Architecture, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/api-developmet/Tally-LAN-Desktop-Integration
+- I need a complete LAN-based solution that connects Tally Prime / Tally ERP 9 installed on one comput
+
+## F6128 Build HivePulse Crypto AI Engine
+- found: 2026-12-16 11:31 | SGD 30.0-60.0 hourly | bids: 96
+- skills: C Programming, Java, Python, Software Architecture, Machine Learning (ML), Data Science
+- url: https://www.freelancer.com/projects/machine-learning/Build-HivePulse-Crypto-Engine
+- HivePulse AI is a platform that helps traders understand the crypto market and spot new opportunitie
+
+## F6127 Music Producer and Vocalist for Ongoing Devotional Trap Songs
+- found: 2026-12-16 11:31 | INR 750.0-1500.0 fixed | bids: 1
+- skills: Audio Services, Music, Finale / Sibelius, Sound Design, Audio Production
+- url: https://www.freelancer.com/projects/audio-production/Music-Producer-Vocalist-for-Ongoing
+- I am looking for a music producer and vocalist, male or female, to recreate an AI-generated dark dev
 
 ## F6126 Urgent National Conference PPT
 - found: 2026-12-16 10:31 | INR 1500.0-12500.0 fixed | bids: 40
@@ -5832,57 +5946,3 @@ updated: 2026-12-16 10:31 Istanbul
 - skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
 - url: https://www.freelancer.com/projects/research-writing/EdTech-Content-Writer-for-Research
 - I need original, engaging, and research-backed articles for Metaverse Learn, an EdTech organization 
-
-## F5154 Wedding Photo Culling and Retouching
-- found: 2026-12-13 10:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photo-Culling-Retouching
-- I need a wedding photo editor to cull the full gallery, keeping all usable images while removing dup
-
-## F5153 Supply and Cut PVC Troughs
-- found: 2026-12-13 10:31 | AUD 250.0-750.0 fixed | bids: 18
-- skills: CAD/CAM, Manufacturing, Solidworks, Mechanical Engineering, Logistics, AutoCAD
-- url: https://www.freelancer.com/projects/manufacturing/Supply-Cut-PVC-Troughs
-- I need 11–50 troughs made from 150mm PVC plumbing pipe. Each piece must be cut to 1900mm long and sp
-
-## F5152 Move Heavy Plant Pots on to deck
-- found: 2026-12-13 10:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Housework, Gardening, Moving
-- url: https://www.freelancer.com/projects/moving/Move-Heavy-Plant-Pots-deck
-- I need several large plant pots moved from the yard or ground level back onto my deck, As well as a 
-
-## F5151 Document Symbol Recognition Software
-- found: 2026-12-13 10:31 | AUD 250.0-750.0 fixed | bids: 40
-- skills: Data Processing, PDF, OCR, Software Development, Artificial Intelligence, Image Processing
-- url: https://www.freelancer.com/projects/artificial-intelligence/Document-Symbol-Recognition-Software
-- I'm looking for software that can recognize printed symbols in documents and match them to a predefi
-
-## F5150 Mental Health Stories for Young Adults
-- found: 2026-12-13 10:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Mental-Health-Stories-for-Young
-- I need engaging mental health awareness articles for young adults aged 18–25. The content should use
-
-## F5149 SEO Blog Article Writing
-- found: 2026-12-13 10:31 | GBP 10.0-15.0 hourly | bids: 28
-- skills: SEO, Article Writing, Article Rewriting, Content Writing, Online Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Blog-Article-Writing-40864029
-- I need well-written English blog posts or articles designed to bring more visitors from search engin
-
-## F5148 Find Buyers for China-Sourced Products
-- found: 2026-12-13 10:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Data Entry, Sales, Web Search, Supplier Sourcing, Buyer Sourcing, Market Research
-- url: https://www.freelancer.com/projects/sourcing/Find-Buyers-for-China-Sourced
-- I'm a China-based sourcing specialist with 10+ years in procurement and supplier development, includ
-
-## F5147 Launch Houston Flat Tire Ads
-- found: 2026-12-13 10:31 | USD 30.0-250.0 fixed | bids: 61
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Launch-Houston-Flat-Tire-Ads
-- Jack’s Roadside Heroes is a mobile roadside assistance business serving Houston and surrounding area
-
-## F5146 Google Shopping Ads Setup Specialist
-- found: 2026-12-13 10:31 | CAD 10.0-30.0 fixed | bids: 27
-- skills: Internet Marketing, Google Adwords, Advertising, eCommerce, Google Analytics, Google Adsense
-- url: https://www.freelancer.com/projects/google-ads/Google-Shopping-Ads-Setup-Specialist
-- I am looking for an experienced Google Ads specialist to set up and launch Google Shopping Ads campa
