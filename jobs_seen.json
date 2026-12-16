@@ -1343,102 +1343,24 @@
 "li:4490446734": 1797418861,
 "li:4501146827": 1797418861,
 "li:4494331624": 1797418861,
-"li:4493681749": 1797418861
+"li:4493681749": 1797418861,
+"li:4501162613": 1797426072,
+"li:4501162832": 1797426072,
+"li:4494156815": 1797426072,
+"li:4501111913": 1797426072,
+"li:4503049865": 1797426072,
+"li:4501172138": 1797426072,
+"li:4503082252": 1797426072,
+"li:4501125611": 1797426072,
+"li:4503064724": 1797426072,
+"li:4490857053": 1797426072,
+"li:4341171331": 1797426072,
+"li:4486427247": 1797426072
 },
-"counter": 1144,
-"last_run": 1797418861.3329272,
+"counter": 1153,
+"last_run": 1797426072.0401795,
 "initialized": true,
 "sent": [
-{
-"num": "J845",
-"title": "Yurtdışı Satış Uzmanı",
-"company": "Jolly Tur",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501331389",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1796979681,
-"asian": true
-},
-{
-"num": "J846",
-"title": "Kıdemli Satış Uzmanı – Sulama Sistemleri",
-"company": "Atlantis Center Pivot",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501326498",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796979681,
-"asian": true
-},
-{
-"num": "J847",
-"title": "Business Development Manager",
-"company": "Bayramoğlu Industrial Steel | BASTEEL",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496452455",
-"location": "Bursa, Türkiye",
-"t": 1796979681,
-"asian": false
-},
-{
-"num": "J848",
-"title": "Kurumsal İş Geliştirme ve İş Ortaklıkları Yöneticisi",
-"company": "elab Laboratories",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499147102",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796986877,
-"asian": false
-},
-{
-"num": "J849",
-"title": "Commodity Trader and Administrator",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498738925",
-"location": "Istanbul, Türkiye",
-"t": 1796986877,
-"asian": false
-},
-{
-"num": "J850",
-"title": "Oluklu Mukavva Satış ve Pazarlama Uzmanı",
-"company": "Elif Ambalaj Sanayi ve Ticaret Anonim Şirketi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499139574",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796986877,
-"asian": false
-},
-{
-"num": "J851",
-"title": "Dijital Pazarlama Yöneticisi",
-"company": "CarrefourSA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499148192",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1796986877,
-"asian": true
-},
-{
-"num": "J852",
-"title": "Stratejik & Dijital Pazarlama Müdürü",
-"company": "Adecco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499144112",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1796986877,
-"asian": true
-},
-{
-"num": "J853",
-"title": "İhracat Bölge Müdürü / Yöneticisi",
-"company": "Patis Food Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499139579",
-"location": "Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
 {
 "num": "J854",
 "title": "Kıdemli Kurumsal Satış Yöneticisi",
@@ -4347,6 +4269,96 @@
 "url": "https://www.linkedin.com/jobs/view/4493681749",
 "location": "Başakşehir, Istanbul, Türkiye",
 "t": 1797418861,
+"asian": false
+},
+{
+"num": "J1145",
+"title": "Business Development Manager (Mobile Gaming Sector)",
+"company": "Transsion",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501162613",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1146",
+"title": "Kilit Müşteri Yöneticisi (Oftalmoloji)",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501162832",
+"location": "Istanbul, Türkiye",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1147",
+"title": "Senior Account Manager",
+"company": "Unifonic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494156815",
+"location": "Greater Istanbul",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1148",
+"title": "Content Creator, Videographer and Video Editor",
+"company": "Prestij Consulting",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501172138",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1149",
+"title": "Conseiller(ère) commercial(e) francophone – Greffe de cheveux (anglais apprécié)",
+"company": "Özel Murat Makascı Polikliniği / Hair Transplant and Aesthetic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503082252",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797426072,
+"asian": true
+},
+{
+"num": "J1150",
+"title": "Entegre Kanatlı Tesisleri Genel Müdürü",
+"company": "Hakan Kıran Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501125611",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1151",
+"title": "Fizyoterapist",
+"company": "Ritim Pilates PT Studio",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503064724",
+"location": "Istanbul, Türkiye",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1152",
+"title": "Osmanbey Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490857053",
+"location": "Istanbul, Türkiye",
+"t": 1797426072,
+"asian": false
+},
+{
+"num": "J1153",
+"title": "Senior Financial Planning, Reporting & Analysis Manager",
+"company": "Viatris",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486427247",
+"location": "Ortaköy, Istanbul, Türkiye",
+"t": 1797426072,
 "asian": false
 }
 ]

@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 14:01 Istanbul
+updated: 2026-12-16 16:01 Istanbul
+
+## J1153 Senior Financial Planning, Reporting & Analysis Manager
+- Viatris | Ortaköy, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4486427247
+
+## J1152 Osmanbey Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni
+- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4490857053
+
+## J1151 Fizyoterapist
+- Ritim Pilates PT Studio | Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4503064724
+
+## J1150 Entegre Kanatlı Tesisleri Genel Müdürü
+- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4501125611
+
+## J1149 Conseiller(ère) commercial(e) francophone – Greffe de cheveux (anglais apprécié) (Asian side)
+- Özel Murat Makascı Polikliniği / Hair Transplant and Aesthetic | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4503082252
+
+## J1148 Content Creator, Videographer and Video Editor
+- Prestij Consulting | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4501172138
+
+## J1147 Senior Account Manager
+- Unifonic | Greater Istanbul | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4494156815
+
+## J1146 Kilit Müşteri Yöneticisi (Oftalmoloji)
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4501162832
+
+## J1145 Business Development Manager (Mobile Gaming Sector)
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
+- url: https://www.linkedin.com/jobs/view/4501162613
 
 ## J1144 National Air Logistics Aerospace & Defence Product Manager
 - Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-16 14:01 Istanbul
 ## J854 Kıdemli Kurumsal Satış Yöneticisi
 - Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
 - url: https://www.linkedin.com/jobs/view/4499127805
-
-## J853 İhracat Bölge Müdürü / Yöneticisi
-- Patis Food Group | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4499139579
-
-## J852 Stratejik & Dijital Pazarlama Müdürü (Asian side)
-- Adecco | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
-- url: https://www.linkedin.com/jobs/view/4499144112
-
-## J851 Dijital Pazarlama Yöneticisi (Asian side)
-- CarrefourSA | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
-- url: https://www.linkedin.com/jobs/view/4499148192
-
-## J850 Oluklu Mukavva Satış ve Pazarlama Uzmanı
-- Elif Ambalaj Sanayi ve Ticaret Anonim Şirketi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
-- url: https://www.linkedin.com/jobs/view/4499139574
-
-## J849 Commodity Trader and Administrator
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
-- url: https://www.linkedin.com/jobs/view/4498738925
-
-## J848 Kurumsal İş Geliştirme ve İş Ortaklıkları Yöneticisi
-- elab Laboratories | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 14:01
-- url: https://www.linkedin.com/jobs/view/4499147102
-
-## J847 Business Development Manager
-- Bayramoğlu Industrial Steel | BASTEEL | Bursa, Türkiye | LinkedIn remote | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4496452455
-
-## J846 Kıdemli Satış Uzmanı – Sulama Sistemleri (Asian side)
-- Atlantis Center Pivot | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4501326498
-
-## J845 Yurtdışı Satış Uzmanı (Asian side)
-- Jolly Tur | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-11 12:01
-- url: https://www.linkedin.com/jobs/view/4501331389
