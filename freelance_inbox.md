@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 19:31 Istanbul
+updated: 2026-12-16 20:31 Istanbul
+
+## F6281 Compare Beauty Product Prices
+- found: 2026-12-16 20:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Research, Web Search, Market Research, Internet Research, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Compare-Beauty-Product-Prices
+- I need online price research for beauty and personal care products, with clear comparisons across se
+
+## F6280 HOT STAR Recruit Freshers for Zepto Roles
+- found: 2026-12-16 20:31 | INR 1000.0-1100.0 fixed | bids: 3
+- skills: Data Entry, Excel, Web Scraping, Human Resources, Web Search, Talent Acquisition
+- url: https://www.freelancer.com/projects/talent-acquisition/Recruit-Freshers-for-Zepto-Roles
+- I need freelance recruiters to source and hire candidates for Zepto picker-packer roles in Delhi NCR
+
+## F6279 College Scholarship Finder
+- found: 2026-12-16 20:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Data Entry, Research, Research Writing, Web Search, Grant Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-research/College-Scholarship-Finder
+- I need help finding college or university scholarships to apply for within my home country. Requir
+
+## F6278 Convert Scanned PDFs to Word
+- found: 2026-12-16 20:31 | INR 37500.0-75000.0 fixed | bids: 19
+- skills: Data Entry, Proofreading, Word, Copy Typing, Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDFs-Word-40870087
+- I need scanned PDF documents typed into editable Microsoft Word files. Please reproduce the text onl
+
+## F6277 Realistic Tiger Portrait in Red Diamonds
+- found: 2026-12-16 20:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, 2D Drawing
+- url: https://www.freelancer.com/projects/digital-art/Realistic-Tiger-Portrait-Red-Diamonds
+- I need a realistic tiger portrait created using exactly 200 red diamonds. The composition should cle
+
+## F6276 Social Media Content Writing
+- found: 2026-12-16 20:31 | INR 400.0-750.0 hourly | bids: 11
+- skills: Copywriting, Marketing, Ghostwriting, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Content-Writing-40870124
+- I need new content written for social media posts or marketing copy. The writing should be clear, en
+
+## F6275 Legal Document Typing
+- found: 2026-12-16 20:31 | INR 400.0-750.0 hourly | bids: 1
+- skills: Legal, Data Entry, Proofreading, Transcription, Legal Research, Legal Writing
+- url: https://www.freelancer.com/projects/typing/Legal-Document-Typing
+- I need a freelancer to type court documents at live verbal dictation. Requirements: - Type live di
+
+## F6274 Legal Document Typing -- 2
+- found: 2026-12-16 20:31 | INR 400.0-750.0 hourly | bids: 3
+- skills: Legal, Data Entry, Proofreading, Transcription, Legal Research, Legal Writing
+- url: https://www.freelancer.com/projects/typing/Legal-Document-Typing-40870130
+- I need a freelancer to type court documents at live verbal dictation. Requirements: - Type live di
+
+## F6273 Enhance Photo Quality and Sharpness
+- found: 2026-12-16 20:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Enhance-Photo-Quality-Sharpness
+- I need a photo professionally enhanced for better overall quality. The main requirement is to make t
+
+## F6272 Entry level content writers and blog writers needed
+- found: 2026-12-16 20:31 | USD 250.0-750.0 fixed | bids: 57
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40870100
+- I need entry-level content and blog writers to create blog posts for a website. The articles should 
+
+## F6271 Google Ads for Local Enquiries
+- found: 2026-12-16 20:31 | INR 600.0-1500.0 fixed | bids: 29
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Local-Enquiries-40870114
+- I need a Google Ads campaign for my professional or home service business, focused on generating mor
 
 ## F6270 Creative PowerPoint Presentation Design
 - found: 2026-12-16 19:31 | INR 2200.0-2500.0 fixed | bids: 38
@@ -6060,51 +6126,3 @@ updated: 2026-12-16 19:31 Istanbul
 - skills: Graphic Design, Research, Proofreading, Illustration, Content Writing, Image Processing
 - url: https://www.freelancer.com/projects/academic-writing/Chemistry-Educational-Content-Creation
 - I’m developing a set of chemistry learning materials and need a writer-creator who can deliver clear
-
-## F5260 Recruitment Associate for Insurance Hiring
-- found: 2026-12-13 19:32 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Human Resources, Recruitment, Social Media Marketing, Talent Acquisition, Employee Training, Interviewing
-- url: https://www.freelancer.com/projects/recruitment/Recruitment-Associate-for-Insurance
-- We are looking for a Recruitment Associate to join our team at Life insurance company to manage the 
-
-## F5259 Bright ADHD Planner Etsy Mockups
-- found: 2026-12-13 19:32 | USD 30.0-250.0 fixed | bids: 33
-- skills: Website Design, Graphic Design, Photoshop, User Interface / IA, Etsy, Adobe Illustrator
-- url: https://www.freelancer.com/projects/etsy/Bright-ADHD-Planner-Etsy-Mockups
-- I need a bright and playful cover image plus 9 Etsy-ready mockup images for my undated ADHD digital 
-
-## F5258 Reformat Coloring Book for Kindle
-- found: 2026-12-13 19:32 | USD 30.0-250.0 fixed | bids: 70
-- skills: Publishing, PDF, eBooks, Adobe InDesign, Amazon Kindle, Image Processing
-- url: https://www.freelancer.com/projects/ebook-design/Reformat-Coloring-Book-for-Kindle
-- I need my Amazon-published children’s coloring and activity book reformatted for KDP eBook publicati
-
-## F5257 SEO Technology Content Writer Needed
-- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Technology-Content-Writer-Needed
-- I need engaging English blog posts and articles focused on technology and software. The main goal is
-
-## F5256 Organize Fantasy Story Contest
-- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 11
-- skills: Project Management, Ghostwriting, Book Writing, Creative Writing, Content Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/event-management/Organize-Fantasy-Story-Contest
-- I need support planning and managing a short story contest open to all ages. The contest should focu
-
-## F5255 Sales Copy for Lead-Generating Emails
-- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 20
-- skills: Copywriting, Sales, Advertising, Article Writing, Product Descriptions, Email Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Sales-Copy-for-Lead-Generating
-- I need skilled English content writers to create persuasive product descriptions and sales copy for 
-
-## F5254 STAR UK B2B Decision-Maker Lead Research
-- found: 2026-12-13 19:32 | USD 250.0-750.0 fixed | bids: 23
-- skills: Project Management, Excel, CRM, Market Research, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/market-research/Decision-Maker-Lead-Research
-- # UK B2B Lead Research & Data Sourcing Specialist – 1,500 Companies / 4,500–6,000 Contacts **Projec
-
-## F5253 STAR Handwritten Notes Data Entry
-- found: 2026-12-13 19:32 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Handwritten-Notes-Data-Entry-40864582
-- I need information from handwritten notes or records accurately entered into Google Sheets. Please c
