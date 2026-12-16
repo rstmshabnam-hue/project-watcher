@@ -1,5 +1,137 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 09:31 Istanbul
+updated: 2026-12-16 10:31 Istanbul
+
+## F6126 Urgent National Conference PPT
+- found: 2026-12-16 10:31 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: Graphic Design, Powerpoint, Adobe InDesign, Brochure Design, Presentations, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Urgent-National-Conference-PPT
+- I need a polished 6-8 slide PowerPoint presentation completed by tonight for my company’s national c
+
+## F6125 Diagnose Philips Soundbar Boot Failure
+- found: 2026-12-16 10:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Electronics, Microcontroller, PCB Layout, Circuit Design, Bluetooth Low Energy (BLE), Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Diagnose-Philips-Soundbar-Boot-Failure
+- Project Title: Philips HTL3140B Soundbar Motherboard Debugging (Stuck on "STARTING") * Problem: Phi
+
+## F6124 Find Maharashtra Manufacturing Subsidies
+- found: 2026-12-16 10:31 | INR 75000.0-150000.0 fixed | bids: 6
+- skills: Research, Business Analysis, Grant Writing, Market Research, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/research/Find-Maharashtra-Manufacturing-Subsidies
+- I need help identifying Maharashtra subsidies and government support schemes that I may qualify for 
+
+## F6123 Launch Amazon Product PPC Campaigns
+- found: 2026-12-16 10:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Launch-Amazon-Product-PPC-Campaigns
+- I need support launching and managing Amazon PPC for a new product that is already available to buy 
+
+## F6122 Shopify Growth Expert for Sales and store optimization with Instagram handle
+- found: 2026-12-16 10:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Market Research
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Growth-Expert-for-Sales
+- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
+
+## F6121 Premium Food Packaging Design
+- found: 2026-12-16 10:31 | INR 12500.0-37500.0 fixed | bids: 40
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Product Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Premium-Food-Packaging-Design-40869310
+- I need a premium and elegant packaging design for an upcoming food or drink product launch. The desi
+
+## F6120 Generate Fee Software Demo Leads
+- found: 2026-12-16 10:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Data Entry, Sales, Market Research, Email Marketing, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Generate-Fee-Software-Demo-Leads
+- I need targeted lead generation for my Fee Management Software across North India, specifically Punj
+
+## F6119 USA Credit Report Dispute Help
+- found: 2026-12-16 10:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Accounting, Report Writing, Finance, Business Analysis, Financial Planning, Financial Consulting
+- url: https://www.freelancer.com/projects/credit-analysis/USA-Credit-Report-Dispute-Help
+- I need help reviewing and disputing incorrect information on my US credit reports. The focus is on i
+
+## F6118 FL Studio Vocal Production Coaching
+- found: 2026-12-16 10:31 | AUD 250.0-750.0 fixed | bids: 6
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Audio Editing
+- url: https://www.freelancer.com/projects/fl-studio/Studio-Vocal-Production-Coaching
+- I have my own studio space and want hands-on coaching in FL Studio to become a stronger producer for
+
+## F6117 Mumbai Event Journalist for OTM Coverage
+- found: 2026-12-16 10:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Article Writing, Content Writing, Journalism, Social Media Management, Content Creation
+- url: https://www.freelancer.com/projects/journalist/Mumbai-Event-Journalist-for-OTM
+- Freelance Event Journalist –Mumbai Travel And Tour World (TTW) is seeking a professional freelance 
+
+## F6116 Convert PDF to Editable Word
+- found: 2026-12-16 10:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Copywriting, Technical Writing, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Convert-PDF-Editable-Word-40869039
+- I need a text-based PDF converted into a fully editable Microsoft Word document. The Word file must 
+
+## F6115 Clear Product Description Writing
+- found: 2026-12-16 10:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Clear-Product-Description-Writing
+- I need well-written product or service descriptions that help customers clearly understand what is b
+
+## F6114 Beginner Novel Writing Lecture Notes -- 2
+- found: 2026-12-16 10:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Copywriting, Data Processing, Data Entry, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/copywriting/Beginner-Novel-Writing-Lecture-Notes
+- I need clear, well-structured lecture notes for beginner novel writers, with the main focus on writi
+
+## F6113 Crafting an SOP for MSc at U of W
+- found: 2026-12-16 10:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Copywriting, Technical Writing, Ghostwriting, Research Writing, Proposal Writing, Software Development
+- url: https://www.freelancer.com/projects/academic-writing/Crafting-SOP-for-MSc
+- I'm seeking a compelling Statement of Purpose for my application to the University of Winnipeg's Mas
+
+## F6112 Bi-Fold Company Brochure Design
+- found: 2026-12-16 10:31 | INR 600.0-1500.0 fixed | bids: 25
+- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-illustrator/Fold-Company-Brochure-Design
+- I'm looking for a skilled designer to create an engaging bi-fold brochure to introduce my company. T
+
+## F6111 HOT STAR Portofolio Pembahasan Soal SMA/SMK
+- found: 2026-12-16 10:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Copywriting, Excel, Virtual Assistant, Mathematics, Physics, Content Writing
+- url: https://www.freelancer.com/projects/mathematics/Portofolio-Pembahasan-Soal-SMA-SMK
+- Saya ingin menyiapkan portofolio kecil berisi contoh pembahasan soal untuk jenjang SMA/SMK. Portofol
+
+## F6110 Entry level blog writers and content writers needed urgent
+- found: 2026-12-16 10:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40869315
+- I need entry-level content writers to create clear, engaging blog posts for a business and marketing
+
+## F6109 STAR Searchable Customer Contact Database
+- found: 2026-12-16 10:31 | USD 2.0-8.0 hourly | bids: 38
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/database-management/Searchable-Customer-Contact-Database
+- I need customer or contact details from existing spreadsheets such as Excel or Google Sheets organiz
+
+## F6108 STAR Data Entry From PDFs and Emails
+- found: 2026-12-16 10:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, Word, Google Sheets, Data Collection
+- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-From-PDFs-Emails
+- I need data from PDF files and emails entered accurately into Excel or Google Sheets. Please maintai
+
+## F6107 STAR AI Product Catalog for Online Sales
+- found: 2026-12-16 10:31 | USD 15.0-25.0 hourly | bids: 72
+- skills: Graphic Design, Photoshop, Illustrator, Brochure Design, Content Writing, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-automation/Product-Catalog-for-Online-Sales
+- I need an AI-created product catalog for use in an online store or marketplace. I will provide produ
+
+## F6106 STAR AI Strategy and ML Leadership
+- found: 2026-12-16 10:31 | INR 600.0-1000.0 fixed | bids: 10
+- skills: eCommerce, AI Chatbot Development, AI Model Development, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ecommerce/Strategy-Leadership
+- ROLE OVERVIEW We are looking for an experienced AI leader- freelancer to define and drive the org
+
+## F6105 Female Singer for Dark Devotional Modern Trap Song
+- found: 2026-12-16 10:31 | INR 600.0-1000.0 fixed | bids: 0
+- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production
+- url: https://www.freelancer.com/projects/audio-production/Female-Singer-for-Dark-Devotional
+- I am looking for a part-time female singer to record one dark devotional modern trap song in Hindi o
 
 ## F6104 उच्च-गुणवत्ता हिंदी कंटेंट लेखनउच्च गुणवत्ता (High Quality) का महत्व: सफलता की असली कुंजी  आज के प्रतिस्पर्धी दौर में किसी भी क्षेत्र में आगे बढ़ने के लिए उच्च गुणवत्ता (High Quality) सबसे ज़रूरी है। चाहे वह कोई उत्पाद (Product) हो, कोई सेवा (Service) हो,
 - found: 2026-12-16 09:31 | INR 12500.0-37500.0 fixed | bids: 6
@@ -5754,81 +5886,3 @@ updated: 2026-12-16 09:31 Istanbul
 - skills: Internet Marketing, Google Adwords, Advertising, eCommerce, Google Analytics, Google Adsense
 - url: https://www.freelancer.com/projects/google-ads/Google-Shopping-Ads-Setup-Specialist
 - I am looking for an experienced Google Ads specialist to set up and launch Google Shopping Ads campa
-
-## F5145 Scholarly Mahabharata Women Research
-- found: 2026-12-13 09:32 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Editing, Article Writing, Research Writing, Content Writing, Writing, Content Verification
-- url: https://www.freelancer.com/projects/writing/Scholarly-Mahabharata-Women-Research
-- I need well-researched, historically and scholarly grounded writing on a broad range of major female
-
-## F5144 Boost Amazon Sales With PPC
-- found: 2026-12-13 09:32 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, PPC Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/amazon-ads/Boost-Amazon-Sales-With-PPC
-- I need help managing Amazon Sponsored Products ads to generate more sales for my existing products. 
-
-## F5143 Collaborative Technical Project Support
-- found: 2026-12-13 09:32 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Project Management, Technical Writing, Technical Support, Risk Management, Time Management, Conflict Resolution
-- url: https://www.freelancer.com/projects/project-management/Collaborative-Technical-Project-Support
-- I need a dependable professional with strong technical skills and proven experience on similar proje
-
-## F5142 Hong Kong Corporate Client Representative
-- found: 2026-12-13 09:32 | INR 400.0-750.0 hourly | bids: 0
-- skills: Project Management, Report Writing, Account Management, Business Development, Negotiation Support
-- url: https://www.freelancer.com/projects/account-management/Hong-Kong-Corporate-Client
-- I need a reliable Hong Kong-based representative to support my business with corporate clients and p
-
-## F5141 Complete Single-Family Home Build
-- found: 2026-12-13 09:32 | USD 30.0-250.0 fixed | bids: 13
-- skills: Project Management, Building Architecture, Home Design, AutoCAD, Building Engineering, Plumbing
-- url: https://www.freelancer.com/projects/construction/Complete-Single-Family-Home-Build
-- I need end-to-end construction services for a new single-family home. The scope includes the complet
-
-## F5140 Organic Secured Income Note Lead Generation
-- found: 2026-12-13 09:32 | USD 30.0-250.0 fixed | bids: 36
-- skills: SEO, Social Media Marketing, Lead Generation, Content Creation, Inbound Marketing, Business Development
-- url: https://www.freelancer.com/projects/inbound-marketing/Organic-Secured-Income-Note-Lead
-- Inbound Marketing Setup and Lead-Generation Assistant Project type: The goal is to create a practic
-
-## F5139 Greyhound Racing Canva Templates
-- found: 2026-12-13 09:32 | AUD 30.0-250.0 fixed | bids: 63
-- skills: Graphic Design, Branding, Social Media Marketing, Canva, Visual Design
-- url: https://www.freelancer.com/projects/canva/Greyhound-Racing-Canva-Templates
-- I need a set of editable Canva templates for greyhound racing events that I can update regularly for
-
-## F5138 SaaS Reviews and Customer Growth
-- found: 2026-12-13 09:32 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Internet Marketing, Facebook Marketing, Reviews, Social Media Marketing, Content Marketing, Customer Strategy
-- url: https://www.freelancer.com/projects/internet-marketing/SaaS-Reviews-Customer-Growth
-- I need a practical marketing and review-generation strategy for my SaaS, focused on helping me get m
-
-## F5137 YouTube Growth Specialist
-- found: 2026-12-13 09:32 | INR 600.0-1500.0 fixed | bids: 5
-- skills: SEO, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo/YouTube-Growth-Specialist-40863949
-- I'm looking for a social media expert to help boost my YouTube presence. The main goal is to get mor
-
-## F5136 EPLAN PLC and Remote I/O Design
-- found: 2026-12-13 09:32 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: CAD/CAM, Electrical Engineering, AutoCAD, Control Engineering, PLC, Control Systems Engineering (PID / MPC)
-- url: https://www.freelancer.com/projects/plc/EPLAN-PLC-Remote-Design
-- I need complete EPLAN drawings for both a PLC panel and a remote I/O panel. I will share similar ref
-
-## F5135 Grow Channel Watch Hours
-- found: 2026-12-13 09:32 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Internet Marketing, Marketing, YouTube, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Grow-Channel-Watch-Hours
-- I need help increasing my channel’s watch hours for monetization through genuine viewer growth and s
-
-## F5134 UAE-Based Recruiter Needed: Remote Jobs in MIS, Data Analyst & Salesforce CRM (Read Fully Before Bidding)
-- found: 2026-12-13 09:32 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Human Resources, Recruitment, Talent Acquisition, Technical Recruiter, Workday Talent & Recruiting, Career Coaching
-- url: https://www.freelancer.com/projects/recruitment/UAE-Based-Recruiter-Needed-Remote
-- ⚠️ PLEASE READ THE FULL PROJECT BEFORE BIDDING. Copy-paste bids and generic replies will be ignored.
-
-## F5133 Modern Multi-Page Brochure Redesign
-- found: 2026-12-13 09:32 | INR 1500.0-12500.0 fixed | bids: 21
-- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/print-design/Modern-Multi-Page-Brochure-Redesign
-- I need my multi-page brochure redesigned to look more modern and professional. Please create a polis
