@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 23:31 Istanbul
+updated: 2026-12-17 00:31 Istanbul
+
+## F6335 Write Clear, Engaging Content
+- found: 2026-12-17 00:31 | USD 30.0-250.0 fixed | bids: 49
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40870334
+- I need a writer to create polished, engaging content based on my brief. The final writing should be 
+
+## F6334 Long-Distance Bike Delivery
+- found: 2026-12-17 00:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Logistics, Delivery, Shipping, Freight, Courier, Parcel Delivery
+- url: https://www.freelancer.com/projects/delivery/Long-Distance-Bike-Delivery
+- I need one bike collected from its current location and safely delivered to another location between
+
+## F6333 STAR Wyoming Electrical Inspectors Directory
+- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 20
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Database Management
+- url: https://www.freelancer.com/projects/research/Wyoming-Electrical-Inspectors-Directory
+- I need a complete, accurate directory of Wyoming county electrical inspectors. Each listing must inc
+
+## F6332 Explain Electronically Signed Court Order
+- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Legal, Legal Research, Legal Writing, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal/Explain-Electronically-Signed-Court
+- I need a clear review and explanation of an electronically signed judicial order issued after the co
+
+## F6331 Etsy SEO for Planner Templates
+- found: 2026-12-17 00:31 | USD 15.0-25.0 hourly | bids: 50
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Etsy
+- url: https://www.freelancer.com/projects/etsy/Etsy-SEO-for-Planner-Templates
+- I need Etsy SEO optimisation for my digital downloads, starting with printable planners and template
+
+## F6330 US Partner for my business
+- found: 2026-12-17 00:31 | USD 25.0-50.0 hourly | bids: 32
+- skills: Website Design, Graphic Design, SEO, Product Management, Digital Marketing, Local Job
+- url: https://www.freelancer.com/projects/product-management/Partner-for-business
+- I want to collaborate with a US-based partner on a flexible, very part-time side-income project. Thi
+
+## F6329 SharePoint Migration to New Microsoft 365
+- found: 2026-12-17 00:31 | USD 750.0-1500.0 fixed | bids: 89
+- skills: Project Management, C# Programming, Sharepoint, Technical Support, Azure, Microsoft SQL Server
+- url: https://www.freelancer.com/projects/microsoft-365/SharePoint-Migration-New-Microsoft
+- I need help moving our SharePoint files and folders from a contracted company to a new SharePoint si
+
+## F6328 STAR Nebraska Electrical Inspectors Directory
+- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 35
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
+- url: https://www.freelancer.com/projects/research/Nebraska-Electrical-Inspectors-Directory
+- I need a well-researched Excel spreadsheet directory of Nebraska county electrical inspectors. Each 
+
+## F6327 Create Romanian Database
+- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Database Administration, Database Development, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/database-development/Create-Romanian-Database
+- Termene.ro is source. You need to have registered Romanian Phone number to be on termene.ro Electri
+
+## F6326 Google Ads for Queens Dental Practice
+- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Queens-Dental
+- I am looking for professional digital marketing assistance for **Fedida Family Dentistry & Dental Sp
+
+## F6325 B2B Lead Gen & Telegram/Facebook Outreach Specialist
+- found: 2026-12-17 00:31 | USD 10.0-40.0 fixed | bids: 10
+- skills: SEO, Advertising, Social Media Marketing, Digital Marketing, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Gen-Telegram-Facebook-Outreach
+- We are expanding a confidential digital platform in Kenya, Ghana, and Nigeria and need a disciplined
 
 ## F6324 Launch Aerospace 5-Axis Programming Service -- 2
 - found: 2026-12-16 23:31 | INR 1250.0-2500.0 hourly | bids: 4
@@ -6072,87 +6138,3 @@ updated: 2026-12-16 23:31 Istanbul
 - skills: Data Processing, Data Entry, Accounting, Excel, Software Architecture, PDF
 - url: https://www.freelancer.com/projects/accounting/Bill-PDF-Scanning-Entry-40864885
 - I need help scanning bill PDFs and entering the information into a customized accounting software. 
-
-## F5312 Oracle Linux Python Sunucu Kurulumu
-- found: 2026-12-13 23:32 | USD 10.0-30.0 fixed | bids: 28
-- skills: Python, Linux, Cloud Computing, Software Architecture, Oracle, MySQL
-- url: https://www.freelancer.com/projects/oracle/Oracle-Linux-Python-Sunucu-Kurulumu
-- Oracle Free Tier 12 GB sunucumda Oracle Linux kurulumu ve temel yapılandırmasını istiyorum. Sunucu, 
-
-## F5311 Simple ANSYS Fluent Simulation Urgently
-- found: 2026-12-13 23:32 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Engineering, Matlab and Mathematica, Mechanical Engineering, Finite Element Analysis, Thermal Analysis, Simulation
-- url: https://www.freelancer.com/projects/computational-fluid-dynamics/Simple-ANSYS-Fluent-Simulation-Urgently
-- I need help completing a simple ANSYS Fluent project within 1 hour and 30 minutes. The work should b
-
-## F5310 Social Media Outreach for Brand Growth
-- found: 2026-12-13 23:32 | USD 10.0-30.0 fixed | bids: 18
-- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Social-Media-Outreach-for-Brand
-- I need support with social media outreach and lead generation focused on increasing brand awareness 
-
-## F5309 Family Photo Enhancement
-- found: 2026-12-13 23:32 | USD 30.0-250.0 fixed | bids: 6
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
-- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Enhancement-40864799
-- I need a skilled photo editor to touch up a family photo. The goal is to enhance the image while mai
-
-## F5308 Anime Romance Story Outline
-- found: 2026-12-13 23:32 | INR 200.0-10000.0 hourly | bids: 6
-- skills: Illustrator, Illustration, Caricature & Cartoons, Creative Writing, Conflict Resolution, Character Design
-- url: https://www.freelancer.com/projects/anime-manga-marketing-promotion/Anime-Romance-Story-Outline
-- I need a compelling story outline with well-developed characters for an anime-inspired romance and r
-
-## F5307 Attic Weight Capacity Survey
-- found: 2026-12-13 23:32 | GBP 250.0-750.0 fixed | bids: 2
-- skills: Building Architecture, Mechanical Engineering, Civil Engineering, Structural Engineering, Building Design, Construction Engineering
-- url: https://www.freelancer.com/projects/construction-engineering/Attic-Weight-Capacity-Survey
-- I need a professional to survey my attic to ensure it can support the weight of a new hot water cyli
-
-## F5306 Retype 10 Pages Within 24 Hours
-- found: 2026-12-13 23:32 | GBP 20.0-250.0 fixed | bids: 42
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Retype-Pages-Within-Hours-40864832
-- I need a clear PDF or digital scan of a 10-page document retyped and delivered as a Microsoft Word d
-
-## F5305 Horror Mascot Female Voice Acting
-- found: 2026-12-13 23:32 | USD 30.0-250.0 fixed | bids: 2
-- skills: Voice Talent, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Horror-Mascot-Female-Voice-Acting
-- I need voice acting for a female mascot-horror character with a playful, sweet personality and a sli
-
-## F5304 STAR Restore Spinner U630 SINUMERIK Control
-- found: 2026-12-13 23:32 | USD 750.0-1500.0 fixed | bids: 9
-- skills: Electronics, Troubleshooting, Microcontroller, Electrical Engineering, Technical Support, Arduino
-- url: https://www.freelancer.com/projects/arduino/Restore-Spinner-SINUMERIK-Control
-- I need urgent recovery support for a Spinner U630 (UX-XX30, Serial UT1308, Image 2.11) in Dammam, Sa
-
-## F5303 STAR Shopify Dropshipping Product Research Expert
-- found: 2026-12-13 23:32 | USD 30.0-250.0 fixed | bids: 37
-- skills: Data Entry, Research, Excel, Web Search, Market Research, Shopify
-- url: https://www.freelancer.com/projects/dropshipping/Shopify-Dropshipping-Product-Research-40864810
-- # Shopify Dropshipping Product Research I am looking for an experienced freelancer to conduct in-de
-
-## F5302 STAR Urgent Image-to-Google Doc Retyping
-- found: 2026-12-13 23:32 | EUR 30.0-250.0 fixed | bids: 41
-- skills: Data Entry, Proofreading, Excel, Photoshop, Editing, PDF
-- url: https://www.freelancer.com/projects/google-docs/Urgent-Image-Google-Doc-Retyping
-- I need image files or photos retyped accurately into an editable Google Doc as soon as possible. Ple
-
-## F5301 STAR Connect MCP to AI Chatbot
-- found: 2026-12-13 23:32 | USD 250.0-750.0 fixed | bids: 73
-- skills: API Integration, AI Chatbot, AI Development, AI Voice Agents, AI Integration, Chatbot Development
-- url: https://www.freelancer.com/projects/ai-chatbot/Connect-MCP-Chatbot
-- I need help connecting the MCP server from https://mcp.freelancer.com/mcp to an AI assistant or chat
-
-## F5300 Growth Marketing Strategist / Agency for AI English Learning App (Focus on Paid Subscriptions)
-- found: 2026-12-13 23:32 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/app-store-optimization/Growth-Marketing-Strategist-Agency-for
-- We are looking for an experienced, results-driven Marketing Strategist or Performance Marketing Team
-
-## F5299 STAR Personal Automated Project Bidding Tool needed for frelancer platform
-- found: 2026-12-13 23:32 | AUD 10.0-30.0 fixed | bids: 24
-- skills: JavaScript, Python, C# Programming, Node.js, Software Development, Web Development
-- url: https://www.freelancer.com/projects/javascript/Personal-Automated-Project-Bidding-Tool
-- I want to build a personal automation tool that can submit bids on projects automatically. The syste
