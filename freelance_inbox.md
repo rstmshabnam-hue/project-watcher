@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 14:31 Istanbul
+updated: 2026-12-16 15:31 Istanbul
+
+## F6213 Grow Instagram With Real Followers
+- found: 2026-12-16 15:31 | USD 10.0-30.0 fixed | bids: 31
+- skills: Internet Marketing, Social Networking, Facebook Marketing, Social Media Marketing, Growth Hacking, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Instagram-With-Real-Followers
+- I want to grow my Instagram account by gaining more real followers. Please use genuine, organic grow
+
+## F6212 Project Proposal Writing Support
+- found: 2026-12-16 15:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Technical Writing, Editing, Report Writing, Article Writing, Research Writing, Proposal Writing
+- url: https://www.freelancer.com/projects/business-writing/Project-Proposal-Writing-Support
+- I need help creating clear, professional business documents or reports that explain a project or pro
+
+## F6211 Product Photoshoot for Beauty and Home
+- found: 2026-12-16 15:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Photography, Photoshop, Photo Editing, Social Media Marketing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/product-photography/Product-Photoshoot-for-Beauty-Home
+- I need a professional product photoshoot for home decor products. The final images should be high qu
+
+## F6210 Verified B2B Email Research
+- found: 2026-12-16 15:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Entry, Web Scraping, Web Search, Email Marketing, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Verified-Email-Research
+- I will provide company names and need you to conduct web research to extract verified B2B work email
+
+## F6209 Convert Study Notes to Word
+- found: 2026-12-16 15:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Proofreading, Editing, Word, Content Writing, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Study-Notes-Word-40869694
+- I need my study notes converted into a clean, editable Microsoft Word document. Please ensure the co
+
+## F6208 Convert Selectable PDFs to Word
+- found: 2026-12-16 15:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Technical Writing, Editing, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Selectable-PDFs-Word
+- I need text-based PDFs with selectable text converted into editable Microsoft Word documents. The fi
+
+## F6207 Degree Verification Assistance
+- found: 2026-12-16 15:31 | USD 30.0-60.0 fixed | bids: 2
+- skills: Photography, Data Entry, Research, Proofreading, Compliance, Administrative Support
+- url: https://www.freelancer.com/projects/document-checking/Degree-Verification-Assistance
+- Project Details: I need a reliable freelancer for a document verification task. Requirements: - Ver
+
+## F6206 STAR Convert Handwritten Notes to PDF
+- found: 2026-12-16 15:31 | INR 1250.0-2500.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Photo Editing
+- url: https://www.freelancer.com/projects/typing/Convert-Handwritten-Notes-PDF-40869709
+- I need my handwritten notes converted into a clear PDF document. Please type the content accurately 
+
+## F6205 Sunset Mountain Group Photoshoot
+- found: 2026-12-16 15:31 | EUR 8.0-30.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Visual Arts, Photo Retouching
+- url: https://www.freelancer.com/projects/event-photography/Sunset-Mountain-Group-Photoshoot
+- I need a photographer in Cyprus, to capture a friend group photoshoot for 2 to 4 people at a mountai
+
+## F6204 Single-Family Home Floor Plan Design
+- found: 2026-12-16 15:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Architectural Engineering
+- url: https://www.freelancer.com/projects/architectural-engineering/Single-Family-Home-Floor-Plan
+- I need a detailed AutoCAD floor plan for a new single-family home. Key Requirements: - Accurate an
+
+## F6203 Biomedical Technicians for Patient Temperature Management Devices (Toronto and New York)
+- found: 2026-12-16 15:31 | USD 250.0-750.0 fixed | bids: 10
+- skills: Engineering, Electronics, Mechanical Engineering, Electrical Engineering, Technical Support, Biomedical Engineering
+- url: https://www.freelancer.com/projects/biomedical-engineering/Biomedical-Technicians-for-Patient
+- We are looking for two biomedical technicians, one in Toronto, Canada and one in New York, US, to se
+
+## F6202 STAR USA NPI Doctor Contact Database
+- found: 2026-12-16 15:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/USA-NPI-Doctor-Contact-Database
+- I need a reliable database of doctors in selected U.S. cities. I will provide a list of cities to gu
+
+## F6201 Biomedical / Field Service Technician – Hospital Monitor Software Updates (On-Site: IN, MA, OH)
+- found: 2026-12-16 15:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Project Management, Training, Troubleshooting, Technical Support, Customer Service, Technical Documentation
+- url: https://www.freelancer.com/projects/biomedical-engineering/Biomedical-Field-Service-Technician
+- We are looking for experienced biomedical equipment technicians (BMETs) and medical device field ser
+
+## F6200 Diagnose ASP.NET Peak-Time Outages
+- found: 2026-12-16 15:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: .NET, Troubleshooting, C# Programming, IIS, Windows Server, ASP.NET
+- url: https://www.freelancer.com/projects/windows-server/Diagnose-ASP-NET-Peak-Time
+- My ASP.NET web application becomes very slow or times out during peak traffic, especially when many 
+
+## F6199 STAR Review Residential Plumbing Job Data
+- found: 2026-12-16 15:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Data Entry, Technical Writing, Market Research, Customer Service, Documentation, Data Analysis
+- url: https://www.freelancer.com/projects/plumbing/Review-Residential-Plumbing-Job-Data
+- I need a licensed US plumber with residential service experience to review a Google Sheet containing
+
+## F6198 Google Workspace Setup Training
+- found: 2026-12-16 15:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Cloud Computing, Technical Support, Account Management, Technical Documentation, System Administration
+- url: https://www.freelancer.com/projects/cloud-computing/Google-Workspace-Setup-Training
+- I need hands-on help configuring my newly purchased Google Workspace through a screen-sharing sessio
+
+## F6197 Smart Footwear Prototype Manufacturing
+- found: 2026-12-16 15:31 | AUD 30.0-250.0 fixed | bids: 16
+- skills: Electronics, Mechanical Engineering, Electrical Engineering, PCB Layout, Manufacturing Design, Product Design
+- url: https://www.freelancer.com/projects/prototyping/Smart-Footwear-Prototype-Manufacturing
+- We are developing an innovative smart footwear product and have already prepared the preliminary pro
+
+## F6196 Renewable Energy Sustainability SLR
+- found: 2026-12-16 15:31 | AUD 30.0-250.0 fixed | bids: 42
+- skills: Project Management, Research, Technical Writing, Report Writing, Research Writing, Data Analysis
+- url: https://www.freelancer.com/projects/sustainability/Renewable-Energy-Sustainability-SLR
+- Hello, before we proceed, I would like to clarify a few things to make sure we are on the same page.
+
+## F6195 Long-Term Designer for Austrian Brand
+- found: 2026-12-16 15:31 | EUR 30.0-250.0 fixed | bids: 79
+- skills: Graphic Design, Photoshop, Advertising, Brochure Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian
+- **Professional Graphic Designer for an Austrian Company – Long-Term Cooperation** We are an Austria
+
+## F6194 STAR AI Learning Roadmap for Beginners
+- found: 2026-12-16 15:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Python, Machine Learning (ML), Data Science, Deep Learning, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/machine-learning/Learning-Roadmap-for-Beginners
+- I need a clear, beginner-friendly learning roadmap to prepare for a career as a Machine learning eng
 
 ## F6193 Pre-Employment Vetting in Cypress
 - found: 2026-12-16 14:31 | USD 10.0-30.0 fixed | bids: 0
@@ -6006,63 +6126,3 @@ updated: 2026-12-16 14:31 Istanbul
 - skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Digital Marketing, Lead Generation
 - url: https://www.freelancer.com/projects/b2b-marketing/Cold-Email-Campaign-for-YOSIRIS
 - I am looking for an experienced B2B cold email marketing specialist for YOSIRIS (https://yosiris.co)
-
-## F5192 Chỉnh Sửa Ảnh Bất Động Sản
-- found: 2026-12-13 14:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Photoshop, Photo Editing, Weddings, Real Estate, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-editing/project-40864212
-- Tôi cần chỉnh sửa ảnh bất động sản theo phong cách sáng đẹp, sang trọng để sử dụng trên website hoặc
-
-## F5191 Edit Designs for Social Media
-- found: 2026-12-13 14:31 | USD 15.0-25.0 hourly | bids: 60
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/photo-editing/Edit-Designs-for-Social-Media
-- I need some designs edited for social media or personal sharing. Please make the edits clean, visual
-
-## F5190 YouTube Growth Expert Needed
-- found: 2026-12-13 14:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/YouTube-Growth-Expert-Needed-40864218
-- I'm looking for an expert to organically grow The Footnote Files YouTube channel from 500 to 10,000 
-
-## F5189 B2B Sales Freelancer for Miyaad | Product Demos, Follow-ups & Closing
-- found: 2026-12-13 14:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Sales, Customer Service, Sales Promotion, Sales Account Management, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/b2b-marketing/Sales-Freelancer-for-Miyaad-Product
-- Miyaad helps gyms, tuition centres, studios, and other small businesses manage memberships and renew
-
-## F5188 Close High-Ticket Coaching Sales
-- found: 2026-12-13 14:31 | INR 37500.0-75000.0 fixed | bids: 0
-- skills: Sales, Leads, Customer Service, Sales Management, Consulting, Negotiation Support
-- url: https://www.freelancer.com/projects/consulting/Close-High-Ticket-Coaching-Sales
-- We beed high ticket closers for closing high-ticket coaching or consulting services through schedule
-
-## F5187 Research Paper Editing
-- found: 2026-12-13 14:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Grant Writing
-- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Editing
-- I need a skilled editor to refine my research paper for journal submission. I require an advance 
-
-## F5186 Premium Delhi NCR Interior Leads
-- found: 2026-12-13 14:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Advertising, Real Estate, Social Media Marketing, Digital Marketing, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Premium-Delhi-NCR-Interior-Leads
-- I need qualified, genuine leads for premium home-interior projects across Delhi NCR. Each lead shoul
-
-## F5185 HOT STAR Professional Shopify Store Design
-- found: 2026-12-13 14:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Website Design, eCommerce, HTML, Shopify, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Professional-Shopify-Store-Design
-- I need help setting up the design and pages for my Shopify store to give it a more professional look
-
-## F5184 Kids' Clothing Brand Website Development
-- found: 2026-12-13 14:31 | INR 12500.0-37500.0 fixed | bids: 62
-- skills: Website Design, Graphic Design, UX / User Experience
-- url: https://www.freelancer.com/projects/website-design/Kids-Clothing-Brand-Website-Development
-- I'm seeking an experienced web developer to create an online shop for my children's clothing brand. 
-
-## F5183 STAR Telegram Channel Automation Management System
-- found: 2026-12-13 14:31 | USD 30.0-250.0 fixed | bids: 22
-- skills: Cloud Computing, Web Development, Backend Development, Automation, Database Management, API Integration
-- url: https://www.freelancer.com/projects/telegram-api/Telegram-Channel-Automation-Management
-- I need a Telegram channel automation system with automatic live-stream detection, automatic post pro
