@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 05:31 Istanbul
+updated: 2026-12-16 06:31 Istanbul
+
+## F6059 I need someone to host Experience Tours in Southern France
+- found: 2026-12-16 06:31 | GBP 10.0-15.0 hourly | bids: 3
+- skills: Travel Writing, Event Planning, Market Research, Customer Experience
+- url: https://www.freelancer.com/projects/travel-writing/need-someone-host-Experience-Tours
+- I need you to personally experience and review tours in Marseille and Montpellier, France. This incl
+
+## F6058 Grow Online Poker Sign-Ups
+- found: 2026-12-16 06:31 | USD 30.0-250.0 fixed | bids: 20
+- skills: Internet Marketing, SEO, Link Building, Advertising, Analytics, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Online-Poker-Sign-Ups
+- I need an experienced digital marketing specialist with proven poker or iGaming industry knowledge t
+
+## F6057 Content Writers Needed
+- found: 2026-12-16 06:31 | USD 15.0-25.0 hourly | bids: 38
+- skills: Copywriting, Proofreading, Technical Writing, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/writing/Content-Writers-Needed
+- I need reliable content writers to create clear, engaging, and well-researched written content. Stro
+
+## F6056 Authentic Social Media Profile Writing
+- found: 2026-12-16 06:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Copywriting, Editing, Public Relations, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-writing/Authentic-Social-Media-Profile-Writing
+- I need a polished social media profile or post that reflects my simple, confident, and positive pers
+
+## F6055 Social Media Music Promotion
+- found: 2026-12-16 06:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Social Networking, Twitter, Facebook Marketing, YouTube, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/tiktok/Social-Media-Music-Promotion
+- I'm seeking a skilled social media marketer to promote my pop/R&B music. My primary goal is to get m
+
+## F6054 Fix EMC Emissions Test Failures
+- found: 2026-12-16 06:31 | USD 20000.0-50000.0 fixed | bids: 7
+- skills: Wireless, Electronics, Electrical Engineering, PCB Layout, Circuit Design, Compliance Engineering
+- url: https://www.freelancer.com/projects/pcb-layout/Fix-EMC-Emissions-Test-Failures
+- I need support with EMC design and remediation for industrial control equipment that fails EMC testi
+
+## F6053 STAR Minnesota Electrical Inspectors Directory
+- found: 2026-12-16 06:31 | USD 10.0-30.0 fixed | bids: 27
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
+- url: https://www.freelancer.com/projects/research/Minnesota-Electrical-Inspectors
+- I need a complete directory of Chief Electrical Inspectors and their agencies for counties across Mi
+
+## F6052 Podcast Scripts for Multi-Business Owners
+- found: 2026-12-16 06:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Business Writing, Podcasting
+- url: https://www.freelancer.com/projects/podcast/Podcast-Scripts-for-Multi-Business
+- I need engaging podcast scripts for a business owner who runs pubs, cafés, and other ventures. The p
+
+## F6051 Need backlinks for my company website. Please answer 7 questions in your bid.
+- found: 2026-12-16 06:31 | USD 100.0-150.0 fixed | bids: 48
+- skills: SEO, Link Building
+- url: https://www.freelancer.com/projects/seo/Need-backlinks-for-company-website
+- I run a rubber mulch company and want backlinks to help our website rank on Google. Before I choose 
+
+## F6050 Launch Menswear Store and Marketing
+- found: 2026-12-16 06:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Marketing, Advertising, eCommerce, Digital Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Launch-Menswear-Store-Marketing
+- I have started a new women's clothing brand and need support with both building an online store webs
+
+## F6049 STAR CRM + WhatsApp AI agent + Brevo integration (SmartHome CRM, DAPTA, Brevo)
+- found: 2026-12-16 06:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: CRM, HTML, Database Administration, Email Marketing, Artificial Intelligence, Process Automation
+- url: https://www.freelancer.com/projects/crm/CRM-WhatsApp-agent-Brevo-integration
+- ABOUT US Real estate developer in Bogotá, Colombia, with one tourist-rental residential project: Viu
 
 ## F6048 Cancer Treatment Literature Review
 - found: 2026-12-16 05:31 | EUR 12.0-18.0 hourly | bids: 24
@@ -5652,45 +5718,3 @@ updated: 2026-12-16 05:31 Istanbul
 - skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
 - url: https://www.freelancer.com/projects/creative-writing/Word-Landing-Page-Copy
 - I need a compelling landing page of 3,000+ words written according to my outline.
-
-## F5106 Ongoing Classifieds ads Finance Ad Posting
-- found: 2026-12-13 05:31 | GBP 20.0-250.0 fixed | bids: 9
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Classifieds Posting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Ongoing-Classifieds-ads-Finance-Posting
-- I need a USA-based freelancer to post classified ads on Craigsl *st regularly on an ongoing, long-te
-
-## F5105 Drive Facebook and Instagram Enquiries
-- found: 2026-12-13 05:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-Facebook-Instagram-Enquiries
-- I need a Facebook and Instagram advertising campaign focused on generating more messages and enquiri
-
-## F5104 Educational Coloring Pages for Kids
-- found: 2026-12-13 05:31 | USD 10.0-30.0 fixed | bids: 43
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Educational-Coloring-Pages-for-Kids
-- I need 20 engaging learning-activity coloring pages designed for children ages 6-10. The pages shoul
-
-## F5103 Adapt StyleCAD shirt pattern for woven back and export DXF
-- found: 2026-12-13 05:31 | AUD 10.0-20.0 fixed | bids: 12
-- skills: CAD/CAM, Fashion Design, AutoCAD, Pattern Making
-- url: https://www.freelancer.com/projects/cad-cam/Convert-StyleCAD-STY-files-into-40863724
-- I have one StyleCAD .STY file (Mens Poplin Shirt.sty) that needs a pattern adjustment and conversion
-
-## F5102 Produce My Cybercrime Story
-- found: 2026-12-13 05:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Technical Writing, Report Writing, Ghostwriting, Research Writing, Screenwriting, Creative Writing
-- url: https://www.freelancer.com/projects/screenwriting/Produce-Cybercrime-Story
-- I have written my personal story about suffering a major financial loss through cybercrime, and I wa
-
-## F5101 Federal and Family Court Appeal Book Preparation
-- found: 2026-12-13 05:31 | AUD 250.0-750.0 fixed | bids: 1
-- skills: Legal, Compliance, Legal Writing, Family Law, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/compliance/Federal-Family-Court-Appeal-Book
-- I need a comprehensive appeal book prepared for both Federal Circuit and Family Courts. All document
-
-## F5100 STAR LoRaWAN Vehicle Tracking Solution
-- found: 2026-12-13 05:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Circuit Design, Embedded Systems, Signal Processing, Technical Documentation, API Development, Firmware Development
-- url: https://www.freelancer.com/projects/firmware-development/LoRaWAN-Vehicle-Tracking-Solution
-- I need an experienced embedded engineer to develop a LoRaWAN-based IoT tracking solution for vehicle
