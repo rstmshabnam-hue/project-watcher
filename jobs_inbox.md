@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 10:00 Istanbul
+updated: 2026-12-16 12:01 Istanbul
+
+## J1138 Territory Manager - Istanbul Europe
+- Align Technology | Greater Istanbul | LinkedIn remote | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4501899559
+
+## J1137 Sales Business Development
+- Wide and Wise | Greater Istanbul | LinkedIn remote | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4502101271
+
+## J1136 Commercial Product Specialist Milking - Turkey
+- Lely Italia | Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4481553380
+
+## J1135 Business Development Associate
+- Doktar Technologies | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4499954611
+
+## J1134 International Business Development & Distributor Manager Global Markets (Asian side)
+- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4501122773
+
+## J1133 Yurt Dışı Satış Yöneticisi
+- Vekon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4501151072
+
+## J1132 Satış Yöneticisi
+- Akay Global Endüstri Çözümleri A.Ş. | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4501150178
+
+## J1131 Senior Specialist, Growth
+- Paribu | Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
+- url: https://www.linkedin.com/jobs/view/4500393821
 
 ## J1130 Mass Segment Marketing and Strategy Management Specialist
 - QNB Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
@@ -1168,35 +1200,3 @@ updated: 2026-12-16 10:00 Istanbul
 ## J839 İngilizce&Rusça Bilen Medikal Danışman
 - Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-11 10:01
 - url: https://www.linkedin.com/jobs/view/4498731326
-
-## J838 Customer Success Manager (Asian side)
-- Trio Mobil | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-11 08:01
-- url: https://www.linkedin.com/jobs/view/4500804355
-
-## J837 Junior Sales & Marketing Specialist – E-commerce & Marketing
-- EZVIZ Inc. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 04:01
-- url: https://www.linkedin.com/jobs/view/4498719604
-
-## J836 İhracat Satış Operasyon Uzmanı
-- Nilson Elektrik | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 02:01
-- url: https://www.linkedin.com/jobs/view/4498746712
-
-## J835 Yeşil Kahve Satış Müdürü (Türkiye)
-- Pazar Trading | Istanbul, Türkiye | LinkedIn | found 2026-12-11 02:01
-- url: https://www.linkedin.com/jobs/view/4499759675
-
-## J834 Tedarik Zinciri Müdürü
-- Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
-- url: https://www.linkedin.com/jobs/view/4235652266
-
-## J833 Dental Sales Consultants
-- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
-- url: https://www.linkedin.com/jobs/view/4498742999
-
-## J832 Deputy CEO (CFO-O)
-- Turkish Securities | Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
-- url: https://www.linkedin.com/jobs/view/4498762162
-
-## J831 Patient Communication Specialist
-- Dr. Öreroğlu Plastic Surgery Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-11 00:01
-- url: https://www.linkedin.com/jobs/view/4498757274

@@ -1329,92 +1329,20 @@
 "li:4501130271": 1797404458,
 "li:4454181500": 1797404458,
 "li:4501891478": 1797404458,
-"li:4501119455": 1797404458
+"li:4501119455": 1797404458,
+"li:4500393821": 1797411675,
+"li:4501150178": 1797411675,
+"li:4501151072": 1797411675,
+"li:4501122773": 1797411675,
+"li:4499954611": 1797411675,
+"li:4481553380": 1797411675,
+"li:4502101271": 1797411675,
+"li:4501899559": 1797411675
 },
-"counter": 1130,
-"last_run": 1797404458.9992106,
+"counter": 1138,
+"last_run": 1797411675.690595,
 "initialized": true,
 "sent": [
-{
-"num": "J831",
-"title": "Patient Communication Specialist",
-"company": "Dr. Öreroğlu Plastic Surgery Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498757274",
-"location": "Istanbul, Türkiye",
-"t": 1796936477,
-"asian": false
-},
-{
-"num": "J832",
-"title": "Deputy CEO (CFO-O)",
-"company": "Turkish Securities",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498762162",
-"location": "Istanbul, Türkiye",
-"t": 1796936477,
-"asian": false
-},
-{
-"num": "J833",
-"title": "Dental Sales Consultants",
-"company": "Inci Dis International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498742999",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1796936477,
-"asian": false
-},
-{
-"num": "J834",
-"title": "Tedarik Zinciri Müdürü",
-"company": "Standards and Partners",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4235652266",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1796936477,
-"asian": false
-},
-{
-"num": "J835",
-"title": "Yeşil Kahve Satış Müdürü (Türkiye)",
-"company": "Pazar Trading",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499759675",
-"location": "Istanbul, Türkiye",
-"t": 1796943685,
-"asian": false
-},
-{
-"num": "J836",
-"title": "İhracat Satış Operasyon Uzmanı",
-"company": "Nilson Elektrik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498746712",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796943685,
-"asian": false
-},
-{
-"num": "J837",
-"title": "Junior Sales & Marketing Specialist – E-commerce & Marketing",
-"company": "EZVIZ Inc.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498719604",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796950874,
-"asian": false
-},
-{
-"num": "J838",
-"title": "Customer Success Manager",
-"company": "Trio Mobil",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500804355",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1796965276,
-"asian": true
-},
 {
 "num": "J839",
 "title": "İngilizce&Rusça Bilen Medikal Danışman",
@@ -4333,6 +4261,86 @@
 "url": "https://www.linkedin.com/jobs/view/4501119455",
 "location": "Istanbul, Türkiye",
 "t": 1797404458,
+"asian": false
+},
+{
+"num": "J1131",
+"title": "Senior Specialist, Growth",
+"company": "Paribu",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500393821",
+"location": "Istanbul, Türkiye",
+"t": 1797411675,
+"asian": false
+},
+{
+"num": "J1132",
+"title": "Satış Yöneticisi",
+"company": "Akay Global Endüstri Çözümleri A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501150178",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1797411675,
+"asian": false
+},
+{
+"num": "J1133",
+"title": "Yurt Dışı Satış Yöneticisi",
+"company": "Vekon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501151072",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797411675,
+"asian": false
+},
+{
+"num": "J1134",
+"title": "International Business Development & Distributor Manager Global Markets",
+"company": "DS V-LINE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501122773",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1797411675,
+"asian": true
+},
+{
+"num": "J1135",
+"title": "Business Development Associate",
+"company": "Doktar Technologies",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499954611",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797411675,
+"asian": false
+},
+{
+"num": "J1136",
+"title": "Commercial Product Specialist Milking - Turkey",
+"company": "Lely Italia",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4481553380",
+"location": "Istanbul, Türkiye",
+"t": 1797411675,
+"asian": false
+},
+{
+"num": "J1137",
+"title": "Sales Business Development",
+"company": "Wide and Wise",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502101271",
+"location": "Greater Istanbul",
+"t": 1797411675,
+"asian": false
+},
+{
+"num": "J1138",
+"title": "Territory Manager - Istanbul Europe",
+"company": "Align Technology",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501899559",
+"location": "Greater Istanbul",
+"t": 1797411675,
 "asian": false
 }
 ]
