@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 06:00 Istanbul
+updated: 2026-12-16 08:01 Istanbul
+
+## J1126 Sales Support Specialist (Asian side)
+- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
+- url: https://www.linkedin.com/jobs/view/4499394177
+
+## J1125 Kurumsal Satış Müdürü (Asian side)
+- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
+- url: https://www.linkedin.com/jobs/view/4501120216
+
+## J1124 Business development manager(Private sector)-Turkey
+- Snibe | Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
+- url: https://www.linkedin.com/jobs/view/4503013664
 
 ## J1123 Office Administration, Sales & Customer Service Coordinator (Automotive Aftermarket)
 - Keiken Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
@@ -1188,15 +1200,3 @@ updated: 2026-12-16 06:00 Istanbul
 ## J827 Avrupa 1 Bölgesi / KOBİ Müşteri İlişkileri Yöneticisi
 - TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-10 22:01
 - url: https://www.linkedin.com/jobs/view/4498742694
-
-## J826 Yurt Dışı Kumaş Satış Uzmanı
-- Aster Textile | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4500803862
-
-## J825 DIŞ TİCARET & İHRACAT SORUMLUSU
-- OSKAR TURNSTILE | Sultangazi, Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4458086616
-
-## J824 Trade Marketing Specialist/Senior Specialist
-- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-10 20:01
-- url: https://www.linkedin.com/jobs/view/4498754553
