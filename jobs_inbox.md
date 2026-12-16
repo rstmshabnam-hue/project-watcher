@@ -1,5 +1,6 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 18:01 Istanbul
+updated: 2026-12-16 20:01 Istanbul
+note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
 
 ## J1156 YURTDIŞI İHRACAT-İTHALAT OPERASYON SORUMLUSU
 - SERVOMATİK ELEKTRONİK SİSTEMLER SAN.ve TİC. LTD. ŞTİ. | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-16 18:01
