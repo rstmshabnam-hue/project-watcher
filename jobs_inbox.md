@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 04:00 Istanbul
+updated: 2026-12-16 06:00 Istanbul
 
 ## J1123 Office Administration, Sales & Customer Service Coordinator (Automotive Aftermarket)
 - Keiken Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
