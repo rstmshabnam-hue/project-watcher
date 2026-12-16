@@ -1359,72 +1359,18 @@
 "li:4494189155": 1797433261,
 "li:4501899930": 1797433261,
 "li:4501184085": 1797433261,
-"li:4501183315": 1797433261
+"li:4501183315": 1797433261,
+"li:4503237761": 1797447677,
+"li:4503233894": 1797447677,
+"li:4501187983": 1797447677,
+"li:4503206846": 1797447677,
+"li:4501173723": 1797447677,
+"li:4501174111": 1797447677
 },
-"counter": 1156,
-"last_run": 1797440476.4078991,
+"counter": 1162,
+"last_run": 1797447677.6227736,
 "initialized": true,
 "sent": [
-{
-"num": "J857",
-"title": "Business Development Specialist",
-"company": "Silverline Appliances",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499142936",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
-{
-"num": "J858",
-"title": "Deneyimli Satış Uzmanı",
-"company": "Prometheus Medikal Mühendislik A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499135119",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
-{
-"num": "J859",
-"title": "Regional Information Technology Manager",
-"company": "ARCTURUS CONSULTANCY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501320641",
-"location": "Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
-{
-"num": "J860",
-"title": "Product Manager",
-"company": "Polifarma İlaç",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499138011",
-"location": "Kucukcekmece, Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
-{
-"num": "J861",
-"title": "Performance Marketing Executive",
-"company": "ROIPUBLIC - ROI Driven Performance & SEO Agency",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499161080",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1796994085,
-"asian": false
-},
-{
-"num": "J862",
-"title": "Export Regional Sales Executive",
-"company": "Aves A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501375183",
-"location": "Istanbul, Türkiye",
-"t": 1797001294,
-"asian": false
-},
 {
 "num": "J863",
 "title": "İnsan Kaynakları Müdürü",
@@ -4363,6 +4309,66 @@
 "url": "https://www.linkedin.com/jobs/view/4501183315",
 "location": "Kagithane, Istanbul, Türkiye",
 "t": 1797433261,
+"asian": false
+},
+{
+"num": "J1157",
+"title": "Account Manager-Marmara",
+"company": "Videojet Technologies",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503237761",
+"location": "Greater Istanbul",
+"t": 1797447677,
+"asian": false
+},
+{
+"num": "J1158",
+"title": "Account Manager-Marmara",
+"company": "Videojet Technologies",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503233894",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797447677,
+"asian": true
+},
+{
+"num": "J1159",
+"title": "İhracat Satış Temsilcisi",
+"company": "SUA Horeca",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501187983",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797447677,
+"asian": false
+},
+{
+"num": "J1160",
+"title": "Options, Upgrades and CPO Leader, TCA",
+"company": "GE HealthCare",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503206846",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797447677,
+"asian": false
+},
+{
+"num": "J1161",
+"title": "FRANSIZCA BÖLGE SATIŞ UZMANI",
+"company": "AYTAV POULTRY EQUIPMENT",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501173723",
+"location": "Esenler, Istanbul, Türkiye",
+"t": 1797447677,
+"asian": false
+},
+{
+"num": "J1162",
+"title": "Fizyoterapist",
+"company": "Özel hastane",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501174111",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797447677,
 "asian": false
 }
 ]

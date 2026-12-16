@@ -1,6 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-16 20:01 Istanbul
-note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
+updated: 2026-12-16 22:01 Istanbul
+
+## J1162 Fizyoterapist
+- Özel hastane | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
+- url: https://www.linkedin.com/jobs/view/4501174111
+
+## J1161 FRANSIZCA BÖLGE SATIŞ UZMANI
+- AYTAV POULTRY EQUIPMENT | Esenler, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
+- url: https://www.linkedin.com/jobs/view/4501173723
+
+## J1160 Options, Upgrades and CPO Leader, TCA
+- GE HealthCare | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
+- url: https://www.linkedin.com/jobs/view/4503206846
+
+## J1159 İhracat Satış Temsilcisi
+- SUA Horeca | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
+- url: https://www.linkedin.com/jobs/view/4501187983
+
+## J1158 Account Manager-Marmara (Asian side)
+- Videojet Technologies | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
+- url: https://www.linkedin.com/jobs/view/4503233894
+
+## J1157 Account Manager-Marmara
+- Videojet Technologies | Greater Istanbul | LinkedIn | found 2026-12-16 22:01
+- url: https://www.linkedin.com/jobs/view/4503237761
 
 ## J1156 YURTDIŞI İHRACAT-İTHALAT OPERASYON SORUMLUSU
 - SERVOMATİK ELEKTRONİK SİSTEMLER SAN.ve TİC. LTD. ŞTİ. | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-16 18:01
@@ -1177,27 +1200,3 @@ note: no site answered: fetch_linkedin 'business development OR partnerships OR 
 ## J863 İnsan Kaynakları Müdürü
 - Reform Sports ® | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
 - url: https://www.linkedin.com/jobs/view/4501371275
-
-## J862 Export Regional Sales Executive
-- Aves A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-11 18:01
-- url: https://www.linkedin.com/jobs/view/4501375183
-
-## J861 Performance Marketing Executive
-- ROIPUBLIC - ROI Driven Performance & SEO Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4499161080
-
-## J860 Product Manager
-- Polifarma İlaç | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4499138011
-
-## J859 Regional Information Technology Manager
-- ARCTURUS CONSULTANCY | Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4501320641
-
-## J858 Deneyimli Satış Uzmanı
-- Prometheus Medikal Mühendislik A.Ş. | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4499135119
-
-## J857 Business Development Specialist
-- Silverline Appliances | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 16:01
-- url: https://www.linkedin.com/jobs/view/4499142936
