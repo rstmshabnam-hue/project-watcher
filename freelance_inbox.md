@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 03:31 Istanbul
+updated: 2026-12-16 04:31 Istanbul
+
+## F6035 Write 40 pages storybook
+- found: 2026-12-16 04:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, eBooks, Article Writing
+- url: https://www.freelancer.com/projects/creative-writing/Write-pages-storybook
+- I need a well-written article based on a document I will provide. The article should turn the source
+
+## F6034 Remote Customer Support Assistant
+- found: 2026-12-16 04:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Data Entry, Customer Support, Virtual Assistant, Customer Service, Time Management, Email Handling
+- url: https://www.freelancer.com/projects/email-handling/Remote-Customer-Support-Assistant
+- I need reliable, motivated assistants to support our company on a part-time, fully remote basis. The
+
+## F6033 Instagram Ads for Design Partners
+- found: 2026-12-16 04:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Graphic Design, Internet Marketing, Facebook Marketing, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/instagram-ads/Instagram-Ads-for-Design-Partners
+- I need engaging Instagram advertisements that encourage small business owners to apply as design par
+
+## F6032 Facebook & X Ads Lead Generation
+- found: 2026-12-16 04:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Internet Marketing, Facebook Marketing, Advertising, Analytics, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-Lead-Generation-40868879
+- I need an experienced digital advertising specialist based in India or Pakistan to create, manage, a
+
+## F6031 DevOps High Availability Multi-Region Setup
+- found: 2026-12-16 04:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: System Admin, Linux, Apache, MySQL, Database Administration, PostgreSQL
+- url: https://www.freelancer.com/projects/devops/DevOps-High-Availability-Multi-Region
+- Setup Infrastruktur Server High Availability (Active-Passive Multi-Region) Gambaran Umum: Kami memb
+
+## F6030 STAR Experts Wanted: Get Paid to Build an AI Agent That Sells Your Expertise (TwinCafe, 10+ Openings)
+- found: 2026-12-16 04:31 | USD 20.0-20.0 hourly | bids: 20
+- skills: Business Coaching, Marketing Strategy, Tax Management Consulting, Business Consulting, Technology Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/ai-agents/Experts-Wanted-Get-Paid-Build
+- About TwinCafe TwinCafe (twincafe.com) is a platform where experts offer AI-powered services that an
+
+## F6029 Editorial Backlinks for a B2B SEO and AI Search Agency (No PBNs or Link Swaps)
+- found: 2026-12-16 04:31 | USD 750.0-1500.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Public Relations, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Editorial-Backlinks-for-SEO-Search
+- We are a US B2B search agency (SEO and AI search). We need a link builder or outreach specialist to 
 
 ## F6028 Ecommerce sale for new product
 - found: 2026-12-16 03:31 | INR 12500.0-37500.0 fixed | bids: 7
@@ -5598,51 +5640,3 @@ updated: 2026-12-16 03:31 Istanbul
 - skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
 - url: https://www.freelancer.com/projects/creative-writing/Natural-Movie-Review-Writing
 - I need detailed, human-sounding reviews for American and British movies from a list I will provide. 
-
-## F5095 Irrigation Controller Carrier PCB
-- found: 2026-12-13 03:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/Irrigation-Controller-Carrier-PCB
-- I need a carrier PCB for a 4-zone irrigation controller using 24V AC Hunter valves. Moroccan candida
-
-## F5094 Professional Content Writer Needed for Website Articles
-- found: 2026-12-13 03:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Copywriting, SEO, Article Writing, Content Writing, Blog Writing, Keyword Research
-- url: https://www.freelancer.com/projects/content-creation/Professional-Content-Writer-Needed-for
-- I need well-written website articles about my products or services, with a clear focus on bringing m
-
-## F5093 Realistic Portrait Painting
-- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Photoshop, Illustrator, Typography, Illustration, Caricature & Cartoons, Painting
-- url: https://www.freelancer.com/projects/painting/Realistic-Portrait-Painting-40863671
-- I'm seeking a talented artist to create a portrait of a person and a cat. The artwork should also in
-
-## F5092 Realistic Portrait Painting -- 2
-- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 23
-- skills: Photoshop, Illustrator, Typography, Illustration, Caricature & Cartoons, Painting
-- url: https://www.freelancer.com/projects/painting/Realistic-Portrait-Painting-40863672
-- I'm seeking a talented artist to create a portrait of a person and a cat. The artwork should also in
-
-## F5091 Patent Text Review, Drawing Design and Lifter Query Review
-- found: 2026-12-13 03:31 | EUR 125.0-250.0 fixed | bids: 26
-- skills: CAD/CAM, Solidworks, Patents, AutoCAD, Manufacturing Design
-- url: https://www.freelancer.com/projects/autocad/Patent-Text-Review-Drawing-Design
-- We need a freelancer to review drawings against our patent text, design lifting eyes and review the 
-
-## F5090 Refined Sweatshirt Design
-- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 72
-- skills: Graphic Design, Photoshop, Fashion Design, Illustration, T-Shirts, Adobe Illustrator
-- url: https://www.freelancer.com/projects/illustration/Refined-Sweatshirt-Design
-- I'm looking for a talented designer to create a sweatshirt design based on my ideas. Requirements:
-
-## F5089 Diseñador/a web freelance (páginas de una pantalla en Carrd, Google Sites o similar) | Remoto
-- found: 2026-12-13 03:31 | USD 30.0-250.0 fixed | bids: 75
-- skills: Website Design, Visual Design, Web Design, Framer, Website Development
-- url: https://www.freelancer.com/projects/web-design/Dise-ador-web-freelance-ginas
-- Tipo: Freelance, por proyecto · Ubicación: Remoto, México Pago: $1,200-$1,700MXN por página. Visibl
-
-## F5088 Optimize Solana Scalping Terminal
-- found: 2026-12-13 03:31 | USD 250.0-750.0 fixed | bids: 75
-- skills: Software Testing, Agile Development, Node.js, Software Development, Backend Development, Frontend Development
-- url: https://www.freelancer.com/projects/agile-development/Optimize-Solana-Scalping-Terminal
-- Title: Improve & Optimize Existing Solana Memecoin Scalping Web App / Terminal Job Description: Hi t
