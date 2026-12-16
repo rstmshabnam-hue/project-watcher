@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 12:31 Istanbul
+updated: 2026-12-16 13:31 Istanbul
+
+## F6179 Prepare Glasgow Sheriff Court Productions
+- found: 2026-12-16 13:31 | GBP 250.0-750.0 fixed | bids: 23
+- skills: Data Entry, Editing, Legal Writing
+- url: https://www.freelancer.com/projects/legal-writing/Prepare-Glasgow-Sheriff-Court
+- I need a professional production list prepared for a Proof Before Answer Hearing at Glasgow Sheriff 
+
+## F6178 Oracle Procurement and Planning Consultant
+- found: 2026-12-16 13:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Troubleshooting, Oracle, Inventory Management, Data Integration, Oracle EBS Tech Integration, Change Management
+- url: https://www.freelancer.com/projects/oracle/Oracle-Procurement-Planning-Consultant
+- I need an experienced Oracle Techno-Functional Consultant to support Oracle E-Business Suite R12 and
+
+## F6177 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-16 13:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Copywriting, Editing, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English
+- I need clear, engaging English product descriptions for beauty and personal care products. Each desc
+
+## F6176 Affiliate Promotion Campaign
+- found: 2026-12-16 13:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Marketing, Advertising, Affiliate Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Promotion-Campaign
+- I need support promoting affiliate links through social media or email to reach people interested in
+
+## F6175 Convert English PDFs to Word -- 2
+- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-English-PDFs-Word-40869566
+- I need text-only PDF documents converted into editable Microsoft Word files. The source content is i
+
+## F6174 Weekend Electrical Engineering Support
+- found: 2026-12-16 13:31 | EUR 6.0-12.0 hourly | bids: 20
+- skills: Engineering, Electronics, Electrical Engineering, Technical Support, PCB Layout, Instrumentation
+- url: https://www.freelancer.com/projects/instrumentation/Weekend-Electrical-Engineering-Support
+- Hiring a Freelance Electrical Engineer – Weekend Technical Support looking for an experienced electr
+
+## F6173 Founder PR and Media Outreach
+- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Copywriting, Public Relations, Content Writing, Social Media Marketing, Marketing Strategy, Content Marketing
+- url: https://www.freelancer.com/projects/public-relations/Founder-Media-Outreach
+- I need PR support to increase media coverage for a startup founder and build visibility across Busin
+
+## F6172 STAR Accessible Dynamic XFA Form Rebuild
+- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Website Design, Graphic Design, PDF, Usability Testing, HTML, Adobe LiveCycle Designer
+- url: https://www.freelancer.com/projects/adobe-livecycle-designer/Accessible-Dynamic-XFA-Form-Rebuild
+- I need an existing multi-page PDF form rebuilt in LiveCycle Designer as a large-print, fillable, acc
+
+## F6171 Instagram Influencers for Digital Product Sales
+- found: 2026-12-16 13:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Instagram, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Instagram-Influencers-for-Digital
+- I need Instagram influencers who can promote my digital product to students and young professionals,
+
+## F6170 B2B International Sales Freelancers | Work From Home | Sales - Bases Earnings
+- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Sales Promotion, Sales Management, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/sales/International-Sales-Freelancers-Work
+- International B2B Sales Freelancer Company: TradeInfra Networks LLP, Telangana, India Website: http
+
+## F6169 Entry level Content writers and blog writers needed
+- found: 2026-12-16 13:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Copywriting, Proofreading, Blog, Technical Writing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Content-writers-blog-40869555
+- I need entry-level content and blog writers to create Blog articles for your website focused on Busi
+
+## F6168 Google Business Profile Lead Growth
+- found: 2026-12-16 13:31 | INR 600.0-1500.0 fixed | bids: 42
+- skills: SEO, Social Media Marketing, Digital Marketing, Content Marketing, Lead Generation, Website Optimization
+- url: https://www.freelancer.com/projects/google-ads/Google-Business-Profile-Lead-Growth
+- I need to improve my Google Business Profile for a Professional service business, with the main goal
+
+## F6167 STAR Build Vissim COM Traffic Model
+- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Software Development, Documentation, Data Analysis, Data Integration, Simulation, API Development
+- url: https://www.freelancer.com/projects/data-analysis/Build-Vissim-COM-Traffic-Model
+- I need a Vissim simulation model built using the Vissim COM API to integrate available traffic data 
+
+## F6166 Oracle Procurement & Planning Consultant
+- found: 2026-12-16 13:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Project Management, SQL, Technical Writing, Oracle, SAP, Inventory Management
+- url: https://www.freelancer.com/projects/sql/Oracle-Procurement-Planning-Consultant
+- Job Description – Oracle Techno-Functional Consultant (Procurement &amp; Planning) Position Oracle T
+
+## F6165 STAR QR cho bao bì, kho và dây chuyền: in/dán nhãn và hệ thống quét
+- found: 2026-12-16 13:31 | SGD 750.0-1500.0 fixed | bids: 37
+- skills: Logistics, Inventory Management, Software Development, Label Design, API Integration
+- url: https://www.freelancer.com/projects/inventory-management/cho-bao-kho-chuy
+- Công việc chia thành hai gói. Ứng viên đề xuất và báo giá tách riêng từng gói, có thể nhận một gói h
+
+## F6164 Humanize Academic Manuscript Naturally
+- found: 2026-12-16 13:31 | USD 30.0-250.0 fixed | bids: 56
+- skills: Proofreading, Editing, Research Writing, Article Rewriting, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Humanize-Academic-Manuscript-Naturally
+- I need careful editing of a 5,000-word academic paper or essay to make the main body read more natur
+
+## F6163 Build Functional Smart Sneaker Prototype -- 2
+- found: 2026-12-16 13:31 | AUD 250.0-750.0 fixed | bids: 31
+- skills: Electronics, Industrial Design, Manufacturing, Microcontroller, Mechanical Engineering, Electrical Engineering
+- url: https://www.freelancer.com/projects/electronics/Build-Functional-Smart-Sneaker-Prototype
+- # Smart AI Footwear – Physical Prototype Development ## Project Overview I am looking for an exper
+
+## F6162 Photoshop Expert Needed – Manual Photo Compositing (7 Photos, No AI)
+- found: 2026-12-16 13:31 | AUD 30.0-250.0 fixed | bids: 117
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Natural-Portrait-Retouching-40867769
+- I'm looking for an experienced Photoshop editor to integrate me into 7 different existing photograph
 
 ## F6161 Experienced Etsy SEO Specialist – Digital Listings Optimisation & Sales Growth
 - found: 2026-12-16 12:31 | INR 600.0-1500.0 fixed | bids: 37
@@ -5904,45 +6012,3 @@ updated: 2026-12-16 12:31 Istanbul
 - skills: Education & Tutoring, English Grammar, Academic Writing, Teaching/Lecturing, Academic Achievement, Academic Advising
 - url: https://www.freelancer.com/projects/education-tutoring/Beginner-Reading-Lessons-Available
 - I offer personalized reading lessons for beginners who know little or no reading. Each session is ma
-
-## F5177 NGO Website Content That Inspires
-- found: 2026-12-13 12:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Copywriting, Marketing, Ghostwriting, Public Relations, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-development/NGO-Website-Content-That-Inspires
-- I need clear, engaging website content for an NGO focused on raising awareness about our cause among
-
-## F5176 Fingerprint Expert Report Needed
-- found: 2026-12-13 12:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Documentation
-- url: https://www.freelancer.com/projects/forensic-consulting/Fingerprint-Expert-Report-Needed
-- I need a qualified fingerprint expert to prepare a professional report based on the evidence and mat
-
-## F5175 STAR Facebook Page Revamp Specialist
-- found: 2026-12-13 12:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Website Design, Graphic Design, Facebook Marketing, HTML, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/facebook-developer/Facebook-Page-Revamp-Specialist
-- I'm seeking an experienced developer to improve my existing Facebook business page. Your expertise i
-
-## F5174 Shopify Growth Expert Needed
-- found: 2026-12-13 12:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Growth-Expert-Needed
-- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
-
-## F5173 Arrange Financing for Halmahera Solar Project
-- found: 2026-12-13 12:31 | USD 100000.0-? fixed | bids: 3
-- skills: Project Management, Accounting, Financial Research, Finance, Financial Modeling, Risk Assessment
-- url: https://www.freelancer.com/projects/financial-modeling/Arrange-Financing-for-Halmahera-Solar
-- Project Finance Arranger Needed: USD 50M Phased Solar PV Project in Halmahera, Indonesia We are de
-
-## F5172 STAR Data Entry from PDFs
-- found: 2026-12-13 12:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Data-Entry-from-PDFs
-- I need a reliable freelancer to input data from PDFs or scanned documents into an Excel spreadsheet.
-
-## F5171 Licensed medical doctor to review and sign patient guides (ongoing, monthly)
-- found: 2026-12-13 12:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Medical, Medical Writing, Medical Research
-- url: https://www.freelancer.com/projects/medical-writing/Licensed-medical-doctor-review-sign
-- We run metio.io, an information website about medical treatments abroad (dental, hair, cosmetic surg
