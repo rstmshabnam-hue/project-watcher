@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 15:31 Istanbul
+updated: 2026-12-16 16:31 Istanbul
+
+## F6226 International Sales Closer Needed -- 3
+- found: 2026-12-16 16:31 | USD 100.0-150.0 fixed | bids: 4
+- skills: Internet Marketing, Sales, Marketing, Market Research, Sales Management, Closer
+- url: https://www.freelancer.com/projects/business-development/International-Sales-Closer-Needed-40869782
+- Job Title: Freelance International Sales Closer We are looking for an experienced Sales Closer who 
+
+## F6225 Indian Business Bank and USDT Setup
+- found: 2026-12-16 16:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Compliance, Payment Gateway Integration, Account Management, Tax Compliance, Business Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/payment-processing/Indian-Business-Bank-USDT-Setup
+- I need assistance setting up both an Indian business bank account and a USDT payment setup for my ne
+
+## F6224 Greggs Strategic Management Academic Report -- 2
+- found: 2026-12-16 16:31 | USD 30.0-250.0 fixed | bids: 34
+- skills: Project Management, Research, Research Writing, Business Analysis, Business Writing, Financial Analysis
+- url: https://www.freelancer.com/projects/academic-writing/Greggs-Strategic-Management-Academic-40869815
+- Write a 2,000-word (±10%) academic report critically analysing Greggs’ strategic management opportun
+
+## F6223 Set Up Remote Work Platform
+- found: 2026-12-16 16:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Data Entry, Virtual Assistant, Account Management, Administrative Support, Account Migration
+- url: https://www.freelancer.com/projects/data-entry/Set-Remote-Work-Platform
+- I'm looking for a reliable freelancer to assist with a simple online registration and account setup 
+
+## F6222 Secretary (Long-Term) – Personal & Business Support -- 2
+- found: 2026-12-16 16:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Project Management, Data Entry, Research, Virtual Assistant, Research Writing, Business Analysis
+- url: https://www.freelancer.com/projects/project-management/Secretary-Long-Term-Personal-Business
+- We are looking for a highly organized, proactive, and resourceful long-term secretary to work direct
+
+## F6221 STAR Typing and Copy-Paste Job - 16/12/2026 04:43 EST
+- found: 2026-12-16 16:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/data-processing/Typing-Copy-Paste-Job-EST
+- I'm looking for someone to assist me with a typing and copy-paste job. The task involves: - Transcr
+
+## F6220 Copywriting for Client Projects
+- found: 2026-12-16 16:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-development/Copywriting-for-Client-Projects
+- I need engaging, clear copywriting for client projects. The writing should be tailored to each brief
+
+## F6219 Political Symbolism Short Film Script
+- found: 2026-12-16 16:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Ghostwriting, Article Writing, Screenwriting, Creative Writing, Content Writing, Film Production
+- url: https://www.freelancer.com/projects/script-writing/Political-Symbolism-Short-Film-Script
+- I need a script and scenario for a short film that is symbolic and explores the theme of division an
+
+## F6218 Google Ads for Consulting Leads
+- found: 2026-12-16 16:31 | GBP 20.0-250.0 fixed | bids: 61
+- skills: Internet Marketing, Sales, Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Consulting-Leads
+- I need a Google Ads campaign for my consulting or business services, focused on generating more phon
+
+## F6217 Business Development Consultant for Senior Software Engineer
+- found: 2026-12-16 16:31 | USD 2.0-8.0 hourly | bids: 9
+- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Proposal Writing, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Consultant-for-40869757
+- Business Development Consultant for Senior Software Engineer Overview I'm an individual Senior Sof
+
+## F6216 Prepare a Customer-Focused Product Demo
+- found: 2026-12-16 16:31 | CAD 15.0-25.0 hourly | bids: 28
+- skills: Product Management, Content Writing, Social Media Marketing, Marketing Strategy, Customer Experience, Product Marketing
+- url: https://www.freelancer.com/projects/content-writing/Prepare-Customer-Focused-Product-Demo
+- I need help preparing a polished product demo that helps potential customers understand the product 
+
+## F6215 STAR AI Business Insights Solution
+- found: 2026-12-16 16:31 | EUR 18.0-36.0 hourly | bids: 120
+- skills: Machine Learning (ML), Data Analytics, Data Visualization, Data Analysis, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-development/Business-Insights-Solution
+- I need an AI-powered solution that analyzes sales, customer, or business records and turns the data 
+
+## F6214 STAR AI Consultant – Business Automation, AI Integration & Strategy
+- found: 2026-12-16 16:31 | USD 8.0-15.0 hourly | bids: 74
+- skills: Machine Learning (ML), Data Science, Data Analysis, AI Consulting, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-strategy/Consultant-Business-Automation
+- I need an experienced AI consultant to help identify practical AI opportunities, develop a clear imp
 
 ## F6213 Grow Instagram With Real Followers
 - found: 2026-12-16 15:31 | USD 10.0-30.0 fixed | bids: 31
@@ -6012,117 +6090,3 @@ updated: 2026-12-16 15:31 Istanbul
 - skills: Product Sourcing, Sales, Manufacturing, Supplier Sourcing, Buyer Sourcing, Market Research
 - url: https://www.freelancer.com/projects/supplier-sourcing/Non-China-channel-partners-wanted
 - I'm a China-based procurement specialist with 10+ years in sourcing and supplier development, includ
-
-## F5211 Lecture note Research Paper Editing
-- found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Lecture-note-Research-Paper-Editing
-- I need my lecture notes and research paper professionally edited for clarity, grammar, spelling, pun
-
-## F5210 Research Paper Editing Needed
-- found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Research Writing
-- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Editing-Needed
-- I need a research paper professionally edited for clear, polished academic writing. Please review th
-
-## F5209 Build Paws & Pouch Shopify Store
-- found: 2026-12-13 15:31 | INR 12500.0-37500.0 fixed | bids: 42
-- skills: Website Design, Shopify Templates, Shopify, Payment Gateway Integration, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Build-Paws-Pouch-Shopify-Store
-- I need pawsandpouch.com rebuilt as a polished, fast, and mobile-friendly Shopify store on my current
-
-## F5208 Heart Disease Patient Education
-- found: 2026-12-13 15:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Ghostwriting, Medical, Research Writing, Medical Writing, Content Writing, Medical Research
-- url: https://www.freelancer.com/projects/healthcare-education/Heart-Disease-Patient-Education
-- I need help writing or editing patient education materials focused on heart disease. Ideal skills 
-
-## F5207 Local SEO & GEO Growth
-- found: 2026-12-13 15:31 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-GEO-Growth
-- I need support improving my local SEO and GEO growth strategy to strengthen visibility in relevant l
-
-## F5206 Colorful 2027 A4 Calendar
-- found: 2026-12-13 15:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Flyer Design
-- url: https://www.freelancer.com/projects/print-design/Colorful-Calendar
-- I need a 2027 monthly calendar designed as a print-ready PDF. The calendar should use a colorful and
-
-## F5205 Convert AZW Book to Editable DOCX
-- found: 2026-12-13 15:31 | USD 10.0-30.0 fixed | bids: 14
-- skills: Publishing, PDF, eBooks, Amazon Kindle, Microsoft Office, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-AZW-Book-Editable-DOCX
-- I need my Amazon book in AZW Document (.azw) format converted into a fully editable Microsoft Word (
-
-## F5204 Commission-Based Business Development Executive for Software Projects
-- found: 2026-12-13 15:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Sales, CRM, Market Research, Proposal Writing, Email Marketing, Communications
-- url: https://www.freelancer.com/projects/business-development/Commission-Based-Business-Development-40864295
-- Business Development Executive / Freelance Bidder Vedaant Software Technology is looking for a skil
-
-## F5203 Develop a Powerful Novel Heroine
-- found: 2026-12-13 15:31 | INR 400.0-750.0 hourly | bids: 3
-- skills: Research Writing, Psychology, Poetry, Creative Writing, Writing Tutoring, Character Design
-- url: https://www.freelancer.com/projects/character-design/Develop-Powerful-Novel-Heroine
-- I am writing a novel and need help developing my main girl character and her mindset. She should be 
-
-## F5202 Promotional Blog Articles for Customers
-- found: 2026-12-13 15:31 | USD 15.0-25.0 hourly | bids: 30
-- skills: Copywriting, Data Processing, Data Entry, Blog, PDF, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Promotional-Blog-Articles-for-Customers
-- I need engaging blog or article content that promotes my product or service to everyday customers. T
-
-## F5201 Transcribe Official Documents to Word
-- found: 2026-12-13 15:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Transcribe-Official-Documents-Word
-- I need handwritten forms, records, or official documents transcribed into editable Microsoft Word fi
-
-## F5200 Multi-Page UI/UX Portfolio PDF
-- found: 2026-12-13 15:31 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: Graphic Design, Photoshop, User Interface / IA, Adobe InDesign, Presentations, UX / User Experience
-- url: https://www.freelancer.com/projects/ui-design/Multi-Page-Portfolio-PDF
-- Professional UI/UX Portfolio Design | 6 Case Studies | Figma & Editorial Design I am an Interaction 
-
-## F5199 Entry level blog writers and content writers needed
-- found: 2026-12-13 15:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Marketing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40864297
-- I need entry-level content writers to create clear, engaging blog articles focused on business and m
-
-## F5198 Tally Daily Bookkeeping Support
-- found: 2026-12-13 15:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Data Entry, Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/data-entry/Tally-Daily-Bookkeeping-Support
-- I need help with Tally bookkeeping and accounting, mainly for entering daily sales, purchase, and ex
-
-## F5197 Acquire Truck Owners for Transport App
-- found: 2026-12-13 15:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Acquire-Truck-Owners-for-Transport
-- # Hiring: Digital Marketing Freelancer for Sri Subesh Transport App **Project:** Truck Owner and Tr
-
-## F5196 Professional Personal Biography Writer for only wikipedia
-- found: 2026-12-13 15:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Research, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/research/Professional-Personal-Biography-Writer
-- I need a well-researched, AI-free personal biography for a high-profile individual’s personal websit
-
-## F5195 Master’s Application Statement Writing
-- found: 2026-12-13 15:31 | EUR 30.0-250.0 fixed | bids: 29
-- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/academic-writing/Master-Application-Statement-Writing
-- Academic Writer Needed for Master’s Application Description: I am looking for an experienced academ
-
-## F5194 HOT STAR Redeem Valid Muse AI Code
-- found: 2026-12-13 15:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: AI Integration, AI App Development, AI Workflow Automation
-- url: https://www.freelancer.com/projects/ai-app-development/Redeem-Valid-Muse-Code
-- I need help redeeming one valid Muse AI code successfully through the official Muse AI website and c
-
-## F5193 B2B Cold Email Campaign for YOSIRIS
-- found: 2026-12-13 15:31 | USD 30.0-250.0 fixed | bids: 34
-- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Cold-Email-Campaign-for-YOSIRIS
-- I am looking for an experienced B2B cold email marketing specialist for YOSIRIS (https://yosiris.co)
