@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 18:31 Istanbul
+updated: 2026-12-16 19:31 Istanbul
+
+## F6270 Creative PowerPoint Presentation Design
+- found: 2026-12-16 19:31 | INR 2200.0-2500.0 fixed | bids: 38
+- skills: Graphic Design, Photoshop, Powerpoint, Brochure Design, Presentations
+- url: https://www.freelancer.com/projects/powerpoint/Creative-PowerPoint-Presentation-Design-40869989
+- I need a professional to design a PowerPoint presentation for me. - Purpose: The presentation is f
+
+## F6269 SaaS Booking Platform Product Review
+- found: 2026-12-16 19:31 | USD 30.0-250.0 fixed | bids: 47
+- skills: Usability Testing, Product Management, Business Management, SaaS
+- url: https://www.freelancer.com/projects/saas/SaaS-Booking-Platform-Product-Review
+- Looking for an experienced SaaS Product Manager to conduct a comprehensive review of an appointment 
+
+## F6268 US-UK Personal Item Delivery
+- found: 2026-12-16 19:31 | GBP 250.0-750.0 fixed | bids: 1
+- skills: Logistics, Delivery, Shipping, Freight, Courier, Parcel Delivery
+- url: https://www.freelancer.com/projects/delivery/Personal-Item-Delivery
+- I need a reliable person based in the United States or United Kingdom to help deliver clothing or pe
+
+## F6267 Mumbai Travel Guide Content
+- found: 2026-12-16 19:31 | INR 600.0-1500.0 fixed | bids: 20
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Mumbai-Travel-Guide-Content
+- I need engaging, well-written travel guide content about Mumbai city, focused on places visitors sho
+
+## F6266 Enhance NYC Rockefeller Tree Photo -- 2
+- found: 2026-12-16 19:31 | USD 10.0-30.0 fixed | bids: 57
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Enhance-NYC-Rockefeller-Tree-Photo-40870034
+- I need a skilled photo editor to enhance a photo taken in front of the Rockefeller tree in NYC on a 
+
+## F6265 STAR GSTR-9 Reconciliation and Payables
+- found: 2026-12-16 19:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Audit
+- url: https://www.freelancer.com/projects/financial-analysis/GSTR-Reconciliation-Payables
+- I need a complete GSTR-9 reconciliation for FY 2025-26, matching GSTR-8A against my accounting ledge
+
+## F6264 Textile Screen Print Prepress Specialist
+- found: 2026-12-16 19:31 | EUR 8.0-30.0 fixed | bids: 23
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Textile Engineering, Adobe Illustrator
+- url: https://www.freelancer.com/projects/textile-design/Textile-Screen-Print-Prepress-Specialist
+- I need an experienced textile screen-printing prepress specialist to prepare customer artwork for pr
+
+## F6263 Brand Assistant for TikTok Shop -- 4
+- found: 2026-12-16 19:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Brand-Assistant-for-TikTok-Shop-40870057
+- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
+
+## F6262 HOT STAR Modern Business Showcase Website Design -- 2
+- found: 2026-12-16 19:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
+- url: https://www.freelancer.com/projects/web-design/Modern-Business-Showcase-Website-Design-40870064
+- I'm looking for a skilled web designer to create a modern and professional website that showcases my
+
+## F6261 STAR Modern Business Showcase Website Design
+- found: 2026-12-16 19:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
+- url: https://www.freelancer.com/projects/web-design/Modern-Business-Showcase-Website-Design
+- I'm looking for a skilled web designer to create a modern and professional website that showcases my
+
+## F6260 Manage Our Business IT Support
+- found: 2026-12-16 19:31 | GBP 20.0-250.0 fixed | bids: 33
+- skills: System Admin, Web Security, Computer Security, Technical Support, Helpdesk, Internet Security
+- url: https://www.freelancer.com/projects/computer-help/Manage-Our-Business-Support
+- I need ongoing IT support focused on our computers, users, and everyday technical needs. Support wil
+
+## F6259 STAR Election Forecasting and Polling Analysis
+- found: 2026-12-16 19:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Excel, Statistics, Mathematics, Statistical Analysis, Data Science, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Election-Forecasting-Polling-Analysis
+- I need a political forecasting solution focused on election results and polling. The work should ana
+
+## F6258 STAR Build 300 Verified Remote Hiring Leads
+- found: 2026-12-16 19:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Data Entry, Excel, PDF, Leads, Web Search, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Build-Verified-Remote-Hiring-Leads
+- I need a clean, verified lead database of 300 qualified US-based companies that are actively hiring 
+
+## F6257 Optimize Google Ads for Property Leads
+- found: 2026-12-16 19:31 | USD 750.0-1500.0 fixed | bids: 102
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Google Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-for-Property
+- I need my existing Google Ads account improved for our Charlotte, NC property management company. Th
+
+## F6256 Ontario (Canada) Insurance SEO Lead Generation
+- found: 2026-12-16 19:31 | CAD 30.0-250.0 fixed | bids: 57
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Ontario-Canada-Insurance-SEO-Lead
+- We are looking for a professional and results-driven SEO Specialist / SEO Agency to help improve the
+
+## F6255 STAR Build Local Document AI Assistant
+- found: 2026-12-16 19:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Excel, PDF, Word, OCR, AI Model Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-app-development/Build-Local-Document-Assistant
+- I want to build a local AI application for my PC that can process my document library, understand th
 
 ## F6254 Kenmare Nursing Home Verification Visit -- 2
 - found: 2026-12-16 18:31 | USD 30.0-250.0 fixed | bids: 0
@@ -6012,99 +6108,3 @@ updated: 2026-12-16 18:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
 - url: https://www.freelancer.com/projects/google-sheets/Handwritten-Notes-Data-Entry-40864582
 - I need information from handwritten notes or records accurately entered into Google Sheets. Please c
-
-## F5252 Research Collaborator Needed --- 04
-- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
-- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40864461
-- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
-
-## F5251 Professional UI/UX Portfolio Design | 6 Case Studies | Figma & Editorial Design
-- found: 2026-12-13 18:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Graphic Design, Typography, Product Design, Presentations, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/figma/Professional-Portfolio-Design-Case
-- I am an Interaction Design student seeking an experienced designer to create a premium, professional
-
-## F5250 Enhance Portrait Photo Colors
-- found: 2026-12-13 18:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop, Photoshop Design, Image Processing, Photo Retouching, Adobe Photoshop
-- url: https://www.freelancer.com/projects/photo-retouching/Enhance-Portrait-Photo-Colors
-- I need photos edited, specifically portraits or family photos. The work should focus on natural colo
-
-## F5249 Research Paper Editing and Proofreading
-- found: 2026-12-13 18:31 | USD 100000.0-? fixed | bids: 6
-- skills: Technical Writing, Editing, Research Writing, English Grammar, Academic Writing, Copy Editing
-- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Editing-Proofreading-40864525
-- I need a professional freelancer to edit and proofread a research paper. The work should include: 
-
-## F5248 Improve Website SEO and Rankings
-- found: 2026-12-13 18:31 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Improve-Website-SEO-Rankings-40864526
-- I need help improving my website’s SEO to achieve stronger search engine rankings and increase organ
-
-## F5247 Healthcare Medication App Pitch Deck
-- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: Graphic Design, Powerpoint, Market Research
-- url: https://www.freelancer.com/projects/market-research/Healthcare-Medication-App-Pitch-Deck
-- I need a designer to create a polished 21-slide pitch deck for a smart medication reminder app desig
-
-## F5246 STAR FurniHub – Django E-commerce Furniture Platform
-- found: 2026-12-13 18:31 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: JavaScript, Python, CSS, Django, MySQL, HTML
-- url: https://www.freelancer.com/projects/api-developmet/FurniHub-Django-commerce-Furniture
-- I have an existing Django-based furniture e-commerce application called FurniHub. It includes custom
-
-## F5245 Penulisan Dokumen Bisnis Profesional
-- found: 2026-12-13 18:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Technical Writing, Editing, Report Writing, Business Analysis, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/business-analysis/Penulisan-Dokumen-Bisnis-Profesional
-- Saya membutuhkan bantuan untuk menulis dokumen bisnis atau laporan yang profesional, jelas, dan ters
-
-## F5244 STAR Research 5,000 US Accounting Firms
-- found: 2026-12-13 18:31 | USD 50.0-100.0 fixed | bids: 16
-- skills: Data Entry, Excel, Leads, Web Search, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/data-collection/Research-Accounting-Firms
-- I need a verified B2B lead list of 5,000 mid-size accounting firms located in the United States. Eac
-
-## F5243 STAR Interactive Excel Sales Dashboard
-- found: 2026-12-13 18:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/business-intelligence/Interactive-Excel-Sales-Dashboard
-- I need an interactive Excel sales dashboard built from a single Excel sales file. The dashboard shou
-
-## F5242 STAR Need Help Fixing Payment Gateway Integration Issues + Basic CRO & SEO for E-commerce Website
-- found: 2026-12-13 18:31 | USD 30.0-250.0 fixed | bids: 193
-- skills: SEO, eCommerce, HTML, Shopify Templates, Shopify, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/web-development/Need-Help-Fixing-Payment-Gateway
-- Hi, everyone. I'm looking for freelancer who can help me with a few issues and improvements on my we
-
-## F5241 Photo Enhancement with Signature Integration
-- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: Graphic Design, Photoshop, Photoshop Design, Image Consultation, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photo-Enhancement-with-Signature
-- I need a photo edited to include a signature and date. Requirements: - Add signature and date to bo
-
-## F5240 Redeem 50 Muse.ai Codes
-- found: 2026-12-13 18:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Data Processing, Project Management, Data Entry, Customer Support, Virtual Assistant, Customer Service
-- url: https://www.freelancer.com/projects/account-management/Redeem-Muse-Codes
-- Hi I need 50B muse ai token. The website: muse.ai Your job is to use my code and redeem it to you
-
-## F5239 Co-Founder for AI Development Agency
-- found: 2026-12-13 18:31 | USD 15.0-25.0 hourly | bids: 15
-- skills: Project Management, Sales, Entrepreneurship, Business Strategy, Startup Consulting, Business Development
-- url: https://www.freelancer.com/projects/ai-development/Founder-for-Development-Agency
-- I’m an AI software engineer with 8 years of experience, bringing strong technical and AI engineering
-
-## F5238 Tier-1 Finance & AI Link Building
-- found: 2026-12-13 18:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Link Building, Finance, Startups, Search Engine Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Tier-Finance-Link-Building
-- Tier-1 (US/UK/CA/AU) White-Hat Backlinks & Guest Posts for Finance & AI Site (finylo.com) I am looki
-
-## F5237 STAR Complete Hospital Management System Setup
-- found: 2026-12-13 18:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Software Testing, Debugging, PostgreSQL, Software Development, Full Stack Development, Database Management
-- url: https://www.freelancer.com/projects/full-stack-development/Complete-Hospital-Management-System
-- Hiring: Full-Stack Developer for Hospital Management Software (HMS) We are looking for an experienc
