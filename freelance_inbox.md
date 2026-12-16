@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-16 07:31 Istanbul
+updated: 2026-12-16 08:31 Istanbul
+
+## F6091 STAR Professional Report Formatting Needed
+- found: 2026-12-16 08:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Copywriting, Data Entry, Proofreading, Excel, Content Writing, Typing
+- url: https://www.freelancer.com/projects/editing/Professional-Report-Formatting-Needed
+- structure the document in a professional report format, including a well-designed cover page and a t
+
+## F6090 Neat Handwritten Notes Copying
+- found: 2026-12-16 08:31 | INR 750.0-1250.0 hourly | bids: 37
+- skills: Graphic Design, Copywriting, Proofreading, Powerpoint, Editing, PDF
+- url: https://www.freelancer.com/projects/copywriting/Neat-Handwritten-Notes-Copying
+- I need provided material copied into clean, neat, and legible handwritten notes. Please maintain acc
+
+## F6089 Remote Commercial Property Operations Manager
+- found: 2026-12-16 08:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Property Management, Customer Service, Time Management, Administrative Support, Conflict Resolution, Operations Management
+- url: https://www.freelancer.com/projects/property-management/Remote-Commercial-Property-Operations
+- I need a full-time remote manager to support the day-to-day operations of my commercial properties. 
+
+## F6088 Create Original Written Content
+- found: 2026-12-16 08:31 | USD 50.0-? hourly | bids: 5
+- skills: Copywriting, Proofreading, Technical Writing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/proofreading/Create-Original-Written-Content
+- I need new written content created for my project. The content should be original, clear, well-struc
+
+## F6087 Beginner Novel Writing Lecture Notes
+- found: 2026-12-16 08:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Novel-Writing-Lecture-Notes-40869104
+- I need clear, engaging lecture notes that introduce beginners to novel writing. The material should 
+
+## F6086 Veterinary Nutritionist for Pet Recipes
+- found: 2026-12-16 08:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Legal, Research, Legal Research, Patents, Market Research, Product Development
+- url: https://www.freelancer.com/projects/food-safety/Veterinary-Nutritionist-for-Pet-Recipes
+- I run a pet nutrition company and need a licensed veterinary nutritionist to partner with me long te
+
+## F6085 Realistic Pencil Portrait of Girl
+- found: 2026-12-16 08:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Art Consulting, 2D Drawing
+- url: https://www.freelancer.com/projects/2d-drawing/Realistic-Pencil-Portrait-Girl
+- I need a realistic pencil portrait sketch of a girl's face. The artwork should be based on a photo I
+
+## F6084 TS Group mining business -- 2
+- found: 2026-12-16 08:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Market Research, Content Marketing, Business Strategy
+- url: https://www.freelancer.com/projects/market-research/Group-mining-business
+- TS Group any projects create 1. प्रोजेक्ट का नाम (Project/Topic Name): माइनिंग बिज़नेस कैसे शुरू कर
+
+## F6083 Wedding Photo Editing
+- found: 2026-12-16 08:31 | USD 30.0-250.0 fixed | bids: 89
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Creative Design
+- url: https://www.freelancer.com/projects/image-processing/Wedding-Photo-Editing-40869121
+- I need wedding photos edited to remove specific guests or bystanders. The gaps need to be filled by 
+
+## F6082 SEO Content for Business Growth
+- found: 2026-12-16 08:31 | INR 750.0-1250.0 hourly | bids: 28
+- skills: Copywriting, Internet Marketing, SEO, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/copywriting/SEO-Content-for-Business-Growth
+- I need well-written, SEO-focused business content that is clear, engaging, and tailored to my brand.
+
+## F6081 AutoCAD Villa Renovation Floor Plan (1-2 Day Delivery)
+- found: 2026-12-16 08:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Architectural Engineering
+- url: https://www.freelancer.com/projects/2d-drafting/AutoCAD-Villa-Renovation-Floor-Plan
+- AutoCAD Villa Renovation Floor Plan (1- 2 Day Delivery) Description: I need an experienced AutoCAD
+
+## F6080 Sports Shirt Design Needed
+- found: 2026-12-16 08:31 | USD 750.0-1500.0 fixed | bids: 84
+- skills: Graphic Design, Photoshop, Fashion Design, Photoshop Design, T-Shirts, Corel Draw
+- url: https://www.freelancer.com/projects/corel-draw/Sports-Shirt-Design-Needed
+- I need a designer to create shirts, primarily for sports. Designs will be based on provided photos o
+
+## F6079 Digital Sketches for Modest Dresses -- 2
+- found: 2026-12-16 08:31 | USD 10.0-30.0 fixed | bids: 18
+- skills: Graphic Design, Fashion Design, Illustration, Pattern Making, Textile Design, Digital Art
+- url: https://www.freelancer.com/projects/digital-art/Digital-Sketches-for-Modest-Dresses
+- I need digital fashion sketches for a women’s modest clothing collection, focused on modest dresses.
+
+## F6078 Remove Wall-Mounted Building Signage
+- found: 2026-12-16 08:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Handyman, Construction
+- url: https://www.freelancer.com/projects/construction/Remove-Wall-Mounted-Building-Signage
+- I need a wall-mounted building sign removed from above ground-floor level. The work will require a l
+
+## F6077 U.S. Trademark Registration completion
+- found: 2026-12-16 08:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Legal, Contracts, Legal Research, Patents, Legal Writing, Trademark
+- url: https://www.freelancer.com/projects/trademark/Trademark-Registration-completion
+- I need a U.S.-licensed trademark attorney to manage the end-to-end registration of a brand name for 
+
+## F6076 Optimize Shopify Core Web Vitals
+- found: 2026-12-16 08:31 | INR 1500.0-12500.0 fixed | bids: 47
+- skills: JavaScript, CSS, Shopify Templates, Shopify, Web Development, Website Analytics
+- url: https://www.freelancer.com/projects/web-development/Optimize-Shopify-Core-Web-Vitals
+- Project Title: Shopify Store Speed Optimization – LCP, INP & Core Web Vitals I need an experienced 
+
+## F6075 Turn AI Art Into Apparel
+- found: 2026-12-16 08:31 | USD 30.0-250.0 fixed | bids: 103
+- skills: Graphic Design, Photoshop, Illustrator, T-Shirts, Print Design, AI Art Creation
+- url: https://www.freelancer.com/projects/ai-art-creation/Turn-Art-Into-Apparel
+- I need my AI-generated artwork refined and prepared as professional product designs for clothing. Th
+
+## F6074 STAR Find Tutor Requests and Promote School
+- found: 2026-12-16 08:31 | USD 8.0-15.0 hourly | bids: 9
+- skills: Internet Marketing, Research, Content Writing, Social Media Marketing, Search Engine Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/ai-agents/Find-Tutor-Requests-Promote-School
+- I run an online English school and need help monitoring Facebook groups and other social platforms f
+
+## F6073 Business Development Executives & International Lead Generation Partners – Axivon Technologies
+- found: 2026-12-16 08:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Sales, Linkedin, Email Marketing, Social Media Marketing, Digital Marketing, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/Business-Development-Executive-40869136
+- ABOUT AXIVON TECHNOLOGIES Axivon Technologies is a growing technology company providing innovative 
 
 ## F6072 Photoshop Panty Line Removal
 - found: 2026-12-16 07:31 | USD 30.0-250.0 fixed | bids: 88
@@ -5736,51 +5850,3 @@ updated: 2026-12-16 07:31 Istanbul
 - skills: Cloud Computing, Software Architecture, PostgreSQL, Next.js, Tailwind CSS, Architecture
 - url: https://www.freelancer.com/projects/saas/SaaS-Architecture-Diagnostic-Specialist
 - Contract SaaS Architect: Independent Architecture Diagnostic (4 weeks) Engagement: Fixed-term contra
-
-## F5116 STAR Global Professional Networking Platform
-- found: 2026-12-13 07:31 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Cloud Computing, User Interface / IA, Web Development, Backend Development, Frontend Development, Database Management
-- url: https://www.freelancer.com/projects/web-development/Global-Professional-Networking-Platform
-- I want to create a scalable networking platform that can connect more than 91 million professionals 
-
-## F5115 Construction Progress Invoice Creation
-- found: 2026-12-13 07:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Project Management, Accounting, Financial Analysis, Financial Consulting, Billing, Construction
-- url: https://www.freelancer.com/projects/accounting/Construction-Progress-Invoice-Creation
-- I need help creating clear, accurate invoices for completed construction work. Each invoice should b
-
-## F5114 Create 20 Hyperpop MIDI Loops
-- found: 2026-12-13 07:31 | AUD 30.0-250.0 fixed | bids: 4
-- skills: Audio Services, Music, Audio Production, MIDI, Music Production
-- url: https://www.freelancer.com/projects/music-production/Create-Hyperpop-MIDI-Loops
-- I need 20 unique 4-8 bar MIDI clips to be used in music production. I will provide some hyperpop/bot
-
-## F5113 Set Up My Etsy POD Shop
-- found: 2026-12-13 07:31 | AUD 15.0-25.0 hourly | bids: 73
-- skills: Graphic Design, Copywriting, SEO, Product Descriptions, eBay, Product Design
-- url: https://www.freelancer.com/projects/etsy/Set-Etsy-POD-Shop
-- I need help setting up a new Etsy shop for print-on-demand products. The work should include creati
-
-## F5112 Host Me on Your Business Podcast
-- found: 2026-12-13 07:31 | INR 1250.0-2500.0 hourly | bids: 0
-- skills: Public Relations, Brand Management, Podcasting, Content Creation
-- url: https://www.freelancer.com/projects/podcast/Host-Your-Business-Podcast
-- I would like to appear as a guest on an established business-focused podcast where the host is comfo
-
-## F5111 Bright and Airy Wedding Photo Editing
-- found: 2026-12-13 07:31 | INR 1250.0-2500.0 hourly | bids: 7
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-lightroom/Bright-Airy-Wedding-Photo-Editing
-- I need selected wedding photos professionally edited in a bright, airy and soft style. The final ima
-
-## F5110 Cisco ASA HA and DMZ Setup
-- found: 2026-12-13 07:31 | CAD 30.0-250.0 fixed | bids: 32
-- skills: System Admin, Linux, Cisco, Network Administration, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/network-security/Cisco-ASA-DMZ-Setup
-- I need to configure Cisco ASA 5512 I need a new DMZ security zone created for web servers and two e
-
-## F5109 Finance Podcast Interview Spotlight -- 2
-- found: 2026-12-13 07:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Public Relations, Content Marketing, Brand Management, Podcasting
-- url: https://www.freelancer.com/projects/public-relations/Finance-Podcast-Interview-Spotlight
-- I would like to appear as a guest on an established business-focused podcast where the host is comfo
