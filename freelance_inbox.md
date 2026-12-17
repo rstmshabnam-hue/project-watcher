@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 21:31 Istanbul
+updated: 2026-12-17 22:31 Istanbul
+
+## F6601 Diseño editorial de catálogo de bienestar canino para hotelería de lujo | LATAM
+- found: 2026-12-17 22:31 | EUR 50.0-90.0 fixed | bids: 53
+- skills: Graphic Design, Branding, Typography, Adobe InDesign, Format and Layout, Brochure Design
+- url: https://www.freelancer.com/projects/editorial-design/Dise-editorial-cat-logo-bienestar
+- Buscamos a un profesional de diseño editorial que trabaje desde Latinoamérica y tenga experiencia en
+
+## F6600 Cybersecurity indan
+- found: 2026-12-17 22:31 | USD 10.0-15.0 fixed | bids: 0
+- skills: Informatica, Cryptocurrency
+- url: https://www.freelancer.com/projects/cryptocurrency/Cybersecurity-indan
+- I’m looking for an Indian cybersecurity expert because I would like to get some advice and consultat
+
+## F6599 Dark Crime Story Development
+- found: 2026-12-17 22:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Ghostwriting, Book Writing, Screenwriting, Creative Writing, Content Writing, Audio Production
+- url: https://www.freelancer.com/projects/script-writing/Dark-Crime-Story-Development
+- I'm seeking a talented story developer to help plot a dark and realistic crime story for a radio for
+
+## F6598 Engaging Article Writing Needed
+- found: 2026-12-17 22:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Engaging-Article-Writing-Needed-40872252
+- I need well-written, original articles for my project. The content should be clear, accurate, engagi
+
+## F6597 STAR Accurate Contact Data Entry
+- found: 2026-12-17 22:31 | USD 15.0-25.0 hourly | bids: 45
+- skills: Copywriting, Data Entry, Excel, Editing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Accurate-Contact-Data-Entry
+- I need accurate data entry support for transferring names, contact details, and customer information
+
+## F6596 STAR Remote AI Operations and Research Partner
+- found: 2026-12-17 22:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Research, AI Consulting, AI Research, AI Automation, AI Compliance, AI Ethics
+- url: https://www.freelancer.com/projects/ai-research/Remote-Operations-Research-Partner
+- About Nextairbor Nextairbor is a software development company. I lead the AI development team, and
 
 ## F6595 Business & Finance Article Writing
 - found: 2026-12-17 21:31 | USD 250.0-750.0 fixed | bids: 24
@@ -5964,81 +6000,3 @@ updated: 2026-12-17 21:31 Istanbul
 - skills: Copywriting, Content Writing, AI Content Creation, AI Writing
 - url: https://www.freelancer.com/projects/ai-content-creation/Patient-Focused-Healthcare-Prompts
 - I need patient-focused AI prompts that help create clear, engaging social media and email content fo
-
-## F5601 ICST Paper Structure Review
-- found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
-- url: https://www.freelancer.com/projects/academic-writing/ICST-Paper-Structure-Review
-- I need a thorough review of my ICST paper submission, focused on its overall structure and research 
-
-## F5600 STAR Create Shopify Beauty Product Listing
-- found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 284
-- skills: Website Design, SEO, HTML, Shopify Templates, Shopify, Content Writing
-- url: https://www.freelancer.com/projects/product-photography/Create-Shopify-Beauty-Product-Listing
-- I need a complete Shopify product listing created for a beauty, health, or personal care item. I nee
-
-## F5599 Temporary Laptop Management Assistant
-- found: 2026-12-14 21:31 | EUR 30.0-250.0 fixed | bids: 7
-- skills: Project Management, Customer Support, Troubleshooting, Virtual Assistant, Technical Support, Customer Service
-- url: https://www.freelancer.com/projects/computer-help/Temporary-Laptop-Management-Assistant-40866448
-- I need dependable temporary support managing my laptop while ensuring it remains secure, organized, 
-
-## F5598 Online Chess Coach Needed
-- found: 2026-12-14 21:31 | INR 400.0-750.0 hourly | bids: 0
-- skills: Time Management, Tutoring
-- url: https://www.freelancer.com/projects/tutoring/Online-Chess-Coach-Needed
-- ELO League (eloleague.in) is an online chess academy for kids. We are looking for a part-time online
-
-## F5597 Women-Only Resort Event Announcement
-- found: 2026-12-14 21:31 | USD 15.0-25.0 hourly | bids: 29
-- skills: Graphic Design, Copywriting, Advertising, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/advertising/Women-Only-Resort-Event-Announcement
-- Announcement for a women-only resort, featuring dedicated areas for horseback riding, motorcycles, a
-
-## F5596 Write a 140-Page Lecture Note
-- found: 2026-12-14 21:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Research, Proofreading, Technical Writing, Editing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Write-Page-Lecture-Note
-- I need a complete 140-page lecture note written to a clear, well-structured standard. The subject, t
-
-## F5595 Professional CV Writer Needed – International Teaching CV
-- found: 2026-12-14 21:31 | USD 10.0-30.0 fixed | bids: 36
-- skills: Proofreading, Editing, Content Writing, CV Library, Academic Writing, Education Consulting
-- url: https://www.freelancer.com/projects/education-consulting/Professional-Writer-Needed-International
-- I am looking for an experienced CV writer to create a professional, internationally competitive teac
-
-## F5594 HOT STAR Enrich 30 Million Contact Records
-- found: 2026-12-14 21:31 | USD 15.0-25.0 hourly | bids: 0
-- skills: Data Processing, Project Management, Data Entry, Research, Excel, Asphalt Contractor
-- url: https://www.freelancer.com/projects/data-analysis/Enrich-Million-Contact-Records
-- I need to find or add missing contact details for a dataset of 30,000,000 customer or contact record
-
-## F5593 STAR Excel Expense Dashboard Reporting
-- found: 2026-12-14 21:31 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Visual Basic, Excel, Microsoft Access, Business Analysis, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Expense-Dashboard-Reporting
-- I need an MIS reporting solution to monitor business expenses and operations using data currently ma
-
-## F5592 ODMS Digital Growth Specialist Needed
-- found: 2026-12-14 21:31 | INR 1500.0-4500.0 fixed | bids: 27
-- skills: Internet Marketing, SEO, Facebook Marketing, Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/ODMS-Digital-Growth-Specialist-Needed
-- Job Title: ODMS Business Growth Specialist Role Overview We are looking for a results-oriented ODMS 
-
-## F5591 Acquisition CPI fiable pour jeu mobile à fort potentiel
-- found: 2026-12-14 21:31 | EUR 8.0-30.0 fixed | bids: 2
-- skills: Facebook Marketing, Marketing, Advertising, Viral Marketing, Instagram Marketing, SAP CPI
-- url: https://www.freelancer.com/projects/marketing/Acquisition-CPI-fiable-pour-jeu
-- Bonjour, Dans le cadre du développement commercial de mon jeu mobile de culture générale disponible
-
-## F5590 Brand Naming Research
-- found: 2026-12-14 21:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: SEO, Branding, Market Research, Internet Research, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/branding/Strategic-Brand-Naming-Research
-- I am looking for an experienced brand naming strategist and domain research expert who can research,
-
-## F5589 Performance Marketing Agency Needed: Scale AI Spoken English App (10k to 1M+ Users) with High Trial-to-Paid Conversion
-- found: 2026-12-14 21:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Internet Marketing, Google Adwords, Advertising, Analytics, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/growth-hacking/Performance-Marketing-Agency-Needed
-- We are looking for a serious, results-driven performance marketing agency or growth team to scale Co
