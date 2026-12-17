@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 11:31 Istanbul
+updated: 2026-12-17 12:31 Istanbul
+
+## F6472 TikTok Shop Bulk Upload Help
+- found: 2026-12-17 12:31 | USD 10.0-30.0 fixed | bids: 26
+- skills: Data Entry, eCommerce, Inventory Management, Product Management, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Bulk-Upload-Help
+- any one help me to show me how to upload products in bulk on tik tok shop?
+
+## F6471 Draft Part-Time Employee Agreement
+- found: 2026-12-17 12:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Legal, Contracts, Legal Research, Employment Law, Proposal Writing, Business Writing
+- url: https://www.freelancer.com/projects/contract-management/Draft-Part-Time-Employee-Agreement
+- I need a clear, professional work agreement for an employee in a part-time ongoing role. The agreeme
+
+## F6470 Wikipedia Biography Draft and Publication
+- found: 2026-12-17 12:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Copywriting, Research, Proofreading, Editing, Article Rewriting, Wikipedia
+- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Biography-Draft-Publication
+- I need an experienced Wikipedia editor to create and submit a neutral, policy-compliant biography do
+
+## F6469 Mix and Fine-Tune Song Vocals
+- found: 2026-12-17 12:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/audio-mixing-mastering/Mix-Fine-Tune-Song-Vocals
+- I need a vocal recording mixed with an existing music track and polished into a clean, cohesive fina
+
+## F6468 STAR MediReport
+- found: 2026-12-17 12:31 | INR 600.0-1500.0 fixed | bids: 38
+- skills: Website Design, HTML, Web Development, Full Stack Development, Backend Development, Frontend Development
+- url: https://www.freelancer.com/projects/web-development/MediReport
+- I need a modern, professional, fully responsive healthcare e-report management website for MediRepor
+
+## F6467 Meesho Fashion Promotion Article Writer
+- found: 2026-12-17 12:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Blog, Marketing, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Meesho-Fashion-Promotion-Article-Writer
+- I need engaging promotion articles or blog posts for fashion and clothing products listed on Meesho.
+
+## F6466 Create High-Converting Online Ads
+- found: 2026-12-17 12:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Advertising, Ad Planning & Buying
+- url: https://www.freelancer.com/projects/digital-marketing/Create-High-Converting-Online-Ads
+- I need marketing content focused on online ads for social media or search engines. The deliverable s
+
+## F6465 Verify degree Credentials
+- found: 2026-12-17 12:31 | USD 10.0-50.0 fixed | bids: 0
+- skills: Project Management, Data Entry, Research, Report Writing, Compliance, Customer Service
+- url: https://www.freelancer.com/projects/compliance/Verify-degree-Credentials
+- I need an educational document verification service for universities and colleges. The work will foc
+
+## F6464 Replicate Competitor PBN Backlinks
+- found: 2026-12-17 12:31 | USD 10.0-100.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/competitor-analysis/Replicate-Competitor-PBN-Backlinks
+- Our cometitor had used some PBN service that helped improve their ranking, I need the exact PBN back
+
+## F6463 Complete Visa Applications for Three Countries
+- found: 2026-12-17 12:31 | CAD 30.0-250.0 fixed | bids: 10
+- skills: Travel Writing, Customer Service, Legal Writing, Documentation, Immigration Law, Legal Assistance
+- url: https://www.freelancer.com/projects/immigration-law/Complete-Visa-Applications-for-Three
+- I need help completing visa application forms for the United States, Canada, and Luxembourg. The app
+
+## F6462 Promote Marketing Services Website
+- found: 2026-12-17 12:31 | USD 10.0-30.0 fixed | bids: 70
+- skills: Website Design, Graphic Design, Internet Marketing, SEO, Marketing, Web Development
+- url: https://www.freelancer.com/projects/graphic-design/Promote-Marketing-Services-Website
+- I need improvements to the website at https://agent-6b22539229c5f248835cb--yuliacantiknyakmu.netlify
+
+## F6461 Native Tamil and Telugu speakers for paid remote voice recording
+- found: 2026-12-17 12:31 | INR 1000.0-1001.0 hourly | bids: 2
+- skills: Audio Services, Voice Talent, Audio Production, Audio Editing, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Native-Tamil-Telugu-speakers-for
+- Paid remote voice work for native Tamil and Telugu speakers (Rs 1,000 per approved hour). RealLoop 
+
+## F6460 STAR Automate Excel Report Updates
+- found: 2026-12-17 12:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Python, Visual Basic, Data Processing, Accounting, Excel, Excel Macros
+- url: https://www.freelancer.com/projects/python/Automate-Excel-Report-Updates
+- Overview Many small businesses prepare their sales, stock, salary and payment reports by hand. This 
+
+## F6459 Vision-Action Drone Autonomy System
+- found: 2026-12-17 12:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Machine Learning (ML), Robotics, Computer Vision, Deep Learning, Simulation, Autonomous AI
+- url: https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System
+- I need an end-to-end Physical AI-native Vision-Action Model (VAM) for autonomous drone operation in 
+
+## F6458 STAR Residential Proxy Session Automation App
+- found: 2026-12-17 12:31 | USD 30.0-250.0 fixed | bids: 130
+- skills: Python, Web Scraping, Node.js, Software Development, Web Development, Automation
+- url: https://www.freelancer.com/projects/python/Residential-Proxy-Session-Automation-App
+- automated desktop or web online tool using Shifter Residential Proxies Project: desktop app for 
 
 ## F6457 Las Vegas Event Contact Collection
 - found: 2026-12-17 11:31 | INR 1500.0-12500.0 fixed | bids: 1
@@ -6180,69 +6270,3 @@ updated: 2026-12-17 11:31 Istanbul
 - skills: Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
 - url: https://www.freelancer.com/projects/content-writing/Human-editor-needed-review-fact
 - I have a 2,300-word explainer article for a technology blog. It was drafted with AI assistance and I
-
-## F5427 Suppress Outdated Search Results
-- found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 60
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-creation/Suppress-Outdated-Search-Results
-- I need help reducing the visibility of two outdated articles that are harming my online reputation. 
-
-## F5426 Commission Sales Partner for Agency
-- found: 2026-12-14 11:32 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Sales, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Agency-40865591
-- I’m building a Bangalore-based social media marketing agency and need a commission-only sales partne
-
-## F5425 Lab-Grown Jewelry Photography and Marketing
-- found: 2026-12-14 11:32 | INR 20000.0-75000.0 fixed | bids: 11
-- skills: Graphic Design, Photography, Marketing, Visual Arts, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/photography/Lab-Grown-Jewelry-Photography-Marketing
-- I'm launching a lab-grown jewelry brand featuring a full range of items, and I need help with produc
-
-## F5424 YouTube Monetization Channel Review
-- found: 2026-12-14 11:32 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Internet Marketing, Facebook Marketing, Branding, YouTube, Social Media Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/YouTube-Monetization-Channel-Review
-- I need a detailed review of my YouTube channel to identify why I am not gaining enough subscribers t
-
-## F5423 Seeking Robotics & Deep Reinforcement Learning Expert
-- found: 2026-12-14 11:32 | USD 150.0-200.0 fixed | bids: 54
-- skills: Python, CUDA, C++ Programming, Robotics, Artificial Intelligence, Deep Learning
-- url: https://www.freelancer.com/projects/deep-learning/Seeking-Robotics-Deep-Reinforcement
-- I’m looking for highly skilled individuals with deep expertise in Deep Reinforcement Learning (DRL) 
-
-## F5422 Format Word Documents to Match Sample
-- found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 42
-- skills: Data Entry, Proofreading, Typography, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Format-Word-Documents-Match-Sample
-- I need my Word files formatted to match a sample document. Please improve the overall layout by alig
-
-## F5421 Lithuania Employment Pre-Vetting Verification
-- found: 2026-12-14 11:32 | USD 10.0-60.0 fixed | bids: 0
-- skills: Research, Human Resources, Compliance, Documentation, Local Job, Data Analysis
-- url: https://www.freelancer.com/projects/background-research/Lithuania-Employment-Pre-Vetting
-- pre-vetting emI need a reliable freelancer for a document verification task. Requirements: - Verify
-
-## F5420 Ngaoundere University Verification Task
-- found: 2026-12-14 11:32 | USD 10.0-35.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, PDF, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/field-research/Ngaoundere-University-Verification-Task
-- 1- Task is to visit Issuing Authority: The University Of Ngaoundere Address: Ngaoundere University, 
-
-## F5419 Digital Content and Social Media Management Virtual Assistant Services -- 2
-- found: 2026-12-14 11:32 | USD 250.0-750.0 fixed | bids: 29
-- skills: Facebook Marketing, Blog, Marketing, Virtual Assistant, Social Media Marketing
-- url: https://www.freelancer.com/projects/virtual-assistant/Digital-Content-Social-Media-Management
-- The project focuses on virtual assistant services that include digital content creation and social m
-
-## F5418 Create Realistic AI Product Photos
-- found: 2026-12-14 11:32 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Graphic Design, AI Art Creation
-- url: https://www.freelancer.com/projects/ai-image-generation/Create-Realistic-Product-Photos
-- I need realistic AI-generated product photos that present my products professionally and convincingl
-
-## F5417 STAR Build Luxury Shopify Pet Wellness Store
-- found: 2026-12-14 11:32 | USD 750.0-1500.0 fixed | bids: 325
-- skills: Website Design, SEO, Shopping Cart Integration, eCommerce, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Build-Luxury-Shopify-Pet-Wellness
-- We are launching a premium pet wellness brand based in Dubai, UAE, with plans to sell internationall
