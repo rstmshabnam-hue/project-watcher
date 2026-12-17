@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 17:31 Istanbul
+updated: 2026-12-17 18:31 Istanbul
+
+## F6557 Social Media Branding Promotion
+- found: 2026-12-17 18:31 | USD 1500.0-3000.0 fixed | bids: 43
+- skills: Graphic Design, Twitter, Facebook Marketing, Branding, Pinterest, Social Media Marketing
+- url: https://www.freelancer.com/projects/graphic-design/Social-Media-Branding-Promotion
+- I need support promoting my business on Instagram and Facebook with strong, consistent design and br
+
+## F6556 SOM Carrier Board with EtherCAT Master and Ethercat Slave board
+- found: 2026-12-17 18:31 | USD 100.0-2000.0 fixed | bids: 13
+- skills: Electronics, Electrical Engineering, Embedded Software, PCB Layout, Product Design, Circuit Design
+- url: https://www.freelancer.com/projects/embedded-systems/SOM-Carrier-Board-with-EtherCAT
+- I need a complete carrier board design for Rockchip, Allwinner etc. SOM platforms, with the design s
+
+## F6555 STAR Balas Chat Layanan Pelanggan -- 2
+- found: 2026-12-17 18:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Graphic Design, Data Entry, Excel, Customer Support, Web Search, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Balas-Chat-Layanan-Pelanggan-40871736
+- Saya membutuhkan bantuan untuk menangani dan membalas chat layanan pelanggan bisnis melalui website 
+
+## F6554 Multi-Objective Optimization Specialist -- 2
+- found: 2026-12-17 18:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Project Management, Machine Learning (ML), Linear Programming, Statistical Analysis, Data Science, Operations Research
+- url: https://www.freelancer.com/projects/reinforcement-learning/Multi-Objective-Optimization-Specialist-40871716
+- I'm seeking an expert to solve a multi-objective optimization problem. The aim is to improve resourc
+
+## F6553 Vertex BD Single Family Home Construction Plans
+- found: 2026-12-17 18:31 | USD 750.0-1500.0 fixed | bids: 69
+- skills: Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/construction/Vertex-Single-Family-Home-Construction
+- I need detailed, high-quality construction plans for a new single-family home using Vertex BD. I alr
+
+## F6552 Delhi Cold Safety Guide for Families
+- found: 2026-12-17 18:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Research, Editing, Content Writing, Writing, Instructional Design, Public Health
+- url: https://www.freelancer.com/projects/content-writing/Delhi-Cold-Safety-Guide-for
+- I need a clear, practical cold-weather safety guide for children and families in Delhi. The guide sh
+
+## F6551 Senior Recommender Systems Consultant for Furniture Selection
+- found: 2026-12-17 18:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Algorithm, Machine Learning (ML), Linear Programming, Operations Research, AI Consulting, Recommendation System
+- url: https://www.freelancer.com/projects/ai-consulting/Senior-Recommender-Systems-Consultant
+- We need a senior consultant to improve how our platform chooses coordinated furniture sets from mult
+
+## F6550 KiCad PCB Revisions and JLCPCB Files
+- found: 2026-12-17 18:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Prototyping
+- url: https://www.freelancer.com/projects/kicad/KiCad-PCB-Revisions-JLCPCB-Files
+- Make only the changes listed below in two existing KiCad projects. The selected freelancer will rece
+
+## F6549 HOT STAR Looking for people who can connect me with US clients
+- found: 2026-12-17 18:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Research, Excel, Shopify, Data Analysis
+- url: https://www.freelancer.com/projects/shopify-site/Looking-for-people-who-can
+- READ BEFORE BIDDING I provide Excel data cleaning and formatting for US e-commerce and Shopify busi
+
+## F6548 Conversational SEO Promotional Articles - 17/12/2026 10:06 EST
+- found: 2026-12-17 18:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/article-writing/Conversational-SEO-Promotional-Articles
+- I want a set of well-researched, keyword-optimised articles that speak in a friendly, conversational
+
+## F6547 Print-Ready A5 Folded Leaflets
+- found: 2026-12-17 18:31 | USD 50.0-90.0 fixed | bids: 139
+- skills: Graphic Design, Print, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Print-Ready-Folded-Leaflets
+- I need two print-ready folded leaflet designs based closely on an AI-generated style reference I wil
+
+## F6546 Senior Prompt Engineering Consultant for AI Interior Image Editing
+- found: 2026-12-17 18:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: Python, Image Processing, Computer Vision, Prompt Engineering, AI Consulting, AI Image Editing
+- url: https://www.freelancer.com/projects/ai-image-editing/Senior-Prompt-Engineering-Consultant-for
+- We need a senior consultant to make edits to furnished rooms more reliable. When a customer replaces
+
+## F6545 Children’s picture book - Prepress specialist needed!
+- found: 2026-12-17 18:31 | USD 10.0-40.0 fixed | bids: 20
+- skills: Graphic Design, Project Management, Photoshop, Illustrator, Adobe InDesign, Illustration
+- url: https://www.freelancer.com/projects/book-design/Children-picture-book-Prepress
+- Children’s Picture Book – Prepress Specialist Needed (No Redesign) I am looking for an experienced 
+
+## F6544 STAR AI Lead Follow-Up Automation
+- found: 2026-12-17 18:31 | USD 15.0-25.0 hourly | bids: 119
+- skills: CRM, Email Marketing, Lead Generation, AI Chatbot, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-automation/Lead-Follow-Automation
+- I need an AI-powered lead follow-up system that automatically engages new CRM leads through Email an
 
 ## F6543 Launch Marketing for Clean Skincare
 - found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 18
@@ -6096,57 +6180,3 @@ updated: 2026-12-17 17:31 Istanbul
 - skills: Graphic Design, Copywriting, Facebook Marketing, Branding, Creative Writing, Content Writing
 - url: https://www.freelancer.com/projects/content-creation/Create-LinkedIn-Brand-Posts
 - LinkedIn Content Creator & Graphic Designer – 30 Posts for Proxelion (AI SaaS) We are looking for a
-
-## F5527 International Website Sales Closer -- 3
-- found: 2026-12-14 17:31 | USD 100.0-150.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Sales Management, Closer, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales-management/International-Website-Sales-Closer
-- Freelance International Sales Closer – Website Clients We are looking for an experienced Freelance 
-
-## F5526 Remote HR Leader & Assistant
-- found: 2026-12-14 17:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Project Management, Research, Report Writing, Human Resources, Research Writing, Recruitment
-- url: https://www.freelancer.com/projects/human-resources/Remote-Leader-Assistant
-- Cybrexus Technology is an end-to-end technology and business solutions company seeking an experience
-
-## F5525 Sales Partner for Booking Systems and Custom Software | US, UK, EU, Australia, Middle East | 10% Commission
-- found: 2026-12-14 17:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Sales, Sales Promotion, Sales Account Management, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales/Sales-Partner-for-Booking-Systems-40866077
-- We’re looking for a sales partner to find and close clients who need booking systems, custom softwar
-
-## F5524 Cartoon Digitizing for Hoodies
-- found: 2026-12-14 17:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Embroidery
-- url: https://www.freelancer.com/projects/embroidery/Cartoon-Digitizing-for-Hoodies
-- I need a detailed character or cartoon artwork converted into an embroidery file. The design will be
-
-## F5523 Cartoon Digitizing for Hoodies -- 2
-- found: 2026-12-14 17:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Embroidery
-- url: https://www.freelancer.com/projects/embroidery/Cartoon-Digitizing-for-Hoodies-40866085
-- I need a detailed character or cartoon artwork converted into an embroidery file. The design will be
-
-## F5522 Social Media and Sales Management
-- found: 2026-12-14 17:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Sales Management
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Sales-Management
-- I need ongoing support managing Instagram and Facebook alongside key sales activities. The work incl
-
-## F5521 Recover Files From BitLocker Drives
-- found: 2026-12-14 17:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Technical Support, Computer Support, Encryption, Data Management, Data Backup, Data Protection
-- url: https://www.freelancer.com/projects/data-recovery/Recover-Files-From-BitLocker-Drives
-- I need help recovering important files from my BitLocker-encrypted D: and E: drives without changing
-
-## F5520 STAR Advanced Excel Formula Creation
-- found: 2026-12-14 17:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Advanced-Excel-Formula-Creation-40866058
-- I'm looking for an expert to create a complex Excel formula. This formula should: - Look up and com
-
-## F5519 Close Sales for DeployCart
-- found: 2026-12-14 17:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Internet Marketing, Sales, eCommerce, Product Descriptions, Affiliate Marketing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Close-Sales-for-DeployCart
-- We are looking for motivated Sales Partners, Freelancers, and Web Consultants to introduce DeployCar
