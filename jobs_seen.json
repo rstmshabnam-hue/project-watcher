@@ -1399,142 +1399,25 @@
 "li:4501654551": 1797498055,
 "li:4501619237": 1797498055,
 "li:4503443032": 1797498055,
-"li:4492286581": 1797498055
+"li:4492286581": 1797498055,
+"li:4501659823": 1797505267,
+"li:4501665420": 1797505267,
+"li:4503447860": 1797505267,
+"li:4492285727": 1797505267,
+"li:4501668863": 1797505267,
+"li:4477599389": 1797505267,
+"li:4501135844": 1797505267,
+"li:4492293336": 1797505267,
+"li:4477988809": 1797505267,
+"li:4501663104": 1797505267,
+"li:4501652853": 1797505267,
+"li:4503435774": 1797505267,
+"li:4501658041": 1797505267
 },
-"counter": 1193,
-"last_run": 1797498055.0190938,
+"counter": 1206,
+"last_run": 1797505267.0378325,
 "initialized": true,
 "sent": [
-{
-"num": "J894",
-"title": "Sales Manager",
-"company": "TruKKer",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499547091",
-"location": "Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J895",
-"title": "Senior Sales Manager",
-"company": "TruKKer",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499530785",
-"location": "Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J896",
-"title": "Romence ve Rusça Bilen Hasta Tercümanı",
-"company": "Estelion Wellness Travel Agency",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499535550",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J897",
-"title": "Klinik Psikolog/Psikiyatrist",
-"company": "Klinik Sekiz Psikoterapi & Danışmanlık",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486646775",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J898",
-"title": "Marangoz",
-"company": "ARVEN CONSULTANCY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500813264",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J899",
-"title": "Corporate Performance - Supervisor/Associate Supervisor",
-"company": "Milli Reasürans T.A.Ş",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501331793",
-"location": "Beşiktaş, Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J900",
-"title": "Waiter - In Room Dining",
-"company": "Raffles Hotels & Resorts",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492433031",
-"location": "Istanbul, Türkiye",
-"t": 1797066095,
-"asian": false
-},
-{
-"num": "J901",
-"title": "Technical Sales Manager Utility PV & ESS - Turkiye",
-"company": "Sungrow Europe",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501362475",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797073285,
-"asian": true
-},
-{
-"num": "J902",
-"title": "Kurumsal Satış Müdürü",
-"company": "Sistem Yedek Parça Aksesuar ve Otomotiv San. ve Tic. Ltd. Şti.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499540779",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797073285,
-"asian": false
-},
-{
-"num": "J903",
-"title": "National Sales Manager - Turkiye",
-"company": "WSA – Wonderful Sound for All",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500159143",
-"location": "Istanbul, Türkiye",
-"t": 1797073285,
-"asian": false
-},
-{
-"num": "J904",
-"title": "Affiliate Marketing Specialist",
-"company": "Roamless",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501393827",
-"location": "Greater Istanbul",
-"t": 1797073285,
-"asian": false
-},
-{
-"num": "J905",
-"title": "E-Ticaret Uzmanı (Pazaryeri)",
-"company": "Cabani Shoes",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499154696",
-"location": "Istanbul, Türkiye",
-"t": 1797073285,
-"asian": false
-},
-{
-"num": "J906",
-"title": "Arapça Bilen Lojistik Satış ve Müşteri Temsilcisi",
-"company": "ALS CARGO",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499556421",
-"location": "Esenyurt, Istanbul, Türkiye",
-"t": 1797073285,
-"asian": false
-},
 {
 "num": "J907",
 "title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
@@ -4403,6 +4286,136 @@
 "url": "https://www.linkedin.com/jobs/view/4492286581",
 "location": "Istanbul, Türkiye",
 "t": 1797498055,
+"asian": false
+},
+{
+"num": "J1194",
+"title": "Senior Business Development and Product Development Manager",
+"company": "Oculas Virtual Manufacturing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501659823",
+"location": "Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1195",
+"title": "Partner Success Manager - Turkey",
+"company": "Westcon-Comstor",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501665420",
+"location": "Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1196",
+"title": "(Junior) Key Account Manager Automotive Aftermarket",
+"company": "ams OSRAM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503447860",
+"location": "Greater Istanbul",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1197",
+"title": "Account Manager",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492285727",
+"location": "Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1198",
+"title": "İhracat Satış Yöneticisi",
+"company": "Gizli",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501668863",
+"location": "Beylikduzu, Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1199",
+"title": "Regional Account Sales Manager – Akdeniz Region",
+"company": "Siemens",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477599389",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1200",
+"title": "YURTDIŞI / YURTİÇİ SATIŞ MÜHENDİSİ",
+"company": "Bimeks Çelik Tic. A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501135844",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1797505267,
+"asian": true
+},
+{
+"num": "J1201",
+"title": "Account Manager",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492293336",
+"location": "Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1202",
+"title": "Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)",
+"company": "Philips",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477988809",
+"location": "Greater Istanbul",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1203",
+"title": "Mimar – Proje ve Operasyon Takibi",
+"company": "Pandora Yapı Tasarım",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501663104",
+"location": "Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1204",
+"title": "SAP Business Analyst",
+"company": "Exeltis Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501652853",
+"location": "Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1205",
+"title": "Brand Manager (Russian)",
+"company": "ORZAX",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503435774",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797505267,
+"asian": false
+},
+{
+"num": "J1206",
+"title": "Akdeniz Bölge Tahsis Yönetici Yrd./Yetkili/Yetkili Yrd. (Adana)",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501658041",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1797505267,
 "asian": false
 }
 ]

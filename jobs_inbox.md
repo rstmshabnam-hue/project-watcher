@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 12:00 Istanbul
+updated: 2026-12-17 14:01 Istanbul
+
+## J1206 Akdeniz Bölge Tahsis Yönetici Yrd./Yetkili/Yetkili Yrd. (Adana)
+- Türkiye Finans | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501658041
+
+## J1205 Brand Manager (Russian)
+- ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4503435774
+
+## J1204 SAP Business Analyst
+- Exeltis Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501652853
+
+## J1203 Mimar – Proje ve Operasyon Takibi
+- Pandora Yapı Tasarım | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501663104
+
+## J1202 Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)
+- Philips | Greater Istanbul | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4477988809
+
+## J1201 Account Manager
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4492293336
+
+## J1200 YURTDIŞI / YURTİÇİ SATIŞ MÜHENDİSİ (Asian side)
+- Bimeks Çelik Tic. A.Ş. | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501135844
+
+## J1199 Regional Account Sales Manager – Akdeniz Region
+- Siemens | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4477599389
+
+## J1198 İhracat Satış Yöneticisi
+- Gizli | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501668863
+
+## J1197 Account Manager
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4492285727
+
+## J1196 (Junior) Key Account Manager Automotive Aftermarket
+- ams OSRAM | Greater Istanbul | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4503447860
+
+## J1195 Partner Success Manager - Turkey
+- Westcon-Comstor | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501665420
+
+## J1194 Senior Business Development and Product Development Manager
+- Oculas Virtual Manufacturing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
+- url: https://www.linkedin.com/jobs/view/4501659823
 
 ## J1193 Account Manager
 - WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
@@ -1148,55 +1200,3 @@ updated: 2026-12-17 12:00 Istanbul
 ## J907 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
 - MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
 - url: https://www.linkedin.com/jobs/view/4499548025
-
-## J906 Arapça Bilen Lojistik Satış ve Müşteri Temsilcisi
-- ALS CARGO | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4499556421
-
-## J905 E-Ticaret Uzmanı (Pazaryeri)
-- Cabani Shoes | Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4499154696
-
-## J904 Affiliate Marketing Specialist
-- Roamless | Greater Istanbul | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4501393827
-
-## J903 National Sales Manager - Turkiye
-- WSA – Wonderful Sound for All | Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4500159143
-
-## J902 Kurumsal Satış Müdürü
-- Sistem Yedek Parça Aksesuar ve Otomotiv San. ve Tic. Ltd. Şti. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4499540779
-
-## J901 Technical Sales Manager Utility PV & ESS - Turkiye (Asian side)
-- Sungrow Europe | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4501362475
-
-## J900 Waiter - In Room Dining
-- Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4492433031
-
-## J899 Corporate Performance - Supervisor/Associate Supervisor
-- Milli Reasürans T.A.Ş | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4501331793
-
-## J898 Marangoz
-- ARVEN CONSULTANCY | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4500813264
-
-## J897 Klinik Psikolog/Psikiyatrist
-- Klinik Sekiz Psikoterapi & Danışmanlık | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4486646775
-
-## J896 Romence ve Rusça Bilen Hasta Tercümanı
-- Estelion Wellness Travel Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4499535550
-
-## J895 Senior Sales Manager
-- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4499530785
-
-## J894 Sales Manager
-- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
-- url: https://www.linkedin.com/jobs/view/4499547091
