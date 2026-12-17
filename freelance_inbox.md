@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 13:31 Istanbul
+updated: 2026-12-17 14:31 Istanbul
+
+## F6492 Create and Link Amazon India Store to US
+- found: 2026-12-17 14:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Amazon Web Services, Account Management, Tax Compliance, Amazon App Development, Amazon, Business Consulting
+- url: https://www.freelancer.com/projects/amazon/Create-Link-Amazon-India-Store
+- I need help linking my existing Amazon India seller account to Amazon.com so I can sell in the US ma
+
+## F6491 Create Engaging Original Content
+- found: 2026-12-17 14:31 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Create-Engaging-Original-Content
+- I need original, well-written content that is clear, engaging, and tailored to my requirements. The 
+
+## F6490 Arabic Technology Guest Posts – Egypt & Saudi Arabia Only
+- found: 2026-12-17 14:31 | USD 30.0-250.0 fixed | bids: 23
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Arabic-Technology-Guest-Posts-Egypt
+- Hi, I'm looking for freelancers based in **Egypt or Saudi Arabia only** who can provide high-qualit
+
+## F6489 Social Media Content Creator
+- found: 2026-12-17 14:31 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Facebook Marketing, Branding, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/article-writing/Social-Media-Content-Creator
+- I'm looking for a talented content writer to create engaging social media posts for our brand. The p
+
+## F6488 STAR Accessible Dynamic XFA Form Rebuild
+- found: 2026-12-17 14:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Graphic Design, PDF, HTML, Adobe LiveCycle Designer, Accessibility, Accessibility Testing
+- url: https://www.freelancer.com/projects/adobe-livecycle-designer/Accessible-Dynamic-XFA-Form-Rebuild-40871415
+- I need an existing multi-page PDF form rebuilt in LiveCycle Designer as a large-print, fillable, acc
+
+## F6487 STAR Fix WhatsApp Meta Inbox Access
+- found: 2026-12-17 14:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Customer Support, User Interface / IA, Technical Support, Social Media Marketing, Facebook API, Social Media Management
+- url: https://www.freelancer.com/projects/facebook-api/Fix-WhatsApp-Meta-Inbox-Access
+- I need remote assistance via AnyDesk to configure WhatsApp message access in Meta Business Suite wit
+
+## F6486 Field Technician / Engineer in Portland, OR: steady preventive maintenance work, paid training - $120 per task completed
+- found: 2026-12-17 14:31 | USD 119.0-120.0 fixed | bids: 0
+- skills: Engineering, Mechanical Engineering, Electrical Engineering, Technical Support, Documentation, Local Job
+- url: https://www.freelancer.com/projects/engineering/Field-Technician-Engineer-Portland
+- Description: Steady, ongoing PM work in Portland, OR: about 6 to 7 visits a month (around 80 a year)
+
+## F6485 STAR Enter 200 Contacts in Excel
+- found: 2026-12-17 14:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-Excel-40871433
+- I need 200 contacts extracted from existing digital files such as PDFs or images and entered accurat
+
+## F6484 Real Estate SEO Specialist Needed | Website Audit & Lead Generation Strategy
+- found: 2026-12-17 14:31 | EUR 30.0-250.0 fixed | bids: 105
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Real Estate
+- url: https://www.freelancer.com/projects/internet-marketing/Real-Estate-SEO-Specialist-Needed
+- SEO & Lead Generation Specialist for Real Estate Website Audit SEO & Lead Generation Specialist Nee
+
+## F6483 STAR Set Up n8n Cloud Automation
+- found: 2026-12-17 14:31 | INR 1500.0-12500.0 fixed | bids: 78
+- skills: Cloud Computing, API, Cloud Development, Cloud Service, Automation, API Integration
+- url: https://www.freelancer.com/projects/n8n/Set-Cloud-Automation
+- I need my n8n Cloud account set up and ready for automation workflows. Please configure the account 
 
 ## F6482 Convert PDF to Editable Word
 - found: 2026-12-17 13:31 | INR 12500.0-37500.0 fixed | bids: 13
@@ -6090,141 +6150,3 @@ updated: 2026-12-17 13:31 Istanbul
 - skills: Copywriting, Internet Marketing, CRM, HTML, Shopify, Email Marketing
 - url: https://www.freelancer.com/projects/email-marketing/Set-Email-WhatsApp-Automation-for
 - We're The Zoomies Store, a D2C pet food and treats brand on Shopify. We're looking for a hands-on re
-
-## F5467 Security Journalist for UK Research
-- found: 2026-12-14 13:32 | USD 250.0-750.0 fixed | bids: 9
-- skills: Research, Technical Writing, Report Writing, Article Writing, Content Writing, Journalism
-- url: https://www.freelancer.com/projects/journalist/Security-Journalist-for-Research
-- I need an experienced freelance journalist currently based in the United Kingdom for occasional, ful
-
-## F5466 Hand-Drawn Product Sketch Refinement
-- found: 2026-12-14 13:32 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Graphic Design, Illustrator, Illustration, Concept Design, Sketching, Art Consulting
-- url: https://www.freelancer.com/projects/sketching/Hand-Drawn-Product-Sketch-Refinement
-- I need my product or object sketches professionally redrawn on paper, keeping them almost exactly th
-
-## F5465 Forex Influencer Partnership Campaign
-- found: 2026-12-14 13:32 | EUR 6.0-12.0 hourly | bids: 16
-- skills: Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing, Content Creation
-- url: https://www.freelancer.com/projects/influencer-marketing/Forex-Influencer-Partnership-Campaign
-- We are looking for experienced social media influencers and content creators to help promote our For
-
-## F5464 SMTP Relay Vendor Pricing Quote
-- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 21
-- skills: Bulk Marketing, Interspire, Email Marketing, Email Handling, SMTP, Email Campaign
-- url: https://www.freelancer.com/projects/email-marketing/SMTP-Relay-Vendor-Pricing-Quote
-- I need pricing from SMTP server vendors for sending more than 100,000 marketing emails per month, in
-
-## F5463 Host Engaging Spirituality Podcast Conversations
-- found: 2026-12-14 13:32 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Research, Psychology, Podcasting, Interviewing, Content Creation, Public Speaking
-- url: https://www.freelancer.com/projects/podcast/Host-Engaging-Spirituality-Podcast
-- Podcast Conversation Host – Psychology, Philosophy & Spirituality We are looking for an articulate,
-
-## F5462 Commission-Based Business Development Executive for Software Projects -- 2
-- found: 2026-12-14 13:32 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Sales, CRM, Market Research, Proposal Writing, Email Marketing, Communications
-- url: https://www.freelancer.com/projects/sales/Commission-Based-Business-Development-40865769
-- Business Development Executive / Freelance Bidder Vedaant Software Technology is looking for a skil
-
-## F5461 Minimal Modern Background for Print - 14/12/2026 04:55 EST
-- found: 2026-12-14 13:32 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Minimal-Modern-Background-for-Print
-- I'm looking for a new modern and minimal background design to refresh an existing design. The backgr
-
-## F5460 STAR Facebook Business Page Restoration Specialist – Long-Term Partnership
-- found: 2026-12-14 13:32 | USD 20.0-40.0 fixed | bids: 7
-- skills: Facebook Marketing, Technical Support, Facebook API, Facebook Development, Facebook Ads, Facebook Verification
-- url: https://www.freelancer.com/projects/facebook-marketing/Facebook-Business-Page-Restoration
-- We are a digital marketing company seeking an experienced professional to assist with the restoratio
-
-## F5459 Hindi Health Article Writing
-- found: 2026-12-14 13:32 | AUD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Hindi-Health-Article-Writing
-- Note - Read the attachment file also to know full details about the work. Mujhe health aur lifestyl
-
-## F5458 Photo Resizing for Website
-- found: 2026-12-14 13:32 | GBP 10.0-20.0 fixed | bids: 89
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Resizing-for-Website
-- I need a professional to create smaller copies of my photo library for use on my website/online stor
-
-## F5457 Handwritten Notes to Word Typing
-- found: 2026-12-14 13:32 | INR 600.0-700.0 hourly | bids: 3
-- skills: Data Entry, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/copy-typing/Handwritten-Notes-Word-Typing
-- I need handwritten notes or images converted into editable Microsoft Word documents through accurate
-
-## F5456 EasyEDA Pro PCB Layout Routing
-- found: 2026-12-14 13:32 | USD 10.0-30.0 fixed | bids: 13
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Circuit Board Layout, Embedded Systems
-- url: https://www.freelancer.com/projects/2d-drafting/EasyEDA-Pro-PCB-Layout-Routing
-- I have an existing EasyEDA Pro project with the schematic, component selection, and footprints alrea
-
-## F5455 Dossier profesional de alimentación
-- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 52
-- skills: Graphic Design, Branding, Adobe InDesign, Corporate Identity, Covers & Packaging, Adobe Illustrator
-- url: https://www.freelancer.com/projects/content-development/Dossier-profesional-alimentaci
-- Necesito diseñar un dossier corporativo profesional para una empresa de alimentos especializada en s
-
-## F5454 200 Surveys done from UAE University Faculty Respondents
-- found: 2026-12-14 13:32 | NZD 30.0-250.0 fixed | bids: 1
-- skills: Research, Research Writing, Statistical Analysis, Qualitative Research, Academic Writing, Data Analysis
-- url: https://www.freelancer.com/projects/survey-research/Surveys-done-from-UAE-University
-- I am looking to collect 200 genuine and fully completed responses to an existing online questionnair
-
-## F5453 Dropshipping Assistant for Taobao Product Bundling, Repacking, and Shipping in Mainland China -- 3
-- found: 2026-12-14 13:32 | USD 8.0-15.0 hourly | bids: 0
-- skills: Data Entry, Logistics, Order Processing, Inventory Management, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/data-entry/Dropshipping-Assistant-for-Taobao-40865803
-- We are looking for a reliable assistant based in mainland China to help with receiving Taobao goods,
-
-## F5452 Maryland License Plate Research
-- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 10
-- skills: Data Processing, Data Entry, Research, Legal Research, Web Search, Market Research
-- url: https://www.freelancer.com/projects/database-management/Maryland-License-Plate-Research
-- I need detailed information for two Maryland license plates. The information should be accurate and 
-
-## F5451 (Qualitative Study) Research Proposal: Exploring the Role of Strategic and Sustainable Leadership in Addressing Talent Retention and Employee Wellbeing Challenges for Technology Organisations in the Saudi Market
-- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 50
-- skills: Project Management, Research, Report Writing, Research Writing, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/academic-writing/Qualitative-Study-Research-Proposal
-- Research Proposal project: Word Count: 2500 Research Title (Qualitative Study): Exploring the Role
-
-## F5450 STAR PDF Data Entry to Excel
-- found: 2026-12-14 13:32 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40865762
-- I need names, addresses, and contact details extracted accurately from PDFs or images and entered in
-
-## F5449 STAR Part-Time Data Entry Assistant -- 2
-- found: 2026-12-14 13:32 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Part-Time-Data-Entry-Assistant-40865756
-- I need a part-time assistant to help with data entry and admin tasks. The primary task will be enter
-
-## F5448 STAR Urgent Google Doc Data Entry
-- found: 2026-12-14 13:32 | AUD 250.0-750.0 fixed | bids: 40
-- skills: Data Entry, Proofreading, Excel, Blog, Editing, Article Writing
-- url: https://www.freelancer.com/projects/google-docs/Urgent-Google-Doc-Data-Entry
-- Note - Read the attachment file also o know full details about the work. I need text from handwrit
-
-## F5447 STAR App Store and Google play
-- found: 2026-12-14 13:32 | USD 30.0-250.0 fixed | bids: 113
-- skills: Software Testing, Software Development, Web Services, Web Development, Backend Development, Database Management
-- url: https://www.freelancer.com/projects/web-development/App-Store-Google-play
-- Hi, i have some windows and WPA apps that i need to add also on Apple Store and Play Store for Andro
-
-## F5446 IEEE Journal Article Writers Needed
-- found: 2026-12-14 13:32 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Research, Technical Writing, Report Writing, Research Writing, Artificial Intelligence, Neural Networks
-- url: https://www.freelancer.com/projects/writing/IEEE-Journal-Article-Writers-Needed
-- looking for article writers for IEEE journals non -academic work, we are a consultancy and we are lo
-
-## F5445 STAR B2B WhatsApp Automation Client Acquisition
-- found: 2026-12-14 13:32 | USD 10.0-30.0 fixed | bids: 12
-- skills: Marketing, CRM, Market Research, Social Media Marketing, Digital Marketing, Sales Promotion
-- url: https://www.freelancer.com/projects/b2b-marketing/WhatsApp-Automation-Client-Acquisition
-- Title: B2B Client Acquisition & Onboarding Specialist – WhatsApp Order Automation (5-Client Mileston
