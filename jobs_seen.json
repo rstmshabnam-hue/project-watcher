@@ -1426,82 +1426,19 @@
 "li:4501692710": 1797519660,
 "li:4501688712": 1797519660,
 "li:4503705349": 1797519660,
-"li:4502003312": 1797519660
+"li:4502003312": 1797519660,
+"li:4501658071": 1797526866,
+"li:4501654593": 1797526866,
+"li:4492902681": 1797526866,
+"li:4503726447": 1797526866,
+"li:4502006276": 1797526866,
+"li:4501695393": 1797526866,
+"li:4477597513": 1797526866
 },
-"counter": 1220,
-"last_run": 1797519660.294597,
+"counter": 1227,
+"last_run": 1797526866.8572323,
 "initialized": true,
 "sent": [
-{
-"num": "J921",
-"title": "Kurumsal Satış",
-"company": "EDAX KURUMSAL HİZMETLER A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499555638",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": false
-},
-{
-"num": "J922",
-"title": "Seller Operations Support Specialist / E-Commerce",
-"company": "Concentrix",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501381547",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": false
-},
-{
-"num": "J923",
-"title": "Satış Temsilcisi - İmmünoloji (İstanbul Anadolu)",
-"company": "Novartis",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499172600",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": true
-},
-{
-"num": "J924",
-"title": "Fransızca Öğretmeni",
-"company": "Dilko English",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501721602",
-"location": "Bakirkoy, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": false
-},
-{
-"num": "J925",
-"title": "Sales Associate Full Time - Viaport Asia Tommy Hilfiger",
-"company": "Tommy Hilfiger",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492596795",
-"location": "Greater Istanbul",
-"t": 1797087683,
-"asian": false
-},
-{
-"num": "J926",
-"title": "Tartım/Granulasyon Operatorü (Geçici)",
-"company": "Novartis",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4411753780",
-"location": "Pendik, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": true
-},
-{
-"num": "J927",
-"title": "Workshop Eğitmeni (Seramik ve Resim)",
-"company": "Hilalkartalart",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499158990",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": false
-},
 {
 "num": "J928",
 "title": "FX Trading Specialist",
@@ -4431,6 +4368,76 @@
 "location": "Kartal, Istanbul, Türkiye",
 "t": 1797519660,
 "asian": true
+},
+{
+"num": "J1221",
+"title": "Strategic Alliances Jr. Executive / Executive",
+"company": "Humanis",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501658071",
+"location": "Istanbul, Türkiye",
+"t": 1797526866,
+"asian": false
+},
+{
+"num": "J1222",
+"title": "Global Sales Analytics & Pricing Executive",
+"company": "Kastamonu Entegre",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501654593",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1797526866,
+"asian": true
+},
+{
+"num": "J1223",
+"title": "Kıdemli Ticari Ofis Uzmanı",
+"company": "Ronesans Endustri Tesisleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492902681",
+"location": "Istanbul, Türkiye",
+"t": 1797526866,
+"asian": false
+},
+{
+"num": "J1224",
+"title": "Inside Sales Representative",
+"company": "Avnet Abacus",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503726447",
+"location": "Istanbul, Türkiye",
+"t": 1797526866,
+"asian": false
+},
+{
+"num": "J1225",
+"title": "Hasta İlişkileri Uzmanı",
+"company": "Inci Dis International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502006276",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1797526866,
+"asian": false
+},
+{
+"num": "J1226",
+"title": "Corporate Sales Executive",
+"company": "MY OTEL YATIRIM YÖNETİM DANIŞMANLIK",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501695393",
+"location": "Istanbul, Türkiye",
+"t": 1797526866,
+"asian": false
+},
+{
+"num": "J1227",
+"title": "Regional Account Sales Manager – Akdeniz Region",
+"company": "Siemens",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4477597513",
+"location": "Denizli, Denizli, Türkiye",
+"t": 1797526866,
+"asian": false
 }
 ]
 }

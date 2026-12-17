@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 18:01 Istanbul
+updated: 2026-12-17 20:01 Istanbul
+
+## J1227 Regional Account Sales Manager – Akdeniz Region
+- Siemens | Denizli, Denizli, Türkiye | LinkedIn remote | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4477597513
+
+## J1226 Corporate Sales Executive
+- MY OTEL YATIRIM YÖNETİM DANIŞMANLIK | Istanbul, Türkiye | LinkedIn remote | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4501695393
+
+## J1225 Hasta İlişkileri Uzmanı
+- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4502006276
+
+## J1224 Inside Sales Representative
+- Avnet Abacus | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4503726447
+
+## J1223 Kıdemli Ticari Ofis Uzmanı
+- Ronesans Endustri Tesisleri | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4492902681
+
+## J1222 Global Sales Analytics & Pricing Executive (Asian side)
+- Kastamonu Entegre | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4501654593
+
+## J1221 Strategic Alliances Jr. Executive / Executive
+- Humanis | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
+- url: https://www.linkedin.com/jobs/view/4501658071
 
 ## J1220 PLASTİK CERRAHİ AMELİYATHANE HEMŞİRESİ ARANIYOR (Asian side)
 - SURGICRAFTERS | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-17 18:01 Istanbul
 ## J928 FX Trading Specialist
 - Midas | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
 - url: https://www.linkedin.com/jobs/view/4501390672
-
-## J927 Workshop Eğitmeni (Seramik ve Resim)
-- Hilalkartalart | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4499158990
-
-## J926 Tartım/Granulasyon Operatorü (Geçici) (Asian side)
-- Novartis | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4411753780
-
-## J925 Sales Associate Full Time - Viaport Asia Tommy Hilfiger
-- Tommy Hilfiger | Greater Istanbul | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4492596795
-
-## J924 Fransızca Öğretmeni
-- Dilko English | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4501721602
-
-## J923 Satış Temsilcisi - İmmünoloji (İstanbul Anadolu) (Asian side)
-- Novartis | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4499172600
-
-## J922 Seller Operations Support Specialist / E-Commerce
-- Concentrix | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4501381547
-
-## J921 Kurumsal Satış
-- EDAX KURUMSAL HİZMETLER A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4499555638
