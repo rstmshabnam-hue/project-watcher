@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 05:31 Istanbul
+updated: 2026-12-17 06:31 Istanbul
+
+## F6379 PPT Kerja Sama Antarpelajar
+- found: 2026-12-17 06:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Graphic Design, Powerpoint, Illustration, Content Writing, Academic Writing, Instructional Design
+- url: https://www.freelancer.com/projects/powerpoint/PPT-Kerja-Sama-Antarpelajar
+- Saya membutuhkan presentasi PowerPoint berbahasa Indonesia tentang kerja sama antarpelajar untuk sis
+
+## F6378 Virtual Assistant (Remote – Asia-Based)
+- found: 2026-12-17 06:31 | EUR 30.0-250.0 fixed | bids: 7
+- skills: Project Management, Data Entry, Research, Virtual Assistant, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/technical-support/Virtual-Assistant-Remote-Asia-Based
+- Virtual Assistant (Remote – Asia-Based) About the Role I’m looking for an easy-going, reliable Virt
+
+## F6377 Realistic Dog Portrait Painting
+- found: 2026-12-17 06:31 | USD 10.0-1500.0 fixed | bids: 30
+- skills: Photoshop, Arts & Crafts, Illustration, Painting, Art Consulting, Art Installation
+- url: https://www.freelancer.com/projects/painting/Realistic-Dog-Portrait-Painting-40870696
+- I'm seeking a skilled painter to create a realistic and detailed portrait of my dog. The new paintin
+
+## F6376 STAR Jamaica Mountain Reception Website
+- found: 2026-12-17 06:31 | USD 250.0-750.0 fixed | bids: 183
+- skills: Website Design, Graphic Design, HTML, Website Management, Content Management System (CMS), Event Management
+- url: https://www.freelancer.com/projects/html/Jamaica-Mountain-Reception-Website
+- I need a website designed for a reception that shares event information and photo galleries. The vis
+
+## F6375 Find Gulf Buyers for Indian Exports
+- found: 2026-12-17 06:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Leads, Web Search, Market Research, Sales Management, Import/Export, B2B Marketing
+- url: https://www.freelancer.com/projects/market-research/Find-Gulf-Buyers-for-Indian
+- I export food and agricultural products from India and need verified importers or buyers in Middle E
+
+## F6374 Film Publicist for Festival Campaign
+- found: 2026-12-17 06:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Event Planning, Public Relations, Press Releases, Creative Writing, Social Media Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/public-relations/Film-Publicist-for-Festival-Campaign
+- **LOOKING FOR: FILM PUBLICIST** I'm seeking a freelance film publicist to support the publicity and
+
+## F6373 Backyard Rubbish Removal Clean-Up
+- found: 2026-12-17 06:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Yard Work & Removal, General Labor
+- url: https://www.freelancer.com/projects/general-labor/Backyard-Rubbish-Removal-Clean
+- I need all rubbish collected and removed from my little backyard: old coffee cups, cigarette butts, 
+
+## F6372 STAR Template Excel Tracking Order
+- found: 2026-12-17 06:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Data Entry, Excel, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-office/Template-Excel-Tracking-Order
+- Saya membutuhkan template Microsoft Excel untuk tracking order harian yang mudah di-filter, diedit, 
+
+## F6371 STAR Build AEO Audit Tool Prototype
+- found: 2026-12-17 06:31 | USD 10.0-30.0 fixed | bids: 58
+- skills: Web Development, Data Analysis, Data Integration, A/B Testing, API Development, Data Collection
+- url: https://www.freelancer.com/projects/ab-testing/Build-AEO-Audit-Tool-Prototype
+- AEO audit tool — prototype. Quotes only: please bid with your total fixed price and timeframe; no aw
+
+## F6370 Paying $150-700 per project to license your old mould, CAD and PCB files
+- found: 2026-12-17 06:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: CAD/CAM, Solidworks, Mechanical Engineering, PCB Layout, AutoCAD, PCB Design and Layout
+- url: https://www.freelancer.com/projects/cad-solidworks/Paying-per-project-license-your
+- Buying licences to your OLD injection mould, CAD assembly and PCB project files (native files, for A
 
 ## F6369 Meta Ads Lead Generation Specialist
 - found: 2026-12-17 05:31 | USD 250.0-750.0 fixed | bids: 41
@@ -6018,87 +6078,3 @@ updated: 2026-12-17 05:31 Istanbul
 - skills: Engineering, Mechanical Engineering, Chemical Engineering, AutoCAD, Instrumentation, Drafting
 - url: https://www.freelancer.com/projects/autocad/Redraft-Sampling
 - Engineering Review, Interpretation and Redrafting of CH4 Gas Sampling P&ID 1. Role and Objective I
-
-## F5366 Realistic Graduation Photo Creation
-- found: 2026-12-14 05:31 | AUD 10.0-30.0 fixed | bids: 32
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Realistic-Graduation-Photo-Creation
-- I need a skilled photo editor to create a realistic picture of me with my grandparents for my gradua
-
-## F5365 Realistic Graduation Photo Creation -- 2
-- found: 2026-12-14 05:31 | AUD 10.0-30.0 fixed | bids: 23
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Realistic-Graduation-Photo-Creation-40865140
-- I need a skilled photo editor to create a realistic picture of me with my grandparents for my gradua
-
-## F5364 STAR Book and T-Shirt Storefront
-- found: 2026-12-14 05:31 | USD 10.0-30.0 fixed | bids: 91
-- skills: Website Design, Graphic Design, Shopping Cart Integration, eCommerce, HTML, Website Management
-- url: https://www.freelancer.com/projects/web-development/Book-Shirt-Storefront
-- I need a website that promotes my books and allows customers to buy products directly online. The st
-
-## F5363 Garden Gate Hardware Repair
-- found: 2026-12-14 05:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Property Management, Handyman, Locksmith, Installation
-- url: https://www.freelancer.com/projects/handyman/Garden-Gate-Hardware-Repair
-- Looking for a locksmith or gate repairer with proven experience to replace both hinges on the buildi
-
-## F5362 Update Paperback and Spiral Covers
-- found: 2026-12-14 05:31 | USD 30.0-250.0 fixed | bids: 60
-- skills: Graphic Design, Photoshop, Illustrator, PDF, Adobe InDesign, Image Processing
-- url: https://www.freelancer.com/projects/pdf/Update-Paperback-Spiral-Covers
-- I need corrections made to my paperback cover using the current PDF cover file. Change the wording f
-
-## F5361 Meta Ads Agency for Lead Generation
-- found: 2026-12-14 05:31 | CAD 15.0-25.0 hourly | bids: 22
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Agency-for-Lead
-- I'm looking for an experienced Meta advertising specialist or agency to manage Facebook and Instagra
-
-## F5360 Writing Project Needed
-- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Writing-Project-Needed-40865190
-- I need a skilled writer to create clear, engaging content based on my requirements. Please provide p
-
-## F5359 Professional Resume Writing
-- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Resumes
-- url: https://www.freelancer.com/projects/content-writing/Professional-Resume-Writing-40865191
-- I need a professionally written resume that presents my experience, skills, and accomplishments clea
-
-## F5358 STAR Long-Term Full-Stack Engineer Partnership
-- found: 2026-12-14 05:31 | EUR 12.0-18.0 hourly | bids: 99
-- skills: JavaScript, NoSQL Couch & Mongo, Amazon Web Services, Node.js, PostgreSQL, Typescript
-- url: https://www.freelancer.com/projects/full-stack-development/Long-Term-Full-Stack-Engineer-40865198
-- We’re expanding our development team and looking to build long-term working relationships with talen
-
-## F5357 App Maintenance and Data Security
-- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Database Administration, Security, Database Design, Database Management, App Development, Data Backup
-- url: https://www.freelancer.com/projects/app-development/App-Maintenance-Data-Security
-- I need ongoing maintenance for my app, with priority given to app features and error fixes. The work
-
-## F5356 Urgent Manual Photoshop Color Fix
-- found: 2026-12-14 05:31 | USD 30.0-250.0 fixed | bids: 60
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Manual-Photoshop-Color-Fix
-- I need a quick, precise Photoshop edit to correct the color of one part of an image so it matches th
-
-## F5355 Urgent Photoshop Background Color Fix
-- found: 2026-12-14 05:31 | USD 30.0-250.0 fixed | bids: 65
-- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Photoshop-Background-Color-Fix-40865146
-- I need an urgent Photoshop edit to correct a background color that does not match the rest of the im
-
-## F5354 STAR Senior Full Stack Developer with over 3 years of experience.
-- found: 2026-12-14 05:31 | USD 3000.0-5000.0 fixed | bids: 81
-- skills: JavaScript, Python, Linux, Test Automation, Node.js, Typescript
-- url: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-with-40865167
-- Experience: 5+ Years Work Type: Remote / Part-Time / Freelance Eligible Locations: Brazil, Ukraine, 
-
-## F5353 Urgent Manual Photoshop Color Correction
-- found: 2026-12-14 05:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Manual-Photoshop-Color-Correction
-- I need a quick, precise Photoshop edit to correct the color of one area in an image so it blends nat
