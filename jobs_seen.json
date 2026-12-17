@@ -1393,72 +1393,18 @@
 "li:4501643556": 1797483656,
 "li:4501163191": 1797483656,
 "li:4503410152": 1797483656,
-"li:4501966971": 1797490852
+"li:4501966971": 1797490852,
+"li:4501659397": 1797498055,
+"li:4470273714": 1797498055,
+"li:4501654551": 1797498055,
+"li:4501619237": 1797498055,
+"li:4503443032": 1797498055,
+"li:4492286581": 1797498055
 },
-"counter": 1187,
-"last_run": 1797490852.6317322,
+"counter": 1193,
+"last_run": 1797498055.0190938,
 "initialized": true,
 "sent": [
-{
-"num": "J888",
-"title": "Business Development Manager Central Eurasia",
-"company": "Align Technology",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4478453741",
-"location": "Greater Istanbul",
-"t": 1797044477,
-"asian": false
-},
-{
-"num": "J889",
-"title": "Bölge Satış Sorumlusu",
-"company": "Adecco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499169038",
-"location": "Sarıyer, Istanbul, Türkiye",
-"t": 1797044477,
-"asian": false
-},
-{
-"num": "J890",
-"title": "Şirket Sahibi",
-"company": "Rising Star Bangladesh",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501341000",
-"location": "Istanbul, Türkiye",
-"t": 1797044477,
-"asian": false
-},
-{
-"num": "J891",
-"title": "Sales Representative",
-"company": "Air Liquide",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4501549421",
-"location": "Ankara, Ankara, Türkiye",
-"t": 1797051702,
-"asian": false
-},
-{
-"num": "J892",
-"title": "CRM & Lifecycle Marketing Specialist",
-"company": "PlusMinusOne",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499159435",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797058876,
-"asian": false
-},
-{
-"num": "J893",
-"title": "Growth, CRM Analyst",
-"company": "Trendyol Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500119582",
-"location": "Istanbul, Türkiye",
-"t": 1797058876,
-"asian": false
-},
 {
 "num": "J894",
 "title": "Sales Manager",
@@ -4397,6 +4343,66 @@
 "url": "https://www.linkedin.com/jobs/view/4501966971",
 "location": "Başakşehir, Istanbul, Türkiye",
 "t": 1797490852,
+"asian": false
+},
+{
+"num": "J1188",
+"title": "Senior Partnership Manager",
+"company": "Commencis",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501659397",
+"location": "Istanbul, Türkiye",
+"t": 1797498055,
+"asian": false
+},
+{
+"num": "J1189",
+"title": "Regional Supplier Development Manager",
+"company": "Future Electronics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4470273714",
+"location": "Istanbul, Türkiye",
+"t": 1797498055,
+"asian": false
+},
+{
+"num": "J1190",
+"title": "E-com Marketing Specialist / Victoria's Secret",
+"company": "Alshaya Group Avrasya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501654551",
+"location": "Istanbul, Türkiye",
+"t": 1797498055,
+"asian": false
+},
+{
+"num": "J1191",
+"title": "Rusya Pazarı Dijital Pazarlama Uzmanı",
+"company": "Less and Romance",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501619237",
+"location": "Istanbul, Türkiye",
+"t": 1797498055,
+"asian": false
+},
+{
+"num": "J1192",
+"title": "İhracat Satış Uzmanı",
+"company": "Detay Gıda Sanayi ve Ticaret A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503443032",
+"location": "Beyoğlu, Istanbul, Türkiye",
+"t": 1797498055,
+"asian": false
+},
+{
+"num": "J1193",
+"title": "Account Manager",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492286581",
+"location": "Istanbul, Türkiye",
+"t": 1797498055,
 "asian": false
 }
 ]

@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 10:00 Istanbul
+updated: 2026-12-17 12:00 Istanbul
+
+## J1193 Account Manager
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
+- url: https://www.linkedin.com/jobs/view/4492286581
+
+## J1192 İhracat Satış Uzmanı
+- Detay Gıda Sanayi ve Ticaret A.Ş. | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
+- url: https://www.linkedin.com/jobs/view/4503443032
+
+## J1191 Rusya Pazarı Dijital Pazarlama Uzmanı
+- Less and Romance | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
+- url: https://www.linkedin.com/jobs/view/4501619237
+
+## J1190 E-com Marketing Specialist / Victoria's Secret
+- Alshaya Group Avrasya | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
+- url: https://www.linkedin.com/jobs/view/4501654551
+
+## J1189 Regional Supplier Development Manager
+- Future Electronics | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
+- url: https://www.linkedin.com/jobs/view/4470273714
+
+## J1188 Senior Partnership Manager
+- Commencis | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
+- url: https://www.linkedin.com/jobs/view/4501659397
 
 ## J1187 Etkinlik Fotoğrafçısı
 - Istanbul American Schools | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-17 10:00
@@ -1176,27 +1200,3 @@ updated: 2026-12-17 10:00 Istanbul
 ## J894 Sales Manager
 - TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-12 12:01
 - url: https://www.linkedin.com/jobs/view/4499547091
-
-## J893 Growth, CRM Analyst
-- Trendyol Group | Istanbul, Türkiye | LinkedIn | found 2026-12-12 10:01
-- url: https://www.linkedin.com/jobs/view/4500119582
-
-## J892 CRM & Lifecycle Marketing Specialist
-- PlusMinusOne | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 10:01
-- url: https://www.linkedin.com/jobs/view/4499159435
-
-## J891 Sales Representative
-- Air Liquide | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-12 08:01
-- url: https://www.linkedin.com/jobs/view/4501549421
-
-## J890 Şirket Sahibi
-- Rising Star Bangladesh | Istanbul, Türkiye | LinkedIn | found 2026-12-12 06:01
-- url: https://www.linkedin.com/jobs/view/4501341000
-
-## J889 Bölge Satış Sorumlusu
-- Adecco | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-12 06:01
-- url: https://www.linkedin.com/jobs/view/4499169038
-
-## J888 Business Development Manager Central Eurasia
-- Align Technology | Greater Istanbul | LinkedIn | found 2026-12-12 06:01
-- url: https://www.linkedin.com/jobs/view/4478453741
