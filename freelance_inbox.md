@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 23:31 Istanbul
+updated: 2026-12-18 00:31 Istanbul
+
+## F6619 Engaging Content Writing Needed
+- found: 2026-12-18 00:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Content-Writing-Needed-40872336
+- I need help writing or editing content for articles, blog posts, or social media. The content should
+
+## F6618 Production-Ready Mom & Baby Packaging
+- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 135
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Production-Ready-Mom-Baby-Packaging
+- I have an established brand identity and logo for a mom and baby brand, and I need cohesive packagin
+
+## F6617 STAR Two ATS-Friendly UK CVs
+- found: 2026-12-18 00:31 | GBP 20.0-250.0 fixed | bids: 52
+- skills: Data Entry, Proofreading, Excel, Editing, Recruitment, Resumes
+- url: https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs
+- I need two professional, ATS-friendly CVs written in a UK style for customer service and administrat
+
+## F6616 Luxury Jacket Affiliate Marketers Needed | People required from *Malaysia and Indonesia** 
+- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Jacket-Affiliate-Marketers-Needed
+- Affiliate Marketing Specialists for Luxury Leather Jacket Brand About Our Brand We are a luxury l
+
+## F6615 Professional Resume for Office Jobs
+- found: 2026-12-18 00:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Copywriting, Proofreading, Editing, Resumes, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs
+- I need a clear, professional personal profile or resume for Deepak Jatav to support applications for
+
+## F6614 Online Review & Reputation Management (Trustpilot, GoodFirms & More)
+- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Brand Management
+- url: https://www.freelancer.com/projects/b2b-marketing/Online-Review-Reputation-Management
+- We are looking for an experienced reputation management specialist to help us build, optimize, and m
+
+## F6613 Subtle Photo Light Adjustment
+- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 61
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Subtle-Photo-Light-Adjustment
+- I need a professional photo editor to touch up a photo by adjusting the lighting on a person's face.
+
+## F6612 Build Python File Integrity Scanner
+- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 165
+- skills: Java, Python, Linux, Software Architecture, Software Testing, Software Development
+- url: https://www.freelancer.com/projects/sqlite/Build-Python-File-Integrity-Scanner
+- Python Developer Task — File Integrity Scanner Budget: $150 Type: Fixed-price project Language: Pyth
 
 ## F6611 STAR Build Physical Product Online Store
 - found: 2026-12-17 23:31 | USD 250.0-750.0 fixed | bids: 188
@@ -5910,45 +5958,3 @@ updated: 2026-12-17 23:31 Istanbul
 - skills: Web Security, Testing / QA, Software Testing, Internet Security, Penetration Testing, Cloud Security
 - url: https://www.freelancer.com/projects/penetration-testing/Web-Application-Penetration-Testing-40866646
 - Freelance Penetration Tester – Web App, API, AWS & AI Agent (Prompt Injection) Testing We're an Aus
-
-## F5626 Customer Support and Order Assistant
-- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 40
-- skills: Data Entry, Customer Support, Customer Service, Time Management, Customer Experience, Administrative Support
-- url: https://www.freelancer.com/projects/customer-service/Customer-Support-Order-Assistant
-- I need help keeping my small online business organized while providing friendly, reliable customer s
-
-## F5625 Website and Product Copywriting
-- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 110
-- skills: Website Design, Copywriting, Ghostwriting, Product Descriptions, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/Website-Product-Copywriting
-- I need clear, engaging website or product text that communicates my message naturally and profession
-
-## F5624 PDF to Revit Shop drawings for CFS walls and FR Enclosures C/W Fire Escapes ,Guardrails and Handrails
-- found: 2026-12-14 23:31 | CAD 30.0-250.0 fixed | bids: 27
-- skills: Structural Engineering, AutoCAD, Autodesk Revit, Revit
-- url: https://www.freelancer.com/projects/structural-engineering/PDF-Revit-Shop-drawings-for
-- We have a full set of architectural drawings in PDF for a 4 plex. Framing members to be detailed in 
-
-## F5623 Screenplay Final Draft Rewrite
-- found: 2026-12-14 23:31 | GBP 250.0-750.0 fixed | bids: 33
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Screenwriting, Creative Writing
-- url: https://www.freelancer.com/projects/screenwriting/Screenplay-Final-Draft-Rewrite
-- I need an experienced screenwriter to transform my sixth draft into a polished final draft. Requir
-
-## F5622 Advanced SQL Conceptual Training Mentor
-- found: 2026-12-14 23:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: SQL, Oracle, MySQL, Database Administration, PostgreSQL, Database Programming
-- url: https://www.freelancer.com/projects/database-management/Advanced-SQL-Conceptual-Training-Mentor
-- Looking for an Advanced SQL Expert to Teach Me SQL in 6 Hours (Deep Conceptual Learning) I am looki
-
-## F5621 Ecommerce Backlink Strategy for Google Rankings
-- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 84
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Ecommerce-Backlink-Strategy-for-Google
-- I need a backlink specialist to improve Google rankings for product or service keywords for my onlin
-
-## F5620 Houston Commercial Property Photography
-- found: 2026-12-14 23:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Photography, Photo Editing, Visual Arts, Image Processing, Digital Marketing, Photo Retouching
-- url: https://www.freelancer.com/projects/photography/Houston-Commercial-Property-Photography
-- Project Brief: Office Exterior Photos Location: Richmond, TX 77406 Purpose: Photos of the front of
