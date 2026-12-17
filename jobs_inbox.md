@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 06:00 Istanbul
+updated: 2026-12-17 08:00 Istanbul
+
+## J1186 Growth Manager/Senior Growth Manager
+- Cypher Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
+- url: https://www.linkedin.com/jobs/view/4503410152
+
+## J1185 Performance Marketing Executive
+- Pandastic Studio | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
+- url: https://www.linkedin.com/jobs/view/4501163191
+
+## J1184 Sales Account Manager - Medical Imaging
+- Siemens Healthineers | Greater Istanbul | LinkedIn | found 2026-12-17 08:00
+- url: https://www.linkedin.com/jobs/view/4501643556
+
+## J1183 Business Manager, Travel Retail
+- utu | Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
+- url: https://www.linkedin.com/jobs/view/4502318643
 
 ## J1182 Client Success Specialist/Executive (Russian-speaking)
 - Vispera | Istanbul, Türkiye | LinkedIn | found 2026-12-17 06:00
@@ -1184,19 +1200,3 @@ updated: 2026-12-17 06:00 Istanbul
 ## J887 Service Sales Support Representative (German Speaker)
 - Eaton | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
 - url: https://www.linkedin.com/jobs/view/4474440805
-
-## J886 E-Ticaret ve İş Geliştirme Uzmanı
-- METAPET | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 02:01
-- url: https://www.linkedin.com/jobs/view/4499502463
-
-## J885 Sales Representative
-- Air Liquide | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
-- url: https://www.linkedin.com/jobs/view/4501536894
-
-## J884 Sales and Trade Marketing Manager
-- Komili Olive | Istanbul, Türkiye | LinkedIn | found 2026-12-12 00:01
-- url: https://www.linkedin.com/jobs/view/4499135507
-
-## J883 Ticket Gift Satış Yöneticisi
-- Edenred Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-12 00:01
-- url: https://www.linkedin.com/jobs/view/4500145395
