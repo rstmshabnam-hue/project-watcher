@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 20:31 Istanbul
+updated: 2026-12-17 21:31 Istanbul
+
+## F6595 Business & Finance Article Writing
+- found: 2026-12-17 21:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Research, Financial Research, Editing, Article Writing, Finance, Business Analysis
+- url: https://www.freelancer.com/projects/business-writing/Business-Finance-Article-Writing
+- I need well-written news or research articles focused on business and finance. The content should be
+
+## F6594 Promote My E-Book for Sales
+- found: 2026-12-17 21:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Internet Marketing, Facebook Marketing, Advertising, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Book-for-Sales
+- Mere paas online earning aur business topic par digital e-book hai, jise Instagram aur Facebook par 
+
+## F6593 Clear Website Service Content
+- found: 2026-12-17 21:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Clear-Website-Service-Content
+- I need content written for my website pages to explain my services clearly and professionally. The s
+
+## F6592 Format Bank Creditworthiness Letter
+- found: 2026-12-17 21:31 | EUR 8.0-30.0 fixed | bids: 58
+- skills: Graphic Design, Branding, PDF, Word, Microsoft Word, Adobe Photoshop
+- url: https://www.freelancer.com/projects/branding/Format-Bank-Creditworthiness-Letter
+- I need a professionally formatted bank creditworthiness recommendation letter completed within the n
+
+## F6591 KiCad PCB layout — finish routing a 6-layer board (38 unconnected, high-speed USB3/PCIe)
+- found: 2026-12-17 21:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Electronics, Electrical Engineering, PCB Layout, KiCad
+- url: https://www.freelancer.com/projects/kicad/KiCad-PCB-layout-finish-routing
+- Complete the routing of an existing KiCad 8 board (107.5×52 mm, 6 layers, ASM2362 USB-NVMe bridge + 
+
+## F6590 Technical Report Writing and Documentation - 17/12/2026 12:48 EST
+- found: 2026-12-17 21:31 | INR 2500.0-? hourly | bids: 13
+- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Technical-Report-Writing-Documentation
+- I need a well-structured, clear, and accurate technical report on [insert topic, e.g., computational
+
+## F6589 STAR Construction Billing and Data Entry
+- found: 2026-12-17 21:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Project Management, Data Entry, Accounting, Excel, Building Architecture, AutoCAD
+- url: https://www.freelancer.com/projects/accounting/Construction-Billing-Data-Entry
+- I need support with both billing and data entry for construction and interior project sites. The wor
+
+## F6588 Launch US Dropshipping Brand Marketing
+- found: 2026-12-17 21:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Marketing, Advertising, Digital Marketing, Dropshipping
+- url: https://www.freelancer.com/projects/dropshipping/Launch-Dropshipping-Brand-Marketing
+- I am launching an international dropshipping business from India, primarily targeting the US market,
+
+## F6587 Boost Paris Airport Transfer Rankings
+- found: 2026-12-17 21:31 | EUR 30.0-250.0 fixed | bids: 73
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Boost-Paris-Airport-Transfer-Rankings
+- I need to improve the Google visibility and organic rankings of https://pariselitetransfers.com, wit
+
+## F6586 STAR Remote Job Hunter Needed — Find & Track Hourly Remote Roles That Match My Resume
+- found: 2026-12-17 21:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Data Entry, Excel, Virtual Assistant, Recruitment, Internet Research, Talent Acquisition
+- url: https://www.freelancer.com/projects/copywriting/Desired-Results-You-are-highly
+- I am looking for a reliable remote job hunter / job search assistant to help me find suitable remote
+
+## F6585 Premium Website Redesign & Minimalistic
+- found: 2026-12-17 21:31 | EUR 30.0-250.0 fixed | bids: 250
+- skills: UI / User Interface, Web Development, Web Design
+- url: https://www.freelancer.com/projects/web-design/Premium-Website-Redesign-Minimalistic
+- Nordxpert – Premium Website Redesign & Scalable Business Platform We are looking for an experienced
+
+## F6584 Photoshop Plug-in Developer for AI-Driven Image Sourcing, Editing, and Layout
+- found: 2026-12-17 21:31 | INR 10000.0-20000.0 fixed | bids: 28
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design
+- url: https://www.freelancer.com/projects/graphic-design/Powered-Photoshop-Plug-for-Automated
+- We need a software developer to build a Photoshop plug-in that takes uploaded photos or sources reli
+
+## F6583 STAR Early-Career AI Developers for Startup
+- found: 2026-12-17 21:31 | USD 1000.0-30000.0 fixed | bids: 54
+- skills: AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Agents, AI Integration
+- url: https://www.freelancer.com/projects/ai-development/Early-Career-Developers-for-Startup
+- I am building a development team for an AI startup that will be launched soon. I want to bring in ea
+
+## F6582 HOT STAR Build and Launch a US Business
+- found: 2026-12-17 21:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Market Research, Growth Hacking, Business Strategy, Startup Consulting, B2B Marketing, Technology Consulting
+- url: https://www.freelancer.com/projects/business-development/Build-Launch-Business
+- # PROJECT: HELP US BUILD AND GROW A BUSINESS IN THE UNITED STATES We are looking for an experienced
 
 ## F6581 Luxury Smart Home Presentation
 - found: 2026-12-17 20:31 | INR 600.0-1500.0 fixed | bids: 17
@@ -5958,123 +6042,3 @@ updated: 2026-12-17 20:31 Istanbul
 - skills: Internet Marketing, Google Adwords, Advertising, Analytics, Social Media Marketing, Conversion Rate Optimization
 - url: https://www.freelancer.com/projects/growth-hacking/Performance-Marketing-Agency-Needed
 - We are looking for a serious, results-driven performance marketing agency or growth team to scale Co
-
-## F5588 Ongoing Photoshop Product Image Design
-- found: 2026-12-14 20:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Product Design, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-photoshop/Ongoing-Photoshop-Product-Image-Design
-- I need regular Adobe Photoshop support to create new product images from scratch for my projects. Th
-
-## F5587 Promote Online Casino Across Platforms
-- found: 2026-12-14 20:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Internet Marketing, Facebook Marketing, Advertising, Compliance, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promote-Online-Casino-Across-Platforms
-- I need to advertise my online casino across Facebook, TikTok, and other suitable online platforms to
-
-## F5586 Ohio Local Business Research
-- found: 2026-12-14 20:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Data Entry, Research, Business Analysis, Market Research, Internet Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-entry/Ohio-Local-Business-Research
-- I need a US citizen currently based in Ohio to start immediately on online local research. You will 
-
-## F5585 Engaging Blog Post Creation - 14/12/2026 11:52 EST
-- found: 2026-12-14 20:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Article Rewriting, Blog Writing
-- url: https://www.freelancer.com/projects/article-rewriting/Engaging-Blog-Post-Creation-EST-40866336
-- I need a reliable writer to craft a series of well-researched, engaging blog posts for my site. Each
-
-## F5584 Technical Recruiter for Software Engineers
-- found: 2026-12-14 20:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Research, Technical Writing, Electrical Engineering, Research Writing, Recruitment, Talent Acquisition
-- url: https://www.freelancer.com/projects/recruitment/Technical-Recruiter-for-Software
-- # Job Title: Experienced Technical Recruiter – Help Us Hire Talented Software Engineers ## Job Desc
-
-## F5583 Professional Engineering Services Pitch Deck
-- found: 2026-12-14 20:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Graphic Design, Branding, Technical Writing, Corporate Identity, Content Writing, Marketing Strategy
-- url: https://www.freelancer.com/projects/graphic-design/Professional-Engineering-Services-Pitch
-- I need a polished, persuasive pitch deck that introduces my engineering services company to top-leve
-
-## F5582 STAR Build an Email Support Assistant
-- found: 2026-12-14 20:31 | USD 250.0-750.0 fixed | bids: 118
-- skills: Customer Support, Email Marketing, Natural Language Processing, AI Chatbot, AI Content Creation, AI Development
-- url: https://www.freelancer.com/projects/ai-chatbot/Build-Email-Support-Assistant
-- I need an email customer support assistant that can answer common customer questions accurately and 
-
-## F5581 Ohio-Based US Citizen Needed Urgently
-- found: 2026-12-14 20:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Project Management, Research, Virtual Assistant, Logistics, Public Relations, Customer Service
-- url: https://www.freelancer.com/projects/local-job/Ohio-Based-Citizen-Needed-Urgently
-- I need a reliable US citizen currently based in Ohio to start immediately on an urgent project. The 
-
-## F5580 Drive eBay Clothing Sales
-- found: 2026-12-14 20:31 | USD 30.0-250.0 fixed | bids: 69
-- skills: Internet Marketing, SEO, Sales, Marketing, Advertising, eCommerce
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-eBay-Clothing-Sales
-- I want to drive targeted traffic to my eBay store and increase sales of my current clothing listing
-
-## F5579 STAR E-commerce Storefront UX Redesign
-- found: 2026-12-14 20:31 | USD 250.0-750.0 fixed | bids: 223
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/figma/commerce-Storefront-Redesign
-- I need a full Figma redesign for my existing home and lifestyle e-commerce storefront, with the prim
-
-## F5578 Network Development and System ID info
-- found: 2026-12-14 20:31 | USD 10.0-1000.0 fixed | bids: 44
-- skills: Python, C# Programming, Software Testing, C++ Programming, Software Development, Network Security
-- url: https://www.freelancer.com/projects/python/Network-Development-System-info
-- I need an experienced developer to convert a temporary (MASON ABI) into a lifetime (yet still tempo
-
-## F5577 Cousin Photo Edit
-- found: 2026-12-14 20:31 | USD 10.0-30.0 fixed | bids: 48
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Cousin-Photo-Edit
-- I'm looking for a skilled Photoshop editor to create a perfect Christmas group photo from a set of c
-
-## F5576 STAR Enrich LinkedIn Contacts With Emails
-- found: 2026-12-14 20:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Enrich-LinkedIn-Contacts-With-Emails
-- I need my LinkedIn CSV contact export enriched with email addresses for approximately 2,500 contacts
-
-## F5575 Simple Data Labeling Task (Beginners Welcome)
-- found: 2026-12-14 20:31 | USD 30.0-250.0 fixed | bids: 114
-- skills: Data Entry, Data Analysis, Data Annotation, Data Labeling
-- url: https://www.freelancer.com/projects/data-entry/Simple-Data-Labeling-Task-Beginners
-- I need a careful, reliable person to label data for my project. The work is simple and repetitive, a
-
-## F5574 Drive E-Commerce Sales With Ads
-- found: 2026-12-14 20:31 | INR 1500.0-12500.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Link Building, Advertising, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Drive-Commerce-Sales-With-Ads
-- I need Google Ads, Meta Ads, and SEO support for my e-commerce website, with the main goal of genera
-
-## F5573 Improve Google Maps Business Ranking
-- found: 2026-12-14 20:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Improve-Google-Maps-Business-Ranking
-- I need an experienced Google Business Profile (GBP/GMB) ranking specialist to improve my visibility 
-
-## F5572 USA Auto ,truck an heavy equipment Transport .Need SEO,website calls and visitors from real shipping customers Growth
-- found: 2026-12-14 20:31 | USD 250.0-2500.0 fixed | bids: 101
-- skills: Internet Marketing, SEO, Link Building, Digital Marketing, Content Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-marketing/USA-Auto-truck-heavy-equipment
-- I need a high-quality SEO campaign for my USA shipping services, covering car shipping, vehicle tran
-
-## F5571 SEO for More Sales Enquiries
-- found: 2026-12-14 20:31 | USD 10.0-30.0 fixed | bids: 68
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/SEO-for-More-Sales-Enquiries
-- I need SEO work focused on generating more calls, enquiries, and sales for my main service or produc
-
-## F5570 Technical Delivery Partner for Web, AI & IoT
-- found: 2026-12-14 20:31 | USD 15.0-25.0 hourly | bids: 21
-- skills: Wireless, Engineering, Electronics, Electrical Engineering, Technical Support, Node.js
-- url: https://www.freelancer.com/projects/web-development/Technical-Delivery-Partner-for-Web
-- We are an engineering and technology studio looking to establish a long-term working relationship wi
-
-## F5569 STAR Full-Stack DevOps AWS Developer
-- found: 2026-12-14 20:31 | INR 12500.0-37500.0 fixed | bids: 68
-- skills: Java, Linux, Cloud Computing, Amazon Web Services, Node.js, Docker
-- url: https://www.freelancer.com/projects/devops/Full-Stack-DevOps-AWS-Developer
-- I need a full-time, all-round full-stack developer with solid DevOps and AI knowledge. The main focu
