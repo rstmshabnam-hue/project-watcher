@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 00:31 Istanbul
+updated: 2026-12-18 01:31 Istanbul
+
+## F6629 CPA for Bookkeeping and Financial Reports
+- found: 2026-12-18 01:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Planning
+- url: https://www.freelancer.com/projects/financial-analysis/CPA-for-Bookkeeping-Financial-Reports
+- I need a qualified CPA to manage my bookkeeping and prepare clear, accurate financial reports for my
+
+## F6628 CEPA Mediation Representation Needed
+- found: 2026-12-18 01:31 | USD 250.0-750.0 fixed | bids: 8
+- skills: Legal, Legal Research, Research Writing, Patents, Legal Writing, Conflict Resolution
+- url: https://www.freelancer.com/projects/mediation/CEPA-Mediation-Representation-Needed
+- I need limited-scope legal representation for a CEPA whistleblower retaliation matter involving the 
+
+## F6627 NJ CEPA Mediation Representation
+- found: 2026-12-18 01:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Legal, Accounting, Legal Research, Employment Law, Legal Writing, Conflict Resolution
+- url: https://www.freelancer.com/projects/accounting/CEPA-Mediation-Representation
+- I need limited-scope legal representation for a pending CEPA whistleblower retaliation matter involv
+
+## F6626 Improve Text Clarity
+- found: 2026-12-18 01:31 | USD 15.0-25.0 hourly | bids: 39
+- skills: Proofreading, Editing, Article Writing, Research Writing, Content Writing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Improve-Text-Clarity
+- I need writing or editing support to make my text clearer and easier to read. Please improve the wor
+
+## F6625 Ontario P.Eng Fire Sprinkler Stamp
+- found: 2026-12-18 01:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Project Management, Engineering, Civil Engineering, Structural Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/engineering/Ontario-Eng-Fire-Sprinkler-Stamp
+- I have two fire protection permit drawing documents for changes or additions to an existing fire spr
+
+## F6624 Engaging Article Story Writer
+- found: 2026-12-18 01:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/proofreading/Engaging-Article-Story-Writer
+- I need engaging, well-written article-style stories that are clear, original, and enjoyable to read.
+
+## F6623 Google Ads Grant Campaign Optimization
+- found: 2026-12-18 01:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Google Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Grant-Campaign-Optimization
+- Google Ads Grant optimization and End-of-Year Giving campaign implementation
+
+## F6622 Base44 Security and Development Expert
+- found: 2026-12-18 01:31 | GBP 10.0-15.0 hourly | bids: 71
+- skills: JavaScript, Web Security, Testing / QA, Computer Security, Internet Security, Penetration Testing
+- url: https://www.freelancer.com/projects/base-44/Base-Security-Development-Expert
+- Experienced Base44 Developer & Application Security Specialist Remote | Flexible Hours | Ongoing En
+
+## F6621 SIS Business Analyst, Data Migration Business Analyst
+- found: 2026-12-18 01:31 | INR 700.0-1000.0 hourly | bids: 1
+- skills: Microsoft SQL Server, ETL, System Analysis, Informatica
+- url: https://www.freelancer.com/projects/microsoft-sql-server/SIS-Business-Analyst-Data-Migration
+- REQ001 Senior Technical BA – Trainer & Support Specialist Higher Education SIS | Integrations | Da
+
+## F6620 STAR قاموس أشجار بالصور
+- found: 2026-12-18 01:31 | USD 10.0-30.0 fixed | bids: 18
+- skills: Data Entry, Research, Excel, Content Writing, Database Development, Data Collection
+- url: https://www.freelancer.com/projects/excel/project-40872421
+- موقع إلكتروني يرغب في جمع قاموس شامل لكل الأشجار بشتى أنواعها، البرية والمزروعة وغيرها، وتقسيمها إلى
 
 ## F6619 Engaging Content Writing Needed
 - found: 2026-12-18 00:31 | INR 750.0-1250.0 hourly | bids: 12
@@ -5886,75 +5946,3 @@ updated: 2026-12-18 00:31 Istanbul
 - skills: Recruitment, Recruiting Sales, Talent Acquisition, Technical Recruiter, LinkedIn Recruiting
 - url: https://www.freelancer.com/projects/recruitment/Bangalore-Data-Analyst-Interview
 - I am seeking genuine interview referrals for a Data Analyst role with large established companies in
-
-## F5638 STAR Washington State Business Documentation
-- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Project Management, Technical Writing, Business Analysis, Business Writing, Documentation, Process Automation
-- url: https://www.freelancer.com/projects/business-writing/Washington-State-Business-Documentation
-- I need help creating clear, professional business procedures and policies for my Washington State bu
-
-## F5637 Nora fernando - 14/12/2026 15:19 EST
-- found: 2026-12-15 00:31 | EUR 250.0-750.0 fixed | bids: 43
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Nora-fernando-EST
-- I am looking for a writer to create informative and educational articles for my website. The article
-
-## F5636 Test Center Audit Personnel Required in Nagpur, Maharashtra
-- found: 2026-12-15 00:31 | USD 15.0-20.0 hourly | bids: 0
-- skills: Data Entry, English Spelling, Local Job, English Tutoring
-- url: https://www.freelancer.com/projects/data-entry/Test-Center-Audit-Personnel-Required-40866653
-- I need an in-person audit completed at a testing center in Nagpur, Maharashtra. The purpose is to as
-
-## F5635 New Freelancers Welcome – Professional Writing Project Available
-- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/business-writing/New-Freelancers-Welcome-Professional
-- I need professional business or marketing copy for my company website, with a clear focus on buildin
-
-## F5634 Deliver Three Garden Chairs Tomorrow
-- found: 2026-12-15 00:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Logistics, Delivery, Courier
-- url: https://www.freelancer.com/projects/delivery/Deliver-Three-Garden-Chairs-Tomorrow
-- I need three garden chairs collected from Forest Hill and delivered to Caulfield South tomorrow befo
-
-## F5633 Dramatic Romance Audiobook Narration
-- found: 2026-12-15 00:31 | USD 750.0-1500.0 fixed | bids: 11
-- skills: Audio Services, Voice Talent, Sound Design, Creative Writing, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/audiobook/Dramatic-Romance-Audiobook-Narration
-- I need my young adult romantic comedy audiobook narrated with a dramatic, engaging delivery. The nar
-
-## F5632 Create 40-Page Lecture Notes
-- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Create-Page-Lecture-Notes
-- I need a well-structured set of 40 pages of lecture notes. The content should be clear, accurate, an
-
-## F5631 U.S. B2B Appointment Setting Calls
-- found: 2026-12-15 00:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Customer Support, Appointment Setting
-- url: https://www.freelancer.com/projects/appointment-setting/Appointment-Setting-Calls
-- I need outbound appointment setting support for a wholesale distributor, contacting targeted U.S. bu
-
-## F5630 STAR Daily Customer Supplier Data Entry
-- found: 2026-12-15 00:31 | USD 15.0-25.0 hourly | bids: 61
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Daily-Customer-Supplier-Data-Entry
-- I need daily data entry support for Reliance Mart. You will enter customer and supplier details from
-
-## F5629 STAR Combine Excel Files Accurately
-- found: 2026-12-15 00:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Combine-Excel-Files-Accurately
-- I need several Excel files combined into one organized spreadsheet. Please consolidate the data care
-
-## F5628 DROPSIL Marketplace Growth Partner
-- found: 2026-12-15 00:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: SEO, Digital Marketing, Brand Management, Amazon
-- url: https://www.freelancer.com/projects/brand-management/DROPSIL-Marketplace-Growth-Partner
-- # DROPSIL – E-commerce Marketplace Management & Sales Growth **Company:** Micrografotec Energy Priv
-
-## F5627 STAR Web Application Penetration Testing
-- found: 2026-12-15 00:31 | AUD 30.0-250.0 fixed | bids: 63
-- skills: Web Security, Testing / QA, Software Testing, Internet Security, Penetration Testing, Cloud Security
-- url: https://www.freelancer.com/projects/penetration-testing/Web-Application-Penetration-Testing-40866646
-- Freelance Penetration Tester – Web App, API, AWS & AI Agent (Prompt Injection) Testing We're an Aus
