@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 15:31 Istanbul
+updated: 2026-12-17 16:31 Istanbul
+
+## F6526 Design Ideas and Clear Plan
+- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Product Design, Creative Design, Design, Visual Design
+- url: https://www.freelancer.com/projects/design/Design-Ideas-Clear-Plan
+- I need help developing design ideas and turning them into a clear, practical plan. Please provide cr
+
+## F6525 Airbnb Dispute Evidence and Appeal
+- found: 2026-12-17 16:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Proofreading, Editing, Research Writing, Content Writing, Customer Service, Legal Writing
+- url: https://www.freelancer.com/projects/legal-writing/Airbnb-Dispute-Evidence-Appeal
+- I need help organizing evidence and preparing a strong case for an Airbnb refund or appeal related t
+
+## F6524 Trading Creators for Roadmap Promotion
+- found: 2026-12-17 16:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Trading-Creators-for-Roadmap-Promotion
+- I need direct, account-owning trading creators to promote my Trading Roadmap PDF to beginner traders
+
+## F6523 Illustrate a Heartwarming Fox Story
+- found: 2026-12-17 16:31 | USD 750.0-1500.0 fixed | bids: 94
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, Book Cover Design
+- url: https://www.freelancer.com/projects/book-cover-design/Illustrate-Heartwarming-Fox-Story
+- Illustrator for a children's book written by my kids (soft pastel style). My children wrote a story,
+
+## F6522 Seller Acquisition & Business Development Partner – THE EDIT Fashion Marketplace
+- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Data Entry, Sales, Virtual Assistant, Web Search, Market Research, Retail Sales
+- url: https://www.freelancer.com/projects/b2b-marketing/Seller-Acquisition-Business-Development
+- THE EDIT (https://fashion-kappa-blush.vercel.app/) is an early-stage multi-brand fashion ecommerce m
+
+## F6521 Promote My Trading Course Affiliate Link
+- found: 2026-12-17 16:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Trading-Course-Affiliate-Link
+- I need trading influencers with active social media followers to promote my affiliate link for a tra
+
+## F6520 Optimize My Freelancer Project Listing
+- found: 2026-12-17 16:31 | USD 10.0-30.0 fixed | bids: 33
+- skills: Copywriting, Proofreading, Editing, Proposal Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-writing/Optimize-Freelancer-Project-Listing
+- 1. Desired Results My Freelancer.com project listing is rewritten and optimized to attract qualifie
+
+## F6519 Article Writers Needed
+- found: 2026-12-17 16:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/proofreading/Article-Writers-Needed-40871594
+- I need well-written, original articles for my project. The content should be clear, accurate, engagi
+
+## F6518 Bookkeeping and Transaction Reconciliation
+- found: 2026-12-17 16:31 | GBP 5.0-10.0 hourly | bids: 25
+- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/financial-analysis/Bookkeeping-Transaction-Reconciliation
+- I need ongoing bookkeeping support focused on accurately recording income and expenses in Accounting
+
+## F6517 White-Hat SEO Outreach Specialist – 5–6 Niche Travel Backlinks/Month
+- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/White-Hat-SEO-Outreach-Specialist
+- I am looking for an experienced, genuine manual SEO outreach specialist to build high-quality, niche
+
+## F6516 Marathi AI Audiobook Narration
+- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Natural Language Processing
+- url: https://www.freelancer.com/projects/ai-text-to-speech/Marathi-Audiobook-Narration
+- I need an AI-based solution to convert long Marathi articles, books, and scripts written in Devanaga
+
+## F6515 Quantitative Data Collection
+- found: 2026-12-17 16:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Data Visualization, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-visualization/Quantitative-Data-Collection
+- Authentic Survey Data Collection – India IT/ITeS Mid-Level Professionals (Google Forms) I need an ex
+
+## F6514 4K Chennai Movie Location Photography -- 2
+- found: 2026-12-17 16:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Photography, Cinematography
+- url: https://www.freelancer.com/projects/photography/Chennai-Movie-Location-Photography-40871602
+- Professional 4K/6K Location Photography – Chennai High Court to Marina Beach Project Description I
+
+## F6513 Solusi Digital untuk Pertumbuhan Bisnis
+- found: 2026-12-17 16:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Internet Marketing, SEO, Article Writing, Public Relations, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Solusi-Digital-untuk-Pertumbuhan-Bisnis
+- 1. Pemasaran Digital & Iklan Berbayar (Performance Marketing) Klien bisnis selalu membutuhkan pelan
+
+## F6512 Sales Partners Wanted - Commission Model
+- found: 2026-12-17 16:31 | USD 10.0-25.0 fixed | bids: 7
+- skills: Sales, Marketing, Business Plans, Business Analysis, Account Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Sales-Partners-Wanted-Commission-Model
+- I need commission-based sales partners who can find and bring in small and medium-sized business cus
 
 ## F6511 Full Medical Research Article Writing
 - found: 2026-12-17 15:31 | USD 250.0-750.0 fixed | bids: 40
@@ -6060,93 +6150,3 @@ updated: 2026-12-17 15:31 Istanbul
 - skills: CAD/CAM, Building Architecture, AutoCAD, Revit, Lighting Design, Construction Management
 - url: https://www.freelancer.com/projects/revit/Villa-Renovation-Technical-CAD-Drawings
 - Technical Interior & MEP CAD Draftsman – Villa Renovation Drawings Job Description: We are looking 
-
-## F5501 Luxury Cinematic Adult Website Copy
-- found: 2026-12-14 15:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Website Design, Copywriting, Marketing, Branding, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Luxury-Cinematic-Adult-Website-Copy
-- I need polished website pages and promotional text for an adult-content brand, written in a luxury a
-
-## F5500 Fully Managed France Email Campaign
-- found: 2026-12-14 15:31 | EUR 30.0-250.0 fixed | bids: 7
-- skills: Bulk Marketing, Email Marketing, Email Handling, Lead Generation, B2B Marketing, Email Campaign
-- url: https://www.freelancer.com/projects/b2b-marketing/Fully-Managed-France-Email-Campaign
-- We are seeking a provider established outside the European Union for a fully managed email campaign 
-
-## F5499 Degree Verification Required
-- found: 2026-12-14 15:31 | USD 40.0-60.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Research, Compliance, Documentation, Data Analysis
-- url: https://www.freelancer.com/projects/data-entry/Degree-Verification-Required
-- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
-
-## F5498 US Female Business Meeting Representative
-- found: 2026-12-14 15:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Market Research, Customer Service, Sales Management, Business Consulting, Public Speaking, Business Development
-- url: https://www.freelancer.com/projects/business-development/Female-Business-Meeting-Representative
-- I need a female representative based in the United states to join an online meeting and speak on my 
-
-## F5497 Recreate version of song
-- found: 2026-12-14 15:31 | AUD 10.0-30.0 fixed | bids: 2
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
-- url: https://www.freelancer.com/projects/music-production/Recreate-Instrumental-for-Practice
-- I need an instrumental-only recreation of a specific song, made as close as possible to the original
-
-## F5496 Claim An Inactive Instagram Username
-- found: 2026-12-14 15:31 | EUR 30.0-250.0 fixed | bids: 12
-- skills: Social Networking, Social Media Marketing, Instagram, Digital Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/instagram/Claim-Inactive-Instagram-Username-40865946
-- I need someone to help me claim an existing username for a new account.
-
-## F5495 Certify Commercial Structural Stability Reports
-- found: 2026-12-14 15:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Civil Engineering, Structural Engineering, Geology, Building Design, Building Engineering, Construction Management
-- url: https://www.freelancer.com/projects/building-engineering/Certify-Commercial-Structural-Stability
-- I need an experienced Freelance Geologist to sign FORM OF SOIL INVESTIGATION REPORT for commercial b
-
-## F5494 STAR Daily Jio Mart Order Entry
-- found: 2026-12-14 15:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-entry/Daily-Jio-Mart-Order-Entry
-- I need daily customer order and delivery information entered from the Jio Mart website or app. For e
-
-## F5493 HOT STAR PDF Data Entry Support
-- found: 2026-12-14 15:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Support
-- I need help with data entry and document work using PDF files or scanned images. The task involves a
-
-## F5492 STAR Enter Contact Details Into Spreadsheet
-- found: 2026-12-14 15:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Details-Into-Spreadsheet-40865926
-- I need customer contact details transcribed from paper forms or handwritten notes into an Excel or C
-
-## F5491 Urgent PDF to Google Docs Typing
-- found: 2026-12-14 15:31 | AUD 250.0-750.0 fixed | bids: 43
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/proofreading/Urgent-PDF-Google-Docs-Typing
-- Note ->> Read the attachment file to know full details about the work. I need plain text copied ac
-
-## F5490 STAR Jio Mart -- Daily Data Entry
-- found: 2026-12-14 15:31 | AUD 250.0-750.0 fixed | bids: 26
-- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
-- url: https://www.freelancer.com/projects/copywriting/Jio-Mart-Daily-Data-Entry
-- Note ->> Read the attachment file to know full details about the work. I need daily entry of JioM
-
-## F5489 STAR Jio Mart _ Daily Data Entry
-- found: 2026-12-14 15:31 | AUD 250.0-750.0 fixed | bids: 23
-- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, PDF
-- url: https://www.freelancer.com/projects/copywriting/Jio-Mart-Daily-Data-Entry-40865937
-- Note ->> Read the attachment file to know full details about the work. I need daily entry of JioM
-
-## F5488 STAR Build an Online Store
-- found: 2026-12-14 15:31 | INR 1500.0-12500.0 fixed | bids: 88
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Online-Store-40865956
-- I'm looking for an experienced developer to create an online store for physical products, specifical
-
-## F5487 COBOL Codebase with Version Control Needed
-- found: 2026-12-14 15:31 | USD 3000.0-5000.0 fixed | bids: 9
-- skills: Project Management, Business Analysis, COBOL, Software Development, Git, Database Management
-- url: https://www.freelancer.com/projects/cobol/COBOL-Codebase-with-Version-Control
-- I'm seeking old COBOL codebases for AI training. The codebase should be developed over time and shou
