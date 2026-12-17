@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 01:31 Istanbul
+updated: 2026-12-18 02:31 Istanbul
+
+## F6636 Payhip Store Setup for Nonprofit
+- found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 59
+- skills: Website Design, Graphic Design, eCommerce, Product Descriptions, eBay, Website Management
+- url: https://www.freelancer.com/projects/canva/Payhip-Store-Setup-for-Nonprofit
+- Quick Payhip Storefront Setup & Listing Formatting for Nonprofit We are a nonprofit organization 
+
+## F6635 Construction Resource Forecasting Tool
+- found: 2026-12-18 02:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Project Management, Project Scheduling, Construction, Conflict Resolution, Project Planning, Construction Management
+- url: https://www.freelancer.com/projects/construction-management/Construction-Resource-Forecasting-Tool
+- I need a practical tool for forecasting construction or field-work projects and planning resource sc
+
+## F6634 Grow My Beauty Instagram Reach
+- found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Graphic Design, Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Grow-Beauty-Instagram-Reach
+- I need ongoing Instagram management for my beauty account, with the main goal of increasing follower
+
+## F6633 Affiliate marketers for an Egyptian skincare brand — 30% commission per paid order
+- found: 2026-12-18 02:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Instagram
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-marketers-for-Egyptian
+- TOVEE is a new Egyptian skincare brand selling online at tovee.store. We make two products: a 150 ml
+
+## F6632 STAR جرد رقمي شامل لمعجم لسان العرب
+- found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, Database Development, Artificial Intelligence, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/project-40872534
+- # مشروع جرد واستخراج مفردات كتاب لسان العرب لابن منظور # Project: Comprehensive Extraction of Vocab
+
+## F6631 STAR Accurate Google Sheets Data Entry
+- found: 2026-12-18 02:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Google-Sheets-Data-Entry-40872539
+- I need data entered accurately into Google Sheets. Please ensure all information is placed in the co
+
+## F6630 Sign Me Up As PODCAST GUEST
+- found: 2026-12-18 02:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Marketing, eBooks, Music, Social Media Marketing, Podcasting
+- url: https://www.freelancer.com/projects/podcast/Sign-PODCAST-GUEST
+- Hi My name is Robert Stern and I am seeking being a guest on podcasts to promote my new website whi
 
 ## F6629 CPA for Bookkeeping and Financial Reports
 - found: 2026-12-18 01:31 | USD 250.0-750.0 fixed | bids: 31
@@ -5868,81 +5910,3 @@ updated: 2026-12-18 01:31 Istanbul
 - skills: Website Design, Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Illustrator
 - url: https://www.freelancer.com/projects/photo-editing/Ongoing-Website-Graphic-Design
 - I need ongoing creative design and editing support, with website design as the main focus. The websi
-
-## F5651 Christmas Eve Gig Sound Engineer
-- found: 2026-12-15 01:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Audio Services, Music, Sound Design, Audio Production, A/V Systems, Audio Engineering
-- url: https://www.freelancer.com/projects/audio-engineering/Christmas-Eve-Gig-Sound-Engineer
-- I need a skilled sound engineer for a live band performance on Christmas Eve. The engineer will run 
-
-## F5650 Post Financial Deals on RedFlagDeals
-- found: 2026-12-15 01:31 | CAD 15.0-25.0 hourly | bids: 17
-- skills: Copywriting, SEO, Website Management, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Post-Financial-Deals-RedFlagDeals
-- I need credit card and financial services deals posted on the Canadian deal-sharing website RedFlagD
-
-## F5649 Remote Insurance Document Processing Team
-- found: 2026-12-15 01:31 | USD 2.0-8.0 hourly | bids: 20
-- skills: Data Processing, Data Entry, Virtual Assistant, Insurance, Compliance, Administrative Support
-- url: https://www.freelancer.com/projects/data-entry/Remote-Insurance-Document-Processing
-- I need 10 remote users to process insurance applications and related documents. The work will involv
-
-## F5648 Detailed Illinois Floor Plan Drafting
-- found: 2026-12-15 01:31 | USD 30.0-250.0 fixed | bids: 84
-- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Detailed-Illinois-Floor-Plan-Drafting
-- I need an existing reference image converted into a clean, accurate 2D architectural floor plan for 
-
-## F5647 Detailed Illinois Floor Plan Drafting -- 2
-- found: 2026-12-15 01:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/2d-drafting/Detailed-Illinois-Floor-Plan-Drafting-40866754
-- Convert Existing Image into a Detailed Architectural Floor Plan – Illinois I am looking for an expe
-
-## F5646 Experienced SEO Specialist – iGaming, Online Casino & Sweepstakes Industry
-- found: 2026-12-15 01:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Marketing, Brand Management, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Experienced-SEO-Specialist-iGaming
-- I need a comprehensive organic SEO strategy for an emerging U.S.-based social sweepstakes gaming pla
-
-## F5645 Move BBQ South Yarra to Camberwell
-- found: 2026-12-15 01:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Delivery, Moving
-- url: https://www.freelancer.com/projects/delivery/Move-BBQ-South-Yarra-Camberwell
-- I need a standard 4-burner BBQ collected from South Yarra and delivered to Camberwell. I will be av
-
-## F5644 Write Clear, Engaging Content
-- found: 2026-12-15 01:31 | CAD 30.0-250.0 fixed | bids: 22
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40866782
-- I need writing support for a content project. Please create polished, engaging copy with clear gramm
-
-## F5643 STAR Financial Data Accuracy Review - 14/12/2026 16:49 EST
-- found: 2026-12-15 01:31 | USD 15.0-25.0 hourly | bids: 42
-- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Data Cleansing
-- url: https://www.freelancer.com/projects/accounting/Financial-Data-Accuracy-Review-EST
-- I need administration support to review financial data from Accounting software exports and check fo
-
-## F5642 STAR Website & ERP Product Support Specialist (Part-Time, LA Hours)
-- found: 2026-12-15 01:31 | USD 5.0-8.0 hourly | bids: 25
-- skills: Data Entry, Excel, ERP, Inventory Management, Product Management, Website Management
-- url: https://www.freelancer.com/projects/product-management/Website-ERP-Product-Support-Specialist
-- We're looking for one detail-oriented, proactive team member to handle day-to-day product support fo
-
-## F5641 STAR Weintek HMI developer (EasyBuilder Pro, cMT X): finish existing project + MQTT telemetry
-- found: 2026-12-15 01:31 | AUD 250.0-750.0 fixed | bids: 32
-- skills: PLC & SCADA, Electrical Engineering, MQTT, Internet of Things (IoT), Process Automation, Embedded Systems
-- url: https://www.freelancer.com/projects/mqtt/Weintek-HMI-developer-EasyBuilder-Pro
-- We're an Australian HVAC company building the Solamander Controller, a solar thermal energy manageme
-
-## F5640 Google Ads Specialist Needed for Local Veterinary & Surgical Center (Call-Focused Search Campaign)
-- found: 2026-12-15 01:31 | USD 250.0-750.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, PPC Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-Needed-for-40866726
-- We are looking for an experienced Google Ads (PPC) specialist to build and launch a high-converting 
-
-## F5639 Bangalore Data Analyst Interview Referrals
-- found: 2026-12-15 01:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Recruitment, Recruiting Sales, Talent Acquisition, Technical Recruiter, LinkedIn Recruiting
-- url: https://www.freelancer.com/projects/recruitment/Bangalore-Data-Analyst-Interview
-- I am seeking genuine interview referrals for a Data Analyst role with large established companies in
