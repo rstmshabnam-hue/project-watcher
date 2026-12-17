@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 02:00 Istanbul
+updated: 2026-12-17 04:00 Istanbul
 
 ## J1180 Sales Account Executive (Western Marmara Region)
 - MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-17 02:00
