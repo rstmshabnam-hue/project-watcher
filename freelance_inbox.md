@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 07:31 Istanbul
+updated: 2026-12-17 08:31 Istanbul
+
+## F6406 Unisex Athleisure Design Specialist
+- found: 2026-12-17 08:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Graphic Design, Fashion Design, Product Design, T-Shirts, Pattern Making, Fashion Modeling
+- url: https://www.freelancer.com/projects/textile-design/Unisex-Athleisure-Design-Specialist
+- Fashion Designer Needed for a Design-Led Sportswear & Athleisure Brand I'm seeking a talented and c
+
+## F6405 Responsive Real Estate Executive Assistant
+- found: 2026-12-17 08:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Project Management, Virtual Assistant, Customer Service, Time Management, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Responsive-Real-Estate-Executive-40870827
+- I need a responsive real estate executive assistant to provide reliable day-to-day support and help 
+
+## F6404 Convert Selected PDF Sections to Word
+- found: 2026-12-17 08:31 | USD 15.0-25.0 hourly | bids: 22
+- skills: Data Processing, Proofreading, Editing, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Selected-PDF-Sections-Word
+- I need selected pages or sections from a text-based PDF converted into an editable Microsoft Word do
+
+## F6403 Custom Leather Baseball Slings
+- found: 2026-12-17 08:31 | USD 10.0-65.0 fixed | bids: 14
+- skills: Graphic Design, Product Design, Pattern Making, Sewing, Prototype Design, Costume Design
+- url: https://www.freelancer.com/projects/leatherwork/Custom-Leather-Baseball-Slings
+- I need two leather ball holders that attach to an existing belt. Specifically, for a Gryo Zeppeli co
+
+## F6402 SEO Copy for Key Website Pages
+- found: 2026-12-17 08:31 | INR 750.0-1250.0 hourly | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/SEO-Copy-for-Key-Website
+- I need SEO-focused content written for my website’s About and Contact pages. The main goal is to bri
+
+## F6401 Copy Printed Documents Into Word
+- found: 2026-12-17 08:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Editing, Transcription, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/copywriting/Copy-Printed-Documents-Into-Word
+- I need printed documents copied accurately into Microsoft Word. Please type all text from the origin
+
+## F6400 Convert Scanned PDFs to Word
+- found: 2026-12-17 08:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Processing, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/optical-character-recognition/Convert-Scanned-PDFs-Word
+- I need scanned documents or photos of pages converted into editable Word files. Please retain the te
+
+## F6399 Organize Real Estate Reports
+- found: 2026-12-17 08:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Report Writing, Documentation, Data Visualization, Data Analysis, Organization Design, Data Management
+- url: https://www.freelancer.com/projects/data-analysis/Organize-Real-Estate-Reports
+- I need help organizing my real estate sales, expense, and performance reports into a clear, reliable
+
+## F6398 Convert Scanned PDF to Word
+- found: 2026-12-17 08:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Proofreading, Editing, PDF, Word, OCR, Microsoft Office
+- url: https://www.freelancer.com/projects/optical-character-recognition/Convert-Scanned-PDF-Word-40870865
+- I need an English scanned or image-based PDF converted into an editable Microsoft Word document. The
+
+## F6397 Convert PDF to Word (and keep formatting)
+- found: 2026-12-17 08:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Graphic Design, Data Entry, Proofreading, Photoshop, Editing, PDF
+- url: https://www.freelancer.com/projects/editing/Convert-PDF-Word-keep-formatting
+- We require a contractor to convert specified parts of a PDF (text based) into an editable Word docum
+
+## F6396 Expand Vertical Photos for Instagram
+- found: 2026-12-17 08:31 | USD 10.0-30.0 fixed | bids: 58
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Visual Design
+- url: https://www.freelancer.com/projects/image-processing/Expand-Vertical-Photos-for-Instagram
+- I need my vertical 9:16 photos converted to a 4:3 aspect ratio for Instagram posts while keeping the
+
+## F6395 STAR Garment Shop Website Development
+- found: 2026-12-17 08:31 | INR 600.0-1500.0 fixed | bids: 36
+- skills: Website Design, Graphic Design, CSS, eCommerce, HTML, Web Development
+- url: https://www.freelancer.com/projects/css/Garment-Shop-Website-Development
+- I need a clean, attractive garment shop website where visitors can browse my product range and conta
+
+## F6394 Historical Romance Book Marketing
+- found: 2026-12-17 08:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Email Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Historical-Romance-Book-Marketing
+- I need support marketing my historical romance books with the primary goal of increasing book sales.
+
+## F6393 Panduan Memilih Kartu SIM Prabayar dan Biaya Bulanan di Indonesia
+- found: 2026-12-17 08:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Market Research, Customer Service, Consulting
+- url: https://www.freelancer.com/projects/consulting/Panduan-Memilih-Kartu-SIM-Prabayar
+- Kami mencari konsultan lokal di Indonesia untuk membandingkan tarif operator dan memandu pembelian s
+
+## F6392 STAR Enter 200 Contacts in Excel
+- found: 2026-12-17 08:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-Excel
+- I need 200 contact records entered accurately into an Excel spreadsheet. Please ensure the data is c
+
+## F6391 STAR Power BI Profitability Dashboard
+- found: 2026-12-17 08:31 | INR 400.0-750.0 hourly | bids: 15
+- skills: Visual Basic, Excel, Microsoft Access, Business Analysis, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/business-analysis/Power-Profitability-Dashboard
+- I need a Power BI dashboard for field service operations, with a clear focus on costs, revenue and p
+
+## F6390 Clean Modern UI/UX Design
+- found: 2026-12-17 08:31 | USD 15.0-25.0 hourly | bids: 75
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Figma
+- url: https://www.freelancer.com/projects/figma/Clean-Modern-Design
+- I’m building a new digital product that must feel sharp and intuitive on every screen. The project c
+
+## F6389 STAR Virtual Assistant for Email Scheduling
+- found: 2026-12-17 08:31 | USD 15.0-25.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Email-Scheduling-40870876
+- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
 
 ## F6388 STAR Landing page copy refresh for local bakery
 - found: 2026-12-17 07:31 | USD 25.0-50.0 fixed | bids: 40
@@ -6030,45 +6138,3 @@ updated: 2026-12-17 07:31 Istanbul
 - skills: Project Management, Report Writing, Research Writing, Business Analysis, Business Writing, Process Automation
 - url: https://www.freelancer.com/projects/automation/Automate-Organise-Tasks
 - I'm looking for an experienced HR professional or automation specialist to help organise and automat
-
-## F5383 STEM Research Proposal Development
-- found: 2026-12-14 07:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Research, Scientific Research, Technical Writing, Report Writing, Research Writing, Proposal Writing
-- url: https://www.freelancer.com/projects/academic-writing/STEM-Research-Proposal-Development
-- I need a comprehensive research proposal written for a university application in the STEM field. I w
-
-## F5382 Launch Our Brand on Social Media
-- found: 2026-12-14 07:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Photography, Twitter, Facebook Marketing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Launch-Our-Brand-Social-Media
-- I need support launching and managing a new product brand on Instagram and Facebook, with the main g
-
-## F5381 Write Clear, Engaging Content
-- found: 2026-12-14 07:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40865309
-- I need help writing polished, engaging content. Please create original copy with clear wording, stro
-
-## F5380 Novel Clarity and Flow Editing
-- found: 2026-12-14 07:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Proofreading, Editing, Publishing, Ghostwriting, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/copy-editing/Novel-Clarity-Flow-Editing
-- I'm looking for an experienced editor to improve my mostly complete novel draft. Key focus areas: 
-
-## F5379 Urgent Photoshop Tasks !!!
-- found: 2026-12-14 07:31 | USD 30.0-250.0 fixed | bids: 49
-- skills: Graphic Design, Photoshop, Adobe InDesign, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/graphic-design/Urgent-Photoshop-Tasks
-- **URGENT – Photoshop & Illustrator Production Assistance** I am seeking an experienced graphic desi
-
-## F5378 High-Support Sports Bra Tech Pack Design
-- found: 2026-12-14 07:31 | AUD 250.0-750.0 fixed | bids: 8
-- skills: Graphic Design, CAD/CAM, Fashion Design, Manufacturing Design, Product Design
-- url: https://www.freelancer.com/projects/product-design/High-Support-Sports-Bra-Tech
-- I'm looking for an experienced activewear designer or technical designer who can help bring my custo
-
-## F5377 STAR Enter PDF Invoices in QuickBooks
-- found: 2026-12-14 07:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Entry, Accounting, Excel, PDF, Intuit QuickBooks, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Enter-PDF-Invoices-QuickBooks
-- I need invoice data extracted from PDF files and entered accurately into QuickBooks. Each invoice mu
