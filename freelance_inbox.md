@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 08:31 Istanbul
+updated: 2026-12-17 09:31 Istanbul
+
+## F6422 STAR Copy Notes into Word
+- found: 2026-12-17 09:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Copywriting, Data Entry, Proofreading, Excel, Transcription, Word
+- url: https://www.freelancer.com/projects/copy-typing/Copy-Notes-into-Word
+- I need my handwritten notes copied accurately into a Word document. The notes include text with tabl
+
+## F6421 Delicate Garment Steam Pressing
+- found: 2026-12-17 09:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Laundry and Ironing, Employee Experience
+- url: https://www.freelancer.com/projects/laundry-ironing/Delicate-Garment-Steam-Pressing
+- I need an experienced ironing and steam press professional for my laundry in Wadala. The work will m
+
+## F6420 Write Insightful Lord Shiva Content
+- found: 2026-12-17 09:31 | USD 15.0-25.0 hourly | bids: 18
+- skills: Copywriting, Editing
+- url: https://www.freelancer.com/projects/editing/Write-Insightful-Lord-Shiva-Content
+- I have source text exploring Lord Shiva’s role in Hindu philosophy, mythology, and spiritual practic
+
+## F6419 Sales-Driven Email Campaigns
+- found: 2026-12-17 09:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Internet Marketing, Sales, Marketing, Advertising, Email Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Sales-Driven-Email-Campaigns
+- I need customer-focused email campaigns designed to get more sales. The content should be clear, per
+
+## F6418 Table Tennis Team Ownership Deck
+- found: 2026-12-17 09:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Graphic Design, Copywriting, Sales, Powerpoint, Ghostwriting, Content Writing
+- url: https://www.freelancer.com/projects/business-strategy/Table-Tennis-Team-Ownership-Deck
+- I need a compelling PowerPoint presentation designed to attract business owners interested in buying
+
+## F6417 Convert Scanned PDF to Word -- 2
+- found: 2026-12-17 09:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Proofreading, PDF, Word, OCR, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40870976
+- I need scanned PDF files or page photos converted into a simple, fully editable Microsoft Word docum
+
+## F6416 Birthday Artwork Fixing/Altering.
+- found: 2026-12-17 09:31 | USD 30.0-250.0 fixed | bids: 82
+- skills: Graphic Design
+- url: https://www.freelancer.com/projects/graphic-design/Birthday-Artwork-Fixing-Altering
+- I need some graphic design artwork altered/changed. I have the picture & idea already but now I need
+
+## F6415 Multi-Platform Wellness Product Listings
+- found: 2026-12-17 09:31 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: SEO, Branding, eCommerce, Product Descriptions, Infographics, Shopify
+- url: https://www.freelancer.com/projects/keyword-research/Multi-Platform-Wellness-Product-Listings
+- # Job Title: E-commerce Product Listing Expert Required for Amazon, Flipkart, Meesho & Shopify – 10–
+
+## F6414 Grow Engaged YouTube Subscribers
+- found: 2026-12-17 09:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Internet Marketing, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/youtube/Grow-Engaged-YouTube-Subscribers
+- I need to promote my YouTube channel with the main goal of gaining more subscribers who are likely t
+
+## F6413 Remote Linux VM and Docker Setup
+- found: 2026-12-17 09:31 | AUD 250.0-750.0 fixed | bids: 58
+- skills: System Admin, Linux, Amazon Web Services, PostgreSQL, Ubuntu, Docker
+- url: https://www.freelancer.com/projects/docker/Remote-Linux-Docker-Setup
+- Project Title: Remote Virtual Machine Setup with Docker (VirtualBox / KVM / Proxmox) Project Descri
+
+## F6412 Help me find a job at a foreign company in China (Guangxi/Nanning): job leads, referrals, resume
+- found: 2026-12-17 09:31 | USD 50.0-150.0 fixed | bids: 1
+- skills: Recruitment, Resumes, Linkedin, Career Consulting, Career Coaching
+- url: https://www.freelancer.com/projects/recruitment/Help-find-job-foreign-company
+- I live in Pingxiang, Guangxi, China. I'm looking for an entry-level job at a foreign-invested or for
+
+## F6411 STAR Contact Data Spreadsheet Entry
+- found: 2026-12-17 09:31 | USD 25.0-50.0 hourly | bids: 32
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Contact-Data-Spreadsheet-Entry
+- I need names, addresses, and contact details accurately entered into a spreadsheet. Please ensure th
+
+## F6410 STAR Input Data Produk ke Spreadsheet
+- found: 2026-12-17 09:31 | USD 15.0-25.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Input-Data-Produk-Spreadsheet
+- Saya membutuhkan bantuan untuk memasukkan data produk dari file daftar data yang sudah ada ke dalam 
+
+## F6409 Social Media Builder & B2B LinkedIn Specialist (Off-the-Plan Property)
+- found: 2026-12-17 09:31 | AUD 30.0-250.0 fixed | bids: 45
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Builder-LinkedIn-Specialist
+- About the Role: I am a property marketing agent specializing in off-the-plan house and land packages
+
+## F6408 Hand-Painted & Hand-Drawn Custom Portrait Artists (24-Hour Turnaround, Ongoing)
+- found: 2026-12-17 09:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Illustration, Painting, Drawing Artist
+- url: https://www.freelancer.com/projects/drawing/Hand-Painted-Hand-Drawn-Custom
+- We are By Hand Portraits, an online studio matching US gift buyers with independent portrait artists
+
+## F6407 Build Integrated Open-Source Security Assessment Platform
+- found: 2026-12-17 09:31 | USD 250.0-750.0 fixed | bids: 77
+- skills: Python, Docker, Open Source, Network Security
+- url: https://www.freelancer.com/projects/network-security/Build-Integrated-Open-Source-Security
+- # Project Title Build an Open-Source Cybersecurity Posture Assessment Platform — Deployment, Integra
 
 ## F6406 Unisex Athleisure Design Specialist
 - found: 2026-12-17 08:31 | INR 1500.0-12500.0 fixed | bids: 10
@@ -6060,81 +6156,3 @@ updated: 2026-12-17 08:31 Istanbul
 - skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator
 - url: https://www.freelancer.com/projects/packaging-design/Stand-Pouch-Designs-for-Dry
 - Hi, I am launching a premium dry-fruits brand called NUVRANE. I need packaging design for 5 product
-
-## F5396 Grow Facebook Followers Strategically
-- found: 2026-12-14 08:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-creation/Grow-Facebook-Followers-Strategically
-- I want to grow my Facebook following by reaching a specific age group or type of customer. The work 
-
-## F5395 Comprehensive ISO Compliance Audit
-- found: 2026-12-14 08:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Technical Writing, Report Writing, Business Plans, Research Writing, Compliance, Risk Management
-- url: https://www.freelancer.com/projects/compliance/Comprehensive-ISO-Compliance-Audit
-- I need an internal audit focused on business processes and compliance. The audit should cover ISO in
-
-## F5394 Write an Engaging Blog Article
-- found: 2026-12-14 08:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Write-Engaging-Blog-Article
-- I need a well-written blog post or article that is clear, engaging, and tailored to the intended aud
-
-## F5393 Targeted Comment Backlink Campaign
-- found: 2026-12-14 08:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Market Research, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Targeted-Comment-Backlink-Campaign
-- I need comments posted on a list of specific websites I will provide, each including a backlink to m
-
-## F5392 Import Export Market Research
-- found: 2026-12-14 08:31 | INR 75000.0-150000.0 fixed | bids: 12
-- skills: Research, Marketing, Buyer Sourcing, Business Analysis, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Import-Export-Market-Research
-- I need market research for a trade import-export company focused on industrial materials and equipme
-
-## F5391 Write Engaging New releases Movie Reviews
-- found: 2026-12-14 08:31 | USD 2.0-8.0 hourly | bids: 9
-- skills: Copywriting, Ghostwriting, Article Writing, Screenwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Write-Engaging-New-releases-Movie
-- I need concise, opinion-based movie evaluations covering a variety of genres and languages, with a s
-
-## F5390 Beginner Business Blog Articles
-- found: 2026-12-14 08:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-Blog-Articles
-- I need clear, engaging educational articles focused on business and marketing topics for beginners w
-
-## F5389 Trace My Krio Family Origins
-- found: 2026-12-14 08:31 | GBP 20.0-250.0 fixed | bids: 17
-- skills: Research, Report Writing, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/research/Trace-Krio-Family-Origins
-- I need help researching my Krio ancestry in Sierra Leone to identify the names and places my ancesto
-
-## F5388 Startup Financial Model Development
-- found: 2026-12-14 08:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Financial Research, Finance, Business Analysis, Financial Analysis, Financial Planning, Financial Modeling
-- url: https://www.freelancer.com/projects/financial-modeling/Startup-Financial-Model-Development-40865361
-- I need a comprehensive financial model to attract investors for my service-based startup. We're curr
-
-## F5387 STAR Enter Contact Details Into Spreadsheet
-- found: 2026-12-14 08:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Entry, Excel, Web Scraping, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Details-Into-Spreadsheet
-- I need contact details from a list or database I will provide entered accurately into a spreadsheet.
-
-## F5386 STAR Email Scraping Specialist Needed
-- found: 2026-12-14 08:31 | AUD 30.0-250.0 fixed | bids: 45
-- skills: Data Entry, Excel, Web Scraping, Data Mining, Data Scraping, Data Collection
-- url: https://www.freelancer.com/projects/data-scraping/Email-Scraping-Specialist-Needed
-- I'm looking for an experienced email scraper to collect general customer support contacts. Require
-
-## F5385 Gujarati Spiritual Audiobook Production
-- found: 2026-12-14 08:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Audio Services, Voice Talent, Audio Production, Audio Editing, Audio Mastering, AI Audio-to-audio
-- url: https://www.freelancer.com/projects/ai-audio-to-audio/Gujarati-Spiritual-Audiobook-Production
-- We are looking for an end-to-end audiobook production service provider or agency to convert approxim
-
-## F5384 STAR Automate and Organise HR Tasks
-- found: 2026-12-14 08:31 | INR 400.0-750.0 hourly | bids: 10
-- skills: Project Management, Report Writing, Research Writing, Business Analysis, Business Writing, Process Automation
-- url: https://www.freelancer.com/projects/automation/Automate-Organise-Tasks
-- I'm looking for an experienced HR professional or automation specialist to help organise and automat
