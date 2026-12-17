@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 09:31 Istanbul
+updated: 2026-12-17 10:31 Istanbul
+
+## F6438 Product Listings for UAE Marketplaces
+- found: 2026-12-17 10:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Inventory Management, Digital Marketing
+- url: https://www.freelancer.com/projects/amazon/Product-Listings-for-UAE-Marketplaces
+- I need new product listings created and published across Amazon.ae, Noon, Carrefour, Dubai Store, Tr
+
+## F6437 Lord Shiva Content Development
+- found: 2026-12-17 10:31 | INR 2500.0-? hourly | bids: 18
+- skills: Copywriting, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Lord-Shiva-Content-Development
+- I need engaging, accurate content developed around Lord Shiva’s role in Hindu philosophy, mythology,
+
+## F6436 STAR Document Typing and Formatting
+- found: 2026-12-17 10:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Document-Typing-Formatting-40871038
+- I need a document typed and formatted accurately. Please ensure the final file is clean, readable, a
+
+## F6435 Arabic font PDF to Editable Word Conversion
+- found: 2026-12-17 10:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Proofreading, Editing, PDF, Word, OCR, Word Processing
+- url: https://www.freelancer.com/projects/proofreading/Arabic-font-PDF-Editable-Word
+- I need my document PDF—about 120 pages long—converted into an editable Word (.docx) file. The text m
+
+## F6434 Social Media Brand Content
+- found: 2026-12-17 10:31 | USD 8.0-15.0 hourly | bids: 48
+- skills: Graphic Design, Facebook Marketing, Slogans, Creative Writing, Social Media Marketing, Brand Management
+- url: https://www.freelancer.com/projects/brand-management/Social-Media-Brand-Content
+- I need engaging social media posts that build trust and strengthen brand awareness across Instagram 
+
+## F6433 Promotional Blog Articles
+- found: 2026-12-17 10:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Blog, Article Writing, Article Rewriting, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Promotional-Blog-Articles
+- I need engaging blog articles that promote my product or service to everyday customers. The content 
+
+## F6432 Creative Content Ideas for Engagement
+- found: 2026-12-17 10:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Creative Writing, Social Media Marketing, Digital Marketing, Instagram Marketing, Content Strategy, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Creative-Content-Ideas-for-Engagement
+- I need fresh, original content ideas that help grow followers and drive stronger audience engagement
+
+## F6431 Electrical Work: Power Point, Light Connection and Combine a Light and Fan Connection
+- found: 2026-12-17 10:31 | AUD 250.0-500.0 fixed | bids: 20
+- skills: Engineering, Electronics, CAD/CAM, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/Electrical-Work-Power-Point-Light
+- I need a licensed electrician to complete three electrical tasks at my property in Golden Beach, Que
+
+## F6430 Social Media Content Creator & Manager
+- found: 2026-12-17 10:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Social Networking, Twitter, Facebook Marketing, Photo Editing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Creator-Manager-40871077
+- I'm looking for a talented individual to shoot, edit, and manage my Instagram content. The goal is t
+
+## F6429 STAR Enter 200 Contacts in Excel
+- found: 2026-12-17 10:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-Excel-40871060
+- I need 200 contact records entered accurately into an Excel spreadsheet. Please ensure the data is c
+
+## F6428 Boost Recipe Site Google Traffic
+- found: 2026-12-17 10:31 | USD 15.0-25.0 hourly | bids: 99
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Keyword Research, Website Optimization
+- url: https://www.freelancer.com/projects/content-development/Boost-Recipe-Site-Google-Traffic
+- I need complete SEO work for my recipe site, focused on attracting more home cooks searching Google 
+
+## F6427 STAR Virtual Assistant for Email Scheduling -- 2
+- found: 2026-12-17 10:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling
+- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
+
+## F6426 Kindle Coloring Book for Kids
+- found: 2026-12-17 10:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Digital Art
+- url: https://www.freelancer.com/projects/ai-art-creation/Kindle-Coloring-Book-for-Kids
+- 10 Books of 45 page each of Needed AI Colouring Books to be uploaded in Amazon Kindle with cover pa
+
+## F6425 HOT STAR WhatsApp Order Notification Automation
+- found: 2026-12-17 10:31 | USD 25.0-50.0 hourly | bids: 0
+- skills: Customer Support, Email Handling, Home Automation, Web Development, API, Customer Experience
+- url: https://www.freelancer.com/projects/api/WhatsApp-Order-Notification-Automation
+- I want to develop an automated WhatsApp sales ordering system that makes it easier for customers to 
+
+## F6424 STAR Grow Dublin Landlord Client Base
+- found: 2026-12-17 10:31 | USD 250.0-750.0 fixed | bids: 72
+- skills: Internet Marketing, Sales, Marketing, CRM, Leads, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Dublin-Landlord-Client-Base
+- I run an estate agency in Dublin and want to attract more landlords with rental properties, particul
+
+## F6423 STAR AI Seller Lead Generation Strategy
+- found: 2026-12-17 10:31 | USD 250.0-750.0 fixed | bids: 96
+- skills: Lead Generation, AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Seller-Lead-Generation-Strategy
+- I want to use AI to increase the number of homeowners instructing my estate agency to sell their pro
 
 ## F6422 STAR Copy Notes into Word
 - found: 2026-12-17 09:31 | INR 750.0-1250.0 hourly | bids: 14
@@ -6096,63 +6192,3 @@ updated: 2026-12-17 09:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
 - url: https://www.freelancer.com/projects/data-management/Input-PDF-Word-dan-Excel
 - Saya perlu memindahkan data teks dan angka dari dokumen PDF ke format Word dan Excel. Teks harus dis
-
-## F5406 STAR Generate E-Commerce Accounting Leads
-- found: 2026-12-14 09:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Accounting, Excel, Leads, Market Research, Lead Generation
-- url: https://www.freelancer.com/projects/accounting/Generate-Commerce-Accounting-Leads
-- I need targeted lead generation for online and e-commerce businesses that could benefit from full ac
-
-## F5405 Convert Text PDF to Word
-- found: 2026-12-14 09:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Data Entry, PDF, Word, Word Processing, Microsoft Office, Data Management
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDF-Word-40865430
-- I need a mostly text-based PDF converted into a fully editable Microsoft Word document. Please retai
-
-## F5404 RCC Apartment Structural Design Kerala
-- found: 2026-12-14 09:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Building Architecture, Civil Engineering, Structural Engineering, Building Design
-- url: https://www.freelancer.com/projects/building-designer/RCC-Apartment-Structural-Design-Kerala
-- # Freelance Structural Engineer Required – Apartment Project, Kerala, India We are looking for an e
-
-## F5403 Improve Amazon Ads and Conversions
-- found: 2026-12-14 09:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Ad Planning & Buying, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/amazon-ads/Improve-Amazon-Ads-Conversions
-- I have two Amazon products with active ads that are not generating sales. I need the current campaig
-
-## F5402 STAR Research Product Prices Online
-- found: 2026-12-14 09:31 | USD 15.0-25.0 hourly | bids: 22
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Research-Product-Prices-Online
-- I need help researching and collecting product prices and details online. The information should be 
-
-## F5401 HOT STAR Input Data Word dan Excel
-- found: 2026-12-14 09:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Data Processing, Excel, Word, Data Cleansing, Data Analysis, Data Management
-- url: https://www.freelancer.com/projects/data-analysis/Input-Data-Word-dan-Excel
-- Saya membutuhkan pekerjaan dibagian memasukkan data dari file Word atau Excel secara rapi dan akurat
-
-## F5400 寻找优质的广告投手 我们提供资金 测试达标可以按照服务费5%-7%进行结算 每天10000美元广告费 那么我会付出500-700美金的服务费
-- found: 2026-12-14 09:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/project-40865477
-- GLOBAL ADVERTISING TRAFFIC REQUIREMENTS & PARTNERSHIP 1. Advertising Objectives Our goals are globa
-
-## F5399 SEO Content for Website and Blog -- 2
-- found: 2026-12-14 09:31 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Copywriting, Internet Marketing, SEO, Link Building, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Content-for-Website-Blog
-- I need SEO-focused content that helps bring more visitors from Google searches and speaks clearly to
-
-## F5398 Print-Ready CR80 Card Vector Recreation
-- found: 2026-12-14 09:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Vectorization
-- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Card-Vector-Recreation
-- Recreate CR80 Smart Card Design (Front & Back) into Print-Ready Vector PDF + Spot UV Layers, 
-
-## F5397 Stand-Up Pouch Designs for Dry Fruits
-- found: 2026-12-14 09:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Stand-Pouch-Designs-for-Dry
-- Hi, I am launching a premium dry-fruits brand called NUVRANE. I need packaging design for 5 product
