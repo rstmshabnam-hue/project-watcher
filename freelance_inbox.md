@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 18:31 Istanbul
+updated: 2026-12-17 19:31 Istanbul
+
+## F6568 Resume Work Experience Bullet Points
+- found: 2026-12-17 19:31 | INR 750.0-1250.0 hourly | bids: 29
+- skills: Copywriting, Technical Writing, Editing, Resumes, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/career-coaching/Resume-Work-Experience-Bullet-Points
+- I need a few polished, impactful bullet points for the work experience section of my resume or job a
+
+## F6567 Realistic Nighttime Cityscape Drawing
+- found: 2026-12-17 19:31 | USD 30.0-250.0 fixed | bids: 100
+- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Digital Art
+- url: https://www.freelancer.com/projects/2d-drawing/Realistic-Nighttime-Cityscape-Drawing
+- I'm looking for a talented artist to create a detailed, realistic drawing of a nighttime cityscape b
+
+## F6566 Promote Online Training Courses
+- found: 2026-12-17 19:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, SEO, Sales, Facebook Marketing, Marketing, Customer Service
+- url: https://www.freelancer.com/projects/sales/Promote-Online-Training-Courses
+- I need enthusiastic freelancers to promote and sell Richind & CareerFix online training and skill co
+
+## F6565 Printed Photo Book Creation
+- found: 2026-12-17 19:31 | USD 30.0-250.0 fixed | bids: 154
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Creative Design
+- url: https://www.freelancer.com/projects/photo-editing/Printed-Photo-Book-Creation
+- I'm looking for a freelancer to design and create a printed photo book from my digital photos. The b
+
+## F6564 Boost Skincare Instagram Engagement
+- found: 2026-12-17 19:31 | USD 10.0-30.0 fixed | bids: 38
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Skincare-Instagram-Engagement
+- I need an Instagram promotion strategy for my beauty business focused on increasing likes and commen
+
+## F6563 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-17 19:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English
+- I need skilled English content writers to create clear, engaging blog articles focused on Technology
+
+## F6562 Natural Portrait Photo Retouching
+- found: 2026-12-17 19:31 | INR 2500.0-? hourly | bids: 7
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Natural-Portrait-Photo-Retouching
+- I need photo editing focused on retouching people while maintaining a natural, realistic appearance.
+
+## F6561 Zambia Construction Tendering Specialist
+- found: 2026-12-17 19:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Project Management, Civil Engineering, Market Research, Compliance, Procurement, Business Development
+- url: https://www.freelancer.com/projects/procurement/Zambia-Construction-Tendering-Specialist
+- Project Title: Freelance Procurement, Tendering & Business Development Specialist – Zambia Project 
+
+## F6560 HOT STAR Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($10 Per Job Post)
+- found: 2026-12-17 19:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Data Entry, Virtual Assistant, Web Search, Recruitment, Classifieds Posting, Content Writing
+- url: https://www.freelancer.com/projects/account-management/Indeed-Job-Posting-Specialist-Must
+- Job Type: Ongoing / Recurring Payment: $10 per successfully completed job post Work Frequency: Multi
+
+## F6559 Entry level content writers and blog writers needed
+- found: 2026-12-17 19:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Copywriting, Proofreading, Blog, Technical Writing, Editing, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40871878
+- I need entry-level content writers to create engaging blog articles focused on technology and busine
+
+## F6558 STAR AWS AI Automation
+- found: 2026-12-17 19:31 | USD 250.0-750.0 fixed | bids: 115
+- skills: Java, Linux, Software Architecture, Amazon Web Services, AWS Lambda, AWS SageMaker
+- url: https://www.freelancer.com/projects/ai-development/AWS-Automation
+- I’m developing an AI project on AWS that uses large language models to automate tasks or workflows. 
 
 ## F6557 Social Media Branding Promotion
 - found: 2026-12-17 18:31 | USD 1500.0-3000.0 fixed | bids: 43
@@ -6060,123 +6126,3 @@ updated: 2026-12-17 18:31 Istanbul
 - skills: SEO, Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Competitor Analysis
 - url: https://www.freelancer.com/projects/digital-marketing/Grow-ASTROGYANI-Global-Digital-Presence
 - # Hiring an Experienced Digital Marketing & Growth Marketing Expert for ASTROGYANI We are looking f
-
-## F5547 DIAMOND Trial Journal Club Slides
-- found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Research, Powerpoint, Report Writing, Research Writing, Medical Writing, Data Analysis
-- url: https://www.freelancer.com/projects/medical-writing/DIAMOND-Trial-Journal-Club-Slides
-- I need a polished PowerPoint presentation for a journal club tomorrow night on the DIAMOND Randomise
-
-## F5546 Product Manager for Software Migration -- 2
-- found: 2026-12-14 18:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Project Management, Business Analysis, Product Management, Agile Development, Software Development, Business Strategy
-- url: https://www.freelancer.com/projects/project-management/Product-Manager-for-Software-Migration
-- I need a product manager to help define and guide the migration of our existing software to a new te
-
-## F5545 Canadian CPA for Urgent CRA Cleanup
-- found: 2026-12-14 18:31 | USD 750.0-1000.0 fixed | bids: 13
-- skills: Accounting, Intuit QuickBooks, Tax, Financial Analysis, Bookkeeping, Personal Tax
-- url: https://www.freelancer.com/projects/tax-compliance/Canadian-CPA-for-Urgent-CRA
-- Job Title: Canadian CPA / Tax Specialist Needed for Multi-Year Corporate Bookkeeping Cleanup, CRA Fi
-
-## F5544 Handwritten Notes Typing Per Page
-- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Typing
-- url: https://www.freelancer.com/projects/typing/Handwritten-Notes-Typing-Per-Page
-- I need handwritten notes typed accurately and delivered as plain text files. The work will be paid a
-
-## F5543 Engaging Instagram/Facebook Graphic Design
-- found: 2026-12-14 18:31 | INR 750.0-1250.0 hourly | bids: 29
-- skills: Graphic Design, Photoshop, Facebook Marketing, Infographics, Social Media Marketing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Facebook-Graphic
-- I need a professionally designed social media post or ad for use on Instagram or Facebook. The graph
-
-## F5542 1920s Bellhop Uniform Creation
-- found: 2026-12-14 18:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Graphic Design, Photoshop, Fashion Design, Pattern Making, Fashion Modeling, Sewing
-- url: https://www.freelancer.com/projects/costume-design/Bellhop-Uniform-Creation
-- I'm looking for a skilled costume maker to create a 1920s bellhop uniform for theater, film, or perf
-
-## F5541 1920s Bellhop Uniform Creation -- 2
-- found: 2026-12-14 18:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Graphic Design, Photoshop, Fashion Design, Pattern Making, Fashion Modeling, Sewing
-- url: https://www.freelancer.com/projects/costume-design/Bellhop-Uniform-Creation-40866147
-- I'm looking for a skilled costume maker to create a 1920s bellhop uniform for theater, film, or perf
-
-## F5540 Polish Christmas Photos in Photoshop
-- found: 2026-12-14 18:31 | GBP 10.0-20.0 fixed | bids: 77
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Polish-Christmas-Photos-Photoshop
-- I need 2 Christmas photos tidied up in Photoshop. Please improve the lighting, colours, and sharpnes
-
-## F5539 SolidWorks Gym Equipment Design
-- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Solidworks, AutoCAD
-- url: https://www.freelancer.com/projects/solidworks/SolidWorks-Gym-Equipment-Design
-- I need a complete strength machine designed in SolidWorks, ready for manufacturing. Essential requ
-
-## F5538 Career Skills Learning Guide
-- found: 2026-12-14 18:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Data Entry, Education & Tutoring, Business Coaching, Content Writing, Learning Management Systems (LMS), Training Development
-- url: https://www.freelancer.com/projects/career-coaching/Career-Skills-Learning-Guide
-- I need a clear, practical guide focused on job and career skills for students and new graduates. The
-
-## F5537 Amazon Industrial Images and A+ Content
-- found: 2026-12-14 18:31 | GBP 20.0-250.0 fixed | bids: 70
-- skills: Graphic Design, Copywriting, Product Descriptions, eBay, Amazon Web Services, Product Photography
-- url: https://www.freelancer.com/projects/graphic-design/Amazon-Industrial-Images-Content
-- I need Amazon main images and A+ content created for my existing industrial product range. The work 
-
-## F5536 Review UK Statutory Pay Calculators
-- found: 2026-12-14 18:31 | GBP 20.0-250.0 fixed | bids: 1
-- skills: Proofreading, Accounting, Editing, Finance, Payroll, Financial Analysis
-- url: https://www.freelancer.com/projects/payroll/Review-Statutory-Pay-Calculators
-- **Title:** UK qualified accountant needed for a light accuracy review of 4 statutory pay calculator 
-
-## F5535 Engineer Safety Stamp for Framing
-- found: 2026-12-14 18:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Engineering, CAD/CAM, Civil Engineering, AutoCAD, Engineering Drawing, Building Design
-- url: https://www.freelancer.com/projects/building-engineering/Engineer-Safety-Stamp-for-Framing
-- I need a licensed engineer to provide a stamped letter confirming the safety of my garage or shed fr
-
-## F5534 US Business Support Partner Needed
-- found: 2026-12-14 18:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Project Management, Entrepreneurship, Customer Service, Time Management, Account Management, Business Strategy
-- url: https://www.freelancer.com/projects/business-development/Business-Support-Partner-Needed
-- ## US-Based Business Partner Wanted – Flexible Supplemental Income I'm an experienced software deve
-
-## F5533 Type English Printed Documents
-- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Proofreading, Editing, PDF, Word, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/typing/Type-English-Printed-Documents
-- I need printed English documents typed accurately, with clear formatting and careful attention to sp
-
-## F5532 Engaging Script Writer Needed
-- found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 23
-- skills: Copywriting, Ghostwriting, Article Writing, Screenwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/comedy-writing/Engaging-Script-Writer-Needed
-- Script writer in full of sarcasm for comedy.eg relatable to daily life of every person
-
-## F5531 Boost Digital Product Sales Online
-- found: 2026-12-14 18:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertising/Boost-Digital-Product-Sales-Online
-- I need a digital marketing strategy and campaign execution focused on increasing online sales for my
-
-## F5530 STAR Virtual Assistant for Data Management
-- found: 2026-12-14 18:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Virtual-Assistant-for-Data-Management
-- I need reliable, organised support with day-to-day data entry and spreadsheet management, with the m
-
-## F5529 STAR Seeking a Collaborator for AI Training
-- found: 2026-12-14 18:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Technical Writing, AI Model Development, AI Content Creation, AI Research, AI Quality Assurance, AI Strategy
-- url: https://www.freelancer.com/projects/ai-training-data/Seeking-Collaborator-for-Training
-- I'm looking for a reliable and motivated professional based in the United States, United Kingdom, Ca
-
-## F5528 Create 30 LinkedIn Brand Posts
-- found: 2026-12-14 18:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Copywriting, Facebook Marketing, Branding, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Create-LinkedIn-Brand-Posts
-- LinkedIn Content Creator & Graphic Designer – 30 Posts for Proxelion (AI SaaS) We are looking for a
