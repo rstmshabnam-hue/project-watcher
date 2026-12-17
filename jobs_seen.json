@@ -1412,92 +1412,20 @@
 "li:4501663104": 1797505267,
 "li:4501652853": 1797505267,
 "li:4503435774": 1797505267,
-"li:4501658041": 1797505267
+"li:4501658041": 1797505267,
+"li:4477919854": 1797512455,
+"li:4502365142": 1797512455,
+"li:4503478267": 1797512455,
+"li:4501696146": 1797512455,
+"li:4501693322": 1797512455,
+"li:4501697194": 1797512455,
+"li:4502384190": 1797512455,
+"li:4501685438": 1797512455
 },
-"counter": 1206,
-"last_run": 1797505267.0378325,
+"counter": 1214,
+"last_run": 1797512455.3316605,
 "initialized": true,
 "sent": [
-{
-"num": "J907",
-"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499548025",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797073285,
-"asian": true
-},
-{
-"num": "J908",
-"title": "Field Sales Senior Manager",
-"company": "DP World",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477420451",
-"location": "Istanbul, Türkiye",
-"t": 1797080489,
-"asian": false
-},
-{
-"num": "J909",
-"title": "Senior Key Account Manager (Local Chains)",
-"company": "PepsiCo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489758396",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797080489,
-"asian": false
-},
-{
-"num": "J910",
-"title": "Saha Satış ve Pazarlama Uzmanı",
-"company": "Sadece Web Hizmetleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499568226",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797080489,
-"asian": false
-},
-{
-"num": "J911",
-"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499534591",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797080489,
-"asian": true
-},
-{
-"num": "J912",
-"title": "rehber öğretmen",
-"company": "İstanbul Fenomen Akademi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499550677",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797080489,
-"asian": false
-},
-{
-"num": "J913",
-"title": "Finansal Operasyonlar Müdürü",
-"company": "Rossmann Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490707235",
-"location": "Kadıköy, Istanbul, Türkiye",
-"t": 1797080489,
-"asian": true
-},
-{
-"num": "J914",
-"title": "Buyer | Italian Speaker | Oil & Gas & Energy Projects",
-"company": "Progeco Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501365744",
-"location": "Istanbul, Türkiye",
-"t": 1797080489,
-"asian": false
-},
 {
 "num": "J915",
 "title": "Vadi İstanbul International Branch - Varlıklı Portföy Yönetmeni",
@@ -4416,6 +4344,86 @@
 "url": "https://www.linkedin.com/jobs/view/4501658041",
 "location": "Başakşehir, Istanbul, Türkiye",
 "t": 1797505267,
+"asian": false
+},
+{
+"num": "J1207",
+"title": "Hospital Care Basic Supply Business Development Manager / Business Development Manager, Jr",
+"company": "B. Braun Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477919854",
+"location": "Greater Istanbul",
+"t": 1797512455,
+"asian": false
+},
+{
+"num": "J1208",
+"title": "Satış Müdürü",
+"company": "English Home",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502365142",
+"location": "Istanbul, Türkiye",
+"t": 1797512455,
+"asian": false
+},
+{
+"num": "J1209",
+"title": "Account Manager, Coface Global Solutions (CGS)",
+"company": "Coface",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503478267",
+"location": "Greater Istanbul",
+"t": 1797512455,
+"asian": false
+},
+{
+"num": "J1210",
+"title": "Uluslararası Satış Uzmanı",
+"company": "MAYCLINIK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501696146",
+"location": "Istanbul, Türkiye",
+"t": 1797512455,
+"asian": false
+},
+{
+"num": "J1211",
+"title": "Tercüman",
+"company": "Vera Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501693322",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797512455,
+"asian": true
+},
+{
+"num": "J1212",
+"title": "Uluslararası Satış Temsilcisi (Sağlık Turizmi)",
+"company": "Lema Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501697194",
+"location": "Istanbul, Türkiye",
+"t": 1797512455,
+"asian": false
+},
+{
+"num": "J1213",
+"title": "Hurda Satın Alma Müdürü",
+"company": "Hursan Paslanmaz Çelik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502384190",
+"location": "Istanbul, Türkiye",
+"t": 1797512455,
+"asian": false
+},
+{
+"num": "J1214",
+"title": "Satış Elemanı",
+"company": "SM AGIZ VE DIS SAGLIGI POLIKLINIK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501685438",
+"location": "Esenyurt, Istanbul, Türkiye",
+"t": 1797512455,
 "asian": false
 }
 ]

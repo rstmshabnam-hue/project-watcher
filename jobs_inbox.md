@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 14:01 Istanbul
+updated: 2026-12-17 16:00 Istanbul
+
+## J1214 Satış Elemanı
+- SM AGIZ VE DIS SAGLIGI POLIKLINIK | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4501685438
+
+## J1213 Hurda Satın Alma Müdürü
+- Hursan Paslanmaz Çelik | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4502384190
+
+## J1212 Uluslararası Satış Temsilcisi (Sağlık Turizmi)
+- Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4501697194
+
+## J1211 Tercüman (Asian side)
+- Vera Clinic | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4501693322
+
+## J1210 Uluslararası Satış Uzmanı
+- MAYCLINIK | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4501696146
+
+## J1209 Account Manager, Coface Global Solutions (CGS)
+- Coface | Greater Istanbul | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4503478267
+
+## J1208 Satış Müdürü
+- English Home | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4502365142
+
+## J1207 Hospital Care Basic Supply Business Development Manager / Business Development Manager, Jr
+- B. Braun Group | Greater Istanbul | LinkedIn | found 2026-12-17 16:00
+- url: https://www.linkedin.com/jobs/view/4477919854
 
 ## J1206 Akdeniz Bölge Tahsis Yönetici Yrd./Yetkili/Yetkili Yrd. (Adana)
 - Türkiye Finans | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-17 14:01 Istanbul
 ## J915 Vadi İstanbul International Branch - Varlıklı Portföy Yönetmeni
 - Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
 - url: https://www.linkedin.com/jobs/view/4489346612
-
-## J914 Buyer | Italian Speaker | Oil & Gas & Energy Projects
-- Progeco Group | Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4501365744
-
-## J913 Finansal Operasyonlar Müdürü (Asian side)
-- Rossmann Türkiye | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4490707235
-
-## J912 rehber öğretmen
-- İstanbul Fenomen Akademi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4499550677
-
-## J911 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4499534591
-
-## J910 Saha Satış ve Pazarlama Uzmanı
-- Sadece Web Hizmetleri | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4499568226
-
-## J909 Senior Key Account Manager (Local Chains)
-- PepsiCo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4489758396
-
-## J908 Field Sales Senior Manager
-- DP World | Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4477420451
-
-## J907 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-12 14:01
-- url: https://www.linkedin.com/jobs/view/4499548025
