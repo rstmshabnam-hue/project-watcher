@@ -1450,32 +1450,14 @@
 "li:4503447523": 1797541269,
 "li:4502360236": 1797541269,
 "li:4501692020": 1797541269,
-"li:4502451131": 1797541269
+"li:4502451131": 1797541269,
+"li:4502019778": 1797548465,
+"li:4502019585": 1797548465
 },
-"counter": 1242,
-"last_run": 1797541269.000657,
+"counter": 1244,
+"last_run": 1797548465.751357,
 "initialized": true,
 "sent": [
-{
-"num": "J943",
-"title": "İspanyolca Tercüman",
-"company": "SAVA CLINIC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501737553",
-"location": "Silivri, Istanbul, Türkiye",
-"t": 1797123675,
-"asian": false
-},
-{
-"num": "J944",
-"title": "Talent Acquisition Partner, Turkey & Egypt",
-"company": "Haleon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498443987",
-"location": "Istanbul, Türkiye",
-"t": 1797123675,
-"asian": false
-},
 {
 "num": "J945",
 "title": "Principal Analyst - Metals and Mining Research",
@@ -4454,6 +4436,26 @@
 "url": "https://www.linkedin.com/jobs/view/4502451131",
 "location": "Greater Istanbul",
 "t": 1797541269,
+"asian": false
+},
+{
+"num": "J1243",
+"title": "Ticari Satış ve İş Geliştirme Uzmanı (B2B)",
+"company": "Referansal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502019778",
+"location": "Istanbul, Türkiye",
+"t": 1797548465,
+"asian": false
+},
+{
+"num": "J1244",
+"title": "Business Development Senior Specialist",
+"company": "Hesapkurdu",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502019585",
+"location": "Greater Istanbul",
+"t": 1797548465,
 "asian": false
 }
 ]

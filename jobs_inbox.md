@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 00:01 Istanbul
+updated: 2026-12-18 02:01 Istanbul
+
+## J1244 Business Development Senior Specialist
+- Hesapkurdu | Greater Istanbul | LinkedIn | found 2026-12-18 02:01
+- url: https://www.linkedin.com/jobs/view/4502019585
+
+## J1243 Ticari Satış ve İş Geliştirme Uzmanı (B2B)
+- Referansal | Istanbul, Türkiye | LinkedIn | found 2026-12-18 02:01
+- url: https://www.linkedin.com/jobs/view/4502019778
 
 ## J1242 İstinye Park Boutique Fashion Advisor
 - CHANEL | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-18 00:01 Istanbul
 ## J945 Principal Analyst - Metals and Mining Research
 - S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
 - url: https://www.linkedin.com/jobs/view/4475495308
-
-## J944 Talent Acquisition Partner, Turkey & Egypt
-- Haleon | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4498443987
-
-## J943 İspanyolca Tercüman
-- SAVA CLINIC | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4501737553
