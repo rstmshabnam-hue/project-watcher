@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 03:31 Istanbul
+updated: 2026-12-17 04:31 Istanbul
+
+## F6366 Consultant Candidate Relationship Management
+- found: 2026-12-17 04:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Public Relations, Market Research, Consulting, Conflict Resolution, Business Development, Strategic Planning
+- url: https://www.freelancer.com/projects/consulting/Consultant-Candidate-Relationship
+- I need ongoing support for the communication branch of my geopolitical consultancy business (based i
+
+## F6365 Writing Task Needed
+- found: 2026-12-17 04:31 | USD 10.0-30.0 fixed | bids: 38
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Writing-Task-Needed-40870551
+- I need a writer to create content based on my requirements. Please be able to follow direction close
+
+## F6364 Child Photo Editing
+- found: 2026-12-17 04:31 | GBP 10.0-20.0 fixed | bids: 55
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Child-Photo-Editing
+- I need a skilled photo editor to enhance 5 portraits of a child. Requirements: - Improve lighting,
+
+## F6363 General Writing Support Needed
+- found: 2026-12-17 04:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Proofreading, Editing, Article Writing, Research Writing, Creative Writing
+- url: https://www.freelancer.com/projects/writing/General-Writing-Support-Needed-40870565
+- I need general writing assistance for an upcoming task. The exact format, topic, and goals will be s
+
+## F6362 Review EB-2 NIW RFE Draft
+- found: 2026-12-17 04:31 | CAD 30.0-250.0 fixed | bids: 23
+- skills: Editing, Legal Research, Legal Writing, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-writing/Review-NIW-RFE-Draft
+- I need a careful human review of my EB-2 NIW RFE response draft. Please assess whether the draft cle
+
+## F6361 Remote Job Search Plan
+- found: 2026-12-17 04:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Time Management, Career Consulting, Career Coaching
+- url: https://www.freelancer.com/projects/career-coaching/Remote-Job-Search-Plan
+- I need a clear, step-by-step plan for finding a remote job. The plan should cover practical job-sear
+
+## F6360 Facebook Removal & Reputation SEO
+- found: 2026-12-17 04:31 | AUD 8.0-15.0 hourly | bids: 38
+- skills: Internet Marketing, SEO, Link Building, Facebook Marketing, Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-creation/Facebook-Removal-Reputation-SEO
+- Urgent: Online Reputation Manager – Facebook & SEO We need an experienced reputation management spe
+
+## F6359 STAR Verify Raw CME MBOFD Data API
+- found: 2026-12-17 04:31 | USD 30.0-250.0 fixed | bids: 46
+- skills: Python, Financial Markets, C++ Programming, API Integration, Algorithmic Trading
+- url: https://www.freelancer.com/projects/api-integration/Verify-Raw-CME-MBOFD-Data
+- fixed-price project with payment contingent on successful verification. One important technical dis
 
 ## F6358 Attached ADU Permit Drawings
 - found: 2026-12-17 03:31 | USD 15.0-25.0 hourly | bids: 25
@@ -6084,33 +6132,3 @@ updated: 2026-12-17 03:31 Istanbul
 - skills: Copywriting, SEO, Sales, Technical Writing, Article Writing, Content Writing
 - url: https://www.freelancer.com/projects/seo/SaaS-CPaaS-Copywriter-Needed-for
 - We are looking for an experienced, 100% human B2B/B2G SaaS & CPaaS copywriter to write high-converti
-
-## F5344 STAR Tool Theo Dõi Đơn Giao Hàng
-- found: 2026-12-14 03:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Data Processing, Web Scraping, Data Scraping, Data Integration, API Development, Data Collection
-- url: https://www.freelancer.com/projects/data-scraping/Tool-Theo-Giao
-- Tôi cần một tool cào dữ liệu đơn hàng từ website của các nhà vận chuyển như Giao Hàng Nhanh, Giao Hà
-
-## F5343 Write Clear, Engaging Content
-- found: 2026-12-14 03:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Write-Clear-Engaging-Content-40865035
-- I need writing support for a project. Please create clear, engaging, and polished content based on m
-
-## F5342 Virtual Assistant for Writing Support
-- found: 2026-12-14 03:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Copywriting, Proofreading, Editing, Virtual Assistant, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/content-writing/Virtual-Assistant-for-Writing-Support
-- I need dependable writing support for website, blog, or marketing content, along with professional c
-
-## F5341 STM32 Schematic and PCB Design
-- found: 2026-12-14 03:31 | CAD 100.0-500.0 fixed | bids: 29
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/stm32/STM-Schematic-PCB-Design
-- ​Technical Specification: Modular Automotive Lighting & Power Control Unit (STM32 or Equivalent) ​No
-
-## F5340 Remote Part-Time Property Manager (AI-savvy, Buildium)
-- found: 2026-12-14 03:31 | USD 10.0-15.0 hourly | bids: 5
-- skills: Data Entry, Accounting, Finance, Audit, Property Management, Customer Service
-- url: https://www.freelancer.com/projects/property-management/Remote-Part-Time-Property-Manager-40865043
-- About us Coast Property Management manages about 130 apartments and houses in Los Angeles and Orange
