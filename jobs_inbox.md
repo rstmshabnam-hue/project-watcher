@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 16:00 Istanbul
+updated: 2026-12-17 18:01 Istanbul
+
+## J1220 PLASTİK CERRAHİ AMELİYATHANE HEMŞİRESİ ARANIYOR (Asian side)
+- SURGICRAFTERS | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
+- url: https://www.linkedin.com/jobs/view/4502003312
+
+## J1219 Senior Treasury & Risk Trader
+- FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
+- url: https://www.linkedin.com/jobs/view/4503705349
+
+## J1218 Sales Manager - Plastic Additives
+- NewGene HR Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
+- url: https://www.linkedin.com/jobs/view/4501688712
+
+## J1217 Business Development Specialist
+- ManpowerGroup Türkiye | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
+- url: https://www.linkedin.com/jobs/view/4501692710
+
+## J1216 Partnership Relations & Sales Manager
+- OBSS | Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
+- url: https://www.linkedin.com/jobs/view/4501684867
+
+## J1215 Business Development Manager (Rental Properties)
+- Colife Global | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
+- url: https://www.linkedin.com/jobs/view/4501664992
 
 ## J1214 Satış Elemanı
 - SM AGIZ VE DIS SAGLIGI POLIKLINIK | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
@@ -1176,27 +1200,3 @@ updated: 2026-12-17 16:00 Istanbul
 ## J921 Kurumsal Satış
 - EDAX KURUMSAL HİZMETLER A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
 - url: https://www.linkedin.com/jobs/view/4499555638
-
-## J920 Product Manager (Asian side)
-- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4500187237
-
-## J919 Founder's Office
-- F4e | Greater Istanbul | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4499563428
-
-## J918 Regional Account Manager-Hematology/Nephrology - Ankara (Alexion) (Asian side)
-- Alexion Pharmaceuticals, Inc. | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4343227432
-
-## J917 Sales Executive
-- Nestlé | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4500426888
-
-## J916 Eczacı
-- Forum istanbul eczanesi | Greater Istanbul | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4499159525
-
-## J915 Vadi İstanbul International Branch - Varlıklı Portföy Yönetmeni
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-12 16:01
-- url: https://www.linkedin.com/jobs/view/4489346612
