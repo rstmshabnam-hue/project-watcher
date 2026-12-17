@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 04:31 Istanbul
+updated: 2026-12-17 05:31 Istanbul
+
+## F6369 Meta Ads Lead Generation Specialist
+- found: 2026-12-17 05:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Internet Marketing, Data Entry, Sales, Facebook Marketing, Leads, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Lead-Generation-Specialist-40870597
+- I'm looking for an experienced Meta ads manager to help us generate more leads. Key requirements: -
+
+## F6368 Figma Designer for Premium Editorial Blog and EDM Newsletter (Tatler and Economist style)
+- found: 2026-12-17 05:31 | USD 2.0-8.0 hourly | bids: 61
+- skills: Branding, Typography, Creative Design, UX / User Experience, UI / User Interface, Figma
+- url: https://www.freelancer.com/projects/adobe-photoshop/Figma-Designer-for-Premium-Editorial
+- Looking for a UIUX designer to create 2 premium, editorial-style designs in Figma for a private heal
+
+## F6367 Data Entry and Copywriting
+- found: 2026-12-17 05:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Copywriting, Data Entry, Proofreading, Content Writing
+- url: https://www.freelancer.com/projects/data-entry/Data-Entry-Copywriting-40870629
+- I need help with data entry and copywriting. Please handle all information accurately and profession
 
 ## F6366 Consultant Candidate Relationship Management
 - found: 2026-12-17 04:31 | USD 250.0-750.0 fixed | bids: 5
@@ -6084,51 +6102,3 @@ updated: 2026-12-17 04:31 Istanbul
 - skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
 - url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Manual-Photoshop-Color-Correction
 - I need a quick, precise Photoshop edit to correct the color of one area in an image so it blends nat
-
-## F5352 Immigration Love Story Letter
-- found: 2026-12-14 04:31 | CAD 250.0-750.0 fixed | bids: 18
-- skills: Proofreading, Editing, Personal Development, Creative Writing, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/content-writing/Immigration-Love-Story-Letter
-- I need a well-written letter to support a visa or residency application that tells my husband’s and 
-
-## F5351 Elegant Luxury Packaging Label Design
-- found: 2026-12-14 04:31 | USD 30.0-250.0 fixed | bids: 17
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Elegant-Luxury-Packaging-Label-Design
-- I'm seeking a skilled designer to create a luxurious and distinguishable label for our high-end prod
-
-## F5350 Cisco ASA DMZ and Proxy Setup
-- found: 2026-12-14 04:31 | CAD 30.0-250.0 fixed | bids: 18
-- skills: System Admin, Computer Security, Cisco, Network Administration, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/network-security/Cisco-ASA-DMZ-Proxy-Setup
-- Configure Cisco ASA 5512 I need a new DMZ security zone created for web servers and two existing se
-
-## F5349 Clinical Data Analysis Manuscript Writing
-- found: 2026-12-14 04:31 | AUD 8.0-15.0 hourly | bids: 26
-- skills: Research, Research Writing, Statistical Analysis, SPSS Statistics, Academic Writing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Clinical-Data-Analysis-Manuscript
-- I need support analyzing Hospital or clinical records and writing a clear, publication-ready manuscr
-
-## F5348 STAR Connect MCP to OpenAI Chatbot
-- found: 2026-12-14 04:31 | USD 250.0-750.0 fixed | bids: 124
-- skills: Cloud Computing, API Integration, OpenAI, AI Chatbot, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-automation/Connect-MCP-OpenAI-Chatbot
-- I need to connect an MCP server to a ChatGPT or OpenAI-based assistant so the chatbot can securely i
-
-## F5347 Urgent Photoshop Background Color Fix
-- found: 2026-12-14 04:31 | USD 30.0-250.0 fixed | bids: 67
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Visual Design
-- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Photoshop-Background-Color-Fix
-- I need a small Photoshop edit completed urgently. One part of the background has a different color t
-
-## F5346 STAR Quiz Automation App
-- found: 2026-12-14 04:31 | USD 10.0-30.0 fixed | bids: 39
-- skills: JavaScript, Python, Web Scraping, Scrapy, BeautifulSoup, Selenium
-- url: https://www.freelancer.com/projects/web-scraping/Quiz-Automation-App
-- I'm looking for a developer to create an automation app that interacts with my browser to complete p
-
-## F5345 B2B & B2G SaaS / CPaaS Copywriter Needed for Global Omnichannel Communication Platform
-- found: 2026-12-14 04:31 | USD 10.0-100.0 fixed | bids: 23
-- skills: Copywriting, SEO, Sales, Technical Writing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo/SaaS-CPaaS-Copywriter-Needed-for
-- We are looking for an experienced, 100% human B2B/B2G SaaS & CPaaS copywriter to write high-converti
