@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 22:31 Istanbul
+updated: 2026-12-17 23:31 Istanbul
+
+## F6611 STAR Build Physical Product Online Store
+- found: 2026-12-17 23:31 | USD 250.0-750.0 fixed | bids: 188
+- skills: Website Design, Shopping Cart Integration, eCommerce, Inventory Management, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Physical-Product-Online-Store
+- I need a complete online store for selling physical products that require shipping. The website shou
+
+## F6610 Sales-Focused Website Content Writing
+- found: 2026-12-17 23:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Python, Copywriting, Article Writing, Speech Writing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Sales-Focused-Website-Content-Writing
+- I need clear, engaging website content designed to get more sales or enquiries, starting with servic
+
+## F6609 Instagram Ads + DM Setter — Convert Leads to Course Sales ($499 Offer)
+- found: 2026-12-17 23:31 | USD 99.0-100.0 fixed | bids: 19
+- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-ads/Instagram-Ads-Setter-Convert-Leads
+- I run Bedside to Boardroom, a career-coaching brand for nurses. I have a $499 course and I need lead
+
+## F6608 STAR Facebook Page Verification Support
+- found: 2026-12-17 23:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Facebook Marketing, Social Media Marketing, Facebook API, Social Media Management, Content Strategy, Social Media Copy
+- url: https://www.freelancer.com/projects/facebook-marketing/Facebook-Page-Verification-Support
+- I need help preparing and submitting a verification request for a Facebook public figure or business
+
+## F6607 Industrial Servo Stabilizer Sales
+- found: 2026-12-17 23:31 | INR 600.0-5000.0 fixed | bids: 0
+- skills: Sales, Manufacturing, Sales Promotion, Sales Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Industrial-Servo-Stabilizer-Sales
+- I need sales support for servo voltage stabilizers, focused on factories and industrial businesses. 
+
+## F6606 STAR PDF Data Entry Specialist Needed
+- found: 2026-12-17 23:31 | USD 1500.0-3000.0 fixed | bids: 54
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Specialist-Needed-40872297
+- I need all visible information extracted from PDFs or scanned documents and entered accurately into 
+
+## F6605 Upgrade ASP.NET MVC Application
+- found: 2026-12-17 23:31 | USD 2.0-8.0 hourly | bids: 48
+- skills: .NET, SQL, C# Programming, Azure, WPF, ASP.NET MVC
+- url: https://www.freelancer.com/projects/wpf/Upgrade-ASP-NET-MVC-Application
+- I need ongoing maintenance and substantial upgrade work on an existing multi-interface C# project ov
+
+## F6604 STAR Find Emails From Contact List
+- found: 2026-12-17 23:31 | USD 30.0-250.0 fixed | bids: 55
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Cleansing
+- url: https://www.freelancer.com/projects/data-collection/Find-Emails-From-Contact-List
+- I have a list of 4800 residents of Cambridge, Massachusetts, USA with their names, addresses, apartm
+
+## F6603 Grow Our Crowdfunding Platform
+- found: 2026-12-17 23:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Facebook Marketing, Content Marketing, Lead Generation, Instagram Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Grow-Our-Crowdfunding-Platform
+- Marketing Team Needed to Promote Crowdfunding / Fundraising Platform - Meta Ads + SEO + Growth *CATE
+
+## F6602 AI Text Annotation Contractors Needed (US ONLY)
+- found: 2026-12-17 23:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: Data Management, AI Model Development, AI Content Creation, AI Content Editing, AI Development, AI Quality Assurance
+- url: https://www.freelancer.com/projects/ai-training-data/Text-Annotation-Contractors-Needed
+- I need communicative, coachable contractors to support AI model training through text review and dat
 
 ## F6601 Diseño editorial de catálogo de bienestar canino para hotelería de lujo | LATAM
 - found: 2026-12-17 22:31 | EUR 50.0-90.0 fixed | bids: 53
@@ -5892,111 +5952,3 @@ updated: 2026-12-17 22:31 Istanbul
 - skills: Photography, Photo Editing, Visual Arts, Image Processing, Digital Marketing, Photo Retouching
 - url: https://www.freelancer.com/projects/photography/Houston-Commercial-Property-Photography
 - Project Brief: Office Exterior Photos Location: Richmond, TX 77406 Purpose: Photos of the front of
-
-## F5619 Urgent Ohio Software Engineering Consultation
-- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Project Management, Engineering, Technical Writing, Software Architecture, Electrical Engineering, Agile Development
-- url: https://www.freelancer.com/projects/software-engineering/Urgent-Ohio-Software-Engineering
-- I need immediate technical advice and planning support for a personal project. You must be a U.S. ci
-
-## F5618 STAR Ohio Restaurant Business Research
-- found: 2026-12-14 22:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Research, Excel, Web Search, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Ohio-Restaurant-Business-Research
-- I need comprehensive research on restaurants and food businesses across all of Ohio. Please compile 
-
-## F5617 Reinstate Deactivated Amazon Seller Account
-- found: 2026-12-14 22:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Internet Marketing, Sales, Marketing, Amazon Web Services, Customer Service, Account Management
-- url: https://www.freelancer.com/projects/amazon/Reinstate-Deactivated-Amazon-Seller
-- My Amazon seller account was deactivated for a related-account issue, and Amazon has rejected one or
-
-## F5616 Tourist Map Design
-- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 160
-- skills: Graphic Design, Photoshop, Illustrator, Typography, Illustration, Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Tourist-Map-Design
-- I'm looking for a skilled map/graphic designer to create an engaging stylized map of Port Washington
-
-## F5615 Formal Government Request Letter
-- found: 2026-12-14 22:31 | USD 2.0-8.0 hourly | bids: 26
-- skills: Technical Writing, Editing, Report Writing, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Formal-Government-Request-Letter
-- I need a clear, well-written formal personal request letter addressed to a government office or offi
-
-## F5614 Urgent Ohio Civil Engineer Needed
-- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, Construction Monitoring, AutoCAD
-- url: https://www.freelancer.com/projects/construction-management/Urgent-Ohio-Civil-Engineer-Needed
-- I need a U.S. citizen currently located in Ohio, USA, to provide local civil or structural engineeri
-
-## F5613 Build High-Impact Outbound Marketing Stack (B2B)
-- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: CRM, Analytics, Email Marketing, Marketing Strategy, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Build-High-Impact-Outbound-Marketing
-- I need a freelancer expert to help me set up my outbound marketing stack from the ground up. This is
-
-## F5612 Comprehensive Fashion Brand Presentation
-- found: 2026-12-14 22:31 | GBP 250.0-750.0 fixed | bids: 72
-- skills: Marketing, Branding, Fashion Design, Public Relations, Visual Arts, Creative Writing
-- url: https://www.freelancer.com/projects/branding/Comprehensive-Fashion-Brand-Presentation
-- I'm seeking a detailed and engaging brand presentation for my fashion line. This presentation will b
-
-## F5611 Fashion Product Development and Sourcing
-- found: 2026-12-14 22:31 | GBP 18.0-36.0 hourly | bids: 7
-- skills: Fashion Design, Market Research, Pattern Making, Sourcing, Technical Documentation, Textile Design
-- url: https://www.freelancer.com/projects/fashion-design/Fashion-Product-Development-Sourcing
-- I need support developing and managing a fashion product range covering outerwear, leather goods, ba
-
-## F5610 Appeal has been a waste of time so court order legal action Disabled Meta Accounts
-- found: 2026-12-14 22:31 | AUD 30.0-250.0 fixed | bids: 11
-- skills: Legal, Contracts, Legal Research, Public Relations, Compliance, Legal Writing
-- url: https://www.freelancer.com/projects/legal-assistance/Appeal-Disabled-Meta-Accounts
-- I need legal assistance appealing Meta restrictions affecting both my personal and business accounts
-
-## F5609 STAR Professional Document Editing Support - 14/12/2026 13:30 EST
-- found: 2026-12-14 22:31 | USD 15.0-25.0 hourly | bids: 33
-- skills: Proofreading, Excel, Powerpoint, Technical Writing, Editing, Word
-- url: https://www.freelancer.com/projects/content-writing/Professional-Document-Editing-Support-40866485
-- I need support with typing and document editing for my existing business. The main goal is to turn m
-
-## F5608 STAR Accurate Two-Day Data Entry
-- found: 2026-12-14 22:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Accurate-Two-Day-Data-Entry
-- I have a batch of raw information that must be transferred and organised in a clean spreadsheet with
-
-## F5607 Art Print Vending Machine Design
-- found: 2026-12-14 22:31 | USD 30.0-250.0 fixed | bids: 35
-- skills: Industrial Design, Mechanical Engineering, Product Design, Prototyping, Mechanical Design
-- url: https://www.freelancer.com/projects/mechanical-engineering/Art-Print-Vending-Machine-Design
-- I'm seeking a skilled engineer or designer to create a unique vending machine that dispenses small a
-
-## F5606 STAR Healthcare SEO Copywriter to Create Patient-Focused AI Prompts
-- found: 2026-12-14 22:31 | USD 100.0-125.0 fixed | bids: 44
-- skills: Copywriting, SEO, Article Writing, Medical Writing, HTML, Content Writing
-- url: https://www.freelancer.com/projects/seo/Healthcare-SEO-Copywriter-Create-Patient
-- We run a large healthcare and medical-tourism information website with 11 content sections: treatmen
-
-## F5605 Accredited ISO 27001 Remote Certification Audit
-- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Cloud Computing, Audit, Compliance, Risk Management, Cloud Security, Data Protection
-- url: https://www.freelancer.com/projects/cloud-computing/Accredited-ISO-Remote-Certification
-- ISO 27001:2022 certification audit for a 1-person UK start-up (accredited certification body only, f
-
-## F5604 AI-Powered User Needs Definition
-- found: 2026-12-14 22:31 | USD 250.0-750.0 fixed | bids: 97
-- skills: Graphic Design, Photoshop, Illustrator, User Experience Research, Product Development, AI Development
-- url: https://www.freelancer.com/projects/user-experience-research/Powered-User-Needs-Definition
-- I'm looking for AI guidance to clearly define features and user needs for a customer-facing product.
-
-## F5603 Airline ops expert: review a simulated disruption-recovery scenario set (3-4 hrs, remote)
-- found: 2026-12-14 22:31 | USD 80.0-150.0 fixed | bids: 7
-- skills: Project Management, Technical Writing, Research Writing, Documentation, Simulation, Aviation
-- url: https://www.freelancer.com/projects/aviation/Airline-ops-expert-review-simulated
-- I'm building a simulation that tests AI systems on airline disruption recovery: ground stops, crew d
-
-## F5602 Patient-Focused Healthcare AI Prompts
-- found: 2026-12-14 22:31 | USD 2.0-8.0 hourly | bids: 30
-- skills: Copywriting, Content Writing, AI Content Creation, AI Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/Patient-Focused-Healthcare-Prompts
-- I need patient-focused AI prompts that help create clear, engaging social media and email content fo
