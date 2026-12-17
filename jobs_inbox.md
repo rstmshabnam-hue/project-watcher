@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 08:00 Istanbul
+updated: 2026-12-17 10:00 Istanbul
+
+## J1187 Etkinlik Fotoğrafçısı
+- Istanbul American Schools | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-17 10:00
+- url: https://www.linkedin.com/jobs/view/4501966971
 
 ## J1186 Growth Manager/Senior Growth Manager
 - Cypher Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-17 08:00 Istanbul
 ## J888 Business Development Manager Central Eurasia
 - Align Technology | Greater Istanbul | LinkedIn | found 2026-12-12 06:01
 - url: https://www.linkedin.com/jobs/view/4478453741
-
-## J887 Service Sales Support Representative (German Speaker)
-- Eaton | Greater Istanbul | LinkedIn | found 2026-12-12 02:01
-- url: https://www.linkedin.com/jobs/view/4474440805
