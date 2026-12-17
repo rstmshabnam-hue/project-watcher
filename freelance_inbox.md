@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 06:31 Istanbul
+updated: 2026-12-17 07:31 Istanbul
+
+## F6388 STAR Landing page copy refresh for local bakery
+- found: 2026-12-17 07:31 | USD 25.0-50.0 fixed | bids: 40
+- skills: Java
+- url: https://www.freelancer.com/projects/java/Landing-page-copy-refresh-for
+- Need a short refresh of our bakery landing page copy.
+
+## F6387 macOS NDIS Invoice Generator
+- found: 2026-12-17 07:31 | AUD 30.0-250.0 fixed | bids: 77
+- skills: Cocoa, Software Testing, Software Development, Swift, Database Management, App Development
+- url: https://www.freelancer.com/projects/app-development/macOS-NDIS-Invoice-Generator
+- I need a simple, generic macOS-compatible application for generating invoices in line with the NDIS 
+
+## F6386 Find Corporate Car Service Leads
+- found: 2026-12-17 07:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Research, Sales, Leads, Web Search, Market Research, Account Management
+- url: https://www.freelancer.com/projects/lead-generation/Find-Corporate-Car-Service-Leads
+- I need help connecting with companies in Vadodara and nearby areas that may require a car facility. 
+
+## F6385 Create Authentic Movie Reviews -- 2
+- found: 2026-12-17 07:31 | USD 2.0-8.0 hourly | bids: 13
+- skills: Copywriting, Editing, Article Writing, Screenwriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Create-Authentic-Movie-Reviews
+- I will provide a list of movies for you to review. Each review should be written in English and give
+
+## F6384 STAR Power BI Retail Sales Dashboard -- 2
+- found: 2026-12-17 07:31 | USD 250.0-750.0 fixed | bids: 72
+- skills: SQL, Microsoft Access, SAP, Database Administration, Database Programming, Business Intelligence
+- url: https://www.freelancer.com/projects/sql/Power-Retail-Sales-Dashboard
+- I'm seeking a Business Intelligence and Power BI specialist to design, model, and implement a compre
+
+## F6383 STAR Zoho Desk specialist: build a DevOps ticketing department (Blueprint, SLAs, intake), phase 1
+- found: 2026-12-17 07:31 | INR 50000.0-80000.0 fixed | bids: 24
+- skills: CRM, Zoho, API Integration
+- url: https://www.freelancer.com/projects/zoho/Zoho-Desk-specialist-build-DevOps
+- We are an India-based company already using Zoho Desk across several internal teams. We need an expe
+
+## F6382 STAR Healthcare AI Prompt Development
+- found: 2026-12-17 07:31 | USD 250.0-750.0 fixed | bids: 64
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, AI Chatbot Development, AI Model Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Healthcare-Prompt-Development
+- I need a set of patient-focused healthcare AI prompts designed for patients and caregivers. The prom
+
+## F6381 STAR Boost AI Search Brand Visibility
+- found: 2026-12-17 07:31 | USD 250.0-750.0 fixed | bids: 84
+- skills: SEO, Content Strategy, AI Chatbot Development, AI Model Development, AI Content Creation, AI Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Boost-Search-Brand-Visibility
+- I need to improve my brand’s visibility in AI-powered search experiences, including ChatGPT and othe
+
+## F6380 Saharan Folktale Graphic Novel Illustrator
+- found: 2026-12-17 07:31 | USD 750.0-1500.0 fixed | bids: 41
+- skills: Illustrator, Illustration, Concept Art, Adobe Illustrator, Comics, 2D Drawing
+- url: https://www.freelancer.com/projects/comics/Saharan-Folktale-Graphic-Novel
+- Hello, We are currently looking for a skilled comic-book illustrator to collaborate with us on a com
 
 ## F6379 PPT Kerja Sama Antarpelajar
 - found: 2026-12-17 06:31 | USD 15.0-25.0 hourly | bids: 9
@@ -6018,63 +6072,3 @@ updated: 2026-12-17 06:31 Istanbul
 - skills: Data Entry, Accounting, Excel, PDF, Intuit QuickBooks, Bookkeeping
 - url: https://www.freelancer.com/projects/accounting/Enter-PDF-Invoices-QuickBooks
 - I need invoice data extracted from PDF files and entered accurately into QuickBooks. Each invoice mu
-
-## F5376 SEO Articles to Grow Traffic
-- found: 2026-12-14 06:31 | USD 15.0-25.0 hourly | bids: 34
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Digital Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Articles-Grow-Traffic
-- I need well-written articles or blog posts designed to bring more visitors to my website. The conten
-
-## F5375 Basic Shell Tiny Home Build -- 2
-- found: 2026-12-14 06:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Building Architecture, Home Design, Civil Engineering, Building Design, Building Information Modeling, Building Engineering
-- url: https://www.freelancer.com/projects/construction/Basic-Shell-Tiny-Home-Build-40865219
-- I need a fixed tiny home on a piers, primarily to be used as a cabin. The structure should be a basi
-
-## F5374 Basic Shell Tiny Home Build
-- found: 2026-12-14 06:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Building Architecture, Home Design, Civil Engineering, Building Design, Building Information Modeling, Building Engineering
-- url: https://www.freelancer.com/projects/construction/Basic-Shell-Tiny-Home-Build
-- I need a fixed tiny home on a piers, primarily to be used as a cabin. The structure should be a basi
-
-## F5373 Wikipedia Article Creation for Startup
-- found: 2026-12-14 06:31 | CAD 250.0-750.0 fixed | bids: 21
-- skills: Copywriting, Research, Editing, Article Writing, Article Rewriting, Wikipedia
-- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Article-Creation-for-Startup
-- I need a skilled Wikipedia editor to create a new article for a business/startup. Requirements: - 
-
-## F5372 Create a Professional Business Presentation
-- found: 2026-12-14 06:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Graphic Design, Powerpoint, Adobe InDesign, Corporate Identity, Brochure Design, Business Writing
-- url: https://www.freelancer.com/projects/content-development/Create-Professional-Business
-- I need a new business document or presentation created. The final work should be clear, professional
-
-## F5371 EDVA Schedule A TRO Defense
-- found: 2026-12-14 06:31 | USD 200.0-500.0 fixed | bids: 2
-- skills: Legal, Legal Research, Legal Writing, Litigation, Corporate Law, Legal Consultation
-- url: https://www.freelancer.com/projects/legal/EDVA-Schedule-TRO-Defense
-- Hello, I am an Amazon seller currently named as a defendant in a Schedule A intellectual property l
-
-## F5370 Write Clear, Engaging Content
-- found: 2026-12-14 06:31 | EUR 30.0-250.0 fixed | bids: 22
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40865262
-- I need a skilled writer to create clear, engaging content based on my instructions. Please be adapta
-
-## F5369 HOT STAR Writing and Data Entry Support - 13/12/2026 21:48 EST
-- found: 2026-12-14 06:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Writing-Data-Entry-Support-EST
-- I need help with writing or data entry work, with the completed content delivered in a Word document
-
-## F5368 Fix Custom Encryption Issue
-- found: 2026-12-14 06:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Software Testing, Cryptography, Debugging, Software Development, Programming, Penetration Testing
-- url: https://www.freelancer.com/projects/cryptography/Fix-Custom-Encryption-Issue
-- I need a skilled developer to decrypt a custom encryption system, I've some info in hand and necessa
-
-## F5367 Redraft CH4 Sampling P&ID
-- found: 2026-12-14 06:31 | AUD 250.0-750.0 fixed | bids: 18
-- skills: Engineering, Mechanical Engineering, Chemical Engineering, AutoCAD, Instrumentation, Drafting
-- url: https://www.freelancer.com/projects/autocad/Redraft-Sampling
-- Engineering Review, Interpretation and Redrafting of CH4 Gas Sampling P&ID 1. Role and Objective I
