@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 10:31 Istanbul
+updated: 2026-12-17 11:31 Istanbul
+
+## F6457 Las Vegas Event Contact Collection
+- found: 2026-12-17 11:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Sales, Market Research, Customer Service, Marketing Strategy, Local Job, Lead Generation
+- url: https://www.freelancer.com/projects/data-collection/Las-Vegas-Event-Contact-Collection
+- I'm seeking a freelancer to attend a conference in Las Vegas, USA, on behalf of our company. The pr
+
+## F6456 Yacht Purser CV Rewrite and Editable Layout Design
+- found: 2026-12-17 11:31 | EUR 50.0-100.0 fixed | bids: 41
+- skills: Copywriting, Editing, Article Writing, Article Rewriting, Resumes
+- url: https://www.freelancer.com/projects/article-rewriting/Yacht-Purser-Rewrite-Editable-Layout
+- I am looking for one experienced freelancer to rewrite and refine my CV for a yacht purser role in t
+
+## F6455 Onsite Employment Verification Greece
+- found: 2026-12-17 11:31 | USD 10.0-100.0 fixed | bids: 0
+- skills: Data Entry, Research, Report Writing, Legal Research, Legal Writing, Administrative Support
+- url: https://www.freelancer.com/projects/report-writing/Onsite-Employment-Verification-Greece
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F6454 STAR 24-Month Startup Cash Flow Model
+- found: 2026-12-17 11:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Month-Startup-Cash-Flow-Model
+- I need a practical cash flow financial model to track and improve my startup’s day-to-day business f
+
+## F6453 On-site Receptionist / Customer Service Executive – Salamanca, Madrid (on-demand, Mon–Fri)
+- found: 2026-12-17 11:31 | EUR 12.0-18.0 hourly | bids: 0
+- skills: Customer Support, Phone Support, Customer Service, Local Job, Administrative Support
+- url: https://www.freelancer.com/projects/customer-service/site-Receptionist-Customer-Service
+- We are looking for friendly, professional people to work on site as a receptionist / front-of-house 
+
+## F6452 Professional Article Writing and Editing
+- found: 2026-12-17 11:31 | USD 25.0-50.0 hourly | bids: 28
+- skills: Proofreading, Editing, Article Writing, Article Rewriting, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/content-writing/Professional-Article-Writing-Editing
+- I need writing or editing support for an article, blog post, or book project. The work should be pro
+
+## F6451 On-Page SEO Website Optimization
+- found: 2026-12-17 11:31 | INR 600.0-1500.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, SEO Writing
+- url: https://www.freelancer.com/projects/keyword-research/Page-SEO-Website-Optimization
+- We are looking for an experienced SEO professional to optimize our website and improve its organic s
+
+## F6450 Wedding Photo Editing
+- found: 2026-12-17 11:31 | USD 250.0-750.0 fixed | bids: 87
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Editing-40871142
+- I need a skilled photo editor to remove one person from a few selected wedding photos. Requirement
+
+## F6449 SEO Technology Blog Writer Needed
+- found: 2026-12-17 11:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: SEO, Research, Cloud Computing, Technical Writing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/cloud-computing/SEO-Technology-Blog-Writer-Needed
+- I need SEO-focused technology blog articles centered on cybersecurity and cloud computing for busine
+
+## F6448 Education Document Verification
+- found: 2026-12-17 11:31 | USD 25.0-50.0 fixed | bids: 0
+- skills: Photography, Data Processing, Data Entry, Research, Data Analysis, Administrative Support
+- url: https://www.freelancer.com/projects/document-checking/Education-Document-Verification
+- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
+
+## F6447 Teen Mental Health Awareness Article
+- found: 2026-12-17 11:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Ghostwriting, Article Writing, Research Writing, Psychology, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Awareness-Article
+- I need an engaging article that helps teenagers understand mental health in a clear, relatable way. 
+
+## F6446 Convert PDF to Editable Word
+- found: 2026-12-17 11:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Data Processing, Data Entry, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40871172
+- I need a PDF converted into a fully editable Microsoft Word document. Please preserve the original c
+
+## F6445 STAR Accurate Data Entry and Document Formatting
+- found: 2026-12-17 11:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Word, Typing, Data Collection
+- url: https://www.freelancer.com/projects/typing/Accurate-Data-Entry-Document-Formatting
+- I need a freelancer for data entry, PDF to Word conversion, Excel data entry, document formatting, t
+
+## F6444 Google Ads Account Audit
+- found: 2026-12-17 11:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: SEO, Advertising, Google Analytics, Conversion Rate Optimization, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Account-Audit-40871154
+- We are looking for an experienced Google Ads specialist to audit our existing Google Ads account, id
+
+## F6443 Intelligent Backgammon AI Engine Integration
+- found: 2026-12-17 11:31 | EUR 30.0-250.0 fixed | bids: 84
+- skills: Python, Algorithm, Machine Learning (ML), C++ Programming, Artificial Intelligence, Data Analysis
+- url: https://www.freelancer.com/projects/artificial-intelligence/Intelligent-Backgammon-Engine
+- # Artificial Intelligence for Backgammon – Engine Integration and Intelligent Decision-Making My go
+
+## F6442 AI Luxury Leather Jacket Collection
+- found: 2026-12-17 11:31 | SGD 30.0-32.0 fixed | bids: 8
+- skills: Fashion Design, AI Image Generation
+- url: https://www.freelancer.com/projects/ai-image-generation/Luxury-Leather-Jacket-Collection
+- Leather jackets AI-GENERATED LUXURY FASHION COLLECTION & E-COMMERCE PHOTOGRAPHY Project: 100 Orig
+
+## F6441 X (Twitter) Ghostwriter & Personal Brand Strategist for an AI Startup Founder
+- found: 2026-12-17 11:31 | USD 750.0-1500.0 fixed | bids: 11
+- skills: Branding, Technical Writing, Ghostwriting, Market Research, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/ghostwriting/Twitter-Ghostwriter-Personal-Brand
+- ## About Us Frinks AI is an AI technology company building solutions for industrial and manufacturi
+
+## F6440 STAR Data Entry Specialist (Hourly, 3-4 Hours Daily, 3-Day Starter)
+- found: 2026-12-17 11:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Excel, Web Search, Google Sheets, Lead Generation
+- url: https://www.freelancer.com/projects/administrative-support/Ongoing-Data-Entry-Admin-Support-40867465
+- We are looking for a reliable and detail-oriented Data Entry Specialist for ongoing hourly work with
+
+## F6439 ChatGPT Blog Posts That Teach
+- found: 2026-12-17 11:31 | USD 30.0-250.0 fixed | bids: 30
+- skills: Blog, Ghostwriting, Article Writing, Content Writing, Blog Writing, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-content-writing/ChatGPT-Blog-Posts-That-Teach
+- I need help creating website blog posts with ChatGPT. The content should build trust with readers by
 
 ## F6438 Product Listings for UAE Marketplaces
 - found: 2026-12-17 10:31 | INR 1500.0-12500.0 fixed | bids: 19
@@ -6132,63 +6246,3 @@ updated: 2026-12-17 10:31 Istanbul
 - skills: Website Design, SEO, Shopping Cart Integration, eCommerce, Shopify Templates, Shopify
 - url: https://www.freelancer.com/projects/shopify-site/Build-Luxury-Shopify-Pet-Wellness
 - We are launching a premium pet wellness brand based in Dubai, UAE, with plans to sell internationall
-
-## F5416 HOT STAR Nnael Creative&dokumen service -- 2
-- found: 2026-12-14 10:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Data Entry, Excel, Powerpoint, Word, Content Writing, Marketing Strategy
-- url: https://www.freelancer.com/projects/microsoft-word/Nnael-Creative-dokumen-service
-- Saya membutuhkan dokumen Word yang siap digunakan untuk profil jasa saya, dengan target utama mahasi
-
-## F5415 Resize Label for Print Stickers
-- found: 2026-12-14 10:31 | INR 600.0-1500.0 fixed | bids: 49
-- skills: Graphic Design, Photoshop, PDF, Covers & Packaging, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Resize-Label-for-Print-Stickers
-- I need my current product label resized into a rectangle or square sticker format, with updates to t
-
-## F5414 Health and Wellness Blog Writing
-- found: 2026-12-14 10:31 | INR 2500.0-? hourly | bids: 26
-- skills: Copywriting, Blog, Ghostwriting, Article Writing, Health, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Health-Wellness-Blog-Writing
-- I need clear, beginner-friendly blog articles about health and wellness that teach readers useful in
-
-## F5413 Playful Robotic Voice Creation
-- found: 2026-12-14 10:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Audio Services, Music, Voice Talent, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-acting/Playful-Robotic-Voice-Creation
-- I'm looking for a voice talent to create a voice for our robot character. The voice will be used in 
-
-## F5412 Create Four LinkedIn Profiles $50 Plus Bonus
-- found: 2026-12-14 10:31 | AUD 10.0-30.0 fixed | bids: 18
-- skills: Linkedin, Content Writing, Digital Marketing, Social Media Management, Brand Management, Content Strategy
-- url: https://www.freelancer.com/projects/linkedin/Create-Four-LinkedIn-Profiles-Plus
-- I need four new LinkedIn profiles created from scratch for different job roles or brands. Each profi
-
-## F5411 Professional Freelance Copywriter Needed for an Exciting New Writing Project
-- found: 2026-12-14 10:31 | GBP 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Development
-- url: https://www.freelancer.com/projects/seo-writing/Professional-Freelance-Copywriter-Needed
-- I need engaging blog articles or SEO content designed to teach readers about a topic. The content sh
-
-## F5410 Design Change Records (CAD + Simulation) – Paid Archive Project
-- found: 2026-12-14 10:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Engineering, Solidworks, Mechanical Engineering, Finite Element Analysis, Manufacturing Design, Simulation
-- url: https://www.freelancer.com/projects/cad-solidworks/Design-Change-Records-CAD-Simulation
-- We're looking for mechanical design engineers, CAE/FEA analysts, and engineering teams with archives
-
-## F5409 Nigerian & Kenyan Influencer Traffic Campaign
-- found: 2026-12-14 10:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/influencer-marketing/Nigerian-Kenyan-Influencer-Traffic
-- I need social media influencers in Nigeria and Kenya to promote my website and drive genuine, releva
-
-## F5408 Build Infantiv’s Trusted Brand Strategy
-- found: 2026-12-14 10:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Market Research, Customer Retention, Packaging Design, Product Development, Strategic Planning
-- url: https://www.freelancer.com/projects/market-research/Build-Infantiv-Trusted-Brand-Strategy
-- We are building Infantiv, an emerging Indian baby nutrition, wellness and childcare brand focused on
-
-## F5407 STAR Input PDF ke Word dan Excel
-- found: 2026-12-14 10:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Input-PDF-Word-dan-Excel
-- Saya perlu memindahkan data teks dan angka dari dokumen PDF ke format Word dan Excel. Teks harus dis
