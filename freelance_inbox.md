@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 02:31 Istanbul
+updated: 2026-12-17 03:31 Istanbul
+
+## F6358 Attached ADU Permit Drawings
+- found: 2026-12-17 03:31 | USD 15.0-25.0 hourly | bids: 25
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Architectural Engineering
+- url: https://www.freelancer.com/projects/2d-drafting/Attached-ADU-Permit-Drawings
+- I need permit drawings and application support for an attached ADU addition to my main home. The ADU
+
+## F6357 Calligraphy Renewal on Framed Document
+- found: 2026-12-17 03:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Arts & Crafts, Calligraphy
+- url: https://www.freelancer.com/projects/calligraphy/Calligraphy-Renewal-Framed-Document
+- I'm seeking a skilled calligrapher to renew all of the calligraphy on a framed document. The renewed
+
+## F6356 Story-Driven Travel Magazine Articles
+- found: 2026-12-17 03:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
+- url: https://www.freelancer.com/projects/travel-writing/Story-Driven-Travel-Magazine-Articles
+- I need lifestyle and culture articles for a magazine, focused on travel, food and local experiences.
+
+## F6355 Nutrition Blog Content for Busy Adults
+- found: 2026-12-17 03:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Ghostwriting, Article Writing, Nutrition, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Nutrition-Blog-Content-for-Busy
+- I need engaging health and wellness blog articles focused on nutrition and healthy eating for busy a
+
+## F6354 Custom Writing Needed
+- found: 2026-12-17 03:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/editing/Custom-Writing-Needed
+- I need help writing content. Please create clear, polished copy based on the details and direction I
+
+## F6353 STAR Dental Clinic AI Prompt Copywriting
+- found: 2026-12-17 03:31 | USD 10.0-30.0 fixed | bids: 36
+- skills: Graphic Design, Copywriting, SEO, Brochure Design, Content Writing, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-content-creation/Dental-Clinic-Prompt-Copywriting
+- I need patient-focused AI prompts for a dental or cosmetic care clinic, designed specifically to cre
 
 ## F6352 Horse Racing Backing Strategy Analysis
 - found: 2026-12-17 02:31 | AUD 30.0-250.0 fixed | bids: 34
@@ -6078,45 +6114,3 @@ updated: 2026-12-17 02:31 Istanbul
 - skills: Data Entry, Accounting, Finance, Audit, Property Management, Customer Service
 - url: https://www.freelancer.com/projects/property-management/Remote-Part-Time-Property-Manager-40865043
 - About us Coast Property Management manages about 130 apartments and houses in Los Angeles and Orange
-
-## F5339 Write a 150-Page Document -- 2
-- found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Article Writing
-- url: https://www.freelancer.com/projects/writing/Write-Page-Document-40864957
-- I need a complete 150-page document written. The topic, intended audience, source materials, and pre
-
-## F5338 Colorful Dreamy Album Cover
-- found: 2026-12-14 02:31 | GBP 20.0-250.0 fixed | bids: 87
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/album-design/Colorful-Dreamy-Album-Cover
-- I need an original album cover for my upcoming release with a colorful, artistic visual style that f
-
-## F5337 Answer Mechanics Lien Complaint
-- found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Legal Research, Property Law, Construction, Legal Consultation
-- url: https://www.freelancer.com/projects/property-law/Answer-Mechanics-Lien-Complaint
-- I need an experienced legal professional to file an answer to a mechanics lien complaint on my behal
-
-## F5336 Digitize Saami Ancient Site Maps
-- found: 2026-12-14 02:31 | USD 50.0-70.0 fixed | bids: 27
-- skills: Data Entry, Geospatial, Data Extraction, Data Visualization, Data Management
-- url: https://www.freelancer.com/projects/geospatial/Digitize-Saami-Ancient-Site-Maps
-- I need to digitize approximately 200–300 ancient Saami sites from a map published in a PDF research 
-
-## F5335 Yiwu Sourcing and Export Support
-- found: 2026-12-14 02:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Product Sourcing, Supplier Sourcing, Logistics, Inventory Management, Market Research, Product Management
-- url: https://www.freelancer.com/projects/sourcing/Yiwu-Sourcing-Export-Support
-- You must Live in Yiwu China and know your area in Yiwu to bid on this project. I need end-to-end pro
-
-## F5334 Restore Starlink Roaming Performance
-- found: 2026-12-14 02:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Web Security, Computer Security, Troubleshooting, Technical Support, Network Administration, Internet Security
-- url: https://www.freelancer.com/projects/technical-support/Restore-Starlink-Roaming-Performance
-- I am looking for an experienced Starlink technician or networking specialist to help resolve a roami
-
-## F5333 Israeli Market PPC & SEO Growth Specialist -
-- found: 2026-12-14 02:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/ppc-marketing/Israeli-Market-PPC-SEO-Growth
-- PPC & SEO Marketing Manager – Israeli Market (Hebrew Language) Project Overview We are looking for
