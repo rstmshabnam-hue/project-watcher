@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-17 16:31 Istanbul
+updated: 2026-12-17 17:31 Istanbul
+
+## F6543 Launch Marketing for Clean Skincare
+- found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Internet Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/influencer-marketing/Launch-Marketing-for-Clean-Skincare
+- I need an experienced marketing team to support the launch of a new skincare brand or product aimed 
+
+## F6542 Format a Professional Business Report
+- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 26
+- skills: Proofreading, Powerpoint, Editing, Report Writing, Word, Business Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Format-Professional-Business-Report-40870325
+- I need a business report or proposal formatted into a clean, polished, and professionally structured
+
+## F6541 Attract Beginner Trading Buyers
+- found: 2026-12-17 17:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Internet Marketing, Link Building, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Attract-Beginner-Trading-Buyers
+- I need engaging Instagram posts and direct messages designed to attract beginners who are learning a
+
+## F6540 Legal Aid for NJ Mediation
+- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Litigation
+- url: https://www.freelancer.com/projects/attorney/Legal-Aid-for-Mediation
+- I need an attorney to handle my case from filing a complaint to mediation in New Jersey. Key Tasks
+
+## F6539 STAR Build a Shipping-Ready Online Store
+- found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 67
+- skills: SEO, Shopping Cart Integration, eCommerce, HTML, Product Management, Shopify
+- url: https://www.freelancer.com/projects/website-development/Build-Shipping-Ready-Online-Store
+- I need an online store built for physical products that require shipping. Customers should be able t
+
+## F6538 Photoshop Product Image Single Parents & Expecting
+- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 143
+- skills: Graphic Design, Photo Retouching, Adobe Photoshop, Background Removal
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Product-Image-Single-Parents
+- We are in need of a skilled freelancer who can duplicate and photoshop product images with text. We 
+
+## F6537 Female Mystery Shoppers Austria Switzerland
+- found: 2026-12-17 17:31 | EUR 30.0-250.0 fixed | bids: 0
+- skills: Market Research, Customer Service, Customer Experience, Field Research, Mystery Shopping
+- url: https://www.freelancer.com/projects/mystery-shopping/Female-Mystery-Shoppers-Austria
+- Female Mystery Shoppers Wanted – VERO MODA Store Checks in Austria & Switzerland We are looking for
+
+## F6536 Full-Service Tyre Brand Marketing
+- found: 2026-12-17 17:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/digital-marketing/Full-Service-Tyre-Brand-Marketing
+- We need an experienced marketing team to manage our tyre brand’s marketing across both digital chann
+
+## F6535 Guayabera Shirt Construction Analysis
+- found: 2026-12-17 17:31 | EUR 30.0-250.0 fixed | bids: 4
+- skills: Pattern Making, Textile Engineering, Embroidery, Garment Construction
+- url: https://www.freelancer.com/projects/garment-construction/Guayabera-Shirt-Construction-Analysis
+- # Garment production expert needed (embroidered shirts) I am looking for an experienced **garment p
+
+## F6534 STAR Manage inventory, sales, and automated accounting in one system.
+- found: 2026-12-17 17:31 | USD 2.0-8.0 hourly | bids: 72
+- skills: JavaScript, CSS, HTML, Web Development, Frontend Development, Web Application
+- url: https://www.freelancer.com/projects/web-development/Manage-inventory-sales-automated
+- Stop guessing your daily profit or losing track of missing stocks in messy notebooks and spreadsheet
+
+## F6533 Flexible Remote Project Assistant for Startup
+- found: 2026-12-17 17:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Project Management, Virtual Assistant, Entrepreneurship, Customer Service, Time Management, Administrative Support
+- url: https://www.freelancer.com/projects/project-management/Flexible-Remote-Project-Assistant-for
+- US/UK/Canada ONLY Independent individuals only - No agencies or teams I am a technical co-founder o
+
+## F6532 Install Floating Shelves Securely
+- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Home Design, Furniture Assembly, Carpentry, Installation
+- url: https://www.freelancer.com/projects/installation/Install-Floating-Shelves-Securely
+- I need 4 or more floating shelves installed on a drywall or plasterboard wall. They will mainly be u
+
+## F6531 Form New Mexico LLC Remotely
+- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Legal, Accounting, Finance, Intuit QuickBooks, Tax Compliance, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Form-New-Mexico-LLC-Remotely
+- I need help forming a New Mexico LLC as a non-US resident. The LLC has not yet been submitted or app
+
+## F6530 International Recruitment Partner Wanted – Long-Term Cooperation in Nordic Countries
+- found: 2026-12-17 17:31 | EUR 30.0-250.0 fixed | bids: 0
+- skills: Human Resources, Recruitment, Talent Acquisition, Workforce Management, Candidate Screening
+- url: https://www.freelancer.com/projects/recruitment/International-Recruitment-Partner-Wanted
+- Hansavest is Estonia’s largest workforce rental company. We are listed first among certified employe
+
+## F6529 STAR Attachment Work Plan Sheets
+- found: 2026-12-17 17:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Graphic Design, Excel, Word, Academic Writing, Educational Research, Instructional Design
+- url: https://www.freelancer.com/projects/academic-writing/Attachment-Work-Plan-Sheets
+- I need clear, student-friendly work plan sheets for third-year Egerton University students preparing
+
+## F6528 Google Ads Specialist for Real Estate Projects In India (NO AGENCIES PLEASE)
+- found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Website Design, Internet Marketing, SEO, Marketing, Google Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-for-Real
+- Luxury Property Google Ads LeadsRole: Freelance Google Ads Specialist (Search Ads Only) Location: Re
+
+## F6527 STAR AI-Enabled Lean Six Sigma Roadmap
+- found: 2026-12-17 17:31 | GBP 5.0-10.0 hourly | bids: 60
+- skills: Customer Support, Data Analysis, Customer Experience, Predictive Analytics, AI Model Development, AI Automation
+- url: https://www.freelancer.com/projects/data-analysis/Enabled-Lean-Six-Sigma-Roadmap
+- I need a practical Lean Six Sigma continuous improvement roadmap that uses AI to improve quality and
 
 ## F6526 Design Ideas and Clear Plan
 - found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 18
@@ -6048,105 +6150,3 @@ updated: 2026-12-17 16:31 Istanbul
 - skills: Internet Marketing, Sales, eCommerce, Product Descriptions, Affiliate Marketing, Customer Service
 - url: https://www.freelancer.com/projects/customer-service/Close-Sales-for-DeployCart
 - We are looking for motivated Sales Partners, Freelancers, and Web Consultants to introduce DeployCar
-
-## F5518 Business How-To Blog Articles
-- found: 2026-12-14 16:31 | USD 250.0-750.0 fixed | bids: 64
-- skills: Copywriting, Blog, Marketing, Business Plans, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-How-Blog-Articles
-- I need helpful how-to blog articles focused on business and marketing for small business owners. The
-
-## F5517 Promote an Online Digital Service
-- found: 2026-12-14 16:31 | EUR 30.0-250.0 fixed | bids: 87
-- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promote-Online-Digital-Service
-- I need a focused marketing strategy to promote my online or digital service. The work should clarify
-
-## F5516 Beginner Confidence Growth Guide
-- found: 2026-12-14 16:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Psychology, Personal Development, Content Writing, Writing, Educational Research, Instructional Design
-- url: https://www.freelancer.com/projects/content-writing/Beginner-Confidence-Growth-Guide
-- I need a clear, beginner-friendly guide that gives practical steps for improving confidence and self
-
-## F5515 EasyEDA 4-Layer BLE Sensor PCB
-- found: 2026-12-14 16:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/i2c/EasyEDA-Layer-BLE-Sensor-PCB
-- Hi, please design this 4-layer PCB in EasyEDA and send me the final Gerber ZIP, BOM, and CPL files r
-
-## F5514 Small Business Digital Marketing Blogs
-- found: 2026-12-14 16:31 | INR 12500.0-37500.0 fixed | bids: 33
-- skills: SEO, Blog, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Small-Business-Digital-Marketing-Blogs
-- I need high-quality, original, and well-researched blog articles focused on digital marketing for sm
-
-## F5513 Source Philippine Falcata Wood Factories
-- found: 2026-12-14 16:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Project Management, Data Entry, Supplier Sourcing, Logistics, Market Research, Supply Chain
-- url: https://www.freelancer.com/projects/market-research/Source-Philippine-Falcata-Wood-Factories
-- I need a Philippines-based freelancer to identify direct Falcata (Sengon) wood factories that cut an
-
-## F5512 ESL KDP Book Course Producer
-- found: 2026-12-14 16:31 | USD 750.0-1500.0 fixed | bids: 25
-- skills: Proofreading, Editing, Content Writing, Educational Research, Instructional Design, Language Tutoring
-- url: https://www.freelancer.com/projects/content-writing/ESL-KDP-Book-Course-Producer
-- ESL Book Architect / Course Producer I am looking for an ESL Book Architect / Course producer to h
-
-## F5511 Email Loyalty Blog Articles
-- found: 2026-12-14 16:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Copywriting, Blog, Article Writing, Email Marketing, Content Writing, Marketing Strategy
-- url: https://www.freelancer.com/projects/blog-writing/Email-Loyalty-Blog-Articles
-- I need high-quality, original, and well-researched blog articles focused on email marketing for smal
-
-## F5510 Shenzhen Electronics Factory Price & QC
-- found: 2026-12-14 16:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Electronics, Manufacturing, Logistics, Inventory Management, Market Research, Procurement
-- url: https://www.freelancer.com/projects/sourcing/Shenzhen-Electronics-Factory-Price
-- I need help in Shenzhen with electronics or gadgets sourcing. The work involves checking factory pri
-
-## F5509 Employee Training Framework Development
-- found: 2026-12-14 16:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Project Management, Learning Management Systems (LMS), Data Analysis, Training Development, Employee Training, Instructional Design
-- url: https://www.freelancer.com/projects/training-development/Employee-Training-Framework-Development
-- I need a comprehensive employee training framework that supports ongoing learning, development, and 
-
-## F5508 Windows RDP / VPS Specialist Needed for Procurement & Initial Setup -- 2
-- found: 2026-12-14 16:31 | USD 15.0-65.0 fixed | bids: 35
-- skills: System Admin, Linux, Web Security, Cloud Computing, Windows Server, VPS
-- url: https://www.freelancer.com/projects/system-admin/Windows-RDP-VPS-Specialist-Needed
-- I am looking for an experienced Windows Server and Remote Desktop Protocol (RDP) specialist to help 
-
-## F5507 Nature Mandala Relaxation E-Book
-- found: 2026-12-14 16:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, eBook Design, Digital Art
-- url: https://www.freelancer.com/projects/digital-art/Nature-Mandala-Relaxation-Book
-- I need an e-book featuring medium-detail mandala coloring pages designed to support relaxation and m
-
-## F5506 STAR PDF Data Entry Support
-- found: 2026-12-14 16:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-processing/PDF-Data-Entry-Support
-- I need help with data entry and document work using PDF files or scanned images. The task involves a
-
-## F5505 STAR O2C Invoice Management & Payment Collection System
-- found: 2026-12-14 16:31 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Accounting, Excel, CRM, SAP HANA, Ariba, Billing
-- url: https://www.freelancer.com/projects/accounting/Invoice-Management-Payment-Collection
-- Automated invoice generation and delivery. Tracking customer payments and outstanding invoices. Auto
-
-## F5504 STAR Professional Document Editing Support
-- found: 2026-12-14 16:31 | USD 15.0-25.0 hourly | bids: 31
-- skills: Proofreading, Excel, Powerpoint, Technical Writing, Editing, Word
-- url: https://www.freelancer.com/projects/content-writing/Professional-Document-Editing-Support-40865954
-- I need support with typing and document editing for my existing business. The main goal is to turn m
-
-## F5503 Hindi & Marwari Comedy Play Script
-- found: 2026-12-14 16:31 | INR 1000.0-2000.0 fixed | bids: 0
-- skills: Ghostwriting, Fiction, Voice Talent, Creative Writing, Comedy Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/comedy-writing/Hindi-Marwari-Comedy-Play-Script
-- I'm seeking a talented playwright to craft an entertaining stage play script in Hindi and Marwari. T
-
-## F5502 Villa Renovation Technical CAD Drawings
-- found: 2026-12-14 16:31 | USD 30.0-250.0 fixed | bids: 39
-- skills: CAD/CAM, Building Architecture, AutoCAD, Revit, Lighting Design, Construction Management
-- url: https://www.freelancer.com/projects/revit/Villa-Renovation-Technical-CAD-Drawings
-- Technical Interior & MEP CAD Draftsman – Villa Renovation Drawings Job Description: We are looking 
