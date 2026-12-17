@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 04:00 Istanbul
+updated: 2026-12-17 06:00 Istanbul
+
+## J1182 Client Success Specialist/Executive (Russian-speaking)
+- Vispera | Istanbul, Türkiye | LinkedIn | found 2026-12-17 06:00
+- url: https://www.linkedin.com/jobs/view/4502307096
+
+## J1181 Key Account Manager
+- SKINTIFIC | Istanbul, Türkiye | LinkedIn | found 2026-12-17 06:00
+- url: https://www.linkedin.com/jobs/view/4503407622
 
 ## J1180 Sales Account Executive (Western Marmara Region)
 - MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-17 02:00
@@ -1192,11 +1200,3 @@ updated: 2026-12-17 04:00 Istanbul
 ## J883 Ticket Gift Satış Yöneticisi
 - Edenred Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-12 00:01
 - url: https://www.linkedin.com/jobs/view/4500145395
-
-## J882 Trade Marketing & Business Development Executive
-- Safilo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
-- url: https://www.linkedin.com/jobs/view/4484477812
-
-## J881 Senior Marketing Campaign Specialist
-- Hepsiburada (NASDAQ: HEPS) | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-11 22:01
-- url: https://www.linkedin.com/jobs/view/4500170906

@@ -1386,32 +1386,14 @@
 "li:4502185247": 1797462059,
 "li:4477581980": 1797462059,
 "li:4501163998": 1797462059,
-"li:4503086690": 1797462059
+"li:4503086690": 1797462059,
+"li:4503407622": 1797476453,
+"li:4502307096": 1797476453
 },
-"counter": 1180,
-"last_run": 1797469254.0812535,
+"counter": 1182,
+"last_run": 1797476453.1232011,
 "initialized": true,
 "sent": [
-{
-"num": "J881",
-"title": "Senior Marketing Campaign Specialist",
-"company": "Hepsiburada (NASDAQ: HEPS)",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500170906",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797015677,
-"asian": false
-},
-{
-"num": "J882",
-"title": "Trade Marketing & Business Development Executive",
-"company": "Safilo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4484477812",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797015677,
-"asian": false
-},
 {
 "num": "J883",
 "title": "Ticket Gift Satış Yöneticisi",
@@ -4390,6 +4372,26 @@
 "url": "https://www.linkedin.com/jobs/view/4501163998",
 "location": "Istanbul, Türkiye",
 "t": 1797462059,
+"asian": false
+},
+{
+"num": "J1181",
+"title": "Key Account Manager",
+"company": "SKINTIFIC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503407622",
+"location": "Istanbul, Türkiye",
+"t": 1797476453,
+"asian": false
+},
+{
+"num": "J1182",
+"title": "Client Success Specialist/Executive (Russian-speaking)",
+"company": "Vispera",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502307096",
+"location": "Istanbul, Türkiye",
+"t": 1797476453,
 "asian": false
 }
 ]
