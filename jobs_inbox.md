@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 22:01 Istanbul
+updated: 2026-12-18 00:01 Istanbul
+
+## J1242 İstinye Park Boutique Fashion Advisor
+- CHANEL | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
+- url: https://www.linkedin.com/jobs/view/4502451131
+
+## J1241 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
+- url: https://www.linkedin.com/jobs/view/4501692020
+
+## J1240 Account Specialist
+- Mintegral | Istanbul, Türkiye | LinkedIn | found 2026-12-18 00:01
+- url: https://www.linkedin.com/jobs/view/4502360236
+
+## J1239 Customer Relations Responsible, Account Manager – Cloud Technologies
+- Kartaca | Istanbul, Türkiye | LinkedIn | found 2026-12-18 00:01
+- url: https://www.linkedin.com/jobs/view/4503447523
+
+## J1238 Regional Sales Manager - TÜRKİYE
+- Tate & Lyle | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
+- url: https://www.linkedin.com/jobs/view/4502444718
 
 ## J1237 Client Success Specialist/Executive
 - Vispera | Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-17 22:01 Istanbul
 ## J943 İspanyolca Tercüman
 - SAVA CLINIC | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
 - url: https://www.linkedin.com/jobs/view/4501737553
-
-## J942 Dokuma Kumaş Satış ve Müşteri Temsilcisi
-- Gülser Tekstil | Güngören, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4499815679
-
-## J941 Freelance İş Geliştirme / Satış Uzmanı
-- İK Kampüsü | İnsan Kaynakları ve Kariyer Danışmanlık Hizmetleri | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4499555935
-
-## J940 Medical Sales Representative
-- Meril | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4501718153
-
-## J939 Satış Uzmanı
-- 0912 Design Lab | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
-- url: https://www.linkedin.com/jobs/view/4499555934
-
-## J938 Satış ve Pazarlama Uzmanı
-- İntiba Gıda İmalat ve Ticaret Ltd. Şti | Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
-- url: https://www.linkedin.com/jobs/view/4499573535
