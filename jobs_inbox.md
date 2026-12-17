@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-17 20:01 Istanbul
+updated: 2026-12-17 22:01 Istanbul
+
+## J1237 Client Success Specialist/Executive
+- Vispera | Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4502197574
+
+## J1236 MARKETING & GROWTH MANAGER
+- The New Lab | Eyüpsultan, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4501699384
+
+## J1235 Growth Manager (Mid/Senior)
+- Codeway | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4487000977
+
+## J1234 Dijital Medya ve Performans Pazarlama Kıdemli Uzmanı
+- Hayat | Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4501683846
+
+## J1233 Trade & Campaign Manager
+- Yemeksepeti | Greater Istanbul | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4494917543
+
+## J1232 Kıdemli Dijital Pazarlama ve Performans Yöneticisi (Asian side)
+- Turgut Reis Denizcilik Eğitim Kurumu | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4501667165
+
+## J1231 Performance Marketing Executive
+- Ticimax | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4503474252
+
+## J1230 Performance Marketing Specialist
+- Kepler Club | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4501647674
+
+## J1229 Account Manager EMEA (Türkiye)
+- Voodoo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4503725361
+
+## J1228 Partner Sales Manager
+- Dassault Systèmes | Greater Istanbul | LinkedIn | found 2026-12-17 22:01
+- url: https://www.linkedin.com/jobs/view/4503750560
 
 ## J1227 Regional Account Sales Manager – Akdeniz Region
 - Siemens | Denizli, Denizli, Türkiye | LinkedIn remote | found 2026-12-17 20:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-17 20:01 Istanbul
 ## J938 Satış ve Pazarlama Uzmanı
 - İntiba Gıda İmalat ve Ticaret Ltd. Şti | Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
 - url: https://www.linkedin.com/jobs/view/4499573535
-
-## J937 Performance Marketing Specialist
-- Fashion E-commerce Brand | Istanbul, Türkiye | LinkedIn | found 2026-12-13 02:01
-- url: https://www.linkedin.com/jobs/view/4501722122
-
-## J936 Creator Growth Manager - TikTok LIVE - Turkey
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-13 00:01
-- url: https://www.linkedin.com/jobs/view/4500900011
-
-## J935 Area Sales Responsible (Asian side)
-- Cargill | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-13 00:01
-- url: https://www.linkedin.com/jobs/view/4491942952
-
-## J934 International Sales Representative for U.S. Immigration Law Firm
-- Colombo & Hurd | Greater Istanbul | LinkedIn | found 2026-12-12 22:01
-- url: https://www.linkedin.com/jobs/view/4501719869
-
-## J933 B2B Sales & Account Manager – CIS Market.
-- FCC Travel & Concierge Services | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 22:01
-- url: https://www.linkedin.com/jobs/view/4499561330
-
-## J932 Sales And Marketing Specialist
-- UNIMED TIBBI VE ANALITIK CIHAZLAR SAN VE TIC LTD | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 22:01
-- url: https://www.linkedin.com/jobs/view/4500555485
-
-## J931 Meta Reklam Yöneticisi
-- Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-12 22:01
-- url: https://www.linkedin.com/jobs/view/4501710521
-
-## J930 İhracat Satış ve İş Geliştirme Uzmanı
-- MTB Hidrolik Kırıcı ve Ataşmanları - Hydraulic Breakers | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 20:01
-- url: https://www.linkedin.com/jobs/view/4499573211
-
-## J929 FX Trading Specialist
-- Midas | Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4500170749
-
-## J928 FX Trading Specialist
-- Midas | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-12 18:01
-- url: https://www.linkedin.com/jobs/view/4501390672

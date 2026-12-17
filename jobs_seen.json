@@ -1433,112 +1433,24 @@
 "li:4503726447": 1797526866,
 "li:4502006276": 1797526866,
 "li:4501695393": 1797526866,
-"li:4477597513": 1797526866
+"li:4477597513": 1797526866,
+"li:4503750560": 1797534066,
+"li:4503725361": 1797534066,
+"li:4501647674": 1797534066,
+"li:4503474252": 1797534066,
+"li:4501667165": 1797534066,
+"li:4503490575": 1797534066,
+"li:4494917543": 1797534066,
+"li:4501683846": 1797534066,
+"li:4487000977": 1797534066,
+"li:4501699384": 1797534066,
+"li:4503478988": 1797534066,
+"li:4502197574": 1797534066
 },
-"counter": 1227,
-"last_run": 1797526866.8572323,
+"counter": 1237,
+"last_run": 1797534066.0809224,
 "initialized": true,
 "sent": [
-{
-"num": "J928",
-"title": "FX Trading Specialist",
-"company": "Midas",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501390672",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797087683,
-"asian": false
-},
-{
-"num": "J929",
-"title": "FX Trading Specialist",
-"company": "Midas",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500170749",
-"location": "Istanbul, Türkiye",
-"t": 1797087683,
-"asian": false
-},
-{
-"num": "J930",
-"title": "İhracat Satış ve İş Geliştirme Uzmanı",
-"company": "MTB Hidrolik Kırıcı ve Ataşmanları - Hydraulic Breakers",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499573211",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797094896,
-"asian": false
-},
-{
-"num": "J931",
-"title": "Meta Reklam Yöneticisi",
-"company": "Reklam Ajansı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501710521",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797102080,
-"asian": false
-},
-{
-"num": "J932",
-"title": "Sales And Marketing Specialist",
-"company": "UNIMED TIBBI VE ANALITIK CIHAZLAR SAN VE TIC LTD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500555485",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797102080,
-"asian": false
-},
-{
-"num": "J933",
-"title": "B2B Sales & Account Manager – CIS Market.",
-"company": "FCC Travel & Concierge Services",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499561330",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797102080,
-"asian": false
-},
-{
-"num": "J934",
-"title": "International Sales Representative for U.S. Immigration Law Firm",
-"company": "Colombo & Hurd",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501719869",
-"location": "Greater Istanbul",
-"t": 1797102080,
-"asian": false
-},
-{
-"num": "J935",
-"title": "Area Sales Responsible",
-"company": "Cargill",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491942952",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797109278,
-"asian": true
-},
-{
-"num": "J936",
-"title": "Creator Growth Manager - TikTok LIVE - Turkey",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500900011",
-"location": "Istanbul, Türkiye",
-"t": 1797109278,
-"asian": false
-},
-{
-"num": "J937",
-"title": "Performance Marketing Specialist",
-"company": "Fashion E-commerce Brand",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501722122",
-"location": "Istanbul, Türkiye",
-"t": 1797116472,
-"asian": false
-},
 {
 "num": "J938",
 "title": "Satış ve Pazarlama Uzmanı",
@@ -4437,6 +4349,106 @@
 "url": "https://www.linkedin.com/jobs/view/4477597513",
 "location": "Denizli, Denizli, Türkiye",
 "t": 1797526866,
+"asian": false
+},
+{
+"num": "J1228",
+"title": "Partner Sales Manager",
+"company": "Dassault Systèmes",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503750560",
+"location": "Greater Istanbul",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1229",
+"title": "Account Manager EMEA (Türkiye)",
+"company": "Voodoo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503725361",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1230",
+"title": "Performance Marketing Specialist",
+"company": "Kepler Club",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501647674",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1231",
+"title": "Performance Marketing Executive",
+"company": "Ticimax",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503474252",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1232",
+"title": "Kıdemli Dijital Pazarlama ve Performans Yöneticisi",
+"company": "Turgut Reis Denizcilik Eğitim Kurumu",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501667165",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1797534066,
+"asian": true
+},
+{
+"num": "J1233",
+"title": "Trade & Campaign Manager",
+"company": "Yemeksepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494917543",
+"location": "Greater Istanbul",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1234",
+"title": "Dijital Medya ve Performans Pazarlama Kıdemli Uzmanı",
+"company": "Hayat",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501683846",
+"location": "Istanbul, Türkiye",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1235",
+"title": "Growth Manager (Mid/Senior)",
+"company": "Codeway",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487000977",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1236",
+"title": "MARKETING & GROWTH MANAGER",
+"company": "The New Lab",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501699384",
+"location": "Eyüpsultan, Istanbul, Türkiye",
+"t": 1797534066,
+"asian": false
+},
+{
+"num": "J1237",
+"title": "Client Success Specialist/Executive",
+"company": "Vispera",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502197574",
+"location": "Istanbul, Türkiye",
+"t": 1797534066,
 "asian": false
 }
 ]
