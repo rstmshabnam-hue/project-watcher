@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 22:01 Istanbul
+updated: 2026-12-19 00:01 Istanbul
 
 ## J1295 HİZMET SATIŞ UZMANI
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 22:01
