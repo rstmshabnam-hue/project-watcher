@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 14:31 Istanbul
+updated: 2026-12-18 15:31 Istanbul
+
+## F6789 Daily Entertainment Content Creator -- 2
+- found: 2026-12-18 15:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Podcasting, Content Creation
+- url: https://www.freelancer.com/projects/podcast/Daily-Entertainment-Content-Creator
+- I need ongoing daily entertainment content focused on entertainment news and trending updates, with 
+
+## F6788 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-18 15:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Technical Writing, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40873526
+- I need engaging English product descriptions for fashion and beauty products. The writing should use
+
+## F6787 Simple Online Tasks
+- found: 2026-12-18 15:31 | USD 10.0-30.0 fixed | bids: 19
+- skills: Data Entry, Research, Customer Support, Virtual Assistant, Customer Service, Email Handling
+- url: https://www.freelancer.com/projects/research/Simple-Online-Tasks
+- Looking for reliable freelancers to help with simple online tasks—message me your strongest skill an
+
+## F6786 STAR Convert PDF to Word Document
+- found: 2026-12-18 15:31 | INR 1250.0-2500.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Technical Writing, Editing, PDF
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Word-Document-40873534
+- I need a PDF file converted into an editable Word document (.docx). The Word document must keep the 
+
+## F6785 Professional Company Profile Creation
+- found: 2026-12-18 15:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Graphic Design, Copywriting, Proofreading, Marketing, Editing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Professional-Company-Profile-Creation-40873546
+- I need a comprehensive company profile to introduce our business to new clients. The profile should 
+
+## F6784 Launch Instagram Ads for Matrimony App
+- found: 2026-12-18 15:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/instagram-ads/Launch-Instagram-Ads-for-Matrimony
+- I need help setting up and launching a first Instagram ad campaign for my matrimony biodata app. The
+
+## F6783 Cross-Chain Patient Record Prototype
+- found: 2026-12-18 15:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Git, Blockchain, Docker, Web Development, Smart Contracts, Hyperledger Fabric
+- url: https://www.freelancer.com/projects/blockchain/Cross-Chain-Patient-Record-Prototype
+- I'm looking for an experienced blockchain developer to build a working proof-of-concept for secure, 
+
+## F6782 STAR Input Data PDF ke Excel -- 3
+- found: 2026-12-18 15:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Input-Data-PDF-Excel
+- Saya perlu memasukkan data dari gambar atau PDF ke file Excel. Data harus dipisahkan dengan rapi ke 
+
+## F6781 STAR Virtual Assistant for Email Scheduling -- 4
+- found: 2026-12-18 15:31 | USD 8.0-15.0 hourly | bids: 17
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40873511
+- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
+
+## F6780 HOT STAR Input Data PDF ke Excel -- 2
+- found: 2026-12-18 15:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Input-Data-PDF-Excel-40873295
+- Saya membutuhkan pekerjaan data entry yang dapat dikerjakan dari rumah. Tugasnya adalah menginput da
+
+## F6779 STAR Современный сайт для стоматологической клиники
+- found: 2026-12-18 15:31 | USD 750.0-1500.0 fixed | bids: 111
+- skills: JavaScript, Website Design, CSS, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/project-40873543
+- Особенность проекта – на старте у нас нет готовых материалов (логотипа, фото и текстов). Поэтому от 
+
+## F6778 HOT STAR Supplier Product Data Readiness Specialist
+- found: 2026-12-18 15:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Project Management, Data Entry, Excel, Technical Writing, Product Management, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Supplier-Product-Data-Readiness
+- Product Data Management Specialist – Supplier Data Readiness (India Only) Kurushetra Consulting is 
 
 ## F6777 Build a Clear Business Plan
 - found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 20
@@ -5604,153 +5676,3 @@ updated: 2026-12-18 14:31 Istanbul
 - skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Adobe Illustrator, Adobe Photoshop
 - url: https://www.freelancer.com/projects/vector-design/Flat-Vector-Portrait-Illustration-Series
 - m looking for an illustrator for a small series of portrait illustrations in one consistent style. 
-
-## F5843 Mississauga Medical Centre Verification
-- found: 2026-12-15 14:31 | USD 40.0-55.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Freelance, Web Search, Odd Jobs
-- url: https://www.freelancer.com/projects/photography/Mississauga-Medical-Centre-Verification
-- Hello, I hope you're doing well. My name is Muhammad Subhan, We are looking for a reliable local fr
-
-## F5842 American Market Publishing Partnership
-- found: 2026-12-15 14:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Marketing, Advertising, Editing, Publishing, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/publishing/American-Market-Publishing-Partnership
-- Hi I will share the details with the shortlisted candidates. Thanks
-
-## F5841 Own Local SEO Lead Growth
-- found: 2026-12-15 14:31 | INR 12500.0-37500.0 fixed | bids: 75
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/content-marketing/Own-Local-SEO-Lead-Growth
-- I need you to take ownership of my local search growth and generate qualified leads through SEO, AEO
-
-## F5840 Academic Paper Refinement -- 2
-- found: 2026-12-15 14:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Paper-Refinement-40867741
-- I need a research paper rewritten to sound more polished and academic. Requirements: - Advanced un
-
-## F5839 Beginner Story Writing Lecture Notes
-- found: 2026-12-15 14:31 | USD 250.0-750.0 fixed | bids: 43
-- skills: Copywriting, Proofreading, Education & Tutoring, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Beginner-Story-Writing-Lecture-Notes
-- I need clear, engaging lecture notes for beginner writers focused on story writing. The content shou
-
-## F5838 Verify Education Records in Abia
-- found: 2026-12-15 14:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Research, Data Cleansing, Local Job, Data Analysis
-- url: https://www.freelancer.com/projects/research/Verify-Education-Records-Abia
-- need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy an
-
-## F5837 Engaging Social Media Content
-- found: 2026-12-15 14:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Facebook Marketing, Editing, Article Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/editing/Engaging-Social-Media-Content
-- I need help writing and editing social media posts that are clear, engaging, and suited to my audien
-
-## F5836 Standalone SOS Safety Band
-- found: 2026-12-15 14:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Microcontroller, Technical Support, Telecommunications Engineering, Circuit Design, Embedded Systems, Signal Processing
-- url: https://www.freelancer.com/projects/embedded-systems/Standalone-SOS-Safety-Band
-- # SHIELD PROJECT ## Independent SOS Safety Band – Development Requirements ### 1. Project Vision W
-
-## F5835 Beginner Novel Writing Lecture Notes
-- found: 2026-12-15 14:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: Copywriting, Data Processing, Data Entry, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Novel-Writing-Lecture-Notes
-- I need clear, well-structured lecture notes for beginner novel writers, with the main focus on writi
-
-## F5834 Document Editing Specialist -- 2
-- found: 2026-12-15 14:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Proofreading, Photoshop, Technical Writing, Editing, Photo Editing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Document-Editing-Specialist-40867795
-- I'm looking for an experienced editor to refine some existing documents. Your task will primarily in
-
-## F5833 Document Editing Specialist
-- found: 2026-12-15 14:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Proofreading, Photoshop, Technical Writing, Editing, Photo Editing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Document-Editing-Specialist
-- I'm looking for an experienced editor to refine some existing documents. Your task will primarily in
-
-## F5832 Manga Panels Shading
-- found: 2026-12-15 14:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Manga, Clip Studio Paint
-- url: https://www.freelancer.com/projects/manga/Dark-Dramatic-Manga-Ink-Shading
-- # Manga Shading Artist Needed for Original Manga Project **About the Project** We are Mystvale Stu
-
-## F5831 McWages Index: Local McDonald’s Mystery Shoppers in Latin America & the Caribbean
-- found: 2026-12-15 14:31 | USD 13.0-14.0 fixed | bids: 3
-- skills: Photography, Research, Market Research, Qualitative Research, Data Collection, Field Research
-- url: https://www.freelancer.com/projects/field-research/McWages-Index-Local-McDonald-Mystery
-- McWages Index | Local McDonald’s mystery shoppers in Latin America and the Caribbean Apply only if 
-
-## F5830 Santo Domingo: McDonald’s Price and Wage Field Visit
-- found: 2026-12-15 14:31 | USD 14.0-15.0 fixed | bids: 0
-- skills: Photography, Data Collection, Field Research, Mystery Shopping
-- url: https://www.freelancer.com/projects/field-research/Santo-Domingo-McDonald-Price-Wage
-- US$15 fixed for one in-person visit to one McDonald’s inside Santo Domingo, Dominican Republic. We n
-
-## F5829 Santiago de los Caballeros: McDonald’s Price and Wage Field Visit
-- found: 2026-12-15 14:31 | USD 14.0-15.0 fixed | bids: 0
-- skills: Photography, Data Collection, Field Research, Mystery Shopping
-- url: https://www.freelancer.com/projects/field-research/Santiago-los-Caballeros-McDonald-Price
-- US$15 fixed for one in-person visit to one McDonald’s inside Santiago de los Caballeros, Dominican R
-
-## F5828 San Juan: McDonald’s Price and Wage Field Visit
-- found: 2026-12-15 14:31 | USD 14.0-15.0 fixed | bids: 0
-- skills: Photography, Data Collection, Field Research, Mystery Shopping
-- url: https://www.freelancer.com/projects/field-research/San-Juan-McDonald-Price-Wage
-- US$15 fixed for one in-person visit to one McDonald’s inside San Juan, Puerto Rico. We need one loca
-
-## F5827 Bayamón: McDonald’s Price and Wage Field Visit
-- found: 2026-12-15 14:31 | USD 14.0-15.0 fixed | bids: 0
-- skills: Photography, Data Collection, Field Research, Mystery Shopping
-- url: https://www.freelancer.com/projects/field-research/Bayam-McDonald-Price-Wage-Field
-- US$15 fixed for one in-person visit to one McDonald’s inside Bayamón, Puerto Rico. We need one local
-
-## F5826 Managua: McDonald’s Price and Wage Field Visit
-- found: 2026-12-15 14:31 | USD 14.0-15.0 fixed | bids: 0
-- skills: Photography, Data Collection, Field Research, Mystery Shopping
-- url: https://www.freelancer.com/projects/field-research/Managua-McDonald-Price-Wage-Field
-- US$15 fixed for one in-person visit to one McDonald’s inside Managua, Nicaragua. We need one local r
-
-## F5825 STAR Pindahkan Data ke Excel
-- found: 2026-12-15 14:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Pindahkan-Data-Excel
-- Saya membutuhkan bantuan untuk memindahkan data dari dokumen, foto, atau PDF ke Excel atau Google Sh
-
-## F5824 Looking for a female chat agent for my new dating app. Must be comfortable handling multiple profiles and having fun conversations
-- found: 2026-12-15 14:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Content Writing, Customer Service, Social Media Management, Chat Operation
-- url: https://www.freelancer.com/projects/chat-operation/Looking-for-female-chat-agent
-- Looking for a female that is comfortable being social with men on a dating app. Must be able to hand
-
-## F5823 Recruitment Partners Required – Current U.S. Insurance Vacancies (USA)
-- found: 2026-12-15 14:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Research, Report Writing, Human Resources, Insurance, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/recruitment/Recruitment-Partners-Required-Current
-- We are expanding our recruitment vendor network and looking for independent recruiters, staffing age
-
-## F5822 English Customer Support Agents Needed/Pakistan only
-- found: 2026-12-15 14:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Data Entry, Customer Support, Virtual Assistant, CRM, Technical Support, BPO
-- url: https://www.freelancer.com/projects/customer-service/English-Customer-Support-Agents-Needed
-- Customer Support Agent **Helpfold** | On-site, Rawalpindi | Full-time Helpfold is a growing custome
-
-## F5821 AI Search Optimization (GEO/AEO) Expert – Improve Brand Visibility in ChatGPT & AI Search
-- found: 2026-12-15 14:31 | USD 40.0-100.0 hourly | bids: 97
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, AI Consulting, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-consulting/Search-Optimization-GEO-AEO-Expert
-- We are SUPPLAX, a US-based home services company. We are looking for an experienced AI Search Optim
-
-## F5820 HOT STAR New PLC Program for Conveyor -- 2
-- found: 2026-12-15 14:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Electronics, Electrical Engineering, PCB Layout, Control Engineering, Automation, PLC
-- url: https://www.freelancer.com/projects/plc/New-PLC-Program-for-Conveyor-40867787
-- I'm looking for an experienced PLC programmer to create a new PLC program for a conveyor or packagin
-
-## F5819 HOT STAR New PLC Program for Conveyor
-- found: 2026-12-15 14:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Electronics, Electrical Engineering, PCB Layout, Control Engineering, Automation, PLC
-- url: https://www.freelancer.com/projects/plc/New-PLC-Program-for-Conveyor
-- I'm looking for an experienced PLC programmer to create a new PLC program for a conveyor or packagin
