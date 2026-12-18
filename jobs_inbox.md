@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 18:01 Istanbul
+updated: 2026-12-18 20:01 Istanbul
+
+## J1286 SALES AGENT (Labeling Sector)
+- TWIN INVERSORS | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4436363190
+
+## J1285 Junior Manager Treasury
+- PUMA Group | Greater Istanbul | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4504111538
+
+## J1284 Fransızca Konuşan Dış Ticaret
+- Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4502536629
+
+## J1283 Commercial Excellence Leader - Power Distribution Solutions
+- Eaton | Greater Istanbul | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4502513404
+
+## J1282 Senior Specialist -2nd Hand Goods (Asian side)
+- sahibinden.com | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4502520833
+
+## J1281 Bunker Sales Operations Specialist
+- Asmira Group | Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4502539105
+
+## J1280 B2B Satış ve Operasyon Uzmanı (Asian side)
+- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4502526099
+
+## J1279 Kurumsal Satış Yöneticisi
+- Live Consulting and Academy | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4503743078
+
+## J1278 Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi
+- Garanti BBVA Leasing | Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4504103189
+
+## J1277 Müşteri Deneyimi Uzmanı (Asian side)
+- SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4503977342
+
+## J1276 Müşteri Yöneticisi
+- Trenkwalder Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
+- url: https://www.linkedin.com/jobs/view/4502541257
 
 ## J1275 Dental Sales Consultant
 - Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-18 18:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-18 18:01 Istanbul
 ## J987 Eğitmen
 - Referansal | Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
 - url: https://www.linkedin.com/jobs/view/4499911576
-
-## J986 Bilingual Project Contributor (Persian (Farsi) / English)
-- Productive Playhouse | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
-- url: https://www.linkedin.com/jobs/view/4499924649
-
-## J985 Persian (Farsi) Language Project Contributor
-- Productive Playhouse | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
-- url: https://www.linkedin.com/jobs/view/4499922748
-
-## J984 Unlu Mamuller ve Pastacılık Üretim Personeli (Genel ilan)
-- Pelin'in Ekmeği - POZY GIDA A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
-- url: https://www.linkedin.com/jobs/view/4499927094
-
-## J983 Müşteri Hesapları ve Tahsilat Uzmanı / Uzman Yardımcısı
-- Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
-- url: https://www.linkedin.com/jobs/view/4499934099
-
-## J982 Satış ve Lojistik Operasyon Sorumlusu (Asian side)
-- YAŞAM BOYA | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-14 00:01
-- url: https://www.linkedin.com/jobs/view/4499906908
-
-## J981 bağımsız satış temsilcisi
-- Özel sektör | Istanbul, Türkiye | LinkedIn | found 2026-12-14 00:01
-- url: https://www.linkedin.com/jobs/view/4501764990
-
-## J980 Satış Temsilcisi
-- Dunapack Packaging - Prinzhorn Group | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-13 22:01
-- url: https://www.linkedin.com/jobs/view/4450240972
-
-## J979 Dijital Pazarlama ve İş Geliştirme Uzmanı
-- Otodexa.ai | Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 22:01
-- url: https://www.linkedin.com/jobs/view/4499907130
-
-## J978 Satış ve Pazarlama Sorumlusu
-- UG Akademi | Bursa, Türkiye | LinkedIn remote | found 2026-12-13 22:01
-- url: https://www.linkedin.com/jobs/view/4499924038
-
-## J977 Logistics Operations Specialist (Located in Liberia)
-- Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
-- url: https://www.linkedin.com/jobs/view/4501777108
-
-## J976 Satış Uzmanı
-- Kisbu Group | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
-- url: https://www.linkedin.com/jobs/view/4501772963

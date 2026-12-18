@@ -1488,122 +1488,23 @@
 "li:4502526067": 1797598876,
 "li:4502523810": 1797606064,
 "li:4502532397": 1797606064,
-"li:4501698585": 1797606064
+"li:4501698585": 1797606064,
+"li:4502541257": 1797613290,
+"li:4503977342": 1797613290,
+"li:4504103189": 1797613290,
+"li:4503743078": 1797613290,
+"li:4502526099": 1797613290,
+"li:4502539105": 1797613290,
+"li:4502520833": 1797613290,
+"li:4502513404": 1797613290,
+"li:4502536629": 1797613290,
+"li:4504111538": 1797613290,
+"li:4436363190": 1797613290
 },
-"counter": 1275,
-"last_run": 1797606064.519833,
+"counter": 1286,
+"last_run": 1797613290.8477547,
 "initialized": true,
 "sent": [
-{
-"num": "J976",
-"title": "Satış Uzmanı",
-"company": "Kisbu Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501772963",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1797181279,
-"asian": false
-},
-{
-"num": "J977",
-"title": "Logistics Operations Specialist (Located in Liberia)",
-"company": "Avesoro",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501777108",
-"location": "Istanbul, Türkiye",
-"t": 1797181279,
-"asian": false
-},
-{
-"num": "J978",
-"title": "Satış ve Pazarlama Sorumlusu",
-"company": "UG Akademi",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499924038",
-"location": "Bursa, Türkiye",
-"t": 1797188493,
-"asian": false
-},
-{
-"num": "J979",
-"title": "Dijital Pazarlama ve İş Geliştirme Uzmanı",
-"company": "Otodexa.ai",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499907130",
-"location": "Istanbul, Türkiye",
-"t": 1797188493,
-"asian": false
-},
-{
-"num": "J980",
-"title": "Satış Temsilcisi",
-"company": "Dunapack Packaging - Prinzhorn Group",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4450240972",
-"location": "Konya, Konya, Türkiye",
-"t": 1797188493,
-"asian": false
-},
-{
-"num": "J981",
-"title": "bağımsız satış temsilcisi",
-"company": "Özel sektör",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501764990",
-"location": "Istanbul, Türkiye",
-"t": 1797195678,
-"asian": false
-},
-{
-"num": "J982",
-"title": "Satış ve Lojistik Operasyon Sorumlusu",
-"company": "YAŞAM BOYA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499906908",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1797195678,
-"asian": true
-},
-{
-"num": "J983",
-"title": "Müşteri Hesapları ve Tahsilat Uzmanı / Uzman Yardımcısı",
-"company": "Standards and Partners",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499934099",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797202873,
-"asian": false
-},
-{
-"num": "J984",
-"title": "Unlu Mamuller ve Pastacılık Üretim Personeli (Genel ilan)",
-"company": "Pelin'in Ekmeği - POZY GIDA A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499927094",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797202873,
-"asian": false
-},
-{
-"num": "J985",
-"title": "Persian (Farsi) Language Project Contributor",
-"company": "Productive Playhouse",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499922748",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797202873,
-"asian": false
-},
-{
-"num": "J986",
-"title": "Bilingual Project Contributor (Persian (Farsi) / English)",
-"company": "Productive Playhouse",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499924649",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797202873,
-"asian": false
-},
 {
 "num": "J987",
 "title": "Eğitmen",
@@ -4492,6 +4393,116 @@
 "url": "https://www.linkedin.com/jobs/view/4501698585",
 "location": "Kagithane, Istanbul, Türkiye",
 "t": 1797606064,
+"asian": false
+},
+{
+"num": "J1276",
+"title": "Müşteri Yöneticisi",
+"company": "Trenkwalder Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502541257",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1277",
+"title": "Müşteri Deneyimi Uzmanı",
+"company": "SETCARD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503977342",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1797613290,
+"asian": true
+},
+{
+"num": "J1278",
+"title": "Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi",
+"company": "Garanti BBVA Leasing",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504103189",
+"location": "Istanbul, Türkiye",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1279",
+"title": "Kurumsal Satış Yöneticisi",
+"company": "Live Consulting and Academy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503743078",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1280",
+"title": "B2B Satış ve Operasyon Uzmanı",
+"company": "DS V-LINE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502526099",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1797613290,
+"asian": true
+},
+{
+"num": "J1281",
+"title": "Bunker Sales Operations Specialist",
+"company": "Asmira Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502539105",
+"location": "Istanbul, Türkiye",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1282",
+"title": "Senior Specialist -2nd Hand Goods",
+"company": "sahibinden.com",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502520833",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797613290,
+"asian": true
+},
+{
+"num": "J1283",
+"title": "Commercial Excellence Leader - Power Distribution Solutions",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502513404",
+"location": "Greater Istanbul",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1284",
+"title": "Fransızca Konuşan Dış Ticaret",
+"company": "Luxury Line Furniture",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502536629",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1285",
+"title": "Junior Manager Treasury",
+"company": "PUMA Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504111538",
+"location": "Greater Istanbul",
+"t": 1797613290,
+"asian": false
+},
+{
+"num": "J1286",
+"title": "SALES AGENT (Labeling Sector)",
+"company": "TWIN INVERSORS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4436363190",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797613290,
 "asian": false
 }
 ]
