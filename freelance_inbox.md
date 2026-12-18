@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 03:31 Istanbul
+updated: 2026-12-18 04:31 Istanbul
+
+## F6646 Build Swiss DoFollow Backlinks
+- found: 2026-12-18 04:31 | EUR 750.0-1500.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Build-Swiss-DoFollow-Backlinks
+- I need to increase my website’s DR/DA through off-page SEO and high-quality, contextual DoFollow bac
+
+## F6645 Recruit Instagram Affiliate Promoters
+- found: 2026-12-18 04:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Recruit-Instagram-Affiliate-Promoters
+- I need direct access to medium-sized Instagram creators with established audiences to promote my dig
+
+## F6644 AutoCAD Three-Phase Power System Drawings
+- found: 2026-12-18 04:31 | CAD 8.0-15.0 hourly | bids: 10
+- skills: Solidworks, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/AutoCAD-Three-Phase-Power-System
+- drawing electrical drawings using autocad for power system 3 phase showing connection from MV substa
+
+## F6643 Earn $50 per Completed Home Inspection + $100–$350 Sale Bonus
+- found: 2026-12-18 04:31 | USD 50.0-51.0 fixed | bids: 6
+- skills: Advertising, Market Research, Customer Service, Digital Agency Sales, Account Management, Business Strategy
+- url: https://www.freelancer.com/projects/lead-generation/Earn-per-Completed-Home-Inspection
+- Know how to find Upstate NY homeowners dealing with a wet basement, excess humidity, or a damp crawl
+
+## F6642 Diseño de PCB para rastreador GPS (ESP8266 + SIM7080G) - una sola cara, listo para fabricar
+- found: 2026-12-18 04:31 | USD 30.0-50.0 fixed | bids: 15
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, PCB Design and Layout, KiCad
+- url: https://www.freelancer.com/projects/kicad/PCB-design-for-GPS-tracker
+- Necesito el diseño completo y listo para producción de una placa PCB para un rastreador GPS de equip
 
 ## F6641 Product Business Activity Setup
 - found: 2026-12-18 03:31 | USD 250.0-750.0 fixed | bids: 12
@@ -5826,45 +5856,3 @@ updated: 2026-12-18 03:31 Istanbul
 - skills: Research, Medical, Medical Writing, Health, Medical Research, Data Collection
 - url: https://www.freelancer.com/projects/medical-research/Medical-Researchers-Dermatology
 - We are developing a Computer Vision model for educational and research purposes in dermatology and a
-
-## F5670 Engaging Social Media Content
-- found: 2026-12-15 03:31 | USD 15.0-25.0 hourly | bids: 53
-- skills: Graphic Design, Copywriting, Social Networking, Twitter, Facebook Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Engaging-Social-Media-Content-40866837
-- I need social media posts and captions designed to increase followers and engagement. The content sh
-
-## F5669 General Writing Support Needed
-- found: 2026-12-15 03:31 | USD 30.0-250.0 fixed | bids: 45
-- skills: Copywriting, Technical Writing, Editing, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/General-Writing-Support-Needed
-- I need assistance with a writing project. The scope and requirements will be shared once the project
-
-## F5668 STAR Construction Website With Local SEO
-- found: 2026-12-15 03:31 | USD 250.0-750.0 fixed | bids: 238
-- skills: Website Design, Graphic Design, SEO, CSS, HTML, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/web-design/Construction-Website-With-Local-SEO
-- I need a professional, conversion-focused website for my construction, landscaping, and grading comp
-
-## F5667 Vocaloid Song
-- found: 2026-12-15 03:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Music, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Upbeat-Vocaloid-Pop-Song
-- I need help writing lyrics for a vocaloid song. Requirements: Can write lyrics. Ideal Skills: Can 
-
-## F5666 Canadian Flooring SEO Research & Content
-- found: 2026-12-15 03:31 | CAD 250.0-750.0 fixed | bids: 81
-- skills: SEO, Market Research, Content Writing, Content Marketing, Content Strategy, Blog Writing
-- url: https://www.freelancer.com/projects/seo/Canadian-Flooring-SEO-Research-Content
-- Freelancer.com Project Brief: SEO Research and Content This document lists the agreed deliverables, 
-
-## F5665 STAR Hotel Onboarding & Content Specialist
-- found: 2026-12-15 03:31 | AUD 8.0-15.0 hourly | bids: 32
-- skills: Data Entry, Research, Editing, Website Management, Content Writing, Writing
-- url: https://www.freelancer.com/projects/content-writing/Hotel-Onboarding-Content-Specialist
-- We are a growing international travel platform looking for a reliable, organised and detail-oriented
-
-## F5664 STAR Smart Education Automation System
-- found: 2026-12-15 03:31 | USD 10.0-30.0 fixed | bids: 28
-- skills: Data Processing, Project Management, Data Entry, Excel, Web Search, Database Management
-- url: https://www.freelancer.com/projects/app-development/Sistem-Automasi-Pendidikan-Pintar
-- I want to build a Smart Education Automation System for schools. Key features I need: 1. Automatic 
