@@ -1473,52 +1473,18 @@
 "li:4502095678": 1797584464,
 "li:4502503124": 1797584464,
 "li:4502098369": 1797584464,
-"li:4502088659": 1797584464
+"li:4502088659": 1797584464,
+"li:4502501020": 1797591665,
+"li:4503952939": 1797591665,
+"li:4503940599": 1797591665,
+"li:4503933756": 1797591665,
+"li:4502097881": 1797591665,
+"li:4503980012": 1797591665
 },
-"counter": 1264,
-"last_run": 1797584464.77186,
+"counter": 1268,
+"last_run": 1797591665.6317277,
 "initialized": true,
 "sent": [
-{
-"num": "J965",
-"title": "Sales Representative, Financial Services",
-"company": "S&P Global",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4485127499",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797166879,
-"asian": false
-},
-{
-"num": "J966",
-"title": "Sales Representative – New Business, Financial Services",
-"company": "S&P Global",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4485148318",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797166879,
-"asian": false
-},
-{
-"num": "J967",
-"title": "RUSCA DIS TİCARET",
-"company": "Ozden Group of Companies",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498621705",
-"location": "Ankara, Türkiye",
-"t": 1797166879,
-"asian": false
-},
-{
-"num": "J968",
-"title": "Senior Sales Manager",
-"company": "TruKKer",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499908448",
-"location": "Istanbul, Türkiye",
-"t": 1797174081,
-"asian": false
-},
 {
 "num": "J969",
 "title": "Sales Manager",
@@ -4477,6 +4443,46 @@
 "url": "https://www.linkedin.com/jobs/view/4502088659",
 "location": "Istanbul, Türkiye",
 "t": 1797584464,
+"asian": false
+},
+{
+"num": "J1265",
+"title": "Regional Sales Manager",
+"company": "Groot Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502501020",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797591665,
+"asian": false
+},
+{
+"num": "J1266",
+"title": "İhracat Satış Müdürü",
+"company": "Reform Sports ®",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503952939",
+"location": "Greater Istanbul",
+"t": 1797591665,
+"asian": false
+},
+{
+"num": "J1267",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503933756",
+"location": "Greater Istanbul",
+"t": 1797591665,
+"asian": false
+},
+{
+"num": "J1268",
+"title": "Argon Kaynakçısı",
+"company": "Cresco Human Resources Management & Consultancy Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503980012",
+"location": "Umraniye, Istanbul, Türkiye",
+"t": 1797591665,
 "asian": false
 }
 ]

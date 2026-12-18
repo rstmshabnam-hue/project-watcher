@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 12:01 Istanbul
+updated: 2026-12-18 14:01 Istanbul
+
+## J1268 Argon Kaynakçısı
+- Cresco Human Resources Management & Consultancy Ltd. | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-18 14:01
+- url: https://www.linkedin.com/jobs/view/4503980012
+
+## J1267 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-18 14:01
+- url: https://www.linkedin.com/jobs/view/4503933756
+
+## J1266 İhracat Satış Müdürü
+- Reform Sports ® | Greater Istanbul | LinkedIn | found 2026-12-18 14:01
+- url: https://www.linkedin.com/jobs/view/4503952939
+
+## J1265 Regional Sales Manager
+- Groot Logistics | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 14:01
+- url: https://www.linkedin.com/jobs/view/4502501020
 
 ## J1264 Pazarlama Müdürü / Yöneticisi
 - Palmet Finansal Hizmetler A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-18 12:01 Istanbul
 ## J969 Sales Manager
 - TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
 - url: https://www.linkedin.com/jobs/view/4499597909
-
-## J968 Senior Sales Manager
-- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
-- url: https://www.linkedin.com/jobs/view/4499908448
-
-## J967 RUSCA DIS TİCARET
-- Ozden Group of Companies | Ankara, Türkiye | LinkedIn remote | found 2026-12-13 16:01
-- url: https://www.linkedin.com/jobs/view/4498621705
-
-## J966 Sales Representative – New Business, Financial Services
-- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 16:01
-- url: https://www.linkedin.com/jobs/view/4485148318
-
-## J965 Sales Representative, Financial Services
-- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 16:01
-- url: https://www.linkedin.com/jobs/view/4485127499
