@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 18:31 Istanbul
+updated: 2026-12-18 19:31 Istanbul
+
+## F6835 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-18 19:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Editing, Article Writing, Product Descriptions, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/product-descriptions/are-looking-for-skilled-English-40873791
+- I need English product descriptions written in a friendly and conversational tone. Each description 
+
+## F6834 Academic Paper Publication Support Scopus Q1/Q2
+- found: 2026-12-18 19:31 | INR 1000.0-40000.0 fixed | bids: 15
+- skills: Legal, Research, Proofreading, Editing, Legal Research, Legal Writing
+- url: https://www.freelancer.com/projects/legal-research/Academic-Paper-Publication-Support
+- I have a complete first draft of an academic research paper and need end-to-end support to prepare i
+
+## F6833 Remote UAE Accounts Operations Executive
+- found: 2026-12-18 19:31 | USD 30.0-250.0 fixed | bids: 34
+- skills: Accounting, Customer Service, Business Writing, Bookkeeping, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/accounting/Remote-UAE-Accounts-Operations-Executive
+- Hiring: Remote Accounts & Business Operations Executive We are looking for an experienced freelance
+
+## F6832 STAR Configure WhatsApp in Meta Inbox
+- found: 2026-12-18 19:31 | USD 10.0-250.0 fixed | bids: 47
+- skills: Project Management, Customer Support, User Interface / IA, Social Media Marketing, Facebook API, Social Media Management
+- url: https://www.freelancer.com/projects/facebook-api/Configure-WhatsApp-Meta-Inbox
+- I need remote assistance via AnyDesk to configure WhatsApp message access in Meta Business Suite wit
+
+## F6831 Realistic Bird Sculpture Painting -- 2
+- found: 2026-12-18 19:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Painting, Art Installation, Sculpture
+- url: https://www.freelancer.com/projects/painting/Realistic-Bird-Sculpture-Painting-40873784
+- I need two small bird sculptures on a fountain painted to look realistic. Requirements: - Sculptur
+
+## F6830 Realistic Bird Sculpture Painting
+- found: 2026-12-18 19:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Painting, Art Installation, Sculpture
+- url: https://www.freelancer.com/projects/painting/Realistic-Bird-Sculpture-Painting
+- I need two small bird sculptures on a fountain painted to look realistic. Requirements: - Sculptur
+
+## F6829 Build 10 .Edu Dofollow Backlinks
+- found: 2026-12-18 19:31 | USD 10.0-30.0 fixed | bids: 19
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Build-Edu-Dofollow-Backlinks
+- I need 10 high-quality, dofollow .edu backlinks for a kids learning website https://kidslearningapp.
+
+## F6828 IoT Security Research Topic Development -- 2
+- found: 2026-12-18 19:31 | INR 80000.0-120000.0 fixed | bids: 22
+- skills: Research, Computer Security, Technical Writing, Research Writing, Risk Management, Internet of Things (IoT)
+- url: https://www.freelancer.com/projects/network-security/IoT-Security-Research-Topic-Development
+- I need support defining a strong, publishable research topic in IoT and Network Security, with the g
+
+## F6827 STAR Excel Customer Fields Expansion
+- found: 2026-12-18 19:31 | USD 250.0-750.0 fixed | bids: 135
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-management/Excel-Customer-Fields-Expansion
+- I maintain all of my customer information in a single Excel workbook and now need a quick, clean way
+
+## F6826 STAR PDF Data Entry to Google Sheets
+- found: 2026-12-18 19:31 | USD 2.0-8.0 hourly | bids: 22
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/PDF-Data-Entry-Google-Sheets-40873825
+- I need product details or contact lists copied accurately from PDF files or scanned documents into G
+
+## F6825 Packaging Label Designer for Agricultural Products
+- found: 2026-12-18 19:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Graphic Design, Branding, Typography, Illustration, Digital Design, Label Design
+- url: https://www.freelancer.com/projects/graphic-design/Packaging-Label-Designer-for
+- We are looking for an experienced graphic designer to create professional and attractive packaging l
+
+## F6824 STAR AI-Powered Test Case Creation
+- found: 2026-12-18 19:31 | INR 150000.0-250000.0 fixed | bids: 42
+- skills: Qt, Web Development, AI Model Development, AI Content Creation, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/web-development/Powered-Test-Case-Creation
+- I need an AI-driven test automation solution that can create test cases automatically. I can provide
 
 ## F6823 Antwerpen Document Verification Visit
 - found: 2026-12-18 18:31 | USD 45.0-50.0 fixed | bids: 0
@@ -5418,117 +5490,3 @@ updated: 2026-12-18 18:31 Istanbul
 - skills: Medical Research, Public Health
 - url: https://www.freelancer.com/projects/medical-research/Systematic-Review-Title-Abstract
 - I need an independent second reviewer for a registered systematic review (PROSPERO) on operating roo
-
-## F5920 Drive Traffic to 4umrah.com
-- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 48
-- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/brand-management/Drive-Traffic-umrah-com
-- Hi I am looking for a creative social media marketer to promote my website, 4umrah.com. It is a c
-
-## F5919 Brand Assistant for TikTok Shop
-- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 18
-- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Brand-Assistant-for-TikTok-Shop
-- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
-
-## F5918 Grow 4umrah.com Social Presence
-- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 45
-- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/brand-management/Grow-umrah-com-Social-Presence
-- Hi, I am looking for a creative social media marketer to promote my website, 4umrah.com. It is a c
-
-## F5917 SEO Website and Blog Content
-- found: 2026-12-15 18:31 | INR 750.0-1250.0 hourly | bids: 25
-- skills: Copywriting, SEO, Link Building, Content Writing, Digital Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Website-Blog-Content-40868139
-- I need SEO-focused content for my website and blog. The writing should be clear, engaging, accurate,
-
-## F5916 Brand Assistant for TikTok Shop -- 2
-- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Brand-Assistant-for-TikTok-Shop
-- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
-
-## F5915 Promote Daybox Figma UI Kit
-- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Graphic Design, Internet Marketing, SEO, Link Building, Sales, Marketing
-- url: https://www.freelancer.com/projects/figma/Promote-Daybox-Figma-Kit
-- I’m offering a 40% commission on every sale of daybox., a Calendar App UI Kit for Figma sold through
-
-## F5914 Type Printed Pages Accurately
-- found: 2026-12-15 18:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/transcription/Type-Printed-Pages-Accurately
-- I need printed documents typed accurately and delivered as plain text files. Please ensure the text 
-
-## F5913 Online Door Catalog Creation -- 2
-- found: 2026-12-15 18:31 | INR 1000.0-4000.0 fixed | bids: 14
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161
-- I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share 
-
-## F5912 Online Door Catalog Creation
-- found: 2026-12-15 18:31 | INR 1000.0-4000.0 fixed | bids: 21
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation
-- I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share 
-
-## F5911 Optimize Business Website SEO
-- found: 2026-12-15 18:31 | CAD 30.0-250.0 fixed | bids: 100
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/seo-auditing/Optimize-Business-Website-SEO
-- I need to improve the SEO of all pages on my business or service website to help the site rank bette
-
-## F5910 SofaScore Historical Player Data Editor
-- found: 2026-12-15 18:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Data Processing, Data Entry, Sports, Web Search, Data Analysis, Database Management
-- url: https://www.freelancer.com/projects/data-entry/SofaScore-Historical-Player-Data-Editor
-- SofaScore / Torneo Data Editor Needed – Historical Football Player Data Update I am looking for an e
-
-## F5909 HOT STAR Tally Entry Procedures Setup
-- found: 2026-12-15 18:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Accounting, Excel, Intuit QuickBooks, Bookkeeping, Financial Planning, Financial Accounting
-- url: https://www.freelancer.com/projects/financial-accounting/Tally-Entry-Procedures-Setup
-- I need practical entry formats and procedures set up in Tally for my team to handle daily bookkeepin
-
-## F5908 Entry level blog writers and content writers needed
-- found: 2026-12-15 18:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40868168
-- I need entry-level content writers to create website blog posts focused on business and marketing. T
-
-## F5907 Data Entry and Website Copywriting
-- found: 2026-12-15 18:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Website Design, Copywriting, Data Entry, Ghostwriting, Content Writing, Content Management System (CMS)
-- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting
-- I need support with data entry and website copywriting. The work will involve accurately organizing 
-
-## F5906 STAR Apollo.io data extraction with excel vba program
-- found: 2026-12-15 18:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Visual Basic, Data Processing, Excel, Web Scraping, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel/Apollo-data-extraction-with-excel
-- Excel VBA I want to find personal email and mobile numbers from apollo.io website again an excel s
-
-## F5905 Structural Steel Portal Frame – RHS Parallel-Chord Web Truss Design & Engineering
-- found: 2026-12-15 18:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Project Management, Engineering, Civil Engineering, Structural Engineering, Finite Element Analysis, AutoCAD
-- url: https://www.freelancer.com/projects/engineering-drawing/Structural-Steel-Portal-Frame-RHS
-- Structural Steel Portal Frame – RHS Truss Design I need an experienced Structural Engineer to desig
-
-## F5904 STAR Build 100,000 US SMB Contact List
-- found: 2026-12-15 18:31 | USD 100.0-105.0 fixed | bids: 34
-- skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Build-SMB-Contact-List
-- I need a fresh, well-researched list of 100,000 privately-owned companies across the United States t
-
-## F5903 STAR Build Complex LibreOffice Formula
-- found: 2026-12-15 18:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/libreoffice/Build-Complex-LibreOffice-Formula
-- I need a complex formula in LibreOffice Calc (2007) that calculates exact figures from tables stored
-
-## F5902 HOT STAR B2B Sales Partner — Gulf — Website Sales — 25% Commission
-- found: 2026-12-15 18:31 | EUR 250.0-750.0 fixed | bids: 5
-- skills: Digital Marketing, Sales Promotion, Sales Account Management, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales-management/Sales-Partner-Gulf-Website-Sales
-- Studio Mu builds websites, online stores, booking systems and AI automation for Arabic-speaking busi
