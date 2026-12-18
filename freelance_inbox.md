@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 23:32 Istanbul
+updated: 2026-12-19 00:31 Istanbul
+
+## F6888 Build Solenoid Coil Control Prototype
+- found: 2026-12-19 00:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Electronics, Manufacturing, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design
+- url: https://www.freelancer.com/projects/prototyping/Build-Solenoid-Coil-Control-Prototype
+- I need a working physical prototype of a solenoid coil control circuit according to the attached Bui
+
+## F6887 Build and Scale Shopify Dropshipping Brand
+- found: 2026-12-19 00:31 | INR 37500.0-75000.0 fixed | bids: 19
+- skills: Copywriting, eCommerce, Product Descriptions, eBay, Shopify, Digital Marketing
+- url: https://www.freelancer.com/projects/shopify-site/Build-Scale-Shopify-Dropshipping-Brand
+- Title: Experienced Shopify Dropshipping Specialist & Meta/TikTok Media Buyer (US & Canada) Overview
 
 ## F6886 Remove Inaccessible Facebook Account
 - found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 22
