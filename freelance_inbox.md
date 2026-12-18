@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 02:31 Istanbul
+updated: 2026-12-18 03:31 Istanbul
+
+## F6641 Product Business Activity Setup
+- found: 2026-12-18 03:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Business Analysis, Market Research, Product Management, Documentation, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Product-Business-Activity-Setup
+- I need support defining and preparing the business activity for a product-selling business. Please p
+
+## F6640 STAR Virtual Assistant for Email and Data
+- found: 2026-12-18 03:31 | USD 5.0-40.0 hourly | bids: 31
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Email Marketing, Customer Service
+- url: https://www.freelancer.com/projects/email-handling/Virtual-Assistant-for-Email-Data
+- I need a dependable, organized virtual assistant to help me manage ongoing administrative work and k
+
+## F6639 Academic Article Presentation Creation -- 2
+- found: 2026-12-18 03:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Research, Powerpoint, Research Writing, Business Analysis, Academic Writing, Data Visualization
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Article-Presentation-Creation-40872602
+- I need a detailed presentation based on a journal article for an advanced audience. The presentation
+
+## F6638 Academic Article Presentation Creation
+- found: 2026-12-18 03:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Research, Powerpoint, Research Writing, Business Analysis, Academic Writing, Data Visualization
+- url: https://www.freelancer.com/projects/academic-writing/Academic-Article-Presentation-Creation-40872601
+- I need a detailed presentation based on a journal article for an advanced audience. The presentation
+
+## F6637 RN Review for NCLEX Prep Content
+- found: 2026-12-18 03:31 | AUD 250.0-750.0 fixed | bids: 3
+- skills: Proofreading, Education & Tutoring, Medical Writing, Medical Research, Healthcare Education, Clinical Writing
+- url: https://www.freelancer.com/projects/medical-writing/Review-for-NCLEX-Prep-Content
+- IMPORTANT: THIS PROJECT IS ONLY FOR REGISTERED NURSES WITH A CURRENT, ACTIVE LICENCE. Bids without l
 
 ## F6636 Payhip Store Setup for Nonprofit
 - found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 59
@@ -5838,75 +5868,3 @@ updated: 2026-12-18 02:31 Istanbul
 - skills: Data Processing, Project Management, Data Entry, Excel, Web Search, Database Management
 - url: https://www.freelancer.com/projects/app-development/Sistem-Automasi-Pendidikan-Pintar
 - I want to build a Smart Education Automation System for schools. Key features I need: 1. Automatic 
-
-## F5663 Amazon KDP EPUB Formatting
-- found: 2026-12-15 02:31 | USD 250.0-750.0 fixed | bids: 77
-- skills: Proofreading, Editing, Publishing, eBooks, Amazon Kindle, eBook Design
-- url: https://www.freelancer.com/projects/ebook-design/Amazon-KDP-EPUB-Formatting
-- I need a text-only book or novel converted into a clean, Amazon KDP-ready EPUB file. The finished EP
-
-## F5662 Expert Testimony for Criminal & Landlord-Tenant Cases
-- found: 2026-12-15 02:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Legal, Legal Research, Research Writing, Property Law, Employment Law, Criminal Law
-- url: https://www.freelancer.com/projects/expert-witness/Expert-Testimony-for-Criminal-Landlord
-- I need an expert to provide testimony for both criminal defense and landlord-tenant dispute cases. 
-
-## F5661 STAR Typing Support Needed
-- found: 2026-12-15 02:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Typing-Support-Needed
-- I need assistance with a typing task. Please provide accurate, cleanly formatted work based on the s
-
-## F5660 Recover Instagram Account Access
-- found: 2026-12-15 02:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Customer Support, Technical Support, Email Handling, Instagram, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram/Recover-Instagram-Account-Access-40866811
-- I need help recovering access to my Instagram account after losing my phone and the phone number lin
-
-## F5659 Warsaw Lifestyle Writer for Social Discovery App
-- found: 2026-12-15 02:31 | USD 8.0-15.0 hourly | bids: 26
-- skills: Copywriting, Travel Writing, Creative Writing, Content Writing, Social Media Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/content-writing/Warsaw-Lifestyle-Writer-for-Social
-- We're OffCue, an early-stage social discovery startup with a mission to make real-world socializing 
-
-## F5658 STAR Creative Blazor Portfolio Website Design for a Software Developer
-- found: 2026-12-15 02:31 | USD 250.0-750.0 fixed | bids: 211
-- skills: Website Design, Graphic Design, CSS, HTML, Creative Design, Frontend Development
-- url: https://www.freelancer.com/projects/blazor/Creative-Blazor-Portfolio-Website-Design
-- I need a distinctive, creative portfolio or personal showcase website, highlighting software project
-
-## F5657 Retail Poster for $100 Ad Offer
-- found: 2026-12-15 02:31 | USD 10.0-30.0 fixed | bids: 81
-- skills: Graphic Design, Photoshop, Advertising, Advertisement Design, Poster Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Retail-Poster-for-Offer
-- I need a compelling poster designed for retail stores to promote an offer of $1,000,000 worth of onl
-
-## F5656 City of Knoxville ACFR Analysis
-- found: 2026-12-15 02:31 | USD 10.0-30.0 fixed | bids: 18
-- skills: Research, Accounting, Report Writing, Business Analysis, Business Writing, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/City-Knoxville-ACFR-Analysis
-- I need a thorough analysis of the most recent 2025 ACFR published on the City of Knoxville, TN websi
-
-## F5655 Close B2B Deals for Revenue Studio
-- found: 2026-12-15 02:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Leads, Market Research, Sales Promotion
-- url: https://www.freelancer.com/projects/b2b-marketing/Close-Deals-for-Revenue-Studio
-- I need a focused 2-week B2B sales and lead-generation trial for Revenue Studio, with the primary goa
-
-## F5654 Steel Frame Extension Project
-- found: 2026-12-15 02:31 | GBP 250.0-750.0 fixed | bids: 18
-- skills: Structural Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/drafting/Steel-Frame-Extension-Project
-- I'm looking for a skilled professional to provide structural drawings and calculations for a steel f
-
-## F5653 Find Active Indian Real Estate Leads
-- found: 2026-12-15 02:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Internet Marketing, Data Entry, Leads, Market Research, Real Estate, Social Media Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Find-Active-Indian-Real-Estate
-- I need lead generation for active Indian residential real estate agents with Instagram or other soci
-
-## F5652 Ongoing Website and Graphic Design
-- found: 2026-12-15 02:31 | USD 10.0-30.0 fixed | bids: 28
-- skills: Website Design, Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/photo-editing/Ongoing-Website-Graphic-Design
-- I need ongoing creative design and editing support, with website design as the main focus. The websi
