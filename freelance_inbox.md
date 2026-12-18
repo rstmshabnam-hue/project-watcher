@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 21:32 Istanbul
+updated: 2026-12-18 22:31 Istanbul
+
+## F6876 Polish Trifold Brochure for Print
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 180
+- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Polish-Trifold-Brochure-for-Print
+- I have a 6-panel trifold brochure with a 25.5” x 11” flat size that was initially designed using Cha
+
+## F6875 STAR Redevelop Existing Shopify Store
+- found: 2026-12-18 22:31 | AUD 30.0-250.0 fixed | bids: 225
+- skills: eCommerce, HTML, Shopify, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Redevelop-Existing-Shopify-Store
+- I need my existing Shopify store redeveloped into a polished, reliable, and easy-to-manage storefron
+
+## F6874 General Assistant (U.S. Citizens Only)
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Account Management
+- url: https://www.freelancer.com/projects/administrative-support/General-Assistant-Citizens-Only
+- We are looking for a reliable, proactive, and well-organized American male to work as a General Assi
+
+## F6873 Industrial Solar Site Assessment Plan and Deployment
+- found: 2026-12-18 22:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Project Management, Engineering, Electrical Engineering, Structural Engineering, Renewable Energy Design, Solar
+- url: https://www.freelancer.com/projects/solar/Industrial-Solar-Site-Assessment-Plan
+- I need an engineer to assess a business or industrial site for a solar installation, including both 
+
+## F6872 Engaging Article Writing Needed
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Research, Proofreading, Editing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/content-writing/Engaging-Article-Writing-Needed-40874002
+- I need well-written, engaging articles with clear language, accurate information, and a natural flow
+
+## F6871 General Assistant (U.S. Citizens Only) -- 2
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Account Management
+- url: https://www.freelancer.com/projects/project-management/General-Assistant-Citizens-Only
+- We are looking for a reliable, proactive, and well-organized American male to work as a General Assi
+
+## F6870 Gentle Bedtime Story for Toddlers
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Fiction, Poetry
+- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers-40874019
+- I need an original bedtime story written for children ages 0–3. The story should use simple, soothin
+
+## F6869 How-To Blogs for Small Businesses
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Blog, Marketing, Article Writing, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/How-Blogs-for-Small-Businesses
+- I need helpful how-to blog articles focused on business and marketing for small business owners. The
+
+## F6868 Adsterra Smartlink GEO Testing Expert
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Testing / QA, Report Writing, Website Testing, Usability Testing, Market Research, Analytics
+- url: https://www.freelancer.com/projects/documentation/Adsterra-Smartlink-GEO-Testing-Expert
+- **Title: Adsterra Smartlink Testing, GEO-Based Ad Verification & Traffic Research** **Project Descr
+
+## F6867 Medical Research Article Writing
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Research, Medical, Research Writing, Medical Writing, Academic Writing, Data Analysis
+- url: https://www.freelancer.com/projects/academic-writing/Medical-Research-Article-Writing
+- I need a well-researched medical article or literature review prepared for academic journal submissi
+
+## F6866 Stress Relief Blog Content Writer
+- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Ghostwriting, Article Writing, Health, Personal Development, Life Coaching
+- url: https://www.freelancer.com/projects/blog-writing/Stress-Relief-Blog-Content-Writer
+- I need engaging health and wellness blog content focused on mental health and self-care for adults l
+
+## F6865 Hispanic-Accented Female Vocalist for Parody
+- found: 2026-12-18 22:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Audio Services, Voice Talent, Music Production
+- url: https://www.freelancer.com/projects/music-production/Hispanic-Accented-Female-Vocalist-for
+- Female Vocalist Needed – Humorous Song Parody ($200 Budget) This is a fun, personal, non-commercial
+
+## F6864 MEP Design for Rehabilitation Center
+- found: 2026-12-18 22:31 | USD 750.0-1500.0 fixed | bids: 53
+- skills: Engineering, CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/mep-design/MEP-Design-for-Rehabilitation-Center
+- Project Overview ​We are seeking an experienced engineer (or multidisciplinary engineering team) to 
 
 ## F6863 Google Ads Lead Generation Expert
 - found: 2026-12-18 21:32 | INR 1500.0-12500.0 fixed | bids: 0
