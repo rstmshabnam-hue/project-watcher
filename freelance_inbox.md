@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 06:31 Istanbul
+updated: 2026-12-18 07:31 Istanbul
+
+## F6666 Writing for Articles and Websites
+- found: 2026-12-18 07:31 | USD 8.0-15.0 hourly | bids: 36
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Writing-for-Articles-Websites
+- I need writing support for articles, website text, or documents. Please create clear, engaging, well
+
+## F6665 Property Photographer for Hostel Listings
+- found: 2026-12-18 07:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Property-Photographer-for-Hostel
+- I need an on-site photographer to visit our hostel and BnB properties in Mumbai and capture good-qua
+
+## F6664 Global Sales Boost on TikTok and Instagram
+- found: 2026-12-18 07:31 | USD 15.0-25.0 hourly | bids: 22
+- skills: Analytics, Social Media Marketing, Instagram, Digital Marketing, Marketing Strategy, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Global-Sales-Boost-TikTok-Instagram
+- I'm looking for a seasoned social media and influencer marketing manager to help increase sales and 
+
+## F6663 STAR Clean Up QuickBooks Transactions
+- found: 2026-12-18 07:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Tax Preparation
+- url: https://www.freelancer.com/projects/financial-analysis/Clean-QuickBooks-Transactions
+- I need my QuickBooks Online account cleaned up for the last 3 months, with a focus on bank account t
+
+## F6662 STAR Redesign Basecamp Squarespace Fitness Website
+- found: 2026-12-18 07:31 | AUD 250.0-750.0 fixed | bids: 192
+- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, Creative Design
+- url: https://www.freelancer.com/projects/squarespace/Redesign-Basecamp-Squarespace-Fitness
+- I am looking for an experienced Squarespace website designer to completely redesign my existing webs
+
+## F6661 STAR D2C Food Brand Website Development
+- found: 2026-12-18 07:31 | INR 1500.0-12500.0 fixed | bids: 75
+- skills: Website Design, Graphic Design, Shopping Cart Integration, User Interface / IA, eCommerce, HTML
+- url: https://www.freelancer.com/projects/website-design/Food-Brand-Website-Development
+- I need a professional to create an e-commerce website for my direct-to-consumer packaged snacks and 
+
+## F6660 Commission Sales Partners for AI SaaS
+- found: 2026-12-18 07:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partners-for-SaaS
+- Commission-based sales partners for Revolia (revolia.ai), an AI front desk SaaS for service business
+
+## F6659 Procreate Artwork to Print-Ready Vector
+- found: 2026-12-18 07:31 | AUD 10.0-1000.0 fixed | bids: 121
+- skills: Graphic Design, Illustrator, Digital Design, Vectorization, Adobe Illustrator, SVG
+- url: https://www.freelancer.com/projects/vector-design/Procreate-Artwork-Print-Ready-Vector
+- Convert Procreate Artwork into High-Quality Vector File I am looking for an experienced graphic des
 
 ## F6658 Refine Master’s Medical Research Proposal
 - found: 2026-12-18 06:31 | USD 30.0-250.0 fixed | bids: 38
@@ -5772,33 +5820,3 @@ updated: 2026-12-18 06:31 Istanbul
 - skills: SEO, Sales, eCommerce, Automotive, eBay, Market Research
 - url: https://www.freelancer.com/projects/automotive/eBay-Automotive-Parts-Growth-Specialist
 - About Us Exotic Auto Parts is an established UK-based international supplier specialising in genuine
-
-## F5696 Verify Jakarta School Fees
-- found: 2026-12-15 06:31 | SGD 25.0-50.0 fixed | bids: 10
-- skills: Data Entry, Documentation, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-collection/Verify-Jakarta-School-Fees
-- I need verified fee information for shortlisted Jakarta KB/TK/SD schools for the 2027/2028 academic 
-
-## F5695 Medical Courier Contract Development
-- found: 2026-12-15 06:31 | USD 8.0-15.0 hourly | bids: 1
-- skills: Sales, Medical, Logistics, Procurement, Healthcare Sales, B2B Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Medical-Courier-Contract-Development
-- I need help growing my medical courier business by winning new B2B delivery contracts with hospitals
-
-## F5694 Mobile Drug Testing Collector Queensland
-- found: 2026-12-15 06:31 | GBP 250.0-750.0 fixed | bids: 5
-- skills: Training, Logistics, Compliance, Risk Management, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/compliance/Mobile-Drug-Testing-Collector-Queensland
-- I need mobile urine specimen collection services for pre-employment drug testing at multiple locatio
-
-## F5693 Part-time Online Teachers: Cambridge Lower Secondary and IGCSE
-- found: 2026-12-15 06:31 | USD 2.0-8.0 hourly | bids: 2
-- skills: Education & Tutoring, Mathematics, Teaching/Lecturing, Instructional Design, English Teaching, Science Tutoring
-- url: https://www.freelancer.com/projects/education-tutoring/Part-time-Online-Teachers-Cambridge
-- Times have changed. Schools have not. We are a new online secondary school closing that gap, and we 
-
-## F5692 Edit Text in Scanned PDF
-- found: 2026-12-15 06:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Photoshop, PDF, Photo Editing, Adobe Acrobat, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-acrobat/Edit-Text-Scanned-PDF
-- I need text added or removed in a scanned PDF covering 2 to 5 pages. The edits must blend seamlessly
