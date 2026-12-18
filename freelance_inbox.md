@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 19:31 Istanbul
+updated: 2026-12-18 20:31 Istanbul
+
+## F6847 STAR Upload Restaurant Menu to Facebook
+- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Data Entry, Facebook Marketing, Content Writing, Social Media Marketing, Facebook API, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Upload-Restaurant-Menu-Facebook-40873840
+- I need my restaurant’s food and drinks menu, including prices, uploaded to my Facebook page. The men
+
+## F6846 Faux Antique Gold Wood Finish
+- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Arts & Crafts, Painting
+- url: https://www.freelancer.com/projects/painting/Faux-Antique-Gold-Wood-Finish
+- I need some decorative raw wood pieces painted with a faux finish to match a mirror frame with an an
+
+## F6845 Diagnose Windows 11 Sleep Wi-Fi Issue
+- found: 2026-12-18 20:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: System Admin, Computer Security, Troubleshooting, Technical Support, Windows Server, Network Administration
+- url: https://www.freelancer.com/projects/troubleshooting/Diagnose-Windows-Sleep-Issue
+- I need an independent investigation into a Windows 11 Wi-Fi issue that occurs after a laptop wakes f
+
+## F6844 Thai E-Commerce Business Registration Support
+- found: 2026-12-18 20:31 | USD 10.0-1000000.0 fixed | bids: 4
+- skills: Legal, Contracts, Legal Research, Entrepreneurship, Compliance, Legal Writing
+- url: https://www.freelancer.com/projects/business-consultant/Thai-Commerce-Business-Registration
+- **Looking for a Freelance Business Support Specialist / Lawyer: Register 3 Online Businesses Under M
+
+## F6843 We are looking for skilled English content writers Urgently needed -- 2
+- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Copywriting, Research, Blog, Technical Writing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/technical-writing/are-looking-for-skilled-English
+- I need skilled English content writers to create clear, accurate blog articles focused on technology
+
+## F6842 English Customer Support Representative
+- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Customer Support, Phone Support, Customer Service, Helpdesk, Email Handling, Customer Retention
+- url: https://www.freelancer.com/projects/customer-service/English-Customer-Support-Representative
+- I need customer service support in English across phone, email, and chat channels. You will handle c
+
+## F6841 Ongoing Shop Design Support
+- found: 2026-12-18 20:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Poster Design, Flyer Design
+- url: https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support
+- I need a permanent graphic designer to create flyers, posters, and banners for my shop. The designs 
+
+## F6840 Meta Ads for Drum Dog Memberships
+- found: 2026-12-18 20:31 | GBP 10.0-20.0 fixed | bids: 26
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Drum-Dog
+- I need Meta (Facebook and Instagram) campaigns that drive direct paid membership purchases for Drum 
+
+## F6839 STAR Excel Hospital Data Dashboard
+- found: 2026-12-18 20:31 | INR 750.0-1250.0 hourly | bids: 37
+- skills: Data Processing, Data Entry, Excel, Microsoft Access, MySQL, Microsoft Office
+- url: https://www.freelancer.com/projects/data-visualization/Excel-Hospital-Data-Dashboard
+- I need a clean, professional, and user-friendly Microsoft Excel system to manage hospital and diagno
+
+## F6838 STAR Secure App, Server, and Account Access
+- found: 2026-12-18 20:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: API, Account Management, Security, Cloud Security, DevOps, Network Security
+- url: https://www.freelancer.com/projects/security/Secure-App-Server-Account-Access
+- I need to regain control and secure all accounts, access, and passwords related to my app and infras
+
+## F6837 STAR AI PDF Data Extraction Tool
+- found: 2026-12-18 20:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Data Processing, Excel, OCR, Data Extraction, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/optical-character-recognition/PDF-Data-Extraction-Tool
+- I need an AI-powered tool that lets me bulk upload PDF files and extract required information into a
+
+## F6836 STAR Digital Marketing, Performance Advertising & CRM Automation
+- found: 2026-12-18 20:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: CRM, Google Analytics, Email Marketing, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Performance-40873898
+- Engagement: Freelance / Project-Based / Potential Long-Term Association 1. Project Overview We are
 
 ## F6835 We are looking for skilled English content writers Urgently needed
 - found: 2026-12-18 19:31 | USD 250.0-750.0 fixed | bids: 28
@@ -5418,75 +5490,3 @@ updated: 2026-12-18 19:31 Istanbul
 - skills: AI Content Editing, AI Content Writing
 - url: https://www.freelancer.com/projects/ai-content-editing/Full-Time-Response-Reviewers
 - I’m building a long-term remote collaboration with reliable, motivated, and trustworthy individuals 
-
-## F5932 Reinstate Declined Walmart Seller Account
-- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Compliance, Customer Service, Account Management, Sales Management, Business Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/account-management/Reinstate-Declined-Walmart-Seller
-- My Walmart seller application was declined before approval, with no clear reason provided, and I nee
-
-## F5931 Brand Assistant for TikTok Shop -- 3
-- found: 2026-12-15 19:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Brand-Assistant-for-TikTok-Shop-40868206
-- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
-
-## F5930 Repair 2008 Chevy Cobalt Immobilizer
-- found: 2026-12-15 19:31 | USD 50.0-180.0 fixed | bids: 6
-- skills: Electrical Engineering, Automotive, Locksmith, Automotive Engineering
-- url: https://www.freelancer.com/projects/automotive/Repair-Chevy-Cobalt-Immobilizer
-- I need the immobilizer system on my 2008 Chevy Cobalt repaired or replaced after an attempted theft 
-
-## F5929 Facebook Account Recovery Specialist Needed
-- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 18
-- skills: Internet Marketing, Web Security, Facebook Marketing, Customer Support, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/account-management/Facebook-Account-Recovery-Specialist-40868229
-- I need help recovering access to my Facebook account. I no longer have access to my email or phone n
-
-## F5928 Visiting Instructor for Object-Oriented Design (In-Person, Weekly Classes)
-- found: 2026-12-15 19:31 | INR 22500.0-30000.0 fixed | bids: 0
-- skills: Software Architecture, Object Oriented Programming (OOP), Local Job, Teaching/Lecturing
-- url: https://www.freelancer.com/projects/local-job/Visiting-Instructor-for-Object-Oriented
-- We are hiring 2 software engineers to teach practical object-oriented design, in person, to undergra
-
-## F5927 Find Local Secondary School Prospects
-- found: 2026-12-15 19:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Data Entry, Research, CRM, Market Research, Data Analysis, Lead Generation
-- url: https://www.freelancer.com/projects/research/Find-Local-Secondary-School-Prospects
-- I need support identifying strong admission prospects for my school, with a focus on Secondary schoo
-
-## F5926 STAR Fix Meta WhatsApp Team Access
-- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: Customer Support, Technical Support, Facebook API, API Integration, Workflow Automation
-- url: https://www.freelancer.com/projects/facebook-api/Fix-Meta-WhatsApp-Team-Access
-- I need help remotely via AnyDesk to fix WhatsApp message visibility for employees in Meta Business S
-
-## F5925 Modern School Prospectus Design
-- found: 2026-12-15 19:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Graphic Design, Corporate Identity, Brochure Design, Flyer Design, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/print-design/Modern-School-Prospectus-Design
-- I need a modern and professional school prospectus designed as a print-ready PDF booklet. The bookl
-
-## F5924 Lead SAP PS S/4HANA Migration
-- found: 2026-12-15 19:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Project Management, Accounting, Oracle, SAP, Procurement
-- url: https://www.freelancer.com/projects/procurement/Lead-SAP-HANA-Migration
-- I need an experienced SAP PS (Project System) freelance consultant to lead the SAP PS work from plan
-
-## F5923 Performance Marketing for Lead Growth
-- found: 2026-12-15 19:31 | AUD 30.0-250.0 fixed | bids: 66
-- skills: Internet Marketing, SEO, Marketing, Advertising, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/lead-generation/Performance-Marketing-for-Lead-Growth
-- I need performance marketing campaigns focused on generating more sales or leads. The work should in
-
-## F5922 Health Machine Website Promotion
-- found: 2026-12-15 19:31 | USD 2.0-8.0 hourly | bids: 51
-- skills: Internet Marketing, SEO, Link Building, Analytics, Email Marketing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/analytics/Health-Machine-Website-Promotion
-- I'm looking to increase website visitors for my health machine site, specifically targeting health p
-
-## F5921 Systematic Review Title/Abstract Screening
-- found: 2026-12-15 19:31 | USD 30.0-250.0 fixed | bids: 30
-- skills: Medical Research, Public Health
-- url: https://www.freelancer.com/projects/medical-research/Systematic-Review-Title-Abstract
-- I need an independent second reviewer for a registered systematic review (PROSPERO) on operating roo
