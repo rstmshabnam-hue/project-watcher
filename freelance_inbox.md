@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 16:32 Istanbul
+updated: 2026-12-18 17:31 Istanbul
+
+## F6813 Verify In-House Client Emails
+- found: 2026-12-18 17:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Email Marketing, Customer Service, Email Handling, Data Cleansing
+- url: https://www.freelancer.com/projects/data-entry/Verify-House-Client-Emails
+- I need the email addresses in my in-house client list and should be verified emails. Please return
+
+## F6812 New Jersey Motion Drafting Assistance
+- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Legal Research, Drafting, Legal Writing, Family Law, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-writing/New-Jersey-Motion-Drafting-Assistance
+- I need two motions written One for the special civil part in Middlesex county and for a DV dismissal
+
+## F6811 Convert PDF Pages to Word
+- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 71
+- skills: Data Entry, Proofreading, PDF, Word, Microsoft Office, Adobe Acrobat
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Pages-Word-40873637
+- I need specific page numbers from a PDF converted into an editable Microsoft Word document. The fini
+
+## F6810 Writing Task Needed
+- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/writing/Writing-Task-Needed-40873649
+- I need writing support for a project. Please create clear, polished content based on the details I w
+
+## F6809 Analytical TV Episode Reviews
+- found: 2026-12-18 17:31 | USD 8.0-15.0 hourly | bids: 37
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Analytical-Episode-Reviews
+- I need thoughtful, analytical reviews for every episode in the TV show lists I provide. Each review 
+
+## F6808 STAR Bulk email sending set up -- 2
+- found: 2026-12-18 17:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Linux, DNS, HTML, Email Marketing, Email Handling, Email Developer
+- url: https://www.freelancer.com/projects/smtp/Bulk-email-sending-set
+- I’m looking for an experienced email infrastructure specialist to help set up and configure a reliab
+
+## F6807 Maryland-Based Marketing Partner (Pay Per Result) - Barter Marketplace
+- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Maryland-Based-Marketing-Partner-Pay
+- MARYLAND, USA ONLY: we will only consider freelancers or agencies based in Maryland, USA. Please do 
+
+## F6806 STAR German Sage Active Bookkeeping Cleanup
+- found: 2026-12-18 17:31 | EUR 30.0-250.0 fixed | bids: 34
+- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Tax Accounting
+- url: https://www.freelancer.com/projects/financial-analysis/German-Sage-Active-Bookkeeping-Cleanup
+- German Bookkeeping Specialist – Sage Active, DATEV & CSB We are looking for an experienced bookkeepi
+
+## F6805 STAR Validate 3,000 CRM Contact Records
+- found: 2026-12-18 17:31 | USD 15.0-25.0 hourly | bids: 33
+- skills: Data Processing, Data Entry, Excel, Web Scraping, CRM, Data Cleansing
+- url: https://www.freelancer.com/projects/crm/Validate-CRM-Contact-Records
+- I need approximately 3,000 contact records in a CRM or online database validated within 10 minutes. 
+
+## F6804 Local Google SEO for Services
+- found: 2026-12-18 17:31 | USD 30.0-250.0 fixed | bids: 108
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Local-Google-SEO-for-Services
+- I need Google SEO for my business services website to get more visitors from Google search in my loc
+
+## F6803 STAR Handwritten Notes Typing
+- found: 2026-12-18 17:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Proofreading, Excel, Transcription, Word
+- url: https://www.freelancer.com/projects/google-docs/Handwritten-Notes-Typing-40873670
+- I need handwritten notes typed accurately into a clean, simple Google Docs document. The work is pai
+
+## F6802 STAR Three SEO-Safe Landing Pages (AI Design Expert)
+- found: 2026-12-18 17:31 | USD 30.0-250.0 fixed | bids: 31
+- skills: Website Design, Graphic Design, Copywriting, Internet Marketing, SEO, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/copywriting/Three-SEO-Safe-Landing-Pages
+- I need three high-converting commercial landing pages designed, developed, and strategically copywri
+
+## F6801 STAR SQL Field Mapping & Data Write Automation Data Mapping and Validation System
+- found: 2026-12-18 17:31 | INR 12500.0-37500.0 fixed | bids: 47
+- skills: Data Processing, SQL, MySQL, Database Programming, Microsoft SQL Server, Database Development
+- url: https://www.freelancer.com/projects/database-development/SQL-Field-Mapping-Data-Write
+- Creates a controlled environment to map from source to destination. Data can then be inserted and up
 
 ## F6800 Meta Ads for Sales Growth
 - found: 2026-12-18 16:32 | INR 1500.0-12500.0 fixed | bids: 32
@@ -5490,81 +5568,3 @@ updated: 2026-12-18 16:32 Istanbul
 - skills: Network Administration, API, Internet of Things (IoT), Cloud Networking, Network Security, Network Engineering
 - url: https://www.freelancer.com/projects/vpn/Configure-Private-APN-Network
 - I need a VPN/private APN setup that enables communication between SIM-connected devices using privat
-
-## F5885 Design 100-Page Home Product Catalog
-- found: 2026-12-15 16:31 | INR 1500.0-12500.0 fixed | bids: 40
-- skills: Graphic Design, Photoshop, Corporate Identity, Brochure Design, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/print-design/Design-Page-Home-Product-Catalog
-- I need a professionally designed brochure of up to 100 pages to serve as a catalog or portfolio for 
-
-## F5884 HVAC Ductwork Design and Certification
-- found: 2026-12-15 16:31 | EUR 30.0-250.0 fixed | bids: 28
-- skills: Engineering, CAD/CAM, Civil Engineering, AutoCAD, Air Conditioning, Heating Systems
-- url: https://www.freelancer.com/projects/hvac/HVAC-Ductwork-Design-Certification
-- I need ductwork designs for air-to-air ducted split and fan coil systems on a case-by-case basis for
-
-## F5883 Creative Writing Editor and Proofreader
-- found: 2026-12-15 16:31 | USD 5.0-25.0 hourly | bids: 37
-- skills: Proofreading, Editing, Article Writing, Creative Writing, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/content-writing/Creative-Writing-Editor-Proofreader
-- I need ongoing help editing and proofreading creative writing, such as books or stories. The work sh
-
-## F5882 Event Flyer or Poster Design
-- found: 2026-12-15 16:31 | INR 12500.0-37500.0 fixed | bids: 43
-- skills: Graphic Design, Photoshop, Brochure Design, Poster Design, Flyer Design, Digital Design
-- url: https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design
-- I need a visually appealing flyer or poster designed to promote an event or celebration. The design 
-
-## F5881 Brasília Deed Review and Advice Letter - Lawyer needs to be based in Brazil
-- found: 2026-12-15 16:31 | EUR 30.0-250.0 fixed | bids: 7
-- skills: Legal, Contracts, Legal Research, Legal Writing, Contract Management, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Bras-lia-Deed-Review-Advice
-- I need a solicitor in Brasília to review a deed of confirmation before I sign it and provide indepen
-
-## F5880 Nursery M&E Design Review - 15/12/2026 08:21 EST
-- found: 2026-12-15 16:31 | GBP 750.0-1500.0 fixed | bids: 44
-- skills: Graphic Design, Industrial Design, CAD/CAM, Mechanical Engineering, Electrical Engineering, Product Design
-- url: https://www.freelancer.com/projects/building-regulations/Nursery-Design-Review-EST
-- I'm seeking a skilled M&E designer to review and improve an existing design for a nursery project. T
-
-## F5879 Commission-Based Digital Sales Partner
-- found: 2026-12-15 16:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Sales, Market Research, Digital Marketing, SaaS Sales, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Commission-Based-Digital-Sales-Partner-40867997
-- Sales & Business Development Partner Needed – HRZ Nexora Company: HRZ Nexora Pvt. Ltd. Position: Sa
-
-## F5878 Project Requirements to Be Discussed
-- found: 2026-12-15 16:31 | EUR 250.0-750.0 fixed | bids: 28
-- skills: Project Management, Technical Writing, Report Writing, Article Writing, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/article-writing/Project-Requirements-Discussed
-- I have a project in mind and will share the full requirements, scope, and expected deliverables with
-
-## F5877 SMTP Relay Pricing for 200K Emails
-- found: 2026-12-15 16:31 | USD 2.0-8.0 hourly | bids: 5
-- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, SMTP
-- url: https://www.freelancer.com/projects/smtp/SMTP-Relay-Pricing-for-Emails
-- I need quotes directly from SMTP service vendors only. Please do not respond if you are an analyst, 
-
-## F5876 STAR Enter 200 Records into Excel
-- found: 2026-12-15 16:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Enter-Records-into-Excel-40867981
-- I need 200 records entered accurately into an Excel file. Please ensure all information is transcrib
-
-## F5875 HOT STAR Accurate PDF-to-Excel Transfer
-- found: 2026-12-15 16:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Data Processing, Excel, PDF, Word, Data Management
-- url: https://www.freelancer.com/projects/data-processing/Accurate-PDF-Excel-Transfer-40868007
-- I have between one and ten text-based PDF documents that need to be transcribed into a single Excel 
-
-## F5874 Expert SEO Shopify pour EyesPro
-- found: 2026-12-15 16:31 | EUR 30.0-250.0 fixed | bids: 95
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Expert-SEO-Shopify-pour-EyesPro
-- RECHERCHE FREELANCE SEO / RÉFÉRENCEMENT NATUREL – E-COMMERCE Je recherche un spécialiste SEO pour t
-
-## F5873 STAR Real-Time Commodity Data Pipeline
-- found: 2026-12-15 16:31 | USD 250.0-750.0 fixed | bids: 164
-- skills: JavaScript, Python, Excel, Google App Engine, Node.js, Web Development
-- url: https://www.freelancer.com/projects/web-development/Real-Time-Commodity-Data-Pipeline
-- I am looking for an experienced Python or Node.js developer to build a reliable real-time data pipel
