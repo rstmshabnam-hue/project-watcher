@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 13:31 Istanbul
+updated: 2026-12-18 14:31 Istanbul
+
+## F6777 Build a Clear Business Plan
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Business Plans, Research Writing, Business Analysis, Business Writing, Marketing Strategy, Business Strategy
+- url: https://www.freelancer.com/projects/business-plan-writing/Build-Clear-Business-Plan
+- I need help planning a business or marketing project with the main goal of creating a clear, practic
+
+## F6776 Build SaaS Partnership Channels
+- found: 2026-12-18 14:31 | HKD 12000.0-24000.0 fixed | bids: 21
+- skills: CRM, Event Planning, Market Research, Sales Management, Business Strategy, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Build-SaaS-Partnership-Channels
+- I need business development support to build partnerships that help grow my event planning SaaS appl
+
+## F6775 English Ads for Website Traffic
+- found: 2026-12-18 14:31 | EUR 12.0-18.0 hourly | bids: 73
+- skills: Copywriting, Advertising, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/advertising/English-Ads-for-Website-Traffic
+- I need engaging English copy for ads and social media posts designed to get more website visits. The
+
+## F6774 Promote My Course on Instagram
+- found: 2026-12-18 14:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Promote-Course-Instagram
+- I need an Instagram influencer to promote my course through engaging, authentic content that reaches
+
+## F6773 Team Guide for Better Bids
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Copywriting, Project Management, Technical Writing, Editing, Business Analysis, Proposal Writing
+- url: https://www.freelancer.com/projects/content-writing/Team-Guide-for-Better-Bids
+- I need a practical guide for a team that submits bids for clients, focused on checking bids before t
+
+## F6772 STAR Convert Word Document to PDF
+- found: 2026-12-18 14:31 | INR 1250.0-2500.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Technical Writing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Word-Document-PDF-40873425
+- I need a Word document converted into a standard PDF while preserving exactly the same layout and fo
+
+## F6771 HOT STAR Financial Statements for 44AD Loan
+- found: 2026-12-18 14:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Accounting, Excel, Finance, Bookkeeping, Tax Compliance, Tax Preparation
+- url: https://www.freelancer.com/projects/tax-preparation/Financial-Statements-for-Loan
+- I need a balance sheet and profit and loss statement prepared for an individual business owner who h
+
+## F6770 Article Content Writing
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/editing/Article-Content-Writing
+- I need well-written, engaging article content for my website or publication. The articles should be 
+
+## F6769 Project Requirements Clarification
+- found: 2026-12-18 14:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Project Management, Technical Writing, Business Analysis, Agile Development, Documentation, Agile Project Management
+- url: https://www.freelancer.com/projects/agile-development/Project-Requirements-Clarification
+- I need help clarifying and defining the requirements for this project. Please review the intended go
+
+## F6768 Upload 3,000 Marketplace Listings
+- found: 2026-12-18 14:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Data Entry, Web Scraping, eCommerce, Web Search, Inventory Management, Amazon Web Services
+- url: https://www.freelancer.com/projects/amazon/Upload-Marketplace-Listings
+- I need 3,000 product listings uploaded across Amazon, Flipkart, JioMart and Snapdeal. All product de
+
+## F6767 Stairs and Railings Engineering
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: CAD/CAM, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Engineering
+- url: https://www.freelancer.com/projects/architectural-engineering/Stairs-Railings-Engineering
+- I need an engineer to provide structural calculations and stamped drawings for a detailed set of sta
+
+## F6766 SEO Copy for Service Pages
+- found: 2026-12-18 14:31 | USD 2.0-8.0 hourly | bids: 6
+- skills: Copywriting, Internet Marketing, SEO, Link Building, Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-creation/SEO-Copy-for-Service-Pages
+- I need persuasive, search-optimized copy for my home page and main service pages. The primary goal i
+
+## F6765 Entry level content writers and blog writers needed
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, Proofreading, Blog, Marketing, Editing, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40873440
+- I need entry-level content writers to create blog articles focused on business and marketing topics.
+
+## F6764 STAR Build Complete Product Excel Database
+- found: 2026-12-18 14:31 | USD 30.0-250.0 fixed | bids: 88
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Build-Complete-Product-Excel-Database
+- I need a complete Excel database created from every product on a website. For each product, collect 
+
+## F6763 STAR Enter 200 Contacts into Excel
+- found: 2026-12-18 14:31 | EUR 12.0-18.0 hourly | bids: 19
+- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-cleansing/Enter-Contacts-into-Excel
+- I need 200 contacts from a list or document I will provide entered accurately into an Excel spreadsh
+
+## F6762 STAR Extract PDF Details to Excel
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Extract-PDF-Details-Excel
+- I have a batch of PDF files and need specific information—names, dates, amounts, and any other quali
+
+## F6761 STAR Extract PDF Details to Excel - 18/12/2026 06:01 EST
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Extract-PDF-Details-Excel-EST
+- I have a batch of PDF files and need specific information—names, dates, amounts, and any other quali
+
+## F6760 STAR Build High-Performance Rust HTTP Core
+- found: 2026-12-18 14:31 | AUD 30.0-250.0 fixed | bids: 53
+- skills: C Programming, C# Programming, Software Architecture, C++ Programming, HTTP, Rust
+- url: https://www.freelancer.com/projects/rust/Build-High-Performance-Rust-HTTP
+- I need a sans-io HTTP core written in Rust that is suitable for `no_std` environments and designed t
+
+## F6759 Clean Up Xero Accounting Records
+- found: 2026-12-18 14:31 | GBP 250.0-750.0 fixed | bids: 20
+- skills: Accounting, Bookkeeping, Xero, Bank Reconciliation, Tax Preparation, Financial Consulting
+- url: https://www.freelancer.com/projects/financial-consulting/Clean-Xero-Accounting-Records
+- I need my Xero account thoroughly reviewed and cleaned up for the last two financial years. The reco
+
+## F6758 Full-time Social Media Manager for AI fashion-tech startup
+- found: 2026-12-18 14:31 | USD 4.5-5.5 hourly | bids: 25
+- skills: Social Media Marketing, Content Marketing, Social Media Management, Social Media Copy, AI Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Full-time-Social-Media-Manager-40873467
+- We are an AI fashion-tech startup that turns fashion brands' product photos into campaign photos and
+
+## F6757 STAR Product Research and Data Collection Automation for Naver Shopping
+- found: 2026-12-18 14:31 | USD 250.0-750.0 fixed | bids: 75
+- skills: Data Processing, Excel, Email Marketing, Data Analysis, Data Integration, Automation
+- url: https://www.freelancer.com/projects/data-collection/Product-Research-Data-Collection
+- Build a reusable tool that searches keywords with the overseas direct purchase filter on Naver Shopp
 
 ## F6756 STAR Convert Word Documents to PDF
 - found: 2026-12-18 13:31 | INR 1250.0-2500.0 hourly | bids: 18
@@ -5628,81 +5754,3 @@ updated: 2026-12-18 13:31 Istanbul
 - skills: Electronics, Electrical Engineering, PCB Layout, Control Engineering, Automation, PLC
 - url: https://www.freelancer.com/projects/plc/New-PLC-Program-for-Conveyor
 - I'm looking for an experienced PLC programmer to create a new PLC program for a conveyor or packagin
-
-## F5818 Ethical Social Media Page Removal
-- found: 2026-12-15 13:31 | USD 10.0-30.0 fixed | bids: 16
-- skills: Internet Marketing, Customer Support, Compliance, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Ethical-Social-Media-Page-Removal
-- Social Media Page Removal Specialist Needed Project Description I am looking for an experienced so
-
-## F5817 STAR Build Physical Products E-Commerce Website
-- found: 2026-12-15 13:31 | INR 12500.0-37500.0 fixed | bids: 143
-- skills: Website Design, Web Security, Shopping Cart Integration, eCommerce, HTML, Product Management
-- url: https://www.freelancer.com/projects/web-development/Build-Physical-Products-Commerce-Website
-- I need an e-commerce website for selling physical products that require shipping. The site should pr
-
-## F5816 PDF Text Document Re-Typing
-- found: 2026-12-15 13:31 | AUD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Article Writing
-- url: https://www.freelancer.com/projects/data-entry/PDF-Text-Document-Typing-40867653
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need a
-
-## F5815 Mystery Guest Hotel Audit Evaluators
-- found: 2026-12-15 13:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Photography, Data Entry, Research, Customer Support, Report Writing, Virtual Assistant
-- url: https://www.freelancer.com/projects/field-research/Mystery-Guest-Hotel-Audit-Evaluators
-- Mystery Guest Hotel Audit – Local Field Evaluators Needed (3-Star & 4-Star Hotels) ​Project Descript
-
-## F5814 Paraphrase PLC Ladder Report
-- found: 2026-12-15 13:31 | USD 10.0-15.0 fixed | bids: 20
-- skills: Engineering, Electronics, Technical Writing, Electrical Engineering, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/engineering/Paraphrase-PLC-Ladder-Report
-- I need my 13-15 page Electrical Engineering report on PLC Ladder fully paraphrased by 17-12-2026. Th
-
-## F5813 Headhunt UK Face-to-Face Fundraisers
-- found: 2026-12-15 13:31 | GBP 2.0-5.0 hourly | bids: 5
-- skills: Sales, Human Resources, Market Research, Fundraising, Sales Promotion, Account Management
-- url: https://www.freelancer.com/projects/fundraising/Headhunt-Face-Face-Fundraisers
-- I need support sourcing and headhunting experienced UK-based charity and non-profit fundraisers for 
-
-## F5812 Sales-Focused Product Description Writer
-- found: 2026-12-15 13:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Copywriting, Sales, Marketing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/sales/Sales-Focused-Product-Description-Writer
-- I need engaging product or service descriptions designed to increase sales. I will provide key featu
-
-## F5811 Administrative and Digital Marketing Support
-- found: 2026-12-15 13:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Data Entry, Email Marketing, Customer Service, Email Handling, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/administrative-support/Administrative-Digital-Marketing-Support
-- I need dependable, organized support with day-to-day administrative work and general business operat
-
-## F5810 STAR Jio Mart - Copy Typing Data Entry
-- found: 2026-12-15 13:31 | AUD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Data Entry, Excel, Blog, PDF, Article Writing
-- url: https://www.freelancer.com/projects/transcription/Jio-Mart-Copy-Typing-Data
-- I need product names and details from images or scanned pages accurately typed into a digital file f
-
-## F5809 Launch B2B Google Search Campaign
-- found: 2026-12-15 13:31 | INR 12500.0-37500.0 fixed | bids: 39
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Launch-Google-Search-Campaign-40867633
-- I need my first Google Search Ads campaign set up and managed with direct conversions as the primary
-
-## F5808 India-Based Google Workspace Billing & UPI Support – Small Recurring Task
-- found: 2026-12-15 13:31 | EUR 6.0-12.0 hourly | bids: 6
-- skills: Data Entry, Accounting, Finance, Payroll, Payment Gateway Integration, Financial Services Tax
-- url: https://www.freelancer.com/projects/payment-processing/Monthly-Google-Workspace-Payment-Help
-- We are looking for a reliable individual based in India to assist with a simple Google Workspace bil
-
-## F5807 Boost UAE AML Search Rankings
-- found: 2026-12-15 13:31 | INR 600.0-1500.0 fixed | bids: 25
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Content Writing, Search Engine Marketing
-- url: https://www.freelancer.com/projects/content-writing/Boost-UAE-AML-Search-Rankings
-- I need measurable SEO, AEO, and GEO improvements for my AML firm within the first month, with the ma
-
-## F5806 STAR AI Automation Strategy architect
-- found: 2026-12-15 13:31 | USD 250.0-750.0 fixed | bids: 99
-- skills: Business Analysis, Business Consulting, Automation, AI Consulting, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-automation/Automation-Strategy-architect
-- AI Solutions Architect / AI Automation Consultant We are looking for an experienced AI Solutions Ar
