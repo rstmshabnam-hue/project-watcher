@@ -1455,42 +1455,15 @@
 "li:4502019585": 1797548465,
 "li:4502024366": 1797555655,
 "li:4492288346": 1797555655,
-"li:4501682845": 1797555655
+"li:4501682845": 1797555655,
+"li:4492283778": 1797562854,
+"li:4502004263": 1797562854,
+"li:4501169077": 1797562854
 },
-"counter": 1246,
-"last_run": 1797555655.9198766,
+"counter": 1249,
+"last_run": 1797562854.113996,
 "initialized": true,
 "sent": [
-{
-"num": "J947",
-"title": "Paramedic (Located in Liberia)",
-"company": "Avesoro",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501707655",
-"location": "Istanbul, Türkiye",
-"t": 1797123675,
-"asian": false
-},
-{
-"num": "J948",
-"title": "Sosyal Medya Uzmanı",
-"company": "Soles Tiny House",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499567759",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797130875,
-"asian": true
-},
-{
-"num": "J949",
-"title": "EY Türkiye - Cyber Security / Manager",
-"company": "EY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4437693365",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797138072,
-"asian": false
-},
 {
 "num": "J950",
 "title": "Satış İş Geliştirme",
@@ -4459,6 +4432,36 @@
 "url": "https://www.linkedin.com/jobs/view/4492288346",
 "location": "Istanbul, Türkiye",
 "t": 1797555655,
+"asian": false
+},
+{
+"num": "J1247",
+"title": "Salesperson",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492283778",
+"location": "Istanbul, Türkiye",
+"t": 1797562854,
+"asian": false
+},
+{
+"num": "J1248",
+"title": "EBYS Satış Uzmanı / Satış Yöneticisi",
+"company": "Disun Yazılım Hizmetleri",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502004263",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1797562854,
+"asian": false
+},
+{
+"num": "J1249",
+"title": "Satış Uzmanı",
+"company": "Multistok Platform",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501169077",
+"location": "Beylikdüzü, Istanbul, Türkiye",
+"t": 1797562854,
 "asian": false
 }
 ]

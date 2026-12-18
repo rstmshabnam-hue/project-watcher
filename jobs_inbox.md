@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 04:00 Istanbul
+updated: 2026-12-18 06:00 Istanbul
+
+## J1249 Satış Uzmanı
+- Multistok Platform | Beylikdüzü, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 06:00
+- url: https://www.linkedin.com/jobs/view/4501169077
+
+## J1248 EBYS Satış Uzmanı / Satış Yöneticisi
+- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-18 06:00
+- url: https://www.linkedin.com/jobs/view/4502004263
+
+## J1247 Salesperson
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-18 06:00
+- url: https://www.linkedin.com/jobs/view/4492283778
 
 ## J1246 Salesperson
 - WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-18 04:00
@@ -1188,15 +1200,3 @@ updated: 2026-12-18 04:00 Istanbul
 ## J950 Satış İş Geliştirme
 - CEMOSOFT | Istanbul, Türkiye | LinkedIn | found 2026-12-13 08:01
 - url: https://www.linkedin.com/jobs/view/4501718562
-
-## J949 EY Türkiye - Cyber Security / Manager
-- EY | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 08:01
-- url: https://www.linkedin.com/jobs/view/4437693365
-
-## J948 Sosyal Medya Uzmanı (Asian side)
-- Soles Tiny House | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-13 06:01
-- url: https://www.linkedin.com/jobs/view/4499567759
-
-## J947 Paramedic (Located in Liberia)
-- Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4501707655
