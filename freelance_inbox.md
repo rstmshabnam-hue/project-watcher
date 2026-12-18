@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 07:31 Istanbul
+updated: 2026-12-18 08:31 Istanbul
+
+## F6681 Recreate Packaging Artwork in Illustrator
+- found: 2026-12-18 08:31 | USD 10.0-30.0 fixed | bids: 84
+- skills: Graphic Design, Illustrator, Branding, Corporate Identity, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Packaging-Artwork-Illustrator
+- I need an Adobe Illustrator file that recreates my existing product packaging design as closely as p
+
+## F6680 Remote Dermatologist
+- found: 2026-12-18 08:31 | INR 1250.0-2500.0 hourly | bids: 1
+- skills: Medical, Medical Writing, Medical Research, Medical Coding
+- url: https://www.freelancer.com/projects/medical/Remote-Dermatologist
+- Hi, Hope you are doing well! Position: Dermatologist Employment Type: Contract Full-time or part-
+
+## F6679 Beginner-Friendly Educational Article
+- found: 2026-12-18 08:31 | HKD 240.0-2000.0 fixed | bids: 38
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/article-rewriting/Beginner-Friendly-Educational-Article
+- I need an informative article or blog post that teaches readers about a topic using clear, simple ex
+
+## F6678 Trap Hip Hop Production -- 2
+- found: 2026-12-18 08:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, Music Management, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Trap-Hip-Hop-Production-40872864
+- I'm seeking a skilled hip hop producer to create trap music. The project involves music production, 
+
+## F6677 Trap Hip Hop Production
+- found: 2026-12-18 08:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, Music Management, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Trap-Hip-Hop-Production
+- I'm seeking a skilled hip hop producer to create trap music. The project involves music production, 
+
+## F6676 Commission-Based Creator Outreach VA
+- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Internet Marketing, Data Entry, YouTube, Leads, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Commission-Based-Creator-Outreach
+- I need ongoing creator outreach across Instagram and TikTok equally. You will identify micro creator
+
+## F6675 Beginner-Friendly Educational Article -- 2
+- found: 2026-12-18 08:31 | HKD 240.0-2000.0 fixed | bids: 39
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Educational-Article
+- I need an informative article or blog post that teaches readers about a topic using clear, simple ex
+
+## F6674 STAR Organize All QuickBooks Transactions
+- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Tax Preparation
+- url: https://www.freelancer.com/projects/financial-analysis/Organize-All-QuickBooks-Transactions
+- I need my QuickBooks account cleaned up by sorting and categorizing all transactions currently in th
+
+## F6673 Florida PE for Foundation Plan Updates
+- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Construction Engineering
+- url: https://www.freelancer.com/projects/autocad/Florida-for-Foundation-Plan-Updates
+- Florida Licensed Structural Engineer Needed – Modify Existing Foundation Plans – Limited-Scope Proje
+
+## F6672 Doha Employment Verification Site Visit
+- found: 2026-12-18 08:31 | USD 40.0-50.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Building Architecture, Report Writing, Home Design
+- url: https://www.freelancer.com/projects/field-research/Doha-Employment-Verification-Site-Visit
+- Hello, I hope you're doing well. My name is Muhammad Subhan, We are looking for a reliable local fr
+
+## F6671 Business Development Associate (Freelance / Commission-Based)
+- found: 2026-12-18 08:31 | HKD 80.0-240.0 fixed | bids: 2
+- skills: Sales, Social Media Marketing, Account Management, Business Development
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Associate-Freelance
+- Hiring: Business Development Associate (Freelance / Commission-Based) Employment Type: Freelance / C
+
+## F6670 STAR Enter 200 Contacts Into Excel
+- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Data Processing, Data Entry, Excel, Microsoft Office, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/data-analysis/Enter-Contacts-Into-Excel
+- I need 200 contacts entered accurately into an Excel spreadsheet from a Word document or text file t
+
+## F6669 Expert Lead Generation for Businesses
+- found: 2026-12-18 08:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Sales, Customer Support, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Expert-Lead-Generation-for-Businesses
+- I need qualified leads for both Homeowners and Businesses, that wants to use the Best Smart Security
+
+## F6668 Remote Image Editing QA Specialist
+- found: 2026-12-18 08:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Photo Retouching, Visual Design, Adobe Photoshop, Content Moderation, Data Annotation
+- url: https://www.freelancer.com/projects/adobe-photoshop/Remote-Image-Editing-Specialist
+- Hi, Hope you are doing well! Position: Image Edit QA Specialist YOE: 1+ Years Employment Type: Con
+
+## F6667 STAR AI Interview Platform Architecture Design
+- found: 2026-12-18 08:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: UML Design, User Interface / IA, AutoCAD, UX / User Experience, API, Technical Documentation
+- url: https://www.freelancer.com/projects/architecture/Interview-Platform-Architecture-Design
+- We are developing an in-house AI-powered interview management application and are looking for an exp
 
 ## F6666 Writing for Articles and Websites
 - found: 2026-12-18 07:31 | USD 8.0-15.0 hourly | bids: 36
@@ -5718,105 +5808,3 @@ updated: 2026-12-18 07:31 Istanbul
 - skills: JavaScript, Python, Website Design, HTML, Node.js, Full Stack Development
 - url: https://www.freelancer.com/projects/devops/Full-Stack-DevOps-Partner-Needed
 - Job Title: Full-Time Full-Stack Developer (DevOps & AI Engineering) Role Overview An independent s
-
-## F5713 Technical Consultation – Meta Advertising Policy Compliance in India We are an Indian wellness brand offering AYUSH-licensed cannabis-derived formulations. We seek technical consultation from an experienced Meta advertising professional to identify a sust
-- found: 2026-12-15 07:31 | INR 1500.0-3000.0 fixed | bids: 2
-- skills: SEO, Advertising, Market Research, Compliance, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/advertising/Technical-Consultation-Meta-Advertising
-- We are an Indian wellness brand offering AYUSH-licensed cannabis-derived formulations. We seek tech
-
-## F5712 Fully Managed France Email Campaign
-- found: 2026-12-15 07:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Bulk Marketing, Email Marketing, Email Handling, Lead Generation, B2B Marketing, Email Campaign
-- url: https://www.freelancer.com/projects/bulk-marketing/Fully-Managed-France-Email-Campaign
-- We are seeking a provider established outside the European Union for a fully managed email campaign 
-
-## F5711 Daily Factory Visits in Santo Domingo
-- found: 2026-12-15 07:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Product Sourcing, Logistics, Inventory Management, Market Research, Product Management, Customer Service
-- url: https://www.freelancer.com/projects/field-sales/Daily-Factory-Visits-Santo-Domingo
-- I need a field visitor based in Santo Domingo, Ecuador, to visit factories every day and support my 
-
-## F5710 Convert PDF to Editable Word
-- found: 2026-12-15 07:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Graphic Design, Data Entry, Proofreading, PDF, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40867144
-- I need a text-based PDF converted into a Microsoft Word document while keeping the same layout, font
-
-## F5709 HR Admin and Recruitment Support
-- found: 2026-12-15 07:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Data Entry, Recruitment, Time Management, Microsoft Office, Documentation, Administrative Support
-- url: https://www.freelancer.com/projects/recruitment/Admin-Recruitment-Support
-- We are looking for an HR Admin who has the following skills: - Relevant HR or administrative experie
-
-## F5708 UX/UI Design for Lead-Gen Website
-- found: 2026-12-15 07:31 | INR 12500.0-37500.0 fixed | bids: 62
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Conversion Rate Optimization, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Design-for-Lead-Gen-Website
-- I'm looking for a skilled UX/UI designer to create a website that will help me attract more leads an
-
-## F5707 Watercolor Illustrations for Chapter Book
-- found: 2026-12-15 07:31 | USD 30.0-250.0 fixed | bids: 74
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/book-cover-design/Watercolor-Illustrations-for-Chapter
-- I need new and updated illustrations for the second edition of my children’s chapter book for ages 7
-
-## F5706 CAP437 Helideck Procedures and DGCA Certification
-- found: 2026-12-15 07:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Technical Writing, Compliance, Safety Consulting, Aviation
-- url: https://www.freelancer.com/projects/aviation/CAP-Helideck-Procedures-DGCA
-- We need to prepare a CS FUHAI Vessel helideck platform upgrade, for all the procedure need to meet C
-
-## F5705 Printable E-Card and Envelope PDF Creation
-- found: 2026-12-15 07:31 | USD 10.0-30.0 fixed | bids: 70
-- skills: Graphic Design, Illustrator, PDF, Adobe InDesign, Digital Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Printable-Card-Envelope-PDF-Creation
-- I need a 5 x 7 inch e-card and matching envelope turned into a printable PDF. I will provide the art
-
-## F5704 HeyRanks Promotion Specialist
-- found: 2026-12-15 07:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/HeyRanks-Promotion-Specialist
-- I need a marketing expert to promote heyranks.com with the goal of converting visitors into paying c
-
-## F5703 HOT STAR Hiring For Operations Mnager in PMS and MF
-- found: 2026-12-15 07:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Project Management, Accounting, Excel, Finance, Compliance, Financial Analysis
-- url: https://www.freelancer.com/projects/operations-management/Operations-Manager-for-PMS-Mutual
-- I need one experienced Operations Manager to oversee operations for both PMS and mutual funds. The 
-
-## F5702 Watermark Removal Expert Needed
-- found: 2026-12-15 07:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Watermark-Removal-Expert-Needed
-- I need a skilled photo editor to remove several watermarks or labels from my photos. I own the photo
-
-## F5701 STAR Proofread Product Listing Content
-- found: 2026-12-15 07:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, PDF
-- url: https://www.freelancer.com/projects/content-writing/Proofread-Product-Listing-Content
-- I need existing product listings or catalog data proofread and corrected for spelling, grammar, and 
-
-## F5700 STAR Convert Scanned Contacts to Excel
-- found: 2026-12-15 07:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Analysis
-- url: https://www.freelancer.com/projects/copy-typing/Convert-Scanned-Contacts-Excel
-- I need scanned PDFs or image files converted into a clean Excel sheet. The files contain names, cont
-
-## F5699 Grow Google Reviews for Service Business
-- found: 2026-12-15 07:31 | USD 40.0-50.0 fixed | bids: 36
-- skills: Internet Marketing, SEO, Marketing, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Grow-Google-Reviews-for-Service
-- I need support increasing genuine Google reviews for my professional service business to help build 
-
-## F5698 STAR Agentic RAG Interview Preparation
-- found: 2026-12-15 07:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Natural Language Processing, AI Agents, RAG Pipelines
-- url: https://www.freelancer.com/projects/natural-language-processing/Agentic-RAG-Interview-Preparation
-- I need a well-designed, interview-ready complex RAG pipeline for searching company documents and pol
-
-## F5697 STAR eBay Automotive Parts Growth Specialist | Shopify | 300,000+ Products
-- found: 2026-12-15 07:31 | AUD 250.0-350.0 fixed | bids: 26
-- skills: SEO, Sales, eCommerce, Automotive, eBay, Market Research
-- url: https://www.freelancer.com/projects/automotive/eBay-Automotive-Parts-Growth-Specialist
-- About Us Exotic Auto Parts is an established UK-based international supplier specialising in genuine
