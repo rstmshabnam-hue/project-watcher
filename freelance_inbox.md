@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 05:31 Istanbul
+updated: 2026-12-18 06:31 Istanbul
+
+## F6658 Refine Master’s Medical Research Proposal
+- found: 2026-12-18 06:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/academic-writing/Refine-Master-Medical-Research-Proposal
+- I need my Master’s-level medical research proposal comprehensively revised and improved for universi
+
+## F6657 New Jersey CEPA Retirement Retaliation Case
+- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing, Conflict Resolution
+- url: https://www.freelancer.com/projects/employment-law/New-Jersey-CEPA-Retirement-Retaliation
+- Whistleblower retaliation retirement, early retirement 27 years with the State Of New Jersey CEPA fi
+
+## F6656 House Problem Check
+- found: 2026-12-18 06:31 | AUD 250.0-750.0 fixed | bids: 3
+- skills: Civil Engineering, Structural Engineering, Building Design, Building Regulations, Building Engineering, Construction
+- url: https://www.freelancer.com/projects/building-inspection/House-Problem-Check
+- I need a professional to assess specific issues in my house. Key Tasks: - Inspect cracks in the
+
+## F6655 Art Fair Salesperson, in Central London UK 
+- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Sales, Marketing, Public Relations, Customer Service, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/sales/Art-Fair-Salesperson-Central-London
+- I need a very attractive, well-spoken London resident with strong sales skills to represent original
+
+## F6654 Instagram Commission Promotion Partners
+- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Commission-Promotion-Partners
+- I have a range of digital products available for commission-based promotion. If you have an active I
+
+## F6653 Realistic Family Pencil Portrait Canvas
+- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 65
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Caricature & Cartoons
+- url: https://www.freelancer.com/projects/graphic-design/Realistic-Family-Pencil-Portrait-Canvas
+- I need a detailed, realistic pencil portrait canvas created from my photo of a couple or family. The
+
+## F6652 Evaluate and Rank LLM Responses
+- found: 2026-12-18 06:31 | USD 8.0-15.0 hourly | bids: 85
+- skills: Python, Algorithm, Statistics, Machine Learning (ML), Mathematics, AI Model Development
+- url: https://www.freelancer.com/projects/machine-learning/Evaluate-Rank-LLM-Responses
+- I need experienced AI/ML developers with strong Python skills to test and rank LLM responses to prog
+
+## F6651 Freelance T\-Shirt Graphic Designer for Malaysian Streetwear Fashion
+- found: 2026-12-18 06:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Creative Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Freelance-Shirt-Graphic-Designer-for
+- FREELANCE T-SHIRT GRAPHIC DESIGNER WANTED We are looking for a passionate, creative and trend-focus
+
+## F6650 HOT STAR RM4,080 Bonus | Job Search Assistant
+- found: 2026-12-18 06:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Data Entry, Excel, Virtual Assistant, Recruitment, Internet Research, Talent Acquisition
+- url: https://www.freelancer.com/projects/data-entry/Bonus-Job-Search-Assistant
+- 1. Objective I'm Bryan from Penang, Malaysia. I'm hiring a highly effective freelancer who practise
 
 ## F6649 STAR WhatsApp Status Matrimony Campaign
 - found: 2026-12-18 05:31 | INR 600.0-1500.0 fixed | bids: 7
@@ -5748,33 +5802,3 @@ updated: 2026-12-18 05:31 Istanbul
 - skills: Photoshop, PDF, Photo Editing, Adobe Acrobat, Adobe Photoshop
 - url: https://www.freelancer.com/projects/adobe-acrobat/Edit-Text-Scanned-PDF
 - I need text added or removed in a scanned PDF covering 2 to 5 pages. The edits must blend seamlessly
-
-## F5691 Anime Character Scene Commission
-- found: 2026-12-15 05:31 | USD 30.0-250.0 fixed | bids: 46
-- skills: Illustrator, Illustration, Digital Painting, Anime Background Art (Haikei)
-- url: https://www.freelancer.com/projects/anime-background-art-haikei/Anime-Character-Scene-Commission
-- I'm looking for an artist to create a full character scene featuring three or more characters in an 
-
-## F5690 Signature Forensic Analysis Expert
-- found: 2026-12-15 05:31 | GBP 100.0-500.0 fixed | bids: 11
-- skills: Research, Technical Writing, Report Writing, Legal Research, Research Writing, Legal Writing
-- url: https://www.freelancer.com/projects/legal-writing/Signature-Forensic-Analysis-Expert
-- I need an expert to prepare a written forensic report for legal use on signature verification. The s
-
-## F5689 Long-Term HR Partner for Green Energy
-- found: 2026-12-15 05:31 | EUR 30.0-250.0 fixed | bids: 4
-- skills: Engineering, Human Resources, Compensation and Benefits, Talent Acquisition, Sourcing, Performance Management
-- url: https://www.freelancer.com/projects/human-resources/Long-Term-Partner-for-Green
-- I need a long-term HR partner to support my green energy startup, starting with hiring and recruitin
-
-## F5688 Remove Negative Google Review
-- found: 2026-12-15 05:31 | AUD 75.0-100.0 fixed | bids: 7
-- skills: SEO, Public Relations, Customer Service, Digital Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/customer-service/Remove-Negative-Google-Review
-- I need a single, negative Google review taken down from a Business Profile I used to manage. I no lo
-
-## F5687 B2B Leads for Web Scraping Services
-- found: 2026-12-15 05:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Python, Web Scraping, Data Mining, Market Research, Email Marketing, Data Analytics
-- url: https://www.freelancer.com/projects/lead-generation/Leads-for-Web-Scraping-Services
-- I am looking for an experienced B2B Lead Generation Specialist to find potential clients who may nee
