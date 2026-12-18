@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 09:31 Istanbul
+updated: 2026-12-18 10:31 Istanbul
+
+## F6717 IA Name: Iligan Medical Center Hospital IA Address: San Miguel Village, Palaro, Iligan City
+- found: 2026-12-18 10:31 | USD 10.0-50.0 fixed | bids: 0
+- skills: Photography, Project Management, Data Entry, Report Writing, Photo Editing, Customer Service
+- url: https://www.freelancer.com/projects/photography/Name-Iligan-Medical-Center-Hospital
+- 1. Site Visit & Photography: Physically visit the institution and take at least 10–15 clear, geotagg
+
+## F6716 Refresh Catalogue Cover and Back Page
+- found: 2026-12-18 10:31 | INR 1500.0-12500.0 fixed | bids: 67
+- skills: Website Design, Graphic Design, Photoshop, Brochure Design, Adobe Illustrator, Adobe Photoshop
+- url: https://www.freelancer.com/projects/print-design/Refresh-Catalogue-Cover-Back-Page
+- I have an existing catalogue that is already designed and need only the cover page and last page upd
+
+## F6715 HOT STAR Ketik Ulang PDF dan Scan
+- found: 2026-12-18 10:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Proofreading, Excel, Technical Writing, Transcription
+- url: https://www.freelancer.com/projects/typing/Ketik-Ulang-PDF-dan-Scan
+- Saya membutuhkan jasa pengetikan ulang file PDF, foto, atau hasil scan menjadi PDF baru yang rapi. I
+
+## F6714 Article Summary PowerPoint for Class
+- found: 2026-12-18 10:31 | INR 600.0-1500.0 fixed | bids: 25
+- skills: Graphic Design, Research, Powerpoint, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Article-Summary-PowerPoint-for-Class
+- I need a 13–18 slide PowerPoint presentation that clearly summarizes an article for a class audience
+
+## F6713 Nationwide Solar Dealer Lead Generation
+- found: 2026-12-18 10:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Internet Marketing, Sales, Marketing, Leads, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Nationwide-Solar-Dealer-Lead-Generation
+- I need support reaching solar installers and dealers across the whole country to promote my solar ma
+
+## F6712 Canva Project Update Presentation
+- found: 2026-12-18 10:31 | USD 15.0-25.0 hourly | bids: 38
+- skills: Graphic Design, Photoshop, Powerpoint, Branding, Brochure Design, Canva
+- url: https://www.freelancer.com/projects/canva/Canva-Project-Update-Presentation
+- I need a clear, visually engaging Canva presentation to share a report or project update. The design
+
+## F6711 MM2 Site Affiliate Marketers Needed
+- found: 2026-12-18 10:31 | USD 10.0-30.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Site-Affiliate-Marketers-Needed
+- Affiliate Marketers Wanted – Promote Godlies.cash We are looking for affiliate marketers and conten
+
+## F6710 Create Professional Resume or Cover Letter
+- found: 2026-12-18 10:31 | USD 15.0-25.0 hourly | bids: 15
+- skills: Graphic Design, Proofreading, Typography, Editing, Word, Resumes
+- url: https://www.freelancer.com/projects/microsoft-word/Create-Professional-Resume-Cover-Letter
+- I need a polished Microsoft Word resume or cover letter that is clear, professional, and easy to upd
+
+## F6709 Grow Legal Compliance Social Presence
+- found: 2026-12-18 10:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Content Marketing, Brand Management
+- url: https://www.freelancer.com/projects/content-marketing/Grow-Legal-Compliance-Social-Presence
+- I need help growing my Instagram and LinkedIn presence for my legal compliance business, with the ma
+
+## F6708 EPOS Menu Setup for Bar
+- found: 2026-12-18 10:31 | GBP 250.0-750.0 fixed | bids: 18
+- skills: Inventory Management, Point of Sale, POS development
+- url: https://www.freelancer.com/projects/inventory-management/EPOS-Menu-Setup-for-Bar
+- I need an EPOS menu set up for a bar or pub using my existing list of items. The menu must cover dri
+
+## F6707 Convert Handwritten Notes to PDF
+- found: 2026-12-18 10:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Data Entry, PDF, Word, Copy Typing, Image Processing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Handwritten-Notes-PDF-40873038
+- I need handwritten notes converted into a clear, well-organized PDF. Please ensure the final file is
+
+## F6706 Meesho Product Content Writing
+- found: 2026-12-18 10:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Copywriting, Article Writing, Product Descriptions, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Meesho-Product-Content-Writing
+- I need product content for Meesho across a mix of different product categories. The work includes bo
+
+## F6705 HOT STAR SOPs and Growth Plans Needed
+- found: 2026-12-18 10:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Business Plans, Research Writing, Business Analysis, Business Writing, Process Automation, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/SOPs-Growth-Plans-Needed
+- I need support documenting and improving processes for my service-based business. The main focus is 
+
+## F6704 STAR PDF Data Entry into Excel
+- found: 2026-12-18 10:31 | GBP 10.0-15.0 hourly | bids: 58
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-into-Excel
+- I need information extracted accurately from scanned PDF documents and entered into an Excel spreads
+
+## F6703 STAR Convert Selected Excel Files to PDFs
+- found: 2026-12-18 10:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Excel, PDF, Microsoft Office, Data Visualization
+- url: https://www.freelancer.com/projects/data-management/Convert-Selected-Excel-Files-PDFs
+- I need selected Excel files that I provide converted into PDF format. Please create one PDF for each
+
+## F6702 STAR Lightning-Fast Discord Vanity Sniper
+- found: 2026-12-18 10:31 | USD 10.0-30.0 fixed | bids: 28
+- skills: Python, Web Scraping, Software Architecture, Node.js, Software Development, Scripting
+- url: https://www.freelancer.com/projects/nodejs/Lightning-Fast-Discord-Vanity-Sniper-40873079
+- I need a Discord vanity-URL sniping tool that can consistently grab a released code in 0.1 ms or fas
+
+## F6701 Find Clients for Business Websites -- 2
+- found: 2026-12-18 10:31 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Internet Marketing, Web Search, Market Research, Social Media Marketing, Digital Marketing, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/Find-Clients-for-Business-Websites
+- Mujhe business/company website projects ke liye genuine clients chahiye. Target businesses mein loca
+
+## F6700 Recruit Data, AI & Cybersecurity Talent
+- found: 2026-12-18 10:31 | EUR 30.0-250.0 fixed | bids: 42
+- skills: Recruitment, Data Science, Data Analysis, Data Management, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/data-science/Recruit-Data-Cybersecurity-Talent
+- I need HR assistance to support recruitment for my startup, with an initial focus on technical and p
+
+## F6699 Engaging AI Presentation for Students
+- found: 2026-12-18 10:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Graphic Design, Copywriting, Powerpoint, Content Writing, Artificial Intelligence, Content Creation
+- url: https://www.freelancer.com/projects/artificial-intelligence/Engaging-Presentation-for-Students
+- # Artificial Intelligence – Educational PowerPoint Presentation A professional and engaging 15-slid
+
+## F6698 HOT STAR AI Automation Business Development Partner
+- found: 2026-12-18 10:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Sales, Market Research, Digital Marketing, Sales Promotion, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/ai-automation/Automation-Business-Development-Partner
+- I need a commission-based business development partner to generate qualified leads and help bring in
 
 ## F6697 STAR Enter Contacts From PDF Files
 - found: 2026-12-18 09:31 | INR 12500.0-37500.0 fixed | bids: 23
@@ -5688,99 +5808,3 @@ updated: 2026-12-18 09:31 Istanbul
 - skills: Data Entry, AI Model Development, AI Development, AI Integration, AI Automation, AI Training Data
 - url: https://www.freelancer.com/projects/ai-development/Product-Catalog-Creation-40867410
 - I need an AI-powered system to catalog products displayed in a physical location. Requirements: - 
-
-## F5749 Manage Agriculture Social Media Daily
-- found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 32
-- skills: Facebook Marketing, Marketing, Content Writing, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Manage-Agriculture-Social-Media-Daily
-- I need ongoing social media management for our agriculture trading company across Facebook, Instagra
-
-## F5748 Manage Instagram and LinkedIn Presence
-- found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Graphic Design, Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence
-- I need ongoing freelance support to manage my Instagram and LinkedIn presence and build stronger bra
-
-## F5747 STAR Build a Modern Online Store
-- found: 2026-12-15 09:32 | SGD 250.0-750.0 fixed | bids: 211
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Modern-Online-Store-40867333
-- I need a complete online store built with a clean, user-friendly design and a smooth shopping experi
-
-## F5746 Shopify Growth Marketing Expert Needed
-- found: 2026-12-15 09:32 | INR 600.0-1500.0 fixed | bids: 22
-- skills: Internet Marketing, SEO, Google Adwords, Facebook Marketing, eCommerce, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Growth-Marketing-Expert-Needed
-- Looking for a Shopify Sales & Marketing Expert – Sunrised25 Project: Ecommerce Marketing, Sales Gro
-
-## F5745 Customer Portal
-- found: 2026-12-15 09:32 | INR 2500.0-? hourly | bids: 45
-- skills: MySQL, Database Development
-- url: https://www.freelancer.com/projects/database-development/Customer-Portal
-- I need a customer database website that allows customers to log in and manage their own information 
-
-## F5744 HOT STAR Enter PDF Invoices in QuickBooks
-- found: 2026-12-15 09:32 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Entry, Excel, PDF, Intuit QuickBooks, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/bookkeeping/Enter-PDF-Invoices-QuickBooks
-- I need PDF invoices entered into QuickBooks Online. The invoices are stored in a single folder on my
-
-## F5743 Private Lead Follow-Up Email Templates
-- found: 2026-12-15 09:32 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Copywriting, Email Marketing, Content Writing, Email Handling, Email Developer, Lead Generation
-- url: https://www.freelancer.com/projects/copywriting/Private-Lead-Follow-Email-Templates
-- This is a private project for Anil focused on writing follow-up email templates for new leads who ha
-
-## F5742 Promote My Service Booking Business
-- found: 2026-12-15 09:32 | USD 15.0-25.0 hourly | bids: 80
-- skills: Website Design, Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promote-Service-Booking-Business
-- I need help promoting my services to generate extra income. The focus is on attracting customers who
-
-## F5741 Urgent Photoshop Design File Updates
-- found: 2026-12-15 09:32 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Urgent-Photoshop-Design-File-Updates
-- I need urgent Photoshop updates made to an existing design file. The work involves updating text, co
-
-## F5740 STAR Enter PDF Invoices in QuickBooks
-- found: 2026-12-15 09:32 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Accounting, Excel, PDF, Intuit QuickBooks, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Enter-PDF-Invoices-QuickBooks-40867273
-- I need invoice data extracted from PDF files and entered accurately into QuickBooks. Each invoice mu
-
-## F5739 Grow Jewelry Brand Social Media
-- found: 2026-12-15 09:32 | USD 30.0-250.0 fixed | bids: 78
-- skills: Graphic Design, Twitter, Facebook Marketing, Visual Design
-- url: https://www.freelancer.com/projects/visual-design/Grow-Jewelry-Brand-Social-Media
-- I need ongoing social media support for my jewelry brand across Instagram, TikTok, Google Business P
-
-## F5738 Curate Fashion Lace Inspirations
-- found: 2026-12-15 09:32 | USD 10.0-30.0 fixed | bids: 13
-- skills: Graphic Design, Research, Fashion Design, Virtual Assistant, Visual Arts, Pinterest
-- url: https://www.freelancer.com/projects/research/Curate-Fashion-Lace-Inspirations
-- I need ongoing, part-time remote support researching and curating current fashion fabrics and lace d
-
-## F5737 Recruitment Partners Needed – Genuine Applicants from Multiple Job Boards (Pay Per Applicant) - LONG TERM PROJECT
-- found: 2026-12-15 09:32 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Internet Marketing, Data Entry, Human Resources, Leads, Web Search, Recruitment
-- url: https://www.freelancer.com/projects/recruitment/Recruitment-Partners-Needed-Genuine
-- We are looking for reliable recruitment partners, job board specialists and candidate sourcing freel
-
-## F5736 10–15 Minute Voice Study for an Interactive Audio Story ($12)
-- found: 2026-12-15 09:32 | USD 10.0-30.0 fixed | bids: 16
-- skills: Data Entry, Virtual Assistant, Data Collection
-- url: https://www.freelancer.com/projects/data-entry/Minute-Voice-Study-for-Interactive
-- 10–15 minute voice study for an interactive audio story I’m developing an interactive audio story a
-
-## F5735 STAR Private Messaging, Calling & Admin PWA
-- found: 2026-12-15 09:32 | USD 3000.0-5000.0 fixed | bids: 96
-- skills: Backend Development, Encryption, Database Management, API Integration, WebRTC, AI Integration
-- url: https://www.freelancer.com/projects/webrtc/Private-Messaging-Calling-Admin-PWA
-- PRIVATE MESSAGING & CALLING WEB APP — COMPANY-CONTROLLED, ADMIN-MANAGED USERS We need a private, se
-
-## F5734 STAR Collect Original Thailand Malaysia Receipts
-- found: 2026-12-15 09:32 | USD 30.0-250.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Research, Excel, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Collect-Original-Thailand-Malaysia
-- I need original receipts from personal purchases made in Thailand or Malaysia for a receipt collecti
