@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 02:01 Istanbul
+updated: 2026-12-18 04:00 Istanbul
+
+## J1246 Salesperson
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-18 04:00
+- url: https://www.linkedin.com/jobs/view/4492288346
+
+## J1245 Satış Destek Uzmanı
+- Ensight Data & AI | Istanbul, Türkiye | LinkedIn | found 2026-12-18 04:00
+- url: https://www.linkedin.com/jobs/view/4502024366
 
 ## J1244 Business Development Senior Specialist
 - Hesapkurdu | Greater Istanbul | LinkedIn | found 2026-12-18 02:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-18 02:01 Istanbul
 ## J947 Paramedic (Located in Liberia)
 - Avesoro | Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
 - url: https://www.linkedin.com/jobs/view/4501707655
-
-## J946 Estetisyen (Asian side)
-- Formist | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4499552469
-
-## J945 Principal Analyst - Metals and Mining Research
-- S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 04:01
-- url: https://www.linkedin.com/jobs/view/4475495308

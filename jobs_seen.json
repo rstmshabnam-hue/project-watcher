@@ -1452,32 +1452,15 @@
 "li:4501692020": 1797541269,
 "li:4502451131": 1797541269,
 "li:4502019778": 1797548465,
-"li:4502019585": 1797548465
+"li:4502019585": 1797548465,
+"li:4502024366": 1797555655,
+"li:4492288346": 1797555655,
+"li:4501682845": 1797555655
 },
-"counter": 1244,
-"last_run": 1797548465.751357,
+"counter": 1246,
+"last_run": 1797555655.9198766,
 "initialized": true,
 "sent": [
-{
-"num": "J945",
-"title": "Principal Analyst - Metals and Mining Research",
-"company": "S&P Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4475495308",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797123675,
-"asian": false
-},
-{
-"num": "J946",
-"title": "Estetisyen",
-"company": "Formist",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499552469",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1797123675,
-"asian": true
-},
 {
 "num": "J947",
 "title": "Paramedic (Located in Liberia)",
@@ -4456,6 +4439,26 @@
 "url": "https://www.linkedin.com/jobs/view/4502019585",
 "location": "Greater Istanbul",
 "t": 1797548465,
+"asian": false
+},
+{
+"num": "J1245",
+"title": "Satış Destek Uzmanı",
+"company": "Ensight Data & AI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502024366",
+"location": "Istanbul, Türkiye",
+"t": 1797555655,
+"asian": false
+},
+{
+"num": "J1246",
+"title": "Salesperson",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492288346",
+"location": "Istanbul, Türkiye",
+"t": 1797555655,
 "asian": false
 }
 ]
