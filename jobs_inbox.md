@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 08:00 Istanbul
+updated: 2026-12-18 10:00 Istanbul
+
+## J1256 Business Development Manager (Mobile Gaming)
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 10:00
+- url: https://www.linkedin.com/jobs/view/4502087493
+
+## J1255 Satış Uzmanı
+- Farmasina Tıbbi ve Kimyevi Ürünler San. Tic. Ltd. Şti. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
+- url: https://www.linkedin.com/jobs/view/4502088417
+
+## J1254 Regional Export Sales Executive (Asian side)
+- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
+- url: https://www.linkedin.com/jobs/view/4502075284
+
+## J1253 İş Geliştirme ve İş Operasyonları Kıdemli Uzman
+- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
+- url: https://www.linkedin.com/jobs/view/4503944434
+
+## J1252 Kurumsal Satış Fason Üretim
+- The Ceel | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
+- url: https://www.linkedin.com/jobs/view/4501658818
+
+## J1251 Account Executive - Portfolio - Turkey
+- Cisco | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
+- url: https://www.linkedin.com/jobs/view/4503945124
 
 ## J1250 Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia
 - Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 08:00
@@ -1176,27 +1200,3 @@ updated: 2026-12-18 08:00 Istanbul
 ## J957 Teknik Ressam
 - HORAS YANGIN MÜHENDİSLİK DANIŞMANLIK SAN. VE TİC. LTD. ŞTİ. | Eyup, Istanbul, Türkiye | LinkedIn | found 2026-12-13 12:01
 - url: https://www.linkedin.com/jobs/view/4499598298
-
-## J956 Satış Pazarlama Müdürü
-- İntermix Tel Sanayi A.Ş. | Kocaeli, Türkiye | LinkedIn remote | found 2026-12-13 10:01
-- url: https://www.linkedin.com/jobs/view/4500821795
-
-## J955 Satış - Pazarlama Sorumlusu
-- UG Akademi | Bursa, Türkiye | LinkedIn remote | found 2026-12-13 10:01
-- url: https://www.linkedin.com/jobs/view/4499596354
-
-## J954 Uluslararası Satış ve Pazarlama Uzmanı
-- Semai Aviation | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-13 10:01
-- url: https://www.linkedin.com/jobs/view/4499545178
-
-## J953 MENA Crypto KOL BD Manager
-- LBank | Türkiye | LinkedIn remote | found 2026-12-13 10:01
-- url: https://www.linkedin.com/jobs/view/4500582661
-
-## J952 Romence Satış temsilcisi
-- SAVA CLINIC | Silivri, Istanbul, Türkiye | LinkedIn | found 2026-12-13 10:01
-- url: https://www.linkedin.com/jobs/view/4500812592
-
-## J951 Satış ve Pazarlama Uzmanı
-- AGROFARMA TARIM GIDA İNŞ SAN TİC LTD ŞTİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 10:01
-- url: https://www.linkedin.com/jobs/view/4499580234
