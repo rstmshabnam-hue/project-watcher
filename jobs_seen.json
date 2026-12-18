@@ -1485,32 +1485,15 @@
 "li:4497451240": 1797598876,
 "li:4502503779": 1797598876,
 "li:4502095018": 1797598876,
-"li:4502526067": 1797598876
+"li:4502526067": 1797598876,
+"li:4502523810": 1797606064,
+"li:4502532397": 1797606064,
+"li:4501698585": 1797606064
 },
-"counter": 1273,
-"last_run": 1797598876.5396569,
+"counter": 1275,
+"last_run": 1797606064.519833,
 "initialized": true,
 "sent": [
-{
-"num": "J974",
-"title": "New Ventures Manager",
-"company": "InvestGC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501786175",
-"location": "Istanbul, Türkiye",
-"t": 1797181279,
-"asian": false
-},
-{
-"num": "J975",
-"title": "Strategic HR Partner – TR",
-"company": "SwissNexa",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501776543",
-"location": "Greater Istanbul",
-"t": 1797181279,
-"asian": false
-},
 {
 "num": "J976",
 "title": "Satış Uzmanı",
@@ -4489,6 +4472,26 @@
 "url": "https://www.linkedin.com/jobs/view/4502526067",
 "location": "Konya, Konya, Türkiye",
 "t": 1797598876,
+"asian": false
+},
+{
+"num": "J1274",
+"title": "Business Development Manager",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502523810",
+"location": "Istanbul, Türkiye",
+"t": 1797606064,
+"asian": false
+},
+{
+"num": "J1275",
+"title": "Dental Sales Consultant",
+"company": "Inci Dis International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501698585",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1797606064,
 "asian": false
 }
 ]

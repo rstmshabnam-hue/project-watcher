@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 16:01 Istanbul
+updated: 2026-12-18 18:01 Istanbul
+
+## J1275 Dental Sales Consultant
+- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-18 18:01
+- url: https://www.linkedin.com/jobs/view/4501698585
+
+## J1274 Business Development Manager
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-18 18:01
+- url: https://www.linkedin.com/jobs/view/4502523810
 
 ## J1273 Satış Sorumlusu
 - İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-18 16:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-18 16:01 Istanbul
 ## J976 Satış Uzmanı
 - Kisbu Group | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
 - url: https://www.linkedin.com/jobs/view/4501772963
-
-## J975 Strategic HR Partner – TR
-- SwissNexa | Greater Istanbul | LinkedIn | found 2026-12-13 20:01
-- url: https://www.linkedin.com/jobs/view/4501776543
-
-## J974 New Ventures Manager
-- InvestGC | Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
-- url: https://www.linkedin.com/jobs/view/4501786175
