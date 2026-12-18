@@ -1499,102 +1499,22 @@
 "li:4502513404": 1797613290,
 "li:4502536629": 1797613290,
 "li:4504111538": 1797613290,
-"li:4436363190": 1797613290
+"li:4436363190": 1797613290,
+"li:4503967204": 1797620470,
+"li:4493718270": 1797620470,
+"li:4504111246": 1797620470,
+"li:4502535537": 1797620470,
+"li:4502526842": 1797620470,
+"li:4502504911": 1797620470,
+"li:4502526484": 1797620470,
+"li:4502543978": 1797620470,
+"li:4502918633": 1797620470,
+"li:4502078611": 1797620470
 },
-"counter": 1286,
-"last_run": 1797613290.8477547,
+"counter": 1295,
+"last_run": 1797620470.0087142,
 "initialized": true,
 "sent": [
-{
-"num": "J987",
-"title": "Eğitmen",
-"company": "Referansal",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499911576",
-"location": "Istanbul, Türkiye",
-"t": 1797202873,
-"asian": false
-},
-{
-"num": "J988",
-"title": "İxora Bölge Temsilcisi",
-"company": "Ixora",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499584690",
-"location": "Istanbul, Türkiye",
-"t": 1797210071,
-"asian": false
-},
-{
-"num": "J989",
-"title": "International HR Operations Manager",
-"company": "Standards and Partners",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499926584",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797217271,
-"asian": false
-},
-{
-"num": "J990",
-"title": "Kültür Sanat Saha Ekibi",
-"company": "World Industry Forum (WIF)",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499921945",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797224480,
-"asian": false
-},
-{
-"num": "J991",
-"title": "Business Specialist",
-"company": "Asfg",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499913362",
-"location": "Istanbul, Türkiye",
-"t": 1797224480,
-"asian": false
-},
-{
-"num": "J992",
-"title": "Senior Growth Manager",
-"company": "Commencis",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489728908",
-"location": "Istanbul, Türkiye",
-"t": 1797231683,
-"asian": false
-},
-{
-"num": "J993",
-"title": "Bölge Müdürü",
-"company": "Turgut Aydın Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489735538",
-"location": "Istanbul, Türkiye",
-"t": 1797231683,
-"asian": false
-},
-{
-"num": "J994",
-"title": "Kurumsal Satış Müdürü",
-"company": "Gama Sigorta ve Reasürans Brokerliği A. Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499953020",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797231683,
-"asian": true
-},
-{
-"num": "J995",
-"title": "Kilit Müşteri Yöneticisi",
-"company": "Bilge İlaç",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499947405",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797231683,
-"asian": false
-},
 {
 "num": "J996",
 "title": "Özel Üye İş Yeri Satış Yöneticisi",
@@ -4503,6 +4423,96 @@
 "url": "https://www.linkedin.com/jobs/view/4436363190",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797613290,
+"asian": false
+},
+{
+"num": "J1287",
+"title": "Business Development & Marketing Manager – Diabetes Care",
+"company": "Tech Recruit",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503967204",
+"location": "Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1288",
+"title": "Sales Manager",
+"company": "Vanden Recycling",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493718270",
+"location": "Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1289",
+"title": "Inside Sales Representative",
+"company": "PEI-Genesis",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504111246",
+"location": "Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1290",
+"title": "Senior Performance Marketing Specialist",
+"company": "Organiclick",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502535537",
+"location": "Bahçelievler, Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1291",
+"title": "Performance Marketing Specialist",
+"company": "Organiclick",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502526842",
+"location": "Bahçelievler, Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1292",
+"title": "Kıdemli Dijital Pazarlama Uzmanı",
+"company": "Tatilsepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502504911",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1293",
+"title": "Performance Marketing Specialist",
+"company": "Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502526484",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1294",
+"title": "Performance Marketing Specialist – Google Ads, Meta, TikTok",
+"company": "MEDISERA HEALTH TECHNOLOGY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502543978",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797620470,
+"asian": false
+},
+{
+"num": "J1295",
+"title": "HİZMET SATIŞ UZMANI",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502078611",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797620470,
 "asian": false
 }
 ]

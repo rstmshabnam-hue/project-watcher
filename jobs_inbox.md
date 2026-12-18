@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 20:01 Istanbul
+updated: 2026-12-18 22:01 Istanbul
+
+## J1295 HİZMET SATIŞ UZMANI
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4502078611
+
+## J1294 Performance Marketing Specialist – Google Ads, Meta, TikTok
+- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4502543978
+
+## J1293 Performance Marketing Specialist
+- Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4502526484
+
+## J1292 Kıdemli Dijital Pazarlama Uzmanı
+- Tatilsepeti | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4502504911
+
+## J1291 Performance Marketing Specialist
+- Organiclick | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4502526842
+
+## J1290 Senior Performance Marketing Specialist
+- Organiclick | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4502535537
+
+## J1289 Inside Sales Representative
+- PEI-Genesis | Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4504111246
+
+## J1288 Sales Manager
+- Vanden Recycling | Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4493718270
+
+## J1287 Business Development & Marketing Manager – Diabetes Care
+- Tech Recruit | Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
+- url: https://www.linkedin.com/jobs/view/4503967204
 
 ## J1286 SALES AGENT (Labeling Sector)
 - TWIN INVERSORS | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-18 20:01 Istanbul
 ## J996 Özel Üye İş Yeri Satış Yöneticisi
 - Multinet | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
 - url: https://www.linkedin.com/jobs/view/4499159595
-
-## J995 Kilit Müşteri Yöneticisi
-- Bilge İlaç | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4499947405
-
-## J994 Kurumsal Satış Müdürü (Asian side)
-- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4499953020
-
-## J993 Bölge Müdürü
-- Turgut Aydın Holding | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4489735538
-
-## J992 Senior Growth Manager
-- Commencis | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4489728908
-
-## J991 Business Specialist
-- Asfg | Istanbul, Türkiye | LinkedIn | found 2026-12-14 08:01
-- url: https://www.linkedin.com/jobs/view/4499913362
-
-## J990 Kültür Sanat Saha Ekibi
-- World Industry Forum (WIF) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 08:01
-- url: https://www.linkedin.com/jobs/view/4499921945
-
-## J989 International HR Operations Manager
-- Standards and Partners | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 06:01
-- url: https://www.linkedin.com/jobs/view/4499926584
-
-## J988 İxora Bölge Temsilcisi
-- Ixora | Istanbul, Türkiye | LinkedIn | found 2026-12-14 04:01
-- url: https://www.linkedin.com/jobs/view/4499584690
-
-## J987 Eğitmen
-- Referansal | Istanbul, Türkiye | LinkedIn | found 2026-12-14 02:01
-- url: https://www.linkedin.com/jobs/view/4499911576
