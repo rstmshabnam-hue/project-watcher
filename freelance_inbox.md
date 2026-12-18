@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 01:31 Istanbul
+updated: 2026-12-19 02:31 Istanbul
+
+## F6905 Website Usability Testing and Review
+- found: 2026-12-19 02:31 | USD 30.0-250.0 fixed | bids: 139
+- skills: Website Design, Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing
+- url: https://www.freelancer.com/projects/user-experience-research/Website-Usability-Testing-Review
+- I need a thorough review of my website to identify anything broken, confusing, or difficult for visi
+
+## F6904 IngramSpark Formatting and Paperback and Ebook Upload for 200-Page Book
+- found: 2026-12-19 02:31 | GBP 150.0-300.0 fixed | bids: 48
+- skills: Data Entry, Editing, PDF, eBooks, Amazon Kindle
+- url: https://www.freelancer.com/projects/amazon-kindle/IngramSpark-Formatting-Paperback-Ebook
+- I need an evangelical virtual assistant to format my approximately 200-page book for IngramSpark and
+
+## F6903 Combine Scanned Documents Into PDF
+- found: 2026-12-19 02:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Data Entry, Editing, PDF, Word, Image Processing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/image-processing/Combine-Scanned-Documents-Into-PDF
+- I need scanned paper documents converted into one combined PDF file. Please keep each page as an ima
+
+## F6902 Utah Structural Plan Review & Stamp
+- found: 2026-12-19 02:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Project Management, Engineering, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/engineering/Utah-Structural-Plan-Review-Stamp
+- I have structural plans for a new small cabin in Duchesne County, Utah, currently being developed by
+
+## F6901 Convert PDF to Editable Word
+- found: 2026-12-19 02:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Graphic Design, Data Entry, PDF, Word, Microsoft Office, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Editable-Word-40873977
+- I need PDF pages converted into a Microsoft Word document. The PDF contains mostly selectable text, 
+
+## F6900 Original Horror Story
+- found: 2026-12-19 02:31 | USD 250.0-750.0 fixed | bids: 10
+- skills: Editing, Ghostwriting, eBooks, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/book-writing/Original-Monster-Horror-Story
+- A horror thriller about a curse rocking a fictional southern town, our protagonist has to tackle thr
+
+## F6899 Secure My Replit Application
+- found: 2026-12-19 02:31 | AUD 250.0-750.0 fixed | bids: 7
+- skills: Web Security, Testing / QA, Software Testing, Usability Testing, Penetration Testing, Security
+- url: https://www.freelancer.com/projects/security/Secure-Replit-Application
+- I need security testing for my application built on Replit, covering all parts of the application. T
+
+## F6898 Generate Local Painting Leads
+- found: 2026-12-19 02:31 | AUD 250.0-750.0 fixed | bids: 66
+- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Generate-Local-Painting-Leads
+- I need a coordinated digital marketing strategy to generate more local painting job leads. The focus
+
+## F6897 STAR AI Image Upscaling & Photorealism
+- found: 2026-12-19 02:31 | USD 30.0-250.0 fixed | bids: 92
+- skills: Graphic Design, Photoshop, Illustrator, After Effects, AI Art Creation, AI Design
+- url: https://www.freelancer.com/projects/ai-image-generation/Image-Upscaling-Photorealism
+- BAS Custom Graphics Inc. Summary I have a few hundred images that need to be scaled up to 1920 x 10
 
 ## F6896 Marketing Document Content Writing
 - found: 2026-12-19 01:31 | USD 8.0-15.0 hourly | bids: 41
@@ -5340,99 +5394,3 @@ updated: 2026-12-19 01:31 Istanbul
 - skills: Construction Management, Architecture
 - url: https://www.freelancer.com/projects/architecture/Residente-Obra-Obra-TEMPORAL-semanas
 - Immersiva Lab es una empresa enfocada en la construcción, diseño y consultoría acústica arquitectoni
-
-## F6006 Remote Chat Support Assistance
-- found: 2026-12-16 01:31 | USD 15.0-25.0 hourly | bids: 37
-- skills: Customer Support, Virtual Assistant, Technical Support, Customer Service, Helpdesk, Account Management
-- url: https://www.freelancer.com/projects/customer-service/Remote-Chat-Support-Assistance
-- I need reliable remote workers for a simple part-time, work-from-home customer support role. This op
-
-## F6005 Daily Instagram Promotional Content
-- found: 2026-12-16 01:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Graphic Design, Social Media Marketing, Adobe Illustrator, Social Media Management, Instagram Marketing, Content Creation
-- url: https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Promotional-Content
-- I need one Instagram post created and published every day to promote my services. Each post should 
-
-## F6004 STAR Design Distance-Controlled Pump System
-- found: 2026-12-16 01:31 | USD 30.0-250.0 fixed | bids: 48
-- skills: C Programming, Engineering, Electronics, Microcontroller, Electrical Engineering, Embedded Systems
-- url: https://www.freelancer.com/projects/control-engineering/Design-Distance-Controlled-Pump-System
-- I need a closed-loop control system that uses a distance sensor to control a pump.
-
-## F6003 Bevel Gear Drawings for Manufacturing -- 2
-- found: 2026-12-16 01:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: CAD/CAM, Manufacturing, Solidworks, AutoCAD, Product Design, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Bevel-Gear-Drawings-for-Manufacturing-40868703
-- I need precise 2D drawings with dimensions for bevel gears. These drawings will be used for manufact
-
-## F6002 Bevel Gear Drawings for Manufacturing
-- found: 2026-12-16 01:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: CAD/CAM, Manufacturing, Solidworks, AutoCAD, Product Design, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Bevel-Gear-Drawings-for-Manufacturing
-- I need precise 2D drawings with dimensions for bevel gears. These drawings will be used for manufact
-
-## F6001 Ohio Equipment Pickup and Storage
-- found: 2026-12-16 01:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Logistics, Inventory Management, Customer Service, Packing & Shipping, Freight, Supply Chain
-- url: https://www.freelancer.com/projects/logistics-shipping/Ohio-Equipment-Pickup-Storage
-- I need business equipment or inventory picked up in Ohio, packed securely, and stored safely. The i
-
-## F6000 Beginner Content Writing Support
-- found: 2026-12-16 01:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writing-Support
-- I need help with beginner-level content writing. Please create clear, well-structured, engaging cont
-
-## F5999 Long-Term Structural Design Engineer Needed
-- found: 2026-12-16 01:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Autodesk Revit, Building Design
-- url: https://www.freelancer.com/projects/autodesk-revit/Long-Term-Structural-Design-Engineer
-- I am looking for a competent, affordable and reliable individual structural engineer for a long-term
-
-## F5998 Forex Gold Trading Signals
-- found: 2026-12-16 01:31 | USD 2.0-8.0 hourly | bids: 4
-- skills: Financial Markets, Market Research, Risk Management, Financial Analysis, Investment Research, Market Analysis
-- url: https://www.freelancer.com/projects/forex-trading/Forex-Gold-Trading-Signals
-- I need forex market updates focused on trading signals and entry ideas for Gold and US dollar pairs.
-
-## F5997 STAR Shopify Integrated Print-On-Demand App Development -- 2
-- found: 2026-12-16 01:31 | INR 12500.0-37500.0 fixed | bids: 44
-- skills: Website Design, HTML, Shopify Templates, Shopify, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Integrated-Print-Demand-App
-- I need a print-on-demand website that integrates seamlessly with other Shopify store and can also be
-
-## F5996 Validate AI Data Analysis Responses
-- found: 2026-12-16 01:31 | USD 6.0-10.0 hourly | bids: 33
-- skills: Data Science, Data Visualization, Data Analysis, Data Management, AI Research, AI Auditing
-- url: https://www.freelancer.com/projects/ai-auditing/Validate-Data-Analysis-Responses
-- I need AI-generated responses reviewed and assessed using a rubric I will provide. The work will cov
-
-## F5995 AI Health and Wellbeing Business Plan
-- found: 2026-12-16 01:31 | GBP 10.0-20.0 fixed | bids: 33
-- skills: Report Writing, Business Plans, Business Analysis, Market Research, Business Writing, Business Plan Writing
-- url: https://www.freelancer.com/projects/business-plan-writing/Health-Wellbeing-Business-Plan
-- I have a vision to build an AI company with the potential to create meaningful positive impact. I wa
-
-## F5994 Adapt existing book cover art into KDP paperback wraps + ebook covers
-- found: 2026-12-16 01:31 | NZD 30.0-250.0 fixed | bids: 123
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, eBook Design
-- url: https://www.freelancer.com/projects/book-cover-design/Adapt-existing-book-cover-art
-- I have existing front cover art for my mystery novel "Cracked: Found Family" (pen name: Wolftotem). 
-
-## F5993 Saudi Private School Education Experts
-- found: 2026-12-16 01:31 | USD 5.0-10.0 hourly | bids: 4
-- skills: Training, Branding, Education & Tutoring, Risk Management, Learning Management Systems (LMS), Educational Research
-- url: https://www.freelancer.com/projects/education-tutoring/Saudi-Private-School-Education-Experts
-- We are looking for qualified professionals to collaborate with private schools in Saudi Arabia in th
-
-## F5992 Epic Fanfiction Concepts and Manuscripts
-- found: 2026-12-16 01:31 | USD 30.0-250.0 fixed | bids: 25
-- skills: Proofreading, Editing, Ghostwriting, Fiction, Book Writing, Screenwriting
-- url: https://www.freelancer.com/projects/worldbuilding/Epic-Fanfiction-Concepts-Manuscripts
-- # Creative Fanfiction Writer Wanted – Story Ideas, Outlines & Unpublished Manuscripts I am looking 
-
-## F5991 Review Children’s Coloring Storybook Unicorn and Friends Visiting Great Wall During Lunar New Year
-- found: 2026-12-16 01:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Proofreading, Editing, Creative Writing, Content Writing, Book Review, Language Tutoring
-- url: https://www.freelancer.com/projects/ai-content-creation/Review-Children-Coloring-Storybook
-- I need a culturally knowledgeable review of 49 lines from a children’s coloring storybook about visi
