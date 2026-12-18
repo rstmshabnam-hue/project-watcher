@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 22:31 Istanbul
+updated: 2026-12-18 23:32 Istanbul
+
+## F6886 Remove Inaccessible Facebook Account
+- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 22
+- skills: Social Networking, Facebook Marketing, Social Media Marketing, Customer Service, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/facebook-developer/Remove-Inaccessible-Facebook-Account
+- I need help removing an old Facebook account that contains personal information. I no longer have ac
+
+## F6885 Investor-Ready Business Growth Plan - 18/12/2026 14:46 EST
+- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 16
+- skills: Business Plans, Business Analysis, Market Research, Financial Analysis, Financial Forecasting, Pitch Deck Writing
+- url: https://www.freelancer.com/projects/business-analysis/Investor-Ready-Business-Growth-Plan
+- I need a clear, investor-focused project plan that can support opportunities ranging from small $10 
+
+## F6884 Motion to Lift Stay for Property
+- found: 2026-12-18 23:32 | USD 250.0-750.0 fixed | bids: 7
+- skills: Legal, Contracts, Legal Research, Property Law, Drafting, Legal Writing
+- url: https://www.freelancer.com/projects/legal-consultation/Motion-Lift-Stay-for-Property
+- I need a qualified bankruptcy attorney or legal professional to prepare a Motion for Relief from the
+
+## F6883 Enhance Dark Photo
+- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 90
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Enhance-Dark-Photo
+- I need a dark photo lightened and the subject's face improved using reference pictures. Requiremen
+
+## F6882 Improve Customer Support Experience
+- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 4
+- skills: Customer Support, Usability Testing, Customer Service, Customer Retention, Customer Experience, Customer Strategy
+- url: https://www.freelancer.com/projects/customer-experience/Improve-Customer-Support-Experience
+- I need to improve our customer service and support experience, with a focus on making it easier for 
+
+## F6881 STAR Research: 30 Active B2B Groups & 20 Micro-Influencers in Nigeria (No Outreach)
+- found: 2026-12-18 23:32 | USD 10.0-15.0 fixed | bids: 13
+- skills: Data Entry, Research, Facebook Marketing, Market Research, Instagram, Google Sheets
+- url: https://www.freelancer.com/projects/data-entry/Research-Active-Groups-Micro-Influencers
+- Hi! We need a researcher to organize 30 active Nigerian B2B groups and 20 Nigerian micro-influencers
+
+## F6880 Optimize Google Business Profile Calls
+- found: 2026-12-18 23:32 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: SEO, Google Analytics, Content Marketing, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Business-Profile-Calls
+- I need my Google Business Profile improved so it generates more phone calls and enquiries from peopl
+
+## F6879 Desktop App System Integration
+- found: 2026-12-18 23:32 | INR 400.0-750.0 hourly | bids: 16
+- skills: .NET, Windows Desktop, C# Programming, User Interface / IA, Software Architecture, Software Development
+- url: https://www.freelancer.com/projects/dot-net/Desktop-App-System-Integration
+- I need a desktop application for Windows or Mac that connects to an existing company system or datab
+
+## F6878 Photoshop Portrait Retouching and Swaps
+- found: 2026-12-18 23:32 | USD 30.0-250.0 fixed | bids: 118
+- skills: Photoshop, Photo Editing, Adobe Photoshop, AI Image Editing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Portrait-Retouching-Swaps
+- I had AI re-create a family photo by swapping out our outfits and accessories and backdrop. I love 
+
+## F6877 STAR Shopify Conversion Growth Expert Needed
+- found: 2026-12-18 23:32 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Internet Marketing, Google Adwords, Shopify Templates, Shopify, Email Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/email-marketing/Shopify-Conversion-Growth-Expert-Needed
+- Shopify growth expert to test messaging angles, customer personas, and landing pages to identify wha
 
 ## F6876 Polish Trifold Brochure for Print
 - found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 180
@@ -5376,141 +5436,3 @@ updated: 2026-12-18 22:31 Istanbul
 - skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Growth-Marketer-for-Agency-Client
 - # Hiring: Growth Marketing & Client Acquisition Freelancer — Yansh Digital **Immediate start requir
-
-## F5980 Proactive Virtual Assistant for Outreach
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Internet Marketing, Project Management, Research, Virtual Assistant, Customer Service, Internet Research
-- url: https://www.freelancer.com/projects/administrative-support/Proactive-Virtual-Assistant-for-Outreach
-- Virtual Assistant – Email Management & Business Outreach I am looking for a reliable, organized, an
-
-## F5979 Substack Growth Optimization
-- found: 2026-12-15 23:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: Internet Marketing, SEO, Link Building, Email Marketing, Growth Hacking, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Substack-Growth-Optimization
-- I'm seeking assistance to grow my Substack, primarily to get more free subscribers. My content focus
-
-## F5978 Secure Storage for Small Gadgets
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Logistics, Inventory Management, Delivery, Customer Service, Packing & Shipping, Shipping
-- url: https://www.freelancer.com/projects/logistics-shipping/Secure-Storage-for-Small-Gadgets
-- I need a U.S.-based person to safely store my small electronics, such as phones, tablets, or cameras
-
-## F5977 Stamped Outdoor Bathroom Blueprint
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Building Design, Construction
-- url: https://www.freelancer.com/projects/construction/Stamped-Outdoor-Bathroom-Blueprint
-- I need an engineered, stamped, permit-ready blueprint for a small standalone outdoor bathroom buildi
-
-## F5976 Ohio Business Operations Associate Needed
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Project Management, Data Entry, Research, Report Writing, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/business-development/Ohio-Business-Operations-Associate
-- Job Description: Business Operations & Development Associate Location: Ohio, USA Employment Type: Fu
-
-## F5975 CAD Drawings for Adaptive Reuse Project
-- found: 2026-12-15 23:31 | CAD 30.0-250.0 fixed | bids: 44
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Building Information Modeling
-- url: https://www.freelancer.com/projects/architectural-engineering/CAD-Drawings-for-Adaptive-Reuse
-- I need comprehensive CAD drawings and a detailed schedule for an adaptive reuse project with a build
-
-## F5974 HOT STAR Buat Profil Freelance Admin -- 2
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Web Search, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Buat-Profil-Freelance-Admin
-- Saya baru memulai karier sebagai freelancer dan membutuhkan bantuan untuk membuat profil serta porto
-
-## F5973 Entry level content writers and blog writers needed
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40868583
-- I need entry-level content writers to create clear, engaging blog articles focused on business and m
-
-## F5972 Type Handwritten Notes Accurately
-- found: 2026-12-15 23:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Copywriting, Data Entry, Proofreading, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/proofreading/Type-Handwritten-Notes-Accurately-40868551
-- I need my handwritten notes from paper notebooks or loose sheets typed into a clean, editable docume
-
-## F5971 BLUEBOOK.COM SCRAPE
-- found: 2026-12-15 23:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Python, Web Scraping, Software Architecture, Data Mining, Scrapy, Data Extraction
-- url: https://www.freelancer.com/projects/scrapy/BLUEBOOK-COM-SCRAPE
-- I need a complete scrape of thebluebook.com that covers masonry, concrete, paving, demolition and la
-
-## F5970 STAR Pengembangan Website atau Aplikasi
-- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Website Design, Data Entry, Excel, HTML, Web Development, Backend Development
-- url: https://www.freelancer.com/projects/api-developmet/Pengembangan-Website-atau-Aplikasi
-- Saya ingin mengembangkan proyek website atau aplikasi sesuai kebutuhan saya. Saya membutuhkan solusi
-
-## F5969 Creative Portfolio Website on Canva
-- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 224
-- skills: Website Design, Graphic Design, Photoshop, Creative Writing, Canva, Visual Design
-- url: https://www.freelancer.com/projects/canva/Creative-Portfolio-Website-Canva
-- I'm looking for a Canva expert to flip my portfolio presentation into a visually appealing portfolio
-
-## F5968 Employment Lawyer Needed
-- found: 2026-12-15 22:31 | CAD 30.0-250.0 fixed | bids: 13
-- skills: Legal, Legal Research, Employment Law, Legal Writing, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Employment-Lawyer-Needed
-- I need an experienced employment lawyer to help me with my wrongful termination. I was fired without
-
-## F5967 Hiring US based support who can assist me for extra income
-- found: 2026-12-15 22:31 | USD 1500.0-3000.0 fixed | bids: 7
-- skills: Data Entry, Research, Customer Support, Virtual Assistant, Research Writing, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Hiring-based-support-who-can
-- I'm looking for a reliable, US-based individual to assist me with general online tasks and day-to-da
-
-## F5966 Recreate Scanned Book in Word
-- found: 2026-12-15 22:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Entry, Proofreading, Editing, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/indesign/Recreate-Scanned-Book-Word
-- I need a scanned book in PDF or image format converted into a fully editable Microsoft Word document
-
-## F5965 Attract Global Free Fire Players
-- found: 2026-12-15 22:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Internet Marketing, Social Networking, Facebook Marketing, Advertising, YouTube, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Attract-Global-Free-Fire-Players
-- I organize paid Free Fire tournaments and need help bringing in more players to join my paid matches
-
-## F5964 Shopify Store and Amazon Storefront Development
-- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 231
-- skills: Website Design, eCommerce, Shopify Templates, Shopify, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Amazon-Storefront
-- I'm looking for an experienced Amazon Storefront and Shopify Website developer. An Amazon Storefron
-
-## F5963 Colombian Bicycle Market Research
-- found: 2026-12-15 22:31 | USD 30.0-250.0 fixed | bids: 23
-- skills: Research, Web Search, Business Analysis, Market Research, Internet Research, Documentation
-- url: https://www.freelancer.com/projects/data-collection/Colombian-Bicycle-Market-Research
-- **Local Bicycle Market Research – Colombia** We are exploring business opportunities in the Colombi
-
-## F5962 Image Review and Classification
-- found: 2026-12-15 22:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Data Processing, Data Entry, Image Processing, Data Cleansing, Data Analysis, Data Governance
-- url: https://www.freelancer.com/projects/data-entry/Image-Review-Classification
-- Hello, We are looking for individuals to manually review and classify images into three categories 
-
-## F5961 Product brochure 44 pages
-- found: 2026-12-15 22:31 | GBP 700.0-1100.0 fixed | bids: 158
-- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Adobe Illustrator, Adobe Photoshop
-- url: https://www.freelancer.com/projects/print-design/Product-brochure-pages
-- https://dhb.co.uk/media/wysiwyg/brochure/latestbrochure.pdf Need to recreate this for a small budge
-
-## F5960 Ohio Resident Personal Introduction
-- found: 2026-12-15 22:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Report Writing, Article Writing, Research Writing, Event Planning, Content Writing, Customer Service
-- url: https://www.freelancer.com/projects/public-speaking/Ohio-Resident-Personal-Introduction
-- I need to make a personal or professional introduction with a U.S. citizen who currently resides in 
-
-## F5959 STAR Clean and Analyze Research Data
-- found: 2026-12-15 22:31 | USD 8.0-15.0 hourly | bids: 56
-- skills: Python, Excel, Statistics, Data Mining, Statistical Analysis, SPSS Statistics
-- url: https://www.freelancer.com/projects/data-analysis/Clean-Analyze-Research-Data
-- I need support with research, writing, or data analysis, with the immediate focus on turning raw dat
-
-## F5958 AI Blockchain and IoT Suite -- 2
-- found: 2026-12-15 22:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Wireless, Electronics, Microcontroller, Machine Learning (ML), Arduino, Blockchain
-- url: https://www.freelancer.com/projects/blockchain/Blockchain-IoT-Suite-40868521
-- I am rolling out a trio of inter-linked prototypes that tackle pressing urban and environmental chal
