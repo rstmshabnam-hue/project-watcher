@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 10:00 Istanbul
+updated: 2026-12-18 12:01 Istanbul
+
+## J1264 Pazarlama Müdürü / Yöneticisi
+- Palmet Finansal Hizmetler A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502088659
+
+## J1263 Ftr Teknikleri (Kadın)
+- Fizyopathy Plus | Beylikdüzü, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502098369
+
+## J1262 FİZYOTERAPİST
+- Op. Dr. Fatih Kırar / Kırar Holding | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502503124
+
+## J1261 Junior Performance Marketing Executive
+- ROIPUBLIC - ROI Driven Performance & SEO Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502095678
+
+## J1260 Dijital Pazarlama Uzmanı (Performans Pazarlama)
+- Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4503947483
+
+## J1259 Senior Performance Marketing Manager (Meta · Google · TikTok Ads)
+- boosterwizard | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502088872
+
+## J1258 Key Account & Dealer Sales Specialist (m/f/d)
+- Electrolux Professional Group | Greater Istanbul | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502091656
+
+## J1257 International Trade & Business Development Specialist
+- Storennom Group | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
+- url: https://www.linkedin.com/jobs/view/4502082980
 
 ## J1256 Business Development Manager (Mobile Gaming)
 - Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 10:00
@@ -1168,35 +1200,3 @@ updated: 2026-12-18 10:00 Istanbul
 ## J965 Sales Representative, Financial Services
 - S&P Global | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-13 16:01
 - url: https://www.linkedin.com/jobs/view/4485127499
-
-## J964 Field Coach Trainer - Türkiye
-- Tiffany & Co. | Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
-- url: https://www.linkedin.com/jobs/view/4429889804
-
-## J963 Associate Consultant, Ecommerce (New Grad)
-- MARGAD | Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
-- url: https://www.linkedin.com/jobs/view/4499586794
-
-## J962 Strategic HR Partner – TR
-- SwissNexa | Greater Istanbul | LinkedIn | found 2026-12-13 14:01
-- url: https://www.linkedin.com/jobs/view/4501774276
-
-## J961 Board & Family Office Services Leader
-- Advent Nexus | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 14:01
-- url: https://www.linkedin.com/jobs/view/4501764536
-
-## J960 Area Sales Manager Poultry EMEA
-- JBT Marel | Greater Istanbul | LinkedIn | found 2026-12-13 14:01
-- url: https://www.linkedin.com/jobs/view/4413104036
-
-## J959 Industry Sales Manager Poultry EMEA
-- JBT Marel | Greater Istanbul | LinkedIn | found 2026-12-13 14:01
-- url: https://www.linkedin.com/jobs/view/4413085677
-
-## J958 Satış Uzmanı
-- Dunapack Packaging - Prinzhorn Group | Eskişehir, Eskişehir, Türkiye | LinkedIn remote | found 2026-12-13 12:01
-- url: https://www.linkedin.com/jobs/view/4477639798
-
-## J957 Teknik Ressam
-- HORAS YANGIN MÜHENDİSLİK DANIŞMANLIK SAN. VE TİC. LTD. ŞTİ. | Eyup, Istanbul, Türkiye | LinkedIn | found 2026-12-13 12:01
-- url: https://www.linkedin.com/jobs/view/4499598298

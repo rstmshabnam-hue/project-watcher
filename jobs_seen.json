@@ -1465,92 +1465,20 @@
 "li:4503944434": 1797577251,
 "li:4502075284": 1797577251,
 "li:4502088417": 1797577251,
-"li:4502087493": 1797577251
+"li:4502087493": 1797577251,
+"li:4502082980": 1797584464,
+"li:4502091656": 1797584464,
+"li:4502088872": 1797584464,
+"li:4503947483": 1797584464,
+"li:4502095678": 1797584464,
+"li:4502503124": 1797584464,
+"li:4502098369": 1797584464,
+"li:4502088659": 1797584464
 },
-"counter": 1256,
-"last_run": 1797577251.9130204,
+"counter": 1264,
+"last_run": 1797584464.77186,
 "initialized": true,
 "sent": [
-{
-"num": "J957",
-"title": "Teknik Ressam",
-"company": "HORAS YANGIN MÜHENDİSLİK DANIŞMANLIK SAN. VE TİC. LTD. ŞTİ.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499598298",
-"location": "Eyup, Istanbul, Türkiye",
-"t": 1797152475,
-"asian": false
-},
-{
-"num": "J958",
-"title": "Satış Uzmanı",
-"company": "Dunapack Packaging - Prinzhorn Group",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4477639798",
-"location": "Eskişehir, Eskişehir, Türkiye",
-"t": 1797152475,
-"asian": false
-},
-{
-"num": "J959",
-"title": "Industry Sales Manager Poultry EMEA",
-"company": "JBT Marel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4413085677",
-"location": "Greater Istanbul",
-"t": 1797159686,
-"asian": false
-},
-{
-"num": "J960",
-"title": "Area Sales Manager Poultry EMEA",
-"company": "JBT Marel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4413104036",
-"location": "Greater Istanbul",
-"t": 1797159686,
-"asian": false
-},
-{
-"num": "J961",
-"title": "Board & Family Office Services Leader",
-"company": "Advent Nexus",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501764536",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797159686,
-"asian": false
-},
-{
-"num": "J962",
-"title": "Strategic HR Partner – TR",
-"company": "SwissNexa",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501774276",
-"location": "Greater Istanbul",
-"t": 1797159686,
-"asian": false
-},
-{
-"num": "J963",
-"title": "Associate Consultant, Ecommerce (New Grad)",
-"company": "MARGAD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499586794",
-"location": "Istanbul, Türkiye",
-"t": 1797159686,
-"asian": false
-},
-{
-"num": "J964",
-"title": "Field Coach Trainer - Türkiye",
-"company": "Tiffany & Co.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4429889804",
-"location": "Istanbul, Türkiye",
-"t": 1797159686,
-"asian": false
-},
 {
 "num": "J965",
 "title": "Sales Representative, Financial Services",
@@ -4469,6 +4397,86 @@
 "url": "https://www.linkedin.com/jobs/view/4502087493",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797577251,
+"asian": false
+},
+{
+"num": "J1257",
+"title": "International Trade & Business Development Specialist",
+"company": "Storennom Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502082980",
+"location": "Istanbul, Türkiye",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1258",
+"title": "Key Account & Dealer Sales Specialist (m/f/d)",
+"company": "Electrolux Professional Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502091656",
+"location": "Greater Istanbul",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1259",
+"title": "Senior Performance Marketing Manager (Meta · Google · TikTok Ads)",
+"company": "boosterwizard",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502088872",
+"location": "Istanbul, Türkiye",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1260",
+"title": "Dijital Pazarlama Uzmanı (Performans Pazarlama)",
+"company": "Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503947483",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1261",
+"title": "Junior Performance Marketing Executive",
+"company": "ROIPUBLIC - ROI Driven Performance & SEO Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502095678",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1262",
+"title": "FİZYOTERAPİST",
+"company": "Op. Dr. Fatih Kırar / Kırar Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502503124",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1263",
+"title": "Ftr Teknikleri (Kadın)",
+"company": "Fizyopathy Plus",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502098369",
+"location": "Beylikdüzü, Istanbul, Türkiye",
+"t": 1797584464,
+"asian": false
+},
+{
+"num": "J1264",
+"title": "Pazarlama Müdürü / Yöneticisi",
+"company": "Palmet Finansal Hizmetler A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502088659",
+"location": "Istanbul, Türkiye",
+"t": 1797584464,
 "asian": false
 }
 ]
