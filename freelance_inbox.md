@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 04:31 Istanbul
+updated: 2026-12-18 05:31 Istanbul
+
+## F6649 STAR WhatsApp Status Matrimony Campaign
+- found: 2026-12-18 05:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Copywriting, Internet Marketing, Marketing, Advertising, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/WhatsApp-Status-Matrimony-Campaign
+- I need a WhatsApp Status marketing campaign for my matrimony website, focused on getting more regist
+
+## F6648 Daily Full-Time Job Applications
+- found: 2026-12-18 05:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Data Entry, Recruitment, Resumes, Talent Acquisition, Administrative Support, Career Coaching
+- url: https://www.freelancer.com/projects/administrative-support/Daily-Full-Time-Job-Applications
+- I need ongoing help submitting daily applications for full-time positions. Please apply to both remo
+
+## F6647 Find One-Time Thumbnail Design Clients
+- found: 2026-12-18 05:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Graphic Design, Internet Marketing, SEO, Research, Marketing, Branding
+- url: https://www.freelancer.com/projects/graphic-design/Find-One-Time-Thumbnail-Design
+- I want to attract individuals who need one-time thumbnail design services. I need a clear client-acq
 
 ## F6646 Build Swiss DoFollow Backlinks
 - found: 2026-12-18 04:31 | EUR 750.0-1500.0 fixed | bids: 37
@@ -5760,99 +5778,3 @@ updated: 2026-12-18 04:31 Istanbul
 - skills: Python, Web Scraping, Data Mining, Market Research, Email Marketing, Data Analytics
 - url: https://www.freelancer.com/projects/lead-generation/Leads-for-Web-Scraping-Services
 - I am looking for an experienced B2B Lead Generation Specialist to find potential clients who may nee
-
-## F5686 Kotak Account Eligibility Guidance
-- found: 2026-12-15 04:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Research, Accounting, Business Analysis, Financial Analysis, Financial Planning, Business Consulting
-- url: https://www.freelancer.com/projects/accounting/Kotak-Account-Eligibility-Guidance
-- I need clear guidance on the required documents and eligibility criteria for opening a Kotak account
-
-## F5685 Proofread for Clarity and Flow
-- found: 2026-12-15 04:31 | USD 2.0-35.0 hourly | bids: 36
-- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Proofread-for-Clarity-Flow
-- I need a document proofread with attention to grammar, clarity, and sentence flow. There is no speci
-
-## F5684 PDF Editing Specialist Needed
-- found: 2026-12-15 04:31 | USD 250.0-750.0 fixed | bids: 72
-- skills: Photoshop, Editing, PDF, Adobe Acrobat, Adobe Creative Cloud, Adobe Systems
-- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Editing-Specialist-Needed-40866910
-- I need a skilled freelancer to edit existing PDFs. The task involves updating or replacing text. Re
-
-## F5683 Proof-of-concept for feature film | Lake Tahoe
-- found: 2026-12-15 04:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Lighting, Acting
-- url: https://www.freelancer.com/projects/acting/Proof-concept-for-feature-film
-- Im the director for an upcoming movie "Proxima", soon we would like to make a proof of concept but a
-
-## F5682 Professional Business Document Editing
-- found: 2026-12-15 04:31 | USD 2.0-60.0 hourly | bids: 45
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Professional-Business-Document-Editing
-- I need a business document or report professionally proofread and edited. Please correct spelling, g
-
-## F5681 Facebook & Instagram Property Marketing
-- found: 2026-12-15 04:31 | AUD 30.0-250.0 fixed | bids: 53
-- skills: Facebook Marketing, Marketing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Facebook-Instagram-Property-Marketing
-- I need Facebook and Instagram business profiles created for an off-the-plan property investment busi
-
-## F5680 Professional Photo Enhancement
-- found: 2026-12-15 04:31 | USD 10.0-30.0 fixed | bids: 60
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Professional-Photo-Enhancement
-- I'm seeking a skilled photo editor to enhance a set of professionally taken photos. The goal is to a
-
-## F5679 Professional Photo Enhancement -- 2
-- found: 2026-12-15 04:31 | USD 10.0-30.0 fixed | bids: 58
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Professional-Photo-Enhancement-40866926
-- I'm seeking a skilled photo editor to enhance a set of professionally taken photos. The goal is to a
-
-## F5678 Watercolor Artwork for Client Projects -- 2
-- found: 2026-12-15 04:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Graphic Design, Photoshop, Illustrator, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/graphic-design/Watercolor-Artwork-for-Client-Projects
-- I am looking for a skilled watercolor artist to create original watercolor artwork for my client pro
-
-## F5677 USA-Based Proofreader Needed
-- found: 2026-12-15 04:31 | USD 2.0-35.0 hourly | bids: 11
-- skills: Proofreading, Editing, Creative Writing, Content Writing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/copy-editing/USA-Based-Proofreader-Needed
-- I need a proofreader based in the USA to review written content for accuracy, readability, and profe
-
-## F5676 Realistic Pencil Portrait
-- found: 2026-12-15 04:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Art Consulting, Art Installation
-- url: https://www.freelancer.com/projects/drawing/Realistic-Pencil-Portrait-40866945
-- I need a nicely done pencil portrait drawn from a photo of my dog (chihuahua) and I need it done qui
-
-## F5675 Stuffed Animal Modification
-- found: 2026-12-15 04:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Pattern Making, Creative Design
-- url: https://www.freelancer.com/projects/sewing/Stuffed-Animal-Modification
-- I need an experienced artisan to modify a stuffed animal according to specific requirements. Key M
-
-## F5674 Commercial MEP Estimating Support
-- found: 2026-12-15 04:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, Civil Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/mechanical-engineering/Commercial-MEP-Estimating-Support
-- I need accurate, competitive MEP estimates for commercial building bids, with a strong focus on impr
-
-## F5673 Transfer Phone Photos to Desktop
-- found: 2026-12-15 04:31 | HKD 80.0-240.0 fixed | bids: 0
-- skills: Photography, Data Entry, Photo Editing, Technical Support, Computer Support
-- url: https://www.freelancer.com/projects/computer-help/Transfer-Phone-Photos-Desktop
-- I need photos transferred from my phone to my desktop computer using a USB cable. Please ensure the 
-
-## F5672 Data collector -- 3
-- found: 2026-12-15 04:31 | AUD 30.0-250.0 fixed | bids: 30
-- skills: Data Entry, Data Collection, AI Training Data
-- url: https://www.freelancer.com/projects/data-entry/Data-collector-40866960
-- We are looking for data collector by doing some tasks via our platform Laptop and mobile are require
-
-## F5671 Medical Researchers / Dermatology Specialists for De-Identified Skin Dataset (AI Research)
-- found: 2026-12-15 04:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Research, Medical, Medical Writing, Health, Medical Research, Data Collection
-- url: https://www.freelancer.com/projects/medical-research/Medical-Researchers-Dermatology
-- We are developing a Computer Vision model for educational and research purposes in dermatology and a
