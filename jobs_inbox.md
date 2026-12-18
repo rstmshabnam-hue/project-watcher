@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 00:01 Istanbul
+updated: 2026-12-19 02:01 Istanbul
+
+## J1296 Dijital Pazarlama Operasyon Uzmanı
+- Tatilsepeti | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-19 02:01
+- url: https://www.linkedin.com/jobs/view/4502524331
 
 ## J1295 HİZMET SATIŞ UZMANI
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 22:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-19 00:01 Istanbul
 ## J997 Local Sales Account Specialist - Gebze
 - Gi Group | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-14 10:01
 - url: https://www.linkedin.com/jobs/view/4499934818
-
-## J996 Özel Üye İş Yeri Satış Yöneticisi
-- Multinet | Istanbul, Türkiye | LinkedIn | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4499159595

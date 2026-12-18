@@ -1509,22 +1509,13 @@
 "li:4502526484": 1797620470,
 "li:4502543978": 1797620470,
 "li:4502918633": 1797620470,
-"li:4502078611": 1797620470
+"li:4502078611": 1797620470,
+"li:4502524331": 1797634860
 },
-"counter": 1295,
-"last_run": 1797627670.809408,
+"counter": 1296,
+"last_run": 1797634860.0272927,
 "initialized": true,
 "sent": [
-{
-"num": "J996",
-"title": "Özel Üye İş Yeri Satış Yöneticisi",
-"company": "Multinet",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499159595",
-"location": "Istanbul, Türkiye",
-"t": 1797231683,
-"asian": false
-},
 {
 "num": "J997",
 "title": "Local Sales Account Specialist - Gebze",
@@ -4513,6 +4504,16 @@
 "url": "https://www.linkedin.com/jobs/view/4502078611",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1797620470,
+"asian": false
+},
+{
+"num": "J1296",
+"title": "Dijital Pazarlama Operasyon Uzmanı",
+"company": "Tatilsepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502524331",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1797634860,
 "asian": false
 }
 ]
