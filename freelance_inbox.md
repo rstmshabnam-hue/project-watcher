@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 08:31 Istanbul
+updated: 2026-12-18 09:31 Istanbul
+
+## F6697 STAR Enter Contacts From PDF Files
+- found: 2026-12-18 09:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Entry, Excel, Web Search, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-From-PDF-Files
+- I need contact details extracted accurately from PDF files or scanned documents and entered into a c
+
+## F6696 Proofread Word Documents in US English
+- found: 2026-12-18 09:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/word/Proofread-Word-Documents-English
+- I need Word documents reviewed for spelling and grammar corrections using US English. Please careful
+
+## F6695 Pre-Employment Vetting Project - Casablanca, Morocco -- 3
+- found: 2026-12-18 09:31 | USD 10.0-80.0 fixed | bids: 0
+- skills: Photography, Data Entry, Human Resources, Phone Support, Customer Service, Administrative Support
+- url: https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Project-40872915
+- I need a reliable professional on the ground in Casablanca to verify a candidate’s past employment. 
+
+## F6694 UAE Car Buyers | 14-Day VIN Report Sales Pilot
+- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 8
+- skills: Sales, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/sales/UAE-Car-Buyers-Day-VIN
+- Help people in Dubai and Sharjah check a used car's history in China before they pay a deposit. Our 
+
+## F6693 Reiki Level 1 Course Manual Writer
+- found: 2026-12-18 09:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Content Writing, Training Development, Teaching/Lecturing, Instructional Design, Content Creation, Writing Tutoring
+- url: https://www.freelancer.com/projects/instructional-design/Reiki-Level-Course-Manual-Writer
+- I need a writer to create a complete Reiki Level 1 manual for an online course. The content should u
+
+## F6692 CDR Layout Adjustment
+- found: 2026-12-18 09:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Graphic Design, CorelDRAW
+- url: https://www.freelancer.com/projects/coreldraw/CDR-Layout-Adjustment
+- I need an experienced CorelDRAW designer to resize and rearrange elements in a CDR file for printing
+
+## F6691 Russian-Speaking Car Buyer Outreach in Central Asia
+- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 2
+- skills: Sales, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/sales/Russian-Speaking-Car-Buyer-Outreach
+- A buyer in Almaty or Bishkek is about to send a deposit for a used car from China. Where would they 
+
+## F6690 Mongolian Car Import Communities | VIN Report Sales
+- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 5
+- skills: Sales, Facebook Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/sales/Mongolian-Car-Import-Communities-VIN
+- We want to reach buyers in Mongolia who are ordering a used car from China or checking one already o
+
+## F6689 Automotive Creator With an Existing Used-Car Audience
+- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 4
+- skills: Sales, Affiliate Marketing, Social Media Marketing, Influencer Marketing
+- url: https://www.freelancer.com/projects/influencer-marketing/Automotive-Creator-With-Existing-Used
+- Do your followers ask you to check cars they are considering importing from China? We want to work d
+
+## F6688 STAR BMS Excel Sheet Creation
+- found: 2026-12-18 09:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Data Entry, Excel, Finance, Business Analysis, Inventory Management, Financial Analysis
+- url: https://www.freelancer.com/projects/data-management/BMS-Excel-Sheet-Creation
+- I need an Excel sheet to integrate with my business management software. The sheet should help me tr
+
+## F6687 Optimize Health Business Profile
+- found: 2026-12-18 09:31 | INR 12500.0-37500.0 fixed | bids: 51
+- skills: SEO, Google Analytics, Content Writing, Social Media Marketing, SEO Auditing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Optimize-Health-Business-Profile
+- I need my Google Business Profile optimized for a health or wellness service business, with the goal
+
+## F6686 Google SEO for China VIN Checks | Paid Customer Pilot
+- found: 2026-12-18 09:31 | USD 80.0-90.0 fixed | bids: 47
+- skills: SEO, Search Engine Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/seo/Google-SEO-for-China-VIN
+- We sell vehicle history reports to people buying used cars exported from China. We have a multilingu
+
+## F6685 Helical Gear Reducer CAD Simscape Design
+- found: 2026-12-18 09:31 | USD 30.0-60.0 fixed | bids: 14
+- skills: Electronics, Matlab and Mathematica, Mechanical Engineering, Electrical Engineering, Mechatronics, Finite Element Analysis
+- url: https://www.freelancer.com/projects/matlab/Helical-Gear-Reducer-CAD-Simscape
+- Two-Stage Helical Gear Reducer Design (AGMA, CAD Assembly & MATLAB Simscape Multibody) ​Project Over
+
+## F6684 STAR Senior AI Agent Developer Needed – Fix, Debug & Stabilize Existing AI Assistant
+- found: 2026-12-18 09:31 | INR 1500.0-12500.0 fixed | bids: 86
+- skills: Java, JavaScript, Python, PostgreSQL, Backend Development, Frontend Development
+- url: https://www.freelancer.com/projects/fastapi/Senior-Agent-Developer-Needed-Fix
+- I have an existing AI assistant project, built using Python, FastAPI, JavaScript and PostgreSQL, wit
+
+## F6683 Indonesian AI Content Review
+- found: 2026-12-18 09:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Content Writing, Artificial Intelligence, Natural Language Processing
+- url: https://www.freelancer.com/projects/artificial-intelligence/Indonesian-Content-Review
+- I need an Indonesian-speaking freelancer to support a generative AI project by writing and reviewing
+
+## F6682 STAR Excel Spreadsheets Automation
+- found: 2026-12-18 09:31 | USD 15.0-25.0 hourly | bids: 90
+- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Excel-Spreadsheets-Automation
+- I need help linking multiple Excel spreadsheets into one main spreadsheet. The source spreadsheets a
 
 ## F6681 Recreate Packaging Artwork in Illustrator
 - found: 2026-12-18 08:31 | USD 10.0-30.0 fixed | bids: 84
@@ -5688,123 +5784,3 @@ updated: 2026-12-18 08:31 Istanbul
 - skills: Data Processing, Data Entry, Research, Excel, Data Collection
 - url: https://www.freelancer.com/projects/data-collection/Collect-Original-Thailand-Malaysia
 - I need original receipts from personal purchases made in Thailand or Malaysia for a receipt collecti
-
-## F5733 Freelance Recruiter - Operations Manager (Mutual Funds/PMS), Hyderabad - Paid on Joining
-- found: 2026-12-15 08:31 | INR 7000.0-10000.0 fixed | bids: 0
-- skills: Human Resources, Talent Acquisition, Sourcing, LinkedIn Recruiting, Interviewing, Operations Management
-- url: https://www.freelancer.com/projects/human-resources/Freelance-Recruiter-Operations-Manager
-- About us 79th East Private Limited is a Hyderabad-based investment services firm – an AMFI-registere
-
-## F5732 STAR Ajari Saya Membuat Blog
-- found: 2026-12-15 08:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Website Design, Copywriting, Blog, Article Writing, HTML, Blog Design
-- url: https://www.freelancer.com/projects/web-development/Ajari-Saya-Membuat-Blog
-- Saya ingin belajar membuat website dari dasar sampai benar-benar bisa, dengan fokus membuat website 
-
-## F5731 Expert Photoshop
-- found: 2026-12-15 08:31 | AUD 10.0-30.0 fixed | bids: 73
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Expert-Photoshop-40867216
-- I need an expert in photoshop to edit an image and change the name on a certificate it must look the
-
-## F5730 Virtual Assistant – Social Media Management (Forex Brand)
-- found: 2026-12-15 08:31 | USD 2.0-8.0 hourly | bids: 37
-- skills: Twitter, Facebook Marketing, Virtual Assistant, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Virtual-Assistant-Social-Media-40867218
-- We are looking for a reliable Virtual Assistant to manage our social media accounts and promote our 
-
-## F5729 Market Physical Products in Japan
-- found: 2026-12-15 08:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Internet Marketing, Sales, Marketing, Advertising, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/market-research/Market-Physical-Products-Japan
-- I need a marketing strategy to help freelancers in Japan sell physical products. The work should foc
-
-## F5728 Convert Study Notes to Word
-- found: 2026-12-15 08:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Entry, Proofreading, Editing, Word, LaTeX, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Study-Notes-Word
-- I need my handwritten class or study notes accurately typed into a Microsoft Word document. Please p
-
-## F5727 STAR Build Men’s Fashion Store
-- found: 2026-12-15 08:31 | INR 750.0-1250.0 hourly | bids: 75
-- skills: Website Design, Shopping Cart Integration, CSS, eCommerce, HTML, UI / User Interface
-- url: https://www.freelancer.com/projects/web-development/Build-Men-Fashion-Store
-- I need a polished online clothing store for Fashion Hub focused on men’s clothing and accessories. 
-
-## F5726 Convert Handwritten Notes to PDF
-- found: 2026-12-15 08:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Entry, PDF, Copy Typing, Image Processing, Adobe Acrobat, Adobe Photoshop
-- url: https://www.freelancer.com/projects/document-checking/Convert-Handwritten-Notes-PDF-40867250
-- I need handwritten notes converted into a PDF. Please ensure the final file is clear, properly forma
-
-## F5725 Drive Website Traffic for Home Products
-- found: 2026-12-15 08:31 | AUD 15.0-25.0 hourly | bids: 39
-- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/content-marketing/Drive-Website-Traffic-for-Home
-- I need USA-based social media marketing support to increase traffic to my website and expand awarene
-
-## F5724 Atlanta Kitchen Cleaning Photo Study
-- found: 2026-12-15 08:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Copywriting, Data Processing, Data Entry, Article Writing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/photography/Atlanta-Kitchen-Cleaning-Photo-Study
-- I need at-home data collection in Atlanta, GA focused on kitchen cleaning and organizing routines. P
-
-## F5723 Client Records and Document Support
-- found: 2026-12-15 08:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Project Management, Data Entry, Report Writing, Customer Service, Time Management, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Client-Records-Document-Support
-- I need client support assistance focused on managing client records and documents. The work will inc
-
-## F5722 Editable Modern Price List Redesign
-- found: 2026-12-15 08:31 | AUD 30.0-250.0 fixed | bids: 127
-- skills: Graphic Design, Branding, Typography, Adobe InDesign, Corporate Identity, Brochure Design
-- url: https://www.freelancer.com/projects/microsoft-word/Editable-Modern-Price-List-Redesign
-- # Modern Price List Design – Editable Microsoft Word Document We are looking for an experienced gra
-
-## F5721 STAR Excel File Data Entry & Editing
-- found: 2026-12-15 08:31 | AUD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Data Processing, Data Entry, Excel, Blog, Editing
-- url: https://www.freelancer.com/projects/excel-vba/Excel-File-Data-Entry-Editing
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need ne
-
-## F5720 Develop Psychological Thriller Film Script
-- found: 2026-12-15 08:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Screenwriting, Creative Writing, Cinematography, Film Production, Film Editing
-- url: https://www.freelancer.com/projects/screenwriting/Develop-Psychological-Thriller-Film
-- Movie Title: The Last Memory Genre: Psychological Thriller / Mystery / Drama Story: Imagine a wor
-
-## F5719 Boost Online Service Sales
-- found: 2026-12-15 08:31 | AUD 250.0-750.0 fixed | bids: 76
-- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Online-Service-Sales
-- I need a focused online marketing strategy and campaign setup to increase sales for my services. Th
-
-## F5718 Ramadan Google Ads Lead Campaign
-- found: 2026-12-15 08:31 | USD 10.0-30.0 fixed | bids: 49
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Ramadan-Google-Ads-Lead-Campaign
-- I need a Google Ads campaign for www.arabicoffeeservice.com to generate more phone calls and WhatsAp
-
-## F5717 Google Maps SEO for Interiors
-- found: 2026-12-15 08:31 | INR 600.0-1500.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Google-Maps-SEO-for-Interiors
-- I need to improve my company’s visibility on Google Maps when people search for interior products an
-
-## F5716 Persuasive Sales Copywriter Needed -- 2
-- found: 2026-12-15 08:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Copywriting, Sales, Marketing, Advertising, Ghostwriting, Creative Writing
-- url: https://www.freelancer.com/projects/sales/Persuasive-Sales-Copywriter-Needed-40867277
-- I’m preparing a new marketing push and need sales copy that turns curious visitors into paying custo
-
-## F5715 Wikipedia Biography – Research Provided, Article Writing & Submission
-- found: 2026-12-15 08:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Research, Proofreading, Editing, Publishing, Article Writing, Article Submission
-- url: https://www.freelancer.com/projects/wikipedia/Wikipedia-Biography-Research-Provided
-- I am looking for an experienced English Wikipedia editor to review existing research, independently 
-
-## F5714 STAR Full-Stack DevOps AI Partner Needed
-- found: 2026-12-15 08:31 | INR 12500.0-37500.0 fixed | bids: 76
-- skills: JavaScript, Python, Website Design, HTML, Node.js, Full Stack Development
-- url: https://www.freelancer.com/projects/devops/Full-Stack-DevOps-Partner-Needed
-- Job Title: Full-Time Full-Stack Developer (DevOps & AI Engineering) Role Overview An independent s
