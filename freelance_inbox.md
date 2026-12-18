@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 12:31 Istanbul
+updated: 2026-12-18 13:31 Istanbul
+
+## F6756 STAR Convert Word Documents to PDF
+- found: 2026-12-18 13:31 | INR 1250.0-2500.0 hourly | bids: 18
+- skills: Data Processing, Data Entry, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Word-Documents-PDF
+- I need existing Word documents converted into PDF files while keeping the layout exactly as it is. T
+
+## F6755 STAR Activate App Resources, Activate document resources to HTML
+- found: 2026-12-18 13:31 | GBP 10.0-20.0 fixed | bids: 147
+- skills: JavaScript, CSS, User Interface / IA, HTML5, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Activate-App-Resources-Activate-document
+- I need resources from my auto created Application activated and converted into a working HTML docume
+
+## F6754 Meta Ads for More Sales
+- found: 2026-12-18 13:31 | INR 1500.0-12500.0 fixed | bids: 42
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-More-Sales-40873307
+- I need a Meta ads marketing campaign focused on generating more sales. The ads should direct potenti
+
+## F6753 AWS DevOps Interview Assistance
+- found: 2026-12-18 13:31 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Linux, Cloud Computing, Troubleshooting, Amazon Web Services, Network Administration, AWS Lambda
+- url: https://www.freelancer.com/projects/devops/AWS-DevOps-Interview-Assistance
+- I need support related to an upcoming DevOps interview focused on Cloud platforms and infrastructure
+
+## F6752 Fix ESP32 Wi-Fi Discovery
+- found: 2026-12-18 13:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Electronics, Troubleshooting, Microcontroller, Arduino, Circuit Design, Programming
+- url: https://www.freelancer.com/projects/troubleshooting/Fix-ESP-Discovery
+- I need to troubleshoot and fix an ESP32 in a scale model in Kolkata. The board powers on, but it can
+
+## F6751 Typing ans scaner generate of a document hai help to her child and her person
+- found: 2026-12-18 13:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Copy Typing, OCR, Copy Editing, Text Recognition, Content Verification
+- url: https://www.freelancer.com/projects/copy-editing/Typing-ans-scaner-generate-document
+- I need text copied and pasted from photos of documents into a document. Accuracy and clean formattin
+
+## F6750 Algeria Health License Verification
+- found: 2026-12-18 13:31 | USD 10.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Report Writing, Compliance, Administrative Support
+- url: https://www.freelancer.com/projects/data-entry/Algeria-Health-License-Verification
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
+
+## F6749 STAR Enter Contact Data Accurately
+- found: 2026-12-18 13:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Enter-Contact-Data-Accurately
+- I need contact details entered into a spreadsheet from existing files such as PDFs or spreadsheets. 
+
+## F6748 STAR Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($20 Per Job Post)
+- found: 2026-12-18 13:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Data Entry, Excel, Blog, Freelance, Virtual Assistant, Article Writing
+- url: https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Specialist-Must-40873264
+- Job Type: Ongoing / Recurring Payment: $20 per successfully completed job post Work Frequency: Multi
+
+## F6747 School ERP Functional Audit Consultant
+- found: 2026-12-18 13:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: CRM, Business Analysis, ERP, Usability Testing, Product Management, User Experience Research
+- url: https://www.freelancer.com/projects/erp/School-ERP-Functional-Audit-Consultant
+- School ERP Functional Consultant Company: Prepdha Contract Duration: 1 Month Experience: 3–8 years J
+
+## F6746 HOT STAR Independent Recruiter for Core Team Building -- 3
+- found: 2026-12-18 13:31 | INR 75000.0-150000.0 fixed | bids: 0
+- skills: Project Management, Engineering, Sales, Marketing, Human Resources, Recruitment
+- url: https://www.freelancer.com/projects/project-management/Independent-Recruiter-for-Core-Team-40873374
+- We’re Hiring an Independent Recruitment Partner to Build Our Core Team We are embarking on an excit
+
+## F6745 Seeking a Professional Fundraiser to Find a Financial Sponsor for My AI Startup
+- found: 2026-12-18 13:31 | EUR 30.0-250.0 fixed | bids: 40
+- skills: Website Design, Graphic Design, Illustrator, Fundraising, Business Development, AI Model Development
+- url: https://www.freelancer.com/projects/business-development/Seeking-Professional-Fundraiser-Find
+- Seeking a Professional Fundraiser to Find a Financial Sponsor for My AI Startup I am looking for an
 
 ## F6744 STAR I need a freelancer for copywriting and basic graphic design work. Work Needed: - Short copywriting for posts, ads and WhatsApp messages - Basic graphic design for social media posts - Simple and clean designs, short work I will provide details for each t
 - found: 2026-12-18 12:31 | INR 600.0-1500.0 fixed | bids: 21
@@ -5634,117 +5706,3 @@ updated: 2026-12-18 12:31 Istanbul
 - skills: Business Analysis, Business Consulting, Automation, AI Consulting, AI Model Development, AI Development
 - url: https://www.freelancer.com/projects/ai-automation/Automation-Strategy-architect
 - AI Solutions Architect / AI Automation Consultant We are looking for an experienced AI Solutions Ar
-
-## F5805 Political Thriller Character Design Art
-- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/character-design/Political-Thriller-Character-Design-Art
-- I have an early outline for a political crime thriller that I plan to develop into a self-published 
-
-## F5804 Residential Master Plan from Sketches
-- found: 2026-12-15 12:31 | GBP 20.0-250.0 fixed | bids: 2
-- skills: Building Architecture, Home Design, Interior Design, Landscape Design, Adobe Illustrator, AutoCAD Architecture
-- url: https://www.freelancer.com/projects/2d-drafting/Residential-Master-Plan-from-Sketches
-- I need my 2D sketches developed into a clear, polished residential property or housing layout master
-
-## F5803 STAR Modern E-Commerce Website Design
-- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 149
-- skills: Website Design, Graphic Design, Google Adsense, HTML, Content Writing, UI / User Interface
-- url: https://www.freelancer.com/projects/content-management-system/Modern-Commerce-Website-Design
-- I need a professional, modern website or web page design focused on selling products online. The des
-
-## F5802 Research Paper Development for Journal Submission
-- found: 2026-12-15 12:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Research, Scientific Research, Technical Writing, Research Writing, Academic Writing, Data Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Research-Paper-Development-for-Journal
-- I need a skilled scientific researcher to write a research paper from scratch, aimed at journal publ
-
-## F5801 Word Document Typing & Editing
-- found: 2026-12-15 12:31 | AUD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Data Entry, Editing, Article Writing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Typing-Editing
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need c
-
-## F5800 Jiomart Meesho Product Promotion Articles
-- found: 2026-12-15 12:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Copywriting, Blog, Article Writing, Content Writing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/blog-writing/Jiomart-Meesho-Product-Promotion
-- I need engaging promotional articles for Jiomart and Meesho fashion and beauty products, with the ma
-
-## F5799 Onsite Education Document Verification
-- found: 2026-12-15 12:31 | USD 10.0-100.0 fixed | bids: 0
-- skills: Project Management, Research, Report Writing, Audit, Compliance, Documentation
-- url: https://www.freelancer.com/projects/report-writing/Onsite-Education-Document-Verification
-- I need education or employment documents verified onsite in Mauritania. The work involves visiting t
-
-## F5798 Environmental Waste Awareness Plan
-- found: 2026-12-15 12:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Marketing, Business Plans, Research Writing, Business Analysis, Public Relations, Environmental Consulting
-- url: https://www.freelancer.com/projects/business-analysis/Environmental-Waste-Awareness-Plan
-- I need a clear, practical environmental awareness plan focused on waste management. The plan should 
-
-## F5797 Online B.Sc. Agriculture Tutor Needed -- 2
-- found: 2026-12-15 12:31 | INR 1250.0-2500.0 hourly | bids: 0
-- skills: Education & Tutoring, Research Writing, Agronomy, Teaching/Lecturing, Horticulture
-- url: https://www.freelancer.com/projects/agronomy/Online-Agriculture-Tutor-Needed
-- I need engaging online classes focused primarily on helping students understand a mix of all B.Sc. A
-
-## F5796 Deploy Next.js App on EC2
-- found: 2026-12-15 12:31 | USD 100.0-200.0 fixed | bids: 194
-- skills: JavaScript, Linux, Cloud Computing, Amazon Web Services, Node.js, Web Services
-- url: https://www.freelancer.com/projects/nextjs/Deploy-Next-App
-- I need to complete the final deployment of my Next.js website on a single AWS EC2 server. The applic
-
-## F5795 Class 11 Accountancy Tutoring and 12th also
-- found: 2026-12-15 12:31 | INR 2500.0-? hourly | bids: 4
-- skills: Accounting, Accounting Tutoring
-- url: https://www.freelancer.com/projects/accounting-tutoring/Class-Accountancy-Tutoring-also
-- I need step-by-step tutoring for Class 11 and 12 accountancy, starting from the basics of journal en
-
-## F5794 Convert PDFs to One Word File
-- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-One-Word-File
-- I need text-based PDFs with selectable text converted into a single Microsoft Word document. The del
-
-## F5793 Edit Indian Wedding Photo Galleries
-- found: 2026-12-15 12:31 | USD 15.0-25.0 hourly | bids: 70
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Edit-Indian-Wedding-Photo-Galleries
-- I need complete Indian wedding photo galleries edited consistently, covering dress-up photos, ceremo
-
-## F5792 Social Media Marketing for Customer Growth
-- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Social-Media-Marketing-for-Customer
-- I will give 70 percent of project and keep 30 percent and all work I will do myself your work will b
-
-## F5791 STAR Enter Customer Details From Emails
-- found: 2026-12-15 12:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Customer-Details-From-Emails
-- I need customer or contact details accurately entered and updated from emails or message inboxes int
-
-## F5790 STAR Daily Sales Data Entry
-- found: 2026-12-15 12:31 | AUD 250.0-750.0 fixed | bids: 26
-- skills: Copywriting, Data Entry, Excel, PDF, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/data-management/Daily-Sales-Data-Entry
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need d
-
-## F5789 Dustcard UK Outreach Email Pilot
-- found: 2026-12-15 12:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Data Entry, Bulk Marketing, CRM, Leads, Email Marketing, Email Handling
-- url: https://www.freelancer.com/projects/lead-generation/Dustcard-Outreach-Email-Pilot
-- Email outreach for Dustcard, UK first, email only. List: UK limited companies (Ltd/LLP) that plan sh
-
-## F5788 HOT STAR Input Data Foto ke Excel
-- found: 2026-12-15 12:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Input-Data-Foto-Excel
-- Saya membutuhkan data entry untuk mengetik ulang teks dari foto dokumen ke dalam file Excel. Data ha
-
-## F5787 STAR Patient-Focused Healthcare AI Prompts
-- found: 2026-12-15 12:31 | GBP 150.0-250.0 fixed | bids: 58
-- skills: Content Strategy, SEO Writing, Content Creation, AI Chatbot Development, AI Content Creation, AI Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/Patient-Focused-Healthcare-Prompts-40867628
-- I need patient-focused AI prompts for healthcare marketing teams, with a strong emphasis on speciali
