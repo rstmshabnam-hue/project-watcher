@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 17:31 Istanbul
+updated: 2026-12-18 18:31 Istanbul
+
+## F6823 Antwerpen Document Verification Visit
+- found: 2026-12-18 18:31 | USD 45.0-50.0 fixed | bids: 0
+- skills: Photography, Project Management, Data Entry, Research, Report Writing, Administrative Support
+- url: https://www.freelancer.com/projects/photography/Antwerpen-Document-Verification-Visit
+- I need an in-person document verification completed at an assigned institution in Antwerpen, Belgium
+
+## F6822 STAR Product management
+- found: 2026-12-18 18:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Project Management, Risk Management, Time Management, Scrum, Documentation, Agile Project Management
+- url: https://www.freelancer.com/projects/project-management/Product-management-40873714
+- I need support coordinating my team and keeping product delivery on track. This includes organizing 
+
+## F6821 Promotional Posters for Lead Generation
+- found: 2026-12-18 18:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Graphic Design, Banner Design, Photoshop, Poster Design, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Promotional-Posters-for-Lead-Generation
+- I need engaging digital posters to advertise a product or service on social media or a website. The 
+
+## F6820 Grow Foodscape’s Local Customer Reach -- 2
+- found: 2026-12-18 18:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Foodscape-Local-Customer-Reach
+- I need a creative, results-oriented digital marketing strategy to help Foodscape build a strong onli
+
+## F6819 HOT STAR Mengetik Ulang Dokumen Indonesia
+- found: 2026-12-18 18:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, Transcription, Word, Typing
+- url: https://www.freelancer.com/projects/typing/Mengetik-Ulang-Dokumen-Indonesia
+- Saya membutuhkan pekerjaan mengetik ulang dokumen dari foto atau PDF ke format digital dalam Bahasa 
+
+## F6818 STAR Data Entry and Website Copy
+- found: 2026-12-18 18:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Copywriting, Data Entry, Excel, Web Scraping, Web Search, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy
+- I need support with data entry and website copywriting. The work will involve accurately organizing 
+
+## F6817 Entry level content writers and blog writers needed
+- found: 2026-12-18 18:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40873730
+- I need entry-level content writers to create clear, engaging blog articles focused on Technology and
+
+## F6816 STAR Industrial Temperature Resistance Analyzer Prototype
+- found: 2026-12-18 18:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: C Programming, Electronics, Microcontroller, Electrical Engineering, PCB Layout, Software Development
+- url: https://www.freelancer.com/projects/embedded-systems/Industrial-Temperature-Resistance
+- I need a complete working prototype for an industrial temperature versus resistance graph analyzer w
+
+## F6815 Dead Ghost -- 2
+- found: 2026-12-18 18:31 | USD 10.0-30.0 fixed | bids: 40
+- skills: Graphic Design, Branding, T-Shirts, Print Design
+- url: https://www.freelancer.com/projects/print-design/Dead-Ghost
+- I’m gearing up for a new product launch and want a T-shirt that quietly turns heads. The look must s
+
+## F6814 STAR Automation Supplier Data Entry Research for CanadaTronix Automation based in Canada ON and GTA
+- found: 2026-12-18 18:31 | CAD 250.0-750.0 fixed | bids: 40
+- skills: Data Processing, Data Entry, Research, Excel, Data Mining, Data Analysis
+- url: https://www.freelancer.com/projects/research/Automation-Supplier-Data-Entry-Research
+- Data enetr for all automation suppliers information in Canada and US for CanadaTronix Automation bas
 
 ## F6813 Verify In-House Client Emails
 - found: 2026-12-18 17:31 | INR 600.0-1500.0 fixed | bids: 12
@@ -5472,99 +5532,3 @@ updated: 2026-12-18 17:31 Istanbul
 - skills: Digital Marketing, Sales Promotion, Sales Account Management, Sales Management, Lead Generation, Business Development
 - url: https://www.freelancer.com/projects/sales-management/Sales-Partner-Gulf-Website-Sales
 - Studio Mu builds websites, online stores, booking systems and AI automation for Arabic-speaking busi
-
-## F5901 Self-Help Book Creation
-- found: 2026-12-15 17:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Research, Proofreading, Editing, Ghostwriting, eBooks, Book Writing
-- url: https://www.freelancer.com/projects/book-writing/Self-Help-Book-Creation-40867989
-- I'm looking for an experienced writer to create a business, self-help, or educational book aimed at 
-
-## F5900 STAR Build Business Contact Spreadsheet
-- found: 2026-12-15 17:31 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Data Entry, Web Scraping, Web Search, Excel VBA, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-annotation/Build-Business-Contact-Spreadsheet
-- I need business contact details collected from a list of websites I will provide and entered accurat
-
-## F5899 eBay Dropshipping Specialist Needed
-- found: 2026-12-15 17:31 | USD 8.0-15.0 hourly | bids: 33
-- skills: Internet Marketing, Sales, eCommerce, eBay, Inventory Management, Customer Service
-- url: https://www.freelancer.com/projects/dropshipping/eBay-Dropshipping-Specialist-Needed
-- I'm looking for an experienced eBay dropshipping specialist to help set up and manage a wholesale dr
-
-## F5898 Legal Review for Stripe Booking App
-- found: 2026-12-15 17:31 | GBP 250.0-750.0 fixed | bids: 19
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Stripe
-- url: https://www.freelancer.com/projects/legal-review/Legal-Review-for-Stripe-Booking
-- Solicitor — Terms, Privacy Notice and booking screens Please review our existing drafts and screensh
-
-## F5897 Recruitment Officer (4x Positions — Commission-Only / US Clients)
-- found: 2026-12-15 17:31 | USD 100.0-200.0 fixed | bids: 1
-- skills: Recruitment, Recruiting Sales, Talent Acquisition, Sourcing, Candidate Screening
-- url: https://www.freelancer.com/projects/recruitment/Recruitment-Officer-Positions-Commission
-- Location: Remote / Flexible (Must overlap with US business hours) Openings: 4 Positions Available 
-
-## F5896 Convert PDF to Editable Word
-- found: 2026-12-15 17:31 | EUR 250.0-750.0 fixed | bids: 79
-- skills: Data Entry, Editing, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40868075
-- I need a PDF converted into a fully editable Microsoft Word document. The Word file should match the
-
-## F5895 Beginner Content Writers Wanted
-- found: 2026-12-15 17:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Wanted-40868074
-- I need beginner content writers for ongoing writing work. Clear, original writing with good grammar 
-
-## F5894 SaaS Social Content for Lead Growth
-- found: 2026-12-15 17:31 | EUR 8.0-30.0 fixed | bids: 29
-- skills: Copywriting, Internet Marketing, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/SaaS-Social-Content-for-Lead
-- I need engaging social media posts for a SaaS product, with the main goal of bringing in new leads a
-
-## F5893 Florida Chapter 11 Sub V Filing
-- found: 2026-12-15 17:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Attorney
-- url: https://www.freelancer.com/projects/attorney/Florida-Chapter-Sub-Filing
-- I need a licensed Florida attorney to review completed bankruptcy paperwork and file a Chapter 11 Su
-
-## F5892 Food Technologist needed to make gathiya (besan namkeen) super crunchy, light and golden yellow -- 2
-- found: 2026-12-15 17:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Food Safety, Food Safety Auditing
-- url: https://www.freelancer.com/projects/food-safety/Food-Technologist-needed-make-gathiya
-- **Project title** Food Technologist needed to make gathiya (besan namkeen) super crunchy, light and 
-
-## F5891 Data Entry Website and Copywriting
-- found: 2026-12-15 17:31 | INR 12500.0-37500.0 fixed | bids: 45
-- skills: Website Design, Copywriting, Data Entry, Website Management, Content Writing, Web Development
-- url: https://www.freelancer.com/projects/web-development/Data-Entry-Website-Copywriting
-- I need a website focused on data entry, along with clear, professional copywriting for the site. The
-
-## F5890 STAR Convert QuickBooks Enterprise File
-- found: 2026-12-15 17:31 | GBP 20.0-250.0 fixed | bids: 63
-- skills: Accounting, Excel, Software Testing, Intuit QuickBooks, Technical Support, MYOB
-- url: https://www.freelancer.com/projects/data-backup/Convert-QuickBooks-Enterprise-File
-- I need to convert a UK QuickBooks Enterprise Desktop company file to a QuickBooks Desktop Pro/Premie
-
-## F5889 Interactive Dataset Map Visualisation
-- found: 2026-12-15 17:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Python, Cartography & Maps, Geolocation, Geospatial, Geographical Information System (GIS), Web Development
-- url: https://www.freelancer.com/projects/data-visualization/Interactive-Dataset-Map-Visualisation
-- I need an interactive visualisation file that helps users understand locations on a map. The map sho
-
-## F5888 Academic Research Paper on Social Sciences
-- found: 2026-12-15 17:31 | GBP 250.0-750.0 fixed | bids: 37
-- skills: Research, Report Writing, Research Writing, Business Analysis, Statistical Analysis, Qualitative Research
-- url: https://www.freelancer.com/projects/data-analysis/Academic-Research-Paper-Social-Sciences
-- I need a comprehensive research report focused on the social sciences and humanities. The report sho
-
-## F5887 Vertrieb für Private Dining (DEUTSCHSPRACHIG)
-- found: 2026-12-15 17:31 | EUR 6.0-12.0 hourly | bids: 18
-- skills: SEO, Sales, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/sales/Vertrieb-Private-Dining
-- Ich möchte mein Private-Dining- und Catering-Business langfristig weiterentwickeln und dabei gezielt
-
-## F5886 STAR Configure Private APN M2M Network
-- found: 2026-12-15 17:31 | GBP 18.0-36.0 hourly | bids: 79
-- skills: Network Administration, API, Internet of Things (IoT), Cloud Networking, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/vpn/Configure-Private-APN-Network
-- I need a VPN/private APN setup that enables communication between SIM-connected devices using privat
