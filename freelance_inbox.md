@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 10:31 Istanbul
+updated: 2026-12-18 11:31 Istanbul
+
+## F6729 Promotional Article for Existing Customers
+- found: 2026-12-18 11:31 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Promotional-Article-for-Existing
+- I need a blog or article that promotes my product or service to existing customers. The content shou
+
+## F6728 Conversion Copy for Website Enquiries
+- found: 2026-12-18 11:31 | GBP 250.0-750.0 fixed | bids: 68
+- skills: Copywriting, Internet Marketing, Marketing, Branding, Content Writing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/conversion-rate-optimization/Conversion-Copy-for-Website-Enquiries
+- I need clear, persuasive website and sales copy designed to generate more customer enquiries. The w
+
+## F6727 Business or Home Equipment Advice
+- found: 2026-12-18 11:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Project Management, Technical Support, Technical Documentation, Business Consulting, Technology Consulting, Product Consulting
+- url: https://www.freelancer.com/projects/technical-support/Business-Home-Equipment-Advice
+- I need technical support and advice on choosing the right equipment for my business or home. Please 
+
+## F6726 Trace an Antique Painting’s Origin
+- found: 2026-12-18 11:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Photoshop, Illustrator, Arts & Crafts, Illustration, Image Processing, Art Consulting
+- url: https://www.freelancer.com/projects/art-consulting/Trace-Antique-Painting-Origin
+- I need help tracing an antique painting or drawing to its original source or artist. I can provide a
+
+## F6725 Organic YouTube Monetization Growth
+- found: 2026-12-18 11:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, YouTube, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Organic-YouTube-Monetization-Growth
+- I need to grow my entertainment or lifestyle YouTube channel toward monetization through genuine, or
+
+## F6724 Persuasive Business Finance Articles
+- found: 2026-12-18 11:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Copywriting, Research, Editing, Business Plans, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Persuasive-Business-Finance-Articles
+- I need engaging business and finance articles written in a persuasive and sales-focused style. The c
+
+## F6723 Recruit Affiliate Influencers
+- found: 2026-12-18 11:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Internet Marketing, Facebook Marketing, Marketing, Leads, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Recruit-Affiliate-Influencers
+- I need a beginner marketing manager to generate leads by recruiting influencers who can sell my prod
+
+## F6722 STAR Correct Word File and Create PDF
+- found: 2026-12-18 11:31 | USD 5.0-250.0 hourly | bids: 23
+- skills: Data Entry, Proofreading, Excel, Technical Writing, Report Writing, PDF
+- url: https://www.freelancer.com/projects/microsoft-word/Correct-Word-File-Create-PDF
+- I need my MS Word file corrected for both text and formatting issues, including spelling, grammar, l
+
+## F6721 B.Ed Action Research Report Writing
+- found: 2026-12-18 11:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Technical Writing, Report Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Action-Research-Report-Writing
+- I need a complete B.Ed Semester 2 action research project report. The freelancer should help select 
+
+## F6720 Entry level content writers and blog writers needed
+- found: 2026-12-18 11:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Copywriting, Research, Proofreading, Blog, Technical Writing, Editing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40873158
+- I need entry-level content writers to create articles for online publications focused on technology 
+
+## F6719 STAR Excel Form Template to PDF
+- found: 2026-12-18 11:31 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Form-Template-PDF
+- I need an Excel template for a form or certificate where details can be typed directly into the work
+
+## F6718 HOT STAR Accounts & Operations Executive Needed
+- found: 2026-12-18 11:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Project Management, Data Entry, Accounting, Excel, Business Analysis, Customer Service
+- url: https://www.freelancer.com/projects/billing/Accounts-Operations-Executive-Needed
+- Job Title: Accounts & Operations Executive Company: Nidhi Interiors Job Description: We are looki
 
 ## F6717 IA Name: Iligan Medical Center Hospital IA Address: San Miguel Village, Palaro, Iligan City
 - found: 2026-12-18 10:31 | USD 10.0-50.0 fixed | bids: 0
@@ -5706,105 +5778,3 @@ updated: 2026-12-18 10:31 Istanbul
 - skills: Python, Data Processing, Excel, Web Scraping, Keyword Research, Data Analysis
 - url: https://www.freelancer.com/projects/data-collection/Shopping-Research-Automation-Monthly
 - Job Title: Product Research & Data Collection Automation Expert 1. Overview We are looking for a fre
-
-## F5766 Sydney Business Decision-Maker Survey
-- found: 2026-12-15 10:31 | NZD 14.0-30.0 fixed | bids: 9
-- skills: Internet Marketing, Research, Business Analysis, Market Research, Data Analysis, Survey Research
-- url: https://www.freelancer.com/projects/survey-research/Sydney-Business-Decision-Maker-Survey
-- I need 70 completed online survey responses from business decision-makers based in Sydney (50) & Can
-
-## F5765 Watercolor Ganesha Kids’ Book Art
-- found: 2026-12-15 10:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Art Consulting
-- url: https://www.freelancer.com/projects/character-design/Watercolor-Ganesha-Kids-Book-Art
-- I need a complete set of illustrations for a children’s book themed around Ganesha. The artwork shou
-
-## F5764 Copywriting Website yang Menarik
-- found: 2026-12-15 10:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Website Design, Branding, Advertising, Product Descriptions, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-marketing/Copywriting-Website-yang-Menarik
-- Saya membutuhkan teks promosi atau iklan untuk digunakan di website atau halaman penjualan. Konten h
-
-## F5763 Hair Specimen Collection in Bucharest
-- found: 2026-12-15 10:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Human Resources, Logistics, Customer Service, Documentation, Health Care Management, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Hair-Specimen-Collection-Bucharest
-- I need hair specimen collection services in Bucharest, Romania, to support pre-employment drug testi
-
-## F5762 Personal Assistant Manager Wanted
-- found: 2026-12-15 10:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Project Management, Data Entry, Customer Support, Customer Service, Time Management, Account Management
-- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-Manager-Wanted
-- Personal assistant manager Day to night assistant
-
-## F5761 Expert Wilcom Embroidery Digitizer Needed
-- found: 2026-12-15 10:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Graphic Design, Embroidery, Textile Design
-- url: https://www.freelancer.com/projects/textile-design/Expert-Wilcom-Embroidery-Digitizer
-- We are looking for a highly skilled and reliable Embroidery Digitizer proficient in Wilcom Embroider
-
-## F5760 Convert PDF to Editable Word
-- found: 2026-12-15 10:31 | AUD 250.0-750.0 fixed | bids: 65
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40867427
-- Note ->>> Indian freelancer Read the attachment file (-Bid selection criteria-) to know full details
-
-## F5759 Beginner lecture note story writing
-- found: 2026-12-15 10:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Beginner-lecture-note-story-writing
-- I need lecture notes rewritten into clear, beginner-friendly stories that make the material easier t
-
-## F5758 Facebook Content Removal
-- found: 2026-12-15 10:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Social Media Copy
-- url: https://www.freelancer.com/projects/social-media-management/Facebook-Content-Removal
-- I need help removing false, abusive, or damaging content posted about me on a personal Facebook prof
-
-## F5757 Business Email Copywriters Needed
-- found: 2026-12-15 10:31 | GBP 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Email Marketing, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/email-marketing/Business-Email-Copywriters-Needed
-- I need independent copywriters to create original business communication for customer-facing needs. 
-
-## F5756 Customer Support for Physical Products
-- found: 2026-12-15 10:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Customer Support, Phone Support, Customer Retention, Customer Experience
-- url: https://www.freelancer.com/projects/customer-experience/Customer-Support-for-Physical-Products
-- I need ongoing customer support for customers using our physical products. You will handle enquiries
-
-## F5755 NGO Darpan Profile Update Assistance
-- found: 2026-12-15 10:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Project Management, Data Entry, Research, Technical Writing, Report Writing, Compliance
-- url: https://www.freelancer.com/projects/documentation/NGO-Darpan-Profile-Update-Assistance
-- Project Title: NGO Darpan Portal – Profile Update, Documentation & Compliance Assistance Location: 
-
-## F5754 STAR Insta Mart Product - Data Entry
-- found: 2026-12-15 10:31 | AUD 250.0-750.0 fixed | bids: 67
-- skills: Copywriting, Data Processing, SEO, Data Entry, Excel, Blog
-- url: https://www.freelancer.com/projects/google-sheets/Insta-Mart-Product-Data-Entry
-- Note ->> Indian freelancer Read the attachment file ((Bid selection criteria) to know full details a
-
-## F5753 Procad Designer for Warp Knit Tapes
-- found: 2026-12-15 10:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Graphic Design, CAD/CAM, Manufacturing Design, Technical Documentation, Textile Design, Pattern Design
-- url: https://www.freelancer.com/projects/textile-design/Procad-Designer-for-Warp-Knit
-- We are a textile manufacturing factory operating Karl Mayer warp knitting machines, and we are looki
-
-## F5752 STAR Need Help with Payment Gateway Fixes + CRO + SEO for E-commerce Website
-- found: 2026-12-15 10:31 | USD 50.0-500.0 fixed | bids: 128
-- skills: Website Design, SEO, eCommerce, HTML, Shopify, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/shopify-development/Need-Help-with-Payment-Gateway
-- Hi everyone, I'm looking for an experienced freelancer to help fix some issues and improve my exist
-
-## F5751 STAR AI Product Catalog Creation
-- found: 2026-12-15 10:31 | INR 12500.0-37500.0 fixed | bids: 31
-- skills: Data Entry, AI Model Development, AI Development, AI Integration, AI Automation, AI Training Data
-- url: https://www.freelancer.com/projects/ai-development/Product-Catalog-Creation
-- I need an AI-powered system to catalog products displayed in a physical location. Requirements: - 
-
-## F5750 STAR AI Product Catalog Creation -- 2
-- found: 2026-12-15 10:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Data Entry, AI Model Development, AI Development, AI Integration, AI Automation, AI Training Data
-- url: https://www.freelancer.com/projects/ai-development/Product-Catalog-Creation-40867410
-- I need an AI-powered system to catalog products displayed in a physical location. Requirements: - 
