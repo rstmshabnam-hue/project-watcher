@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 14:01 Istanbul
+updated: 2026-12-18 16:01 Istanbul
+
+## J1273 Satış Sorumlusu
+- İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-18 16:01
+- url: https://www.linkedin.com/jobs/view/4502526067
+
+## J1272 Hizmet Satış Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
+- url: https://www.linkedin.com/jobs/view/4502095018
+
+## J1271 Satış ve Pazarlama Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
+- url: https://www.linkedin.com/jobs/view/4502503779
+
+## J1270 Satış ve Pazarlama Uzmanı
+- Apryco | Gaziosmanpasa, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
+- url: https://www.linkedin.com/jobs/view/4497451240
+
+## J1269 Gaming Business Development Manager (Mobile Gaming)
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
+- url: https://www.linkedin.com/jobs/view/4502523229
 
 ## J1268 Argon Kaynakçısı
 - Cresco Human Resources Management & Consultancy Ltd. | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-18 14:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-18 14:01 Istanbul
 ## J974 New Ventures Manager
 - InvestGC | Istanbul, Türkiye | LinkedIn | found 2026-12-13 20:01
 - url: https://www.linkedin.com/jobs/view/4501786175
-
-## J973 Konuşma Ve Dil Patalojisi Uzmanı (Asian side)
-- Üsküdar Özel Eğitim ve Rehabilitasyon Merkezi | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
-- url: https://www.linkedin.com/jobs/view/4499573554
-
-## J972 翻译员
-- Ningbo Yutong New Materials Technology Co., Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
-- url: https://www.linkedin.com/jobs/view/4498748060
-
-## J971 International Real Estate Sales Consultant
-- Istanbul property hub | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
-- url: https://www.linkedin.com/jobs/view/4499595875
-
-## J970 Buz Pateni Eğitmeni (Asian side)
-- MRF CADDE | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
-- url: https://www.linkedin.com/jobs/view/4499911146
-
-## J969 Sales Manager
-- TruKKer | Istanbul, Türkiye | LinkedIn | found 2026-12-13 18:01
-- url: https://www.linkedin.com/jobs/view/4499597909
