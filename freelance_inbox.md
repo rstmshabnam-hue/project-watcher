@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-18 20:31 Istanbul
+updated: 2026-12-18 21:32 Istanbul
+
+## F6863 Google Ads Lead Generation Expert
+- found: 2026-12-18 21:32 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Expert-40873981
+- I need help using Google Ads to generate more sales or leads. Please create or optimize a results-fo
+
+## F6862 Improve Business Research Paper
+- found: 2026-12-18 21:32 | USD 10.0-30.0 fixed | bids: 35
+- skills: Research, Research Writing, Business Analysis, Business Writing, Economics, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Improve-Business-Research-Paper
+- I need help writing or improving a full research paper in business, economics, or management. The wo
+
+## F6861 Reaching Affiliants for English Course for Mexican
+- found: 2026-12-18 21:32 | USD 10.0-30.0 fixed | bids: 9
+- skills: Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Reaching-Affiliants-for-English-Course
+- I need to sell English American Course for Mexicans. I have IT nie on Hotmart but not necesssary I 
+
+## F6860 Instagram Promotion for Brand Awareness
+- found: 2026-12-18 21:32 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Content Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Promotion-for-Brand-Awareness
+- I need a promotion on your Instagram influencer page to build awareness for my website, app, or soci
+
+## F6859 Renew Exchange 2023 Certificate
+- found: 2026-12-18 21:32 | USD 30.0-250.0 fixed | bids: 35
+- skills: Troubleshooting, Microsoft Exchange, Active Directory, Microsoft, Windows Server, Network Administration
+- url: https://www.freelancer.com/projects/it-project-management/Renew-Exchange-Certificate
+- I need help renewing a self-issued certificate for Exchange 2023 running on a Windows Server 2012 se
+
+## F6858 Promotional Website Flyer Design
+- found: 2026-12-18 21:32 | AUD 30.0-250.0 fixed | bids: 188
+- skills: Website Design, Graphic Design, Photoshop, Flyer Design, Adobe Illustrator, Digital Marketing
+- url: https://www.freelancer.com/projects/web-design/Promotional-Website-Flyer-Design
+- I need digital flyers designed to promote my products or services on the website. The flyers will be
+
+## F6857 STAR Build a Playful Children’s Shopify Store including adding products to page.
+- found: 2026-12-18 21:32 | USD 30.0-250.0 fixed | bids: 271
+- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Build-Playful-Children-Shopify-Store
+- I need a functional Shopify store for a children’s brand, designed with a bright, playful, and color
+
+## F6856 Improve First-Purchase Lead Conversion
+- found: 2026-12-18 21:32 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Sales, Email Marketing, Conversion Rate Optimization, Marketing Strategy, Sales Management, Customer Retention
+- url: https://www.freelancer.com/projects/sales/Improve-First-Purchase-Lead-Conversion
+- I need to improve how effectively my leads become first-time customers. Most leads first interact wi
+
+## F6855 STAR Excel Hospital Visits Dashboard
+- found: 2026-12-18 21:32 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Hospital-Visits-Dashboard
+- I need an Excel dashboard that tracks patient numbers and visits, with a clear, easy-to-read view of
+
+## F6854 Anaerobic Digester Efficiency Web Predictor
+- found: 2026-12-18 21:32 | INR 10000.0-20000.0 fixed | bids: 32
+- skills: JavaScript, Python, Data Processing, Software Architecture, Biotechnology, Chemical Engineering
+- url: https://www.freelancer.com/projects/web-development/Anaerobic-Digester-Efficiency-Web
+- I need a browser-based tool that takes an organic biomass-fed anaerobic digester’s historical record
+
+## F6853 Technical Screen Tutorial Recording
+- found: 2026-12-18 21:32 | USD 10.0-30.0 fixed | bids: 16
+- skills: SQL, Technical Writing, PostgreSQL, English Grammar, Technical Documentation, Software Engineering
+- url: https://www.freelancer.com/projects/technical-writing/Technical-Screen-Tutorial-Recording
+- You will record a screen tutorial in English (20–50 minutes) while working on a technical task. We w
+
+## F6852 STAR India D2C Product Discovery & Launch
+- found: 2026-12-18 21:32 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Research, Excel, Business Analysis, Market Research, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/sourcing/India-Product-Discovery-Launch
+- Project Title: D2C Product Discovery (2027–2030 Growth), Sourcing & Revenue Launch — India Overview
+
+## F6851 Modular PCB System Design Engineer
+- found: 2026-12-18 21:32 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Raspberry Pi, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Modular-PCB-System-Design-Engineer
+- # PCB Design Engineer Required – 3 Custom PCB Boards I am looking for an experienced PCB design eng
+
+## F6850 STAR Meta Verification & WhatsApp API Setup
+- found: 2026-12-18 21:32 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Project Management, Cloud Computing, Technical Support, Software Development, Documentation, Business Consulting
+- url: https://www.freelancer.com/projects/api-integration/Meta-Verification-WhatsApp-API-Setup
+- **Job Title: Meta Business Verification & WhatsApp API Setup Expert Required** I am looking for an 
+
+## F6849 Build Airtel Churn AI Assistant
+- found: 2026-12-18 21:32 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Java, Python, Data Mining, Hadoop, Data Science, NumPy
+- url: https://www.freelancer.com/projects/data-science/Build-Airtel-Churn-Assistant
+- **URGENT REQUIREMENT – DATA SCIENCE / AI DEVELOPER** I am looking for an experienced Data Science a
+
+## F6848 STAR AI Project Collaborator – US-Based (No Coding Required)
+- found: 2026-12-18 21:32 | EUR 250.0-750.0 fixed | bids: 32
+- skills: Java, Data Processing, Data Entry, Excel, AI Research, AI Development
+- url: https://www.freelancer.com/projects/ai-training-data/Project-Collaborator-Based-Coding
+- Location: United States (Remote) Job Type: Freelance / Part-Time Experience Level: Entry Level I'm 
 
 ## F6847 STAR Upload Restaurant Menu to Facebook
 - found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 44
@@ -5340,153 +5436,3 @@ updated: 2026-12-18 20:31 Istanbul
 - skills: Wireless, Electronics, Microcontroller, Machine Learning (ML), Arduino, Blockchain
 - url: https://www.freelancer.com/projects/blockchain/Blockchain-IoT-Suite-40868521
 - I am rolling out a trio of inter-linked prototypes that tackle pressing urban and environmental chal
-
-## F5957 Formal Dress Tech Pack Creation
-- found: 2026-12-15 21:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Fashion Design, Illustration, Pattern Making, Fashion Consulting, Fashion Writing, Garment Construction
-- url: https://www.freelancer.com/projects/garment-construction/Formal-Dress-Tech-Pack-Creation
-- I'm seeking an experienced fashion tech pack specialist to create a comprehensive tech pack for a fo
-
-## F5956 Writing Needed
-- found: 2026-12-15 21:31 | USD 30.0-250.0 fixed | bids: 55
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/writing/Writing-Needed
-- I need help with a writing task. Please provide clear, polished, and well-structured content based o
-
-## F5955 STAR Investor Pitch for SafeGuard
-- found: 2026-12-15 21:31 | CAD 250.0-750.0 fixed | bids: 68
-- skills: Market Research, Proposal Writing, Email Marketing, Content Writing, Business Writing, Marketing Strategy
-- url: https://www.freelancer.com/projects/business-writing/Investor-Pitch-for-SafeGuard
-- I need a polished investor-facing licensing pitch email and one-page overview for SafeGuard, a plug-
-
-## F5954 Chimney Removal Drawings - 15/12/2026 13:27 EST
-- found: 2026-12-15 21:31 | USD 100.0-500.0 fixed | bids: 61
-- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Architectural Engineering
-- url: https://www.freelancer.com/projects/2d-drafting/Chimney-Removal-Drawings-EST
-- I need detailed construction drawings for a chimney removal project. The chimney will be removed dow
-
-## F5953 Short Film Stand-In Needed
-- found: 2026-12-15 21:31 | GBP 20.0-250.0 fixed | bids: 1
-- skills: Acting, Film Production
-- url: https://www.freelancer.com/projects/acting/Short-Film-Stand-Needed
-- I need a stand-in for a short film shoot on December 20th in Crystal Palace. The role involves appea
-
-## F5952 US-Based Operations & Administrative Assistant -- 2
-- found: 2026-12-15 21:31 | USD 5.0-40.0 hourly | bids: 5
-- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, Recruitment, Content Writing
-- url: https://www.freelancer.com/projects/project-management/Based-Operations-Administrative
-- I’m looking for a dependable U.S.-based virtual assistant to keep our hiring pipeline moving smoothl
-
-## F5951 Entry level blog writers and content writers needed
-- found: 2026-12-15 21:31 | USD 250.0-750.0 fixed | bids: 56
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40868407
-- I need entry-level content writers to create blog posts for a website focused on business and market
-
-## F5950 STAR Accurate Excel Data Entry - 15/12/2026 12:41 EST
-- found: 2026-12-15 21:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Excel, Data Management, Data Annotation
-- url: https://www.freelancer.com/projects/data-annotation/Accurate-Excel-Data-Entry-EST
-- I need accurate data entry from Images or handwritten notes into a clean, well-formatted Excel sprea
-
-## F5949 HOT STAR Experienced iGaming Risk Management Executive – Sportsbook, Betting Exchange & Casino | Long-Term
-- found: 2026-12-15 21:31 | INR 37500.0-75000.0 fixed | bids: 1
-- skills: Business Analysis, Risk Management, Google Sheets, Fraud Detection, Operations Management
-- url: https://www.freelancer.com/projects/risk-management/Experienced-iGaming-Risk-Management
-- We are looking to hire an experienced iGaming Risk Management Executive for a long-term engagement w
-
-## F5948 Collect Dermatology Photos for AI
-- found: 2026-12-15 21:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Photography, Medical Research, Data Collection, Data Management, Public Health, Data Annotation
-- url: https://www.freelancer.com/projects/medical-research/Collect-Dermatology-Photos-for
-- I need help collecting high-quality skin condition photo sets for an AI dataset. This project is sui
-
-## F5947 Custom Hand-Painted Realistic Oil Painting – Elegant Wine and Fruit Still Life
-- found: 2026-12-15 21:31 | USD 150.0-450.0 fixed | bids: 15
-- skills: Arts & Crafts, Visual Arts, Painting, Oil Painting
-- url: https://www.freelancer.com/projects/painting/Custom-Hand-Painted-Realistic-Oil
-- I am seeking a highly skilled fine artist to create an original, hand-painted oil painting based on 
-
-## F5946 Secure Remote Technical PM Interviews
-- found: 2026-12-15 20:31 | INR 400.0-750.0 hourly | bids: 3
-- skills: Project Management, Research, Technical Writing, Research Writing, Recruitment, Resumes
-- url: https://www.freelancer.com/projects/project-management/Secure-Remote-Technical-Interviews
-- I need support securing interviews for remote IT/software Technical Project Manager roles in India. 
-
-## F5945 Handwrite and Scan Sample Tax Forms
-- found: 2026-12-15 20:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: Print, PDF, General Office, Document Checking
-- url: https://www.freelancer.com/projects/pdf/Handwrite-Scan-Sample-Tax-Forms
-- I will provide approximately 30 pages: around 15 completed sample tax forms and 15 corresponding bla
-
-## F5944 Gmail Lead Outreach and Delivery Testing
-- found: 2026-12-15 20:31 | AUD 10.0-30.0 fixed | bids: 9
-- skills: Data Entry, Bulk Marketing, Email Marketing, Email Handling, Lead Generation, Data Collection
-- url: https://www.freelancer.com/projects/lead-generation/Gmail-Lead-Outreach-Delivery-Testing
-- Hiring: Email List Provider – Daily Requirement I am looking for a reliable person or supplier who 
-
-## F5943 Upgrade Word 2003 Document Links
-- found: 2026-12-15 20:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: Data Entry, Technical Writing, Editing, Word, Microsoft, Word Processing
-- url: https://www.freelancer.com/projects/word-processing/Upgrade-Word-Document-Links
-- I need to upgrade the type of links in my Word 2003 documents.
-
-## F5942 Battery Replacement - Enterprise, OR
-- found: 2026-12-15 20:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Product Sourcing, Electrical Engineering, Technical Support, Time Management, Field Technical Support
-- url: https://www.freelancer.com/projects/electrical-engineering/Battery-Replacement-Enterprise
-- We're looking for reliable field technicians across the continental US (all except Hawaii and Alaska
-
-## F5941 HOT STAR Accurate Excel Data Entry
-- found: 2026-12-15 20:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Data Entry, Excel, Data Management, Data Annotation
-- url: https://www.freelancer.com/projects/data-annotation/Accurate-Excel-Data-Entry
-- I need accurate data entry from Images or handwritten notes into a clean, well-formatted Excel sprea
-
-## F5940 Descriptions beauté optimisées e-commerce
-- found: 2026-12-15 20:31 | USD 15.0-25.0 hourly | bids: 16
-- skills: Copywriting, Product Descriptions, Content Writing, Digital Marketing, Keyword Research, Content Creation
-- url: https://www.freelancer.com/projects/content-writing/Descriptions-beaut-optimis-commerce
-- Je souhaite faire rédiger des descriptions de produits de beauté et de bien-être pour mon site de ve
-
-## F5939 STAR Pembukuan Transaksi Bisnis Rapi
-- found: 2026-12-15 20:31 | USD 2.0-8.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Accounting, Excel, Word, Financial Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Pembukuan-Transaksi-Bisnis-Rapi
-- Saya membutuhkan bantuan untuk pencatatan transaksi dan pembukuan bisnis secara rapi dan akurat meng
-
-## F5938 ERPNext v16 Technical Audit
-- found: 2026-12-15 20:31 | USD 250.0-750.0 fixed | bids: 181
-- skills: JavaScript, Python, Software Architecture, Software Testing, MariaDB, Git
-- url: https://www.freelancer.com/projects/erpnext/ERPNext-Technical-Audit
-- We are seeking a senior ERPNext/Frappe developer to conduct an independent technical audit of our ex
-
-## F5937 Open-Source Data Engineering Mentor Needed
-- found: 2026-12-15 20:31 | USD 30.0-250.0 fixed | bids: 59
-- skills: Python, SQL, Hadoop, Data Warehousing, ETL, PySpark
-- url: https://www.freelancer.com/projects/apache-spark/Open-Source-Data-Engineering-Mentor
-- Title: Data Engineering Mentor: teach me to build an open-source data warehouse (Spark, Hive, NiFi, 
-
-## F5936 HOT STAR B2B Sales Closer for Travel Agency API Partnerships
-- found: 2026-12-15 20:31 | USD 49.0-50.0 fixed | bids: 2
-- skills: Sales, CRM, Account Management, Sales Management, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/sales-management/Sales-Closer-for-Travel-Agency
-- Mapster is looking for a remote B2B sales closer to sign travel agencies that already sell passenger
-
-## F5935 Fix Gmail Integration with Outlook
-- found: 2026-12-15 20:31 | CAD 250.0-750.0 fixed | bids: 44
-- skills: Troubleshooting, Technical Support, Microsoft Exchange, Microsoft, Windows Server, Microsoft Outlook
-- url: https://www.freelancer.com/projects/troubleshooting/Fix-Gmail-Integration-with-Outlook
-- I need assistance adding my Gmail account to the New Outlook for Windows on my Windows computer. I'm
-
-## F5934 Transport SEO Growth Campaign company that has strong logistics and transport experience background
-- found: 2026-12-15 20:31 | USD 200.0-35000.0 fixed | bids: 74
-- skills: Internet Marketing, SEO, Link Building, Marketing, Logistics, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Transport-SEO-Growth-Campaign-company
-- Note will pay when out perform 1 to 5 percent of competitors with real shipping customers visits ca
-
-## F5933 Full-Time AI Response Reviewers
-- found: 2026-12-15 20:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: AI Content Editing, AI Content Writing
-- url: https://www.freelancer.com/projects/ai-content-editing/Full-Time-Response-Reviewers
-- I’m building a long-term remote collaboration with reliable, motivated, and trustworthy individuals 
