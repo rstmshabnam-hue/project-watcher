@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 00:31 Istanbul
+updated: 2026-12-19 01:31 Istanbul
+
+## F6896 Marketing Document Content Writing
+- found: 2026-12-19 01:31 | USD 8.0-15.0 hourly | bids: 41
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/article-writing/Marketing-Document-Content-Writing
+- I need help writing or editing Business or marketing documents with the main goal of promoting a pro
+
+## F6895 Recruit 3 Paying Students for Online Quran Classes – $35 per Enrollment
+- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Sales, Marketing, Recruitment, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing/Recruit-Paying-Students-for-Online
+- Recruit 3 Paying Students for an Online Quran Academy – Commission-Based Project Budget: $105 USD (
+
+## F6894 STAR Premium Shopify Handloom Store
+- found: 2026-12-19 01:31 | INR 12500.0-37500.0 fixed | bids: 52
+- skills: Website Design, eCommerce, HTML, Shopify Templates, Shopify, Web Development
+- url: https://www.freelancer.com/projects/web-development/Premium-Shopify-Handloom-Store
+- I need a premium Shopify website for my new handloom brand, built primarily to sell products online.
+
+## F6893 Foundation Inspection and Repair Guidance
+- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Project Management, Civil Engineering, Structural Engineering, Engineering Drawing, Building Engineering, Construction Management
+- url: https://www.freelancer.com/projects/civil-engineering/Foundation-Inspection-Repair-Guidance
+- I need a civil engineer to inspect a rotted portion of my foundation remotely. I can provide clear p
+
+## F6892 Foundation Inspection and Repair Guidance -- 2
+- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Project Management, Civil Engineering, Structural Engineering, Engineering Drawing, Building Engineering, Construction Management
+- url: https://www.freelancer.com/projects/civil-engineering/Foundation-Inspection-Repair-Guidance-40874139
+- I need a civil engineer to inspect a rotted portion of my foundation remotely. I can provide clear p
+
+## F6891 Car Wash Layout Plans
+- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Building Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Car-Wash-Layout-Plans
+- I need detailed plans showing the current layout of my existing car wash. The plans should include
+
+## F6890 Roof Structure Repair Recommendation
+- found: 2026-12-19 01:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/architectural-engineering/Roof-Structure-Repair-Recommendation
+- I need a professional architectural or structural engineering opinion on an existing roof or ceiling
+
+## F6889 Article Story Writing
+- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/creative-writing/Article-Story-Writing
+- I need an engaging article written in a clear, well-structured storytelling style. The final piece s
 
 ## F6888 Build Solenoid Coil Control Prototype
 - found: 2026-12-19 00:31 | USD 250.0-750.0 fixed | bids: 30
@@ -5388,63 +5436,3 @@ updated: 2026-12-19 00:31 Istanbul
 - skills: Proofreading, Editing, Creative Writing, Content Writing, Book Review, Language Tutoring
 - url: https://www.freelancer.com/projects/ai-content-creation/Review-Children-Coloring-Storybook
 - I need a culturally knowledgeable review of 49 lines from a children’s coloring storybook about visi
-
-## F5990 Typeform Survey Design for Audience Research
-- found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: User Interface / IA, Usability Testing, Market Research, Design, Qualitative Research, Data Analysis
-- url: https://www.freelancer.com/projects/typeform/Typeform-Survey-Design-for-Audience
-- I'm looking for a skilled Typeform designer to create a survey aimed at researching a target audienc
-
-## F5989 Company Secretary: NGO Statutory Filings -- 2
-- found: 2026-12-16 00:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Legal, Compliance, Legal Writing, Corporate Law, Secretarial
-- url: https://www.freelancer.com/projects/compliance/Company-Secretary-NGO-Statutory-Filings-40867547
-- I run a recently formed non-profit and need a qualified Company Secretary check that every ROC, FEMA
-
-## F5988 Polymarket Arbitration Assistance
-- found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Contract Management
-- url: https://www.freelancer.com/projects/legal-consultation/Polymarket-Arbitration-Assistance
-- I'm seeking help to prepare and submit an arbitration claim against Polymarket. The dispute involves
-
-## F5987 Turn Complex Ideas Into Action
-- found: 2026-12-16 00:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Project Management, Project Scheduling, Business Analysis, Risk Management, Business Consulting, Project Planning
-- url: https://www.freelancer.com/projects/project-management/Turn-Complex-Ideas-Into-Action
-- I need help turning complex, abstract ideas into a clear project plan with practical, progressive st
-
-## F5986 Trademark Renewal in Israel
-- found: 2026-12-16 00:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Trademark, Trademark Registration
-- url: https://www.freelancer.com/projects/trademark/Trademark-Renewal-Israel
-- I need assistance to renew my valid trademark in Israel before it expires. The current owner is a co
-
-## F5985 Cincinnati Interior Decorating and DIY Assistant
-- found: 2026-12-16 00:31 | USD 22.0-30.0 hourly | bids: 5
-- skills: Project Management, Interior Design, Furniture Design, Painting, Sewing, Home Organization
-- url: https://www.freelancer.com/projects/project-management/Cincinnati-Creative-Home-Project
-- I'm looking for a creative, resourceful, and hands-on person in Cincinnati to help me bring a variet
-
-## F5984 Server Incident Forensic Investigation
-- found: 2026-12-16 00:31 | USD 750.0-1500.0 fixed | bids: 15
-- skills: Computer Security, Technical Writing, Report Writing, Research Writing, Data Analysis, Digital Forensics
-- url: https://www.freelancer.com/projects/digital-forensics/Server-Incident-Forensic-Investigation
-- I need an experienced digital forensics firm to review data from one of our servers to help us under
-
-## F5983 STAR Employee Contact Data Web Scraping
-- found: 2026-12-16 00:31 | INR 400.0-750.0 hourly | bids: 15
-- skills: Python, Data Entry, Excel, Web Scraping, Data Mining, Scrapy
-- url: https://www.freelancer.com/projects/data-extraction/Employee-Contact-Data-Web-Scraping
-- Web Scraping & Data Extraction Specialist Required for Employee Contact Information I am looking for
-
-## F5982 Manual QA Testing for Markdown SaaS
-- found: 2026-12-16 00:31 | EUR 30.0-250.0 fixed | bids: 90
-- skills: Testing / QA, Software Testing, Usability Testing, SaaS, Web Testing
-- url: https://www.freelancer.com/projects/saas/Manual-Testing-for-Markdown-SaaS
-- I need a QA engineer for the first round of testing of an SaaS platform which manages kind of Markdo
-
-## F5981 Growth Marketer for Agency Client Acquisition
-- found: 2026-12-16 00:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Growth-Marketer-for-Agency-Client
-- # Hiring: Growth Marketing & Client Acquisition Freelancer — Yansh Digital **Immediate start requir
