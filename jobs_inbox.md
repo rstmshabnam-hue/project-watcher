@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-18 06:00 Istanbul
+updated: 2026-12-18 08:00 Istanbul
+
+## J1250 Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia
+- Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 08:00
+- url: https://www.linkedin.com/jobs/view/4503922698
 
 ## J1249 Satış Uzmanı
 - Multistok Platform | Beylikdüzü, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 06:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-18 06:00 Istanbul
 ## J951 Satış ve Pazarlama Uzmanı
 - AGROFARMA TARIM GIDA İNŞ SAN TİC LTD ŞTİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-13 10:01
 - url: https://www.linkedin.com/jobs/view/4499580234
-
-## J950 Satış İş Geliştirme
-- CEMOSOFT | Istanbul, Türkiye | LinkedIn | found 2026-12-13 08:01
-- url: https://www.linkedin.com/jobs/view/4501718562

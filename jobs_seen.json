@@ -1458,22 +1458,13 @@
 "li:4501682845": 1797555655,
 "li:4492283778": 1797562854,
 "li:4502004263": 1797562854,
-"li:4501169077": 1797562854
+"li:4501169077": 1797562854,
+"li:4503922698": 1797570059
 },
-"counter": 1249,
-"last_run": 1797562854.113996,
+"counter": 1250,
+"last_run": 1797570059.6163933,
 "initialized": true,
 "sent": [
-{
-"num": "J950",
-"title": "Satış İş Geliştirme",
-"company": "CEMOSOFT",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501718562",
-"location": "Istanbul, Türkiye",
-"t": 1797138072,
-"asian": false
-},
 {
 "num": "J951",
 "title": "Satış ve Pazarlama Uzmanı",
@@ -4462,6 +4453,16 @@
 "url": "https://www.linkedin.com/jobs/view/4501169077",
 "location": "Beylikdüzü, Istanbul, Türkiye",
 "t": 1797562854,
+"asian": false
+},
+{
+"num": "J1250",
+"title": "Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia",
+"company": "Medtronic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503922698",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797570059,
 "asian": false
 }
 ]
