@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 02:01 Istanbul
+updated: 2026-12-19 04:00 Istanbul
+
+## J1299 Google & Meta & Agentic Marketing Expert
+- E-trink Global | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 04:00
+- url: https://www.linkedin.com/jobs/view/4502562853
+
+## J1298 Inside Sales Specialist (Microsoft)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 04:00
+- url: https://www.linkedin.com/jobs/view/4502572630
+
+## J1297 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-19 04:00
+- url: https://www.linkedin.com/jobs/view/4502577286
 
 ## J1296 Dijital Pazarlama Operasyon Uzmanı
 - Tatilsepeti | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-19 02:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-19 02:01 Istanbul
 ## J1000 Mobile Gaming Business Development Manager
 - Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
 - url: https://www.linkedin.com/jobs/view/4499956379
-
-## J999 Satış ve Pazarlama Temsilcisi
-- UG Akademi | Bursa, Türkiye | LinkedIn remote | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4499927917
-
-## J998 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn remote | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4499932899
-
-## J997 Local Sales Account Specialist - Gebze
-- Gi Group | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-14 10:01
-- url: https://www.linkedin.com/jobs/view/4499934818
