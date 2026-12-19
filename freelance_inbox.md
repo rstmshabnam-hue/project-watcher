@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 02:31 Istanbul
+updated: 2026-12-19 03:31 Istanbul
+
+## F6918 Realistic Painted Portrait
+- found: 2026-12-19 03:31 | USD 20000.0-50000.0 fixed | bids: 2
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Painting, Adobe Freehand
+- url: https://www.freelancer.com/projects/painting/Realistic-Painted-Portrait
+- I need a realistic painted portrait of one person. The final artwork should capture the subject’s li
+
+## F6917 Business Finance Blog Writer
+- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Technical Writing, Article Writing, Business Analysis, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-Finance-Blog-Writer-40874197
+- I need clear, informative blog articles focused on business and personal finance for general readers
+
+## F6916 STAR Virtual Assistant for Customer Enquiries
+- found: 2026-12-19 03:31 | USD 15.0-25.0 hourly | bids: 12
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Word, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Customer-Enquiries
+- I need an online virtual assistant based anywhere in Cape Town to handle admin tasks, with a focus o
+
+## F6915 Weight-Loss Nutrition Blog Writer
+- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Writer-40874206
+- I need engaging health and wellness blog articles focused on nutrition and healthy eating for people
+
+## F6914 Lifestyle Travel Magazine Writer
+- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
+- url: https://www.freelancer.com/projects/travel-writing/Lifestyle-Travel-Magazine-Writer-40874209
+- I need engaging Lifestyle and culture magazine articles focused on Travel and local experiences. The
+
+## F6913 STAR Senior Tech Job Application Specialist
+- found: 2026-12-19 03:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Copywriting, Data Entry, Excel, Recruitment, Resumes, Linkedin
+- url: https://www.freelancer.com/projects/career-coaching/Senior-Tech-Job-Application-Specialist
+- I am looking for an experienced and detail-oriented job application specialist to help manage my job
+
+## F6912 NJ CEPA/NJLAD Retaliation and whistleblowerSettlement Letter
+- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Legal, Medical, Legal Research, Medical Writing, Employment Law, Legal Writing
+- url: https://www.freelancer.com/projects/legal-writing/CEPA-NJLAD-Retaliation
+- Claimant & Employment Background: I am 62 years old (turning 63 in three months) and have 27 years o
+
+## F6911 Custom Faux Leather Garment Creation
+- found: 2026-12-19 03:31 | GBP 140.0-180.0 fixed | bids: 3
+- skills: Fashion Design, Pattern Making, Sewing, Garment Construction, Leatherwork
+- url: https://www.freelancer.com/projects/sewing/Custom-Faux-Leather-Garment-Creation
+- I am looking for an experienced clothing maker or seamstress to create three custom-made women's gar
+
+## F6910 Source Real Estate Property Signs
+- found: 2026-12-19 03:31 | AUD 10.0-30.0 fixed | bids: 8
+- skills: Project Management, Inventory Management, MySQL, Procurement
+- url: https://www.freelancer.com/projects/inventory-management/Source-Real-Estate-Property-Signs
+- I need help sourcing property sale or rental signs from China for my real estate SIGNS company. The
+
+## F6909 STAR Multilingual WhatsApp Customer Assistant
+- found: 2026-12-19 03:31 | USD 2.0-8.0 hourly | bids: 16
+- skills: Customer Support, Customer Service, Natural Language Processing, AI Chatbot Development, AI Chatbot, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-chatbot/Multilingual-WhatsApp-Customer-Assistant
+- I need a fast, polite customer assistant for WhatsApp or other messaging apps that can accurately an
+
+## F6908 Dialpad Call Routing Diagnosis
+- found: 2026-12-19 03:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Troubleshooting, Technical Support, VoIP, Telecommunications Engineering, Network Administration, Telecoms Engineering
+- url: https://www.freelancer.com/projects/troubleshooting/Dialpad-Call-Routing-Diagnosis
+- I need a Dialpad expert to review our current VoIP configuration and diagnose persistent call-routin
+
+## F6907 Shopify Technical SEO & Google Merchant Center Specialist – Ongoing Monthly Work
+- found: 2026-12-19 03:31 | USD 30.0-250.0 fixed | bids: 105
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Technical-SEO-Google-Merchant
+- We are an established US-based e-commerce business specializing in professional two-way radio access
+
+## F6906 STAR Design Rotating-Arm Pallet Wrapper
+- found: 2026-12-19 03:31 | AUD 2.0-8.0 hourly | bids: 9
+- skills: CAD/CAM, Solidworks, Mechanical Engineering, Electrical Engineering, Product Design, Automation
+- url: https://www.freelancer.com/projects/electrical-engineering/Design-Rotating-Arm-Pallet-Wrapper
+- I need a complete, manufacturing-ready design for a custom rotating-arm pallet wrapping machine wher
 
 ## F6905 Website Usability Testing and Review
 - found: 2026-12-19 02:31 | USD 30.0-250.0 fixed | bids: 139
@@ -5328,69 +5406,3 @@ updated: 2026-12-19 02:31 Istanbul
 - skills: Project Management, Sales, Customer Support, Technical Support, Market Research, Software Development
 - url: https://www.freelancer.com/projects/customer-service/Looking-for-Long-Term-Business
 - I’m expanding my AI and software development business internationally and want to build a long-term,
-
-## F6017 Campaña Social para Vender App
-- found: 2026-12-16 02:31 | EUR 250.0-750.0 fixed | bids: 25
-- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing, Facebook Ads
-- url: https://www.freelancer.com/projects/digital-marketing/Campa-Social-para-Vender-App
-- Quiero crear una campaña de marketing en redes sociales para impulsar las compras o suscripciones de
-
-## F6016 Ohio Local Business Marketing
-- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Research, Marketing, Business Analysis, Market Research, Delivery, Pickup
-- url: https://www.freelancer.com/projects/marketing/Ohio-Local-Business-Marketing
-- I need support building local business work in Ohio, with a focus on Marketing and customer outreach
-
-## F6015 Business Blog Writer Needed
-- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Copywriting, SEO, Blog, Marketing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Blog-Writer-Needed
-- I need engaging blog posts focused on Business and marketing, written to bring more visitors to my w
-
-## F6014 Conversion-Focused Blog Content Writing
-- found: 2026-12-16 02:31 | USD 15.0-25.0 hourly | bids: 36
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Conversion-Focused-Blog-Content-Writing
-- I need new website content in the form of blog posts, articles, or guides designed to encourage read
-
-## F6013 Athlete/ Executive Development Client Acquisition Partner
-- found: 2026-12-16 02:31 | CAD 10.0-30.0 fixed | bids: 3
-- skills: Sales, Marketing, Business Plans, Market Research, Digital Marketing, Account Management
-- url: https://www.freelancer.com/projects/business-development/Athlete-Executive-Development-Client
-- P4 – Platinum Power Play Performance™ is seeking experienced Strategic Business Development & Client
-
-## F6012 SEO optimized Website Hosted on GoDaddy
-- found: 2026-12-16 02:31 | USD 30.0-250.0 fixed | bids: 166
-- skills: Website Design, Internet Marketing, SEO, Link Building, Website Management, Web Development
-- url: https://www.freelancer.com/projects/web-design/SEO-optimized-Website-Hosted-GoDaddy
-- I need a professional, SEO-optimized website hosted on GoDaddy to showcase my business and services.
-
-## F6011 Convert Images and Documents to PDF
-- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 56
-- skills: Data Entry, Photoshop, PDF, Word, Photo Editing, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Convert-Images-Documents-PDF
-- I need a mix of photos or scanned images and typed documents converted into one combined PDF file. P
-
-## F6010 STAR Subscription Service Website Development
-- found: 2026-12-16 02:31 | USD 8.0-15.0 hourly | bids: 126
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, Website Management, UX / User Experience
-- url: https://www.freelancer.com/projects/backend-development/Subscription-Service-Website-Development-40868751
-- I need a website built for a subscription service focused on delivering physical products. Essenti
-
-## F6009 Concrete Slab Specifications for Gazebo
-- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Civil Engineering, Structural Engineering
-- url: https://www.freelancer.com/projects/civil-engineering/Concrete-Slab-Specifications-for-Gazebo
-- I need detailed specifications for pouring a concrete slab to support a 24 x 12 wooden gazebo (no wa
-
-## F6008 Amazon Sponsored Products Campaign Management
-- found: 2026-12-16 02:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Market Research, Digital Marketing
-- url: https://www.freelancer.com/projects/amazon-ads/Amazon-Sponsored-Products-Campaign-40868772
-- I need help improving Amazon sales performance by setting up and managing new Sponsored Products ads
-
-## F6007 Residente de Obra - Obra TEMPORAL (2 semanas)
-- found: 2026-12-16 02:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Construction Management, Architecture
-- url: https://www.freelancer.com/projects/architecture/Residente-Obra-Obra-TEMPORAL-semanas
-- Immersiva Lab es una empresa enfocada en la construcción, diseño y consultoría acústica arquitectoni
