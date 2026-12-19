@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 22:03 Istanbul
+updated: 2026-12-19 23:31 Istanbul
+
+## F7112 Find Dedicated Dry Van Lanes
+- found: 2026-12-19 23:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Sales, Logistics, Customer Service, Account Management, Freight, Lead Generation
+- url: https://www.freelancer.com/projects/logistics-shipping/Find-Dedicated-Dry-Van-Lanes
+- I need help identifying and securing dedicated dry van freight lanes across multiple states in the U
+
+## F7111 Fleece Fabric Recreation
+- found: 2026-12-19 23:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Graphic Design, CAD/CAM, Fashion Design, Product Design, Pattern Making, Textile Engineering
+- url: https://www.freelancer.com/projects/textile-design/Fleece-Fabric-Recreation
+- I need a skilled fabric designer to recreate a discontinued fleece print fabric. Requirements: - U
+
+## F7110 Cheerleading Journey Story
+- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing, Journalism
+- url: https://www.freelancer.com/projects/biography-writing/Cheerleading-Journey-Story
+- I'm seeking a creative storyteller to capture and share my son's inspiring journey from amateur athl
+
+## F7109 Solar-Powered Shade Structure for Parking
+- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 51
+- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/design/Solar-Powered-Shade-Structure-for
+- I need 1-2 solar shade structures (metal) designed to cover two vehicles and our well equipment. Thi
+
+## F7108 E-commerce VA for Multi-Store Management
+- found: 2026-12-19 23:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: SEO, Data Entry, Virtual Assistant, Product Descriptions, eBay, Shopify
+- url: https://www.freelancer.com/projects/product-research/commerce-for-Multi-Store-Management
+- I need ongoing support managing my eBay, Amazon, Shopify and Etsy stores. The work covers physical p
+
+## F7107 Qualify UAE ERP Implementation Leads
+- found: 2026-12-19 23:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Sales, CRM, Leads, Zoho, Email Marketing, Odoo
+- url: https://www.freelancer.com/projects/odoo/Qualify-UAE-ERP-Implementation-Leads
+- I need warm leads qualified for Odoo or Zoho implementation opportunities in the UAE, with the main 
+
+## F7106 Strategic Facebook Ads for HVAC Leads
+- found: 2026-12-19 23:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/facebook-ads/Strategic-Facebook-Ads-for-HVAC
+- I run an HVAC business and currently use Facebook ads, but I want to manage the ads myself with a st
+
+## F7105 Promote my educational colouring book on Amazon
+- found: 2026-12-19 23:31 | CAD 10.0-30.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Link Building, Market Research, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Promote-educational-colouring-book
+- Looking for someone to promote and increase sales for my educational colouring book "The Greener Pla
+
+## F7104 STAR Medical Virtual Assistant
+- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Data Entry, Excel, Virtual Assistant, Medical, Customer Service, Administrative Support
+- url: https://www.freelancer.com/projects/medical/Medical-Virtual-Assistant
+- We are a rapidly growing multi-state primary care and wellness practice seeking an experienced, reli
+
+## F7103 STAR Document-to-Spreadsheet Data Entry - 19/12/2026 14:13 EST
+- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Data Processing, Data Entry, Data Cleansing, Data Annotation
+- url: https://www.freelancer.com/projects/data-annotation/Document-Spreadsheet-Data-Entry-EST
+- I need data copied accurately from documents into a spreadsheet. The completed spreadsheet should be
+
+## F7102 STAR Expert review of draft financial-analysis guidance: Risk register and internal credit rating (Excel, 168 items)
+- found: 2026-12-19 23:31 | USD 30.0-50.0 fixed | bids: 11
+- skills: Accounting, Excel, Finance, Business Analysis, Risk Management, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875340
+- I need an experienced credit risk or internal rating specialist to review a draft written for owners
+
+## F7101 STAR Expert review of draft financial-analysis guidance: Forecasts, scenarios and valuation (Excel, 238 items)
+- found: 2026-12-19 23:31 | USD 30.0-50.0 fixed | bids: 8
+- skills: Accounting, Excel, Finance, Business Analysis, Valuation & Appraisal, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875341
+- I need an experienced business valuation specialist or investment analyst to review a draft written 
+
+## F7100 STAR Expert review of draft financial-analysis guidance: Debt service coverage, full advisory model (Excel, 65 items)
+- found: 2026-12-19 23:31 | USD 30.0-50.0 fixed | bids: 17
+- skills: Accounting, Excel, Finance, Research Writing, Business Analysis, Risk Management
+- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875343
+- I need an experienced corporate credit analyst to review a draft written for owners and managers of 
+
+## F7099 Long-Term Ethical SEO Growth Consultant
+- found: 2026-12-19 23:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Long-Term-Ethical-SEO-Growth
+- Hi, I am looking for a SEO professional. Someone who has learned the nuances of SEO and is abreast 
 
 ## F7098 High-Protein Snack Development
 - found: 2026-12-19 22:03 | USD 250.0-750.0 fixed | bids: 2
@@ -4734,63 +4818,3 @@ updated: 2026-12-19 22:03 Istanbul
 - skills: Python, Linux, Web Security, Computer Security, Internet Security, Penetration Testing
 - url: https://www.freelancer.com/projects/penetration-testing/Looking-for-Professional-Cybersecurity
 - I am looking for an experienced Cybersecurity Professional / Ethical Hacker who can personally teach
-
-## F6309 Project Details Needed
-- found: 2026-12-16 22:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Project Management, Business Analysis, Consulting
-- url: https://www.freelancer.com/projects/project-management/Project-Details-Needed-40870217
-- I need help with a project, but the requirements have not yet been defined. Please share your propos
-
-## F6308 Diagnose Engine, Fuel or Cooling Issue
-- found: 2026-12-16 22:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Troubleshooting, Mechanical Engineering, Automotive, Technical Support, Automotive Engineering
-- url: https://www.freelancer.com/projects/automotive/Diagnose-Engine-Fuel-Cooling-Issue
-- I need help diagnosing a technical vehicle problem involving the engine, fuel, or cooling system. Th
-
-## F6307 HOT STAR ACCA Review for UK Pay Calculators
-- found: 2026-12-16 22:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Accounting, Excel, Finance, Research Writing, Payroll, Financial Analysis
-- url: https://www.freelancer.com/projects/payroll/ACCA-Review-for-Pay-Calculators
-- **Revised job post: ACCA reviewer for UK pay calculators** **Title:** ACCA accountant needed to rev
-
-## F6306 STAR Improve Wix Wearables Sales Conversion
-- found: 2026-12-16 22:31 | INR 600.0-1500.0 fixed | bids: 34
-- skills: Website Design, Internet Marketing, SEO, eCommerce, HTML, Content Writing
-- url: https://www.freelancer.com/projects/wix/Improve-Wix-Wearables-Sales-Conversion
-- I need immediate updates and minor enhancements to my live Wix smart wearables website to help turn 
-
-## F6305 Battery-Powered High-Voltage PWM Design
-- found: 2026-12-16 22:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Documentation
-- url: https://www.freelancer.com/projects/electronic-design/Battery-Powered-High-Voltage-PWM
-- I need a complete electronic schematic, simulation, and PCB design for a battery-powered stimulation
-
-## F6304 Convert Handwritten Notes Into PDFs
-- found: 2026-12-16 22:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Graphic Design, Data Entry, Proofreading, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Convert-Handwritten-Notes-Into-PDFs
-- I need my handwritten essays or notes converted into clean, polished PDF files. The finished documen
-
-## F6303 Create Authentic Movie Reviews
-- found: 2026-12-16 22:31 | USD 2.0-8.0 hourly | bids: 11
-- skills: Copywriting, Editing, Article Writing, Screenwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Create-Authentic-Movie-Reviews
-- I will provide a list of movies for you to review. Each review should be written in English and give
-
-## F6302 US Political Prediction Market Analyst
-- found: 2026-12-16 22:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Research, Freelance, Public Relations, Market Research, Statistical Analysis, Journalism
-- url: https://www.freelancer.com/projects/market-research/Political-Prediction-Market-Analyst
-- We are a small, independent team active on prediction markets (Polymarket) with an experience of ove
-
-## F6301 Realistic Group Photo Face Editing
-- found: 2026-12-16 22:31 | USD 10.0-30.0 fixed | bids: 91
-- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Realistic-Group-Photo-Face-Editing
-- I need faces added to a group photo using the reference pictures I provide. The final image must hav
-
-## F6300 STAR Vendedores a comisión para chatbot de WhatsApp con IA (Nexum Bot)
-- found: 2026-12-16 22:31 | USD 30.0-250.0 fixed | bids: 23
-- skills: Sales, Lead Generation, B2B Marketing, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-chatbot/Vendedores-comisi-para-chatbot-WhatsApp
-- Vendedores a comisión para Nexum Bot, chatbot de WhatsApp con IA para pymes (Argentina y Latam). Nex
