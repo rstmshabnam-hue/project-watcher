@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 19:02 Istanbul
+updated: 2026-12-19 20:02 Istanbul
+
+## F7072 Freelancer Needed: Meta Ads Manager for Castkro (Casting Marketplace)
+- found: 2026-12-19 20:02 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Freelancer-Needed-Meta-Ads-Manager
+- Looking for an experienced Meta Ads freelancer to create & manage 3 Sales campaigns for Castkro.com 
+
+## F7071 Same-City Document Courier
+- found: 2026-12-19 20:02 | HKD 80.0-240.0 fixed | bids: 0
+- skills: Logistics, Order Processing, Delivery, Customer Service, Shipping, Freight
+- url: https://www.freelancer.com/projects/courier/Same-City-Document-Courier
+- I need paper documents in an envelope collected from my office and delivered within the same city. P
+
+## F7070 Commercial Flooring Website Copy
+- found: 2026-12-19 20:02 | INR 12500.0-37500.0 fixed | bids: 31
+- skills: Website Design, Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/website-design/Commercial-Flooring-Website-Copy
+- I need clear, persuasive website content for a commercial flooring business. The copy should cover a
+
+## F7069 Fix Samsung OfficeServ 7100 Can’t Make Outgoing Calls
+- found: 2026-12-19 20:02 | USD 10.0-30.0 fixed | bids: 4
+- skills: Troubleshooting, Asterisk PBX, VoIP, Telecommunications Engineering, Telecom Sales, Telecom
+- url: https://www.freelancer.com/projects/telecommunications-engineering/Fix-Samsung-OfficeServ-Can-Make
+- Troubleshoot and correct the configuration on our Samsung OfficeServ 7100 PBX. It receives incoming 
+
+## F7068 Find Low-Fee M-Pesa Transfer
+- found: 2026-12-19 20:02 | USD 10.0-30.0 fixed | bids: 1
+- skills: Accounting, Finance, Financial Analysis, Payment Gateway Integration, Financial Services Tax, Financial Software Development
+- url: https://www.freelancer.com/projects/financial-consulting/Find-Low-Fee-Pesa-Transfer
+- Need assistance from someone based in Kenya for a transfer to a friend.
+
+## F7067 Data Analysis Portfolio Projects
+- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Python, SQL, Statistics, Database Administration, SQLite, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Data-Analysis-Portfolio-Projects
+- 1. Student Performance Analysis Analysed student marks and attendance to understand academic perform
+
+## F7066 HOT STAR Fan Inventory Data Entry
+- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Processing, Data Entry, Excel, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/Fan-Inventory-Data-Entry
+- I need fan inventory data entered accurately into an organized digital format. Please pay close atte
+
+## F7065 Build AWS IdentityGuard Risk Analyzer
+- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Linux, Cloud Computing, MySQL, Amazon Web Services, Software Documentation, Cloud Security
+- url: https://www.freelancer.com/projects/amazon-web-services/Build-AWS-IdentityGuard-Risk-Analyzer
+- I need an agentless AWS security solution, IdentityGuard, for discovering and assessing non-human id
+
+## F7064 STAR Template Inventaris Buku Perpustakaan
+- found: 2026-12-19 20:02 | USD 10.0-30.0 fixed | bids: 17
+- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Template-Inventaris-Buku-Perpustakaan
+- Saya membutuhkan file Excel atau Google Sheets untuk inventaris buku perpustakaan yang rapi, mudah d
+
+## F7063 Hindi Audio Recording
+- found: 2026-12-19 20:02 | USD 10.0-11.0 fixed | bids: 0
+- skills: Audio Services, Voice Talent, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Hindi-Audio-Recording
+- I need one 35-minute, unscripted Google Meet conversation conducted entirely in Hindi with five adul
+
+## F7062 SEO Specialist for Organic Growth
+- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 28
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/keyword-research/SEO-Specialist-for-Organic-Growth
+- Hello! I am an experienced SEO Specialist dedicated to helping businesses improve their online visi
+
+## F7061 STAR Web App QA Testing Needed
+- found: 2026-12-19 20:02 | USD 2.0-8.0 hourly | bids: 61
+- skills: Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing, Web Development
+- url: https://www.freelancer.com/projects/web-testing/Web-App-Testing-Needed
+- Manual QA tester for a CRM and marketing automation web app (40 hours, remote) About the product al
 
 ## F7060 Practical Nutrition Blog Writing
 - found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 44
@@ -4740,99 +4812,3 @@ updated: 2026-12-19 19:02 Istanbul
 - skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Content Marketing
 - url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Local-Enquiries-40870114
 - I need a Google Ads campaign for my professional or home service business, focused on generating mor
-
-## F6270 Creative PowerPoint Presentation Design
-- found: 2026-12-16 19:31 | INR 2200.0-2500.0 fixed | bids: 38
-- skills: Graphic Design, Photoshop, Powerpoint, Brochure Design, Presentations
-- url: https://www.freelancer.com/projects/powerpoint/Creative-PowerPoint-Presentation-Design-40869989
-- I need a professional to design a PowerPoint presentation for me. - Purpose: The presentation is f
-
-## F6269 SaaS Booking Platform Product Review
-- found: 2026-12-16 19:31 | USD 30.0-250.0 fixed | bids: 47
-- skills: Usability Testing, Product Management, Business Management, SaaS
-- url: https://www.freelancer.com/projects/saas/SaaS-Booking-Platform-Product-Review
-- Looking for an experienced SaaS Product Manager to conduct a comprehensive review of an appointment 
-
-## F6268 US-UK Personal Item Delivery
-- found: 2026-12-16 19:31 | GBP 250.0-750.0 fixed | bids: 1
-- skills: Logistics, Delivery, Shipping, Freight, Courier, Parcel Delivery
-- url: https://www.freelancer.com/projects/delivery/Personal-Item-Delivery
-- I need a reliable person based in the United States or United Kingdom to help deliver clothing or pe
-
-## F6267 Mumbai Travel Guide Content
-- found: 2026-12-16 19:31 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Mumbai-Travel-Guide-Content
-- I need engaging, well-written travel guide content about Mumbai city, focused on places visitors sho
-
-## F6266 Enhance NYC Rockefeller Tree Photo -- 2
-- found: 2026-12-16 19:31 | USD 10.0-30.0 fixed | bids: 57
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Enhance-NYC-Rockefeller-Tree-Photo-40870034
-- I need a skilled photo editor to enhance a photo taken in front of the Rockefeller tree in NYC on a 
-
-## F6265 STAR GSTR-9 Reconciliation and Payables
-- found: 2026-12-16 19:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Audit
-- url: https://www.freelancer.com/projects/financial-analysis/GSTR-Reconciliation-Payables
-- I need a complete GSTR-9 reconciliation for FY 2025-26, matching GSTR-8A against my accounting ledge
-
-## F6264 Textile Screen Print Prepress Specialist
-- found: 2026-12-16 19:31 | EUR 8.0-30.0 fixed | bids: 23
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Textile Engineering, Adobe Illustrator
-- url: https://www.freelancer.com/projects/textile-design/Textile-Screen-Print-Prepress-Specialist
-- I need an experienced textile screen-printing prepress specialist to prepare customer artwork for pr
-
-## F6263 Brand Assistant for TikTok Shop -- 4
-- found: 2026-12-16 19:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Internet Marketing, Data Entry, Customer Support, Virtual Assistant, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Brand-Assistant-for-TikTok-Shop-40870057
-- I need a reliable, English-speaking virtual assistant to support me across TikTok Shop and four othe
-
-## F6262 HOT STAR Modern Business Showcase Website Design -- 2
-- found: 2026-12-16 19:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
-- url: https://www.freelancer.com/projects/web-design/Modern-Business-Showcase-Website-Design-40870064
-- I'm looking for a skilled web designer to create a modern and professional website that showcases my
-
-## F6261 STAR Modern Business Showcase Website Design
-- found: 2026-12-16 19:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, UX / User Experience
-- url: https://www.freelancer.com/projects/web-design/Modern-Business-Showcase-Website-Design
-- I'm looking for a skilled web designer to create a modern and professional website that showcases my
-
-## F6260 Manage Our Business IT Support
-- found: 2026-12-16 19:31 | GBP 20.0-250.0 fixed | bids: 33
-- skills: System Admin, Web Security, Computer Security, Technical Support, Helpdesk, Internet Security
-- url: https://www.freelancer.com/projects/computer-help/Manage-Our-Business-Support
-- I need ongoing IT support focused on our computers, users, and everyday technical needs. Support wil
-
-## F6259 STAR Election Forecasting and Polling Analysis
-- found: 2026-12-16 19:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Excel, Statistics, Mathematics, Statistical Analysis, Data Science, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Election-Forecasting-Polling-Analysis
-- I need a political forecasting solution focused on election results and polling. The work should ana
-
-## F6258 STAR Build 300 Verified Remote Hiring Leads
-- found: 2026-12-16 19:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Data Entry, Excel, PDF, Leads, Web Search, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Build-Verified-Remote-Hiring-Leads
-- I need a clean, verified lead database of 300 qualified US-based companies that are actively hiring 
-
-## F6257 Optimize Google Ads for Property Leads
-- found: 2026-12-16 19:31 | USD 750.0-1500.0 fixed | bids: 102
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Google Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-for-Property
-- I need my existing Google Ads account improved for our Charlotte, NC property management company. Th
-
-## F6256 Ontario (Canada) Insurance SEO Lead Generation
-- found: 2026-12-16 19:31 | CAD 30.0-250.0 fixed | bids: 57
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Ontario-Canada-Insurance-SEO-Lead
-- We are looking for a professional and results-driven SEO Specialist / SEO Agency to help improve the
-
-## F6255 STAR Build Local Document AI Assistant
-- found: 2026-12-16 19:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Excel, PDF, Word, OCR, AI Model Development, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-app-development/Build-Local-Document-Assistant
-- I want to build a local AI application for my PC that can process my document library, understand th

@@ -1547,82 +1547,21 @@
 "li:4502576898": 1797692478,
 "li:4502527219": 1797692478,
 "li:4502559755": 1797692478,
-"li:4502558208": 1797692478
+"li:4502558208": 1797692478,
+"li:4493260674": 1797699661,
+"li:4502591075": 1797699661,
+"li:4490445044": 1797699661,
+"li:4502991736": 1797699661,
+"li:4489257998": 1797699661,
+"li:4471415675": 1797699661,
+"li:4504168296": 1797699661,
+"li:4502581991": 1797699661,
+"li:4337461488": 1797699661
 },
-"counter": 1328,
-"last_run": 1797692478.6054623,
+"counter": 1335,
+"last_run": 1797699661.3431156,
 "initialized": true,
 "sent": [
-{
-"num": "J1029",
-"title": "Hizmet Çözümleri Satış Yöneticisi",
-"company": "Data Market",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495158285",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
-{
-"num": "J1030",
-"title": "Key-Account-Manager",
-"company": "m.a.s consulting Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501960031",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
-{
-"num": "J1031",
-"title": "Satış Yönetmeni",
-"company": "MSC Mediterranean Shipping Company",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499991092",
-"location": "Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
-{
-"num": "J1032",
-"title": "Bölge Satış Müdürü",
-"company": "ORMA A.S.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499963317",
-"location": "Beşiktaş, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
-{
-"num": "J1033",
-"title": "Global Trade Specialist",
-"company": "Çimsa",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499970926",
-"location": "Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
-{
-"num": "J1034",
-"title": "İhracat Bölge Satış Sorumlusu",
-"company": "Medicavet Veterinary Medicine",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499977178",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": true
-},
-{
-"num": "J1035",
-"title": "Müşteri Yöneticisi (Account Manager)",
-"company": "Data Market",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499969435",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
 {
 "num": "J1036",
 "title": "İş Geliştirme Uzmanı (Fransızca)",
@@ -4551,6 +4490,76 @@
 "url": "https://www.linkedin.com/jobs/view/4502558208",
 "location": "Greater Istanbul",
 "t": 1797692478,
+"asian": false
+},
+{
+"num": "J1329",
+"title": "Clinical Sales Manager",
+"company": "Edge Medical Co., Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493260674",
+"location": "Istanbul, Türkiye",
+"t": 1797699661,
+"asian": false
+},
+{
+"num": "J1330",
+"title": "Contract Manufacturing Manager",
+"company": "DEVA Holding A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502591075",
+"location": "Küçükçekmece, Istanbul, Türkiye",
+"t": 1797699661,
+"asian": false
+},
+{
+"num": "J1331",
+"title": "Content Ecosystem Operation Manager - TikTok LIVE - Istanbul (Turkish Speaking)",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502991736",
+"location": "Istanbul, Türkiye",
+"t": 1797699661,
+"asian": false
+},
+{
+"num": "J1332",
+"title": "Consumer & Market Insight Manager, CDMO",
+"company": "L'Oréal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489257998",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797699661,
+"asian": false
+},
+{
+"num": "J1333",
+"title": "Sales Enablement Manager, Digital Pathology",
+"company": "Leica Biosystems",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4471415675",
+"location": "Greater Istanbul",
+"t": 1797699661,
+"asian": false
+},
+{
+"num": "J1334",
+"title": "Assistente alle vendite internazionali e allo sviluppo commerciale (part-time/tirocinio)",
+"company": "Umt Endüstriyel Ürünleri San Tic Ltd Şti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504168296",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797699661,
+"asian": false
+},
+{
+"num": "J1335",
+"title": "Corporate Sales Specialist",
+"company": "Randstad Türkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4337461488",
+"location": "Istanbul, Türkiye",
+"t": 1797699661,
 "asian": false
 }
 ]

@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 18:01 Istanbul
+updated: 2026-12-19 20:01 Istanbul
+
+## J1335 Corporate Sales Specialist
+- Randstad Türkiye | Istanbul, Türkiye | LinkedIn remote | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4337461488
+
+## J1334 Assistente alle vendite internazionali e allo sviluppo commerciale (part-time/tirocinio)
+- Umt Endüstriyel Ürünleri San Tic Ltd Şti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4504168296
+
+## J1333 Sales Enablement Manager, Digital Pathology
+- Leica Biosystems | Greater Istanbul | LinkedIn | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4471415675
+
+## J1332 Consumer & Market Insight Manager, CDMO
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4489257998
+
+## J1331 Content Ecosystem Operation Manager - TikTok LIVE - Istanbul (Turkish Speaking)
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4502991736
+
+## J1330 Contract Manufacturing Manager
+- DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4502591075
+
+## J1329 Clinical Sales Manager
+- Edge Medical Co., Ltd. | Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
+- url: https://www.linkedin.com/jobs/view/4493260674
 
 ## J1328 Clinical Support Specialist, Spark
 - Ormco | Greater Istanbul | LinkedIn | found 2026-12-19 18:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-19 18:01 Istanbul
 ## J1036 İş Geliştirme Uzmanı (Fransızca)
 - Integral® | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
 - url: https://www.linkedin.com/jobs/view/4499965848
-
-## J1035 Müşteri Yöneticisi (Account Manager)
-- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499969435
-
-## J1034 İhracat Bölge Satış Sorumlusu (Asian side)
-- Medicavet Veterinary Medicine | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499977178
-
-## J1033 Global Trade Specialist
-- Çimsa | Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499970926
-
-## J1032 Bölge Satış Müdürü
-- ORMA A.S. | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499963317
-
-## J1031 Satış Yönetmeni
-- MSC Mediterranean Shipping Company | Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499991092
-
-## J1030 Key-Account-Manager
-- m.a.s consulting Ltd. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4501960031
-
-## J1029 Hizmet Çözümleri Satış Yöneticisi
-- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4495158285
