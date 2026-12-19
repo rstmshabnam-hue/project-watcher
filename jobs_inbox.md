@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 16:01 Istanbul
+updated: 2026-12-19 18:01 Istanbul
+
+## J1328 Clinical Support Specialist, Spark
+- Ormco | Greater Istanbul | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4502558208
+
+## J1327 Fizik Öğretmeni
+- Medicana Eğitim Grubu - MBA Okulları | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4502559755
+
+## J1326 E-ticaret Uzmanı
+- Vi-Vet Kozmetik | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4502527219
+
+## J1325 Sosyal Medya
+- Garaj Furniture | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4502576898
+
+## J1324 Business Operations & Coordination Associate
+- Storennom Group | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4502585184
+
+## J1323 Bölge Satış Sorumlusu
+- Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4504336531
+
+## J1322 Operator & License Owner, Istanbul
+- Stranger Soccer | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4504324706
+
+## J1321 B2B Satış Müdürü
+- Bonne Nuit | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
+- url: https://www.linkedin.com/jobs/view/4502575855
 
 ## J1320 Satış Elemanı
 - Op. Dr. Erhan Gezer Kliniği | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-19 16:01 Istanbul
 ## J1029 Hizmet Çözümleri Satış Yöneticisi
 - Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
 - url: https://www.linkedin.com/jobs/view/4495158285
-
-## J1028 İş Geliştirme ve Satış Yöneticisi
-- Assessment Systems Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499968475
-
-## J1027 Spor Eğitmeni
-- Fizyoterapist Ahmet Burak Bayır | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499958388
-
-## J1026 sosyal medya uzmanı
-- ASF MODA | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4452268172
-
-## J1025 Pilates Eğitmeni
-- Pelin Tek Stüdyo | Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499961062
-
-## J1024 Modern Trade Head, PN
-- Mars | Greater Istanbul | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4432666189
-
-## J1023 Digital Marketing Supervisor
-- Coral Travel Türkiye | Greater Istanbul | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4500961806
-
-## J1022 Group Sales & Events Executive
-- Kempinski Hotels | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4500963878
-
-## J1021 İş Geliştirme ve Satış Yöneticisi
-- Assessment Systems Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499970222

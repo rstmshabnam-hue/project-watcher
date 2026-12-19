@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 17:01 Istanbul
+updated: 2026-12-19 18:02 Istanbul
+
+## F7050 German Lawyer for VAT Refund Recovery
+- found: 2026-12-19 18:02 | USD 100.0-500.0 fixed | bids: 4
+- skills: Legal, Accounting, Contracts, Legal Research, Tax Law, Compliance
+- url: https://www.freelancer.com/projects/legal-writing/German-Lawyer-for-VAT-Refund
+- I am looking for a licensed German lawyer to recover an outstanding VAT refund of €4,470.59 from Aut
+
+## F7049 Business Marketing Blog Writer
+- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Blog, Marketing, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-Marketing-Blog-Writer-40875049
+- I need informative blog articles focused on business and marketing topics. The content should explai
+
+## F7048 Fun Adventure Story for Preschoolers
+- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 39
+- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Poetry
+- url: https://www.freelancer.com/projects/creative-writing/Fun-Adventure-Story-for-Preschoolers
+- I need a children’s book written for ages 3–5. The story should be a fun adventure that encourages c
+
+## F7047 Daily Instagram Reels Content
+- found: 2026-12-19 18:02 | USD 10.0-30.0 fixed | bids: 19
+- skills: Graphic Design, Social Networking, Twitter, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Reels-Content
+- I need daily Instagram Reels and image content designed to grow followers and expand reach. The cont
+
+## F7046 Check Holiday E-Card 310
+- found: 2026-12-19 18:02 | USD 10.0-30.0 fixed | bids: 18
+- skills: Graphic Design, Photoshop, Corporate Identity, Brochure Design, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Check-Holiday-Card
+- I need holiday e-card 310 checked before it is used for sending greetings to customers. Please revie
+
+## F7045 Create a Realistic Comic Book
+- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 67
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Storyboard, Digital Art
+- url: https://www.freelancer.com/projects/character-design/Create-Realistic-Comic-Book
+- I need a complete comic book developed from start to finish in a realistic and detailed art style. T
+
+## F7044 Scale Profitable Google Ads Sales
+- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 65
+- skills: Google Adwords, eCommerce, Google Analytics, Conversion Rate Optimization, PPC Marketing, Website Analytics
+- url: https://www.freelancer.com/projects/google-ads/Scale-Profitable-Google-Ads-Sales
+- I need an experienced Google Ads and Merchant Center specialist to audit, optimize, and scale an exi
+
+## F7043 Retail SaaS Sales Broker Partnership
+- found: 2026-12-19 18:02 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Internet Marketing, Sales, Marketing, Leads, SaaS Sales, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Retail-SaaS-Sales-Broker-Partnership
+- Commission-Based Sales Broker Required – Retail Store Management Web App | 15% Commission Per Succes
+
+## F7042 STAR Complete AI Engineering Course
+- found: 2026-12-19 18:02 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Machine Learning (ML), Mathematics, Deep Learning, AI Model Development, AI Research, AI Development
+- url: https://www.freelancer.com/projects/machine-learning/Complete-Engineering-Course
+- Provide me the scaler or ML from maths to AI engineering deep learning everything related to AI COUR
 
 ## F7041 STAR Plan a YouTube “If You Know” Bot
 - found: 2026-12-19 17:01 | EUR 250.0-750.0 fixed | bids: 82
@@ -4788,105 +4842,3 @@ updated: 2026-12-19 17:01 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
 - url: https://www.freelancer.com/projects/ai-art-creation/Hand-Drawn-Construction-Worker
 - I need 12 AI-generated construction worker characters redrawn by hand. The final art style should be
-
-## F6243 File Personal ITR
-- found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Accounting, Tax, Tax Law, Tax Compliance, Tax Risk Management, Financial Accounting
-- url: https://www.freelancer.com/projects/accounting/File-Personal-ITR
-- I need my ITR filed for income earned through a travel agency or tour package business. My income is
-
-## F6242 STAR Professional Webflow Website Refresh
-- found: 2026-12-16 17:31 | USD 30.0-250.0 fixed | bids: 273
-- skills: Website Design, Graphic Design, CSS, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Professional-Webflow-Website-Refresh
-- I need my Webflow website updated with a stronger visual design and improved layout. The goal is to 
-
-## F6241 Job Application Virtual Assistant Needed
-- found: 2026-12-16 17:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Data Entry, Virtual Assistant, Research Writing, Resumes, Linkedin, Customer Service
-- url: https://www.freelancer.com/projects/linkedin/Job-Application-Virtual-Assistant-Needed
-- Job Title: Virtual Assistant for Job Applications (100 Applications/Day) Budget: $100 Fixed Price 
-
-## F6240 Urgent Photoshop Text and Image Updates
-- found: 2026-12-16 17:31 | USD 8.0-15.0 hourly | bids: 67
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Content Writing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Urgent-Photoshop-Text-Image-Updates
-- I need urgent updates made to existing Photoshop design files. The work includes replacing text or w
-
-## F6239 STAR Type Scanned PDFs Into Word
-- found: 2026-12-16 17:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Type-Scanned-PDFs-Into-Word-40869878
-- I need scanned PDF pages typed accurately into a Microsoft Word document. Please capture the text on
-
-## F6238 Test Center Audit Personnel Required in Hamburg, Germany
-- found: 2026-12-16 17:31 | USD 20.0-25.0 hourly | bids: 0
-- skills: Testing / QA, English Grammar, Local Job, English Tutoring
-- url: https://www.freelancer.com/projects/testing-qa/Hamburg-Test-Center-Supervision-Audit
-- We are looking for someone to perform an in-person audit at a testing center in Hamburg. This audit
-
-## F6237 Meta Ads Specialist for App Promotion
-- found: 2026-12-16 17:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Internet Marketing, Facebook Marketing, Advertising, Creative Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-Specialist-for-App
-- I'm seeking a Meta ads expert to drive app installs and promote virtual items or in-app currency pur
-
-## F6236 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-16 17:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Article Writing, Product Descriptions, Creative Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/are-looking-for-skilled-English
-- I need skilled English content writers to create compelling product descriptions and sales copy that
-
-## F6235 Edgy Corporate Comedy Writer
-- found: 2026-12-16 17:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Ghostwriting, Article Writing, Corporate Identity, Event Planning, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/comedy-writing/Edgy-Corporate-Comedy-Writer
-- I'm looking for a skilled comedy writer to craft playful yet professional jokes for a corporate even
-
-## F6234 Wikipedia Profile Rewriting Expert Needed – Urgent
-- found: 2026-12-16 17:31 | AUD 8.0-15.0 hourly | bids: 5
-- skills: Research, Proofreading, Editing, Article Writing, Article Rewriting, WIKI
-- url: https://www.freelancer.com/projects/content-writing/Title-Wikipedia-Profile-Rewriting-Expert
-- I am looking for an experienced freelancer to rewrite an existing Wikipedia profile within a short d
-
-## F6233 Part-Time Lead Follow-Up in Kolkata
-- found: 2026-12-16 17:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Marketing, Leads, Email Marketing, Appointment Setting
-- url: https://www.freelancer.com/projects/email-marketing/Part-Time-Lead-Follow-Kolkata
-- I need part-time backend marketing support in Kolkata to manage persistent phone and email follow-up
-
-## F6232 Customer Support Virtual Assistant Needed
-- found: 2026-12-16 17:31 | USD 2.0-8.0 hourly | bids: 0
-- skills: Data Entry, Customer Support, Virtual Assistant, CRM, Technical Support, Order Processing
-- url: https://www.freelancer.com/projects/crm/Customer-Support-Virtual-Assistant
-- We are looking for a reliable, friendly, and detail-oriented Customer Support Virtual Assistant to a
-
-## F6231 Entry level content writers and blog writers needed
-- found: 2026-12-16 17:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40869891
-- I need entry-level content writers to create blog posts for my website. The articles should teach re
-
-## F6230 Looking for an Experienced SEO Expert to Improve Website Rankings and Increase Organic Traffic
-- found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Writing
-- url: https://www.freelancer.com/projects/google-website-optimizer/Looking-for-Experienced-SEO-Expert
-- We are looking for a skilled and experienced SEO Expert who can help improve our website's Google ra
-
-## F6229 Multilingual Content Editors for AI
-- found: 2026-12-16 17:31 | CAD 25.0-50.0 hourly | bids: 53
-- skills: Copywriting, Proofreading, Editing, Article Rewriting, Content Writing, Content Development
-- url: https://www.freelancer.com/projects/ai-content-editing/Multilingual-Content-Editors-for
-- I need multilingual freelancers to edit articles, guides, and web content for a generative AI projec
-
-## F6228 STAR Complete AI Developer Account KYC
-- found: 2026-12-16 17:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: Account Management, API Development, AI Model Development, AI Development, AI Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-development/Complete-Developer-Account-KYC
-- I need help finishing the setup of an AI developer or API service account, with the main focus on co
-
-## F6227 Drive Growth for Career-Tech Platform
-- found: 2026-12-16 17:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: SEO, Affiliate Marketing, Social Media Marketing, Digital Marketing, SaaS Sales, Content Creation
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Growth-for-Career-Tech
-- # Freelance Digital Marketing & Growth Specialist **Company:** NxtPack (MBM Solutions) **Work mode

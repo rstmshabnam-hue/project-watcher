@@ -1539,92 +1539,20 @@
 "li:4503331890": 1797685261,
 "li:4333354014": 1797685261,
 "li:4502579562": 1797685261,
-"li:4490453430": 1797685261
+"li:4490453430": 1797685261,
+"li:4502575855": 1797692478,
+"li:4504324706": 1797692478,
+"li:4504336531": 1797692478,
+"li:4502585184": 1797692478,
+"li:4502576898": 1797692478,
+"li:4502527219": 1797692478,
+"li:4502559755": 1797692478,
+"li:4502558208": 1797692478
 },
-"counter": 1320,
-"last_run": 1797685261.8926876,
+"counter": 1328,
+"last_run": 1797692478.6054623,
 "initialized": true,
 "sent": [
-{
-"num": "J1021",
-"title": "İş Geliştirme ve Satış Yöneticisi",
-"company": "Assessment Systems Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499970222",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1022",
-"title": "Group Sales & Events Executive",
-"company": "Kempinski Hotels",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500963878",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1023",
-"title": "Digital Marketing Supervisor",
-"company": "Coral Travel Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500961806",
-"location": "Greater Istanbul",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1024",
-"title": "Modern Trade Head, PN",
-"company": "Mars",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4432666189",
-"location": "Greater Istanbul",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1025",
-"title": "Pilates Eğitmeni",
-"company": "Pelin Tek Stüdyo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499961062",
-"location": "Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1026",
-"title": "sosyal medya uzmanı",
-"company": "ASF MODA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4452268172",
-"location": "Bagcilar, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1027",
-"title": "Spor Eğitmeni",
-"company": "Fizyoterapist Ahmet Burak Bayır",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499958388",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1028",
-"title": "İş Geliştirme ve Satış Yöneticisi",
-"company": "Assessment Systems Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499968475",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
 {
 "num": "J1029",
 "title": "Hizmet Çözümleri Satış Yöneticisi",
@@ -4543,6 +4471,86 @@
 "url": "https://www.linkedin.com/jobs/view/4333354014",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1797685261,
+"asian": false
+},
+{
+"num": "J1321",
+"title": "B2B Satış Müdürü",
+"company": "Bonne Nuit",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502575855",
+"location": "Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1322",
+"title": "Operator & License Owner, Istanbul",
+"company": "Stranger Soccer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504324706",
+"location": "Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1323",
+"title": "Bölge Satış Sorumlusu",
+"company": "Intra Medical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504336531",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1324",
+"title": "Business Operations & Coordination Associate",
+"company": "Storennom Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502585184",
+"location": "Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1325",
+"title": "Sosyal Medya",
+"company": "Garaj Furniture",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502576898",
+"location": "Kucukcekmece, Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1326",
+"title": "E-ticaret Uzmanı",
+"company": "Vi-Vet Kozmetik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502527219",
+"location": "Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1327",
+"title": "Fizik Öğretmeni",
+"company": "Medicana Eğitim Grubu - MBA Okulları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502559755",
+"location": "Istanbul, Türkiye",
+"t": 1797692478,
+"asian": false
+},
+{
+"num": "J1328",
+"title": "Clinical Support Specialist, Spark",
+"company": "Ormco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502558208",
+"location": "Greater Istanbul",
+"t": 1797692478,
 "asian": false
 }
 ]
