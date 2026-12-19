@@ -293,6 +293,7 @@ def fetch_karlancer(pages=3):
 
 
 # ---------------- Claude: fit check + proposal draft (one call) ----------------
+KARL_FIT_MIN = 8  # Karlancer projects need this fit (19 Dec 2026)
 FIT_MIN = 6  # projects Claude rates below this (0-10) are not sent at all
 
 STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و روی پونیشا و کارلنسر پروژه می‌گیره.
@@ -533,11 +534,17 @@ def main():
             print("AI-REJECT", d.get("fit"), d.get("why"), "|", p["title"])
             continue
         fit = d.get("fit") if d else None
+        # 19 Dec 2026: Karlancer set aside (no tokens) - only very strong fits, digest only
+        karl = p["key"].startswith("karlancer")
+        if karl and (fit is None or fit < KARL_FIT_MIN):
+            if dry:
+                print("KARL-SKIP", fit, "|", p["title"])
+            continue
         today = time.strftime("%Y-%m-%d", ist_now())
         dc = seen.get("__day") if isinstance(seen.get("__day"), dict) else {}
         if dc.get("d") != today:
             dc = {"d": today, "n": 0}
-        if dc["n"] >= DAILY_MAX:
+        if dc["n"] >= DAILY_MAX or karl:
             num = seen.get("__n", 0) + 1
             seen["__n"] = num
             sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
