@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 23:31 Istanbul
+updated: 2026-12-20 00:31 Istanbul
+
+## F7126 Generate Fractional CFO Startup Leads
+- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Research, Sales, Marketing, Leads, Email Marketing, Sales Promotion
+- url: https://www.freelancer.com/projects/lead-generation/Generate-Fractional-CFO-Startup-Leads
+- I need targeted lead generation for my fractional CFO services, focused on startups and early-stage 
+
+## F7125 Promotional Communication Materials
+- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Graphic Design, Copywriting, Marketing, Branding, Advertising, Content Writing
+- url: https://www.freelancer.com/projects/graphic-design/Promotional-Communication-Materials
+- I need promotional or communication materials created for the 1Frat12345 project. The final material
+
+## F7124 Write an Engaging Job Advert
+- found: 2026-12-20 00:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Copywriting, Advertising, Article Writing, Recruitment, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/recruitment/Write-Engaging-Job-Advert
+- I need a clear, professional job advert written for an upcoming vacancy. The advert should be engagi
+
+## F7123 TikTok Content Writing Needed
+- found: 2026-12-20 00:31 | USD 15.0-25.0 hourly | bids: 34
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/article-writing/TikTok-Content-Writing-Needed
+- I need engaging written content for TikTok social media posts or ads. The content should be clear, a
+
+## F7122 Medical Opinion Letter for Legal Petition
+- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 10
+- skills: Legal, Technical Writing, Medical, Legal Research, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/medical/Medical-Opinion-Letter-for-Legal
+- Professional Medical Opinion letter in support of a legal petition using the patients medical record
+
+## F7121 Cold Email Outreach Specialist | Qualified Homeowner Leads in Upstate NY
+- found: 2026-12-20 00:31 | USD 74.0-75.0 fixed | bids: 5
+- skills: Email Marketing, Lead Generation, Lead Qualification
+- url: https://www.freelancer.com/projects/email-marketing/Cold-Email-Outreach-Specialist-Qualified
+- I’m hiring someone to run cold email outreach at scale and find homeowners who want a free inspectio
+
+## F7120 Retype and Format Scanned Documents
+- found: 2026-12-20 00:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Data Entry, Proofreading, Editing, PDF, Word, LaTeX
+- url: https://www.freelancer.com/projects/document-checking/Retype-Format-Scanned-Documents
+- I need a PDF or scanned document accurately retyped into an editable format. Please include all text
+
+## F7119 Retype Handwritten Documents Accurately
+- found: 2026-12-20 00:31 | USD 10.0-30.0 fixed | bids: 17
+- skills: Proofreading, Editing, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/proofreading/Retype-Handwritten-Documents-Accurately
+- I need handwritten pages converted into a clean, editable typed document. The handwriting is mostly 
+
+## F7118 Retroactive Capacity Petition Drafting
+- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing, Legal Assistance
+- url: https://www.freelancer.com/projects/legal/Retroactive-Capacity-Petition-Drafting
+- I need a legal petition drafted to confirm that a person lacked capacity from a past date through th
+
+## F7117 Independent Launch Reviewer
+- found: 2026-12-20 00:31 | USD 349.0-350.0 fixed | bids: 48
+- skills: Project Management, Software Architecture, Software Testing, Business Analysis, PostgreSQL, Compliance
+- url: https://www.freelancer.com/projects/project-management/Independent-Launch-Reviewer
+- REMOTE / FIXED PRICE / US EASTERN OVERLAP Independent Launch Reviewer Technical release assessment 
+
+## F7116 STAR Tailored Resume Application Assistant
+- found: 2026-12-20 00:31 | USD 2.0-8.0 hourly | bids: 25
+- skills: Copywriting, Data Entry, Editing, User Interface / IA, Software Architecture, Resumes
+- url: https://www.freelancer.com/projects/content-writing/Tailored-Resume-Application-Assistant
+- I am a senior cybersecurity consultant looking for remote contract roles in the UK, US and EU. I nee
+
+## F7115 Build AWS Generative AI Model
+- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 71
+- skills: Linux, Cloud Computing, Software Architecture, Machine Learning (ML), Amazon Web Services, AI Consulting
+- url: https://www.freelancer.com/projects/machine-learning/Build-AWS-Generative-Model
+- I'm currently working on an AI training project and looking for an experienced professional who can 
+
+## F7114 STAR Naver Shopping Research Automation
+- found: 2026-12-20 00:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Data Processing, Excel, Web Scraping, Data Visualization, Data Analysis, Automation
+- url: https://www.freelancer.com/projects/automation/Naver-Shopping-Research-Automation
+- I need an automation solution for product research and data collection from Naver Shopping. The auto
+
+## F7113 STAR SEO Bot for Money Machine
+- found: 2026-12-20 00:31 | USD 10.0-30.0 fixed | bids: 33
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Web Development
+- url: https://www.freelancer.com/projects/bot-development/SEO-Bot-for-Money-Machine
+- An advanced AI-powered SEO automation system designed to build, optimize, and scale profitable websi
 
 ## F7112 Find Dedicated Dry Van Lanes
 - found: 2026-12-19 23:31 | INR 1500.0-12500.0 fixed | bids: 2
@@ -4728,93 +4812,3 @@ updated: 2026-12-19 23:31 Istanbul
 - skills: SEO, Advertising, Social Media Marketing, Digital Marketing, Lead Generation, B2B Marketing
 - url: https://www.freelancer.com/projects/lead-generation/Lead-Gen-Telegram-Facebook-Outreach
 - We are expanding a confidential digital platform in Kenya, Ghana, and Nigeria and need a disciplined
-
-## F6324 Launch Aerospace 5-Axis Programming Service -- 2
-- found: 2026-12-16 23:31 | INR 1250.0-2500.0 hourly | bids: 4
-- skills: CAD/CAM, Aerospace Engineering, Manufacturing Strategy, CNC Programming, Technical Documentation, Mastercam
-- url: https://www.freelancer.com/projects/cnc-programming/Launch-Aerospace-Axis-Programming
-- I want to launch a CNC 5-axis programming service focused on aerospace or other high-precision parts
-
-## F6323 Deploy ASP.NET Core Website Online
-- found: 2026-12-16 23:31 | INR 2500.0-4500.0 fixed | bids: 24
-- skills: .NET, Cloud Computing, C# Programming, MySQL, Database Administration, Web Hosting
-- url: https://www.freelancer.com/projects/dot-net-core/Deploy-ASP-NET-Core-Website
-- I have a complete ASP.NET Core 8.0 (C#) web application and MySQL database backup packaged in a .zip
-
-## F6322 STAR Newborn and family Photography Ads Campaign with landing page (landing page is already created)
-- found: 2026-12-16 23:31 | GBP 20.0-250.0 fixed | bids: 58
-- skills: Internet Marketing, Advertising, Leads, Landing Pages, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/digital-marketing/Newborn-family-Photography-Ads-Campaign
-- I need a targeted advertising campaign to generate more newborn and family photography bookings in m
-
-## F6321 Founding Team Recruitment & Business Development Manager for CITRINE MANAGEMENT
-- found: 2026-12-16 23:31 | INR 5000.0-30000.0 fixed | bids: 3
-- skills: Project Management, Research, Human Resources, Research Writing, Recruitment, Social Media Marketing
-- url: https://www.freelancer.com/projects/business-development/Founding-Team-Recruitment-Business
-- CITRINE MANAGEMENT is looking for an experienced Team Building & Business Development Manager to hel
-
-## F6320 CSI SAFE Parking Slab Model and design
-- found: 2026-12-16 23:31 | CAD 35.0-50.0 fixed | bids: 22
-- skills: Structural Engineering, Finite Element Analysis, AutoCAD, Engineering Drawing
-- url: https://www.freelancer.com/projects/structural-engineering/CSI-SAFE-Parking-Slab-Model
-- I need one specific parking slab level modeled in CSI SAFE using my existing template, which already
-
-## F6319 Watercolor Hotel Painting
-- found: 2026-12-16 23:31 | USD 10.0-30.0 fixed | bids: 14
-- skills: Graphic Design, Illustrator, Arts & Crafts, Illustration, Caricature & Cartoons, Painting
-- url: https://www.freelancer.com/projects/painting/Watercolor-Hotel-Painting
-- I'm looking for a talented artist to create a special watercolor painting as a gift for a hotel. R
-
-## F6318 Website Sales Specialist Needed
-- found: 2026-12-16 23:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Internet Marketing, SEO, Link Building, Marketing, Advertising
-- url: https://www.freelancer.com/projects/internet-marketing/Website-Sales-Specialist-Needed-40870316
-- I'm looking for an experienced sales professional to help sell my website. I'm willing to share 10% 
-
-## F6317 Daily Tally ERP 9 Accounting
-- found: 2026-12-16 23:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Compliance
-- url: https://www.freelancer.com/projects/accounting/Daily-Tally-ERP-Accounting
-- I need daily accounting support in Tally ERP 9 for my existing company data. The work includes enter
-
-## F6316 UK TikTok Manager for Music Artist
-- found: 2026-12-16 23:31 | GBP 10.0-20.0 fixed | bids: 3
-- skills: Social Media Marketing, Digital Marketing, Social Media Management, TikTok, Influencer Marketing, Tiktok Ads
-- url: https://www.freelancer.com/projects/social-media-management/TikTok-Manager-for-Music-Artist
-- This is for my client. Project Title: UK-Based TikTok Manager for Independent Music Artist (Pre-Ed
-
-## F6315 USA TikTok Manager for Music Artist
-- found: 2026-12-16 23:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Digital Marketing, Social Media Management, Brand Management, TikTok, Content Creation, Influencer Marketing
-- url: https://www.freelancer.com/projects/social-media-management/USA-TikTok-Manager-for-Music
-- This is for my client. Project Title: USA-Based TikTok Manager for Independent Music Artist (Pre-Ed
-
-## F6314 STAR Spreadsheet Management and Fast Data Entry
-- found: 2026-12-16 23:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Excel, Word, Data Scraping, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Spreadsheet-Management-Fast-Data-Entry
-- I need help managing spreadsheets and completing data entry accurately with fast typing. The work ma
-
-## F6313 Team Picture Edit
-- found: 2026-12-16 23:31 | USD 10.0-30.0 fixed | bids: 70
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Team-Picture-Edit
-- I need to add two coworkers to an existing team picture using their individual photos. The backgroun
-
-## F6312 STAR AI WhatsApp Customer Support System
-- found: 2026-12-16 23:31 | USD 25.0-50.0 hourly | bids: 120
-- skills: Natural Language Processing, AI Chatbot, AI Content Creation, AI Development, AI Voice Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot/WhatsApp-Customer-Support-System
-- I need an AI-enabled customer support system focused on WhatsApp or text messages. The system should
-
-## F6311 Physics Researchers for AI Training
-- found: 2026-12-16 23:31 | USD 29.0-30.0 hourly | bids: 29
-- skills: Python, Statistics, Physics, Statistical Analysis, Data Science, AI (Artificial Intelligence) HW/SW
-- url: https://www.freelancer.com/projects/ai-hw-sw/Physics-Researchers-for-Training
-- Research Physics SME | AI Training Data | India Only | Up to US$30/hour OttoMate is looking for fre
-
-## F6310 Looking for a Professional Cybersecurity & Ethical Hacking Mentor – 1-on-1 Practical Training
-- found: 2026-12-16 23:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Python, Linux, Web Security, Computer Security, Internet Security, Penetration Testing
-- url: https://www.freelancer.com/projects/penetration-testing/Looking-for-Professional-Cybersecurity
-- I am looking for an experienced Cybersecurity Professional / Ethical Hacker who can personally teach
