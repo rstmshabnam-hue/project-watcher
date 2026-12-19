@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 14:03 Istanbul
+updated: 2026-12-19 15:01 Istanbul
+
+## F7015 Referral Outreach Virtual Assistant
+- found: 2026-12-19 15:01 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Internet Marketing, Project Management, Data Entry, Virtual Assistant, CRM, Email Marketing
+- url: https://www.freelancer.com/projects/crm/Referral-Outreach-Virtual-Assistant
+- I need a virtual assistant to conduct referral outreach using a contact list I will provide. The mai
+
+## F7014 Introducing Broker for Client Referrals
+- found: 2026-12-19 15:01 | USD 1500.0-3000.0 fixed | bids: 4
+- skills: Sales, Market Research, Sales Promotion, Sales Management, Trading, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Introducing-Broker-for-Client-Referrals
+- I need an introducing broker to help expand our client base by finding and referring new individual 
+
+## F7013 Beta Read Adult Romantasy Novel
+- found: 2026-12-19 15:01 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Proofreading, Editing, Ghostwriting, Book Writing, Creative Writing, Romance Writing
+- url: https://www.freelancer.com/projects/beta-reading/Beta-Read-Adult-Romantasy-Novel-40874823
+- I need a beta read for my 110,000-word adult romantasy novel, the first book in a planned quartet. 
+
+## F7012 Shopify Ads for Kids Notebook
+- found: 2026-12-19 15:01 | USD 2.0-8.0 hourly | bids: 40
+- skills: Website Design, Product Descriptions, Advertisement Design, Shopify Templates, Shopify, Content Writing
+- url: https://www.freelancer.com/projects/website-design/Shopify-Ads-for-Kids-Notebook
+- I need compelling product listing ads for a kids' notebook themed around School and learning, create
+
+## F7011 STAR Wozo.co : QA for Web Applications
+- found: 2026-12-19 15:01 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Testing / QA, Software Testing, Test Automation, Website Testing, Usability Testing, Continuous Integration
+- url: https://www.freelancer.com/projects/regression-testing/Wozo-for-Web-Applications
+- I need manual QA testing for a website or web app. You will work closely with stakeholders and the d
+
+## F7010 Wedding Photo Lighting Correction
+- found: 2026-12-19 15:01 | GBP 20.0-250.0 fixed | bids: 80
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Adobe Lightroom
+- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photo-Lighting-Correction
+- I'm looking for a skilled photo editor to correct the lighting on our wedding photos. All of our pho
+
+## F7009 Add Dynamic Hot and Featured Carousels
+- found: 2026-12-19 15:01 | USD 30.0-250.0 fixed | bids: 136
+- skills: JavaScript, Web Development, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/web-development/Add-Dynamic-Hot-Featured-Carousels
+- Job Summary : I want Hot Posts of the Week and Featured Posts displayed at the top of both Home, ebo
 
 ## F7008 Private Limited Company Setup
 - found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 8
@@ -4890,87 +4932,3 @@ updated: 2026-12-19 14:03 Istanbul
 - skills: Python, Machine Learning (ML), Data Science, Deep Learning, AI Model Development, AI Development
 - url: https://www.freelancer.com/projects/machine-learning/Learning-Roadmap-for-Beginners
 - I need a clear, beginner-friendly learning roadmap to prepare for a career as a Machine learning eng
-
-## F6193 Pre-Employment Vetting in Cypress
-- found: 2026-12-16 14:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, Photo Editing, Compliance, Customer Service
-- url: https://www.freelancer.com/projects/documentation/Pre-Employment-Vetting-Cypress
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
-
-## F6192 Government Certified Textile Assessors
-- found: 2026-12-16 14:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Fashion Design, Textile Design
-- url: https://www.freelancer.com/projects/textile-design/Government-Certified-Textile-Assessors
-- I am recruiting qualified textile professionals to work as Government Certified Garment/Textile Asse
-
-## F6191 Find Local Website Design Clients
-- found: 2026-12-16 14:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Website Design, Internet Marketing, SEO, Sales, Leads, Customer Service
-- url: https://www.freelancer.com/projects/lead-generation/Find-Local-Website-Design-Clients
-- I need help generating qualified leads for website design projects, focusing on local shops and serv
-
-## F6190 Legal review and signed Stripe opinion
-- found: 2026-12-16 14:31 | GBP 250.0-750.0 fixed | bids: 7
-- skills: Legal, Contracts, Legal Research, Legal Writing, Payment Processing, Legal Consultation
-- url: https://www.freelancer.com/projects/legal-consultation/Legal-review-signed-Stripe-opinion
-- Subject — Fixed-fee proposal request for RouteBid legal review and signed Stripe opinion Dear Solic
-
-## F6189 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-16 14:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Article Writing, Email Marketing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/are-looking-for-skilled-English
-- I need skilled English content writers to create engaging social media posts and email content focus
-
-## F6188 Instagram Influencer for Course Promotion
-- found: 2026-12-16 14:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Marketing, Affiliate Marketing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/influencer-marketing/Instagram-Influencer-for-Course
-- I need an Instagram influencer with their own active account and an audience of business and entrepr
-
-## F6187 Pre-Employment Verification France
-- found: 2026-12-16 14:31 | USD 10.0-100.0 fixed | bids: 3
-- skills: Data Processing, Data Entry, Research, Report Writing, Compliance, Documentation
-- url: https://www.freelancer.com/projects/research/Pre-Employment-Verification-France
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
-
-## F6186 STAR Accurate Data Entry Support
-- found: 2026-12-16 14:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/spreadsheets/Accurate-Data-Entry-Support
-- I need help with simple data entry tasks involving text from documents, forms, or images. The work i
-
-## F6185 Meta Ads Lead Quality Consultation
-- found: 2026-12-16 14:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: SEO, Advertising, Analytics, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Lead-Quality-Consultation
-- I need a one-on-one paid consultation focused on improving the quality of leads from my Meta Ads cam
-
-## F6184 STAR PDF Report Creation
-- found: 2026-12-16 14:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Data Entry, Excel, Report Writing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/report-writing/PDF-Report-Creation
-- I need an Excel-based report or summary converted into a polished, client-ready PDF. The final PDF s
-
-## F6183 STAR Enter 200 Contact Records in Excel
-- found: 2026-12-16 14:31 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Enter-Contact-Records-Excel
-- I need 200 contact-detail records entered accurately into an Excel file. Each record should include 
-
-## F6182 Google Ads Specialist for Product Business
-- found: 2026-12-16 14:31 | INR 12500.0-37500.0 fixed | bids: 46
-- skills: Internet Marketing, Sales, Google Adwords, Advertising, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-for-Product
-- I'm seeking an experienced Google Ads expert to help increase phone calls and enquiries for my produ
-
-## F6181 Validate AI Chart Analysis Responses
-- found: 2026-12-16 14:31 | INR 1500.0-12500.0 fixed | bids: 30
-- skills: Data Analytics, Data Visualization, Data Analysis, Data Management, AI Model Development, AI Research
-- url: https://www.freelancer.com/projects/data-analysis/Validate-Chart-Analysis-Responses
-- I need AI-generated data analysis responses reviewed for charts, trends, and summaries. Each respons
-
-## F6180 Rewrite Keystroke Authentication Specification
-- found: 2026-12-16 14:31 | EUR 250.0-750.0 fixed | bids: 54
-- skills: Python, Data Processing, Technical Writing, Ghostwriting, Research Writing, LaTeX
-- url: https://www.freelancer.com/projects/data-processing/Rewrite-Keystroke-Authentication
-- I need a technical specification of approximately 500 words reviewed and manually rewritten in clear
