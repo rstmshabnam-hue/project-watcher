@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 12:03 Istanbul
+updated: 2026-12-19 13:01 Istanbul
+
+## F6994 Generate Undergraduate Study Abroad Leads
+- found: 2026-12-19 13:01 | INR 1000.0-30000.0 fixed | bids: 2
+- skills: Data Entry, Sales, Market Research, Email Marketing, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Generate-Undergraduate-Study-Abroad
+- I need verified leads for students planning undergraduate studies abroad. The target audience should
+
+## F6993 STAR Convert Handwritten PDF to Text
+- found: 2026-12-19 13:01 | INR 1250.0-2500.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/document-checking/Convert-Handwritten-PDF-Text
+- I need handwritten English pages from a PDF accurately transcribed into a plain text document. Pleas
+
+## F6992 Lightroom Expert needed - Real Estate Photo Editing and teaching
+- found: 2026-12-19 13:01 | AUD 30.0-250.0 fixed | bids: 46
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-photoshop/Lightroom-Expert-needed-Real-Estate
+- This is an ideal job for an experienced Lightroom Classic editor. Your job is to edit 20 real esta
+
+## F6991 Create Two Instagram Promo Posters
+- found: 2026-12-19 13:01 | USD 15.0-25.0 hourly | bids: 77
+- skills: Graphic Design, Banner Design, Photoshop, Advertisement Design, Poster Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Create-Two-Instagram-Promo-Posters
+- I need two engaging Instagram promo posters to promote a digital product or online offer. The design
+
+## F6990 STAR Convert Handwritten Forms to PDF
+- found: 2026-12-19 13:01 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Excel, PDF, Copy Typing, Adobe Acrobat, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Handwritten-Forms-PDF
+- I need handwritten forms converted into typed PDFs, with all handwritten information accurately ente
+
+## F6989 HOT STAR Bantuan Input Data Online
+- found: 2026-12-19 13:01 | USD 15.0-25.0 hourly | bids: 2
+- skills: Data Processing, Data Entry, Excel, Web Search, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/typing/Bantuan-Input-Data-Online
+- Saya membutuhkan bantuan untuk tugas online sederhana melalui situs freelance, dengan fokus pada inp
+
+## F6988 STAR Automate SQL Data to Word Reports
+- found: 2026-12-19 13:01 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, SQL, Microsoft Access, Word, Database Programming, Microsoft SQL Server
+- url: https://www.freelancer.com/projects/word/Automate-SQL-Data-Word-Reports
+- Sql data to word Documents are the universal truth across organizations of all sizes. Proposals, , ,
+
+## F6987 Assamese Fiction Ghostwriter / Developmental Rewriter (65,000–70,000 Words, 1-Month Deadline)
+- found: 2026-12-19 13:01 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Editing, Publishing, Ghostwriting, eBooks, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/creative-writing/Assamese-Fiction-Ghostwriter
+- Project Title: Assamese Fiction Ghostwriter / Developmental Rewriter (65,000–70,000 Words, 1-Month D
+
+## F6986 STAR Build Jenkins Docker AWS CI/CD Pipeline
+- found: 2026-12-19 13:01 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Linux, Cloud Computing, Nginx, Amazon Web Services, Git, Docker
+- url: https://www.freelancer.com/projects/jenkins/Build-Jenkins-Docker-AWS-Pipeline
+- Automating Website Deployment with Jenkins, Docker & AWS I'm excited to share one of my hands-on De
+
+## F6985 STAR Build Jenkins Docker AWS Deployment Pipeline
+- found: 2026-12-19 13:01 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Linux, Nginx, Amazon Web Services, Node.js, Docker, Jenkins
+- url: https://www.freelancer.com/projects/devops/Build-Jenkins-Docker-AWS-Deployment
+- Project Details ₹1,500.00 – 12,500.00 INR Bidding ends in 7 days, 9 hours Automating Website Deplo
 
 ## F6984 Unify Presentation Slide Design
 - found: 2026-12-19 12:03 | USD 10.0-50.0 fixed | bids: 110
@@ -4938,99 +4998,3 @@ updated: 2026-12-19 12:03 Istanbul
 - skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
 - url: https://www.freelancer.com/projects/image-processing/Natural-Portrait-Retouching-40867769
 - I'm looking for an experienced Photoshop editor to integrate me into 7 different existing photograph
-
-## F6161 Experienced Etsy SEO Specialist – Digital Listings Optimisation & Sales Growth
-- found: 2026-12-16 12:31 | INR 600.0-1500.0 fixed | bids: 37
-- skills: Internet Marketing, SEO, Link Building, Marketing, Etsy, Digital Marketing
-- url: https://www.freelancer.com/projects/etsy/Experienced-Etsy-SEO-Specialist-Digital
-- We are looking for an experienced Etsy SEO Specialist to optimise 60–70 digital product listings in 
-
-## F6160 High School Chemistry Experiment Reports
-- found: 2026-12-16 12:31 | USD 100.0-300.0 fixed | bids: 17
-- skills: Technical Writing, Report Writing, Chemical Engineering, Research Writing, Data Analysis, Scientific Writing
-- url: https://www.freelancer.com/projects/scientific-writing/High-School-Chemistry-Experiment-Reports
-- I need original chemistry experiments conducted for inclusion in new high school teaching materials.
-
-## F6159 Environmental Waste Awareness Plan
-- found: 2026-12-16 12:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Business Plans, Article Writing, Research Writing, Business Analysis, Public Relations, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Environmental-Waste-Awareness-Plan
-- I need a clear, practical environmental waste awareness plan that can be used to encourage more resp
-
-## F6158 Beginner-Friendly How-To Blog Articles
-- found: 2026-12-16 12:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40869454
-- I need clear, helpful how-to blog articles written for beginners who are new to the topic. Each arti
-
-## F6157 STAR Convert English PDFs to Word
-- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-English-PDFs-Word-40869458
-- I need text-only PDF documents converted into editable Microsoft Word files. The content is in Engli
-
-## F6156 Medical Billing and Claims Support
-- found: 2026-12-16 12:31 | USD 1500.0-3000.0 fixed | bids: 5
-- skills: Medical, Chemical Engineering, Research Writing, Medical Writing, Healthcare Sales, Billing
-- url: https://www.freelancer.com/projects/medical-coding/Medical-Billing-Claims-Support
-- Looking for revenue cycle management remote work to support medical billing and claim submission for
-
-## F6155 Modern Exhibition Wallpaper Design
-- found: 2026-12-16 12:31 | INR 600.0-1500.0 fixed | bids: 39
-- skills: Graphic Design, Banner Design, Photoshop, Branding, Creative Design, Canva
-- url: https://www.freelancer.com/projects/creative-design/Modern-Exhibition-Wallpaper-Design
-- I'm looking for a creative designer to create an exhibition background wallpaper. The wallpaper shou
-
-## F6154 UK Property CGT Calculation
-- found: 2026-12-16 12:31 | EUR 250.0-750.0 fixed | bids: 13
-- skills: Accounting, Finance, Intuit QuickBooks, Payroll, Financial Analysis, Tax Compliance
-- url: https://www.freelancer.com/projects/financial-analysis/Property-CGT-Calculation
-- I need assistance calculating capital gains tax for a property that I partially rented out and parti
-
-## F6153 Freelance DOAJ Indexing Consultant
-- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Research, Editing, Publishing, Compliance, Academic Writing, Content Strategy
-- url: https://www.freelancer.com/projects/compliance/Freelance-DOAJ-Indexing-Consultant
-- We need to prepare and submit a new DOAJ application for our journal. All required journal details a
-
-## F6152 Hindi E-Commerce Content Writing
-- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Digital Marketing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Hindi-Commerce-Content-Writing-40869488
-- I need Hindi content for an e-commerce business. The writing should be clear, engaging, and suited t
-
-## F6151 Create Company Wikipedia Page
-- found: 2026-12-16 12:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Copywriting, Research, Editing, Article Writing, Research Writing, Wikipedia
-- url: https://www.freelancer.com/projects/content-writing/Create-Company-Wikipedia-Page-40869501
-- I need a Wikipedia page for my company to serve as a neutral reference for customers and media. This
-
-## F6150 Odoo 19 Accounting and Data Support
-- found: 2026-12-16 12:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Python, Accounting, SAP, ERP, Inventory Management, Odoo
-- url: https://www.freelancer.com/projects/odoo/Odoo-Accounting-Data-Support
-- I need ongoing support with Odoo 19, with the main focus on accounting setup, reporting, and resolvi
-
-## F6149 LinkedIn Employer Brand Strategy
-- found: 2026-12-16 12:31 | USD 750.0-1500.0 fixed | bids: 22
-- skills: Copywriting, Ghostwriting, Article Writing, Linkedin, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/article-writing/LinkedIn-Employer-Brand-Strategy
-- I need a LinkedIn employer brand content strategy focused on attracting more job applicants, particu
-
-## F6148 Commercial Plumbing Takeoff Portfolio
-- found: 2026-12-16 12:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Building Architecture, PDF, Home Design, AutoCAD, Interior Design, Demolition
-- url: https://www.freelancer.com/projects/plumbing/Commercial-Plumbing-Takeoff-Portfolio
-- I need to review your experience with commercial plumbing estimating, with a strong preference for r
-
-## F6147 Handwritten English to Google Docs
-- found: 2026-12-16 12:31 | INR 1250.0-2500.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Proofreading, Transcription, OCR, Content Writing
-- url: https://www.freelancer.com/projects/transcription/Handwritten-English-Google-Docs
-- I need handwritten English documents accurately transcribed into editable text and delivered in a Go
-
-## F6146 STAR QA Automation for Reliable Software Delivery
-- found: 2026-12-16 12:31 | INR 250000.0-500000.0 fixed | bids: 29
-- skills: Java, Python, Testing / QA, Test Automation, Typescript, Selenium
-- url: https://www.freelancer.com/projects/selenium/Automation-for-Reliable-Software
-- Experienced QA Automation Engineer specialising in Playwright, Selenium, TypeScript, Python, UI Auto
