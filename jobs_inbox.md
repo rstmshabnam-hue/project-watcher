@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 04:00 Istanbul
+updated: 2026-12-19 06:01 Istanbul
 
 ## J1299 Google & Meta & Agentic Marketing Expert
 - E-trink Global | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 04:00
