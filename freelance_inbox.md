@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 03:31 Istanbul
+updated: 2026-12-19 04:31 Istanbul
+
+## F6922 Whole-Home Mold Inspection
+- found: 2026-12-19 04:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Property Development, Property Management, Building Regulations, Environmental Consulting, Safety Consulting, Construction Management
+- url: https://www.freelancer.com/projects/environmental-consulting/Whole-Home-Mold-Inspection
+- I need a thorough mold inspection for my house or apartment due to visible mold or a musty smell. Pl
+
+## F6921 Recruitment Market Research Report
+- found: 2026-12-19 04:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Virtual Assistant, Human Resources, Web Search, Recruitment, Market Research, Internet Research
+- url: https://www.freelancer.com/projects/recruitment/Recruitment-Market-Research-Report
+- I'm looking for a skilled freelancer to research the Malaysian remote employment market and produce 
+
+## F6920 Astrophotography Image Processing
+- found: 2026-12-19 04:31 | USD 10.0-30.0 fixed | bids: 31
+- skills: Photography, Photo Editing, Adobe Lightroom, Image Processing, Photo Restoration, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Astrophotography-Image-Processing-40874250
+- Hi! I have a Seestar S30 telescope and recently captured an image of the Triangulum Galaxy (M33). I
+
+## F6919 Natural Retouching for Headshots and Portraits
+- found: 2026-12-19 04:31 | CAD 30.0-250.0 fixed | bids: 62
+- skills: Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching, Adobe Photoshop
+- url: https://www.freelancer.com/projects/photo-editing/Natural-Retouching-for-Headshots
+- I'm looking for a retoucher to outsource our photo editing to on a regular basis. The first project
 
 ## F6918 Realistic Painted Portrait
 - found: 2026-12-19 03:31 | USD 20000.0-50000.0 fixed | bids: 2
@@ -5340,69 +5364,3 @@ updated: 2026-12-19 03:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Public Relations, Search Engine Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/b2b-marketing/Editorial-Backlinks-for-SEO-Search
 - We are a US B2B search agency (SEO and AI search). We need a link builder or outreach specialist to 
-
-## F6028 Ecommerce sale for new product
-- found: 2026-12-16 03:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Analytics, PPC Marketing
-- url: https://www.freelancer.com/projects/amazon-ads/Ecommerce-sale-for-new-product
-- I need help improving sales for products that are already listed on Amazon through well-managed Spon
-
-## F6027 Realistic Photo Replacement
-- found: 2026-12-16 03:31 | USD 30.0-250.0 fixed | bids: 94
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Realistic-Photo-Replacement
-- I need an image editing expert to replace a person in a photo with another person from a different i
-
-## F6026 Write a Kindness Picture Book
-- found: 2026-12-16 03:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/book-writing/Write-Kindness-Picture-Book
-- I need an original picture book for children ages 3–6 that teaches the importance of being kind to o
-
-## F6025 Father-Daughter Dance Portrait -- 2
-- found: 2026-12-16 03:31 | USD 30.0-250.0 fixed | bids: 97
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/photo-editing/Father-Daughter-Dance-Portrait-40868795
-- I'm seeking a talented artist to create a memorial-style portrait from a father-and-daughter dance p
-
-## F6024 Father-Daughter Dance Portrait
-- found: 2026-12-16 03:31 | USD 30.0-250.0 fixed | bids: 88
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/photo-editing/Father-Daughter-Dance-Portrait
-- I'm seeking a talented artist to create a memorial-style portrait from a father-and-daughter dance p
-
-## F6023 Beginner-Friendly How-To Blog Articles
-- found: 2026-12-16 03:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40868805
-- I need clear, engaging how-to and educational articles written for Beginners with little experience.
-
-## F6022 STAR Complete SAP Adobe Invoice Form
-- found: 2026-12-16 03:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Adobe InDesign, SAP, Adobe Illustrator, Data Integration, Adobe Acrobat, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-acrobat/Complete-SAP-Adobe-Invoice-Form
-- I need an SAP Adobe Form for an invoice or billing document completed within one day. The form shoul
-
-## F6021 Document and Article Writing
-- found: 2026-12-16 03:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Document-Article-Writing
-- I need clear, well-written documents and articles based on the topics and requirements I provide. Th
-
-## F6020 Virtual Assistant for Research Data
-- found: 2026-12-16 03:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Data Entry, Virtual Assistant, Google Docs, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Virtual-Assistant-for-Research-Data
-- I need support with online research and data entry. The work involves collecting information from do
-
-## F6019 Boost Online Service Sales--
-- found: 2026-12-16 03:31 | AUD 10.0-30.0 fixed | bids: 20
-- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Online-Service-Sales-40868821
-- I need a focused online marketing strategy and campaign setup to increase sales for my services. Th
-
-## F6018 Looking for a Long-Term Business Partner – US or Europe
-- found: 2026-12-16 03:31 | USD 25.0-50.0 hourly | bids: 10
-- skills: Project Management, Sales, Customer Support, Technical Support, Market Research, Software Development
-- url: https://www.freelancer.com/projects/customer-service/Looking-for-Long-Term-Business
-- I’m expanding my AI and software development business internationally and want to build a long-term,
