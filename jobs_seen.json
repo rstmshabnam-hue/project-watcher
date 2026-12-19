@@ -1521,72 +1521,20 @@
 "li:4502562176": 1797670899,
 "li:4503983756": 1797670899,
 "li:4503969573": 1797670899,
-"li:4502536473": 1797670899
+"li:4502536473": 1797670899,
+"li:4502537461": 1797678060,
+"li:4502518352": 1797678060,
+"li:4504339257": 1797678060,
+"li:4502584398": 1797678060,
+"li:4503351875": 1797678060,
+"li:4499181876": 1797678060,
+"li:4502511817": 1797678060,
+"li:4502515438": 1797678060
 },
-"counter": 1307,
-"last_run": 1797670899.5651932,
+"counter": 1313,
+"last_run": 1797678060.9906585,
 "initialized": true,
 "sent": [
-{
-"num": "J1008",
-"title": "Satış Uzmanı",
-"company": "Matar Project Marketing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499944861",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1009",
-"title": "Güvenlik Kamera Sistemleri Satın Alma ve Ürün Sorumlusu",
-"company": "İdeaas Bilgisayar",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499959237",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1010",
-"title": "Performans Pazarlama ve Dijital Büyüme Uzmanı",
-"company": "Endless Abroad Yurtdışı Eğitim",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499946938",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1011",
-"title": "E-Ticaret ve Dijital Pazarlama Yöneticisi",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499957243",
-"location": "Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1012",
-"title": "Dijital Medya Planlama Uzmanı",
-"company": "Media Republic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4422955641",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1013",
-"title": "TikTok Commerce - Home & Living Category",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500955995",
-"location": "Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
 {
 "num": "J1014",
 "title": "Müşteri Analitiği Yöneticisi",
@@ -4526,6 +4474,66 @@
 "location": "Ankara, Ankara, Türkiye",
 "t": 1797670899,
 "asian": false
+},
+{
+"num": "J1308",
+"title": "Medikal & Pazarlama Müdürü",
+"company": "VeNatura",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502537461",
+"location": "Istanbul, Türkiye",
+"t": 1797678060,
+"asian": false
+},
+{
+"num": "J1309",
+"title": "Global Managing Partner - FMCG/ Automotive/ Banking",
+"company": "SAP",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502518352",
+"location": "Greater Istanbul",
+"t": 1797678060,
+"asian": false
+},
+{
+"num": "J1310",
+"title": "Senior Sales Representative",
+"company": "Grand Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504339257",
+"location": "Kucukcekmece, Istanbul, Türkiye",
+"t": 1797678060,
+"asian": false
+},
+{
+"num": "J1311",
+"title": "Saha Portföy Yöneticisi",
+"company": "Pronet Security Services",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502584398",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797678060,
+"asian": false
+},
+{
+"num": "J1312",
+"title": "Ferroalloys Trader – Türkiye",
+"company": "Established international metals trading house with five decades' legacy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503351875",
+"location": "Istanbul, Türkiye",
+"t": 1797678060,
+"asian": false
+},
+{
+"num": "J1313",
+"title": "ERP UZMANI",
+"company": "Efor Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502515438",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797678060,
+"asian": true
 }
 ]
 }

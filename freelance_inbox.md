@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 13:01 Istanbul
+updated: 2026-12-19 14:03 Istanbul
+
+## F7008 Private Limited Company Setup
+- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Business Analysis, Entrepreneurship, Business Strategy, Startup Consulting, Business Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Private-Limited-Company-Setup
+- I need support setting up a Private Limited company for a technology or online business. We are curr
+
+## F7007 Clean Liquor Bottle Product Photography
+- found: 2026-12-19 14:03 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Photography, Photoshop, Photo Editing, Product Photography
+- url: https://www.freelancer.com/projects/product-photography/Clean-Liquor-Bottle-Product-Photography
+- I need clean, professional product photographs of liquor bottles commonly available in India, coveri
+
+## F7006 On-Site Customer Support Assistant
+- found: 2026-12-19 14:03 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Sales, Customer Support, Customer Service, Time Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/customer-service/Site-Customer-Support-Assistant
+- I need in-person business support at my location, focused on customer support and sales follow-up. T
+
+## F7005 Product Brochure Design
+- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 43
+- skills: Graphic Design, Branding, Adobe InDesign, Corporate Identity, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/creative-design/Product-Brochure-Design-40874778
+- I need a professionally designed product brochure that introduces my physical products and builds br
+
+## F7004 Practical Informative Blog Articles
+- found: 2026-12-19 14:03 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Research, Blog, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Practical-Informative-Blog-Articles-40874752
+- I need informative blog articles that teach readers through clear, practical guidance. The content s
+
+## F7003 EU Amazon FBA Compliance Consultant
+- found: 2026-12-19 14:03 | USD 8.0-15.0 hourly | bids: 13
+- skills: Internet Marketing, SEO, Product Sourcing, Sales, Marketing, Import/Export
+- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-Compliance-Consultant
+- We are a Swedish company looking for an experienced consultant to guide us through the end-to-end pr
+
+## F7002 Convert Mixed PDF to Word
+- found: 2026-12-19 14:03 | INR 400.0-750.0 hourly | bids: 3
+- skills: Graphic Design, Data Processing, PDF, Word, Microsoft Office, Image Processing
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Mixed-PDF-Word
+- I need a PDF converted into an editable Microsoft Word document. The source contains a mix of typed 
+
+## F7001 Company Information Infographic Design
+- found: 2026-12-19 14:03 | USD 10.0-30.0 fixed | bids: 89
+- skills: Graphic Design, Photoshop, Illustrator, Adobe Illustrator, Infographic and Powerpoint Slide Designing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/infographic-and-powerpoint-slide-designing/Company-Information-Infographic-Design
+- I need a clear, professional infographic that explains company or industry information for company e
+
+## F7000 Generate 100 Competitor Research Leads
+- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Data Entry, Research, Sales, Leads, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Generate-Competitor-Research-Leads
+- I need 100 genuine, verified leads for competitor research services within 2 days. Each lead must in
+
+## F6999 STAR Excel Team Rankings Calculator
+- found: 2026-12-19 14:03 | USD 250.0-750.0 fixed | bids: 121
+- skills: Visual Basic, Data Processing, Excel, Software Architecture, Software Development, Data Analysis
+- url: https://www.freelancer.com/projects/software-development/Excel-Team-Rankings-Calculator
+- I need software that calculates team ranking points across a group of phases using data from an Exce
+
+## F6998 Retirement House Architectural Design
+- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 7
+- skills: Building Architecture, Home Design, Building Design, Architectural Rendering, Floor Plan
+- url: https://www.freelancer.com/projects/architectural-rendering/Retirement-House-Architectural-Design
+- I'm seeking an architect to design a three-bedroom retirement house in a village setting. The house 
+
+## F6997 HOT STAR Rapikan Data Excel Existing
+- found: 2026-12-19 14:03 | USD 250.0-750.0 fixed | bids: 1
+- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Rapikan-Data-Excel-Existing
+- Saya membutuhkan pengolahan data atau dokumen dengan fokus pada input dan perapian data di Excel. Da
+
+## F6996 STAR Virtual Assistant for Email Scheduling -- 5
+- found: 2026-12-19 14:03 | USD 10.0-30.0 fixed | bids: 7
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40874799
+- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
+
+## F6995 Find research gap(agentic ai + mental health), research paper
+- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Scientific Research, Research Writing, Machine Learning (ML), Artificial Intelligence, Qualitative Research, Academic Research
+- url: https://www.freelancer.com/projects/research-writing/Find-research-gap-agentic-mental
+- Find research gap(agentic ai + mental health), write research paper for Sci indexed journal. 1. Rese
 
 ## F6994 Generate Undergraduate Study Abroad Leads
 - found: 2026-12-19 13:01 | INR 1000.0-30000.0 fixed | bids: 2
@@ -4890,111 +4974,3 @@ updated: 2026-12-19 13:01 Istanbul
 - skills: Python, Data Processing, Technical Writing, Ghostwriting, Research Writing, LaTeX
 - url: https://www.freelancer.com/projects/data-processing/Rewrite-Keystroke-Authentication
 - I need a technical specification of approximately 500 words reviewed and manually rewritten in clear
-
-## F6179 Prepare Glasgow Sheriff Court Productions
-- found: 2026-12-16 13:31 | GBP 250.0-750.0 fixed | bids: 23
-- skills: Data Entry, Editing, Legal Writing
-- url: https://www.freelancer.com/projects/legal-writing/Prepare-Glasgow-Sheriff-Court
-- I need a professional production list prepared for a Proof Before Answer Hearing at Glasgow Sheriff 
-
-## F6178 Oracle Procurement and Planning Consultant
-- found: 2026-12-16 13:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Troubleshooting, Oracle, Inventory Management, Data Integration, Oracle EBS Tech Integration, Change Management
-- url: https://www.freelancer.com/projects/oracle/Oracle-Procurement-Planning-Consultant
-- I need an experienced Oracle Techno-Functional Consultant to support Oracle E-Business Suite R12 and
-
-## F6177 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-16 13:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Editing, Article Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English
-- I need clear, engaging English product descriptions for beauty and personal care products. Each desc
-
-## F6176 Affiliate Promotion Campaign
-- found: 2026-12-16 13:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Marketing, Advertising, Affiliate Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Promotion-Campaign
-- I need support promoting affiliate links through social media or email to reach people interested in
-
-## F6175 Convert English PDFs to Word -- 2
-- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-English-PDFs-Word-40869566
-- I need text-only PDF documents converted into editable Microsoft Word files. The source content is i
-
-## F6174 Weekend Electrical Engineering Support
-- found: 2026-12-16 13:31 | EUR 6.0-12.0 hourly | bids: 20
-- skills: Engineering, Electronics, Electrical Engineering, Technical Support, PCB Layout, Instrumentation
-- url: https://www.freelancer.com/projects/instrumentation/Weekend-Electrical-Engineering-Support
-- Hiring a Freelance Electrical Engineer – Weekend Technical Support looking for an experienced electr
-
-## F6173 Founder PR and Media Outreach
-- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Copywriting, Public Relations, Content Writing, Social Media Marketing, Marketing Strategy, Content Marketing
-- url: https://www.freelancer.com/projects/public-relations/Founder-Media-Outreach
-- I need PR support to increase media coverage for a startup founder and build visibility across Busin
-
-## F6172 STAR Accessible Dynamic XFA Form Rebuild
-- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Website Design, Graphic Design, PDF, Usability Testing, HTML, Adobe LiveCycle Designer
-- url: https://www.freelancer.com/projects/adobe-livecycle-designer/Accessible-Dynamic-XFA-Form-Rebuild
-- I need an existing multi-page PDF form rebuilt in LiveCycle Designer as a large-print, fillable, acc
-
-## F6171 Instagram Influencers for Digital Product Sales
-- found: 2026-12-16 13:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Instagram, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Instagram-Influencers-for-Digital
-- I need Instagram influencers who can promote my digital product to students and young professionals,
-
-## F6170 B2B International Sales Freelancers | Work From Home | Sales - Bases Earnings
-- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Sales, Sales Promotion, Sales Management, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/sales/International-Sales-Freelancers-Work
-- International B2B Sales Freelancer Company: TradeInfra Networks LLP, Telangana, India Website: http
-
-## F6169 Entry level Content writers and blog writers needed
-- found: 2026-12-16 13:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Copywriting, Proofreading, Blog, Technical Writing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Content-writers-blog-40869555
-- I need entry-level content and blog writers to create Blog articles for your website focused on Busi
-
-## F6168 Google Business Profile Lead Growth
-- found: 2026-12-16 13:31 | INR 600.0-1500.0 fixed | bids: 42
-- skills: SEO, Social Media Marketing, Digital Marketing, Content Marketing, Lead Generation, Website Optimization
-- url: https://www.freelancer.com/projects/google-ads/Google-Business-Profile-Lead-Growth
-- I need to improve my Google Business Profile for a Professional service business, with the main goal
-
-## F6167 STAR Build Vissim COM Traffic Model
-- found: 2026-12-16 13:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Software Development, Documentation, Data Analysis, Data Integration, Simulation, API Development
-- url: https://www.freelancer.com/projects/data-analysis/Build-Vissim-COM-Traffic-Model
-- I need a Vissim simulation model built using the Vissim COM API to integrate available traffic data 
-
-## F6166 Oracle Procurement & Planning Consultant
-- found: 2026-12-16 13:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Project Management, SQL, Technical Writing, Oracle, SAP, Inventory Management
-- url: https://www.freelancer.com/projects/sql/Oracle-Procurement-Planning-Consultant
-- Job Description – Oracle Techno-Functional Consultant (Procurement &amp; Planning) Position Oracle T
-
-## F6165 STAR QR cho bao bì, kho và dây chuyền: in/dán nhãn và hệ thống quét
-- found: 2026-12-16 13:31 | SGD 750.0-1500.0 fixed | bids: 37
-- skills: Logistics, Inventory Management, Software Development, Label Design, API Integration
-- url: https://www.freelancer.com/projects/inventory-management/cho-bao-kho-chuy
-- Công việc chia thành hai gói. Ứng viên đề xuất và báo giá tách riêng từng gói, có thể nhận một gói h
-
-## F6164 Humanize Academic Manuscript Naturally
-- found: 2026-12-16 13:31 | USD 30.0-250.0 fixed | bids: 56
-- skills: Proofreading, Editing, Research Writing, Article Rewriting, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Humanize-Academic-Manuscript-Naturally
-- I need careful editing of a 5,000-word academic paper or essay to make the main body read more natur
-
-## F6163 Build Functional Smart Sneaker Prototype -- 2
-- found: 2026-12-16 13:31 | AUD 250.0-750.0 fixed | bids: 31
-- skills: Electronics, Industrial Design, Manufacturing, Microcontroller, Mechanical Engineering, Electrical Engineering
-- url: https://www.freelancer.com/projects/electronics/Build-Functional-Smart-Sneaker-Prototype
-- # Smart AI Footwear – Physical Prototype Development ## Project Overview I am looking for an exper
-
-## F6162 Photoshop Expert Needed – Manual Photo Compositing (7 Photos, No AI)
-- found: 2026-12-16 13:31 | AUD 30.0-250.0 fixed | bids: 117
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Natural-Portrait-Retouching-40867769
-- I'm looking for an experienced Photoshop editor to integrate me into 7 different existing photograph

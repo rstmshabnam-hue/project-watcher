@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 12:01 Istanbul
+updated: 2026-12-19 14:01 Istanbul
+
+## J1313 ERP UZMANI (Asian side)
+- Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
+- url: https://www.linkedin.com/jobs/view/4502515438
+
+## J1312 Ferroalloys Trader – Türkiye
+- Established international metals trading house with five decades' legacy | Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
+- url: https://www.linkedin.com/jobs/view/4503351875
+
+## J1311 Saha Portföy Yöneticisi
+- Pronet Security Services | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
+- url: https://www.linkedin.com/jobs/view/4502584398
+
+## J1310 Senior Sales Representative
+- Grand Clinic | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
+- url: https://www.linkedin.com/jobs/view/4504339257
+
+## J1309 Global Managing Partner - FMCG/ Automotive/ Banking
+- SAP | Greater Istanbul | LinkedIn | found 2026-12-19 14:01
+- url: https://www.linkedin.com/jobs/view/4502518352
+
+## J1308 Medikal & Pazarlama Müdürü
+- VeNatura | Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
+- url: https://www.linkedin.com/jobs/view/4502537461
 
 ## J1307 Müşteri Yöneticisi
 - Trenkwalder Turkey | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-19 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-19 12:01 Istanbul
 ## J1014 Müşteri Analitiği Yöneticisi
 - Sompo Sigorta | Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
 - url: https://www.linkedin.com/jobs/view/4501925358
-
-## J1013 TikTok Commerce - Home & Living Category
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4500955995
-
-## J1012 Dijital Medya Planlama Uzmanı
-- Media Republic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4422955641
-
-## J1011 E-Ticaret ve Dijital Pazarlama Yöneticisi
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499957243
-
-## J1010 Performans Pazarlama ve Dijital Büyüme Uzmanı
-- Endless Abroad Yurtdışı Eğitim | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499946938
-
-## J1009 Güvenlik Kamera Sistemleri Satın Alma ve Ürün Sorumlusu
-- İdeaas Bilgisayar | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499959237
-
-## J1008 Satış Uzmanı
-- Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499944861
