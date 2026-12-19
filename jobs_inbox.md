@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 08:01 Istanbul
+updated: 2026-12-19 12:01 Istanbul
+
+## J1307 Müşteri Yöneticisi
+- Trenkwalder Turkey | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4502536473
+
+## J1306 E-Commerce & Digital Marketing Specialist
+- Alfa Laval | Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4503969573
+
+## J1305 E-ticaret Uzmanı
+- JUVECO (Juvera - Radix) | Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4503983756
+
+## J1304 İş Geliştirme Uzmanı – CEO Ofisi
+- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4502562176
+
+## J1303 Sales Support Team Leader (Asian side)
+- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4502975240
+
+## J1302 Kurumsal Pazarlama Müdür Yardımcısı
+- misyon.bank | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4502932905
+
+## J1301 Key Account Manager - Vodafone Turkey
+- Hewlett Packard Enterprise | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4504194203
+
+## J1300 Senior Regional Sales Manager, Dermatological Beauty
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
+- url: https://www.linkedin.com/jobs/view/4502957724
 
 ## J1299 Google & Meta & Agentic Marketing Expert
 - E-trink Global | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 04:00
@@ -1168,35 +1200,3 @@ updated: 2026-12-19 08:01 Istanbul
 ## J1008 Satış Uzmanı
 - Matar Project Marketing | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
 - url: https://www.linkedin.com/jobs/view/4499944861
-
-## J1007 Global Industry Field Sales Specialist
-- HAUS Centrifuge Technologies | Greater Istanbul | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4501926522
-
-## J1006 Kitchen & Cooking & Tableware Category Executive
-- METRO Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4491500764
-
-## J1005 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499940817
-
-## J1004 B2B Lead Generation Specialist
-- Genesis Systems Türkiye | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499948458
-
-## J1003 Sales Executive
-- Token Finansal Teknolojiler | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499933985
-
-## J1002 İhracat Satış Yöneticisi (Asian side)
-- Maya Textile | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499936897
-
-## J1001 Kurumsal Satış ve İş Geliştirme Müdürü (Özel Güvenlik Hizmetleri)
-- Gözen Security | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499962249
-
-## J1000 Mobile Gaming Business Development Manager
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499956379
