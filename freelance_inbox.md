@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 06:31 Istanbul
+updated: 2026-12-19 07:31 Istanbul
+
+## F6943 Two-Person Furniture Pickup and Delivery
+- found: 2026-12-19 07:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Logistics, Delivery, Moving, Pickup, Courier, Furniture
+- url: https://www.freelancer.com/projects/delivery/Two-Person-Furniture-Pickup-Delivery
+- I need help picking up a large table, cabinet, or dresser that requires two people to carry safely. 
+
+## F6942 Create Two Instagram Promo Posters
+- found: 2026-12-19 07:31 | USD 15.0-25.0 hourly | bids: 48
+- skills: Graphic Design, Banner Design, Photoshop, Poster Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Create-Two-Instagram-Promo-Posters
+- I need two eye-catching Instagram promotional posters to promote a product or service using a percen
+
+## F6941 Post Office Jobs on Indeed
+- found: 2026-12-19 07:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Copywriting, Data Entry, Human Resources, Recruitment, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/administrative-support/Post-Office-Jobs-Indeed
+- I need office or administrative job openings posted through an active Indeed Employer account. Each 
+
+## F6940 STAR Classic Luxury Jewellery E-Commerce Website
+- found: 2026-12-19 07:31 | INR 12500.0-37500.0 fixed | bids: 66
+- skills: Website Design, Graphic Design, eCommerce, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Classic-Luxury-Jewellery-Commerce
+- I need a classic and elegant luxury jewellery website designed to sell jewellery online. The websit
+
+## F6939 Recover Deleted PC System Files
+- found: 2026-12-19 07:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Troubleshooting, Technical Support, Computer Repair, Data Management, Data Protection, Data Recovery
+- url: https://www.freelancer.com/projects/data-recovery/Recover-Deleted-System-Files
+- I need someone to visit and assess my PC after I accidentally deleted program or system files. The c
+
+## F6938 STAR Enter 200 Contacts Into Excel
+- found: 2026-12-19 07:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Data Processing, Data Entry, Web Search, Microsoft Office, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-Into-Excel
+- I need 200 contacts entered accurately into an Excel spreadsheet. Please ensure the data is clearly 
+
+## F6937 STAR BMS Equipment Excel Sheet
+- found: 2026-12-19 07:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Engineering, Excel, Data Analysis, HVAC
+- url: https://www.freelancer.com/projects/data-analysis/BMS-Equipment-Excel-Sheet
+- I need a clear, well-structured Excel sheet for recording building equipment data within a BMS envir
+
+## F6936 Shopify SEO & Instagram Growth
+- found: 2026-12-19 07:31 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Marketing, Shopify, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Shopify-SEO-Instagram-Growth
+- I need ongoing SEO and digital marketing support for my small-business imitation jewellery e-commerc
+
+## F6935 STAR Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($20 Per Job Post)
+- found: 2026-12-19 07:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Data Entry, Excel, Blog, Freelance, Virtual Assistant, Article Writing
+- url: https://www.freelancer.com/projects/data-entry/Indeed-Job-Posting-Specialist-Must
+- Job Type: Ongoing / Recurring Payment: $20 per successfully completed job post Work Frequency: Multi
+
+## F6934 High-End Photoshop Retoucher – Denim Texture Layering & Advanced Image Manipulation
+- found: 2026-12-19 07:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Photo Editing, Adobe Photoshop, Color Grading
+- url: https://www.freelancer.com/projects/photo-editing/High-End-Photoshop-Retoucher-Denim
+- We are looking for a highly skilled Photoshop retoucher specializing in selective denim texture laye
+
+## F6933 STAR Job Title: Senior Endpoint Management & IT Automation Engineer (Intune, JumpCloud, Entra ID)
+- found: 2026-12-19 07:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: System Admin, Powershell, Infrastructure Architecture
+- url: https://www.freelancer.com/projects/system-admin/Job-Title-Senior-Endpoint-Management
+- We are looking for an experienced Endpoint Management and IT Automation Engineer to support multiple
 
 ## F6932 Content Writer / Creative Story Writer for Long-Term Projects
 - found: 2026-12-19 06:31 | INR 12500.0-37500.0 fixed | bids: 15
@@ -5238,69 +5304,3 @@ updated: 2026-12-19 06:31 Istanbul
 - skills: AI Chatbot Development, AI Model Development, AI Development, AI Agents, AI Integration, AI Compliance
 - url: https://www.freelancer.com/projects/ai-model-development/Manage-Shared-Claude-Project-Memory
 - I need an AI technical advisor to help set up and manage shared Claude access across my team, with a
-
-## F6059 I need someone to host Experience Tours in Southern France
-- found: 2026-12-16 06:31 | GBP 10.0-15.0 hourly | bids: 3
-- skills: Travel Writing, Event Planning, Market Research, Customer Experience
-- url: https://www.freelancer.com/projects/travel-writing/need-someone-host-Experience-Tours
-- I need you to personally experience and review tours in Marseille and Montpellier, France. This incl
-
-## F6058 Grow Online Poker Sign-Ups
-- found: 2026-12-16 06:31 | USD 30.0-250.0 fixed | bids: 20
-- skills: Internet Marketing, SEO, Link Building, Advertising, Analytics, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Online-Poker-Sign-Ups
-- I need an experienced digital marketing specialist with proven poker or iGaming industry knowledge t
-
-## F6057 Content Writers Needed
-- found: 2026-12-16 06:31 | USD 15.0-25.0 hourly | bids: 38
-- skills: Copywriting, Proofreading, Technical Writing, Ghostwriting, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/writing/Content-Writers-Needed
-- I need reliable content writers to create clear, engaging, and well-researched written content. Stro
-
-## F6056 Authentic Social Media Profile Writing
-- found: 2026-12-16 06:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Copywriting, Editing, Public Relations, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-writing/Authentic-Social-Media-Profile-Writing
-- I need a polished social media profile or post that reflects my simple, confident, and positive pers
-
-## F6055 Social Media Music Promotion
-- found: 2026-12-16 06:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Social Networking, Twitter, Facebook Marketing, YouTube, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/tiktok/Social-Media-Music-Promotion
-- I'm seeking a skilled social media marketer to promote my pop/R&B music. My primary goal is to get m
-
-## F6054 Fix EMC Emissions Test Failures
-- found: 2026-12-16 06:31 | USD 20000.0-50000.0 fixed | bids: 7
-- skills: Wireless, Electronics, Electrical Engineering, PCB Layout, Circuit Design, Compliance Engineering
-- url: https://www.freelancer.com/projects/pcb-layout/Fix-EMC-Emissions-Test-Failures
-- I need support with EMC design and remediation for industrial control equipment that fails EMC testi
-
-## F6053 STAR Minnesota Electrical Inspectors Directory
-- found: 2026-12-16 06:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/research/Minnesota-Electrical-Inspectors
-- I need a complete directory of Chief Electrical Inspectors and their agencies for counties across Mi
-
-## F6052 Podcast Scripts for Multi-Business Owners
-- found: 2026-12-16 06:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Business Writing, Podcasting
-- url: https://www.freelancer.com/projects/podcast/Podcast-Scripts-for-Multi-Business
-- I need engaging podcast scripts for a business owner who runs pubs, cafés, and other ventures. The p
-
-## F6051 Need backlinks for my company website. Please answer 7 questions in your bid.
-- found: 2026-12-16 06:31 | USD 100.0-150.0 fixed | bids: 48
-- skills: SEO, Link Building
-- url: https://www.freelancer.com/projects/seo/Need-backlinks-for-company-website
-- I run a rubber mulch company and want backlinks to help our website rank on Google. Before I choose 
-
-## F6050 Launch Menswear Store and Marketing
-- found: 2026-12-16 06:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Marketing, Advertising, eCommerce, Digital Marketing
-- url: https://www.freelancer.com/projects/ecommerce/Launch-Menswear-Store-Marketing
-- I have started a new women's clothing brand and need support with both building an online store webs
-
-## F6049 STAR CRM + WhatsApp AI agent + Brevo integration (SmartHome CRM, DAPTA, Brevo)
-- found: 2026-12-16 06:31 | USD 30.0-250.0 fixed | bids: 59
-- skills: CRM, HTML, Database Administration, Email Marketing, Artificial Intelligence, Process Automation
-- url: https://www.freelancer.com/projects/crm/CRM-WhatsApp-agent-Brevo-integration
-- ABOUT US Real estate developer in Bogotá, Colombia, with one tourist-rental residential project: Viu
