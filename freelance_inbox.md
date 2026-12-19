@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 16:03 Istanbul
+updated: 2026-12-19 17:01 Istanbul
+
+## F7041 STAR Plan a YouTube “If You Know” Bot
+- found: 2026-12-19 17:01 | EUR 250.0-750.0 fixed | bids: 82
+- skills: Python, Web Security, YouTube, API, Automation, Chatbot
+- url: https://www.freelancer.com/projects/chatbot/Plan-YouTube-You-Know-Bot
+- I need help connecting the dots and planning how a YouTube “if you know” bot works and how they coul
+
+## F7040 Luxury Leather Jacket Brand Seeking Performance-Based Affiliate Marketers | $20–$100 Per Sale
+- found: 2026-12-19 17:01 | USD 30.0-250.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Sales, Marketing, Affiliate Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Leather-Jacket-Brand-Seeking-40874951
+- Drippinnfire is a luxury leather jacket brand specialising in premium jackets inspired by iconic Hol
+
+## F7039 Website Copywriting for Clear Services
+- found: 2026-12-19 17:01 | USD 15.0-25.0 hourly | bids: 28
+- skills: Copywriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Website-Copywriting-for-Clear-Services
+- I need copywriting for website pages that clearly explain my services. The content should be easy to
+
+## F7038 STAR Custom Business Website Development
+- found: 2026-12-19 17:01 | INR 1500.0-12500.0 fixed | bids: 37
+- skills: JavaScript, Website Design, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Custom-Business-Website-Development-40874993
+- you can ask for any custom website like for business, website for a bakery, a restaurant menu ,Websi
+
+## F7037 Website E-Commerce Produk Digital
+- found: 2026-12-19 17:01 | USD 30.0-250.0 fixed | bids: 35
+- skills: JavaScript, Website Design, Graphic Design, Node.js, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/nodejs/Website-Commerce-Produk-Digital
+- Saya membutuhkan website e-commerce modern untuk menjual produk digital seperti E-book, dokumen, ata
+
+## F7036 STAR ASP.NET Core Upgrade and Payments
+- found: 2026-12-19 17:01 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: CSS, PSD to HTML, Payment Processing
+- url: https://www.freelancer.com/projects/payment-processing/ASP-NET-Core-Upgrade-Payments
+- I need my existing ASP.NET website reviewed to determine the best approach for updating it to the la
+
+## F7035 Complete Nursing Textbook Design
+- found: 2026-12-19 17:01 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Book Design
+- url: https://www.freelancer.com/projects/print-design/Complete-Nursing-Textbook-Design
+- I need a complete design and production-ready layout for a nursing or medical textbook, including th
+
+## F7034 Copy writing and typing
+- found: 2026-12-19 17:01 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Copywriting, Article Writing
+- url: https://www.freelancer.com/projects/copywriting/Copy-writing-typing-40874983
+- I need new written content created for my project. The content should be clear, engaging, and tailor
+
+## F7033 Beginner lecture content writers
+- found: 2026-12-19 17:01 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/educational-research/Beginner-lecture-content-writers
+- I need clear, engaging lecture note content written for beginners. The material should use simple la
+
+## F7032 STAR Shopify Surfboard Laminate E-commerce Site
+- found: 2026-12-19 17:01 | USD 100.0-7000.0 fixed | bids: 158
+- skills: Website Design, SEO, eCommerce, HTML, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Surfboard-Laminate-commerce-Site
+- I'm looking for an experienced Shopify developer to create an e-commerce website specifically for se
+
+## F7031 Improve Secondary School Education
+- found: 2026-12-19 17:01 | USD 15.0-25.0 hourly | bids: 2
+- skills: Education & Tutoring, Teaching/Lecturing, Educational Research, Instructional Design, Education Consulting
+- url: https://www.freelancer.com/projects/education-consulting/Improve-Secondary-School-Education
+- I need educational consultation to improve teaching and learning quality in a secondary school setti
+
+## F7030 STAR High-Converting Landing Page Redesign
+- found: 2026-12-19 17:01 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Website Design, Graphic Design, CSS, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/High-Converting-Landing-Page-Redesign-40875007
+- I am looking for an UI/UX designer and frontend developer to redesign an existing landing page into 
+
+## F7029 AlgoTest Nifty/Sensex Options Strategy
+- found: 2026-12-19 17:01 | INR 5000.0-7500.0 fixed | bids: 5
+- skills: Market Research, Risk Management, Financial Analysis, Statistical Analysis, Data Analysis, Financial Modeling
+- url: https://www.freelancer.com/projects/algorithmic-trading/AlgoTest-Nifty-Sensex-Options-Strategy
+- Project: Rules-based Nifty/Sensex option-selling strategy built natively on AlgoTest Freelancers wh
+
+## F7028 Intraday Gold and Bitcoin Signals
+- found: 2026-12-19 17:01 | USD 30.0-250.0 fixed | bids: 15
+- skills: Software Architecture, Statistics, Metatrader, Mathematics, Market Research, Financial Analysis
+- url: https://www.freelancer.com/projects/trading/Intraday-Gold-Bitcoin-Signals
+- I need actionable trading signals for short-term, same-day trades in both Gold and Bitcoin. Each sig
+
+## F7027 SAP ABAP Cloud & S/4HANA Expert
+- found: 2026-12-19 17:01 | INR 1250.0-2500.0 hourly | bids: 1
+- skills: SAP, RESTful, SAP 4 Hana, Advanced Business Application Programming (ABAP)
+- url: https://www.freelancer.com/projects/sap/SAP-ABAP-Cloud-HANA-Expert
+- Senior SAP ABAP Developer (8+ Years) | ECC, S/4HANA On-Premise & S/4HANA Public Cloud I help enterp
 
 ## F7026 Product Illustration Design
 - found: 2026-12-19 16:03 | USD 250.0-750.0 fixed | bids: 43
@@ -4800,81 +4890,3 @@ updated: 2026-12-19 16:03 Istanbul
 - skills: SEO, Affiliate Marketing, Social Media Marketing, Digital Marketing, SaaS Sales, Content Creation
 - url: https://www.freelancer.com/projects/digital-marketing/Drive-Growth-for-Career-Tech
 - # Freelance Digital Marketing & Growth Specialist **Company:** NxtPack (MBM Solutions) **Work mode
-
-## F6226 International Sales Closer Needed -- 3
-- found: 2026-12-16 16:31 | USD 100.0-150.0 fixed | bids: 4
-- skills: Internet Marketing, Sales, Marketing, Market Research, Sales Management, Closer
-- url: https://www.freelancer.com/projects/business-development/International-Sales-Closer-Needed-40869782
-- Job Title: Freelance International Sales Closer We are looking for an experienced Sales Closer who 
-
-## F6225 Indian Business Bank and USDT Setup
-- found: 2026-12-16 16:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Compliance, Payment Gateway Integration, Account Management, Tax Compliance, Business Consulting, Financial Consulting
-- url: https://www.freelancer.com/projects/payment-processing/Indian-Business-Bank-USDT-Setup
-- I need assistance setting up both an Indian business bank account and a USDT payment setup for my ne
-
-## F6224 Greggs Strategic Management Academic Report -- 2
-- found: 2026-12-16 16:31 | USD 30.0-250.0 fixed | bids: 34
-- skills: Project Management, Research, Research Writing, Business Analysis, Business Writing, Financial Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Greggs-Strategic-Management-Academic-40869815
-- Write a 2,000-word (±10%) academic report critically analysing Greggs’ strategic management opportun
-
-## F6223 Set Up Remote Work Platform
-- found: 2026-12-16 16:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Data Entry, Virtual Assistant, Account Management, Administrative Support, Account Migration
-- url: https://www.freelancer.com/projects/data-entry/Set-Remote-Work-Platform
-- I'm looking for a reliable freelancer to assist with a simple online registration and account setup 
-
-## F6222 Secretary (Long-Term) – Personal & Business Support -- 2
-- found: 2026-12-16 16:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Project Management, Data Entry, Research, Virtual Assistant, Research Writing, Business Analysis
-- url: https://www.freelancer.com/projects/project-management/Secretary-Long-Term-Personal-Business
-- We are looking for a highly organized, proactive, and resourceful long-term secretary to work direct
-
-## F6221 STAR Typing and Copy-Paste Job - 16/12/2026 04:43 EST
-- found: 2026-12-16 16:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/data-processing/Typing-Copy-Paste-Job-EST
-- I'm looking for someone to assist me with a typing and copy-paste job. The task involves: - Transcr
-
-## F6220 Copywriting for Client Projects
-- found: 2026-12-16 16:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-development/Copywriting-for-Client-Projects
-- I need engaging, clear copywriting for client projects. The writing should be tailored to each brief
-
-## F6219 Political Symbolism Short Film Script
-- found: 2026-12-16 16:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Ghostwriting, Article Writing, Screenwriting, Creative Writing, Content Writing, Film Production
-- url: https://www.freelancer.com/projects/script-writing/Political-Symbolism-Short-Film-Script
-- I need a script and scenario for a short film that is symbolic and explores the theme of division an
-
-## F6218 Google Ads for Consulting Leads
-- found: 2026-12-16 16:31 | GBP 20.0-250.0 fixed | bids: 61
-- skills: Internet Marketing, Sales, Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Consulting-Leads
-- I need a Google Ads campaign for my consulting or business services, focused on generating more phon
-
-## F6217 Business Development Consultant for Senior Software Engineer
-- found: 2026-12-16 16:31 | USD 2.0-8.0 hourly | bids: 9
-- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Proposal Writing, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Consultant-for-40869757
-- Business Development Consultant for Senior Software Engineer Overview I'm an individual Senior Sof
-
-## F6216 Prepare a Customer-Focused Product Demo
-- found: 2026-12-16 16:31 | CAD 15.0-25.0 hourly | bids: 28
-- skills: Product Management, Content Writing, Social Media Marketing, Marketing Strategy, Customer Experience, Product Marketing
-- url: https://www.freelancer.com/projects/content-writing/Prepare-Customer-Focused-Product-Demo
-- I need help preparing a polished product demo that helps potential customers understand the product 
-
-## F6215 STAR AI Business Insights Solution
-- found: 2026-12-16 16:31 | EUR 18.0-36.0 hourly | bids: 120
-- skills: Machine Learning (ML), Data Analytics, Data Visualization, Data Analysis, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-development/Business-Insights-Solution
-- I need an AI-powered solution that analyzes sales, customer, or business records and turns the data 
-
-## F6214 STAR AI Consultant – Business Automation, AI Integration & Strategy
-- found: 2026-12-16 16:31 | USD 8.0-15.0 hourly | bids: 74
-- skills: Machine Learning (ML), Data Science, Data Analysis, AI Consulting, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-strategy/Consultant-Business-Automation
-- I need an experienced AI consultant to help identify practical AI opportunities, develop a clear imp
