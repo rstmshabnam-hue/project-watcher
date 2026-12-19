@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 01:31 Istanbul
+updated: 2026-12-20 02:31 Istanbul
+
+## F7137 Tidy and Compact Document Layout -- 2
+- found: 2026-12-20 02:31 | GBP 10.0-15.0 hourly | bids: 66
+- skills: Graphic Design, Data Entry, Copy Typing, Microsoft Word, Print Design
+- url: https://www.freelancer.com/projects/graphic-design/Tidy-Compact-Document-Layout
+- I just need someone to tidy this document up and make it smaller. Maybe put the boxes side by side. 
+
+## F7136 STAR Accurate Document Copying Needed
+- found: 2026-12-20 02:31 | GBP 10.0-15.0 hourly | bids: 23
+- skills: Data Entry, Excel, Word, Copy Typing, Typing, Copy Editing
+- url: https://www.freelancer.com/projects/document-checking/Accurate-Document-Copying-Needed
+- Ні, I need assistance typing out a PDF document that cannot be converted to Word. The document is pr
+
+## F7135 Freelancer.com Client Acquisition Specialist – Help Me Secure My First Projects
+- found: 2026-12-20 02:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Internet Marketing, Sales, Market Research, Proposal Writing, Marketing Strategy, Sales Management
+- url: https://www.freelancer.com/projects/business-consultant/Freelancer-com-Client-Acquisition
+- **Freelancer.com Client Acquisition Specialist – Help Me Secure My First Projects** I am looking fo
+
+## F7134 Pharma Enterprise Sales Partnerships Lead
+- found: 2026-12-20 02:31 | USD 1500.0-3000.0 fixed | bids: 1
+- skills: Sales, Market Research, Life Science Sales, Enterprise Sales, Enterprise Sales Management, Value Based Healthcare
+- url: https://www.freelancer.com/projects/sales/Pharma-Enterprise-Sales-Partnerships
+- # Job Description: Enterprise Sales & Partnerships Lead (Pharma and PSP) **Company:** PACE Align (m
 
 ## F7133 Amazon Sales & Operations Manager
 - found: 2026-12-20 01:31 | GBP 10.0-15.0 hourly | bids: 10
@@ -4740,51 +4764,3 @@ updated: 2026-12-20 01:31 Istanbul
 - skills: SEO, API Integration, OpenAI, ChatGPT, AI Automation
 - url: https://www.freelancer.com/projects/seo/Marketing-Automation-for-Four-Websites
 - We are a UK-based construction group looking for an experienced AI automation developer and digital 
-
-## F6343 Lawsuit Response Draft Needed
-- found: 2026-12-17 01:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Legal, Legal Research, Employment Law, Legal Writing, Litigation, Legal Assistance
-- url: https://www.freelancer.com/projects/legal-consultation/Lawsuit-Response-Draft-Needed
-- I need help writing a response to a lawsuit I've just received. The case is regarding a money or unp
-
-## F6342 Reconcile QuickBooks Online Accounts
-- found: 2026-12-17 01:31 | CAD 250.0-750.0 fixed | bids: 41
-- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/Reconcile-QuickBooks-Online-Accounts
-- I need my QuickBooks Online bookkeeping brought fully up to date for year-end. This includes reconci
-
-## F6341 Variable 24V 150A Power Supply Circuit
-- found: 2026-12-17 01:31 | GBP 20.0-250.0 fixed | bids: 27
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Signal Processing
-- url: https://www.freelancer.com/projects/analog-electronics/Variable-Power-Supply-Circuit
-- I need a circuit design using TIP3055 output power transistors for a 20V, 150A power supply. The cir
-
-## F6340 Move Cubby House to Bondi
-- found: 2026-12-17 01:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Delivery, Moving, Freight
-- url: https://www.freelancer.com/projects/delivery/Move-Cubby-House-Bondi
-- I need a wooden cubby house picked up from Annandale and transported to Bondi. It must be moved full
-
-## F6339 STAR Starshipit Shipping Dispatch Assistant
-- found: 2026-12-17 01:31 | AUD 2.0-8.0 hourly | bids: 15
-- skills: Data Entry, Logistics, Order Processing, Inventory Management, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/shipping/Starshipit-Shipping-Dispatch-Assistant
-- I need ongoing support managing daily e-commerce orders in Starshipit for shipments You will revie
-
-## F6338 STAR Excel Formula Repair
-- found: 2026-12-17 01:31 | AUD 25.0-50.0 hourly | bids: 65
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Data Visualization
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Formula-Repair-40870418
-- I need help with my Microsoft Excel spreadsheets. Some of the existing formulas need to be fixed bec
-
-## F6337 Windows Vision OCR Monitoring App
-- found: 2026-12-17 01:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: C Programming, C# Programming, Software Architecture, C++ Programming, OCR, Image Processing
-- url: https://www.freelancer.com/projects/opencv/Windows-Vision-OCR-Monitoring-App
-- Windows Desktop Software Development – C++, OpenCV, Real-Time Image Recognition & OCR I am looking f
-
-## F6336 US Outlook Expert for AI Training
-- found: 2026-12-17 01:31 | EUR 18.0-36.0 hourly | bids: 7
-- skills: Project Management, Training, Microsoft Outlook, Time Management, Technology Consulting, Consulting
-- url: https://www.freelancer.com/projects/microsoft-outlook/Outlook-Expert-for-Training
-- I’m sourcing qualified US-based Microsoft Outlook professionals for a fully remote, part-time AI tra
