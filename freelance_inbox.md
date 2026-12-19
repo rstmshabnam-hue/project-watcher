@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 21:01 Istanbul
+updated: 2026-12-19 22:03 Istanbul
+
+## F7098 High-Protein Snack Development
+- found: 2026-12-19 22:03 | USD 250.0-750.0 fixed | bids: 2
+- skills: Nutrition, Market Research, Product Development, Food Safety
+- url: https://www.freelancer.com/projects/nutrition/High-Protein-Snack-Development-40875320
+- I'm looking for an experienced food scientist to help develop a high-protein snack or bar. The prima
+
+## F7097 AWS Python Data Pipeline Engineer -- 2
+- found: 2026-12-19 22:03 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Python, SQL, Django, NoSQL Couch & Mongo, Amazon Web Services, AWS Lambda
+- url: https://www.freelancer.com/projects/pyspark/AWS-Python-Data-Pipeline-Engineer
+- Project: Data Migration Role: Python AWS Engineer | Company: Tweak Talent Technologies Tech Stack: A
+
+## F7096 STAR Expert review of draft financial-analysis guidance: Liquidity and working capital (Excel, 138 items)
+- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 8
+- skills: Accounting, Excel, Finance, Business Analysis, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis
+- I need an experienced corporate credit analyst, treasury officer or finance manager to review a draf
+
+## F7095 STAR Expert review of draft financial-analysis guidance: Profitability and efficiency (Excel, 184 items)
+- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 9
+- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-modeling/Expert-review-draft-financial-analysis
+- I need an experienced financial analyst or management accountant to review a draft written for owner
+
+## F7094 STAR تنظيم بيانات العملاء في Excel
+- found: 2026-12-19 22:03 | USD 10.0-30.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Process Validation, Data Management
+- url: https://www.freelancer.com/projects/data-management/Excel-40875332
+- أحتاج إلى تنظيم أسماء العملاء وأرقام التواصل الخاصة بهم في ملف Excel مرتب واحترافي. يجب أن يكون المل
+
+## F7093 STAR Expert review of draft financial-analysis guidance: Leverage and repayment capacity (Excel, 132 items)
+- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 7
+- skills: Accounting, Excel, Finance, Business Analysis, Financial Analysis, Financial Planning
+- url: https://www.freelancer.com/projects/financial-consulting/Expert-review-draft-financial-analysis
+- I need an experienced corporate credit analyst to review a draft written for owners and managers of 
+
+## F7092 STAR Expert review of draft financial-analysis guidance: Trend analysis (horizontal and vertical) (Excel, 173 items)
+- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 8
+- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-consulting/Expert-review-draft-financial-analysis-40875337
+- I need an experienced financial analyst or chartered accountant to review a draft written for owners
+
+## F7091 HOT STAR Expert review of draft financial-analysis guidance: Early-warning models and alerts (Excel, 116 items)
+- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 5
+- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875338
+- I need an experienced credit analyst or credit risk specialist to review a draft written for owners 
+
+## F7090 HOT STAR Expert review of draft financial-analysis guidance: Peer comparison and lending-policy matching (Excel, 171 items)
+- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 4
+- skills: Accounting, Excel, Finance, Research Writing, Business Analysis, Financial Analysis
+- url: https://www.freelancer.com/projects/excel/Expert-review-draft-financial-analysis
+- I need an experienced credit analyst or credit policy officer to review a draft written for owners a
+
+## F7089 STAR تنظيم بيانات العملاء باحترافية
+- found: 2026-12-19 22:03 | USD 15.0-25.0 hourly | bids: 24
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Data Integration
+- url: https://www.freelancer.com/projects/data-cleansing/project-40875307
+- أحتاج إلى تنظيم وتنظيف قوائم العملاء وبيانات التواصل الموجودة في ملفات Excel أو Google Sheets، مع إد
+
+## F7088 STAR Seeking an eBook Research Specialist
+- found: 2026-12-19 22:03 | USD 30.0-250.0 fixed | bids: 30
+- skills: Data Processing, Data Entry, Research, Excel, eBooks, Data Analysis
+- url: https://www.freelancer.com/projects/data-processing/Seeking-eBook-Research-Specialist
+- We’re looking for a specialist familiar with eBook collections to help us identify multiple sources 
+
+## F7087 STAR Virtual Assistant Needed - Data Entry, Research & AI Content -- 2
+- found: 2026-12-19 22:03 | USD 10.0-100.0 fixed | bids: 61
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Content Writing
+- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-Needed-Data-Entry-40875301
+- Looking for a reliable VA for online data entry, research, and AI-assisted content creation. Must be
+
+## F7086 STAR Build a Custom Business AI Agent
+- found: 2026-12-19 22:03 | INR 12500.0-37500.0 fixed | bids: 41
+- skills: AI Consulting, AI Chatbot, AI Model Development, AI Development, AI Agent Swarms, AI Integration
+- url: https://www.freelancer.com/projects/ai-agent-swarms/Build-Custom-Business-Agent
+- I need a custom AI agent built for my business. Please review my requirements with me, recommend the
+
+## F7085 STAR Building a Long-Term Network of Freelance Digital, AI & Software Specialists
+- found: 2026-12-19 22:03 | EUR 250.0-750.0 fixed | bids: 137
+- skills: Python, Graphic Design, Software Architecture, Software Development, Artificial Intelligence, Full Stack Development
+- url: https://www.freelancer.com/projects/software-development/Building-Long-Term-Network-Freelance
+- PEAKY® is a consulting company specializing in Artificial Intelligence, business automation, digital
 
 ## F7084 Corporate Governance: Stakeholder Theory in Action
 - found: 2026-12-19 21:01 | EUR 30.0-250.0 fixed | bids: 29
@@ -4710,111 +4794,3 @@ updated: 2026-12-19 21:01 Istanbul
 - skills: Sales, Lead Generation, B2B Marketing, AI Chatbot
 - url: https://www.freelancer.com/projects/ai-chatbot/Vendedores-comisi-para-chatbot-WhatsApp
 - Vendedores a comisión para Nexum Bot, chatbot de WhatsApp con IA para pymes (Argentina y Latam). Nex
-
-## F6299 Results-Driven Marketing Manager Needed
-- found: 2026-12-16 21:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/Results-Driven-Marketing-Manager-Needed
-- # WE ARE HIRING! ## MARKETING MANAGER **On Behalf of Our Client Company** **WORKING OPTIONS: REMOTE
-
-## F6298 Product Description Copywriting
-- found: 2026-12-16 21:31 | USD 100.0-1200.0 fixed | bids: 12
-- skills: Copywriting, Product Descriptions, eBay, Content Writing, Marketing Strategy, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Product-Description-Copywriting
-- I need product descriptions written in clear, persuasive English, with the goal of helping generate 
-
-## F6297 Animal Adventure Picture Book
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 69
-- skills: Copywriting, Editing, Publishing, Illustration, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Animal-Adventure-Picture-Book
-- I need an engaging children’s book written for Ages 3–5, centered on a fun adventure starring an ani
-
-## F6296 Beginner-Friendly How-To Blog Writer
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 45
-- skills: Blog, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Writer-40870174
-- I need clear, helpful how-to articles written for beginners who need simple guidance. Each post shou
-
-## F6295 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, Article Writing, Product Descriptions, Creative Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40870173
-- I need skilled English content writers to create detailed, informative product descriptions for clot
-
-## F6294 New Freelancers Welcome – Professional Writing Project Available
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/New-Freelancers-Welcome-Professional
-- I need professionally written blog or article content that promotes my product, service, or business
-
-## F6293 Handwritten Notes to PDF Typing
-- found: 2026-12-16 21:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Proofreading, Transcription, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/proofreading/Handwritten-Notes-PDF-Typing
-- I need handwritten notes typed into a PDF document. Please reproduce the content accurately and matc
-
-## F6292 Timber Piling Repair Evaluation
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Engineering Drawing, Building Engineering, Construction Engineering
-- url: https://www.freelancer.com/projects/construction-engineering/Timber-Piling-Repair-Evaluation
-- I need an experienced structural engineer to review our timber piling repair plan. The piles are sup
-
-## F6291 Operations Partner for Online Business -- 2
-- found: 2026-12-16 21:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Customer Support, Customer Service, Digital Marketing, Operations Management, Business Development, Business Management
-- url: https://www.freelancer.com/projects/customer-service/Operations-Partner-for-Online-Business
-- I need a reliable business partner to help run the daily operations of my online store or digital bu
-
-## F6290 SEO Growth for PersonalityPeek
-- found: 2026-12-16 21:31 | AUD 250.0-750.0 fixed | bids: 102
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Search Engine Marketing
-- url: https://www.freelancer.com/projects/keyword-research/SEO-Growth-for-PersonalityPeek
-- I need an expert SEO team to take https://personalitypeek.com/ to the next level with a strategy tai
-
-## F6289 Test Tello eSIM Data Speeds
-- found: 2026-12-16 21:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Troubleshooting, Virtual Assistant, Telecommunications Engineering, General Labor, Local Job, Mobile Development
-- url: https://www.freelancer.com/projects/mobile-development/Test-Tello-eSIM-Data-Speeds
-- Mobile Internet Speed Testing with Tello eSIM in the USA I'm looking for someone in the United Stat
-
-## F6288 Entry level content writers and blog writers needed
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40870204
-- I need entry-level content writers to create informative website blog posts about business and marke
-
-## F6287 STAR Netflix Dashboard
-- found: 2026-12-16 21:31 | INR 1500.0-2000.0 fixed | bids: 16
-- skills: Data Processing, SQL, Microsoft, Business Intelligence, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/power-bi/Netflix-Dashboard
-- I need an interactive Microsoft Power BI dashboard that analyzes Netflix’s content library, with a p
-
-## F6286 STAR ZTE H1601P Persistent Firmware Customization
-- found: 2026-12-16 21:31 | USD 30.0-250.0 fixed | bids: 59
-- skills: Python, Linux, Software Architecture, Shell Script, Scripting, Network Engineering
-- url: https://www.freelancer.com/projects/network-engineer/ZTE-Persistent-Firmware-Customization
-- We are an Internet Service Provider (ISP) looking for an experienced Embedded Linux / Network Engine
-
-## F6285 LaTeX Teaching Materials Development -- 2
-- found: 2026-12-16 21:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Matlab and Mathematica, Education & Tutoring, LaTeX, Mathematics, Physics
-- url: https://www.freelancer.com/projects/mathematics/LaTeX-Teaching-Materials-Development
-- I need LaTeX content for school-level teaching materials. The materials should be engaging and educa
-
-## F6284 HOT STAR Factory Robot Hardware Integration
-- found: 2026-12-16 21:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Electronics, Microcontroller, Solidworks, PLC & SCADA, Electrical Engineering, PCB Layout
-- url: https://www.freelancer.com/projects/robotics/Factory-Robot-Hardware-Integration
-- I need a robotics hardware designer and integrator to develop a robot system for a factory or wareho
-
-## F6283 Source Verified Wholesale Electronics Suppliers
-- found: 2026-12-16 21:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Electronics, Product Sourcing, Manufacturing, Product Descriptions, Supplier Sourcing, Inventory Management
-- url: https://www.freelancer.com/projects/supplier-verification/Source-Verified-Wholesale-Electronics
-- I am looking for an experienced and reliable product sourcing agent who can connect me directly with
-
-## F6282 STAR SharePoint Client Portal Automation
-- found: 2026-12-16 21:31 | USD 250.0-750.0 fixed | bids: 136
-- skills: .NET, Excel, C# Programming, Sharepoint, PDF, Microsoft SQL Server
-- url: https://www.freelancer.com/projects/power-automate/SharePoint-Client-Portal-Automation
-- Project Request: Client Document Portal in SharePoint We need a SharePoint structure that supports 

@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 20:01 Istanbul
+updated: 2026-12-19 22:01 Istanbul
+
+## J1338 Influencer Marketing Uzmanı (Junior)
+- Superlike | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-19 22:01
+- url: https://www.linkedin.com/jobs/view/4504355470
+
+## J1337 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-19 22:01
+- url: https://www.linkedin.com/jobs/view/4502802114
+
+## J1336 B2B PARTNERSHIP MANAGER (Asian side)
+- TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-19 22:01
+- url: https://www.linkedin.com/jobs/view/4502808053
 
 ## J1335 Corporate Sales Specialist
 - Randstad Türkiye | Istanbul, Türkiye | LinkedIn remote | found 2026-12-19 20:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-19 20:01 Istanbul
 ## J1039 E-Key Account Manager, L’Oréal Dermatological Beauty
 - L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
 - url: https://www.linkedin.com/jobs/view/4500975770
-
-## J1038 Account Manager (Dell)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499984027
-
-## J1037 Sales Account Manager
-- Bulutistan | Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499994077
-
-## J1036 İş Geliştirme Uzmanı (Fransızca)
-- Integral® | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 16:01
-- url: https://www.linkedin.com/jobs/view/4499965848

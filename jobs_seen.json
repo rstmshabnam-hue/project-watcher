@@ -1556,42 +1556,15 @@
 "li:4471415675": 1797699661,
 "li:4504168296": 1797699661,
 "li:4502581991": 1797699661,
-"li:4337461488": 1797699661
+"li:4337461488": 1797699661,
+"li:4502808053": 1797706885,
+"li:4502802114": 1797706885,
+"li:4504355470": 1797706885
 },
-"counter": 1335,
-"last_run": 1797699661.3431156,
+"counter": 1338,
+"last_run": 1797706885.5036962,
 "initialized": true,
 "sent": [
-{
-"num": "J1036",
-"title": "İş Geliştirme Uzmanı (Fransızca)",
-"company": "Integral®",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499965848",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1797253296,
-"asian": false
-},
-{
-"num": "J1037",
-"title": "Sales Account Manager",
-"company": "Bulutistan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499994077",
-"location": "Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
-{
-"num": "J1038",
-"title": "Account Manager (Dell)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499984027",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
 {
 "num": "J1039",
 "title": "E-Key Account Manager, L’Oréal Dermatological Beauty",
@@ -4560,6 +4533,36 @@
 "url": "https://www.linkedin.com/jobs/view/4337461488",
 "location": "Istanbul, Türkiye",
 "t": 1797699661,
+"asian": false
+},
+{
+"num": "J1336",
+"title": "B2B PARTNERSHIP MANAGER",
+"company": "TRU PROPERTY TURKEY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502808053",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1797706885,
+"asian": true
+},
+{
+"num": "J1337",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502802114",
+"location": "Greater Istanbul",
+"t": 1797706885,
+"asian": false
+},
+{
+"num": "J1338",
+"title": "Influencer Marketing Uzmanı (Junior)",
+"company": "Superlike",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504355470",
+"location": "Beyoglu, Istanbul, Türkiye",
+"t": 1797706885,
 "asian": false
 }
 ]
