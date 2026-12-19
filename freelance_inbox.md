@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 00:31 Istanbul
+updated: 2026-12-20 01:31 Istanbul
+
+## F7133 Amazon Sales & Operations Manager
+- found: 2026-12-20 01:31 | GBP 10.0-15.0 hourly | bids: 10
+- skills: Sales, CRM, Market Research, Customer Service, Lead Generation, Amazon
+- url: https://www.freelancer.com/projects/amazon/Amazon-Sales-Operations-Manager
+- Amazon Sales and Operations Manager HOW TO APPLY Message me first if you are interested. When mes
+
+## F7132 HOT STAR Data Entry Task for Bangladesh
+- found: 2026-12-20 01:31 | USD 2.0-8.0 hourly | bids: 4
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/typing/Data-Entry-Task-for-Bangladesh
+- I have a small typing task open only to freelancers based in Bangladesh.
+
+## F7131 STAR Data Entry Task
+- found: 2026-12-20 01:31 | USD 2.0-8.0 hourly | bids: 9
+- skills: Data Entry, Excel, Word
+- url: https://www.freelancer.com/projects/data-entry/Accurate-Data-Entry-Support-Needed
+- Data Entry Task only for Bangladeshi Freelancer.
+
+## F7130 Chicken Road Cash-Out Prediction Bot
+- found: 2026-12-20 01:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Python, Machine Learning (ML), Data Mining, R Programming Language, Data Science, Data Visualization
+- url: https://www.freelancer.com/projects/machine-learning/Chicken-Road-Cash-Out-Prediction
+- I need a prediction bot for Chicken Road that focuses on showing the safest time to cash out during 
+
+## F7129 Native Dzongkha speaker to record short Bible hope scripts
+- found: 2026-12-20 01:31 | USD 25.0-26.0 fixed | bids: 0
+- skills: Voice Talent, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-over/Native-Dzongkha-speaker-record-short
+- Summary We are a small Christian ministry, Voices of Hope, looking for a native Dzongkha speaker to 
+
+## F7128 STAR Amazon Seller Central Catalogue operator UK
+- found: 2026-12-20 01:31 | GBP 5.0-10.0 hourly | bids: 19
+- skills: Data Entry, Excel, Bulk Marketing, eBay, Amazon Web Services, Content Writing
+- url: https://www.freelancer.com/projects/amazon/Amazon-Seller-Central-Catalogue-operator
+- Amazon Catalogue Operator UK HOW TO APPLY Message me first if you are interested in the position. 
+
+## F7127 STAR Amazon Listing Quality Checker Specialist
+- found: 2026-12-20 01:31 | GBP 5.0-10.0 hourly | bids: 18
+- skills: Data Entry, Excel, Product Descriptions, Time Management, Documentation, Google Sheets
+- url: https://www.freelancer.com/projects/amazon/Amazon-Listing-Quality-Checker
+- Amazon Product Listing Quality Checker HOW TO APPLY Message me first if you are interested in the 
 
 ## F7126 Generate Fractional CFO Startup Leads
 - found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 29
@@ -4746,69 +4788,3 @@ updated: 2026-12-20 00:31 Istanbul
 - skills: Project Management, Training, Microsoft Outlook, Time Management, Technology Consulting, Consulting
 - url: https://www.freelancer.com/projects/microsoft-outlook/Outlook-Expert-for-Training
 - I’m sourcing qualified US-based Microsoft Outlook professionals for a fully remote, part-time AI tra
-
-## F6335 Write Clear, Engaging Content
-- found: 2026-12-17 00:31 | USD 30.0-250.0 fixed | bids: 49
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40870334
-- I need a writer to create polished, engaging content based on my brief. The final writing should be 
-
-## F6334 Long-Distance Bike Delivery
-- found: 2026-12-17 00:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Logistics, Delivery, Shipping, Freight, Courier, Parcel Delivery
-- url: https://www.freelancer.com/projects/delivery/Long-Distance-Bike-Delivery
-- I need one bike collected from its current location and safely delivered to another location between
-
-## F6333 STAR Wyoming Electrical Inspectors Directory
-- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Database Management
-- url: https://www.freelancer.com/projects/research/Wyoming-Electrical-Inspectors-Directory
-- I need a complete, accurate directory of Wyoming county electrical inspectors. Each listing must inc
-
-## F6332 Explain Electronically Signed Court Order
-- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Legal, Legal Research, Legal Writing, Legal Analysis, Legal Consultation
-- url: https://www.freelancer.com/projects/legal/Explain-Electronically-Signed-Court
-- I need a clear review and explanation of an electronically signed judicial order issued after the co
-
-## F6331 Etsy SEO for Planner Templates
-- found: 2026-12-17 00:31 | USD 15.0-25.0 hourly | bids: 50
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Etsy
-- url: https://www.freelancer.com/projects/etsy/Etsy-SEO-for-Planner-Templates
-- I need Etsy SEO optimisation for my digital downloads, starting with printable planners and template
-
-## F6330 US Partner for my business
-- found: 2026-12-17 00:31 | USD 25.0-50.0 hourly | bids: 32
-- skills: Website Design, Graphic Design, SEO, Product Management, Digital Marketing, Local Job
-- url: https://www.freelancer.com/projects/product-management/Partner-for-business
-- I want to collaborate with a US-based partner on a flexible, very part-time side-income project. Thi
-
-## F6329 SharePoint Migration to New Microsoft 365
-- found: 2026-12-17 00:31 | USD 750.0-1500.0 fixed | bids: 89
-- skills: Project Management, C# Programming, Sharepoint, Technical Support, Azure, Microsoft SQL Server
-- url: https://www.freelancer.com/projects/microsoft-365/SharePoint-Migration-New-Microsoft
-- I need help moving our SharePoint files and folders from a contracted company to a new SharePoint si
-
-## F6328 STAR Nebraska Electrical Inspectors Directory
-- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 35
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/research/Nebraska-Electrical-Inspectors-Directory
-- I need a well-researched Excel spreadsheet directory of Nebraska county electrical inspectors. Each 
-
-## F6327 Create Romanian Database
-- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Database Administration, Database Development, Data Extraction, Data Analysis
-- url: https://www.freelancer.com/projects/database-development/Create-Romanian-Database
-- Termene.ro is source. You need to have registered Romanian Phone number to be on termene.ro Electri
-
-## F6326 Google Ads for Queens Dental Practice
-- found: 2026-12-17 00:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Queens-Dental
-- I am looking for professional digital marketing assistance for **Fedida Family Dentistry & Dental Sp
-
-## F6325 B2B Lead Gen & Telegram/Facebook Outreach Specialist
-- found: 2026-12-17 00:31 | USD 10.0-40.0 fixed | bids: 10
-- skills: SEO, Advertising, Social Media Marketing, Digital Marketing, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Lead-Gen-Telegram-Facebook-Outreach
-- We are expanding a confidential digital platform in Kenya, Ghana, and Nigeria and need a disciplined
