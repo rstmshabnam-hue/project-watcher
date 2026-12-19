@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 00:00 Istanbul
+updated: 2026-12-20 02:01 Istanbul
+
+## J1344 Student Marketeer - İstanbul Okan Üniversitesi
+- Red Bull | Greater Istanbul | LinkedIn | found 2026-12-20 02:01
+- url: https://www.linkedin.com/jobs/view/4434485505
+
+## J1343 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-20 02:01
+- url: https://www.linkedin.com/jobs/view/4502810017
+
+## J1342 bölge satış yöneticisi
+- VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 02:01
+- url: https://www.linkedin.com/jobs/view/4502587891
 
 ## J1341 Pilates Eğitmeni
 - Evren Aydın Pilates&Functional Training Studio | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
@@ -1188,15 +1200,3 @@ updated: 2026-12-20 00:00 Istanbul
 ## J1045 Satış Öncesi Teknoloji Uzmanı
 - Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
 - url: https://www.linkedin.com/jobs/view/4499987494
-
-## J1044 Sales Operations & Development Manager
-- Şölen | Bağcılar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4490197677
-
-## J1043 Yurt İçi Satış Sorumlusu
-- Gizli | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499969761
-
-## J1042 Sales Account Manager-Exhibition Sector
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499976215

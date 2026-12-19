@@ -1562,42 +1562,15 @@
 "li:4504355470": 1797706885,
 "li:4502574935": 1797714057,
 "li:4502585929": 1797714057,
-"li:4502594645": 1797714057
+"li:4502594645": 1797714057,
+"li:4502587891": 1797721261,
+"li:4502810017": 1797721261,
+"li:4434485505": 1797721261
 },
-"counter": 1341,
-"last_run": 1797714057.2305236,
+"counter": 1344,
+"last_run": 1797721261.4969344,
 "initialized": true,
 "sent": [
-{
-"num": "J1042",
-"title": "Sales Account Manager-Exhibition Sector",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499976215",
-"location": "Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
-{
-"num": "J1043",
-"title": "Yurt İçi Satış Sorumlusu",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499969761",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
-{
-"num": "J1044",
-"title": "Sales Operations & Development Manager",
-"company": "Şölen",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490197677",
-"location": "Bağcılar, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
 {
 "num": "J1045",
 "title": "Satış Öncesi Teknoloji Uzmanı",
@@ -4566,6 +4539,36 @@
 "url": "https://www.linkedin.com/jobs/view/4502594645",
 "location": "Beşiktaş, Istanbul, Türkiye",
 "t": 1797714057,
+"asian": false
+},
+{
+"num": "J1342",
+"title": "bölge satış yöneticisi",
+"company": "VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502587891",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797721261,
+"asian": false
+},
+{
+"num": "J1343",
+"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502810017",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797721261,
+"asian": true
+},
+{
+"num": "J1344",
+"title": "Student Marketeer - İstanbul Okan Üniversitesi",
+"company": "Red Bull",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4434485505",
+"location": "Greater Istanbul",
+"t": 1797721261,
 "asian": false
 }
 ]
