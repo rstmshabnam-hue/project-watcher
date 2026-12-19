@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 14:01 Istanbul
+updated: 2026-12-19 16:01 Istanbul
+
+## J1320 Satış Elemanı
+- Op. Dr. Erhan Gezer Kliniği | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4333354014
+
+## J1319 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4503331890
+
+## J1318 Senior Group Brand Manager, Aptamil
+- Danone | Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4495546046
+
+## J1317 E-Ticaret Müdürü
+- Jolly Tur | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4500814607
+
+## J1316 Marketing Manager - Hematology
+- Nobel Ilac A.S | Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4502535313
+
+## J1315 Business Development Specialist
+- DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4503365245
+
+## J1314 Pazaryeri Satış ve Operasyon Uzmanı
+- BB Perakende | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
+- url: https://www.linkedin.com/jobs/view/4504332822
 
 ## J1313 ERP UZMANI (Asian side)
 - Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-19 14:01 Istanbul
 ## J1021 İş Geliştirme ve Satış Yöneticisi
 - Assessment Systems Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
 - url: https://www.linkedin.com/jobs/view/4499970222
-
-## J1020 İhracat Satış Temsilcisi
-- Clever Polymers Official | Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499963331
-
-## J1019 Operasyon ve İş Geliştirme Uzmanı
-- Gizli | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499956662
-
-## J1018 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499953149
-
-## J1017 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 14:01
-- url: https://www.linkedin.com/jobs/view/4499978035
-
-## J1016 Business Development Specialist
-- Cornerstone International Group - Türkiye | Greater Istanbul | LinkedIn remote | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4500968475
-
-## J1015 CRM Specialist / Victoria's Secret
-- Alshaya Group Avrasya | Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4499938856
-
-## J1014 Müşteri Analitiği Yöneticisi
-- Sompo Sigorta | Istanbul, Türkiye | LinkedIn | found 2026-12-14 12:01
-- url: https://www.linkedin.com/jobs/view/4501925358

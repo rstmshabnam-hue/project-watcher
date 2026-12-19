@@ -1529,82 +1529,22 @@
 "li:4503351875": 1797678060,
 "li:4499181876": 1797678060,
 "li:4502511817": 1797678060,
-"li:4502515438": 1797678060
+"li:4502515438": 1797678060,
+"li:4504332822": 1797685261,
+"li:4503365245": 1797685261,
+"li:4502535313": 1797685261,
+"li:4504112284": 1797685261,
+"li:4500814607": 1797685261,
+"li:4495546046": 1797685261,
+"li:4503331890": 1797685261,
+"li:4333354014": 1797685261,
+"li:4502579562": 1797685261,
+"li:4490453430": 1797685261
 },
-"counter": 1313,
-"last_run": 1797678060.9906585,
+"counter": 1320,
+"last_run": 1797685261.8926876,
 "initialized": true,
 "sent": [
-{
-"num": "J1014",
-"title": "Müşteri Analitiği Yöneticisi",
-"company": "Sompo Sigorta",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501925358",
-"location": "Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1015",
-"title": "CRM Specialist / Victoria's Secret",
-"company": "Alshaya Group Avrasya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499938856",
-"location": "Istanbul, Türkiye",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1016",
-"title": "Business Development Specialist",
-"company": "Cornerstone International Group - Türkiye",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500968475",
-"location": "Greater Istanbul",
-"t": 1797238881,
-"asian": false
-},
-{
-"num": "J1017",
-"title": "Kurumsal Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499978035",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1018",
-"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499953149",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": true
-},
-{
-"num": "J1019",
-"title": "Operasyon ve İş Geliştirme Uzmanı",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499956662",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
-{
-"num": "J1020",
-"title": "İhracat Satış Temsilcisi",
-"company": "Clever Polymers Official",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499963331",
-"location": "Istanbul, Türkiye",
-"t": 1797246080,
-"asian": false
-},
 {
 "num": "J1021",
 "title": "İş Geliştirme ve Satış Yöneticisi",
@@ -4534,6 +4474,76 @@
 "location": "Ataşehir, Istanbul, Türkiye",
 "t": 1797678060,
 "asian": true
+},
+{
+"num": "J1314",
+"title": "Pazaryeri Satış ve Operasyon Uzmanı",
+"company": "BB Perakende",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504332822",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797685261,
+"asian": false
+},
+{
+"num": "J1315",
+"title": "Business Development Specialist",
+"company": "DEVA Holding A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503365245",
+"location": "Küçükçekmece, Istanbul, Türkiye",
+"t": 1797685261,
+"asian": false
+},
+{
+"num": "J1316",
+"title": "Marketing Manager - Hematology",
+"company": "Nobel Ilac A.S",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502535313",
+"location": "Istanbul, Türkiye",
+"t": 1797685261,
+"asian": false
+},
+{
+"num": "J1317",
+"title": "E-Ticaret Müdürü",
+"company": "Jolly Tur",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500814607",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797685261,
+"asian": false
+},
+{
+"num": "J1318",
+"title": "Senior Group Brand Manager, Aptamil",
+"company": "Danone",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495546046",
+"location": "Istanbul, Türkiye",
+"t": 1797685261,
+"asian": false
+},
+{
+"num": "J1319",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503331890",
+"location": "Greater Istanbul",
+"t": 1797685261,
+"asian": false
+},
+{
+"num": "J1320",
+"title": "Satış Elemanı",
+"company": "Op. Dr. Erhan Gezer Kliniği",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4333354014",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797685261,
+"asian": false
 }
 ]
 }
