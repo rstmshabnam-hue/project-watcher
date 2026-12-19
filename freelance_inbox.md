@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 20:02 Istanbul
+updated: 2026-12-19 21:01 Istanbul
+
+## F7084 Corporate Governance: Stakeholder Theory in Action
+- found: 2026-12-19 21:01 | EUR 30.0-250.0 fixed | bids: 29
+- skills: Research, Report Writing, Article Writing, Research Writing, Business Analysis, Business Writing
+- url: https://www.freelancer.com/projects/academic-writing/Corporate-Governance-Stakeholder-Theory
+- Task 2: Corporate Governance – Theory and Professional Practice 1. Provide a detailed explanation of
+
+## F7083 Diagnose Etsy Sales Drop
+- found: 2026-12-19 21:01 | USD 30.0-250.0 fixed | bids: 64
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Diagnose-Etsy-Sales-Drop
+- My Etsy sales dropped dramatically in December, and I need a clear diagnosis of what caused the decl
+
+## F7082 STAR CQV Engineer for Practical Training
+- found: 2026-12-19 21:01 | CAD 250.0-750.0 fixed | bids: 21
+- skills: Project Management, Engineering, Training, Testing / QA, Troubleshooting, Electrical Engineering
+- url: https://www.freelancer.com/projects/training/CQV-Engineer-for-Practical-Training
+- Title: Seeking Experienced CQV Engineer for 1:1 Online Practical Training I am looking for an exper
+
+## F7081 Beginner Writers for Content Projects
+- found: 2026-12-19 21:01 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/writing/Beginner-Writers-for-Content-Projects
+- I need beginner content writers to support ongoing writing projects. Clear communication, reliable d
+
+## F7080 Anti-Synopsis Flim Reviews
+- found: 2026-12-19 21:01 | EUR 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/writing/Anti-Synopsis-Flim-Reviews
+- I need engaging reviews of classic and older films that avoid plot summaries entirely. Each review s
+
+## F7079 STAR Dependable Virtual Assistant Needed
+- found: 2026-12-19 21:01 | USD 2.0-20.0 hourly | bids: 29
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Dependable-Virtual-Assistant-Needed-40875224
+- I need a dependable virtual assistant to help keep day-to-day administrative work organized, with th
+
+## F7078 STAR Business Research and Data Organisation
+- found: 2026-12-19 21:01 | INR 400.0-750.0 hourly | bids: 7
+- skills: Copywriting, Project Management, Research, Excel, Freelance, Content Writing
+- url: https://www.freelancer.com/projects/research/Business-Research-Data-Organisation
+- I need reliable support with business research, data entry, and document organisation, with a focus 
+
+## F7077 US Dropshipping Launch Partner Needed
+- found: 2026-12-19 21:01 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Advertising, Market Research
+- url: https://www.freelancer.com/projects/dropshipping/Dropshipping-Launch-Partner-Needed
+- Hi, I'm an India-based founder preparing to launch a US-focused dropshipping business. I have a st
+
+## F7076 Entry level blog writers and content writers needed
+- found: 2026-12-19 21:01 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Proofreading, Blog, Technical Writing, Editing, Ghostwriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-writers-content-40875270
+- I need entry-level content writers to create clear, engaging blog posts focused on Business and tech
+
+## F7075 STAR Humanize Self-Assessment for Promotion
+- found: 2026-12-19 21:01 | USD 10.0-30.0 fixed | bids: 24
+- skills: Content Writing, AI Consulting, AI Content Creation, AI Content Editing, AI Writing, AI Development
+- url: https://www.freelancer.com/projects/ai-automation/Humanize-Self-Assessment-for-Promotion
+- I need my AI-generated self-assessment rewritten so it sounds natural, credible, and written in my o
+
+## F7074 STAR Data Entry & Copy-Paste Virtual Assistant with AI Experience -- 2
+- found: 2026-12-19 21:01 | USD 10.0-100.0 fixed | bids: 37
+- skills: Copywriting, Data Processing, Data Entry, Excel, Virtual Assistant, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Copy-Paste-Virtual
+- We are looking for a reliable Virtual Assistant for ongoing data entry, copy-paste, web research, an
+
+## F7073 ERP Sales Partner for Manufacturing Leads
+- found: 2026-12-19 21:01 | INR 35000.0-40000.0 fixed | bids: 1
+- skills: Sales, Market Research, Sales Promotion, Software Sales, Sales Management, Business Strategy
+- url: https://www.freelancer.com/projects/sales/ERP-Sales-Partner-for-Manufacturing
+- ERP Sales & Business Development Partner – Commission Based We are a Bangalore-based software devel
 
 ## F7072 Freelancer Needed: Meta Ads Manager for Castkro (Casting Marketplace)
 - found: 2026-12-19 20:02 | INR 1500.0-12500.0 fixed | bids: 9
@@ -4746,69 +4818,3 @@ updated: 2026-12-19 20:02 Istanbul
 - skills: .NET, Excel, C# Programming, Sharepoint, PDF, Microsoft SQL Server
 - url: https://www.freelancer.com/projects/power-automate/SharePoint-Client-Portal-Automation
 - Project Request: Client Document Portal in SharePoint We need a SharePoint structure that supports 
-
-## F6281 Compare Beauty Product Prices
-- found: 2026-12-16 20:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Research, Web Search, Market Research, Internet Research, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Compare-Beauty-Product-Prices
-- I need online price research for beauty and personal care products, with clear comparisons across se
-
-## F6280 HOT STAR Recruit Freshers for Zepto Roles
-- found: 2026-12-16 20:31 | INR 1000.0-1100.0 fixed | bids: 3
-- skills: Data Entry, Excel, Web Scraping, Human Resources, Web Search, Talent Acquisition
-- url: https://www.freelancer.com/projects/talent-acquisition/Recruit-Freshers-for-Zepto-Roles
-- I need freelance recruiters to source and hire candidates for Zepto picker-packer roles in Delhi NCR
-
-## F6279 College Scholarship Finder
-- found: 2026-12-16 20:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Data Entry, Research, Research Writing, Web Search, Grant Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-research/College-Scholarship-Finder
-- I need help finding college or university scholarships to apply for within my home country. Requir
-
-## F6278 Convert Scanned PDFs to Word
-- found: 2026-12-16 20:31 | INR 37500.0-75000.0 fixed | bids: 19
-- skills: Data Entry, Proofreading, Word, Copy Typing, Typing, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDFs-Word-40870087
-- I need scanned PDF documents typed into editable Microsoft Word files. Please reproduce the text onl
-
-## F6277 Realistic Tiger Portrait in Red Diamonds
-- found: 2026-12-16 20:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Digital Art, 2D Drawing
-- url: https://www.freelancer.com/projects/digital-art/Realistic-Tiger-Portrait-Red-Diamonds
-- I need a realistic tiger portrait created using exactly 200 red diamonds. The composition should cle
-
-## F6276 Social Media Content Writing
-- found: 2026-12-16 20:31 | INR 400.0-750.0 hourly | bids: 11
-- skills: Copywriting, Marketing, Ghostwriting, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Content-Writing-40870124
-- I need new content written for social media posts or marketing copy. The writing should be clear, en
-
-## F6275 Legal Document Typing
-- found: 2026-12-16 20:31 | INR 400.0-750.0 hourly | bids: 1
-- skills: Legal, Data Entry, Proofreading, Transcription, Legal Research, Legal Writing
-- url: https://www.freelancer.com/projects/typing/Legal-Document-Typing
-- I need a freelancer to type court documents at live verbal dictation. Requirements: - Type live di
-
-## F6274 Legal Document Typing -- 2
-- found: 2026-12-16 20:31 | INR 400.0-750.0 hourly | bids: 3
-- skills: Legal, Data Entry, Proofreading, Transcription, Legal Research, Legal Writing
-- url: https://www.freelancer.com/projects/typing/Legal-Document-Typing-40870130
-- I need a freelancer to type court documents at live verbal dictation. Requirements: - Type live di
-
-## F6273 Enhance Photo Quality and Sharpness
-- found: 2026-12-16 20:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Enhance-Photo-Quality-Sharpness
-- I need a photo professionally enhanced for better overall quality. The main requirement is to make t
-
-## F6272 Entry level content writers and blog writers needed
-- found: 2026-12-16 20:31 | USD 250.0-750.0 fixed | bids: 57
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40870100
-- I need entry-level content and blog writers to create blog posts for a website. The articles should 
-
-## F6271 Google Ads for Local Enquiries
-- found: 2026-12-16 20:31 | INR 600.0-1500.0 fixed | bids: 29
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-for-Local-Enquiries-40870114
-- I need a Google Ads campaign for my professional or home service business, focused on generating mor
