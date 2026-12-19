@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-19 22:01 Istanbul
+updated: 2026-12-20 00:00 Istanbul
+
+## J1341 Pilates Eğitmeni
+- Evren Aydın Pilates&Functional Training Studio | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
+- url: https://www.linkedin.com/jobs/view/4502594645
+
+## J1340 JUNIOR PROPERTY ADVISOR (Asian side)
+- TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
+- url: https://www.linkedin.com/jobs/view/4502585929
+
+## J1339 B2B Saha Satış Temsilcisi
+- Bonne Nuit | Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
+- url: https://www.linkedin.com/jobs/view/4502574935
 
 ## J1338 Influencer Marketing Uzmanı (Junior)
 - Superlike | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-19 22:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-19 22:01 Istanbul
 ## J1042 Sales Account Manager-Exhibition Sector
 - Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
 - url: https://www.linkedin.com/jobs/view/4499976215
-
-## J1041 Senior Account Executive (FINPRO)
-- Marsh | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4460358183
-
-## J1040 Key Account Manager
-- KONE | Greater Istanbul | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4493626452
-
-## J1039 E-Key Account Manager, L’Oréal Dermatological Beauty
-- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4500975770
