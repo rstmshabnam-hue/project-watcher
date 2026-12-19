@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-19 18:02 Istanbul
+updated: 2026-12-19 19:02 Istanbul
+
+## F7060 Practical Nutrition Blog Writing
+- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 44
+- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Practical-Nutrition-Blog-Writing
+- I need engaging health and wellness blog posts focused on nutrition and healthy eating. The articles
+
+## F7059 Europe Travel Guide Writer
+- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
+- url: https://www.freelancer.com/projects/travel-writing/Europe-Travel-Guide-Writer
+- I need engaging Europe-focused travel guides and destination tips centered on popular cities and fam
+
+## F7058 Structural Design, CAD and BIM Support
+- found: 2026-12-19 19:02 | USD 30.0-250.0 fixed | bids: 40
+- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Autodesk Revit
+- url: https://www.freelancer.com/projects/structural-engineering/Structural-Design-CAD-BIM-Support
+- Structural Engineering Design, CAD Drafting We are looking for an experienced Civil and Structural
+
+## F7057 Artistic Book Cover Design
+- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 112
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art
+- url: https://www.freelancer.com/projects/character-design/Artistic-Book-Cover-Design
+- I'm seeking a talented illustrator to create an artistic and illustrated book cover. Requirements:
+
+## F7056 Revise Existing PDF Proposal
+- found: 2026-12-19 19:02 | GBP 10.0-15.0 hourly | bids: 79
+- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Content Writing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Revise-Existing-PDF-Proposal
+- I need an existing PDF proposal redesigned with clearer wording and a stronger, more persuasive mess
+
+## F7055 Family Relationship Repair
+- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 0
+- skills: Conflict Resolution, Mediation
+- url: https://www.freelancer.com/projects/conflict-resolution/Family-Relationship-Repair
+- I'm seeking a mediator to help repair and rebuild trust between my wife and sister. Key Objectives
+
+## F7054 Reaching Affiliants for English Course for Mexican -- 2
+- found: 2026-12-19 19:02 | USD 10.0-30.0 fixed | bids: 2
+- skills: Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/sales/Reaching-Affiliants-for-English-Course
+- I need to sell English American Course for Mexicans. I have it on Hotmart but not necesssary I need
+
+## F7053 Production-Ready Single-Layer PCB Layout
+- found: 2026-12-19 19:02 | USD 30.0-250.0 fixed | bids: 46
+- skills: Electronics, Electrical Engineering, PCB Layout, Manufacturing Design, Circuit Design, Electronic Design
+- url: https://www.freelancer.com/projects/pcb-design-and-layout/Production-Ready-Single-Layer-PCB
+- I need 2 single-layer PCB’s designed for production through JLCPCB. I already have a complete schema
+
+## F7052 STAR Data Entry and Website Copywriting -- 2
+- found: 2026-12-19 19:02 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Website Design, Copywriting, Data Entry, Excel, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting-40875098
+- I need support with data entry and website copywriting. The work involves accurately organizing info
+
+## F7051 STAR Fan Inventory Data Entry
+- found: 2026-12-19 19:02 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Fan-Inventory-Data-Entry-40875117
+- I need fan inventory information entered accurately and organized into a clear, usable format. Pleas
 
 ## F7050 German Lawyer for VAT Refund Recovery
 - found: 2026-12-19 18:02 | USD 100.0-500.0 fixed | bids: 4
@@ -4776,69 +4836,3 @@ updated: 2026-12-19 18:02 Istanbul
 - skills: Excel, PDF, Word, OCR, AI Model Development, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-app-development/Build-Local-Document-Assistant
 - I want to build a local AI application for my PC that can process my document library, understand th
-
-## F6254 Kenmare Nursing Home Verification Visit -- 2
-- found: 2026-12-16 18:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Research, Report Writing, Article Writing, Research Writing, Public Relations, Customer Service
-- url: https://www.freelancer.com/projects/research/Kenmare-Nursing-Home-Verification-Visit
-- I'm looking for a reliable freelancer based in or near Killaha East, County Kerry, Ireland to carry 
-
-## F6253 Grow Retail SaaS Customer Leads
-- found: 2026-12-16 18:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Website Design, Internet Marketing, Sales, Marketing, Growth Hacking, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Retail-SaaS-Customer-Leads
-- We are looking for an experienced digital marketer or growth specialist to promote our Retail Store 
-
-## F6252 Build Local Appliance Service Partnerships
-- found: 2026-12-16 18:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Market Research, Account Management, Sales Management, Lead Generation, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/business-development/Build-Local-Appliance-Service
-- I want to establish tie-ups with reliable local home appliance service partners. I will provide cust
-
-## F6251 Scale Website to 10 Million Users
-- found: 2026-12-16 18:31 | USD 15.0-25.0 hourly | bids: 32
-- skills: Internet Marketing, SEO, Link Building, Marketing, Growth Hacking, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Scale-Website-Million-Users
-- I want to grow my website or online store to reach 10 million users or customers. I need a clear, pr
-
-## F6250 Monthly Parent Newsletter Creation
-- found: 2026-12-16 18:31 | USD 250.0-750.0 fixed | bids: 97
-- skills: Graphic Design, Copywriting, Adobe InDesign, Article Writing, Email Marketing, Content Writing
-- url: https://www.freelancer.com/projects/email-marketing/Monthly-Parent-Newsletter-Creation
-- I'm seeking a skilled content creator to design a monthly parent newsletter. The newsletter aims to 
-
-## F6249 PDFs into One Word File
-- found: 2026-12-16 18:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Processing, Data Entry, PDF, Word, Microsoft, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/PDFs-into-One-Word-File-40869963
-- I need text-based PDFs with selectable text converted into a single Microsoft Word document. The out
-
-## F6248 TikTok Business Center Setup
-- found: 2026-12-16 18:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Internet Marketing, Google Adwords, Advertising, Google Analytics, Ad Planning & Buying, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/TikTok-Business-Center-Setup
-- I need a TikTok Business Center and ad account set up from scratch using a genuine US residential IP
-
-## F6247 Django Security Review Before Launch
-- found: 2026-12-16 18:31 | EUR 30.0-250.0 fixed | bids: 120
-- skills: Python, Web Security, Django, PostgreSQL, Penetration Testing, Data Protection
-- url: https://www.freelancer.com/projects/web-security/Django-Security-Review-Before-Launch
-- Independent security review of a Django web platform (fixed price, 29 December) I am looking for an
-
-## F6246 Senior Altium HDI & Flex PCB Layout
-- found: 2026-12-16 18:31 | INR 75000.0-150000.0 fixed | bids: 9
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, DFM (Design for Manufacturing), Flex Circuit Design
-- url: https://www.freelancer.com/projects/audio-engineering/Senior-Altium-HDI-Flex-PCB
-- Senior Altium PCB Layout Engineer | Two-Step HDI, Fine-Pitch BGA and Flex We’re looking for a senior
-
-## F6245 SEO for my travel website.
-- found: 2026-12-16 18:31 | INR 1500.0-12500.0 fixed | bids: 77
-- skills: SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/keyword-research/SEO-for-travel-website
-- I need SEO work for my website to increase organic traffic from Google / AI and attract clients/cust
-
-## F6244 Hand-Drawn Construction Worker Illustrations
-- found: 2026-12-16 18:31 | USD 250.0-750.0 fixed | bids: 115
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/ai-art-creation/Hand-Drawn-Construction-Worker
-- I need 12 AI-generated construction worker characters redrawn by hand. The final art style should be
