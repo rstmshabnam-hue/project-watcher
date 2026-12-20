@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 12:31 Istanbul
+updated: 2026-12-20 13:31 Istanbul
+
+## F7230 Page Typing at Rs.10 INR
+- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Entry, Proofreading, Editing, Transcription, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/typing/Page-Typing-INR
+- I need pages typed accurately at Rs.10 INR per page. Please ensure the text is clear, properly forma
+
+## F7229 Home Spa Massage Session
+- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Health, Healthcare Sales, Health Care Management
+- url: https://www.freelancer.com/projects/healthcare-sales/Home-Spa-Massage-Session
+- I need a female massage therapist to provide a spa-style massage with oils at my home. The session s
+
+## F7228 Recruit Creators for Clipping Campaigns
+- found: 2026-12-20 13:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Marketing, Advertising, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Recruit-Creators-for-Clipping-Campaigns
+- Need someone recruitingcreators, coaches, and personal brands to launch clipping campaigns through h
+
+## F7227 JioMart Flipkart Promotion Articles
+- found: 2026-12-20 13:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Marketing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/JioMart-Flipkart-Promotion-Articles
+- I need engaging product promotion articles for JioMart and Flipkart, focused mainly on fashion and h
+
+## F7226 Brand Awareness Social Media Ad
+- found: 2026-12-20 13:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Graphic Design, Facebook Marketing, Marketing, Advertisement Design, Social Media Marketing, Brand Management
+- url: https://www.freelancer.com/projects/advertisement-design/Brand-Awareness-Social-Media
+- I need a compelling social media ad created to build awareness of my brand. The design should be vis
+
+## F7225 STAR Convert Scans into Word Documents
+- found: 2026-12-20 13:31 | EUR 750.0-1500.0 fixed | bids: 33
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/typing/Convert-Scans-into-Word-Documents
+- I need text from scanned images or PDFs typed accurately into a neatly formatted Word document. Plea
+
+## F7224 120 Pages - PDF to Word Typing
+- found: 2026-12-20 13:31 | AUD 250.0-750.0 fixed | bids: 25
+- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Pages-PDF-Word-Typing-40876098
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need
+
+## F7223 Manual Cold Outreach Specialist—Real Travel & Visa Blogs (No Lists / Ongoing Work)
+- found: 2026-12-20 13:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Link Building, Internet Research, Email Handling, Lead Generation
+- url: https://www.freelancer.com/projects/link-building/Manual-Cold-Outreach-Specialist-Real
+- READ BEFORE BIDDING (Bots, Spammers & Resellers Will Be Ignored) We are hiring a manual cold-outreac
+
+## F7222 STAR Convert Excel Sheets to PDFs
+- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Sheets-PDFs
+- I need Excel sheets converted into individual PDF files. Each PDF must preserve the Excel sheet exac
+
+## F7221 STAR Jio -Mart - Daily Data Entry
+- found: 2026-12-20 13:31 | AUD 250.0-750.0 fixed | bids: 38
+- skills: SEO, Data Entry, Excel, Blog, PDF, Word
+- url: https://www.freelancer.com/projects/google-sheets/Jio-Mart-Daily-Data-Entry-40876108
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need 
+
+## F7220 STAR Convert Excel Sheets to PDFs -- 2
+- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Sheets-PDFs-40876113
+- I need my Excel workbook converted into separate PDFs, with one PDF created for each Excel sheet. E
+
+## F7219 Real Celtic Fiddle Accompanist Needed NO AI or MIDI . Scots ot Irish style player
+- found: 2026-12-20 13:31 | GBP 20.0-250.0 fixed | bids: 3
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/audio-services/Real-Celtic-Fiddle-Accompanist-Needed
+- I'm seeking a talented fiddle player to accompany my song in an Irish or Celtic style. {:ease note I
 
 ## F7218 Send 10,000 Promotional Emails
 - found: 2026-12-20 12:31 | USD 10.0-30.0 fixed | bids: 13
@@ -4476,93 +4548,3 @@ updated: 2026-12-20 12:31 Istanbul
 - skills: SEO, Link Building, Building Architecture, Google Analytics, SketchUp, Content Writing
 - url: https://www.freelancer.com/projects/google-analytics/SEO-GEO-Analytics-Ads-Setup
 - Search Console and GA4: verify the domain, submit a sitemap, check which pages are indexed, and trac
-
-## F6472 TikTok Shop Bulk Upload Help
-- found: 2026-12-17 12:31 | USD 10.0-30.0 fixed | bids: 26
-- skills: Data Entry, eCommerce, Inventory Management, Product Management, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/tiktok/TikTok-Shop-Bulk-Upload-Help
-- any one help me to show me how to upload products in bulk on tik tok shop?
-
-## F6471 Draft Part-Time Employee Agreement
-- found: 2026-12-17 12:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Legal, Contracts, Legal Research, Employment Law, Proposal Writing, Business Writing
-- url: https://www.freelancer.com/projects/contract-management/Draft-Part-Time-Employee-Agreement
-- I need a clear, professional work agreement for an employee in a part-time ongoing role. The agreeme
-
-## F6470 Wikipedia Biography Draft and Publication
-- found: 2026-12-17 12:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Copywriting, Research, Proofreading, Editing, Article Rewriting, Wikipedia
-- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Biography-Draft-Publication
-- I need an experienced Wikipedia editor to create and submit a neutral, policy-compliant biography do
-
-## F6469 Mix and Fine-Tune Song Vocals
-- found: 2026-12-17 12:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
-- url: https://www.freelancer.com/projects/audio-mixing-mastering/Mix-Fine-Tune-Song-Vocals
-- I need a vocal recording mixed with an existing music track and polished into a clean, cohesive fina
-
-## F6468 STAR MediReport
-- found: 2026-12-17 12:31 | INR 600.0-1500.0 fixed | bids: 38
-- skills: Website Design, HTML, Web Development, Full Stack Development, Backend Development, Frontend Development
-- url: https://www.freelancer.com/projects/web-development/MediReport
-- I need a modern, professional, fully responsive healthcare e-report management website for MediRepor
-
-## F6467 Meesho Fashion Promotion Article Writer
-- found: 2026-12-17 12:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Blog, Marketing, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Meesho-Fashion-Promotion-Article-Writer
-- I need engaging promotion articles or blog posts for fashion and clothing products listed on Meesho.
-
-## F6466 Create High-Converting Online Ads
-- found: 2026-12-17 12:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Advertising, Ad Planning & Buying
-- url: https://www.freelancer.com/projects/digital-marketing/Create-High-Converting-Online-Ads
-- I need marketing content focused on online ads for social media or search engines. The deliverable s
-
-## F6465 Verify degree Credentials
-- found: 2026-12-17 12:31 | USD 10.0-50.0 fixed | bids: 0
-- skills: Project Management, Data Entry, Research, Report Writing, Compliance, Customer Service
-- url: https://www.freelancer.com/projects/compliance/Verify-degree-Credentials
-- I need an educational document verification service for universities and colleges. The work will foc
-
-## F6464 Replicate Competitor PBN Backlinks
-- found: 2026-12-17 12:31 | USD 10.0-100.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/competitor-analysis/Replicate-Competitor-PBN-Backlinks
-- Our cometitor had used some PBN service that helped improve their ranking, I need the exact PBN back
-
-## F6463 Complete Visa Applications for Three Countries
-- found: 2026-12-17 12:31 | CAD 30.0-250.0 fixed | bids: 10
-- skills: Travel Writing, Customer Service, Legal Writing, Documentation, Immigration Law, Legal Assistance
-- url: https://www.freelancer.com/projects/immigration-law/Complete-Visa-Applications-for-Three
-- I need help completing visa application forms for the United States, Canada, and Luxembourg. The app
-
-## F6462 Promote Marketing Services Website
-- found: 2026-12-17 12:31 | USD 10.0-30.0 fixed | bids: 70
-- skills: Website Design, Graphic Design, Internet Marketing, SEO, Marketing, Web Development
-- url: https://www.freelancer.com/projects/graphic-design/Promote-Marketing-Services-Website
-- I need improvements to the website at https://agent-6b22539229c5f248835cb--yuliacantiknyakmu.netlify
-
-## F6461 Native Tamil and Telugu speakers for paid remote voice recording
-- found: 2026-12-17 12:31 | INR 1000.0-1001.0 hourly | bids: 2
-- skills: Audio Services, Voice Talent, Audio Production, Audio Editing, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Native-Tamil-Telugu-speakers-for
-- Paid remote voice work for native Tamil and Telugu speakers (Rs 1,000 per approved hour). RealLoop 
-
-## F6460 STAR Automate Excel Report Updates
-- found: 2026-12-17 12:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Python, Visual Basic, Data Processing, Accounting, Excel, Excel Macros
-- url: https://www.freelancer.com/projects/python/Automate-Excel-Report-Updates
-- Overview Many small businesses prepare their sales, stock, salary and payment reports by hand. This 
-
-## F6459 Vision-Action Drone Autonomy System
-- found: 2026-12-17 12:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Machine Learning (ML), Robotics, Computer Vision, Deep Learning, Simulation, Autonomous AI
-- url: https://www.freelancer.com/projects/machine-learning/Vision-Action-Drone-Autonomy-System
-- I need an end-to-end Physical AI-native Vision-Action Model (VAM) for autonomous drone operation in 
-
-## F6458 STAR Residential Proxy Session Automation App
-- found: 2026-12-17 12:31 | USD 30.0-250.0 fixed | bids: 130
-- skills: Python, Web Scraping, Node.js, Software Development, Web Development, Automation
-- url: https://www.freelancer.com/projects/python/Residential-Proxy-Session-Automation-App
-- automated desktop or web online tool using Shifter Residential Proxies Project: desktop app for 
