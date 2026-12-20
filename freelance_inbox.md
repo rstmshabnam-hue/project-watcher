@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 15:31 Istanbul
+updated: 2026-12-20 16:31 Istanbul
+
+## F7266 Performance-Based Marketer Needed to Sell Digital Products (Pay Per Sale) -- 2
+- found: 2026-12-20 16:31 | INR 100000.0-180000.0 fixed | bids: 10
+- skills: Internet Marketing, Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Performance-Based-Marketer-Needed-Sell-40876249
+- I run a new digital products store on Payhip, based in India. Payments go through Razorpay (internat
+
+## F7265 SEO MENTOR WANTED A TO Z COMPLETE SEO MASTERY
+- found: 2026-12-20 16:31 | USD 10.0-30.0 fixed | bids: 17
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/seo-writing/SEO-MENTOR-WANTED-COMPLETE-SEO
+- I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
+
+## F7264 Engaging Website/App Design Needed - 20/12/2026 07:44 EST
+- found: 2026-12-20 16:31 | USD 50.0-? hourly | bids: 56
+- skills: Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Figma, Adobe XD
+- url: https://www.freelancer.com/projects/adobe-xd/Engaging-Website-App-Design-Needed-40876253
+- I’m gearing up to refresh my digital presence and need a designer who can craft a website or app lay
+
+## F7263 Residential Rooftop Solar PV Design
+- found: 2026-12-20 16:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, AutoCAD, Renewable Energy Design, Solar
+- url: https://www.freelancer.com/projects/solar/Residential-Rooftop-Solar-Design
+- I need a solar PV system design for a detached house with a roof. The main goal is to lower electric
+
+## F7262 Source and Forward Four US Blackberry bare roots to England
+- found: 2026-12-20 16:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Photography, Logistics, Inventory Management, Gardening, Shipping, Supply Chain
+- url: https://www.freelancer.com/projects/sourcing/Source-Forward-Four-Blackberry-bare
+- Applicants must be physically based in the United States and have a US address capable of receiving 
+
+## F7261 Strengthen Appeal Brief Authority
+- found: 2026-12-20 16:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Legal, Legal Research, Research Writing, Legal Writing, Attorney, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Strengthen-Appeal-Brief-Authority
+- I need my court appeal or legal brief revised into a persuasive, authoritative draft focused on viol
+
+## F7260 STAR Convert PDF to Plain DOCX
+- found: 2026-12-20 16:31 | INR 1250.0-2500.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/data-extraction/Convert-PDF-Plain-DOCX
+- I need a PDF with selectable text converted into an editable Word document (DOCX). Please extract an
+
+## F7259 HOT STAR Asisten Pencatatan Keuangan
+- found: 2026-12-20 16:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Data Processing, Data Entry, Accounting, Excel, Word, Data Visualization
+- url: https://www.freelancer.com/projects/accounting/Asisten-Pencatatan-Keuangan
+- Saya membutuhkan bantuan untuk mencatat dan merapikan data keuangan secara akurat. Tugasnya mencakup
+
+## F7258 STAR iThenticate/Turnitin API Partnership Needed
+- found: 2026-12-20 16:31 | USD 10.0-100.0 fixed | bids: 18
+- skills: Software Architecture, Technical Support, Software Development, API, API Integration
+- url: https://www.freelancer.com/projects/api/iThenticate-Turnitin-API-Partnership
+- # Looking for iThenticate 2.0 / Turnitin API Provider – Long-Term Business Partnership We represent
+
+## F7257 STAR Automation Specialist – Paid Ads, Staff Workflows & Team Training
+- found: 2026-12-20 16:31 | USD 30.0-250.0 fixed | bids: 36
+- skills: Project Management, Training, Digital Marketing, Process Automation, Data Analysis, Automation
+- url: https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff
+- We are looking for a hands-on automation specialist to help us automate repeatable paid advertising 
+
+## F7256 SEO EXPERT / MENTOR WANTED — A–Z COMPLETE SEO MASTERY
+- found: 2026-12-20 16:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-EXPERT-MENTOR-WANTED-COMPLETE
+- I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
 
 ## F7255 Proofread Business Word Document
 - found: 2026-12-20 15:31 | INR 750.0-1250.0 hourly | bids: 10
@@ -4464,117 +4530,3 @@ updated: 2026-12-20 15:31 Istanbul
 - skills: Sales, Marketing, Business Plans, Business Analysis, Account Management, Lead Generation
 - url: https://www.freelancer.com/projects/lead-generation/Sales-Partners-Wanted-Commission-Model
 - I need commission-based sales partners who can find and bring in small and medium-sized business cus
-
-## F6511 Full Medical Research Article Writing
-- found: 2026-12-17 15:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Research, Scientific Research, Article Writing, Medical, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/scientific-research/Full-Medical-Research-Article-Writing
-- I need a complete medical research article written for a research article or journal submission. The
-
-## F6510 Tanzania Retail Customer Outreach
-- found: 2026-12-17 15:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Sales, Market Research, Customer Service, Retail Sales, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Tanzania-Retail-Customer-Outreach
-- I need support contacting potential retail and wholesale trade businesses in Tanzania to introduce m
-
-## F6509 PR Media Outreach for RICO Appliances
-- found: 2026-12-17 15:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Public Relations, Content Writing, Social Media Marketing, Marketing Strategy, Content Marketing, Brand Management
-- url: https://www.freelancer.com/projects/public-relations/Media-Outreach-for-RICO-Appliances
-- I need PR support to strengthen RICO Appliances’ media presence across India, with the main goal of 
-
-## F6508 Grow Instagram and LinkedIn Presence
-- found: 2026-12-17 15:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Brand Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/content-creation/Grow-Instagram-LinkedIn-Presence
-- I need ongoing Instagram and LinkedIn marketing focused on growing followers and strengthening brand
-
-## F6507 STAR Convert Handwritten Notes to PDF
-- found: 2026-12-17 15:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Entry, Excel, PDF, Word, Photo Editing, Image Processing
-- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-Notes-PDF-40871103
-- I need my plain text handwritten notes converted into clear PDF files using scans of the original ha
-
-## F6506 Organic Search Traffic Growth
-- found: 2026-12-17 15:31 | INR 12500.0-37500.0 fixed | bids: 56
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Organic-Search-Traffic-Growth
-- I want to increase organic search traffic across my whole website to generate more sales and enquiri
-
-## F6505 Business SEO Blog Content
-- found: 2026-12-17 15:31 | USD 250.0-750.0 fixed | bids: 75
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/blog-writing/Business-SEO-Blog-Content
-- I need engaging business and marketing blog posts focused on search engine visibility and website tr
-
-## F6504 Gentle Bedtime Story for Toddlers
-- found: 2026-12-17 15:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Ghostwriting, Illustration, Article Writing, Book Writing, Poetry, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers-40871492
-- I need an original bedtime story written for children ages 0–3. The story should be gentle, simple, 
-
-## F6503 Remote Job Hunter Needed
-- found: 2026-12-17 15:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Time Management, Career Coaching
-- url: https://www.freelancer.com/projects/time-management/Remote-Job-Hunter-Needed
-- i will hire 1 person to search for jobs, particularly freelancer.com that i can do. i prefer hourly 
-
-## F6502 Practical Nutrition Blog Writer
-- found: 2026-12-17 15:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Blog, Article Writing, Research Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Practical-Nutrition-Blog-Writer
-- I need engaging health and wellness blog posts focused on nutrition and healthy eating for busy adul
-
-## F6501 Recruit Instagram Trading Creators
-- found: 2026-12-17 15:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Recruit-Instagram-Trading-Creators
-- I’m promoting a $49 Trading Roadmap PDF, designed to help beginners go from zero to becoming profita
-
-## F6500 Manual Platform Testing Needed
-- found: 2026-12-17 15:31 | GBP 10.0-15.0 hourly | bids: 40
-- skills: Testing / QA, Software Testing, Website Testing, Usability Testing, Test Strategy Writing, Test Plan Writing
-- url: https://www.freelancer.com/projects/test-plan-writing/Manual-Platform-Testing-Needed
-- I need manual testing for a platform to identify issues, broken functionality, and areas that may af
-
-## F6499 Creative Career Path Guidance
-- found: 2026-12-17 15:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Data Science, Design, Data Analytics, Data Analysis, Career Consulting, AI Content Creation
-- url: https://www.freelancer.com/projects/data-analysis/Creative-Career-Path-Guidance
-- I need guidance choosing a suitable career path as I begin my professional journey. My main interest
-
-## F6498 STAR Tally Prime GST Data Entry
-- found: 2026-12-17 15:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Accounting, Excel, Finance, Tax Reporting, Bank Reconciliation, Data Management
-- url: https://www.freelancer.com/projects/bank-reconciliation/Tally-Prime-GST-Data-Entry
-- I need sales and purchase invoices, along with bank and cash transactions, accurately entered in Tal
-
-## F6497 HOT STAR Local Field Market Researcher (Nairobi Residents Only) – Bed Sheets & Towels
-- found: 2026-12-17 15:31 | USD 10.0-80.0 fixed | bids: 3
-- skills: Photography, Market Research, Google Sheets, Data Collection, Field Research
-- url: https://www.freelancer.com/projects/field-research/Local-Field-Market-Researcher-Nairobi
-- We are an international home-textile export company looking for a detail-oriented researcher current
-
-## F6496 Local Field Market Researcher (Dar es Salaam Residents Only) – Bed Sheets & Towels
-- found: 2026-12-17 15:31 | USD 10.0-80.0 fixed | bids: 2
-- skills: Market Research, Data Analysis, Data Collection, Field Research
-- url: https://www.freelancer.com/projects/field-research/Local-Field-Market-Researcher-Dar
-- We are an international home-textile export company looking for a detail-oriented researcher current
-
-## F6495 ESP32 Industrial PCB Design Validation & optimization
-- found: 2026-12-17 15:31 | AUD 30.0-250.0 fixed | bids: 8
-- skills: Electrical Engineering, PCB Layout, Bill of Materials (BOM) Analysis, Bill of Materials (BOM) Optimization, Embedded Systems, Schematic Review
-- url: https://www.freelancer.com/projects/electrical-engineering/ESP-Industrial-PCB-Design-Validation
-- 4-Layer ESP32 Hardware Optimization & Thermal Simulation (Current: 98% Schematic) IMPORTANT NOTES: *
-
-## F6494 Industrial ESP32 PCB Design Validation & optimization -- 2
-- found: 2026-12-17 15:31 | CAD 30.0-250.0 fixed | bids: 6
-- skills: Electrical Engineering, Bill of Materials (BOM) Optimization, Embedded Systems, PCB Design and Layout, Thermal Analysis
-- url: https://www.freelancer.com/projects/electrical-engineering/Industrial-ESP-PCB-Design-Validation
-- 4-Layer ESP32 Hardware Optimization & Thermal Simulation (Current: 98% Schematic) IMPORTANT NOTES: *
-
-## F6493 Registered Nurses: Review NCLEX-RN Content
-- found: 2026-12-17 15:31 | AUD 250.0-750.0 fixed | bids: 8
-- skills: Proofreading, Education & Tutoring, Medical Writing, Health Care Management, Medical Research
-- url: https://www.freelancer.com/projects/medical-writing/Registered-Nurses-Review-NCLEX-Content
-- IMPORTANT: THIS PROJECT IS ONLY FOR REGISTERED NURSES WITH A CURRENT, ACTIVE LICENCE. Bids without l
