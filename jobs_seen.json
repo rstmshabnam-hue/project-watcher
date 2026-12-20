@@ -1601,62 +1601,17 @@
 "li:4504540282": 1797800459,
 "li:4502837467": 1797800459,
 "li:4483994069": 1797800459,
-"li:4455087343": 1797800459
+"li:4455087343": 1797800459,
+"li:4503626395": 1797807657,
+"li:4502841396": 1797807657,
+"li:4502829817": 1797807657,
+"li:4502830762": 1797807657,
+"li:4496125324": 1797807657
 },
-"counter": 1378,
-"last_run": 1797800459.2171621,
+"counter": 1383,
+"last_run": 1797807657.8299904,
 "initialized": true,
 "sent": [
-{
-"num": "J1079",
-"title": "Satış ve İş Geliştirme Uzmanı",
-"company": "Mars Logistics",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4489725478",
-"location": "Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1080",
-"title": "Kurumsal Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500397229",
-"location": "Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1081",
-"title": "Kurumsal Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500395978",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1082",
-"title": "Account Manager",
-"company": "OLIVER | The Brandtech Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493799335",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797339673,
-"asian": false
-},
-{
-"num": "J1083",
-"title": "International Trade & Business Development Specialist",
-"company": "Samiar caviar",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502637772",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797339673,
-"asian": false
-},
 {
 "num": "J1084",
 "title": "Sales Coordinator",
@@ -4605,6 +4560,56 @@
 "url": "https://www.linkedin.com/jobs/view/4455087343",
 "location": "Bagcilar, Istanbul, Türkiye",
 "t": 1797800459,
+"asian": false
+},
+{
+"num": "J1379",
+"title": "Business Development Executive",
+"company": "Gartner",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503626395",
+"location": "Greater Istanbul",
+"t": 1797807657,
+"asian": false
+},
+{
+"num": "J1380",
+"title": "Satış Temsilcisi",
+"company": "Closer ONE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502841396",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797807657,
+"asian": false
+},
+{
+"num": "J1381",
+"title": "Bölge Satış Yöneticisi",
+"company": "VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502829817",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797807657,
+"asian": false
+},
+{
+"num": "J1382",
+"title": "İş Geliştirme ve Stratejik Ortaklıklar Yöneticisi",
+"company": "İdeal Sigorta",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502830762",
+"location": "Ankara, Türkiye",
+"t": 1797807657,
+"asian": false
+},
+{
+"num": "J1383",
+"title": "Satış ve İş Geliştirme Müdürü",
+"company": "Kurtas Vinc Crane",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4496125324",
+"location": "Bursa, Bursa, Türkiye",
+"t": 1797807657,
 "asian": false
 }
 ]

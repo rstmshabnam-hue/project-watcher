@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 00:00 Istanbul
+updated: 2026-12-21 02:00 Istanbul
+
+## J1383 Satış ve İş Geliştirme Müdürü
+- Kurtas Vinc Crane | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-21 02:00
+- url: https://www.linkedin.com/jobs/view/4496125324
+
+## J1382 İş Geliştirme ve Stratejik Ortaklıklar Yöneticisi
+- İdeal Sigorta | Ankara, Türkiye | LinkedIn remote | found 2026-12-21 02:00
+- url: https://www.linkedin.com/jobs/view/4502830762
+
+## J1381 Bölge Satış Yöneticisi
+- VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 02:00
+- url: https://www.linkedin.com/jobs/view/4502829817
+
+## J1380 Satış Temsilcisi
+- Closer ONE | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 02:00
+- url: https://www.linkedin.com/jobs/view/4502841396
+
+## J1379 Business Development Executive
+- Gartner | Greater Istanbul | LinkedIn | found 2026-12-21 02:00
+- url: https://www.linkedin.com/jobs/view/4503626395
 
 ## J1378 Dijital Pazarlama Uzmanı
 - KAV TEKSTİL | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 00:00
@@ -1180,23 +1200,3 @@ updated: 2026-12-21 00:00 Istanbul
 ## J1084 Sales Coordinator
 - Dentakay Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
 - url: https://www.linkedin.com/jobs/view/4500382649
-
-## J1083 International Trade & Business Development Specialist
-- Samiar caviar | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
-- url: https://www.linkedin.com/jobs/view/4502637772
-
-## J1082 Account Manager
-- OLIVER | The Brandtech Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
-- url: https://www.linkedin.com/jobs/view/4493799335
-
-## J1081 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4500395978
-
-## J1080 Kurumsal Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4500397229
-
-## J1079 Satış ve İş Geliştirme Uzmanı
-- Mars Logistics | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4489725478
