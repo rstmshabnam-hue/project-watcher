@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 06:31 Istanbul
+updated: 2026-12-20 07:31 Istanbul
+
+## F7166 STAR Custom Sunglasses Store Website
+- found: 2026-12-20 07:31 | AUD 250.0-750.0 fixed | bids: 119
+- skills: JavaScript, Website Design, Graphic Design, CSS, eCommerce, HTML
+- url: https://www.freelancer.com/projects/css/Custom-Sunglasses-Store-Website
+- I need a full custom-built e-commerce website for my sunglasses business, designed to support online
+
+## F7165 STAR DeltaV Clean Utilities Training
+- found: 2026-12-20 07:31 | CAD 250.0-750.0 fixed | bids: 25
+- skills: Project Management, Training, Risk Management, Process Validation, Automation
+- url: https://www.freelancer.com/projects/process-validation/DeltaV-Clean-Utilities-Training
+- I need 1:1 CQV training focused on DeltaV for clean utilities, CIP, and WFI systems in a pharmaceuti
+
+## F7164 Hindi & English Youth Mental Health Articles
+- found: 2026-12-20 07:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Copywriting, Ghostwriting, Article Writing, Research Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Hindi-English-Youth-Mental-Health
+- I need well-researched, easy-to-understand articles on mental health awareness for kids and teenager
+
+## F7163 Post Truck Driver Recruitment Ads
+- found: 2026-12-20 07:31 | USD 30.0-250.0 fixed | bids: 0
+- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Recruitment, Classifieds Posting
+- url: https://www.freelancer.com/projects/recruitment/Post-Truck-Driver-Recruitment-Ads
+- I need recruitment advertisements posted across 38 states in the USA to generate qualified leads for
+
+## F7162 STAR Prepare Excel Spreadsheet from Existing Document
+- found: 2026-12-20 07:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Graphic Design, Copywriting, Editing, Resumes, Content Writing, Word Processing
+- url: https://www.freelancer.com/projects/content-writing/Prepare-Excel-Spreadsheet-from-Existing
+- I am looking for someone to transfer information from an existing document into an Excel spreadsheet
+
+## F7161 STAR PDF Conversion and Data Entry
+- found: 2026-12-20 07:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Entry, Excel, PDF, Word, Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/PDF-Conversion-Data-Entry
+- I need accurate data entry for Excel or Google Sheets, along with conversion of PDF content into edi
+
+## F7160 SEO Growth for Sales Enquiries
+- found: 2026-12-20 07:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Keyword Research
+- url: https://www.freelancer.com/projects/google-analytics/SEO-Growth-for-Sales-Enquiries
+- I need a complete SEO strategy focused on increasing organic traffic, improving Google rankings, and
+
+## F7159 Print-Ready Vial Label Prepress
+- found: 2026-12-20 07:31 | AUD 30.0-250.0 fixed | bids: 70
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Vial-Label-Prepress
+- Listing 1: 12-SKU Vial Label Prepress ($100 AUD Fixed) ​Title: Convert 12 Vial Labels to Print-Ready
 
 ## F7158 USA AI Safety Content Evaluators
 - found: 2026-12-20 06:31 | INR 750.0-1250.0 hourly | bids: 4
@@ -4674,63 +4722,3 @@ updated: 2026-12-20 06:31 Istanbul
 - skills: Illustrator, Illustration, Concept Art, Adobe Illustrator, Comics, 2D Drawing
 - url: https://www.freelancer.com/projects/comics/Saharan-Folktale-Graphic-Novel
 - Hello, We are currently looking for a skilled comic-book illustrator to collaborate with us on a com
-
-## F6379 PPT Kerja Sama Antarpelajar
-- found: 2026-12-17 06:31 | USD 15.0-25.0 hourly | bids: 9
-- skills: Graphic Design, Powerpoint, Illustration, Content Writing, Academic Writing, Instructional Design
-- url: https://www.freelancer.com/projects/powerpoint/PPT-Kerja-Sama-Antarpelajar
-- Saya membutuhkan presentasi PowerPoint berbahasa Indonesia tentang kerja sama antarpelajar untuk sis
-
-## F6378 Virtual Assistant (Remote – Asia-Based)
-- found: 2026-12-17 06:31 | EUR 30.0-250.0 fixed | bids: 7
-- skills: Project Management, Data Entry, Research, Virtual Assistant, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/technical-support/Virtual-Assistant-Remote-Asia-Based
-- Virtual Assistant (Remote – Asia-Based) About the Role I’m looking for an easy-going, reliable Virt
-
-## F6377 Realistic Dog Portrait Painting
-- found: 2026-12-17 06:31 | USD 10.0-1500.0 fixed | bids: 30
-- skills: Photoshop, Arts & Crafts, Illustration, Painting, Art Consulting, Art Installation
-- url: https://www.freelancer.com/projects/painting/Realistic-Dog-Portrait-Painting-40870696
-- I'm seeking a skilled painter to create a realistic and detailed portrait of my dog. The new paintin
-
-## F6376 STAR Jamaica Mountain Reception Website
-- found: 2026-12-17 06:31 | USD 250.0-750.0 fixed | bids: 183
-- skills: Website Design, Graphic Design, HTML, Website Management, Content Management System (CMS), Event Management
-- url: https://www.freelancer.com/projects/html/Jamaica-Mountain-Reception-Website
-- I need a website designed for a reception that shares event information and photo galleries. The vis
-
-## F6375 Find Gulf Buyers for Indian Exports
-- found: 2026-12-17 06:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Leads, Web Search, Market Research, Sales Management, Import/Export, B2B Marketing
-- url: https://www.freelancer.com/projects/market-research/Find-Gulf-Buyers-for-Indian
-- I export food and agricultural products from India and need verified importers or buyers in Middle E
-
-## F6374 Film Publicist for Festival Campaign
-- found: 2026-12-17 06:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Event Planning, Public Relations, Press Releases, Creative Writing, Social Media Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/public-relations/Film-Publicist-for-Festival-Campaign
-- **LOOKING FOR: FILM PUBLICIST** I'm seeking a freelance film publicist to support the publicity and
-
-## F6373 Backyard Rubbish Removal Clean-Up
-- found: 2026-12-17 06:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Yard Work & Removal, General Labor
-- url: https://www.freelancer.com/projects/general-labor/Backyard-Rubbish-Removal-Clean
-- I need all rubbish collected and removed from my little backyard: old coffee cups, cigarette butts, 
-
-## F6372 STAR Template Excel Tracking Order
-- found: 2026-12-17 06:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Data Entry, Excel, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-office/Template-Excel-Tracking-Order
-- Saya membutuhkan template Microsoft Excel untuk tracking order harian yang mudah di-filter, diedit, 
-
-## F6371 STAR Build AEO Audit Tool Prototype
-- found: 2026-12-17 06:31 | USD 10.0-30.0 fixed | bids: 58
-- skills: Web Development, Data Analysis, Data Integration, A/B Testing, API Development, Data Collection
-- url: https://www.freelancer.com/projects/ab-testing/Build-AEO-Audit-Tool-Prototype
-- AEO audit tool — prototype. Quotes only: please bid with your total fixed price and timeframe; no aw
-
-## F6370 Paying $150-700 per project to license your old mould, CAD and PCB files
-- found: 2026-12-17 06:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: CAD/CAM, Solidworks, Mechanical Engineering, PCB Layout, AutoCAD, PCB Design and Layout
-- url: https://www.freelancer.com/projects/cad-solidworks/Paying-per-project-license-your
-- Buying licences to your OLD injection mould, CAD assembly and PCB project files (native files, for A
