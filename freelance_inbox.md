@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 13:31 Istanbul
+updated: 2026-12-20 14:31 Istanbul
+
+## F7245 Mass Communication Research Paper
+- found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/Mass-Communication-Research-Paper-40876123
+- I need a full academic paper or literature review in Mass Communication written from my outline or t
+
+## F7244 Virtual Boyfriend Rental Platform
+- found: 2026-12-20 14:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Website Design, Web Search
+- url: https://www.freelancer.com/projects/website-design/Virtual-Boyfriend-Rental-Platform
+- I need an online rental boyfriend service focused on virtual dates and entertainment. Users should b
+
+## F7243 Meesho Fashion & Beauty Articles
+- found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/marketing/Meesho-Fashion-Beauty-Articles
+- I need engaging promotional articles that help increase sales of Meesho products. The content should
+
+## F7242 UAV Autopilot PCB Design -- 2
+- found: 2026-12-20 14:31 | INR 37500.0-75000.0 fixed | bids: 6
+- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/UAV-Autopilot-PCB-Design
+- I'm seeking an experienced PCB designer to create a custom carrier board for the Pixhawk 4 or Cube O
+
+## F7241 Financial Modeling & Debt Structuring Expert
+- found: 2026-12-20 14:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Accounting, Financial Research, Finance, Business Analysis, Fundraising, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-modeling/Financial-Modeling-Debt-Structuring
+- I'm seeking a US based company owner or CFO who could provide me with the non binding letter of inte
+
+## F7240 Global Friend Finder Chat App -- 2
+- found: 2026-12-20 14:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Shopify Templates, UI / User Interface, Backend Development, Shopify Development, User Experience Research
+- url: https://www.freelancer.com/projects/ui-design/Global-Friend-Finder-Chat-App
+- I'm seeking an experienced developer to create a website on shopify and also give me training for ho
+
+## F7239 web store designing on shopify
+- found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 49
+- skills: Website Design, Branding, Shopify Templates, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/web-design/web-store-designing-shopify
+- I need a professionally designed Shopify webstore to promote and sell professional or creative servi
+
+## F7238 HOT STAR Secure My First Freelancer Projects
+- found: 2026-12-20 14:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Project Management, Research, Financial Research, Statistics, Business Analysis, Freelancer API
+- url: https://www.freelancer.com/projects/business-consultant/Secure-First-Freelancer-Projects
+- Freelancer.com Client Acquisition Specialist – Help Me Win My First Projects I'm looking for an exp
+
+## F7237 Article rewriting/data analysis
+- found: 2026-12-20 14:31 | GBP 10.0-15.0 hourly | bids: 35
+- skills: Data Entry, Research, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/data-analysis/Article-rewriting-data-analysis
+- I need an elaborate, research-based article on a health and science topic for general readers to be 
+
+## F7236 Daily Data Entry & Typing Work
+- found: 2026-12-20 14:31 | AUD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Daily-Data-Entry-Typing-Work
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need 
+
+## F7235 Performance Marketing Specialist – Saudi Market | Meta, Google, TikTok & Snapchat Ads
+- found: 2026-12-20 14:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Google Analytics, Conversion Rate Optimization, Snapchat, Digital Marketing, PPC Marketing, Google Tag Management
+- url: https://www.freelancer.com/projects/google-ads/Performance-Marketing-Specialist-Saudi
+- We are looking for an experienced, results-driven performance marketing freelancer to manage paid ad
+
+## F7234 STAR Convert Excel Files to PDFs
+- found: 2026-12-20 14:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Files-PDFs-40876163
+- I need Excel files converted into PDF format while keeping the same layout as the original Excel she
+
+## F7233 STAR Urgent 150 Pages - Blog Writing
+- found: 2026-12-20 14:31 | AUD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Data Entry, Excel, Article Writing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Urgent-Pages-Blog-Writing
+- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need 
+
+## F7232 Client Acquisition Specialist Needed for Digital Marketing Agency
+- found: 2026-12-20 14:31 | USD 50.0-100.0 fixed | bids: 1
+- skills: Internet Marketing, Facebook Marketing, YouTube, Leads, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Client-Acquisition-Specialist-Needed-for
+- I'm running a digital marketing agency and looking for an experienced freelancer who can help me fin
+
+## F7231 Professional Graphic Design & Social Media Branding Services
+- found: 2026-12-20 14:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Graphic Design, Photoshop, Branding, Brochure Design, Flyer Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media
+- I am looking for professional and creative graphic design solutions to establish a strong, consisten
 
 ## F7230 Page Typing at Rs.10 INR
 - found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 8
@@ -4488,63 +4578,3 @@ updated: 2026-12-20 13:31 Istanbul
 - skills: Cloud Computing, API, Cloud Development, Cloud Service, Automation, API Integration
 - url: https://www.freelancer.com/projects/n8n/Set-Cloud-Automation
 - I need my n8n Cloud account set up and ready for automation workflows. Please configure the account 
-
-## F6482 Convert PDF to Editable Word
-- found: 2026-12-17 13:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Data Entry, PDF, Word, Word Processing, Microsoft Office, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Editable-Word-40871109
-- I need a text-based PDF converted into an editable Microsoft Word document. The Word file must prese
-
-## F6481 Artix-7 PCIe DMA Firmware Developer
-- found: 2026-12-17 13:31 | EUR 250.0-750.0 fixed | bids: 8
-- skills: FPGA, Firmware Development
-- url: https://www.freelancer.com/projects/fpga/Artix-PCIe-DMA-Firmware-Developer
-- Looking for an Experienced FPGA / DMA Firmware Developer I am looking for a highly experienced FPGA
-
-## F6480 Secure Local Retailers for Nut Bites
-- found: 2026-12-17 13:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Sales, Marketing, Advertising, Market Research, Brand Management, Business Strategy
-- url: https://www.freelancer.com/projects/marketing/Secure-Local-Retailers-for-Nut
-- I need marketing support to place Dryfruit Nut Bite in retail stores and through distributors within
-
-## F6479 Restore Secure Network Connectivity
-- found: 2026-12-17 13:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Web Security, Computer Security, Network Administration, Internet Security, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/computer-security/Restore-Secure-Network-Connectivity
-- I need help diagnosing and fixing a security or network issue that is preventing users from connecti
-
-## F6478 Vector Art Fabric Prints
-- found: 2026-12-17 13:31 | INR 600.0-1500.0 fixed | bids: 20
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/vector-design/Vector-Art-Fabric-Prints
-- I need three high-definition vector art designs for fabric printing, based very closely on a provide
-
-## F6477 Miniaturize RF Heater Circuit in LTspice
-- found: 2026-12-17 13:31 | USD 30.0-250.0 fixed | bids: 22
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Heating Systems
-- url: https://www.freelancer.com/projects/circuit-design/Miniaturize-Heater-Circuit-LTspice
-- Looking for an experienced RF electronics engineer with strong knowledge of RF power amplifiers, imp
-
-## F6476 NVivo Qualitative HRA Analysis
-- found: 2026-12-17 13:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Research, Statistical Analysis, Qualitative Research, Academic Writing, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/NVivo-Qualitative-HRA-Analysis
-- I need a qualitative analysis of HRA data completed using NVivo software. The work should involve or
-
-## F6475 STAR Improve AI Brand Recommendations
-- found: 2026-12-17 13:31 | EUR 30.0-250.0 fixed | bids: 101
-- skills: AI Chatbot Development, AI Content Creation, AI Writing, AI Development, AI Integration, AI Quality Assurance
-- url: https://www.freelancer.com/projects/ai-content-creation/Improve-Brand-Recommendations
-- I need to improve how ChatGPT and other AI search tools explain and recommend my products or service
-
-## F6474 Build AI Virtual Assistant
-- found: 2026-12-17 13:31 | INR 600.0-1500.0 fixed | bids: 26
-- skills: Java, Python, Software Architecture, Machine Learning (ML), Mathematics, Natural Language Processing
-- url: https://www.freelancer.com/projects/natural-language-processing/Build-Virtual-Assistant
-- Project title: SmartServe: AI-Powered Virtual Assistant (Python, NLP, Speech Recognition) Short ver
-
-## F6473 SEO, GEO, Analytics and Ads Setup
-- found: 2026-12-17 13:31 | INR 12500.0-37500.0 fixed | bids: 48
-- skills: SEO, Link Building, Building Architecture, Google Analytics, SketchUp, Content Writing
-- url: https://www.freelancer.com/projects/google-analytics/SEO-GEO-Analytics-Ads-Setup
-- Search Console and GA4: verify the domain, submit a sitemap, check which pages are indexed, and trac
