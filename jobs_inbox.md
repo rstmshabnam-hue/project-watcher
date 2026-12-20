@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 10:01 Istanbul
+updated: 2026-12-20 12:01 Istanbul
 
 ## J1349 Territory Manager, Cardio Pulmonary
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-20 10:01
