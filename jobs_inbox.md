@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 02:01 Istanbul
+updated: 2026-12-20 04:00 Istanbul
+
+## J1346 Satış mütəxəssisi
+- Claimont Gıda Sanayi A.Ş | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-20 04:00
+- url: https://www.linkedin.com/jobs/view/4502806157
+
+## J1345 Marketing Procurement Manager
+- Diageo Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-20 04:00
+- url: https://www.linkedin.com/jobs/view/4495836815
 
 ## J1344 Student Marketeer - İstanbul Okan Üniversitesi
 - Red Bull | Greater Istanbul | LinkedIn | found 2026-12-20 02:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-20 02:01 Istanbul
 ## J1047 Senior Performance Marketing Specialist (Meta & Google)
 - MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
 - url: https://www.linkedin.com/jobs/view/4499992439
-
-## J1046 Kurumsal Satış Yöneticisi/Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499986431
-
-## J1045 Satış Öncesi Teknoloji Uzmanı
-- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499987494

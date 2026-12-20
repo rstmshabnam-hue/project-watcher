@@ -1565,32 +1565,14 @@
 "li:4502594645": 1797714057,
 "li:4502587891": 1797721261,
 "li:4502810017": 1797721261,
-"li:4434485505": 1797721261
+"li:4434485505": 1797721261,
+"li:4495836815": 1797728455,
+"li:4502806157": 1797728455
 },
-"counter": 1344,
-"last_run": 1797721261.4969344,
+"counter": 1346,
+"last_run": 1797728455.9144983,
 "initialized": true,
 "sent": [
-{
-"num": "J1045",
-"title": "Satış Öncesi Teknoloji Uzmanı",
-"company": "Data Market",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499987494",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
-{
-"num": "J1046",
-"title": "Kurumsal Satış Yöneticisi/Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499986431",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
 {
 "num": "J1047",
 "title": "Senior Performance Marketing Specialist (Meta & Google)",
@@ -4569,6 +4551,26 @@
 "url": "https://www.linkedin.com/jobs/view/4434485505",
 "location": "Greater Istanbul",
 "t": 1797721261,
+"asian": false
+},
+{
+"num": "J1345",
+"title": "Marketing Procurement Manager",
+"company": "Diageo Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495836815",
+"location": "Istanbul, Türkiye",
+"t": 1797728455,
+"asian": false
+},
+{
+"num": "J1346",
+"title": "Satış mütəxəssisi",
+"company": "Claimont Gıda Sanayi A.Ş",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502806157",
+"location": "Esenyurt, Istanbul, Türkiye",
+"t": 1797728455,
 "asian": false
 }
 ]
