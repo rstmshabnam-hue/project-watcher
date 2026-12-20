@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 03:31 Istanbul
+updated: 2026-12-20 04:31 Istanbul
+
+## F7148 Executive Resume Expert Needed
+- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Human Resources, Management, Recruitment, Resumes, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/human-resources/Executive-Resume-Expert-Needed
+- I need a professional resume writer to craft a high-impact resume for an executive leadership role (
+
+## F7147 Executive Resume Expert Needed -- 2
+- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Human Resources, Management, Recruitment, Resumes, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/human-resources/Executive-Resume-Expert-Needed-40875598
+- I need a professional resume writer to craft a high-impact resume for an executive leadership role (
+
+## F7146 UK Used Car Profit Research
+- found: 2026-12-20 04:31 | GBP 20.0-250.0 fixed | bids: 44
+- skills: Automotive, Business Analysis, Market Research, Financial Analysis, Investment Research, Data Visualization
+- url: https://www.freelancer.com/projects/market-research/Used-Car-Profit-Research
+- I need focused research on the UK used car market to identify low-cost everyday cars that are profit
+
+## F7145 Business How-To Blog Writer
+- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Blog, Marketing, Article Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-How-Blog-Writer
+- I need engaging how-to and educational articles focused on business and marketing for small business
+
+## F7144 Fun Adventure Book for Toddlers
+- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Editing, Ghostwriting, eBooks, Illustration, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/writing/Fun-Adventure-Book-for-Toddlers
+- I need an engaging children’s book written for ages 3–5. The story should follow a child on a fun ad
+
+## F7143 STAR Custom Excel Invoice Template
+- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 79
+- skills: Project Management, Financial Analysis, Excel Macros, Data Visualization, Data Analysis, Data Integration
+- url: https://www.freelancer.com/projects/data-integration/Custom-Excel-Invoice-Template
+- I'm looking for a freelancer to create a custom one-page invoice template that integrates with my Ex
 
 ## F7142 Convert PDF to Matching Word
 - found: 2026-12-20 03:31 | USD 15.0-25.0 hourly | bids: 25
@@ -4704,39 +4740,3 @@ updated: 2026-12-20 03:31 Istanbul
 - skills: Python, Financial Markets, C++ Programming, API Integration, Algorithmic Trading
 - url: https://www.freelancer.com/projects/api-integration/Verify-Raw-CME-MBOFD-Data
 - fixed-price project with payment contingent on successful verification. One important technical dis
-
-## F6358 Attached ADU Permit Drawings
-- found: 2026-12-17 03:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, Architectural Engineering
-- url: https://www.freelancer.com/projects/2d-drafting/Attached-ADU-Permit-Drawings
-- I need permit drawings and application support for an attached ADU addition to my main home. The ADU
-
-## F6357 Calligraphy Renewal on Framed Document
-- found: 2026-12-17 03:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Arts & Crafts, Calligraphy
-- url: https://www.freelancer.com/projects/calligraphy/Calligraphy-Renewal-Framed-Document
-- I'm seeking a skilled calligrapher to renew all of the calligraphy on a framed document. The renewed
-
-## F6356 Story-Driven Travel Magazine Articles
-- found: 2026-12-17 03:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
-- url: https://www.freelancer.com/projects/travel-writing/Story-Driven-Travel-Magazine-Articles
-- I need lifestyle and culture articles for a magazine, focused on travel, food and local experiences.
-
-## F6355 Nutrition Blog Content for Busy Adults
-- found: 2026-12-17 03:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Copywriting, Ghostwriting, Article Writing, Nutrition, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Nutrition-Blog-Content-for-Busy
-- I need engaging health and wellness blog articles focused on nutrition and healthy eating for busy a
-
-## F6354 Custom Writing Needed
-- found: 2026-12-17 03:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/editing/Custom-Writing-Needed
-- I need help writing content. Please create clear, polished copy based on the details and direction I
-
-## F6353 STAR Dental Clinic AI Prompt Copywriting
-- found: 2026-12-17 03:31 | USD 10.0-30.0 fixed | bids: 36
-- skills: Graphic Design, Copywriting, SEO, Brochure Design, Content Writing, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-content-creation/Dental-Clinic-Prompt-Copywriting
-- I need patient-focused AI prompts for a dental or cosmetic care clinic, designed specifically to cre
