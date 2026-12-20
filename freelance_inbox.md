@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 00:31 Istanbul
+updated: 2026-12-21 01:31 Istanbul
+
+## F7366 Social Media Reviews
+- found: 2026-12-21 01:31 | USD 2.0-8.0 hourly | bids: 12
+- skills: SEO, Twitter, Facebook Marketing, Google Plus, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Reviews
+- I would like social media reviews on product and business.
+
+## F7365 Turnkey Diesel Diagnostic Prototype Assembly
+- found: 2026-12-21 01:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Electronics, CAD/CAM, Mechanical Engineering, Electrical Engineering, PCB Layout, Manufacturing Design
+- url: https://www.freelancer.com/projects/electrical-engineering/Turnkey-Diesel-Diagnostic-Prototype
+- Hello, I am developing a portable diagnostic instrument for the 7.3L Ford Power Stroke diesel engin
+
+## F7364 FMCG Marketplace and E-commerce Specialist for Mint Mouth Fresheners in India -- 2
+- found: 2026-12-21 01:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: eCommerce, Inventory Management, Market Research, Financial Analysis, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/ecommerce/FMCG-Marketplace-commerce-Specialist-for
+- Our mouth freshener business sells 30-strip mouth fresheners in two mint flavours. We want to identi
+
+## F7363 STAR Build Luxury Shopify Streetwear Store
+- found: 2026-12-21 01:31 | USD 30.0-250.0 fixed | bids: 118
+- skills: Website Design, Graphic Design, Data Entry, HTML, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/web-design/Build-Luxury-Shopify-Streetwear-Store
+- I need an experienced Shopify developer to completely build and design my online store, Iconiqwearr.
+
+## F7362 Professional Article Writer Needed for Online Publication
+- found: 2026-12-21 01:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/technical-writing/Professional-Article-Writer-Needed-for
+- I need a well-written technology and innovation article for online publication focused on a product 
+
+## F7361 DJ Mix Audio Restoration
+- found: 2026-12-21 01:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-editing/Mix-Audio-Restoration
+- I'm looking for an audio expert to remove noise, hiss, or distortion from my DJ mix. The unwanted no
 
 ## F7360 Write a Kindness Picture Book
 - found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 34
@@ -4446,51 +4482,3 @@ updated: 2026-12-21 00:31 Istanbul
 - skills: Data Entry, Research, Excel, Content Writing, Database Development, Data Collection
 - url: https://www.freelancer.com/projects/excel/project-40872421
 - موقع إلكتروني يرغب في جمع قاموس شامل لكل الأشجار بشتى أنواعها، البرية والمزروعة وغيرها، وتقسيمها إلى
-
-## F6619 Engaging Content Writing Needed
-- found: 2026-12-18 00:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Content-Writing-Needed-40872336
-- I need help writing or editing content for articles, blog posts, or social media. The content should
-
-## F6618 Production-Ready Mom & Baby Packaging
-- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 135
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/packaging-design/Production-Ready-Mom-Baby-Packaging
-- I have an established brand identity and logo for a mom and baby brand, and I need cohesive packagin
-
-## F6617 STAR Two ATS-Friendly UK CVs
-- found: 2026-12-18 00:31 | GBP 20.0-250.0 fixed | bids: 52
-- skills: Data Entry, Proofreading, Excel, Editing, Recruitment, Resumes
-- url: https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs
-- I need two professional, ATS-friendly CVs written in a UK style for customer service and administrat
-
-## F6616 Luxury Jacket Affiliate Marketers Needed | People required from *Malaysia and Indonesia** 
-- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Jacket-Affiliate-Marketers-Needed
-- Affiliate Marketing Specialists for Luxury Leather Jacket Brand About Our Brand We are a luxury l
-
-## F6615 Professional Resume for Office Jobs
-- found: 2026-12-18 00:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Copywriting, Proofreading, Editing, Resumes, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs
-- I need a clear, professional personal profile or resume for Deepak Jatav to support applications for
-
-## F6614 Online Review & Reputation Management (Trustpilot, GoodFirms & More)
-- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Brand Management
-- url: https://www.freelancer.com/projects/b2b-marketing/Online-Review-Reputation-Management
-- We are looking for an experienced reputation management specialist to help us build, optimize, and m
-
-## F6613 Subtle Photo Light Adjustment
-- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 61
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Subtle-Photo-Light-Adjustment
-- I need a professional photo editor to touch up a photo by adjusting the lighting on a person's face.
-
-## F6612 Build Python File Integrity Scanner
-- found: 2026-12-18 00:31 | USD 30.0-250.0 fixed | bids: 165
-- skills: Java, Python, Linux, Software Architecture, Software Testing, Software Development
-- url: https://www.freelancer.com/projects/sqlite/Build-Python-File-Integrity-Scanner
-- Python Developer Task — File Integrity Scanner Budget: $150 Type: Fixed-price project Language: Pyth
