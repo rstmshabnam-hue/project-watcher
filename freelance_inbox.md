@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 23:31 Istanbul
+updated: 2026-12-21 00:31 Istanbul
+
+## F7360 Write a Kindness Picture Book
+- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Proofreading, Editing, Illustration, Creative Writing, Content Writing, Book Cover Design
+- url: https://www.freelancer.com/projects/creative-writing/Write-Kindness-Picture-Book
+- I need a complete picture book story for young children that teaches kindness and helping others. Th
+
+## F7359 Hand-Illustrated Map Enhancement
+- found: 2026-12-21 00:31 | USD 30.0-250.0 fixed | bids: 48
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, 2D Drawing
+- url: https://www.freelancer.com/projects/graphic-design/Hand-Illustrated-Map-Enhancement
+- I need a local artist to enhance my paper map in St. Petersburg, Florida. Requirements: - Place ma
+
+## F7358 Create New Employee Task Guide
+- found: 2026-12-21 00:31 | EUR 250.0-750.0 fixed | bids: 29
+- skills: Technical Writing, Content Writing, Documentation, Training Development, Employee Training, Instructional Design
+- url: https://www.freelancer.com/projects/documentation/Create-New-Employee-Task-Guide
+- I need a clear, practical task guide for new employees. The guide should make it easy to understand 
+
+## F7357 Weight Loss Nutrition Blog Writer
+- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Writer-40876748
+- I need engaging health and wellness blog content focused on nutrition and healthy eating for people 
+
+## F7356 Magical Adventure Story for Kids
+- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Magical-Adventure-Story-for-Kids
+- I need an engaging children’s book written for readers ages 6 to 8. The story should be a fun advent
+
+## F7355 Operating Typing Task Assistance
+- found: 2026-12-21 00:31 | EUR 250.0-750.0 fixed | bids: 19
+- skills: Copywriting, Data Entry, Proofreading, Content Writing, Typing, Copy Editing
+- url: https://www.freelancer.com/projects/typing/Operating-Typing-Task-Assistance-40876763
+- I need assistance with an operating typing task. The work should be completed accurately and with at
+
+## F7354 YA Romance Development Editor Needed
+- found: 2026-12-21 00:31 | EUR 250.0-750.0 fixed | bids: 9
+- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Romance-Development-Editor-Needed
+- I'm seeking an experienced development editor for my YA contemporary romance novel. The focus of thi
+
+## F7353 C++ Shortest Path Graph Program
+- found: 2026-12-21 00:31 | USD 15.0-25.0 hourly | bids: 42
+- skills: C Programming, Algorithm, C# Programming, Software Architecture, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/algorithm/Shortest-Path-Graph-Program
+- I need a simple C++ data structures program that finds the shortest path in a graph. The program sho
+
+## F7352 Beginner Podcast Scriptwriting
+- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Audio Services, Ghostwriting, Voice Talent, Content Writing, Audio Production, Audio Editing
+- url: https://www.freelancer.com/projects/podcast-writing/Beginner-Podcast-Scriptwriting
+- I need scripts for a podcast or audio show designed to educate beginners who are new to the topic. E
+
+## F7351 Drive Online Course Sales
+- found: 2026-12-21 00:31 | AUD 250.0-750.0 fixed | bids: 29
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Online-Course-Sales
+- # Digital Marketer Needed to Generate Online Course Sales We are looking for an experienced digital
+
+## F7350 STAR Technical Audit & Long-Term SaaS Development Partner – AI, Cybersecurity & Infrastructure
+- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 120
+- skills: Cloud Computing, Software Architecture, Cloud Security, Data Protection, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/saas-development/Technical-Audit-Long-Term-SaaS
+- I am the founder of sunnaflow.ch , a Swiss SaaS platform designed to simplify administration, automa
 
 ## F7349 Proofread Business Word Document
 - found: 2026-12-20 23:31 | EUR 250.0-750.0 fixed | bids: 38
@@ -4428,63 +4494,3 @@ updated: 2026-12-20 23:31 Istanbul
 - skills: Java, Python, Linux, Software Architecture, Software Testing, Software Development
 - url: https://www.freelancer.com/projects/sqlite/Build-Python-File-Integrity-Scanner
 - Python Developer Task — File Integrity Scanner Budget: $150 Type: Fixed-price project Language: Pyth
-
-## F6611 STAR Build Physical Product Online Store
-- found: 2026-12-17 23:31 | USD 250.0-750.0 fixed | bids: 188
-- skills: Website Design, Shopping Cart Integration, eCommerce, Inventory Management, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-Physical-Product-Online-Store
-- I need a complete online store for selling physical products that require shipping. The website shou
-
-## F6610 Sales-Focused Website Content Writing
-- found: 2026-12-17 23:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Python, Copywriting, Article Writing, Speech Writing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Sales-Focused-Website-Content-Writing
-- I need clear, engaging website content designed to get more sales or enquiries, starting with servic
-
-## F6609 Instagram Ads + DM Setter — Convert Leads to Course Sales ($499 Offer)
-- found: 2026-12-17 23:31 | USD 99.0-100.0 fixed | bids: 19
-- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-ads/Instagram-Ads-Setter-Convert-Leads
-- I run Bedside to Boardroom, a career-coaching brand for nurses. I have a $499 course and I need lead
-
-## F6608 STAR Facebook Page Verification Support
-- found: 2026-12-17 23:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Facebook Marketing, Social Media Marketing, Facebook API, Social Media Management, Content Strategy, Social Media Copy
-- url: https://www.freelancer.com/projects/facebook-marketing/Facebook-Page-Verification-Support
-- I need help preparing and submitting a verification request for a Facebook public figure or business
-
-## F6607 Industrial Servo Stabilizer Sales
-- found: 2026-12-17 23:31 | INR 600.0-5000.0 fixed | bids: 0
-- skills: Sales, Manufacturing, Sales Promotion, Sales Account Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Industrial-Servo-Stabilizer-Sales
-- I need sales support for servo voltage stabilizers, focused on factories and industrial businesses. 
-
-## F6606 STAR PDF Data Entry Specialist Needed
-- found: 2026-12-17 23:31 | USD 1500.0-3000.0 fixed | bids: 54
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Specialist-Needed-40872297
-- I need all visible information extracted from PDFs or scanned documents and entered accurately into 
-
-## F6605 Upgrade ASP.NET MVC Application
-- found: 2026-12-17 23:31 | USD 2.0-8.0 hourly | bids: 48
-- skills: .NET, SQL, C# Programming, Azure, WPF, ASP.NET MVC
-- url: https://www.freelancer.com/projects/wpf/Upgrade-ASP-NET-MVC-Application
-- I need ongoing maintenance and substantial upgrade work on an existing multi-interface C# project ov
-
-## F6604 STAR Find Emails From Contact List
-- found: 2026-12-17 23:31 | USD 30.0-250.0 fixed | bids: 55
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Cleansing
-- url: https://www.freelancer.com/projects/data-collection/Find-Emails-From-Contact-List
-- I have a list of 4800 residents of Cambridge, Massachusetts, USA with their names, addresses, apartm
-
-## F6603 Grow Our Crowdfunding Platform
-- found: 2026-12-17 23:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Internet Marketing, SEO, Facebook Marketing, Content Marketing, Lead Generation, Instagram Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Grow-Our-Crowdfunding-Platform
-- Marketing Team Needed to Promote Crowdfunding / Fundraising Platform - Meta Ads + SEO + Growth *CATE
-
-## F6602 AI Text Annotation Contractors Needed (US ONLY)
-- found: 2026-12-17 23:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: Data Management, AI Model Development, AI Content Creation, AI Content Editing, AI Development, AI Quality Assurance
-- url: https://www.freelancer.com/projects/ai-training-data/Text-Annotation-Contractors-Needed
-- I need communicative, coachable contractors to support AI model training through text review and dat
