@@ -1569,22 +1569,13 @@
 "li:4495836815": 1797728455,
 "li:4502806157": 1797728455,
 "li:4503370918": 1797735653,
-"li:4495887586": 1797742861
+"li:4495887586": 1797742861,
+"li:4502802898": 1797750082
 },
-"counter": 1348,
-"last_run": 1797742861.8065274,
+"counter": 1349,
+"last_run": 1797750082.8945222,
 "initialized": true,
 "sent": [
-{
-"num": "J1049",
-"title": "Senior Growth Manager",
-"company": "Joygame Publishing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499991224",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": true
-},
 {
 "num": "J1050",
 "title": "İş geliştirme ve operasyon yöneticisi",
@@ -4573,6 +4564,16 @@
 "url": "https://www.linkedin.com/jobs/view/4495887586",
 "location": "Şanlıurfa, Şanliurfa, Türkiye",
 "t": 1797742861,
+"asian": false
+},
+{
+"num": "J1349",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502802898",
+"location": "Greater Istanbul",
+"t": 1797750082,
 "asian": false
 }
 ]

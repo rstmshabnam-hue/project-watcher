@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 08:01 Istanbul
+updated: 2026-12-20 10:01 Istanbul
+
+## J1349 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-20 10:01
+- url: https://www.linkedin.com/jobs/view/4502802898
 
 ## J1348 Sales Representative - Şanlıurfa
 - Reckitt | Şanlıurfa, Şanliurfa, Türkiye | LinkedIn remote | found 2026-12-20 08:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-20 08:01 Istanbul
 ## J1050 İş geliştirme ve operasyon yöneticisi
 - Egosport Spor Hizmetleri | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
 - url: https://www.linkedin.com/jobs/view/4499994535
-
-## J1049 Senior Growth Manager (Asian side)
-- Joygame Publishing | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499991224
