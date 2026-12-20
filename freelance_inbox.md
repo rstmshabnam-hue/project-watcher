@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 18:31 Istanbul
+updated: 2026-12-20 19:31 Istanbul
+
+## F7306 STAR Unfollow All Instagram Accounts
+- found: 2026-12-20 19:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, Social Networking, Virtual Assistant, Social Media Marketing
+- url: https://www.freelancer.com/projects/instagram/Unfollow-All-Instagram-Accounts
+- I need my Instagram following list reduced from approximately 8,000 accounts to 0. Please unfollow e
+
+## F7305 Polish Portrait PDF Layout
+- found: 2026-12-20 19:31 | USD 10.0-300.0 hourly | bids: 29
+- skills: Graphic Design, Proofreading, Editing, PDF, Adobe InDesign, Adobe Illustrator
+- url: https://www.freelancer.com/projects/proofreading/Polish-Portrait-PDF-Layout
+- I need a portrait-format book, brochure, or presentation PDF refined for both layout and grammar. Pl
+
+## F7304 Church Audio Enhancement Specialist
+- found: 2026-12-20 19:31 | USD 15.0-25.0 hourly | bids: 5
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, A/V Systems
+- url: https://www.freelancer.com/projects/audio-engineering/Church-Audio-Enhancement-Specialist
+- I need an experienced audio technician to fix sound issues in our church sanctuary, mainly loud feed
+
+## F7303 Convert PDFs Into One Word File
+- found: 2026-12-20 19:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, PDF, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Into-One-Word
+- I need clear digital PDFs with selectable text converted into a single Microsoft Word document. Text
+
+## F7302 Music producer/audio engineer Needed in delhi/bangalore
+- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton Live
+- url: https://www.freelancer.com/projects/music-production/Music-producer-audio-engineer-Needed
+- I have lyrics and a rough vocal recording for a hip-hop, rap, or trap track and need complete vocal 
+
+## F7301 STAR Gas Fee Swap Support Guidance - 20/12/2026 10:49 EST
+- found: 2026-12-20 19:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Customer Support, Technical Support, Customer Service, Helpdesk, Chatbot
+- url: https://www.freelancer.com/projects/chatbot/Gas-Fee-Swap-Support-Guidance
+- The issue involves swapping a gas fee deposit, and I need guidance through the app and its customer 
+
+## F7300 HOT STAR Daily Pearson Edexcel IAL Biology Tutoring
+- found: 2026-12-20 19:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Education & Tutoring, Biology, Science Tutoring
+- url: https://www.freelancer.com/projects/biology/Daily-Pearson-Edexcel-IAL-Biology
+- I need a Pearson Edexcel IAL Biology tutor for daily 2-hour sessions. Please provide consistent, str
+
+## F7299 Affiliate Marketing Specialists for Luxury Leather Jacket Brand
+- found: 2026-12-20 19:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Jacket-Affiliate-Marketers-Needed-40876512
+- We are a luxury leather jacket brand specializing in premium jackets inspired by iconic Hollywood mo
+
+## F7298 Productivity Article Editing and Formatting
+- found: 2026-12-20 19:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Copywriting, Proofreading, Editing, Article Writing, Research Writing, Creative Writing
+- url: https://www.freelancer.com/projects/proofreading/Productivity-Article-Editing-Formatting
+- 5 Simple Ways to Make Your Daily Routine More Productive Being productive doesn't mean staying busy
+
+## F7297 Safely Unfollow All Instagram Accounts
+- found: 2026-12-20 19:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Social Media Marketing, Digital Marketing, Social Media Management, Brand Management, Instagram Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/social-media-management/Safely-Unfollow-All-Instagram-Accounts
+- I need my Creator/Personal Brand Instagram account cleaned up by unfollowing every account currently
+
+## F7296 STAR Tally Bookkeeping Support Needed Within Month
+- found: 2026-12-20 19:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Inventory Management, Financial Analysis
+- url: https://www.freelancer.com/projects/bookkeeping/Tally-Bookkeeping-Support-Needed-Within
+- I’m looking for a skilled Tally professional to bring my books fully up-to-date, reconcile every led
+
+## F7295 STAR Daily Excel Data Entry Updates
+- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Processing, Data Entry, Excel, Data Analysis, Data Management
+- url: https://www.freelancer.com/projects/data-management/Daily-Excel-Data-Entry-Updates
+- I need an Excel file updated daily using data from Excel files received as email attachments. Each d
+
+## F7294 STAR Convert PDFs to Excel
+- found: 2026-12-20 19:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Convert-PDFs-Excel-40876521
+- I need text-based PDFs with selectable text converted into Excel files. Please include all text, tab
+
+## F7293 HOT STAR US Recruitment Specialist – Applicant Sourcing, Screening & Interview Coordination (Life Insurance)
+- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Sales, Human Resources, Recruitment, Linkedin, HR Sales, Sales Management
+- url: https://www.freelancer.com/projects/human-resources/Recruitment-Specialist-Applicant
+- We are looking for an experienced and dedicated US Recruitment Specialist to support our ongoing rec
+
+## F7292 Kids’ Notebook Listing Images
+- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Graphic Design, Photoshop, Illustrator, Product Photography, Adobe Photoshop, AI Art Creation
+- url: https://www.freelancer.com/projects/adobe-photoshop/Kids-Notebook-Listing-Images
+- I need engaging product listing images for a kids’ notebook, created with AI where appropriate and o
 
 ## F7291 Field Recruiter for Workforce Hiring
 - found: 2026-12-20 18:31 | INR 37500.0-75000.0 fixed | bids: 0
@@ -4404,87 +4494,3 @@ updated: 2026-12-20 18:31 Istanbul
 - skills: Java, Linux, Software Architecture, Amazon Web Services, AWS Lambda, AWS SageMaker
 - url: https://www.freelancer.com/projects/ai-development/AWS-Automation
 - I’m developing an AI project on AWS that uses large language models to automate tasks or workflows. 
-
-## F6557 Social Media Branding Promotion
-- found: 2026-12-17 18:31 | USD 1500.0-3000.0 fixed | bids: 43
-- skills: Graphic Design, Twitter, Facebook Marketing, Branding, Pinterest, Social Media Marketing
-- url: https://www.freelancer.com/projects/graphic-design/Social-Media-Branding-Promotion
-- I need support promoting my business on Instagram and Facebook with strong, consistent design and br
-
-## F6556 SOM Carrier Board with EtherCAT Master and Ethercat Slave board
-- found: 2026-12-17 18:31 | USD 100.0-2000.0 fixed | bids: 13
-- skills: Electronics, Electrical Engineering, Embedded Software, PCB Layout, Product Design, Circuit Design
-- url: https://www.freelancer.com/projects/embedded-systems/SOM-Carrier-Board-with-EtherCAT
-- I need a complete carrier board design for Rockchip, Allwinner etc. SOM platforms, with the design s
-
-## F6555 STAR Balas Chat Layanan Pelanggan -- 2
-- found: 2026-12-17 18:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Graphic Design, Data Entry, Excel, Customer Support, Web Search, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Balas-Chat-Layanan-Pelanggan-40871736
-- Saya membutuhkan bantuan untuk menangani dan membalas chat layanan pelanggan bisnis melalui website 
-
-## F6554 Multi-Objective Optimization Specialist -- 2
-- found: 2026-12-17 18:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Project Management, Machine Learning (ML), Linear Programming, Statistical Analysis, Data Science, Operations Research
-- url: https://www.freelancer.com/projects/reinforcement-learning/Multi-Objective-Optimization-Specialist-40871716
-- I'm seeking an expert to solve a multi-objective optimization problem. The aim is to improve resourc
-
-## F6553 Vertex BD Single Family Home Construction Plans
-- found: 2026-12-17 18:31 | USD 750.0-1500.0 fixed | bids: 69
-- skills: Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/construction/Vertex-Single-Family-Home-Construction
-- I need detailed, high-quality construction plans for a new single-family home using Vertex BD. I alr
-
-## F6552 Delhi Cold Safety Guide for Families
-- found: 2026-12-17 18:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Research, Editing, Content Writing, Writing, Instructional Design, Public Health
-- url: https://www.freelancer.com/projects/content-writing/Delhi-Cold-Safety-Guide-for
-- I need a clear, practical cold-weather safety guide for children and families in Delhi. The guide sh
-
-## F6551 Senior Recommender Systems Consultant for Furniture Selection
-- found: 2026-12-17 18:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Algorithm, Machine Learning (ML), Linear Programming, Operations Research, AI Consulting, Recommendation System
-- url: https://www.freelancer.com/projects/ai-consulting/Senior-Recommender-Systems-Consultant
-- We need a senior consultant to improve how our platform chooses coordinated furniture sets from mult
-
-## F6550 KiCad PCB Revisions and JLCPCB Files
-- found: 2026-12-17 18:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems, Prototyping
-- url: https://www.freelancer.com/projects/kicad/KiCad-PCB-Revisions-JLCPCB-Files
-- Make only the changes listed below in two existing KiCad projects. The selected freelancer will rece
-
-## F6549 HOT STAR Looking for people who can connect me with US clients
-- found: 2026-12-17 18:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Data Processing, Data Entry, Research, Excel, Shopify, Data Analysis
-- url: https://www.freelancer.com/projects/shopify-site/Looking-for-people-who-can
-- READ BEFORE BIDDING I provide Excel data cleaning and formatting for US e-commerce and Shopify busi
-
-## F6548 Conversational SEO Promotional Articles - 17/12/2026 10:06 EST
-- found: 2026-12-17 18:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, SEO, Article Writing, Content Writing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/article-writing/Conversational-SEO-Promotional-Articles
-- I want a set of well-researched, keyword-optimised articles that speak in a friendly, conversational
-
-## F6547 Print-Ready A5 Folded Leaflets
-- found: 2026-12-17 18:31 | USD 50.0-90.0 fixed | bids: 139
-- skills: Graphic Design, Print, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Print-Ready-Folded-Leaflets
-- I need two print-ready folded leaflet designs based closely on an AI-generated style reference I wil
-
-## F6546 Senior Prompt Engineering Consultant for AI Interior Image Editing
-- found: 2026-12-17 18:31 | USD 10.0-30.0 fixed | bids: 21
-- skills: Python, Image Processing, Computer Vision, Prompt Engineering, AI Consulting, AI Image Editing
-- url: https://www.freelancer.com/projects/ai-image-editing/Senior-Prompt-Engineering-Consultant-for
-- We need a senior consultant to make edits to furnished rooms more reliable. When a customer replaces
-
-## F6545 Children’s picture book - Prepress specialist needed!
-- found: 2026-12-17 18:31 | USD 10.0-40.0 fixed | bids: 20
-- skills: Graphic Design, Project Management, Photoshop, Illustrator, Adobe InDesign, Illustration
-- url: https://www.freelancer.com/projects/book-design/Children-picture-book-Prepress
-- Children’s Picture Book – Prepress Specialist Needed (No Redesign) I am looking for an experienced 
-
-## F6544 STAR AI Lead Follow-Up Automation
-- found: 2026-12-17 18:31 | USD 15.0-25.0 hourly | bids: 119
-- skills: CRM, Email Marketing, Lead Generation, AI Chatbot, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-automation/Lead-Follow-Automation
-- I need an AI-powered lead follow-up system that automatically engages new CRM leads through Email an
