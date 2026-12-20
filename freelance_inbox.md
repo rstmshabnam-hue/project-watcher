@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 11:31 Istanbul
+updated: 2026-12-20 12:31 Istanbul
+
+## F7218 Send 10,000 Promotional Emails
+- found: 2026-12-20 12:31 | USD 10.0-30.0 fixed | bids: 13
+- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Email Developer, Digital Marketing
+- url: https://www.freelancer.com/projects/email-campaign/Send-Promotional-Emails
+- I need to send approximately 10,000 promotional emails with strong inbox placement and no delivery i
+
+## F7217 Petty word documents compiling and proofreading
+- found: 2026-12-20 12:31 | GBP 10.0-15.0 hourly | bids: 33
+- skills: Technical Writing, Editing, Word, Word Processing, Microsoft Office, Copy Editing
+- url: https://www.freelancer.com/projects/microsoft-word/Petty-word-documents-compiling
+- I need several Word documents combined into one well-organized file, with the content arranged by to
+
+## F7216 Writing and Editing Support
+- found: 2026-12-20 12:31 | USD 250.0-750.0 fixed | bids: 10
+- skills: Proofreading, Article Writing, Research Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/content-writing/Writing-Editing-Support
+- I need help with writing or editing content. Please provide clear, polished, and engaging copy that 
+
+## F7215 HOT STAR Proofread Word Document for PDF
+- found: 2026-12-20 12:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, PDF
+- url: https://www.freelancer.com/projects/document-checking/Proofread-Word-Document-for-PDF
+- I need my Word document proofread for spelling and grammar before it is converted to PDF. Please kee
+
+## F7214 BDA for Web Development and SEO: Salary + 30% Commission
+- found: 2026-12-20 12:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Sales, Marketing, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/business-development/BDA-for-Web-Development-SEO
+- We are Tech Conversion, a web development and SEO company in Chennai, India. We build the websites a
+
+## F7213 Commission-Based BDA for Websites and SEO: 30% per Deal + Bonus
+- found: 2026-12-20 12:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Sales, Marketing, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/business-development/Commission-Based-BDA-for-Websites
+- We are Tech Conversion, a web development and SEO company in Chennai, India. We build the websites a
+
+## F7212 Grow Monthly Google Reviews
+- found: 2026-12-20 12:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Grow-Monthly-Google-Reviews
+- I need a practical strategy to generate more new Google reviews each month for my dental clinic. The
+
+## F7211 SEO and GMB optimization, Online Visibility Enhancement
+- found: 2026-12-20 12:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Internet Marketing, SEO, Link Building, Marketing, Advertising
+- url: https://www.freelancer.com/projects/seo/SEO-GMB-optimization-Online-Visibility
+- I am urgently in need of an expert who can significantly elevate my online presence through optimizi
+
+## F7210 Google Adds
+- found: 2026-12-20 12:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Advertising
+- url: https://www.freelancer.com/projects/advertising/Google-Adds
+- Project Title: Google Ads Description: I am looking for a skilled freelancer to help me with my Goo
+
+## F7209 Ecommerce SEO, AEO and GEO, and Google Merchant Shopping
+- found: 2026-12-20 12:31 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Link Building, eCommerce, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/google-shopping/Ecommerce-SEO-AEO-GEO-Google
+- I need to improve Google rankings for key products and categories while strengthening my ecommerce s
 
 ## F7208 Warm Homemade Bakery Branding
 - found: 2026-12-20 11:31 | INR 150000.0-250000.0 fixed | bids: 22
@@ -4506,117 +4566,3 @@ updated: 2026-12-20 11:31 Istanbul
 - skills: Python, Web Scraping, Node.js, Software Development, Web Development, Automation
 - url: https://www.freelancer.com/projects/python/Residential-Proxy-Session-Automation-App
 - automated desktop or web online tool using Shifter Residential Proxies Project: desktop app for 
-
-## F6457 Las Vegas Event Contact Collection
-- found: 2026-12-17 11:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Sales, Market Research, Customer Service, Marketing Strategy, Local Job, Lead Generation
-- url: https://www.freelancer.com/projects/data-collection/Las-Vegas-Event-Contact-Collection
-- I'm seeking a freelancer to attend a conference in Las Vegas, USA, on behalf of our company. The pr
-
-## F6456 Yacht Purser CV Rewrite and Editable Layout Design
-- found: 2026-12-17 11:31 | EUR 50.0-100.0 fixed | bids: 41
-- skills: Copywriting, Editing, Article Writing, Article Rewriting, Resumes
-- url: https://www.freelancer.com/projects/article-rewriting/Yacht-Purser-Rewrite-Editable-Layout
-- I am looking for one experienced freelancer to rewrite and refine my CV for a yacht purser role in t
-
-## F6455 Onsite Employment Verification Greece
-- found: 2026-12-17 11:31 | USD 10.0-100.0 fixed | bids: 0
-- skills: Data Entry, Research, Report Writing, Legal Research, Legal Writing, Administrative Support
-- url: https://www.freelancer.com/projects/report-writing/Onsite-Employment-Verification-Greece
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
-
-## F6454 STAR 24-Month Startup Cash Flow Model
-- found: 2026-12-17 11:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Month-Startup-Cash-Flow-Model
-- I need a practical cash flow financial model to track and improve my startup’s day-to-day business f
-
-## F6453 On-site Receptionist / Customer Service Executive – Salamanca, Madrid (on-demand, Mon–Fri)
-- found: 2026-12-17 11:31 | EUR 12.0-18.0 hourly | bids: 0
-- skills: Customer Support, Phone Support, Customer Service, Local Job, Administrative Support
-- url: https://www.freelancer.com/projects/customer-service/site-Receptionist-Customer-Service
-- We are looking for friendly, professional people to work on site as a receptionist / front-of-house 
-
-## F6452 Professional Article Writing and Editing
-- found: 2026-12-17 11:31 | USD 25.0-50.0 hourly | bids: 28
-- skills: Proofreading, Editing, Article Writing, Article Rewriting, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/content-writing/Professional-Article-Writing-Editing
-- I need writing or editing support for an article, blog post, or book project. The work should be pro
-
-## F6451 On-Page SEO Website Optimization
-- found: 2026-12-17 11:31 | INR 600.0-1500.0 fixed | bids: 39
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, SEO Writing
-- url: https://www.freelancer.com/projects/keyword-research/Page-SEO-Website-Optimization
-- We are looking for an experienced SEO professional to optimize our website and improve its organic s
-
-## F6450 Wedding Photo Editing
-- found: 2026-12-17 11:31 | USD 250.0-750.0 fixed | bids: 87
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Editing-40871142
-- I need a skilled photo editor to remove one person from a few selected wedding photos. Requirement
-
-## F6449 SEO Technology Blog Writer Needed
-- found: 2026-12-17 11:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: SEO, Research, Cloud Computing, Technical Writing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/cloud-computing/SEO-Technology-Blog-Writer-Needed
-- I need SEO-focused technology blog articles centered on cybersecurity and cloud computing for busine
-
-## F6448 Education Document Verification
-- found: 2026-12-17 11:31 | USD 25.0-50.0 fixed | bids: 0
-- skills: Photography, Data Processing, Data Entry, Research, Data Analysis, Administrative Support
-- url: https://www.freelancer.com/projects/document-checking/Education-Document-Verification
-- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
-
-## F6447 Teen Mental Health Awareness Article
-- found: 2026-12-17 11:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Ghostwriting, Article Writing, Research Writing, Psychology, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Awareness-Article
-- I need an engaging article that helps teenagers understand mental health in a clear, relatable way. 
-
-## F6446 Convert PDF to Editable Word
-- found: 2026-12-17 11:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Data Processing, Data Entry, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40871172
-- I need a PDF converted into a fully editable Microsoft Word document. Please preserve the original c
-
-## F6445 STAR Accurate Data Entry and Document Formatting
-- found: 2026-12-17 11:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Word, Typing, Data Collection
-- url: https://www.freelancer.com/projects/typing/Accurate-Data-Entry-Document-Formatting
-- I need a freelancer for data entry, PDF to Word conversion, Excel data entry, document formatting, t
-
-## F6444 Google Ads Account Audit
-- found: 2026-12-17 11:31 | INR 600.0-1500.0 fixed | bids: 19
-- skills: SEO, Advertising, Google Analytics, Conversion Rate Optimization, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Account-Audit-40871154
-- We are looking for an experienced Google Ads specialist to audit our existing Google Ads account, id
-
-## F6443 Intelligent Backgammon AI Engine Integration
-- found: 2026-12-17 11:31 | EUR 30.0-250.0 fixed | bids: 84
-- skills: Python, Algorithm, Machine Learning (ML), C++ Programming, Artificial Intelligence, Data Analysis
-- url: https://www.freelancer.com/projects/artificial-intelligence/Intelligent-Backgammon-Engine
-- # Artificial Intelligence for Backgammon – Engine Integration and Intelligent Decision-Making My go
-
-## F6442 AI Luxury Leather Jacket Collection
-- found: 2026-12-17 11:31 | SGD 30.0-32.0 fixed | bids: 8
-- skills: Fashion Design, AI Image Generation
-- url: https://www.freelancer.com/projects/ai-image-generation/Luxury-Leather-Jacket-Collection
-- Leather jackets AI-GENERATED LUXURY FASHION COLLECTION & E-COMMERCE PHOTOGRAPHY Project: 100 Orig
-
-## F6441 X (Twitter) Ghostwriter & Personal Brand Strategist for an AI Startup Founder
-- found: 2026-12-17 11:31 | USD 750.0-1500.0 fixed | bids: 11
-- skills: Branding, Technical Writing, Ghostwriting, Market Research, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/ghostwriting/Twitter-Ghostwriter-Personal-Brand
-- ## About Us Frinks AI is an AI technology company building solutions for industrial and manufacturi
-
-## F6440 STAR Data Entry Specialist (Hourly, 3-4 Hours Daily, 3-Day Starter)
-- found: 2026-12-17 11:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Excel, Web Search, Google Sheets, Lead Generation
-- url: https://www.freelancer.com/projects/administrative-support/Ongoing-Data-Entry-Admin-Support-40867465
-- We are looking for a reliable and detail-oriented Data Entry Specialist for ongoing hourly work with
-
-## F6439 ChatGPT Blog Posts That Teach
-- found: 2026-12-17 11:31 | USD 30.0-250.0 fixed | bids: 30
-- skills: Blog, Ghostwriting, Article Writing, Content Writing, Blog Writing, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-content-writing/ChatGPT-Blog-Posts-That-Teach
-- I need help creating website blog posts with ChatGPT. The content should build trust with readers by
