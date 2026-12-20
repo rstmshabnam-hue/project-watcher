@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 09:31 Istanbul
+updated: 2026-12-20 10:31 Istanbul
+
+## F7204 Reformat Word Document Professionally
+- found: 2026-12-20 10:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Proofreading, Editing, Word, Word Processing, Business Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Reformat-Word-Document-Professionally
+- I need an existing Word document updated with a clean and professional business-style layout. Please
+
+## F7203 Update Arabic Catalog for 2027
+- found: 2026-12-20 10:31 | USD 30.0-250.0 fixed | bids: 84
+- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Update-Arabic-Catalog-for
+- I need the existing 2025 Arabic catalog updated into a polished 2027 version in Adobe Illustrator. T
+
+## F7202 NEET Physics Question Paper Creation
+- found: 2026-12-20 10:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Physics, Academic Writing, Educational Research, Instructional Design, Content Development
+- url: https://www.freelancer.com/projects/academic-writing/NEET-Physics-Question-Paper-Creation
+- I need a well-prepared NEET-level Physics question paper for the Electromagnetic Induction chapter. 
+
+## F7201 STAR Responsive International E-commerce Website
+- found: 2026-12-20 10:31 | INR 750.0-1250.0 hourly | bids: 53
+- skills: JavaScript, Website Design, CSS, eCommerce, HTML, Web Development
+- url: https://www.freelancer.com/projects/css/Responsive-International-commerce
+- I need a modern, professional, and responsive e-commerce website for selling physical products that 
+
+## F7200 Verify Student University Records
+- found: 2026-12-20 10:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Data Entry, Research, Medical, Research Writing, Medical Writing, Documentation
+- url: https://www.freelancer.com/projects/documentation/Verify-Student-University-Records
+- I need a verification completed at the American International University West Africa, College of Nur
+
+## F7199 Reformat Word Document Professionally -- 2
+- found: 2026-12-20 10:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Proofreading, Editing, Word, Word Processing, Business Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/proofreading/Reformat-Word-Document-Professionally
+- I need an existing Word document updated with a clean and professional business-style layout. Please
+
+## F7198 AlgoTest Nifty Option Selling Strategy (Proof of Concept/Sample Project)
+- found: 2026-12-20 10:31 | INR 1400.0-1500.0 fixed | bids: 7
+- skills: Python, Algorithm, Machine Learning (ML), Financial Analysis, Data Science, Data Analysis
+- url: https://www.freelancer.com/projects/algorithm/AlgoTest-Nifty-Option-Selling-Strategy
+- Project: Rules-based Nifty/Sensex option-selling strategy built natively on AlgoTest Proof of Conce
+
+## F7197 Article and Blog writers are needed entry level task
+- found: 2026-12-20 10:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Proofreading, Blog, Marketing, Editing, Ghostwriting
+- url: https://www.freelancer.com/projects/blog-writing/Article-Blog-writers-are-needed
+- I need entry-level writers to create clear, educational articles and blog posts about business and m
+
+## F7196 STAR Excel Retail Sales Dashboard Development
+- found: 2026-12-20 10:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Business Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Retail-Sales-Dashboard-Development
+- I created an interactive Retail Sales Dashboard in Excel using a dataset of 10,000 orders spanning f
+
+## F7195 HOT STAR Virtual Assistant for Email Scheduling -- 6
+- found: 2026-12-20 10:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40875923
+- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
+
+## F7194 STAR Validate CME MBOFD API Data
+- found: 2026-12-20 10:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Cleansing, API, Data Analysis, Data Integration, Data Governance
+- url: https://www.freelancer.com/projects/api/Validate-CME-MBOFD-API-Data
+- I need the raw CME MBOFD data API verified for completeness and accuracy by comparing its output aga
+
+## F7193 STAR Create TravelCraft Architecture Summary
+- found: 2026-12-20 10:31 | USD 2.0-8.0 hourly | bids: 21
+- skills: Python, Machine Learning (ML), Node.js, PostgreSQL, Redis, Docker
+- url: https://www.freelancer.com/projects/machine-learning/Create-TravelCraft-Architecture-Summary
+- Here is a ready-to-post job listing you can use on Upwork, LinkedIn, Fiverr, or freelancing groups: 
+
+## F7192 Modern EdTech Poster Redesign
+- found: 2026-12-20 10:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Marketing, Branding, Brochure Design, Poster Design
+- url: https://www.freelancer.com/projects/marketing/Modern-EdTech-Poster-Redesign
+- Project Title: Redesign 6 Existing Marketing Posters for Metaverse Learn Project Description: We a
+
+## F7191 STAR AI Voice Pipeline Architect Needed: Complete A-to-Z Plan to Cut Costs to ₹30–₹60/User/Month (ElevenLabs/Deepgram Alternative)
+- found: 2026-12-20 10:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, WebRTC, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-chatbot/Voice-Pipeline-Architect-Needed-Complete
+- We are building an AI-powered spoken-English education app with the following core features: - AI Ch
 
 ## F7190 Blast Promosi Manual Meta Business
 - found: 2026-12-20 09:31 | USD 250.0-750.0 fixed | bids: 4
@@ -4608,99 +4692,3 @@ updated: 2026-12-20 09:31 Istanbul
 - skills: Lead Generation, AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Integration
 - url: https://www.freelancer.com/projects/ai-chatbot-development/Seller-Lead-Generation-Strategy
 - I want to use AI to increase the number of homeowners instructing my estate agency to sell their pro
-
-## F6422 STAR Copy Notes into Word
-- found: 2026-12-17 09:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, Data Entry, Proofreading, Excel, Transcription, Word
-- url: https://www.freelancer.com/projects/copy-typing/Copy-Notes-into-Word
-- I need my handwritten notes copied accurately into a Word document. The notes include text with tabl
-
-## F6421 Delicate Garment Steam Pressing
-- found: 2026-12-17 09:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Laundry and Ironing, Employee Experience
-- url: https://www.freelancer.com/projects/laundry-ironing/Delicate-Garment-Steam-Pressing
-- I need an experienced ironing and steam press professional for my laundry in Wadala. The work will m
-
-## F6420 Write Insightful Lord Shiva Content
-- found: 2026-12-17 09:31 | USD 15.0-25.0 hourly | bids: 18
-- skills: Copywriting, Editing
-- url: https://www.freelancer.com/projects/editing/Write-Insightful-Lord-Shiva-Content
-- I have source text exploring Lord Shiva’s role in Hindu philosophy, mythology, and spiritual practic
-
-## F6419 Sales-Driven Email Campaigns
-- found: 2026-12-17 09:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Internet Marketing, Sales, Marketing, Advertising, Email Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Sales-Driven-Email-Campaigns
-- I need customer-focused email campaigns designed to get more sales. The content should be clear, per
-
-## F6418 Table Tennis Team Ownership Deck
-- found: 2026-12-17 09:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Graphic Design, Copywriting, Sales, Powerpoint, Ghostwriting, Content Writing
-- url: https://www.freelancer.com/projects/business-strategy/Table-Tennis-Team-Ownership-Deck
-- I need a compelling PowerPoint presentation designed to attract business owners interested in buying
-
-## F6417 Convert Scanned PDF to Word -- 2
-- found: 2026-12-17 09:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Proofreading, PDF, Word, OCR, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40870976
-- I need scanned PDF files or page photos converted into a simple, fully editable Microsoft Word docum
-
-## F6416 Birthday Artwork Fixing/Altering.
-- found: 2026-12-17 09:31 | USD 30.0-250.0 fixed | bids: 82
-- skills: Graphic Design
-- url: https://www.freelancer.com/projects/graphic-design/Birthday-Artwork-Fixing-Altering
-- I need some graphic design artwork altered/changed. I have the picture & idea already but now I need
-
-## F6415 Multi-Platform Wellness Product Listings
-- found: 2026-12-17 09:31 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: SEO, Branding, eCommerce, Product Descriptions, Infographics, Shopify
-- url: https://www.freelancer.com/projects/keyword-research/Multi-Platform-Wellness-Product-Listings
-- # Job Title: E-commerce Product Listing Expert Required for Amazon, Flipkart, Meesho & Shopify – 10–
-
-## F6414 Grow Engaged YouTube Subscribers
-- found: 2026-12-17 09:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Internet Marketing, Twitter, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/youtube/Grow-Engaged-YouTube-Subscribers
-- I need to promote my YouTube channel with the main goal of gaining more subscribers who are likely t
-
-## F6413 Remote Linux VM and Docker Setup
-- found: 2026-12-17 09:31 | AUD 250.0-750.0 fixed | bids: 58
-- skills: System Admin, Linux, Amazon Web Services, PostgreSQL, Ubuntu, Docker
-- url: https://www.freelancer.com/projects/docker/Remote-Linux-Docker-Setup
-- Project Title: Remote Virtual Machine Setup with Docker (VirtualBox / KVM / Proxmox) Project Descri
-
-## F6412 Help me find a job at a foreign company in China (Guangxi/Nanning): job leads, referrals, resume
-- found: 2026-12-17 09:31 | USD 50.0-150.0 fixed | bids: 1
-- skills: Recruitment, Resumes, Linkedin, Career Consulting, Career Coaching
-- url: https://www.freelancer.com/projects/recruitment/Help-find-job-foreign-company
-- I live in Pingxiang, Guangxi, China. I'm looking for an entry-level job at a foreign-invested or for
-
-## F6411 STAR Contact Data Spreadsheet Entry
-- found: 2026-12-17 09:31 | USD 25.0-50.0 hourly | bids: 32
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Contact-Data-Spreadsheet-Entry
-- I need names, addresses, and contact details accurately entered into a spreadsheet. Please ensure th
-
-## F6410 STAR Input Data Produk ke Spreadsheet
-- found: 2026-12-17 09:31 | USD 15.0-25.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Input-Data-Produk-Spreadsheet
-- Saya membutuhkan bantuan untuk memasukkan data produk dari file daftar data yang sudah ada ke dalam 
-
-## F6409 Social Media Builder & B2B LinkedIn Specialist (Off-the-Plan Property)
-- found: 2026-12-17 09:31 | AUD 30.0-250.0 fixed | bids: 45
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Builder-LinkedIn-Specialist
-- About the Role: I am a property marketing agent specializing in off-the-plan house and land packages
-
-## F6408 Hand-Painted & Hand-Drawn Custom Portrait Artists (24-Hour Turnaround, Ongoing)
-- found: 2026-12-17 09:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Illustration, Painting, Drawing Artist
-- url: https://www.freelancer.com/projects/drawing/Hand-Painted-Hand-Drawn-Custom
-- We are By Hand Portraits, an online studio matching US gift buyers with independent portrait artists
-
-## F6407 Build Integrated Open-Source Security Assessment Platform
-- found: 2026-12-17 09:31 | USD 250.0-750.0 fixed | bids: 77
-- skills: Python, Docker, Open Source, Network Security
-- url: https://www.freelancer.com/projects/network-security/Build-Integrated-Open-Source-Security
-- # Project Title Build an Open-Source Cybersecurity Posture Assessment Platform — Deployment, Integra
