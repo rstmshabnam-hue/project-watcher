@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 22:01 Istanbul
+updated: 2026-12-21 00:00 Istanbul
+
+## J1378 Dijital Pazarlama Uzmanı
+- KAV TEKSTİL | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 00:00
+- url: https://www.linkedin.com/jobs/view/4455087343
+
+## J1377 Satış Koordinatörü
+- Befitistanbul Saglık | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 00:00
+- url: https://www.linkedin.com/jobs/view/4504540282
 
 ## J1376 İş Geliştirme Temsilcisi
 - Vinca Systems | Ankara, Türkiye | LinkedIn remote | found 2026-12-20 22:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-20 22:01 Istanbul
 ## J1079 Satış ve İş Geliştirme Uzmanı
 - Mars Logistics | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
 - url: https://www.linkedin.com/jobs/view/4489725478
-
-## J1078 Senior Client Partner
-- Aleph | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4494010780
-
-## J1077 Account Executive, Commercial Accounts
-- Veeam Software | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4469608240
