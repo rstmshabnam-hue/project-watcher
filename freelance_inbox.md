@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 17:31 Istanbul
+updated: 2026-12-20 18:31 Istanbul
+
+## F7291 Field Recruiter for Workforce Hiring
+- found: 2026-12-20 18:31 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Human Resources, Field Sales, Talent Acquisition, Employee Training, Sourcing, Interviewing
+- url: https://www.freelancer.com/projects/candidate-screening/Field-Recruiter-for-Workforce-Hiring
+- I need a field recruiter to find and interview candidates in person for warehouse, delivery, and fie
+
+## F7290 STAR Refresh Homepage User Experience
+- found: 2026-12-20 18:31 | INR 12500.0-37500.0 fixed | bids: 76
+- skills: Website Design, HTML, UI / User Interface, Web Development, User Experience Research, Web Design
+- url: https://www.freelancer.com/projects/ui-design/Refresh-Homepage-User-Experience
+- I need to improve the design and user experience of my website: https://myprojects-ochre-five.vercel
+
+## F7289 Project Details Needed
+- found: 2026-12-20 18:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Project Management, Accounting, Bookkeeping, Tax Accounting, Consulting
+- url: https://www.freelancer.com/projects/accounting/Project-Details-Needed
+- I need help with a project, but the requirements have not been defined yet. Please share your propos
+
+## F7288 Beginner Content Writers Wanted
+- found: 2026-12-20 18:31 | USD 250.0-750.0 fixed | bids: 49
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Wanted-40876431
+- I need beginner content writers for ongoing writing work. Please share a few relevant writing sample
+
+## F7287 Convert PDFs to Word Files
+- found: 2026-12-20 18:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Word-Files
+- I need text-only PDF documents converted into editable Microsoft Word files. Each PDF should be deli
+
+## F7286 LinkedIn Profile and Resume Optimization
+- found: 2026-12-20 18:31 | INR 37500.0-75000.0 fixed | bids: 3
+- skills: Insurance, Operations Management, Policymaking, Customs Brokerage
+- url: https://www.freelancer.com/projects/operations-management/LinkedIn-Profile-Resume-Optimization
+- I need a polished, recruiter-ready LinkedIn profile and resume for an experienced insurance professi
+
+## F7285 Convert Text PDFs to Word
+- found: 2026-12-20 18:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Proofreading, Technical Writing, PDF, Adobe InDesign, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40876465
+- I need mostly text-based PDF documents converted into fully editable Microsoft Word files. Please pr
+
+## F7284 HOT STAR Daftar Alat Tulis Pelajar SMP/SMA
+- found: 2026-12-20 18:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Copywriting, Data Processing, Data Entry, Research, Excel, Content Writing
+- url: https://www.freelancer.com/projects/research/Daftar-Alat-Tulis-Pelajar-SMP
+- Saya membutuhkan seorang ahli riset produk dan penyusun dokumen untuk membuat daftar lengkap alat tu
+
+## F7283 Blog writers and content writers needed entry level task
+- found: 2026-12-20 18:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Blog-writers-content-writers-needed
+- I need entry-level content writers to create clear, engaging blog articles focused on business and m
+
+## F7282 Premium CorelDRAW Catalogue Redesign
+- found: 2026-12-20 18:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/coreldraw/Premium-CorelDRAW-Catalogue-Redesign
+- # Redesign Existing 45-Page Product Catalogue in CorelDRAW (.CDR) We are an architectural hardware 
+
+## F7281 Photo Edit: Remove Stomach Fat & Accessories
+- found: 2026-12-20 18:31 | USD 30.0-250.0 fixed | bids: 67
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Photo-Edit-Remove-Stomach-Fat
+- I need a skilled photo editor to enhance a personal photo. Requirements: - Remove stomach fat, wed
+
+## F7280 Photo Edit: Remove Stomach Fat & Accessories -- 2
+- found: 2026-12-20 18:31 | USD 30.0-250.0 fixed | bids: 72
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Photo-Edit-Remove-Stomach-Fat-40876448
+- I need a skilled photo editor to enhance a personal photo. Requirements: - Remove stomach fat, wed
+
+## F7279 Luxury Villa Digital Launch Management
+- found: 2026-12-20 18:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: SEO, Branding, Property Management, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Luxury-Villa-Digital-Launch-Management
+- I am launching a luxury villa in Udaipur, Rajasthan, and looking for an experienced hospitality mark
 
 ## F7278 Creative Freelance Profile Creation
 - found: 2026-12-20 17:31 | INR 750.0-1250.0 hourly | bids: 17
@@ -4410,105 +4488,3 @@ updated: 2026-12-20 17:31 Istanbul
 - skills: CRM, Email Marketing, Lead Generation, AI Chatbot, AI Development, AI Integration
 - url: https://www.freelancer.com/projects/ai-automation/Lead-Follow-Automation
 - I need an AI-powered lead follow-up system that automatically engages new CRM leads through Email an
-
-## F6543 Launch Marketing for Clean Skincare
-- found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Internet Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Launch-Marketing-for-Clean-Skincare
-- I need an experienced marketing team to support the launch of a new skincare brand or product aimed 
-
-## F6542 Format a Professional Business Report
-- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Proofreading, Powerpoint, Editing, Report Writing, Word, Business Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Format-Professional-Business-Report-40870325
-- I need a business report or proposal formatted into a clean, polished, and professionally structured
-
-## F6541 Attract Beginner Trading Buyers
-- found: 2026-12-17 17:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Internet Marketing, Link Building, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/content-creation/Attract-Beginner-Trading-Buyers
-- I need engaging Instagram posts and direct messages designed to attract beginners who are learning a
-
-## F6540 Legal Aid for NJ Mediation
-- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Litigation
-- url: https://www.freelancer.com/projects/attorney/Legal-Aid-for-Mediation
-- I need an attorney to handle my case from filing a complaint to mediation in New Jersey. Key Tasks
-
-## F6539 STAR Build a Shipping-Ready Online Store
-- found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 67
-- skills: SEO, Shopping Cart Integration, eCommerce, HTML, Product Management, Shopify
-- url: https://www.freelancer.com/projects/website-development/Build-Shipping-Ready-Online-Store
-- I need an online store built for physical products that require shipping. Customers should be able t
-
-## F6538 Photoshop Product Image Single Parents & Expecting
-- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 143
-- skills: Graphic Design, Photo Retouching, Adobe Photoshop, Background Removal
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Product-Image-Single-Parents
-- We are in need of a skilled freelancer who can duplicate and photoshop product images with text. We 
-
-## F6537 Female Mystery Shoppers Austria Switzerland
-- found: 2026-12-17 17:31 | EUR 30.0-250.0 fixed | bids: 0
-- skills: Market Research, Customer Service, Customer Experience, Field Research, Mystery Shopping
-- url: https://www.freelancer.com/projects/mystery-shopping/Female-Mystery-Shoppers-Austria
-- Female Mystery Shoppers Wanted – VERO MODA Store Checks in Austria & Switzerland We are looking for
-
-## F6536 Full-Service Tyre Brand Marketing
-- found: 2026-12-17 17:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/digital-marketing/Full-Service-Tyre-Brand-Marketing
-- We need an experienced marketing team to manage our tyre brand’s marketing across both digital chann
-
-## F6535 Guayabera Shirt Construction Analysis
-- found: 2026-12-17 17:31 | EUR 30.0-250.0 fixed | bids: 4
-- skills: Pattern Making, Textile Engineering, Embroidery, Garment Construction
-- url: https://www.freelancer.com/projects/garment-construction/Guayabera-Shirt-Construction-Analysis
-- # Garment production expert needed (embroidered shirts) I am looking for an experienced **garment p
-
-## F6534 STAR Manage inventory, sales, and automated accounting in one system.
-- found: 2026-12-17 17:31 | USD 2.0-8.0 hourly | bids: 72
-- skills: JavaScript, CSS, HTML, Web Development, Frontend Development, Web Application
-- url: https://www.freelancer.com/projects/web-development/Manage-inventory-sales-automated
-- Stop guessing your daily profit or losing track of missing stocks in messy notebooks and spreadsheet
-
-## F6533 Flexible Remote Project Assistant for Startup
-- found: 2026-12-17 17:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Project Management, Virtual Assistant, Entrepreneurship, Customer Service, Time Management, Administrative Support
-- url: https://www.freelancer.com/projects/project-management/Flexible-Remote-Project-Assistant-for
-- US/UK/Canada ONLY Independent individuals only - No agencies or teams I am a technical co-founder o
-
-## F6532 Install Floating Shelves Securely
-- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Home Design, Furniture Assembly, Carpentry, Installation
-- url: https://www.freelancer.com/projects/installation/Install-Floating-Shelves-Securely
-- I need 4 or more floating shelves installed on a drywall or plasterboard wall. They will mainly be u
-
-## F6531 Form New Mexico LLC Remotely
-- found: 2026-12-17 17:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Legal, Accounting, Finance, Intuit QuickBooks, Tax Compliance, Business Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Form-New-Mexico-LLC-Remotely
-- I need help forming a New Mexico LLC as a non-US resident. The LLC has not yet been submitted or app
-
-## F6530 International Recruitment Partner Wanted – Long-Term Cooperation in Nordic Countries
-- found: 2026-12-17 17:31 | EUR 30.0-250.0 fixed | bids: 0
-- skills: Human Resources, Recruitment, Talent Acquisition, Workforce Management, Candidate Screening
-- url: https://www.freelancer.com/projects/recruitment/International-Recruitment-Partner-Wanted
-- Hansavest is Estonia’s largest workforce rental company. We are listed first among certified employe
-
-## F6529 STAR Attachment Work Plan Sheets
-- found: 2026-12-17 17:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Graphic Design, Excel, Word, Academic Writing, Educational Research, Instructional Design
-- url: https://www.freelancer.com/projects/academic-writing/Attachment-Work-Plan-Sheets
-- I need clear, student-friendly work plan sheets for third-year Egerton University students preparing
-
-## F6528 Google Ads Specialist for Real Estate Projects In India (NO AGENCIES PLEASE)
-- found: 2026-12-17 17:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Website Design, Internet Marketing, SEO, Marketing, Google Analytics, Search Engine Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-for-Real
-- Luxury Property Google Ads LeadsRole: Freelance Google Ads Specialist (Search Ads Only) Location: Re
-
-## F6527 STAR AI-Enabled Lean Six Sigma Roadmap
-- found: 2026-12-17 17:31 | GBP 5.0-10.0 hourly | bids: 60
-- skills: Customer Support, Data Analysis, Customer Experience, Predictive Analytics, AI Model Development, AI Automation
-- url: https://www.freelancer.com/projects/data-analysis/Enabled-Lean-Six-Sigma-Roadmap
-- I need a practical Lean Six Sigma continuous improvement roadmap that uses AI to improve quality and
