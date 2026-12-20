@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 18:01 Istanbul
+updated: 2026-12-20 20:01 Istanbul
 
 ## J1362 Gayrimenkul Acentesi (Asian side)
 - TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
