@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 05:31 Istanbul
+updated: 2026-12-20 06:31 Istanbul
+
+## F7158 USA AI Safety Content Evaluators
+- found: 2026-12-20 06:31 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Copywriting, Article Writing, Article Rewriting, Content Writing, AI Content Editing, AI Auditing
+- url: https://www.freelancer.com/projects/ai-auditing/USA-Safety-Content-Evaluators
+- I need remote evaluators based in the USA to review AI-generated written answers and summaries for s
+
+## F7157 Realistic Nighttime Photo Edit
+- found: 2026-12-20 06:31 | EUR 8.0-30.0 fixed | bids: 42
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Realistic-Nighttime-Photo-Edit
+- I need one photo transformed from a daytime scene into a natural dark blue evening setting. Please e
 
 ## F7156 Narrate a Self Help Audiobook
 - found: 2026-12-20 05:31 | CAD 30.0-250.0 fixed | bids: 5
@@ -4722,21 +4734,3 @@ updated: 2026-12-20 05:31 Istanbul
 - skills: CAD/CAM, Solidworks, Mechanical Engineering, PCB Layout, AutoCAD, PCB Design and Layout
 - url: https://www.freelancer.com/projects/cad-solidworks/Paying-per-project-license-your
 - Buying licences to your OLD injection mould, CAD assembly and PCB project files (native files, for A
-
-## F6369 Meta Ads Lead Generation Specialist
-- found: 2026-12-17 05:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Internet Marketing, Data Entry, Sales, Facebook Marketing, Leads, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Lead-Generation-Specialist-40870597
-- I'm looking for an experienced Meta ads manager to help us generate more leads. Key requirements: -
-
-## F6368 Figma Designer for Premium Editorial Blog and EDM Newsletter (Tatler and Economist style)
-- found: 2026-12-17 05:31 | USD 2.0-8.0 hourly | bids: 61
-- skills: Branding, Typography, Creative Design, UX / User Experience, UI / User Interface, Figma
-- url: https://www.freelancer.com/projects/adobe-photoshop/Figma-Designer-for-Premium-Editorial
-- Looking for a UIUX designer to create 2 premium, editorial-style designs in Figma for a private heal
-
-## F6367 Data Entry and Copywriting
-- found: 2026-12-17 05:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Copywriting, Data Entry, Proofreading, Content Writing
-- url: https://www.freelancer.com/projects/data-entry/Data-Entry-Copywriting-40870629
-- I need help with data entry and copywriting. Please handle all information accurately and profession
