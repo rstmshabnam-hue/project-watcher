@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 20:31 Istanbul
+updated: 2026-12-20 21:31 Istanbul
+
+## F7334 Convert Handwritten Notes to PDF
+- found: 2026-12-20 21:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Data Entry, PDF, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/copy-typing/Convert-Handwritten-Notes-PDF-40876574
+- I need handwritten notes typed into a clean, simple PDF document that matches the text in the origin
+
+## F7333 Engaging Story Writing Needed
+- found: 2026-12-20 21:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Story-Writing-Needed
+- I need written content in the form of a story, article, or blog post designed to tell a story and en
+
+## F7332 IT Administrator: Hetzner Dedicated Server + Nextcloud Setup
+- found: 2026-12-20 21:31 | USD 30.0-250.0 fixed | bids: 97
+- skills: System Admin, Linux, Web Security, Web Hosting, Docker, Security
+- url: https://www.freelancer.com/projects/docker/Administrator-Hetzner-Dedicated-Server
+- I need a Hetzner server configured with Nextcloud for team file sharing and collaboration. The setu
+
+## F7331 Animal Adventure Book for Preschoolers
+- found: 2026-12-20 21:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Editing, Publishing, Illustration, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Animal-Adventure-Book-for-Preschoolers
+- I need an original children’s book for Ages 3–5 featuring animals going on a journey. The story shou
+
+## F7330 Line Edit Indian Historical Novel
+- found: 2026-12-20 21:31 | INR 18000.0-20000.0 fixed | bids: 10
+- skills: Proofreading, Editing, Publishing, Book Writing, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/book-writing/Line-Edit-Indian-Historical-Novel
+- I need professional line editing for my draft of an Indian historical fiction novel. The work should
+
+## F7329 STAR Review Financial Guidance Accuracy
+- found: 2026-12-20 21:31 | EUR 12.0-18.0 hourly | bids: 44
+- skills: Accounting, Excel, Finance, Financial Analysis, Financial Planning, Data Analysis
+- url: https://www.freelancer.com/projects/financial-consulting/Review-Financial-Guidance-Accuracy
+- I need an expert review of a draft Excel-based financial-analysis guidance document covering 184 ite
+
+## F7328 STAR Build Accurate Global Food Database for my App
+- found: 2026-12-20 21:31 | GBP 10.0-20.0 fixed | bids: 41
+- skills: Python, Data Entry, Excel, Web Scraping, Data Mining, Database Development
+- url: https://www.freelancer.com/projects/python/Build-Accurate-Global-Food-Database
+- I'm currently developing a food barcode scanner app, similar to Yuka, Ivy and Scout Health, and am l
+
+## F7327 STAR Executive Assistant for Wellness Expansion
+- found: 2026-12-20 21:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Project Management, Data Entry, Research, Excel, Research Writing, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Executive-Assistant-for-Wellness
+- I run Wellable, a customizable health and wellness platform that helps businesses support employees’
+
+## F7326 STAR Grok Appointment Automation Training
+- found: 2026-12-20 21:31 | USD 30.0-250.0 fixed | bids: 107
+- skills: Training, Automation, AI Chatbot, AI Content Creation, AI Development, Grok
+- url: https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training
+- I need one-on-one training and clear instructions on using Grok to automate message handling and app
 
 ## F7325 Assamese Fantasy Novel Ghostwriting
 - found: 2026-12-20 20:31 | EUR 2.0-6.0 hourly | bids: 16
@@ -4464,81 +4518,3 @@ updated: 2026-12-20 20:31 Istanbul
 - skills: Market Research, Growth Hacking, Business Strategy, Startup Consulting, B2B Marketing, Technology Consulting
 - url: https://www.freelancer.com/projects/business-development/Build-Launch-Business
 - # PROJECT: HELP US BUILD AND GROW A BUSINESS IN THE UNITED STATES We are looking for an experienced
-
-## F6581 Luxury Smart Home Presentation
-- found: 2026-12-17 20:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Graphic Design, Powerpoint, Corporate Identity, Brochure Design, Marketing Strategy, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/powerpoint/Luxury-Smart-Home-Presentation
-- I'm seeking a skilled designer to create a professional, high-impact presentation for my Smart Home 
-
-## F6580 Blinkit Seller Account Growth Expert
-- found: 2026-12-17 20:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Inventory Management, Brand Management, Keyword Research, Account Management, Data Analysis, Business Strategy
-- url: https://www.freelancer.com/projects/account-management/Blinkit-Seller-Account-Growth-Expert
-- Job Title: Experienced Blinkit Account Manager Needed – Complete Blinkit Platform Management (End-to
-
-## F6579 ERP Setup for Electronics Inventory
-- found: 2026-12-17 20:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Project Management, Business Analysis, ERP, Inventory Management, Supply Chain, Business Consulting
-- url: https://www.freelancer.com/projects/erp/ERP-Setup-for-Electronics-Inventory
-- I need an ERP system set up for an electronics manufacturing business, with a primary focus on track
-
-## F6578 Hopeful First Contact Screenplay
-- found: 2026-12-17 20:31 | USD 15.0-25.0 hourly | bids: 35
-- skills: Ghostwriting, Fiction, Screenwriting, Creative Writing, Content Writing, Film Production
-- url: https://www.freelancer.com/projects/content-writing/Hopeful-First-Contact-Screenplay
-- I need an original, thoughtful screenplay centered on a hopeful and inspiring first-contact encounte
-
-## F6577 Remote Customer Support Job Research
-- found: 2026-12-17 20:31 | USD 8.0-15.0 hourly | bids: 17
-- skills: Data Entry, Customer Support, Virtual Assistant, Customer Service, Administrative Support, Career Coaching
-- url: https://www.freelancer.com/projects/customer-service/Remote-Customer-Support-Job-Research
-- I need ongoing help finding and tracking hourly remote job opportunities that match my resume, with 
-
-## F6576 Create a Remarkable Creative Story
-- found: 2026-12-17 20:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Fiction
-- url: https://www.freelancer.com/projects/proofreading/Create-Remarkable-Creative-Story
-- I need an original, engaging creative story designed to entertain readers. The writing should be ima
-
-## F6575 Print and Deliver Six Hoodies
-- found: 2026-12-17 20:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Illustrator, Fashion Design, Product Design, T-Shirts
-- url: https://www.freelancer.com/projects/print-design/Print-Deliver-Six-Hoodies
-- I have finished artwork ready to print on six black hoodies. The design should be printed on the fro
-
-## F6574 Fix BLE PCB Wiring Errors
-- found: 2026-12-17 20:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Embedded Systems, PCB Design and Layout
-- url: https://www.freelancer.com/projects/pcb-design-and-layout/Fix-BLE-PCB-Wiring-Errors
-- I need corrections made to an existing BLE-based PCB design, specifically to fix incorrect connectio
-
-## F6573 Engineer 1 Roof Truss Repair Drawing
-- found: 2026-12-17 20:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing
-- url: https://www.freelancer.com/projects/structural-engineering/Engineer-Roof-Truss-Repair-Drawing
-- I need one existing roof truss evaluated and redrawn for building department approval after a web me
-
-## F6572 Authentic Google Reviews for Client
-- found: 2026-12-17 20:31 | USD 40.0-60.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Authentic-Google-Reviews-for-Client
-- I'm looking for an experienced freelancer who can provide Google review generation and online reputa
-
-## F6571 Desktop Thermometer App Field Trial(only from Uk) -- 3
-- found: 2026-12-17 20:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Report Writing, Software Testing, Bluetooth, Data Analysis, Application Performance Monitoring, Technical Documentation
-- url: https://www.freelancer.com/projects/report-writing/Desktop-Thermometer-App-Field-Trial-40871964
-- Join CoolRater’s winter 2026–27 field trial of a Windows app that measures the Heat-Transfer Coeffic
-
-## F6570 STAR B2B Lead Gen & Telegram/WhatsApp Outreach (Nigeria, Kenya & Ghana) - Weekly Pay + Bonuses
-- found: 2026-12-17 20:31 | USD 10.0-20.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Sales, Facebook Marketing, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Lead-Gen-Telegram-WhatsApp-Outreach
-- We are launching a fast-growing B2B Mobile Gaming platform (operating natively as a Telegram Mini Ap
-
-## F6569 STAR UiPath Desktop Form Automation
-- found: 2026-12-17 20:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Data Processing, Data Entry, Excel, Automation, Data Management, Desktop Application
-- url: https://www.freelancer.com/projects/automation/UiPath-Desktop-Form-Automation
-- I need a UiPath automation that reads data from Excel or CSV files and uses it to fill in a desktop 
