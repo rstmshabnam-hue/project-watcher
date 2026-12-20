@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 04:00 Istanbul
+updated: 2026-12-20 06:00 Istanbul
+
+## J1347 Product Manager (Asian side)
+- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 06:00
+- url: https://www.linkedin.com/jobs/view/4503370918
 
 ## J1346 Satış mütəxəssisi
 - Claimont Gıda Sanayi A.Ş | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-20 04:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-20 04:00 Istanbul
 ## J1048 Dijital Pazarlama Kıdemli Uzmanı (Asian side)
 - Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
 - url: https://www.linkedin.com/jobs/view/4501970571
-
-## J1047 Senior Performance Marketing Specialist (Meta & Google)
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4499992439

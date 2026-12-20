@@ -1567,22 +1567,13 @@
 "li:4502810017": 1797721261,
 "li:4434485505": 1797721261,
 "li:4495836815": 1797728455,
-"li:4502806157": 1797728455
+"li:4502806157": 1797728455,
+"li:4503370918": 1797735653
 },
-"counter": 1346,
-"last_run": 1797728455.9144983,
+"counter": 1347,
+"last_run": 1797735653.1814687,
 "initialized": true,
 "sent": [
-{
-"num": "J1047",
-"title": "Senior Performance Marketing Specialist (Meta & Google)",
-"company": "MEDISERA HEALTH TECHNOLOGY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499992439",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": false
-},
 {
 "num": "J1048",
 "title": "Dijital Pazarlama Kıdemli Uzmanı",
@@ -4572,6 +4563,16 @@
 "location": "Esenyurt, Istanbul, Türkiye",
 "t": 1797728455,
 "asian": false
+},
+{
+"num": "J1347",
+"title": "Product Manager",
+"company": "Carrier",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503370918",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797735653,
+"asian": true
 }
 ]
 }
