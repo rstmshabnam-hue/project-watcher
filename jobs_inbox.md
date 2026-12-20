@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 16:00 Istanbul
+updated: 2026-12-20 18:01 Istanbul
+
+## J1362 Gayrimenkul Acentesi (Asian side)
+- TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
+- url: https://www.linkedin.com/jobs/view/4502804131
+
+## J1361 Gayrimenkul Danışmanı Girişimciliği
+- Coldwell Banker Pera Gayrimenkul | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
+- url: https://www.linkedin.com/jobs/view/4502823207
+
+## J1360 Halkla İlişkiler Yönetmeni
+- AKare İletişim Yönetimi | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
+- url: https://www.linkedin.com/jobs/view/4504520400
 
 ## J1359 İhracat Bölge Satış Müdürü
 - Peopool Executive | Çayırova District, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
@@ -1188,15 +1200,3 @@ updated: 2026-12-20 16:00 Istanbul
 ## J1063 Territory Lead - Cardiac Surgery - Turkey
 - Peritia | Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
 - url: https://www.linkedin.com/jobs/view/4502237512
-
-## J1062 Russian Speaking Export Specialist
-- Filtek Filtre ve Su Arıtma Sistemleri Sanayi A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
-- url: https://www.linkedin.com/jobs/view/4499995101
-
-## J1061 Şantiye Şefi
-- Hakan Kıran Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
-- url: https://www.linkedin.com/jobs/view/4500318311
-
-## J1060 Performance Marketing & User Acquisition Manager
-- Nowa Games | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
-- url: https://www.linkedin.com/jobs/view/4481447741
