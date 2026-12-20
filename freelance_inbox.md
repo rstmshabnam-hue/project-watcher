@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 21:31 Istanbul
+updated: 2026-12-20 22:31 Istanbul
+
+## F7338 QuickBooks Setup and Job Costing
+- found: 2026-12-20 22:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Data Entry, Accounting, Intuit QuickBooks, MYOB, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Setup-Job-Costing
+- I need my QuickBooks Online account set up correctly for my small subcontracting business, with inco
+
+## F7337 STAR Enter Customer Contact Details
+- found: 2026-12-20 22:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Customer-Contact-Details
+- I need customer or contact details accurately entered from paper documents or scanned images into a 
+
+## F7336 STAR Digital Acquisition Audit and Software Solutions
+- found: 2026-12-20 22:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Project Management, Cloud Computing, Software Architecture, Analytics, Software Development, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Acquisition-Audit-Software
+- I'm seeking a freelance solution architect to assist with a digital acquisition audit and various so
+
+## F7335 STAR Digital Acquisition Audit and Software Solutions -- 2
+- found: 2026-12-20 22:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Project Management, Cloud Computing, Software Architecture, Analytics, Software Development, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-Acquisition-Audit-Software-40876662
+- I'm seeking a freelance solution architect to assist with a digital acquisition audit and various so
 
 ## F7334 Convert Handwritten Notes to PDF
 - found: 2026-12-20 21:31 | USD 15.0-25.0 hourly | bids: 28
@@ -4434,87 +4458,3 @@ updated: 2026-12-20 21:31 Istanbul
 - skills: Research, AI Consulting, AI Research, AI Automation, AI Compliance, AI Ethics
 - url: https://www.freelancer.com/projects/ai-research/Remote-Operations-Research-Partner
 - About Nextairbor Nextairbor is a software development company. I lead the AI development team, and
-
-## F6595 Business & Finance Article Writing
-- found: 2026-12-17 21:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Research, Financial Research, Editing, Article Writing, Finance, Business Analysis
-- url: https://www.freelancer.com/projects/business-writing/Business-Finance-Article-Writing
-- I need well-written news or research articles focused on business and finance. The content should be
-
-## F6594 Promote My E-Book for Sales
-- found: 2026-12-17 21:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Internet Marketing, Facebook Marketing, Advertising, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Book-for-Sales
-- Mere paas online earning aur business topic par digital e-book hai, jise Instagram aur Facebook par 
-
-## F6593 Clear Website Service Content
-- found: 2026-12-17 21:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Clear-Website-Service-Content
-- I need content written for my website pages to explain my services clearly and professionally. The s
-
-## F6592 Format Bank Creditworthiness Letter
-- found: 2026-12-17 21:31 | EUR 8.0-30.0 fixed | bids: 58
-- skills: Graphic Design, Branding, PDF, Word, Microsoft Word, Adobe Photoshop
-- url: https://www.freelancer.com/projects/branding/Format-Bank-Creditworthiness-Letter
-- I need a professionally formatted bank creditworthiness recommendation letter completed within the n
-
-## F6591 KiCad PCB layout — finish routing a 6-layer board (38 unconnected, high-speed USB3/PCIe)
-- found: 2026-12-17 21:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Electronics, Electrical Engineering, PCB Layout, KiCad
-- url: https://www.freelancer.com/projects/kicad/KiCad-PCB-layout-finish-routing
-- Complete the routing of an existing KiCad 8 board (107.5×52 mm, 6 layers, ASM2362 USB-NVMe bridge + 
-
-## F6590 Technical Report Writing and Documentation - 17/12/2026 12:48 EST
-- found: 2026-12-17 21:31 | INR 2500.0-? hourly | bids: 13
-- skills: Research, Technical Writing, Report Writing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Technical-Report-Writing-Documentation
-- I need a well-structured, clear, and accurate technical report on [insert topic, e.g., computational
-
-## F6589 STAR Construction Billing and Data Entry
-- found: 2026-12-17 21:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Project Management, Data Entry, Accounting, Excel, Building Architecture, AutoCAD
-- url: https://www.freelancer.com/projects/accounting/Construction-Billing-Data-Entry
-- I need support with both billing and data entry for construction and interior project sites. The wor
-
-## F6588 Launch US Dropshipping Brand Marketing
-- found: 2026-12-17 21:31 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Marketing, Advertising, Digital Marketing, Dropshipping
-- url: https://www.freelancer.com/projects/dropshipping/Launch-Dropshipping-Brand-Marketing
-- I am launching an international dropshipping business from India, primarily targeting the US market,
-
-## F6587 Boost Paris Airport Transfer Rankings
-- found: 2026-12-17 21:31 | EUR 30.0-250.0 fixed | bids: 73
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Boost-Paris-Airport-Transfer-Rankings
-- I need to improve the Google visibility and organic rankings of https://pariselitetransfers.com, wit
-
-## F6586 STAR Remote Job Hunter Needed — Find & Track Hourly Remote Roles That Match My Resume
-- found: 2026-12-17 21:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Data Entry, Excel, Virtual Assistant, Recruitment, Internet Research, Talent Acquisition
-- url: https://www.freelancer.com/projects/copywriting/Desired-Results-You-are-highly
-- I am looking for a reliable remote job hunter / job search assistant to help me find suitable remote
-
-## F6585 Premium Website Redesign & Minimalistic
-- found: 2026-12-17 21:31 | EUR 30.0-250.0 fixed | bids: 250
-- skills: UI / User Interface, Web Development, Web Design
-- url: https://www.freelancer.com/projects/web-design/Premium-Website-Redesign-Minimalistic
-- Nordxpert – Premium Website Redesign & Scalable Business Platform We are looking for an experienced
-
-## F6584 Photoshop Plug-in Developer for AI-Driven Image Sourcing, Editing, and Layout
-- found: 2026-12-17 21:31 | INR 10000.0-20000.0 fixed | bids: 28
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design
-- url: https://www.freelancer.com/projects/graphic-design/Powered-Photoshop-Plug-for-Automated
-- We need a software developer to build a Photoshop plug-in that takes uploaded photos or sources reli
-
-## F6583 STAR Early-Career AI Developers for Startup
-- found: 2026-12-17 21:31 | USD 1000.0-30000.0 fixed | bids: 54
-- skills: AI Chatbot Development, AI Model Development, AI Content Creation, AI Development, AI Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-development/Early-Career-Developers-for-Startup
-- I am building a development team for an AI startup that will be launched soon. I want to bring in ea
-
-## F6582 HOT STAR Build and Launch a US Business
-- found: 2026-12-17 21:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Market Research, Growth Hacking, Business Strategy, Startup Consulting, B2B Marketing, Technology Consulting
-- url: https://www.freelancer.com/projects/business-development/Build-Launch-Business
-- # PROJECT: HELP US BUILD AND GROW A BUSINESS IN THE UNITED STATES We are looking for an experienced
