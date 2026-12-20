@@ -1568,22 +1568,13 @@
 "li:4434485505": 1797721261,
 "li:4495836815": 1797728455,
 "li:4502806157": 1797728455,
-"li:4503370918": 1797735653
+"li:4503370918": 1797735653,
+"li:4495887586": 1797742861
 },
-"counter": 1347,
-"last_run": 1797735653.1814687,
+"counter": 1348,
+"last_run": 1797742861.8065274,
 "initialized": true,
 "sent": [
-{
-"num": "J1048",
-"title": "Dijital Pazarlama Kıdemli Uzmanı",
-"company": "Yatas Grup",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501970571",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797260487,
-"asian": true
-},
 {
 "num": "J1049",
 "title": "Senior Growth Manager",
@@ -4573,6 +4564,16 @@
 "location": "Ümraniye, Istanbul, Türkiye",
 "t": 1797735653,
 "asian": true
+},
+{
+"num": "J1348",
+"title": "Sales Representative - Şanlıurfa",
+"company": "Reckitt",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4495887586",
+"location": "Şanlıurfa, Şanliurfa, Türkiye",
+"t": 1797742861,
+"asian": false
 }
 ]
 }

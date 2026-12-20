@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 06:00 Istanbul
+updated: 2026-12-20 08:01 Istanbul
+
+## J1348 Sales Representative - Şanlıurfa
+- Reckitt | Şanlıurfa, Şanliurfa, Türkiye | LinkedIn remote | found 2026-12-20 08:01
+- url: https://www.linkedin.com/jobs/view/4495887586
 
 ## J1347 Product Manager (Asian side)
 - Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 06:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-20 06:00 Istanbul
 ## J1049 Senior Growth Manager (Asian side)
 - Joygame Publishing | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
 - url: https://www.linkedin.com/jobs/view/4499991224
-
-## J1048 Dijital Pazarlama Kıdemli Uzmanı (Asian side)
-- Yatas Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-14 18:01
-- url: https://www.linkedin.com/jobs/view/4501970571
