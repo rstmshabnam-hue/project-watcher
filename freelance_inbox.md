@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 02:31 Istanbul
+updated: 2026-12-20 03:31 Istanbul
+
+## F7142 Convert PDF to Matching Word
+- found: 2026-12-20 03:31 | USD 15.0-25.0 hourly | bids: 25
+- skills: Graphic Design, Data Entry, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/data-entry/Convert-PDF-Matching-Word
+- I need PDF pages converted into an editable Microsoft Word document. The PDF contains mostly plain t
+
+## F7141 Shopify Perfume Store Setup
+- found: 2026-12-20 03:31 | INR 12500.0-37500.0 fixed | bids: 50
+- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, eCommerce, Product Management
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Perfume-Store-Setup
+- I need a Shopify website for selling physical perfume products online. The store will launch with 1 
+
+## F7140 Wedding Dress Restoration in Photoshop
+- found: 2026-12-20 03:31 | USD 30.0-250.0 fixed | bids: 71
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Dress-Restoration-Photoshop
+- I need a skilled Photoshop expert to restore a part of my wedding dress that got ripped in a photo. 
+
+## F7139 Looking for a Instagram Marketing Strategist | Independent Short Film
+- found: 2026-12-20 03:31 | USD 30.0-250.0 fixed | bids: 22
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Looking-for-Instagram-Marketing
+- I’m looking for an experienced digital marketing strategist to help grow the Instagram presence of a
+
+## F7138 CPA Audit Report Preparation
+- found: 2026-12-20 03:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Accounting, Financial Research, Finance, Business Analysis, Audit, Financial Analysis
+- url: https://www.freelancer.com/projects/audit/CPA-Audit-Report-Preparation
+- I need support preparing a CPA audit report. The work should be completed accurately and professiona
 
 ## F7137 Tidy and Compact Document Layout -- 2
 - found: 2026-12-20 02:31 | GBP 10.0-15.0 hourly | bids: 66
@@ -4710,57 +4740,3 @@ updated: 2026-12-20 02:31 Istanbul
 - skills: Graphic Design, Copywriting, SEO, Brochure Design, Content Writing, AI Chatbot
 - url: https://www.freelancer.com/projects/ai-content-creation/Dental-Clinic-Prompt-Copywriting
 - I need patient-focused AI prompts for a dental or cosmetic care clinic, designed specifically to cre
-
-## F6352 Horse Racing Backing Strategy Analysis
-- found: 2026-12-17 02:31 | AUD 30.0-250.0 fixed | bids: 34
-- skills: Machine Learning (ML), Data Mining, Statistical Analysis, Data Science, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Horse-Racing-Backing-Strategy-Analysis
-- horse racing backing top three rated horses using rated prices if horses start at 3.50 or better rac
-
-## F6351 STAR Deploy Loveable Landing Page to Shopify
-- found: 2026-12-17 02:31 | USD 30.0-250.0 fixed | bids: 207
-- skills: JavaScript, Website Design, HTML, Shopify Templates, Shopify, Web Development
-- url: https://www.freelancer.com/projects/web-development/Deploy-Loveable-Landing-Page-Shopify
-- I have a landing page built on the LOVEABLE platform and the source files are ready. I need it deplo
-
-## F6350 Craft Workshop Marketing Specialist
-- found: 2026-12-17 02:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: Graphic Design, Copywriting, Photoshop, Facebook Marketing, Advertising, Poster Design
-- url: https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist
-- I'm looking for a marketing expert to help boost sign-ups for my crafts workshop, targeting adults i
-
-## F6349 Write a Content Storytelling Lecture
-- found: 2026-12-17 02:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/content-development/Write-Content-Storytelling-Lecture
-- I need a well-written lecture on content storytelling. The material should explain the topic clearly
-
-## F6348 Complete Bulk Email Infrastructure Setup | Self-Hosted SMTP, Server & High Deliverability
-- found: 2026-12-17 02:31 | USD 30.0-250.0 fixed | bids: 59
-- skills: Linux, Project Management, DNS, VPS, Email Marketing, Email Handling
-- url: https://www.freelancer.com/projects/smtp/Complete-Bulk-Email-Infrastructure-Setup
-- We are looking for an experienced email infrastructure and deliverability specialist to recommend an
-
-## F6347 STAR Data Analyst Resume Preparation
-- found: 2026-12-17 02:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Python, Excel, SQL, Data Analysis, Power BI, ChatGPT
-- url: https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation
-- I am pursuing a BCA with an A++ aggregate and need help with resume and job preparation for data ana
-
-## F6346 Packaging design: counter display box + 2 product cards for a city audio-tour brand (Genoa, Italy)
-- found: 2026-12-17 02:31 | EUR 30.0-250.0 fixed | bids: 73
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/graphic-design/Packaging-design-counter-display-box
-- About the project ZenaWalk is an audio-guide web app for self-guided walking tours of Genoa, Italy. 
-
-## F6345 STAR AI Integration & Automation Partner
-- found: 2026-12-17 02:31 | USD 750.0-1500.0 fixed | bids: 86
-- skills: Data Processing, AI Research, AI Model Integration, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-integration/Integration-Automation-Partner
-- Summary I'm looking for a developer with experience in AI integrations, data processing, and workflo
-
-## F6344 STAR AI Marketing Automation for Four Websites
-- found: 2026-12-17 02:31 | USD 250.0-750.0 fixed | bids: 114
-- skills: SEO, API Integration, OpenAI, ChatGPT, AI Automation
-- url: https://www.freelancer.com/projects/seo/Marketing-Automation-for-Four-Websites
-- We are a UK-based construction group looking for an experienced AI automation developer and digital 
