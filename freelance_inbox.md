@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 14:31 Istanbul
+updated: 2026-12-20 15:31 Istanbul
+
+## F7255 Proofread Business Word Document
+- found: 2026-12-20 15:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/business-writing/Proofread-Business-Word-Document
+- I need a business or work Word document proofread for spelling and grammar only, following UK Englis
+
+## F7254 English Song Lyrics Needed
+- found: 2026-12-20 15:31 | USD 1500.0-3000.0 fixed | bids: 14
+- skills: Audio Services, Music, Voice Talent, Poetry, Creative Writing, Audio Production
+- url: https://www.freelancer.com/projects/creative-writing/English-Song-Lyrics-Needed
+- I need original song lyrics written in English. The lyrics should be creative, memorable, and suitab
+
+## F7253 Pineapple
+- found: 2026-12-20 15:31 | USD 15.0-25.0 hourly | bids: 31
+- skills: Branding, Content Writing, Social Media Marketing, Marketing Strategy, Social Media Management, Content Creation
+- url: https://www.freelancer.com/projects/content-writing/Pineapple
+- I need a short, inspiring social media bio that promotes my online shop selling home, food, or handm
+
+## F7252 Local Business Development Specialist
+- found: 2026-12-20 15:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Sales, Market Research, Marketing Strategy, Business Strategy, Lead Generation, Market Analysis
+- url: https://www.freelancer.com/projects/business-development/Local-Business-Development-Specialist
+- I'm seeking a dedicated professional to help find and serve local customers for my business. Your ex
+
+## F7251 Statutory Audit for Private Company
+- found: 2026-12-20 15:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Legal, Accounting, Finance, Audit, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/audit/Statutory-Audit-for-Private-Company
+- I need a statutory audit for a private limited company with turnover below 50 lakhs, covering the cu
+
+## F7250 STAR Convert PDF Tables to Excel
+- found: 2026-12-20 15:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Tables-Excel-40876222
+- I need tables or reports with clear columns converted from PDF to Excel. The Excel file should keep 
+
+## F7249 STAR Convert Excel Workbook to PDF
+- found: 2026-12-20 15:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40876228
+- I need an Excel file converted into a PDF while preserving the Excel layout exactly as it is. Includ
+
+## F7248 STAR Build AI-Powered Marketing System
+- found: 2026-12-20 15:31 | USD 2.0-8.0 hourly | bids: 24
+- skills: Graphic Design, Internet Marketing, Photoshop, Facebook Marketing, Digital Marketing, Google Ads
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Powered-Marketing-System
+- **Looking for an Expert AI-Powered Digital Marketing Team – One-Time Project** We are looking for a
+
+## F7247 STAR Senior AI Playwright Automation Engineer
+- found: 2026-12-20 15:31 | INR 37500.0-75000.0 fixed | bids: 19
+- skills: JavaScript, Typescript, GitHub CoPilot, AI Agents, AI Automation
+- url: https://www.freelancer.com/projects/ai-automation/Senior-Playwright-Automation-Engineer
+- Role: AI Playwright Engineer Experience: 6+ Years Location: Remote Shift Timing: 3:30 PM – 12:30 AM 
+
+## F7246 STAR Service Delivery Engineer Needed
+- found: 2026-12-20 15:31 | INR 37500.0-75000.0 fixed | bids: 28
+- skills: Python, Linux, SQL, Troubleshooting, Ubuntu, Network Administration
+- url: https://www.freelancer.com/projects/devops/Service-Delivery-Engineer-Needed
+- Job Overview Techment is looking for a skilled Service Delivery Engineer with a good understanding o
 
 ## F7245 Mass Communication Research Paper
 - found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 8
@@ -4518,63 +4578,3 @@ updated: 2026-12-20 14:31 Istanbul
 - skills: Proofreading, Education & Tutoring, Medical Writing, Health Care Management, Medical Research
 - url: https://www.freelancer.com/projects/medical-writing/Registered-Nurses-Review-NCLEX-Content
 - IMPORTANT: THIS PROJECT IS ONLY FOR REGISTERED NURSES WITH A CURRENT, ACTIVE LICENCE. Bids without l
-
-## F6492 Create and Link Amazon India Store to US
-- found: 2026-12-17 14:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Amazon Web Services, Account Management, Tax Compliance, Amazon App Development, Amazon, Business Consulting
-- url: https://www.freelancer.com/projects/amazon/Create-Link-Amazon-India-Store
-- I need help linking my existing Amazon India seller account to Amazon.com so I can sell in the US ma
-
-## F6491 Create Engaging Original Content
-- found: 2026-12-17 14:31 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Create-Engaging-Original-Content
-- I need original, well-written content that is clear, engaging, and tailored to my requirements. The 
-
-## F6490 Arabic Technology Guest Posts – Egypt & Saudi Arabia Only
-- found: 2026-12-17 14:31 | USD 30.0-250.0 fixed | bids: 23
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Arabic-Technology-Guest-Posts-Egypt
-- Hi, I'm looking for freelancers based in **Egypt or Saudi Arabia only** who can provide high-qualit
-
-## F6489 Social Media Content Creator
-- found: 2026-12-17 14:31 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Facebook Marketing, Branding, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/article-writing/Social-Media-Content-Creator
-- I'm looking for a talented content writer to create engaging social media posts for our brand. The p
-
-## F6488 STAR Accessible Dynamic XFA Form Rebuild
-- found: 2026-12-17 14:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Graphic Design, PDF, HTML, Adobe LiveCycle Designer, Accessibility, Accessibility Testing
-- url: https://www.freelancer.com/projects/adobe-livecycle-designer/Accessible-Dynamic-XFA-Form-Rebuild-40871415
-- I need an existing multi-page PDF form rebuilt in LiveCycle Designer as a large-print, fillable, acc
-
-## F6487 STAR Fix WhatsApp Meta Inbox Access
-- found: 2026-12-17 14:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Customer Support, User Interface / IA, Technical Support, Social Media Marketing, Facebook API, Social Media Management
-- url: https://www.freelancer.com/projects/facebook-api/Fix-WhatsApp-Meta-Inbox-Access
-- I need remote assistance via AnyDesk to configure WhatsApp message access in Meta Business Suite wit
-
-## F6486 Field Technician / Engineer in Portland, OR: steady preventive maintenance work, paid training - $120 per task completed
-- found: 2026-12-17 14:31 | USD 119.0-120.0 fixed | bids: 0
-- skills: Engineering, Mechanical Engineering, Electrical Engineering, Technical Support, Documentation, Local Job
-- url: https://www.freelancer.com/projects/engineering/Field-Technician-Engineer-Portland
-- Description: Steady, ongoing PM work in Portland, OR: about 6 to 7 visits a month (around 80 a year)
-
-## F6485 STAR Enter 200 Contacts in Excel
-- found: 2026-12-17 14:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-Excel-40871433
-- I need 200 contacts extracted from existing digital files such as PDFs or images and entered accurat
-
-## F6484 Real Estate SEO Specialist Needed | Website Audit & Lead Generation Strategy
-- found: 2026-12-17 14:31 | EUR 30.0-250.0 fixed | bids: 105
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Real Estate
-- url: https://www.freelancer.com/projects/internet-marketing/Real-Estate-SEO-Specialist-Needed
-- SEO & Lead Generation Specialist for Real Estate Website Audit SEO & Lead Generation Specialist Nee
-
-## F6483 STAR Set Up n8n Cloud Automation
-- found: 2026-12-17 14:31 | INR 1500.0-12500.0 fixed | bids: 78
-- skills: Cloud Computing, API, Cloud Development, Cloud Service, Automation, API Integration
-- url: https://www.freelancer.com/projects/n8n/Set-Cloud-Automation
-- I need my n8n Cloud account set up and ready for automation workflows. Please configure the account 
