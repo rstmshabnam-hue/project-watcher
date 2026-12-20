@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 12:01 Istanbul
+updated: 2026-12-20 14:00 Istanbul
+
+## J1353 Online Content Specialist, Professional Products
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
+- url: https://www.linkedin.com/jobs/view/4495326220
+
+## J1352 Performans Pazarlaması Uzmanı
+- Interval | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
+- url: https://www.linkedin.com/jobs/view/4502821465
+
+## J1351 Almanca Bilen Satış Temsilcisi
+- TELUS Digital | Greater Istanbul | LinkedIn | found 2026-12-20 14:00
+- url: https://www.linkedin.com/jobs/view/4416635942
+
+## J1350 Sağlık Sigortası Temsilcisi
+- Solara Sigorta Aracılık Hizmetleri Limited Şirketi - Çetaş Otomativ | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
+- url: https://www.linkedin.com/jobs/view/4501678407
 
 ## J1349 Territory Manager, Cardio Pulmonary
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-20 10:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-20 12:01 Istanbul
 ## J1054 Digital Sales Manager
 - Adsquad Media | Istanbul, Türkiye | LinkedIn remote | found 2026-12-14 20:01
 - url: https://www.linkedin.com/jobs/view/4498464784
-
-## J1053 Bireysel Kartlar Pazarlama Yöneticisi
-- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
-- url: https://www.linkedin.com/jobs/view/4493615507
-
-## J1052 Export Sales Support
-- Hi-paş Plastik | Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
-- url: https://www.linkedin.com/jobs/view/4499987890
-
-## J1051 New Balance Toptan Satış Yöneticisi
-- Playbook Business Solutions | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
-- url: https://www.linkedin.com/jobs/view/4499987385
-
-## J1050 İş geliştirme ve operasyon yöneticisi
-- Egosport Spor Hizmetleri | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 20:01
-- url: https://www.linkedin.com/jobs/view/4499994535
