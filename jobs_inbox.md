@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 14:00 Istanbul
+updated: 2026-12-20 16:00 Istanbul
+
+## J1359 İhracat Bölge Satış Müdürü
+- Peopool Executive | Çayırova District, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
+- url: https://www.linkedin.com/jobs/view/4500816402
+
+## J1358 Satış Danışmanı
+- Nevalife Alacaatlı | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-20 16:00
+- url: https://www.linkedin.com/jobs/view/4504328483
+
+## J1357 Yapı Kimyasalları Müşteri Temsilcisi
+- PillarRise | Yönetim Danışmanlığı | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
+- url: https://www.linkedin.com/jobs/view/4502595350
+
+## J1356 Commercial Manager
+- DP World | İzmit, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
+- url: https://www.linkedin.com/jobs/view/4462420789
+
+## J1355 Psikolog
+- V Psikoterapi Kliniği | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-20 16:00
+- url: https://www.linkedin.com/jobs/view/4502827316
+
+## J1354 Araştırmacı
+- Remax/Hazine | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 16:00
+- url: https://www.linkedin.com/jobs/view/4502814905
 
 ## J1353 Online Content Specialist, Professional Products
 - L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
@@ -1176,27 +1200,3 @@ updated: 2026-12-20 14:00 Istanbul
 ## J1060 Performance Marketing & User Acquisition Manager
 - Nowa Games | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
 - url: https://www.linkedin.com/jobs/view/4481447741
-
-## J1059 National Air Logistics Strategic Customer Development Specialist
-- Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
-- url: https://www.linkedin.com/jobs/view/4493626866
-
-## J1058 Inside Sales Specialist (Dell)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
-- url: https://www.linkedin.com/jobs/view/4500314701
-
-## J1057 Satış ve İş Geliştirme Uzmanı
-- ADK Teknoloji Hizmetleri A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
-- url: https://www.linkedin.com/jobs/view/4500325047
-
-## J1056 SALES ACCOUNT MANAGER
-- Turkcell | Istanbul, Türkiye | LinkedIn | found 2026-12-14 22:01
-- url: https://www.linkedin.com/jobs/view/4500317608
-
-## J1055 EBYS Satış Yöneticisi
-- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-14 20:01
-- url: https://www.linkedin.com/jobs/view/4499991896
-
-## J1054 Digital Sales Manager
-- Adsquad Media | Istanbul, Türkiye | LinkedIn remote | found 2026-12-14 20:01
-- url: https://www.linkedin.com/jobs/view/4498464784

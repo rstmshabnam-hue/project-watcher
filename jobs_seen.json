@@ -1574,72 +1574,18 @@
 "li:4501678407": 1797764459,
 "li:4416635942": 1797764459,
 "li:4502821465": 1797764459,
-"li:4495326220": 1797764459
+"li:4495326220": 1797764459,
+"li:4502814905": 1797771657,
+"li:4502827316": 1797771657,
+"li:4462420789": 1797771657,
+"li:4502595350": 1797771657,
+"li:4504328483": 1797771657,
+"li:4500816402": 1797771657
 },
-"counter": 1353,
-"last_run": 1797764459.259248,
+"counter": 1359,
+"last_run": 1797771657.2015302,
 "initialized": true,
 "sent": [
-{
-"num": "J1054",
-"title": "Digital Sales Manager",
-"company": "Adsquad Media",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4498464784",
-"location": "Istanbul, Türkiye",
-"t": 1797267682,
-"asian": false
-},
-{
-"num": "J1055",
-"title": "EBYS Satış Yöneticisi",
-"company": "Disun Yazılım Hizmetleri",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4499991896",
-"location": "İzmir, İzmir, Türkiye",
-"t": 1797267682,
-"asian": false
-},
-{
-"num": "J1056",
-"title": "SALES ACCOUNT MANAGER",
-"company": "Turkcell",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500317608",
-"location": "Istanbul, Türkiye",
-"t": 1797274883,
-"asian": false
-},
-{
-"num": "J1057",
-"title": "Satış ve İş Geliştirme Uzmanı",
-"company": "ADK Teknoloji Hizmetleri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500325047",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797274883,
-"asian": false
-},
-{
-"num": "J1058",
-"title": "Inside Sales Specialist (Dell)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500314701",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797274883,
-"asian": false
-},
-{
-"num": "J1059",
-"title": "National Air Logistics Strategic Customer Development Specialist",
-"company": "Kuehne+Nagel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493626866",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1797274883,
-"asian": false
-},
 {
 "num": "J1060",
 "title": "Performance Marketing & User Acquisition Manager",
@@ -4578,6 +4524,66 @@
 "url": "https://www.linkedin.com/jobs/view/4495326220",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797764459,
+"asian": false
+},
+{
+"num": "J1354",
+"title": "Araştırmacı",
+"company": "Remax/Hazine",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502814905",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797771657,
+"asian": false
+},
+{
+"num": "J1355",
+"title": "Psikolog",
+"company": "V Psikoterapi Kliniği",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502827316",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1797771657,
+"asian": false
+},
+{
+"num": "J1356",
+"title": "Commercial Manager",
+"company": "DP World",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4462420789",
+"location": "İzmit, Kocaeli, Türkiye",
+"t": 1797771657,
+"asian": false
+},
+{
+"num": "J1357",
+"title": "Yapı Kimyasalları Müşteri Temsilcisi",
+"company": "PillarRise | Yönetim Danışmanlığı",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502595350",
+"location": "Gebze, Kocaeli, Türkiye",
+"t": 1797771657,
+"asian": false
+},
+{
+"num": "J1358",
+"title": "Satış Danışmanı",
+"company": "Nevalife Alacaatlı",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504328483",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1797771657,
+"asian": false
+},
+{
+"num": "J1359",
+"title": "İhracat Bölge Satış Müdürü",
+"company": "Peopool Executive",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500816402",
+"location": "Çayırova District, Kocaeli, Türkiye",
+"t": 1797771657,
 "asian": false
 }
 ]
