@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 16:31 Istanbul
+updated: 2026-12-20 17:31 Istanbul
+
+## F7278 Creative Freelance Profile Creation
+- found: 2026-12-20 17:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Graphic Design, Copywriting, Branding, Creative Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/creative-writing/Creative-Freelance-Profile-Creation
+- I need a professional personal profile or resume that presents me, Rohan Padmakar Vadnere from Nashi
+
+## F7277 STAR Design Digital Product Store
+- found: 2026-12-20 17:31 | USD 15.0-25.0 hourly | bids: 154
+- skills: Website Design, Graphic Design, eCommerce, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Design-Digital-Product-Store
+- I need a modern, user-friendly e-commerce website designed to sell digital products, specifically de
+
+## F7276 Used Car Sales Facility Construction
+- found: 2026-12-20 17:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Project Management, Commercial Cleaning, Building Design, Building Information Modeling, Building Engineering, Construction
+- url: https://www.freelancer.com/projects/construction/Used-Car-Sales-Facility-Construction
+- I'm looking for a skilled contractor to build a comprehensive facility for displaying and selling us
+
+## F7275 SEO Link Building Campaign
+- found: 2026-12-20 17:31 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/SEO-Link-Building-Campaign
+- I need a link-building campaign focused on improving rankings for specific keywords. Please secure 
+
+## F7274 Configure IP-Based Postfix Relay
+- found: 2026-12-20 17:31 | USD 10.0-30.0 fixed | bids: 46
+- skills: System Admin, Linux, DNS, Network Administration, Network Security, Postfix
+- url: https://www.freelancer.com/projects/postfix/Configure-Based-Postfix-Relay
+- I need to fix the SMTP relay configuration on my Proxmox SMTP server and/or Postfix engine. Specific
+
+## F7273 Church Roof Repair Grant Writer
+- found: 2026-12-20 17:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Project Management, Research, Grant Writing, Fundraising, Proposal Writing, Content Writing
+- url: https://www.freelancer.com/projects/grant-writing/Church-Roof-Repair-Grant-Writer-40876382
+- I'm seeking an experienced grant writer to help secure funding for a church roof repair. The roof is
+
+## F7272 Custom Memorial Pendant Prototype and Small Reorders
+- found: 2026-12-20 17:31 | USD 100.0-400.0 fixed | bids: 16
+- skills: CAD/CAM, Casting, Prototyping
+- url: https://www.freelancer.com/projects/prototyping/Custom-Memorial-Pendant-Prototype-Small
+- I’m looking for a U.S.-based jewelry maker to produce one physical sample of an original decorative 
+
+## F7271 Techno-Economic Assessment of Steel Pathways - 20/12/2026 08:32 EST
+- found: 2026-12-20 17:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Research, Chemical Engineering, Research Writing, Industrial Engineering, Statistical Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/chemical-engineering/Techno-Economic-Assessment-Steel
+- I need a detailed techno-economic assessment comparing two steel-making pathways: traditional blast 
+
+## F7270 STAR Daily Excel Data Updates
+- found: 2026-12-20 17:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Daily-Excel-Data-Updates
+- I need help with daily Excel work involving entering and updating data from another Excel file or an
+
+## F7269 STAR Convert Excel Sheets to PDFs
+- found: 2026-12-20 17:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-management/Convert-Excel-Sheets-PDFs
+- I need Excel workbooks converted into separate PDF files, with each worksheet exported as its own PD
+
+## F7268 Set up Google Account and YouTube channel for small business (24h)
+- found: 2026-12-20 17:31 | USD 10.0-10.0 fixed | bids: 6
+- skills: Virtual Assistant, YouTube
+- url: https://www.freelancer.com/projects/virtual-assistant/Set-Google-Account-YouTube-channel
+- Digital Growth Services, a small business, needs a Google Account and a YouTube channel set up, fini
+
+## F7267 SEO EXPERT / MENTOR WANTED — A–Z COMPLETE SEO MASTERY -- 2
+- found: 2026-12-20 17:31 | USD 750.0-1500.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-EXPERT-MENTOR-WANTED-COMPLETE-40876318
+- I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
 
 ## F7266 Performance-Based Marketer Needed to Sell Digital Products (Pay Per Sale) -- 2
 - found: 2026-12-20 16:31 | INR 100000.0-180000.0 fixed | bids: 10
@@ -4440,93 +4512,3 @@ updated: 2026-12-20 16:31 Istanbul
 - skills: Customer Support, Data Analysis, Customer Experience, Predictive Analytics, AI Model Development, AI Automation
 - url: https://www.freelancer.com/projects/data-analysis/Enabled-Lean-Six-Sigma-Roadmap
 - I need a practical Lean Six Sigma continuous improvement roadmap that uses AI to improve quality and
-
-## F6526 Design Ideas and Clear Plan
-- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Product Design, Creative Design, Design, Visual Design
-- url: https://www.freelancer.com/projects/design/Design-Ideas-Clear-Plan
-- I need help developing design ideas and turning them into a clear, practical plan. Please provide cr
-
-## F6525 Airbnb Dispute Evidence and Appeal
-- found: 2026-12-17 16:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Proofreading, Editing, Research Writing, Content Writing, Customer Service, Legal Writing
-- url: https://www.freelancer.com/projects/legal-writing/Airbnb-Dispute-Evidence-Appeal
-- I need help organizing evidence and preparing a strong case for an Airbnb refund or appeal related t
-
-## F6524 Trading Creators for Roadmap Promotion
-- found: 2026-12-17 16:31 | USD 250.0-750.0 fixed | bids: 5
-- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Trading-Creators-for-Roadmap-Promotion
-- I need direct, account-owning trading creators to promote my Trading Roadmap PDF to beginner traders
-
-## F6523 Illustrate a Heartwarming Fox Story
-- found: 2026-12-17 16:31 | USD 750.0-1500.0 fixed | bids: 94
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Digital Art, Book Cover Design
-- url: https://www.freelancer.com/projects/book-cover-design/Illustrate-Heartwarming-Fox-Story
-- Illustrator for a children's book written by my kids (soft pastel style). My children wrote a story,
-
-## F6522 Seller Acquisition & Business Development Partner – THE EDIT Fashion Marketplace
-- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Data Entry, Sales, Virtual Assistant, Web Search, Market Research, Retail Sales
-- url: https://www.freelancer.com/projects/b2b-marketing/Seller-Acquisition-Business-Development
-- THE EDIT (https://fashion-kappa-blush.vercel.app/) is an early-stage multi-brand fashion ecommerce m
-
-## F6521 Promote My Trading Course Affiliate Link
-- found: 2026-12-17 16:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Trading-Course-Affiliate-Link
-- I need trading influencers with active social media followers to promote my affiliate link for a tra
-
-## F6520 Optimize My Freelancer Project Listing
-- found: 2026-12-17 16:31 | USD 10.0-30.0 fixed | bids: 33
-- skills: Copywriting, Proofreading, Editing, Proposal Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-writing/Optimize-Freelancer-Project-Listing
-- 1. Desired Results My Freelancer.com project listing is rewritten and optimized to attract qualifie
-
-## F6519 Article Writers Needed
-- found: 2026-12-17 16:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/proofreading/Article-Writers-Needed-40871594
-- I need well-written, original articles for my project. The content should be clear, accurate, engagi
-
-## F6518 Bookkeeping and Transaction Reconciliation
-- found: 2026-12-17 16:31 | GBP 5.0-10.0 hourly | bids: 25
-- skills: Data Entry, Accounting, Intuit QuickBooks, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/Bookkeeping-Transaction-Reconciliation
-- I need ongoing bookkeeping support focused on accurately recording income and expenses in Accounting
-
-## F6517 White-Hat SEO Outreach Specialist – 5–6 Niche Travel Backlinks/Month
-- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/White-Hat-SEO-Outreach-Specialist
-- I am looking for an experienced, genuine manual SEO outreach specialist to build high-quality, niche
-
-## F6516 Marathi AI Audiobook Narration
-- found: 2026-12-17 16:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Natural Language Processing
-- url: https://www.freelancer.com/projects/ai-text-to-speech/Marathi-Audiobook-Narration
-- I need an AI-based solution to convert long Marathi articles, books, and scripts written in Devanaga
-
-## F6515 Quantitative Data Collection
-- found: 2026-12-17 16:31 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Data Visualization, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-visualization/Quantitative-Data-Collection
-- Authentic Survey Data Collection – India IT/ITeS Mid-Level Professionals (Google Forms) I need an ex
-
-## F6514 4K Chennai Movie Location Photography -- 2
-- found: 2026-12-17 16:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Photography, Cinematography
-- url: https://www.freelancer.com/projects/photography/Chennai-Movie-Location-Photography-40871602
-- Professional 4K/6K Location Photography – Chennai High Court to Marina Beach Project Description I
-
-## F6513 Solusi Digital untuk Pertumbuhan Bisnis
-- found: 2026-12-17 16:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, Article Writing, Public Relations, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Solusi-Digital-untuk-Pertumbuhan-Bisnis
-- 1. Pemasaran Digital & Iklan Berbayar (Performance Marketing) Klien bisnis selalu membutuhkan pelan
-
-## F6512 Sales Partners Wanted - Commission Model
-- found: 2026-12-17 16:31 | USD 10.0-25.0 fixed | bids: 7
-- skills: Sales, Marketing, Business Plans, Business Analysis, Account Management, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Sales-Partners-Wanted-Commission-Model
-- I need commission-based sales partners who can find and bring in small and medium-sized business cus
