@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 22:31 Istanbul
+updated: 2026-12-20 23:31 Istanbul
+
+## F7349 Proofread Business Word Document
+- found: 2026-12-20 23:31 | EUR 250.0-750.0 fixed | bids: 38
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/business-writing/Proofread-Business-Word-Document-40876719
+- I need a business Word document proofread for spelling, grammar, punctuation, and readability. Pleas
+
+## F7348 STAR Handwritten Notes Typing Project
+- found: 2026-12-20 23:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Entry, Proofreading, Excel, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/typing/Handwritten-Notes-Typing-Project-40876695
+- I need handwritten English notes typed accurately into plain text files. The work should preserve th
+
+## F7347 Professional Website for Local Service Business
+- found: 2026-12-20 23:31 | INR 8000.0-20000.0 fixed | bids: 52
+- skills: Website Design
+- url: https://www.freelancer.com/projects/website-design/Professional-Website-for-Local-Service
+- I need a web designer/developer to build a modern, mobile-friendly website for a local service busin
+
+## F7346 Facebook and Instagram Ads Setup for Local Dental Clinic
+- found: 2026-12-20 23:31 | INR 5000.0-15000.0 fixed | bids: 10
+- skills: Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for
+- I need an experienced Facebook and Instagram ads specialist to set up and launch a lead generation c
+
+## F7345 Music Timing Enhancement
+- found: 2026-12-20 23:31 | USD 30.0-250.0 fixed | bids: 13
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-engineering/Music-Timing-Enhancement
+- I'm looking for an experienced audio engineer to tighten the timing on some of my tracks. Requirem
+
+## F7344 Horizontal Photo Collage Creation
+- found: 2026-12-20 23:31 | USD 30.0-250.0 fixed | bids: 118
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, GIMP, Image Processing
+- url: https://www.freelancer.com/projects/gimp/Horizontal-Photo-Collage-Creation
+- I need a skilled photo editor to create a wide horizontal collage. The collage will feature one larg
+
+## F7343 Online Business Idea Research
+- found: 2026-12-20 23:31 | USD 2.0-8.0 hourly | bids: 14
+- skills: Research, Financial Research, Business Plans, Business Analysis, Market Research, Entrepreneurship
+- url: https://www.freelancer.com/projects/business-consultant/Online-Business-Idea-Research
+- I want to start an online business from home and need help choosing a practical, profitable business
+
+## F7342 virtual assistant
+- found: 2026-12-20 23:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Data Entry, Customer Support, Virtual Assistant, Customer Service, Time Management, Internet Research
+- url: https://www.freelancer.com/projects/data-entry/virtual-assistant-40876716
+- We need a virtual assistant to support our team's work. You must be a resident of the United States.
+
+## F7341 STAR Accurate Handwritten Document Retyping
+- found: 2026-12-20 23:31 | EUR 30.0-250.0 fixed | bids: 30
+- skills: Data Entry, Proofreading, Excel, PDF, Word, Typing
+- url: https://www.freelancer.com/projects/document-checking/Accurate-Handwritten-Document-Retyping
+- I need handwritten documents retyped accurately into editable Word documents. Please ensure the text
+
+## F7340 ISO 17020 Crane Inspection System
+- found: 2026-12-20 23:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Technical Writing, Compliance, Documentation, Risk Assessment
+- url: https://www.freelancer.com/projects/documentation/ISO-Crane-Inspection-System
+- I need a complete documentation system for an inspection body preparing for ISO 17020 accreditation.
+
+## F7339 Local Lead Generation for EV Rescue
+- found: 2026-12-20 23:31 | USD 30.0-250.0 fixed | bids: 35
+- skills: Internet Marketing, SEO, Link Building, Sales, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Local-Lead-Generation-for-Rescue
+- Digital Marketing & Lead Generation Manager — Long-Term Monthly Contract Apex EV Rescue is a mobile
 
 ## F7338 QuickBooks Setup and Job Costing
 - found: 2026-12-20 22:31 | USD 250.0-750.0 fixed | bids: 46
@@ -4422,39 +4488,3 @@ updated: 2026-12-20 22:31 Istanbul
 - skills: Data Management, AI Model Development, AI Content Creation, AI Content Editing, AI Development, AI Quality Assurance
 - url: https://www.freelancer.com/projects/ai-training-data/Text-Annotation-Contractors-Needed
 - I need communicative, coachable contractors to support AI model training through text review and dat
-
-## F6601 Diseño editorial de catálogo de bienestar canino para hotelería de lujo | LATAM
-- found: 2026-12-17 22:31 | EUR 50.0-90.0 fixed | bids: 53
-- skills: Graphic Design, Branding, Typography, Adobe InDesign, Format and Layout, Brochure Design
-- url: https://www.freelancer.com/projects/editorial-design/Dise-editorial-cat-logo-bienestar
-- Buscamos a un profesional de diseño editorial que trabaje desde Latinoamérica y tenga experiencia en
-
-## F6600 Cybersecurity indan
-- found: 2026-12-17 22:31 | USD 10.0-15.0 fixed | bids: 0
-- skills: Informatica, Cryptocurrency
-- url: https://www.freelancer.com/projects/cryptocurrency/Cybersecurity-indan
-- I’m looking for an Indian cybersecurity expert because I would like to get some advice and consultat
-
-## F6599 Dark Crime Story Development
-- found: 2026-12-17 22:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Ghostwriting, Book Writing, Screenwriting, Creative Writing, Content Writing, Audio Production
-- url: https://www.freelancer.com/projects/script-writing/Dark-Crime-Story-Development
-- I'm seeking a talented story developer to help plot a dark and realistic crime story for a radio for
-
-## F6598 Engaging Article Writing Needed
-- found: 2026-12-17 22:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Engaging-Article-Writing-Needed-40872252
-- I need well-written, original articles for my project. The content should be clear, accurate, engagi
-
-## F6597 STAR Accurate Contact Data Entry
-- found: 2026-12-17 22:31 | USD 15.0-25.0 hourly | bids: 45
-- skills: Copywriting, Data Entry, Excel, Editing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Accurate-Contact-Data-Entry
-- I need accurate data entry support for transferring names, contact details, and customer information
-
-## F6596 STAR Remote AI Operations and Research Partner
-- found: 2026-12-17 22:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Research, AI Consulting, AI Research, AI Automation, AI Compliance, AI Ethics
-- url: https://www.freelancer.com/projects/ai-research/Remote-Operations-Research-Partner
-- About Nextairbor Nextairbor is a software development company. I lead the AI development team, and
