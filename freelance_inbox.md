@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 07:31 Istanbul
+updated: 2026-12-20 08:31 Istanbul
+
+## F7178 STAR Shopify Store Setup
+- found: 2026-12-20 08:31 | INR 600.0-1500.0 fixed | bids: 27
+- skills: Website Design, eCommerce, HTML, Shopify, Payment Gateway Integration, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-40875751
+- I'm looking for a Shopify expert to help me set up a store to sell physical products. The store wil
+
+## F7177 Zero-Downtime Website Server Migration
+- found: 2026-12-20 08:31 | INR 12500.0-37500.0 fixed | bids: 39
+- skills: Web Security, Cloud Computing, Technical Support, Web Hosting, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/web-development/Zero-Downtime-Website-Server-Migration
+- We are looking for an experienced server/web migration specialist to migrate our website https://www
+
+## F7176 Natural Teeth Enhancement on Photo
+- found: 2026-12-20 08:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Photography, Photoshop, Photo Editing
+- url: https://www.freelancer.com/projects/photoshop/Natural-Teeth-Enhancement-Photo
+- I need two photos edited to enhance teeth naturally. The edit should include: - Subtle whitening an
+
+## F7175 High-Ticket Digital Marketing Leads
+- found: 2026-12-20 08:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Internet Marketing, Sales, Marketing, Advertising, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/High-Ticket-Digital-Marketing-Leads
+- I run a digital marketing and influencer marketing agency and need help running paid ads that genera
+
+## F7174 Beginner Mathematics and Coding Lessons
+- found: 2026-12-20 08:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Education & Tutoring, Mathematics, Coding, Programming, Teaching/Lecturing, Educational Research
+- url: https://www.freelancer.com/projects/mathematics/Beginner-Mathematics-Coding-Lessons
+- I need structured lessons to help a beginner aged 16 years old or above build basic skills in both m
+
+## F7173 STAR Improve Spreadsheet, PDF, or Data File
+- found: 2026-12-20 08:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-cleansing/Improve-Spreadsheet-PDF-Data-File
+- I need an existing spreadsheet, PDF, or data file fixed or improved. Please review the current file,
+
+## F7172 STAR Word Document Data Entry
+- found: 2026-12-20 08:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Data Processing, Excel, Word, Administrative Support, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Data-Entry-40875786
+- I need text from Word documents entered accurately into a spreadsheet. The work involves copying nam
+
+## F7171 STAR Enter 200 PDF Contacts in Excel
+- found: 2026-12-20 08:31 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Enter-PDF-Contacts-Excel
+- I need approximately 200 contacts extracted from PDF files or scanned documents and entered accurate
+
+## F7170 STAR Excel Data Entry from PDFs
+- found: 2026-12-20 08:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Excel, Word, Image Processing, Data Cleansing
+- url: https://www.freelancer.com/projects/image-processing/Excel-Data-Entry-from-PDFs
+- I need approximately 100 rows of customer data entered from PDF and/or image files into a Microsoft 
+
+## F7169 White-Hat SEO Backlink Building
+- found: 2026-12-20 08:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/semrush/White-Hat-SEO-Backlink-Building
+- I need a results-driven SEO backlink strategy focused on white-hat link building, guest posting, and
+
+## F7168 STAR Build QR Civic Complaint Platform
+- found: 2026-12-20 08:31 | INR 1500.0-12500.0 fixed | bids: 47
+- skills: Node.js, Web Development, Full Stack Development, Frontend Development, API Development, Next.js
+- url: https://www.freelancer.com/projects/web-development/Build-Civic-Complaint-Platform
+- Development of SCAN GADCHIROLI – Web-Based Civic Grievance & Management Platform We are looking for
+
+## F7167 STAR Meta Verification & WhatsApp API Expert
+- found: 2026-12-20 08:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Customer Support, Troubleshooting, Technical Support, Documentation, API Integration, Business Management
+- url: https://www.freelancer.com/projects/api-integration/Meta-Verification-WhatsApp-API-Expert
+- # Hiring: Expert Meta Business Verification & WhatsApp Cloud API Specialist I am looking for an exp
 
 ## F7166 STAR Custom Sunglasses Store Website
 - found: 2026-12-20 07:31 | AUD 250.0-750.0 fixed | bids: 119
@@ -4668,57 +4740,3 @@ updated: 2026-12-20 07:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
 - url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Email-Scheduling-40870876
 - I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
-
-## F6388 STAR Landing page copy refresh for local bakery
-- found: 2026-12-17 07:31 | USD 25.0-50.0 fixed | bids: 40
-- skills: Java
-- url: https://www.freelancer.com/projects/java/Landing-page-copy-refresh-for
-- Need a short refresh of our bakery landing page copy.
-
-## F6387 macOS NDIS Invoice Generator
-- found: 2026-12-17 07:31 | AUD 30.0-250.0 fixed | bids: 77
-- skills: Cocoa, Software Testing, Software Development, Swift, Database Management, App Development
-- url: https://www.freelancer.com/projects/app-development/macOS-NDIS-Invoice-Generator
-- I need a simple, generic macOS-compatible application for generating invoices in line with the NDIS 
-
-## F6386 Find Corporate Car Service Leads
-- found: 2026-12-17 07:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Research, Sales, Leads, Web Search, Market Research, Account Management
-- url: https://www.freelancer.com/projects/lead-generation/Find-Corporate-Car-Service-Leads
-- I need help connecting with companies in Vadodara and nearby areas that may require a car facility. 
-
-## F6385 Create Authentic Movie Reviews -- 2
-- found: 2026-12-17 07:31 | USD 2.0-8.0 hourly | bids: 13
-- skills: Copywriting, Editing, Article Writing, Screenwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Create-Authentic-Movie-Reviews
-- I will provide a list of movies for you to review. Each review should be written in English and give
-
-## F6384 STAR Power BI Retail Sales Dashboard -- 2
-- found: 2026-12-17 07:31 | USD 250.0-750.0 fixed | bids: 72
-- skills: SQL, Microsoft Access, SAP, Database Administration, Database Programming, Business Intelligence
-- url: https://www.freelancer.com/projects/sql/Power-Retail-Sales-Dashboard
-- I'm seeking a Business Intelligence and Power BI specialist to design, model, and implement a compre
-
-## F6383 STAR Zoho Desk specialist: build a DevOps ticketing department (Blueprint, SLAs, intake), phase 1
-- found: 2026-12-17 07:31 | INR 50000.0-80000.0 fixed | bids: 24
-- skills: CRM, Zoho, API Integration
-- url: https://www.freelancer.com/projects/zoho/Zoho-Desk-specialist-build-DevOps
-- We are an India-based company already using Zoho Desk across several internal teams. We need an expe
-
-## F6382 STAR Healthcare AI Prompt Development
-- found: 2026-12-17 07:31 | USD 250.0-750.0 fixed | bids: 64
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, AI Chatbot Development, AI Model Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Healthcare-Prompt-Development
-- I need a set of patient-focused healthcare AI prompts designed for patients and caregivers. The prom
-
-## F6381 STAR Boost AI Search Brand Visibility
-- found: 2026-12-17 07:31 | USD 250.0-750.0 fixed | bids: 84
-- skills: SEO, Content Strategy, AI Chatbot Development, AI Model Development, AI Content Creation, AI Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Boost-Search-Brand-Visibility
-- I need to improve my brand’s visibility in AI-powered search experiences, including ChatGPT and othe
-
-## F6380 Saharan Folktale Graphic Novel Illustrator
-- found: 2026-12-17 07:31 | USD 750.0-1500.0 fixed | bids: 41
-- skills: Illustrator, Illustration, Concept Art, Adobe Illustrator, Comics, 2D Drawing
-- url: https://www.freelancer.com/projects/comics/Saharan-Folktale-Graphic-Novel
-- Hello, We are currently looking for a skilled comic-book illustrator to collaborate with us on a com
