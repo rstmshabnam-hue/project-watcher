@@ -1,5 +1,61 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-20 20:01 Istanbul
+updated: 2026-12-20 22:01 Istanbul
+
+## J1376 İş Geliştirme Temsilcisi
+- Vinca Systems | Ankara, Türkiye | LinkedIn remote | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502822937
+
+## J1375 Satış ve Pazarlama Uzmanı
+- CFAVET MEDİKAL | Altınordu, Ordu, Türkiye | LinkedIn remote | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4501197794
+
+## J1374 Healthcare Sales Specialist
+- Wide and Wise | Ankara, Türkiye | LinkedIn remote | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4503608599
+
+## J1373 Satış ve Tanıtım Temsilcisi
+- Human Resources Turkey | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502825773
+
+## J1372 Gönüllü Ekip Üyesi
+- Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4496144012
+
+## J1371 Sınav yapıcı
+- Belgemer Belgelendirme ve Gözetim Hiz. Orman Ürünleri San. Tic. Ltd. Şti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502832578
+
+## J1370 Patient Care Coordinator
+- Teoman Dogan, MD PhD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502833404
+
+## J1369 mutfak Komisi
+- Bagel Bake | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502825718
+
+## J1368 Manager Indirect Procurement
+- adidas | Greater Istanbul | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4422286214
+
+## J1367 Senior Financial Planning & Analysis Specialist
+- Diageo Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4487525153
+
+## J1366 Sigorta Uzmanı (Asian side)
+- Akay Sigorta Ümraniye | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4504509971
+
+## J1365 Inside Sales Specialist (IBM)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502841233
+
+## J1364 Strategic Business Partner in China
+- ideaskop | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4477729095
+
+## J1363 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-20 22:01
+- url: https://www.linkedin.com/jobs/view/4502825716
 
 ## J1362 Gayrimenkul Acentesi (Asian side)
 - TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
@@ -1144,59 +1200,3 @@ updated: 2026-12-20 20:01 Istanbul
 ## J1077 Account Executive, Commercial Accounts
 - Veeam Software | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 14:01
 - url: https://www.linkedin.com/jobs/view/4469608240
-
-## J1076 Sr. Sales Manager
-- Supermicro | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/3518851424
-
-## J1075 Pazarlama Yöneticisi
-- Akyaşam Yönetim Hizmetleri A.Ş. | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4501226156
-
-## J1074 CRM Kampanyalar ve Segment Yönetimi Uzmanı
-- Setur | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4500397218
-
-## J1073 Satış Yöneticisi
-- iCredible Technologies, Inc. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4499568555
-
-## J1072 Sales Manager Personal & Home Care (Türkiye)
-- Barentz | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4502629976
-
-## J1071 National Key Account Manager - FMCG
-- Servet | Istanbul, Türkiye | LinkedIn | found 2026-12-15 14:01
-- url: https://www.linkedin.com/jobs/view/4502647244
-
-## J1070 Kurumsal Satış Müdürü (Asian side)
-- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 12:01
-- url: https://www.linkedin.com/jobs/view/4500389383
-
-## J1069 EDT Kanalı Satış Yöneticisi
-- Doğanay | Istanbul, Türkiye | LinkedIn | found 2026-12-15 12:01
-- url: https://www.linkedin.com/jobs/view/4501442090
-
-## J1068 Senior Data Center Solutions Sales Representative
-- Schneider Electric | Istanbul, Türkiye | LinkedIn remote | found 2026-12-15 10:01
-- url: https://www.linkedin.com/jobs/view/4490802651
-
-## J1067 Dış Ticaret Yöneticisi
-- BERKOSAN | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-15 10:01
-- url: https://www.linkedin.com/jobs/view/4500384311
-
-## J1066 Retail Media Specialist
-- Akakçe | Istanbul, Türkiye | LinkedIn | found 2026-12-15 10:01
-- url: https://www.linkedin.com/jobs/view/4500390099
-
-## J1065 MICE Sales Executive - Conrad Istanbul Bosphorus
-- Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-15 06:01
-- url: https://www.linkedin.com/jobs/view/4502200677
-
-## J1064 Franchise ve Operasyon Müdürü
-- AJA | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-15 04:01
-- url: https://www.linkedin.com/jobs/view/4499969393
-
-## J1063 Territory Lead - Cardiac Surgery - Turkey
-- Peritia | Istanbul, Türkiye | LinkedIn | found 2026-12-15 00:01
-- url: https://www.linkedin.com/jobs/view/4502237512

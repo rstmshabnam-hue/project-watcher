@@ -1583,152 +1583,26 @@
 "li:4500816402": 1797771657,
 "li:4504520400": 1797778868,
 "li:4502823207": 1797778868,
-"li:4502804131": 1797778868
+"li:4502804131": 1797778868,
+"li:4502825716": 1797793261,
+"li:4477729095": 1797793261,
+"li:4502841233": 1797793261,
+"li:4504509971": 1797793261,
+"li:4487525153": 1797793261,
+"li:4422286214": 1797793261,
+"li:4502825718": 1797793261,
+"li:4502833404": 1797793261,
+"li:4502832578": 1797793261,
+"li:4496144012": 1797793261,
+"li:4502825773": 1797793261,
+"li:4503608599": 1797793261,
+"li:4501197794": 1797793261,
+"li:4502822937": 1797793261
 },
-"counter": 1362,
-"last_run": 1797786062.4470944,
+"counter": 1376,
+"last_run": 1797793261.265911,
 "initialized": true,
 "sent": [
-{
-"num": "J1063",
-"title": "Territory Lead - Cardiac Surgery - Turkey",
-"company": "Peritia",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502237512",
-"location": "Istanbul, Türkiye",
-"t": 1797282078,
-"asian": false
-},
-{
-"num": "J1064",
-"title": "Franchise ve Operasyon Müdürü",
-"company": "AJA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499969393",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797296479,
-"asian": false
-},
-{
-"num": "J1065",
-"title": "MICE Sales Executive - Conrad Istanbul Bosphorus",
-"company": "Hilton",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502200677",
-"location": "Greater Istanbul",
-"t": 1797303683,
-"asian": false
-},
-{
-"num": "J1066",
-"title": "Retail Media Specialist",
-"company": "Akakçe",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500390099",
-"location": "Istanbul, Türkiye",
-"t": 1797318082,
-"asian": false
-},
-{
-"num": "J1067",
-"title": "Dış Ticaret Yöneticisi",
-"company": "BERKOSAN",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500384311",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797318082,
-"asian": false
-},
-{
-"num": "J1068",
-"title": "Senior Data Center Solutions Sales Representative",
-"company": "Schneider Electric",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4490802651",
-"location": "Istanbul, Türkiye",
-"t": 1797318082,
-"asian": false
-},
-{
-"num": "J1069",
-"title": "EDT Kanalı Satış Yöneticisi",
-"company": "Doğanay",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501442090",
-"location": "Istanbul, Türkiye",
-"t": 1797325299,
-"asian": false
-},
-{
-"num": "J1070",
-"title": "Kurumsal Satış Müdürü",
-"company": "Gama Sigorta ve Reasürans Brokerliği A. Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500389383",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797325299,
-"asian": true
-},
-{
-"num": "J1071",
-"title": "National Key Account Manager - FMCG",
-"company": "Servet",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502647244",
-"location": "Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1072",
-"title": "Sales Manager Personal & Home Care (Türkiye)",
-"company": "Barentz",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502629976",
-"location": "Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1073",
-"title": "Satış Yöneticisi",
-"company": "iCredible Technologies, Inc.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499568555",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1074",
-"title": "CRM Kampanyalar ve Segment Yönetimi Uzmanı",
-"company": "Setur",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500397218",
-"location": "Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1075",
-"title": "Pazarlama Yöneticisi",
-"company": "Akyaşam Yönetim Hizmetleri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501226156",
-"location": "Esenyurt, Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
-{
-"num": "J1076",
-"title": "Sr. Sales Manager",
-"company": "Supermicro",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/3518851424",
-"location": "Istanbul, Türkiye",
-"t": 1797332466,
-"asian": false
-},
 {
 "num": "J1077",
 "title": "Account Executive, Commercial Accounts",
@@ -4588,6 +4462,146 @@
 "location": "Üsküdar, Istanbul, Türkiye",
 "t": 1797778868,
 "asian": true
+},
+{
+"num": "J1363",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502825716",
+"location": "Greater Istanbul",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1364",
+"title": "Strategic Business Partner in China",
+"company": "ideaskop",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477729095",
+"location": "Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1365",
+"title": "Inside Sales Specialist (IBM)",
+"company": "TD SYNNEX Turkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502841233",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1366",
+"title": "Sigorta Uzmanı",
+"company": "Akay Sigorta Ümraniye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504509971",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797793261,
+"asian": true
+},
+{
+"num": "J1367",
+"title": "Senior Financial Planning & Analysis Specialist",
+"company": "Diageo Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4487525153",
+"location": "Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1368",
+"title": "Manager Indirect Procurement",
+"company": "adidas",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4422286214",
+"location": "Greater Istanbul",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1369",
+"title": "mutfak Komisi",
+"company": "Bagel Bake",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502825718",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1370",
+"title": "Patient Care Coordinator",
+"company": "Teoman Dogan, MD PhD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502833404",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1371",
+"title": "Sınav yapıcı",
+"company": "Belgemer Belgelendirme ve Gözetim Hiz. Orman Ürünleri San. Tic. Ltd. Şti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502832578",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1372",
+"title": "Gönüllü Ekip Üyesi",
+"company": "Terapiko",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496144012",
+"location": "Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1373",
+"title": "Satış ve Tanıtım Temsilcisi",
+"company": "Human Resources Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502825773",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1374",
+"title": "Healthcare Sales Specialist",
+"company": "Wide and Wise",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503608599",
+"location": "Ankara, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1375",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "CFAVET MEDİKAL",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501197794",
+"location": "Altınordu, Ordu, Türkiye",
+"t": 1797793261,
+"asian": false
+},
+{
+"num": "J1376",
+"title": "İş Geliştirme Temsilcisi",
+"company": "Vinca Systems",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4502822937",
+"location": "Ankara, Türkiye",
+"t": 1797793261,
+"asian": false
 }
 ]
 }
