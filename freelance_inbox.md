@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-20 19:31 Istanbul
+updated: 2026-12-20 20:31 Istanbul
+
+## F7325 Assamese Fantasy Novel Ghostwriting
+- found: 2026-12-20 20:31 | EUR 2.0-6.0 hourly | bids: 16
+- skills: Research, Proofreading, Editing, Ghostwriting, eBooks, Fiction
+- url: https://www.freelancer.com/projects/editing/Assamese-Fantasy-Novel-Ghostwriting
+- I need a complete Assamese fiction manuscript of approximately 65,000–70,000 words, written from my 
+
+## F7324 Write Short Movie Reviews
+- found: 2026-12-20 20:31 | USD 8.0-15.0 hourly | bids: 39
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Write-Short-Movie-Reviews
+- I need short, easy-to-read movie reviews for a selected list of films. Each review should show a goo
+
+## F7323 Clear, Professional Content Improvement
+- found: 2026-12-20 20:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Content Writing, Copy Editing
+- url: https://www.freelancer.com/projects/proofreading/Clear-Professional-Content-Improvement
+- I need help writing or improving content so information is explained clearly and easy for readers to
+
+## F7322 Website Content Writing and Editing
+- found: 2026-12-20 20:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Copywriting, Editing, Article Writing, Content Writing, Content Strategy, SEO Writing
+- url: https://www.freelancer.com/projects/content-development/Website-Content-Writing-Editing
+- I need website or marketing content written or edited with care, accuracy, and strong attention to d
+
+## F7321 HOT STAR Abu Dhabi Kiosk Management Assistant
+- found: 2026-12-20 20:31 | USD 150.0-151.0 fixed | bids: 1
+- skills: Excel, Management, Inventory Management, Customer Service, Bookkeeping, Sales Management
+- url: https://www.freelancer.com/projects/management/Abu-Dhabi-Kiosk-Management-Assistant
+- I need a part-time personal assistant based in Abu Dhabi to manage and oversee a kiosk. This role is
+
+## F7320 Website Content for Service Benefits
+- found: 2026-12-20 20:31 | USD 8.0-15.0 hourly | bids: 33
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/article-writing/Website-Content-for-Service-Benefits
+- I need clear, engaging website or blog content that explains my services or products with a strong f
+
+## F7319 Service-Focused Website Content.
+- found: 2026-12-20 20:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Copywriting, Ghostwriting, Content Writing, Digital Marketing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Service-Focused-Website-Content
+- I need clear, engaging website page content for a digital marketing business. The main goal is to ex
+
+## F7318 Assemble New Children's Bike
+- found: 2026-12-20 20:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Project Management, CAD/CAM, Solidworks, Mechanical Engineering, Logistics, Assembly
+- url: https://www.freelancer.com/projects/customer-service/Assemble-New-Children-Bike
+- I need a children's bike assembled. The bike is new and still in the box. Ideal skills and experie
+
+## F7317 STAR Residential Electrical Wiring Layout
+- found: 2026-12-20 20:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: CAD/CAM, Building Architecture, Electrical Engineering, AutoCAD, Building Design, Home Automation
+- url: https://www.freelancer.com/projects/lighting-design/Residential-Electrical-Wiring-Layout
+- I need an electrical wiring layout and installation plan for a house or apartment, focused on lighti
+
+## F7316 Write 40 Spoiler-Free Movie Reviews
+- found: 2026-12-20 20:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Write-Spoiler-Free-Movie-Reviews
+- I need 40 original, short, and simple movie reviews covering recent popular movies for general movie
+
+## F7315 YouTube Content Growth Strategy
+- found: 2026-12-20 20:31 | INR 600.0-900.0 fixed | bids: 0
+- skills: SEO, YouTube, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/youtube/YouTube-Content-Growth-Strategy
+- I want to grow my YouTube channel by getting more views and subscribers. I need support developing s
+
+## F7314 Aviation Crash Risk Prediction Tool
+- found: 2026-12-20 20:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Machine Learning (ML), Data Mining, Statistical Analysis, Data Science, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/aviation/Aviation-Crash-Risk-Prediction-Tool
+- I need a programme for aviation safety researchers that predicts when a plane may be at risk of cras
+
+## F7313 Sales Partner for Enterprise System
+- found: 2026-12-20 20:31 | AUD 250.0-750.0 fixed | bids: 7
+- skills: Sales, Marketing, Enterprise Sales, Account Management, Sales Management, Customer Strategy
+- url: https://www.freelancer.com/projects/sales/Sales-Partner-for-Enterprise-System
+- I have built a system for large companies and want to bring it to market with the right long-term bu
+
+## F7312 STAR Evening Excel Data Entry Assistant
+- found: 2026-12-20 20:31 | USD 15.0-25.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Analysis
+- url: https://www.freelancer.com/projects/administrative-support/Evening-Excel-Data-Entry-Assistant
+- I need a freelancer based in Indonesia to handle data entry and admin tasks from 05.00 pm until 10.0
+
+## F7311 STAR Create Excel Trackers and Calculations
+- found: 2026-12-20 20:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Create-Excel-Trackers-Calculations
+- I need Microsoft Excel spreadsheets created for tracking information and performing calculations. Th
+
+## F7310 STAR Excel Invoice and Report Formulas
+- found: 2026-12-20 20:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Data Processing, Data Entry, Accounting, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Excel-Invoice-Report-Formulas
+- I need help creating Excel formulas and reports for financial or expense data. The work should suppo
+
+## F7309 STAR Branded Office Document Templates
+- found: 2026-12-20 20:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Graphic Design, Excel, Powerpoint, Branding, Word, Corporate Identity
+- url: https://www.freelancer.com/projects/microsoft-word/Branded-Office-Document-Templates
+- I need Word documents, PowerPoint presentations, and Excel spreadsheets designed with a consistent, 
+
+## F7308 Produce Children’s Educational Adventure Audiobook
+- found: 2026-12-20 20:31 | CAD 30.0-250.0 fixed | bids: 4
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Produce-Children-Educational-Adventure
+- I am looking for a talented and creative audio producer to bring an original children's educational 
+
+## F7307 STAR Building a Long-Term Network of Freelance Digital, AI & Software Specialists
+- found: 2026-12-20 20:31 | USD 250.0-750.0 fixed | bids: 117
+- skills: Python, Graphic Design, Software Architecture, Software Development, Artificial Intelligence, Full Stack Development
+- url: https://www.freelancer.com/projects/python/Building-Long-Term-Network-Freelance-40876551
+- PEAKY® is a consulting company specializing in Artificial Intelligence, business automation, digital
 
 ## F7306 STAR Unfollow All Instagram Accounts
 - found: 2026-12-20 19:31 | INR 1500.0-12500.0 fixed | bids: 16
@@ -4428,69 +4542,3 @@ updated: 2026-12-20 19:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Automation, Data Management, Desktop Application
 - url: https://www.freelancer.com/projects/automation/UiPath-Desktop-Form-Automation
 - I need a UiPath automation that reads data from Excel or CSV files and uses it to fill in a desktop 
-
-## F6568 Resume Work Experience Bullet Points
-- found: 2026-12-17 19:31 | INR 750.0-1250.0 hourly | bids: 29
-- skills: Copywriting, Technical Writing, Editing, Resumes, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/career-coaching/Resume-Work-Experience-Bullet-Points
-- I need a few polished, impactful bullet points for the work experience section of my resume or job a
-
-## F6567 Realistic Nighttime Cityscape Drawing
-- found: 2026-12-17 19:31 | USD 30.0-250.0 fixed | bids: 100
-- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Digital Art
-- url: https://www.freelancer.com/projects/2d-drawing/Realistic-Nighttime-Cityscape-Drawing
-- I'm looking for a talented artist to create a detailed, realistic drawing of a nighttime cityscape b
-
-## F6566 Promote Online Training Courses
-- found: 2026-12-17 19:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Internet Marketing, SEO, Sales, Facebook Marketing, Marketing, Customer Service
-- url: https://www.freelancer.com/projects/sales/Promote-Online-Training-Courses
-- I need enthusiastic freelancers to promote and sell Richind & CareerFix online training and skill co
-
-## F6565 Printed Photo Book Creation
-- found: 2026-12-17 19:31 | USD 30.0-250.0 fixed | bids: 154
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Creative Design
-- url: https://www.freelancer.com/projects/photo-editing/Printed-Photo-Book-Creation
-- I'm looking for a freelancer to design and create a printed photo book from my digital photos. The b
-
-## F6564 Boost Skincare Instagram Engagement
-- found: 2026-12-17 19:31 | USD 10.0-30.0 fixed | bids: 38
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Boost-Skincare-Instagram-Engagement
-- I need an Instagram promotion strategy for my beauty business focused on increasing likes and commen
-
-## F6563 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-17 19:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Technical Writing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English
-- I need skilled English content writers to create clear, engaging blog articles focused on Technology
-
-## F6562 Natural Portrait Photo Retouching
-- found: 2026-12-17 19:31 | INR 2500.0-? hourly | bids: 7
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Natural-Portrait-Photo-Retouching
-- I need photo editing focused on retouching people while maintaining a natural, realistic appearance.
-
-## F6561 Zambia Construction Tendering Specialist
-- found: 2026-12-17 19:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Project Management, Civil Engineering, Market Research, Compliance, Procurement, Business Development
-- url: https://www.freelancer.com/projects/procurement/Zambia-Construction-Tendering-Specialist
-- Project Title: Freelance Procurement, Tendering & Business Development Specialist – Zambia Project 
-
-## F6560 HOT STAR Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($10 Per Job Post)
-- found: 2026-12-17 19:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Data Entry, Virtual Assistant, Web Search, Recruitment, Classifieds Posting, Content Writing
-- url: https://www.freelancer.com/projects/account-management/Indeed-Job-Posting-Specialist-Must
-- Job Type: Ongoing / Recurring Payment: $10 per successfully completed job post Work Frequency: Multi
-
-## F6559 Entry level content writers and blog writers needed
-- found: 2026-12-17 19:31 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Proofreading, Blog, Technical Writing, Editing, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40871878
-- I need entry-level content writers to create engaging blog articles focused on technology and busine
-
-## F6558 STAR AWS AI Automation
-- found: 2026-12-17 19:31 | USD 250.0-750.0 fixed | bids: 115
-- skills: Java, Linux, Software Architecture, Amazon Web Services, AWS Lambda, AWS SageMaker
-- url: https://www.freelancer.com/projects/ai-development/AWS-Automation
-- I’m developing an AI project on AWS that uses large language models to automate tasks or workflows. 
