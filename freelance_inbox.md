@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 09:01 Istanbul
+updated: 2026-12-21 10:02 Istanbul
+
+## F7444 STAR Recreate Source Files in Word
+- found: 2026-12-21 10:02 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Data Entry, Proofreading, Excel, Technical Writing, Report Writing, PDF
+- url: https://www.freelancer.com/projects/microsoft-word/Recreate-Source-Files-Word
+- I need a Microsoft Word (.doc) document created from a mix of PDFs, images, spreadsheets, and notes.
+
+## F7443 Legal Tax Planning for Salary Business
+- found: 2026-12-21 10:02 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Legal, Accounting, Tax, Tax Law, Financial Analysis, Financial Planning
+- url: https://www.freelancer.com/projects/tax-compliance/Legal-Tax-Planning-for-Salary
+- I need a Chartered Accountant to help me reduce my income tax legally through effective tax planning
+
+## F7442 Abstract Portrait Painting
+- found: 2026-12-21 10:02 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Visual Arts, Painting
+- url: https://www.freelancer.com/projects/painting/Abstract-Portrait-Painting
+- I need a simple portrait-format painting, approximately 20 x 50 inches, featuring abstract brush str
+
+## F7441 Find 3 Verified Remote Jobs
+- found: 2026-12-21 10:02 | USD 10.0-30.0 fixed | bids: 12
+- skills: Data Entry, Research, Web Search, Recruitment, Internet Research, Data Collection
+- url: https://www.freelancer.com/projects/research/Find-Verified-Remote-Jobs
+- I'm looking for a freelancer to research and identify 3 legitimate job opportunities that match my r
+
+## F7440 Advanced Forex Price Action Mentor & Live Backtesting Coach
+- found: 2026-12-21 10:02 | USD 60.0-160.0 fixed | bids: 12
+- skills: Statistics, Finance, Financial Markets, Mathematics, Risk Management, Risk Assessment
+- url: https://www.freelancer.com/projects/forex-trading/Advanced-Forex-Price-Action-Mentor
+- Advanced Forex Price Action Mentor & Live Backtesting Coach I’m looking for a second mentor to comp
+
+## F7439 STAR Convert Selected Excel Sheets to PDF
+- found: 2026-12-21 10:02 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Selected-Excel-Sheets-PDF
+- I need an Excel file converted into a PDF using only selected worksheets. I will name the worksheets
+
+## F7438 Produce and Master My Pop Song
+- found: 2026-12-21 10:02 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/music-production/Produce-Master-Pop-Song
+- I have raw vocal recordings that I want transformed into a fully furnished, commercial pop song. I n
 
 ## F7437 Secure Website and Online Accounts
 - found: 2026-12-21 09:01 | INR 600.0-1500.0 fixed | bids: 7
@@ -4440,99 +4482,3 @@ updated: 2026-12-21 09:01 Istanbul
 - skills: Sales, Market Research, Digital Marketing, Sales Promotion, Sales Management, Lead Generation
 - url: https://www.freelancer.com/projects/ai-automation/Automation-Business-Development-Partner
 - I need a commission-based business development partner to generate qualified leads and help bring in
-
-## F6697 STAR Enter Contacts From PDF Files
-- found: 2026-12-18 09:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Entry, Excel, Web Search, Copy Typing, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-From-PDF-Files
-- I need contact details extracted accurately from PDF files or scanned documents and entered into a c
-
-## F6696 Proofread Word Documents in US English
-- found: 2026-12-18 09:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/word/Proofread-Word-Documents-English
-- I need Word documents reviewed for spelling and grammar corrections using US English. Please careful
-
-## F6695 Pre-Employment Vetting Project - Casablanca, Morocco -- 3
-- found: 2026-12-18 09:31 | USD 10.0-80.0 fixed | bids: 0
-- skills: Photography, Data Entry, Human Resources, Phone Support, Customer Service, Administrative Support
-- url: https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Project-40872915
-- I need a reliable professional on the ground in Casablanca to verify a candidate’s past employment. 
-
-## F6694 UAE Car Buyers | 14-Day VIN Report Sales Pilot
-- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 8
-- skills: Sales, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/sales/UAE-Car-Buyers-Day-VIN
-- Help people in Dubai and Sharjah check a used car's history in China before they pay a deposit. Our 
-
-## F6693 Reiki Level 1 Course Manual Writer
-- found: 2026-12-18 09:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Content Writing, Training Development, Teaching/Lecturing, Instructional Design, Content Creation, Writing Tutoring
-- url: https://www.freelancer.com/projects/instructional-design/Reiki-Level-Course-Manual-Writer
-- I need a writer to create a complete Reiki Level 1 manual for an online course. The content should u
-
-## F6692 CDR Layout Adjustment
-- found: 2026-12-18 09:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Graphic Design, CorelDRAW
-- url: https://www.freelancer.com/projects/coreldraw/CDR-Layout-Adjustment
-- I need an experienced CorelDRAW designer to resize and rearrange elements in a CDR file for printing
-
-## F6691 Russian-Speaking Car Buyer Outreach in Central Asia
-- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 2
-- skills: Sales, Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/sales/Russian-Speaking-Car-Buyer-Outreach
-- A buyer in Almaty or Bishkek is about to send a deposit for a used car from China. Where would they 
-
-## F6690 Mongolian Car Import Communities | VIN Report Sales
-- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 5
-- skills: Sales, Facebook Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/sales/Mongolian-Car-Import-Communities-VIN
-- We want to reach buyers in Mongolia who are ordering a used car from China or checking one already o
-
-## F6689 Automotive Creator With an Existing Used-Car Audience
-- found: 2026-12-18 09:31 | USD 75.0-90.0 fixed | bids: 4
-- skills: Sales, Affiliate Marketing, Social Media Marketing, Influencer Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Automotive-Creator-With-Existing-Used
-- Do your followers ask you to check cars they are considering importing from China? We want to work d
-
-## F6688 STAR BMS Excel Sheet Creation
-- found: 2026-12-18 09:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Data Entry, Excel, Finance, Business Analysis, Inventory Management, Financial Analysis
-- url: https://www.freelancer.com/projects/data-management/BMS-Excel-Sheet-Creation
-- I need an Excel sheet to integrate with my business management software. The sheet should help me tr
-
-## F6687 Optimize Health Business Profile
-- found: 2026-12-18 09:31 | INR 12500.0-37500.0 fixed | bids: 51
-- skills: SEO, Google Analytics, Content Writing, Social Media Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Optimize-Health-Business-Profile
-- I need my Google Business Profile optimized for a health or wellness service business, with the goal
-
-## F6686 Google SEO for China VIN Checks | Paid Customer Pilot
-- found: 2026-12-18 09:31 | USD 80.0-90.0 fixed | bids: 47
-- skills: SEO, Search Engine Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/seo/Google-SEO-for-China-VIN
-- We sell vehicle history reports to people buying used cars exported from China. We have a multilingu
-
-## F6685 Helical Gear Reducer CAD Simscape Design
-- found: 2026-12-18 09:31 | USD 30.0-60.0 fixed | bids: 14
-- skills: Electronics, Matlab and Mathematica, Mechanical Engineering, Electrical Engineering, Mechatronics, Finite Element Analysis
-- url: https://www.freelancer.com/projects/matlab/Helical-Gear-Reducer-CAD-Simscape
-- Two-Stage Helical Gear Reducer Design (AGMA, CAD Assembly & MATLAB Simscape Multibody) ​Project Over
-
-## F6684 STAR Senior AI Agent Developer Needed – Fix, Debug & Stabilize Existing AI Assistant
-- found: 2026-12-18 09:31 | INR 1500.0-12500.0 fixed | bids: 86
-- skills: Java, JavaScript, Python, PostgreSQL, Backend Development, Frontend Development
-- url: https://www.freelancer.com/projects/fastapi/Senior-Agent-Developer-Needed-Fix
-- I have an existing AI assistant project, built using Python, FastAPI, JavaScript and PostgreSQL, wit
-
-## F6683 Indonesian AI Content Review
-- found: 2026-12-18 09:31 | USD 15.0-25.0 hourly | bids: 8
-- skills: Content Writing, Artificial Intelligence, Natural Language Processing
-- url: https://www.freelancer.com/projects/artificial-intelligence/Indonesian-Content-Review
-- I need an Indonesian-speaking freelancer to support a generative AI project by writing and reviewing
-
-## F6682 STAR Excel Spreadsheets Automation
-- found: 2026-12-18 09:31 | USD 15.0-25.0 hourly | bids: 90
-- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Excel-Spreadsheets-Automation
-- I need help linking multiple Excel spreadsheets into one main spreadsheet. The source spreadsheets a

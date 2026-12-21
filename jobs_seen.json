@@ -1610,212 +1610,33 @@
 "li:4502835612": 1797814857,
 "li:4502820972": 1797814857,
 "li:4501966452": 1797829259,
-"li:4482825582": 1797829259
+"li:4482825582": 1797829259,
+"li:4502865039": 1797836458,
+"li:4502828737": 1797836458,
+"li:4502864193": 1797836458,
+"li:4492610975": 1797836458,
+"li:4502842937": 1797836458,
+"li:4502841914": 1797836458,
+"li:4502853560": 1797836458,
+"li:4502845633": 1797836458,
+"li:4501698394": 1797836458,
+"li:4493984908": 1797836458,
+"li:4502844891": 1797836458,
+"li:4502861057": 1797836458,
+"li:4491605829": 1797836458,
+"li:4471854791": 1797836458,
+"li:4455847008": 1797836458,
+"li:4502853453": 1797836458,
+"li:4502858318": 1797836458,
+"li:4493892739": 1797836458,
+"li:4504554972": 1797836458,
+"li:4504567392": 1797836458,
+"li:4493991682": 1797836458
 },
-"counter": 1386,
-"last_run": 1797829259.1983562,
+"counter": 1406,
+"last_run": 1797836458.0472145,
 "initialized": true,
 "sent": [
-{
-"num": "J1087",
-"title": "Podolog",
-"company": "ALL FOR CLINICS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500389829",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797339673,
-"asian": false
-},
-{
-"num": "J1088",
-"title": "Gürcüce Tercüman",
-"company": "Amerikan Hastanesi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501448038",
-"location": "Zeytinburnu, Istanbul, Türkiye",
-"t": 1797339673,
-"asian": false
-},
-{
-"num": "J1089",
-"title": "Principal SAP CO/PS Consultant",
-"company": "Solvia Digital Solutions",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500734065",
-"location": "Istanbul, Türkiye",
-"t": 1797339673,
-"asian": false
-},
-{
-"num": "J1090",
-"title": "Satış Birimi ve Performans Pazarlama Yöneticisi (Sağlık Turizmi)",
-"company": "Apera Health Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500719529",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797339673,
-"asian": true
-},
-{
-"num": "J1091",
-"title": "After sales service manager",
-"company": "Fagor Profesyonel Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500336542",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797339673,
-"asian": false
-},
-{
-"num": "J1092",
-"title": "Kurumsal Satış ve İş Geliştirme Müdürü(Özel Güvenlik Hizmetleri)",
-"company": "Gözen Security",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4414814708",
-"location": "Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1093",
-"title": "Mobile Gaming Sales Manager",
-"company": "Transsion",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500716644",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1094",
-"title": "International Markets Area Manager",
-"company": "DEVA Holding A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489772763",
-"location": "Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1095",
-"title": "Mimari Satış Yöneticisi",
-"company": "Mento HR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500701231",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1096",
-"title": "PROJE SATIŞ MÜDÜRÜ",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500722317",
-"location": "Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1097",
-"title": "Supplier Development Manager",
-"company": "WIN SOURCE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492430086",
-"location": "Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1098",
-"title": "Uluslararası Satış Uzmanı",
-"company": "CVCheckup İnsan Kaynakları ve Kariyer Danışmanlık Hizmetleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500733493",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1099",
-"title": "IT Enterprise Solutions Manager",
-"company": "Aras Kargo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500719771",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1797346865,
-"asian": true
-},
-{
-"num": "J1100",
-"title": "2D Game Artist",
-"company": "Paper Pigeon Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500393178",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797346865,
-"asian": false
-},
-{
-"num": "J1101",
-"title": "Regional Sales & Marketing Manager",
-"company": "Atlas Copco Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501816165",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1102",
-"title": "Aviation Manager",
-"company": "FlyWT.com",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502692858",
-"location": "Istanbul, Türkiye",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1103",
-"title": "Franchise ve Operasyon Müdürü",
-"company": "AJA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502697514",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1104",
-"title": "Organized Retail Channel Sales Manager",
-"company": "Burda Bebek",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500759168",
-"location": "Greater Istanbul",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1105",
-"title": "Hasta Danışmanı",
-"company": "Elit İstanbul Tıp Merkezi Florya İstanbul",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500743040",
-"location": "Bakırköy, Istanbul, Türkiye",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1106",
-"title": "Regional Sales Executive - Construction Industry",
-"company": "Deka Careers & Coaching",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502694391",
-"location": "Istanbul, Türkiye",
-"t": 1797361271,
-"asian": false
-},
 {
 "num": "J1107",
 "title": "BÖLGE SATIŞ SORUMLUSU",
@@ -4614,6 +4435,206 @@
 "url": "https://www.linkedin.com/jobs/view/4501966452",
 "location": "Istanbul, Türkiye",
 "t": 1797829259,
+"asian": false
+},
+{
+"num": "J1387",
+"title": "Sales Manager - Turkey",
+"company": "Nextcount",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502865039",
+"location": "Greater Istanbul",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1388",
+"title": "Influencer",
+"company": "I Stalk In",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502828737",
+"location": "Beyoglu, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1389",
+"title": "Sales Manager (Mobile Gaming)",
+"company": "Transsion",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502864193",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1390",
+"title": "LCV Sales Region Manager",
+"company": "Toyota Türkiye Pazarlama ve Satış A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4492610975",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1391",
+"title": "Ticari Pazarlama Kategori Yöneticisi",
+"company": "Sütaş Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502842937",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1392",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502841914",
+"location": "Greater Istanbul",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1393",
+"title": "Sales Executive – Türkiye",
+"company": "Virasoft Corporation",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502853560",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1394",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Barsan Global Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502845633",
+"location": "Boyalık, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1395",
+"title": "Sales & Business Development Executive – Türkiye & Europe",
+"company": "Virasoft Corporation",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501698394",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1396",
+"title": "Account Executive",
+"company": "WIN SOURCE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493984908",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1397",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502844891",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": true
+},
+{
+"num": "J1398",
+"title": "E-Ticaret Uzmanı",
+"company": "Mts Hijyen",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502861057",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1399",
+"title": "Marka Pazarlama Uzmanı",
+"company": "Gözalan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491605829",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1400",
+"title": "Pazarlama Uzmanı / Kıdemli Uzmanı",
+"company": "GİZLİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4471854791",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1401",
+"title": "Product Specialist",
+"company": "Toyota Türkiye Pazarlama ve Satış A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4455847008",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1402",
+"title": "Satış Destek Sorumlusu(Yurtdışı Müşteri İlişkileri)",
+"company": "ALKUR KAPI SİSTEMLERİ A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502853453",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1403",
+"title": "Satış Sonrası Hizmetler Bölge Yöneticisi",
+"company": "Randstad Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502858318",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1404",
+"title": "Payroll and Personnel Administration Specialist, Expat",
+"company": "Karadeniz Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493892739",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1405",
+"title": "Visa Operations Specialist (Polish Speaker)",
+"company": "VFS Global",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504554972",
+"location": "Istanbul, Türkiye",
+"t": 1797836458,
+"asian": false
+},
+{
+"num": "J1406",
+"title": "Account Executive",
+"company": "WIN SOURCE",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4493991682",
+"location": "Türkiye",
+"t": 1797836458,
 "asian": false
 }
 ]
