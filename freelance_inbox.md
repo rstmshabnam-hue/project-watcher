@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 08:03 Istanbul
+updated: 2026-12-21 09:01 Istanbul
+
+## F7437 Secure Website and Online Accounts
+- found: 2026-12-21 09:01 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Web Security, Computer Security, Internet Security, Penetration Testing, Network Security, Data Protection
+- url: https://www.freelancer.com/projects/security-auditing/Secure-Website-Online-Accounts
+- I need an ethical cybersecurity specialist to assess and strengthen both my website or web applicati
+
+## F7436 2D Autocad: Mechanical Part Drawings
+- found: 2026-12-21 09:01 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Engineering, CAD/CAM, Mechanical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/autocad/Autocad-Mechanical-Part-Drawings-40877179
+- I need support with making technical drawings on solidworks for mechanical parts. I have a mechanica
+
+## F7435 SEO for More Qualified Leads
+- found: 2026-12-21 09:01 | INR 1500.0-12500.0 fixed | bids: 52
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-for-More-Qualified-Leads
+- I need SEO for my professional or business service website, with the main goal of generating more en
+
+## F7434 STAR Modern Responsive Business Website Development
+- found: 2026-12-21 09:01 | INR 750.0-1250.0 hourly | bids: 33
+- skills: Data Processing, Data Entry, PDF, Web Search, Microsoft Exchange, Data Mining
+- url: https://www.freelancer.com/projects/data-entry/Modern-Responsive-Business-Website
+- I need a professional, modern, and responsive website for my client. The website should have an attr
+
+## F7433 Print-Ready Label Edits
+- found: 2026-12-21 09:01 | AUD 10.0-30.0 fixed | bids: 82
+- skills: Graphic Design, Photoshop, Adobe InDesign, Covers & Packaging, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Print-Ready-Label-Edits
+- I need updates made to an existing product label, including text or spelling corrections and size or
+
+## F7432 Promote YouTube Channel Organically to get 1k subscriber and 4000 watch hours
+- found: 2026-12-21 09:01 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, YouTube, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Promote-YouTube-Channel-Organically-get
+- I need help promoting my YouTube channel through approved, policy-compliant methods to grow toward 1
+
+## F7431 Long-Term Creative Content Writing
+- found: 2026-12-21 09:01 | EUR 30.0-250.0 fixed | bids: 28
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Long-Term-Creative-Content-Writing
+- I need a talented content writer and creative story writer for ongoing projects. The work may involv
+
+## F7430 PDF Grammar and Layout Enhancement
+- found: 2026-12-21 09:01 | INR 600.0-50000.0 fixed | bids: 4
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/content-writing/PDF-Grammar-Layout-Enhancement
+- I need a freelancer to refine a PDF document. The task involves: - Improve wording for clarity and 
+
+## F7429 Short-Term Website Article Writing
+- found: 2026-12-21 09:01 | EUR 30.0-250.0 fixed | bids: 20
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Short-Term-Website-Article-Writing
+- I need creative, well-written blog or website articles for a short-term content project. The article
+
+## F7428 Freelance ERP Sales Deal Closer
+- found: 2026-12-21 09:01 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, ERP, Market Research, Software Sales, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Freelance-ERP-Sales-Deal-Closer
+- Freelance Business Development Executive (BDE) – ERP Sales Company: Axotech Innovations Axotech In
+
+## F7427 PDF Grammar and Layout Enhancement -- 2
+- found: 2026-12-21 09:01 | INR 750.0-2500.0 hourly | bids: 2
+- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/proofreading/PDF-Grammar-Layout-Enhancement
+- I need a freelancer to refine a PDF document. The task involves: - Improve wording for clarity and 
+
+## F7426 Grow Social Media Reach
+- found: 2026-12-21 09:01 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Instagram, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Grow-Social-Media-Reach
+- I need ongoing management of my Instagram, LinkedIn, and YouTube profiles with the main goal of grow
+
+## F7425 Word Document Data Entry
+- found: 2026-12-21 09:01 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Entry, Proofreading, Editing, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Data-Entry-40877166
+- I need data entered into a Microsoft Word document accurately and clearly. Please ensure all content
+
+## F7424 STAR Excel Retail Comparison Dashboard
+- found: 2026-12-21 09:01 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Data Processing, Data Entry, Excel, Business Analysis, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/business-analysis/Excel-Retail-Comparison-Dashboard
+- I need an Excel retail sales dashboard focused on comparing Stores, Products, and Salespeople. The d
+
+## F7423 STAR Power BI Logistics KPI Dashboard
+- found: 2026-12-21 09:01 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Excel, Logistics, Order Processing, Inventory Management, Business Intelligence, Data Visualization
+- url: https://www.freelancer.com/projects/power-bi/Power-Logistics-KPI-Dashboard
+- Project Title: Power BI Dashboard Development for Logistics Performance & KPI Monitoring I am look
+
+## F7422 Brand awareness and sales
+- found: 2026-12-21 09:01 | USD 250.0-750.0 fixed | bids: 116
+- skills: Internet Marketing, SEO, Marketing, Advertising, Shopify, Social Media Marketing
+- url: https://www.freelancer.com/projects/google-ads/Brand-awareness-sales
+- I have a brand-new Shopify apparel store and need to bring in relevant customers through organic sea
+
+## F7421 STAR Virtual Assistant for Email Scheduling -- 7
+- found: 2026-12-21 09:01 | USD 8.0-15.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
+- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40877200
+- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
+
+## F7420  AuraSync macOS Music Experience
+- found: 2026-12-21 09:01 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: C Programming, Python, Objective C, C++ Programming, Swift, Artificial Intelligence
+- url: https://www.freelancer.com/projects/app-designer/AuraSync-macOS-Music-Experience
+- Introducing **AuraSync — Where Music Meets Your Desktop.** What if your desktop could adapt to the 
+
+## F7419 HOT STAR Excel Dashboard for Call Center Analytics -- 2
+- found: 2026-12-21 09:01 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Data Processing, Excel, Statistical Analysis, Business Intelligence, Excel VBA, Data Analytics
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Dashboard-for-Call-Center
+- Problem: AstroSage is an astrology consultation platform, and its call center data had no clear anal
+
+## F7418 STAR Eurotherm PAC SCADA Automation Development
+- found: 2026-12-21 09:01 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: PLC & SCADA, Electrical Engineering, Process Automation, Embedded Systems, Technical Documentation, Alarm Management
+- url: https://www.freelancer.com/projects/automation/Eurotherm-PAC-SCADA-Automation
+- We are looking for an experienced Industrial Automation Developer / Company for the development of a
 
 ## F7417 UiTM On-Site Identity Verification
 - found: 2026-12-21 08:03 | INR 12500.0-37500.0 fixed | bids: 0
@@ -4416,93 +4536,3 @@ updated: 2026-12-21 08:03 Istanbul
 - skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
 - url: https://www.freelancer.com/projects/excel-macros/Excel-Spreadsheets-Automation
 - I need help linking multiple Excel spreadsheets into one main spreadsheet. The source spreadsheets a
-
-## F6681 Recreate Packaging Artwork in Illustrator
-- found: 2026-12-18 08:31 | USD 10.0-30.0 fixed | bids: 84
-- skills: Graphic Design, Illustrator, Branding, Corporate Identity, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Packaging-Artwork-Illustrator
-- I need an Adobe Illustrator file that recreates my existing product packaging design as closely as p
-
-## F6680 Remote Dermatologist
-- found: 2026-12-18 08:31 | INR 1250.0-2500.0 hourly | bids: 1
-- skills: Medical, Medical Writing, Medical Research, Medical Coding
-- url: https://www.freelancer.com/projects/medical/Remote-Dermatologist
-- Hi, Hope you are doing well! Position: Dermatologist Employment Type: Contract Full-time or part-
-
-## F6679 Beginner-Friendly Educational Article
-- found: 2026-12-18 08:31 | HKD 240.0-2000.0 fixed | bids: 38
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/article-rewriting/Beginner-Friendly-Educational-Article
-- I need an informative article or blog post that teaches readers about a topic using clear, simple ex
-
-## F6678 Trap Hip Hop Production -- 2
-- found: 2026-12-18 08:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Music Management, Audio Engineering
-- url: https://www.freelancer.com/projects/music-production/Trap-Hip-Hop-Production-40872864
-- I'm seeking a skilled hip hop producer to create trap music. The project involves music production, 
-
-## F6677 Trap Hip Hop Production
-- found: 2026-12-18 08:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Music Management, Audio Engineering
-- url: https://www.freelancer.com/projects/music-production/Trap-Hip-Hop-Production
-- I'm seeking a skilled hip hop producer to create trap music. The project involves music production, 
-
-## F6676 Commission-Based Creator Outreach VA
-- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Internet Marketing, Data Entry, YouTube, Leads, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Commission-Based-Creator-Outreach
-- I need ongoing creator outreach across Instagram and TikTok equally. You will identify micro creator
-
-## F6675 Beginner-Friendly Educational Article -- 2
-- found: 2026-12-18 08:31 | HKD 240.0-2000.0 fixed | bids: 39
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Educational-Article
-- I need an informative article or blog post that teaches readers about a topic using clear, simple ex
-
-## F6674 STAR Organize All QuickBooks Transactions
-- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Tax Preparation
-- url: https://www.freelancer.com/projects/financial-analysis/Organize-All-QuickBooks-Transactions
-- I need my QuickBooks account cleaned up by sorting and categorizing all transactions currently in th
-
-## F6673 Florida PE for Foundation Plan Updates
-- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Construction Engineering
-- url: https://www.freelancer.com/projects/autocad/Florida-for-Foundation-Plan-Updates
-- Florida Licensed Structural Engineer Needed – Modify Existing Foundation Plans – Limited-Scope Proje
-
-## F6672 Doha Employment Verification Site Visit
-- found: 2026-12-18 08:31 | USD 40.0-50.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Building Architecture, Report Writing, Home Design
-- url: https://www.freelancer.com/projects/field-research/Doha-Employment-Verification-Site-Visit
-- Hello, I hope you're doing well. My name is Muhammad Subhan, We are looking for a reliable local fr
-
-## F6671 Business Development Associate (Freelance / Commission-Based)
-- found: 2026-12-18 08:31 | HKD 80.0-240.0 fixed | bids: 2
-- skills: Sales, Social Media Marketing, Account Management, Business Development
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Associate-Freelance
-- Hiring: Business Development Associate (Freelance / Commission-Based) Employment Type: Freelance / C
-
-## F6670 STAR Enter 200 Contacts Into Excel
-- found: 2026-12-18 08:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Data Processing, Data Entry, Excel, Microsoft Office, Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/data-analysis/Enter-Contacts-Into-Excel
-- I need 200 contacts entered accurately into an Excel spreadsheet from a Word document or text file t
-
-## F6669 Expert Lead Generation for Businesses
-- found: 2026-12-18 08:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Sales, Customer Support, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Expert-Lead-Generation-for-Businesses
-- I need qualified leads for both Homeowners and Businesses, that wants to use the Best Smart Security
-
-## F6668 Remote Image Editing QA Specialist
-- found: 2026-12-18 08:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Photo Retouching, Visual Design, Adobe Photoshop, Content Moderation, Data Annotation
-- url: https://www.freelancer.com/projects/adobe-photoshop/Remote-Image-Editing-Specialist
-- Hi, Hope you are doing well! Position: Image Edit QA Specialist YOE: 1+ Years Employment Type: Con
-
-## F6667 STAR AI Interview Platform Architecture Design
-- found: 2026-12-18 08:31 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: UML Design, User Interface / IA, AutoCAD, UX / User Experience, API, Technical Documentation
-- url: https://www.freelancer.com/projects/architecture/Interview-Platform-Architecture-Design
-- We are developing an in-house AI-powered interview management application and are looking for an exp
