@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 21:01 Istanbul
+updated: 2026-12-21 22:03 Istanbul
+
+## F7616 Create a Fresh Brand Identity
+- found: 2026-12-21 22:03 | INR 12500.0-37500.0 fixed | bids: 33
+- skills: Graphic Design, Photoshop, Branding, Corporate Identity, Adobe Illustrator, Visual Design
+- url: https://www.freelancer.com/projects/branding/Create-Fresh-Brand-Identity
+- I need a complete logo and brand look created within 6 days. The work should establish a clear, prof
+
+## F7615 Ask Creator About Similar Work
+- found: 2026-12-21 22:03 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Proposal Writing, Creative Writing, Content Writing, Writing Tutoring
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Ask-Creator-About-Similar-Work
+- I want to contact a creator to ask whether they can make something similar to their existing work. P
+
+## F7614 Research Tulsa Massacre Family History
+- found: 2026-12-21 22:03 | USD 15.0-25.0 hourly | bids: 18
+- skills: Data Entry, Research, Genealogy, Market Research, Internet Research, Data Collection
+- url: https://www.freelancer.com/projects/genealogy/Research-Tulsa-Massacre-Family-History
+- I need genealogical virtual research focused on ancestors connected to the 1921 Tulsa, Oklahoma Blac
+
+## F7613 Wedding Photo Hair Touch-Up
+- found: 2026-12-21 22:03 | GBP 20.0-250.0 fixed | bids: 117
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Hair-Touch
+- I need help with a few selected wedding photos. Flyaway hairs need to be removed from the man Requi
+
+## F7612 Four-Season Room Addition
+- found: 2026-12-21 22:03 | USD 250.0-750.0 fixed | bids: 52
+- skills: Structural Engineering, Construction Engineering
+- url: https://www.freelancer.com/projects/structural-engineering/Four-Season-Room-Addition
+- Point of connection -- from 4-season walls to house. Structural engineered plan on how to connect th
+
+## F7611 Sports Card Artwork Creation -- 2
+- found: 2026-12-21 22:03 | GBP 250.0-750.0 fixed | bids: 138
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photoshop Design, Design
+- url: https://www.freelancer.com/projects/illustration/Sports-Card-Artwork-Creation
+- I need a talented designer to create artwork and designs for a full set of fishing trading cards. Th
+
+## F7610 Permit-Ready Restaurant TI Plans
+- found: 2026-12-21 22:03 | USD 250.0-750.0 fixed | bids: 60
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Drafting, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Permit-Ready-Restaurant-Plans
+- I have existing plans for a commercial tenant improvement project under 1,000 sq ft in Yolo County, 
+
+## F7609 Format Guide for Amazon Print
+- found: 2026-12-21 22:03 | USD 30.0-250.0 fixed | bids: 87
+- skills: Graphic Design, Typography, Publishing, Adobe InDesign, Interior Design, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/book-design/Format-Guide-for-Amazon-Print
+- I need to turn my existing Guide, self-help, or business book ebook into a polished paperback editio
+
+## F7608 Retrieve Pictures from Computer
+- found: 2026-12-21 22:03 | USD 30.0-250.0 fixed | bids: 24
+- skills: Technical Support, Data Extraction, Computer Repair, Data Analysis, Data Management, Data Backup
+- url: https://www.freelancer.com/projects/data-recovery/Retrieve-Pictures-from-Computer
+- I need assistance in recovering pictures that are currently in possession of someone else. The pictu
+
+## F7607 STAR Excel Stock Tracking Setup
+- found: 2026-12-21 22:03 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Data Analysis
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Stock-Tracking-Setup
+- I need a practical Excel workbook to track stock as I expand my warehouse operations. The system wil
+
+## F7606 Setup Akun Google Organisasi
+- found: 2026-12-21 22:03 | USD 30.0-250.0 fixed | bids: 5
+- skills: Cloud Computing, Technical Support, Account Management, IT strategy, Cloud Security, Google APIs
+- url: https://www.freelancer.com/projects/account-management/Setup-Akun-Google-Organisasi
+- Saya membutuhkan bantuan untuk menyiapkan akun Google bagi organisasi yang akan digunakan untuk pend
+
+## F7605 STAR Global Legal AI Visibility Strategy
+- found: 2026-12-21 22:03 | EUR 30.0-250.0 fixed | bids: 118
+- skills: SEO, Legal Writing, Generative AI, AI Chatbot Development, AI Content Creation, Generative Engine Optimization (GEO)
+- url: https://www.freelancer.com/projects/ai-content-creation/Global-Legal-Visibility-Strategy
+- I need to improve my law firm’s visibility in AI-generated search and answer tools so it is more lik
 
 ## F7604 Half Bath to Full Bath Conversion
 - found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 92
@@ -4446,99 +4518,3 @@ updated: 2026-12-21 21:01 Istanbul
 - skills: Engineering, CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD
 - url: https://www.freelancer.com/projects/mep-design/MEP-Design-for-Rehabilitation-Center
 - Project Overview ​We are seeking an experienced engineer (or multidisciplinary engineering team) to 
-
-## F6863 Google Ads Lead Generation Expert
-- found: 2026-12-18 21:32 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Expert-40873981
-- I need help using Google Ads to generate more sales or leads. Please create or optimize a results-fo
-
-## F6862 Improve Business Research Paper
-- found: 2026-12-18 21:32 | USD 10.0-30.0 fixed | bids: 35
-- skills: Research, Research Writing, Business Analysis, Business Writing, Economics, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Improve-Business-Research-Paper
-- I need help writing or improving a full research paper in business, economics, or management. The wo
-
-## F6861 Reaching Affiliants for English Course for Mexican
-- found: 2026-12-18 21:32 | USD 10.0-30.0 fixed | bids: 9
-- skills: Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Reaching-Affiliants-for-English-Course
-- I need to sell English American Course for Mexicans. I have IT nie on Hotmart but not necesssary I 
-
-## F6860 Instagram Promotion for Brand Awareness
-- found: 2026-12-18 21:32 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Promotion-for-Brand-Awareness
-- I need a promotion on your Instagram influencer page to build awareness for my website, app, or soci
-
-## F6859 Renew Exchange 2023 Certificate
-- found: 2026-12-18 21:32 | USD 30.0-250.0 fixed | bids: 35
-- skills: Troubleshooting, Microsoft Exchange, Active Directory, Microsoft, Windows Server, Network Administration
-- url: https://www.freelancer.com/projects/it-project-management/Renew-Exchange-Certificate
-- I need help renewing a self-issued certificate for Exchange 2023 running on a Windows Server 2012 se
-
-## F6858 Promotional Website Flyer Design
-- found: 2026-12-18 21:32 | AUD 30.0-250.0 fixed | bids: 188
-- skills: Website Design, Graphic Design, Photoshop, Flyer Design, Adobe Illustrator, Digital Marketing
-- url: https://www.freelancer.com/projects/web-design/Promotional-Website-Flyer-Design
-- I need digital flyers designed to promote my products or services on the website. The flyers will be
-
-## F6857 STAR Build a Playful Children’s Shopify Store including adding products to page.
-- found: 2026-12-18 21:32 | USD 30.0-250.0 fixed | bids: 271
-- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Build-Playful-Children-Shopify-Store
-- I need a functional Shopify store for a children’s brand, designed with a bright, playful, and color
-
-## F6856 Improve First-Purchase Lead Conversion
-- found: 2026-12-18 21:32 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Sales, Email Marketing, Conversion Rate Optimization, Marketing Strategy, Sales Management, Customer Retention
-- url: https://www.freelancer.com/projects/sales/Improve-First-Purchase-Lead-Conversion
-- I need to improve how effectively my leads become first-time customers. Most leads first interact wi
-
-## F6855 STAR Excel Hospital Visits Dashboard
-- found: 2026-12-18 21:32 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Hospital-Visits-Dashboard
-- I need an Excel dashboard that tracks patient numbers and visits, with a clear, easy-to-read view of
-
-## F6854 Anaerobic Digester Efficiency Web Predictor
-- found: 2026-12-18 21:32 | INR 10000.0-20000.0 fixed | bids: 32
-- skills: JavaScript, Python, Data Processing, Software Architecture, Biotechnology, Chemical Engineering
-- url: https://www.freelancer.com/projects/web-development/Anaerobic-Digester-Efficiency-Web
-- I need a browser-based tool that takes an organic biomass-fed anaerobic digester’s historical record
-
-## F6853 Technical Screen Tutorial Recording
-- found: 2026-12-18 21:32 | USD 10.0-30.0 fixed | bids: 16
-- skills: SQL, Technical Writing, PostgreSQL, English Grammar, Technical Documentation, Software Engineering
-- url: https://www.freelancer.com/projects/technical-writing/Technical-Screen-Tutorial-Recording
-- You will record a screen tutorial in English (20–50 minutes) while working on a technical task. We w
-
-## F6852 STAR India D2C Product Discovery & Launch
-- found: 2026-12-18 21:32 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Research, Excel, Business Analysis, Market Research, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/sourcing/India-Product-Discovery-Launch
-- Project Title: D2C Product Discovery (2027–2030 Growth), Sourcing & Revenue Launch — India Overview
-
-## F6851 Modular PCB System Design Engineer
-- found: 2026-12-18 21:32 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Raspberry Pi, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/Modular-PCB-System-Design-Engineer
-- # PCB Design Engineer Required – 3 Custom PCB Boards I am looking for an experienced PCB design eng
-
-## F6850 STAR Meta Verification & WhatsApp API Setup
-- found: 2026-12-18 21:32 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Project Management, Cloud Computing, Technical Support, Software Development, Documentation, Business Consulting
-- url: https://www.freelancer.com/projects/api-integration/Meta-Verification-WhatsApp-API-Setup
-- **Job Title: Meta Business Verification & WhatsApp API Setup Expert Required** I am looking for an 
-
-## F6849 Build Airtel Churn AI Assistant
-- found: 2026-12-18 21:32 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Java, Python, Data Mining, Hadoop, Data Science, NumPy
-- url: https://www.freelancer.com/projects/data-science/Build-Airtel-Churn-Assistant
-- **URGENT REQUIREMENT – DATA SCIENCE / AI DEVELOPER** I am looking for an experienced Data Science a
-
-## F6848 STAR AI Project Collaborator – US-Based (No Coding Required)
-- found: 2026-12-18 21:32 | EUR 250.0-750.0 fixed | bids: 32
-- skills: Java, Data Processing, Data Entry, Excel, AI Research, AI Development
-- url: https://www.freelancer.com/projects/ai-training-data/Project-Collaborator-Based-Coding
-- Location: United States (Remote) Job Type: Freelance / Part-Time Experience Level: Entry Level I'm 

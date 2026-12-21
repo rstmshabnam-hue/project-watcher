@@ -1672,142 +1672,27 @@
 "li:4504599782": 1797865285,
 "li:4503107103": 1797865285,
 "li:4504033231": 1797872475,
-"li:4503107017": 1797872475
+"li:4503107017": 1797872475,
+"li:4503115396": 1797879656,
+"li:4503119429": 1797879656,
+"li:4504841313": 1797879656,
+"li:4502832395": 1797879656,
+"li:4502889356": 1797879656,
+"li:4504043040": 1797879656,
+"li:4502895261": 1797879656,
+"li:4502847932": 1797879656,
+"li:4503113340": 1797879656,
+"li:4504598476": 1797879656,
+"li:4504846824": 1797879656,
+"li:4504580553": 1797879656,
+"li:4504821265": 1797879656,
+"li:4502863847": 1797879656,
+"li:4504035909": 1797879656
 },
-"counter": 1447,
-"last_run": 1797872475.2493877,
+"counter": 1460,
+"last_run": 1797879656.1114366,
 "initialized": true,
 "sent": [
-{
-"num": "J1148",
-"title": "Content Creator, Videographer and Video Editor",
-"company": "Prestij Consulting",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501172138",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797426072,
-"asian": false
-},
-{
-"num": "J1149",
-"title": "Conseiller(ère) commercial(e) francophone – Greffe de cheveux (anglais apprécié)",
-"company": "Özel Murat Makascı Polikliniği / Hair Transplant and Aesthetic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503082252",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797426072,
-"asian": true
-},
-{
-"num": "J1150",
-"title": "Entegre Kanatlı Tesisleri Genel Müdürü",
-"company": "Hakan Kıran Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501125611",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797426072,
-"asian": false
-},
-{
-"num": "J1151",
-"title": "Fizyoterapist",
-"company": "Ritim Pilates PT Studio",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503064724",
-"location": "Istanbul, Türkiye",
-"t": 1797426072,
-"asian": false
-},
-{
-"num": "J1152",
-"title": "Osmanbey Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4490857053",
-"location": "Istanbul, Türkiye",
-"t": 1797426072,
-"asian": false
-},
-{
-"num": "J1153",
-"title": "Senior Financial Planning, Reporting & Analysis Manager",
-"company": "Viatris",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486427247",
-"location": "Ortaköy, Istanbul, Türkiye",
-"t": 1797426072,
-"asian": false
-},
-{
-"num": "J1154",
-"title": "Sales Account Manager - EMEA Polymers",
-"company": "Chevron Phillips Chemical Company",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494189155",
-"location": "Greater Istanbul",
-"t": 1797433261,
-"asian": false
-},
-{
-"num": "J1155",
-"title": "Customer Success Manager (Fluent Russian)",
-"company": "S&P Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501899930",
-"location": "Greater Istanbul",
-"t": 1797433261,
-"asian": false
-},
-{
-"num": "J1156",
-"title": "YURTDIŞI İHRACAT-İTHALAT OPERASYON SORUMLUSU",
-"company": "SERVOMATİK ELEKTRONİK SİSTEMLER SAN.ve TİC. LTD. ŞTİ.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501183315",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1797433261,
-"asian": false
-},
-{
-"num": "J1157",
-"title": "Account Manager-Marmara",
-"company": "Videojet Technologies",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503237761",
-"location": "Greater Istanbul",
-"t": 1797447677,
-"asian": false
-},
-{
-"num": "J1158",
-"title": "Account Manager-Marmara",
-"company": "Videojet Technologies",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503233894",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797447677,
-"asian": true
-},
-{
-"num": "J1159",
-"title": "İhracat Satış Temsilcisi",
-"company": "SUA Horeca",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501187983",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797447677,
-"asian": false
-},
-{
-"num": "J1160",
-"title": "Options, Upgrades and CPO Leader, TCA",
-"company": "GE HealthCare",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503206846",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797447677,
-"asian": false
-},
 {
 "num": "J1161",
 "title": "FRANSIZCA BÖLGE SATIŞ UZMANI",
@@ -4676,6 +4561,136 @@
 "url": "https://www.linkedin.com/jobs/view/4503107017",
 "location": "İzmir, İzmir, Türkiye",
 "t": 1797872475,
+"asian": false
+},
+{
+"num": "J1448",
+"title": "Business Development Manager (Rental Properties)",
+"company": "Colife Global",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503119429",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1449",
+"title": "Sales Executive – Beauty & Care",
+"company": "KURA LTD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504841313",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1450",
+"title": "Satış Yöneticisi",
+"company": "KG Sports Partners",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502832395",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1451",
+"title": "Senior Performance Marketing Executive",
+"company": "Hype",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502889356",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1452",
+"title": "Digital Marketing Manager",
+"company": "Shule Bags",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504043040",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1453",
+"title": "Kıdemli Dijital Pazarlama ve Performans Yöneticisi",
+"company": "Turgut Reis Denizcilik Eğitim Kurumu",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502895261",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": true
+},
+{
+"num": "J1454",
+"title": "Growth Manager",
+"company": "Agave Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503113340",
+"location": "Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1455",
+"title": "Trade Marketing Out of Home Channel Manager",
+"company": "Ferrero",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504598476",
+"location": "Greater Istanbul",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1456",
+"title": "Marketing Manager, Türkiye Marketing Team",
+"company": "Amazon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504846824",
+"location": "Greater Istanbul",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1457",
+"title": "E-Commerce & Digital Marketing Specialist",
+"company": "Alfa Laval",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504580553",
+"location": "Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1458",
+"title": "Pazarlama Uzmanı",
+"company": "Live Consulting and Academy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504821265",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": false
+},
+{
+"num": "J1459",
+"title": "Pazarlama Lideri",
+"company": "MedSalus Sağlık Hizmetleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502863847",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1797879656,
+"asian": true
+},
+{
+"num": "J1460",
+"title": "App Measurement Specialist, Large Customer Sales (English, Turkish)",
+"company": "Google",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504035909",
+"location": "Greater Istanbul",
+"t": 1797879656,
 "asian": false
 }
 ]
