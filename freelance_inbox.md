@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 02:31 Istanbul
+updated: 2026-12-21 03:31 Istanbul
+
+## F7383 Dramatic Product Photo Enhancement
+- found: 2026-12-21 03:31 | USD 30.0-250.0 fixed | bids: 22
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Dramatic-Product-Photo-Enhancement
+- I need product photos professionally enhanced with improved lighting, colors, and sharpness while ma
+
+## F7382 Engineer Certification for Garage Slab Trench
+- found: 2026-12-21 03:31 | AUD 300.0-320.0 fixed | bids: 2
+- skills: Project Management, CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/building-designer/Engineer-Certification-for-Garage-Slab
+- Structural engineer needed for a small slab alteration at our home in Point Cook VIC 3030 (garage be
+
+## F7381 Professional PDF Formatting
+- found: 2026-12-21 03:31 | GBP 2.0-5.0 hourly | bids: 36
+- skills: Graphic Design, Typography, Editing, PDF, Adobe InDesign, Word
+- url: https://www.freelancer.com/projects/adobe-acrobat/Professional-PDF-Formatting
+- I need an existing PDF document formatted for a clean, consistent, professional appearance. Please i
+
+## F7380 Professional Content Writer Needed for Website Content Development
+- found: 2026-12-21 03:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Blog, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Professional-Content-Writer-Needed-for-40876869
+- I need well-written blog articles that teach readers about my industry in a clear, useful, and engag
+
+## F7379 STAR Fix Presentation, Spreadsheet or PDF
+- found: 2026-12-21 03:31 | USD 15.0-25.0 hourly | bids: 16
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/editing/Fix-Presentation-Spreadsheet-PDF
+- I need help fixing an issue in an existing presentation, spreadsheet, or PDF. Please review the file
+
+## F7378 CES 2027 PR Brand Representative
+- found: 2026-12-21 03:31 | USD 750.0-1500.0 fixed | bids: 1
+- skills: Public Relations, Brand Management, Media Relations, Event Management
+- url: https://www.freelancer.com/projects/public-relations/CES-Brand-Representative
+- We're looking for an experienced, well-spoken, polished, and professional PR expert to attend Pepcom
+
+## F7377 Grow YouTube Search Rankings
+- found: 2026-12-21 03:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, SEO, Link Building, Marketing, YouTube, Digital Marketing
+- url: https://www.freelancer.com/projects/youtube/Grow-YouTube-Search-Rankings
+- I need to improve my YouTube channel’s visibility in search results through effective SEO. The focus
+
+## F7376 White-Label Financial Report Template Design
+- found: 2026-12-21 03:31 | NZD 250.0-750.0 fixed | bids: 50
+- skills: Graphic Design, Typography, Report Writing, Adobe InDesign, Word, Adobe Illustrator
+- url: https://www.freelancer.com/projects/indesign/White-Label-Financial-Report-Template
+- Document designer: Word template and style guide for financial advice reports We make software that
+
+## F7375 Entry level content writer and blog writers needed
+- found: 2026-12-21 03:31 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Blog, Technical Writing, Editing, Ghostwriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40876865
+- I need entry-level content and blog writers to create articles for general readers, mainly covering 
+
+## F7374 Writing, Research, or Data Support
+- found: 2026-12-21 03:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Data Entry, Research, Technical Writing, Report Writing, Research Writing, Writing
+- url: https://www.freelancer.com/projects/data-analysis/Writing-Research-Data-Support
+- I need support with writing, research, or data-related work. Please share relevant experience and ex
+
+## F7373 UK solicitor (SRA regulated): fixed-fee review of terms, privacy notice and DPIA for a record-keeping web app
+- found: 2026-12-21 03:31 | GBP 20.0-250.0 fixed | bids: 6
+- skills: Legal, Contracts, Family Law, Corporate Law, Data Protection, Technology Law
+- url: https://www.freelancer.com/projects/legal/solicitor-SRA-regulated-fixed-fee
+- I'm a UK founder launching a web product called Left in Charge. It keeps one private file for each p
 
 ## F7372 Launch and Manage TikTok Ads
 - found: 2026-12-21 02:31 | USD 30.0-250.0 fixed | bids: 10
@@ -4416,45 +4482,3 @@ updated: 2026-12-21 02:31 Istanbul
 - skills: Proofreading, Education & Tutoring, Medical Writing, Medical Research, Healthcare Education, Clinical Writing
 - url: https://www.freelancer.com/projects/medical-writing/Review-for-NCLEX-Prep-Content
 - IMPORTANT: THIS PROJECT IS ONLY FOR REGISTERED NURSES WITH A CURRENT, ACTIVE LICENCE. Bids without l
-
-## F6636 Payhip Store Setup for Nonprofit
-- found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 59
-- skills: Website Design, Graphic Design, eCommerce, Product Descriptions, eBay, Website Management
-- url: https://www.freelancer.com/projects/canva/Payhip-Store-Setup-for-Nonprofit
-- Quick Payhip Storefront Setup & Listing Formatting for Nonprofit We are a nonprofit organization 
-
-## F6635 Construction Resource Forecasting Tool
-- found: 2026-12-18 02:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Project Management, Project Scheduling, Construction, Conflict Resolution, Project Planning, Construction Management
-- url: https://www.freelancer.com/projects/construction-management/Construction-Resource-Forecasting-Tool
-- I need a practical tool for forecasting construction or field-work projects and planning resource sc
-
-## F6634 Grow My Beauty Instagram Reach
-- found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Graphic Design, Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Grow-Beauty-Instagram-Reach
-- I need ongoing Instagram management for my beauty account, with the main goal of increasing follower
-
-## F6633 Affiliate marketers for an Egyptian skincare brand — 30% commission per paid order
-- found: 2026-12-18 02:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Instagram
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-marketers-for-Egyptian
-- TOVEE is a new Egyptian skincare brand selling online at tovee.store. We make two products: a 150 ml
-
-## F6632 STAR جرد رقمي شامل لمعجم لسان العرب
-- found: 2026-12-18 02:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: Data Processing, Data Entry, Excel, Database Development, Artificial Intelligence, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/project-40872534
-- # مشروع جرد واستخراج مفردات كتاب لسان العرب لابن منظور # Project: Comprehensive Extraction of Vocab
-
-## F6631 STAR Accurate Google Sheets Data Entry
-- found: 2026-12-18 02:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Google-Sheets-Data-Entry-40872539
-- I need data entered accurately into Google Sheets. Please ensure all information is placed in the co
-
-## F6630 Sign Me Up As PODCAST GUEST
-- found: 2026-12-18 02:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Marketing, eBooks, Music, Social Media Marketing, Podcasting
-- url: https://www.freelancer.com/projects/podcast/Sign-PODCAST-GUEST
-- Hi My name is Robert Stern and I am seeking being a guest on podcasts to promote my new website whi
