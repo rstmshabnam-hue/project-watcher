@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 05:01 Istanbul
+updated: 2026-12-21 06:02 Istanbul
+
+## F7398 Redesign Fact Sheet for Readability
+- found: 2026-12-21 06:02 | AUD 250.0-750.0 fixed | bids: 109
+- skills: Graphic Design, Editing, Adobe InDesign, Word, Microsoft Office, Adobe Illustrator
+- url: https://www.freelancer.com/projects/microsoft-word/Redesign-Fact-Sheet-for-Readability
+- I need our existing fact sheet, currently in a Microsoft Word document, improved with a cleaner layo
+
+## F7397 STAR Data Entry Specialist for Ongoing Data Entry Projects
+- found: 2026-12-21 06:02 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Visualization
+- url: https://www.freelancer.com/projects/data-management/Data-Entry-Specialist-for-Ongoing-40877020
+- I am looking for a reliable, detail oriented and experienced Data Entry Specialist to handle regular
+
+## F7396 Meta Ads Growth Expert Needed
+- found: 2026-12-21 06:02 | AUD 250.0-750.0 fixed | bids: 26
+- skills: Internet Marketing, Link Building, Conversion Rate Optimization, Digital Marketing, Instagram Ads, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Growth-Expert-Needed
+- Meta Ads Specialist | Premium Dermatology Clinic | Ongoing Work DOCTOR SHAMMI, an established Austr
+
+## F7395 Shopify Website & Digital Marketing – Australian Smart Toilet Brand
+- found: 2026-12-21 06:02 | AUD 250.0-750.0 fixed | bids: 133
+- skills: Website Design, eCommerce, Shopify, Conversion Rate Optimization, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Shopify-Website-Digital-Marketing
+- I am launching a new smart toilet brand in Australia and need to build an e-commerce presence that c
 
 ## F7394 Social Media Marketing and Design
 - found: 2026-12-21 05:01 | USD 30.0-250.0 fixed | bids: 11
@@ -4470,21 +4494,3 @@ updated: 2026-12-21 05:01 Istanbul
 - skills: Data Entry, Excel, Virtual Assistant, Recruitment, Internet Research, Talent Acquisition
 - url: https://www.freelancer.com/projects/data-entry/Bonus-Job-Search-Assistant
 - 1. Objective I'm Bryan from Penang, Malaysia. I'm hiring a highly effective freelancer who practise
-
-## F6649 STAR WhatsApp Status Matrimony Campaign
-- found: 2026-12-18 05:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Copywriting, Internet Marketing, Marketing, Advertising, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/WhatsApp-Status-Matrimony-Campaign
-- I need a WhatsApp Status marketing campaign for my matrimony website, focused on getting more regist
-
-## F6648 Daily Full-Time Job Applications
-- found: 2026-12-18 05:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Data Entry, Recruitment, Resumes, Talent Acquisition, Administrative Support, Career Coaching
-- url: https://www.freelancer.com/projects/administrative-support/Daily-Full-Time-Job-Applications
-- I need ongoing help submitting daily applications for full-time positions. Please apply to both remo
-
-## F6647 Find One-Time Thumbnail Design Clients
-- found: 2026-12-18 05:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Graphic Design, Internet Marketing, SEO, Research, Marketing, Branding
-- url: https://www.freelancer.com/projects/graphic-design/Find-One-Time-Thumbnail-Design
-- I want to attract individuals who need one-time thumbnail design services. I need a clear client-acq

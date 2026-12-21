@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 04:00 Istanbul
+updated: 2026-12-21 06:01 Istanbul
 
 ## J1385 Ekip Üyesi
 - Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-21 04:00
