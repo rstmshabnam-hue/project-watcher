@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 20:03 Istanbul
+updated: 2026-12-21 21:01 Istanbul
+
+## F7604 Half Bath to Full Bath Conversion
+- found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 92
+- skills: CAD/CAM, AutoCAD, Building Design, Plumbing
+- url: https://www.freelancer.com/projects/plumbing/Half-Bath-Full-Bath-Conversion
+- I need a professional to convert my half bath into a full bath by adding a corner prefabricated walk
+
+## F7603 Load Bearing Wall Assessment
+- found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 32
+- skills: Civil Engineering, Structural Engineering, Building Design, Building Regulations, Construction Engineering, Construction Management
+- url: https://www.freelancer.com/projects/structural-engineering/Load-Bearing-Wall-Assessment-40878022
+- I need a professional to check if an inside wall between rooms in my single-family house is load-bea
+
+## F7602 Secure Instagram Brand Sponsorships | Instagram Brand Deal & Sponsorship Acquisition
+- found: 2026-12-21 21:01 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/influencer-marketing/Secure-Instagram-Brand-Sponsorships
+- I am a comedy content creator looking for a freelancer who can help me secure paid brand collaborati
+
+## F7601 Optimize Amazon Listing and PPC
+- found: 2026-12-21 21:01 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Copywriting, Internet Marketing, SEO, Google Adwords, Advertising, Amazon App Development
+- url: https://www.freelancer.com/projects/amazon/Optimize-Amazon-Listing-PPC
+- I need to increase sales for an existing Amazon product by improving both the listing and PPC perfor
+
+## F7600 Photo Editing: Item Removal
+- found: 2026-12-21 21:01 | USD 10.0-30.0 fixed | bids: 119
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Item-Removal
+- I need a skilled photo editor to remove an item from one photo. The item is near a person or face an
+
+## F7599 Background Removal Photo Editing - 21/12/2026 12:34 EST
+- found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 71
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Background-Removal-Photo-Editing-EST
+- I have a batch of photos that need the backgrounds professionally removed. My main focus is clean, p
+
+## F7598 Professional Fitness Membership Presentation
+- found: 2026-12-21 21:01 | USD 30.0-250.0 fixed | bids: 145
+- skills: Website Design, Graphic Design, Powerpoint, Typography, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/typography/Professional-Fitness-Membership
+- We are looking for a creative graphic designer to create a modern, attractive presentation introduci
+
+## F7597 Drive White Label Sales Growth
+- found: 2026-12-21 21:01 | USD 30.0-250.0 fixed | bids: 5
+- skills: Sales, Social Media Marketing, Marketing Strategy, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Drive-White-Label-Sales-Growth
+- I need support finding new customers and closing sales for a white label manufacturing business. The
+
+## F7596 Samsung Display Vehicle Integration Bridge
+- found: 2026-12-21 21:01 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Engineering, Electrical Engineering, Software Development, Documentation, Embedded Systems, Signal Processing
+- url: https://www.freelancer.com/projects/engineering/Samsung-Display-Vehicle-Integration
+- I need a custom engineering bridge that makes a 14.53-inch Samsung Neo QLED display work with the Ma
+
+## F7595 Fitness Platform AI Integration & Microservices
+- found: 2026-12-21 21:01 | INR 12500.0-37500.0 fixed | bids: 40
+- skills: Java, Website Design, RESTful, Git, Docker, Microservices
+- url: https://www.freelancer.com/projects/distributed-systems/Fitness-Platform-Integration
+- AI-Powered Fitness Platform (Microservices) Key Skills: Distributed Systems, Microservices, AI Integ
+
+## F7594 AI-Generated Moody Boudoir Art
+- found: 2026-12-21 21:01 | USD 30.0-250.0 fixed | bids: 107
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-image-generation/Generated-Moody-Boudoir-Art
+- I'm seeking an AI artist to create a series of artistic and moody boudoir images for my private coll
 
 ## F7593 Promotional Study Content Writing
 - found: 2026-12-21 20:03 | INR 12500.0-37500.0 fixed | bids: 25
@@ -4476,75 +4542,3 @@ updated: 2026-12-21 20:03 Istanbul
 - skills: Java, Data Processing, Data Entry, Excel, AI Research, AI Development
 - url: https://www.freelancer.com/projects/ai-training-data/Project-Collaborator-Based-Coding
 - Location: United States (Remote) Job Type: Freelance / Part-Time Experience Level: Entry Level I'm 
-
-## F6847 STAR Upload Restaurant Menu to Facebook
-- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Data Entry, Facebook Marketing, Content Writing, Social Media Marketing, Facebook API, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Upload-Restaurant-Menu-Facebook-40873840
-- I need my restaurant’s food and drinks menu, including prices, uploaded to my Facebook page. The men
-
-## F6846 Faux Antique Gold Wood Finish
-- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Arts & Crafts, Painting
-- url: https://www.freelancer.com/projects/painting/Faux-Antique-Gold-Wood-Finish
-- I need some decorative raw wood pieces painted with a faux finish to match a mirror frame with an an
-
-## F6845 Diagnose Windows 11 Sleep Wi-Fi Issue
-- found: 2026-12-18 20:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: System Admin, Computer Security, Troubleshooting, Technical Support, Windows Server, Network Administration
-- url: https://www.freelancer.com/projects/troubleshooting/Diagnose-Windows-Sleep-Issue
-- I need an independent investigation into a Windows 11 Wi-Fi issue that occurs after a laptop wakes f
-
-## F6844 Thai E-Commerce Business Registration Support
-- found: 2026-12-18 20:31 | USD 10.0-1000000.0 fixed | bids: 4
-- skills: Legal, Contracts, Legal Research, Entrepreneurship, Compliance, Legal Writing
-- url: https://www.freelancer.com/projects/business-consultant/Thai-Commerce-Business-Registration
-- **Looking for a Freelance Business Support Specialist / Lawyer: Register 3 Online Businesses Under M
-
-## F6843 We are looking for skilled English content writers Urgently needed -- 2
-- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Copywriting, Research, Blog, Technical Writing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/technical-writing/are-looking-for-skilled-English
-- I need skilled English content writers to create clear, accurate blog articles focused on technology
-
-## F6842 English Customer Support Representative
-- found: 2026-12-18 20:31 | USD 250.0-750.0 fixed | bids: 7
-- skills: Customer Support, Phone Support, Customer Service, Helpdesk, Email Handling, Customer Retention
-- url: https://www.freelancer.com/projects/customer-service/English-Customer-Support-Representative
-- I need customer service support in English across phone, email, and chat channels. You will handle c
-
-## F6841 Ongoing Shop Design Support
-- found: 2026-12-18 20:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Poster Design, Flyer Design
-- url: https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support
-- I need a permanent graphic designer to create flyers, posters, and banners for my shop. The designs 
-
-## F6840 Meta Ads for Drum Dog Memberships
-- found: 2026-12-18 20:31 | GBP 10.0-20.0 fixed | bids: 26
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Drum-Dog
-- I need Meta (Facebook and Instagram) campaigns that drive direct paid membership purchases for Drum 
-
-## F6839 STAR Excel Hospital Data Dashboard
-- found: 2026-12-18 20:31 | INR 750.0-1250.0 hourly | bids: 37
-- skills: Data Processing, Data Entry, Excel, Microsoft Access, MySQL, Microsoft Office
-- url: https://www.freelancer.com/projects/data-visualization/Excel-Hospital-Data-Dashboard
-- I need a clean, professional, and user-friendly Microsoft Excel system to manage hospital and diagno
-
-## F6838 STAR Secure App, Server, and Account Access
-- found: 2026-12-18 20:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: API, Account Management, Security, Cloud Security, DevOps, Network Security
-- url: https://www.freelancer.com/projects/security/Secure-App-Server-Account-Access
-- I need to regain control and secure all accounts, access, and passwords related to my app and infras
-
-## F6837 STAR AI PDF Data Extraction Tool
-- found: 2026-12-18 20:31 | INR 1500.0-12500.0 fixed | bids: 27
-- skills: Data Processing, Excel, OCR, Data Extraction, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/optical-character-recognition/PDF-Data-Extraction-Tool
-- I need an AI-powered tool that lets me bulk upload PDF files and extract required information into a
-
-## F6836 STAR Digital Marketing, Performance Advertising & CRM Automation
-- found: 2026-12-18 20:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: CRM, Google Analytics, Email Marketing, Social Media Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Performance-40873898
-- Engagement: Freelance / Project-Based / Potential Long-Term Association 1. Project Overview We are
