@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 18:03 Istanbul
+updated: 2026-12-21 19:01 Istanbul
+
+## F7584 Polish and Format School Document
+- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Polish-Format-School-Document
+- I need my school or college Word document corrected and saved properly in Microsoft Word. Please fix
+
+## F7583 Looking for an Experienced Meta Ads Expert for Practical E-commerce Training I am looking for an experienced Meta Ads Specialist who has personally managed advertising accounts with a total ad spend of ₹50 Lakh to ₹1 Crore or more. My Objective: I want to
+- found: 2026-12-21 19:01 | INR 600.0-1000.0 fixed | bids: 7
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Looking-for-Experienced-Meta-Ads
+- : I want to learn advanced, practical Meta Ads strategies specifically for E-commerce businesses. 
+
+## F7582 Urgent Document Typing Required
+- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Urgent-Document-Typing-Required
+- I need documents typed accurately and delivered urgently. Please ensure the final text is clear, err
+
+## F7581 Deepen Characters and Fiction Story
+- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Editing, Fiction, Poetry, Creative Writing, Writing Tutoring, Beta Reading
+- url: https://www.freelancer.com/projects/conflict-resolution/Deepen-Characters-Fiction-Story
+- I want to develop my fiction manuscript into a more engaging, polished, and well-structured book whi
+
+## F7580 STAR Organize Accounts and Monthly Reports
+- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping
+- url: https://www.freelancer.com/projects/bookkeeping/Organize-Accounts-Monthly-Reports
+- I need help bringing my accounts up to date using paper receipts and invoices. The work includes acc
+
+## F7579 Energetic Radio Intro/Outro
+- found: 2026-12-21 19:01 | USD 30.0-250.0 fixed | bids: 4
+- skills: Voice Talent, Voice Over
+- url: https://www.freelancer.com/projects/voice-over/Energetic-Radio-Intro-Outro
+- I need a fast and energetic 20-second intro and outro for my radio project. Requirements: - Record
+
+## F7578 STAR Convert Selected Excel Sheets to PDF
+- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Selected-Excel-Sheets-PDF-40877901
+- I need selected worksheets from an Excel file converted into a PDF. The final PDF must match the Exc
+
+## F7577 STAR Research Assistant for Business Finance Providers
+- found: 2026-12-21 19:01 | USD 3.0-7.0 hourly | bids: 23
+- skills: Data Entry, Research, Excel, Report Writing, Public Relations, Market Research
+- url: https://www.freelancer.com/projects/google-sheets/Research-Assistant-for-Business-Finance
+- We're a small business building referral relationships with invoice-factoring companies that serve i
+
+## F7576 HOT STAR Data Entry & Website Copywriting
+- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Copywriting, Data Processing, Data Entry, Excel, CRM, Web Search
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40877927
+- I have two parallel tasks that need to move quickly and accurately. First, I’ll supply a stack of 
+
+## F7575 HOT STAR Data Entry & Website Copywriting -- 2
+- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Copywriting, Data Processing, Data Entry, Excel, CRM, Web Search
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40877929
+- I have two parallel tasks that need to move quickly and accurately. First, I’ll supply a stack of 
+
+## F7574 STAR AI Stock Market Paper Trading Platform
+- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 56
+- skills: Python, Machine Learning (ML), HTML, Risk Management, Web Development, Full Stack Development
+- url: https://www.freelancer.com/projects/full-stack-development/Stock-Market-Paper-Trading-Platform
+- Develop a professional, full-stack Python web application for an AI-powered Indian stock market trad
+
+## F7573 STAR Senior ASP.NET MVC Developer Available
+- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 19
+- skills: .NET, C# Programming, HTML, MVC, ASP.NET, ADO.NET
+- url: https://www.freelancer.com/projects/asp-dot-net-mvc/Senior-ASP-NET-MVC-Developer
+- Hi, I am an ASP.NET MVC / .NET Developer with 8+ years of experience in software development, speci
+
+## F7572 Global Software Project Lead Partners -- 2
+- found: 2026-12-21 19:01 | INR 35000.0-45000.0 fixed | bids: 8
+- skills: Sales, Marketing, Technical Writing, Education & Tutoring, Software Development, Payroll Sales
+- url: https://www.freelancer.com/projects/sales/Global-Software-Project-Lead-Partners
+- Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Ba
 
 ## F7571 Marketing Document Content Writing - 21/12/2026 09:18 EST
 - found: 2026-12-21 18:03 | USD 15.0-25.0 hourly | bids: 48
@@ -4488,63 +4566,3 @@ updated: 2026-12-21 18:03 Istanbul
 - skills: Qt, Web Development, AI Model Development, AI Content Creation, AI Development, AI Integration
 - url: https://www.freelancer.com/projects/web-development/Powered-Test-Case-Creation
 - I need an AI-driven test automation solution that can create test cases automatically. I can provide
-
-## F6823 Antwerpen Document Verification Visit
-- found: 2026-12-18 18:31 | USD 45.0-50.0 fixed | bids: 0
-- skills: Photography, Project Management, Data Entry, Research, Report Writing, Administrative Support
-- url: https://www.freelancer.com/projects/photography/Antwerpen-Document-Verification-Visit
-- I need an in-person document verification completed at an assigned institution in Antwerpen, Belgium
-
-## F6822 STAR Product management
-- found: 2026-12-18 18:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Project Management, Risk Management, Time Management, Scrum, Documentation, Agile Project Management
-- url: https://www.freelancer.com/projects/project-management/Product-management-40873714
-- I need support coordinating my team and keeping product delivery on track. This includes organizing 
-
-## F6821 Promotional Posters for Lead Generation
-- found: 2026-12-18 18:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Graphic Design, Banner Design, Photoshop, Poster Design, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promotional-Posters-for-Lead-Generation
-- I need engaging digital posters to advertise a product or service on social media or a website. The 
-
-## F6820 Grow Foodscape’s Local Customer Reach -- 2
-- found: 2026-12-18 18:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Foodscape-Local-Customer-Reach
-- I need a creative, results-oriented digital marketing strategy to help Foodscape build a strong onli
-
-## F6819 HOT STAR Mengetik Ulang Dokumen Indonesia
-- found: 2026-12-18 18:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, Transcription, Word, Typing
-- url: https://www.freelancer.com/projects/typing/Mengetik-Ulang-Dokumen-Indonesia
-- Saya membutuhkan pekerjaan mengetik ulang dokumen dari foto atau PDF ke format digital dalam Bahasa 
-
-## F6818 STAR Data Entry and Website Copy
-- found: 2026-12-18 18:31 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Copywriting, Data Entry, Excel, Web Scraping, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy
-- I need support with data entry and website copywriting. The work will involve accurately organizing 
-
-## F6817 Entry level content writers and blog writers needed
-- found: 2026-12-18 18:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40873730
-- I need entry-level content writers to create clear, engaging blog articles focused on Technology and
-
-## F6816 STAR Industrial Temperature Resistance Analyzer Prototype
-- found: 2026-12-18 18:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: C Programming, Electronics, Microcontroller, Electrical Engineering, PCB Layout, Software Development
-- url: https://www.freelancer.com/projects/embedded-systems/Industrial-Temperature-Resistance
-- I need a complete working prototype for an industrial temperature versus resistance graph analyzer w
-
-## F6815 Dead Ghost -- 2
-- found: 2026-12-18 18:31 | USD 10.0-30.0 fixed | bids: 40
-- skills: Graphic Design, Branding, T-Shirts, Print Design
-- url: https://www.freelancer.com/projects/print-design/Dead-Ghost
-- I’m gearing up for a new product launch and want a T-shirt that quietly turns heads. The look must s
-
-## F6814 STAR Automation Supplier Data Entry Research for CanadaTronix Automation based in Canada ON and GTA
-- found: 2026-12-18 18:31 | CAD 250.0-750.0 fixed | bids: 40
-- skills: Data Processing, Data Entry, Research, Excel, Data Mining, Data Analysis
-- url: https://www.freelancer.com/projects/research/Automation-Supplier-Data-Entry-Research
-- Data enetr for all automation suppliers information in Canada and US for CanadaTronix Automation bas
