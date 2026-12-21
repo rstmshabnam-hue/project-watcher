@@ -1670,32 +1670,14 @@
 "li:4492684181": 1797865285,
 "li:4492669908": 1797865285,
 "li:4504599782": 1797865285,
-"li:4503107103": 1797865285
+"li:4503107103": 1797865285,
+"li:4504033231": 1797872475,
+"li:4503107017": 1797872475
 },
-"counter": 1445,
-"last_run": 1797865285.6031375,
+"counter": 1447,
+"last_run": 1797872475.2493877,
 "initialized": true,
 "sent": [
-{
-"num": "J1146",
-"title": "Kilit Müşteri Yöneticisi (Oftalmoloji)",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501162832",
-"location": "Istanbul, Türkiye",
-"t": 1797426072,
-"asian": false
-},
-{
-"num": "J1147",
-"title": "Senior Account Manager",
-"company": "Unifonic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494156815",
-"location": "Greater Istanbul",
-"t": 1797426072,
-"asian": false
-},
 {
 "num": "J1148",
 "title": "Content Creator, Videographer and Video Editor",
@@ -4674,6 +4656,26 @@
 "url": "https://www.linkedin.com/jobs/view/4503107103",
 "location": "Istanbul, Türkiye",
 "t": 1797865285,
+"asian": false
+},
+{
+"num": "J1446",
+"title": "ULUSLARARASI PAZARLAMA VE DIŞ TİCARET YÖNETİCİSİ",
+"company": "Efor Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504033231",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797872475,
+"asian": true
+},
+{
+"num": "J1447",
+"title": "Satış ve İş Geliştirme Uzmanı",
+"company": "Nop Digital",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503107017",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1797872475,
 "asian": false
 }
 ]

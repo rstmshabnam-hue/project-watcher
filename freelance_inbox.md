@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 19:01 Istanbul
+updated: 2026-12-21 20:03 Istanbul
+
+## F7593 Promotional Study Content Writing
+- found: 2026-12-21 20:03 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Copywriting, Marketing, Advertising, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/editing/Promotional-Study-Content-Writing
+- I need writing or editing support for study-related content that promotes a product or service. The 
+
+## F7592 Professional Editing Needed
+- found: 2026-12-21 20:03 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Copywriting, Proofreading, Editing, Content Writing, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/content-writing/Professional-Editing-Needed
+- I need a professional editor to review and improve my written content. Please correct spelling, gram
+
+## F7591 Professional Administrative Resume Creation
+- found: 2026-12-21 20:03 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Copywriting, Proofreading, Editing, Resumes, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume
+- I need a polished, professional, and well-organized resume tailored for Administrative or office sup
+
+## F7590 Mastercam 5-Axis Reach Review
+- found: 2026-12-21 20:03 | USD 15.0-25.0 hourly | bids: 4
+- skills: CAD/CAM, Mechanical Engineering, Assembly, CNC Programming, Manufacturing Engineering, Mastercam
+- url: https://www.freelancer.com/projects/master-cam/Mastercam-Axis-Reach-Review
+- I need a one-hour screen-sharing consultation for a 7075 aluminum part programmed in Mastercam on an
+
+## F7589 Polish a Haunted House Story
+- found: 2026-12-21 20:03 | USD 15.0-25.0 hourly | bids: 32
+- skills: Editing, Ghostwriting, Fiction, Creative Writing, Content Writing, Writing Tutoring
+- url: https://www.freelancer.com/projects/content-writing/Polish-Haunted-House-Story
+- I want my haunted-house draft, “THE HAUNTED HOUSE,” polished into a compelling short story while pre
+
+## F7588 ConfTool Setup Audit Needed
+- found: 2026-12-21 20:03 | EUR 30.0-250.0 fixed | bids: 23
+- skills: Technical Support, Payment Processing, System Administration
+- url: https://www.freelancer.com/projects/payment-processing/ConfTool-Setup-Audit-Needed
+- I need an experienced ConfTool Standard administrator to review our existing conference setup and co
+
+## F7587 Real Estate Branding & Marketing Material Design -- 2
+- found: 2026-12-21 20:03 | INR 1500.0-12500.0 fixed | bids: 33
+- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/graphic-design/Real-Estate-Branding-Marketing-Material
+- ### Real Estate Graphic Designer Required – Brochure & Marketing Materials We are looking for an ex
+
+## F7586 STAR AI Response Review Collaboration -- 2
+- found: 2026-12-21 20:03 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Software Testing, AI Model Development, AI Research, AI Writing, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-code-review/Response-Review-Collaboration
+- I need ongoing support with AI and software development projects, with the main focus on reviewing A
+
+## F7585 STAR Offline ETT Workflow Automation Desktop App -- 2
+- found: 2026-12-21 20:03 | EUR 250.0-750.0 fixed | bids: 176
+- skills: Java, Python, C# Programming, Software Development, Automation, Software Engineering
+- url: https://www.freelancer.com/projects/desktop-appl/Offline-ETT-Workflow-Automation-Desktop
+- Datos del proyecto €350,00 – 650,00 EUR PROJECT: COMPLETE OFFLINE DESKTOP APPLICATION FOR ETT ADMI
 
 ## F7584 Polish and Format School Document
 - found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 10
@@ -4494,75 +4548,3 @@ updated: 2026-12-21 19:01 Istanbul
 - skills: CRM, Google Analytics, Email Marketing, Social Media Marketing, Digital Marketing, Lead Generation
 - url: https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Performance-40873898
 - Engagement: Freelance / Project-Based / Potential Long-Term Association 1. Project Overview We are
-
-## F6835 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-18 19:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Editing, Article Writing, Product Descriptions, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/product-descriptions/are-looking-for-skilled-English-40873791
-- I need English product descriptions written in a friendly and conversational tone. Each description 
-
-## F6834 Academic Paper Publication Support Scopus Q1/Q2
-- found: 2026-12-18 19:31 | INR 1000.0-40000.0 fixed | bids: 15
-- skills: Legal, Research, Proofreading, Editing, Legal Research, Legal Writing
-- url: https://www.freelancer.com/projects/legal-research/Academic-Paper-Publication-Support
-- I have a complete first draft of an academic research paper and need end-to-end support to prepare i
-
-## F6833 Remote UAE Accounts Operations Executive
-- found: 2026-12-18 19:31 | USD 30.0-250.0 fixed | bids: 34
-- skills: Accounting, Customer Service, Business Writing, Bookkeeping, Email Handling, Administrative Support
-- url: https://www.freelancer.com/projects/accounting/Remote-UAE-Accounts-Operations-Executive
-- Hiring: Remote Accounts & Business Operations Executive We are looking for an experienced freelance
-
-## F6832 STAR Configure WhatsApp in Meta Inbox
-- found: 2026-12-18 19:31 | USD 10.0-250.0 fixed | bids: 47
-- skills: Project Management, Customer Support, User Interface / IA, Social Media Marketing, Facebook API, Social Media Management
-- url: https://www.freelancer.com/projects/facebook-api/Configure-WhatsApp-Meta-Inbox
-- I need remote assistance via AnyDesk to configure WhatsApp message access in Meta Business Suite wit
-
-## F6831 Realistic Bird Sculpture Painting -- 2
-- found: 2026-12-18 19:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Painting, Art Installation, Sculpture
-- url: https://www.freelancer.com/projects/painting/Realistic-Bird-Sculpture-Painting-40873784
-- I need two small bird sculptures on a fountain painted to look realistic. Requirements: - Sculptur
-
-## F6830 Realistic Bird Sculpture Painting
-- found: 2026-12-18 19:31 | USD 30.0-250.0 fixed | bids: 1
-- skills: Painting, Art Installation, Sculpture
-- url: https://www.freelancer.com/projects/painting/Realistic-Bird-Sculpture-Painting
-- I need two small bird sculptures on a fountain painted to look realistic. Requirements: - Sculptur
-
-## F6829 Build 10 .Edu Dofollow Backlinks
-- found: 2026-12-18 19:31 | USD 10.0-30.0 fixed | bids: 19
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Build-Edu-Dofollow-Backlinks
-- I need 10 high-quality, dofollow .edu backlinks for a kids learning website https://kidslearningapp.
-
-## F6828 IoT Security Research Topic Development -- 2
-- found: 2026-12-18 19:31 | INR 80000.0-120000.0 fixed | bids: 22
-- skills: Research, Computer Security, Technical Writing, Research Writing, Risk Management, Internet of Things (IoT)
-- url: https://www.freelancer.com/projects/network-security/IoT-Security-Research-Topic-Development
-- I need support defining a strong, publishable research topic in IoT and Network Security, with the g
-
-## F6827 STAR Excel Customer Fields Expansion
-- found: 2026-12-18 19:31 | USD 250.0-750.0 fixed | bids: 135
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-management/Excel-Customer-Fields-Expansion
-- I maintain all of my customer information in a single Excel workbook and now need a quick, clean way
-
-## F6826 STAR PDF Data Entry to Google Sheets
-- found: 2026-12-18 19:31 | USD 2.0-8.0 hourly | bids: 22
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/PDF-Data-Entry-Google-Sheets-40873825
-- I need product details or contact lists copied accurately from PDF files or scanned documents into G
-
-## F6825 Packaging Label Designer for Agricultural Products
-- found: 2026-12-18 19:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Graphic Design, Branding, Typography, Illustration, Digital Design, Label Design
-- url: https://www.freelancer.com/projects/graphic-design/Packaging-Label-Designer-for
-- We are looking for an experienced graphic designer to create professional and attractive packaging l
-
-## F6824 STAR AI-Powered Test Case Creation
-- found: 2026-12-18 19:31 | INR 150000.0-250000.0 fixed | bids: 42
-- skills: Qt, Web Development, AI Model Development, AI Content Creation, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/web-development/Powered-Test-Case-Creation
-- I need an AI-driven test automation solution that can create test cases automatically. I can provide

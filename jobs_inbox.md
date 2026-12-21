@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 18:01 Istanbul
+updated: 2026-12-21 20:01 Istanbul
+
+## J1447 Satış ve İş Geliştirme Uzmanı
+- Nop Digital | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-21 20:01
+- url: https://www.linkedin.com/jobs/view/4503107017
+
+## J1446 ULUSLARARASI PAZARLAMA VE DIŞ TİCARET YÖNETİCİSİ (Asian side)
+- Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 20:01
+- url: https://www.linkedin.com/jobs/view/4504033231
 
 ## J1445 Psikolog
 - PRISMA-Psychosocial Risk Management Institute | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-21 18:01 Istanbul
 ## J1148 Content Creator, Videographer and Video Editor
 - Prestij Consulting | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
 - url: https://www.linkedin.com/jobs/view/4501172138
-
-## J1147 Senior Account Manager
-- Unifonic | Greater Istanbul | LinkedIn | found 2026-12-16 16:01
-- url: https://www.linkedin.com/jobs/view/4494156815
-
-## J1146 Kilit Müşteri Yöneticisi (Oftalmoloji)
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
-- url: https://www.linkedin.com/jobs/view/4501162832
