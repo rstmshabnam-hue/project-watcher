@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 16:03 Istanbul
+updated: 2026-12-21 17:01 Istanbul
+
+## F7558 Affiliate Marketers for Fiction E-Books
+- found: 2026-12-21 17:01 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Facebook Marketing, YouTube, eBooks, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Fiction-Books
+- I am looking for affiliate marketers to promote a catalog of 5–6 fictional e-books across three genr
+
+## F7557 Boggoza Health And Nutrition Consultant -- 2
+- found: 2026-12-21 17:01 | USD 15.0-25.0 hourly | bids: 24
+- skills: Health, Nutrition, Content Writing, Public Health, Food Safety
+- url: https://www.freelancer.com/projects/nutrition/Boggoza-Health-And-Nutrition-Consultant
+- I need a series of clear, helpful nutrition posts for my consultancy that build trust by offering pr
+
+## F7556 Urgent Florida Foreclosure Motion Filing
+- found: 2026-12-21 17:01 | USD 30.0-250.0 fixed | bids: 7
+- skills: Legal, Legal Writing, Attorney, Litigation, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal/Urgent-Florida-Foreclosure-Motion-Filing
+- I need a Florida-licensed attorney to urgently review, correct if necessary, and file an Emergency M
+
+## F7555 Native Spanish High-Ticket Sales Closer
+- found: 2026-12-21 17:01 | EUR 250.0-750.0 fixed | bids: 4
+- skills: Sales, Customer Service, Time Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Native-Spanish-High-Ticket-Sales
+- Native Spanish-speaking high-ticket sales closer (remote, commission-based) for Built From Health (b
+
+## F7554 STAR Create Business Tracking Spreadsheets
+- found: 2026-12-21 17:01 | USD 250.0-750.0 fixed | bids: 81
+- skills: Data Processing, Data Entry, Accounting, Excel, Data Analysis, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Create-Business-Tracking-Spreadsheets
+- I need administrative support creating clear, professional documents, reports, or spreadsheets to tr
+
+## F7553 Florida Garage Plan Sealing
+- found: 2026-12-21 17:01 | USD 30.0-250.0 fixed | bids: 31
+- skills: Engineering, Building Architecture, Civil Engineering, Architecture
+- url: https://www.freelancer.com/projects/engineering/Florida-Garage-Plan-Sealing
+- I need an appropriately licensed Florida engineer or architect to review, sign, and seal existing co
+
+## F7552 STAR Fashion Online Store Development
+- found: 2026-12-21 17:01 | USD 15.0-25.0 hourly | bids: 115
+- skills: JavaScript, Website Design, Shopping Cart Integration, CSS, eCommerce, MySQL
+- url: https://www.freelancer.com/projects/web-development/Fashion-Online-Store-Development
+- I need an online store developed for DIMAS WIJAYA to sell clothing or fashion items. The site should
+
+## F7551 Experienced YouTube Documentary Scriptwriter Needed – Research-Based, Storytelling & Engaging Scripts
+- found: 2026-12-21 17:01 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Copywriting, Research, Editing, YouTube, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/script-writing/Experienced-YouTube-Documentary
+- ### About the Project I am looking for a talented and experienced YouTube documentary scriptwriter 
+
+## F7550 Hinglish YouTube Documentary Scriptwriter Needed
+- found: 2026-12-21 17:01 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Research, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/research/Hinglish-YouTube-Documentary
+- ### About the Project I am looking for a talented and experienced YouTube documentary scriptwriter 
+
+## F7549 STAR Improve Client-Facing Spreadsheet Layout
+- found: 2026-12-21 17:01 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Data Processing, Data Entry, Word, Data Visualization, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Improve-Client-Facing-Spreadsheet-Layout
+- I need an Excel or Google Sheets spreadsheet redesigned to make the layout clearer, easier to use, a
+
+## F7548 STAR Build Tpixel AI Photo Generator
+- found: 2026-12-21 17:01 | INR 750.0-1250.0 hourly | bids: 22
+- skills: Machine Learning (ML), Machine Learning Algorithms, AI Design, AI Development, AI App Development, AI Image Generation
+- url: https://www.freelancer.com/projects/ai-image-generation/Build-Tpixel-Photo-Generator
+- I need Tpixel AI developed to create realistic photos from user-provided descriptions. Users should 
 
 ## F7547 STAR Professional Content Writer Needed for Website Content Development
 - found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 66
@@ -4482,69 +4548,3 @@ updated: 2026-12-21 16:03 Istanbul
 - skills: Data Processing, SQL, MySQL, Database Programming, Microsoft SQL Server, Database Development
 - url: https://www.freelancer.com/projects/database-development/SQL-Field-Mapping-Data-Write
 - Creates a controlled environment to map from source to destination. Data can then be inserted and up
-
-## F6800 Meta Ads for Sales Growth
-- found: 2026-12-18 16:32 | INR 1500.0-12500.0 fixed | bids: 32
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Meta-Ads-for-Sales-Growth
-- I need a Meta Ads manager to create, manage, and optimize campaigns focused on generating more sales
-
-## F6799 Blog Content for Digital Product Promotion
-- found: 2026-12-18 16:32 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Digital Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Blog-Content-for-Digital-Product
-- I need engaging blog or article content that promotes a digital product or app. The writing should c
-
-## F6798 On-Site Employment Verification Guinea
-- found: 2026-12-18 16:32 | USD 50.0-60.0 fixed | bids: 0
-- skills: Photography, Research, Report Writing, Human Resources, Documentation, Travel Ready
-- url: https://www.freelancer.com/projects/human-resources/Site-Employment-Verification-Guinea
-- I need an on-site employment verification completed in Conakry, Guinea, at the following location: 
-
-## F6797 STAR Build Physical Products E-Commerce Store
-- found: 2026-12-18 16:32 | INR 100.0-12000.0 hourly | bids: 87
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Backend Development
-- url: https://www.freelancer.com/projects/api-developmet/Build-Physical-Products-Commerce-Store
-- I need an e-commerce website for selling physical products that require shipping. The store should p
-
-## F6796 Build Portable Electrical Training Units
-- found: 2026-12-18 16:32 | INR 400.0-750.0 hourly | bids: 2
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Assembly, Circuit Design
-- url: https://www.freelancer.com/projects/soldering/Build-Portable-Electrical-Training-Units
-- I need portable control units assembled for a Training or demonstration setup. The work includes 0.5
-
-## F6795 INSTAN FRESH!
-- found: 2026-12-18 16:32 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Marketing, Branding, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/branding/INSTAN-FRESH
-- I need clear, engaging English product descriptions and sales copy for clothing and beauty products.
-
-## F6794 VPN Network Architecture Review
-- found: 2026-12-18 16:32 | USD 30.0-250.0 fixed | bids: 25
-- skills: Network Security, Network Engineering, VPN, Network Monitoring
-- url: https://www.freelancer.com/projects/vpn/VPN-Network-Architecture-Review
-- We are seeking a network engineer with extensive experience in VPN operations and maintenance to rev
-
-## F6793 SEO Health Check for Locksmith Site
-- found: 2026-12-18 16:32 | GBP 20.0-250.0 fixed | bids: 90
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
-- url: https://www.freelancer.com/projects/google-website-optimizer/SEO-Health-Check-for-Locksmith
-- I need a one-off SEO health check for a locksmith website that has recently experienced a significan
-
-## F6792 SACE Year 12 Maths Tutoring
-- found: 2026-12-18 16:32 | INR 400.0-750.0 hourly | bids: 0
-- skills: Matlab and Mathematica, Mathematics, Calculus, Tutoring
-- url: https://www.freelancer.com/projects/calculus/SACE-Year-Maths-Tutoring
-- I need an experienced Indian SACE Year 12 Mathematical Methods teacher to help me build strong reaso
-
-## F6791 RK3588S Board Redesign and Prototype
-- found: 2026-12-18 16:32 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Electronics, Electrical Engineering, Embedded Software, PCB Layout, Product Design, Circuit Design
-- url: https://www.freelancer.com/projects/prototyping/Board-Redesign-Prototype
-- We are Smarteye3i Technologies, a DPIIT-recognised assistive-tech startup in India. We need a hardwa
-
-## F6790 STAR Urgent required - Test Automation Engineer
-- found: 2026-12-18 16:32 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Java, Testing / QA, Software Testing, Test Automation, Git, Selenium
-- url: https://www.freelancer.com/projects/java/Urgent-required-Test-Automation-Engineer
-- Freelance Selenium Automation Tester Required We are looking for an experienced Freelance Selenium 
