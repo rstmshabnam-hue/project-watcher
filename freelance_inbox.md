@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 06:02 Istanbul
+updated: 2026-12-21 07:01 Istanbul
+
+## F7404 Luxury PDF Product Catalog Design
+- found: 2026-12-21 07:01 | AUD 30.0-250.0 fixed | bids: 123
+- skills: Graphic Design, Photoshop, Illustrator, Brochure Design, Catalog Design
+- url: https://www.freelancer.com/projects/catalog-design/Luxury-PDF-Product-Catalog-Design
+- I need a luxury and premium PDF catalog designed for online sharing. I will provide product photos, 
+
+## F7403 Browse and Test Online Content
+- found: 2026-12-21 07:01 | HKD 2000.0-6000.0 fixed | bids: 32
+- skills: Technical Writing, Report Writing, Article Writing, Research Writing, Content Creation, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/content-audit/Browse-Test-Online-Content
+- I need someone to browse through the provided online content and test it carefully. Please explore w
+
+## F7402 Australian Brand Name Trademark Clearance
+- found: 2026-12-21 07:01 | AUD 30.0-250.0 fixed | bids: 2
+- skills: Legal, Contracts, Legal Research, Patents, Trademark, Trademark Registration
+- url: https://www.freelancer.com/projects/trademark/Australian-Brand-Name-Trademark
+- I need an Australian trademark attorney to check whether my proposed brand name is available to use 
+
+## F7401 Freelance Apparel Production Merchandiser & Quality Inspector – Delhi NCR, India
+- found: 2026-12-21 07:01 | USD 250.0-750.0 fixed | bids: 0
+- skills: Manufacturing, Supplier Sourcing, Textile Engineering, Procurement, Quality and Reliability Testing, Supply Chain
+- url: https://www.freelancer.com/projects/quality-and-reliability-testing/Freelance-Apparel-Production
+- Summary We are a US-based founding team launching a premium women’s activewear brand in India. We ar
+
+## F7400 STAR Extract Online price data
+- found: 2026-12-21 07:01 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Data Entry, Excel, Web Scraping, Data Mining, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Online-price-data
+- I need market data information extracted from NSE website and compiled into a clean, accurate data f
+
+## F7399 Google Cloud Run Migration Setup
+- found: 2026-12-21 07:01 | USD 10.0-30.0 fixed | bids: 41
+- skills: Cloud Computing, PostgreSQL, Google Cloud Platform, Cloud Security, DevOps, GitHub
+- url: https://www.freelancer.com/projects/google-cloud-platform/Google-Cloud-Run-Migration-Setup
+- create a google server for lovble migration One-time setup Billing: In the Cloud console, open Bil
 
 ## F7398 Redesign Fact Sheet for Readability
 - found: 2026-12-21 06:02 | AUD 250.0-750.0 fixed | bids: 109
@@ -4440,57 +4476,3 @@ updated: 2026-12-21 06:02 Istanbul
 - skills: Graphic Design, Illustrator, Digital Design, Vectorization, Adobe Illustrator, SVG
 - url: https://www.freelancer.com/projects/vector-design/Procreate-Artwork-Print-Ready-Vector
 - Convert Procreate Artwork into High-Quality Vector File I am looking for an experienced graphic des
-
-## F6658 Refine Master’s Medical Research Proposal
-- found: 2026-12-18 06:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/academic-writing/Refine-Master-Medical-Research-Proposal
-- I need my Master’s-level medical research proposal comprehensively revised and improved for universi
-
-## F6657 New Jersey CEPA Retirement Retaliation Case
-- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing, Conflict Resolution
-- url: https://www.freelancer.com/projects/employment-law/New-Jersey-CEPA-Retirement-Retaliation
-- Whistleblower retaliation retirement, early retirement 27 years with the State Of New Jersey CEPA fi
-
-## F6656 House Problem Check
-- found: 2026-12-18 06:31 | AUD 250.0-750.0 fixed | bids: 3
-- skills: Civil Engineering, Structural Engineering, Building Design, Building Regulations, Building Engineering, Construction
-- url: https://www.freelancer.com/projects/building-inspection/House-Problem-Check
-- I need a professional to assess specific issues in my house. Key Tasks: - Inspect cracks in the
-
-## F6655 Art Fair Salesperson, in Central London UK 
-- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Sales, Marketing, Public Relations, Customer Service, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/sales/Art-Fair-Salesperson-Central-London
-- I need a very attractive, well-spoken London resident with strong sales skills to represent original
-
-## F6654 Instagram Commission Promotion Partners
-- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Commission-Promotion-Partners
-- I have a range of digital products available for commission-based promotion. If you have an active I
-
-## F6653 Realistic Family Pencil Portrait Canvas
-- found: 2026-12-18 06:31 | USD 250.0-750.0 fixed | bids: 65
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photo Editing, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/graphic-design/Realistic-Family-Pencil-Portrait-Canvas
-- I need a detailed, realistic pencil portrait canvas created from my photo of a couple or family. The
-
-## F6652 Evaluate and Rank LLM Responses
-- found: 2026-12-18 06:31 | USD 8.0-15.0 hourly | bids: 85
-- skills: Python, Algorithm, Statistics, Machine Learning (ML), Mathematics, AI Model Development
-- url: https://www.freelancer.com/projects/machine-learning/Evaluate-Rank-LLM-Responses
-- I need experienced AI/ML developers with strong Python skills to test and rank LLM responses to prog
-
-## F6651 Freelance T\-Shirt Graphic Designer for Malaysian Streetwear Fashion
-- found: 2026-12-18 06:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Creative Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Freelance-Shirt-Graphic-Designer-for
-- FREELANCE T-SHIRT GRAPHIC DESIGNER WANTED We are looking for a passionate, creative and trend-focus
-
-## F6650 HOT STAR RM4,080 Bonus | Job Search Assistant
-- found: 2026-12-18 06:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Data Entry, Excel, Virtual Assistant, Recruitment, Internet Research, Talent Acquisition
-- url: https://www.freelancer.com/projects/data-entry/Bonus-Job-Search-Assistant
-- 1. Objective I'm Bryan from Penang, Malaysia. I'm hiring a highly effective freelancer who practise
