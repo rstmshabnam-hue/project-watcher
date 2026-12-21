@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 03:41 Istanbul
+updated: 2026-12-21 05:01 Istanbul
+
+## F7394 Social Media Marketing and Design
+- found: 2026-12-21 05:01 | USD 30.0-250.0 fixed | bids: 11
+- skills: Graphic Design, Twitter, Facebook Marketing, Branding, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Social-Media-Marketing-Design
+- Hii Uzma @sabira308 I am Amir Suhel my previous account is suspended I need support with social med
+
+## F7393 Autism Parenting Tips for Newbies
+- found: 2026-12-21 05:01 | USD 50.0-150.0 fixed | bids: 20
+- skills: Technical Writing, Article Writing, Research Writing, Content Writing, Writing, Content Creation
+- url: https://www.freelancer.com/projects/education-consulting/Autism-Parenting-Tips-for-Newbies
+- I need a radio segment focused on providing practical tips for parents of newly diagnosed children w
+
+## F7392 Professional Resume for Administrative Roles
+- found: 2026-12-21 05:01 | USD 10.0-30.0 fixed | bids: 33
+- skills: Graphic Design, Copywriting, Editing, Resumes, Content Writing, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Professional-Resume-for-Administrative
+- I need a polished, professional resume tailored for applying to a specific job or industry in admini
+
+## F7391 Seaglass Ocean Mural
+- found: 2026-12-21 05:01 | USD 250.0-750.0 fixed | bids: 27
+- skills: Graphic Design, Photoshop, Illustration, Caricature & Cartoons, Creative Design, Mural Painting
+- url: https://www.freelancer.com/projects/mural-painting/Seaglass-Ocean-Mural
+- I need a talented artist to create a medium-sized (3-6 feet wide) seaglass mural for an indoor wall.
+
+## F7390 Astrology service available
+- found: 2026-12-21 05:01 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Personal Development, Life Coaching, Writing
+- url: https://www.freelancer.com/projects/personal-development/Astrology-service-available
+- I need a personalized astrology birth chart reading based on my date of birth, exact birth time, and
+
+## F7389 Azure Files Storage Configuration & Migration Specialist Needed
+- found: 2026-12-21 05:01 | USD 30.0-50.0 fixed | bids: 31
+- skills: System Admin, Cloud Computing, Technical Support, Azure, Windows Server, Compliance
+- url: https://www.freelancer.com/projects/it-project-management/Azure-Files-Storage-Configuration
+- This is a small, one-time project. Please provide your estimated cost and completion timeline. I ne
+
+## F7388 Microsoft FinOps and Manufacturing Implementation Plan Refinement
+- found: 2026-12-21 05:01 | AUD 75.0-150.0 fixed | bids: 12
+- skills: Project Management, Accounting, Business Plans, Finance, Project Scheduling
+- url: https://www.freelancer.com/projects/accounting/Microsoft-FinOps-Manufacturing
+- I need an experienced Microsoft Dynamics project planner to refine my existing draft project plan fo
+
+## F7387 Confidential Personal Data Removal Consultation -- 3
+- found: 2026-12-21 05:01 | USD 30.0-250.0 fixed | bids: 14
+- skills: Compliance, Risk Management, Data Analysis, Data Governance, Data Management, Consulting
+- url: https://www.freelancer.com/projects/compliance/Confidential-Personal-Data-Removal-40876944
+- I would like to have all data related to me—such as photos, my profile, and my posting history—held 
+
+## F7386 Create 50,000 Fictional IT Resumes
+- found: 2026-12-21 05:01 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Human Resources, Recruitment, Data Mining, Linkedin, HR Sales, Recruiting Sales
+- url: https://www.freelancer.com/projects/data-management/Create-Fictional-Resumes
+- I need 50,000 professional, realistic-looking IT resumes for online IT training. The resumes should 
+
+## F7385 Senior Electronics Engineer – Circuit Design, PCB Development & Hardware Engineering
+- found: 2026-12-21 05:01 | USD 15.0-25.0 hourly | bids: 29
+- skills: Electronics, Troubleshooting, Electrical Engineering, PCB Layout, Circuit Design, Digital Electronics
+- url: https://www.freelancer.com/projects/analog-electronics/Senior-Electronics-Engineer-Circuit-40876968
+- Project Overview We are looking for an experienced Electronics Engineer to support the design, deve
+
+## F7384 STAR Screen Detection Automation Integration
+- found: 2026-12-21 05:01 | AUD 30.0-250.0 fixed | bids: 96
+- skills: Machine Learning (ML), Computer Vision, Automation, App Development, Machine Learning Algorithms, Image Recognition
+- url: https://www.freelancer.com/projects/automation/Screen-Detection-Automation-Integration
+- I already have an app with recording and screenshot functionality. I need to add reliable on-screen 
 
 ## F7383 Dramatic Product Photo Enhancement
 - found: 2026-12-21 03:41 | USD 30.0-250.0 fixed | bids: 59
@@ -4422,33 +4488,3 @@ updated: 2026-12-21 03:41 Istanbul
 - skills: Graphic Design, Internet Marketing, SEO, Research, Marketing, Branding
 - url: https://www.freelancer.com/projects/graphic-design/Find-One-Time-Thumbnail-Design
 - I want to attract individuals who need one-time thumbnail design services. I need a clear client-acq
-
-## F6646 Build Swiss DoFollow Backlinks
-- found: 2026-12-18 04:31 | EUR 750.0-1500.0 fixed | bids: 37
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Build-Swiss-DoFollow-Backlinks
-- I need to increase my website’s DR/DA through off-page SEO and high-quality, contextual DoFollow bac
-
-## F6645 Recruit Instagram Affiliate Promoters
-- found: 2026-12-18 04:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Recruit-Instagram-Affiliate-Promoters
-- I need direct access to medium-sized Instagram creators with established audiences to promote my dig
-
-## F6644 AutoCAD Three-Phase Power System Drawings
-- found: 2026-12-18 04:31 | CAD 8.0-15.0 hourly | bids: 10
-- skills: Solidworks, Electrical Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/autocad/AutoCAD-Three-Phase-Power-System
-- drawing electrical drawings using autocad for power system 3 phase showing connection from MV substa
-
-## F6643 Earn $50 per Completed Home Inspection + $100–$350 Sale Bonus
-- found: 2026-12-18 04:31 | USD 50.0-51.0 fixed | bids: 6
-- skills: Advertising, Market Research, Customer Service, Digital Agency Sales, Account Management, Business Strategy
-- url: https://www.freelancer.com/projects/lead-generation/Earn-per-Completed-Home-Inspection
-- Know how to find Upstate NY homeowners dealing with a wet basement, excess humidity, or a damp crawl
-
-## F6642 Diseño de PCB para rastreador GPS (ESP8266 + SIM7080G) - una sola cara, listo para fabricar
-- found: 2026-12-18 04:31 | USD 30.0-50.0 fixed | bids: 15
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, PCB Design and Layout, KiCad
-- url: https://www.freelancer.com/projects/kicad/PCB-design-for-GPS-tracker
-- Necesito el diseño completo y listo para producción de una placa PCB para un rastreador GPS de equip
