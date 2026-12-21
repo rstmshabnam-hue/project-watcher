@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 12:01 Istanbul
+updated: 2026-12-21 14:01 Istanbul
+
+## J1423 Territory & Digital Engagement Executive - Malatya
+- Philip Morris International | Malatya, Türkiye | LinkedIn remote | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4504587226
+
+## J1422 Account Executive（Cleaning Equipment）
+- Pudu Robotics | Türkiye | LinkedIn remote | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4477804356
+
+## J1421 Full-Cycle Account Executive (TR)
+- Hardal | Türkiye | LinkedIn remote | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4503649811
+
+## J1420 Finans Yöneticisi (Asian side)
+- RK YAPİ MÜHENDİSLİK | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4502875429
+
+## J1419 Üretim Müdürü
+- ARFEN CONSTRUCTION | Boyalık, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4502856968
+
+## J1418 Account Executive
+- ÜNİTE Edelman | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4502861570
+
+## J1417 Key Account Manager
+- Kaspersky | Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4503672160
+
+## J1416 Hizmet Satış Yöneticisi
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4502882067
+
+## J1415 İş Geliştirme Müdürü
+- Santa Farma Pharmaceuticals | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
+- url: https://www.linkedin.com/jobs/view/4502871674
 
 ## J1414 Patient Coordinator
 - Plastic Surgery Turkey Group | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-21 12:01 Istanbul
 ## J1124 Business development manager(Private sector)-Turkey
 - Snibe | Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
 - url: https://www.linkedin.com/jobs/view/4503013664
-
-## J1123 Office Administration, Sales & Customer Service Coordinator (Automotive Aftermarket)
-- Keiken Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
-- url: https://www.linkedin.com/jobs/view/4500393105
-
-## J1122 Sales Specialist (Asian side)
-- Otreka | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
-- url: https://www.linkedin.com/jobs/view/4500718944
-
-## J1121 Sales Operations Support Specialist
-- VPROF-IT (VK BİLGİ TEKNOLOJİLERİ ANONİM ŞİRKETİ) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
-- url: https://www.linkedin.com/jobs/view/4500735467
-
-## J1120 Senior Sales and Account Management Specialist
-- Remed Assistance | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
-- url: https://www.linkedin.com/jobs/view/4500709893
-
-## J1119 Supplier Development Manager
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-16 04:00
-- url: https://www.linkedin.com/jobs/view/4492417330
-
-## J1118 EBYS Satış Uzmanı
-- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-16 00:00
-- url: https://www.linkedin.com/jobs/view/4500773454
-
-## J1117 Satış Yönetmeni
-- Horoz Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
-- url: https://www.linkedin.com/jobs/view/4500377336
-
-## J1116 Growth Marketing Specialist (Short-Form Video & CRM)
-- Fielse | Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
-- url: https://www.linkedin.com/jobs/view/4486655171
-
-## J1115 Pazarlama Uzmanı
-- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-16 00:00
-- url: https://www.linkedin.com/jobs/view/4500754131
