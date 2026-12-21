@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 14:01 Istanbul
+updated: 2026-12-21 16:01 Istanbul
+
+## J1432 Account Executive
+- WIN SOURCE | Istanbul, Türkiye | LinkedIn remote | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4493999454
+
+## J1431 Business Development Executive (B2B)
+- Grafton Recruitment | Istanbul, Türkiye | LinkedIn remote | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4504013468
+
+## J1430 Commodity Trader and Administrator
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4502865188
+
+## J1429 Foreign Markets Regional Sales Executive (Asian side)
+- FUCHS Lubricants Türkiye | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4441800941
+
+## J1428 Müşteri İlişkileri Uzmanı (Outbound / B2B) (Asian side)
+- Farmazon | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4502880364
+
+## J1427 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4502874681
+
+## J1426 İhracat Satış Sorumlusu
+- Ermak Gıda | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4504592237
+
+## J1425 Perakende Kanal Uzmanı (Key Account Executive) (Asian side)
+- WIWIFY | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4502873074
+
+## J1424 Trakya Bölgesi / Ticari Müşteri İlişkileri Yöneticisi
+- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
+- url: https://www.linkedin.com/jobs/view/4502871756
 
 ## J1423 Territory & Digital Engagement Executive - Malatya
 - Philip Morris International | Malatya, Türkiye | LinkedIn remote | found 2026-12-21 14:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-21 14:01 Istanbul
 ## J1133 Yurt Dışı Satış Yöneticisi
 - Vekon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
 - url: https://www.linkedin.com/jobs/view/4501151072
-
-## J1132 Satış Yöneticisi
-- Akay Global Endüstri Çözümleri A.Ş. | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4501150178
-
-## J1131 Senior Specialist, Growth
-- Paribu | Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4500393821
-
-## J1130 Mass Segment Marketing and Strategy Management Specialist
-- QNB Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
-- url: https://www.linkedin.com/jobs/view/4501119455
-
-## J1129 Digital Marketing Specialist
-- Wide and Wise | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
-- url: https://www.linkedin.com/jobs/view/4501891478
-
-## J1128 Performance Marketing Executive
-- Shule Bags | Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
-- url: https://www.linkedin.com/jobs/view/4454181500
-
-## J1127 Satış Yöneticisi/Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-16 10:00
-- url: https://www.linkedin.com/jobs/view/4501130271
-
-## J1126 Sales Support Specialist (Asian side)
-- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
-- url: https://www.linkedin.com/jobs/view/4499394177
-
-## J1125 Kurumsal Satış Müdürü (Asian side)
-- Gama Sigorta ve Reasürans Brokerliği A. Ş. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
-- url: https://www.linkedin.com/jobs/view/4501120216
-
-## J1124 Business development manager(Private sector)-Turkey
-- Snibe | Istanbul, Türkiye | LinkedIn | found 2026-12-16 08:01
-- url: https://www.linkedin.com/jobs/view/4503013664

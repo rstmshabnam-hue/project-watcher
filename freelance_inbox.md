@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 15:01 Istanbul
+updated: 2026-12-21 16:03 Istanbul
+
+## F7547 STAR Professional Content Writer Needed for Website Content Development
+- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 66
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, SEO Writing
+- url: https://www.freelancer.com/projects/content-development/Professional-Content-Writer-Needed-for
+- I need professional website content for my service pages and landing pages, written to generate more
+
+## F7546 Mechanical and Industrial Product Design – Innovative Desktop Catalog
+- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 34
+- skills: Industrial Design, Mechanical Engineering, Concept Design, Product Design, DFM (Design for Manufacturing), Prototyping
+- url: https://www.freelancer.com/projects/mechanical-engineering/Mechanical-Industrial-Product-Design
+- # Innovative Desktop Catalog – Mechanical and Industrial Product Design We are working on a new ver
+
+## F7545 Kenya & Nigeria Affiliate Marketing
+- found: 2026-12-21 16:03 | GBP 10.0-15.0 hourly | bids: 8
+- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Affiliate Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Kenya-Nigeria-Affiliate-Marketing
+- I need experienced affiliate marketing experts with strong knowledge of the Kenya and Nigeria market
+
+## F7544 Manage 245D Home Care Operations
+- found: 2026-12-21 16:03 | USD 8.0-15.0 hourly | bids: 14
+- skills: Project Management, Payroll, Compliance, Customer Service, Documentation, Administrative Support
+- url: https://www.freelancer.com/projects/operations-management/Manage-Home-Care-Operations
+- I need an experienced remote operations manager to support the day-to-day administration of my Minne
+
+## F7543 Kenya & Nigeria Affiliate Marketing -- 2
+- found: 2026-12-21 16:03 | USD 2.0-8.0 hourly | bids: 9
+- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Affiliate Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Kenya-Nigeria-Affiliate-Marketing
+- I need experienced affiliate marketing experts with strong knowledge of the Kenya and Nigeria market
+
+## F7542 Manage Meta Ads for Product Sales
+- found: 2026-12-21 16:03 | EUR 30.0-250.0 fixed | bids: 65
+- skills: Facebook Marketing, Social Media Marketing, Instagram Marketing, B2B Marketing, Instagram Ads, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Manage-Meta-Ads-for-Product
+- I need ongoing management of our Meta campaigns to generate more sales. Responsibilities: Please ha
+
+## F7541 Part-Time Operations Coordinator | Extra income | Growing Startup
+- found: 2026-12-21 16:03 | USD 750.0-1500.0 fixed | bids: 19
+- skills: Project Management, Data Entry, Customer Service, Email Handling, Account Management, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Part-Time-Operations-Coordinator-Extra
+- US, UK or Canada ONLY! Independent individuals only. No agencies or outsourcing companies! I'm a te
+
+## F7540 Maharashtra District Event Coordinators
+- found: 2026-12-21 16:03 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Project Management, Logistics, Event Planning, Public Relations, Event Management, Event Coordination
+- url: https://www.freelancer.com/projects/event-management/Maharashtra-District-Event-Coordinators
+- I need event coordinators and planners for a two-month project covering all districts( one coordinat
+
+## F7539 Accurate PDF to Word Typing
+- found: 2026-12-21 16:03 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Accurate-PDF-Word-Typing-40877717
+- I need PDF content typed accurately into editable Microsoft Word documents. Please ensure the text i
+
+## F7538 Drive Website Signups Through Affiliate Marketing
+- found: 2026-12-21 16:03 | USD 2.0-8.0 hourly | bids: 23
+- skills: Internet Marketing, SEO, Link Building, Advertising, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Drive-Website-Signups-Through-Affiliate
+- I need affiliate marketers to bring targeted traffic and genuine signups to my website. This is an o
+
+## F7537 Redraw Electrical Interconnection Diagram
+- found: 2026-12-21 16:03 | GBP 20.0-250.0 fixed | bids: 18
+- skills: Electrical Engineering, Engineering Drawing, Technical Drawing / Tech Pack
+- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Redraw-Electrical-Interconnection
+- We need an electrical interconnecting diagram redrawn from a marked-up copy. The final drawing must 
+
+## F7536 Online Sales Data Reconciliation Specialist
+- found: 2026-12-21 16:03 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Data Processing, Data Entry, Accounting, Finance, Intuit QuickBooks, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Online-Sales-Data-Reconciliation
+- I need a freelancer to help reconcile data while I sell online, specifically focusing on sales order
+
+## F7535 Manage Orthotic Brand Marketplaces
+- found: 2026-12-21 16:03 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, Sales, eCommerce, Product Descriptions, eBay, Product Management
+- url: https://www.freelancer.com/projects/amazon/Manage-Orthotic-Brand-Marketplaces
+- I need end-to-end support managing the online operations for my orthotic support brand across Amazon
+
+## F7534 USA Google Ads Lead Generation
+- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 48
+- skills: Internet Marketing, Sales, Google Adwords, Advertising, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/USA-Google-Ads-Lead-Generation
+- I need ongoing Google Ads setup, management, and optimization for professional or business services 
+
+## F7533 Agent of Insurance
+- found: 2026-12-21 16:03 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Marketing, Insurance, Leads, Recruitment
+- url: https://www.freelancer.com/projects/lead-generation/Agent-Insurance
+- # Recruitment Lead Generation – Insurance Advisors (Mumbai) **Job Title:** Insurance Advisor Recrui
+
+## F7532 Long-Term Digital Project Collaboration
+- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 25
+- skills: Project Management, Virtual Assistant, Communications, Administrative Support, Technology Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-development/Long-Term-Digital-Project-Collaboration
+- We are looking for a motivated, reliable, and professional individual interested in a long-term busi
 
 ## F7531 Secure Laptop Storage in Enfield
 - found: 2026-12-21 15:01 | GBP 20.0-250.0 fixed | bids: 1
@@ -4452,75 +4548,3 @@ updated: 2026-12-21 15:01 Istanbul
 - skills: Java, Testing / QA, Software Testing, Test Automation, Git, Selenium
 - url: https://www.freelancer.com/projects/java/Urgent-required-Test-Automation-Engineer
 - Freelance Selenium Automation Tester Required We are looking for an experienced Freelance Selenium 
-
-## F6789 Daily Entertainment Content Creator -- 2
-- found: 2026-12-18 15:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Podcasting, Content Creation
-- url: https://www.freelancer.com/projects/podcast/Daily-Entertainment-Content-Creator
-- I need ongoing daily entertainment content focused on entertainment news and trending updates, with 
-
-## F6788 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-18 15:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Technical Writing, Article Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40873526
-- I need engaging English product descriptions for fashion and beauty products. The writing should use
-
-## F6787 Simple Online Tasks
-- found: 2026-12-18 15:31 | USD 10.0-30.0 fixed | bids: 19
-- skills: Data Entry, Research, Customer Support, Virtual Assistant, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/research/Simple-Online-Tasks
-- Looking for reliable freelancers to help with simple online tasks—message me your strongest skill an
-
-## F6786 STAR Convert PDF to Word Document
-- found: 2026-12-18 15:31 | INR 1250.0-2500.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Technical Writing, Editing, PDF
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Word-Document-40873534
-- I need a PDF file converted into an editable Word document (.docx). The Word document must keep the 
-
-## F6785 Professional Company Profile Creation
-- found: 2026-12-18 15:31 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Graphic Design, Copywriting, Proofreading, Marketing, Editing, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Professional-Company-Profile-Creation-40873546
-- I need a comprehensive company profile to introduce our business to new clients. The profile should 
-
-## F6784 Launch Instagram Ads for Matrimony App
-- found: 2026-12-18 15:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/instagram-ads/Launch-Instagram-Ads-for-Matrimony
-- I need help setting up and launching a first Instagram ad campaign for my matrimony biodata app. The
-
-## F6783 Cross-Chain Patient Record Prototype
-- found: 2026-12-18 15:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Git, Blockchain, Docker, Web Development, Smart Contracts, Hyperledger Fabric
-- url: https://www.freelancer.com/projects/blockchain/Cross-Chain-Patient-Record-Prototype
-- I'm looking for an experienced blockchain developer to build a working proof-of-concept for secure, 
-
-## F6782 STAR Input Data PDF ke Excel -- 3
-- found: 2026-12-18 15:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Input-Data-PDF-Excel
-- Saya perlu memasukkan data dari gambar atau PDF ke file Excel. Data harus dipisahkan dengan rapi ke 
-
-## F6781 STAR Virtual Assistant for Email Scheduling -- 4
-- found: 2026-12-18 15:31 | USD 8.0-15.0 hourly | bids: 17
-- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
-- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40873511
-- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
-
-## F6780 HOT STAR Input Data PDF ke Excel -- 2
-- found: 2026-12-18 15:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Input-Data-PDF-Excel-40873295
-- Saya membutuhkan pekerjaan data entry yang dapat dikerjakan dari rumah. Tugasnya adalah menginput da
-
-## F6779 STAR Современный сайт для стоматологической клиники
-- found: 2026-12-18 15:31 | USD 750.0-1500.0 fixed | bids: 111
-- skills: JavaScript, Website Design, CSS, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/project-40873543
-- Особенность проекта – на старте у нас нет готовых материалов (логотипа, фото и текстов). Поэтому от 
-
-## F6778 HOT STAR Supplier Product Data Readiness Specialist
-- found: 2026-12-18 15:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Project Management, Data Entry, Excel, Technical Writing, Product Management, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Supplier-Product-Data-Readiness
-- Product Data Management Specialist – Supplier Data Readiness (India Only) Kurushetra Consulting is 
