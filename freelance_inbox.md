@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 22:03 Istanbul
+updated: 2026-12-21 23:01 Istanbul
+
+## F7629 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-21 23:01 | USD 250.0-750.0 fixed | bids: 67
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Marketing Strategy, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/are-looking-for-skilled-English-40878141
+- I need clear, persuasive English product descriptions and sales copy for professional or local servi
+
+## F7628 Investment-Ready Pitch Deck Design
+- found: 2026-12-21 23:01 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Creative Writing, Content Writing, Data Visualization, Business Consulting, Content Creation
+- url: https://www.freelancer.com/projects/graphic-design/Investment-Ready-Pitch-Deck-Design-40878148
+- I'm seeking an experienced designer to create a compelling pitch deck aimed at securing investment. 
+
+## F7627 Write Engaging New Content
+- found: 2026-12-21 23:01 | USD 15.0-25.0 hourly | bids: 47
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Write-Engaging-New-Content
+- I need new written content created. Please provide clear, well-written copy tailored to my needs, wi
+
+## F7626 Graduate Outreach and Business Development
+- found: 2026-12-21 23:01 | USD 2.0-8.0 hourly | bids: 2
+- skills: Data Entry, Research, Leads, Linkedin, Email Marketing, Account Management
+- url: https://www.freelancer.com/projects/business-development/Graduate-Outreach-Business-Development
+- I need support with hiring outreach and business development focused on recent graduates seeking car
+
+## F7625 Book Editing, Formatting, and Marketing for Romantic Fiction Ebook and Paperback
+- found: 2026-12-21 23:01 | USD 125.0-250.0 fixed | bids: 49
+- skills: Proofreading, Editing, eBooks, Amazon Kindle, Book Writing
+- url: https://www.freelancer.com/projects/amazon-kindle/Book-Editing-Formatting-Marketing-for
+- I am looking for a freelancer to edit and format my completed romantic fiction manuscript, then prod
+
+## F7624 20–25 Page Company Profile & Product Catalogue for Sai Enterprises
+- found: 2026-12-21 23:01 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Graphic Design, Adobe InDesign, Corporate Identity, Covers & Packaging, Brochure Design, Infographics
+- url: https://www.freelancer.com/projects/indesign/Page-Company-Profile-Product-Catalogue
+- Looking for an experienced graphic designer to design a premium, modern and professional company pro
+
+## F7623 Looking for recruiter to hire US developers
+- found: 2026-12-21 23:01 | USD 10.0-30.0 fixed | bids: 3
+- skills: Sales, Human Resources, Account Management, Talent Acquisition, Customer Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/talent-acquisition/Looking-for-recruiter-hire-developers
+- Hi, all. I am finding some recruiters who can be helpful to hire US developers for my own business.
+
+## F7622 File Bankruptcy Motion in Las Vegas Federal Court
+- found: 2026-12-21 23:01 | USD 30.0-250.0 fixed | bids: 7
+- skills: Legal, Legal Research, Compliance, Legal Writing, Paralegal Services, Litigation
+- url: https://www.freelancer.com/projects/legal/File-Bankruptcy-Motion-Las-Vegas
+- I need a paralegal in Las Vegas, Nevada to electronically file a prepared Motion for Relief From Aut
+
+## F7621 STAR Web Research and Data Entry Specialist
+- found: 2026-12-21 23:01 | USD 2.0-8.0 hourly | bids: 37
+- skills: Data Entry, Research, Excel, Web Search, Real Estate, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Web-Research-Data-Entry-Specialist-40878167
+- I'm looking for a detail-oriented freelancer to conduct web research and enter data into an existing
+
+## F7620 Federated Learning DDoS Survey
+- found: 2026-12-21 23:01 | USD 30.0-250.0 fixed | bids: 24
+- skills: Research, Computer Security, Research Writing, Machine Learning (ML), Deep Learning, Survey Research
+- url: https://www.freelancer.com/projects/deep-learning/Federated-Learning-DDoS-Survey
+- Federated Learning for DDoS Attack Detection in Smart City Environments: A Comprehensive Survey 1. 
+
+## F7619 Professional Trading Data Analysis Tool
+- found: 2026-12-21 23:01 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: Data Processing, Data Mining, Software Development, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Trading-Data-Analysis-Tool
+-  I'm looking for an experienced TradingView (meta4/5) Pine Script developer to build a professional
+
+## F7618 AI Training Business Support
+- found: 2026-12-21 23:01 | USD 250.0-750.0 fixed | bids: 31
+- skills: Virtual Assistant, Business Analysis, Business Management
+- url: https://www.freelancer.com/projects/business-management/Training-Business-Support
+- I need ongoing business support for my AI training business, with the immediate focus on organizing 
+
+## F7617 STAR Automate Store-to-Accounting Data Flow
+- found: 2026-12-21 23:01 | NZD 50.0-90.0 fixed | bids: 61
+- skills: Accounting, Excel, Software Architecture, Documentation, Data Integration, Google Sheets
+- url: https://www.freelancer.com/projects/Make-com/Automate-Store-Accounting-Data-Flow
+- I need a Make.com automation that moves information automatically from a google sheet to my accounti
 
 ## F7616 Create a Fresh Brand Identity
 - found: 2026-12-21 22:03 | INR 12500.0-37500.0 fixed | bids: 33
@@ -4440,81 +4518,3 @@ updated: 2026-12-21 22:03 Istanbul
 - skills: Internet Marketing, Google Adwords, Shopify Templates, Shopify, Email Marketing, Conversion Rate Optimization
 - url: https://www.freelancer.com/projects/email-marketing/Shopify-Conversion-Growth-Expert-Needed
 - Shopify growth expert to test messaging angles, customer personas, and landing pages to identify wha
-
-## F6876 Polish Trifold Brochure for Print
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 180
-- skills: Graphic Design, Typography, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Polish-Trifold-Brochure-for-Print
-- I have a 6-panel trifold brochure with a 25.5” x 11” flat size that was initially designed using Cha
-
-## F6875 STAR Redevelop Existing Shopify Store
-- found: 2026-12-18 22:31 | AUD 30.0-250.0 fixed | bids: 225
-- skills: eCommerce, HTML, Shopify, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Redevelop-Existing-Shopify-Store
-- I need my existing Shopify store redeveloped into a polished, reliable, and easy-to-manage storefron
-
-## F6874 General Assistant (U.S. Citizens Only)
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Account Management
-- url: https://www.freelancer.com/projects/administrative-support/General-Assistant-Citizens-Only
-- We are looking for a reliable, proactive, and well-organized American male to work as a General Assi
-
-## F6873 Industrial Solar Site Assessment Plan and Deployment
-- found: 2026-12-18 22:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Project Management, Engineering, Electrical Engineering, Structural Engineering, Renewable Energy Design, Solar
-- url: https://www.freelancer.com/projects/solar/Industrial-Solar-Site-Assessment-Plan
-- I need an engineer to assess a business or industrial site for a solar installation, including both 
-
-## F6872 Engaging Article Writing Needed
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Research, Proofreading, Editing, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/content-writing/Engaging-Article-Writing-Needed-40874002
-- I need well-written, engaging articles with clear language, accurate information, and a natural flow
-
-## F6871 General Assistant (U.S. Citizens Only) -- 2
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management, Account Management
-- url: https://www.freelancer.com/projects/project-management/General-Assistant-Citizens-Only
-- We are looking for a reliable, proactive, and well-organized American male to work as a General Assi
-
-## F6870 Gentle Bedtime Story for Toddlers
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Fiction, Poetry
-- url: https://www.freelancer.com/projects/content-writing/Gentle-Bedtime-Story-for-Toddlers-40874019
-- I need an original bedtime story written for children ages 0–3. The story should use simple, soothin
-
-## F6869 How-To Blogs for Small Businesses
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Blog, Marketing, Article Writing, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/How-Blogs-for-Small-Businesses
-- I need helpful how-to blog articles focused on business and marketing for small business owners. The
-
-## F6868 Adsterra Smartlink GEO Testing Expert
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Testing / QA, Report Writing, Website Testing, Usability Testing, Market Research, Analytics
-- url: https://www.freelancer.com/projects/documentation/Adsterra-Smartlink-GEO-Testing-Expert
-- **Title: Adsterra Smartlink Testing, GEO-Based Ad Verification & Traffic Research** **Project Descr
-
-## F6867 Medical Research Article Writing
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Research, Medical, Research Writing, Medical Writing, Academic Writing, Data Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Medical-Research-Article-Writing
-- I need a well-researched medical article or literature review prepared for academic journal submissi
-
-## F6866 Stress Relief Blog Content Writer
-- found: 2026-12-18 22:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Ghostwriting, Article Writing, Health, Personal Development, Life Coaching
-- url: https://www.freelancer.com/projects/blog-writing/Stress-Relief-Blog-Content-Writer
-- I need engaging health and wellness blog content focused on mental health and self-care for adults l
-
-## F6865 Hispanic-Accented Female Vocalist for Parody
-- found: 2026-12-18 22:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Audio Services, Voice Talent, Music Production
-- url: https://www.freelancer.com/projects/music-production/Hispanic-Accented-Female-Vocalist-for
-- Female Vocalist Needed – Humorous Song Parody ($200 Budget) This is a fun, personal, non-commercial
-
-## F6864 MEP Design for Rehabilitation Center
-- found: 2026-12-18 22:31 | USD 750.0-1500.0 fixed | bids: 53
-- skills: Engineering, CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/mep-design/MEP-Design-for-Rehabilitation-Center
-- Project Overview ​We are seeking an experienced engineer (or multidisciplinary engineering team) to 
