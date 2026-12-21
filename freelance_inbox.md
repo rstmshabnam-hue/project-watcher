@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 07:01 Istanbul
+updated: 2026-12-21 08:03 Istanbul
+
+## F7417 UiTM On-Site Identity Verification
+- found: 2026-12-21 08:03 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Documentation, Local Job, Physical Site Survey, Data Collection, Investigation, Compliance Auditing
+- url: https://www.freelancer.com/projects/compliance-auditing/UiTM-Site-Identity-Verification
+- I need an on-site visit at UiTM to verify a person's identity and attendance at a specific faculty o
+
+## F7416 Photo Enhancement for Low-Light Images
+- found: 2026-12-21 08:03 | USD 10.0-30.0 fixed | bids: 72
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-for-Low-Light
+- I need help salvaging several low-light indoor photos. The main goal is to bring out details in the 
+
+## F7415 Boost Shopify Store Conversions
+- found: 2026-12-21 08:03 | USD 100.0-1000.0 fixed | bids: 160
+- skills: SEO, Facebook Marketing, Advertising, eCommerce, Google Ads
+- url: https://www.freelancer.com/projects/seo/Boost-Shopify-Store-Conversions
+- I need help improving my existing Shopify store to increase sales by turning more visitors into buye
+
+## F7414 Rs.10 INR per page typing
+- found: 2026-12-21 08:03 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Data Entry, Transcription, Virtual Assistant, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/data-entry/INR-per-page-typing-40877135
+- I will give you image files, and you need to copy type them into word document. i will give you 10 r
+
+## F7413 Handwritten Notes to Word
+- found: 2026-12-21 08:03 | USD 250.0-750.0 fixed | bids: 7
+- skills: Data Entry, Proofreading, Transcription, Virtual Assistant, Content Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/proofreading/Handwritten-Notes-Word-40877138
+- I need handwritten notes accurately typed into a Microsoft Word document. The finished file should u
+
+## F7412 Wellness Email and Outreach Assistant
+- found: 2026-12-21 08:03 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Project Management, CRM, Email Marketing, Customer Service, Time Management, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Wellness-Email-Outreach-Assistant
+- I need support managing emails, follow-ups, and client communication for my growing wellness busines
+
+## F7411 Ontario Sewer Connection Review and Stamp
+- found: 2026-12-21 08:03 | CAD 30.0-250.0 fixed | bids: 16
+- skills: Graphic Design, CAD/CAM, Building Architecture, AutoCAD, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/building-designer/Ontario-Sewer-Connection-Review-Stamp
+- I need an Ontario-licensed engineer to review and stamp the existing drawings for a private sewer co
+
+## F7410 Sports Betting Predictions Paid Subscriber Ad Campaign (India)
+- found: 2026-12-21 08:03 | INR 4000.0-5000.0 fixed | bids: 7
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Sports-Betting-Subscribers
+- Run a one-week advertising campaign in India to grow paying subscribers for my sports betting predic
+
+## F7409 SPSS PhD Analysis and FIML
+- found: 2026-12-21 08:03 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Statistics, Analytics, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/SPSS-PhD-Analysis-FIML
+- I need a complete PhD-level statistical analysis completed in SPSS within 48–72 hours. The work incl
+
+## F7408 STAR Off-Page SEO & Link Building Specialist Required – USA (20 Keywords)
+- found: 2026-12-21 08:03 | INR 1500.0-12500.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Email Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Link-Building-40877099
+- 1. On-Page SEO - Audit all 20 target landing pages. - Provide recommendations for meta tags, heading
+
+## F7407 Reinstate Google Ads Account Legitimately
+- found: 2026-12-21 08:03 | USD 30.0-250.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Reinstate-Google-Ads-Account
+- I own a family-run restaurant chain in the UAE with several dine-in branches. Every branch is verifi
+
+## F7406 Custom Figma Homepage Redesign
+- found: 2026-12-21 08:03 | USD 30.0-100.0 fixed | bids: 34
+- skills: Website Design, Graphic Design, User Interface / IA, Icon Design, Sketch, Figma
+- url: https://www.freelancer.com/projects/figma/Custom-Figma-Homepage-Redesign
+- READ CAREFULLY Generic/AI bids will be rejected immediately. I need a Figma UI Designer (Design ONL
+
+## F7405 HOT STAR AI Business Development Partner
+- found: 2026-12-21 08:03 | USD 30.0-250.0 fixed | bids: 3
+- skills: Email Marketing, Sales Management, Lead Generation, B2B Marketing, Business Development, Generative AI
+- url: https://www.freelancer.com/projects/email-marketing/Business-Development-Partner
+- We are WindAI Solutions, a dedicated team of AI engineers and machine learning specialists seeking a
 
 ## F7404 Luxury PDF Product Catalog Design
 - found: 2026-12-21 07:01 | AUD 30.0-250.0 fixed | bids: 123
@@ -4428,51 +4506,3 @@ updated: 2026-12-21 07:01 Istanbul
 - skills: UML Design, User Interface / IA, AutoCAD, UX / User Experience, API, Technical Documentation
 - url: https://www.freelancer.com/projects/architecture/Interview-Platform-Architecture-Design
 - We are developing an in-house AI-powered interview management application and are looking for an exp
-
-## F6666 Writing for Articles and Websites
-- found: 2026-12-18 07:31 | USD 8.0-15.0 hourly | bids: 36
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Writing-for-Articles-Websites
-- I need writing support for articles, website text, or documents. Please create clear, engaging, well
-
-## F6665 Property Photographer for Hostel Listings
-- found: 2026-12-18 07:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Property-Photographer-for-Hostel
-- I need an on-site photographer to visit our hostel and BnB properties in Mumbai and capture good-qua
-
-## F6664 Global Sales Boost on TikTok and Instagram
-- found: 2026-12-18 07:31 | USD 15.0-25.0 hourly | bids: 22
-- skills: Analytics, Social Media Marketing, Instagram, Digital Marketing, Marketing Strategy, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Global-Sales-Boost-TikTok-Instagram
-- I'm looking for a seasoned social media and influencer marketing manager to help increase sales and 
-
-## F6663 STAR Clean Up QuickBooks Transactions
-- found: 2026-12-18 07:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis, Tax Preparation
-- url: https://www.freelancer.com/projects/financial-analysis/Clean-QuickBooks-Transactions
-- I need my QuickBooks Online account cleaned up for the last 3 months, with a focus on bank account t
-
-## F6662 STAR Redesign Basecamp Squarespace Fitness Website
-- found: 2026-12-18 07:31 | AUD 250.0-750.0 fixed | bids: 192
-- skills: Website Design, Graphic Design, SEO, User Interface / IA, HTML, Creative Design
-- url: https://www.freelancer.com/projects/squarespace/Redesign-Basecamp-Squarespace-Fitness
-- I am looking for an experienced Squarespace website designer to completely redesign my existing webs
-
-## F6661 STAR D2C Food Brand Website Development
-- found: 2026-12-18 07:31 | INR 1500.0-12500.0 fixed | bids: 75
-- skills: Website Design, Graphic Design, Shopping Cart Integration, User Interface / IA, eCommerce, HTML
-- url: https://www.freelancer.com/projects/website-design/Food-Brand-Website-Development
-- I need a professional to create an e-commerce website for my direct-to-consumer packaged snacks and 
-
-## F6660 Commission Sales Partners for AI SaaS
-- found: 2026-12-18 07:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partners-for-SaaS
-- Commission-based sales partners for Revolia (revolia.ai), an AI front desk SaaS for service business
-
-## F6659 Procreate Artwork to Print-Ready Vector
-- found: 2026-12-18 07:31 | AUD 10.0-1000.0 fixed | bids: 121
-- skills: Graphic Design, Illustrator, Digital Design, Vectorization, Adobe Illustrator, SVG
-- url: https://www.freelancer.com/projects/vector-design/Procreate-Artwork-Print-Ready-Vector
-- Convert Procreate Artwork into High-Quality Vector File I am looking for an experienced graphic des

@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 06:01 Istanbul
+updated: 2026-12-21 08:00 Istanbul
+
+## J1386 Ofis Kiralama Yöneticisi
+- Rönesans Gayrimenkul Yatırım | Istanbul, Türkiye | LinkedIn | found 2026-12-21 08:00
+- url: https://www.linkedin.com/jobs/view/4501966452
 
 ## J1385 Ekip Üyesi
 - Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-21 04:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-21 06:01 Istanbul
 ## J1087 Podolog
 - ALL FOR CLINICS | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
 - url: https://www.linkedin.com/jobs/view/4500389829
-
-## J1086 Özbekçe CRM ve Satış Uzmanı (Asian side)
-- Hisar Hospital Intercontinental | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
-- url: https://www.linkedin.com/jobs/view/4070630212
