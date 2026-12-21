@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 12:03 Istanbul
+updated: 2026-12-21 13:01 Istanbul
+
+## F7494 Authority Backlinks
+- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 68
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing
+- url: https://www.freelancer.com/projects/seo/Authority-Backlinks
+- I need a backlink outreach and digital PR strategy focused on building trust and authority for my br
+
+## F7493 EU Amazon FBA Compliance Guidance
+- found: 2026-12-21 13:01 | EUR 8.0-30.0 fixed | bids: 8
+- skills: Market Research, Risk Management, Supply Chain, Business Consulting, Product Development
+- url: https://www.freelancer.com/projects/market-research/Amazon-FBA-Compliance-Guidance
+- I need practical compliance guidance for launching a mix of wireless internet equipment, batteries, 
+
+## F7492 JioMart Meesho Product Promotion Articles
+- found: 2026-12-21 13:01 | INR 1500.0-12500.0 fixed | bids: 26
+- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/JioMart-Meesho-Product-Promotion
+- I need engaging product promotion articles for JioMart and Meesho that build trust and awareness aro
+
+## F7491 Recreate Pages in Editable Word
+- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 32
+- skills: Graphic Design, PDF, Adobe InDesign, Word, Content Writing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/microsoft-word/Recreate-Pages-Editable-Word
+- I will upload the original page images and need them recreated as an editable Microsoft Word documen
+
+## F7490 Create Natural Family Photo Edit
+- found: 2026-12-21 13:01 | AUD 10.0-30.0 fixed | bids: 71
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Create-Natural-Family-Photo-Edit
+- I need one photo edited to add my real husband using a photo I will provide, and replace the woman’s
+
+## F7489 NGO Plan and India Registration
+- found: 2026-12-21 13:01 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Project Management, Business Plans, Research Writing, Business Analysis, Compliance, Business Consulting
+- url: https://www.freelancer.com/projects/compliance/NGO-Plan-India-Registration
+- I want to establish an NGO in India and need a complete plan along with practical registration guida
+
+## F7488 Creative E-book Writer Needed for Educational Content Project
+- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 41
+- skills: Editing, Ghostwriting, eBooks, Book Writing, Personal Development, Content Writing
+- url: https://www.freelancer.com/projects/personal-development/Creative-book-Writer-Needed-for
+- I need a creative, engaging educational e-book for teenagers aged 12–17, focused on personal growth 
+
+## F7487 Chemical Laboratory Cleaning Support
+- found: 2026-12-21 13:01 | USD 10.0-25.0 hourly | bids: 3
+- skills: Risk Management, Cleaning & Redrawing
+- url: https://www.freelancer.com/projects/cleaning-redrawing/Chemical-Laboratory-Cleaning-Support
+- I need reliable individuals to provide cleaning and basic maintenance support for chemical laborator
+
+## F7486 Beginner Business How-To Articles
+- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Blog, Marketing, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-How-Articles
+- I need helpful how-to blog articles focused on business and marketing for beginners who need simple 
+
+## F7485 Fun Animal Adventure Picture Book
+- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 59
+- skills: Ghostwriting, Illustration, Caricature & Cartoons, Creative Writing, Content Writing, Book Cover Design
+- url: https://www.freelancer.com/projects/character-design/Fun-Animal-Adventure-Picture-Book
+- I need an engaging children’s story for Ages 2–4 centered on friendly animals exploring together on 
+
+## F7484 Personal Assistant for Clark Angeles
+- found: 2026-12-21 13:01 | USD 2.0-8.0 hourly | bids: 0
+- skills: Data Entry, Research, Virtual Assistant, Shopping, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-for-Clark-Angeles
+- I need a dependable personal assistant based in Clark or Angeles, Philippines, to support me with er
+
+## F7483 Parramatta Employment History Verification
+- found: 2026-12-21 13:01 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Report Writing, Documentation, Local Job, Background Research
+- url: https://www.freelancer.com/projects/background-research/Parramatta-Employment-History
+- I need a pre-employment employment check completed for a candidate in Parramatta, Sydney, Australia.
+
+## F7482 Vectorize and Refine Artwork Files
+- found: 2026-12-21 13:01 | EUR 8.0-30.0 fixed | bids: 84
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/vector-design/Vectorize-Refine-Artwork-Files
+- I need someone to take 2x artworks I have and edit it with a few small changes Make it a vector fil
+
+## F7481 Austrian Leather Dropshipping Store
+- found: 2026-12-21 13:01 | EUR 30.0-250.0 fixed | bids: 172
+- skills: Website Design, Branding, eCommerce, Product Descriptions, Shopify, Dropshipping
+- url: https://www.freelancer.com/projects/shopify-site/Austrian-Leather-Dropshipping-Store
+- I need a complete Shopify or online store website for a dropshipping business selling leather produc
+
+## F7480 Highly Effective Freelancer Wanted
+- found: 2026-12-21 13:01 | USD 10.0-30.0 fixed | bids: 1
+- skills: Training, Education & Tutoring, Personal Development, Life Coaching, Workshops, Leadership Development
+- url: https://www.freelancer.com/projects/personal-development/Highly-Effective-Freelancer-Wanted
+- I want to hire a freelancer who actively cultivates and practises Stephen Covey's 7 Habits of Highly
+
+## F7479 Trust-Building Website Content
+- found: 2026-12-21 13:01 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Trust-Building-Website-Content
+- I need original website pages or blog articles written from scratch to build trust with my audience 
+
+## F7478 Entry Level content writers and blog writers needed
+- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 0
+- skills: Copywriting, Research, Proofreading, Blog, Marketing, Editing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-content-writers-blog-40877534
+- I need entry-level content and blog writers to create clear, engaging blog articles focused on busin
+
+## F7477 Australian Employer Sponsorship Recruitment Assistance
+- found: 2026-12-21 13:01 | AUD 750.0-1500.0 fixed | bids: 2
+- skills: Human Resources, Recruitment, Employment Law, Market Research, Talent Acquisition
+- url: https://www.freelancer.com/projects/recruitment/Australian-Employer-Sponsorship
+- Seeking Australian Recruitment Consultant – Job Placement & Employer-Sponsored Work Visa Assistance 
+
+## F7476 Global Software Project Lead Partners
+- found: 2026-12-21 13:01 | INR 35000.0-50000.0 fixed | bids: 6
+- skills: Sales, Marketing, Technical Writing, Education & Tutoring, Software Development, Payroll Sales
+- url: https://www.freelancer.com/projects/business-development/Global-Software-Project-Lead-Partners
+- Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Ba
 
 ## F7475 Residential Land-Use Master Plan
 - found: 2026-12-21 12:03 | INR 125000.0-135000.0 fixed | bids: 9
@@ -4386,93 +4500,3 @@ updated: 2026-12-21 12:03 Istanbul
 - skills: Website Design, Graphic Design, Illustrator, Fundraising, Business Development, AI Model Development
 - url: https://www.freelancer.com/projects/business-development/Seeking-Professional-Fundraiser-Find
 - Seeking a Professional Fundraiser to Find a Financial Sponsor for My AI Startup I am looking for an
-
-## F6744 STAR I need a freelancer for copywriting and basic graphic design work. Work Needed: - Short copywriting for posts, ads and WhatsApp messages - Basic graphic design for social media posts - Simple and clean designs, short work I will provide details for each t
-- found: 2026-12-18 12:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Graphic Design, Copywriting, Facebook Marketing, Branding, Advertising, Content Writing
-- url: https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic
-- More details: What kind of business or products will the posts and designs mainly promote? This que
-
-## F6743 Update and Clean Inventory Records
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Data Cleansing, Data Analysis, Administrative Support, Database Management
-- url: https://www.freelancer.com/projects/administrative-support/Update-Clean-Inventory-Records
-- I need administrative support to maintain product or inventory records in an online store or invento
-
-## F6742 Software and Device Setup Help
-- found: 2026-12-18 12:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Troubleshooting, Technical Support, Software Development, Network Administration, Helpdesk, Application Performance Monitoring
-- url: https://www.freelancer.com/projects/software-development/Software-Device-Setup-Help
-- I need assistance setting up software or devices on more than one type of computer. The work may inv
-
-## F6741 Manage Website and Social Media
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Internet Marketing, Twitter, Facebook Marketing, Website Management, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-creation/Manage-Website-Social-Media
-- I need ongoing support managing my website and social media presence to promote the products I sell.
-
-## F6740 STAR Build Pesistency Digital Store
-- found: 2026-12-18 12:31 | USD 15.0-25.0 hourly | bids: 167
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-design/Build-Pesistency-Digital-Store
-- I need a website for Pesistency focused on selling digital products. The site should present the bra
-
-## F6739 Operator Relation Head
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Project Management, Research, Report Writing, Research Writing, Customer Service, Database Management
-- url: https://www.freelancer.com/projects/business-development/Operator-Relation-Head
-- Hiring: Operator Relations Head Company: Skyforge Aviation Parent Company: Aashishit Global Holding
-
-## F6738 STAR Convert Word Document to HTML
-- found: 2026-12-18 12:31 | GBP 20.0-250.0 fixed | bids: 196
-- skills: JavaScript, Website Design, CSS, HTML, Web Development, Web Application
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Word-Document-HTML
-- I need my Microsoft Word file (.doc or .docx) converted into a functional HTML web page that shows t
-
-## F6737 PDF Text Entry to Word
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/data-entry/PDF-Text-Entry-Word
-- I need the full text and paragraphs from a PDF entered into a Word document. Please keep all wording
-
-## F6736 BJP MLA Ticket Bio-Data
-- found: 2026-12-18 12:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Research, Editing, Article Writing, Research Writing, Public Relations, Speech Writing
-- url: https://www.freelancer.com/projects/content-writing/BJP-MLA-Ticket-Bio-Data
-- I need a professionally written bio-data to support my request for a BJP ticket to contest the MLA e
-
-## F6735 STAR Interactive Campus Tree GIS Dashboard
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 58
-- skills: Geolocation, Geospatial, Web Development, Data Visualization
-- url: https://www.freelancer.com/projects/data-visualization/Interactive-Campus-Tree-GIS-Dashboard
-- I need a pilot GIS solution for approximately 100 geotagged trees across a campus. I already have th
-
-## F6734 STAR Data Entry Head
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Entry, Research, Excel, Web Search, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/database-management/Data-Entry-Head
-- Hiring: Data Entry Head Company: Skyforge Aviation Parent Company: Aashishit Global Holdings Positi
-
-## F6733 PersonalityPeek SEO and Link Building
-- found: 2026-12-18 12:31 | AUD 30.0-250.0 fixed | bids: 109
-- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/PersonalityPeek-SEO-Link-Building
-- I need a thorough on-page and off-page SEO review for https://personalitypeek.com/ alongside high-qu
-
-## F6732 Research Executive Head
-- found: 2026-12-18 12:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Research, Financial Research, Business Analysis, Market Research, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/competitor-analysis/Research-Executive-Head
-- Hiring: Research Executive Head Company: Skyforge Aviation Parent Company: Aashishit Global Holding
-
-## F6731 STAR Build Two Distinct Business Websites
-- found: 2026-12-18 12:31 | GBP 10.0-20.0 fixed | bids: 133
-- skills: Website Design, Graphic Design, SEO, Google Analytics, HTML, Squarespace
-- url: https://www.freelancer.com/projects/web-design/Build-Two-Distinct-Business-Websites
-- I need two separate Squarespace websites designed and built. Full briefs are attached, listing every
-
-## F6730 HOT STAR Data Analyst Role Referral Bangalore (PLEASE READ FULLY BEFORE BIDDING)
-- found: 2026-12-18 12:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Data Processing, Excel, SQL, QlikView, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Data-Analyst-Role-Referral-Bangalore
-- PLEASE READ FULLY BEFORE BIDDING. I'm a Data Analyst with 2 years 2 months of experience in MIS rep
