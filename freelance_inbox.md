@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 00:03 Istanbul
+updated: 2026-12-22 01:01 Istanbul
+
+## F7642 Virtual Assistant Freight abd overall assistance with small business
+- found: 2026-12-22 01:01 | USD 2.0-8.0 hourly | bids: 22
+- skills: Sales, Virtual Assistant, Leads, Logistics, Customer Service, Sales Management
+- url: https://www.freelancer.com/projects/logistics-shipping/Virtual-Assistant-Freight-abd-overall
+- I need proactive virtual assistance for customer acquisition, carrier onboarding, sales support, and
+
+## F7641 Personal Lifestyle Content Creator
+- found: 2026-12-22 01:01 | USD 8.0-15.0 hourly | bids: 41
+- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Personal-Lifestyle-Content-Creator
+- I'm looking for a creative and engaging social media manager to help me curate and share content on 
+
+## F7640 Website Copy for Business Promotion
+- found: 2026-12-22 01:01 | USD 30.0-250.0 fixed | bids: 47
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Website-Copy-for-Business-Promotion
+- I need website pages written to promote my business or service. The copy should be clear, engaging, 
+
+## F7639 Scrape Data From Sources Online
+- found: 2026-12-22 01:01 | USD 30.0-250.0 fixed | bids: 122
+- skills: Web Scraping, Data Mining, Data Scraping, Data Extraction
+- url: https://www.freelancer.com/projects/data-mining/Scrape-Data-From-Sources-Online
+- Need contractors with or without phone/email for the following service providers nationwide. Tree 
+
+## F7638 Migrate Python ERP to Linux
+- found: 2026-12-22 01:01 | USD 250.0-750.0 fixed | bids: 115
+- skills: Python, Linux, Software Architecture, ERP, MySQL, Database Administration
+- url: https://www.freelancer.com/projects/sqlite/Migrate-Python-ERP-Linux
+- I need to move my custom-made ERP from a Windows PC to a Linux workstation. The system is built with
 
 ## F7637 Design 230VAC Static Stabilizer
 - found: 2026-12-22 00:03 | USD 250.0-750.0 fixed | bids: 42
@@ -4494,15 +4524,3 @@ updated: 2026-12-22 00:03 Istanbul
 - skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
 - url: https://www.freelancer.com/projects/creative-writing/Article-Story-Writing
 - I need an engaging article written in a clear, well-structured storytelling style. The final piece s
-
-## F6888 Build Solenoid Coil Control Prototype
-- found: 2026-12-19 00:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Electronics, Manufacturing, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design
-- url: https://www.freelancer.com/projects/prototyping/Build-Solenoid-Coil-Control-Prototype
-- I need a working physical prototype of a solenoid coil control circuit according to the attached Bui
-
-## F6887 Build and Scale Shopify Dropshipping Brand
-- found: 2026-12-19 00:31 | INR 37500.0-75000.0 fixed | bids: 19
-- skills: Copywriting, eCommerce, Product Descriptions, eBay, Shopify, Digital Marketing
-- url: https://www.freelancer.com/projects/shopify-site/Build-Scale-Shopify-Dropshipping-Brand
-- Title: Experienced Shopify Dropshipping Specialist & Meta/TikTok Media Buyer (US & Canada) Overview
