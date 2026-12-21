@@ -1,5 +1,57 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 16:01 Istanbul
+updated: 2026-12-21 18:01 Istanbul
+
+## J1445 Psikolog
+- PRISMA-Psychosocial Risk Management Institute | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4503107103
+
+## J1444 Personel Sorumlusu
+- Summa Turizm Yatırımcılığı A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4504599782
+
+## J1443 Güneşliçarşı Şube Müdürlüğü - Şb. Girişimci Portföy Yönetmeni
+- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4492669908
+
+## J1442 Fatih Şube Müdürlüğü - Şb. Girişimci Portföy Yönetmeni
+- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4492684181
+
+## J1441 People Business Partner Turkey
+- NRF (Nederlandse Radiateuren Fabriek) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4504008761
+
+## J1440 Müşteri Hizmetleri Satış Temsilcisi / Yabancı Dil
+- Op. Dr. Fatih Kırar / Kırar Holding | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4502872607
+
+## J1439 Tercüman // Hasta Danışmanı (İtalyanca,İspanyolca,Fransızca,Rusça,Arapça,İngilizce)
+- Natural Clinic | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4503674481
+
+## J1438 Operations & Business Development Specialist (Asian side)
+- Massive Marine AI | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4502885714
+
+## J1437 Consumer Account Specialist
+- ASUS | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4504011655
+
+## J1436 Account Manager
+- SNI | Esenler, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4502887849
+
+## J1435 Senior Account Manager
+- Cyberwise | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4502881985
+
+## J1434 Satış Yöneticisi
+- GFC Loyalty | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4502897057
+
+## J1433 Sales and Business Development Manager (Asian side)
+- Co Print | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
+- url: https://www.linkedin.com/jobs/view/4503109028
 
 ## J1432 Account Executive
 - WIN SOURCE | Istanbul, Türkiye | LinkedIn remote | found 2026-12-21 16:01
@@ -1148,55 +1200,3 @@ updated: 2026-12-21 16:01 Istanbul
 ## J1146 Kilit Müşteri Yöneticisi (Oftalmoloji)
 - Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
 - url: https://www.linkedin.com/jobs/view/4501162832
-
-## J1145 Business Development Manager (Mobile Gaming Sector)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 16:01
-- url: https://www.linkedin.com/jobs/view/4501162613
-
-## J1144 National Air Logistics Aerospace & Defence Product Manager
-- Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
-- url: https://www.linkedin.com/jobs/view/4493681749
-
-## J1143 Key Account Specialist
-- Kraft Heinz | Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
-- url: https://www.linkedin.com/jobs/view/4494331624
-
-## J1142 Strategic Key Account Executive
-- KOROZO GROUP | Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
-- url: https://www.linkedin.com/jobs/view/4501146827
-
-## J1141 Kurumsal Satış Müdürü
-- A11 Hotels | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
-- url: https://www.linkedin.com/jobs/view/4490446734
-
-## J1140 Pazarlama Müdürü / Yönetmeni
-- Akdeniz Finans Faktoring A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
-- url: https://www.linkedin.com/jobs/view/4501141503
-
-## J1139 Satış ve Pazarlama Yöneticisi
-- Woodpeckers | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-16 14:01
-- url: https://www.linkedin.com/jobs/view/4329252802
-
-## J1138 Territory Manager - Istanbul Europe
-- Align Technology | Greater Istanbul | LinkedIn remote | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4501899559
-
-## J1137 Sales Business Development
-- Wide and Wise | Greater Istanbul | LinkedIn remote | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4502101271
-
-## J1136 Commercial Product Specialist Milking - Turkey
-- Lely Italia | Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4481553380
-
-## J1135 Business Development Associate
-- Doktar Technologies | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4499954611
-
-## J1134 International Business Development & Distributor Manager Global Markets (Asian side)
-- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4501122773
-
-## J1133 Yurt Dışı Satış Yöneticisi
-- Vekon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-16 12:01
-- url: https://www.linkedin.com/jobs/view/4501151072

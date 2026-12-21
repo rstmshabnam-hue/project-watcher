@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 17:01 Istanbul
+updated: 2026-12-21 18:03 Istanbul
+
+## F7571 Marketing Document Content Writing - 21/12/2026 09:18 EST
+- found: 2026-12-21 18:03 | USD 15.0-25.0 hourly | bids: 48
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/article-writing/Marketing-Document-Content-Writing-EST
+- I need help writing or editing Business or marketing documents with the main goal of promoting a pro
+
+## F7570 STAR Business Support for Shop Operations
+- found: 2026-12-21 18:03 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Project Management, Business Analysis, Process Automation, Business Strategy, Business Consulting, Operations Management
+- url: https://www.freelancer.com/projects/business-consultant/Business-Support-for-Shop-Operations
+- I run a shop and store business and also work as a middleman. I need practical support to improve an
+
+## F7569 Corporate Presentation Design
+- found: 2026-12-21 18:03 | INR 600.0-1500.0 fixed | bids: 29
+- skills: Graphic Design, Copywriting, Powerpoint, Marketing, Brochure Design, Marketing Strategy
+- url: https://www.freelancer.com/projects/b2b-marketing/Corporate-Presentation-Design
+- I'm seeking a skilled designer to create a corporate presentation aimed at marketing our products to
+
+## F7568 Reorganize and Format Word Document
+- found: 2026-12-21 18:03 | USD 30.0-250.0 fixed | bids: 93
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Word, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Reorganize-Format-Word-Document
+- I need a MS WORD EXPERT to reorganize a long document according to an outline I will provide. The do
+
+## F7567 Polish My Office Resume
+- found: 2026-12-21 18:03 | USD 10.0-200.0 fixed | bids: 79
+- skills: Copywriting, Technical Writing, Editing, Product Descriptions, Resumes, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Polish-Office-Resume
+- I need help creating a polished, professional resume for office or business roles. I plan to use it 
+
+## F7566 Transform Business Notes Into Stories
+- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 56
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/business-writing/Transform-Business-Notes-Into-Stories
+- I need business lecture notes rewritten into a clear, engaging story that makes the material easier 
+
+## F7565 Pakistan Payment Partner for Subscriptions
+- found: 2026-12-21 18:03 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Customer Service, Payment Gateway Integration, Account Management, Customer Retention, Financial Consulting, Billing
+- url: https://www.freelancer.com/projects/account-management/Pakistan-Payment-Partner-for
+- I need a reliable business partner in Pakistan to manage local payment collection and subscription a
+
+## F7564 Project Requirements Needed
+- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 27
+- skills: Project Management, Business Analysis, Agile Development, Risk Management, Documentation, Project Planning
+- url: https://www.freelancer.com/projects/project-management/Project-Requirements-Needed
+- I need help defining the scope and requirements for this project. Please share how you would approac
+
+## F7563 Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission -- 2
+- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 0
+- skills: Sales, Market Research, Sales Account Management, Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Sales-Closer-Australia-Middle-East-40877850
+- Sales Partner | US, UK, EU, Australia, Middle East | 10% Commission Growth Bricks is looking for a 
+
+## F7562 Daily Xero Bookkeeping and Reports
+- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 24
+- skills: Accounting, MYOB, Financial Analysis, Bookkeeping, Xero, Financial Planning
+- url: https://www.freelancer.com/projects/financial-analysis/Daily-Xero-Bookkeeping-Reports
+- I need daily bookkeeping completed in Xero, including recording sales, purchases, and bank transacti
+
+## F7561 STAR Word and Excel File Editing
+- found: 2026-12-21 18:03 | INR 750.0-1250.0 hourly | bids: 19
+- skills: Data Entry, Proofreading, Excel, Word, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Word-Excel-File-Editing
+- I need help editing both Word documents and Excel spreadsheets. The work involves data entry, format
+
+## F7560 STAR Convert Excel Workbook to PDF
+- found: 2026-12-21 18:03 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40877790
+- I need my Excel workbook converted into a PDF, including all sheets in the file. Please preserve the
+
+## F7559 Grow AIRBNB Bookings Globally
+- found: 2026-12-21 18:03 | USD 750.0-1500.0 fixed | bids: 20
+- skills: Facebook Marketing, Airbnb, Digital Marketing, Instagram Marketing, Market Analysis, Google Ads
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-AIRBNB-Bookings-Globally
+- International Sales, Digital Marketing & Revenue Management Specialist for Luxury Vacation Rentals i
 
 ## F7558 Affiliate Marketers for Fiction E-Books
 - found: 2026-12-21 17:01 | INR 12500.0-37500.0 fixed | bids: 2
@@ -4470,81 +4548,3 @@ updated: 2026-12-21 17:01 Istanbul
 - skills: Data Processing, Data Entry, Research, Excel, Data Mining, Data Analysis
 - url: https://www.freelancer.com/projects/research/Automation-Supplier-Data-Entry-Research
 - Data enetr for all automation suppliers information in Canada and US for CanadaTronix Automation bas
-
-## F6813 Verify In-House Client Emails
-- found: 2026-12-18 17:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Email Marketing, Customer Service, Email Handling, Data Cleansing
-- url: https://www.freelancer.com/projects/data-entry/Verify-House-Client-Emails
-- I need the email addresses in my in-house client list and should be verified emails. Please return
-
-## F6812 New Jersey Motion Drafting Assistance
-- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Legal Research, Drafting, Legal Writing, Family Law, Legal Assistance, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-writing/New-Jersey-Motion-Drafting-Assistance
-- I need two motions written One for the special civil part in Middlesex county and for a DV dismissal
-
-## F6811 Convert PDF Pages to Word
-- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 71
-- skills: Data Entry, Proofreading, PDF, Word, Microsoft Office, Adobe Acrobat
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Pages-Word-40873637
-- I need specific page numbers from a PDF converted into an editable Microsoft Word document. The fini
-
-## F6810 Writing Task Needed
-- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/writing/Writing-Task-Needed-40873649
-- I need writing support for a project. Please create clear, polished content based on the details I w
-
-## F6809 Analytical TV Episode Reviews
-- found: 2026-12-18 17:31 | USD 8.0-15.0 hourly | bids: 37
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Analytical-Episode-Reviews
-- I need thoughtful, analytical reviews for every episode in the TV show lists I provide. Each review 
-
-## F6808 STAR Bulk email sending set up -- 2
-- found: 2026-12-18 17:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Linux, DNS, HTML, Email Marketing, Email Handling, Email Developer
-- url: https://www.freelancer.com/projects/smtp/Bulk-email-sending-set
-- I’m looking for an experienced email infrastructure specialist to help set up and configure a reliab
-
-## F6807 Maryland-Based Marketing Partner (Pay Per Result) - Barter Marketplace
-- found: 2026-12-18 17:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Maryland-Based-Marketing-Partner-Pay
-- MARYLAND, USA ONLY: we will only consider freelancers or agencies based in Maryland, USA. Please do 
-
-## F6806 STAR German Sage Active Bookkeeping Cleanup
-- found: 2026-12-18 17:31 | EUR 30.0-250.0 fixed | bids: 34
-- skills: Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping, Tax Accounting
-- url: https://www.freelancer.com/projects/financial-analysis/German-Sage-Active-Bookkeeping-Cleanup
-- German Bookkeeping Specialist – Sage Active, DATEV & CSB We are looking for an experienced bookkeepi
-
-## F6805 STAR Validate 3,000 CRM Contact Records
-- found: 2026-12-18 17:31 | USD 15.0-25.0 hourly | bids: 33
-- skills: Data Processing, Data Entry, Excel, Web Scraping, CRM, Data Cleansing
-- url: https://www.freelancer.com/projects/crm/Validate-CRM-Contact-Records
-- I need approximately 3,000 contact records in a CRM or online database validated within 10 minutes. 
-
-## F6804 Local Google SEO for Services
-- found: 2026-12-18 17:31 | USD 30.0-250.0 fixed | bids: 108
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Local-Google-SEO-for-Services
-- I need Google SEO for my business services website to get more visitors from Google search in my loc
-
-## F6803 STAR Handwritten Notes Typing
-- found: 2026-12-18 17:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Proofreading, Excel, Transcription, Word
-- url: https://www.freelancer.com/projects/google-docs/Handwritten-Notes-Typing-40873670
-- I need handwritten notes typed accurately into a clean, simple Google Docs document. The work is pai
-
-## F6802 STAR Three SEO-Safe Landing Pages (AI Design Expert)
-- found: 2026-12-18 17:31 | USD 30.0-250.0 fixed | bids: 31
-- skills: Website Design, Graphic Design, Copywriting, Internet Marketing, SEO, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/copywriting/Three-SEO-Safe-Landing-Pages
-- I need three high-converting commercial landing pages designed, developed, and strategically copywri
-
-## F6801 STAR SQL Field Mapping & Data Write Automation Data Mapping and Validation System
-- found: 2026-12-18 17:31 | INR 12500.0-37500.0 fixed | bids: 47
-- skills: Data Processing, SQL, MySQL, Database Programming, Microsoft SQL Server, Database Development
-- url: https://www.freelancer.com/projects/database-development/SQL-Field-Mapping-Data-Write
-- Creates a controlled environment to map from source to destination. Data can then be inserted and up
