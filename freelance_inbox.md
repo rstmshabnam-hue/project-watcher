@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 01:01 Istanbul
+updated: 2026-12-22 02:03 Istanbul
+
+## F7647 Practical Autism Routine Guide
+- found: 2026-12-22 02:03 | USD 15.0-25.0 hourly | bids: 17
+- skills: Content Writing, Time Management, Home Organization, Writing, Educational Research, Instructional Design
+- url: https://www.freelancer.com/projects/content-writing/Practical-Autism-Routine-Guide
+- I need a practical, easy-to-follow guide for parents of preschool-aged children who are newly naviga
+
+## F7646 Rock/Indie Vocal Melody & Lyrics
+- found: 2026-12-22 02:03 | CAD 30.0-250.0 fixed | bids: 12
+- skills: Audio Services, Music, Voice Talent, Sound Design, Creative Writing, Audio Production
+- url: https://www.freelancer.com/projects/music-production/Rock-Indie-Vocal-Melody-Lyrics
+- I'm seeking a talented vocal ghostwriter to create a vocal melody and lyrics for a song. Requireme
+
+## F7645 Test Travel App With Your Trip
+- found: 2026-12-22 02:03 | USD 10.0-30.0 fixed | bids: 8
+- skills: Photography, Travel Writing, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/blog-writing/Test-Travel-App-With-Your
+- Beta tester for a new travel social app: share one real trip you've taken (English) We're launching
+
+## F7644 Local SEO + AI search Link Building Campaign
+- found: 2026-12-22 02:03 | USD 10.0-30.0 fixed | bids: 41
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-search-Link-Building
+- Small local photography website. I need a targeted SEO + AI link-building campaign to improve: 
+
+## F7643 Commission Sales Partner for WryveAI
+- found: 2026-12-22 02:03 | USD 2.0-8.0 hourly | bids: 2
+- skills: Internet Marketing, SEO, Sales, Marketing Strategy, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Commission-Sales-Partner-for-WryveAI
+- WryveAI is an AI SEO and AEO platform that helps teams rank on Google and get cited by AI answers. W
 
 ## F7642 Virtual Assistant Freight abd overall assistance with small business
 - found: 2026-12-22 01:01 | USD 2.0-8.0 hourly | bids: 22
@@ -4476,51 +4506,3 @@ updated: 2026-12-22 01:01 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, After Effects, AI Art Creation, AI Design
 - url: https://www.freelancer.com/projects/ai-image-generation/Image-Upscaling-Photorealism
 - BAS Custom Graphics Inc. Summary I have a few hundred images that need to be scaled up to 1920 x 10
-
-## F6896 Marketing Document Content Writing
-- found: 2026-12-19 01:31 | USD 8.0-15.0 hourly | bids: 41
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
-- url: https://www.freelancer.com/projects/article-writing/Marketing-Document-Content-Writing
-- I need help writing or editing Business or marketing documents with the main goal of promoting a pro
-
-## F6895 Recruit 3 Paying Students for Online Quran Classes – $35 per Enrollment
-- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Sales, Marketing, Recruitment, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing/Recruit-Paying-Students-for-Online
-- Recruit 3 Paying Students for an Online Quran Academy – Commission-Based Project Budget: $105 USD (
-
-## F6894 STAR Premium Shopify Handloom Store
-- found: 2026-12-19 01:31 | INR 12500.0-37500.0 fixed | bids: 52
-- skills: Website Design, eCommerce, HTML, Shopify Templates, Shopify, Web Development
-- url: https://www.freelancer.com/projects/web-development/Premium-Shopify-Handloom-Store
-- I need a premium Shopify website for my new handloom brand, built primarily to sell products online.
-
-## F6893 Foundation Inspection and Repair Guidance
-- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Project Management, Civil Engineering, Structural Engineering, Engineering Drawing, Building Engineering, Construction Management
-- url: https://www.freelancer.com/projects/civil-engineering/Foundation-Inspection-Repair-Guidance
-- I need a civil engineer to inspect a rotted portion of my foundation remotely. I can provide clear p
-
-## F6892 Foundation Inspection and Repair Guidance -- 2
-- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Project Management, Civil Engineering, Structural Engineering, Engineering Drawing, Building Engineering, Construction Management
-- url: https://www.freelancer.com/projects/civil-engineering/Foundation-Inspection-Repair-Guidance-40874139
-- I need a civil engineer to inspect a rotted portion of my foundation remotely. I can provide clear p
-
-## F6891 Car Wash Layout Plans
-- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Building Design, 2D Drafting
-- url: https://www.freelancer.com/projects/2d-drafting/Car-Wash-Layout-Plans
-- I need detailed plans showing the current layout of my existing car wash. The plans should include
-
-## F6890 Roof Structure Repair Recommendation
-- found: 2026-12-19 01:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/architectural-engineering/Roof-Structure-Repair-Recommendation
-- I need a professional architectural or structural engineering opinion on an existing roof or ceiling
-
-## F6889 Article Story Writing
-- found: 2026-12-19 01:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/creative-writing/Article-Story-Writing
-- I need an engaging article written in a clear, well-structured storytelling style. The final piece s

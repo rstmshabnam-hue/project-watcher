@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 00:00 Istanbul
+updated: 2026-12-22 02:01 Istanbul
 
 ## J1460 App Measurement Specialist, Large Customer Sales (English, Turkish)
 - Google | Greater Istanbul | LinkedIn | found 2026-12-21 22:00
