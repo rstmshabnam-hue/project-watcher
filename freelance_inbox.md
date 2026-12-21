@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 11:01 Istanbul
+updated: 2026-12-21 12:03 Istanbul
+
+## F7475 Residential Land-Use Master Plan
+- found: 2026-12-21 12:03 | INR 125000.0-135000.0 fixed | bids: 9
+- skills: Building Design, Landscape Design, Geographical Information System (GIS), Building Regulations, Urban Planning, Architecture
+- url: https://www.freelancer.com/projects/urban-planning/Residential-Land-Use-Master-Plan
+- I need a land-use master plan prepared for a residential neighborhood. The plan should provide a cle
+
+## F7474 STAR Equity Research for Growth Stocks
+- found: 2026-12-21 12:03 | USD 15.0-25.0 hourly | bids: 21
+- skills: Copywriting, Data Processing, Data Entry, Excel, Microsoft Access, Virtual Assistant
+- url: https://www.freelancer.com/projects/equity-research/Equity-Research-for-Growth-Stocks
+- I need fundamental equity research on small or fast-growing companies to support clear buy, hold, or
+
+## F7473 STAR Daily Excel Data Updates
+- found: 2026-12-21 12:03 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Daily-Excel-Data-Updates-40877302
+- I need help with daily Excel work involving entering and updating data from another Excel file or an
+
+## F7472 STAR Excel Data Report Conversion
+- found: 2026-12-21 12:03 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Visual Basic, Data Processing, Data Entry, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/excel-macros/Excel-Data-Report-Conversion
+- I need all data from an existing Excel file transferred into a new Excel workbook with a new report-
+
+## F7471 STAR Daily Inventory Excel Updates
+- found: 2026-12-21 12:03 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Inventory Management, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Daily-Inventory-Excel-Updates
+- I need daily inventory or stock updates entered into Excel from paper notes or receipts. Each item r
+
+## F7470 STAR Complete Export Documents in Spreadsheets
+- found: 2026-12-21 12:03 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Data Processing, Data Entry, Excel, Web Search, Documentation, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Complete-Export-Documents-Spreadsheets
+- I need commercial invoices and packing lists accurately entered and completed in an Excel or Google 
+
+## F7469 Shape a Fashion AI Startup
+- found: 2026-12-21 12:03 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Business Plans, Finance, Business Analysis, Market Research, Financial Analysis, Startup Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Shape-Fashion-Startup
+- I need support shaping and structuring a Fashion AI startup from a business, product, and growth per
+
+## F7468 Executive Personal Brand Website Copywriter
+- found: 2026-12-21 12:03 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Website Design, Copywriting, SEO, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo/Executive-Personal-Brand-Website
+- I am looking for an experienced Website Copywriter / Personal Brand Content Strategist to develop co
+
+## F7467 STAR Anthropic AI Architect for Enterprise Solutions
+- found: 2026-12-21 12:03 | INR 12500.0-37500.0 fixed | bids: 31
+- skills: Python, Cloud Computing, Software Architecture, Amazon Web Services, REST API, AI Model Development
+- url: https://www.freelancer.com/projects/rest-api/Anthropic-Architect-for-Enterprise
+- Job Role- Anthropic AI Architect Must-have 2+ years building production applications on Claude (Ant
+
+## F7466 STAR BusinessOptix Workflow Configuration Specialist
+- found: 2026-12-21 12:03 | USD 30.0-250.0 fixed | bids: 33
+- skills: Project Management, Training, Troubleshooting, Biotechnology, Technical Support, Business Analysis
+- url: https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration
+- Looking for a Freelance BusinessOptix Developer / Configuration Specialist I’m looking for an exper
 
 ## F7465 STAR Custom Surfboard Laminate Shopify Store
 - found: 2026-12-21 11:01 | USD 30.0-250.0 fixed | bids: 242
@@ -4416,75 +4476,3 @@ updated: 2026-12-21 11:01 Istanbul
 - skills: Data Processing, Excel, SQL, QlikView, Data Analytics, Data Visualization
 - url: https://www.freelancer.com/projects/data-analysis/Data-Analyst-Role-Referral-Bangalore
 - PLEASE READ FULLY BEFORE BIDDING. I'm a Data Analyst with 2 years 2 months of experience in MIS rep
-
-## F6729 Promotional Article for Existing Customers
-- found: 2026-12-18 11:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Promotional-Article-for-Existing
-- I need a blog or article that promotes my product or service to existing customers. The content shou
-
-## F6728 Conversion Copy for Website Enquiries
-- found: 2026-12-18 11:31 | GBP 250.0-750.0 fixed | bids: 68
-- skills: Copywriting, Internet Marketing, Marketing, Branding, Content Writing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/conversion-rate-optimization/Conversion-Copy-for-Website-Enquiries
-- I need clear, persuasive website and sales copy designed to generate more customer enquiries. The w
-
-## F6727 Business or Home Equipment Advice
-- found: 2026-12-18 11:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Project Management, Technical Support, Technical Documentation, Business Consulting, Technology Consulting, Product Consulting
-- url: https://www.freelancer.com/projects/technical-support/Business-Home-Equipment-Advice
-- I need technical support and advice on choosing the right equipment for my business or home. Please 
-
-## F6726 Trace an Antique Painting’s Origin
-- found: 2026-12-18 11:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Photoshop, Illustrator, Arts & Crafts, Illustration, Image Processing, Art Consulting
-- url: https://www.freelancer.com/projects/art-consulting/Trace-Antique-Painting-Origin
-- I need help tracing an antique painting or drawing to its original source or artist. I can provide a
-
-## F6725 Organic YouTube Monetization Growth
-- found: 2026-12-18 11:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, YouTube, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/digital-marketing/Organic-YouTube-Monetization-Growth
-- I need to grow my entertainment or lifestyle YouTube channel toward monetization through genuine, or
-
-## F6724 Persuasive Business Finance Articles
-- found: 2026-12-18 11:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Copywriting, Research, Editing, Business Plans, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Persuasive-Business-Finance-Articles
-- I need engaging business and finance articles written in a persuasive and sales-focused style. The c
-
-## F6723 Recruit Affiliate Influencers
-- found: 2026-12-18 11:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Internet Marketing, Facebook Marketing, Marketing, Leads, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Recruit-Affiliate-Influencers
-- I need a beginner marketing manager to generate leads by recruiting influencers who can sell my prod
-
-## F6722 STAR Correct Word File and Create PDF
-- found: 2026-12-18 11:31 | USD 5.0-250.0 hourly | bids: 23
-- skills: Data Entry, Proofreading, Excel, Technical Writing, Report Writing, PDF
-- url: https://www.freelancer.com/projects/microsoft-word/Correct-Word-File-Create-PDF
-- I need my MS Word file corrected for both text and formatting issues, including spelling, grammar, l
-
-## F6721 B.Ed Action Research Report Writing
-- found: 2026-12-18 11:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Technical Writing, Report Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Action-Research-Report-Writing
-- I need a complete B.Ed Semester 2 action research project report. The freelancer should help select 
-
-## F6720 Entry level content writers and blog writers needed
-- found: 2026-12-18 11:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Research, Proofreading, Blog, Technical Writing, Editing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40873158
-- I need entry-level content writers to create articles for online publications focused on technology 
-
-## F6719 STAR Excel Form Template to PDF
-- found: 2026-12-18 11:31 | INR 12500.0-37500.0 fixed | bids: 27
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Form-Template-PDF
-- I need an Excel template for a form or certificate where details can be typed directly into the work
-
-## F6718 HOT STAR Accounts & Operations Executive Needed
-- found: 2026-12-18 11:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Project Management, Data Entry, Accounting, Excel, Business Analysis, Customer Service
-- url: https://www.freelancer.com/projects/billing/Accounts-Operations-Executive-Needed
-- Job Title: Accounts & Operations Executive Company: Nidhi Interiors Job Description: We are looki

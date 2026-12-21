@@ -1631,92 +1631,20 @@
 "li:4493892739": 1797836458,
 "li:4504554972": 1797836458,
 "li:4504567392": 1797836458,
-"li:4493991682": 1797836458
+"li:4493991682": 1797836458,
+"li:4502855787": 1797843666,
+"li:4502854691": 1797843666,
+"li:4502866481": 1797843666,
+"li:4504569618": 1797843666,
+"li:4494348012": 1797843666,
+"li:4502851878": 1797843666,
+"li:4502871072": 1797843666,
+"li:4502858651": 1797843666
 },
-"counter": 1406,
-"last_run": 1797836458.0472145,
+"counter": 1414,
+"last_run": 1797843666.4330459,
 "initialized": true,
 "sent": [
-{
-"num": "J1107",
-"title": "BÖLGE SATIŞ SORUMLUSU",
-"company": "IDEA MAKINA IMALAT SAN.VE TIC.LTD.STI.#IDEA JENERATÖR",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502656781",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1797361271,
-"asian": true
-},
-{
-"num": "J1108",
-"title": "Principal Account Manager (Digital Solutions/Software Sales) - Turkiye",
-"company": "Honeywell Technologies",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4494111335",
-"location": "Türkiye",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1109",
-"title": "Account Manager",
-"company": "Omya",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502642778",
-"location": "Türkiye",
-"t": 1797361271,
-"asian": false
-},
-{
-"num": "J1110",
-"title": "Saha Satış Bölge Sorumlusu",
-"company": "PTS Worldwide Express",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4311954282",
-"location": "Istanbul, Türkiye",
-"t": 1797368456,
-"asian": false
-},
-{
-"num": "J1111",
-"title": "Growth Specialist",
-"company": "Circle Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502698744",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797368456,
-"asian": false
-},
-{
-"num": "J1112",
-"title": "Digital Marketing Manager",
-"company": "Shangri-La Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494120681",
-"location": "Greater Istanbul",
-"t": 1797368456,
-"asian": false
-},
-{
-"num": "J1113",
-"title": "Marketing Executive",
-"company": "Carrier",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501823105",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797368456,
-"asian": true
-},
-{
-"num": "J1114",
-"title": "E-Commerce Executive",
-"company": "Shangri-La Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494113861",
-"location": "Greater Istanbul",
-"t": 1797368456,
-"asian": false
-},
 {
 "num": "J1115",
 "title": "Pazarlama Uzmanı",
@@ -4635,6 +4563,86 @@
 "url": "https://www.linkedin.com/jobs/view/4493991682",
 "location": "Türkiye",
 "t": 1797836458,
+"asian": false
+},
+{
+"num": "J1407",
+"title": "Sales & Business Development Manager (Influencer Marketing)",
+"company": "Circle9 Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502855787",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1797843666,
+"asian": false
+},
+{
+"num": "J1408",
+"title": "Sales Group Manager (Retail)",
+"company": "Colin's",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502854691",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797843666,
+"asian": false
+},
+{
+"num": "J1409",
+"title": "Area Sales Manager",
+"company": "Gizli",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502866481",
+"location": "Istanbul, Türkiye",
+"t": 1797843666,
+"asian": false
+},
+{
+"num": "J1410",
+"title": "B2B Technical Business Development Manager",
+"company": "Turan-Cybernetics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504569618",
+"location": "Istanbul, Türkiye",
+"t": 1797843666,
+"asian": false
+},
+{
+"num": "J1411",
+"title": "YURT İÇİ PİYASALAR YÖNETMENİ",
+"company": "İntegral Yatırım Menkul Değerler A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494348012",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1797843666,
+"asian": false
+},
+{
+"num": "J1412",
+"title": "Inside Sales & Marketing Specialist",
+"company": "Noranet",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502851878",
+"location": "Istanbul, Türkiye",
+"t": 1797843666,
+"asian": false
+},
+{
+"num": "J1413",
+"title": "Arapça YouTube Kanal Yöneticisi",
+"company": "Wediacorp",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502871072",
+"location": "Kadıköy, Istanbul, Türkiye",
+"t": 1797843666,
+"asian": true
+},
+{
+"num": "J1414",
+"title": "Patient Coordinator",
+"company": "Plastic Surgery Turkey Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502858651",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797843666,
 "asian": false
 }
 ]
