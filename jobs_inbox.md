@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-21 02:00 Istanbul
+updated: 2026-12-21 04:00 Istanbul
+
+## J1385 Ekip Üyesi
+- Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-21 04:00
+- url: https://www.linkedin.com/jobs/view/4502820972
+
+## J1384 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-21 04:00
+- url: https://www.linkedin.com/jobs/view/4502835612
 
 ## J1383 Satış ve İş Geliştirme Müdürü
 - Kurtas Vinc Crane | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-21 02:00
@@ -1192,11 +1200,3 @@ updated: 2026-12-21 02:00 Istanbul
 ## J1086 Özbekçe CRM ve Satış Uzmanı (Asian side)
 - Hisar Hospital Intercontinental | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
 - url: https://www.linkedin.com/jobs/view/4070630212
-
-## J1085 E-ticaret Uzmanı
-- Beaulife | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
-- url: https://www.linkedin.com/jobs/view/4500393121
-
-## J1084 Sales Coordinator
-- Dentakay Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-15 16:01
-- url: https://www.linkedin.com/jobs/view/4500382649
