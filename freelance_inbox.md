@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-21 23:01 Istanbul
+updated: 2026-12-22 00:03 Istanbul
+
+## F7637 Design 230VAC Static Stabilizer
+- found: 2026-12-22 00:03 | USD 250.0-750.0 fixed | bids: 42
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Circuit Board Layout, Embedded Systems
+- url: https://www.freelancer.com/projects/electrical-engineering/Design-VAC-Static-Stabilizer-fix
+- I need a new static stabilizer circuit designed for a 230VAC, 5KW application. The circuit should ac
+
+## F7636 Neat Secondary School Handwritten Notes
+- found: 2026-12-22 00:03 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Education & Tutoring, Content Writing, Academic Writing, Writing, Teaching/Lecturing, Educational Research
+- url: https://www.freelancer.com/projects/writing/Neat-Secondary-School-Handwritten-Notes
+- I need neat, clear handwritten notes prepared for secondary school level across several different su
+
+## F7635 Need a Marketing and Promotion Assistant
+- found: 2026-12-22 00:03 | CAD 30.0-250.0 fixed | bids: 61
+- skills: Internet Marketing, SEO, Sales, Marketing, Advertising, Email Marketing
+- url: https://www.freelancer.com/projects/event-management/Need-Marketing-Promotion-Assistant
+- I need support promoting a events to reach the right audience and sell booths. The events are virtua
+
+## F7634 Greek Building Tender Cost Review
+- found: 2026-12-22 00:03 | GBP 250.0-750.0 fixed | bids: 33
+- skills: Project Management, Building Certification, Building Design, Building Regulations, Building Engineering, Construction
+- url: https://www.freelancer.com/projects/construction/Greek-Building-Tender-Cost-Review
+- I need a detailed review of a small to mid-size Greek building development tender package and the pr
+
+## F7633 Replace Images in PDF
+- found: 2026-12-22 00:03 | USD 10.0-30.0 fixed | bids: 42
+- skills: Graphic Design, Photoshop, PDF, Photo Editing, Adobe Illustrator, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Replace-Images-PDF-40878217
+- I need help editing an existing PDF by replacing images within the document. The replacement images 
+
+## F7632 Privacy Policy and Terms Legal Review
+- found: 2026-12-22 00:03 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Legal Analysis
+- url: https://www.freelancer.com/projects/compliance/Privacy-Policy-Terms-Legal-Review
+- Legal review of Privacy Policy and Terms for an online music academy (India, with students in USA, U
+
+## F7631 STAR Retail Pro to Shopify Migration
+- found: 2026-12-22 00:03 | USD 250.0-750.0 fixed | bids: 128
+- skills: Website Design, HTML, Shopify Templates, Shopify, Shopify Development, Database Management
+- url: https://www.freelancer.com/projects/shopify-development/Retail-Pro-Shopify-Migration
+- I need help moving my entire store from Retail Pro to Shopify. Requirements: - Migrate everything:
+
+## F7630 Create 40 High-Converting Product Ads
+- found: 2026-12-22 00:03 | USD 10.0-30.0 fixed | bids: 74
+- skills: Graphic Design, Banner Design, Photoshop, Illustrator, Advertisement Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/advertisement-design/Create-High-Converting-Product-Ads
+- I need 40 polished photo ads that highlight our product and are designed to drive online sales. The 
 
 ## F7629 We are looking for skilled English content writers Urgently needed
 - found: 2026-12-21 23:01 | USD 250.0-750.0 fixed | bids: 67
@@ -4458,63 +4506,3 @@ updated: 2026-12-21 23:01 Istanbul
 - skills: Copywriting, eCommerce, Product Descriptions, eBay, Shopify, Digital Marketing
 - url: https://www.freelancer.com/projects/shopify-site/Build-Scale-Shopify-Dropshipping-Brand
 - Title: Experienced Shopify Dropshipping Specialist & Meta/TikTok Media Buyer (US & Canada) Overview
-
-## F6886 Remove Inaccessible Facebook Account
-- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 22
-- skills: Social Networking, Facebook Marketing, Social Media Marketing, Customer Service, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/facebook-developer/Remove-Inaccessible-Facebook-Account
-- I need help removing an old Facebook account that contains personal information. I no longer have ac
-
-## F6885 Investor-Ready Business Growth Plan - 18/12/2026 14:46 EST
-- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 16
-- skills: Business Plans, Business Analysis, Market Research, Financial Analysis, Financial Forecasting, Pitch Deck Writing
-- url: https://www.freelancer.com/projects/business-analysis/Investor-Ready-Business-Growth-Plan
-- I need a clear, investor-focused project plan that can support opportunities ranging from small $10 
-
-## F6884 Motion to Lift Stay for Property
-- found: 2026-12-18 23:32 | USD 250.0-750.0 fixed | bids: 7
-- skills: Legal, Contracts, Legal Research, Property Law, Drafting, Legal Writing
-- url: https://www.freelancer.com/projects/legal-consultation/Motion-Lift-Stay-for-Property
-- I need a qualified bankruptcy attorney or legal professional to prepare a Motion for Relief from the
-
-## F6883 Enhance Dark Photo
-- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 90
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Enhance-Dark-Photo
-- I need a dark photo lightened and the subject's face improved using reference pictures. Requiremen
-
-## F6882 Improve Customer Support Experience
-- found: 2026-12-18 23:32 | USD 10.0-30.0 fixed | bids: 4
-- skills: Customer Support, Usability Testing, Customer Service, Customer Retention, Customer Experience, Customer Strategy
-- url: https://www.freelancer.com/projects/customer-experience/Improve-Customer-Support-Experience
-- I need to improve our customer service and support experience, with a focus on making it easier for 
-
-## F6881 STAR Research: 30 Active B2B Groups & 20 Micro-Influencers in Nigeria (No Outreach)
-- found: 2026-12-18 23:32 | USD 10.0-15.0 fixed | bids: 13
-- skills: Data Entry, Research, Facebook Marketing, Market Research, Instagram, Google Sheets
-- url: https://www.freelancer.com/projects/data-entry/Research-Active-Groups-Micro-Influencers
-- Hi! We need a researcher to organize 30 active Nigerian B2B groups and 20 Nigerian micro-influencers
-
-## F6880 Optimize Google Business Profile Calls
-- found: 2026-12-18 23:32 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: SEO, Google Analytics, Content Marketing, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Business-Profile-Calls
-- I need my Google Business Profile improved so it generates more phone calls and enquiries from peopl
-
-## F6879 Desktop App System Integration
-- found: 2026-12-18 23:32 | INR 400.0-750.0 hourly | bids: 16
-- skills: .NET, Windows Desktop, C# Programming, User Interface / IA, Software Architecture, Software Development
-- url: https://www.freelancer.com/projects/dot-net/Desktop-App-System-Integration
-- I need a desktop application for Windows or Mac that connects to an existing company system or datab
-
-## F6878 Photoshop Portrait Retouching and Swaps
-- found: 2026-12-18 23:32 | USD 30.0-250.0 fixed | bids: 118
-- skills: Photoshop, Photo Editing, Adobe Photoshop, AI Image Editing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Portrait-Retouching-Swaps
-- I had AI re-create a family photo by swapping out our outfits and accessories and backdrop. I love 
-
-## F6877 STAR Shopify Conversion Growth Expert Needed
-- found: 2026-12-18 23:32 | INR 1500.0-12500.0 fixed | bids: 27
-- skills: Internet Marketing, Google Adwords, Shopify Templates, Shopify, Email Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/email-marketing/Shopify-Conversion-Growth-Expert-Needed
-- Shopify growth expert to test messaging angles, customer personas, and landing pages to identify wha
