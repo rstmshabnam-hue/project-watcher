@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 15:31 Istanbul
+updated: 2026-12-22 16:32 Istanbul
+
+## F7805 Create Warm Company Introduction Images
+- found: 2026-12-22 16:32 | USD 2.0-20.0 hourly | bids: 101
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Adobe Illustrator
+- url: https://www.freelancer.com/projects/visual-design/Create-Warm-Company-Introduction-Images
+- I need a set of warm and friendly graphics or illustrations created from the company information I w
+
+## F7804 Customer Product Catalogue PDF
+- found: 2026-12-22 16:32 | INR 600.0-1500.0 fixed | bids: 31
+- skills: Graphic Design, Adobe InDesign, Product Descriptions, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF
+- I need a visually appealing and organized downloadable PDF product catalogue for my customers. The c
+
+## F7803 In-Person Employment Verification Peru
+- found: 2026-12-22 16:32 | USD 40.0-50.0 fixed | bids: 0
+- skills: Data Entry, Research, Freelance, Report Writing, Human Resources, Customer Service
+- url: https://www.freelancer.com/projects/human-resources/Person-Employment-Verification-Peru
+- I need an in-person employment verification completed at Av. Alfredo Benavides 5440, Urb. Las Garden
+
+## F7802 Pakistan Luxury Perfume Influencer Campaign
+- found: 2026-12-22 16:32 | GBP 20.0-250.0 fixed | bids: 25
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/influencer-marketing/Pakistan-Luxury-Perfume-Influencer
+- I’m launching a new luxury perfume in Pakistan and need a micro-influencer based in Pakistan who und
+
+## F7801 Freelance Proposal Document Drafting
+- found: 2026-12-22 16:32 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Proposal Writing, Content Writing, Business Writing, Business Strategy, Business Consulting, Business Development
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Freelance-Proposal-Document-Drafting
+- I need a clear, professional proposal document to send to clients before signing a formal contract. 
+
+## F7800 Create School-Style Handwritten Notes
+- found: 2026-12-22 16:32 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Graphic Design, Data Entry, PDF, Illustration, Word, Copy Typing
+- url: https://www.freelancer.com/projects/graphic-design/Create-School-Style-Handwritten-Notes
+- I need my text converted into neat school-style handwritten notes, organized with clear headings, ke
+
+## F7799 Scan-to-Word Exact Document Recreation
+- found: 2026-12-22 16:32 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Scan-Word-Exact-Document-Recreation
+- I need a scanned PDF accurately typed and recreated in an editable Microsoft Word document. The fini
+
+## F7798 Expert Business Writer for Long-Term Work
+- found: 2026-12-22 16:32 | USD 8.0-15.0 hourly | bids: 34
+- skills: Proofreading, Editing, Report Writing, Business Analysis, Proposal Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Expert-Business-Writer-for-Long
+- We are looking for a skilled and reliable business writer who can create clear, persuasive, and prof
+
+## F7797 Source and Forward Four US Blackberry Bare-Root Plants to England
+- found: 2026-12-22 16:32 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Logistics, Inventory Management, Customer Service, Shipping, Horticulture
+- url: https://www.freelancer.com/projects/sourcing/Source-Forward-Four-Blackberry-Bare-40879237
+- Applicants must be physically based in the United States and have a US address capable of receiving 
+
+## F7796 Minimalist Logo Label Design
+- found: 2026-12-22 16:32 | USD 30.0-250.0 fixed | bids: 36
+- skills: Graphic Design, Photoshop, Illustrator, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Minimalist-Logo-Label-Design
+- I need a simple yet professional label design that features our logo and product name. Requirement
+
+## F7795 Data Entry and Website Copy
+- found: 2026-12-22 16:32 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Website Design, Copywriting, Data Entry, Article Writing, Website Management, Content Writing
+- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copy-40879175
+- I need support with data entry and website copywriting. The work should be completed accurately, wit
+
+## F7794 STAR Banking risk expert: review a draft risk-management requirements file (banks and development funds)
+- found: 2026-12-22 16:32 | USD 30.0-50.0 fixed | bids: 9
+- skills: Accounting, Finance, Business Analysis, Risk Management, Financial Analysis, Financial Consulting
+- url: https://www.freelancer.com/projects/risk-management/Banking-risk-expert-review-draft
+- I need an expert in banking risk management to review one Excel file: a draft set of risk-management
+
+## F7793 STAR Web Scraping for Business Leads
+- found: 2026-12-22 16:32 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Web-Scraping-for-Business-Leads
+- I need business information collected from several different websites where I already have authorize
+
+## F7792 STAR Convert Excel Sheets to PDFs
+- found: 2026-12-22 16:32 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/excel-macros/Convert-Excel-Sheets-PDFs
+- I need an Excel workbook converted into separate PDF files, with one PDF created for each sheet. Eac
+
+## F7791 STAR Customer Support AI Assistant
+- found: 2026-12-22 16:32 | INR 750.0-1250.0 hourly | bids: 37
+- skills: User Interface / IA, Chatbot Prompt Writing, AI Chatbot, AI Content Creation, Chatbot Integration, AI Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Customer-Support-Assistant
+- I am creating an AI assistant to answer customer questions on a laptop-based interface. The assista
+
+## F7790 Modern Class of 2027 T-Shirt
+- found: 2026-12-22 16:32 | USD 2.0-8.0 hourly | bids: 25
+- skills: Graphic Design, Typography, Fashion Design, Photoshop Design, T-Shirts, Creative Design
+- url: https://www.freelancer.com/projects/print-design/Modern-Class-Shirt
+- T-Shirt Design Contest – CLASS OF 2027 SENIOR Create an Outstanding Typography T-Shirt Design! I'm
+
+## F7789 Photoshop Social Media & Print Designer
+- found: 2026-12-22 16:32 | USD 30.0-250.0 fixed | bids: 87
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Social Media Marketing, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Social-Media-Print-Designer
+- Need Photoshop Expert for Social Media Designs, and Print. Please NO CANVA, NO Ai Flyers. Send your 
 
 ## F7788 STAR Maintainance of Physical Products E-commerce Website
 - found: 2026-12-22 15:31 | INR 1500.0-12500.0 fixed | bids: 106
@@ -4572,69 +4674,3 @@ updated: 2026-12-22 15:31 Istanbul
 - skills: SAP, RESTful, SAP 4 Hana, Advanced Business Application Programming (ABAP)
 - url: https://www.freelancer.com/projects/sap/SAP-ABAP-Cloud-HANA-Expert
 - Senior SAP ABAP Developer (8+ Years) | ECC, S/4HANA On-Premise & S/4HANA Public Cloud I help enterp
-
-## F7026 Product Illustration Design
-- found: 2026-12-19 16:03 | USD 250.0-750.0 fixed | bids: 43
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Product Design, Digital Art
-- url: https://www.freelancer.com/projects/product-design/Product-Illustration-Design
-- I need a design or image project focused on product illustrations or product visuals. Please create 
-
-## F7025 Clean Lifestyle Photo Editing -- 2
-- found: 2026-12-19 16:03 | USD 10.0-30.0 fixed | bids: 54
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/background-removal/Clean-Lifestyle-Photo-Editing
-- I need raw lifestyle or location photographs transformed into polished, high-impact visuals for webs
-
-## F7024 Beginner Lecture Notes Writing
-- found: 2026-12-19 16:03 | USD 250.0-750.0 fixed | bids: 62
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/educational-research/Beginner-Lecture-Notes-Writing
-- I need clear, well-structured lecture note content written for beginners. The material should use si
-
-## F7023 Client-Focused Sales Presentation
-- found: 2026-12-19 16:03 | EUR 30.0-250.0 fixed | bids: 58
-- skills: Graphic Design, Copywriting, Sales, Marketing, Advertising, Visual Arts
-- url: https://www.freelancer.com/projects/sales/Client-Focused-Sales-Presentation
-- I need a polished presentation for pitching to Potential clients and encouraging them to Buy a produ
-
-## F7022 Enable DSG Communication on BHZ ECU
-- found: 2026-12-19 16:03 | EUR 30.0-250.0 fixed | bids: 12
-- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout
-- url: https://www.freelancer.com/projects/electronics/Enable-DSG-Communication-BHZ-ECU
-- I have an Audi S3 8P with a BHZ engine swap and a DSG transmission. The car is fitted with the origi
-
-## F7021 Corporate Website for SN Technologies -- 2
-- found: 2026-12-19 16:03 | INR 600.0-1500.0 fixed | bids: 23
-- skills: Website Design, Web Design
-- url: https://www.freelancer.com/projects/web-design/Corporate-Website-for-Technologies-40874932
-- I need a professional corporate website for SN Technologies, a defence electronics and components tr
-
-## F7020 Revise History Education Manuscript
-- found: 2026-12-19 16:03 | USD 30.0-250.0 fixed | bids: 23
-- skills: Research, Proofreading, Editing, Research Writing, Creative Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Revise-History-Education-Manuscript
-- I need my history education journal manuscript edited and revised in response to reviewer comments. 
-
-## F7019 HOT STAR Account Executive for Service Business
-- found: 2026-12-19 16:03 | USD 2.0-8.0 hourly | bids: 4
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Financial Analysis, Bank Reconciliation
-- url: https://www.freelancer.com/projects/accounting/Account-Executive-for-Service-Business
-- I need ongoing day-to-day accounting support for my service-based business. You will manage sales an
-
-## F7018 SEO Blog Articles for Growth
-- found: 2026-12-19 16:03 | USD 250.0-750.0 fixed | bids: 30
-- skills: Internet Marketing, SEO, Link Building, Research, Article Writing, Content Marketing
-- url: https://www.freelancer.com/projects/article-writing/SEO-Blog-Articles-for-Growth
-- I need engaging blog or article writing designed to bring more visitors from Google. The content sh
-
-## F7017 Freelance Next.js Website Manager & Full-Stack E-Commerce Developer www.1pooja.com
-- found: 2026-12-19 16:03 | INR 12500.0-37500.0 fixed | bids: 62
-- skills: Website Design, Web Development, Next.js
-- url: https://www.freelancer.com/projects/nextjs/Freelance-Next-Website-Manager-Full
-- We are looking for a skilled Freelance Next.js Developer to take end-to-end technical ownership of o
-
-## F7016 Find research gap(agentic ai + mental health), Research paper writing -- 2
-- found: 2026-12-19 16:03 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Scientific Research, Technical Writing, Research Writing, Machine Learning (ML), Artificial Intelligence, Qualitative Research
-- url: https://www.freelancer.com/projects/scientific-research/Find-research-gap-agentic-mental
-- Find research gap(agentic ai + mental health), write research paper for Sci indexed journal. 1.Syste
