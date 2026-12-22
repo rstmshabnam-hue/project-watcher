@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 06:31 Istanbul
+updated: 2026-12-22 07:31 Istanbul
+
+## F7680 STAR Find Qualified Business Leads
+- found: 2026-12-22 07:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Data Entry, Excel, Sales, Leads, Web Search, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Find-Qualified-Business-Leads
+- I need a targeted lead list of medium-sized growing businesses that may buy my product or service. 
+
+## F7679 Custom Graphite Garden Portrait UNDER 500 RS IF POSSIBL EONLY THEN BID
+- found: 2026-12-22 07:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Sketching, Art Consulting
+- url: https://www.freelancer.com/projects/drawing/Custom-Graphite-Garden-Portrait-UNDER
+- I need an original hand-drawn graphite pencil portrait in a polished sketchbook illustration style, 
+
+## F7678 Verify School Certificate in Lima
+- found: 2026-12-22 07:31 | INR 1250.0-2500.0 hourly | bids: 2
+- skills: Research, Legal Research, Public Relations, Compliance, Documentation, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Verify-School-Certificate-Lima
+- I need help verifying an educational certificate issued by a school or high school in Lima, Peru. Th
+
+## F7677 STAR Convert Figma Designs to Bootstrap
+- found: 2026-12-22 07:31 | INR 1500.0-12500.0 fixed | bids: 69
+- skills: AJAX, CSS, PSD to HTML, HTML, Bootstrap, Frontend Development
+- url: https://www.freelancer.com/projects/figma/Convert-Figma-Designs-Bootstrap
+- I need several website pages converted from a Figma or Adobe XD design file into clean, responsive B
+
+## F7676 STAR Extract Product Prices to Excel
+- found: 2026-12-22 07:31 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Extraction, Data Visualization
+- url: https://www.freelancer.com/projects/data-collection/Extract-Product-Prices-Excel
+- I need price data collected from specific websites that I will provide. Please compile the results i
+
+## F7675 STAR Accurate Multi-Format Data Entry
+- found: 2026-12-22 07:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Multi-Format-Data-Entry
+- I need data entered from Word documents, PDFs, images, and other mixed file types into Excel or Goog
+
+## F7674 Legal Review for Writing Platform
+- found: 2026-12-22 07:31 | USD 30.0-250.0 fixed | bids: 8
+- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Consultation, Legal Review
+- url: https://www.freelancer.com/projects/legal-review/Legal-Review-for-Writing-Platform
+- I need an experienced lawyer to revise and strengthen the legal framework for an international onlin
+
+## F7673 AI-Assisted Remote Job Research & Career Support
+- found: 2026-12-22 07:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Data Entry, Research, Virtual Assistant, Web Search, Recruitment, Internet Research
+- url: https://www.freelancer.com/projects/data-collection/Assisted-Remote-Job-Research-Career
+- I'm looking for skilled freelancers to research and verify genuine remote job opportunities for appl
 
 ## F7672 SEO Casino Reviews for Malaysia
 - found: 2026-12-22 06:31 | USD 30.0-250.0 fixed | bids: 44
@@ -4440,57 +4488,3 @@ updated: 2026-12-22 06:31 Istanbul
 - skills: System Admin, Powershell, Infrastructure Architecture
 - url: https://www.freelancer.com/projects/system-admin/Job-Title-Senior-Endpoint-Management
 - We are looking for an experienced Endpoint Management and IT Automation Engineer to support multiple
-
-## F6932 Content Writer / Creative Story Writer for Long-Term Projects
-- found: 2026-12-19 06:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Content-Writer-Creative-Story-Writer
-- I am looking for a talented and creative content writer or story writer who can produce high-quality
-
-## F6931 STAR Pipedrive Customer Follow-Up Setup
-- found: 2026-12-19 06:31 | USD 15.0-25.0 hourly | bids: 47
-- skills: Data Entry, Customer Support, CRM, Sales Management, Pipedrive, Workflow Automation
-- url: https://www.freelancer.com/projects/pipedrive/Pipedrive-Customer-Follow-Setup
-- I need Pipedrive CRM configured to help me track existing customers and manage follow-ups effectivel
-
-## F6930 Luxury Fashion Magazine Content Writers
-- found: 2026-12-19 06:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/fashion-writing/Luxury-Fashion-Magazine-Content-Writers
-- I'm seeking talented content writers for a high-end fashion magazine. Our audience consists of disce
-
-## F6929 Luxury Fashion Magazine Content Writers -- 2
-- found: 2026-12-19 06:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Copywriting, Ghostwriting, Article Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/fashion-writing/Luxury-Fashion-Magazine-Content-Writers-40874319
-- I'm seeking talented content writers for a high-end fashion magazine. Our audience consists of disce
-
-## F6928 Full Website On-Page SEO Overhaul
-- found: 2026-12-19 06:31 | CAD 250.0-750.0 fixed | bids: 117
-- skills: SEO, Keyword Research, Website Audit
-- url: https://www.freelancer.com/projects/seo/Full-Website-Page-SEO-Overhaul
-- # Complete On-Page SEO Optimization – SignGuruInc.com **Objective:** Complete on-page SEO optimizat
-
-## F6927 STAR Dynamic Shopify Ecommerce Website
-- found: 2026-12-19 06:31 | CAD 250.0-750.0 fixed | bids: 263
-- skills: Website Design, eCommerce, HTML, Shopify Templates, Shopify, Web Development
-- url: https://www.freelancer.com/projects/web-design/Dynamic-Shopify-Ecommerce-Website
-- I need a modern and clean ecommerce website for my business that connects with Shopify and is design
-
-## F6926 Human-Written Streaming Movie Reviews
-- found: 2026-12-19 06:31 | USD 2.0-8.0 hourly | bids: 19
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Human-Written-Streaming-Movie-Reviews
-- I need authentic, human-written reviews for streaming movies and series, with the capacity to produc
-
-## F6925 Make 50 Articles Unique
-- found: 2026-12-19 06:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Make-Articles-Unique
-- I need 100 articles lightly edited to make them as unique as possible while keeping their original m
-
-## F6924 STAR Dental AI Booking Prompt Copy
-- found: 2026-12-19 06:31 | EUR 30.0-250.0 fixed | bids: 89
-- skills: Artificial Intelligence, AI Chatbot, AI Content Creation, AI Writing, Conversational AI, AI Development
-- url: https://www.freelancer.com/projects/ai-chatbot/Dental-Booking-Prompt-Copy
-- I need persuasive AI prompt copy for a dental clinic chatbot focused on increasing appointment booki
