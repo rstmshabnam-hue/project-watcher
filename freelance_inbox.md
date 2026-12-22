@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 13:31 Istanbul
+updated: 2026-12-22 14:31 Istanbul
+
+## F7774 Scanned PDF to Word Conversion
+- found: 2026-12-22 14:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Scanned-PDF-Word-Conversion-40878995
+- I need a scanned PDF accurately typed into an editable Microsoft Word document. The finished file mu
+
+## F7773 Arduino Nano Timer with dwin display
+- found: 2026-12-22 14:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: C Programming, Electronics, Microcontroller, Software Architecture, C++ Programming, Arduino
+- url: https://www.freelancer.com/projects/cplusplus-programming/Arduino-Nano-Timer-with-dwin
+- I need an Arduino Nano project with a DWIN display to run two timer steps in sequence. The timing cy
+
+## F7772 Boost Etsy Digital Product Sales
+- found: 2026-12-22 14:31 | USD 10.0-30.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Etsy
+- url: https://www.freelancer.com/projects/etsy/Boost-Etsy-Digital-Product-Sales
+- I need to improve the SEO and conversion performance of my existing Etsy listings for digital files 
+
+## F7771 HOT STAR On-Site Education Certificate Verification
+- found: 2026-12-22 14:31 | USD 30.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Excel, Freelance, Education & Tutoring
+- url: https://www.freelancer.com/projects/documentation/Site-Education-Certificate-Verification
+- I need an on-site education certificate verification completed at: 58 Gagarina Kant Chuy Region Kyr
+
+## F7770 Men's Casual Wear Design
+- found: 2026-12-22 14:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Graphic Design, Fashion Design, Photoshop Design, T-Shirts, Pattern Making, Textile Design
+- url: https://www.freelancer.com/projects/garment-construction/Men-Casual-Wear-Design-40879049
+- I'm looking for a talented and creative freelance fashion designer to create a line of men's casual 
+
+## F7769 Weight Loss Nutrition Blog Writer
+- found: 2026-12-22 14:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Writer-40879051
+- I need engaging health and lifestyle blog posts focused on nutrition and healthy eating for people t
+
+## F7768 Fun Animal Story for Children
+- found: 2026-12-22 14:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Editing, Publishing, Ghostwriting, Illustration, Fiction, Poetry
+- url: https://www.freelancer.com/projects/writing/Fun-Animal-Story-for-Children
+- I need an original children’s story for ages 5–7 featuring an animal with a big personality. The sto
+
+## F7767 PDF to Word Copy Typing
+- found: 2026-12-22 14:31 | CAD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
+- url: https://www.freelancer.com/projects/proofreading/PDF-Word-Copy-Typing
+- Please read the attached document thoroughly for complete information about the project and the task
+
+## F7766 Algeria Education Credential Verification
+- found: 2026-12-22 14:31 | USD 10.0-60.0 fixed | bids: 3
+- skills: Data Processing, Data Entry, Research, Data Analysis, Education Consulting, Data Collection
+- url: https://www.freelancer.com/projects/background-research/Algeria-Education-Credential
+- I need pre-employment vetting support in Algeria focused on verifying candidates’ work history and e
+
+## F7765 STAR Remote Data Entry Support
+- found: 2026-12-22 14:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Entry, Excel
+- url: https://www.freelancer.com/projects/excel/Remote-Data-Entry-Support
+- I need dependable work-from-home support for data entry and administrative tasks. The work should be
+
+## F7764 STAR Daily Jio Mart - Data Entry
+- found: 2026-12-22 14:31 | CAD 250.0-750.0 fixed | bids: 55
+- skills: Copywriting, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/google-sheets/Daily-Jio-Mart-Data-Entry
+- Note-->> Kindly go through the attached document to learn more about the project, including its sco
+
+## F7763 Tauri SQLite Desktop App Development
+- found: 2026-12-22 14:31 | INR 37500.0-75000.0 fixed | bids: 57
+- skills: User Interface / IA, Software Development, SQLite, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/sqlite/Tauri-SQLite-Desktop-App-Development
+- I'm looking for a skilled developer to create a Tauri application with SQLite integration. The app w
 
 ## F7762 Email Customer Support Assistant
 - found: 2026-12-22 13:31 | USD 250.0-750.0 fixed | bids: 42
@@ -4524,87 +4596,3 @@ updated: 2026-12-22 13:31 Istanbul
 - skills: JavaScript, Web Development, Frontend Development, Database Management
 - url: https://www.freelancer.com/projects/web-development/Add-Dynamic-Hot-Featured-Carousels
 - Job Summary : I want Hot Posts of the Week and Featured Posts displayed at the top of both Home, ebo
-
-## F7008 Private Limited Company Setup
-- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Business Analysis, Entrepreneurship, Business Strategy, Startup Consulting, Business Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-consultant/Private-Limited-Company-Setup
-- I need support setting up a Private Limited company for a technology or online business. We are curr
-
-## F7007 Clean Liquor Bottle Product Photography
-- found: 2026-12-19 14:03 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Photography, Photoshop, Photo Editing, Product Photography
-- url: https://www.freelancer.com/projects/product-photography/Clean-Liquor-Bottle-Product-Photography
-- I need clean, professional product photographs of liquor bottles commonly available in India, coveri
-
-## F7006 On-Site Customer Support Assistant
-- found: 2026-12-19 14:03 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Sales, Customer Support, Customer Service, Time Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/customer-service/Site-Customer-Support-Assistant
-- I need in-person business support at my location, focused on customer support and sales follow-up. T
-
-## F7005 Product Brochure Design
-- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 43
-- skills: Graphic Design, Branding, Adobe InDesign, Corporate Identity, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/creative-design/Product-Brochure-Design-40874778
-- I need a professionally designed product brochure that introduces my physical products and builds br
-
-## F7004 Practical Informative Blog Articles
-- found: 2026-12-19 14:03 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Research, Blog, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Practical-Informative-Blog-Articles-40874752
-- I need informative blog articles that teach readers through clear, practical guidance. The content s
-
-## F7003 EU Amazon FBA Compliance Consultant
-- found: 2026-12-19 14:03 | USD 8.0-15.0 hourly | bids: 13
-- skills: Internet Marketing, SEO, Product Sourcing, Sales, Marketing, Import/Export
-- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-Compliance-Consultant
-- We are a Swedish company looking for an experienced consultant to guide us through the end-to-end pr
-
-## F7002 Convert Mixed PDF to Word
-- found: 2026-12-19 14:03 | INR 400.0-750.0 hourly | bids: 3
-- skills: Graphic Design, Data Processing, PDF, Word, Microsoft Office, Image Processing
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Mixed-PDF-Word
-- I need a PDF converted into an editable Microsoft Word document. The source contains a mix of typed 
-
-## F7001 Company Information Infographic Design
-- found: 2026-12-19 14:03 | USD 10.0-30.0 fixed | bids: 89
-- skills: Graphic Design, Photoshop, Illustrator, Adobe Illustrator, Infographic and Powerpoint Slide Designing, Adobe Photoshop
-- url: https://www.freelancer.com/projects/infographic-and-powerpoint-slide-designing/Company-Information-Infographic-Design
-- I need a clear, professional infographic that explains company or industry information for company e
-
-## F7000 Generate 100 Competitor Research Leads
-- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Data Entry, Research, Sales, Leads, Market Research, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Generate-Competitor-Research-Leads
-- I need 100 genuine, verified leads for competitor research services within 2 days. Each lead must in
-
-## F6999 STAR Excel Team Rankings Calculator
-- found: 2026-12-19 14:03 | USD 250.0-750.0 fixed | bids: 121
-- skills: Visual Basic, Data Processing, Excel, Software Architecture, Software Development, Data Analysis
-- url: https://www.freelancer.com/projects/software-development/Excel-Team-Rankings-Calculator
-- I need software that calculates team ranking points across a group of phases using data from an Exce
-
-## F6998 Retirement House Architectural Design
-- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 7
-- skills: Building Architecture, Home Design, Building Design, Architectural Rendering, Floor Plan
-- url: https://www.freelancer.com/projects/architectural-rendering/Retirement-House-Architectural-Design
-- I'm seeking an architect to design a three-bedroom retirement house in a village setting. The house 
-
-## F6997 HOT STAR Rapikan Data Excel Existing
-- found: 2026-12-19 14:03 | USD 250.0-750.0 fixed | bids: 1
-- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Rapikan-Data-Excel-Existing
-- Saya membutuhkan pengolahan data atau dokumen dengan fokus pada input dan perapian data di Excel. Da
-
-## F6996 STAR Virtual Assistant for Email Scheduling -- 5
-- found: 2026-12-19 14:03 | USD 10.0-30.0 fixed | bids: 7
-- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
-- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40874799
-- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
-
-## F6995 Find research gap(agentic ai + mental health), research paper
-- found: 2026-12-19 14:03 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Scientific Research, Research Writing, Machine Learning (ML), Artificial Intelligence, Qualitative Research, Academic Research
-- url: https://www.freelancer.com/projects/research-writing/Find-research-gap-agentic-mental
-- Find research gap(agentic ai + mental health), write research paper for Sci indexed journal. 1. Rese
