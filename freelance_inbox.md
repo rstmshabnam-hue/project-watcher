@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 19:31 Istanbul
+updated: 2026-12-22 20:31 Istanbul
+
+## F7878 Publish Healthcare Articles on Reddit
+- found: 2026-12-22 20:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Research, Blog, Article Writing, Medical Writing, Health, Content Writing
+- url: https://www.freelancer.com/projects/reddit-marketing/Publish-Healthcare-Articles-Reddit
+- Project Overview: We are looking for an experienced freelancer with a well-established, trustworthy 
+
+## F7877 Corporate Governance Stakeholder Theory
+- found: 2026-12-22 20:31 | USD 15.0-25.0 hourly | bids: 25
+- skills: Research, Report Writing, Research Writing, Business Analysis, Writing, Business Strategy
+- url: https://www.freelancer.com/projects/business-analysis/Corporate-Governance-Stakeholder-Theory
+- I need support with a corporate governance project focused on stakeholder theory in action. The work
+
+## F7876 Wrongful Termination Case Review
+- found: 2026-12-22 20:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Legal, Human Resources, Legal Research, Employment Law, Legal Writing, Litigation
+- url: https://www.freelancer.com/projects/legal-consultation/Wrongful-Termination-Case-Review
+- I need a lawyer to review my wrongful termination case and explain my legal options. Key Details: 
+
+## F7875 Expert Audio Producer for Ongoing Work
+- found: 2026-12-22 20:31 | USD 2.0-8.0 hourly | bids: 8
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
+- url: https://www.freelancer.com/projects/audio-engineering/Expert-Audio-Producer-for-Ongoing
+- We are looking for a talented and experienced audio engineer and music producer to join our team on 
+
+## F7874 Delhi NCR Nursery Sales Outreach
+- found: 2026-12-22 20:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Sales, Market Research, Sales Promotion, Field Sales, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Delhi-NCR-Nursery-Sales-Outreach
+- I need on-ground sales outreach across Delhi NCR to introduce our organic manure to large commercial
+
+## F7873 Reader Enthusiast 31 - 6
+- found: 2026-12-22 20:31 | USD 30.0-250.0 fixed | bids: 39
+- skills: Proofreading, eBooks, Book Writing, Book Artist, Copy Editing, eBook Design
+- url: https://www.freelancer.com/projects/proofreading/Reader-Enthusiast-40879557
+- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
+
+## F7872 Band Sound Setup for Bar Event
+- found: 2026-12-22 20:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Audio Production, A/V Engineering, Audio Engineering
+- url: https://www.freelancer.com/projects/av-engineering/Band-Sound-Setup-for-Bar
+- I'm looking for a sound technician to supply and manage sound equipment for a small band at an indoo
+
+## F7871 Document Verification Task - Gibraltar
+- found: 2026-12-22 20:31 | USD 10.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Proofreading, Compliance, Local Job
+- url: https://www.freelancer.com/projects/background-research/Document-Verification-Task-Gibraltar
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
+
+## F7870 Fix Microsoft 365 2FA Issues
+- found: 2026-12-22 20:31 | CAD 250.0-750.0 fixed | bids: 11
+- skills: Cloud Computing, Troubleshooting, Microsoft Exchange, Microsoft Office, Account Management, Microsoft Azure
+- url: https://www.freelancer.com/projects/account-management/Fix-Microsoft-Issues
+- I need help fixing two-factor authentication for our Microsoft 365 accounts. Currently, users are no
+
+## F7869 STAR Data Entry and Website Copyright
+- found: 2026-12-22 20:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Excel, Web Search, Website Management, Content Writing
+- url: https://www.freelancer.com/projects/website-management/Data-Entry-Website-Copyright
+- I need support with data entry and website copyright-related work. The exact scope will be shared on
+
+## F7868 US Virtual Assistant for Daily Support
+- found: 2026-12-22 20:31 | USD 15.0-25.0 hourly | bids: 5
+- skills: Data Entry, Training, Customer Support, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Daily-Support
+- Hi, everyone We are looking for a reliable, motivated Virtual Assistant based in the United States t
+
+## F7867 تصنيف تغريدات أمراض القلب يدوياَ
+- found: 2026-12-22 20:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Research, Classification
+- url: https://www.freelancer.com/projects/classification/project-40879535
+- احتاج للعمل مع عدد من الأطباء، للمشاركة في عملية التصنيف اليدوي (Manual Annotation) لعينة تتكون من 5
+
+## F7866 STAR Bulk Number Optimization, Deduplication & Filtering Software
+- found: 2026-12-22 20:31 | INR 1500.0-12500.0 fixed | bids: 38
+- skills: Data Processing, Excel, Debugging, Software Development, Programming, Data Cleansing
+- url: https://www.freelancer.com/projects/excel/Bulk-Number-Optimization-Deduplication
+- I need a standalone Windows EXE application that can process multiple Excel and CSV files in one bat
+
+## F7865 STAR Custom Excel Sales Invoice Template
+- found: 2026-12-22 20:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Visual Basic, Data Entry, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Custom-Excel-Sales-Invoice-Template
+- I need a well-structured Excel template that will let me raise professional sales invoices for my cu
+
+## F7864 STAR Long-Term Bookkeeping and Accounting Support
+- found: 2026-12-22 20:31 | USD 2.0-8.0 hourly | bids: 23
+- skills: Accounting, Excel, Finance, Financial Analysis, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/financial-analysis/Long-Term-Bookkeeping-Accounting-Support
+- We are looking for a reliable and detail-oriented accounting and bookkeeping professional to manage 
+
+## F7863 STAR Looking for Reliable Multi-Model AI API Providers (OpenAI, Claude, Gemini, Azure, AWS) – Long-Term Weekly/Monthly Billing
+- found: 2026-12-22 20:31 | USD 100.0-300.0 fixed | bids: 39
+- skills: Cloud Computing, Azure, Amazon Web Services, API, Google Cloud Platform, OpenAI
+- url: https://www.freelancer.com/projects/api/Looking-for-Reliable-Multi-Model
+- We are looking for experienced overseas individuals, teams, or cloud partners who have direct access
+
+## F7862 STAR AI Training Partner based in North America - Long-Term Collaboration
+- found: 2026-12-22 20:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Management, AI Training Data
+- url: https://www.freelancer.com/projects/ai-training-data/Training-Partner-based-North-America
+- We are looking for a reliable and detail-oriented individual based in North America to join our team
+
+## F7861 Existing Finance Datasets Wanted for AI Training Licence
+- found: 2026-12-22 20:31 | USD 250.0-10000.0 fixed | bids: 2
+- skills: Finance, Financial Markets, Financial Modeling, Data Collection, AI Training Data, Dataset Curation
+- url: https://www.freelancer.com/projects/ai-training-data/Existing-Finance-Datasets-Wanted-for
+- We want to license finance datasets that already exist and are ready to share. This is not a data cr
+
+## F7860 STAR Automate Instagram and WhatsApp Engagement
+- found: 2026-12-22 20:31 | INR 1500.0-12500.0 fixed | bids: 29
+- skills: Social Media Marketing, Content Marketing, Instagram API, Social Media Management, Lead Generation, Automation
+- url: https://www.freelancer.com/projects/social-media-management/Automate-Instagram-WhatsApp-Engagement
+- I need automation set up for Instagram and WhatsApp to streamline content publishing and customer in
 
 ## F7859 Cannabis brand
 - found: 2026-12-22 19:31 | USD 30.0-250.0 fixed | bids: 85
@@ -4722,75 +4836,3 @@ updated: 2026-12-22 19:31 Istanbul
 - skills: Sales, Market Research, Sales Promotion, Software Sales, Sales Management, Business Strategy
 - url: https://www.freelancer.com/projects/sales/ERP-Sales-Partner-for-Manufacturing
 - ERP Sales & Business Development Partner – Commission Based We are a Bangalore-based software devel
-
-## F7072 Freelancer Needed: Meta Ads Manager for Castkro (Casting Marketplace)
-- found: 2026-12-19 20:02 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Freelancer-Needed-Meta-Ads-Manager
-- Looking for an experienced Meta Ads freelancer to create & manage 3 Sales campaigns for Castkro.com 
-
-## F7071 Same-City Document Courier
-- found: 2026-12-19 20:02 | HKD 80.0-240.0 fixed | bids: 0
-- skills: Logistics, Order Processing, Delivery, Customer Service, Shipping, Freight
-- url: https://www.freelancer.com/projects/courier/Same-City-Document-Courier
-- I need paper documents in an envelope collected from my office and delivered within the same city. P
-
-## F7070 Commercial Flooring Website Copy
-- found: 2026-12-19 20:02 | INR 12500.0-37500.0 fixed | bids: 31
-- skills: Website Design, Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/website-design/Commercial-Flooring-Website-Copy
-- I need clear, persuasive website content for a commercial flooring business. The copy should cover a
-
-## F7069 Fix Samsung OfficeServ 7100 Can’t Make Outgoing Calls
-- found: 2026-12-19 20:02 | USD 10.0-30.0 fixed | bids: 4
-- skills: Troubleshooting, Asterisk PBX, VoIP, Telecommunications Engineering, Telecom Sales, Telecom
-- url: https://www.freelancer.com/projects/telecommunications-engineering/Fix-Samsung-OfficeServ-Can-Make
-- Troubleshoot and correct the configuration on our Samsung OfficeServ 7100 PBX. It receives incoming 
-
-## F7068 Find Low-Fee M-Pesa Transfer
-- found: 2026-12-19 20:02 | USD 10.0-30.0 fixed | bids: 1
-- skills: Accounting, Finance, Financial Analysis, Payment Gateway Integration, Financial Services Tax, Financial Software Development
-- url: https://www.freelancer.com/projects/financial-consulting/Find-Low-Fee-Pesa-Transfer
-- Need assistance from someone based in Kenya for a transfer to a friend.
-
-## F7067 Data Analysis Portfolio Projects
-- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Python, SQL, Statistics, Database Administration, SQLite, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Data-Analysis-Portfolio-Projects
-- 1. Student Performance Analysis Analysed student marks and attendance to understand academic perform
-
-## F7066 HOT STAR Fan Inventory Data Entry
-- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Processing, Data Entry, Excel, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Fan-Inventory-Data-Entry
-- I need fan inventory data entered accurately into an organized digital format. Please pay close atte
-
-## F7065 Build AWS IdentityGuard Risk Analyzer
-- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Linux, Cloud Computing, MySQL, Amazon Web Services, Software Documentation, Cloud Security
-- url: https://www.freelancer.com/projects/amazon-web-services/Build-AWS-IdentityGuard-Risk-Analyzer
-- I need an agentless AWS security solution, IdentityGuard, for discovering and assessing non-human id
-
-## F7064 STAR Template Inventaris Buku Perpustakaan
-- found: 2026-12-19 20:02 | USD 10.0-30.0 fixed | bids: 17
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Template-Inventaris-Buku-Perpustakaan
-- Saya membutuhkan file Excel atau Google Sheets untuk inventaris buku perpustakaan yang rapi, mudah d
-
-## F7063 Hindi Audio Recording
-- found: 2026-12-19 20:02 | USD 10.0-11.0 fixed | bids: 0
-- skills: Audio Services, Voice Talent, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Hindi-Audio-Recording
-- I need one 35-minute, unscripted Google Meet conversation conducted entirely in Hindi with five adul
-
-## F7062 SEO Specialist for Organic Growth
-- found: 2026-12-19 20:02 | INR 750.0-1250.0 hourly | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/keyword-research/SEO-Specialist-for-Organic-Growth
-- Hello! I am an experienced SEO Specialist dedicated to helping businesses improve their online visi
-
-## F7061 STAR Web App QA Testing Needed
-- found: 2026-12-19 20:02 | USD 2.0-8.0 hourly | bids: 61
-- skills: Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing, Web Development
-- url: https://www.freelancer.com/projects/web-testing/Web-App-Testing-Needed
-- Manual QA tester for a CRM and marketing automation web app (40 hours, remote) About the product al
