@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 06:00 Istanbul
+updated: 2026-12-22 08:01 Istanbul
 
 ## J1462 KURUMSAL SATIŞ UZMANI
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 06:00
