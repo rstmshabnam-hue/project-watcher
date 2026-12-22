@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 08:31 Istanbul
+updated: 2026-12-22 09:31 Istanbul
+
+## F7696 Improve Website and Business Copy
+- found: 2026-12-22 09:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/copy-editing/Improve-Website-Business-Copy
+- I need my existing website or business text checked and improved for clarity, grammar, tone, and ove
+
+## F7695 STAR Create a Bold Product Thumbnail
+- found: 2026-12-22 09:31 | INR 600.0-1500.0 fixed | bids: 30
+- skills: Website Design, Graphic Design, Photoshop, HTML, Advertisement Design, Visual Design
+- url: https://www.freelancer.com/projects/advertisement-design/Create-Bold-Product-Thumbnail
+- I need one unpaid thumbnail sample that is bold and eye-catching with large text. The design should 
+
+## F7694 Article and Website Content Writing
+- found: 2026-12-22 09:31 | USD 15.0-25.0 hourly | bids: 74
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Article-Website-Content-Writing-40878612
+- I need high-quality article or website content written clearly, accurately, and professionally. The 
+
+## F7693 STAR US-Based Company Owner or CFO for Non-Binding Letter of Interest
+- found: 2026-12-22 09:31 | USD 150.0-300.0 fixed | bids: 13
+- skills: Accounting, Excel, Financial Research, Finance, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Based-Company-Owner-CFO-for
+- I am seeking a US-based company owner or CFO to provide a non-binding letter of interest for my fina
+
+## F7692 Drive New Sales for Fashion Store
+- found: 2026-12-22 09:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Internet Marketing, Sales, Marketing, Advertising, eCommerce, Affiliate Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-New-Sales-for-Fashion
+- I need marketing support for my e-commerce website selling Clothing and fashion items, with the main
+
+## F7691 Review NSW Duplex Plans
+- found: 2026-12-22 09:31 | AUD 30.0-250.0 fixed | bids: 1
+- skills: Building Architecture, Home Design, AutoCAD, Autodesk Revit, Compliance, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Review-NSW-Duplex-Plans
+- I need an experienced architect to review detailed floor plans and elevations for a side-by-side sem
+
+## F7690 STAR Advanced Excel Attendance Report -- 2
+- found: 2026-12-22 09:31 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Advanced-Excel-Attendance-Report
+- I need an Advanced Excel employee attendance report built with accurate formulas and clear reporting
+
+## F7689 STAR Extract Online Prices to Excel
+- found: 2026-12-22 09:31 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Online-Prices-Excel
+- I need product pricing collected from a website or online store and organized into an Excel file. Fo
+
+## F7688 Wholesaler Exhibitor Booth Sell Agent for virual events
+- found: 2026-12-22 09:31 | CAD 30.0-250.0 fixed | bids: 15
+- skills: Sales, Marketing, Market Research, Social Media Marketing, Digital Marketing, Sales Promotion
+- url: https://www.freelancer.com/projects/sales/Wholesaler-Exhibitor-Booth-Sell-Agent
+- I am looking for someone to help us sell booths to the wholesalers from Asian market, Indian market 
+
+## F7687 STAR AI WhatsApp Lead Automation
+- found: 2026-12-22 09:31 | INR 1500.0-12500.0 fixed | bids: 45
+- skills: Lead Generation, API Development, AI Chatbot, AI Content Creation, AI Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot/WhatsApp-Lead-Automation
+- I need a complete AI-powered automation that finds businesses on Google based on business type and c
+
+## F7686 STAR Claude Marketing Automation for Beauty Brand
+- found: 2026-12-22 09:31 | AUD 30.0-250.0 fixed | bids: 92
+- skills: AI Chatbot, AI Content Creation, AI Writing, Claude (Anthropic), AI Automation, AI Workflow Automation
+- url: https://www.freelancer.com/projects/ai-content-creation/Claude-Marketing-Automation-for-Beauty
+- I need a Claude automation setup to streamline marketing content creation for my beauty business, wi
 
 ## F7685 Global Maritime Security Compliance Research
 - found: 2026-12-22 08:31 | CAD 50.0-? hourly | bids: 8
