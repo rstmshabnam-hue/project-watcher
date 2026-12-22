@@ -17,10 +17,8 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
 # ---------------- filters (her standing rules) ----------------
 MIN_BUDGET = 5_000_000  # toman, for non-automation work only; automation/dashboards have no minimum (see CORE)
 
-# never send - checked anywhere in title/description/skills (academic + directory work)
+# never send - checked anywhere in title/description/skills (directory work, already-assigned ads)
 EXCLUDE_ANYWHERE = [
-    "پایان نامه", "پایان‌نامه", "پایاننامه", "پروپوزال", "تکلیف دانشگاه", "تمرین دانشگاه", "پروژه دانشجویی",
-    "پروژه درسی", "امتحان", "آزمون آنلاین", "مقاله isi", "رساله",
     "ثبت سایت در", "ثبت در سایت های", "ثبت آگهی", "ثبت کسب و کار", "دایرکتوری", "ثبت نظر", "ثبت لوکیشن",
     # client already chose someone
     "فریلنسر انتخاب شد", "مجری انتخاب شد", "پیشنهاد ثبت نکنید", "پیشنهاد ندهید", "پیشنهاد نفرستید",
@@ -113,7 +111,7 @@ def score(p, why):
     """3 = automation/dashboard, any budget (sent one by one), 2 = other good work (evening digest only), 0 = drop."""
     if is_core(p):
         return 3
-    if why == "apply":
+    if why in ("apply", "acad"):
         return 2
     head = norm(" ".join([p["title"], " ".join(p["skills"])]))
     body = norm(p["description"])
@@ -131,15 +129,38 @@ def digest(cfg, seen):
     if not items or now.tm_hour < DIGEST_HOUR or seen.get("__dsent") == today:
         return
     lines = ["🗂 بقیه‌ی پروژه‌های امروز (برای پیشنهاد، شماره رو بفرست):", ""]
-    for it in sorted(items, key=lambda x: not x.get("p"))[:40]:
+    for it in sorted(items, key=lambda x: (not x.get("p"), not x.get("a")))[:40]:
         b = to_int(it.get("b"))
         bud = f" — {b // 1_000_000} م" if b else ""
-        star = "⭐️ " if it.get("p") else ""
+        star = "⭐️ " if it.get("p") else ("📚 " if it.get("a") else "")
         fit = f" 🤖{it['f']}" if it.get("f") is not None else ""
         lines.append(f'{star}#{it["n"]} <a href="{html.escape(it["url"])}">{html.escape(it["title"][:90])}</a>{bud}{fit}')
     send_or_queue(cfg, "\n".join(lines)[:3900], seen)
     seen["__digest"] = []
     seen["__dsent"] = today
+
+# ---- academic / research support (22 Dec 2026) ----
+# A student client is no reason to drop a project: Claude judges the requested service itself.
+ACAD_MIN = 2_000_000    # toman; ads without a stated budget also pass
+ACAD_FIT_MIN = 7        # 7+ = own Telegram message, 6 = evening digest
+ACAD_DAILY = 3          # individual academic messages per day, separate from the automation slots
+ACAD_STRONG = [
+    "دانشجو", "دانشجویی", "دانشگاه", "دانشگاهی", "پایان نامه", "پایاننامه", "رساله", "پروپوزال", "پژوهش", "پژوهشی",
+    "آکادمیک", "academic", "thesis", "dissertation", "isi", "اسکوپوس", "scopus", "مقاله علمی", "مقاله پژوهشی",
+    "مرور ادبیات", "پیشینه تحقیق", "مرور نظام مند", "مرور سیستماتیک", "متاآنالیز", "فراتحلیل", "literature review",
+]
+ACAD_SERVICE = [
+    "spss", "تحلیل آماری", "آمار", "آماری", "رگرسیون", "معادلات ساختاری", "smartpls", "pls", "amos", "لیزرل", "stata", "eviews",
+    "مینی تب", "minitab", "پرسشنامه", "تحلیل داده", "پردازش داده", "پاکسازی داده", "داده کاوی", "تحلیل کیفی", "maxqda", "nvivo",
+    "جستجوی منابع", "جستجوی مقاله", "منابع علمی", "رفرنس", "رفرنس نویسی", "endnote", "اندنوت", "mendeley", "zotero",
+    "ویراستاری", "ویرایش متن", "ویرایش مقاله", "پروف ریدینگ", "proofreading", "فرمت بندی", "فرمت دهی", "صفحه آرایی",
+    "لاتک", "latex", "پاورپوینت", "powerpoint", "اسلاید", "پرزنتیشن", "طراحی ارائه", "متلب", "matlab",
+    "تدریس", "آموزش", "آموزش خصوصی", "تحقیق",
+]
+# sitting an exam or doing the homework for someone: never, whatever the budget
+ACAD_BLOCK_TITLE = ["امتحان", "آزمون آنلاین", "حل تمرین", "تکلیف", "تکالیف", "پایان ترم", "میان ترم", "کوییز"]
+ACAD_TITLE_OK = ["ارشد", "تدوین"]  # normal words in academic ads; blocked elsewhere
+
 
 # study-abroad / apply services -> tagged, allowed from 3M, academic "proposal" words not excluded
 APPLY = [
@@ -183,6 +204,25 @@ def sim(a, b, jac=False):
     return len(a & b) / (len(a | b) if jac else min(len(a), len(b)))
 
 
+def _words(text, ws):
+    return any(has_word(text, w) for w in ws)
+
+
+def is_academic(p):
+    """Student / research-support ad. A website or automation title keeps its own category."""
+    title = norm(p["title"])
+    head = norm(" ".join([p["title"], " ".join(p["skills"])]))
+    if _words(title, ACAD_STRONG):
+        return True
+    if _hit(title, SITE) or is_core(p):
+        return False
+    return _words(head, ACAD_STRONG + ACAD_SERVICE) or _words(norm(p["description"]), ACAD_STRONG)
+
+
+def mentions_academic(p):
+    return _words(norm(" ".join([p["title"], p["description"], " ".join(p["skills"])])), ACAD_STRONG)
+
+
 def is_repeat(p, sent_map, days=21):
     """Same ad re-posted, or the same ad on both sites: very similar title, or similar title + similar description."""
     cutoff = time.time() - days * 86400
@@ -208,12 +248,17 @@ def judge(p):
     title = norm(p["title"])
     full = norm(" ".join([p["title"], p["description"], " ".join(p["skills"])]))
     apply = any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in APPLY)
+    acad = not apply and is_academic(p)
+    if _words(title, ACAD_BLOCK_TITLE):
+        return False, False, False, "exam/homework"
     for w in EXCLUDE_ANYWHERE:
         if apply and w in APPLY_ALLOWED:
             continue
         if norm(w).strip() in full:
             return False, False, False, "excluded:" + w
     for w in EXCLUDE_TITLE:
+        if acad and w in ACAD_TITLE_OK:
+            continue
         if has_word(title, w):
             return False, False, False, "title:" + w
     if (has_word(title, "اپلیکیشن") or has_word(title, "اپ")) and not any(has_word(title, x) for x in ("وب", "web", "pwa")):
@@ -221,6 +266,10 @@ def judge(p):
     head = norm(" ".join([p["title"], " ".join(p["skills"])]))
     hit = lambda text: any(has_word(text, w) if len(w) <= 4 else norm(w).strip() in text for w in PRIORITY)
     core = is_core(p)
+    if acad and not core:
+        if p["budget_max"] and p["budget_max"] < ACAD_MIN:
+            return False, False, False, "budget"
+        return True, False, bool(p["budget_max"]) and p["budget_max"] < MIN_BUDGET, "acad"
     pri = apply or core or hit(head)
     if not pri and not any(has_word(head, w) if len(w) <= 4 else norm(w).strip() in head for w in SERVICES):
         return False, False, False, "not our service"
@@ -328,19 +377,29 @@ STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و ر�
 
 ## چیزهایی که شبنم انجام میده (تخصص اصلیش)
 اتوماسیون و ربات (تلگرام، بله، واتساپ، n8n، اتصال API)، پنل ادمین و داشبورد و سیستم مدیریت (Next.js، گوگل شیت، اکسل)، اسکرپ و یکپارچه‌سازی، لندینگ و سایت وردپرس/ووکامرس، سئوی تکنیکال و سرعت سایت، تحلیل داده و مدل مالی، کمک به اپلای تحصیلی.
+خدمات دانشگاهی و پژوهشی: تحلیل آماری و SPSS، پردازش و پاک‌سازی داده، جستجوی منابع، کمک به مرور ادبیات، ویراستاری، فرمت‌بندی و رفرنس، طراحی ارائه، آموزش تخصصی، برنامه‌نویسی و پشتیبانی پژوهشی.
 تمرکز روی اتوماسیون و داشبورد/پنله، با هر قیمتی: برای این کارها بودجه اصلا مهم نیست و کم بودنش نباید امتیاز رو پایین بیاره. سایت ساده فقط وقتی بودجه‌ش خوبه.
 
 ## امتیاز fit از ۰ تا ۱۰
 - ۸ تا ۱۰: اتوماسیون، ربات، پنل، داشبورد یا اتصال API با هر بودجه‌ای (حتی خیلی کم)، که دقیق و کامل قابل تحویله.
 - ۶ تا ۷: سایت با بودجه‌ی خوب، یا کار مرتبط و قابل تحویل ولی معمولی یا پررقابت.
 - زیر ۶ (نفرست): هر کدوم از اینا:
-  • کار دانشجویی نمره‌دار، تکلیف، امتحان، پایان‌نامه، گزارش درسی
+  • انجام کامل کار نمره‌دار به جای دانشجو: حل تکلیف، شرکت در امتحان، نوشتن کامل پایان‌نامه یا پروپوزال یا مقاله یا پروژه‌ی درسی برای تحویل به اسم خودش، داده‌سازی، دور زدن تشخیص سرقت ادبی یا هوش مصنوعی
   • اپ موبایل یا بازی، کار ویدیویی و موشن و سه‌بعدی، عکاسی، کار حضوری یا تمام‌وقت یا استخدام
   • ثبت در سایت‌های معرفی مشاغل، گوگل‌مپ و هر سرویس گوگل برای کسب‌وکار ایرانی
   • کار غیرقانونی یا دور زدن قوانین (مثلاً تأیید بیزینس متا بدون مدرک واقعی، هک، بازیابی اکانت دیگران)
   • فقط مدیریت پیج و تولید محتوای اینستاگرام، تایپ و ورود اطلاعات، ترجمه (ارزون بودن به تنهایی دلیل رد نیست)
   • آگهی مبهم و کم‌جزئیات که معلوم نیست چی می‌خواد، یا کارفرما گفته کسی انتخاب شده
   • فروش و بازاریابی پورسانتی
+
+## پروژه‌های دانشگاهی، دانشجویی و پژوهشی
+دانشجو بودن کارفرما به‌تنهایی دلیل رد نیست. خود خدمتی که خواسته رو بسنج و fit رو از جمع این پنج تا بده:
+۱) شرح خدمات: پشتیبانیه (تحلیل داده‌ی خود کارفرما، منابع، ویراستاری، فرمت، ارائه، آموزش، کدنویسی پژوهشی) یا انجام کامل کار نمره‌دار؟ دومی همیشه زیر ۶.
+۲) قابلیت اجرا: از راه دور، با شرح مشخص و داده‌ی موجود، دقیق قابل تحویله؟
+۳) زمان: چند ساعت کار واقعی می‌بره؟
+۴) درآمد: بودجه نسبت به ساعت کار می‌ارزه؟ پول کم برای کار زیاد زیر ۶.
+۵) اتوماسیون: چقدرش با اسکریپت و هوش مصنوعی انجام میشه؟ هر چی بیشتر، امتیاز بالاتر.
+توی متن پیشنهاد این‌ها بگو کمک می‌کنی کارشون رو جلو ببرن، نه اینکه به جاشون می‌نویسی. نتیجه‌ی آماری خاص، نمره، قبولی یا چاپ مقاله قول نده.
 
 ## قوانین متن پیشنهاد (خیلی مهم)
 - همیشه با «سلام، وقت بخیر» شروع کن. هیچ امضا، «با احترام» یا اسم در آخر نذار.
@@ -357,11 +416,12 @@ STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و ر�
 
 ## سوابق قابل اشاره (فقط اگه مرتبطه)
 چندین پنل ادمین با Next.js برای کارفرماها، سیستم مدیریت قیمت و موجودی متصل به API دیجیکالا و تکنولایف، ربات فروش تلگرام و بله، ربات واتساپ، اتوماسیون n8n، گزارش هفتگی خودکار، داشبورد گوگل شیت، سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
+برای آگهی‌های دانشگاهی و پژوهشی: کارشناسی ارشد علوم شناختی از دانشگاه تهران، دانشجوی دکترای مدیریت کسب‌وکار، سابقه‌ی انتشار مقاله و همکاری پژوهشی با استادهای دانشگاه. تجربه‌ی کار با نرم‌افزار خاصی رو ادعا نکن.
 فقط برای آگهی‌های اپلای تحصیلی این جمله رو بیار: «من خودم این مسیر رو رفتم: برای دکترای دانشگاه تورنتو به مرحله‌ی نهایی دعوت شدم، از دانشگاه ترنتو ایتالیا پذیرش گرفتم و با استادهایی از دانشگاه تورنتو و دانشگاه پارمای ایتالیا روی تحقیقاتشون کار کردم.»
 
 ## خروجی
 فقط JSON، بدون هیچ متن دیگه:
-{"fit": عدد ۰ تا ۱۰, "why": "دلیل در حداکثر ۱۰ کلمه", "amount": مبلغ پیشنهادی به تومان داخل بازه‌ی بودجه, "days": تعداد روز, "text": "متن پیشنهاد"}
+{"fit": عدد ۰ تا ۱۰, "why": "دلیل در حداکثر ۱۰ کلمه", "hours": تخمین ساعت کار واقعی, "auto": درصد قابل اتوماسیون از ۰ تا ۱۰۰, "amount": مبلغ پیشنهادی به تومان داخل بازه‌ی بودجه, "days": تعداد روز, "text": "متن پیشنهاد"}
 اگه fit زیر ۶ بود، amount و days رو 0 و text رو "" بذار."""
 
 
@@ -375,7 +435,7 @@ def assess(p, cfg):
           f"مهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description'][:3000]}")
     r = post_json("https://api.anthropic.com/v1/messages", {
         "model": cfg.get("MODEL", "claude-sonnet-5-5"),
-        "max_tokens": 1000,
+        "max_tokens": 1200,
         "system": STYLE,
         "messages": [{"role": "user", "content": ad}],
     }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
@@ -405,7 +465,7 @@ def tg_send(cfg, text):
 def fmt(p, pri, d, num=None, low=False):
     e = html.escape
     budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
-    tag = "🎓 " if p.get("apply") else ("⭐ " if pri else "")
+    tag = "🎓 " if p.get("apply") else ("⭐ " if pri else ("📚 " if p.get("acad") else ""))
     if pri and p.get("bids") is not None and to_int(p["bids"]) <= 3:
         tag = "🔥 " + tag
     lines = [(f"<b>#{num}</b>  " if num else "") + tag + f"<b>{e(p['title'])}</b>",
@@ -415,6 +475,8 @@ def fmt(p, pri, d, num=None, low=False):
              + (" | زیر ۵ میلیون" if low else "")]
     if d and d.get("why"):
         lines.append(f"🤖 تناسب {d.get('fit')}/10 — {e(str(d['why']))}")
+        if to_int(d.get("hours")):
+            lines.append(f"⏱ حدود {to_int(d['hours'])} ساعت کار | ⚙️ {to_int(d.get('auto'))}٪ قابل اتوماسیون")
     lines += ["",
               e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
               "",
@@ -534,6 +596,7 @@ def main():
             errors.append(f"judge: {ex}")
             continue
         p["apply"] = why == "apply"
+        p["acad"] = why == "acad"
         if not ok:
             if dry:
                 print("SKIP", why, "|", p["title"])
@@ -555,6 +618,12 @@ def main():
             d = assess(p, cfg)
         except Exception as ex:
             errors.append(f"claude: {ex}")
+        if d is None and (p["acad"] or p["apply"] or mentions_academic(p)):
+            # these need Claude's judgement (support work vs. doing graded work): retry next run
+            seen.pop(p["key"], None)
+            if dry:
+                print("NEEDS-AI |", p["title"])
+            continue
         if d and d.get("fit", 10) < FIT_MIN:
             rejected += 1
             seen.setdefault("__ai_rejected", {})[p["key"]] = int(time.time())
@@ -571,18 +640,20 @@ def main():
         dc = seen.get("__day") if isinstance(seen.get("__day"), dict) else {}
         if dc.get("d") != today:
             dc = {"d": today, "n": 0}
-        if dc["n"] >= DAILY_MAX or karl or not pri:
+        acad_now = p["acad"] and (fit or 0) >= ACAD_FIT_MIN and dc.get("a", 0) < ACAD_DAILY
+        if karl or not ((pri and dc["n"] < DAILY_MAX) or acad_now):
             num = seen.get("__n", 0) + 1
             seen["__n"] = num
             sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
                                   "d": " ".join(sorted(words(p["description"][:400]))), "p": bool(pri)}
             seen.setdefault("__digest", []).append({"n": num, "title": p["title"], "url": p["url"],
-                                                    "b": p.get("budget_max", 0), "p": bool(pri), "f": fit})
+                                                    "b": p.get("budget_max", 0), "p": bool(pri), "a": p["acad"], "f": fit})
             seen["__day"] = dc
             if dry:
                 print("DIGEST", p["title"])
             continue
-        dc["n"] += 1
+        k = "a" if p["acad"] else "n"
+        dc[k] = dc.get(k, 0) + 1
         seen["__day"] = dc
         num = seen.get("__n", 0) + 1
         seen["__n"] = num
