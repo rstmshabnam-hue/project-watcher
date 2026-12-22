@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 00:01 Istanbul
+updated: 2026-12-23 02:00 Istanbul
+
+## J1508 Enterprise Account Executive
+- GGAtech | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 02:00
+- url: https://www.linkedin.com/jobs/view/4505455808
 
 ## J1507 Dijital Pazarlama Sorumlusu (SEO) (Asian side)
 - Acibadem Healthcare Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-23 00:01 Istanbul
 ## J1209 Account Manager, Coface Global Solutions (CGS)
 - Coface | Greater Istanbul | LinkedIn | found 2026-12-17 16:00
 - url: https://www.linkedin.com/jobs/view/4503478267
-
-## J1208 Satış Müdürü
-- English Home | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4502365142
