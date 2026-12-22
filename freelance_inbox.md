@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 17:31 Istanbul
+updated: 2026-12-22 18:32 Istanbul
+
+## F7842 STAR Shopify Store for Digital Products
+- found: 2026-12-22 18:32 | AUD 8.0-15.0 hourly | bids: 250
+- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-for-Digital-Products-40879328
+- I need a Shopify website built to sell digital products, specifically design templates, software, or
+
+## F7841 Experienced Europe-Based Journalist Needed
+- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 16
+- skills: Research, Blog, Technical Writing, Article Writing, Content Writing, Journalism
+- url: https://www.freelancer.com/projects/journalist/Experienced-Europe-Based-Journalist
+- I need an experienced journalist able to work in Europe, with a strong background in media and subst
+
+## F7840 Professional Fitness Membership Presentatio
+- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 197
+- skills: Website Design, Graphic Design, Powerpoint, Typography, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/website-design/Professional-Fitness-Membership
+- We are looking for a creative graphic designer to create a modern, attractive presentation introduci
+
+## F7839 Launch Growth for E-Commerce/Service Platform
+- found: 2026-12-22 18:32 | CAD 250.0-750.0 fixed | bids: 67
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Affiliate Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/saas/Launch-Growth-for-Commerce-Service
+- # SaaS Growth Marketing Manager – Viral Global Commerce Platform Launch **Company:** Prozuo **Web
+
+## F7838 PowerPoint for Training Lessons
+- found: 2026-12-22 18:32 | USD 15.0-25.0 hourly | bids: 70
+- skills: Graphic Design, Powerpoint, Adobe InDesign, Word, Educational Research, Instructional Design
+- url: https://www.freelancer.com/projects/content-development/PowerPoint-for-Training-Lessons
+- I need a new PowerPoint presentation created for a school or training lesson. The presentation shoul
+
+## F7837 Personal Greeting Assistance
+- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Branding, Personal Development, Creative Writing, Content Writing, Writing
+- url: https://www.freelancer.com/projects/branding/Personal-Greeting-Assistance
+- I have a personal project and would like help creating a simple, thoughtful greeting or message. I’m
+
+## F7836 Recruit North American Franchise Partners
+- found: 2026-12-22 18:32 | CAD 250.0-750.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Sales, Marketing, Recruitment, Entrepreneurship
+- url: https://www.freelancer.com/projects/business-development/Recruit-North-American-Franchise
+- # Marketplace Expansion & Territory Partner Recruitment Manager **Company:** Mr. Tend **Website:*
+
+## F7835 LinkedIn Profile Overhaul for Client Attraction
+- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 64
+- skills: Copywriting, SEO, Marketing, Ghostwriting, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/marketing/LinkedIn-Profile-Overhaul-for-Client
+- I'm seeking a skilled professional to rewrite my LinkedIn page. My primary goal is to attract client
+
+## F7834 Harrisburg Civil Litigation Attorney Needed
+- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 5
+- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Harrisburg-Civil-Litigation-Attorney
+- I need a skilled civil litigation attorney in Harrisburg, PA, to help enforce a replevin contract. 
+
+## F7833 Recruitment Ad Design for Plumbing, Electrical & HVAC Technicians
+- found: 2026-12-22 18:32 | USD 30.0-250.0 fixed | bids: 66
+- skills: Graphic Design, Marketing, Branding, Advertising, Advertisement Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Recruitment-Design-for-Plumbing
+- Project Title: Recruitment Ad Design for Plumbing, Electrical & HVAC Technicians I am looking for a
+
+## F7832 Generate Web Development Client Leads -- 3
+- found: 2026-12-22 18:32 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Research, Sales, Advertising, Email Marketing, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/research/Generate-Web-Development-Client-Leads
+- I am looking for an experienced lead generator for an ongoing partnership targeting global web devel
+
+## F7831 Drive Test Engineers Needed: United Kingdom and Greece
+- found: 2026-12-22 18:32 | USD 8.0-15.0 hourly | bids: 3
+- skills: Technical Support, Telecommunications Engineering, Telecom, Field Technical Support
+- url: https://www.freelancer.com/projects/telecome/Drive-Test-Engineers-Needed-United
+- We are looking for Drive Test Engineers in the UK and Greece for an upcoming telecom network benchma
+
+## F7830 Book-to-Film Screenwriter Needed
+- found: 2026-12-22 18:32 | USD 30.0-250.0 fixed | bids: 23
+- skills: Editing, Screenwriting, Film Production, Film Editing
+- url: https://www.freelancer.com/projects/screenwriting/Book-Film-Screenwriter-Needed
+- I'm seeking an experienced screenwriter to adapt my memoir into a feature film script. The adaptatio
+
+## F7829 Airbnb Operations Assistant
+- found: 2026-12-22 18:32 | USD 2.0-8.0 hourly | bids: 43
+- skills: Virtual Assistant, Property Management, Customer Service, Time Management, Airbnb, Documentation
+- url: https://www.freelancer.com/projects/customer-service/Airbnb-Operations-Assistant
+- Job Description: Airbnb Operations Assistant Location: Remote Employment type: Flexible, part-time 
+
+## F7828 Increase Google Maps Reviews -- 2
+- found: 2026-12-22 18:32 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Google Analytics, Social Media Marketing, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Increase-Google-Maps-Reviews
+- I need to increase the number of reviews on my Google Maps business profile in bulk. The work must f
+
+## F7827 Eliminar Fotos Ofensivas de Google
+- found: 2026-12-22 18:32 | EUR 30.0-250.0 fixed | bids: 22
+- skills: SEO, Customer Support, Content Writing, Customer Service, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-moderation/Eliminar-Fotos-Ofensivas-Google
+- Necesito eliminar fotos ofensivas o inapropiadas publicadas por clientes o usuarios en mi ficha de G
+
+## F7826 Global Website Traffic Boost
+- found: 2026-12-22 18:32 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Global-Website-Traffic-Boost
+- I need a comprehensive digital marketing campaign aimed at increasing my website visitors. The targe
+
+## F7825 Licensed Auto Insurance Content Reviewer - US License Required
+- found: 2026-12-22 18:32 | USD 30.0-250.0 fixed | bids: 3
+- skills: Proofreading, Editing, Insurance
+- url: https://www.freelancer.com/projects/insurance/Licensed-Auto-Insurance-Content-Reviewer
+- Experienced Auto Insurance Professional Needed – Content Review - US agenct licence required I am l
+
+## F7824 Skilled Software engineer and Business developer
+- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 49
+- skills: C Programming, Java, Project Management, Software Architecture, Software Testing, Real Estate
+- url: https://www.freelancer.com/projects/software-development/Skilled-Software-engineer-Business
+- Aemetis based on California is looking for a skilled software engineer and business developer for my
 
 ## F7823 Boost Young Adult Novel Sales
 - found: 2026-12-22 17:31 | GBP 250.0-750.0 fixed | bids: 44
@@ -4638,57 +4752,3 @@ updated: 2026-12-22 17:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Collection
 - url: https://www.freelancer.com/projects/data-management/Fan-Inventory-Data-Entry-40875117
 - I need fan inventory information entered accurately and organized into a clear, usable format. Pleas
-
-## F7050 German Lawyer for VAT Refund Recovery
-- found: 2026-12-19 18:02 | USD 100.0-500.0 fixed | bids: 4
-- skills: Legal, Accounting, Contracts, Legal Research, Tax Law, Compliance
-- url: https://www.freelancer.com/projects/legal-writing/German-Lawyer-for-VAT-Refund
-- I am looking for a licensed German lawyer to recover an outstanding VAT refund of €4,470.59 from Aut
-
-## F7049 Business Marketing Blog Writer
-- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Blog, Marketing, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Marketing-Blog-Writer-40875049
-- I need informative blog articles focused on business and marketing topics. The content should explai
-
-## F7048 Fun Adventure Story for Preschoolers
-- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 39
-- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Poetry
-- url: https://www.freelancer.com/projects/creative-writing/Fun-Adventure-Story-for-Preschoolers
-- I need a children’s book written for ages 3–5. The story should be a fun adventure that encourages c
-
-## F7047 Daily Instagram Reels Content
-- found: 2026-12-19 18:02 | USD 10.0-30.0 fixed | bids: 19
-- skills: Graphic Design, Social Networking, Twitter, Social Media Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Reels-Content
-- I need daily Instagram Reels and image content designed to grow followers and expand reach. The cont
-
-## F7046 Check Holiday E-Card 310
-- found: 2026-12-19 18:02 | USD 10.0-30.0 fixed | bids: 18
-- skills: Graphic Design, Photoshop, Corporate Identity, Brochure Design, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Check-Holiday-Card
-- I need holiday e-card 310 checked before it is used for sending greetings to customers. Please revie
-
-## F7045 Create a Realistic Comic Book
-- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 67
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Storyboard, Digital Art
-- url: https://www.freelancer.com/projects/character-design/Create-Realistic-Comic-Book
-- I need a complete comic book developed from start to finish in a realistic and detailed art style. T
-
-## F7044 Scale Profitable Google Ads Sales
-- found: 2026-12-19 18:02 | USD 250.0-750.0 fixed | bids: 65
-- skills: Google Adwords, eCommerce, Google Analytics, Conversion Rate Optimization, PPC Marketing, Website Analytics
-- url: https://www.freelancer.com/projects/google-ads/Scale-Profitable-Google-Ads-Sales
-- I need an experienced Google Ads and Merchant Center specialist to audit, optimize, and scale an exi
-
-## F7043 Retail SaaS Sales Broker Partnership
-- found: 2026-12-19 18:02 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Internet Marketing, Sales, Marketing, Leads, SaaS Sales, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Retail-SaaS-Sales-Broker-Partnership
-- Commission-Based Sales Broker Required – Retail Store Management Web App | 15% Commission Per Succes
-
-## F7042 STAR Complete AI Engineering Course
-- found: 2026-12-19 18:02 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Machine Learning (ML), Mathematics, Deep Learning, AI Model Development, AI Research, AI Development
-- url: https://www.freelancer.com/projects/machine-learning/Complete-Engineering-Course
-- Provide me the scaler or ML from maths to AI engineering deep learning everything related to AI COUR
