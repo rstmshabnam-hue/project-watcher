@@ -1,175 +1,53 @@
 #!/usr/bin/env python3
-"""Project watcher: checks Ponisha + Karlancer for new projects, filters them,
-asks Claude whether each one fits (and drafts a proposal), and sends matches to Telegram.
+"""Project watcher (rebuilt 22 Dec 2026).
 
-Run every 30 minutes (cron / launchd / GitHub Actions).
-Config comes from config.json next to this file (or env vars of the same names).
-No third-party packages needed.
+Every 30 minutes: read the newest ads on Ponisha, Karlancer and Parscoders, drop only what can't be
+delivered, let Claude judge the rest, and
+  1) keep every accepted ad in seen.json under "__inbox"  (Claude reads it every 2 hours and writes the proposals)
+  2) send the same new ads to Telegram right away, in one message (no budget filter, no daily cap, no digest)
+Rules in plain words: RULES.md
 """
-import json, os, re, sys, time, html, urllib.request, urllib.parse
+import json, os, re, sys, time, html, math, urllib.request, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(HERE, "seen.json")
 CONFIG_FILE = os.path.join(HERE, "config.json")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
+INBOX_DAYS = 4      # how long an ad stays in "__inbox"
+MAX_AI = 45         # Claude calls per run; the rest wait for the next run
+FIT_MIN = 5         # below this (0-10) the ad is dropped
 
-# ---------------- filters (her standing rules) ----------------
-MIN_BUDGET = 5_000_000  # toman, for non-automation work only; automation/dashboards have no minimum (see CORE)
-
-# never send - checked anywhere in title/description/skills (directory work, already-assigned ads)
+# ---------------- hard exclusions: only work that can't be delivered, or must not be ----------------
+# checked anywhere in the ad
 EXCLUDE_ANYWHERE = [
-    "ثبت سایت در", "ثبت در سایت های", "ثبت آگهی", "ثبت کسب و کار", "دایرکتوری", "ثبت نظر", "ثبت لوکیشن",
-    # client already chose someone
+    "ثبت سایت در", "ثبت در سایت های", "ثبت آگهی", "ثبت کسب و کار", "ثبت نظر", "ثبت لوکیشن",
     "فریلنسر انتخاب شد", "مجری انتخاب شد", "پیشنهاد ثبت نکنید", "پیشنهاد ندهید", "پیشنهاد نفرستید",
     "پیشنهاد ارسال نکنید", "انجام دهنده انتخاب شد", "به توافق رسیدیم", "پروژه واگذار شد",
 ]
-# never send - checked as whole words in the TITLE only (work we can't deliver)
+# checked as whole words in the title
 EXCLUDE_TITLE = [
-    "تدوین", "موشن", "انیمیشن", "سه بعدی", "سه‌بعدی", "3d", "کتیا", "catia", "رندر", "بلندر", "ماکت",
-    "گوینده", "گویندگی", "نریشن", "دوبله", "صداگذاری", "عکاسی", "فیلمبرداری", "حضوری", "ویزیتور",
-    "پلان", "نقشه کشی", "ادیت ویدیو", "ادیت ویدئو", "ساخت ویدیو", "ساخت ویدئو",
-    "ویدیو تبلیغاتی", "ویدئو تبلیغاتی", "تیزر", "کلیپ", "رندرینگ", "solidworks", "fusion",
-    "ادمین اینستاگرام", "ادمین پیج", "ادمین کانال", "ادمین تلگرام", "ادمین گروه", "ترب",
-    # packaging/print design and hiring posts
-    "طراحی جعبه", "طراحی بسته بندی", "طراحی لیبل", "طراحی کارت ویزیت",
-    "استخدام", "ارشد", "senior", "تمام وقت", "حضوری",
-    # mobile apps / games (no tools for these) and commission sales roles
-    "اندروید", "android", "ios", "flutter", "فلاتر", "اپلیکیشن موبایل", "اپ موبایل", "یونیتی", "unity", "بازی",
-    "بازاریاب", "پورسانتی", "پورسانت", "فیلم", "زیرنویس",
-    "هک", "هکر", "steam", "استیم", "بازیابی حساب", "بازیابی اکانت",
-    # video work (After Effects / Premiere / AI video) — not ours even if the title says «سایت»
-    "ویدئو", "ویدیو", "ویدئویی", "ویدیویی", "ویرایش کلیپ",
+    # video, 3D, voice, photo
+    "تدوین ویدیو", "تدوین ویدئو", "تدوین ریلز", "تدوین حرفه ای", "موشن", "موشن گرافی", "موشن گرافیک", "انیمیشن", "انیمیت",
+    "سه بعدی", "3d", "رندر", "رندرینگ", "بلندر", "مایا", "گوینده", "گویندگی", "نریشن", "دوبله", "صداگذاری", "عکاسی",
+    "فیلمبرداری", "فیلم", "زیرنویس", "ادیت", "ساخت ویدیو", "ساخت ویدئو", "تیزر", "کلیپ", "ویدئو", "ویدیو", "ویدئوی", "ویدیوی",
+    "ویدئوهای", "ویدیوهای",
+    # engineering, architecture, hardware
+    "کتیا", "catia", "solidworks", "سالیدورک", "انسیس", "ansys", "ltspice", "متره", "معماری ساختمان", "معمار", "پلان",
+    "نقشه کشی", "ماکت", "revit", "رویت", "اتوکد", "autocad", "طراحی نما", "طراحی قطعه", "تابلو برق", "مدار", "الکترونیک", "ژئوتکنیک",
+    # graphic design only
+    "لوگو", "لوگوی", "لیبل", "طراحی جعبه", "طراحی بسته بندی", "کارت ویزیت", "سربرگ", "بنر", "ایلوستریتور", "illustrator", "فتوشاپ",
+    # mobile, games, hiring, commission sales
+    "اندروید", "android", "ios", "flutter", "فلاتر", "اپ موبایل", "اپلیکیشن موبایل", "بازی موبایل", "یونیتی", "unity", "ماینکرفت",
+    "استخدام", "تمام وقت", "حضوری", "ویزیتور", "بازاریاب", "پورسانتی", "پورسانت", "کال سنتر",
+    # page admin
+    "ادمین اینستاگرام", "ادمین پیج", "ادمین کانال", "ادمین تلگرام", "ادمین گروه",
+    # not allowed / risky
+    "هک", "هکر", "بازیابی حساب", "بازیابی اکانت", "خریدار جیمیل", "ممبر", "عضو گیر", "عضوگیر", "سکه جمع کن",
+    "ربات ترید", "معامله گر", "معاملاتی", "متاتریدر", "اندیکاتور", "صرافی",
+    # sitting an exam / doing the homework for someone
+    "امتحان", "آزمون آنلاین", "حل تمرین", "تکلیف", "تکالیف", "پایان ترم", "میان ترم", "کوییز",
 ]
-# non-priority projects pass only if title/skills hit one of her other services
-SERVICES = [
-    "محتوا", "اینستاگرام", "سوشال", "social", "ریلز", "کپشن", "سناریو", "پیج", "مقاله", "وبلاگ",
-    "دیجیتال مارکتینگ", "مارکتینگ", "marketing", "تبلیغات", "کمپین", "گوگل ادز", "ads", "برندینگ",
-    "ui", "ux", "رابط کاربری", "تجربه کاربری", "figma", "فیگما", "پاورپوینت", "powerpoint", "ارائه", "پرزنتیشن",
-    "بنر", "canva", "کانوا", "تحقیق بازار", "بیزینس پلن", "طرح کسب و کار", "طرح توجیهی", "مدل مالی",
-    "تحلیل داده", "داده", "spss", "پرسشنامه", "نرم افزار تحت وب", "وب اپ", "web app", "اتسی", "etsy",
-]
-# under 5M these never pass (cheap content work)
-LOW_BUDGET_BLOCK = ["محتوا", "مقاله", "پاورپوینت", "ترجمه", "تایپ"]
-# website + automation -> starred; these may also pass with a budget from 3M (flagged)
-PRIORITY = [
-    "سایت", "وب", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی", "فروشگاهی",
-    "اتوماسیون", "n8n", "make.com", "zapier", "ربات", "bot", "api", "اسکریپت",
-    "پایتون", "python", "گوگل شیت", "google sheet", "اکسل", "داشبورد", "پنل", "crm", "erp",
-    "خودکار", "اسکرپ", "scrap", "یکپارچه", "سئو", "seo", "سرعت سایت", "هوش مصنوعی", "chatbot",
-    "laravel", "لاراول", "مارکت پلیس", "مارکت‌پلیس", "پلتفرم", "پورتال", "react", "next", "node", "django", "php",
-]
-LOW_BUDGET_FOR_PRIORITY = 3_000_000
-
-# ---- scoring (5 Dec 2026): automation/panel first, plain sites only with a big budget ----
-AUTO = [
-    "ربات", "bot", "بات", "اتوماسیون", "خودکار", "n8n", "make.com", "zapier", "api", "وب سرویس", "اسکریپت",
-    "پایتون", "python", "داشبورد", "پنل", "crm", "erp", "سامانه", "نرم افزار تحت وب", "وب اپ", "web app",
-    "اکسل", "excel", "گوگل شیت", "google sheet", "اسکرپ", "scrap", "چت بات", "chatbot", "یکپارچه سازی",
-    "اتصال", "هوش مصنوعی", "ai", "next", "react", "node", "django", "لاراول", "laravel", "مدیریت موجودی",
-    "حسابداری", "انبارداری", "سیستم مدیریت", "نرم افزار مدیریت", "پرایس", "قیمت گذاری خودکار",
-]
-# 22 Dec 2026: focus on automation + dashboards at ANY budget (no minimum price for these)
-CORE = [
-    "ربات", "روبات", "bot", "بات", "چت بات", "چتبات", "chatbot", "ایجنت", "agent", "اتوماسیون", "اتومات", "automation",
-    "خودکار", "n8n", "make.com", "zapier", "api", "وب سرویس", "وبسرویس", "webhook", "اسکریپت", "script",
-    "اسکرپ", "scrap", "کرالر", "crawler", "یکپارچه سازی", "یکپارچه", "اتصال", "همگام سازی", "هوشمند", "هوش مصنوعی", "ai",
-    "داشبورد", "dashboard", "power bi", "پاور بی آی", "پنل", "crm", "erp", "سامانه", "سیستم مدیریت",
-    "نرم افزار مدیریت", "نرم افزار تحت وب", "وب اپ", "web app", "گزارش گیری", "گزارش ساز",
-    "اکسل", "excel", "گوگل شیت", "google sheet", "اپ اسکریپت", "apps script", "مدیریت موجودی", "انبارداری",
-]
-# skills are noisier than titles: only clear automation/dashboard skills count there
-CORE_SKILL = [
-    "ربات", "bot", "چت بات", "chatbot", "اتوماسیون", "automation", "n8n", "make.com", "zapier", "اسکرپ", "scrap",
-    "داشبورد", "dashboard", "power bi", "پنل", "crm", "erp", "گوگل شیت", "google sheet", "اکسل", "excel",
-]
-# typing / data entry is not automation, even when it is "in Excel"
-NOT_CORE_TITLE = ["تایپ", "تایپیست", "ورود اطلاعات", "ورود داده", "دیتا انتری", "data entry", "ترجمه", "مقاله", "پاورپوینت"]
-
-SITE = [
-    "سایت", "وبسایت", "وب سایت", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی",
-    "فروشگاهی", "مارکت پلیس", "پلتفرم", "پورتال", "سئو", "seo",
-]
-SITE_MIN = 15_000_000   # plain website projects need at least this max budget
-DAILY_MAX = 5           # individual Telegram messages per day; the rest go to the evening digest
-DIGEST_HOUR = 20        # Istanbul time
-
-def _hit(text, ws):
-    return any((has_word(text, w) if len(w) <= 4 else norm(w).strip() in text) for w in ws)
-
-def is_core(p):
-    """Automation / dashboard project: title decides; skills count only when the title isn't a plain website."""
-    title = norm(p["title"])
-    if _hit(title, NOT_CORE_TITLE):
-        return False
-    if _hit(title, CORE):
-        return True
-    return not _hit(title, SITE) and _hit(norm(" ".join(p["skills"])), CORE_SKILL)
-
-
-def score(p, why):
-    """3 = automation/dashboard, any budget (sent one by one), 2 = other good work (evening digest only), 0 = drop."""
-    if is_core(p):
-        return 3
-    if why in ("apply", "acad"):
-        return 2
-    head = norm(" ".join([p["title"], " ".join(p["skills"])]))
-    body = norm(p["description"])
-    if _hit(head, SITE) or _hit(body, SITE):
-        return 2 if to_int(p.get("budget_max")) >= SITE_MIN else 0
-    return 2 if _hit(head, AUTO) or _hit(body, AUTO) else 0
-
-def ist_now():
-    return time.gmtime(time.time() + 3 * 3600)
-
-def digest(cfg, seen):
-    items = seen.get("__digest") or []
-    now = ist_now()
-    today = time.strftime("%Y-%m-%d", now)
-    if not items or now.tm_hour < DIGEST_HOUR or seen.get("__dsent") == today:
-        return
-    lines = ["🗂 بقیه‌ی پروژه‌های امروز (برای پیشنهاد، شماره رو بفرست):", ""]
-    for it in sorted(items, key=lambda x: (not x.get("p"), not x.get("a")))[:40]:
-        b = to_int(it.get("b"))
-        bud = f" — {b // 1_000_000} م" if b else ""
-        star = "⭐️ " if it.get("p") else ("📚 " if it.get("a") else "")
-        fit = f" 🤖{it['f']}" if it.get("f") is not None else ""
-        lines.append(f'{star}#{it["n"]} <a href="{html.escape(it["url"])}">{html.escape(it["title"][:90])}</a>{bud}{fit}')
-    send_or_queue(cfg, "\n".join(lines)[:3900], seen)
-    seen["__digest"] = []
-    seen["__dsent"] = today
-
-# ---- academic / research support (22 Dec 2026) ----
-# A student client is no reason to drop a project: Claude judges the requested service itself.
-ACAD_MIN = 2_000_000    # toman; ads without a stated budget also pass
-ACAD_FIT_MIN = 7        # 7+ = own Telegram message, 6 = evening digest
-ACAD_DAILY = 3          # individual academic messages per day, separate from the automation slots
-ACAD_STRONG = [
-    "دانشجو", "دانشجویی", "دانشگاه", "دانشگاهی", "پایان نامه", "پایاننامه", "رساله", "پروپوزال", "پژوهش", "پژوهشی",
-    "آکادمیک", "academic", "thesis", "dissertation", "isi", "اسکوپوس", "scopus", "مقاله علمی", "مقاله پژوهشی",
-    "مرور ادبیات", "پیشینه تحقیق", "مرور نظام مند", "مرور سیستماتیک", "متاآنالیز", "فراتحلیل", "literature review",
-]
-ACAD_SERVICE = [
-    "spss", "تحلیل آماری", "آمار", "آماری", "رگرسیون", "معادلات ساختاری", "smartpls", "pls", "amos", "لیزرل", "stata", "eviews",
-    "مینی تب", "minitab", "پرسشنامه", "تحلیل داده", "پردازش داده", "پاکسازی داده", "داده کاوی", "تحلیل کیفی", "maxqda", "nvivo",
-    "جستجوی منابع", "جستجوی مقاله", "منابع علمی", "رفرنس", "رفرنس نویسی", "endnote", "اندنوت", "mendeley", "zotero",
-    "ویراستاری", "ویرایش متن", "ویرایش مقاله", "پروف ریدینگ", "proofreading", "فرمت بندی", "فرمت دهی", "صفحه آرایی",
-    "لاتک", "latex", "پاورپوینت", "powerpoint", "اسلاید", "پرزنتیشن", "طراحی ارائه", "متلب", "matlab",
-    "تدریس", "آموزش", "آموزش خصوصی", "تحقیق",
-]
-# sitting an exam or doing the homework for someone: never, whatever the budget
-ACAD_BLOCK_TITLE = ["امتحان", "آزمون آنلاین", "حل تمرین", "تکلیف", "تکالیف", "پایان ترم", "میان ترم", "کوییز"]
-ACAD_TITLE_OK = ["ارشد", "تدوین"]  # normal words in academic ads; blocked elsewhere
-
-
-# study-abroad / apply services -> tagged, allowed from 3M, academic "proposal" words not excluded
-APPLY = [
-    "اپلای", "apply", "لیست اساتید", "لیست استاد", "استاد راهنما", "ایمیل به استاد", "مکاتبه با استاد",
-    "پذیرش تحصیلی", "اخذ پذیرش", "پذیرش دکتری", "پذیرش ارشد", "پذیرش phd", "فاند", "fund", "بورسیه",
-    "sop", "انگیزه نامه", "انگیزه‌نامه", "motivation letter", "cover letter", "رزومه تحصیلی", "cv آکادمیک",
-    "مهاجرت تحصیلی", "phd position", "اساتید", "استاد دانشگاه",
-]
-APPLY_ALLOWED = ["پروپوزال"]
 
 
 def to_int(v):
@@ -204,25 +82,6 @@ def sim(a, b, jac=False):
     return len(a & b) / (len(a | b) if jac else min(len(a), len(b)))
 
 
-def _words(text, ws):
-    return any(has_word(text, w) for w in ws)
-
-
-def is_academic(p):
-    """Student / research-support ad. A website or automation title keeps its own category."""
-    title = norm(p["title"])
-    head = norm(" ".join([p["title"], " ".join(p["skills"])]))
-    if _words(title, ACAD_STRONG):
-        return True
-    if _hit(title, SITE) or is_core(p):
-        return False
-    return _words(head, ACAD_STRONG + ACAD_SERVICE) or _words(norm(p["description"]), ACAD_STRONG)
-
-
-def mentions_academic(p):
-    return _words(norm(" ".join([p["title"], p["description"], " ".join(p["skills"])])), ACAD_STRONG)
-
-
 def is_repeat(p, sent_map, days=21):
     """Same ad re-posted, or the same ad on both sites: very similar title, or similar title + similar description."""
     cutoff = time.time() - days * 86400
@@ -243,46 +102,16 @@ def has_word(text, w):
     return (" " + norm(w).strip() + " ") in text
 
 
-def judge(p):
-    """Return (ok, priority, low_budget, reason)."""
+def excluded(p):
     title = norm(p["title"])
-    full = norm(" ".join([p["title"], p["description"], " ".join(p["skills"])]))
-    apply = any(has_word(full, w) if len(w) <= 4 else norm(w).strip() in full for w in APPLY)
-    acad = not apply and is_academic(p)
-    if _words(title, ACAD_BLOCK_TITLE):
-        return False, False, False, "exam/homework"
+    full = norm(p["title"] + " " + p["description"])
     for w in EXCLUDE_ANYWHERE:
-        if apply and w in APPLY_ALLOWED:
-            continue
         if norm(w).strip() in full:
-            return False, False, False, "excluded:" + w
+            return w
     for w in EXCLUDE_TITLE:
-        if acad and w in ACAD_TITLE_OK:
-            continue
         if has_word(title, w):
-            return False, False, False, "title:" + w
-    if (has_word(title, "اپلیکیشن") or has_word(title, "اپ")) and not any(has_word(title, x) for x in ("وب", "web", "pwa")):
-        return False, False, False, "mobile app"
-    head = norm(" ".join([p["title"], " ".join(p["skills"])]))
-    hit = lambda text: any(has_word(text, w) if len(w) <= 4 else norm(w).strip() in text for w in PRIORITY)
-    core = is_core(p)
-    if acad and not core:
-        if p["budget_max"] and p["budget_max"] < ACAD_MIN:
-            return False, False, False, "budget"
-        return True, False, bool(p["budget_max"]) and p["budget_max"] < MIN_BUDGET, "acad"
-    pri = apply or core or hit(head)
-    if not pri and not any(has_word(head, w) if len(w) <= 4 else norm(w).strip() in head for w in SERVICES):
-        return False, False, False, "not our service"
-    low = False
-    if p["budget_max"] and p["budget_max"] < MIN_BUDGET:
-        cheap = any(norm(w).strip() in title for w in LOW_BUDGET_BLOCK)
-        if core:
-            low = True  # automation/dashboard: any price
-        elif (apply or hit(title)) and not cheap and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
-            low = True
-        else:
-            return False, False, False, "budget"
-    return True, pri, low, ("apply" if apply else "")
+            return w
+    return ""
 
 
 # ---------------- http ----------------
@@ -326,20 +155,14 @@ def fetch_ponisha(pages=3):
         m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page_html, re.S)
         if not m:
             raise RuntimeError("ponisha: __NEXT_DATA__ not found")
-        data = json.loads(m.group(1))
-        queries = data["props"]["pageProps"]["dehydratedState"]["queries"]
+        queries = json.loads(m.group(1))["props"]["pageProps"]["dehydratedState"]["queries"]
         q = next(x for x in queries if x["queryKey"][0] == "search")
         for p in q["state"]["data"]["data"]:
             out.append({
-                "site": "پونیشا",
-                "key": "ponisha:" + str(p["id"]),
-                "title": p.get("title", ""),
-                "description": p.get("description", ""),
-                "skills": [s.get("title", "") for s in p.get("skills", [])],
-                "budget_min": to_int(p.get("amount_min")),
-                "budget_max": to_int(p.get("amount_max")),
-                "days": None,
-                "bids": p.get("project_bids_count"),
+                "site": "پونیشا", "key": "ponisha:" + str(p["id"]), "title": p.get("title", ""),
+                "description": p.get("description", ""), "skills": [s.get("title", "") for s in p.get("skills") or []],
+                "budget_min": to_int(p.get("amount_min")), "budget_max": to_int(p.get("amount_max")),
+                "days": None, "bids": p.get("project_bids_count"), "posted": to_int(p.get("approved_at")) // 1000,
                 "url": f"https://ponisha.ir/project/{p['id']}/" + urllib.parse.quote(p.get("slug", "")),
             })
     return out
@@ -353,104 +176,123 @@ def fetch_karlancer(pages=3):
             if p.get("is_expired") or p.get("is_onsite") or p.get("is_fulltime"):
                 continue
             out.append({
-                "site": "کارلنسر",
-                "key": "karlancer:" + str(p["id"]),
-                "title": p.get("title", ""),
-                "description": p.get("description", ""),
-                "skills": [s.get("name", "") for s in p.get("skills", [])],
-                "budget_min": to_int(p.get("min_budget")),
-                "budget_max": to_int(p.get("max_budget")),
-                "days": p.get("job_duration"),
-                "bids": None,
-                "cost": p.get("token") or p.get("tokens"),
+                "site": "کارلنسر", "key": "karlancer:" + str(p["id"]), "title": p.get("title", ""),
+                "description": p.get("description", ""), "skills": [s.get("name", "") for s in p.get("skills") or []],
+                "budget_min": to_int(p.get("min_budget")), "budget_max": to_int(p.get("max_budget")),
+                "days": p.get("job_duration"), "bids": None, "posted": 0, "cost": to_int(p.get("token")),
+                "low_hire": bool(p.get("low_hire")), "client_reviews": to_int(p.get("rate_num")),
                 "url": "https://www.karlancer.com/projects/" + urllib.parse.quote(p.get("url", "")),
             })
     return out
 
 
-# ---------------- Claude: fit check + proposal draft (one call) ----------------
-KARL_FIT_MIN = 7  # Karlancer bids cost tokens, so it needs a slightly better fit than Ponisha
-FIT_MIN = 6  # projects Claude rates below this (0-10) are not sent at all
+def fetch_parscoders():
+    page = get("https://parscoders.com/project")
+    parts = re.split(r'<div[^>]*id="project_(\d+)_row"', page)
+    if len(parts) < 3:
+        raise RuntimeError("parscoders: project rows not found")
+    text = lambda h: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
+    fa = str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")
+    out = []
+    for pid, row in zip(parts[1::2], parts[2::2]):
+        t = re.search(r'<a[^>]*project--link[^>]*>(.*?)</a>', row, re.S)
+        if not t:
+            continue
+        d = re.search(r'project-text[^>]*>(.*?)</div>', row, re.S)
+        plain = text(row).translate(fa)
+        b = re.search(r"حداکثر بودجه:\s*([\d,]+)", plain)
+        n = re.search(r"با\s+(\d+)\s+پیشنهاد", plain)
+        skills = [text(x) for x in re.findall(r'<a[^>]*btn-outline-secondary[^>]*>(.*?)</a>', row, re.S)]
+        out.append({
+            "site": "پارس‌کدرز", "key": "parscoders:" + pid, "title": text(t.group(1)),
+            "description": text(d.group(1)) if d else "", "skills": list(dict.fromkeys(x for x in skills if x)),
+            "budget_min": 0, "budget_max": to_int(b.group(1)) if b else 0,
+            "days": None, "bids": to_int(n.group(1)) if n else 0, "posted": 0,
+            "url": f"https://parscoders.com/project/{pid}",
+        })
+    return out
 
-STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و روی پونیشا و کارلنسر پروژه می‌گیره.
-کار تو دو بخش داره: اول بگی این آگهی به درد شبنم می‌خوره یا نه، بعد اگه می‌خوره از زبان خودش (اول شخص) پیشنهاد بنویسی.
 
-## چیزهایی که شبنم انجام میده (تخصص اصلیش)
-اتوماسیون و ربات (تلگرام، بله، واتساپ، n8n، اتصال API)، پنل ادمین و داشبورد و سیستم مدیریت (Next.js، گوگل شیت، اکسل)، اسکرپ و یکپارچه‌سازی، لندینگ و سایت وردپرس/ووکامرس، سئوی تکنیکال و سرعت سایت، تحلیل داده و مدل مالی، کمک به اپلای تحصیلی.
-خدمات دانشگاهی و پژوهشی: تحلیل آماری و SPSS، پردازش و پاک‌سازی داده، جستجوی منابع، کمک به مرور ادبیات، ویراستاری، فرمت‌بندی و رفرنس، طراحی ارائه، آموزش تخصصی، برنامه‌نویسی و پشتیبانی پژوهشی.
-تمرکز روی اتوماسیون و داشبورد/پنله، با هر قیمتی: برای این کارها بودجه اصلا مهم نیست و کم بودنش نباید امتیاز رو پایین بیاره. سایت ساده فقط وقتی بودجه‌ش خوبه.
+# ---------------- Claude: is it deliverable, what kind, how many hours ----------------
+PROMPT = """تو آگهی‌های فریلنسری رو برای شبنم غربال می‌کنی. هدف فعلی: گرفتن اولین نظرها و ستاره‌ها. قیمت کم یا زیاد هیچ‌وقت دلیل رد یا کم کردن امتیاز نیست.
 
-## امتیاز fit از ۰ تا ۱۰
-- ۸ تا ۱۰: اتوماسیون، ربات، پنل، داشبورد یا اتصال API با هر بودجه‌ای (حتی خیلی کم)، که دقیق و کامل قابل تحویله.
-- ۶ تا ۷: سایت با بودجه‌ی خوب، یا کار مرتبط و قابل تحویل ولی معمولی یا پررقابت.
-- زیر ۶ (نفرست): هر کدوم از اینا:
-  • انجام کامل کار نمره‌دار به جای دانشجو: حل تکلیف، شرکت در امتحان، نوشتن کامل پایان‌نامه یا پروپوزال یا مقاله یا پروژه‌ی درسی برای تحویل به اسم خودش، داده‌سازی، دور زدن تشخیص سرقت ادبی یا هوش مصنوعی
-  • اپ موبایل یا بازی، کار ویدیویی و موشن و سه‌بعدی، عکاسی، کار حضوری یا تمام‌وقت یا استخدام
-  • ثبت در سایت‌های معرفی مشاغل، گوگل‌مپ و هر سرویس گوگل برای کسب‌وکار ایرانی
-  • کار غیرقانونی یا دور زدن قوانین (مثلاً تأیید بیزینس متا بدون مدرک واقعی، هک، بازیابی اکانت دیگران)
-  • فقط مدیریت پیج و تولید محتوای اینستاگرام، تایپ و ورود اطلاعات، ترجمه (ارزون بودن به تنهایی دلیل رد نیست)
-  • آگهی مبهم و کم‌جزئیات که معلوم نیست چی می‌خواد، یا کارفرما گفته کسی انتخاب شده
-  • فروش و بازاریابی پورسانتی
+کارهایی که تحویل میده:
+- ربات (تلگرام، بله، روبیکا، واتساپ)، اتوماسیون، n8n، اتصال API، اسکرپ، پنل، داشبورد، سامانه‌ی تحت وب، CRM/ERP، Power BI
+- اکسل، گوگل شیت، ماکرو و VBA، پاک‌سازی و پردازش داده، گزارش‌گیری
+- سایت و لندینگ (وردپرس، ووکامرس، Next.js)، رفع خطا، سرعت سایت، سئوی فنی، ورود انبوه محصول، UI/UX وب
+- پژوهشی: تحلیل آماری، SPSS، پرسشنامه، جستجوی منابع، کمک به مرور ادبیات، ویراستاری، فرمت‌بندی، ارائه، آموزش تخصصی، کدنویسی پژوهشی، اپلای
+- متن و کسب‌وکار: ترجمه و ویراستاری انگلیسی/فارسی، تحقیق بازار، پروفایل شرکت در سایت‌های خارجی، لیست مشتری B2B، بیزینس پلن، KPI و سیستم‌سازی، سناریو و محتوای متنی
 
-## پروژه‌های دانشگاهی، دانشجویی و پژوهشی
-دانشجو بودن کارفرما به‌تنهایی دلیل رد نیست. خود خدمتی که خواسته رو بسنج و fit رو از جمع این پنج تا بده:
-۱) شرح خدمات: پشتیبانیه (تحلیل داده‌ی خود کارفرما، منابع، ویراستاری، فرمت، ارائه، آموزش، کدنویسی پژوهشی) یا انجام کامل کار نمره‌دار؟ دومی همیشه زیر ۶.
-۲) قابلیت اجرا: از راه دور، با شرح مشخص و داده‌ی موجود، دقیق قابل تحویله؟
-۳) زمان: چند ساعت کار واقعی می‌بره؟
-۴) درآمد: بودجه نسبت به ساعت کار می‌ارزه؟ پول کم برای کار زیاد زیر ۶.
-۵) اتوماسیون: چقدرش با اسکریپت و هوش مصنوعی انجام میشه؟ هر چی بیشتر، امتیاز بالاتر.
-توی متن پیشنهاد این‌ها بگو کمک می‌کنی کارشون رو جلو ببرن، نه اینکه به جاشون می‌نویسی. نتیجه‌ی آماری خاص، نمره، قبولی یا چاپ مقاله قول نده.
+ok=false فقط برای این‌ها:
+- چیزی بیرون از کارهای بالا، کار حضوری، استخدام، پورسانتی، اپ موبایل، ویدیو، سه‌بعدی، نقشه، گرافیک خالص، مدیریت روزانه‌ی پیج
+- انجام کامل کار نمره‌دار به جای دانشجو (امتحان، تمرین، نوشتن کل پایان‌نامه/مقاله/پروژه‌ی درسی)، داده‌سازی، دور زدن تشخیص سرقت ادبی. دانشجو بودن کارفرما به‌تنهایی دلیل رد نیست.
+- غیرقانونی یا خلاف قوانین: هک، ساخت یا خرید اکانت، ممبر و نظر جعلی، پیام انبوه، ربات ترید، فروش کانفیگ یا CP، تأیید هویت بدون مدرک
+- سرویس گوگل برای کسب‌وکار ایرانی، تضمین رتبه یا فروش، سئوی بلندمدت، کار رایگان
+- آگهی‌ای که اصلاً معلوم نیست خروجیش چیه، یا مجری انتخاب شده
+کلمه‌ی منفی به‌تنهایی دلیل رد نیست؛ معنی آگهی رو بسنج.
 
-## قوانین متن پیشنهاد (خیلی مهم)
-- همیشه با «سلام، وقت بخیر» شروع کن. هیچ امضا، «با احترام» یا اسم در آخر نذار.
-- فارسی محاوره‌ای و صمیمی ولی با «شما» (بگین، ببینین، بفرستین). نه رسمی، نه «تو».
-- خیلی کوتاه: ۴ تا ۶ خط.
-- پاراگراف اول رو با اشاره به یک کار مرتبطی که شبنم قبلاً انجام داده شروع کن. هیچ‌وقت با گفتن مشکل یا «معمولاً این کارها خراب میشه» شروع نکن.
-- روی هدف کارفرما تمرکز کن: نتیجه‌ای که براش داره. توضیح فنی ریز نده.
-- به جای لیست «این کارو می‌کنم، اون کارو می‌کنم»، مراحل کوتاه به شکل «N روز: ...» بنویس (حداکثر دو یا سه مرحله).
-- زمان تحویل کوتاه. زمان رو بر اساس چیزهایی که از کارفرما لازمه (دسترسی، اکانت، اطلاعات) بگو، نه زمان واقعی کار.
-- فقط یک سؤال کوتاه و دقیق، اونم جایی که آگهی مبهمه.
-- اغراق نکن، کلیشه‌ی تبلیغاتی ننویس، چیزی که مطمئن نیستی قول نده.
-- نیم‌فاصله‌ی اضافه نذار: فعل‌ها سرهم (میدم، میشه، میفرستم، میخوام). نیم‌فاصله فقط بعد از ه/ی آخر کلمه با پسوند (ثانیه‌ای، حرفه‌ای) و در کلمه‌های مرکب.
-- درباره‌ی اتسی فقط بگو «سابقه مدیریت اتسی».
-
-## سوابق قابل اشاره
-اول نوع پروژه رو مشخص کن، بعد فقط یک یا دو سابقه‌ای رو بیار که از همه به همون آگهی نزدیک‌تره. سابقه‌ی نامربوط، فهرست بلند و چیزی بیرون از این فهرست ننویس. اگه هیچ‌کدوم دقیقاً نمی‌خوره، نزدیک‌ترین رو صادقانه بگو.
-- ربات: ربات فروش تلگرام و بله، ربات واتساپ.
-- اتوماسیون و اتصال API: اتوماسیون n8n، گزارش هفتگی خودکار، سیستم مدیریت قیمت و موجودی متصل به API دیجیکالا و تکنولایف.
-- داشبورد، پنل و سیستم مدیریت: چندین پنل ادمین با Next.js برای کارفرماها، داشبورد گوگل شیت.
-- سایت و سئو: سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
-سابقه‌ی دانشگاهی رو توی پیشنهاد ربات، داشبورد و سایت نیار، مگر کار خودش پژوهشی باشه.
-برای آگهی‌های دانشگاهی و پژوهشی: کارشناسی ارشد علوم شناختی از دانشگاه تهران، دانشجوی دکترای مدیریت کسب‌وکار، سابقه‌ی انتشار مقاله و همکاری پژوهشی با استادهای دانشگاه. تجربه‌ی کار با نرم‌افزار خاصی رو ادعا نکن.
-فقط برای آگهی‌های اپلای تحصیلی این جمله رو بیار: «من خودم این مسیر رو رفتم: برای دکترای دانشگاه تورنتو به مرحله‌ی نهایی دعوت شدم، از دانشگاه ترنتو ایتالیا پذیرش گرفتم و با استادهایی از دانشگاه تورنتو و دانشگاه پارمای ایتالیا روی تحقیقاتشون کار کردم.»
-
-## خروجی
-فقط JSON، بدون هیچ متن دیگه:
-{"fit": عدد ۰ تا ۱۰, "why": "دلیل در حداکثر ۱۰ کلمه", "hours": تخمین ساعت کار واقعی, "auto": درصد قابل اتوماسیون از ۰ تا ۱۰۰, "amount": مبلغ پیشنهادی به تومان داخل بازه‌ی بودجه, "days": تعداد روز, "text": "متن پیشنهاد"}
-اگه fit زیر ۶ بود، amount و days رو 0 و text رو "" بذار."""
+خروجی فقط JSON:
+{"ok": true/false, "fit": تناسب با کارهای بالا ۰ تا ۱۰, "clear": وضوح شرح و خروجی ۰ تا ۱۰, "hours": ساعت واقعی کار شامل هماهنگی و تست و اصلاح, "core": true اگر ربات/اتوماسیون/پنل/داشبورد/داده یا سایت است، وگرنه false, "why": "حداکثر ۱۰ کلمه‌ی فارسی"}"""
 
 
 def assess(p, cfg):
-    """One Claude call: returns dict with fit/why/amount/days/text, or None if no key / bad output."""
+    """One small Claude call. None = no answer (the ad still goes to the inbox, marked unscored)."""
     key = cfg.get("ANTHROPIC_API_KEY")
     if not key:
         return None
     ad = (f"سایت: {p['site']}\nعنوان: {p['title']}\nبودجه: {p['budget_min']:,} تا {p['budget_max']:,} تومان\n"
-          f"مدت کارفرما: {p['days'] or 'نامشخص'} روز\nتعداد پیشنهادها تا الان: {p['bids'] if p['bids'] is not None else 'نامشخص'}\n"
-          f"مهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description'][:3000]}")
+          f"مهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description'][:2500]}")
     r = post_json("https://api.anthropic.com/v1/messages", {
-        "model": cfg.get("MODEL", "claude-sonnet-5-5"),
-        "max_tokens": 1200,
-        "system": STYLE,
+        "model": cfg.get("MODEL", "claude-sonnet-5-5"), "max_tokens": 250, "system": PROMPT,
         "messages": [{"role": "user", "content": ad}],
     }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
-    txt = "".join(b.get("text", "") for b in r.get("content", []))
-    m = re.search(r"\{.*\}", txt, re.S)
+    m = re.search(r"\{.*\}", "".join(b.get("text", "") for b in r.get("content", [])), re.S)
     if not m:
         return None
     d = json.loads(m.group(0), strict=False)
-    d["fit"] = to_int(d.get("fit", 10))
-    return d
+    return {"ok": bool(d.get("ok", True)), "fit": to_int(d.get("fit")), "clear": to_int(d.get("clear")),
+            "hours": max(1, to_int(d.get("hours"))), "core": bool(d.get("core")), "why": str(d.get("why", ""))[:120]}
+
+
+# ---------------- priority, price, days (agreed with GPT, 22 Dec 2026; 7-day test) ----------------
+#            fit fresh rivals clear hours client token
+W_OTHER = (25, 25, 20, 20, 10, 0, 0)
+W_KARL = (25, 15, 10, 10, 5, 25, 10)
+RIVALS = {"پونیشا": (10, 80), "پارس‌کدرز": (5, 40)}   # (full points up to, zero points from)
+
+
+def ramp(v, best, worst):
+    return max(0.0, min(1.0, (worst - v) / (worst - best)))
+
+
+def priority(p, d):
+    age = (time.time() - p["posted"]) / 3600 if p.get("posted") else 0.5
+    lo, hi = RIVALS.get(p["site"], (10, 80))
+    client = 0.0 if p.get("low_hire") else (1.0 if p.get("client_reviews") else 0.5)
+    parts = (d["fit"] / 10, ramp(age, 1, 48), 0.5 if p["bids"] is None else ramp(p["bids"], lo, hi),
+             d["clear"] / 10, ramp(d["hours"], 4, 60), client, ramp(p.get("cost") or 0, 1, 10))
+    return round(sum(w * x for w, x in zip(W_KARL if p["key"].startswith("karlancer") else W_OTHER, parts)))
+
+
+def tag(d):
+    return "QUICK" if d["hours"] <= 4 else ("CORE" if d["core"] else "TEST")
+
+
+def price(p, quick):
+    """Client's floor + 25% of the range; quick-review jobs at the floor. Parscoders only shows a maximum."""
+    lo, hi = p["budget_min"], p["budget_max"]
+    if not hi:
+        return 0
+    if not lo:
+        v = hi * (0.5 if quick else 0.7)
+    else:
+        v = lo if quick else lo + 0.25 * (hi - lo)
+    step = 50_000 if v < 3_000_000 else (100_000 if v < 10_000_000 else 500_000)
+    return int(min(hi, max(lo, math.ceil(v / step) * step)))
+
+
+def min_days(hours):
+    return max(1, math.ceil(hours * 1.3 / 6))
 
 
 # ---------------- telegram ----------------
@@ -467,79 +309,31 @@ def tg_send(cfg, text):
                         "disable_web_page_preview": True})
 
 
-def fmt(p, pri, d, num=None, low=False):
-    e = html.escape
-    budget = f"{p['budget_min']:,} تا {p['budget_max']:,} تومان" if p["budget_max"] else "بودجه نامشخص"
-    tag = "🎓 " if p.get("apply") else ("⭐ " if pri else ("📚 " if p.get("acad") else ""))
-    if pri and p.get("bids") is not None and to_int(p["bids"]) <= 3:
-        tag = "🔥 " + tag
-    lines = [(f"<b>#{num}</b>  " if num else "") + tag + f"<b>{e(p['title'])}</b>",
-             f"{p['site']} | {budget}" + (f" | {p['days']} روز" if p["days"] else "")
-             + (f" | {p['bids']} پیشنهاد" if p["bids"] is not None else "")
-             + (f" | 🪙 {p['cost']} توکن" if p.get("cost") else "")
-             + (" | زیر ۵ میلیون" if low else "")]
-    if d and d.get("why"):
-        lines.append(f"🤖 تناسب {d.get('fit')}/10 — {e(str(d['why']))}")
-        if to_int(d.get("hours")):
-            lines.append(f"⏱ حدود {to_int(d['hours'])} ساعت کار | ⚙️ {to_int(d.get('auto'))}٪ قابل اتوماسیون")
-    lines += ["",
-              e(p["description"][:450]) + ("…" if len(p["description"]) > 450 else ""),
-              "",
-              f"<a href=\"{e(p['url'])}\">باز کردن پروژه</a>"]
-    if d and d.get("text"):
-        lines += ["", "— پیش‌نویس پیشنهاد —",
-                  f"مبلغ برای فرم:\n<code>{to_int(d.get('amount'))}</code>",
-                  f"تعداد روز:\n<code>{to_int(d.get('days'))}</code>",
-                  "", e(str(d.get("text", "")))]
-    return "\n".join(lines)
-
-
-# ---------------- main ----------------
 def quiet_now():
-    """No Telegram messages 00:00-09:00 Istanbul; they are queued and sent in the morning."""
-    h = time.gmtime(time.time() + 3 * 3600).tm_hour
-    return 0 <= h < 9
+    """Telegram stays silent 00:00-09:00 Istanbul; the inbox is always updated at once."""
+    return 0 <= time.gmtime(time.time() + 3 * 3600).tm_hour < 9
 
 
-def send_or_queue(cfg, msg, seen):
-    if quiet_now():
-        seen.setdefault("__queue", []).append(msg)
+def announce(cfg, seen):
+    """Send everything not yet announced, in as few messages as possible."""
+    todo = seen.get("__unsent") or []
+    if not todo or quiet_now() or not cfg.get("TELEGRAM_TOKEN"):
         return
+    icon = {"QUICK": "⚡️", "CORE": "⭐️", "TEST": "🧪"}
+    blocks = []
+    for it in sorted(todo, key=lambda x: -(x["score"] or 0)):
+        bids = f" | {it['bids']} پیشنهاد" if it["bids"] is not None else ""
+        bud = f"{it['bmin']:,} تا {it['bmax']:,}" if it["bmax"] else "بودجه نامشخص"
+        blocks.append(f"{icon.get(it['tag'], '❔')} <b>#{it['n']}</b> <a href=\"{html.escape(it['url'])}\">{html.escape(it['title'][:90])}</a>\n"
+                      f"{it['site']} | {bud}{bids}")
+    msg = f"🆕 {len(todo)} پروژه‌ی تازه"
+    for b in blocks:
+        if len(msg) + len(b) > 3800:
+            tg_send(cfg, msg)
+            msg = ""
+        msg += ("\n\n" if msg else "") + b
     tg_send(cfg, msg)
-
-
-def flush_queue(cfg, seen):
-    q = seen.get("__queue") or []
-    if not q or quiet_now() or not cfg.get("TELEGRAM_TOKEN"):
-        return
-    seen["__queue"] = []
-    tg_send(cfg, f"☀️ {len(q)} پروژه‌ی تازه از شب گذشته:")
-    for m in q:
-        tg_send(cfg, m)
-        time.sleep(1)
-
-
-def weekly(cfg, seen):
-    """Sunday evening: what the bot sent this week, per site and how many were starred."""
-    now = time.time()
-    local = time.gmtime(now + 3 * 3600)
-    if local.tm_wday != 6 or local.tm_hour < 18 or now - seen.get("__weekly", 0) < 5 * 86400:
-        return
-    items = [v for v in seen.get("__sent", {}).values() if v.get("t", 0) > now - 7 * 86400]
-    seen["__weekly"] = int(now)
-    if not items or not cfg.get("TELEGRAM_TOKEN"):
-        return
-    by_site = {}
-    for v in items:
-        by_site[v.get("site", "?")] = by_site.get(v.get("site", "?"), 0) + 1
-    star = sum(1 for v in items if v.get("p"))
-    lines = ["📊 گزارش هفتگی ربات پروژه‌یاب", ""] + [f"{s}: {n}" for s, n in by_site.items()]
-    lines += [f"⭐ اولویت‌دار: {star}", f"کل: {len(items)}"]
-    rej = seen.get("__ai_rejected", {})
-    week_rej = sum(1 for t in rej.values() if t > now - 7 * 86400)
-    if week_rej:
-        lines.append(f"🤖 ردشده توسط Claude: {week_rej}")
-    tg_send(cfg, "\n".join(lines))
+    seen["__unsent"] = []
 
 
 def load_cfg():
@@ -552,156 +346,102 @@ def load_cfg():
     return cfg
 
 
-def setup(cfg):
-    """Print the chat id after the user has sent /start to the bot."""
-    j = get(f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/getUpdates", as_json=True)
-    ids = {u["message"]["chat"]["id"] for u in j.get("result", []) if "message" in u}
-    print("chat ids:", ids or "none yet - send /start to the bot first")
+def load(path, default):
+    try:
+        return json.load(open(path, encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+
+SITES = (("ponisha", fetch_ponisha), ("karlancer", fetch_karlancer), ("parscoders", fetch_parscoders))
 
 
 def main():
     cfg = load_cfg()
-    if "--setup" in sys.argv:
-        return setup(cfg)
     dry = "--dry" in sys.argv
-    seen = json.load(open(STATE_FILE)) if os.path.exists(STATE_FILE) else {}
-    known_sites = {k.split(":")[0] for k in seen if not k.startswith("__")}
-    first_run = not known_sites
+    seen = load(STATE_FILE, {})
+    inbox = seen.get("__inbox") or {"items": []}
     if cfg.get("TELEGRAM_TOKEN") and not cfg.get("TELEGRAM_CHAT_ID"):
-        if seen.get("__chat"):
-            cfg["TELEGRAM_CHAT_ID"] = seen["__chat"]
-        else:
-            j = get(f"https://api.telegram.org/bot{cfg['TELEGRAM_TOKEN']}/getUpdates", as_json=True)
-            ids = [u["message"]["chat"]["id"] for u in j.get("result", []) if "message" in u]
-            if not ids:
-                print("no chat yet: send any message to the bot first")
-                return
-            cfg["TELEGRAM_CHAT_ID"] = seen["__chat"] = ids[-1]
-    projects, errors = [], []
-    for name, fn in (("ponisha", fetch_ponisha), ("karlancer", fetch_karlancer)):
+        cfg["TELEGRAM_CHAT_ID"] = seen.get("__chat")
+    now = int(time.time())
+    projects, errors, counts = [], [], {}
+    for name, fn in SITES:
         try:
-            projects += fn()
+            got = fn()
+            counts[name] = len(got)
+            projects += got
         except Exception as ex:
             errors.append(f"{name}: {ex}")
-    try:
-        flush_queue(cfg, seen)
-    except Exception as ex:
-        errors.append(f"queue: {ex}")
-    sent = rejected = 0
+    if "__inbox" not in seen:
+        # first run of the new rules: judge the ads that are on the sites now once more (sent ones are skipped by is_repeat)
+        for p in projects:
+            seen.pop(p["key"], None)
+    sent, calls, added = seen.setdefault("__sent", {}), 0, 0
     for p in projects:
         if p["key"] in seen:
-            seen[p["key"]] = int(time.time())
+            seen[p["key"]] = now
             continue
-        seen[p["key"]] = int(time.time())
-        if p["key"].split(":")[0] not in known_sites and not dry:
-            continue  # first run only records what exists; no flood
-        try:
-            ok, pri, low, why = judge(p)
-        except Exception as ex:
-            errors.append(f"judge: {ex}")
-            continue
-        p["apply"] = why == "apply"
-        p["acad"] = why == "acad"
-        if not ok:
+        why = excluded(p)
+        if why or is_repeat(p, sent):
+            seen[p["key"]] = now
             if dry:
-                print("SKIP", why, "|", p["title"])
+                print("SKIP", why or "repeat", "|", p["title"])
             continue
-        sent_map = seen.setdefault("__sent", {})
-        if is_repeat(p, sent_map):
-            if dry:
-                print("REPEAT |", p["title"])
-            continue
-        sc = score(p, why)
-        if sc < 2:
-            if dry:
-                print("LOWSCORE |", p["title"])
-            continue
-        pri = sc >= 3
-        # Claude decides whether it really fits (and drafts the proposal in the same call)
+        if calls >= MAX_AI:
+            continue  # not marked as seen: next run takes it
+        calls += 1
         d = None
         try:
             d = assess(p, cfg)
         except Exception as ex:
             errors.append(f"claude: {ex}")
-        if d is None and (p["acad"] or p["apply"] or mentions_academic(p)):
-            # these need Claude's judgement (support work vs. doing graded work): retry next run
-            seen.pop(p["key"], None)
-            if dry:
-                print("NEEDS-AI |", p["title"])
+        seen[p["key"]] = now
+        if d and (not d["ok"] or d["fit"] < FIT_MIN):
+            seen.setdefault("__ai_rejected", {})[p["key"]] = now
+            print("REJECT", d["fit"], d["why"], "|", p["title"])
             continue
-        if d and d.get("fit", 10) < FIT_MIN:
-            rejected += 1
-            seen.setdefault("__ai_rejected", {})[p["key"]] = int(time.time())
-            print("AI-REJECT", d.get("fit"), d.get("why"), "|", p["title"])
-            continue
-        fit = d.get("fit") if d else None
-        # 22 Dec 2026: tokens bought - Karlancer is back to individual messages, only for the focus areas
-        karl = p["key"].startswith("karlancer")
-        if karl and (fit is None or fit < KARL_FIT_MIN or not (pri or p["acad"] or p["apply"])):
-            if dry:
-                print("KARL-SKIP", fit, "|", p["title"])
-            continue
-        today = time.strftime("%Y-%m-%d", ist_now())
-        dc = seen.get("__day") if isinstance(seen.get("__day"), dict) else {}
-        if dc.get("d") != today:
-            dc = {"d": today, "n": 0}
-        acad_now = p["acad"] and (fit or 0) >= ACAD_FIT_MIN and dc.get("a", 0) < ACAD_DAILY
-        if not ((pri and dc["n"] < DAILY_MAX) or acad_now):
-            num = seen.get("__n", 0) + 1
-            seen["__n"] = num
-            sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
-                                  "d": " ".join(sorted(words(p["description"][:400]))), "p": bool(pri)}
-            seen.setdefault("__digest", []).append({"n": num, "title": p["title"], "url": p["url"],
-                                                    "b": p.get("budget_max", 0), "p": bool(pri), "a": p["acad"], "f": fit})
-            seen["__day"] = dc
-            if dry:
-                print("DIGEST", p["title"])
-            continue
-        k = "a" if p["acad"] else "n"
-        dc[k] = dc.get(k, 0) + 1
-        seen["__day"] = dc
-        num = seen.get("__n", 0) + 1
-        seen["__n"] = num
-        sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
-                              "d": " ".join(sorted(words(p["description"][:400])))}
-        sent_map[str(num)]["p"] = bool(pri)
-        msg = fmt(p, pri, d, num, low)
+        n = seen.get("__n", 0) + 1
+        seen["__n"] = n
+        t = tag(d) if d else "CHECK"
+        item = {"n": n, "key": p["key"], "site": p["site"], "title": p["title"], "url": p["url"], "t": now, "tag": t,
+                "score": priority(p, d) if d else None, "why": d["why"] if d else "", "hours": d["hours"] if d else None,
+                "price": price(p, t == "QUICK"), "min_days": min_days(d["hours"]) if d else None,
+                "bmin": p["budget_min"], "bmax": p["budget_max"], "client_days": p["days"], "bids": p["bids"],
+                "token": p.get("cost"), "low_hire": p.get("low_hire"), "skills": p["skills"][:8],
+                "desc": p["description"][:1500]}
+        inbox["items"].append(item)
+        seen.setdefault("__unsent", []).append({k: item[k] for k in ("n", "site", "title", "url", "tag", "score", "bmin", "bmax", "bids")})
+        sent[str(n)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": now, "p": t == "CORE",
+                        "d": " ".join(sorted(words(p["description"][:400])))}
+        added += 1
         if dry:
-            print("SEND", "*" if pri else " ", fit, p["title"], p["budget_max"])
-        else:
-            try:
-                send_or_queue(cfg, msg, seen)
-            except Exception as ex:
-                errors.append(f"telegram: {ex}")
-            json.dump(seen, open(STATE_FILE, "w"))
-            time.sleep(1)
-        sent += 1
-    # keep the state small: forget items older than 30 days
-    cutoff = time.time() - 30 * 86400
-    seen = {k: v for k, v in seen.items() if k.startswith("__") or v > cutoff}
-    if "__sent" in seen:
-        seen["__sent"] = {k: v for k, v in seen["__sent"].items() if v["t"] > cutoff}
-    if "__ai_rejected" in seen:
-        seen["__ai_rejected"] = {k: v for k, v in seen["__ai_rejected"].items() if v > cutoff}
-    if not dry:
-        json.dump(seen, open(STATE_FILE, "w"))
-        if first_run and projects and cfg.get("TELEGRAM_TOKEN"):
-            tg_send(cfg, f"✅ ربات پروژه‌یاب فعال شد. {len(projects)} پروژه‌ی فعلی ثبت شد؛ از این به بعد فقط پروژه‌های تازه‌ی مناسب میاد.")
-        fails = seen.get("__fails", {}) if isinstance(seen.get("__fails"), dict) else {}
-        for name in ("ponisha", "karlancer"):
-            fails[name] = fails.get(name, 0) + 1 if any(e.startswith(name) for e in errors) else 0
-        seen["__fails"] = fails
+            print("ADD", item["score"], t, item["price"], item["min_days"], "|", p["title"])
+    print(f"checked={len(projects)} added={added} ai={calls} errors={errors}")
+    if dry:
+        return
+    try:
+        announce(cfg, seen)
+    except Exception as ex:
+        errors.append(f"telegram: {ex}")
+    fails = seen.get("__fails") if isinstance(seen.get("__fails"), dict) else {}
+    for name, _ in SITES:
+        fails[name] = 0 if name in counts else fails.get(name, 0) + 1
+    seen["__fails"] = fails
+    if any(c >= 6 for c in fails.values()) and cfg.get("TELEGRAM_TOKEN") and now - seen.get("__err", 0) > 12 * 3600:
         try:
-            weekly(cfg, seen)
-            digest(cfg, seen)
+            tg_send(cfg, "⚠️ ربات چند ساعته به این سایت‌ها نمی‌رسه:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
+            seen["__err"] = now
         except Exception as ex:
-            errors.append(f"weekly: {ex}")
-        bad = [f"{n}: {c}" for n, c in fails.items() if c >= 6]
-        if bad and cfg.get("TELEGRAM_TOKEN") and time.time() - seen.get("__err", 0) > 6 * 3600:
-            tg_send(cfg, "⚠️ ربات پروژه‌یاب چند ساعته به این سایت‌ها نمی‌رسه:\n<code>" + html.escape("\n".join(errors))[:1500] + "</code>")
-            seen["__err"] = int(time.time())
-        json.dump(seen, open(STATE_FILE, "w"))
-    print(f"checked={len(projects)} sent={sent} ai_rejected={rejected} first_run={first_run} errors={errors}")
+            errors.append(f"telegram: {ex}")
+    old = now - 30 * 86400
+    seen = {k: v for k, v in seen.items() if k.startswith("__") or v > old}
+    seen["__sent"] = {k: v for k, v in seen["__sent"].items() if v["t"] > old}
+    seen["__ai_rejected"] = {k: v for k, v in seen.get("__ai_rejected", {}).items() if v > old}
+    for k in ("__digest", "__dsent", "__day", "__weekly", "__queue"):
+        seen.pop(k, None)
+    seen["__inbox"] = {"updated": now, "checked": counts, "errors": [e[:200] for e in errors][:5],
+                       "items": [i for i in inbox["items"] if i["t"] > now - INBOX_DAYS * 86400]}
+    json.dump(seen, open(STATE_FILE, "w"))
 
 
 if __name__ == "__main__":
