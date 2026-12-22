@@ -15,7 +15,7 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 
 # ---------------- filters (her standing rules) ----------------
-MIN_BUDGET = 5_000_000  # toman; project passes if its MAX budget reaches this
+MIN_BUDGET = 5_000_000  # toman, for non-automation work only; automation/dashboards have no minimum (see CORE)
 
 # never send - checked anywhere in title/description/skills (academic + directory work)
 EXCLUDE_ANYWHERE = [
@@ -71,6 +71,23 @@ AUTO = [
     "اتصال", "هوش مصنوعی", "ai", "next", "react", "node", "django", "لاراول", "laravel", "مدیریت موجودی",
     "حسابداری", "انبارداری", "سیستم مدیریت", "نرم افزار مدیریت", "پرایس", "قیمت گذاری خودکار",
 ]
+# 22 Dec 2026: focus on automation + dashboards at ANY budget (no minimum price for these)
+CORE = [
+    "ربات", "روبات", "bot", "بات", "چت بات", "چتبات", "chatbot", "ایجنت", "agent", "اتوماسیون", "اتومات", "automation",
+    "خودکار", "n8n", "make.com", "zapier", "api", "وب سرویس", "وبسرویس", "webhook", "اسکریپت", "script",
+    "اسکرپ", "scrap", "کرالر", "crawler", "یکپارچه سازی", "یکپارچه", "اتصال", "همگام سازی", "هوشمند", "هوش مصنوعی", "ai",
+    "داشبورد", "dashboard", "power bi", "پاور بی آی", "پنل", "crm", "erp", "سامانه", "سیستم مدیریت",
+    "نرم افزار مدیریت", "نرم افزار تحت وب", "وب اپ", "web app", "گزارش گیری", "گزارش ساز",
+    "اکسل", "excel", "گوگل شیت", "google sheet", "اپ اسکریپت", "apps script", "مدیریت موجودی", "انبارداری",
+]
+# skills are noisier than titles: only clear automation/dashboard skills count there
+CORE_SKILL = [
+    "ربات", "bot", "چت بات", "chatbot", "اتوماسیون", "automation", "n8n", "make.com", "zapier", "اسکرپ", "scrap",
+    "داشبورد", "dashboard", "power bi", "پنل", "crm", "erp", "گوگل شیت", "google sheet", "اکسل", "excel",
+]
+# typing / data entry is not automation, even when it is "in Excel"
+NOT_CORE_TITLE = ["تایپ", "تایپیست", "ورود اطلاعات", "ورود داده", "دیتا انتری", "data entry", "ترجمه", "مقاله", "پاورپوینت"]
+
 SITE = [
     "سایت", "وبسایت", "وب سایت", "وردپرس", "ووکامرس", "لندینگ", "صفحه فرود", "فروشگاه اینترنتی",
     "فروشگاهی", "مارکت پلیس", "پلتفرم", "پورتال", "سئو", "seo",
@@ -82,20 +99,27 @@ DIGEST_HOUR = 20        # Istanbul time
 def _hit(text, ws):
     return any((has_word(text, w) if len(w) <= 4 else norm(w).strip() in text) for w in ws)
 
+def is_core(p):
+    """Automation / dashboard project: title decides; skills count only when the title isn't a plain website."""
+    title = norm(p["title"])
+    if _hit(title, NOT_CORE_TITLE):
+        return False
+    if _hit(title, CORE):
+        return True
+    return not _hit(title, SITE) and _hit(norm(" ".join(p["skills"])), CORE_SKILL)
+
+
 def score(p, why):
-    """3 = automation/panel in title or skills (starred), 2 = worth sending, 0 = drop."""
+    """3 = automation/dashboard, any budget (sent one by one), 2 = other good work (evening digest only), 0 = drop."""
+    if is_core(p):
+        return 3
     if why == "apply":
         return 2
     head = norm(" ".join([p["title"], " ".join(p["skills"])]))
     body = norm(p["description"])
-    if _hit(head, AUTO):
-        return 3
-    big = to_int(p.get("budget_max")) >= SITE_MIN
     if _hit(head, SITE) or _hit(body, SITE):
-        return 2 if big else 0
-    if _hit(body, AUTO):
-        return 2
-    return 0
+        return 2 if to_int(p.get("budget_max")) >= SITE_MIN else 0
+    return 2 if _hit(head, AUTO) or _hit(body, AUTO) else 0
 
 def ist_now():
     return time.gmtime(time.time() + 3 * 3600)
@@ -107,7 +131,7 @@ def digest(cfg, seen):
     if not items or now.tm_hour < DIGEST_HOUR or seen.get("__dsent") == today:
         return
     lines = ["🗂 بقیه‌ی پروژه‌های امروز (برای پیشنهاد، شماره رو بفرست):", ""]
-    for it in items[:40]:
+    for it in sorted(items, key=lambda x: not x.get("p"))[:40]:
         b = to_int(it.get("b"))
         bud = f" — {b // 1_000_000} م" if b else ""
         star = "⭐️ " if it.get("p") else ""
@@ -196,13 +220,16 @@ def judge(p):
         return False, False, False, "mobile app"
     head = norm(" ".join([p["title"], " ".join(p["skills"])]))
     hit = lambda text: any(has_word(text, w) if len(w) <= 4 else norm(w).strip() in text for w in PRIORITY)
-    pri = apply or hit(head)
+    core = is_core(p)
+    pri = apply or core or hit(head)
     if not pri and not any(has_word(head, w) if len(w) <= 4 else norm(w).strip() in head for w in SERVICES):
         return False, False, False, "not our service"
     low = False
     if p["budget_max"] and p["budget_max"] < MIN_BUDGET:
         cheap = any(norm(w).strip() in title for w in LOW_BUDGET_BLOCK)
-        if (apply or hit(title)) and not cheap and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
+        if core:
+            low = True  # automation/dashboard: any price
+        elif (apply or hit(title)) and not cheap and p["budget_max"] >= LOW_BUDGET_FOR_PRIORITY:
             low = True
         else:
             return False, False, False, "budget"
@@ -301,17 +328,17 @@ STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و ر�
 
 ## چیزهایی که شبنم انجام میده (تخصص اصلیش)
 اتوماسیون و ربات (تلگرام، بله، واتساپ، n8n، اتصال API)، پنل ادمین و داشبورد و سیستم مدیریت (Next.js، گوگل شیت، اکسل)، اسکرپ و یکپارچه‌سازی، لندینگ و سایت وردپرس/ووکامرس، سئوی تکنیکال و سرعت سایت، تحلیل داده و مدل مالی، کمک به اپلای تحصیلی.
-اولویت با اتوماسیون و پنل ادمینه. سایت ساده فقط وقتی بودجه‌ش خوبه.
+تمرکز روی اتوماسیون و داشبورد/پنله، با هر قیمتی: برای این کارها بودجه اصلا مهم نیست و کم بودنش نباید امتیاز رو پایین بیاره. سایت ساده فقط وقتی بودجه‌ش خوبه.
 
 ## امتیاز fit از ۰ تا ۱۰
-- ۸ تا ۱۰: اتوماسیون، ربات، پنل، داشبورد، اتصال API، یا سایت با بودجه‌ی خوب که دقیق و کامل قابل تحویله.
-- ۶ تا ۷: کار مرتبط و قابل تحویل ولی معمولی یا پررقابت.
+- ۸ تا ۱۰: اتوماسیون، ربات، پنل، داشبورد یا اتصال API با هر بودجه‌ای (حتی خیلی کم)، که دقیق و کامل قابل تحویله.
+- ۶ تا ۷: سایت با بودجه‌ی خوب، یا کار مرتبط و قابل تحویل ولی معمولی یا پررقابت.
 - زیر ۶ (نفرست): هر کدوم از اینا:
   • کار دانشجویی نمره‌دار، تکلیف، امتحان، پایان‌نامه، گزارش درسی
   • اپ موبایل یا بازی، کار ویدیویی و موشن و سه‌بعدی، عکاسی، کار حضوری یا تمام‌وقت یا استخدام
   • ثبت در سایت‌های معرفی مشاغل، گوگل‌مپ و هر سرویس گوگل برای کسب‌وکار ایرانی
   • کار غیرقانونی یا دور زدن قوانین (مثلاً تأیید بیزینس متا بدون مدرک واقعی، هک، بازیابی اکانت دیگران)
-  • فقط مدیریت پیج و تولید محتوای اینستاگرام، تایپ، ترجمه، کارهای ارزان
+  • فقط مدیریت پیج و تولید محتوای اینستاگرام، تایپ و ورود اطلاعات، ترجمه (ارزون بودن به تنهایی دلیل رد نیست)
   • آگهی مبهم و کم‌جزئیات که معلوم نیست چی می‌خواد، یا کارفرما گفته کسی انتخاب شده
   • فروش و بازاریابی پورسانتی
 
@@ -544,7 +571,7 @@ def main():
         dc = seen.get("__day") if isinstance(seen.get("__day"), dict) else {}
         if dc.get("d") != today:
             dc = {"d": today, "n": 0}
-        if dc["n"] >= DAILY_MAX or karl:
+        if dc["n"] >= DAILY_MAX or karl or not pri:
             num = seen.get("__n", 0) + 1
             seen["__n"] = num
             sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
