@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 18:32 Istanbul
+updated: 2026-12-22 19:31 Istanbul
+
+## F7859 Cannabis brand
+- found: 2026-12-22 19:31 | USD 30.0-250.0 fixed | bids: 85
+- skills: Graphic Design, Marketing, Branding, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/business-development/Cannabis-brand
+- More details: Is this project for business or personal use? For starting a new enterprise What info
+
+## F7858 Simplify Odoo Sales and Rental UI
+- found: 2026-12-22 19:31 | USD 2.0-8.0 hourly | bids: 113
+- skills: Python, User Interface / IA, Software Architecture, ERP, PostgreSQL, Odoo
+- url: https://www.freelancer.com/projects/odoo/Simplify-Odoo-Sales-Rental
+- I need to customize the appearance and user interface of Odoo, with no functionality changes. The in
+
+## F7857 Architect Job Application Portfolio
+- found: 2026-12-22 19:31 | HKD 65.0-115.0 hourly | bids: 68
+- skills: Website Design, Graphic Design, Building Architecture, Adobe InDesign, Interior Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Architect-Job-Application-Portfolio
+- I need a polished printed PDF portfolio for my architect job applications. The portfolio should pres
+
+## F7856 Job Interview Preparation Support
+- found: 2026-12-22 19:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Technical Writing, Article Writing, Research Writing, Content Writing, Time Management, Career Coaching
+- url: https://www.freelancer.com/projects/interview-coaching/Job-Interview-Preparation-Support
+- I need help preparing for a job interview as part of my job application. I want practical guidance t
+
+## F7855 Roof Safety Load Calculation
+- found: 2026-12-22 19:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Civil Engineering, Structural Engineering
+- url: https://www.freelancer.com/projects/structural-engineering/Roof-Safety-Load-Calculation
+- I need a professional to calculate the load on an existing flat roof for safety assessment. The only
+
+## F7854 Connect HP 2600 Printer to Network
+- found: 2026-12-22 19:31 | USD 10.0-30.0 fixed | bids: 17
+- skills: System Admin, Troubleshooting, Technical Writing, Cisco, Technical Support, Network Administration
+- url: https://www.freelancer.com/projects/technical-support/Connect-Printer-Network
+- I'm looking for assistance to reconnect my HP 2600 printer to my home network. It was previously con
+
+## F7853 Roof Snow Load Assessment Needed
+- found: 2026-12-22 19:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Building Architecture, Mechanical Engineering, Civil Engineering, Building Design, Building Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/building-engineering/Roof-Snow-Load-Assessment-Needed
+- Structural engineer to tell me the snow load capability of a roof
+
+## F7852 YouTube Channel Growth Strategy
+- found: 2026-12-22 19:31 | USD 15.0-25.0 hourly | bids: 46
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/YouTube-Channel-Growth-Strategy-40879456
+- I need a practical YouTube content growth strategy tailored to my channel. The work should identify 
+
+## F7851 A-Frame House Two-Story Addition
+- found: 2026-12-22 19:31 | USD 250.0-750.0 fixed | bids: 94
+- skills: Building Architecture, Home Design, Electrical Engineering, AutoCAD, Interior Design, Drafting
+- url: https://www.freelancer.com/projects/drafting/Frame-House-Two-Story-Addition
+- I need a two-story addition to my existing A-frame house (24x30 plus loft on a slab). The addition s
+
+## F7850 Assistant for a New Project | Flexible Schedule | Stable long-term secondary income
+- found: 2026-12-22 19:31 | USD 750.0-1500.0 fixed | bids: 15
+- skills: Virtual Assistant, Personal Development, Customer Service, Administrative Support, Business Development
+- url: https://www.freelancer.com/projects/customer-service/Virtual-Assistant-for-New-Project
+- Freelancers residing in the United States, the United Kingdom or Canada are given priority I'm putt
+
+## F7849 STAR Refinitiv Data Collection by Date
+- found: 2026-12-22 19:31 | USD 50.0-150.0 fixed | bids: 45
+- skills: Data Processing, Data Entry, Excel, Data Mining, Data Visualization, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Refinitiv-Data-Collection-Date
+- I need three variables collected from Refinitiv and matched to countries, industries, or dates. The 
+
+## F7848 Fix Google Maps Business Visibility
+- found: 2026-12-22 19:31 | GBP 20.0-250.0 fixed | bids: 88
+- skills: SEO, Google Analytics, Social Media Marketing, Digital Marketing, Content Marketing, Google Cloud Platform
+- url: https://www.freelancer.com/projects/seo/Fix-Google-Maps-Business-Visibility
+- I need help improving my Google Business Profile so my business appears properly in Google Maps. we
+
+## F7847 2BHK Carpentry Working Drawings
+- found: 2026-12-22 19:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: AutoCAD, Interior Design, Carpentry, Building Design, 2D Drafting, Construction
+- url: https://www.freelancer.com/projects/2d-drafting/BHK-Carpentry-Working-Drawings
+- Title: Carpentry working drawings and false ceiling plan, small 2BHK apartment Description: I need
+
+## F7846 STAR White-Label Certification Platform Development
+- found: 2026-12-22 19:31 | INR 37500.0-75000.0 fixed | bids: 40
+- skills: Project Management, Testing / QA, Software Architecture, Software Development, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/software-development/White-Label-Certification-Platform
+- White-Label Certification Management Software – Development and Customisation Client: CPD Intercont
+
+## F7845 Commission-Based Sales Executive Needed
+- found: 2026-12-22 19:31 | USD 1500.0-3000.0 fixed | bids: 6
+- skills: Electronics, Sales, Electrical Engineering, Manufacturing Design, Product Design, Sales Promotion
+- url: https://www.freelancer.com/projects/sales/Commission-Based-Sales-Executive-Needed-40879411
+- Hi, to put everything clearly in one place: Who we are: Model of Engineering is our parent company 
+
+## F7844 STAR 寻找官方AI模型合作渠道
+- found: 2026-12-22 19:31 | USD 2.0-8.0 hourly | bids: 12
+- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Agents, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot/project-40879485
+- 我计划通过官方合作伙伴或授权渠道采购 OpenAI、Gemini、Claude、Azure、AWS 等 AI 大模型的合规访问服务，用于为客户提供稳定的 AI 能力。 服务将覆盖： - 聊天机器人和
+
+## F7843 STAR GPU Cloud Architect for GPUaaS Platform
+- found: 2026-12-22 19:31 | USD 25.0-50.0 hourly | bids: 71
+- skills: System Admin, Linux, Technical Writing, Cisco, Technical Support, Network Administration
+- url: https://www.freelancer.com/projects/kubernetes/GPU-Cloud-Architect-for-GPUaaS
+- We are establishing an international GPU-as-a-Service (GPUaaS) business and already have infrastruct
 
 ## F7842 STAR Shopify Store for Digital Products
 - found: 2026-12-22 18:32 | AUD 8.0-15.0 hourly | bids: 250
@@ -4692,63 +4794,3 @@ updated: 2026-12-22 18:32 Istanbul
 - skills: Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing, Web Development
 - url: https://www.freelancer.com/projects/web-testing/Web-App-Testing-Needed
 - Manual QA tester for a CRM and marketing automation web app (40 hours, remote) About the product al
-
-## F7060 Practical Nutrition Blog Writing
-- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 44
-- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Practical-Nutrition-Blog-Writing
-- I need engaging health and wellness blog posts focused on nutrition and healthy eating. The articles
-
-## F7059 Europe Travel Guide Writer
-- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
-- url: https://www.freelancer.com/projects/travel-writing/Europe-Travel-Guide-Writer
-- I need engaging Europe-focused travel guides and destination tips centered on popular cities and fam
-
-## F7058 Structural Design, CAD and BIM Support
-- found: 2026-12-19 19:02 | USD 30.0-250.0 fixed | bids: 40
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Autodesk Revit
-- url: https://www.freelancer.com/projects/structural-engineering/Structural-Design-CAD-BIM-Support
-- Structural Engineering Design, CAD Drafting We are looking for an experienced Civil and Structural
-
-## F7057 Artistic Book Cover Design
-- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 112
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Concept Art, Digital Art
-- url: https://www.freelancer.com/projects/character-design/Artistic-Book-Cover-Design
-- I'm seeking a talented illustrator to create an artistic and illustrated book cover. Requirements:
-
-## F7056 Revise Existing PDF Proposal
-- found: 2026-12-19 19:02 | GBP 10.0-15.0 hourly | bids: 79
-- skills: Graphic Design, PDF, Adobe InDesign, Brochure Design, Content Writing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Revise-Existing-PDF-Proposal
-- I need an existing PDF proposal redesigned with clearer wording and a stronger, more persuasive mess
-
-## F7055 Family Relationship Repair
-- found: 2026-12-19 19:02 | USD 250.0-750.0 fixed | bids: 0
-- skills: Conflict Resolution, Mediation
-- url: https://www.freelancer.com/projects/conflict-resolution/Family-Relationship-Repair
-- I'm seeking a mediator to help repair and rebuild trust between my wife and sister. Key Objectives
-
-## F7054 Reaching Affiliants for English Course for Mexican -- 2
-- found: 2026-12-19 19:02 | USD 10.0-30.0 fixed | bids: 2
-- skills: Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/sales/Reaching-Affiliants-for-English-Course
-- I need to sell English American Course for Mexicans. I have it on Hotmart but not necesssary I need
-
-## F7053 Production-Ready Single-Layer PCB Layout
-- found: 2026-12-19 19:02 | USD 30.0-250.0 fixed | bids: 46
-- skills: Electronics, Electrical Engineering, PCB Layout, Manufacturing Design, Circuit Design, Electronic Design
-- url: https://www.freelancer.com/projects/pcb-design-and-layout/Production-Ready-Single-Layer-PCB
-- I need 2 single-layer PCB’s designed for production through JLCPCB. I already have a complete schema
-
-## F7052 STAR Data Entry and Website Copywriting -- 2
-- found: 2026-12-19 19:02 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Website Design, Copywriting, Data Entry, Excel, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting-40875098
-- I need support with data entry and website copywriting. The work involves accurately organizing info
-
-## F7051 STAR Fan Inventory Data Entry
-- found: 2026-12-19 19:02 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Fan-Inventory-Data-Entry-40875117
-- I need fan inventory information entered accurately and organized into a clear, usable format. Pleas
