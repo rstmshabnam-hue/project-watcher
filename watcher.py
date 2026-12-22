@@ -369,7 +369,7 @@ def fetch_karlancer(pages=3):
 
 
 # ---------------- Claude: fit check + proposal draft (one call) ----------------
-KARL_FIT_MIN = 8  # Karlancer projects need this fit (19 Dec 2026)
+KARL_FIT_MIN = 7  # Karlancer bids cost tokens, so it needs a slightly better fit than Ponisha
 FIT_MIN = 6  # projects Claude rates below this (0-10) are not sent at all
 
 STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و روی پونیشا و کارلنسر پروژه می‌گیره.
@@ -414,8 +414,13 @@ STYLE = """تو دستیار شبنم هستی. شبنم فریلنسره و ر�
 - نیم‌فاصله‌ی اضافه نذار: فعل‌ها سرهم (میدم، میشه، میفرستم، میخوام). نیم‌فاصله فقط بعد از ه/ی آخر کلمه با پسوند (ثانیه‌ای، حرفه‌ای) و در کلمه‌های مرکب.
 - درباره‌ی اتسی فقط بگو «سابقه مدیریت اتسی».
 
-## سوابق قابل اشاره (فقط اگه مرتبطه)
-چندین پنل ادمین با Next.js برای کارفرماها، سیستم مدیریت قیمت و موجودی متصل به API دیجیکالا و تکنولایف، ربات فروش تلگرام و بله، ربات واتساپ، اتوماسیون n8n، گزارش هفتگی خودکار، داشبورد گوگل شیت، سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
+## سوابق قابل اشاره
+اول نوع پروژه رو مشخص کن، بعد فقط یک یا دو سابقه‌ای رو بیار که از همه به همون آگهی نزدیک‌تره. سابقه‌ی نامربوط، فهرست بلند و چیزی بیرون از این فهرست ننویس. اگه هیچ‌کدوم دقیقاً نمی‌خوره، نزدیک‌ترین رو صادقانه بگو.
+- ربات: ربات فروش تلگرام و بله، ربات واتساپ.
+- اتوماسیون و اتصال API: اتوماسیون n8n، گزارش هفتگی خودکار، سیستم مدیریت قیمت و موجودی متصل به API دیجیکالا و تکنولایف.
+- داشبورد، پنل و سیستم مدیریت: چندین پنل ادمین با Next.js برای کارفرماها، داشبورد گوگل شیت.
+- سایت و سئو: سایت شرکتی وردپرس، فروشگاه ووکامرس، لندینگ سه‌زبانه، بهینه‌سازی سرعت وردپرس، سئوی تکنیکال ووکامرس.
+سابقه‌ی دانشگاهی رو توی پیشنهاد ربات، داشبورد و سایت نیار، مگر کار خودش پژوهشی باشه.
 برای آگهی‌های دانشگاهی و پژوهشی: کارشناسی ارشد علوم شناختی از دانشگاه تهران، دانشجوی دکترای مدیریت کسب‌وکار، سابقه‌ی انتشار مقاله و همکاری پژوهشی با استادهای دانشگاه. تجربه‌ی کار با نرم‌افزار خاصی رو ادعا نکن.
 فقط برای آگهی‌های اپلای تحصیلی این جمله رو بیار: «من خودم این مسیر رو رفتم: برای دکترای دانشگاه تورنتو به مرحله‌ی نهایی دعوت شدم، از دانشگاه ترنتو ایتالیا پذیرش گرفتم و با استادهایی از دانشگاه تورنتو و دانشگاه پارمای ایتالیا روی تحقیقاتشون کار کردم.»
 
@@ -630,9 +635,9 @@ def main():
             print("AI-REJECT", d.get("fit"), d.get("why"), "|", p["title"])
             continue
         fit = d.get("fit") if d else None
-        # 19 Dec 2026: Karlancer set aside (no tokens) - only very strong fits, digest only
+        # 22 Dec 2026: tokens bought - Karlancer is back to individual messages, only for the focus areas
         karl = p["key"].startswith("karlancer")
-        if karl and (fit is None or fit < KARL_FIT_MIN):
+        if karl and (fit is None or fit < KARL_FIT_MIN or not (pri or p["acad"] or p["apply"])):
             if dry:
                 print("KARL-SKIP", fit, "|", p["title"])
             continue
@@ -641,7 +646,7 @@ def main():
         if dc.get("d") != today:
             dc = {"d": today, "n": 0}
         acad_now = p["acad"] and (fit or 0) >= ACAD_FIT_MIN and dc.get("a", 0) < ACAD_DAILY
-        if karl or not ((pri and dc["n"] < DAILY_MAX) or acad_now):
+        if not ((pri and dc["n"] < DAILY_MAX) or acad_now):
             num = seen.get("__n", 0) + 1
             seen["__n"] = num
             sent_map[str(num)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": int(time.time()),
