@@ -1710,122 +1710,24 @@
 "li:4504437664": 1797937271,
 "li:4503178630": 1797937271,
 "li:4483558767": 1797937271,
-"li:4503174754": 1797937271
+"li:4503174754": 1797937271,
+"li:4503186776": 1797944474,
+"li:4504450289": 1797944474,
+"li:4504448438": 1797944474,
+"li:4503179725": 1797944474,
+"li:4483571567": 1797944474,
+"li:4503175359": 1797944474,
+"li:4503170533": 1797944474,
+"li:4503162974": 1797944474,
+"li:4503170586": 1797944474,
+"li:4503175606": 1797944474,
+"li:4425778263": 1797944474,
+"li:4503161911": 1797944474
 },
-"counter": 1482,
-"last_run": 1797937271.591913,
+"counter": 1493,
+"last_run": 1797944474.216106,
 "initialized": true,
 "sent": [
-{
-"num": "J1183",
-"title": "Business Manager, Travel Retail",
-"company": "utu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502318643",
-"location": "Istanbul, Türkiye",
-"t": 1797483656,
-"asian": false
-},
-{
-"num": "J1184",
-"title": "Sales Account Manager - Medical Imaging",
-"company": "Siemens Healthineers",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501643556",
-"location": "Greater Istanbul",
-"t": 1797483656,
-"asian": false
-},
-{
-"num": "J1185",
-"title": "Performance Marketing Executive",
-"company": "Pandastic Studio",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501163191",
-"location": "Beşiktaş, Istanbul, Türkiye",
-"t": 1797483656,
-"asian": false
-},
-{
-"num": "J1186",
-"title": "Growth Manager/Senior Growth Manager",
-"company": "Cypher Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503410152",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797483656,
-"asian": false
-},
-{
-"num": "J1187",
-"title": "Etkinlik Fotoğrafçısı",
-"company": "Istanbul American Schools",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501966971",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1797490852,
-"asian": false
-},
-{
-"num": "J1188",
-"title": "Senior Partnership Manager",
-"company": "Commencis",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501659397",
-"location": "Istanbul, Türkiye",
-"t": 1797498055,
-"asian": false
-},
-{
-"num": "J1189",
-"title": "Regional Supplier Development Manager",
-"company": "Future Electronics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4470273714",
-"location": "Istanbul, Türkiye",
-"t": 1797498055,
-"asian": false
-},
-{
-"num": "J1190",
-"title": "E-com Marketing Specialist / Victoria's Secret",
-"company": "Alshaya Group Avrasya",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501654551",
-"location": "Istanbul, Türkiye",
-"t": 1797498055,
-"asian": false
-},
-{
-"num": "J1191",
-"title": "Rusya Pazarı Dijital Pazarlama Uzmanı",
-"company": "Less and Romance",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501619237",
-"location": "Istanbul, Türkiye",
-"t": 1797498055,
-"asian": false
-},
-{
-"num": "J1192",
-"title": "İhracat Satış Uzmanı",
-"company": "Detay Gıda Sanayi ve Ticaret A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503443032",
-"location": "Beyoğlu, Istanbul, Türkiye",
-"t": 1797498055,
-"asian": false
-},
-{
-"num": "J1193",
-"title": "Account Manager",
-"company": "WIN SOURCE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492286581",
-"location": "Istanbul, Türkiye",
-"t": 1797498055,
-"asian": false
-},
 {
 "num": "J1194",
 "title": "Senior Business Development and Product Development Manager",
@@ -4714,6 +4616,116 @@
 "url": "https://www.linkedin.com/jobs/view/4503174754",
 "location": "Istanbul, Türkiye",
 "t": 1797937271,
+"asian": false
+},
+{
+"num": "J1483",
+"title": "Dijital Ticaret ve İş Geliştirme Yöneticisi / Müdürü",
+"company": "ESFA Grup",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503186776",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": true
+},
+{
+"num": "J1484",
+"title": "Business Line Manager - Service (Sales Marketing & Operations)",
+"company": "Atlas Copco Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504450289",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1485",
+"title": "Large Corporate Clients Manager / Senior Manager",
+"company": "Howden Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504448438",
+"location": "Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1486",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Barsan Global Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503179725",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1487",
+"title": "AI Native Project Sales Specialist",
+"company": "D Tech Cloud",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4483571567",
+"location": "Bağcılar, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1488",
+"title": "Yurt Dışı Tur Anlaşmaları ve İş Geliştirme Uzmanı",
+"company": "Gocmenvizesi.com",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503175359",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1489",
+"title": "Senior Growth & Performance Marketing Lead",
+"company": "Less and Romance",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503170533",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1490",
+"title": "Performance Marketing Specialist",
+"company": "Dream Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503162974",
+"location": "Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1491",
+"title": "Performance Marketing Specialist (New Grad)",
+"company": "Dream Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503170586",
+"location": "Istanbul, Türkiye",
+"t": 1797944474,
+"asian": false
+},
+{
+"num": "J1492",
+"title": "Romence Tercüman",
+"company": "Apera Health Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503175606",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797944474,
+"asian": true
+},
+{
+"num": "J1493",
+"title": "French or Spanish speaker sales representative",
+"company": "Interstar Corporation",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4425778263",
+"location": "Istanbul, Türkiye",
+"t": 1797944474,
 "asian": false
 }
 ]

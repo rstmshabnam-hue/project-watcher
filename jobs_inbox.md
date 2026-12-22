@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 14:01 Istanbul
+updated: 2026-12-22 16:01 Istanbul
+
+## J1493 French or Spanish speaker sales representative
+- Interstar Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4425778263
+
+## J1492 Romence Tercüman (Asian side)
+- Apera Health Group | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503175606
+
+## J1491 Performance Marketing Specialist (New Grad)
+- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503170586
+
+## J1490 Performance Marketing Specialist
+- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503162974
+
+## J1489 Senior Growth & Performance Marketing Lead
+- Less and Romance | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503170533
+
+## J1488 Yurt Dışı Tur Anlaşmaları ve İş Geliştirme Uzmanı
+- Gocmenvizesi.com | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503175359
+
+## J1487 AI Native Project Sales Specialist
+- D Tech Cloud | Bağcılar, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4483571567
+
+## J1486 Satış ve Pazarlama Uzmanı
+- Barsan Global Logistics | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503179725
+
+## J1485 Large Corporate Clients Manager / Senior Manager
+- Howden Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4504448438
+
+## J1484 Business Line Manager - Service (Sales Marketing & Operations)
+- Atlas Copco Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4504450289
+
+## J1483 Dijital Ticaret ve İş Geliştirme Yöneticisi / Müdürü (Asian side)
+- ESFA Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
+- url: https://www.linkedin.com/jobs/view/4503186776
 
 ## J1482 Sales Specialist (B2B)
 - MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 14:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-22 14:01 Istanbul
 ## J1194 Senior Business Development and Product Development Manager
 - Oculas Virtual Manufacturing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
 - url: https://www.linkedin.com/jobs/view/4501659823
-
-## J1193 Account Manager
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
-- url: https://www.linkedin.com/jobs/view/4492286581
-
-## J1192 İhracat Satış Uzmanı
-- Detay Gıda Sanayi ve Ticaret A.Ş. | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
-- url: https://www.linkedin.com/jobs/view/4503443032
-
-## J1191 Rusya Pazarı Dijital Pazarlama Uzmanı
-- Less and Romance | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
-- url: https://www.linkedin.com/jobs/view/4501619237
-
-## J1190 E-com Marketing Specialist / Victoria's Secret
-- Alshaya Group Avrasya | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
-- url: https://www.linkedin.com/jobs/view/4501654551
-
-## J1189 Regional Supplier Development Manager
-- Future Electronics | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
-- url: https://www.linkedin.com/jobs/view/4470273714
-
-## J1188 Senior Partnership Manager
-- Commencis | Istanbul, Türkiye | LinkedIn | found 2026-12-17 12:00
-- url: https://www.linkedin.com/jobs/view/4501659397
-
-## J1187 Etkinlik Fotoğrafçısı
-- Istanbul American Schools | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-17 10:00
-- url: https://www.linkedin.com/jobs/view/4501966971
-
-## J1186 Growth Manager/Senior Growth Manager
-- Cypher Games | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
-- url: https://www.linkedin.com/jobs/view/4503410152
-
-## J1185 Performance Marketing Executive
-- Pandastic Studio | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
-- url: https://www.linkedin.com/jobs/view/4501163191
-
-## J1184 Sales Account Manager - Medical Imaging
-- Siemens Healthineers | Greater Istanbul | LinkedIn | found 2026-12-17 08:00
-- url: https://www.linkedin.com/jobs/view/4501643556
-
-## J1183 Business Manager, Travel Retail
-- utu | Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
-- url: https://www.linkedin.com/jobs/view/4502318643
