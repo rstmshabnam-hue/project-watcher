@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 05:31 Istanbul
+updated: 2026-12-22 06:31 Istanbul
+
+## F7672 SEO Casino Reviews for Malaysia
+- found: 2026-12-22 06:31 | USD 30.0-250.0 fixed | bids: 44
+- skills: Internet Marketing, SEO, Link Building, Research, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/SEO-Casino-Reviews-for-Malaysia
+- I need experienced casino copywriting for SEO-focused casino review articles targeting players in Ma
+
+## F7671 Realistic Face Swap for Group Photo
+- found: 2026-12-22 06:31 | USD 30.0-250.0 fixed | bids: 89
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
+- url: https://www.freelancer.com/projects/adobe-photoshop/Realistic-Face-Swap-for-Group
+- I need a skilled Photoshop expert to swap one face onto a group photo. The result should be a realis
+
+## F7670 Social Media Manager Needed
+- found: 2026-12-22 06:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-Needed-40878481
+- We are looking for a creative Social Media Manager to manage and grow our brand's social media prese
+
+## F7669 HOT STAR Delta SCARA Pick-and-Place Programming
+- found: 2026-12-22 06:31 | INR 12500.0-37500.0 fixed | bids: 4
+- skills: Manufacturing, Troubleshooting, Mechanical Engineering, Electrical Engineering, Robotics, Programming
+- url: https://www.freelancer.com/projects/robotics/Delta-SCARA-Pick-Place-Programming
+- Looking for an experienced Delta SCARA Robot engineer for initial robot configuration, motion setup,
+
+## F7668 Academic Services Client Acquisition Partner
+- found: 2026-12-22 06:31 | USD 10.0-100.0 fixed | bids: 5
+- skills: Sales, Statistics, Analytics, Statistical Analysis, SPSS Statistics, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Academic-Services-Client-Acquisition
+- Commission-Based Client Acquisition Agent – Academic & Research Services Position: Freelance Busine
 
 ## F7667 Sales Komisi untuk Solusi E-Commerce
 - found: 2026-12-22 05:31 | USD 15.0-25.0 hourly | bids: 3
@@ -4464,9 +4494,3 @@ updated: 2026-12-22 05:31 Istanbul
 - skills: Artificial Intelligence, AI Chatbot, AI Content Creation, AI Writing, Conversational AI, AI Development
 - url: https://www.freelancer.com/projects/ai-chatbot/Dental-Booking-Prompt-Copy
 - I need persuasive AI prompt copy for a dental clinic chatbot focused on increasing appointment booki
-
-## F6923 Christmas Food Plan for Family
-- found: 2026-12-19 05:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Event Planning, Nutrition, Cooking & Recipes, Food Delivery, Catering Services, Food Safety
-- url: https://www.freelancer.com/projects/cooking-recipes/Christmas-Food-Plan-for-Family
-- I need a practical Christmas food and shopping plan for a household of 3 to 5 people. The plan shoul
