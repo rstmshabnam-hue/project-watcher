@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 23:31 Istanbul
+updated: 2026-12-23 00:31 Istanbul
+
+## F7921 LinkedIn Profile for Insurance Leads
+- found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: Copywriting, Insurance, Article Writing, Creative Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/insurance/LinkedIn-Profile-for-Insurance-Leads
+- I need my LinkedIn profile optimized to attract more insurance clients, with a clear focus on reachi
+
+## F7920 Ubiquiti UDM Pro Configuration Specialist - UK based onsite
+- found: 2026-12-23 00:31 | GBP 10.0-15.0 hourly | bids: 28
+- skills: System Admin, Computer Security, Cisco, Network Administration, Internet Security, Network Security
+- url: https://www.freelancer.com/projects/ubiquiti/Ubiquiti-UDM-Pro-Configuration
+- I need an expert to configure a Ubiquiti Dream Machine Pro (UDM Pro) to replace our current WatchGua
+
+## F7919 Securely Repair Vintage Wooden Sled
+- found: 2026-12-23 00:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Carpentry, Handyman, Construction, Woodworking
+- url: https://www.freelancer.com/projects/woodworking/Securely-Repair-Vintage-Wooden-Sled
+- I need to securely reattach the loose front piece on my very old, approximately 4-foot-long solid wo
+
+## F7918 Power system study with Easypower
+- found: 2026-12-23 00:31 | CAD 2.0-8.0 hourly | bids: 11
+- skills: Engineering, Electrical Engineering
+- url: https://www.freelancer.com/projects/engineering/Power-system-study-with-Easypower
+- I need a skilled engineer to assist for Easypower studies on hourly basis.
+
+## F7917 Business Operations Assistant
+- found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Project Management, Research, Proposal Writing, Email Marketing, Customer Service, Email Handling
+- url: https://www.freelancer.com/projects/customer-service/Business-Operations-Assistant
+- As our company grows, we are looking for a reliable, organized assistant, who can help our engineeri
+
+## F7916 Sailing Boat Rigging Repair
+- found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 1
+- skills: Marine Engineering, Boat
+- url: https://www.freelancer.com/projects/boat/Sailing-Boat-Rigging-Repair
+- I'm seeking an experienced sailor or rigger to fix the running rigging on my sailing boat. Key tas
+
+## F7915 Wedding Marquee Sign Update
+- found: 2026-12-23 00:31 | USD 10.0-30.0 fixed | bids: 82
+- skills: Graphic Design, Banner Design, Photoshop, Branding, Typography, Photoshop Design
+- url: https://www.freelancer.com/projects/design/Wedding-Marquee-Sign-Update
+- I need a freelancer to change the text on a marquee sign to display our wedding save-the-date inform
+
+## F7914 STAR Clases de Excel para Capturista
+- found: 2026-12-23 00:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Data Processing, Data Entry, Excel, Word, Excel VBA, Data Visualization
+- url: https://www.freelancer.com/projects/excel-vba/Clases-Excel-para-Capturista
+- Quiero aprender el oficio de capturista de datos enfocado en Excel y hojas de cálculo. Mi nivel actu
+
+## F7913 Three-Year Financial Health Review
+- found: 2026-12-23 00:31 | USD 30.0-250.0 fixed | bids: 48
+- skills: Accounting, Financial Research, Finance, Financial Analysis, Financial Planning, Financial Forecasting
+- url: https://www.freelancer.com/projects/financial-consulting/Three-Year-Financial-Health-Review
+- I need a financial risk review to understand the company’s overall financial health over the last th
+
+## F7912 Commercial SEO for Global Enquiries
+- found: 2026-12-23 00:31 | USD 10.0-30.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Marketing, Digital Marketing, Content Strategy, Keyword Research
+- url: https://www.freelancer.com/projects/keyword-research/Commercial-SEO-for-Global-Enquiries
+- I need an experienced commercial SEO specialist to improve the Google visibility, organic rankings, 
+
+## F7911 English AI Text Writing Review
+- found: 2026-12-23 00:31 | AUD 250.0-750.0 fixed | bids: 56
+- skills: Content Writing, Artificial Intelligence, Content Development, Natural Language Processing, AI Content Creation, AI Content Editing
+- url: https://www.freelancer.com/projects/ai-writing/English-Text-Writing-Review
+- I need support for a generative AI project focused on Writing and reviewing text in English. The wo
 
 ## F7910 Beginner-Friendly How-To Blog Writer
 - found: 2026-12-22 23:31 | USD 250.0-750.0 fixed | bids: 47
@@ -4788,87 +4854,3 @@ updated: 2026-12-22 23:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Web Development
 - url: https://www.freelancer.com/projects/bot-development/SEO-Bot-for-Money-Machine
 - An advanced AI-powered SEO automation system designed to build, optimize, and scale profitable websi
-
-## F7112 Find Dedicated Dry Van Lanes
-- found: 2026-12-19 23:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Sales, Logistics, Customer Service, Account Management, Freight, Lead Generation
-- url: https://www.freelancer.com/projects/logistics-shipping/Find-Dedicated-Dry-Van-Lanes
-- I need help identifying and securing dedicated dry van freight lanes across multiple states in the U
-
-## F7111 Fleece Fabric Recreation
-- found: 2026-12-19 23:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Graphic Design, CAD/CAM, Fashion Design, Product Design, Pattern Making, Textile Engineering
-- url: https://www.freelancer.com/projects/textile-design/Fleece-Fabric-Recreation
-- I need a skilled fabric designer to recreate a discontinued fleece print fabric. Requirements: - U
-
-## F7110 Cheerleading Journey Story
-- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing, Journalism
-- url: https://www.freelancer.com/projects/biography-writing/Cheerleading-Journey-Story
-- I'm seeking a creative storyteller to capture and share my son's inspiring journey from amateur athl
-
-## F7109 Solar-Powered Shade Structure for Parking
-- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, Structural Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/design/Solar-Powered-Shade-Structure-for
-- I need 1-2 solar shade structures (metal) designed to cover two vehicles and our well equipment. Thi
-
-## F7108 E-commerce VA for Multi-Store Management
-- found: 2026-12-19 23:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: SEO, Data Entry, Virtual Assistant, Product Descriptions, eBay, Shopify
-- url: https://www.freelancer.com/projects/product-research/commerce-for-Multi-Store-Management
-- I need ongoing support managing my eBay, Amazon, Shopify and Etsy stores. The work covers physical p
-
-## F7107 Qualify UAE ERP Implementation Leads
-- found: 2026-12-19 23:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Sales, CRM, Leads, Zoho, Email Marketing, Odoo
-- url: https://www.freelancer.com/projects/odoo/Qualify-UAE-ERP-Implementation-Leads
-- I need warm leads qualified for Odoo or Zoho implementation opportunities in the UAE, with the main 
-
-## F7106 Strategic Facebook Ads for HVAC Leads
-- found: 2026-12-19 23:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/facebook-ads/Strategic-Facebook-Ads-for-HVAC
-- I run an HVAC business and currently use Facebook ads, but I want to manage the ads myself with a st
-
-## F7105 Promote my educational colouring book on Amazon
-- found: 2026-12-19 23:31 | CAD 10.0-30.0 fixed | bids: 10
-- skills: Internet Marketing, SEO, Link Building, Market Research, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Promote-educational-colouring-book
-- Looking for someone to promote and increase sales for my educational colouring book "The Greener Pla
-
-## F7104 STAR Medical Virtual Assistant
-- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Data Entry, Excel, Virtual Assistant, Medical, Customer Service, Administrative Support
-- url: https://www.freelancer.com/projects/medical/Medical-Virtual-Assistant
-- We are a rapidly growing multi-state primary care and wellness practice seeking an experienced, reli
-
-## F7103 STAR Document-to-Spreadsheet Data Entry - 19/12/2026 14:13 EST
-- found: 2026-12-19 23:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Data Processing, Data Entry, Data Cleansing, Data Annotation
-- url: https://www.freelancer.com/projects/data-annotation/Document-Spreadsheet-Data-Entry-EST
-- I need data copied accurately from documents into a spreadsheet. The completed spreadsheet should be
-
-## F7102 STAR Expert review of draft financial-analysis guidance: Risk register and internal credit rating (Excel, 168 items)
-- found: 2026-12-19 23:31 | USD 30.0-50.0 fixed | bids: 11
-- skills: Accounting, Excel, Finance, Business Analysis, Risk Management, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875340
-- I need an experienced credit risk or internal rating specialist to review a draft written for owners
-
-## F7101 STAR Expert review of draft financial-analysis guidance: Forecasts, scenarios and valuation (Excel, 238 items)
-- found: 2026-12-19 23:31 | USD 30.0-50.0 fixed | bids: 8
-- skills: Accounting, Excel, Finance, Business Analysis, Valuation & Appraisal, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875341
-- I need an experienced business valuation specialist or investment analyst to review a draft written 
-
-## F7100 STAR Expert review of draft financial-analysis guidance: Debt service coverage, full advisory model (Excel, 65 items)
-- found: 2026-12-19 23:31 | USD 30.0-50.0 fixed | bids: 17
-- skills: Accounting, Excel, Finance, Research Writing, Business Analysis, Risk Management
-- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875343
-- I need an experienced corporate credit analyst to review a draft written for owners and managers of 
-
-## F7099 Long-Term Ethical SEO Growth Consultant
-- found: 2026-12-19 23:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Long-Term-Ethical-SEO-Growth
-- Hi, I am looking for a SEO professional. Someone who has learned the nuances of SEO and is abreast 
