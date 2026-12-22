@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 20:01 Istanbul
+updated: 2026-12-22 22:01 Istanbul
+
+## J1506 Air Logistics Sales Representative
+- Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 22:01
+- url: https://www.linkedin.com/jobs/view/4505440244
+
+## J1505 MICE Account Manager - Hilton Istanbul Bomonti Hotel & Conference Center
+- Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-22 22:01
+- url: https://www.linkedin.com/jobs/view/4505438269
+
+## J1504 Klinik Koordinasyon ve Uluslararası Hasta İlişkileri Uzmanı
+- Dr Sumer Hair Clinic | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-22 22:01
+- url: https://www.linkedin.com/jobs/view/4503540245
+
+## J1503 Trade, Revenue Management & Supply Chain Lead
+- Roche | Greater Istanbul | LinkedIn | found 2026-12-22 22:01
+- url: https://www.linkedin.com/jobs/view/4505430359
+
+## J1502 Service Product Sales Specialist
+- Rolls-Royce | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 22:01
+- url: https://www.linkedin.com/jobs/view/4505419886
 
 ## J1501 Oto Boya Ustası (Asian side)
 - Eurorepar Otofix Car | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-22 20:01 Istanbul
 ## J1207 Hospital Care Basic Supply Business Development Manager / Business Development Manager, Jr
 - B. Braun Group | Greater Istanbul | LinkedIn | found 2026-12-17 16:00
 - url: https://www.linkedin.com/jobs/view/4477919854
-
-## J1206 Akdeniz Bölge Tahsis Yönetici Yrd./Yetkili/Yetkili Yrd. (Adana)
-- Türkiye Finans | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501658041
-
-## J1205 Brand Manager (Russian)
-- ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4503435774
-
-## J1204 SAP Business Analyst
-- Exeltis Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501652853
-
-## J1203 Mimar – Proje ve Operasyon Takibi
-- Pandora Yapı Tasarım | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501663104
-
-## J1202 Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)
-- Philips | Greater Istanbul | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4477988809
