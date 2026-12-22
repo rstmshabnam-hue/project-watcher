@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 08:01 Istanbul
+updated: 2026-12-22 10:01 Istanbul
+
+## J1464 Satış Sorumlusu
+- Detay Gıda Sanayi ve Ticaret A.Ş. | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-22 10:01
+- url: https://www.linkedin.com/jobs/view/4505162124
+
+## J1463 Growth Marketing Manager
+- Opinnate | Istanbul, Türkiye | LinkedIn | found 2026-12-22 10:01
+- url: https://www.linkedin.com/jobs/view/4504423607
 
 ## J1462 KURUMSAL SATIŞ UZMANI
 - RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 06:00
@@ -1192,11 +1200,3 @@ updated: 2026-12-22 08:01 Istanbul
 ## J1165 Sales Manager Birkenstock Türkiye
 - Bravo Consulting: Retail & Luxury HR Consulting & Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
 - url: https://www.linkedin.com/jobs/view/4503099966
-
-## J1164 Retail & E-Commerce Manager – Mother & Baby Care
-- Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4501167915
-
-## J1163 Avitum Business Development Manager / Business Development Manager, Jr
-- B. Braun Group | Greater Istanbul | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4477979625

@@ -1690,32 +1690,14 @@
 "li:4504035909": 1797879656,
 "li:4503103275": 1797894061,
 "li:4503116792": 1797901253,
-"li:4502885772": 1797908456
+"li:4502885772": 1797908456,
+"li:4504423607": 1797922872,
+"li:4505162124": 1797922872
 },
-"counter": 1462,
-"last_run": 1797915685.3746436,
+"counter": 1464,
+"last_run": 1797922872.4290378,
 "initialized": true,
 "sent": [
-{
-"num": "J1163",
-"title": "Avitum Business Development Manager / Business Development Manager, Jr",
-"company": "B. Braun Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477979625",
-"location": "Greater Istanbul",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1164",
-"title": "Retail & E-Commerce Manager – Mother & Baby Care",
-"company": "Intra Medical",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501167915",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
 {
 "num": "J1165",
 "title": "Sales Manager Birkenstock Türkiye",
@@ -4694,6 +4676,26 @@
 "url": "https://www.linkedin.com/jobs/view/4502885772",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1797908456,
+"asian": false
+},
+{
+"num": "J1463",
+"title": "Growth Marketing Manager",
+"company": "Opinnate",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504423607",
+"location": "Istanbul, Türkiye",
+"t": 1797922872,
+"asian": false
+},
+{
+"num": "J1464",
+"title": "Satış Sorumlusu",
+"company": "Detay Gıda Sanayi ve Ticaret A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505162124",
+"location": "Beyoğlu, Istanbul, Türkiye",
+"t": 1797922872,
 "asian": false
 }
 ]
