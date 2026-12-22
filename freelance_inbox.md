@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 00:31 Istanbul
+updated: 2026-12-23 01:31 Istanbul
+
+## F7929 Accurate Handwritten Notes Transcription
+- found: 2026-12-23 01:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Proofreading, Editing, Transcription, Writing
+- url: https://www.freelancer.com/projects/proofreading/Accurate-Handwritten-Notes-Transcription-40879800
+- I need handwritten notes typed into a plain text file with complete accuracy. Please preserve the wo
+
+## F7928 Pune MTO Buyer Market Survey
+- found: 2026-12-23 01:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Market Research, Statistical Analysis, Data Analysis, Market Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-analysis/Pune-MTO-Buyer-Market-Survey
+- I need a focused market survey for Industrial Mineral Turpentine Oil (MTO) in the Pune region. The m
+
+## F7927 Long Formal Coat Tech Pack
+- found: 2026-12-23 01:31 | GBP 20.0-250.0 fixed | bids: 29
+- skills: Graphic Design, Fashion Design, Illustration, Product Design, Pattern Making, Textile Engineering
+- url: https://www.freelancer.com/projects/garment-construction/Long-Formal-Coat-Tech-Pack
+- I'm looking for a detailed tech pack for a long formal coat. The tech pack should include comprehens
+
+## F7926 STAR Recreate Scans in Editable Word
+- found: 2026-12-23 01:31 | EUR 8.0-30.0 fixed | bids: 10
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/document-checking/Recreate-Scans-Editable-Word
+- I need scanned documents accurately recreated as editable Microsoft Word files. Please preserve the 
+
+## F7925 Medical Billing & RCM Support
+- found: 2026-12-23 01:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Account Receivables Management, Medical Billing and Coding
+- url: https://www.freelancer.com/projects/medical-billing-and-coding/Medical-Billing-RCM-Support
+- **Comprehensive Medical Billing & RCM Solutions — Exclusive Holiday Season Offers.** Start 2027 wit
+
+## F7924 Industrial MTO Market Research & Feasibility Survey – Pune, Maharashtra, India
+- found: 2026-12-23 01:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Research, Sales, Business Analysis, Market Research, Internet Research, Sales Management
+- url: https://www.freelancer.com/projects/sales/Industrial-MTO-Market-Research
+- Job Title Industrial MTO Market Research & Feasibility Survey – Pune, Maharashtra, India Job Descrip
+
+## F7923 Rank My Business Higher on Google
+- found: 2026-12-23 01:31 | GBP 20.0-250.0 fixed | bids: 94
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/google-website-optimizer/Rank-Business-Higher-Google
+- I want to improve my visibility on Google for the main professional or business services I offer, wi
+
+## F7922 Construction-Ready Retail Revit BIM Model
+- found: 2026-12-23 01:31 | INR 37500.0-75000.0 fixed | bids: 6
+- skills: CAD/CAM, Building Architecture, AutoCAD, Autodesk Revit, Revit, Building Information Modeling
+- url: https://www.freelancer.com/projects/revit/Construction-Ready-Retail-Revit-BIM
+- I need a construction-ready Revit BIM project for a retail store, created from an existing AutoCAD f
 
 ## F7921 LinkedIn Profile for Insurance Leads
 - found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 54
@@ -4770,87 +4818,3 @@ updated: 2026-12-23 00:31 Istanbul
 - skills: Data Entry, Excel, Product Descriptions, Time Management, Documentation, Google Sheets
 - url: https://www.freelancer.com/projects/amazon/Amazon-Listing-Quality-Checker
 - Amazon Product Listing Quality Checker HOW TO APPLY Message me first if you are interested in the 
-
-## F7126 Generate Fractional CFO Startup Leads
-- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Research, Sales, Marketing, Leads, Email Marketing, Sales Promotion
-- url: https://www.freelancer.com/projects/lead-generation/Generate-Fractional-CFO-Startup-Leads
-- I need targeted lead generation for my fractional CFO services, focused on startups and early-stage 
-
-## F7125 Promotional Communication Materials
-- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Graphic Design, Copywriting, Marketing, Branding, Advertising, Content Writing
-- url: https://www.freelancer.com/projects/graphic-design/Promotional-Communication-Materials
-- I need promotional or communication materials created for the 1Frat12345 project. The final material
-
-## F7124 Write an Engaging Job Advert
-- found: 2026-12-20 00:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Copywriting, Advertising, Article Writing, Recruitment, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/recruitment/Write-Engaging-Job-Advert
-- I need a clear, professional job advert written for an upcoming vacancy. The advert should be engagi
-
-## F7123 TikTok Content Writing Needed
-- found: 2026-12-20 00:31 | USD 15.0-25.0 hourly | bids: 34
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/article-writing/TikTok-Content-Writing-Needed
-- I need engaging written content for TikTok social media posts or ads. The content should be clear, a
-
-## F7122 Medical Opinion Letter for Legal Petition
-- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 10
-- skills: Legal, Technical Writing, Medical, Legal Research, Research Writing, Medical Writing
-- url: https://www.freelancer.com/projects/medical/Medical-Opinion-Letter-for-Legal
-- Professional Medical Opinion letter in support of a legal petition using the patients medical record
-
-## F7121 Cold Email Outreach Specialist | Qualified Homeowner Leads in Upstate NY
-- found: 2026-12-20 00:31 | USD 74.0-75.0 fixed | bids: 5
-- skills: Email Marketing, Lead Generation, Lead Qualification
-- url: https://www.freelancer.com/projects/email-marketing/Cold-Email-Outreach-Specialist-Qualified
-- I’m hiring someone to run cold email outreach at scale and find homeowners who want a free inspectio
-
-## F7120 Retype and Format Scanned Documents
-- found: 2026-12-20 00:31 | USD 10.0-30.0 fixed | bids: 23
-- skills: Data Entry, Proofreading, Editing, PDF, Word, LaTeX
-- url: https://www.freelancer.com/projects/document-checking/Retype-Format-Scanned-Documents
-- I need a PDF or scanned document accurately retyped into an editable format. Please include all text
-
-## F7119 Retype Handwritten Documents Accurately
-- found: 2026-12-20 00:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: Proofreading, Editing, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/proofreading/Retype-Handwritten-Documents-Accurately
-- I need handwritten pages converted into a clean, editable typed document. The handwriting is mostly 
-
-## F7118 Retroactive Capacity Petition Drafting
-- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing, Legal Assistance
-- url: https://www.freelancer.com/projects/legal/Retroactive-Capacity-Petition-Drafting
-- I need a legal petition drafted to confirm that a person lacked capacity from a past date through th
-
-## F7117 Independent Launch Reviewer
-- found: 2026-12-20 00:31 | USD 349.0-350.0 fixed | bids: 48
-- skills: Project Management, Software Architecture, Software Testing, Business Analysis, PostgreSQL, Compliance
-- url: https://www.freelancer.com/projects/project-management/Independent-Launch-Reviewer
-- REMOTE / FIXED PRICE / US EASTERN OVERLAP Independent Launch Reviewer Technical release assessment 
-
-## F7116 STAR Tailored Resume Application Assistant
-- found: 2026-12-20 00:31 | USD 2.0-8.0 hourly | bids: 25
-- skills: Copywriting, Data Entry, Editing, User Interface / IA, Software Architecture, Resumes
-- url: https://www.freelancer.com/projects/content-writing/Tailored-Resume-Application-Assistant
-- I am a senior cybersecurity consultant looking for remote contract roles in the UK, US and EU. I nee
-
-## F7115 Build AWS Generative AI Model
-- found: 2026-12-20 00:31 | USD 250.0-750.0 fixed | bids: 71
-- skills: Linux, Cloud Computing, Software Architecture, Machine Learning (ML), Amazon Web Services, AI Consulting
-- url: https://www.freelancer.com/projects/machine-learning/Build-AWS-Generative-Model
-- I'm currently working on an AI training project and looking for an experienced professional who can 
-
-## F7114 STAR Naver Shopping Research Automation
-- found: 2026-12-20 00:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Data Processing, Excel, Web Scraping, Data Visualization, Data Analysis, Automation
-- url: https://www.freelancer.com/projects/automation/Naver-Shopping-Research-Automation
-- I need an automation solution for product research and data collection from Naver Shopping. The auto
-
-## F7113 STAR SEO Bot for Money Machine
-- found: 2026-12-20 00:31 | USD 10.0-30.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Web Development
-- url: https://www.freelancer.com/projects/bot-development/SEO-Bot-for-Money-Machine
-- An advanced AI-powered SEO automation system designed to build, optimize, and scale profitable websi
