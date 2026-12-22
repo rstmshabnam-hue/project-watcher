@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 12:02 Istanbul
+updated: 2026-12-22 14:01 Istanbul
+
+## J1482 Sales Specialist (B2B)
+- MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 14:01
+- url: https://www.linkedin.com/jobs/view/4503174754
+
+## J1481 Technical Sales Specialist
+- D Tech Cloud | Bağcılar, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 14:01
+- url: https://www.linkedin.com/jobs/view/4483558767
+
+## J1480 Kamu Satış Uzmanı
+- Gardiyan | Çankaya, Ankara, Türkiye | LinkedIn remote | found 2026-12-22 14:01
+- url: https://www.linkedin.com/jobs/view/4503178630
+
+## J1479 Sales Manager (Medical Device & Surgical Robot)(Based in Turkey support BALKANS)
+- MicroPort | Istanbul, Türkiye | LinkedIn | found 2026-12-22 14:01
+- url: https://www.linkedin.com/jobs/view/4504437664
+
+## J1478 Marmara Bölge Satış Müdürü
+- FPS Grup Türkiye | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-22 14:01
+- url: https://www.linkedin.com/jobs/view/3100692655
+
+## J1477 Satış Yöneticisi (Asian side)
+- Gardiyan | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-22 14:01
+- url: https://www.linkedin.com/jobs/view/4503181609
 
 ## J1476 Переводчик (русский, турецкий, английский)
 - MIRA CLINIC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
@@ -1176,27 +1200,3 @@ updated: 2026-12-22 12:02 Istanbul
 ## J1183 Business Manager, Travel Retail
 - utu | Istanbul, Türkiye | LinkedIn | found 2026-12-17 08:00
 - url: https://www.linkedin.com/jobs/view/4502318643
-
-## J1182 Client Success Specialist/Executive (Russian-speaking)
-- Vispera | Istanbul, Türkiye | LinkedIn | found 2026-12-17 06:00
-- url: https://www.linkedin.com/jobs/view/4502307096
-
-## J1181 Key Account Manager
-- SKINTIFIC | Istanbul, Türkiye | LinkedIn | found 2026-12-17 06:00
-- url: https://www.linkedin.com/jobs/view/4503407622
-
-## J1180 Sales Account Executive (Western Marmara Region)
-- MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-17 02:00
-- url: https://www.linkedin.com/jobs/view/4501163998
-
-## J1179 Regional Account Sales Manager – Akdeniz Region
-- Siemens | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-17 02:00
-- url: https://www.linkedin.com/jobs/view/4477581980
-
-## J1178 Account Executive EMEA — Renewable Energy (Wind, Solar & Grid)
-- Jobgether | Türkiye | LinkedIn remote | found 2026-12-17 02:00
-- url: https://www.linkedin.com/jobs/view/4502185247
-
-## J1177 Enterprise Account Executive
-- Jobgether | Türkiye | LinkedIn remote | found 2026-12-17 02:00
-- url: https://www.linkedin.com/jobs/view/4502185239

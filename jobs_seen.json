@@ -1704,72 +1704,18 @@
 "li:4503175284": 1797930152,
 "li:4503160686": 1797930152,
 "li:4504442268": 1797930152,
-"li:4504434600": 1797930152
+"li:4504434600": 1797930152,
+"li:4503181609": 1797937271,
+"li:3100692655": 1797937271,
+"li:4504437664": 1797937271,
+"li:4503178630": 1797937271,
+"li:4483558767": 1797937271,
+"li:4503174754": 1797937271
 },
-"counter": 1476,
-"last_run": 1797930152.2977347,
+"counter": 1482,
+"last_run": 1797937271.591913,
 "initialized": true,
 "sent": [
-{
-"num": "J1177",
-"title": "Enterprise Account Executive",
-"company": "Jobgether",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502185239",
-"location": "Türkiye",
-"t": 1797462059,
-"asian": false
-},
-{
-"num": "J1178",
-"title": "Account Executive EMEA — Renewable Energy (Wind, Solar & Grid)",
-"company": "Jobgether",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502185247",
-"location": "Türkiye",
-"t": 1797462059,
-"asian": false
-},
-{
-"num": "J1179",
-"title": "Regional Account Sales Manager – Akdeniz Region",
-"company": "Siemens",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4477581980",
-"location": "Antalya, Antalya, Türkiye",
-"t": 1797462059,
-"asian": false
-},
-{
-"num": "J1180",
-"title": "Sales Account Executive (Western Marmara Region)",
-"company": "MINDPICKED",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4501163998",
-"location": "Istanbul, Türkiye",
-"t": 1797462059,
-"asian": false
-},
-{
-"num": "J1181",
-"title": "Key Account Manager",
-"company": "SKINTIFIC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503407622",
-"location": "Istanbul, Türkiye",
-"t": 1797476453,
-"asian": false
-},
-{
-"num": "J1182",
-"title": "Client Success Specialist/Executive (Russian-speaking)",
-"company": "Vispera",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502307096",
-"location": "Istanbul, Türkiye",
-"t": 1797476453,
-"asian": false
-},
 {
 "num": "J1183",
 "title": "Business Manager, Travel Retail",
@@ -4708,6 +4654,66 @@
 "url": "https://www.linkedin.com/jobs/view/4504434600",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1797930152,
+"asian": false
+},
+{
+"num": "J1477",
+"title": "Satış Yöneticisi",
+"company": "Gardiyan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503181609",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797937271,
+"asian": true
+},
+{
+"num": "J1478",
+"title": "Marmara Bölge Satış Müdürü",
+"company": "FPS Grup Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/3100692655",
+"location": "Bakirkoy, Istanbul, Türkiye",
+"t": 1797937271,
+"asian": false
+},
+{
+"num": "J1479",
+"title": "Sales Manager (Medical Device & Surgical Robot)(Based in Turkey support BALKANS)",
+"company": "MicroPort",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504437664",
+"location": "Istanbul, Türkiye",
+"t": 1797937271,
+"asian": false
+},
+{
+"num": "J1480",
+"title": "Kamu Satış Uzmanı",
+"company": "Gardiyan",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503178630",
+"location": "Çankaya, Ankara, Türkiye",
+"t": 1797937271,
+"asian": false
+},
+{
+"num": "J1481",
+"title": "Technical Sales Specialist",
+"company": "D Tech Cloud",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4483558767",
+"location": "Bağcılar, Istanbul, Türkiye",
+"t": 1797937271,
+"asian": false
+},
+{
+"num": "J1482",
+"title": "Sales Specialist (B2B)",
+"company": "MINDPICKED",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503174754",
+"location": "Istanbul, Türkiye",
+"t": 1797937271,
 "asian": false
 }
 ]
