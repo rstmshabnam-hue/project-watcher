@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 16:32 Istanbul
+updated: 2026-12-22 17:31 Istanbul
+
+## F7823 Boost Young Adult Novel Sales
+- found: 2026-12-22 17:31 | GBP 250.0-750.0 fixed | bids: 44
+- skills: Internet Marketing, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Boost-Young-Adult-Novel-Sales
+- I need a focused promotion strategy for my self-published novel with the main goal of increasing boo
+
+## F7822 Healthcare Sales Executives & Paid Interns for Chennai & Bangalore
+- found: 2026-12-22 17:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Sales, Marketing, Presentations, Digital Marketing, Healthcare Sales, Field Sales
+- url: https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns
+- Medical Representatives / Healthcare Sales Executives / Paid Marketing & Sales Interns – Chennai & B
+
+## F7821 Remote Job Application Assistant Needed
+- found: 2026-12-22 17:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Data Entry, Linkedin, Email Handling, Career Consulting, Data Management
+- url: https://www.freelancer.com/projects/data-entry/Remote-Job-Application-Assistant-Needed-40879269
+- ## Job Assistant for Applying to Remote Jobs Project Info: I'll looking an individual who can apply
+
+## F7820 Writing Task
+- found: 2026-12-22 17:31 | USD 30.0-250.0 fixed | bids: 58
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Research Writing, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Writing-Task-40879270
+- I need writing completed based on my requirements. Please create clear, polished content with accura
+
+## F7819 STAR Professional Website Design
+- found: 2026-12-22 17:31 | EUR 250.0-750.0 fixed | bids: 159
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Professional-Website-Design-40879272
+- I need a professional website design that is clean, engaging, and easy to navigate. The final design
+
+## F7818 COMSOL Battery Charging Analysis
+- found: 2026-12-22 17:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Engineering, Mechanical Engineering, Electrical Engineering, Finite Element Analysis, Thermal Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/thermal-analysis/COMSOL-Battery-Charging-Analysis
+- I need a COMSOL Multiphysics model to evaluate battery charging and discharging behavior, with a foc
+
+## F7817 Meta Gambling Ads Launch Namibia Zambia
+- found: 2026-12-22 17:31 | USD 2.0-8.0 hourly | bids: 12
+- skills: Internet Marketing, Facebook Marketing, Advertising, Creative Design, Digital Marketing, Brand Management
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Gambling-Ads-Launch-Namibia
+- Meta Ads Expert Needed – Sports Betting & Online Casino Advertising Project Description We are loo
+
+## F7816 Business Debt Restructuring Analysis
+- found: 2026-12-22 17:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Accounting, Financial Research, Business Plans, Finance, Business Analysis, Financial Modeling
+- url: https://www.freelancer.com/projects/financial-consulting/Business-Debt-Restructuring-Analysis
+- I need a financial research and analysis project focused on reducing or restructuring existing busin
+
+## F7815 Make My Proposal More Persuasive
+- found: 2026-12-22 17:31 | USD 15.0-25.0 hourly | bids: 28
+- skills: Report Writing, Research Writing, Proposal Writing, Content Writing, Business Writing, Content Strategy
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Make-Proposal-More-Persuasive
+- I have an existing proposal that is already in good shape, but I want to make it more persuasive wit
+
+## F7814 Relatable Lifestyle Blog Writer
+- found: 2026-12-22 17:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Proofreading, Blog, Editing, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Relatable-Lifestyle-Blog-Writer
+- I need engaging personal stories and opinion pieces focused on lifestyle, relationships, and everyda
+
+## F7813 Entry level content writer and blog writers needed
+- found: 2026-12-22 17:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40879299
+- I need entry-level content writers to create blog posts for a website focused on business and market
+
+## F7812 Python & Machine Learning Developer Needed – Build Complete Prompt Injection Detection System from Scratch (Including Streamlit App + Full Documentation)
+- found: 2026-12-22 17:31 | GBP 250.0-750.0 fixed | bids: 201
+- skills: Java, Python, Software Architecture, Machine Learning (ML), Pytorch, Pandas
+- url: https://www.freelancer.com/projects/natural-language-processing/Python-Machine-Learning-Developer-Needed
+- I need an experienced Python and machine learning developer to design, build, test, and fully docume
+
+## F7811 Social media manager and Meta ads for a new family organiser app
+- found: 2026-12-22 17:31 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Graphic Design, Facebook Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-media-manager-Meta-ads
+- Pronoyah is a new app that helps Indian families keep all their important documents and assets in on
+
+## F7810 Chemistry Educational Content Creation - 22/12/2026 08:55 EST
+- found: 2026-12-22 17:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Graphic Design, Research, Proofreading, Illustration, Content Writing, Image Processing
+- url: https://www.freelancer.com/projects/academic-writing/Chemistry-Educational-Content-Creation-40879275
+- I’m developing a set of chemistry learning materials and need a writer-creator who can deliver clear
+
+## F7809 Affiliate Partners for Digital Products
+- found: 2026-12-22 17:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Internet Marketing, Marketing, Advertising, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Partners-for-Digital-Products
+- Affiliate Marketing Partners Wanted – Zynera Digital Earn 30% Commission on Every Sale! Zynera Dig
+
+## F7808 Interactive Knowledge & AI-Assisted Discussion Project
+- found: 2026-12-22 17:31 | USD 8.0-15.0 hourly | bids: 46
+- skills: Python, Research, Technical Writing, Education & Tutoring, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/ai-content-creation/Interactive-Knowledge-Assisted
+- I'm looking for a knowledgeable and engaging freelancer to participate in structured, text-based dis
+
+## F7807 Professional Technical Content Writer Needed for a Long-Term Collaboration
+- found: 2026-12-22 17:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Research, Cloud Computing, Technical Writing, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Professional-Technical-Content-Writer-40879302
+- I need ongoing technical writing support for white papers and case studies focused on software, clou
+
+## F7806 STAR AI Recruitment Workflow Automation
+- found: 2026-12-22 17:31 | NZD 30.0-250.0 fixed | bids: 40
+- skills: Data Processing, Artificial Intelligence, Data Management, Data Protection, AI Chatbot Development, AI Chatbot
+- url: https://www.freelancer.com/projects/artificial-intelligence/Recruitment-Workflow-Automation
+- Hi I will share the details with the shortlisted candidates. thanks
 
 ## F7805 Create Warm Company Introduction Images
 - found: 2026-12-22 16:32 | USD 2.0-20.0 hourly | bids: 101
@@ -4584,93 +4692,3 @@ updated: 2026-12-22 16:32 Istanbul
 - skills: Machine Learning (ML), Mathematics, Deep Learning, AI Model Development, AI Research, AI Development
 - url: https://www.freelancer.com/projects/machine-learning/Complete-Engineering-Course
 - Provide me the scaler or ML from maths to AI engineering deep learning everything related to AI COUR
-
-## F7041 STAR Plan a YouTube “If You Know” Bot
-- found: 2026-12-19 17:01 | EUR 250.0-750.0 fixed | bids: 82
-- skills: Python, Web Security, YouTube, API, Automation, Chatbot
-- url: https://www.freelancer.com/projects/chatbot/Plan-YouTube-You-Know-Bot
-- I need help connecting the dots and planning how a YouTube “if you know” bot works and how they coul
-
-## F7040 Luxury Leather Jacket Brand Seeking Performance-Based Affiliate Marketers | $20–$100 Per Sale
-- found: 2026-12-19 17:01 | USD 30.0-250.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Sales, Marketing, Affiliate Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Leather-Jacket-Brand-Seeking-40874951
-- Drippinnfire is a luxury leather jacket brand specialising in premium jackets inspired by iconic Hol
-
-## F7039 Website Copywriting for Clear Services
-- found: 2026-12-19 17:01 | USD 15.0-25.0 hourly | bids: 28
-- skills: Copywriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Website-Copywriting-for-Clear-Services
-- I need copywriting for website pages that clearly explain my services. The content should be easy to
-
-## F7038 STAR Custom Business Website Development
-- found: 2026-12-19 17:01 | INR 1500.0-12500.0 fixed | bids: 37
-- skills: JavaScript, Website Design, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Custom-Business-Website-Development-40874993
-- you can ask for any custom website like for business, website for a bakery, a restaurant menu ,Websi
-
-## F7037 Website E-Commerce Produk Digital
-- found: 2026-12-19 17:01 | USD 30.0-250.0 fixed | bids: 35
-- skills: JavaScript, Website Design, Graphic Design, Node.js, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/nodejs/Website-Commerce-Produk-Digital
-- Saya membutuhkan website e-commerce modern untuk menjual produk digital seperti E-book, dokumen, ata
-
-## F7036 STAR ASP.NET Core Upgrade and Payments
-- found: 2026-12-19 17:01 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: CSS, PSD to HTML, Payment Processing
-- url: https://www.freelancer.com/projects/payment-processing/ASP-NET-Core-Upgrade-Payments
-- I need my existing ASP.NET website reviewed to determine the best approach for updating it to the la
-
-## F7035 Complete Nursing Textbook Design
-- found: 2026-12-19 17:01 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Adobe Illustrator, Book Design
-- url: https://www.freelancer.com/projects/print-design/Complete-Nursing-Textbook-Design
-- I need a complete design and production-ready layout for a nursing or medical textbook, including th
-
-## F7034 Copy writing and typing
-- found: 2026-12-19 17:01 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Copywriting, Article Writing
-- url: https://www.freelancer.com/projects/copywriting/Copy-writing-typing-40874983
-- I need new written content created for my project. The content should be clear, engaging, and tailor
-
-## F7033 Beginner lecture content writers
-- found: 2026-12-19 17:01 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/educational-research/Beginner-lecture-content-writers
-- I need clear, engaging lecture note content written for beginners. The material should use simple la
-
-## F7032 STAR Shopify Surfboard Laminate E-commerce Site
-- found: 2026-12-19 17:01 | USD 100.0-7000.0 fixed | bids: 158
-- skills: Website Design, SEO, eCommerce, HTML, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Surfboard-Laminate-commerce-Site
-- I'm looking for an experienced Shopify developer to create an e-commerce website specifically for se
-
-## F7031 Improve Secondary School Education
-- found: 2026-12-19 17:01 | USD 15.0-25.0 hourly | bids: 2
-- skills: Education & Tutoring, Teaching/Lecturing, Educational Research, Instructional Design, Education Consulting
-- url: https://www.freelancer.com/projects/education-consulting/Improve-Secondary-School-Education
-- I need educational consultation to improve teaching and learning quality in a secondary school setti
-
-## F7030 STAR High-Converting Landing Page Redesign
-- found: 2026-12-19 17:01 | INR 12500.0-37500.0 fixed | bids: 27
-- skills: Website Design, Graphic Design, CSS, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/High-Converting-Landing-Page-Redesign-40875007
-- I am looking for an UI/UX designer and frontend developer to redesign an existing landing page into 
-
-## F7029 AlgoTest Nifty/Sensex Options Strategy
-- found: 2026-12-19 17:01 | INR 5000.0-7500.0 fixed | bids: 5
-- skills: Market Research, Risk Management, Financial Analysis, Statistical Analysis, Data Analysis, Financial Modeling
-- url: https://www.freelancer.com/projects/algorithmic-trading/AlgoTest-Nifty-Sensex-Options-Strategy
-- Project: Rules-based Nifty/Sensex option-selling strategy built natively on AlgoTest Freelancers wh
-
-## F7028 Intraday Gold and Bitcoin Signals
-- found: 2026-12-19 17:01 | USD 30.0-250.0 fixed | bids: 15
-- skills: Software Architecture, Statistics, Metatrader, Mathematics, Market Research, Financial Analysis
-- url: https://www.freelancer.com/projects/trading/Intraday-Gold-Bitcoin-Signals
-- I need actionable trading signals for short-term, same-day trades in both Gold and Bitcoin. Each sig
-
-## F7027 SAP ABAP Cloud & S/4HANA Expert
-- found: 2026-12-19 17:01 | INR 1250.0-2500.0 hourly | bids: 1
-- skills: SAP, RESTful, SAP 4 Hana, Advanced Business Application Programming (ABAP)
-- url: https://www.freelancer.com/projects/sap/SAP-ABAP-Cloud-HANA-Expert
-- Senior SAP ABAP Developer (8+ Years) | ECC, S/4HANA On-Premise & S/4HANA Public Cloud I help enterp
