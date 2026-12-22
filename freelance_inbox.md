@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 07:31 Istanbul
+updated: 2026-12-22 08:31 Istanbul
+
+## F7685 Global Maritime Security Compliance Research
+- found: 2026-12-22 08:31 | CAD 50.0-? hourly | bids: 8
+- skills: Legal Research, Business Analysis, Market Research, Business Consulting, Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Global-Maritime-Security-Compliance
+- **Maritime Security Industry Consultant – Business and Regulatory Research** We are conducting a co
+
+## F7684 Verify Recent Employment in Badalgama Sri Lanka
+- found: 2026-12-22 08:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Report Writing, Local Job
+- url: https://www.freelancer.com/projects/report-writing/Verify-Recent-Employment-Badalgama-Sri
+- I need a pre-employment employment check completed for a candidate in Badalgama, Sri Lanka. Please v
+
+## F7683 HOT STAR Bantuan Administrasi Harian
+- found: 2026-12-22 08:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Data Processing, Project Management, Data Entry, Excel, Web Search, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Bantuan-Administrasi-Harian
+- Saya ingin membuat proyek dan menerima penawaran untuk bantuan tugas administrasi harian. Pekerjaan 
+
+## F7682 STAR BMS Maintenance Tracking Excel Sheet
+- found: 2026-12-22 08:31 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Documentation, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/BMS-Maintenance-Tracking-Excel-Sheet
+- I need an Excel sheet to track maintenance records for BMS equipment, with a clear and practical lay
+
+## F7681 Debt Management and Capital Financing – Financial Research & Analysis Project
+- found: 2026-12-22 08:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Financial Research, Report Writing, Finance, Research Writing, Business Analysis, Market Research
+- url: https://www.freelancer.com/projects/data-collection/Debt-Management-Capital-Financing
+- Conducted an academic research project on Debt Management and Capital Financing as part of my MBA in
 
 ## F7680 STAR Find Qualified Business Leads
 - found: 2026-12-22 07:31 | USD 10.0-30.0 fixed | bids: 25
@@ -4422,69 +4452,3 @@ updated: 2026-12-22 07:31 Istanbul
 - skills: Natural Language Processing, AI Text-to-text, AI Chatbot Development, AI Model Development, AI Content Creation, AI Development
 - url: https://www.freelancer.com/projects/natural-language-processing/Powered-Law-Firm-Report-Generator
 - I'm seeking a developer to create an AI-integrated Windows application for my law firm. We have a pr
-
-## F6943 Two-Person Furniture Pickup and Delivery
-- found: 2026-12-19 07:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Logistics, Delivery, Moving, Pickup, Courier, Furniture
-- url: https://www.freelancer.com/projects/delivery/Two-Person-Furniture-Pickup-Delivery
-- I need help picking up a large table, cabinet, or dresser that requires two people to carry safely. 
-
-## F6942 Create Two Instagram Promo Posters
-- found: 2026-12-19 07:31 | USD 15.0-25.0 hourly | bids: 48
-- skills: Graphic Design, Banner Design, Photoshop, Poster Design, Social Media Marketing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Create-Two-Instagram-Promo-Posters
-- I need two eye-catching Instagram promotional posters to promote a product or service using a percen
-
-## F6941 Post Office Jobs on Indeed
-- found: 2026-12-19 07:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Copywriting, Data Entry, Human Resources, Recruitment, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/administrative-support/Post-Office-Jobs-Indeed
-- I need office or administrative job openings posted through an active Indeed Employer account. Each 
-
-## F6940 STAR Classic Luxury Jewellery E-Commerce Website
-- found: 2026-12-19 07:31 | INR 12500.0-37500.0 fixed | bids: 66
-- skills: Website Design, Graphic Design, eCommerce, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Classic-Luxury-Jewellery-Commerce
-- I need a classic and elegant luxury jewellery website designed to sell jewellery online. The websit
-
-## F6939 Recover Deleted PC System Files
-- found: 2026-12-19 07:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Troubleshooting, Technical Support, Computer Repair, Data Management, Data Protection, Data Recovery
-- url: https://www.freelancer.com/projects/data-recovery/Recover-Deleted-System-Files
-- I need someone to visit and assess my PC after I accidentally deleted program or system files. The c
-
-## F6938 STAR Enter 200 Contacts Into Excel
-- found: 2026-12-19 07:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Data Processing, Data Entry, Web Search, Microsoft Office, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-Into-Excel
-- I need 200 contacts entered accurately into an Excel spreadsheet. Please ensure the data is clearly 
-
-## F6937 STAR BMS Equipment Excel Sheet
-- found: 2026-12-19 07:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Engineering, Excel, Data Analysis, HVAC
-- url: https://www.freelancer.com/projects/data-analysis/BMS-Equipment-Excel-Sheet
-- I need a clear, well-structured Excel sheet for recording building equipment data within a BMS envir
-
-## F6936 Shopify SEO & Instagram Growth
-- found: 2026-12-19 07:31 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Marketing, Shopify, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Shopify-SEO-Instagram-Growth
-- I need ongoing SEO and digital marketing support for my small-business imitation jewellery e-commerc
-
-## F6935 STAR Indeed Job Posting Specialist – Must Have Active Indeed Employer Account ($20 Per Job Post)
-- found: 2026-12-19 07:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Data Entry, Excel, Blog, Freelance, Virtual Assistant, Article Writing
-- url: https://www.freelancer.com/projects/data-entry/Indeed-Job-Posting-Specialist-Must
-- Job Type: Ongoing / Recurring Payment: $20 per successfully completed job post Work Frequency: Multi
-
-## F6934 High-End Photoshop Retoucher – Denim Texture Layering & Advanced Image Manipulation
-- found: 2026-12-19 07:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Photo Editing, Adobe Photoshop, Color Grading
-- url: https://www.freelancer.com/projects/photo-editing/High-End-Photoshop-Retoucher-Denim
-- We are looking for a highly skilled Photoshop retoucher specializing in selective denim texture laye
-
-## F6933 STAR Job Title: Senior Endpoint Management & IT Automation Engineer (Intune, JumpCloud, Entra ID)
-- found: 2026-12-19 07:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: System Admin, Powershell, Infrastructure Architecture
-- url: https://www.freelancer.com/projects/system-admin/Job-Title-Senior-Endpoint-Management
-- We are looking for an experienced Endpoint Management and IT Automation Engineer to support multiple
