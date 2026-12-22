@@ -1692,132 +1692,24 @@
 "li:4503116792": 1797901253,
 "li:4502885772": 1797908456,
 "li:4504423607": 1797922872,
-"li:4505162124": 1797922872
+"li:4505162124": 1797922872,
+"li:4503169389": 1797930152,
+"li:4503173358": 1797930152,
+"li:4503154838": 1797930152,
+"li:4503106228": 1797930152,
+"li:4503164700": 1797930152,
+"li:4503155809": 1797930152,
+"li:4504437350": 1797930152,
+"li:4505169257": 1797930152,
+"li:4503175284": 1797930152,
+"li:4503160686": 1797930152,
+"li:4504442268": 1797930152,
+"li:4504434600": 1797930152
 },
-"counter": 1464,
-"last_run": 1797922872.4290378,
+"counter": 1476,
+"last_run": 1797930152.2977347,
 "initialized": true,
 "sent": [
-{
-"num": "J1165",
-"title": "Sales Manager Birkenstock Türkiye",
-"company": "Bravo Consulting: Retail & Luxury HR Consulting & Executive Search",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503099966",
-"location": "Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1166",
-"title": "İş Geliştirme ve Kurumsal Satış Yöneticisi",
-"company": "LuvaHr",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4423689230",
-"location": "Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1167",
-"title": "Account Manager Rubber",
-"company": "Univar Solutions",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486847694",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1168",
-"title": "Sales Account Manager – BMS & Controls",
-"company": "Johnson Controls",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493066114",
-"location": "Greater Istanbul",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1169",
-"title": "Account Manager B2C (Istanbul - Anadolu)",
-"company": "Michelin",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502175061",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1797454857,
-"asian": true
-},
-{
-"num": "J1170",
-"title": "Account Manager",
-"company": "TP-Link Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503043886",
-"location": "Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1171",
-"title": "ACCOUNT MANAGEMENT EXECUTIVE",
-"company": "Allianz Trade in Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503095735",
-"location": "Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1172",
-"title": "Digital Performance marketing",
-"company": "593 EMarketing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501165294",
-"location": "Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1173",
-"title": "Digital Marketing Specialist",
-"company": "Kervan Gıda",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501154900",
-"location": "Beylikdüzü, Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1174",
-"title": "Growth Specialist (New Grad)",
-"company": "Agave Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501196174",
-"location": "Istanbul, Türkiye",
-"t": 1797454857,
-"asian": false
-},
-{
-"num": "J1175",
-"title": "Ticari Pazarlama Müdürü",
-"company": "Carex Sweden",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501188237",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797454857,
-"asian": true
-},
-{
-"num": "J1176",
-"title": "Senior Business Development & Product Development Manager",
-"company": "Oculas Virtual Manufacturing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501610784",
-"location": "Istanbul, Türkiye",
-"t": 1797462059,
-"asian": false
-},
 {
 "num": "J1177",
 "title": "Enterprise Account Executive",
@@ -4696,6 +4588,126 @@
 "url": "https://www.linkedin.com/jobs/view/4505162124",
 "location": "Beyoğlu, Istanbul, Türkiye",
 "t": 1797922872,
+"asian": false
+},
+{
+"num": "J1465",
+"title": "Business Development Manager (Digital)",
+"company": "Pergrowth",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503169389",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": true
+},
+{
+"num": "J1466",
+"title": "Yurt Dışı Satış ve Pazarlama Müdürü",
+"company": "BiletBank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503173358",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1467",
+"title": "Satış ve Pazarlama Müdürü",
+"company": "SigortaSepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503154838",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1468",
+"title": "Ticaret Uzmanı",
+"company": "Alliance Healthcare Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503106228",
+"location": "Bahçelievler, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1469",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Barsan Global Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503164700",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1470",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503155809",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": true
+},
+{
+"num": "J1471",
+"title": "Growth Executive",
+"company": "Skechers Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504437350",
+"location": "Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1472",
+"title": "İLERİ DÜZEY META REKLAMCISI ARANIYOR",
+"company": "CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505169257",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1473",
+"title": "Growth Specialist",
+"company": "Agave Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503175284",
+"location": "Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1474",
+"title": "Business Development Associate (Junior)",
+"company": "DigiGuardians",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503160686",
+"location": "Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1475",
+"title": "Interprète arabe – français – turc (H/F)",
+"company": "MIRA CLINIC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504442268",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797930152,
+"asian": false
+},
+{
+"num": "J1476",
+"title": "Переводчик (русский, турецкий, английский)",
+"company": "MIRA CLINIC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504434600",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1797930152,
 "asian": false
 }
 ]

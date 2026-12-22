@@ -1,5 +1,53 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 10:01 Istanbul
+updated: 2026-12-22 12:02 Istanbul
+
+## J1476 Переводчик (русский, турецкий, английский)
+- MIRA CLINIC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4504434600
+
+## J1475 Interprète arabe – français – turc (H/F)
+- MIRA CLINIC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4504442268
+
+## J1474 Business Development Associate (Junior)
+- DigiGuardians | Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503160686
+
+## J1473 Growth Specialist
+- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503175284
+
+## J1472 İLERİ DÜZEY META REKLAMCISI ARANIYOR
+- CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4505169257
+
+## J1471 Growth Executive
+- Skechers Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4504437350
+
+## J1470 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503155809
+
+## J1469 Satış ve Pazarlama Uzmanı
+- Barsan Global Logistics | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503164700
+
+## J1468 Ticaret Uzmanı
+- Alliance Healthcare Turkey | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503106228
+
+## J1467 Satış ve Pazarlama Müdürü
+- SigortaSepeti | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503154838
+
+## J1466 Yurt Dışı Satış ve Pazarlama Müdürü
+- BiletBank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503173358
+
+## J1465 Business Development Manager (Digital) (Asian side)
+- Pergrowth | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
+- url: https://www.linkedin.com/jobs/view/4503169389
 
 ## J1464 Satış Sorumlusu
 - Detay Gıda Sanayi ve Ticaret A.Ş. | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-22 10:01
@@ -1152,51 +1200,3 @@ updated: 2026-12-22 10:01 Istanbul
 ## J1177 Enterprise Account Executive
 - Jobgether | Türkiye | LinkedIn remote | found 2026-12-17 02:00
 - url: https://www.linkedin.com/jobs/view/4502185239
-
-## J1176 Senior Business Development & Product Development Manager
-- Oculas Virtual Manufacturing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 02:00
-- url: https://www.linkedin.com/jobs/view/4501610784
-
-## J1175 Ticari Pazarlama Müdürü (Asian side)
-- Carex Sweden | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4501188237
-
-## J1174 Growth Specialist (New Grad)
-- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4501196174
-
-## J1173 Digital Marketing Specialist
-- Kervan Gıda | Beylikdüzü, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4501154900
-
-## J1172 Digital Performance marketing
-- 593 EMarketing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4501165294
-
-## J1171 ACCOUNT MANAGEMENT EXECUTIVE
-- Allianz Trade in Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4503095735
-
-## J1170 Account Manager
-- TP-Link Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4503043886
-
-## J1169 Account Manager B2C (Istanbul - Anadolu) (Asian side)
-- Michelin | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4502175061
-
-## J1168 Sales Account Manager – BMS & Controls
-- Johnson Controls | Greater Istanbul | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4493066114
-
-## J1167 Account Manager Rubber
-- Univar Solutions | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4486847694
-
-## J1166 İş Geliştirme ve Kurumsal Satış Yöneticisi
-- LuvaHr | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4423689230
-
-## J1165 Sales Manager Birkenstock Türkiye
-- Bravo Consulting: Retail & Luxury HR Consulting & Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-17 00:00
-- url: https://www.linkedin.com/jobs/view/4503099966
