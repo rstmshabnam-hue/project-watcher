@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 21:32 Istanbul
+updated: 2026-12-22 22:31 Istanbul
+
+## F7902 SDR B2B Freelance – Captación de clientes para empresa tecnológica española
+- found: 2026-12-22 22:31 | EUR 30.0-250.0 fixed | bids: 2
+- skills: Sales, Market Research, Email Marketing, Digital Marketing, SaaS Sales, Account Management
+- url: https://www.freelancer.com/projects/b2b-marketing/SDR-Freelance-Captaci-clientes-para
+- En BlackHold Consulting estamos ampliando nuestro departamento comercial y buscamos profesionales es
+
+## F7901 In-Person HR Interviewer in Greensboro, NC
+- found: 2026-12-22 22:31 | USD 59.0-60.0 fixed | bids: 3
+- skills: Human Resources, Recruitment, Local Job, Talent Acquisition, Interviewing
+- url: https://www.freelancer.com/projects/human-resources/Person-Interviewer-Greensboro
+- CSE Proclean needs a local HR professional for one in-person session in Greensboro, North Carolina. 
+
+## F7900 Canva Children’s Book PDF Layout
+- found: 2026-12-22 22:31 | USD 30.0-250.0 fixed | bids: 198
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Illustration, Canva
+- url: https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout
+- I will send 24 illustrations along with a page-by-page layout guide. Please place them in Canva and 
+
+## F7899 G+3 Structural and MEP Drawings
+- found: 2026-12-22 22:31 | USD 10.0-30.0 fixed | bids: 27
+- skills: Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/electrical-engineering/Structural-MEP-Drawings
+- I need complete structural, electrical, and plumbing drawings for a G+3 residential building in Beng
+
+## F7898 Set Up ESP32 Small-Series Production
+- found: 2026-12-22 22:31 | EUR 30.0-250.0 fixed | bids: 25
+- skills: Electronics, Manufacturing, Logistics, PCB Layout, Manufacturing Design, Product Design
+- url: https://www.freelancer.com/projects/manufacturing/Set-ESP-Small-Series-Production
+- I have a working ESP32 product and need help taking it into small-series production of 100–500 units
+
+## F7897 Improve Existing Project
+- found: 2026-12-22 22:31 | USD 250.0-750.0 fixed | bids: 105
+- skills: Project Management, User Interface / IA, Software Testing, Agile Development, Debugging, Software Development
+- url: https://www.freelancer.com/projects/project-management/Improve-Existing-Project-40879671
+- I need help fixing or improving an existing project. Please review the current work, identify the is
+
+## F7896 Family Caricature Creation
+- found: 2026-12-22 22:31 | USD 10.0-30.0 fixed | bids: 70
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Digital Art
+- url: https://www.freelancer.com/projects/art-direction-bijutsu-kantoku/Family-Caricature-Creation
+- I'm seeking an artist to create a realistic yet playful caricature of my son, daughter, and myself. 
+
+## F7895 Drive Organic B2B Leads India for School ERP software
+- found: 2026-12-22 22:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Internet Marketing, SEO, Link Building, Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Drive-Organic-Leads-India-for
+- I need to promote our product website to generate more qualified organic leads across India. The cam
+
+## F7894 Convert PDFs to Editable Word
+- found: 2026-12-22 22:31 | INR 400.0-750.0 hourly | bids: 9
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Editable-Word-40879687
+- I need PDF documents converted into editable Microsoft Word files. Please ensure the converted files
+
+## F7893 USA Recruiter-Candidate Agreement
+- found: 2026-12-22 22:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Legal, Human Resources, Contracts, Legal Research, Recruitment, Compliance
+- url: https://www.freelancer.com/projects/recruitment/USA-Recruiter-Candidate-Agreement
+- I need a legally sound job recruitment agreement for use in the USA between a recruiter and a job ca
+
+## F7892 Entry level content writer and blog writers needed
+- found: 2026-12-22 22:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Blog, Marketing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40879689
+- I need entry-level content writers to create Blog articles for your website focused on Business and 
+
+## F7891 STAR Automated Food Product Image Dataset
+- found: 2026-12-22 22:31 | GBP 10.0-20.0 fixed | bids: 37
+- skills: Photography, Photoshop, Web Scraping, Photo Editing, Image Processing, Data Extraction
+- url: https://www.freelancer.com/projects/data-collection/Automated-Food-Product-Image-Dataset
+- Food Product Image Collection, Google Image Search & Background Removal I'm developing a food-scann
+
+## F7890 STAR Looking for a Frontend Developer
+- found: 2026-12-22 22:31 | USD 15.0-25.0 hourly | bids: 196
+- skills: JavaScript, Website Design, HTML5, HTML, UI / User Interface, Typescript
+- url: https://www.freelancer.com/projects/frontend-development/Looking-for-Frontend-Developer-40879693
+- I need to improve an existing platform’s interface and build modern, responsive features that delive
+
+## F7889 STAR Excel Automation and Reporting Specialist
+- found: 2026-12-22 22:31 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Visual Basic, Data Processing, Data Entry, Excel VBA, Data Analytics, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Excel-Automation-Reporting-Specialist
+- I need an Excel expert to help me build advanced reports, charts, and dashboards. The ideal candidat
 
 ## F7888 UK E-Commerce Account Manager Needed
 - found: 2026-12-22 21:32 | INR 12500.0-37500.0 fixed | bids: 28
@@ -4740,87 +4824,3 @@ updated: 2026-12-22 21:32 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
 - url: https://www.freelancer.com/projects/content-marketing/Long-Term-Ethical-SEO-Growth
 - Hi, I am looking for a SEO professional. Someone who has learned the nuances of SEO and is abreast 
-
-## F7098 High-Protein Snack Development
-- found: 2026-12-19 22:03 | USD 250.0-750.0 fixed | bids: 2
-- skills: Nutrition, Market Research, Product Development, Food Safety
-- url: https://www.freelancer.com/projects/nutrition/High-Protein-Snack-Development-40875320
-- I'm looking for an experienced food scientist to help develop a high-protein snack or bar. The prima
-
-## F7097 AWS Python Data Pipeline Engineer -- 2
-- found: 2026-12-19 22:03 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Python, SQL, Django, NoSQL Couch & Mongo, Amazon Web Services, AWS Lambda
-- url: https://www.freelancer.com/projects/pyspark/AWS-Python-Data-Pipeline-Engineer
-- Project: Data Migration Role: Python AWS Engineer | Company: Tweak Talent Technologies Tech Stack: A
-
-## F7096 STAR Expert review of draft financial-analysis guidance: Liquidity and working capital (Excel, 138 items)
-- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 8
-- skills: Accounting, Excel, Finance, Business Analysis, Financial Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis
-- I need an experienced corporate credit analyst, treasury officer or finance manager to review a draf
-
-## F7095 STAR Expert review of draft financial-analysis guidance: Profitability and efficiency (Excel, 184 items)
-- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 9
-- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-modeling/Expert-review-draft-financial-analysis
-- I need an experienced financial analyst or management accountant to review a draft written for owner
-
-## F7094 STAR تنظيم بيانات العملاء في Excel
-- found: 2026-12-19 22:03 | USD 10.0-30.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Process Validation, Data Management
-- url: https://www.freelancer.com/projects/data-management/Excel-40875332
-- أحتاج إلى تنظيم أسماء العملاء وأرقام التواصل الخاصة بهم في ملف Excel مرتب واحترافي. يجب أن يكون المل
-
-## F7093 STAR Expert review of draft financial-analysis guidance: Leverage and repayment capacity (Excel, 132 items)
-- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 7
-- skills: Accounting, Excel, Finance, Business Analysis, Financial Analysis, Financial Planning
-- url: https://www.freelancer.com/projects/financial-consulting/Expert-review-draft-financial-analysis
-- I need an experienced corporate credit analyst to review a draft written for owners and managers of 
-
-## F7092 STAR Expert review of draft financial-analysis guidance: Trend analysis (horizontal and vertical) (Excel, 173 items)
-- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 8
-- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-consulting/Expert-review-draft-financial-analysis-40875337
-- I need an experienced financial analyst or chartered accountant to review a draft written for owners
-
-## F7091 HOT STAR Expert review of draft financial-analysis guidance: Early-warning models and alerts (Excel, 116 items)
-- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 5
-- skills: Accounting, Excel, Financial Research, Finance, Business Analysis, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Expert-review-draft-financial-analysis-40875338
-- I need an experienced credit analyst or credit risk specialist to review a draft written for owners 
-
-## F7090 HOT STAR Expert review of draft financial-analysis guidance: Peer comparison and lending-policy matching (Excel, 171 items)
-- found: 2026-12-19 22:03 | USD 30.0-50.0 fixed | bids: 4
-- skills: Accounting, Excel, Finance, Research Writing, Business Analysis, Financial Analysis
-- url: https://www.freelancer.com/projects/excel/Expert-review-draft-financial-analysis
-- I need an experienced credit analyst or credit policy officer to review a draft written for owners a
-
-## F7089 STAR تنظيم بيانات العملاء باحترافية
-- found: 2026-12-19 22:03 | USD 15.0-25.0 hourly | bids: 24
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis, Data Integration
-- url: https://www.freelancer.com/projects/data-cleansing/project-40875307
-- أحتاج إلى تنظيم وتنظيف قوائم العملاء وبيانات التواصل الموجودة في ملفات Excel أو Google Sheets، مع إد
-
-## F7088 STAR Seeking an eBook Research Specialist
-- found: 2026-12-19 22:03 | USD 30.0-250.0 fixed | bids: 30
-- skills: Data Processing, Data Entry, Research, Excel, eBooks, Data Analysis
-- url: https://www.freelancer.com/projects/data-processing/Seeking-eBook-Research-Specialist
-- We’re looking for a specialist familiar with eBook collections to help us identify multiple sources 
-
-## F7087 STAR Virtual Assistant Needed - Data Entry, Research & AI Content -- 2
-- found: 2026-12-19 22:03 | USD 10.0-100.0 fixed | bids: 61
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-Needed-Data-Entry-40875301
-- Looking for a reliable VA for online data entry, research, and AI-assisted content creation. Must be
-
-## F7086 STAR Build a Custom Business AI Agent
-- found: 2026-12-19 22:03 | INR 12500.0-37500.0 fixed | bids: 41
-- skills: AI Consulting, AI Chatbot, AI Model Development, AI Development, AI Agent Swarms, AI Integration
-- url: https://www.freelancer.com/projects/ai-agent-swarms/Build-Custom-Business-Agent
-- I need a custom AI agent built for my business. Please review my requirements with me, recommend the
-
-## F7085 STAR Building a Long-Term Network of Freelance Digital, AI & Software Specialists
-- found: 2026-12-19 22:03 | EUR 250.0-750.0 fixed | bids: 137
-- skills: Python, Graphic Design, Software Architecture, Software Development, Artificial Intelligence, Full Stack Development
-- url: https://www.freelancer.com/projects/software-development/Building-Long-Term-Network-Freelance
-- PEAKY® is a consulting company specializing in Artificial Intelligence, business automation, digital
