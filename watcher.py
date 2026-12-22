@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Project watcher (rebuilt 22 Dec 2026).
 
-Every 30 minutes: read the newest ads on Ponisha, Karlancer and Parscoders, drop only what can't be
+Every 30 minutes: read the newest ads on Karlancer and Parscoders, drop only what can't be
 delivered, let Claude judge the rest, and
   1) keep every accepted ad in seen.json under "__inbox"  (Claude reads it every 2 hours and writes the proposals)
   2) send the same new ads to Telegram right away, in one message (no budget filter, no daily cap, no digest)
 Rules in plain words: RULES.md
+
+Ponisha is NOT read here: its terms (ponisha.ir/terms) forbid collecting site data by automated means.
+Its projects come from the daily e-mail Ponisha itself sends. Re-add fetch_ponisha to SITES only with
+Ponisha's permission.
 """
 import json, os, re, sys, time, html, math, urllib.request, urllib.parse
 
@@ -243,12 +247,12 @@ def assess(p, cfg):
     ad = (f"سایت: {p['site']}\nعنوان: {p['title']}\nبودجه: {p['budget_min']:,} تا {p['budget_max']:,} تومان\n"
           f"مهارت‌ها: {'، '.join(p['skills'])}\nشرح:\n{p['description'][:2500]}")
     r = post_json("https://api.anthropic.com/v1/messages", {
-        "model": cfg.get("MODEL", "claude-sonnet-5-5"), "max_tokens": 250, "system": PROMPT,
+        "model": cfg.get("MODEL", "claude-sonnet-5-5"), "max_tokens": 900, "system": PROMPT,
         "messages": [{"role": "user", "content": ad}],
     }, headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
     m = re.search(r"\{.*\}", "".join(b.get("text", "") for b in r.get("content", [])), re.S)
     if not m:
-        return None
+        raise RuntimeError(f"no JSON in answer (stop={r.get('stop_reason')}, types={[b.get('type') for b in r.get('content', [])]})")
     d = json.loads(m.group(0), strict=False)
     return {"ok": bool(d.get("ok", True)), "fit": to_int(d.get("fit")), "clear": to_int(d.get("clear")),
             "hours": max(1, to_int(d.get("hours"))), "core": bool(d.get("core")), "why": str(d.get("why", ""))[:120]}
@@ -353,7 +357,7 @@ def load(path, default):
         return default
 
 
-SITES = (("ponisha", fetch_ponisha), ("karlancer", fetch_karlancer), ("parscoders", fetch_parscoders))
+SITES = (("karlancer", fetch_karlancer), ("parscoders", fetch_parscoders))
 
 
 def main():
@@ -424,6 +428,7 @@ def main():
     except Exception as ex:
         errors.append(f"telegram: {ex}")
     fails = seen.get("__fails") if isinstance(seen.get("__fails"), dict) else {}
+    fails = {k: v for k, v in fails.items() if k in dict(SITES)}
     for name, _ in SITES:
         fails[name] = 0 if name in counts else fails.get(name, 0) + 1
     seen["__fails"] = fails
@@ -440,7 +445,7 @@ def main():
     for k in ("__digest", "__dsent", "__day", "__weekly", "__queue"):
         seen.pop(k, None)
     seen["__inbox"] = {"updated": now, "checked": counts, "errors": [e[:200] for e in errors][:5],
-                       "items": [i for i in inbox["items"] if i["t"] > now - INBOX_DAYS * 86400]}
+                       "items": [i for i in inbox["items"] if i["t"] > now - INBOX_DAYS * 86400 and i["site"] != "پونیشا"]}
     json.dump(seen, open(STATE_FILE, "w"))
 
 
