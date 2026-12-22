@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 02:03 Istanbul
+updated: 2026-12-22 03:01 Istanbul
+
+## F7655 Enhance Distant Ring Camera Conversation Audio
+- found: 2026-12-22 03:01 | USD 10.0-30.0 fixed | bids: 8
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Enhance-Distant-Ring-Camera-Conversation
+- I need a Ring camera recording professionally enhanced to make a muffled conversation from the next 
+
+## F7654 Optimize YouTube Shorts for Views
+- found: 2026-12-22 03:01 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/youtube/Optimize-YouTube-Shorts-for-Views
+- I need help boosting the views on my YouTube Shorts through stronger optimization. Please improve th
+
+## F7653 Female Lifestyle Model for Social Media
+- found: 2026-12-22 03:01 | USD 30.0-250.0 fixed | bids: 18
+- skills: Photography, Facebook Marketing, Branding, Photo Editing, Visual Arts, Social Media Marketing
+- url: https://www.freelancer.com/projects/photography/Female-Lifestyle-Model-for-Social
+- Accepting frmales from the Usa Canada Caribean islands Venezuela spain portugal mexico Jamaica not a
+
+## F7652 STAR Verified Accounting Lead Database
+- found: 2026-12-22 03:01 | USD 200.0-450.0 fixed | bids: 34
+- skills: Data Entry, Research, Excel, Web Search, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/data-collection/Verified-Accounting-Lead-Database
+- I need a large, verified database of approximately 200,000 to 500,000 work-email contacts from CPA, 
+
+## F7651 PhD CV for Business Application
+- found: 2026-12-22 03:01 | USD 10.0-30.0 fixed | bids: 19
+- skills: Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/PhD-for-Business-Application
+- I need a professionally written, human-crafted CV for a PhD application in Business or social scienc
+
+## F7650 Buffalo LinkStation NAS Setup -- 3
+- found: 2026-12-22 03:01 | USD 10.0-40.0 fixed | bids: 19
+- skills: Troubleshooting, Network Administration, Technical Documentation, Network Security, Data Management, VPN
+- url: https://www.freelancer.com/projects/troubleshooting/Buffalo-LinkStation-NAS-Setup-40878334
+- I have a functioning Buffalo LinkStation and need it properly configured so our small family (1–5 us
+
+## F7649 Build an AI-Native Drone VAM
+- found: 2026-12-22 03:01 | USD 30.0-250.0 fixed | bids: 44
+- skills: Machine Learning (ML), Robotics, Computer Vision, Deep Learning, Simulation, Autonomous AI
+- url: https://www.freelancer.com/projects/machine-learning/Build-Native-Drone-VAM
+- I need an end-to-end Physical AI-native Vision-Action Model (VAM) for an autonomous drone system, in
+
+## F7648 Looking for US-Based Professionals for AI Training Collaboration
+- found: 2026-12-22 03:01 | USD 750.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Software Architecture, Software Testing, Software Engineering, Data Annotating, AI Model Development
+- url: https://www.freelancer.com/projects/ai-development/Looking-for-Based-Professionals-for
+- Hi there! I'm looking to connect with reliable, US-based professionals who are interested in explo
 
 ## F7647 Practical Autism Routine Guide
 - found: 2026-12-22 02:03 | USD 15.0-25.0 hourly | bids: 17
@@ -4452,57 +4500,3 @@ updated: 2026-12-22 02:03 Istanbul
 - skills: CAD/CAM, Solidworks, Mechanical Engineering, Electrical Engineering, Product Design, Automation
 - url: https://www.freelancer.com/projects/electrical-engineering/Design-Rotating-Arm-Pallet-Wrapper
 - I need a complete, manufacturing-ready design for a custom rotating-arm pallet wrapping machine wher
-
-## F6905 Website Usability Testing and Review
-- found: 2026-12-19 02:31 | USD 30.0-250.0 fixed | bids: 139
-- skills: Website Design, Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing
-- url: https://www.freelancer.com/projects/user-experience-research/Website-Usability-Testing-Review
-- I need a thorough review of my website to identify anything broken, confusing, or difficult for visi
-
-## F6904 IngramSpark Formatting and Paperback and Ebook Upload for 200-Page Book
-- found: 2026-12-19 02:31 | GBP 150.0-300.0 fixed | bids: 48
-- skills: Data Entry, Editing, PDF, eBooks, Amazon Kindle
-- url: https://www.freelancer.com/projects/amazon-kindle/IngramSpark-Formatting-Paperback-Ebook
-- I need an evangelical virtual assistant to format my approximately 200-page book for IngramSpark and
-
-## F6903 Combine Scanned Documents Into PDF
-- found: 2026-12-19 02:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Data Entry, Editing, PDF, Word, Image Processing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/image-processing/Combine-Scanned-Documents-Into-PDF
-- I need scanned paper documents converted into one combined PDF file. Please keep each page as an ima
-
-## F6902 Utah Structural Plan Review & Stamp
-- found: 2026-12-19 02:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Project Management, Engineering, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/engineering/Utah-Structural-Plan-Review-Stamp
-- I have structural plans for a new small cabin in Duchesne County, Utah, currently being developed by
-
-## F6901 Convert PDF to Editable Word
-- found: 2026-12-19 02:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Graphic Design, Data Entry, PDF, Word, Microsoft Office, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Editable-Word-40873977
-- I need PDF pages converted into a Microsoft Word document. The PDF contains mostly selectable text, 
-
-## F6900 Original Horror Story
-- found: 2026-12-19 02:31 | USD 250.0-750.0 fixed | bids: 10
-- skills: Editing, Ghostwriting, eBooks, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/book-writing/Original-Monster-Horror-Story
-- A horror thriller about a curse rocking a fictional southern town, our protagonist has to tackle thr
-
-## F6899 Secure My Replit Application
-- found: 2026-12-19 02:31 | AUD 250.0-750.0 fixed | bids: 7
-- skills: Web Security, Testing / QA, Software Testing, Usability Testing, Penetration Testing, Security
-- url: https://www.freelancer.com/projects/security/Secure-Replit-Application
-- I need security testing for my application built on Replit, covering all parts of the application. T
-
-## F6898 Generate Local Painting Leads
-- found: 2026-12-19 02:31 | AUD 250.0-750.0 fixed | bids: 66
-- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-ads/Generate-Local-Painting-Leads
-- I need a coordinated digital marketing strategy to generate more local painting job leads. The focus
-
-## F6897 STAR AI Image Upscaling & Photorealism
-- found: 2026-12-19 02:31 | USD 30.0-250.0 fixed | bids: 92
-- skills: Graphic Design, Photoshop, Illustrator, After Effects, AI Art Creation, AI Design
-- url: https://www.freelancer.com/projects/ai-image-generation/Image-Upscaling-Photorealism
-- BAS Custom Graphics Inc. Summary I have a few hundred images that need to be scaled up to 1920 x 10
