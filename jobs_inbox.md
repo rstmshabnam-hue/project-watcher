@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 04:00 Istanbul
+updated: 2026-12-22 06:00 Istanbul
+
+## J1462 KURUMSAL SATIŞ UZMANI
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 06:00
+- url: https://www.linkedin.com/jobs/view/4502885772
 
 ## J1461 Growth Marketing Specialist (Digital) (Asian side)
 - Pergrowth | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 04:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-22 04:00 Istanbul
 ## J1163 Avitum Business Development Manager / Business Development Manager, Jr
 - B. Braun Group | Greater Istanbul | LinkedIn | found 2026-12-17 00:00
 - url: https://www.linkedin.com/jobs/view/4477979625
-
-## J1162 Fizyoterapist
-- Özel hastane | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
-- url: https://www.linkedin.com/jobs/view/4501174111
