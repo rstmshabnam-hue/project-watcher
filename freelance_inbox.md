@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 14:31 Istanbul
+updated: 2026-12-22 15:31 Istanbul
+
+## F7788 STAR Maintainance of Physical Products E-commerce Website
+- found: 2026-12-22 15:31 | INR 1500.0-12500.0 fixed | bids: 106
+- skills: Website Design, Shopping Cart Integration, eCommerce, Test Automation, Website Testing, HTML
+- url: https://www.freelancer.com/projects/web-development/Maintainance-Physical-Products-commerce
+- I need an e-commerce website where customers can browse and buy physical products online, with shipp
+
+## F7787 STAR Build Shopify Store and Products
+- found: 2026-12-22 15:31 | GBP 20.0-250.0 fixed | bids: 336
+- skills: Website Design, HTML, Shopify Templates, Shopify, Web Hosting, Web Development
+- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Store-Products
+- I need a Shopify website set up for selling physical products that will be shipped to customers. I n
+
+## F7786 Original Funny Animal T-Shirt Character
+- found: 2026-12-22 15:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Graphic Design, Photoshop, Illustration, T-Shirts, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/character-design/Original-Funny-Animal-Shirt-Character
+- I need an original, humorous animal character with a unique personality for my T-shirt brand. The de
+
+## F7785 STAR Proofread Articles and Website Content
+- found: 2026-12-22 15:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Copywriting, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/content-writing/Proofread-Articles-Website-Content
+- I need articles, blog posts, and website pages proofread for spelling, grammar, and punctuation erro
+
+## F7784 High-Quality Content Writing
+- found: 2026-12-22 15:31 | EUR 30.0-250.0 fixed | bids: 66
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-creation/High-Quality-Content-Writing
+- I need high-quality content writing support for ongoing content needs. The writing should be clear, 
+
+## F7783 Promotional Study Content Writer
+- found: 2026-12-22 15:31 | EUR 30.0-250.0 fixed | bids: 46
+- skills: Copywriting, Marketing, Technical Writing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Promotional-Study-Content-Writer
+- I need engaging promotional content for study-related materials or services. The writing should be c
+
+## F7782 High-Quality Content Writing
+- found: 2026-12-22 15:31 | EUR 30.0-250.0 fixed | bids: 0
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/High-Quality-Content-Writing
+- I need high-quality, engaging written content that is clear, polished, and tailored to my requiremen
+
+## F7781 HOT STAR Surat Penawaran dan Formulir Pemesanan
+- found: 2026-12-22 15:31 | USD 2.0-8.0 hourly | bids: 2
+- skills: Data Processing, Data Entry, Excel, Technical Writing, Web Search, Proposal Writing
+- url: https://www.freelancer.com/projects/business-writing/Surat-Penawaran-dan-Formulir-Pemesanan
+- Saya membutuhkan penyusunan dokumen resmi perusahaan berupa surat penawaran dan formulir pemesanan y
+
+## F7780 STAR Scanned Text Entry in Excel
+- found: 2026-12-22 15:31 | INR 2500.0-? hourly | bids: 32
+- skills: Visual Basic, Data Processing, Data Entry, Excel, OCR, Data Extraction
+- url: https://www.freelancer.com/projects/optical-character-recognition/Scanned-Text-Entry-Excel-40879070
+- I need the text from a collection of scanned documents transferred into a well-structured Excel work
+
+## F7779 Google Ads Expert – High-Ticket Dating Agency – Results-Oriented Lead Generation
+- found: 2026-12-22 15:31 | USD 30.0-250.0 fixed | bids: 58
+- skills: Conversion Rate Optimization, Lead Generation, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Expert-High-Ticket
+- # Google Ads Expert – High-Ticket Dating Agency – Results-Oriented Lead Generation ## About the bus
+
+## F7778 STAR Trading Application Programing expert
+- found: 2026-12-22 15:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Python, Software Architecture, Metatrader, Financial Analysis, NumPy, Data Analysis
+- url: https://www.freelancer.com/projects/python/Trading-Application-Programing-expert
+- I need a solid Python script that connects to my Brokers account through the official API, automates
+
+## F7777 Authorized Turnitin Instructor Account Partnership
+- found: 2026-12-22 15:31 | USD 10.0-100.0 fixed | bids: 1
+- skills: Customer Support, Supplier Sourcing, Technical Support, Market Research, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/supplier-sourcing/Authorized-Turnitin-Instructor-Account
+- **Looking for Genuine Turnitin Instructor Account Supplier – Long-Term Business Partnership** Hello
+
+## F7776 Convert Product Images to Editable PSDs
+- found: 2026-12-22 15:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Digital Art
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Convert-Product-Images-Editable-PSDs
+- I need more than 10 AI-generated product images recreated as fully editable Adobe Photoshop PSD file
+
+## F7775 STAR AI Automation Specialist Network
+- found: 2026-12-22 15:31 | USD 750.0-1500.0 fixed | bids: 173
+- skills: AI Chatbot, AI Development, AI Agents, AI Integration, AI Automation, Workflow Automation
+- url: https://www.freelancer.com/projects/ai-automation/Automation-Specialist-Network
+- I am building a long-term network of reliable AI and automation specialists for ongoing and future p
 
 ## F7774 Scanned PDF to Word Conversion
 - found: 2026-12-22 14:31 | INR 12500.0-37500.0 fixed | bids: 19
@@ -4554,45 +4638,3 @@ updated: 2026-12-22 14:31 Istanbul
 - skills: Scientific Research, Technical Writing, Research Writing, Machine Learning (ML), Artificial Intelligence, Qualitative Research
 - url: https://www.freelancer.com/projects/scientific-research/Find-research-gap-agentic-mental
 - Find research gap(agentic ai + mental health), write research paper for Sci indexed journal. 1.Syste
-
-## F7015 Referral Outreach Virtual Assistant
-- found: 2026-12-19 15:01 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Internet Marketing, Project Management, Data Entry, Virtual Assistant, CRM, Email Marketing
-- url: https://www.freelancer.com/projects/crm/Referral-Outreach-Virtual-Assistant
-- I need a virtual assistant to conduct referral outreach using a contact list I will provide. The mai
-
-## F7014 Introducing Broker for Client Referrals
-- found: 2026-12-19 15:01 | USD 1500.0-3000.0 fixed | bids: 4
-- skills: Sales, Market Research, Sales Promotion, Sales Management, Trading, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Introducing-Broker-for-Client-Referrals
-- I need an introducing broker to help expand our client base by finding and referring new individual 
-
-## F7013 Beta Read Adult Romantasy Novel
-- found: 2026-12-19 15:01 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Proofreading, Editing, Ghostwriting, Book Writing, Creative Writing, Romance Writing
-- url: https://www.freelancer.com/projects/beta-reading/Beta-Read-Adult-Romantasy-Novel-40874823
-- I need a beta read for my 110,000-word adult romantasy novel, the first book in a planned quartet. 
-
-## F7012 Shopify Ads for Kids Notebook
-- found: 2026-12-19 15:01 | USD 2.0-8.0 hourly | bids: 40
-- skills: Website Design, Product Descriptions, Advertisement Design, Shopify Templates, Shopify, Content Writing
-- url: https://www.freelancer.com/projects/website-design/Shopify-Ads-for-Kids-Notebook
-- I need compelling product listing ads for a kids' notebook themed around School and learning, create
-
-## F7011 STAR Wozo.co : QA for Web Applications
-- found: 2026-12-19 15:01 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Testing / QA, Software Testing, Test Automation, Website Testing, Usability Testing, Continuous Integration
-- url: https://www.freelancer.com/projects/regression-testing/Wozo-for-Web-Applications
-- I need manual QA testing for a website or web app. You will work closely with stakeholders and the d
-
-## F7010 Wedding Photo Lighting Correction
-- found: 2026-12-19 15:01 | GBP 20.0-250.0 fixed | bids: 80
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Adobe Lightroom
-- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Photo-Lighting-Correction
-- I'm looking for a skilled photo editor to correct the lighting on our wedding photos. All of our pho
-
-## F7009 Add Dynamic Hot and Featured Carousels
-- found: 2026-12-19 15:01 | USD 30.0-250.0 fixed | bids: 136
-- skills: JavaScript, Web Development, Frontend Development, Database Management
-- url: https://www.freelancer.com/projects/web-development/Add-Dynamic-Hot-Featured-Carousels
-- Job Summary : I want Hot Posts of the Week and Featured Posts displayed at the top of both Home, ebo
