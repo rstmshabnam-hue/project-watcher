@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 22:01 Istanbul
+updated: 2026-12-23 00:01 Istanbul
+
+## J1507 Dijital Pazarlama Sorumlusu (SEO) (Asian side)
+- Acibadem Healthcare Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 00:01
+- url: https://www.linkedin.com/jobs/view/4505157631
 
 ## J1506 Air Logistics Sales Representative
 - Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 22:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-22 22:01 Istanbul
 ## J1208 Satış Müdürü
 - English Home | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
 - url: https://www.linkedin.com/jobs/view/4502365142
-
-## J1207 Hospital Care Basic Supply Business Development Manager / Business Development Manager, Jr
-- B. Braun Group | Greater Istanbul | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4477919854

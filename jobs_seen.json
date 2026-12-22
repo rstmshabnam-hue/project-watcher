@@ -1736,22 +1736,13 @@
 "li:4503540245": 1797966080,
 "li:4505438269": 1797966080,
 "li:4505440244": 1797966080,
-"li:4503525804": 1797966080
+"li:4503525804": 1797966080,
+"li:4505157631": 1797973271
 },
-"counter": 1506,
-"last_run": 1797966080.5783706,
+"counter": 1507,
+"last_run": 1797973271.0928755,
 "initialized": true,
 "sent": [
-{
-"num": "J1207",
-"title": "Hospital Care Basic Supply Business Development Manager / Business Development Manager, Jr",
-"company": "B. Braun Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477919854",
-"location": "Greater Istanbul",
-"t": 1797512455,
-"asian": false
-},
 {
 "num": "J1208",
 "title": "Satış Müdürü",
@@ -4741,6 +4732,16 @@
 "location": "Başakşehir, Istanbul, Türkiye",
 "t": 1797966080,
 "asian": false
+},
+{
+"num": "J1507",
+"title": "Dijital Pazarlama Sorumlusu (SEO)",
+"company": "Acibadem Healthcare Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505157631",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1797973271,
+"asian": true
 }
 ]
 }
