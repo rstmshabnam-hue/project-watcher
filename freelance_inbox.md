@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 04:03 Istanbul
+updated: 2026-12-22 05:31 Istanbul
+
+## F7667 Sales Komisi untuk Solusi E-Commerce
+- found: 2026-12-22 05:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Internet Marketing, SEO, Link Building, Sales, Advertising, Account Management
+- url: https://www.freelancer.com/projects/account-management/Sales-Komisi-untuk-Solusi-Commerce
+- Judul Proyek: Dibutuhkan Tenaga Penjualan Berbasis Komisi - Solusi E-Commerce & Aplikasi Manajemen T
+
+## F7666 Local Lead Generation Marketing Project
+- found: 2026-12-22 05:31 | USD 30.0-250.0 fixed | bids: 74
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Advertising, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Local-Lead-Generation-Marketing-Project
+- I need ongoing digital marketing support focused on generating more qualified leads and enquiries fr
+
+## F7665 STAR Virtual Recruiter for hiring support
+- found: 2026-12-22 05:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Human Resources, Recruitment
+- url: https://www.freelancer.com/projects/human-resources/Virtual-Recruiter-for-hiring-support
+- Hi, I am looking for a recruiter who can hire North America developers to work for our company in sa
+
+## F7664 STAR Verified US Wealth Manager CFO Leads
+- found: 2026-12-22 05:31 | USD 30.0-250.0 fixed | bids: 26
+- skills: Data Entry, Excel, CRM, Leads, Web Search, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Verified-Wealth-Manager-CFO-Leads
+- I need a large, verified lead list of 5,000000 contacts in the United States, with a mix of wealth m
+
+## F7663 Wedding Portrait Shadow Retouch
+- found: 2026-12-22 05:31 | USD 10.0-30.0 fixed | bids: 62
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Portrait-Shadow-Retouch
+- I need a skilled photo retoucher to enhance a wedding group portrait. The image has unusual lighting
+
+## F7662 STAR Datadog Dashboard Setup
+- found: 2026-12-22 05:31 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Data Analytics, Data Visualization, Application Performance Monitoring, Performance Tuning, Cloud Monitoring
+- url: https://www.freelancer.com/projects/application-performance-monitoring/Datadog-Dashboard-Setup
+- I need a comprehensive Datadog dashboard to monitor application performance and errors. The dashboar
 
 ## F7661 CNC Router Program for Wood Furniture
 - found: 2026-12-22 04:03 | GBP 18.0-36.0 hourly | bids: 37
@@ -4434,27 +4470,3 @@ updated: 2026-12-22 04:03 Istanbul
 - skills: Event Planning, Nutrition, Cooking & Recipes, Food Delivery, Catering Services, Food Safety
 - url: https://www.freelancer.com/projects/cooking-recipes/Christmas-Food-Plan-for-Family
 - I need a practical Christmas food and shopping plan for a household of 3 to 5 people. The plan shoul
-
-## F6922 Whole-Home Mold Inspection
-- found: 2026-12-19 04:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Property Development, Property Management, Building Regulations, Environmental Consulting, Safety Consulting, Construction Management
-- url: https://www.freelancer.com/projects/environmental-consulting/Whole-Home-Mold-Inspection
-- I need a thorough mold inspection for my house or apartment due to visible mold or a musty smell. Pl
-
-## F6921 Recruitment Market Research Report
-- found: 2026-12-19 04:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Virtual Assistant, Human Resources, Web Search, Recruitment, Market Research, Internet Research
-- url: https://www.freelancer.com/projects/recruitment/Recruitment-Market-Research-Report
-- I'm looking for a skilled freelancer to research the Malaysian remote employment market and produce 
-
-## F6920 Astrophotography Image Processing
-- found: 2026-12-19 04:31 | USD 10.0-30.0 fixed | bids: 31
-- skills: Photography, Photo Editing, Adobe Lightroom, Image Processing, Photo Restoration, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Astrophotography-Image-Processing-40874250
-- Hi! I have a Seestar S30 telescope and recently captured an image of the Triangulum Galaxy (M33). I
-
-## F6919 Natural Retouching for Headshots and Portraits
-- found: 2026-12-19 04:31 | CAD 30.0-250.0 fixed | bids: 62
-- skills: Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching, Adobe Photoshop
-- url: https://www.freelancer.com/projects/photo-editing/Natural-Retouching-for-Headshots
-- I'm looking for a retoucher to outsource our photo editing to on a regular basis. The first project
