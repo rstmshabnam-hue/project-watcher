@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 02:01 Istanbul
+updated: 2026-12-22 04:00 Istanbul
+
+## J1461 Growth Marketing Specialist (Digital) (Asian side)
+- Pergrowth | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 04:00
+- url: https://www.linkedin.com/jobs/view/4503116792
 
 ## J1460 App Measurement Specialist, Large Customer Sales (English, Turkish)
 - Google | Greater Istanbul | LinkedIn | found 2026-12-21 22:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-22 02:01 Istanbul
 ## J1162 Fizyoterapist
 - Özel hastane | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
 - url: https://www.linkedin.com/jobs/view/4501174111
-
-## J1161 FRANSIZCA BÖLGE SATIŞ UZMANI
-- AYTAV POULTRY EQUIPMENT | Esenler, Istanbul, Türkiye | LinkedIn | found 2026-12-16 22:01
-- url: https://www.linkedin.com/jobs/view/4501173723

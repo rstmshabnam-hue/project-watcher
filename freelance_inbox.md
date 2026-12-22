@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-22 03:01 Istanbul
+updated: 2026-12-22 04:03 Istanbul
+
+## F7661 CNC Router Program for Wood Furniture
+- found: 2026-12-22 04:03 | GBP 18.0-36.0 hourly | bids: 37
+- skills: CAD/CAM, Solidworks, Manufacturing Design, Product Design, Furniture Design, CNC Programming
+- url: https://www.freelancer.com/projects/cnc-programming/CNC-Router-Program-for-Wood
+- I'm looking for a skilled CNC programmer to create precise programs for a CNC router or plasma cutte
+
+## F7660 Beginner-Friendly Finance Blog Articles
+- found: 2026-12-22 04:03 | USD 250.0-750.0 fixed | bids: 46
+- skills: Copywriting, Blog, Article Writing, Article Rewriting, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Finance-Blog-Articles
+- I need educational blog articles focused on business and personal finance for readers with little or
+
+## F7659 Kindness Picture Book for Ages 3–6
+- found: 2026-12-22 04:03 | USD 250.0-750.0 fixed | bids: 63
+- skills: Graphic Design, Illustrator, Editing, Illustration, Caricature & Cartoons, Book Writing
+- url: https://www.freelancer.com/projects/creative-writing/Kindness-Picture-Book-for-Ages
+- I need a warm, engaging picture book for children ages 3–6 centered on the importance of being kind 
+
+## F7658 Edit and Prepare Book Release
+- found: 2026-12-22 04:03 | USD 30.0-250.0 fixed | bids: 69
+- skills: Proofreading, Editing, Ghostwriting, eBooks, Content Writing, eBook Design
+- url: https://www.freelancer.com/projects/book-design/Edit-Prepare-Book-Release
+- I need help taking my manuscript from its current draft stage through to print and ebook readiness. 
+
+## F7657 Finalize Packaging Artwork
+- found: 2026-12-22 04:03 | NZD 15.0-35.0 hourly | bids: 86
+- skills: Graphic Design, Illustrator, Corporate Identity, Brochure Design, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Finalize-Packaging-Artwork-40878381
+- I need an experienced graphic designer proficient in Adobe Illustrator to complete the final 10% of 
+
+## F7656 Human-Written PhD CV
+- found: 2026-12-22 04:03 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Research, Proofreading, Editing, Research Writing, Resumes, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Human-Written-PhD
+- I need my CV professionally drafted and refined for a Social Sciences or Humanities PhD application.
 
 ## F7655 Enhance Distant Ring Camera Conversation Audio
 - found: 2026-12-22 03:01 | USD 10.0-30.0 fixed | bids: 8
@@ -4422,81 +4458,3 @@ updated: 2026-12-22 03:01 Istanbul
 - skills: Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching, Adobe Photoshop
 - url: https://www.freelancer.com/projects/photo-editing/Natural-Retouching-for-Headshots
 - I'm looking for a retoucher to outsource our photo editing to on a regular basis. The first project
-
-## F6918 Realistic Painted Portrait
-- found: 2026-12-19 03:31 | USD 20000.0-50000.0 fixed | bids: 2
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Painting, Adobe Freehand
-- url: https://www.freelancer.com/projects/painting/Realistic-Painted-Portrait
-- I need a realistic painted portrait of one person. The final artwork should capture the subject’s li
-
-## F6917 Business Finance Blog Writer
-- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Technical Writing, Article Writing, Business Analysis, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Finance-Blog-Writer-40874197
-- I need clear, informative blog articles focused on business and personal finance for general readers
-
-## F6916 STAR Virtual Assistant for Customer Enquiries
-- found: 2026-12-19 03:31 | USD 15.0-25.0 hourly | bids: 12
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Word, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Customer-Enquiries
-- I need an online virtual assistant based anywhere in Cape Town to handle admin tasks, with a focus o
-
-## F6915 Weight-Loss Nutrition Blog Writer
-- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Writer-40874206
-- I need engaging health and wellness blog articles focused on nutrition and healthy eating for people
-
-## F6914 Lifestyle Travel Magazine Writer
-- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Travel Writing, Creative Writing
-- url: https://www.freelancer.com/projects/travel-writing/Lifestyle-Travel-Magazine-Writer-40874209
-- I need engaging Lifestyle and culture magazine articles focused on Travel and local experiences. The
-
-## F6913 STAR Senior Tech Job Application Specialist
-- found: 2026-12-19 03:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Copywriting, Data Entry, Excel, Recruitment, Resumes, Linkedin
-- url: https://www.freelancer.com/projects/career-coaching/Senior-Tech-Job-Application-Specialist
-- I am looking for an experienced and detail-oriented job application specialist to help manage my job
-
-## F6912 NJ CEPA/NJLAD Retaliation and whistleblowerSettlement Letter
-- found: 2026-12-19 03:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Legal, Medical, Legal Research, Medical Writing, Employment Law, Legal Writing
-- url: https://www.freelancer.com/projects/legal-writing/CEPA-NJLAD-Retaliation
-- Claimant & Employment Background: I am 62 years old (turning 63 in three months) and have 27 years o
-
-## F6911 Custom Faux Leather Garment Creation
-- found: 2026-12-19 03:31 | GBP 140.0-180.0 fixed | bids: 3
-- skills: Fashion Design, Pattern Making, Sewing, Garment Construction, Leatherwork
-- url: https://www.freelancer.com/projects/sewing/Custom-Faux-Leather-Garment-Creation
-- I am looking for an experienced clothing maker or seamstress to create three custom-made women's gar
-
-## F6910 Source Real Estate Property Signs
-- found: 2026-12-19 03:31 | AUD 10.0-30.0 fixed | bids: 8
-- skills: Project Management, Inventory Management, MySQL, Procurement
-- url: https://www.freelancer.com/projects/inventory-management/Source-Real-Estate-Property-Signs
-- I need help sourcing property sale or rental signs from China for my real estate SIGNS company. The
-
-## F6909 STAR Multilingual WhatsApp Customer Assistant
-- found: 2026-12-19 03:31 | USD 2.0-8.0 hourly | bids: 16
-- skills: Customer Support, Customer Service, Natural Language Processing, AI Chatbot Development, AI Chatbot, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-chatbot/Multilingual-WhatsApp-Customer-Assistant
-- I need a fast, polite customer assistant for WhatsApp or other messaging apps that can accurately an
-
-## F6908 Dialpad Call Routing Diagnosis
-- found: 2026-12-19 03:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Troubleshooting, Technical Support, VoIP, Telecommunications Engineering, Network Administration, Telecoms Engineering
-- url: https://www.freelancer.com/projects/troubleshooting/Dialpad-Call-Routing-Diagnosis
-- I need a Dialpad expert to review our current VoIP configuration and diagnose persistent call-routin
-
-## F6907 Shopify Technical SEO & Google Merchant Center Specialist – Ongoing Monthly Work
-- found: 2026-12-19 03:31 | USD 30.0-250.0 fixed | bids: 105
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Technical-SEO-Google-Merchant
-- We are an established US-based e-commerce business specializing in professional two-way radio access
-
-## F6906 STAR Design Rotating-Arm Pallet Wrapper
-- found: 2026-12-19 03:31 | AUD 2.0-8.0 hourly | bids: 9
-- skills: CAD/CAM, Solidworks, Mechanical Engineering, Electrical Engineering, Product Design, Automation
-- url: https://www.freelancer.com/projects/electrical-engineering/Design-Rotating-Arm-Pallet-Wrapper
-- I need a complete, manufacturing-ready design for a custom rotating-arm pallet wrapping machine wher
