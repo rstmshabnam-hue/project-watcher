@@ -1727,42 +1727,15 @@
 "li:4503191213": 1797951719,
 "li:4503197044": 1797951719,
 "li:4232272504": 1797951719,
-"li:4504025948": 1797951719
+"li:4504025948": 1797951719,
+"li:4505406617": 1797958894,
+"li:4503520121": 1797958894,
+"li:4503525429": 1797958894
 },
-"counter": 1498,
-"last_run": 1797951719.8443801,
+"counter": 1501,
+"last_run": 1797958894.0819335,
 "initialized": true,
 "sent": [
-{
-"num": "J1199",
-"title": "Regional Account Sales Manager – Akdeniz Region",
-"company": "Siemens",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477599389",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797505267,
-"asian": false
-},
-{
-"num": "J1200",
-"title": "YURTDIŞI / YURTİÇİ SATIŞ MÜHENDİSİ",
-"company": "Bimeks Çelik Tic. A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501135844",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797505267,
-"asian": true
-},
-{
-"num": "J1201",
-"title": "Account Manager",
-"company": "WIN SOURCE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492293336",
-"location": "Istanbul, Türkiye",
-"t": 1797505267,
-"asian": false
-},
 {
 "num": "J1202",
 "title": "Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)",
@@ -4732,6 +4705,36 @@
 "location": "Istanbul, Türkiye",
 "t": 1797951719,
 "asian": false
+},
+{
+"num": "J1499",
+"title": "Account Manager",
+"company": "Timo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505406617",
+"location": "Istanbul, Türkiye",
+"t": 1797958894,
+"asian": false
+},
+{
+"num": "J1500",
+"title": "E-Ticaret Marketing & Growth Yöneticisi",
+"company": "Mim And More",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503520121",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1797958894,
+"asian": false
+},
+{
+"num": "J1501",
+"title": "Oto Boya Ustası",
+"company": "Eurorepar Otofix Car",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503525429",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1797958894,
+"asian": true
 }
 ]
 }

@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 18:01 Istanbul
+updated: 2026-12-22 20:01 Istanbul
+
+## J1501 Oto Boya Ustası (Asian side)
+- Eurorepar Otofix Car | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
+- url: https://www.linkedin.com/jobs/view/4503525429
+
+## J1500 E-Ticaret Marketing & Growth Yöneticisi
+- Mim And More | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
+- url: https://www.linkedin.com/jobs/view/4503520121
+
+## J1499 Account Manager
+- Timo | Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
+- url: https://www.linkedin.com/jobs/view/4505406617
 
 ## J1498 Senior Human Resources Business Partner
 - Nizmara Consulting & Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-22 18:01 Istanbul
 ## J1202 Service and Solution Delivery Specialist - Resource Planning (Arabic speaker)
 - Philips | Greater Istanbul | LinkedIn | found 2026-12-17 14:01
 - url: https://www.linkedin.com/jobs/view/4477988809
-
-## J1201 Account Manager
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4492293336
-
-## J1200 YURTDIŞI / YURTİÇİ SATIŞ MÜHENDİSİ (Asian side)
-- Bimeks Çelik Tic. A.Ş. | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501135844
-
-## J1199 Regional Account Sales Manager – Akdeniz Region
-- Siemens | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4477599389
