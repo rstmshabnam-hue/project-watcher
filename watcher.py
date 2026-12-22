@@ -1,15 +1,11 @@
 #!/usr/bin/env python3
 """Project watcher (rebuilt 22 Dec 2026).
 
-Every 30 minutes: read the newest ads on Karlancer and Parscoders, drop only what can't be
+Every 30 minutes: read the newest ads on Ponisha, Karlancer and Parscoders, drop only what can't be
 delivered, let Claude judge the rest, and
   1) keep every accepted ad in seen.json under "__inbox"  (Claude reads it every 2 hours and writes the proposals)
   2) send the same new ads to Telegram right away, in one message (no budget filter, no daily cap, no digest)
 Rules in plain words: RULES.md
-
-Ponisha is NOT read here: its terms (ponisha.ir/terms) forbid collecting site data by automated means.
-Its projects come from the daily e-mail Ponisha itself sends. Re-add fetch_ponisha to SITES only with
-Ponisha's permission.
 """
 import json, os, re, sys, time, html, math, urllib.request, urllib.parse
 
@@ -357,7 +353,7 @@ def load(path, default):
         return default
 
 
-SITES = (("karlancer", fetch_karlancer), ("parscoders", fetch_parscoders))
+SITES = (("ponisha", fetch_ponisha), ("karlancer", fetch_karlancer), ("parscoders", fetch_parscoders))
 
 
 def main():
@@ -412,7 +408,7 @@ def main():
                 "price": price(p, t == "QUICK"), "min_days": min_days(d["hours"]) if d else None,
                 "bmin": p["budget_min"], "bmax": p["budget_max"], "client_days": p["days"], "bids": p["bids"],
                 "token": p.get("cost"), "low_hire": p.get("low_hire"), "skills": p["skills"][:8],
-                "desc": p["description"][:1500]}
+                "desc": "" if p["key"].startswith("ponisha") else p["description"][:1500]}
         inbox["items"].append(item)
         seen.setdefault("__unsent", []).append({k: item[k] for k in ("n", "site", "title", "url", "tag", "score", "bmin", "bmax", "bids")})
         sent[str(n)] = {"site": p["site"], "title": p["title"], "url": p["url"], "t": now, "p": t == "CORE",
@@ -445,7 +441,7 @@ def main():
     for k in ("__digest", "__dsent", "__day", "__weekly", "__queue"):
         seen.pop(k, None)
     seen["__inbox"] = {"updated": now, "checked": counts, "errors": [e[:200] for e in errors][:5],
-                       "items": [i for i in inbox["items"] if i["t"] > now - INBOX_DAYS * 86400 and i["site"] != "پونیشا"]}
+                       "items": [i for i in inbox["items"] if i["t"] > now - INBOX_DAYS * 86400]}
     json.dump(seen, open(STATE_FILE, "w"))
 
 
