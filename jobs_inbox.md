@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-22 16:01 Istanbul
+updated: 2026-12-22 18:01 Istanbul
+
+## J1498 Senior Human Resources Business Partner
+- Nizmara Consulting & Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
+- url: https://www.linkedin.com/jobs/view/4504025948
+
+## J1497 Fizyoterapi Teknikeri
+- Atlas Terapi | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
+- url: https://www.linkedin.com/jobs/view/4232272504
+
+## J1496 Product Manager
+- Fidia Pharma | Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
+- url: https://www.linkedin.com/jobs/view/4503197044
+
+## J1495 Teknik Satış Müşteri Yöneticisi (Asian side)
+- Kamarin Ship Supply | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
+- url: https://www.linkedin.com/jobs/view/4503191213
+
+## J1494 MICE Account Manager - Hilton Istanbul Bomonti Hotel & Conference Center
+- Hilton | Greater Istanbul | LinkedIn | found 2026-12-22 18:01
+- url: https://www.linkedin.com/jobs/view/4503196719
 
 ## J1493 French or Spanish speaker sales representative
 - Interstar Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-22 16:01 Istanbul
 ## J1199 Regional Account Sales Manager – Akdeniz Region
 - Siemens | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
 - url: https://www.linkedin.com/jobs/view/4477599389
-
-## J1198 İhracat Satış Yöneticisi
-- Gizli | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501668863
-
-## J1197 Account Manager
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4492285727
-
-## J1196 (Junior) Key Account Manager Automotive Aftermarket
-- ams OSRAM | Greater Istanbul | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4503447860
-
-## J1195 Partner Success Manager - Turkey
-- Westcon-Comstor | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501665420
-
-## J1194 Senior Business Development and Product Development Manager
-- Oculas Virtual Manufacturing | Istanbul, Türkiye | LinkedIn | found 2026-12-17 14:01
-- url: https://www.linkedin.com/jobs/view/4501659823

@@ -1722,62 +1722,17 @@
 "li:4503170586": 1797944474,
 "li:4503175606": 1797944474,
 "li:4425778263": 1797944474,
-"li:4503161911": 1797944474
+"li:4503161911": 1797944474,
+"li:4503196719": 1797951719,
+"li:4503191213": 1797951719,
+"li:4503197044": 1797951719,
+"li:4232272504": 1797951719,
+"li:4504025948": 1797951719
 },
-"counter": 1493,
-"last_run": 1797944474.216106,
+"counter": 1498,
+"last_run": 1797951719.8443801,
 "initialized": true,
 "sent": [
-{
-"num": "J1194",
-"title": "Senior Business Development and Product Development Manager",
-"company": "Oculas Virtual Manufacturing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501659823",
-"location": "Istanbul, Türkiye",
-"t": 1797505267,
-"asian": false
-},
-{
-"num": "J1195",
-"title": "Partner Success Manager - Turkey",
-"company": "Westcon-Comstor",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501665420",
-"location": "Istanbul, Türkiye",
-"t": 1797505267,
-"asian": false
-},
-{
-"num": "J1196",
-"title": "(Junior) Key Account Manager Automotive Aftermarket",
-"company": "ams OSRAM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503447860",
-"location": "Greater Istanbul",
-"t": 1797505267,
-"asian": false
-},
-{
-"num": "J1197",
-"title": "Account Manager",
-"company": "WIN SOURCE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492285727",
-"location": "Istanbul, Türkiye",
-"t": 1797505267,
-"asian": false
-},
-{
-"num": "J1198",
-"title": "İhracat Satış Yöneticisi",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501668863",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1797505267,
-"asian": false
-},
 {
 "num": "J1199",
 "title": "Regional Account Sales Manager – Akdeniz Region",
@@ -4726,6 +4681,56 @@
 "url": "https://www.linkedin.com/jobs/view/4425778263",
 "location": "Istanbul, Türkiye",
 "t": 1797944474,
+"asian": false
+},
+{
+"num": "J1494",
+"title": "MICE Account Manager - Hilton Istanbul Bomonti Hotel & Conference Center",
+"company": "Hilton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503196719",
+"location": "Greater Istanbul",
+"t": 1797951719,
+"asian": false
+},
+{
+"num": "J1495",
+"title": "Teknik Satış Müşteri Yöneticisi",
+"company": "Kamarin Ship Supply",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503191213",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1797951719,
+"asian": true
+},
+{
+"num": "J1496",
+"title": "Product Manager",
+"company": "Fidia Pharma",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503197044",
+"location": "Istanbul, Türkiye",
+"t": 1797951719,
+"asian": false
+},
+{
+"num": "J1497",
+"title": "Fizyoterapi Teknikeri",
+"company": "Atlas Terapi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4232272504",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1797951719,
+"asian": false
+},
+{
+"num": "J1498",
+"title": "Senior Human Resources Business Partner",
+"company": "Nizmara Consulting & Executive Search",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504025948",
+"location": "Istanbul, Türkiye",
+"t": 1797951719,
 "asian": false
 }
 ]
