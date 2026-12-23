@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 19:32 Istanbul
+updated: 2026-12-23 20:31 Istanbul
+
+## F8137 Vibrant Photo Retouching
+- found: 2026-12-23 20:31 | USD 250.0-750.0 fixed | bids: 144
+- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/adobe-photoshop/Vibrant-Photo-Retouching
+- I need a skilled photo editor to retouch images with a bright and vibrant style. The editor will wor
+
+## F8136 Kaledo License Reinstallation
+- found: 2026-12-23 20:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Troubleshooting, Technical Support, Computer Support, Software Engineering
+- url: https://www.freelancer.com/projects/technical-support/Kaledo-License-Reinstallation
+- I need help reinstalling a Kaledo license on one computer. Currently, I'm encountering a licensing e
+
+## F8135 STAR Automatización Básica de Firmas Documentales
+- found: 2026-12-23 20:31 | EUR 8.0-30.0 fixed | bids: 30
+- skills: Project Management, Data Entry, Cloud Computing, Software Development, Web Development, Technical Documentation
+- url: https://www.freelancer.com/projects/automation/Automatizaci-sica-Firmas-Documentales
+- PROYECTO DE AUTOMATIZACIÓN DE FIRMAS Objetivo:Desarrollar una herramienta básica que permita automa
+
+## F8134 Beginner Business How-To Blog Articles
+- found: 2026-12-23 20:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Research, Blog, Marketing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-How-Blog-Articles
+- I need helpful how-to blog articles focused on business and marketing for beginners who are new to t
+
+## F8133 Google Ads Specialist for an Electrical Contractor – Audit & Strategy
+- found: 2026-12-23 20:31 | USD 15.0-25.0 hourly | bids: 106
+- skills: Internet Marketing, SEO, Link Building, Marketing, Advertising, Google Analytics
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Specialist-for-Electrical
+- Hi, We’re a small electrical contracting company serving the Greater Sacramento area in California.
+
+## F8132 STAR List of 500+ backlink sites for an online sex toy store
+- found: 2026-12-23 20:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Internet Marketing, SEO, Link Building, Research, Excel, Web Scraping
+- url: https://www.freelancer.com/projects/data-collection/List-backlink-sites-for-online
+- I run erossa.com, an English-language online sex toy store that ships mainly within Europe. I need a
+
+## F8131 Photo Edit: Add Arm and Remove Person
+- found: 2026-12-23 20:31 | GBP 20.0-35.0 fixed | bids: 93
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, GIMP
+- url: https://www.freelancer.com/projects/gimp/Photo-Edit-Add-Arm-Remove
+- I need a skilled photo editor to remove a person from an old picture and seamlessly add the arm of t
 
 ## F8130 Ejecutivo de Ventas para CRM InmobiliarioFreelancer Sales Executive – Software para inmobiliarias (100% remoto, comisiones)
 - found: 2026-12-23 19:32 | USD 750.0-1500.0 fixed | bids: 6
@@ -4944,93 +4986,3 @@ updated: 2026-12-23 19:32 Istanbul
 - skills: Python, Graphic Design, Software Architecture, Software Development, Artificial Intelligence, Full Stack Development
 - url: https://www.freelancer.com/projects/python/Building-Long-Term-Network-Freelance-40876551
 - PEAKY® is a consulting company specializing in Artificial Intelligence, business automation, digital
-
-## F7306 STAR Unfollow All Instagram Accounts
-- found: 2026-12-20 19:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, Social Networking, Virtual Assistant, Social Media Marketing
-- url: https://www.freelancer.com/projects/instagram/Unfollow-All-Instagram-Accounts
-- I need my Instagram following list reduced from approximately 8,000 accounts to 0. Please unfollow e
-
-## F7305 Polish Portrait PDF Layout
-- found: 2026-12-20 19:31 | USD 10.0-300.0 hourly | bids: 29
-- skills: Graphic Design, Proofreading, Editing, PDF, Adobe InDesign, Adobe Illustrator
-- url: https://www.freelancer.com/projects/proofreading/Polish-Portrait-PDF-Layout
-- I need a portrait-format book, brochure, or presentation PDF refined for both layout and grammar. Pl
-
-## F7304 Church Audio Enhancement Specialist
-- found: 2026-12-20 19:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, A/V Systems
-- url: https://www.freelancer.com/projects/audio-engineering/Church-Audio-Enhancement-Specialist
-- I need an experienced audio technician to fix sound issues in our church sanctuary, mainly loud feed
-
-## F7303 Convert PDFs Into One Word File
-- found: 2026-12-20 19:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Into-One-Word
-- I need clear digital PDFs with selectable text converted into a single Microsoft Word document. Text
-
-## F7302 Music producer/audio engineer Needed in delhi/bangalore
-- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton Live
-- url: https://www.freelancer.com/projects/music-production/Music-producer-audio-engineer-Needed
-- I have lyrics and a rough vocal recording for a hip-hop, rap, or trap track and need complete vocal 
-
-## F7301 STAR Gas Fee Swap Support Guidance - 20/12/2026 10:49 EST
-- found: 2026-12-20 19:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Customer Support, Technical Support, Customer Service, Helpdesk, Chatbot
-- url: https://www.freelancer.com/projects/chatbot/Gas-Fee-Swap-Support-Guidance
-- The issue involves swapping a gas fee deposit, and I need guidance through the app and its customer 
-
-## F7300 HOT STAR Daily Pearson Edexcel IAL Biology Tutoring
-- found: 2026-12-20 19:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Education & Tutoring, Biology, Science Tutoring
-- url: https://www.freelancer.com/projects/biology/Daily-Pearson-Edexcel-IAL-Biology
-- I need a Pearson Edexcel IAL Biology tutor for daily 2-hour sessions. Please provide consistent, str
-
-## F7299 Affiliate Marketing Specialists for Luxury Leather Jacket Brand
-- found: 2026-12-20 19:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Jacket-Affiliate-Marketers-Needed-40876512
-- We are a luxury leather jacket brand specializing in premium jackets inspired by iconic Hollywood mo
-
-## F7298 Productivity Article Editing and Formatting
-- found: 2026-12-20 19:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Copywriting, Proofreading, Editing, Article Writing, Research Writing, Creative Writing
-- url: https://www.freelancer.com/projects/proofreading/Productivity-Article-Editing-Formatting
-- 5 Simple Ways to Make Your Daily Routine More Productive Being productive doesn't mean staying busy
-
-## F7297 Safely Unfollow All Instagram Accounts
-- found: 2026-12-20 19:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Social Media Marketing, Digital Marketing, Social Media Management, Brand Management, Instagram Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/social-media-management/Safely-Unfollow-All-Instagram-Accounts
-- I need my Creator/Personal Brand Instagram account cleaned up by unfollowing every account currently
-
-## F7296 STAR Tally Bookkeeping Support Needed Within Month
-- found: 2026-12-20 19:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Inventory Management, Financial Analysis
-- url: https://www.freelancer.com/projects/bookkeeping/Tally-Bookkeeping-Support-Needed-Within
-- I’m looking for a skilled Tally professional to bring my books fully up-to-date, reconcile every led
-
-## F7295 STAR Daily Excel Data Entry Updates
-- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Processing, Data Entry, Excel, Data Analysis, Data Management
-- url: https://www.freelancer.com/projects/data-management/Daily-Excel-Data-Entry-Updates
-- I need an Excel file updated daily using data from Excel files received as email attachments. Each d
-
-## F7294 STAR Convert PDFs to Excel
-- found: 2026-12-20 19:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/Convert-PDFs-Excel-40876521
-- I need text-based PDFs with selectable text converted into Excel files. Please include all text, tab
-
-## F7293 HOT STAR US Recruitment Specialist – Applicant Sourcing, Screening & Interview Coordination (Life Insurance)
-- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Sales, Human Resources, Recruitment, Linkedin, HR Sales, Sales Management
-- url: https://www.freelancer.com/projects/human-resources/Recruitment-Specialist-Applicant
-- We are looking for an experienced and dedicated US Recruitment Specialist to support our ongoing rec
-
-## F7292 Kids’ Notebook Listing Images
-- found: 2026-12-20 19:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Graphic Design, Photoshop, Illustrator, Product Photography, Adobe Photoshop, AI Art Creation
-- url: https://www.freelancer.com/projects/adobe-photoshop/Kids-Notebook-Listing-Images
-- I need engaging product listing images for a kids’ notebook, created with AI where appropriate and o
