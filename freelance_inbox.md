@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 02:31 Istanbul
+updated: 2026-12-23 03:31 Istanbul
+
+## F7934 Configure Kamailio SIP Trunk SBC
+- found: 2026-12-23 03:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Linux, Asterisk PBX, Cisco, VoIP, Telecommunications Engineering, Telecom Sales
+- url: https://www.freelancer.com/projects/sip/Configure-Kamailio-SIP-Trunk-SBC
+- I need Kamailio configured as a Session Border Controller (SBC) to securely connect one SIP trunk fr
+
+## F7933 Build 10-Week Sterile Technician Curriculum
+- found: 2026-12-23 03:31 | USD 250.0-350.0 fixed | bids: 10
+- skills: Learning Management Systems (LMS), Training Development, Educational Research, Instructional Design, Healthcare Education
+- url: https://www.freelancer.com/projects/educational-research/Build-Week-Sterile-Technician-Curriculum
+- I need a complete 10-week curriculum for healthcare workers wanting to change roles into sterile pro
+
+## F7932 Drive Digital Product Sales Socially
+- found: 2026-12-23 03:31 | USD 10.0-30.0 fixed | bids: 17
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Digital-Product-Sales-Socially
+- I want to increase sales of my downloadable digital products, such as ebooks, templates, or guides, 
+
+## F7931 STAR Virtual PBX Text Management
+- found: 2026-12-23 03:31 | USD 250.0-750.0 fixed | bids: 194
+- skills: JavaScript, Python, Software Development, Coding, Web Development, API
+- url: https://www.freelancer.com/projects/google-sheets/Virtual-PBX-Text-Management
+- 1. When a user presses a phone button, text blobs are removed from greeting text fields within Virtu
 
 ## F7930 Increase Digital Product Sales
 - found: 2026-12-23 02:31 | USD 30.0-250.0 fixed | bids: 53
@@ -4758,27 +4782,3 @@ updated: 2026-12-23 02:31 Istanbul
 - skills: Accounting, Financial Research, Finance, Business Analysis, Audit, Financial Analysis
 - url: https://www.freelancer.com/projects/audit/CPA-Audit-Report-Preparation
 - I need support preparing a CPA audit report. The work should be completed accurately and professiona
-
-## F7137 Tidy and Compact Document Layout -- 2
-- found: 2026-12-20 02:31 | GBP 10.0-15.0 hourly | bids: 66
-- skills: Graphic Design, Data Entry, Copy Typing, Microsoft Word, Print Design
-- url: https://www.freelancer.com/projects/graphic-design/Tidy-Compact-Document-Layout
-- I just need someone to tidy this document up and make it smaller. Maybe put the boxes side by side. 
-
-## F7136 STAR Accurate Document Copying Needed
-- found: 2026-12-20 02:31 | GBP 10.0-15.0 hourly | bids: 23
-- skills: Data Entry, Excel, Word, Copy Typing, Typing, Copy Editing
-- url: https://www.freelancer.com/projects/document-checking/Accurate-Document-Copying-Needed
-- Ні, I need assistance typing out a PDF document that cannot be converted to Word. The document is pr
-
-## F7135 Freelancer.com Client Acquisition Specialist – Help Me Secure My First Projects
-- found: 2026-12-20 02:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Internet Marketing, Sales, Market Research, Proposal Writing, Marketing Strategy, Sales Management
-- url: https://www.freelancer.com/projects/business-consultant/Freelancer-com-Client-Acquisition
-- **Freelancer.com Client Acquisition Specialist – Help Me Secure My First Projects** I am looking fo
-
-## F7134 Pharma Enterprise Sales Partnerships Lead
-- found: 2026-12-20 02:31 | USD 1500.0-3000.0 fixed | bids: 1
-- skills: Sales, Market Research, Life Science Sales, Enterprise Sales, Enterprise Sales Management, Value Based Healthcare
-- url: https://www.freelancer.com/projects/sales/Pharma-Enterprise-Sales-Partnerships
-- # Job Description: Enterprise Sales & Partnerships Lead (Pharma and PSP) **Company:** PACE Align (m
