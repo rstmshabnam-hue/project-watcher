@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 00:31 Istanbul
+updated: 2026-12-24 01:31 Istanbul
+
+## F8183 Realistic Portrait of Mom and Grandma
+- found: 2026-12-24 01:31 | USD 30.0-250.0 fixed | bids: 90
+- skills: Photoshop, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, Drawing Artist
+- url: https://www.freelancer.com/projects/drawing/Realistic-Portrait-Mom-Grandma
+- I'm looking for a talented artist to create a realistic portrait of my mom and my late grandma, usin
+
+## F8182 STAR Product Listing Data Entry
+- found: 2026-12-24 01:31 | USD 250.0-750.0 fixed | bids: 70
+- skills: Data Processing, Data Entry, Excel, Web Search, Product Management, Website Management
+- url: https://www.freelancer.com/projects/website-management/Product-Listing-Data-Entry
+- I need help updating product or listing pages on my website. The work may involve accurately enterin
+
+## F8181 STAR Claims Payments Support Specialist
+- found: 2026-12-24 01:31 | USD 2.0-8.0 hourly | bids: 14
+- skills: Data Entry, Accounting, Customer Service, Financial Analysis, Google Sheets, Data Management
+- url: https://www.freelancer.com/projects/data-management/Claims-Payments-Support-Specialist
+- PHILIPPINES-BASED FREELANCERS ONLY. INDIVIDUALS ONLY, NO AGENCIES. We are a public adjusting firm l
+
+## F8180 Social Media Coordinator for Public Adjuster
+- found: 2026-12-24 01:31 | USD 2.0-8.0 hourly | bids: 18
+- skills: Graphic Design, Facebook Marketing, Marketing, Social Media Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Coordinator-for-Public
+- PHILIPPINES-BASED FREELANCERS ONLY. INDIVIDUALS ONLY, NO AGENCIES. We are a public adjusting firm l
 
 ## F8179 Prepare Book for Lightning Source
 - found: 2026-12-24 00:31 | GBP 20.0-250.0 fixed | bids: 75
@@ -4914,69 +4938,3 @@ updated: 2026-12-24 00:31 Istanbul
 - skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
 - url: https://www.freelancer.com/projects/audio-editing/Mix-Audio-Restoration
 - I'm looking for an audio expert to remove noise, hiss, or distortion from my DJ mix. The unwanted no
-
-## F7360 Write a Kindness Picture Book
-- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Proofreading, Editing, Illustration, Creative Writing, Content Writing, Book Cover Design
-- url: https://www.freelancer.com/projects/creative-writing/Write-Kindness-Picture-Book
-- I need a complete picture book story for young children that teaches kindness and helping others. Th
-
-## F7359 Hand-Illustrated Map Enhancement
-- found: 2026-12-21 00:31 | USD 30.0-250.0 fixed | bids: 48
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, 2D Drawing
-- url: https://www.freelancer.com/projects/graphic-design/Hand-Illustrated-Map-Enhancement
-- I need a local artist to enhance my paper map in St. Petersburg, Florida. Requirements: - Place ma
-
-## F7358 Create New Employee Task Guide
-- found: 2026-12-21 00:31 | EUR 250.0-750.0 fixed | bids: 29
-- skills: Technical Writing, Content Writing, Documentation, Training Development, Employee Training, Instructional Design
-- url: https://www.freelancer.com/projects/documentation/Create-New-Employee-Task-Guide
-- I need a clear, practical task guide for new employees. The guide should make it easy to understand 
-
-## F7357 Weight Loss Nutrition Blog Writer
-- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Writer-40876748
-- I need engaging health and wellness blog content focused on nutrition and healthy eating for people 
-
-## F7356 Magical Adventure Story for Kids
-- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Editing, Ghostwriting, Illustration, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Magical-Adventure-Story-for-Kids
-- I need an engaging children’s book written for readers ages 6 to 8. The story should be a fun advent
-
-## F7355 Operating Typing Task Assistance
-- found: 2026-12-21 00:31 | EUR 250.0-750.0 fixed | bids: 19
-- skills: Copywriting, Data Entry, Proofreading, Content Writing, Typing, Copy Editing
-- url: https://www.freelancer.com/projects/typing/Operating-Typing-Task-Assistance-40876763
-- I need assistance with an operating typing task. The work should be completed accurately and with at
-
-## F7354 YA Romance Development Editor Needed
-- found: 2026-12-21 00:31 | EUR 250.0-750.0 fixed | bids: 9
-- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Romance-Development-Editor-Needed
-- I'm seeking an experienced development editor for my YA contemporary romance novel. The focus of thi
-
-## F7353 C++ Shortest Path Graph Program
-- found: 2026-12-21 00:31 | USD 15.0-25.0 hourly | bids: 42
-- skills: C Programming, Algorithm, C# Programming, Software Architecture, C++ Programming, Software Development
-- url: https://www.freelancer.com/projects/algorithm/Shortest-Path-Graph-Program
-- I need a simple C++ data structures program that finds the shortest path in a graph. The program sho
-
-## F7352 Beginner Podcast Scriptwriting
-- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Audio Services, Ghostwriting, Voice Talent, Content Writing, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/podcast-writing/Beginner-Podcast-Scriptwriting
-- I need scripts for a podcast or audio show designed to educate beginners who are new to the topic. E
-
-## F7351 Drive Online Course Sales
-- found: 2026-12-21 00:31 | AUD 250.0-750.0 fixed | bids: 29
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Online-Course-Sales
-- # Digital Marketer Needed to Generate Online Course Sales We are looking for an experienced digital
-
-## F7350 STAR Technical Audit & Long-Term SaaS Development Partner – AI, Cybersecurity & Infrastructure
-- found: 2026-12-21 00:31 | USD 250.0-750.0 fixed | bids: 120
-- skills: Cloud Computing, Software Architecture, Cloud Security, Data Protection, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/saas-development/Technical-Audit-Long-Term-SaaS
-- I am the founder of sunnaflow.ch , a Swiss SaaS platform designed to simplify administration, automa
