@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 17:32 Istanbul
+updated: 2026-12-23 18:31 Istanbul
+
+## F8112 Prioritize Features for Product Growth
+- found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Business Analysis, Market Research, Product Management, Agile Development, User Experience Research, Product Development
+- url: https://www.freelancer.com/projects/product-management/Prioritize-Features-for-Product-Growth
+- I need help improving an existing product by determining which new features should be built first. T
+
+## F8111 Europe Travel Guide Content Writer
+- found: 2026-12-23 18:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/research/Europe-Travel-Guide-Content-Writer
+- I need engaging, well-researched travel guides for European cities and countries, written primarily 
+
+## F8110 Magical Picture Book Adventure
+- found: 2026-12-23 18:31 | USD 250.0-750.0 fixed | bids: 70
+- skills: Graphic Design, Illustrator, Editing, Illustration, Caricature & Cartoons, Book Writing
+- url: https://www.freelancer.com/projects/creative-writing/Magical-Picture-Book-Adventure
+- I need an original picture book for children ages 3–6, built around a fun adventure in a magical for
+
+## F8109 Flexible Remote Administrative Support
+- found: 2026-12-23 18:31 | INR 2500.0-? hourly | bids: 7
+- skills: Data Processing, Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Flexible-Remote-Administrative-Support
+- I’m developing a business idea and would like ongoing remote support with general administration, co
+
+## F8108 Low-Risk Online Business Ideas
+- found: 2026-12-23 18:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Business Plans, Business Analysis, Market Research, Entrepreneurship, Business Strategy, Startup Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Low-Risk-Online-Business-Ideas
+- I need practical online business ideas that I can test with low risk while continuing my current wor
+
+## F8107 Create Shreyash 10 Social Graphic
+- found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Create-Shreyash-Social-Graphic
+- I need a poster or social media graphic for “Shreyash 10.” Please create a visually appealing, polis
+
+## F8106 Coaching Institute Brochure Design
+- found: 2026-12-23 18:31 | INR 1500.0-12500.0 fixed | bids: 44
+- skills: Graphic Design, Copywriting, Branding, Advertising, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design
+- I need an engaging brochure to attract new student admissions to my coaching institute, specifically
+
+## F8105 Launch Isquat on Amazon UK
+- found: 2026-12-23 18:31 | USD 10.0-80.0 fixed | bids: 49
+- skills: Copywriting, SEO, Product Descriptions, eBay, Amazon, Amazon FBA
+- url: https://www.freelancer.com/projects/amazon/Launch-Isquat-Amazon
+- I need support setting up my Amazon Seller Central account and launching Isquat, a specially designe
+
+## F8104 Modify Architectural PDF Drawings
+- found: 2026-12-23 18:31 | INR 3000.0-5000.0 fixed | bids: 18
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design
+- url: https://www.freelancer.com/projects/building-designer/Modify-Architectural-PDF-Drawings
+- We need someone to adjust an existing architect drawing. We only have the drawing as a PDF; the orig
+
+## F8103 STAR Data Entry and Website Copy
+- found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Copywriting, Excel
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40880806
+- I need support with both data entry and website copywriting for my business’s products or services. 
+
+## F8102 STAR T-Shirt Print Text and Excel Entry gungun '
+- found: 2026-12-23 18:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Graphic Design, Excel, Photoshop, Creative Writing, Word Processing, Time Management
+- url: https://www.freelancer.com/projects/adobe-illustrator/Shirt-Print-Text-Excel-Entry
+- I need accurate support with T-shirt print text and design ideas, along with Excel data entry. The m
+
+## F8101 STAR MS Word Personalized Email Mail Merge
+- found: 2026-12-23 18:31 | USD 10.0-30.0 fixed | bids: 53
+- skills: Data Processing, Data Entry, Excel, Word, Email Marketing, Automation
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Personalized-Email-Mail-Merge
+- I need a mail merge set up in MS Word to create personalized emails using recipient information from
+
+## F8100 Tyre Brand Digital Marketing Strategy -- 2
+- found: 2026-12-23 18:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Tyre-Brand-Digital-Marketing-Strategy
+- I need a complete, practical digital marketing strategy to grow awareness, generate qualified leads,
+
+## F8099 Sales-Focused Shopify Dropshipping Manager
+- found: 2026-12-23 18:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: Internet Marketing, SEO, Business Analysis, Market Research, Shopify, Sales Management
+- url: https://www.freelancer.com/projects/shopify-site/Sales-Focused-Shopify-Dropshipping
+- Urgently Looking for an Experienced Dropshipping Specialist – Sales-Focused Store Management Projec
+
+## F8098 Off-Page SEO, Singapore Backlinks, Local Citations & Digital PR -- 2
+- found: 2026-12-23 18:31 | SGD 100.0-200.0 fixed | bids: 44
+- skills: Internet Marketing, SEO, Link Building, Digital Marketing, White Hat SEO
+- url: https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Singapore-Backlinks
+- POSTING 2: OFF-PAGE SEO, SINGAPORE BACKLINKS, LOCAL CITATIONS AND DIGITAL PR About us: Arise Servic
+
+## F8097 STAR Edit Event Photos in Lightroom
+- found: 2026-12-23 18:31 | USD 10.0-30.0 fixed | bids: 59
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-lightroom/Edit-Event-Photos-Lightroom
+- I need event or party photos edited in Adobe Lightroom using AI Aftershoot as part of the workflow. 
 
 ## F8096 North Goa Family Photo Sessions
 - found: 2026-12-23 17:32 | INR 1000.0-2000.0 hourly | bids: 0
@@ -4908,75 +5004,3 @@ updated: 2026-12-23 17:32 Istanbul
 - skills: SEO, Branding, Property Management, Digital Marketing, Social Media Management, Instagram Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Luxury-Villa-Digital-Launch-Management
 - I am launching a luxury villa in Udaipur, Rajasthan, and looking for an experienced hospitality mark
-
-## F7278 Creative Freelance Profile Creation
-- found: 2026-12-20 17:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Graphic Design, Copywriting, Branding, Creative Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/creative-writing/Creative-Freelance-Profile-Creation
-- I need a professional personal profile or resume that presents me, Rohan Padmakar Vadnere from Nashi
-
-## F7277 STAR Design Digital Product Store
-- found: 2026-12-20 17:31 | USD 15.0-25.0 hourly | bids: 154
-- skills: Website Design, Graphic Design, eCommerce, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Design-Digital-Product-Store
-- I need a modern, user-friendly e-commerce website designed to sell digital products, specifically de
-
-## F7276 Used Car Sales Facility Construction
-- found: 2026-12-20 17:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Project Management, Commercial Cleaning, Building Design, Building Information Modeling, Building Engineering, Construction
-- url: https://www.freelancer.com/projects/construction/Used-Car-Sales-Facility-Construction
-- I'm looking for a skilled contractor to build a comprehensive facility for displaying and selling us
-
-## F7275 SEO Link Building Campaign
-- found: 2026-12-20 17:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/SEO-Link-Building-Campaign
-- I need a link-building campaign focused on improving rankings for specific keywords. Please secure 
-
-## F7274 Configure IP-Based Postfix Relay
-- found: 2026-12-20 17:31 | USD 10.0-30.0 fixed | bids: 46
-- skills: System Admin, Linux, DNS, Network Administration, Network Security, Postfix
-- url: https://www.freelancer.com/projects/postfix/Configure-Based-Postfix-Relay
-- I need to fix the SMTP relay configuration on my Proxmox SMTP server and/or Postfix engine. Specific
-
-## F7273 Church Roof Repair Grant Writer
-- found: 2026-12-20 17:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Project Management, Research, Grant Writing, Fundraising, Proposal Writing, Content Writing
-- url: https://www.freelancer.com/projects/grant-writing/Church-Roof-Repair-Grant-Writer-40876382
-- I'm seeking an experienced grant writer to help secure funding for a church roof repair. The roof is
-
-## F7272 Custom Memorial Pendant Prototype and Small Reorders
-- found: 2026-12-20 17:31 | USD 100.0-400.0 fixed | bids: 16
-- skills: CAD/CAM, Casting, Prototyping
-- url: https://www.freelancer.com/projects/prototyping/Custom-Memorial-Pendant-Prototype-Small
-- I’m looking for a U.S.-based jewelry maker to produce one physical sample of an original decorative 
-
-## F7271 Techno-Economic Assessment of Steel Pathways - 20/12/2026 08:32 EST
-- found: 2026-12-20 17:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Research, Chemical Engineering, Research Writing, Industrial Engineering, Statistical Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/chemical-engineering/Techno-Economic-Assessment-Steel
-- I need a detailed techno-economic assessment comparing two steel-making pathways: traditional blast 
-
-## F7270 STAR Daily Excel Data Updates
-- found: 2026-12-20 17:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Daily-Excel-Data-Updates
-- I need help with daily Excel work involving entering and updating data from another Excel file or an
-
-## F7269 STAR Convert Excel Sheets to PDFs
-- found: 2026-12-20 17:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-management/Convert-Excel-Sheets-PDFs
-- I need Excel workbooks converted into separate PDF files, with each worksheet exported as its own PD
-
-## F7268 Set up Google Account and YouTube channel for small business (24h)
-- found: 2026-12-20 17:31 | USD 10.0-10.0 fixed | bids: 6
-- skills: Virtual Assistant, YouTube
-- url: https://www.freelancer.com/projects/virtual-assistant/Set-Google-Account-YouTube-channel
-- Digital Growth Services, a small business, needs a Google Account and a YouTube channel set up, fini
-
-## F7267 SEO EXPERT / MENTOR WANTED — A–Z COMPLETE SEO MASTERY -- 2
-- found: 2026-12-20 17:31 | USD 750.0-1500.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/internet-marketing/SEO-EXPERT-MENTOR-WANTED-COMPLETE-40876318
-- I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
