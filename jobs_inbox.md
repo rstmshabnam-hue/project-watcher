@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 10:01 Istanbul
+updated: 2026-12-23 12:01 Istanbul
+
+## J1522 İş Geliştirme Uzmanı
+- Organuca® | Ankara, Türkiye | LinkedIn remote | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503182592
+
+## J1521 International Senior E-Commerce Specialist
+- NOCTURNE | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503502536
+
+## J1520 Ürün ve Pazarlama Uzmanı
+- SpeedWA | Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503538590
+
+## J1519 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503578724
+
+## J1518 Kıdemli Perakende & Mağaza Kanalları Geliştirme Uzmanı
+- EcoFlow Türkiye - BOEMAR | Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503574876
+
+## J1517 Satış Destek Uzmanı
+- KnoHu | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503579983
+
+## J1516 PROJE SATIŞ UZMANI
+- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503596008
+
+## J1515 Portföy Yöneticisi
+- Hedef Filo | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4481883893
+
+## J1514 Commercial Specialist
+- Sanat Rayan Pars | صنعت رایان پارس | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4503587264
+
+## J1513 KOBİ Müşteri İlişkileri Yöneticisi - İstanbul Anadolu Yakası (Asian side)
+- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
+- url: https://www.linkedin.com/jobs/view/4505903802
 
 ## J1512 Yurtdışı Operasyon Uzmanı
 - Tat Gıda | Istanbul, Türkiye | LinkedIn | found 2026-12-23 10:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-23 10:01 Istanbul
 ## J1223 Kıdemli Ticari Ofis Uzmanı
 - Ronesans Endustri Tesisleri | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
 - url: https://www.linkedin.com/jobs/view/4492902681
-
-## J1222 Global Sales Analytics & Pricing Executive (Asian side)
-- Kastamonu Entegre | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4501654593
-
-## J1221 Strategic Alliances Jr. Executive / Executive
-- Humanis | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4501658071
-
-## J1220 PLASTİK CERRAHİ AMELİYATHANE HEMŞİRESİ ARANIYOR (Asian side)
-- SURGICRAFTERS | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
-- url: https://www.linkedin.com/jobs/view/4502003312
-
-## J1219 Senior Treasury & Risk Trader
-- FTD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
-- url: https://www.linkedin.com/jobs/view/4503705349
-
-## J1218 Sales Manager - Plastic Additives
-- NewGene HR Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
-- url: https://www.linkedin.com/jobs/view/4501688712
-
-## J1217 Business Development Specialist
-- ManpowerGroup Türkiye | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
-- url: https://www.linkedin.com/jobs/view/4501692710
-
-## J1216 Partnership Relations & Sales Manager
-- OBSS | Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
-- url: https://www.linkedin.com/jobs/view/4501684867
-
-## J1215 Business Development Manager (Rental Properties)
-- Colife Global | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-17 18:01
-- url: https://www.linkedin.com/jobs/view/4501664992
-
-## J1214 Satış Elemanı
-- SM AGIZ VE DIS SAGLIGI POLIKLINIK | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4501685438
-
-## J1213 Hurda Satın Alma Müdürü
-- Hursan Paslanmaz Çelik | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4502384190

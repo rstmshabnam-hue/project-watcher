@@ -1744,112 +1744,23 @@
 "li:4505616240": 1797994866,
 "li:4503590119": 1798009267,
 "li:4503564738": 1798009267,
-"li:4503578436": 1798009267
+"li:4503578436": 1798009267,
+"li:4505903802": 1798016500,
+"li:4503587264": 1798016500,
+"li:4481883893": 1798016500,
+"li:4503596008": 1798016500,
+"li:4503579983": 1798016500,
+"li:4503574876": 1798016500,
+"li:4503578724": 1798016500,
+"li:4503538590": 1798016500,
+"li:4503502536": 1798016500,
+"li:4503529636": 1798016500,
+"li:4503182592": 1798016500
 },
-"counter": 1512,
-"last_run": 1798009267.5353487,
+"counter": 1522,
+"last_run": 1798016500.9045396,
 "initialized": true,
 "sent": [
-{
-"num": "J1213",
-"title": "Hurda Satın Alma Müdürü",
-"company": "Hursan Paslanmaz Çelik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502384190",
-"location": "Istanbul, Türkiye",
-"t": 1797512455,
-"asian": false
-},
-{
-"num": "J1214",
-"title": "Satış Elemanı",
-"company": "SM AGIZ VE DIS SAGLIGI POLIKLINIK",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501685438",
-"location": "Esenyurt, Istanbul, Türkiye",
-"t": 1797512455,
-"asian": false
-},
-{
-"num": "J1215",
-"title": "Business Development Manager (Rental Properties)",
-"company": "Colife Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501664992",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797519660,
-"asian": false
-},
-{
-"num": "J1216",
-"title": "Partnership Relations & Sales Manager",
-"company": "OBSS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501684867",
-"location": "Istanbul, Türkiye",
-"t": 1797519660,
-"asian": false
-},
-{
-"num": "J1217",
-"title": "Business Development Specialist",
-"company": "ManpowerGroup Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501692710",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797519660,
-"asian": false
-},
-{
-"num": "J1218",
-"title": "Sales Manager - Plastic Additives",
-"company": "NewGene HR Consultancy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501688712",
-"location": "Istanbul, Türkiye",
-"t": 1797519660,
-"asian": false
-},
-{
-"num": "J1219",
-"title": "Senior Treasury & Risk Trader",
-"company": "FTD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503705349",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797519660,
-"asian": false
-},
-{
-"num": "J1220",
-"title": "PLASTİK CERRAHİ AMELİYATHANE HEMŞİRESİ ARANIYOR",
-"company": "SURGICRAFTERS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502003312",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797519660,
-"asian": true
-},
-{
-"num": "J1221",
-"title": "Strategic Alliances Jr. Executive / Executive",
-"company": "Humanis",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501658071",
-"location": "Istanbul, Türkiye",
-"t": 1797526866,
-"asian": false
-},
-{
-"num": "J1222",
-"title": "Global Sales Analytics & Pricing Executive",
-"company": "Kastamonu Entegre",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501654593",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797526866,
-"asian": true
-},
 {
 "num": "J1223",
 "title": "Kıdemli Ticari Ofis Uzmanı",
@@ -4748,6 +4659,106 @@
 "url": "https://www.linkedin.com/jobs/view/4503564738",
 "location": "Istanbul, Türkiye",
 "t": 1798009267,
+"asian": false
+},
+{
+"num": "J1513",
+"title": "KOBİ Müşteri İlişkileri Yöneticisi - İstanbul Anadolu Yakası",
+"company": "Akbank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505903802",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798016500,
+"asian": true
+},
+{
+"num": "J1514",
+"title": "Commercial Specialist",
+"company": "Sanat Rayan Pars | صنعت رایان پارس",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503587264",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1515",
+"title": "Portföy Yöneticisi",
+"company": "Hedef Filo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4481883893",
+"location": "Kâğıthane, Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1516",
+"title": "PROJE SATIŞ UZMANI",
+"company": "Gizli",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503596008",
+"location": "Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1517",
+"title": "Satış Destek Uzmanı",
+"company": "KnoHu",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503579983",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1518",
+"title": "Kıdemli Perakende & Mağaza Kanalları Geliştirme Uzmanı",
+"company": "EcoFlow Türkiye - BOEMAR",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503574876",
+"location": "Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1519",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503578724",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798016500,
+"asian": true
+},
+{
+"num": "J1520",
+"title": "Ürün ve Pazarlama Uzmanı",
+"company": "SpeedWA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503538590",
+"location": "Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1521",
+"title": "International Senior E-Commerce Specialist",
+"company": "NOCTURNE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503502536",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798016500,
+"asian": false
+},
+{
+"num": "J1522",
+"title": "İş Geliştirme Uzmanı",
+"company": "Organuca®",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503182592",
+"location": "Ankara, Türkiye",
+"t": 1798016500,
 "asian": false
 }
 ]
