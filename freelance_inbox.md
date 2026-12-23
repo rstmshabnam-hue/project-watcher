@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 05:31 Istanbul
+updated: 2026-12-23 06:32 Istanbul
+
+## F7947 I want to publish my article on your medium
+- found: 2026-12-23 06:32 | INR 600.0-1500.0 fixed | bids: 10
+- skills: SEO, Article Writing, Content Writing, Social Media Marketing, Online Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/want-publish-article-your-medium
+- I want to publish my article on your medium, if your article get indexed and show rich test results 
+
+## F7946 STAR Urgent Business Contact Research
+- found: 2026-12-23 06:32 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Entry, Research, Excel, Web Search, Data Analysis, Lead Generation
+- url: https://www.freelancer.com/projects/data-analysis/Urgent-Business-Contact-Research
+- I need rapid, accurate research to find business contact details. For each relevant contact, I need 
+
+## F7945 STAR Figma Landing Page for Vyapar Expert
+- found: 2026-12-23 06:32 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Figma
+- url: https://www.freelancer.com/projects/figma/Figma-Landing-Page-for-Vyapar
+- I need a Figma-only landing page design for my brand, Vyapar Expert, using https://cleartax.in/ as a
+
+## F7944 STAR Copy Website Text to Excel
+- found: 2026-12-23 06:32 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Copywriting, Data Processing, Data Entry, Excel, Web Search, Data Extraction
+- url: https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel
+- I need all text from a website copied accurately into an Excel spreadsheet. Please preserve the orig
+
+## F7943 Part-Time Digital Marketing Executive -- 2
+- found: 2026-12-23 06:32 | INR 8000.0-12000.0 fixed | bids: 5
+- skills: Internet Marketing, SEO, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Part-Time-Digital-Marketing-Executive
+- I need a creative and enthusiastic Part-Time Digital Marketing Executive to support AHBS TECH remote
 
 ## F7942 Professional Business Writer Needed for Corporate Content Development
 - found: 2026-12-23 05:31 | USD 250.0-750.0 fixed | bids: 33
@@ -4716,51 +4746,3 @@ updated: 2026-12-23 05:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Adobe Lightroom, Image Processing
 - url: https://www.freelancer.com/projects/adobe-lightroom/Realistic-Nighttime-Photo-Edit
 - I need one photo transformed from a daytime scene into a natural dark blue evening setting. Please e
-
-## F7156 Narrate a Self Help Audiobook
-- found: 2026-12-20 05:31 | CAD 30.0-250.0 fixed | bids: 5
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/audiobook/Narrate-Self-Help-Audiobook
-- I need a complete audiobook narration for my 110-page self-help book. The delivery should feel warm
-
-## F7155 Healthy Weight-Loss Blog Writer
-- found: 2026-12-20 05:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Healthy-Weight-Loss-Blog-Writer
-- I need engaging health and wellness blog articles focused on healthy eating and nutrition for people
-
-## F7154 Lifestyle Destination Guide Writer
-- found: 2026-12-20 05:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Travel Writing, Creative Writing
-- url: https://www.freelancer.com/projects/travel-writing/Lifestyle-Destination-Guide-Writer
-- I need engaging lifestyle and culture articles centered on travel, food and local experiences. The m
-
-## F7153 Sales-Focused Social Media Content
-- found: 2026-12-20 05:31 | GBP 5.0-10.0 hourly | bids: 33
-- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Sales-Focused-Social-Media-Content-40875640
-- I need engaging social media posts for TikTok and Instagram that help generate more sales or enquiri
-
-## F7152 Professional Portrait Photo Retouching
-- found: 2026-12-20 05:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/photo-retouching/Professional-Portrait-Photo-Retouching-40875643
-- I need portrait or personal photos edited to look polished, natural, and professional. The work incl
-
-## F7151 STAR Posts and Website for Enquiries OTHAKU
-- found: 2026-12-20 05:31 | INR 1500.0-12500.0 fixed | bids: 34
-- skills: Website Design, Graphic Design, HTML, Content Writing, Social Media Marketing, Web Design
-- url: https://www.freelancer.com/projects/web-design/Posts-Website-for-Enquiries-OTHAKU
-- I need 5 Instagram/Facebook post designs and a simple one-page website for a shop or product busines
-
-## F7150 Social Media App Promotion Specialist
-- found: 2026-12-20 05:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Internet Marketing, Project Management, Facebook Marketing, Analytics, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/analytics/Social-Media-App-Promotion-Specialist
-- I'm looking for an experienced social media promoter to help drive sign-ups and purchases for my new
-
-## F7149 Rustic Food Label Design -- 2
-- found: 2026-12-20 05:31 | USD 250.0-750.0 fixed | bids: 108
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Creative Design, Label Design
-- url: https://www.freelancer.com/projects/label-design/Rustic-Food-Label-Design-40875656
-- I'm seeking a creative designer to create a rustic, handmade-style label for my food product. The la
