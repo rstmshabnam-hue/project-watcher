@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 02:00 Istanbul
+updated: 2026-12-23 04:01 Istanbul
+
+## J1509 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 04:01
+- url: https://www.linkedin.com/jobs/view/4503554441
 
 ## J1508 Enterprise Account Executive
 - GGAtech | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 02:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-23 02:00 Istanbul
 ## J1210 Uluslararası Satış Uzmanı
 - MAYCLINIK | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
 - url: https://www.linkedin.com/jobs/view/4501696146
-
-## J1209 Account Manager, Coface Global Solutions (CGS)
-- Coface | Greater Istanbul | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4503478267
