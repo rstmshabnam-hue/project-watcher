@@ -3,8 +3,9 @@
 
 Every 30 minutes: read the newest ads on Ponisha, Karlancer and Parscoders, drop only what can't be
 delivered, let Claude judge the rest, and
-  1) keep every accepted ad in seen.json under "__inbox"  (Claude reads it every 2 hours and writes the proposals)
-  2) send the same new ads to Telegram right away, in one message (no budget filter, no daily cap, no digest)
+  1) keep every accepted ad in seen.json under "__inbox"  (Claude reads it every hour and writes the proposals)
+  2) send only failure alerts to Telegram; the ads themselves stay out of it (Shabnam, 23 Dec 2026: she had muted
+     the chat because of them and missed important news). Set ANNOUNCE_ADS = True to bring them back.
 Rules in plain words: RULES.md
 """
 import json, os, re, sys, time, html, math, urllib.request, urllib.parse
@@ -14,6 +15,7 @@ STATE_FILE = os.path.join(HERE, "seen.json")
 CONFIG_FILE = os.path.join(HERE, "config.json")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
+ANNOUNCE_ADS = False  # new ads to Telegram
 INBOX_DAYS = 4      # how long an ad stays in "__inbox"
 MAX_AI = 45         # Claude calls per run; the rest wait for the next run
 FIT_MIN = 5         # below this (0-10) the ad is dropped
@@ -316,6 +318,9 @@ def quiet_now():
 
 def announce(cfg, seen):
     """Send everything not yet announced, in as few messages as possible."""
+    if not ANNOUNCE_ADS:
+        seen["__unsent"] = []
+        return
     todo = seen.get("__unsent") or []
     if not todo or quiet_now() or not cfg.get("TELEGRAM_TOKEN"):
         return
