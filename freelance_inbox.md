@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 03:31 Istanbul
+updated: 2026-12-23 04:31 Istanbul
+
+## F7936 Strategic Islamic History Book Marketing
+- found: 2026-12-23 04:31 | CAD 50.0-350.0 fixed | bids: 28
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Strategic-Islamic-History-Book-Marketing
+- I'm looking for an experienced book marketing professional or agency to help promote my published bo
+
+## F7935 Road Bicycle Research & Durable Equipment Recommendations
+- found: 2026-12-23 04:31 | USD 10.0-30.0 fixed | bids: 22
+- skills: Research, CAD/CAM, Technical Writing, Mechanical Engineering, Materials Engineering, Web Search
+- url: https://www.freelancer.com/projects/market-research/Road-Bicycle-Research-Durable-Equipment
+- I'm looking for a knowledgeable and resourceful freelancer to help research affordable, durable and 
 
 ## F7934 Configure Kamailio SIP Trunk SBC
 - found: 2026-12-23 03:31 | USD 250.0-750.0 fixed | bids: 30
@@ -4752,33 +4764,3 @@ updated: 2026-12-23 03:31 Istanbul
 - skills: Project Management, Financial Analysis, Excel Macros, Data Visualization, Data Analysis, Data Integration
 - url: https://www.freelancer.com/projects/data-integration/Custom-Excel-Invoice-Template
 - I'm looking for a freelancer to create a custom one-page invoice template that integrates with my Ex
-
-## F7142 Convert PDF to Matching Word
-- found: 2026-12-20 03:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: Graphic Design, Data Entry, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/data-entry/Convert-PDF-Matching-Word
-- I need PDF pages converted into an editable Microsoft Word document. The PDF contains mostly plain t
-
-## F7141 Shopify Perfume Store Setup
-- found: 2026-12-20 03:31 | INR 12500.0-37500.0 fixed | bids: 50
-- skills: Website Design, Graphic Design, SEO, Shopping Cart Integration, eCommerce, Product Management
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Perfume-Store-Setup
-- I need a Shopify website for selling physical perfume products online. The store will launch with 1 
-
-## F7140 Wedding Dress Restoration in Photoshop
-- found: 2026-12-20 03:31 | USD 30.0-250.0 fixed | bids: 71
-- skills: Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/adobe-photoshop/Wedding-Dress-Restoration-Photoshop
-- I need a skilled Photoshop expert to restore a part of my wedding dress that got ripped in a photo. 
-
-## F7139 Looking for a Instagram Marketing Strategist | Independent Short Film
-- found: 2026-12-20 03:31 | USD 30.0-250.0 fixed | bids: 22
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Looking-for-Instagram-Marketing
-- I’m looking for an experienced digital marketing strategist to help grow the Instagram presence of a
-
-## F7138 CPA Audit Report Preparation
-- found: 2026-12-20 03:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Accounting, Financial Research, Finance, Business Analysis, Audit, Financial Analysis
-- url: https://www.freelancer.com/projects/audit/CPA-Audit-Report-Preparation
-- I need support preparing a CPA audit report. The work should be completed accurately and professiona
