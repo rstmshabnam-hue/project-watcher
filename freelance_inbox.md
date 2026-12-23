@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 14:32 Istanbul
+updated: 2026-12-23 15:32 Istanbul
+
+## F8070 Pre-Employment Vetting in Cypress -- 2
+- found: 2026-12-23 15:32 | USD 30.0-250.0 fixed | bids: 0
+- skills: Photography, Data Processing, Project Management, Report Writing, Photo Editing, Compliance
+- url: https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Cypress
+- We need 3 things from you: 1-7-8 Geo tagged site visit pictures with signage visible(internal and ex
+
+## F8069 Service Selling Web App Development
+- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 126
+- skills: Website Design, Graphic Design, Web Development, Backend Development, Frontend Development, Web Application
+- url: https://www.freelancer.com/projects/web-development/Service-Selling-Web-App-Development
+- I need a website or web app built to sell services such as consulting, design, or repairs online. Th
+
+## F8068 Pre-vetting employment verification, Bristol
+- found: 2026-12-23 15:32 | USD 10.0-70.0 fixed | bids: 2
+- skills: Data Entry, Research, Proofreading, Compliance, Local Job, Data Analysis
+- url: https://www.freelancer.com/projects/data-entry/Pre-vetting-employment-verification-40880613
+- need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy an
+
+## F8067 Logbook Pre-Vetting in Bremen
+- found: 2026-12-23 15:32 | USD 10.0-60.0 fixed | bids: 1
+- skills: Data Entry, Research, Proofreading, Technical Writing, Editing, Report Writing
+- url: https://www.freelancer.com/projects/document-checking/Logbook-Pre-Vetting-Bremen
+- need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy an
+
+## F8066 Publish Personal Story on Medium
+- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 18
+- skills: Copywriting, Publishing, Ghostwriting, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/publishing/Publish-Personal-Story-Medium
+- I want to publish a personal story or opinion article on an established Medium publication to reach 
+
+## F8065 HOT STAR US Client Communication Specialist Needed
+- found: 2026-12-23 15:32 | USD 8.0-15.0 hourly | bids: 3
+- skills: Data Entry, Excel, Virtual Assistant, Technical Support, Software Development, Customer Service
+- url: https://www.freelancer.com/projects/customer-success/Client-Communication-Specialist-Needed
+- We are a growing software development team looking for a US-based Client Communication Specialist to
+
+## F8064 Amazon and Flipkart Selling Support
+- found: 2026-12-23 15:32 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: eCommerce, Product Descriptions, eBay, Amazon Web Services
+- url: https://www.freelancer.com/projects/amazon-web-services/Amazon-Flipkart-Selling-Support
+- I am starting to sell products on Amazon and Flipkart and need hands-on support to get my marketplac
+
+## F8063 Choir Room Acoustics Consultation
+- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 3
+- skills: Audio Services, Music, Sound Design, Audio Production, Acoustical Engineering, Audio Processing
+- url: https://www.freelancer.com/projects/acoustical-engineering/Choir-Room-Acoustics-Consultation
+- I'm looking for a professional to enhance the sound quality in our choir practice room. We primarily
+
+## F8062 Educational How-To Blog Writer
+- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 0
+- skills: Copywriting, Blog, Technical Writing, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Educational-How-Blog-Writer
+- I need clear, engaging educational how-to articles for readers who already have some knowledge of th
+
+## F8061 STAR LabVIEW Software for Production Machine
+- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Electronics, Software Architecture, PLC & SCADA, LabVIEW, Embedded Systems, Alarm Systems
+- url: https://www.freelancer.com/projects/alarm-systems/LabVIEW-Software-for-Production-Machine
+- I need a LabVIEW software developer to create a control system for a production or assembly machine.
+
+## F8060 Legal Review of Consultancy Agreement
+- found: 2026-12-23 15:32 | GBP 20.0-250.0 fixed | bids: 19
+- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing
+- url: https://www.freelancer.com/projects/legal/Legal-Review-Consultancy-Agreement
+- I need a detailed legal review of a consultancy agreement. Key focus areas: - Fixed term commitmen
+
+## F8059 SEO for High-Profit Products
+- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 71
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/SEO-for-High-Profit-Products
+- I need SEO improvements for my website to get more visitors from Google, with the main focus on my o
+
+## F8058 STAR Find Honey Buyers in Europe
+- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, Excel, Sales, Leads, Web Search, Market Research
+- url: https://www.freelancer.com/projects/market-research/Find-Honey-Buyers-Europe
+- I export processed and filtered honey from India and need support finding genuine buyers in Europe a
+
+## F8057 SEO Blog Content Specialist Needed for Ongoing Projects
+- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 60
+- skills: Copywriting, Internet Marketing, SEO, Link Building, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/SEO-Blog-Content-Specialist-Needed
+- I need ongoing SEO-focused content for product or service pages, with the main goal of helping these
+
+## F8056 STAR Modern Fashion & Clothing Brand Website Development
+- found: 2026-12-23 15:32 | INR 1500.0-12500.0 fixed | bids: 60
+- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/nextjs/Modern-Fashion-Clothing-Brand-Website
+- I am looking for a skilled website developer to design and develop a premium, modern website for a f
+
+## F8055 STAR Claude AI Agents for Amazon Seller Central & Amazon Ads
+- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 83
+- skills: Cloud Computing, Natural Language, API, Data Analysis, Amazon, Amazon FBA
+- url: https://www.freelancer.com/projects/amazon/Claude-Agents-for-Amazon-Seller
+- Hello, We are a young company selling dietary supplements across Europe through Amazon FBA. We oper
+
+## F8054 STAR Create Test Questions and Answers for an AI Document-Based Q&A System
+- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 63
+- skills: Data Processing, Data Entry, Excel, JSON, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-annotation/Create-Test-Questions-Answers-for
+- We are looking for a reliable freelancer to help us create test datasets for our existing Document-B
 
 ## F8053 Build Authority With Quality Backlinks
 - found: 2026-12-23 14:32 | INR 600.0-1500.0 fixed | bids: 65
@@ -4848,93 +4950,3 @@ updated: 2026-12-23 14:32 Istanbul
 - skills: Python, Linux, SQL, Troubleshooting, Ubuntu, Network Administration
 - url: https://www.freelancer.com/projects/devops/Service-Delivery-Engineer-Needed
 - Job Overview Techment is looking for a skilled Service Delivery Engineer with a good understanding o
-
-## F7245 Mass Communication Research Paper
-- found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
-- url: https://www.freelancer.com/projects/academic-writing/Mass-Communication-Research-Paper-40876123
-- I need a full academic paper or literature review in Mass Communication written from my outline or t
-
-## F7244 Virtual Boyfriend Rental Platform
-- found: 2026-12-20 14:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Website Design, Web Search
-- url: https://www.freelancer.com/projects/website-design/Virtual-Boyfriend-Rental-Platform
-- I need an online rental boyfriend service focused on virtual dates and entertainment. Users should b
-
-## F7243 Meesho Fashion & Beauty Articles
-- found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/marketing/Meesho-Fashion-Beauty-Articles
-- I need engaging promotional articles that help increase sales of Meesho products. The content should
-
-## F7242 UAV Autopilot PCB Design -- 2
-- found: 2026-12-20 14:31 | INR 37500.0-75000.0 fixed | bids: 6
-- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/UAV-Autopilot-PCB-Design
-- I'm seeking an experienced PCB designer to create a custom carrier board for the Pixhawk 4 or Cube O
-
-## F7241 Financial Modeling & Debt Structuring Expert
-- found: 2026-12-20 14:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Accounting, Financial Research, Finance, Business Analysis, Fundraising, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-modeling/Financial-Modeling-Debt-Structuring
-- I'm seeking a US based company owner or CFO who could provide me with the non binding letter of inte
-
-## F7240 Global Friend Finder Chat App -- 2
-- found: 2026-12-20 14:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Shopify Templates, UI / User Interface, Backend Development, Shopify Development, User Experience Research
-- url: https://www.freelancer.com/projects/ui-design/Global-Friend-Finder-Chat-App
-- I'm seeking an experienced developer to create a website on shopify and also give me training for ho
-
-## F7239 web store designing on shopify
-- found: 2026-12-20 14:31 | INR 1500.0-12500.0 fixed | bids: 49
-- skills: Website Design, Branding, Shopify Templates, Shopify, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/web-design/web-store-designing-shopify
-- I need a professionally designed Shopify webstore to promote and sell professional or creative servi
-
-## F7238 HOT STAR Secure My First Freelancer Projects
-- found: 2026-12-20 14:31 | USD 30.0-250.0 fixed | bids: 4
-- skills: Project Management, Research, Financial Research, Statistics, Business Analysis, Freelancer API
-- url: https://www.freelancer.com/projects/business-consultant/Secure-First-Freelancer-Projects
-- Freelancer.com Client Acquisition Specialist – Help Me Win My First Projects I'm looking for an exp
-
-## F7237 Article rewriting/data analysis
-- found: 2026-12-20 14:31 | GBP 10.0-15.0 hourly | bids: 35
-- skills: Data Entry, Research, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/data-analysis/Article-rewriting-data-analysis
-- I need an elaborate, research-based article on a health and science topic for general readers to be 
-
-## F7236 Daily Data Entry & Typing Work
-- found: 2026-12-20 14:31 | AUD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Daily-Data-Entry-Typing-Work
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need 
-
-## F7235 Performance Marketing Specialist – Saudi Market | Meta, Google, TikTok & Snapchat Ads
-- found: 2026-12-20 14:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Google Analytics, Conversion Rate Optimization, Snapchat, Digital Marketing, PPC Marketing, Google Tag Management
-- url: https://www.freelancer.com/projects/google-ads/Performance-Marketing-Specialist-Saudi
-- We are looking for an experienced, results-driven performance marketing freelancer to manage paid ad
-
-## F7234 STAR Convert Excel Files to PDFs
-- found: 2026-12-20 14:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Files-PDFs-40876163
-- I need Excel files converted into PDF format while keeping the same layout as the original Excel she
-
-## F7233 STAR Urgent 150 Pages - Blog Writing
-- found: 2026-12-20 14:31 | AUD 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Data Entry, Excel, Article Writing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Urgent-Pages-Blog-Writing
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need 
-
-## F7232 Client Acquisition Specialist Needed for Digital Marketing Agency
-- found: 2026-12-20 14:31 | USD 50.0-100.0 fixed | bids: 1
-- skills: Internet Marketing, Facebook Marketing, YouTube, Leads, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Client-Acquisition-Specialist-Needed-for
-- I'm running a digital marketing agency and looking for an experienced freelancer who can help me fin
-
-## F7231 Professional Graphic Design & Social Media Branding Services
-- found: 2026-12-20 14:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Graphic Design, Photoshop, Branding, Brochure Design, Flyer Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media
-- I am looking for professional and creative graphic design solutions to establish a strong, consisten
