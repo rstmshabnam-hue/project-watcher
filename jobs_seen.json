@@ -1766,122 +1766,26 @@
 "li:4503808208": 1798030899,
 "li:4503595896": 1798030899,
 "li:4504663391": 1798030899,
-"li:4496597763": 1798030899
+"li:4496597763": 1798030899,
+"li:4505946597": 1798038090,
+"li:4504675955": 1798038090,
+"li:4503831053": 1798038090,
+"li:4505938924": 1798038090,
+"li:4503595348": 1798038090,
+"li:4505939228": 1798038090,
+"li:4122153331": 1798038090,
+"li:4504663866": 1798038090,
+"li:4503817169": 1798038090,
+"li:4503595853": 1798038090,
+"li:4480964052": 1798038090,
+"li:4503823417": 1798038090,
+"li:4505953324": 1798038090,
+"li:4503809692": 1798038090
 },
-"counter": 1533,
-"last_run": 1798030899.0478795,
+"counter": 1544,
+"last_run": 1798038090.1432111,
 "initialized": true,
 "sent": [
-{
-"num": "J1234",
-"title": "Dijital Medya ve Performans Pazarlama Kıdemli Uzmanı",
-"company": "Hayat",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501683846",
-"location": "Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1235",
-"title": "Growth Manager (Mid/Senior)",
-"company": "Codeway",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487000977",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1236",
-"title": "MARKETING & GROWTH MANAGER",
-"company": "The New Lab",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501699384",
-"location": "Eyüpsultan, Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1237",
-"title": "Client Success Specialist/Executive",
-"company": "Vispera",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502197574",
-"location": "Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1238",
-"title": "Regional Sales Manager - TÜRKİYE",
-"company": "Tate & Lyle",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502444718",
-"location": "Greater Istanbul",
-"t": 1797541269,
-"asian": false
-},
-{
-"num": "J1239",
-"title": "Customer Relations Responsible, Account Manager – Cloud Technologies",
-"company": "Kartaca",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503447523",
-"location": "Istanbul, Türkiye",
-"t": 1797541269,
-"asian": false
-},
-{
-"num": "J1240",
-"title": "Account Specialist",
-"company": "Mintegral",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502360236",
-"location": "Istanbul, Türkiye",
-"t": 1797541269,
-"asian": false
-},
-{
-"num": "J1241",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501692020",
-"location": "Greater Istanbul",
-"t": 1797541269,
-"asian": false
-},
-{
-"num": "J1242",
-"title": "İstinye Park Boutique Fashion Advisor",
-"company": "CHANEL",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502451131",
-"location": "Greater Istanbul",
-"t": 1797541269,
-"asian": false
-},
-{
-"num": "J1243",
-"title": "Ticari Satış ve İş Geliştirme Uzmanı (B2B)",
-"company": "Referansal",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502019778",
-"location": "Istanbul, Türkiye",
-"t": 1797548465,
-"asian": false
-},
-{
-"num": "J1244",
-"title": "Business Development Senior Specialist",
-"company": "Hesapkurdu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502019585",
-"location": "Greater Istanbul",
-"t": 1797548465,
-"asian": false
-},
 {
 "num": "J1245",
 "title": "Satış Destek Uzmanı",
@@ -4770,6 +4674,116 @@
 "url": "https://www.linkedin.com/jobs/view/4496597763",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1798030899,
+"asian": false
+},
+{
+"num": "J1534",
+"title": "Sales Lead (Defense Industry)",
+"company": "HR Effect",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505946597",
+"location": "Greater Istanbul",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1535",
+"title": "Industry Sales Manager (Middle East)",
+"company": "Uplift People Consulting",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504675955",
+"location": "Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1536",
+"title": "Regional Sales Manager",
+"company": "LIQUI MOLY Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503831053",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1537",
+"title": "Account Manager",
+"company": "Foodhub",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505938924",
+"location": "Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1538",
+"title": "Satış Destek ve Operasyon Uzmanı",
+"company": "ITSTACK Bilgi Sistemleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503595348",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1539",
+"title": "Business Unit Support Specialist ( **Engelli Kadrosu/Belonging to disabled categories under Turkish Law / Labor Act no:4857 )",
+"company": "Hewlett Packard Enterprise",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505939228",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1540",
+"title": "ihracat satış uzmanı",
+"company": "Dünya Plastik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4122153331",
+"location": "Bağcılar, Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1541",
+"title": "Digital Marketing Specialist",
+"company": "Doğuş Hospitality & Retail Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503817169",
+"location": "Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1542",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503595853",
+"location": "Greater Istanbul",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1543",
+"title": "Product Marketing Manager",
+"company": "team.blue",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4480964052",
+"location": "Istanbul, Türkiye",
+"t": 1798038090,
+"asian": false
+},
+{
+"num": "J1544",
+"title": "Yurtdışı Araç Sevk Yöneticisi",
+"company": "Sertrans Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505953324",
+"location": "Istanbul, Türkiye",
+"t": 1798038090,
 "asian": false
 }
 ]

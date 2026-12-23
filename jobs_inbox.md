@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 16:01 Istanbul
+updated: 2026-12-23 18:01 Istanbul
+
+## J1544 Yurtdışı Araç Sevk Yöneticisi
+- Sertrans Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4505953324
+
+## J1543 Product Marketing Manager
+- team.blue | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4480964052
+
+## J1542 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4503595853
+
+## J1541 Digital Marketing Specialist
+- Doğuş Hospitality & Retail Group | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4503817169
+
+## J1540 ihracat satış uzmanı
+- Dünya Plastik | Bağcılar, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4122153331
+
+## J1539 Business Unit Support Specialist ( **Engelli Kadrosu/Belonging to disabled categories under Turkish Law / Labor Act no:4857 )
+- Hewlett Packard Enterprise | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4505939228
+
+## J1538 Satış Destek ve Operasyon Uzmanı
+- ITSTACK Bilgi Sistemleri | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4503595348
+
+## J1537 Account Manager
+- Foodhub | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4505938924
+
+## J1536 Regional Sales Manager
+- LIQUI MOLY Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4503831053
+
+## J1535 Industry Sales Manager (Middle East)
+- Uplift People Consulting | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4504675955
+
+## J1534 Sales Lead (Defense Industry)
+- HR Effect | Greater Istanbul | LinkedIn | found 2026-12-23 18:01
+- url: https://www.linkedin.com/jobs/view/4505946597
 
 ## J1533 Alacak Takip ve Raporlama Uzmanı
 - Arkas Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-23 16:01 Istanbul
 ## J1245 Satış Destek Uzmanı
 - Ensight Data & AI | Istanbul, Türkiye | LinkedIn | found 2026-12-18 04:00
 - url: https://www.linkedin.com/jobs/view/4502024366
-
-## J1244 Business Development Senior Specialist
-- Hesapkurdu | Greater Istanbul | LinkedIn | found 2026-12-18 02:01
-- url: https://www.linkedin.com/jobs/view/4502019585
-
-## J1243 Ticari Satış ve İş Geliştirme Uzmanı (B2B)
-- Referansal | Istanbul, Türkiye | LinkedIn | found 2026-12-18 02:01
-- url: https://www.linkedin.com/jobs/view/4502019778
-
-## J1242 İstinye Park Boutique Fashion Advisor
-- CHANEL | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
-- url: https://www.linkedin.com/jobs/view/4502451131
-
-## J1241 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
-- url: https://www.linkedin.com/jobs/view/4501692020
-
-## J1240 Account Specialist
-- Mintegral | Istanbul, Türkiye | LinkedIn | found 2026-12-18 00:01
-- url: https://www.linkedin.com/jobs/view/4502360236
-
-## J1239 Customer Relations Responsible, Account Manager – Cloud Technologies
-- Kartaca | Istanbul, Türkiye | LinkedIn | found 2026-12-18 00:01
-- url: https://www.linkedin.com/jobs/view/4503447523
-
-## J1238 Regional Sales Manager - TÜRKİYE
-- Tate & Lyle | Greater Istanbul | LinkedIn | found 2026-12-18 00:01
-- url: https://www.linkedin.com/jobs/view/4502444718
-
-## J1237 Client Success Specialist/Executive
-- Vispera | Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4502197574
-
-## J1236 MARKETING & GROWTH MANAGER
-- The New Lab | Eyüpsultan, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4501699384
-
-## J1235 Growth Manager (Mid/Senior)
-- Codeway | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4487000977
-
-## J1234 Dijital Medya ve Performans Pazarlama Kıdemli Uzmanı
-- Hayat | Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4501683846
