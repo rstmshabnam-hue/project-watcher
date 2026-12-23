@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 04:01 Istanbul
+updated: 2026-12-23 06:01 Istanbul
+
+## J1510 Key Account Manager
+- Pantum | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 06:01
+- url: https://www.linkedin.com/jobs/view/4505616240
 
 ## J1509 Territory Manager, Cardio Pulmonary
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-23 04:01 Istanbul
 ## J1211 Tercüman (Asian side)
 - Vera Clinic | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
 - url: https://www.linkedin.com/jobs/view/4501693322
-
-## J1210 Uluslararası Satış Uzmanı
-- MAYCLINIK | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4501696146
