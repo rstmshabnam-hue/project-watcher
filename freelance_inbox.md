@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 13:32 Istanbul
+updated: 2026-12-23 14:32 Istanbul
+
+## F8053 Build Authority With Quality Backlinks
+- found: 2026-12-23 14:32 | INR 600.0-1500.0 fixed | bids: 65
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/white-hat-seo/Build-Authority-With-Quality-Backlinks
+- I need an off-page SEO backlink campaign focused on improving the authority of my new website. Plea
+
+## F8052 Windows DMA Firmware Compatibility Testing
+- found: 2026-12-23 14:32 | USD 10.0-30.0 fixed | bids: 21
+- skills: C Programming, Microcontroller, C++ Programming, Network Administration, Documentation, Embedded Systems
+- url: https://www.freelancer.com/projects/firmware-development/Windows-DMA-Firmware-Compatibility
+- I need Windows-compatible DMA card firmware for legitimate hardware testing and device compatibility
+
+## F8051 Low-Cost Home Mushroom Growing Plan
+- found: 2026-12-23 14:32 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Gardening, Agronomy, Horticulture, Environmental Science, Sustainability
+- url: https://www.freelancer.com/projects/agronomy/Low-Cost-Home-Mushroom-Growing
+- I need a practical, low-cost plan to grow mushrooms for my household in a small outdoor covered area
+
+## F8050 Educational Certificate verification - Brussels, Belgium
+- found: 2026-12-23 14:32 | USD 10.0-45.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Human Resources, Compliance, Documentation
+- url: https://www.freelancer.com/projects/data-entry/Educational-Certificate-verification-40880560
+- Project Details I need a reliable freelancer for a document verification task. Requirements: - Verif
+
+## F8049 Meesho Product Promotion Articles
+- found: 2026-12-23 14:32 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Meesho-Product-Promotion-Articles
+- I need engaging product promotion articles for Meesho that help shoppers discover and buy products. 
+
+## F8048 Business Website Copywriting
+- found: 2026-12-23 14:32 | INR 2500.0-? hourly | bids: 22
+- skills: Copywriting, Ghostwriting, Product Descriptions, Content Writing, Content Strategy, SEO Writing
+- url: https://www.freelancer.com/projects/content-development/Business-Website-Copywriting
+- I need clear, persuasive website or service-page copy for my business. The content should communicat
+
+## F8047 Personal Loan Article Writer Needed
+- found: 2026-12-23 14:32 | USD 30.0-250.0 fixed | bids: 42
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/research/Personal-Loan-Article-Writer-Needed
+- I need clear, accurate, and engaging financial articles focused on personal loans. The content will 
+
+## F8046 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-23 14:32 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Branding, Article Writing, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/branding/are-looking-for-skilled-English
+- I need skilled English content writers to create persuasive product descriptions and sales copy that
+
+## F8045 Remote PTIN Tax Preparers Wanted
+- found: 2026-12-23 14:32 | USD 10.0-11.0 fixed | bids: 4
+- skills: Accounting, Sales, Tax Law, Entrepreneurship, Financial Planning, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-preparation/Remote-PTIN-Tax-Preparers-Wanted
+- Job Summary: ART Infinite Services LLC is partnering with self-motivated PTIN-holding Tax Preparers
+
+## F8044 STAR DPDP Compliance Software for Healthcare
+- found: 2026-12-23 14:32 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Data Processing, Project Management, Software Development, Compliance, Security, Data Governance
+- url: https://www.freelancer.com/projects/software-development/DPDP-Compliance-Software-for-Healthcare
+- I need a software solution for DPDP compliance in the Indian healthcare sector, required ASAP. The s
+
+## F8043 Entry level content writer and blog writers needed
+- found: 2026-12-23 14:32 | USD 250.0-750.0 fixed | bids: 51
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40880566
+- I need entry-level content and blog writers to create clear, engaging articles about Business and ma
+
+## F8042 STAR Data Entry and Website Copywriting
+- found: 2026-12-23 14:32 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Copywriting, Data Entry, Excel, Editing, Web Search, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40880579
+- I need support with data entry and website copywriting. The work may involve accurately organizing i
+
+## F8041 UAE Villa Quantity Takeoff & BOQ
+- found: 2026-12-23 14:32 | USD 30.0-250.0 fixed | bids: 20
+- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Information Modeling
+- url: https://www.freelancer.com/projects/quantity-surveying/UAE-Villa-Quantity-Takeoff-BOQ
+- Project Title: Quantity Takeoff and BOQ Preparation – Villa Project (UAE) Project Description: I a
+
+## F8040 Promuovere la Mia Attività Online
+- found: 2026-12-23 14:32 | EUR 12.0-18.0 hourly | bids: 46
+- skills: SEO, Email Marketing, Social Media Marketing, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/seo/Promuovere-Mia-Attivit-Online
+- Voglio far conoscere meglio la mia attività attraverso Google e i motori di ricerca. Mi serve un sup
+
+## F8039 Creator Acquisition Sales Closer Needed
+- found: 2026-12-23 14:32 | INR 75000.0-100000.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Facebook Marketing, Social Media Marketing, SaaS Sales, Account Management
+- url: https://www.freelancer.com/projects/b2b-marketing/Creator-Acquisition-Sales-Closer-Needed
+- Role Type: Part-Time / Freelance (100% Performance-Based Commission) Expected Hours: ~30 hours per w
+
+## F8038 ElevenLabs Voiceover Expert for YouTube
+- found: 2026-12-23 14:32 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Audio Services, Voice Talent, Commercials, Audio Production, Artificial Intelligence, ElevenLabs
+- url: https://www.freelancer.com/projects/ai-voiceover/ElevenLabs-Voiceover-Expert-for-YouTube
+- Project Title: AI Voiceover Generator / ElevenLabs Expert for YouTube Channel I am looking for a re
 
 ## F8037 Cross-Border Investment Licensing Roadmap
 - found: 2026-12-23 13:32 | NZD 200.0-400.0 fixed | bids: 6
@@ -4842,75 +4938,3 @@ updated: 2026-12-23 13:32 Istanbul
 - skills: Graphic Design, Photoshop, Branding, Brochure Design, Flyer Design, Social Media Marketing
 - url: https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media
 - I am looking for professional and creative graphic design solutions to establish a strong, consisten
-
-## F7230 Page Typing at Rs.10 INR
-- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Entry, Proofreading, Editing, Transcription, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/typing/Page-Typing-INR
-- I need pages typed accurately at Rs.10 INR per page. Please ensure the text is clear, properly forma
-
-## F7229 Home Spa Massage Session
-- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Health, Healthcare Sales, Health Care Management
-- url: https://www.freelancer.com/projects/healthcare-sales/Home-Spa-Massage-Session
-- I need a female massage therapist to provide a spa-style massage with oils at my home. The session s
-
-## F7228 Recruit Creators for Clipping Campaigns
-- found: 2026-12-20 13:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Internet Marketing, Sales, Marketing, Advertising, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Recruit-Creators-for-Clipping-Campaigns
-- Need someone recruitingcreators, coaches, and personal brands to launch clipping campaigns through h
-
-## F7227 JioMart Flipkart Promotion Articles
-- found: 2026-12-20 13:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Marketing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/JioMart-Flipkart-Promotion-Articles
-- I need engaging product promotion articles for JioMart and Flipkart, focused mainly on fashion and h
-
-## F7226 Brand Awareness Social Media Ad
-- found: 2026-12-20 13:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Graphic Design, Facebook Marketing, Marketing, Advertisement Design, Social Media Marketing, Brand Management
-- url: https://www.freelancer.com/projects/advertisement-design/Brand-Awareness-Social-Media
-- I need a compelling social media ad created to build awareness of my brand. The design should be vis
-
-## F7225 STAR Convert Scans into Word Documents
-- found: 2026-12-20 13:31 | EUR 750.0-1500.0 fixed | bids: 33
-- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/typing/Convert-Scans-into-Word-Documents
-- I need text from scanned images or PDFs typed accurately into a neatly formatted Word document. Plea
-
-## F7224 120 Pages - PDF to Word Typing
-- found: 2026-12-20 13:31 | AUD 250.0-750.0 fixed | bids: 25
-- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Pages-PDF-Word-Typing-40876098
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need
-
-## F7223 Manual Cold Outreach Specialist—Real Travel & Visa Blogs (No Lists / Ongoing Work)
-- found: 2026-12-20 13:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Link Building, Internet Research, Email Handling, Lead Generation
-- url: https://www.freelancer.com/projects/link-building/Manual-Cold-Outreach-Specialist-Real
-- READ BEFORE BIDDING (Bots, Spammers & Resellers Will Be Ignored) We are hiring a manual cold-outreac
-
-## F7222 STAR Convert Excel Sheets to PDFs
-- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Sheets-PDFs
-- I need Excel sheets converted into individual PDF files. Each PDF must preserve the Excel sheet exac
-
-## F7221 STAR Jio -Mart - Daily Data Entry
-- found: 2026-12-20 13:31 | AUD 250.0-750.0 fixed | bids: 38
-- skills: SEO, Data Entry, Excel, Blog, PDF, Word
-- url: https://www.freelancer.com/projects/google-sheets/Jio-Mart-Daily-Data-Entry-40876108
-- Note ->> Indian freelancer Read the attachment file to know full details about the work. I need 
-
-## F7220 STAR Convert Excel Sheets to PDFs -- 2
-- found: 2026-12-20 13:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Sheets-PDFs-40876113
-- I need my Excel workbook converted into separate PDFs, with one PDF created for each Excel sheet. E
-
-## F7219 Real Celtic Fiddle Accompanist Needed NO AI or MIDI . Scots ot Irish style player
-- found: 2026-12-20 13:31 | GBP 20.0-250.0 fixed | bids: 3
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
-- url: https://www.freelancer.com/projects/audio-services/Real-Celtic-Fiddle-Accompanist-Needed
-- I'm seeking a talented fiddle player to accompany my song in an Irish or Celtic style. {:ease note I
