@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 16:32 Istanbul
+updated: 2026-12-23 17:32 Istanbul
+
+## F8096 North Goa Family Photo Sessions
+- found: 2026-12-23 17:32 | INR 1000.0-2000.0 hourly | bids: 0
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/event-photography/North-Goa-Family-Photo-Sessions
+- I need a photographer in North Goa for two short family photo sessions, with a maximum duration of o
+
+## F8095 Format Workbook for Kindle and Paperback
+- found: 2026-12-23 17:32 | INR 600.0-1500.0 fixed | bids: 30
+- skills: Graphic Design, Proofreading, Technical Writing, Publishing, Word, Word Processing
+- url: https://www.freelancer.com/projects/word/Format-Workbook-for-Kindle-Paperback
+- Hello, I am looking for an experienced professional book formatter and publishing specialist to pre
+
+## F8094 Secure Mobile Money Ecosystem
+- found: 2026-12-23 17:32 | USD 250.0-750.0 fixed | bids: 12
+- skills: Compliance, Penetration Testing, Network Security, Fraud Detection, Digital Forensics, Certified Ethical Hacking
+- url: https://www.freelancer.com/projects/penetration-testing/Secure-Mobile-Money-Ecosystem
+- How do we deal with scammers once and for all? Kenya has an incessant problem with mobile money fra
+
+## F8093 International Sales Closer Needed -- 4
+- found: 2026-12-23 17:32 | USD 100.0-150.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Marketing, Market Research, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/business-development/International-Sales-Closer-Needed-40880751
+- Job Title: Hiring – International Sales Closer We are looking for a professional and experienced Sa
+
+## F8092 HOT STAR Buy, activate and ship an Ultra Mobile PayGo SIM card to China
+- found: 2026-12-23 17:32 | USD 10.0-50.0 fixed | bids: 1
+- skills: Logistics, eBay, Freelancer API, Customer Service, Account Management, Shipping
+- url: https://www.freelancer.com/projects/shipping/Buy-activate-ship-Ultra-Mobile
+- I am in China and need someone physically located in the mainland United States to: 1) Buy an Ultra 
+
+## F8091 Classify and Label Phytoplankton Images
+- found: 2026-12-23 17:32 | INR 1500.0-3500.0 fixed | bids: 4
+- skills: Image Processing, Data Analysis, Computer Vision, Data Collection, Data Management, Image Recognition
+- url: https://www.freelancer.com/projects/data-annotation/Classify-Label-Phytoplankton-Images
+- I have 10 folders containing over 1,000 microscopic phytoplankton photos each. Every image may inclu
+
+## F8090 Entrepreneurial Wisdom of a 78-Year-Old
+- found: 2026-12-23 17:32 | USD 10000.0-20000.0 fixed | bids: 20
+- skills: Copywriting, Ghostwriting, Life Coaching, Creative Writing, Interviewing, Memoir Writing
+- url: https://www.freelancer.com/projects/interviewing/Entrepreneurial-Wisdom-Year-Old
+- I need a captivating narrative crafted around a 78-year-old entrepreneur. The story should not only 
+
+## F8089 Colorful T-Shirt Patterns for Kids
+- found: 2026-12-23 17:32 | INR 1250.0-2500.0 hourly | bids: 2
+- skills: Graphic Design, Photoshop, Illustration, Photoshop Design, T-Shirts, Visual Arts
+- url: https://www.freelancer.com/projects/pattern-design/Colorful-Shirt-Patterns-for-Kids
+- I need a collection of casual children’s T-shirt designs created for young children aged 4–7 years. 
+
+## F8088 Multiple Article Writers Wanted for Upcoming Writing Projects
+- found: 2026-12-23 17:32 | GBP 250.0-750.0 fixed | bids: 45
+- skills: Copywriting, Research, Technical Writing, Editing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/business-writing/Multiple-Article-Writers-Wanted-for
+- I have multiple upcoming writing projects and need well-written research-based articles focused on t
+
+## F8087 STAR Data Entry and Website Copy
+- found: 2026-12-23 17:32 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Copywriting, Excel
+- url: https://www.freelancer.com/projects/excel/Data-Entry-Website-Copy
+- I need support with both data entry and website copywriting for my business’s products or services. 
+
+## F8086 STAR Accurate PDF Tables to Excel
+- found: 2026-12-23 17:32 | INR 12500.0-37500.0 fixed | bids: 37
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Accurate-PDF-Tables-Excel-40880754
+- I need 50 scanned PDF pages containing tables with rows and columns transferred accurately into an E
+
+## F8085 STAR Excel Dataset Analysis and Insights
+- found: 2026-12-23 17:32 | INR 750.0-1250.0 hourly | bids: 15
+- skills: Data Processing, Excel, Statistical Analysis, SPSS Statistics, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Dataset-Analysis-Insights
+- I need my Excel dataset analyzed to identify meaningful insights. Please review the data, perform th
+
+## F8084 STAR Create Test Questions and Answers for an AI Document-Based Q&A System -- 2
+- found: 2026-12-23 17:32 | USD 5.0-10.0 hourly | bids: 27
+- skills: Data Processing, Data Entry, Excel, JSON, Data Extraction, Data Analysis
+- url: https://www.freelancer.com/projects/data-processing/Create-Test-Questions-Answers-for
+- We are looking for a reliable freelancer to help us create test datasets for our existing Document-B
+
+## F8083 STAR AI-Powered Meta Ads Specialist
+- found: 2026-12-23 17:32 | INR 37500.0-75000.0 fixed | bids: 22
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Powered-Meta-Ads-Specialist
+- I need an individual freelancer, not an agency or trainer, to manage Facebook and Instagram advertis
+
+## F8082 Global Legal AI Authority Strategy
+- found: 2026-12-23 17:32 | USD 10.0-30.0 fixed | bids: 22
+- skills: Legal, Research, Legal Research, Legal Writing, Artificial Intelligence, Content Strategy
+- url: https://www.freelancer.com/projects/ai-consulting/Global-Legal-Authority-Strategy
+- I need a strategy to strengthen trust in my legal expertise among potential clients seeking legal he
+
+## F8081 Off-Page SEO, Singapore Backlinks, Local Citations & Digital PR
+- found: 2026-12-23 17:32 | SGD 300.0-600.0 fixed | bids: 49
+- skills: Internet Marketing, SEO, Link Building, Digital Marketing, White Hat SEO
+- url: https://www.freelancer.com/projects/digital-marketing/Off-Page-SEO-Singapore-Backlinks
+- POSTING 2: OFF-PAGE SEO, SINGAPORE BACKLINKS, LOCAL CITATIONS AND DIGITAL PR About us: Arise Servic
+
+## F8080 STAR Python Developer Needed for Web Workflow Automation Using APIs (No Browser Automation)
+- found: 2026-12-23 17:32 | INR 1500.0-12500.0 fixed | bids: 73
+- skills: Python, Web Scraping, Django, Software Architecture, Web Development, Backend Development
+- url: https://www.freelancer.com/projects/api-developmet/Python-Developer-Needed-for-Web
+- I am looking for an experienced Python developer to convert an existing web-based workflow into a fu
 
 ## F8079 Convert Handwritten Notes to Word
 - found: 2026-12-23 16:32 | USD 15.0-25.0 hourly | bids: 42
