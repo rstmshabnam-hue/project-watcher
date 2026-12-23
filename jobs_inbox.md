@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 18:01 Istanbul
+updated: 2026-12-23 20:01 Istanbul
+
+## J1549 Senior Account Executive – Public Sector
+- Genesys | Greater Istanbul | LinkedIn remote | found 2026-12-23 20:01
+- url: https://www.linkedin.com/jobs/view/4504902519
+
+## J1548 Fotoğrafçı
+- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
+- url: https://www.linkedin.com/jobs/view/4503825067
+
+## J1547 Area Sales Manager
+- Geberit Türkiye | Greater Istanbul | LinkedIn | found 2026-12-23 20:01
+- url: https://www.linkedin.com/jobs/view/4496299732
+
+## J1546 Satış ve İş Geliştirme Yöneticisi
+- Craft Ajans | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
+- url: https://www.linkedin.com/jobs/view/4503809536
+
+## J1545 Entegre Finansal Çözümler Satış Yöneticisi
+- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
+- url: https://www.linkedin.com/jobs/view/4505950456
 
 ## J1544 Yurtdışı Araç Sevk Yöneticisi
 - Sertrans Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-23 18:01 Istanbul
 ## J1250 Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia
 - Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 08:00
 - url: https://www.linkedin.com/jobs/view/4503922698
-
-## J1249 Satış Uzmanı
-- Multistok Platform | Beylikdüzü, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 06:00
-- url: https://www.linkedin.com/jobs/view/4501169077
-
-## J1248 EBYS Satış Uzmanı / Satış Yöneticisi
-- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-18 06:00
-- url: https://www.linkedin.com/jobs/view/4502004263
-
-## J1247 Salesperson
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-18 06:00
-- url: https://www.linkedin.com/jobs/view/4492283778
-
-## J1246 Salesperson
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-18 04:00
-- url: https://www.linkedin.com/jobs/view/4492288346
-
-## J1245 Satış Destek Uzmanı
-- Ensight Data & AI | Istanbul, Türkiye | LinkedIn | found 2026-12-18 04:00
-- url: https://www.linkedin.com/jobs/view/4502024366
