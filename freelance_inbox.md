@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 04:31 Istanbul
+updated: 2026-12-23 05:31 Istanbul
+
+## F7942 Professional Business Writer Needed for Corporate Content Development
+- found: 2026-12-23 05:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Professional-Business-Writer-Needed-for
+- I need professionally written articles, blogs, and thought-leadership pieces that clearly explain ou
+
+## F7941 Self-Improvement Book for Teens
+- found: 2026-12-23 05:31 | AUD 10.0-30.0 fixed | bids: 19
+- skills: Editing, Ghostwriting, Article Writing, Book Writing, Personal Development, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Self-Improvement-Book-for-Teens
+- I need an engaging self-improvement book written for older children and teens (ages 9–17). The book 
+
+## F7940 Teacher Training for Digital Assessment
+- found: 2026-12-23 05:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Education & Tutoring, eLearning, Digital Marketing, Training Development, Teaching/Lecturing, Educational Research
+- url: https://www.freelancer.com/projects/education-tutoring/Teacher-Training-for-Digital-Assessment
+- I need a practical teacher-training programme to improve teaching methods in secondary schools, with
+
+## F7939 HOT STAR Proofread Word Documents Into PDF
+- found: 2026-12-23 05:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/word-processing/Proofread-Word-Documents-Into-PDF
+- I need Word documents with text only to be proofread and converted into PDF format. Please fix spell
+
+## F7938 Create Life Skills Online Book
+- found: 2026-12-23 05:31 | EUR 250.0-750.0 fixed | bids: 47
+- skills: Graphic Design, User Interface / IA, Illustration, Creative Writing, Content Writing, Book Design
+- url: https://www.freelancer.com/projects/content-writing/Create-Life-Skills-Online-Book
+- I need an engaging online book designed for children ages 8–11, focused on life skills and personal 
+
+## F7937 STAR Senior .NET Python GKE Backend Engineer
+- found: 2026-12-23 05:31 | INR 37500.0-75000.0 fixed | bids: 37
+- skills: JavaScript, Python, .NET, Django, C++ Programming, Typescript
+- url: https://www.freelancer.com/projects/dot-net/Senior-NET-Python-GKE-Backend
+- The ideal candidate for this role has 5 to 10 years of relevant work experience. Designs, modifies, 
 
 ## F7936 Strategic Islamic History Book Marketing
 - found: 2026-12-23 04:31 | CAD 50.0-350.0 fixed | bids: 28
@@ -4728,39 +4764,3 @@ updated: 2026-12-23 04:31 Istanbul
 - skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Creative Design, Label Design
 - url: https://www.freelancer.com/projects/label-design/Rustic-Food-Label-Design-40875656
 - I'm seeking a creative designer to create a rustic, handmade-style label for my food product. The la
-
-## F7148 Executive Resume Expert Needed
-- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 34
-- skills: Human Resources, Management, Recruitment, Resumes, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/human-resources/Executive-Resume-Expert-Needed
-- I need a professional resume writer to craft a high-impact resume for an executive leadership role (
-
-## F7147 Executive Resume Expert Needed -- 2
-- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Human Resources, Management, Recruitment, Resumes, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/human-resources/Executive-Resume-Expert-Needed-40875598
-- I need a professional resume writer to craft a high-impact resume for an executive leadership role (
-
-## F7146 UK Used Car Profit Research
-- found: 2026-12-20 04:31 | GBP 20.0-250.0 fixed | bids: 44
-- skills: Automotive, Business Analysis, Market Research, Financial Analysis, Investment Research, Data Visualization
-- url: https://www.freelancer.com/projects/market-research/Used-Car-Profit-Research
-- I need focused research on the UK used car market to identify low-cost everyday cars that are profit
-
-## F7145 Business How-To Blog Writer
-- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Blog, Marketing, Article Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-How-Blog-Writer
-- I need engaging how-to and educational articles focused on business and marketing for small business
-
-## F7144 Fun Adventure Book for Toddlers
-- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Editing, Ghostwriting, eBooks, Illustration, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/writing/Fun-Adventure-Book-for-Toddlers
-- I need an engaging children’s book written for ages 3–5. The story should follow a child on a fun ad
-
-## F7143 STAR Custom Excel Invoice Template
-- found: 2026-12-20 04:31 | USD 250.0-750.0 fixed | bids: 79
-- skills: Project Management, Financial Analysis, Excel Macros, Data Visualization, Data Analysis, Data Integration
-- url: https://www.freelancer.com/projects/data-integration/Custom-Excel-Invoice-Template
-- I'm looking for a freelancer to create a custom one-page invoice template that integrates with my Ex
