@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 12:31 Istanbul
+updated: 2026-12-23 13:32 Istanbul
+
+## F8037 Cross-Border Investment Licensing Roadmap
+- found: 2026-12-23 13:32 | NZD 200.0-400.0 fixed | bids: 6
+- skills: Financial Research, Business Plans, Business Analysis, Risk Management, Financial Analysis, Investment Management
+- url: https://www.freelancer.com/projects/financial-consulting/Cross-Border-Investment-Licensing
+- # Senior Financial Services Regulatory & Licensing Consultant – International Investment Firm **Com
+
+## F8036 Beginner Guide to Investment Diversification
+- found: 2026-12-23 13:32 | INR 400.0-750.0 hourly | bids: 15
+- skills: Ghostwriting, Article Writing, Article Rewriting, Content Writing, Financial Planning, Investment Management
+- url: https://www.freelancer.com/projects/article-rewriting/Beginner-Guide-Investment
+- I need a clear, beginner-friendly article focused on Building a long-term investment plan for People
+
+## F8035 Retype Printed Pages Accurately
+- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 60
+- skills: Copywriting, Proofreading, Editing, Word
+- url: https://www.freelancer.com/projects/proofreading/Retype-Printed-Pages-Accurately-40880447
+- I need printed documents retyped accurately into clean, plain text. No formatting or layout matching
+
+## F8034 STAR Create Client Invoices in Tally
+- found: 2026-12-23 13:32 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Accounting, Excel, PDF, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Create-Client-Invoices-Tally
+- I need client invoices created manually in Tally. Each invoice must accurately include the client na
+
+## F8033 Beginner How-To Blog Writer
+- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 48
+- skills: Copywriting, Blog, Article Writing, Research Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Writer-40880503
+- I need clear, helpful how-to blog articles written for Beginners with little experience. Each articl
+
+## F8032 Fun Adventure Story for Kids
+- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 40
+- skills: Editing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Fun-Adventure-Story-for-Kids
+- I need an engaging children’s adventure story written for readers aged 6–8. The story should feature
+
+## F8031 Instagram Electronics Sales Expert -- 2
+- found: 2026-12-23 13:32 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Internet Marketing, Twitter, Facebook Marketing, Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/facebook-marketing/Instagram-Electronics-Sales-Expert-40880508
+- I'm looking to venture into selling electronics on Instagram and need an experienced social media ma
+
+## F8030 Accurate PDF-to-Word Typing
+- found: 2026-12-23 13:32 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Proofreading, Editing, Transcription, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Accurate-PDF-Word-Typing-40880494
+- I need scanned PDF pages transcribed accurately into a Microsoft Word document. The source material 
+
+## F8029 Product-Focused Website Copywriting
+- found: 2026-12-23 13:32 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Website Design, Copywriting, Editing, Product Descriptions, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/Product-Focused-Website-Copywriting
+- I need clear, persuasive copy written or edited for website pages that support selling products onli
+
+## F8028 Nutrition Blog Content for Busy Adults
+- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 39
+- skills: Copywriting, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Nutrition-Blog-Content-for-Busy-40880514
+- I need engaging health and wellness blog articles focused on nutrition and healthy eating for busy a
+
+## F8027 Young Adult Fantasy Adventure Novel
+- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 21
+- skills: Proofreading, Editing, Publishing, Ghostwriting, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/editing/Young-Adult-Fantasy-Adventure-Novel
+- I need a compelling fantasy or science fiction novel written for young adults, centered on an epic a
+
+## F8026 Wikipedia Article Creation for Public Figure
+- found: 2026-12-23 13:32 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Copywriting, Research, Editing, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Article-Creation-for-Public-40880525
+- I need an experienced Wikipedia editor to create a new article about a notable public figure. Requ
+
+## F8025 Recover Hacked Instagram Account
+- found: 2026-12-23 13:32 | GBP 20.0-250.0 fixed | bids: 22
+- skills: Internet Marketing, Web Security, Computer Security, Technical Support, Internet Security, Social Media Management
+- url: https://www.freelancer.com/projects/account-management/Recover-Hacked-Instagram-Account-40880532
+- I need help recovering access to my Instagram account. I cannot log in because the password or email
+
+## F8024 STAR Rapikan Data Excel dan Sheets
+- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 15
+- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Visualization
+- url: https://www.freelancer.com/projects/google-sheets/Rapikan-Data-Excel-dan-Sheets
+- Saya membutuhkan bantuan untuk memasukkan dan merapikan data yang tersimpan dalam file Excel atau Go
+
+## F8023 Global ERP Client Lead Generation
+- found: 2026-12-23 13:32 | INR 40000.0-50000.0 fixed | bids: 10
+- skills: Sales, Software Architecture, CRM, Business Analysis, Software Development, HR Sales
+- url: https://www.freelancer.com/projects/b2b-marketing/Global-ERP-Client-Lead-Generation
+- Project Title: Global B2B Lead Generation for Custom ERP Software Development We are looking for ex
 
 ## F8022 STAR Sambungkan Ilustrasi yang Terputus
 - found: 2026-12-23 12:31 | USD 250.0-750.0 fixed | bids: 7
@@ -4824,63 +4914,3 @@ updated: 2026-12-23 12:31 Istanbul
 - skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
 - url: https://www.freelancer.com/projects/audio-services/Real-Celtic-Fiddle-Accompanist-Needed
 - I'm seeking a talented fiddle player to accompany my song in an Irish or Celtic style. {:ease note I
-
-## F7218 Send 10,000 Promotional Emails
-- found: 2026-12-20 12:31 | USD 10.0-30.0 fixed | bids: 13
-- skills: Internet Marketing, Bulk Marketing, Email Marketing, Email Handling, Email Developer, Digital Marketing
-- url: https://www.freelancer.com/projects/email-campaign/Send-Promotional-Emails
-- I need to send approximately 10,000 promotional emails with strong inbox placement and no delivery i
-
-## F7217 Petty word documents compiling and proofreading
-- found: 2026-12-20 12:31 | GBP 10.0-15.0 hourly | bids: 33
-- skills: Technical Writing, Editing, Word, Word Processing, Microsoft Office, Copy Editing
-- url: https://www.freelancer.com/projects/microsoft-word/Petty-word-documents-compiling
-- I need several Word documents combined into one well-organized file, with the content arranged by to
-
-## F7216 Writing and Editing Support
-- found: 2026-12-20 12:31 | USD 250.0-750.0 fixed | bids: 10
-- skills: Proofreading, Article Writing, Research Writing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/content-writing/Writing-Editing-Support
-- I need help with writing or editing content. Please provide clear, polished, and engaging copy that 
-
-## F7215 HOT STAR Proofread Word Document for PDF
-- found: 2026-12-20 12:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Copywriting, Data Processing, Data Entry, Proofreading, Excel, PDF
-- url: https://www.freelancer.com/projects/document-checking/Proofread-Word-Document-for-PDF
-- I need my Word document proofread for spelling and grammar before it is converted to PDF. Please kee
-
-## F7214 BDA for Web Development and SEO: Salary + 30% Commission
-- found: 2026-12-20 12:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Sales, Marketing, Market Research, Digital Marketing
-- url: https://www.freelancer.com/projects/business-development/BDA-for-Web-Development-SEO
-- We are Tech Conversion, a web development and SEO company in Chennai, India. We build the websites a
-
-## F7213 Commission-Based BDA for Websites and SEO: 30% per Deal + Bonus
-- found: 2026-12-20 12:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Internet Marketing, SEO, Sales, Marketing, Market Research, Digital Marketing
-- url: https://www.freelancer.com/projects/business-development/Commission-Based-BDA-for-Websites
-- We are Tech Conversion, a web development and SEO company in Chennai, India. We build the websites a
-
-## F7212 Grow Monthly Google Reviews
-- found: 2026-12-20 12:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Grow-Monthly-Google-Reviews
-- I need a practical strategy to generate more new Google reviews each month for my dental clinic. The
-
-## F7211 SEO and GMB optimization, Online Visibility Enhancement
-- found: 2026-12-20 12:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Internet Marketing, SEO, Link Building, Marketing, Advertising
-- url: https://www.freelancer.com/projects/seo/SEO-GMB-optimization-Online-Visibility
-- I am urgently in need of an expert who can significantly elevate my online presence through optimizi
-
-## F7210 Google Adds
-- found: 2026-12-20 12:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, Advertising
-- url: https://www.freelancer.com/projects/advertising/Google-Adds
-- Project Title: Google Ads Description: I am looking for a skilled freelancer to help me with my Goo
-
-## F7209 Ecommerce SEO, AEO and GEO, and Google Merchant Shopping
-- found: 2026-12-20 12:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, eCommerce, Product Descriptions, Content Writing
-- url: https://www.freelancer.com/projects/google-shopping/Ecommerce-SEO-AEO-GEO-Google
-- I need to improve Google rankings for key products and categories while strengthening my ecommerce s
