@@ -1741,32 +1741,15 @@
 "li:4505455808": 1797980459,
 "li:4503554441": 1797987663,
 "li:4503553596": 1797987663,
-"li:4505616240": 1797994866
+"li:4505616240": 1797994866,
+"li:4503590119": 1798009267,
+"li:4503564738": 1798009267,
+"li:4503578436": 1798009267
 },
-"counter": 1510,
-"last_run": 1798002093.6366282,
+"counter": 1512,
+"last_run": 1798009267.5353487,
 "initialized": true,
 "sent": [
-{
-"num": "J1211",
-"title": "Tercüman",
-"company": "Vera Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501693322",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797512455,
-"asian": true
-},
-{
-"num": "J1212",
-"title": "Uluslararası Satış Temsilcisi (Sağlık Turizmi)",
-"company": "Lema Dental Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501697194",
-"location": "Istanbul, Türkiye",
-"t": 1797512455,
-"asian": false
-},
 {
 "num": "J1213",
 "title": "Hurda Satın Alma Müdürü",
@@ -4745,6 +4728,26 @@
 "url": "https://www.linkedin.com/jobs/view/4505616240",
 "location": "Istanbul, Türkiye",
 "t": 1797994866,
+"asian": false
+},
+{
+"num": "J1511",
+"title": "Enterprise Sales & Business Development Manager",
+"company": "departman.ai",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503590119",
+"location": "Istanbul, Türkiye",
+"t": 1798009267,
+"asian": false
+},
+{
+"num": "J1512",
+"title": "Yurtdışı Operasyon Uzmanı",
+"company": "Tat Gıda",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503564738",
+"location": "Istanbul, Türkiye",
+"t": 1798009267,
 "asian": false
 }
 ]

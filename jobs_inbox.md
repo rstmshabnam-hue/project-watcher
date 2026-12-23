@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 08:01 Istanbul
+updated: 2026-12-23 10:01 Istanbul
+
+## J1512 Yurtdışı Operasyon Uzmanı
+- Tat Gıda | Istanbul, Türkiye | LinkedIn | found 2026-12-23 10:01
+- url: https://www.linkedin.com/jobs/view/4503564738
+
+## J1511 Enterprise Sales & Business Development Manager
+- departman.ai | Istanbul, Türkiye | LinkedIn | found 2026-12-23 10:01
+- url: https://www.linkedin.com/jobs/view/4503590119
 
 ## J1510 Key Account Manager
 - Pantum | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 06:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-23 08:01 Istanbul
 ## J1213 Hurda Satın Alma Müdürü
 - Hursan Paslanmaz Çelik | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
 - url: https://www.linkedin.com/jobs/view/4502384190
-
-## J1212 Uluslararası Satış Temsilcisi (Sağlık Turizmi)
-- Lema Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4501697194
-
-## J1211 Tercüman (Asian side)
-- Vera Clinic | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-17 16:00
-- url: https://www.linkedin.com/jobs/view/4501693322
