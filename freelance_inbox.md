@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 08:31 Istanbul
+updated: 2026-12-23 09:31 Istanbul
+
+## F7981 Write High-Converting Product Pages
+- found: 2026-12-23 09:31 | USD 15.0-25.0 hourly | bids: 34
+- skills: Copywriting, Data Entry, Ghostwriting, Article Writing, Book Writing, Copy Typing
+- url: https://www.freelancer.com/projects/seo-writing/Write-High-Converting-Product-Pages
+- I need professional website copy for product or service detail pages that encourages visitors to buy
+
+## F7980 Colorful Animal Crossword for Kids
+- found: 2026-12-23 09:31 | USD 250.0-750.0 fixed | bids: 63
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Creative Writing
+- url: https://www.freelancer.com/projects/adobe-illustrator/Colorful-Animal-Crossword-for-Kids
+- I need a fun, age-appropriate crossword puzzle for children ages 7–9, centered on an Animals and nat
+
+## F7979 Promote Virtual Trade Expos Worldwide
+- found: 2026-12-23 09:31 | CAD 30.0-250.0 fixed | bids: 44
+- skills: Internet Marketing, SEO, Sales, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Promote-Virtual-Trade-Expos-Worldwide
+- I need marketing support to promote fully online business trade expos that connect Asian wholesalers
+
+## F7978 PMG Expert for Low RPM Optimization
+- found: 2026-12-23 09:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Mechanical Engineering, Electrical Engineering, Power Generation, Motor Control
+- url: https://www.freelancer.com/projects/electrical-engineering/PMG-Expert-for-Low-RPM
+- I'm seeking a skilled PMG (Permanent Magnet Generator) expert to assist with testing and fixing a ge
+
+## F7977 Fashion Brand Backlink Outreach
+- found: 2026-12-23 09:31 | USD 30.0-250.0 fixed | bids: 79
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Fashion-Brand-Backlink-Outreach
+- I need quality backlinks to build brand awareness for my fashion products or clothing brand. The pla
+
+## F7976 Article and Website Content Writing
+- found: 2026-12-23 09:31 | INR 750.0-1250.0 hourly | bids: 24
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/content-development/Article-Website-Content-Writing
+- I need well-written content for articles and website pages that is clear, engaging, and tailored to 
+
+## F7975 STAR QR Visitor Check-In Platform -- 2
+- found: 2026-12-23 09:31 | INR 750.0-1250.0 hourly | bids: 51
+- skills: Java, PostgreSQL, Redis, Typescript, Docker, Web Development
+- url: https://www.freelancer.com/projects/spring-boot/Visitor-Check-Platform
+- I need a visitor and workforce management platform with the main focus on QR-based visitor passes an
+
+## F7974 STAR Excel Dashboard for Product Insights
+- found: 2026-12-23 09:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-visualization/Excel-Dashboard-for-Product-Insights
+- I need an Excel retail sales dashboard built from one Excel file containing sales records. The dashb
+
+## F7973 Traditional Manga Comic Pages
+- found: 2026-12-23 09:31 | USD 10.0-200.0 fixed | bids: 26
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, Manga
+- url: https://www.freelancer.com/projects/manga/Traditional-Manga-Comic-Pages
+- I need black-and-white traditional manga comic pages with clear, engaging panel layouts. For each pa
+
+## F7972 Algorithm Development -- 2
+- found: 2026-12-23 09:31 | USD 150.0-200.0 fixed | bids: 59
+- skills: Linux, Algorithm, Machine Learning (ML), Data Mining, Robotics, Data Science
+- url: https://www.freelancer.com/projects/algorithm/Algorithm-Development-40880184
+- I’m looking for highly skilled individuals with deep technical expertise in Bio-Inspired Algorithms,
+
+## F7971 Prepare and License Your Existing Finance Dataset for AI Training
+- found: 2026-12-23 09:31 | USD 250.0-10000.0 fixed | bids: 11
+- skills: Finance, Financial Markets, Financial Modeling, Data Collection, AI Training Data, Dataset Curation
+- url: https://www.freelancer.com/projects/ai-training-data/Prepare-License-Your-Existing-Finance
+- We are looking for finance datasets that already exist and that you have the right to license for AI
 
 ## F7970 Academic Research Paper Editing
 - found: 2026-12-23 08:31 | INR 12500.0-37500.0 fixed | bids: 24
@@ -4752,75 +4818,3 @@ updated: 2026-12-23 08:31 Istanbul
 - skills: Data Processing, Data Entry, Excel, Virtual Assistant, Customer Service, Microsoft Outlook
 - url: https://www.freelancer.com/projects/email-handling/Virtual-Assistant-for-Email-Scheduling-40875848
 - I need help managing email-based scheduling and follow-ups. You will coordinate meetings and appoint
-
-## F7178 STAR Shopify Store Setup
-- found: 2026-12-20 08:31 | INR 600.0-1500.0 fixed | bids: 27
-- skills: Website Design, eCommerce, HTML, Shopify, Payment Gateway Integration, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-40875751
-- I'm looking for a Shopify expert to help me set up a store to sell physical products. The store wil
-
-## F7177 Zero-Downtime Website Server Migration
-- found: 2026-12-20 08:31 | INR 12500.0-37500.0 fixed | bids: 39
-- skills: Web Security, Cloud Computing, Technical Support, Web Hosting, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/web-development/Zero-Downtime-Website-Server-Migration
-- We are looking for an experienced server/web migration specialist to migrate our website https://www
-
-## F7176 Natural Teeth Enhancement on Photo
-- found: 2026-12-20 08:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Photography, Photoshop, Photo Editing
-- url: https://www.freelancer.com/projects/photoshop/Natural-Teeth-Enhancement-Photo
-- I need two photos edited to enhance teeth naturally. The edit should include: - Subtle whitening an
-
-## F7175 High-Ticket Digital Marketing Leads
-- found: 2026-12-20 08:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Internet Marketing, Sales, Marketing, Advertising, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/High-Ticket-Digital-Marketing-Leads
-- I run a digital marketing and influencer marketing agency and need help running paid ads that genera
-
-## F7174 Beginner Mathematics and Coding Lessons
-- found: 2026-12-20 08:31 | USD 2.0-8.0 hourly | bids: 1
-- skills: Education & Tutoring, Mathematics, Coding, Programming, Teaching/Lecturing, Educational Research
-- url: https://www.freelancer.com/projects/mathematics/Beginner-Mathematics-Coding-Lessons
-- I need structured lessons to help a beginner aged 16 years old or above build basic skills in both m
-
-## F7173 STAR Improve Spreadsheet, PDF, or Data File
-- found: 2026-12-20 08:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-cleansing/Improve-Spreadsheet-PDF-Data-File
-- I need an existing spreadsheet, PDF, or data file fixed or improved. Please review the current file,
-
-## F7172 STAR Word Document Data Entry
-- found: 2026-12-20 08:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Data Processing, Excel, Word, Administrative Support, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Data-Entry-40875786
-- I need text from Word documents entered accurately into a spreadsheet. The work involves copying nam
-
-## F7171 STAR Enter 200 PDF Contacts in Excel
-- found: 2026-12-20 08:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Enter-PDF-Contacts-Excel
-- I need approximately 200 contacts extracted from PDF files or scanned documents and entered accurate
-
-## F7170 STAR Excel Data Entry from PDFs
-- found: 2026-12-20 08:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Excel, Word, Image Processing, Data Cleansing
-- url: https://www.freelancer.com/projects/image-processing/Excel-Data-Entry-from-PDFs
-- I need approximately 100 rows of customer data entered from PDF and/or image files into a Microsoft 
-
-## F7169 White-Hat SEO Backlink Building
-- found: 2026-12-20 08:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/semrush/White-Hat-SEO-Backlink-Building
-- I need a results-driven SEO backlink strategy focused on white-hat link building, guest posting, and
-
-## F7168 STAR Build QR Civic Complaint Platform
-- found: 2026-12-20 08:31 | INR 1500.0-12500.0 fixed | bids: 47
-- skills: Node.js, Web Development, Full Stack Development, Frontend Development, API Development, Next.js
-- url: https://www.freelancer.com/projects/web-development/Build-Civic-Complaint-Platform
-- Development of SCAN GADCHIROLI – Web-Based Civic Grievance & Management Platform We are looking for
-
-## F7167 STAR Meta Verification & WhatsApp API Expert
-- found: 2026-12-20 08:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Customer Support, Troubleshooting, Technical Support, Documentation, API Integration, Business Management
-- url: https://www.freelancer.com/projects/api-integration/Meta-Verification-WhatsApp-API-Expert
-- # Hiring: Expert Meta Business Verification & WhatsApp Cloud API Specialist I am looking for an exp
