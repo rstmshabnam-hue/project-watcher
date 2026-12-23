@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 22:31 Istanbul
+updated: 2026-12-23 23:32 Istanbul
+
+## F8173 Local SEO Backlinks for Gate Services
+- found: 2026-12-23 23:32 | GBP 20.0-250.0 fixed | bids: 80
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/white-hat-seo/Local-SEO-Backlinks-for-Gate
+- I need a backlink-building strategy and implementation for www.moderngates.co.uk to help improve loc
+
+## F8172 Hispanic-Accented Male Parody Vocalist
+- found: 2026-12-23 23:32 | USD 30.0-250.0 fixed | bids: 1
+- skills: Music, Voice Talent
+- url: https://www.freelancer.com/projects/voice-talent/Hispanic-Accented-Male-Parody-Vocalist
+- Male Vocalist Needed – Humorous Song Parody ($75 Budget) This is a fun, personal, non-commercial pr
+
+## F8171 STAR Website Development: HTML, CSS & Vanilla JS
+- found: 2026-12-23 23:32 | USD 15.0-25.0 hourly | bids: 208
+- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, Web Hosting
+- url: https://www.freelancer.com/projects/css/Website-Development-HTML-CSS-Vanilla
+- Technologies: HTML, CSS, and a touch of vanilla JavaScript Hosting: Vercel Overview: Noelle is a cl
+
+## F8170 GymConnect – UX Design Thinking Coursework 1
+- found: 2026-12-23 23:32 | GBP 20.0-250.0 fixed | bids: 61
+- skills: System Admin, Computer Security, Troubleshooting, Cisco, Network Administration, Documentation
+- url: https://www.freelancer.com/projects/vpn/GymConnect-Design-Thinking-Coursework
+- We need to create a professional Group Design Document for a proposed website called GymConnect. Pr
+
+## F8169 Remote IT Lead Generation Assistant
+- found: 2026-12-23 23:32 | USD 25.0-50.0 hourly | bids: 18
+- skills: Research, Marketing, Technical Support, Market Research, Software Development, Time Management
+- url: https://www.freelancer.com/projects/lead-generation/Remote-Lead-Generation-Assistant
+- We are a growing IT and software development agency looking for a proactive, reliable individual to 
+
+## F8168 STAR Shopify Product Upload and Setup
+- found: 2026-12-23 23:32 | USD 250.0-750.0 fixed | bids: 105
+- skills: Data Entry, Excel, Inventory Management, Product Management, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/product-management/Shopify-Product-Upload-Setup
+- I need product data entered into my Shopify store using information from an existing website or onli
+
+## F8167 Construction Project Coordinator – Remote, Freelance
+- found: 2026-12-23 23:32 | USD 5.0-10.0 hourly | bids: 14
+- skills: Project Management, Report Writing, Sharepoint, Research Writing, Business Analysis, Asana
+- url: https://www.freelancer.com/projects/construction/Construction-Project-Coordinator-Remote
+- ABOUT US We are a multidisciplinary construction consultancy team specialising in contract managemen
+
+## F8166 Rank Pest Control on Google Maps
+- found: 2026-12-23 23:32 | INR 1500.0-12500.0 fixed | bids: 31
+- skills: Internet Marketing, SEO, Link Building, Analytics, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/seo-auditing/Rank-Pest-Control-Google-Maps
+- I need SEO support for firstchoicepestcontrol.ca to improve visibility in Google Search and Google M
+
+## F8165 STAR Canada AI Training Data Contributors
+- found: 2026-12-23 23:32 | USD 750.0-1500.0 fixed | bids: 32
+- skills: Data Collection, AI Development, AI Agents, AI Training Data, Data Annotation, Data Labeling
+- url: https://www.freelancer.com/projects/ai-training-data/Canada-Training-Data-Contributors
+- AI Agent Training Data Contributor (Canada-Based | Remote) We are an IT and AI development team look
 
 ## F8164 Convert Typed Notes to PDF
 - found: 2026-12-23 22:31 | INR 400.0-750.0 hourly | bids: 28
@@ -4956,27 +5010,3 @@ updated: 2026-12-23 22:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Sales, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Local-Lead-Generation-for-Rescue
 - Digital Marketing & Lead Generation Manager — Long-Term Monthly Contract Apex EV Rescue is a mobile
-
-## F7338 QuickBooks Setup and Job Costing
-- found: 2026-12-20 22:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: Data Entry, Accounting, Intuit QuickBooks, MYOB, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/financial-analysis/QuickBooks-Setup-Job-Costing
-- I need my QuickBooks Online account set up correctly for my small subcontracting business, with inco
-
-## F7337 STAR Enter Customer Contact Details
-- found: 2026-12-20 22:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Customer-Contact-Details
-- I need customer or contact details accurately entered from paper documents or scanned images into a 
-
-## F7336 STAR Digital Acquisition Audit and Software Solutions
-- found: 2026-12-20 22:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Project Management, Cloud Computing, Software Architecture, Analytics, Software Development, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Acquisition-Audit-Software
-- I'm seeking a freelance solution architect to assist with a digital acquisition audit and various so
-
-## F7335 STAR Digital Acquisition Audit and Software Solutions -- 2
-- found: 2026-12-20 22:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Project Management, Cloud Computing, Software Architecture, Analytics, Software Development, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Digital-Acquisition-Audit-Software-40876662
-- I'm seeking a freelance solution architect to assist with a digital acquisition audit and various so
