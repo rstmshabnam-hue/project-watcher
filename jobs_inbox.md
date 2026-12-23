@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 22:01 Istanbul
+updated: 2026-12-24 00:01 Istanbul
+
+## J1555 Peyzaj Mimarı
+- PTM Proje Tasarım Merkezi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 00:01
+- url: https://www.linkedin.com/jobs/view/4503837659
+
+## J1554 Sales Executive – Events & Sponsorships
+- IDC | Istanbul, Türkiye | LinkedIn | found 2026-12-24 00:01
+- url: https://www.linkedin.com/jobs/view/4506111041
 
 ## J1553 J&J Electrophysiology - Field Product Manager, Emerging Markets
 - Johnson & Johnson MedTech | Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-23 22:01 Istanbul
 ## J1256 Business Development Manager (Mobile Gaming)
 - Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 10:00
 - url: https://www.linkedin.com/jobs/view/4502087493
-
-## J1255 Satış Uzmanı
-- Farmasina Tıbbi ve Kimyevi Ürünler San. Tic. Ltd. Şti. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
-- url: https://www.linkedin.com/jobs/view/4502088417
-
-## J1254 Regional Export Sales Executive (Asian side)
-- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
-- url: https://www.linkedin.com/jobs/view/4502075284

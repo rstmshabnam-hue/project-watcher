@@ -1789,32 +1789,15 @@
 "li:4503576742": 1798052491,
 "li:4489181786": 1798052491,
 "li:4503826189": 1798052491,
-"li:4497002170": 1798052491
+"li:4497002170": 1798052491,
+"li:4503834755": 1798059682,
+"li:4506111041": 1798059682,
+"li:4503837659": 1798059682
 },
-"counter": 1553,
-"last_run": 1798052491.3145645,
+"counter": 1555,
+"last_run": 1798059682.0737858,
 "initialized": true,
 "sent": [
-{
-"num": "J1254",
-"title": "Regional Export Sales Executive",
-"company": "Farmasi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502075284",
-"location": "Çekmeköy, Istanbul, Türkiye",
-"t": 1797577251,
-"asian": true
-},
-{
-"num": "J1255",
-"title": "Satış Uzmanı",
-"company": "Farmasina Tıbbi ve Kimyevi Ürünler San. Tic. Ltd. Şti.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502088417",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797577251,
-"asian": false
-},
 {
 "num": "J1256",
 "title": "Business Development Manager (Mobile Gaming)",
@@ -4793,6 +4776,26 @@
 "url": "https://www.linkedin.com/jobs/view/4497002170",
 "location": "Istanbul, Türkiye",
 "t": 1798052491,
+"asian": false
+},
+{
+"num": "J1554",
+"title": "Sales Executive – Events & Sponsorships",
+"company": "IDC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506111041",
+"location": "Istanbul, Türkiye",
+"t": 1798059682,
+"asian": false
+},
+{
+"num": "J1555",
+"title": "Peyzaj Mimarı",
+"company": "PTM Proje Tasarım Merkezi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503837659",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798059682,
 "asian": false
 }
 ]
