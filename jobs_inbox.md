@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 00:01 Istanbul
+updated: 2026-12-24 02:01 Istanbul
+
+## J1556 Sales Specialist - Life Sciences (Asian side)
+- Beckman Coulter Life Sciences | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 02:01
+- url: https://www.linkedin.com/jobs/view/4504925594
 
 ## J1555 Peyzaj Mimarı
 - PTM Proje Tasarım Merkezi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-24 00:01 Istanbul
 ## J1257 International Trade & Business Development Specialist
 - Storennom Group | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
 - url: https://www.linkedin.com/jobs/view/4502082980
-
-## J1256 Business Development Manager (Mobile Gaming)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 10:00
-- url: https://www.linkedin.com/jobs/view/4502087493
