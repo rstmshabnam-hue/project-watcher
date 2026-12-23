@@ -1761,62 +1761,17 @@
 "li:4503800127": 1798023676,
 "li:4504667495": 1798023676,
 "li:4505923221": 1798023676,
-"li:4503188912": 1798023676
+"li:4503188912": 1798023676,
+"li:4498722345": 1798030899,
+"li:4503808208": 1798030899,
+"li:4503595896": 1798030899,
+"li:4504663391": 1798030899,
+"li:4496597763": 1798030899
 },
-"counter": 1528,
-"last_run": 1798023676.1663775,
+"counter": 1533,
+"last_run": 1798030899.0478795,
 "initialized": true,
 "sent": [
-{
-"num": "J1229",
-"title": "Account Manager EMEA (Türkiye)",
-"company": "Voodoo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503725361",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1230",
-"title": "Performance Marketing Specialist",
-"company": "Kepler Club",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501647674",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1231",
-"title": "Performance Marketing Executive",
-"company": "Ticimax",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503474252",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797534066,
-"asian": false
-},
-{
-"num": "J1232",
-"title": "Kıdemli Dijital Pazarlama ve Performans Yöneticisi",
-"company": "Turgut Reis Denizcilik Eğitim Kurumu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501667165",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797534066,
-"asian": true
-},
-{
-"num": "J1233",
-"title": "Trade & Campaign Manager",
-"company": "Yemeksepeti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494917543",
-"location": "Greater Istanbul",
-"t": 1797534066,
-"asian": false
-},
 {
 "num": "J1234",
 "title": "Dijital Medya ve Performans Pazarlama Kıdemli Uzmanı",
@@ -4765,6 +4720,56 @@
 "url": "https://www.linkedin.com/jobs/view/4503188912",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1798023676,
+"asian": false
+},
+{
+"num": "J1529",
+"title": "İhracat Satış Yöneticisi",
+"company": "Pakel Çikolata",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4498722345",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798030899,
+"asian": false
+},
+{
+"num": "J1530",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503808208",
+"location": "Greater Istanbul",
+"t": 1798030899,
+"asian": false
+},
+{
+"num": "J1531",
+"title": "Kurumsal Satış ve Müşteri İlişkileri Uzmanı",
+"company": "Mim And More",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503595896",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1798030899,
+"asian": false
+},
+{
+"num": "J1532",
+"title": "International Sales Professionals",
+"company": "Natural Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504663391",
+"location": "Bakırköy, Istanbul, Türkiye",
+"t": 1798030899,
+"asian": false
+},
+{
+"num": "J1533",
+"title": "Alacak Takip ve Raporlama Uzmanı",
+"company": "Arkas Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4496597763",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798030899,
 "asian": false
 }
 ]

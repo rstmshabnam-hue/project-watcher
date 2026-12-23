@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 14:01 Istanbul
+updated: 2026-12-23 16:01 Istanbul
+
+## J1533 Alacak Takip ve Raporlama Uzmanı
+- Arkas Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
+- url: https://www.linkedin.com/jobs/view/4496597763
+
+## J1532 International Sales Professionals
+- Natural Clinic | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
+- url: https://www.linkedin.com/jobs/view/4504663391
+
+## J1531 Kurumsal Satış ve Müşteri İlişkileri Uzmanı
+- Mim And More | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
+- url: https://www.linkedin.com/jobs/view/4503595896
+
+## J1530 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 16:01
+- url: https://www.linkedin.com/jobs/view/4503808208
+
+## J1529 İhracat Satış Yöneticisi
+- Pakel Çikolata | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
+- url: https://www.linkedin.com/jobs/view/4498722345
 
 ## J1528 Satış ve Pazarlama Uzmanı
 - Skymar Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-23 14:01 Istanbul
 ## J1234 Dijital Medya ve Performans Pazarlama Kıdemli Uzmanı
 - Hayat | Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
 - url: https://www.linkedin.com/jobs/view/4501683846
-
-## J1233 Trade & Campaign Manager
-- Yemeksepeti | Greater Istanbul | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4494917543
-
-## J1232 Kıdemli Dijital Pazarlama ve Performans Yöneticisi (Asian side)
-- Turgut Reis Denizcilik Eğitim Kurumu | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4501667165
-
-## J1231 Performance Marketing Executive
-- Ticimax | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4503474252
-
-## J1230 Performance Marketing Specialist
-- Kepler Club | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4501647674
-
-## J1229 Account Manager EMEA (Türkiye)
-- Voodoo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4503725361
