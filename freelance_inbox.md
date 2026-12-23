@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 21:32 Istanbul
+updated: 2026-12-23 22:31 Istanbul
+
+## F8164 Convert Typed Notes to PDF
+- found: 2026-12-23 22:31 | INR 400.0-750.0 hourly | bids: 28
+- skills: Proofreading, Technical Writing, Transcription, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Convert-Typed-Notes-PDF
+- I need my typed notes accurately transcribed into a text-only PDF. Please ensure the content is comp
+
+## F8163 [US only] Desktop Software Testing Assistant
+- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Technical Writing, Software Testing, Technical Support, Software Development, Installation, Documentation
+- url: https://www.freelancer.com/projects/software-testing/only-Desktop-Software-Testing-Assistant
+- I need a reliable technical assistant currently residing in the United States to support ongoing sof
+
+## F8162 STAR Create 1,000 Marketplace Listings
+- found: 2026-12-23 22:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Data Processing, Excel, eCommerce, Web Search, Product Management, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/ecommerce/Create-Marketplace-Listings
+- I need 1,000 product listings created for Flipkart and Shopsy. The work should include accurately en
+
+## F8161 STAR Convert Printed Forms to Word
+- found: 2026-12-23 22:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Graphic Design, Data Entry, Editing, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Printed-Forms-Word
+- I need simple one-page printed forms typed into Microsoft Word. Please keep all text accurate while 
+
+## F8160 RAG Evaluation Tutorial Project
+- found: 2026-12-23 22:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Machine Learning Algorithms, Retrieval-Augmented Generation (RAG)
+- url: https://www.freelancer.com/projects/machine-learning-algorithms/RAG-Evaluation-Tutorial-Project
+- I need a complete, RAG tutorial built as a working sample project with clear explanations throughout
+
+## F8159 Zikri Maualan Writing Support
+- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Proofreading, Technical Writing, Editing, Article Writing, Research Writing, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Zikri-Maualan-Writing-Support
+- I need help with writing or editing text related to “zikri maualan.” Please provide clear, well-writ
+
+## F8158 Zoho CRM Developer Collaboration
+- found: 2026-12-23 22:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: CRM, Zoho CRM
+- url: https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Developer-Collaboration
+- I'm seeking a Zoho CRM developer to help grow and support my Zoho CRM service plug-in, 360 SMS app 
+
+## F8157 Junior Cloud Security Engineer Roles
+- found: 2026-12-23 22:31 | USD 15.0-25.0 hourly | bids: 5
+- skills: Azure, Compliance, Risk Management, Penetration Testing, Computer Science, Cloud Security
+- url: https://www.freelancer.com/projects/cloud-security/Junior-Cloud-Security-Engineer-Roles
+- I’m sharing entry-level Junior Cloud Security Engineer openings across the US for December 2025 and 
+
+## F8156 Find Junior AWS Security Roles
+- found: 2026-12-23 22:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Web Security, Computer Security, Cloud Computing, Amazon Web Services, Internet Security, Cloud Security
+- url: https://www.freelancer.com/projects/cloud-security/Find-Junior-AWS-Security-Roles
+- I need help finding suitable job openings for junior cloud security engineer roles, with a focus on 
+
+## F8155 STAR Remote Customer Service Admin Support
+- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Excel, Microsoft Access, Virtual Assistant, Research Writing, Database Administration, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Remote-Customer-Service-Admin-Support-40881089
+- Customer Service and Administrative Assistant (Remote) Needs to hire 2 Freelancers We require two 
+
+## F8154 Client Communication Specialist for Software Team
+- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Project Management, Customer Support, Virtual Assistant, Research Writing, Software Development, Customer Service
+- url: https://www.freelancer.com/projects/project-management/Client-Communication-Specialist-for
+- We are looking for a reliable, professional, and proactive Client-Facing Communication Specialist to
+
+## F8153 STAR Build Python API Workflow Automation -- 2
+- found: 2026-12-23 22:31 | INR 12500.0-37500.0 fixed | bids: 59
+- skills: JavaScript, Python, Software Architecture, Google App Engine, Software Development, Automation
+- url: https://www.freelancer.com/projects/api-developmet/Build-Python-API-Workflow-Automation
+- Python Developer Needed for API Workflow Automation (Burp Suite Analysis) Project Description I am l
+
+## F8152 STAR Automate Google Sheets to Zoho Books
+- found: 2026-12-23 22:31 | NZD 30.0-60.0 fixed | bids: 57
+- skills: Zoho, Google Sheets, Automation, Payment Processing, Make.com, Workflow Automation
+- url: https://www.freelancer.com/projects/google-sheets/Automate-Google-Sheets-Zoho-Books
+- E-commerce automation 1) M1 Discuss and confirm the scope of the project $5 2) M2 is map di
 
 ## F8151 Informational Multi-Page Website Design
 - found: 2026-12-23 21:32 | USD 250.0-750.0 fixed | bids: 323
@@ -4902,57 +4980,3 @@ updated: 2026-12-23 21:32 Istanbul
 - skills: Project Management, Cloud Computing, Software Architecture, Analytics, Software Development, Digital Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Digital-Acquisition-Audit-Software-40876662
 - I'm seeking a freelance solution architect to assist with a digital acquisition audit and various so
-
-## F7334 Convert Handwritten Notes to PDF
-- found: 2026-12-20 21:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Data Entry, PDF, Word, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/copy-typing/Convert-Handwritten-Notes-PDF-40876574
-- I need handwritten notes typed into a clean, simple PDF document that matches the text in the origin
-
-## F7333 Engaging Story Writing Needed
-- found: 2026-12-20 21:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Blog Writing, Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Story-Writing-Needed
-- I need written content in the form of a story, article, or blog post designed to tell a story and en
-
-## F7332 IT Administrator: Hetzner Dedicated Server + Nextcloud Setup
-- found: 2026-12-20 21:31 | USD 30.0-250.0 fixed | bids: 97
-- skills: System Admin, Linux, Web Security, Web Hosting, Docker, Security
-- url: https://www.freelancer.com/projects/docker/Administrator-Hetzner-Dedicated-Server
-- I need a Hetzner server configured with Nextcloud for team file sharing and collaboration. The setu
-
-## F7331 Animal Adventure Book for Preschoolers
-- found: 2026-12-20 21:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Editing, Publishing, Illustration, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Animal-Adventure-Book-for-Preschoolers
-- I need an original children’s book for Ages 3–5 featuring animals going on a journey. The story shou
-
-## F7330 Line Edit Indian Historical Novel
-- found: 2026-12-20 21:31 | INR 18000.0-20000.0 fixed | bids: 10
-- skills: Proofreading, Editing, Publishing, Book Writing, Creative Writing, Copy Editing
-- url: https://www.freelancer.com/projects/book-writing/Line-Edit-Indian-Historical-Novel
-- I need professional line editing for my draft of an Indian historical fiction novel. The work should
-
-## F7329 STAR Review Financial Guidance Accuracy
-- found: 2026-12-20 21:31 | EUR 12.0-18.0 hourly | bids: 44
-- skills: Accounting, Excel, Finance, Financial Analysis, Financial Planning, Data Analysis
-- url: https://www.freelancer.com/projects/financial-consulting/Review-Financial-Guidance-Accuracy
-- I need an expert review of a draft Excel-based financial-analysis guidance document covering 184 ite
-
-## F7328 STAR Build Accurate Global Food Database for my App
-- found: 2026-12-20 21:31 | GBP 10.0-20.0 fixed | bids: 41
-- skills: Python, Data Entry, Excel, Web Scraping, Data Mining, Database Development
-- url: https://www.freelancer.com/projects/python/Build-Accurate-Global-Food-Database
-- I'm currently developing a food barcode scanner app, similar to Yuka, Ivy and Scout Health, and am l
-
-## F7327 STAR Executive Assistant for Wellness Expansion
-- found: 2026-12-20 21:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Project Management, Data Entry, Research, Excel, Research Writing, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Executive-Assistant-for-Wellness
-- I run Wellable, a customizable health and wellness platform that helps businesses support employees’
-
-## F7326 STAR Grok Appointment Automation Training
-- found: 2026-12-20 21:31 | USD 30.0-250.0 fixed | bids: 107
-- skills: Training, Automation, AI Chatbot, AI Content Creation, AI Development, Grok
-- url: https://www.freelancer.com/projects/automation/Grok-Appointment-Automation-Training
-- I need one-on-one training and clear instructions on using Grok to automate message handling and app
