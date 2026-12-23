@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 11:31 Istanbul
+updated: 2026-12-23 12:31 Istanbul
+
+## F8022 STAR Sambungkan Ilustrasi yang Terputus
+- found: 2026-12-23 12:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Graphic Design, Data Entry, Excel, Illustration, Web Search, Photo Editing
+- url: https://www.freelancer.com/projects/illustration/Sambungkan-Ilustrasi-yang-Terputus
+- Saya perlu menyambungkan bagian-bagian yang terputus pada sebuah gambar atau ilustrasi agar terlihat
+
+## F8021 OpenSea Instant-Reveal Drop Setup Guide
+- found: 2026-12-23 12:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: JavaScript, Blockchain, Ethereum, Smart Contracts
+- url: https://www.freelancer.com/projects/blockchain/OpenSea-Instant-Reveal-Drop-Setup
+- I need a clear, beginner-friendly step-by-step guide to create an OpenSea NFT drop page with instant
+
+## F8020 SEO for Valuation Service Rankings
+- found: 2026-12-23 12:31 | INR 150000.0-250000.0 fixed | bids: 113
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-for-Valuation-Service-Rankings
+- I need SEO support to improve our rankings for specific valuation services and attract more qualifie
+
+## F8019 Commission Sales Partner for Web Clients
+- found: 2026-12-23 12:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Sales, Digital Marketing, Sales Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Web
+- Commission Sales Partner — Websites, Online Stores & Booking Systems (40% Commission) I'm a web dev
+
+## F8018 Job Search Outreach Assistant Needed
+- found: 2026-12-23 12:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Data Entry, Freelance, Linkedin, Email Marketing, Time Management, Social Media Management
+- url: https://www.freelancer.com/projects/linkedin/Job-Search-Outreach-Assistant-Needed
+- Freelance Job Search Assistant: Hiring Manager Outreach and Applications (Remote) I'm looking for a
+
+## F8017 Beginner-Friendly Investing Article Writer
+- found: 2026-12-23 12:31 | USD 30.0-250.0 fixed | bids: 56
+- skills: Research, Ghostwriting, Article Writing, Finance, Content Writing, Financial Analysis
+- url: https://www.freelancer.com/projects/research/Beginner-Friendly-Investing-Article
+- I need clear, engaging personal finance articles for beginners who want simple money advice. The mai
+
+## F8016 Offline Image-to-Editable Visio Converter
+- found: 2026-12-23 12:31 | INR 600.0-1500.0 fixed | bids: 19
+- skills: Python, Software Architecture, OCR, Geospatial, Image Processing, Data Extraction
+- url: https://www.freelancer.com/projects/image-processing/Offline-Image-Editable-Visio-Converter
+- Need a offline solution where images jpeg/png for technical diagram like (flow charts containing arr
+
+## F8015 Custom Deathcore Instrumental Production
+- found: 2026-12-23 12:31 | EUR 100.0-120.0 fixed | bids: 7
+- skills: Audio Services, Music, Sound Design, Creative Writing, Audio Production, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Custom-Deathcore-Instrumental-Production
+- I'm looking for an experienced metal producer/composer to create a completely original deathcore/dea
+
+## F8014 Artistic Pencil Sketch Creation
+- found: 2026-12-23 12:31 | USD 250.0-750.0 fixed | bids: 69
+- skills: Illustrator, Illustration, Concept Design, Caricature & Cartoons, Drawing Artist, Character Design
+- url: https://www.freelancer.com/projects/drawing/Artistic-Pencil-Sketch-Creation
+- I'm seeking a talented artist to create a soft shaded artistic pencil sketch. Requirements: - Soft
+
+## F8013 ATTAM Chip Funding Proposal
+- found: 2026-12-23 12:31 | GBP 10.0-20.0 fixed | bids: 19
+- skills: Project Management, Business Plans, Business Analysis, Grant Writing, Proposal Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-plan-writing/ATTAM-Chip-Funding-Proposal
+- I need to secure funding for the mass production of the ATTAM Chip, a breakthrough technology with s
+
+## F8012 STAR Redesign Trading Dashboard UX
+- found: 2026-12-23 12:31 | INR 37500.0-75000.0 fixed | bids: 59
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Prototyping
+- url: https://www.freelancer.com/projects/ui-design/Redesign-Trading-Dashboard
+- I need the dashboard and portfolio overview of my existing trading platform redesigned with a clear,
+
+## F8011 Design Software for Printing Machine
+- found: 2026-12-23 12:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: User Interface / IA, Software Development
+- url: https://www.freelancer.com/projects/software-development/Design-Software-for-Printing-Machine
+- I need software to create and prepare print designs for books, manuals, and catalogs on a printing m
+
+## F8010 STAR AI Remote Job Matching Platform
+- found: 2026-12-23 12:31 | USD 2.0-8.0 hourly | bids: 78
+- skills: User Interface / IA, Web Development, User Experience Research, AI Chatbot, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Remote-Job-Matching-Platform
+- I need an AI-powered career support service focused on helping people starting their careers find su
+
+## F8009 Promote AI Masterclass Affiliate Links
+- found: 2026-12-23 12:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Masterclass-Affiliate-Links
+- I need affiliates to promote the Trovixo AI Logo Masterclass by sharing a free PDF and ready-made ca
 
 ## F8008 HOT STAR CA UDIN UFCE Certificate
 - found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 1
@@ -4800,27 +4884,3 @@ updated: 2026-12-23 11:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, eCommerce, Product Descriptions, Content Writing
 - url: https://www.freelancer.com/projects/google-shopping/Ecommerce-SEO-AEO-GEO-Google
 - I need to improve Google rankings for key products and categories while strengthening my ecommerce s
-
-## F7208 Warm Homemade Bakery Branding
-- found: 2026-12-20 11:31 | INR 150000.0-250000.0 fixed | bids: 22
-- skills: Graphic Design, Photoshop, Illustrator, Corporate Identity
-- url: https://www.freelancer.com/projects/corporate-identity/Warm-Homemade-Bakery-Branding
-- I'm seeking a creative designer to develop a logo and branding for my bakery, which specializes in c
-
-## F7207 B2B Branding / Graphic Design
-- found: 2026-12-20 11:31 | INR 1500.0-12500.0 fixed | bids: 17
-- skills: Graphic Design, Branding, Content Writing, Digital Marketing, Marketing Strategy, Content Marketing
-- url: https://www.freelancer.com/projects/brand-management/Branding-Graphic-Design
-- Looking for a strong Brand Person for a B2B FMCG Trading Business. Able to create a brand which stan
-
-## F7206 STAR Excel Top Sales Dashboard
-- found: 2026-12-20 11:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Excel, Data Mining, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Top-Sales-Dashboard
-- I need an Excel sales dashboard focused on identifying my best-selling products and customers based 
-
-## F7205 Fix Google Workspace Email Spam
-- found: 2026-12-20 11:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Bulk Marketing, Technical Support, DNS, Email Marketing, Email Handling, Email Campaign
-- url: https://www.freelancer.com/projects/email-campaign/Fix-Google-Workspace-Email-Spam
-- We are looking for an experienced Email Deliverability Specialist to identify and resolve email deli
