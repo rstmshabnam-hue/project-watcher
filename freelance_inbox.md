@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 23:32 Istanbul
+updated: 2026-12-24 00:31 Istanbul
+
+## F8179 Prepare Book for Lightning Source
+- found: 2026-12-24 00:31 | GBP 20.0-250.0 fixed | bids: 75
+- skills: Publishing, Adobe Creative Suite, Book Design, Print Design
+- url: https://www.freelancer.com/projects/book-design/Prepare-Book-for-Lightning-Source
+- I have a small 28,500-word book with approximately 24 colour diagrams that need to be placed togethe
+
+## F8178 Audit of Property Management Company
+- found: 2026-12-24 00:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Accounting, Financial Research, Finance, Business Analysis, Audit, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Audit-Property-Management-Company
+- I need a thorough audit of a property management company suspected of financial misconduct. The goal
+
+## F8177 STAR Enhance RUM Root Cause Analysis
+- found: 2026-12-24 00:31 | CAD 10.0-30.0 fixed | bids: 35
+- skills: AI Agents, Agentic AI
+- url: https://www.freelancer.com/projects/ai-agents/Enhance-RUM-Root-Cause-Analysis
+- I need to improve root cause analysis for our real user monitoring (RUM) metrics. The work should ma
+
+## F8176 STAR PDF Tables to Excel Conversion
+- found: 2026-12-24 00:31 | USD 10.0-30.0 fixed | bids: 40
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Tables-Excel-Conversion-40881179
+- I need data from a PDF containing tables with rows and columns copied accurately into an Excel sprea
+
+## F8175 Looking for a collaborator to do AI training together
+- found: 2026-12-24 00:31 | USD 8.0-15.0 hourly | bids: 22
+- skills: Customer Support, Virtual Assistant, Communications, AI Content Creation, AI Research, AI Strategy
+- url: https://www.freelancer.com/projects/customer-support/Looking-for-collaborator-training
+- I'm a software developer with experience in artificial intelligence, and I'm looking for individuals
+
+## F8174 AI Content Quality Evaluators Needed
+- found: 2026-12-24 00:31 | AUD 15.0-25.0 hourly | bids: 42
+- skills: Content Writing, Content Creation, AI Content Creation, AI Content Editing, AI Writing, AI Development
+- url: https://www.freelancer.com/projects/ai-content-editing/Content-Quality-Evaluators-Needed
+- I'm looking for dependable individuals to help evaluate and improve the quality of AI-generated writ
 
 ## F8173 Local SEO Backlinks for Gate Services
 - found: 2026-12-23 23:32 | GBP 20.0-250.0 fixed | bids: 80
@@ -4944,69 +4980,3 @@ updated: 2026-12-23 23:32 Istanbul
 - skills: Cloud Computing, Software Architecture, Cloud Security, Data Protection, AI Model Development, AI Development
 - url: https://www.freelancer.com/projects/saas-development/Technical-Audit-Long-Term-SaaS
 - I am the founder of sunnaflow.ch , a Swiss SaaS platform designed to simplify administration, automa
-
-## F7349 Proofread Business Word Document
-- found: 2026-12-20 23:31 | EUR 250.0-750.0 fixed | bids: 38
-- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/business-writing/Proofread-Business-Word-Document-40876719
-- I need a business Word document proofread for spelling, grammar, punctuation, and readability. Pleas
-
-## F7348 STAR Handwritten Notes Typing Project
-- found: 2026-12-20 23:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Entry, Proofreading, Excel, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/typing/Handwritten-Notes-Typing-Project-40876695
-- I need handwritten English notes typed accurately into plain text files. The work should preserve th
-
-## F7347 Professional Website for Local Service Business
-- found: 2026-12-20 23:31 | INR 8000.0-20000.0 fixed | bids: 52
-- skills: Website Design
-- url: https://www.freelancer.com/projects/website-design/Professional-Website-for-Local-Service
-- I need a web designer/developer to build a modern, mobile-friendly website for a local service busin
-
-## F7346 Facebook and Instagram Ads Setup for Local Dental Clinic
-- found: 2026-12-20 23:31 | INR 5000.0-15000.0 fixed | bids: 10
-- skills: Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Instagram-Ads-Setup-for
-- I need an experienced Facebook and Instagram ads specialist to set up and launch a lead generation c
-
-## F7345 Music Timing Enhancement
-- found: 2026-12-20 23:31 | USD 30.0-250.0 fixed | bids: 13
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-engineering/Music-Timing-Enhancement
-- I'm looking for an experienced audio engineer to tighten the timing on some of my tracks. Requirem
-
-## F7344 Horizontal Photo Collage Creation
-- found: 2026-12-20 23:31 | USD 30.0-250.0 fixed | bids: 118
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, GIMP, Image Processing
-- url: https://www.freelancer.com/projects/gimp/Horizontal-Photo-Collage-Creation
-- I need a skilled photo editor to create a wide horizontal collage. The collage will feature one larg
-
-## F7343 Online Business Idea Research
-- found: 2026-12-20 23:31 | USD 2.0-8.0 hourly | bids: 14
-- skills: Research, Financial Research, Business Plans, Business Analysis, Market Research, Entrepreneurship
-- url: https://www.freelancer.com/projects/business-consultant/Online-Business-Idea-Research
-- I want to start an online business from home and need help choosing a practical, profitable business
-
-## F7342 virtual assistant
-- found: 2026-12-20 23:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Data Entry, Customer Support, Virtual Assistant, Customer Service, Time Management, Internet Research
-- url: https://www.freelancer.com/projects/data-entry/virtual-assistant-40876716
-- We need a virtual assistant to support our team's work. You must be a resident of the United States.
-
-## F7341 STAR Accurate Handwritten Document Retyping
-- found: 2026-12-20 23:31 | EUR 30.0-250.0 fixed | bids: 30
-- skills: Data Entry, Proofreading, Excel, PDF, Word, Typing
-- url: https://www.freelancer.com/projects/document-checking/Accurate-Handwritten-Document-Retyping
-- I need handwritten documents retyped accurately into editable Word documents. Please ensure the text
-
-## F7340 ISO 17020 Crane Inspection System
-- found: 2026-12-20 23:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Technical Writing, Compliance, Documentation, Risk Assessment
-- url: https://www.freelancer.com/projects/documentation/ISO-Crane-Inspection-System
-- I need a complete documentation system for an inspection body preparing for ISO 17020 accreditation.
-
-## F7339 Local Lead Generation for EV Rescue
-- found: 2026-12-20 23:31 | USD 30.0-250.0 fixed | bids: 35
-- skills: Internet Marketing, SEO, Link Building, Sales, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Local-Lead-Generation-for-Rescue
-- Digital Marketing & Lead Generation Manager — Long-Term Monthly Contract Apex EV Rescue is a mobile
