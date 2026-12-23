@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 10:31 Istanbul
+updated: 2026-12-23 11:31 Istanbul
+
+## F8008 HOT STAR CA UDIN UFCE Certificate
+- found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Accounting, Excel, Intuit QuickBooks, Tax, Audit, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/UDIN-UFCE-Certificate
+- I need an Annual Unhedged Foreign Currency Exposure (UFCE) certificate issued by a Chartered Account
+
+## F8007 Duplicate House Key Needed
+- found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Locksmith, Security Systems
+- url: https://www.freelancer.com/projects/locksmith/Duplicate-House-Key-Needed
+- I need one spare copy made for my house or apartment key. I have the original key available for copy
+
+## F8006 Drive Enterprise Leads With Founder Content
+- found: 2026-12-23 11:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Advertising, Content Marketing, Brand Management, Content Strategy, Account Management, Lead Generation
+- url: https://www.freelancer.com/projects/b2b-marketing/Drive-Enterprise-Leads-With-Founder
+- I need to build a consistent B2B founder content engine focused on generating more qualified sales l
+
+## F8005 Exclusive Rights for Quran Audio
+- found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/audio-editing/Exclusive-Rights-for-Quran-Audio
+- I need exclusive rights to copyright-free audio recitations of 4 Surahs for use in YouTube or social
+
+## F8004 Permission-Based Global Email Database
+- found: 2026-12-23 11:31 | USD 10.0-30.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Market Research, Email Marketing, Email Handling, Database Development
+- url: https://www.freelancer.com/projects/database-development/Permission-Based-Global-Email-Database
+- I need a large, permission-based email database with at least 1 million consumer contacts worldwide 
+
+## F8003 Custom Off-Page SEO for 15 Keywords
+- found: 2026-12-23 11:31 | AUD 30.0-250.0 fixed | bids: 159
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Custom-Off-Page-SEO-for
+- I need a custom off-page SEO strategy for https://personalitypeek.com/ focused on helping 15 keyword
+
+## F8002 Nationwide Digital Brand Growth
+- found: 2026-12-23 11:31 | USD 30.0-250.0 fixed | bids: 89
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Nationwide-Digital-Brand-Growth
+- I need a digital marketing strategy focused on building brand awareness and growing followers across
+
+## F8001 Boost SEO for Global Rankings
+- found: 2026-12-23 11:31 | USD 30.0-250.0 fixed | bids: 120
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Boost-SEO-for-Global-Rankings
+- # Boost SEO for Global Rankings – Complete SEO Optimization & International Growth ## Project Overv
+
+## F8000 Source Premium Fashion Clothing Suppliers
+- found: 2026-12-23 11:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Product Sourcing, Manufacturing, Fashion Design, Supplier Sourcing, Textile Engineering, Supply Chain
+- url: https://www.freelancer.com/projects/fashion-consulting/Source-Premium-Fashion-Clothing
+- I need a sourcing agent to identify and connect me with reliable manufacturers for a high-end clothi
+
+## F7999 STAR AI Body Measurement System Development
+- found: 2026-12-23 11:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Python, Machine Learning (ML), Image Processing, OpenCV, Tensorflow, Pytorch
+- url: https://www.freelancer.com/projects/computer-vision/Body-Measurement-System-Development
+- We are looking for an experienced AI/ML and Computer Vision Developer to develop an AI-powered body 
+
+## F7998 AI-Integrated Digital Marketing Curriculum Designer
+- found: 2026-12-23 11:31 | INR 5000.0-8000.0 fixed | bids: 28
+- skills: SEO, Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Integrated-Digital-Marketing-Curriculum
+- I am launching a skill development centre and looking for an experienced digital marketing practitio
 
 ## F7997 STAR Publicar Landing Inmobiliaria en IONOS
 - found: 2026-12-23 10:31 | EUR 30.0-250.0 fixed | bids: 166
@@ -4758,87 +4824,3 @@ updated: 2026-12-23 10:31 Istanbul
 - skills: Bulk Marketing, Technical Support, DNS, Email Marketing, Email Handling, Email Campaign
 - url: https://www.freelancer.com/projects/email-campaign/Fix-Google-Workspace-Email-Spam
 - We are looking for an experienced Email Deliverability Specialist to identify and resolve email deli
-
-## F7204 Reformat Word Document Professionally
-- found: 2026-12-20 10:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Proofreading, Editing, Word, Word Processing, Business Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Reformat-Word-Document-Professionally
-- I need an existing Word document updated with a clean and professional business-style layout. Please
-
-## F7203 Update Arabic Catalog for 2027
-- found: 2026-12-20 10:31 | USD 30.0-250.0 fixed | bids: 84
-- skills: Graphic Design, Photoshop, Illustrator, Typography, Adobe InDesign, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Update-Arabic-Catalog-for
-- I need the existing 2025 Arabic catalog updated into a polished 2027 version in Adobe Illustrator. T
-
-## F7202 NEET Physics Question Paper Creation
-- found: 2026-12-20 10:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Physics, Academic Writing, Educational Research, Instructional Design, Content Development
-- url: https://www.freelancer.com/projects/academic-writing/NEET-Physics-Question-Paper-Creation
-- I need a well-prepared NEET-level Physics question paper for the Electromagnetic Induction chapter. 
-
-## F7201 STAR Responsive International E-commerce Website
-- found: 2026-12-20 10:31 | INR 750.0-1250.0 hourly | bids: 53
-- skills: JavaScript, Website Design, CSS, eCommerce, HTML, Web Development
-- url: https://www.freelancer.com/projects/css/Responsive-International-commerce
-- I need a modern, professional, and responsive e-commerce website for selling physical products that 
-
-## F7200 Verify Student University Records
-- found: 2026-12-20 10:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Data Entry, Research, Medical, Research Writing, Medical Writing, Documentation
-- url: https://www.freelancer.com/projects/documentation/Verify-Student-University-Records
-- I need a verification completed at the American International University West Africa, College of Nur
-
-## F7199 Reformat Word Document Professionally -- 2
-- found: 2026-12-20 10:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Proofreading, Editing, Word, Word Processing, Business Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/proofreading/Reformat-Word-Document-Professionally
-- I need an existing Word document updated with a clean and professional business-style layout. Please
-
-## F7198 AlgoTest Nifty Option Selling Strategy (Proof of Concept/Sample Project)
-- found: 2026-12-20 10:31 | INR 1400.0-1500.0 fixed | bids: 7
-- skills: Python, Algorithm, Machine Learning (ML), Financial Analysis, Data Science, Data Analysis
-- url: https://www.freelancer.com/projects/algorithm/AlgoTest-Nifty-Option-Selling-Strategy
-- Project: Rules-based Nifty/Sensex option-selling strategy built natively on AlgoTest Proof of Conce
-
-## F7197 Article and Blog writers are needed entry level task
-- found: 2026-12-20 10:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Proofreading, Blog, Marketing, Editing, Ghostwriting
-- url: https://www.freelancer.com/projects/blog-writing/Article-Blog-writers-are-needed
-- I need entry-level writers to create clear, educational articles and blog posts about business and m
-
-## F7196 STAR Excel Retail Sales Dashboard Development
-- found: 2026-12-20 10:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Business Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Retail-Sales-Dashboard-Development
-- I created an interactive Retail Sales Dashboard in Excel using a dataset of 10,000 orders spanning f
-
-## F7195 HOT STAR Virtual Assistant for Email Scheduling -- 6
-- found: 2026-12-20 10:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Processing, Data Entry, Excel, Customer Support, Virtual Assistant, PDF
-- url: https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling-40875923
-- I need a remote virtual assistant based in Asia to help keep my daily communications and schedule or
-
-## F7194 STAR Validate CME MBOFD API Data
-- found: 2026-12-20 10:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Processing, Data Cleansing, API, Data Analysis, Data Integration, Data Governance
-- url: https://www.freelancer.com/projects/api/Validate-CME-MBOFD-API-Data
-- I need the raw CME MBOFD data API verified for completeness and accuracy by comparing its output aga
-
-## F7193 STAR Create TravelCraft Architecture Summary
-- found: 2026-12-20 10:31 | USD 2.0-8.0 hourly | bids: 21
-- skills: Python, Machine Learning (ML), Node.js, PostgreSQL, Redis, Docker
-- url: https://www.freelancer.com/projects/machine-learning/Create-TravelCraft-Architecture-Summary
-- Here is a ready-to-post job listing you can use on Upwork, LinkedIn, Fiverr, or freelancing groups: 
-
-## F7192 Modern EdTech Poster Redesign
-- found: 2026-12-20 10:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Graphic Design, Photoshop, Marketing, Branding, Brochure Design, Poster Design
-- url: https://www.freelancer.com/projects/marketing/Modern-EdTech-Poster-Redesign
-- Project Title: Redesign 6 Existing Marketing Posters for Metaverse Learn Project Description: We a
-
-## F7191 STAR AI Voice Pipeline Architect Needed: Complete A-to-Z Plan to Cut Costs to ₹30–₹60/User/Month (ElevenLabs/Deepgram Alternative)
-- found: 2026-12-20 10:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, WebRTC, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-chatbot/Voice-Pipeline-Architect-Needed-Complete
-- We are building an AI-powered spoken-English education app with the following core features: - AI Ch
