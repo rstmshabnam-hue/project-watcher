@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 07:32 Istanbul
+updated: 2026-12-23 08:31 Istanbul
+
+## F7970 Academic Research Paper Editing
+- found: 2026-12-23 08:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Research, Proofreading, Technical Writing, Editing, Research Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-research/Academic-Research-Paper-Editing
+- I need editing support for an academic research paper or journal article. Please refine the writing 
+
+## F7969 Victorian Engineer for Garage Slab Detail
+- found: 2026-12-23 08:31 | AUD 320.0-350.0 fixed | bids: 0
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing, Building Design
+- url: https://www.freelancer.com/projects/engineering-drawing/Victorian-Engineer-for-Garage-Slab
+- Victorian registered structural or civil engineer needed for a small desk job in Point Cook, VIC. I
+
+## F7968 On-Site Employment Verification Reading,Berkshire
+- found: 2026-12-23 08:31 | USD 40.0-60.0 fixed | bids: 0
+- skills: Research, Freelance, Human Resources, Business Analysis, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/human-resources/Site-Employment-Verification-Reading
+- I need an on-site employment verification completed at 140 Wharfedale Road, Winnersh Triangle, Readi
+
+## F7967 Activate QuickBooks 2018 on Windows 11
+- found: 2026-12-23 08:31 | USD 30.0-250.0 fixed | bids: 46
+- skills: Troubleshooting, Software Architecture, Intuit QuickBooks, Technical Support, Desktop Support, Microsoft
+- url: https://www.freelancer.com/projects/technical-support/Activate-QuickBooks-Windows
+- I have installed QuickBooks 2018 on my new Windows 11 laptop which replaced a previous laptop that h
+
+## F7966 Summarize Documents and PDF Reports
+- found: 2026-12-23 08:31 | INR 400.0-750.0 hourly | bids: 20
+- skills: Proofreading, Technical Writing, Editing, Research Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/document-checking/Summarize-Documents-PDF-Reports
+- I need clear summaries of text documents, PDFs, or reports that capture the main information and key
+
+## F7965 Premium Packaging Design for Bottles and Jars
+- found: 2026-12-23 08:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Label Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/coreldraw/Premium-Packaging-Design-for-Bottles
+- I'm seeking a highly skilled and creative Senior Graphic Designer with expertise in CorelDRAW to cre
+
+## F7964 STAR Evening Excel Sales Data Entry
+- found: 2026-12-23 08:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Evening-Excel-Sales-Data-Entry-40880133
+- I need sales data entered into an Excel workbook from paper receipts or invoices, with all details s
+
+## F7963 Traditional Bagru & Dabu Textile Designer
+- found: 2026-12-23 08:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Graphic Design, Illustrator, Fashion Design, Illustration, Covers & Packaging, Visual Arts
+- url: https://www.freelancer.com/projects/textile-design/Traditional-Bagru-Dabu-Textile-Designer
+- Job Title: Traditional Hand Block Printing Design Artist We are looking for a creative designer to 
+
+## F7962 Hand-Drawn Bagru Dabu Textile Designs
+- found: 2026-12-23 08:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Graphic Design, Illustrator, Illustration, Adobe Illustrator, Textile Design, Pattern Design
+- url: https://www.freelancer.com/projects/textile-design/Hand-Drawn-Bagru-Dabu-Textile
+- I need original, hand-drawn traditional Indian textile printing designs inspired by Rajasthan’s Bagr
+
+## F7961 STAR Online Store Content and Design Ideas
+- found: 2026-12-23 08:31 | USD 2.0-8.0 hourly | bids: 84
+- skills: Website Design, Graphic Design, eCommerce, HTML, Content Writing, Web Design
+- url: https://www.freelancer.com/projects/ai-content-creation/Online-Store-Content-Design-Ideas
+- I need AI-assisted website content and design ideas for an online store. Please use Claude and ChatG
+
+## F7960 High-Performance Rugged Computer Research & Cheapest Malaysian PC Comparison
+- found: 2026-12-23 08:31 | USD 10.0-30.0 fixed | bids: 16
+- skills: Research, Technical Writing, Market Research, Internet Research, Data Analysis, Product Research
+- url: https://www.freelancer.com/projects/research/High-Performance-Rugged-Computer
+- I'm looking for a knowledgeable computer hardware researcher to identify the cheapest computer avail
+
+## F7959 STAR AI-Powered Remote Career Support
+- found: 2026-12-23 08:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: AI Consulting, AI Model Development, AI Content Creation, AI Ethics, AI Quality Assurance, AI Training Data
+- url: https://www.freelancer.com/projects/ai-consulting/Powered-Remote-Career-Support
+- I need support with researching remote job opportunities and strengthening my overall job-search str
 
 ## F7958 Drive Website Traffic Through Social Media
 - found: 2026-12-23 07:32 | INR 37500.0-75000.0 fixed | bids: 17
