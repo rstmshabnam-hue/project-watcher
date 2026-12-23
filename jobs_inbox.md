@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 20:01 Istanbul
+updated: 2026-12-23 22:01 Istanbul
+
+## J1553 J&J Electrophysiology - Field Product Manager, Emerging Markets
+- Johnson & Johnson MedTech | Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
+- url: https://www.linkedin.com/jobs/view/4497002170
+
+## J1552 Field Technical Sales Representative (Asian side)
+- Bralo - Global Expertise in Fastening Solutions | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
+- url: https://www.linkedin.com/jobs/view/4503826189
+
+## J1551 Channel Partner Sales Executive
+- Canonical | Greater Istanbul | LinkedIn | found 2026-12-23 22:01
+- url: https://www.linkedin.com/jobs/view/4489181786
+
+## J1550 Satış Uzmanı (Asian side)
+- BOEMAR Grup | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
+- url: https://www.linkedin.com/jobs/view/4503576742
 
 ## J1549 Senior Account Executive – Public Sector
 - Genesys | Greater Istanbul | LinkedIn remote | found 2026-12-23 20:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-23 20:01 Istanbul
 ## J1254 Regional Export Sales Executive (Asian side)
 - Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
 - url: https://www.linkedin.com/jobs/view/4502075284
-
-## J1253 İş Geliştirme ve İş Operasyonları Kıdemli Uzman
-- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
-- url: https://www.linkedin.com/jobs/view/4503944434
-
-## J1252 Kurumsal Satış Fason Üretim
-- The Ceel | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
-- url: https://www.linkedin.com/jobs/view/4501658818
-
-## J1251 Account Executive - Portfolio - Turkey
-- Cisco | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 10:00
-- url: https://www.linkedin.com/jobs/view/4503945124
-
-## J1250 Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia
-- Medtronic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 08:00
-- url: https://www.linkedin.com/jobs/view/4503922698

@@ -1785,52 +1785,16 @@
 "li:4503809536": 1798045276,
 "li:4496299732": 1798045276,
 "li:4503825067": 1798045276,
-"li:4504902519": 1798045276
+"li:4504902519": 1798045276,
+"li:4503576742": 1798052491,
+"li:4489181786": 1798052491,
+"li:4503826189": 1798052491,
+"li:4497002170": 1798052491
 },
-"counter": 1549,
-"last_run": 1798045276.251544,
+"counter": 1553,
+"last_run": 1798052491.3145645,
 "initialized": true,
 "sent": [
-{
-"num": "J1250",
-"title": "Sales Lead – Structural Heart & Aortic and Cardiac Surgery- Central Asia",
-"company": "Medtronic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503922698",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797570059,
-"asian": false
-},
-{
-"num": "J1251",
-"title": "Account Executive - Portfolio - Turkey",
-"company": "Cisco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503945124",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797577251,
-"asian": false
-},
-{
-"num": "J1252",
-"title": "Kurumsal Satış Fason Üretim",
-"company": "The Ceel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501658818",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797577251,
-"asian": false
-},
-{
-"num": "J1253",
-"title": "İş Geliştirme ve İş Operasyonları Kıdemli Uzman",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503944434",
-"location": "Istanbul, Türkiye",
-"t": 1797577251,
-"asian": false
-},
 {
 "num": "J1254",
 "title": "Regional Export Sales Executive",
@@ -4789,6 +4753,46 @@
 "url": "https://www.linkedin.com/jobs/view/4504902519",
 "location": "Greater Istanbul",
 "t": 1798045276,
+"asian": false
+},
+{
+"num": "J1550",
+"title": "Satış Uzmanı",
+"company": "BOEMAR Grup",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503576742",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1798052491,
+"asian": true
+},
+{
+"num": "J1551",
+"title": "Channel Partner Sales Executive",
+"company": "Canonical",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489181786",
+"location": "Greater Istanbul",
+"t": 1798052491,
+"asian": false
+},
+{
+"num": "J1552",
+"title": "Field Technical Sales Representative",
+"company": "Bralo - Global Expertise in Fastening Solutions",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503826189",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798052491,
+"asian": true
+},
+{
+"num": "J1553",
+"title": "J&J Electrophysiology - Field Product Manager, Emerging Markets",
+"company": "Johnson & Johnson MedTech",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4497002170",
+"location": "Istanbul, Türkiye",
+"t": 1798052491,
 "asian": false
 }
 ]
