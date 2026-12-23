@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 06:32 Istanbul
+updated: 2026-12-23 07:32 Istanbul
+
+## F7958 Drive Website Traffic Through Social Media
+- found: 2026-12-23 07:32 | INR 37500.0-75000.0 fixed | bids: 17
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Drive-Website-Traffic-Through-Social
+- I need part-time support promoting my brand across Instagram, Facebook, and TikTok, with the main go
+
+## F7957 Build B2B Founder Authority
+- found: 2026-12-23 07:32 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, B2B Marketing
+- url: https://www.freelancer.com/projects/article-writing/Build-Founder-Authority
+- I need a clear, consistent content engine for our B2B founder that builds trust and industry authori
+
+## F7956 Etsy Store Revamp
+- found: 2026-12-23 07:32 | USD 15.0-25.0 hourly | bids: 63
+- skills: Internet Marketing, SEO, Marketing, Social Media Marketing, Etsy, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Etsy-Store-Revamp
+- I need to boost my existing Etsy store's visibility and sales. Key areas of focus: - **Etsy Search
+
+## F7955 Guidance for Calling Work
+- found: 2026-12-23 07:32 | INR 1000.0-10000.0 hourly | bids: 0
+- skills: Customer Support, Customer Service, Call Center, Customer Experience
+- url: https://www.freelancer.com/projects/customer-service/Guidance-for-Calling-Work
+- I need guidance on work related to calling. I can make calls without any issues, but I would like cl
+
+## F7954 Strategic Backlinks for Keyword Rankings
+- found: 2026-12-23 07:32 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Strategic-Backlinks-for-Keyword-Rankings
+- I need an off-page SEO and backlink-building strategy focused on improving rankings for specific key
+
+## F7953 STAR Copy Website Text to Excel -- 3
+- found: 2026-12-23 07:32 | USD 15.0-25.0 hourly | bids: 35
+- skills: Copywriting, Data Processing, Data Entry, Excel, Web Search, Data Extraction
+- url: https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel-40880081
+- I need all text from a website copied accurately into an Excel spreadsheet. Please preserve the orig
+
+## F7952 Full-Time FB Ads Specialist
+- found: 2026-12-23 07:32 | USD 250.0-750.0 fixed | bids: 20
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Data Analysis
+- url: https://www.freelancer.com/projects/facebook-ads/Full-Time-Ads-Specialist
+- Saya membuka posisi full-time remote untuk FB Ads Specialist yang berpengalaman minimal 1–2 tahun da
+
+## F7951 STAR Razorpay Live Payment Integration Fix
+- found: 2026-12-23 07:32 | INR 600.0-1500.0 fixed | bids: 37
+- skills: JavaScript, Web Development, Payment Gateway Integration, Backend Development, Frontend Development, GitHub
+- url: https://www.freelancer.com/projects/nextjs/Razorpay-Live-Payment-Integration-Fix
+- I need the existing Pingakasha Eye Health V9 application updated from Razorpay Test Mode to Live Mod
+
+## F7950 AI Search Visibility for Consulting
+- found: 2026-12-23 07:32 | INR 12500.0-37500.0 fixed | bids: 40
+- skills: Internet Marketing, SEO, Link Building, Article Writing, Analytics, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Search-Visibility-for-Consulting
+- I need to improve how often my professional advice or consulting business appears in AI-generated an
+
+## F7949 Tailor CVs for Remote IT Roles
+- found: 2026-12-23 07:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Copywriting, Technical Writing, Product Descriptions, Resumes, Content Writing, AI Assisted Research
+- url: https://www.freelancer.com/projects/ai-assisted-research/Tailor-CVs-for-Remote-Roles
+- I need help tailoring my CV and job applications for remote Technology and IT roles. The goal is to 
+
+## F7948 Strategic Partnerships on a Profit-Sharing Basis
+- found: 2026-12-23 07:32 | INR 1250.0-2500.0 hourly | bids: 1
+- skills: Accounting, Financial Research, Finance, Tax, Business Analysis, Audit
+- url: https://www.freelancer.com/projects/financial-analysis/Strategic-Partnerships-Profit-Sharing
+- I am a CA Finalist with extensive cross-industry experience in Taxation, Audit, Financial Reporting,
 
 ## F7947 I want to publish my article on your medium
 - found: 2026-12-23 06:32 | INR 600.0-1500.0 fixed | bids: 10
@@ -4686,63 +4752,3 @@ updated: 2026-12-23 06:32 Istanbul
 - skills: Customer Support, Troubleshooting, Technical Support, Documentation, API Integration, Business Management
 - url: https://www.freelancer.com/projects/api-integration/Meta-Verification-WhatsApp-API-Expert
 - # Hiring: Expert Meta Business Verification & WhatsApp Cloud API Specialist I am looking for an exp
-
-## F7166 STAR Custom Sunglasses Store Website
-- found: 2026-12-20 07:31 | AUD 250.0-750.0 fixed | bids: 119
-- skills: JavaScript, Website Design, Graphic Design, CSS, eCommerce, HTML
-- url: https://www.freelancer.com/projects/css/Custom-Sunglasses-Store-Website
-- I need a full custom-built e-commerce website for my sunglasses business, designed to support online
-
-## F7165 STAR DeltaV Clean Utilities Training
-- found: 2026-12-20 07:31 | CAD 250.0-750.0 fixed | bids: 25
-- skills: Project Management, Training, Risk Management, Process Validation, Automation
-- url: https://www.freelancer.com/projects/process-validation/DeltaV-Clean-Utilities-Training
-- I need 1:1 CQV training focused on DeltaV for clean utilities, CIP, and WFI systems in a pharmaceuti
-
-## F7164 Hindi & English Youth Mental Health Articles
-- found: 2026-12-20 07:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Copywriting, Ghostwriting, Article Writing, Research Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Hindi-English-Youth-Mental-Health
-- I need well-researched, easy-to-understand articles on mental health awareness for kids and teenager
-
-## F7163 Post Truck Driver Recruitment Ads
-- found: 2026-12-20 07:31 | USD 30.0-250.0 fixed | bids: 0
-- skills: Internet Marketing, Facebook Marketing, Advertising, Leads, Recruitment, Classifieds Posting
-- url: https://www.freelancer.com/projects/recruitment/Post-Truck-Driver-Recruitment-Ads
-- I need recruitment advertisements posted across 38 states in the USA to generate qualified leads for
-
-## F7162 STAR Prepare Excel Spreadsheet from Existing Document
-- found: 2026-12-20 07:31 | USD 250.0-750.0 fixed | bids: 45
-- skills: Graphic Design, Copywriting, Editing, Resumes, Content Writing, Word Processing
-- url: https://www.freelancer.com/projects/content-writing/Prepare-Excel-Spreadsheet-from-Existing
-- I am looking for someone to transfer information from an existing document into an Excel spreadsheet
-
-## F7161 STAR PDF Conversion and Data Entry
-- found: 2026-12-20 07:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Entry, Excel, PDF, Word, Typing, Data Cleansing
-- url: https://www.freelancer.com/projects/google-sheets/PDF-Conversion-Data-Entry
-- I need accurate data entry for Excel or Google Sheets, along with conversion of PDF content into edi
-
-## F7160 SEO Growth for Sales Enquiries
-- found: 2026-12-20 07:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Keyword Research
-- url: https://www.freelancer.com/projects/google-analytics/SEO-Growth-for-Sales-Enquiries
-- I need a complete SEO strategy focused on increasing organic traffic, improving Google rankings, and
-
-## F7159 Print-Ready Vial Label Prepress
-- found: 2026-12-20 07:31 | AUD 30.0-250.0 fixed | bids: 70
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Packaging Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Print-Ready-Vial-Label-Prepress
-- Listing 1: 12-SKU Vial Label Prepress ($100 AUD Fixed) ​Title: Convert 12 Vial Labels to Print-Ready
-
-## F7158 USA AI Safety Content Evaluators
-- found: 2026-12-20 06:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Copywriting, Article Writing, Article Rewriting, Content Writing, AI Content Editing, AI Auditing
-- url: https://www.freelancer.com/projects/ai-auditing/USA-Safety-Content-Evaluators
-- I need remote evaluators based in the USA to review AI-generated written answers and summaries for s
-
-## F7157 Realistic Nighttime Photo Edit
-- found: 2026-12-20 06:31 | EUR 8.0-30.0 fixed | bids: 42
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-lightroom/Realistic-Nighttime-Photo-Edit
-- I need one photo transformed from a daytime scene into a natural dark blue evening setting. Please e
