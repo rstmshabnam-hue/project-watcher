@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 15:32 Istanbul
+updated: 2026-12-23 16:32 Istanbul
+
+## F8079 Convert Handwritten Notes to Word
+- found: 2026-12-23 16:32 | USD 15.0-25.0 hourly | bids: 42
+- skills: Data Entry, Editing, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-Notes-Word-40880674
+- I need handwritten notes in English converted into an editable Microsoft Word document. The handwrit
+
+## F8078 Professional Content Writer Needed for Website Content Development
+- found: 2026-12-23 16:32 | GBP 250.0-750.0 fixed | bids: 82
+- skills: Copywriting, SEO, eCommerce, Product Descriptions, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Professional-Content-Writer-Needed-for-40880682
+- I need compelling, customer-focused website content for service or product pages aimed at online sho
+
+## F8077 Luxury Leasther Jacket Affiliate Marketers Needed
+- found: 2026-12-23 16:32 | USD 30.0-250.0 fixed | bids: 4
+- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Leasther-Jacket-Affiliate
+- Affiliate Marketing Specialists for Luxury Leather Jacket Brand About Our Brand We are a luxury le
+
+## F8076 STAR Remote support partner | Stable second income | Long-term collaboration
+- found: 2026-12-23 16:32 | USD 750.0-1500.0 fixed | bids: 6
+- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Remote-support-partner-Stable-second
+- Freelancers based in the US, UK or Canada are welcome I'm currently exploring a business idea and l
+
+## F8075 Persuasive Product Description Writing
+- found: 2026-12-23 16:32 | USD 250.0-750.0 fixed | bids: 60
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/marketing/Persuasive-Product-Description-Writing
+- I need clear, persuasive product or service descriptions that encourage new customers to take the ne
+
+## F8074 Accounting and GST/TDS Filing Expert - 23/12/2026 07:55 EST
+- found: 2026-12-23 16:32 | INR 150000.0-250000.0 fixed | bids: 6
+- skills: Accounting, Finance, Tax, Tax Law, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Accounting-GST-TDS-Filing-Expert-40880691
+- I am in need of an experienced accountant to handle my financial matters. The services I require inc
+
+## F8073 Weekly Sound Technician for Church Sanctuary in Howell, NJ
+- found: 2026-12-23 16:32 | USD 25.0-50.0 fixed | bids: 0
+- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production
+- url: https://www.freelancer.com/projects/audio-production/Weekly-Sound-Technician-for-Church
+- We need an experienced on-site audio technician in Howell, NJ or nearby to fix microphone and speake
+
+## F8072 Meta Business Manager Expert Needed I require a small test before committing to a long-term partnership.
+- found: 2026-12-23 16:32 | USD 10.0-30.0 fixed | bids: 22
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Business-Manager-Expert-Needed
+- I need an experienced Facebook Business Manager (BM) specialist to help me establish a reliable adve
+
+## F8071 STAR Build Multi-Agent B2B Outreach System
+- found: 2026-12-23 16:32 | USD 10.0-30.0 fixed | bids: 23
+- skills: Cloud Computing, Email Marketing, B2B Marketing, API Development, Data Management, AI Chatbot Development
+- url: https://www.freelancer.com/projects/ai-automation/Build-Multi-Agent-Outreach-System
+- # Experienced AI Developer Required – Multi-Agent AI System for Automated B2B Lead Generation & Emai
 
 ## F8070 Pre-Employment Vetting in Cypress -- 2
 - found: 2026-12-23 15:32 | USD 30.0-250.0 fixed | bids: 0
@@ -4824,129 +4878,3 @@ updated: 2026-12-23 15:32 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
 - url: https://www.freelancer.com/projects/internet-marketing/SEO-EXPERT-MENTOR-WANTED-COMPLETE-40876318
 - I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
-
-## F7266 Performance-Based Marketer Needed to Sell Digital Products (Pay Per Sale) -- 2
-- found: 2026-12-20 16:31 | INR 100000.0-180000.0 fixed | bids: 10
-- skills: Internet Marketing, Sales, Marketing, Advertising, Affiliate Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Performance-Based-Marketer-Needed-Sell-40876249
-- I run a new digital products store on Payhip, based in India. Payments go through Razorpay (internat
-
-## F7265 SEO MENTOR WANTED A TO Z COMPLETE SEO MASTERY
-- found: 2026-12-20 16:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/seo-writing/SEO-MENTOR-WANTED-COMPLETE-SEO
-- I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
-
-## F7264 Engaging Website/App Design Needed - 20/12/2026 07:44 EST
-- found: 2026-12-20 16:31 | USD 50.0-? hourly | bids: 56
-- skills: Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Figma, Adobe XD
-- url: https://www.freelancer.com/projects/adobe-xd/Engaging-Website-App-Design-Needed-40876253
-- I’m gearing up to refresh my digital presence and need a designer who can craft a website or app lay
-
-## F7263 Residential Rooftop Solar PV Design
-- found: 2026-12-20 16:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: CAD/CAM, Mechanical Engineering, Electrical Engineering, AutoCAD, Renewable Energy Design, Solar
-- url: https://www.freelancer.com/projects/solar/Residential-Rooftop-Solar-Design
-- I need a solar PV system design for a detached house with a roof. The main goal is to lower electric
-
-## F7262 Source and Forward Four US Blackberry bare roots to England
-- found: 2026-12-20 16:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Photography, Logistics, Inventory Management, Gardening, Shipping, Supply Chain
-- url: https://www.freelancer.com/projects/sourcing/Source-Forward-Four-Blackberry-bare
-- Applicants must be physically based in the United States and have a US address capable of receiving 
-
-## F7261 Strengthen Appeal Brief Authority
-- found: 2026-12-20 16:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Legal, Legal Research, Research Writing, Legal Writing, Attorney, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Strengthen-Appeal-Brief-Authority
-- I need my court appeal or legal brief revised into a persuasive, authoritative draft focused on viol
-
-## F7260 STAR Convert PDF to Plain DOCX
-- found: 2026-12-20 16:31 | INR 1250.0-2500.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/data-extraction/Convert-PDF-Plain-DOCX
-- I need a PDF with selectable text converted into an editable Word document (DOCX). Please extract an
-
-## F7259 HOT STAR Asisten Pencatatan Keuangan
-- found: 2026-12-20 16:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Data Processing, Data Entry, Accounting, Excel, Word, Data Visualization
-- url: https://www.freelancer.com/projects/accounting/Asisten-Pencatatan-Keuangan
-- Saya membutuhkan bantuan untuk mencatat dan merapikan data keuangan secara akurat. Tugasnya mencakup
-
-## F7258 STAR iThenticate/Turnitin API Partnership Needed
-- found: 2026-12-20 16:31 | USD 10.0-100.0 fixed | bids: 18
-- skills: Software Architecture, Technical Support, Software Development, API, API Integration
-- url: https://www.freelancer.com/projects/api/iThenticate-Turnitin-API-Partnership
-- # Looking for iThenticate 2.0 / Turnitin API Provider – Long-Term Business Partnership We represent
-
-## F7257 STAR Automation Specialist – Paid Ads, Staff Workflows & Team Training
-- found: 2026-12-20 16:31 | USD 30.0-250.0 fixed | bids: 36
-- skills: Project Management, Training, Digital Marketing, Process Automation, Data Analysis, Automation
-- url: https://www.freelancer.com/projects/automation/Automation-Specialist-Paid-Ads-Staff
-- We are looking for a hands-on automation specialist to help us automate repeatable paid advertising 
-
-## F7256 SEO EXPERT / MENTOR WANTED — A–Z COMPLETE SEO MASTERY
-- found: 2026-12-20 16:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/internet-marketing/SEO-EXPERT-MENTOR-WANTED-COMPLETE
-- I am looking for a highly experienced, professional SEO Expert/Mentor who can teach me Search Engine
-
-## F7255 Proofread Business Word Document
-- found: 2026-12-20 15:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Proofreading, Technical Writing, Editing, Content Writing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/business-writing/Proofread-Business-Word-Document
-- I need a business or work Word document proofread for spelling and grammar only, following UK Englis
-
-## F7254 English Song Lyrics Needed
-- found: 2026-12-20 15:31 | USD 1500.0-3000.0 fixed | bids: 14
-- skills: Audio Services, Music, Voice Talent, Poetry, Creative Writing, Audio Production
-- url: https://www.freelancer.com/projects/creative-writing/English-Song-Lyrics-Needed
-- I need original song lyrics written in English. The lyrics should be creative, memorable, and suitab
-
-## F7253 Pineapple
-- found: 2026-12-20 15:31 | USD 15.0-25.0 hourly | bids: 31
-- skills: Branding, Content Writing, Social Media Marketing, Marketing Strategy, Social Media Management, Content Creation
-- url: https://www.freelancer.com/projects/content-writing/Pineapple
-- I need a short, inspiring social media bio that promotes my online shop selling home, food, or handm
-
-## F7252 Local Business Development Specialist
-- found: 2026-12-20 15:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Sales, Market Research, Marketing Strategy, Business Strategy, Lead Generation, Market Analysis
-- url: https://www.freelancer.com/projects/business-development/Local-Business-Development-Specialist
-- I'm seeking a dedicated professional to help find and serve local customers for my business. Your ex
-
-## F7251 Statutory Audit for Private Company
-- found: 2026-12-20 15:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Legal, Accounting, Finance, Audit, Financial Analysis, Tax Compliance
-- url: https://www.freelancer.com/projects/audit/Statutory-Audit-for-Private-Company
-- I need a statutory audit for a private limited company with turnover below 50 lakhs, covering the cu
-
-## F7250 STAR Convert PDF Tables to Excel
-- found: 2026-12-20 15:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Tables-Excel-40876222
-- I need tables or reports with clear columns converted from PDF to Excel. The Excel file should keep 
-
-## F7249 STAR Convert Excel Workbook to PDF
-- found: 2026-12-20 15:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40876228
-- I need an Excel file converted into a PDF while preserving the Excel layout exactly as it is. Includ
-
-## F7248 STAR Build AI-Powered Marketing System
-- found: 2026-12-20 15:31 | USD 2.0-8.0 hourly | bids: 24
-- skills: Graphic Design, Internet Marketing, Photoshop, Facebook Marketing, Digital Marketing, Google Ads
-- url: https://www.freelancer.com/projects/digital-marketing/Build-Powered-Marketing-System
-- **Looking for an Expert AI-Powered Digital Marketing Team – One-Time Project** We are looking for a
-
-## F7247 STAR Senior AI Playwright Automation Engineer
-- found: 2026-12-20 15:31 | INR 37500.0-75000.0 fixed | bids: 19
-- skills: JavaScript, Typescript, GitHub CoPilot, AI Agents, AI Automation
-- url: https://www.freelancer.com/projects/ai-automation/Senior-Playwright-Automation-Engineer
-- Role: AI Playwright Engineer Experience: 6+ Years Location: Remote Shift Timing: 3:30 PM – 12:30 AM 
-
-## F7246 STAR Service Delivery Engineer Needed
-- found: 2026-12-20 15:31 | INR 37500.0-75000.0 fixed | bids: 28
-- skills: Python, Linux, SQL, Troubleshooting, Ubuntu, Network Administration
-- url: https://www.freelancer.com/projects/devops/Service-Delivery-Engineer-Needed
-- Job Overview Techment is looking for a skilled Service Delivery Engineer with a good understanding o
