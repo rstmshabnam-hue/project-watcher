@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 06:01 Istanbul
+updated: 2026-12-23 08:01 Istanbul
 
 ## J1510 Key Account Manager
 - Pantum | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 06:01
