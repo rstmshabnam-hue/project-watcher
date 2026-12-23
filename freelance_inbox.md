@@ -1,5 +1,113 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-23 18:31 Istanbul
+updated: 2026-12-23 19:32 Istanbul
+
+## F8130 Ejecutivo de Ventas para CRM InmobiliarioFreelancer Sales Executive – Software para inmobiliarias (100% remoto, comisiones)
+- found: 2026-12-23 19:32 | USD 750.0-1500.0 fixed | bids: 6
+- skills: Sales, Customer Support, CRM, Market Research, Real Estate, Software Development
+- url: https://www.freelancer.com/projects/sales/Ejecutivo-Ventas-para-CRM
+- Freelancer Sales Executive – Software para inmobiliarias (100% remoto, comisiones) Sobre el Proyect
+
+## F8129 Elite Product Color Change Editing
+- found: 2026-12-23 19:32 | CAD 10.0-30.0 fixed | bids: 87
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Elite-Product-Color-Change-Editing
+- need someone who's elite at editing pictures changing colours of items. need it done in 1-2 hours ma
+
+## F8128 Create Family Travel Itinerary
+- found: 2026-12-23 19:32 | INR 400.0-750.0 hourly | bids: 16
+- skills: Data Entry, Research, Web Search, Event Planning, Internet Research
+- url: https://www.freelancer.com/projects/eventplanning/Create-Family-Travel-Itinerary
+- I need a well-researched, day-by-day holiday itinerary for a family trip with children to one destin
+
+## F8127 Complete Flat MEP Planning
+- found: 2026-12-23 19:32 | USD 100000.0-? fixed | bids: 4
+- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Civil Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/plumbing/Complete-Flat-MEP-Planning
+- I need a complete electromechanical planning package for a flat, covering the electrical layout, plu
+
+## F8126 Edit and Polish My Autobiography
+- found: 2026-12-23 19:32 | USD 2.0-20.0 hourly | bids: 59
+- skills: Copywriting, Proofreading, Editing, Book Writing, Personal Development, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Edit-Polish-Autobiography
+- I have a draft of my autobiography that I would like edited and improved into a clear, polished pers
+
+## F8125 Microsoft Partner Enrollment Support
+- found: 2026-12-23 19:32 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Microsoft Exchange, Microsoft, Microsoft Office, Microsoft SQL Server, Account Management, Microsoft Azure
+- url: https://www.freelancer.com/projects/microsoft/Microsoft-Partner-Enrollment-Support
+- I want to become a Microsoft partner so I can sell Microsoft products and licenses, with a focus on 
+
+## F8124 STAR Daily Office Assistant Needed -- 2
+- found: 2026-12-23 19:32 | USD 10.0-30.0 fixed | bids: 27
+- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Daily-Office-Assistant-Needed
+- I need an official assistant to support me on a regular daily schedule. The work will involve helpin
+
+## F8123 Promote Fiction Ebook Sales
+- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 60
+- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, eBooks, Email Marketing
+- url: https://www.freelancer.com/projects/advertising/Promote-Fiction-Ebook-Sales
+- I need to promote my random short story fiction ebook on Amazon Kindle with the main goal of increas
+
+## F8122 Promote Fiction Ebook Sales -- 2
+- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 31
+- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, eBooks, Email Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Promote-Fiction-Ebook-Sales
+- I need to promote my random short story fiction ebook on Amazon Kindle with the main goal of increas
+
+## F8121 STAR Virtual Assistant for Email Management
+- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 61
+- skills: Data Entry, Excel, Virtual Assistant, HTML, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Email-Management-40880917
+- I need a virtual assistant to support me with email management. The main focus will be sorting incom
+
+## F8120 Remote Customer Support Assistant
+- found: 2026-12-23 19:32 | USD 250.0-750.0 fixed | bids: 16
+- skills: Customer Support, Virtual Assistant, Phone Support, Customer Service, Email Handling, Customer Retention
+- url: https://www.freelancer.com/projects/customer-service/Remote-Customer-Support-Assistant-40880927
+- I need a reliable work-from-home personal assistant to handle customer communications through Email,
+
+## F8119 Remove Cat Urine From Mattress
+- found: 2026-12-23 19:32 | EUR 8.0-30.0 fixed | bids: 0
+- skills: House Cleaning, Carpet Cleaning, Upholstery Cleaning, Cleaning & Redrawing
+- url: https://www.freelancer.com/projects/cleaning-redrawing/Remove-Cat-Urine-From-Mattress
+- I need a spring or hybrid mattress professionally cleaned after a house cat urinated on it. The stai
+
+## F8118 Budapest DJ Booking Promotion Campaign
+- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 21
+- skills: Internet Marketing, Research, Leads, Market Research, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Budapest-Booking-Promotion-Campaign
+- I need genuine promotion and booking outreach for AST DJ, a Budapest-based DJ focused primarily on t
+
+## F8117 Mow Small Apartment Lawn
+- found: 2026-12-23 19:32 | EUR 8.0-30.0 fixed | bids: 0
+- skills: Gardening, Lawn Mowing, Landscaping, Pest Control, Yard Work & Removal, Landscape Design
+- url: https://www.freelancer.com/projects/lawn-mowing/Mow-Small-Apartment-Lawn
+- I need a small grass section at my ground-floor apartment mowed. The grass is currently short and ea
+
+## F8116 STAR Coordenadas WGS 84 en Chiclayo
+- found: 2026-12-23 19:32 | USD 10.0-30.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Excel, Word, Geolocation, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Coordenadas-WGS-Chiclayo
+- Tengo una lista en Excel con nombres de zonas o sectores de usuarios en la ciudad de Chiclayo y nece
+
+## F8115 STAR Copy Data Into Excel Sheet
+- found: 2026-12-23 19:32 | USD 15.0-25.0 hourly | bids: 37
+- skills: Data Processing, Data Entry, Excel, Word, Word Processing, Data Cleansing
+- url: https://www.freelancer.com/projects/word-processing/Copy-Data-Into-Excel-Sheet
+- I need data copied from PDF, Word, or image files into an Excel sheet. The work should be accurate, 
+
+## F8114 Undercover agent required
+- found: 2026-12-23 19:32 | GBP 10.0-20.0 hourly | bids: 0
+- skills: Investigative Journalism, Field Research
+- url: https://www.freelancer.com/projects/field-research/Undercover-agent-required
+- We are seeking a person(s) to help us find evidence of "Skimming" also know as "Carding". We are par
+
+## F8113 STAR Marin Amazon
+- found: 2026-12-23 19:32 | USD 15.0-25.0 hourly | bids: 120
+- skills: API Integration, Amazon Ads, AI Chatbot, AI Model Development, AI Agents, AI Automation
+- url: https://www.freelancer.com/projects/ai-agents/Marin-Amazon
+- I need Claude AI agents built to manage Amazon Ads workflows, with the primary goal of increasing sa
 
 ## F8112 Prioritize Features for Product Growth
 - found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 6
@@ -4926,81 +5034,3 @@ updated: 2026-12-23 18:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Product Photography, Adobe Photoshop, AI Art Creation
 - url: https://www.freelancer.com/projects/adobe-photoshop/Kids-Notebook-Listing-Images
 - I need engaging product listing images for a kids’ notebook, created with AI where appropriate and o
-
-## F7291 Field Recruiter for Workforce Hiring
-- found: 2026-12-20 18:31 | INR 37500.0-75000.0 fixed | bids: 0
-- skills: Human Resources, Field Sales, Talent Acquisition, Employee Training, Sourcing, Interviewing
-- url: https://www.freelancer.com/projects/candidate-screening/Field-Recruiter-for-Workforce-Hiring
-- I need a field recruiter to find and interview candidates in person for warehouse, delivery, and fie
-
-## F7290 STAR Refresh Homepage User Experience
-- found: 2026-12-20 18:31 | INR 12500.0-37500.0 fixed | bids: 76
-- skills: Website Design, HTML, UI / User Interface, Web Development, User Experience Research, Web Design
-- url: https://www.freelancer.com/projects/ui-design/Refresh-Homepage-User-Experience
-- I need to improve the design and user experience of my website: https://myprojects-ochre-five.vercel
-
-## F7289 Project Details Needed
-- found: 2026-12-20 18:31 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Project Management, Accounting, Bookkeeping, Tax Accounting, Consulting
-- url: https://www.freelancer.com/projects/accounting/Project-Details-Needed
-- I need help with a project, but the requirements have not been defined yet. Please share your propos
-
-## F7288 Beginner Content Writers Wanted
-- found: 2026-12-20 18:31 | USD 250.0-750.0 fixed | bids: 49
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Wanted-40876431
-- I need beginner content writers for ongoing writing work. Please share a few relevant writing sample
-
-## F7287 Convert PDFs to Word Files
-- found: 2026-12-20 18:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Word-Files
-- I need text-only PDF documents converted into editable Microsoft Word files. Each PDF should be deli
-
-## F7286 LinkedIn Profile and Resume Optimization
-- found: 2026-12-20 18:31 | INR 37500.0-75000.0 fixed | bids: 3
-- skills: Insurance, Operations Management, Policymaking, Customs Brokerage
-- url: https://www.freelancer.com/projects/operations-management/LinkedIn-Profile-Resume-Optimization
-- I need a polished, recruiter-ready LinkedIn profile and resume for an experienced insurance professi
-
-## F7285 Convert Text PDFs to Word
-- found: 2026-12-20 18:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Proofreading, Technical Writing, PDF, Adobe InDesign, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40876465
-- I need mostly text-based PDF documents converted into fully editable Microsoft Word files. Please pr
-
-## F7284 HOT STAR Daftar Alat Tulis Pelajar SMP/SMA
-- found: 2026-12-20 18:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Copywriting, Data Processing, Data Entry, Research, Excel, Content Writing
-- url: https://www.freelancer.com/projects/research/Daftar-Alat-Tulis-Pelajar-SMP
-- Saya membutuhkan seorang ahli riset produk dan penyusun dokumen untuk membuat daftar lengkap alat tu
-
-## F7283 Blog writers and content writers needed entry level task
-- found: 2026-12-20 18:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Blog-writers-content-writers-needed
-- I need entry-level content writers to create clear, engaging blog articles focused on business and m
-
-## F7282 Premium CorelDRAW Catalogue Redesign
-- found: 2026-12-20 18:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/coreldraw/Premium-CorelDRAW-Catalogue-Redesign
-- # Redesign Existing 45-Page Product Catalogue in CorelDRAW (.CDR) We are an architectural hardware 
-
-## F7281 Photo Edit: Remove Stomach Fat & Accessories
-- found: 2026-12-20 18:31 | USD 30.0-250.0 fixed | bids: 67
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Photo-Edit-Remove-Stomach-Fat
-- I need a skilled photo editor to enhance a personal photo. Requirements: - Remove stomach fat, wed
-
-## F7280 Photo Edit: Remove Stomach Fat & Accessories -- 2
-- found: 2026-12-20 18:31 | USD 30.0-250.0 fixed | bids: 72
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Photo-Edit-Remove-Stomach-Fat-40876448
-- I need a skilled photo editor to enhance a personal photo. Requirements: - Remove stomach fat, wed
-
-## F7279 Luxury Villa Digital Launch Management
-- found: 2026-12-20 18:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: SEO, Branding, Property Management, Digital Marketing, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Luxury-Villa-Digital-Launch-Management
-- I am launching a luxury villa in Udaipur, Rajasthan, and looking for an experienced hospitality mark
