@@ -1755,72 +1755,18 @@
 "li:4503538590": 1798016500,
 "li:4503502536": 1798016500,
 "li:4503529636": 1798016500,
-"li:4503182592": 1798016500
+"li:4503182592": 1798016500,
+"li:4505927477": 1798023676,
+"li:4499955905": 1798023676,
+"li:4503800127": 1798023676,
+"li:4504667495": 1798023676,
+"li:4505923221": 1798023676,
+"li:4503188912": 1798023676
 },
-"counter": 1522,
-"last_run": 1798016500.9045396,
+"counter": 1528,
+"last_run": 1798023676.1663775,
 "initialized": true,
 "sent": [
-{
-"num": "J1223",
-"title": "Kıdemli Ticari Ofis Uzmanı",
-"company": "Ronesans Endustri Tesisleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492902681",
-"location": "Istanbul, Türkiye",
-"t": 1797526866,
-"asian": false
-},
-{
-"num": "J1224",
-"title": "Inside Sales Representative",
-"company": "Avnet Abacus",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503726447",
-"location": "Istanbul, Türkiye",
-"t": 1797526866,
-"asian": false
-},
-{
-"num": "J1225",
-"title": "Hasta İlişkileri Uzmanı",
-"company": "Inci Dis International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502006276",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1797526866,
-"asian": false
-},
-{
-"num": "J1226",
-"title": "Corporate Sales Executive",
-"company": "MY OTEL YATIRIM YÖNETİM DANIŞMANLIK",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4501695393",
-"location": "Istanbul, Türkiye",
-"t": 1797526866,
-"asian": false
-},
-{
-"num": "J1227",
-"title": "Regional Account Sales Manager – Akdeniz Region",
-"company": "Siemens",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4477597513",
-"location": "Denizli, Denizli, Türkiye",
-"t": 1797526866,
-"asian": false
-},
-{
-"num": "J1228",
-"title": "Partner Sales Manager",
-"company": "Dassault Systèmes",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503750560",
-"location": "Greater Istanbul",
-"t": 1797534066,
-"asian": false
-},
 {
 "num": "J1229",
 "title": "Account Manager EMEA (Türkiye)",
@@ -4759,6 +4705,66 @@
 "url": "https://www.linkedin.com/jobs/view/4503182592",
 "location": "Ankara, Türkiye",
 "t": 1798016500,
+"asian": false
+},
+{
+"num": "J1523",
+"title": "Senior Account Manager, Energy Services",
+"company": "Wärtsilä",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505927477",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798023676,
+"asian": false
+},
+{
+"num": "J1524",
+"title": "Satış Sorumlusu",
+"company": "Xcmg Odabaşı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499955905",
+"location": "Istanbul, Türkiye",
+"t": 1798023676,
+"asian": false
+},
+{
+"num": "J1525",
+"title": "Kıdemli Meta Reklam Uzmanı",
+"company": "Zülal Uçar Reklam Ajansı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503800127",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798023676,
+"asian": false
+},
+{
+"num": "J1526",
+"title": "E-commerce Operations",
+"company": "ECOVACS ROBOTICS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504667495",
+"location": "Istanbul, Türkiye",
+"t": 1798023676,
+"asian": false
+},
+{
+"num": "J1527",
+"title": "Category & Portfolio Executive",
+"company": "Lesaffre",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505923221",
+"location": "Greater Istanbul",
+"t": 1798023676,
+"asian": false
+},
+{
+"num": "J1528",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Skymar Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503188912",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798023676,
 "asian": false
 }
 ]

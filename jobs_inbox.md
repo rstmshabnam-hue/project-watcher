@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-23 12:01 Istanbul
+updated: 2026-12-23 14:01 Istanbul
+
+## J1528 Satış ve Pazarlama Uzmanı
+- Skymar Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
+- url: https://www.linkedin.com/jobs/view/4503188912
+
+## J1527 Category & Portfolio Executive
+- Lesaffre | Greater Istanbul | LinkedIn | found 2026-12-23 14:01
+- url: https://www.linkedin.com/jobs/view/4505923221
+
+## J1526 E-commerce Operations
+- ECOVACS ROBOTICS | Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
+- url: https://www.linkedin.com/jobs/view/4504667495
+
+## J1525 Kıdemli Meta Reklam Uzmanı
+- Zülal Uçar Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
+- url: https://www.linkedin.com/jobs/view/4503800127
+
+## J1524 Satış Sorumlusu
+- Xcmg Odabaşı | Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
+- url: https://www.linkedin.com/jobs/view/4499955905
+
+## J1523 Senior Account Manager, Energy Services
+- Wärtsilä | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
+- url: https://www.linkedin.com/jobs/view/4505927477
 
 ## J1522 İş Geliştirme Uzmanı
 - Organuca® | Ankara, Türkiye | LinkedIn remote | found 2026-12-23 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-23 12:01 Istanbul
 ## J1229 Account Manager EMEA (Türkiye)
 - Voodoo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-17 22:01
 - url: https://www.linkedin.com/jobs/view/4503725361
-
-## J1228 Partner Sales Manager
-- Dassault Systèmes | Greater Istanbul | LinkedIn | found 2026-12-17 22:01
-- url: https://www.linkedin.com/jobs/view/4503750560
-
-## J1227 Regional Account Sales Manager – Akdeniz Region
-- Siemens | Denizli, Denizli, Türkiye | LinkedIn remote | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4477597513
-
-## J1226 Corporate Sales Executive
-- MY OTEL YATIRIM YÖNETİM DANIŞMANLIK | Istanbul, Türkiye | LinkedIn remote | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4501695393
-
-## J1225 Hasta İlişkileri Uzmanı
-- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4502006276
-
-## J1224 Inside Sales Representative
-- Avnet Abacus | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4503726447
-
-## J1223 Kıdemli Ticari Ofis Uzmanı
-- Ronesans Endustri Tesisleri | Istanbul, Türkiye | LinkedIn | found 2026-12-17 20:01
-- url: https://www.linkedin.com/jobs/view/4492902681
