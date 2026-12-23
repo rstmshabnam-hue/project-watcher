@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 01:31 Istanbul
+updated: 2026-12-24 02:31 Istanbul
+
+## F8188 Nationwide Classified Ads Campaign
+- found: 2026-12-24 02:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Advertising, Classifieds Posting, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Nationwide-Classified-Ads-Campaign
+- I need a classified ads specialist to create and manage an effective campaign that helps my local bu
+
+## F8187 Organic Cotton Sleepwear Tech Pack
+- found: 2026-12-24 02:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Graphic Design, Fashion Design, Pattern Making, Textile Engineering, Embroidery, Fashion Consulting
+- url: https://www.freelancer.com/projects/garment-construction/Organic-Cotton-Sleepwear-Tech-Pack
+- Looking for an experienced technical fashion designer and tech pack specialist for a women’s organic
+
+## F8186 STAR Personal Assistant for Online Data Entry
+- found: 2026-12-24 02:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-for-Online-Data
+- I need a reliable personal assistant to support me with online research and data entry. The main foc
+
+## F8185 Boost Pest Control Maps Ranking
+- found: 2026-12-24 02:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Boost-Pest-Control-Maps-Ranking
+- I need to improve my pest control business’s visibility on Google Maps, with the main goal of genera
+
+## F8184 STAR UAE Local SEO & AI Search Expert
+- found: 2026-12-24 02:31 | INR 12500.0-37500.0 fixed | bids: 36
+- skills: Internet Marketing, SEO, Link Building, HTML, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/nextjs/UAE-Local-SEO-Search-Expert
+- Local SEO, Google Maps & AI Search Specialist Location: Remote (India) – Supporting UAE Operations E
 
 ## F8183 Realistic Portrait of Mom and Grandma
 - found: 2026-12-24 01:31 | USD 30.0-250.0 fixed | bids: 90
@@ -4902,39 +4932,3 @@ updated: 2026-12-24 01:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Keyword Research
 - url: https://www.freelancer.com/projects/google-analytics/SEO-Expert-Needed-for-Website-40876823
 - I am looking for an experienced SEO specialist or agency to improve my website's organic visibility,
-
-## F7366 Social Media Reviews
-- found: 2026-12-21 01:31 | USD 2.0-8.0 hourly | bids: 12
-- skills: SEO, Twitter, Facebook Marketing, Google Plus, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Reviews
-- I would like social media reviews on product and business.
-
-## F7365 Turnkey Diesel Diagnostic Prototype Assembly
-- found: 2026-12-21 01:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Electronics, CAD/CAM, Mechanical Engineering, Electrical Engineering, PCB Layout, Manufacturing Design
-- url: https://www.freelancer.com/projects/electrical-engineering/Turnkey-Diesel-Diagnostic-Prototype
-- Hello, I am developing a portable diagnostic instrument for the 7.3L Ford Power Stroke diesel engin
-
-## F7364 FMCG Marketplace and E-commerce Specialist for Mint Mouth Fresheners in India -- 2
-- found: 2026-12-21 01:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: eCommerce, Inventory Management, Market Research, Financial Analysis, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/ecommerce/FMCG-Marketplace-commerce-Specialist-for
-- Our mouth freshener business sells 30-strip mouth fresheners in two mint flavours. We want to identi
-
-## F7363 STAR Build Luxury Shopify Streetwear Store
-- found: 2026-12-21 01:31 | USD 30.0-250.0 fixed | bids: 118
-- skills: Website Design, Graphic Design, Data Entry, HTML, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/web-design/Build-Luxury-Shopify-Streetwear-Store
-- I need an experienced Shopify developer to completely build and design my online store, Iconiqwearr.
-
-## F7362 Professional Article Writer Needed for Online Publication
-- found: 2026-12-21 01:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/technical-writing/Professional-Article-Writer-Needed-for
-- I need a well-written technology and innovation article for online publication focused on a product 
-
-## F7361 DJ Mix Audio Restoration
-- found: 2026-12-21 01:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Mix-Audio-Restoration
-- I'm looking for an audio expert to remove noise, hiss, or distortion from my DJ mix. The unwanted no
