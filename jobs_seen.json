@@ -1848,42 +1848,16 @@
 "li:4504205796": 1798131684,
 "li:4504220760": 1798138890,
 "li:4504215885": 1798138890,
-"li:4504218402": 1798138890
+"li:4504218402": 1798138890,
+"li:4504224633": 1798146070,
+"li:4504994318": 1798146070,
+"li:4503889537": 1798146070,
+"li:4505205487": 1798146070
 },
-"counter": 1608,
-"last_run": 1798138890.7037034,
+"counter": 1611,
+"last_run": 1798146070.040843,
 "initialized": true,
 "sent": [
-{
-"num": "J1309",
-"title": "Global Managing Partner - FMCG/ Automotive/ Banking",
-"company": "SAP",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502518352",
-"location": "Greater Istanbul",
-"t": 1797678060,
-"asian": false
-},
-{
-"num": "J1310",
-"title": "Senior Sales Representative",
-"company": "Grand Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504339257",
-"location": "Kucukcekmece, Istanbul, Türkiye",
-"t": 1797678060,
-"asian": false
-},
-{
-"num": "J1311",
-"title": "Saha Portföy Yöneticisi",
-"company": "Pronet Security Services",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502584398",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797678060,
-"asian": false
-},
 {
 "num": "J1312",
 "title": "Ferroalloys Trader – Türkiye",
@@ -4852,6 +4826,36 @@
 "url": "https://www.linkedin.com/jobs/view/4504215885",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1798138890,
+"asian": false
+},
+{
+"num": "J1609",
+"title": "Trade Marketing Specialist (ASICS)",
+"company": "Marlin Spor",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504994318",
+"location": "Istanbul, Türkiye",
+"t": 1798146070,
+"asian": false
+},
+{
+"num": "J1610",
+"title": "İnşaat Proje Müdürü",
+"company": "RAFİNE Global",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503889537",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798146070,
+"asian": false
+},
+{
+"num": "J1611",
+"title": "Business Development Manager",
+"company": "Limo Miami",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505205487",
+"location": "Türkiye",
+"t": 1798146070,
 "asian": false
 }
 ]

@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 22:01 Istanbul
+updated: 2026-12-25 00:01 Istanbul
+
+## J1611 Business Development Manager
+- Limo Miami | Türkiye | LinkedIn remote | found 2026-12-25 00:01
+- url: https://www.linkedin.com/jobs/view/4505205487
+
+## J1610 İnşaat Proje Müdürü
+- RAFİNE Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 00:01
+- url: https://www.linkedin.com/jobs/view/4503889537
+
+## J1609 Trade Marketing Specialist (ASICS)
+- Marlin Spor | Istanbul, Türkiye | LinkedIn | found 2026-12-25 00:01
+- url: https://www.linkedin.com/jobs/view/4504994318
 
 ## J1608 Retail & E-Commerce Manager – Mother & Baby Care
 - Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 22:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-24 22:01 Istanbul
 ## J1312 Ferroalloys Trader – Türkiye
 - Established international metals trading house with five decades' legacy | Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
 - url: https://www.linkedin.com/jobs/view/4503351875
-
-## J1311 Saha Portföy Yöneticisi
-- Pronet Security Services | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
-- url: https://www.linkedin.com/jobs/view/4502584398
-
-## J1310 Senior Sales Representative
-- Grand Clinic | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
-- url: https://www.linkedin.com/jobs/view/4504339257
-
-## J1309 Global Managing Partner - FMCG/ Automotive/ Banking
-- SAP | Greater Istanbul | LinkedIn | found 2026-12-19 14:01
-- url: https://www.linkedin.com/jobs/view/4502518352
