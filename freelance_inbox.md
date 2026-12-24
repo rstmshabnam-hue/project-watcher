@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 04:31 Istanbul
+updated: 2026-12-24 05:31 Istanbul
+
+## F8214 Produce a Natural Child Vocal Song
+- found: 2026-12-24 05:31 | NZD 30.0-250.0 fixed | bids: 3
+- skills: Audio Services, Music, Audio Production, Audio Processing, Audio Editing, Audio Mastering
+- url: https://www.freelancer.com/projects/audio-editing/Produce-Natural-Child-Vocal-Song
+- I need raw child vocal recordings professionally edited and turned into a completed, polished song u
+
+## F8213 HR & Technical Call Supporter
+- found: 2026-12-24 05:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Research, Technical Writing, Report Writing, Research Writing, Technical Support, Software Development
+- url: https://www.freelancer.com/projects/technical-support/Technical-Call-Supporter
+- Role 1: HR Call Coordinator Schedule: 3–5 calls per week Responsibilities: Conduct HR-style in
+
+## F8212 STAR Typing and Document Formatting
+- found: 2026-12-24 05:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Typing-Document-Formatting
+- I need help typing and formatting letters, reports, and resumes. The finished documents should be si
+
+## F8211 Event Promotion Marketing Copy
+- found: 2026-12-24 05:31 | INR 1250.0-2500.0 hourly | bids: 6
+- skills: Copywriting, Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing
+- url: https://www.freelancer.com/projects/copywriting/Event-Promotion-Marketing-Copy
+- I need engaging social media or marketing text to promote an event, offer, or launch. The copy shoul
+
+## F8210 Create December Template Sales Post
+- found: 2026-12-24 05:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Copywriting, Photoshop, Marketing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Create-December-Template-Sales-Post
+- I need a clear, engaging social media sales message to promote my template offer for December 2026. 
+
+## F8209 Post Intern Jobs on LinkedIn (India, Remote, Simple Copy-Paste Task)
+- found: 2026-12-24 05:31 | EUR 8.0-30.0 fixed | bids: 2
+- skills: Human Resources, Recruitment, Technical Recruiter, LinkedIn Recruiting, LinkedIn Profile
+- url: https://www.freelancer.com/projects/linkedin-profile/Post-Intern-Jobs-LinkedIn-India
+- We're an early-stage startup hiring unpaid, remote interns in India for about 10 roles. This is a sm
+
+## F8208 HOT STAR BUSCAMOS VENDEDORES COMISIONISTAS
+- found: 2026-12-24 05:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Sales, Appointment Setting
+- url: https://www.freelancer.com/projects/sales/BUSCAMOS-VENDEDORES-COMISIONISTAS
+- BUSCAMOS VENDEDORES COMISIONISTAS DE SOFTWARE, APPS, WEB Y AUTOMATIZACION (Esquema 100 % Comisiones 
+
+## F8207 I need usa only agents to generate their own inbound leads by using our proven blueprint, and fill out the provided forms and submit customer orders for cable. Internet and home phone services, including their homes or apartments. They will be paid after 
+- found: 2026-12-24 05:31 | USD 1000.0-1200.0 hourly | bids: 1
+- skills: Sales, Facebook Marketing, Customer Support, Leads, Order Processing, Social Media Marketing
+- url: https://www.freelancer.com/projects/customer-service/need-usa-only-agents-generate
+- Location: Remote – United States Position Type: Independent Contractor Compensation: Commission-Base
+
+## F8206 STAR Full Stack Web Application Development
+- found: 2026-12-24 05:31 | USD 250.0-750.0 fixed | bids: 214
+- skills: Java, JavaScript, Python, SQL, NoSQL Couch & Mongo, Node.js
+- url: https://www.freelancer.com/projects/full-stack-development/Full-Stack-Web-Application-Development-40881356
+- I need support designing, developing, and maintaining scalable web applications across both frontend
+
+## F8205 Urgent Indigenous Rights OpEd Rewrite
+- found: 2026-12-24 05:31 | USD 10.0-30.0 fixed | bids: 24
+- skills: Editing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/ai-content-editing/Urgent-Indigenous-Rights-OpEd-Rewrite
+- I am looking for an experienced writer or editor to revise an AI-generated opinion-editorial (op-ed)
+
+## F8204 Boost Google and Bing Rankings
+- found: 2026-12-24 05:31 | GBP 10.0-20.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
+- url: https://www.freelancer.com/projects/seo-auditing/Boost-Google-Bing-Rankings
+- I need SEO work to improve my rankings on Google and Bing, with the main goal of generating more onl
+
+## F8203 AI Interview Copilot Platform
+- found: 2026-12-24 05:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Python, PostgreSQL, Redis, Web Development, Full Stack Development, Audio Processing
+- url: https://www.freelancer.com/projects/audio-processing/Interview-Copilot-Platform
+- We are building a subscription-based AI Interview Copilot & Practice Platform designed for practice,
 
 ## F8202 Revise Rejected Wikipedia Draft
 - found: 2026-12-24 04:31 | USD 30.0-250.0 fixed | bids: 37
@@ -4848,69 +4920,3 @@ updated: 2026-12-24 04:31 Istanbul
 - skills: Website Design, eCommerce, Shopify, Conversion Rate Optimization, Digital Marketing, Marketing Strategy
 - url: https://www.freelancer.com/projects/digital-marketing/Shopify-Website-Digital-Marketing
 - I am launching a new smart toilet brand in Australia and need to build an e-commerce presence that c
-
-## F7394 Social Media Marketing and Design
-- found: 2026-12-21 05:01 | USD 30.0-250.0 fixed | bids: 11
-- skills: Graphic Design, Twitter, Facebook Marketing, Branding, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Social-Media-Marketing-Design
-- Hii Uzma @sabira308 I am Amir Suhel my previous account is suspended I need support with social med
-
-## F7393 Autism Parenting Tips for Newbies
-- found: 2026-12-21 05:01 | USD 50.0-150.0 fixed | bids: 20
-- skills: Technical Writing, Article Writing, Research Writing, Content Writing, Writing, Content Creation
-- url: https://www.freelancer.com/projects/education-consulting/Autism-Parenting-Tips-for-Newbies
-- I need a radio segment focused on providing practical tips for parents of newly diagnosed children w
-
-## F7392 Professional Resume for Administrative Roles
-- found: 2026-12-21 05:01 | USD 10.0-30.0 fixed | bids: 33
-- skills: Graphic Design, Copywriting, Editing, Resumes, Content Writing, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Professional-Resume-for-Administrative
-- I need a polished, professional resume tailored for applying to a specific job or industry in admini
-
-## F7391 Seaglass Ocean Mural
-- found: 2026-12-21 05:01 | USD 250.0-750.0 fixed | bids: 27
-- skills: Graphic Design, Photoshop, Illustration, Caricature & Cartoons, Creative Design, Mural Painting
-- url: https://www.freelancer.com/projects/mural-painting/Seaglass-Ocean-Mural
-- I need a talented artist to create a medium-sized (3-6 feet wide) seaglass mural for an indoor wall.
-
-## F7390 Astrology service available
-- found: 2026-12-21 05:01 | INR 37500.0-75000.0 fixed | bids: 1
-- skills: Personal Development, Life Coaching, Writing
-- url: https://www.freelancer.com/projects/personal-development/Astrology-service-available
-- I need a personalized astrology birth chart reading based on my date of birth, exact birth time, and
-
-## F7389 Azure Files Storage Configuration & Migration Specialist Needed
-- found: 2026-12-21 05:01 | USD 30.0-50.0 fixed | bids: 31
-- skills: System Admin, Cloud Computing, Technical Support, Azure, Windows Server, Compliance
-- url: https://www.freelancer.com/projects/it-project-management/Azure-Files-Storage-Configuration
-- This is a small, one-time project. Please provide your estimated cost and completion timeline. I ne
-
-## F7388 Microsoft FinOps and Manufacturing Implementation Plan Refinement
-- found: 2026-12-21 05:01 | AUD 75.0-150.0 fixed | bids: 12
-- skills: Project Management, Accounting, Business Plans, Finance, Project Scheduling
-- url: https://www.freelancer.com/projects/accounting/Microsoft-FinOps-Manufacturing
-- I need an experienced Microsoft Dynamics project planner to refine my existing draft project plan fo
-
-## F7387 Confidential Personal Data Removal Consultation -- 3
-- found: 2026-12-21 05:01 | USD 30.0-250.0 fixed | bids: 14
-- skills: Compliance, Risk Management, Data Analysis, Data Governance, Data Management, Consulting
-- url: https://www.freelancer.com/projects/compliance/Confidential-Personal-Data-Removal-40876944
-- I would like to have all data related to me—such as photos, my profile, and my posting history—held 
-
-## F7386 Create 50,000 Fictional IT Resumes
-- found: 2026-12-21 05:01 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Human Resources, Recruitment, Data Mining, Linkedin, HR Sales, Recruiting Sales
-- url: https://www.freelancer.com/projects/data-management/Create-Fictional-Resumes
-- I need 50,000 professional, realistic-looking IT resumes for online IT training. The resumes should 
-
-## F7385 Senior Electronics Engineer – Circuit Design, PCB Development & Hardware Engineering
-- found: 2026-12-21 05:01 | USD 15.0-25.0 hourly | bids: 29
-- skills: Electronics, Troubleshooting, Electrical Engineering, PCB Layout, Circuit Design, Digital Electronics
-- url: https://www.freelancer.com/projects/analog-electronics/Senior-Electronics-Engineer-Circuit-40876968
-- Project Overview We are looking for an experienced Electronics Engineer to support the design, deve
-
-## F7384 STAR Screen Detection Automation Integration
-- found: 2026-12-21 05:01 | AUD 30.0-250.0 fixed | bids: 96
-- skills: Machine Learning (ML), Computer Vision, Automation, App Development, Machine Learning Algorithms, Image Recognition
-- url: https://www.freelancer.com/projects/automation/Screen-Detection-Automation-Integration
-- I already have an app with recording and screenshot functionality. I need to add reliable on-screen 
