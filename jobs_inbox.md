@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 12:01 Istanbul
+updated: 2026-12-24 14:01 Istanbul
+
+## J1585 Sales Consultant - Dental Department
+- Hair Center of Turkey | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4503898662
+
+## J1584 Radiologist
+- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4506145863
+
+## J1583 Karaköy Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni
+- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4482285243
+
+## J1582 Piyano Öğretmeni
+- Öztürk Güzel Sanatlar Akademisi ve Müzik Organizasyonları | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4503886218
+
+## J1581 Retail Product & Marketing Manager
+- Groupe SEB | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4504202554
+
+## J1580 Sales Specialist
+- PaMaRa Group | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4504212052
+
+## J1579 Kurumsal Satış ve Etkinlik Uzmanı
+- Usla Akademi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4503885765
+
+## J1578 Sales Specialist - Account Management
+- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4504990090
+
+## J1577 Sales Executive - Account Management
+- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4504988201
+
+## J1576 İş Geliştirme ve Ekosistem Sigortacılığı Yönetmeni
+- Aksigorta | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
+- url: https://www.linkedin.com/jobs/view/4503894900
 
 ## J1575 Marketing Manager
 - Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-24 12:01 Istanbul
 ## J1286 SALES AGENT (Labeling Sector)
 - TWIN INVERSORS | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
 - url: https://www.linkedin.com/jobs/view/4436363190
-
-## J1285 Junior Manager Treasury
-- PUMA Group | Greater Istanbul | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4504111538
-
-## J1284 Fransızca Konuşan Dış Ticaret
-- Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4502536629
-
-## J1283 Commercial Excellence Leader - Power Distribution Solutions
-- Eaton | Greater Istanbul | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4502513404
-
-## J1282 Senior Specialist -2nd Hand Goods (Asian side)
-- sahibinden.com | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4502520833
-
-## J1281 Bunker Sales Operations Specialist
-- Asmira Group | Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4502539105
-
-## J1280 B2B Satış ve Operasyon Uzmanı (Asian side)
-- DS V-LINE | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4502526099
-
-## J1279 Kurumsal Satış Yöneticisi
-- Live Consulting and Academy | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4503743078
-
-## J1278 Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi
-- Garanti BBVA Leasing | Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4504103189
-
-## J1277 Müşteri Deneyimi Uzmanı (Asian side)
-- SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4503977342
-
-## J1276 Müşteri Yöneticisi
-- Trenkwalder Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4502541257

@@ -1813,112 +1813,22 @@
 "li:4506149431": 1798102903,
 "li:4506138994": 1798102903,
 "li:4503886659": 1798102903,
-"li:4506155552": 1798102903
+"li:4506155552": 1798102903,
+"li:4503894900": 1798110092,
+"li:4504988201": 1798110092,
+"li:4504990090": 1798110092,
+"li:4503885765": 1798110092,
+"li:4504212052": 1798110092,
+"li:4504202554": 1798110092,
+"li:4503886218": 1798110092,
+"li:4482285243": 1798110092,
+"li:4506145863": 1798110092,
+"li:4503898662": 1798110092
 },
-"counter": 1575,
-"last_run": 1798102903.6548727,
+"counter": 1585,
+"last_run": 1798110092.3888319,
 "initialized": true,
 "sent": [
-{
-"num": "J1276",
-"title": "Müşteri Yöneticisi",
-"company": "Trenkwalder Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502541257",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1277",
-"title": "Müşteri Deneyimi Uzmanı",
-"company": "SETCARD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503977342",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": true
-},
-{
-"num": "J1278",
-"title": "Müşteri İlişkileri Yöneticisi - Beylikdüzü Şubesi",
-"company": "Garanti BBVA Leasing",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504103189",
-"location": "Istanbul, Türkiye",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1279",
-"title": "Kurumsal Satış Yöneticisi",
-"company": "Live Consulting and Academy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503743078",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1280",
-"title": "B2B Satış ve Operasyon Uzmanı",
-"company": "DS V-LINE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502526099",
-"location": "Beykoz, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": true
-},
-{
-"num": "J1281",
-"title": "Bunker Sales Operations Specialist",
-"company": "Asmira Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502539105",
-"location": "Istanbul, Türkiye",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1282",
-"title": "Senior Specialist -2nd Hand Goods",
-"company": "sahibinden.com",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502520833",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": true
-},
-{
-"num": "J1283",
-"title": "Commercial Excellence Leader - Power Distribution Solutions",
-"company": "Eaton",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502513404",
-"location": "Greater Istanbul",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1284",
-"title": "Fransızca Konuşan Dış Ticaret",
-"company": "Luxury Line Furniture",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502536629",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1285",
-"title": "Junior Manager Treasury",
-"company": "PUMA Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504111538",
-"location": "Greater Istanbul",
-"t": 1797613290,
-"asian": false
-},
 {
 "num": "J1286",
 "title": "SALES AGENT (Labeling Sector)",
@@ -4817,6 +4727,106 @@
 "url": "https://www.linkedin.com/jobs/view/4506155552",
 "location": "Istanbul, Türkiye",
 "t": 1798102903,
+"asian": false
+},
+{
+"num": "J1576",
+"title": "İş Geliştirme ve Ekosistem Sigortacılığı Yönetmeni",
+"company": "Aksigorta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503894900",
+"location": "Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1577",
+"title": "Sales Executive - Account Management",
+"company": "Yemeksepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504988201",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1578",
+"title": "Sales Specialist - Account Management",
+"company": "Yemeksepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504990090",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1579",
+"title": "Kurumsal Satış ve Etkinlik Uzmanı",
+"company": "Usla Akademi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503885765",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1580",
+"title": "Sales Specialist",
+"company": "PaMaRa Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504212052",
+"location": "Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1581",
+"title": "Retail Product & Marketing Manager",
+"company": "Groupe SEB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504202554",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1582",
+"title": "Piyano Öğretmeni",
+"company": "Öztürk Güzel Sanatlar Akademisi ve Müzik Organizasyonları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503886218",
+"location": "Başakşehir, Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1583",
+"title": "Karaköy Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
+"company": "Türkiye Finans",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4482285243",
+"location": "Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1584",
+"title": "Radiologist",
+"company": "Phenome Longevity Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506145863",
+"location": "Istanbul, Türkiye",
+"t": 1798110092,
+"asian": false
+},
+{
+"num": "J1585",
+"title": "Sales Consultant - Dental Department",
+"company": "Hair Center of Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503898662",
+"location": "Bakırköy, Istanbul, Türkiye",
+"t": 1798110092,
 "asian": false
 }
 ]
