@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 12:32 Istanbul
+updated: 2026-12-24 13:32 Istanbul
+
+## F8297 Boost Handmade Etsy Store Sales
+- found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 38
+- skills: Internet Marketing, SEO, Link Building, Marketing, Etsy, Digital Marketing
+- url: https://www.freelancer.com/projects/etsy/Boost-Handmade-Etsy-Store-Sales
+- I need support improving sales for my handmade products on Etsy through effective SEO and marketing.
+
+## F8296 Online Hypnotherapy for Anxiety
+- found: 2026-12-24 13:32 | INR 2500.0-? hourly | bids: 6
+- skills: Research, Report Writing, Article Writing, Research Writing, Personal Development, Life Coaching
+- url: https://www.freelancer.com/projects/hypnotherapy/Online-Hypnotherapy-for-Anxiety
+- I need one-to-one online hypnotherapy sessions focused on anxiety or stress. My main goal is to bett
+
+## F8295 Set Up Business Accounts
+- found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Accounting, Financial Analysis, Bookkeeping, Financial Planning, Tax Compliance, Financial Consulting
+- url: https://www.freelancer.com/projects/accounting/Set-Business-Accounts
+- My small business has grown into a proper product-selling business, and I need help setting up organ
+
+## F8294 Genuine Subclass 771 Visa Assistance -- 2
+- found: 2026-12-24 13:32 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Legal Research, Public Relations, Compliance, Customer Service, Legal Writing, Immigration Law
+- url: https://www.freelancer.com/projects/immigration-law/Genuine-Subclass-Visa-Assistance
+- I need assistance with a genuine Australian Subclass 771 Transit Visa application. I am changing fli
+
+## F8293 Fire & Hydraulic Design Manager Needed
+- found: 2026-12-24 13:32 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Mechanical Engineering, AutoCAD, Metro, Mechanical Design
+- url: https://www.freelancer.com/projects/autocad/Fire-Hydraulic-Design-Manager-Needed
+- Apply for Design Manager – Fire & Hydraulic Systems We are looking for a Fire & Hydraulic Systems D
+
+## F8292 Microsoft Partner Registration Support
+- found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Sales, Microsoft Exchange, Microsoft, Microsoft Office, Microsoft SQL Server, Microsoft Azure
+- url: https://www.freelancer.com/projects/microsoft/Microsoft-Partner-Registration-Support
+- I need help becoming a Microsoft partner so I can sell Microsoft products and licenses to medium and
+
+## F8291 Grow Banking YouTube Channel Organically
+- found: 2026-12-24 13:32 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Google Adwords, YouTube, Digital Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Grow-Banking-YouTube-Channel-Organically
+- Hiring: YouTube Growth Expert (Freelance) | 3-Month Trial Looking for an experienced YouTube Growth
+
+## F8290 Business Marketing Support Needed
+- found: 2026-12-24 13:32 | USD 15.0-25.0 hourly | bids: 22
+- skills: Internet Marketing, Data Entry, Marketing, Business Plans, Business Analysis, Social Media Management
+- url: https://www.freelancer.com/projects/data-entry/Business-Marketing-Support-Needed
+- I need help with a business-focused marketing and social media task, with support for data entry and
+
+## F8289 Lead Generation Specialist Needed – UK Web Design Enquiries
+- found: 2026-12-24 13:32 | GBP 20.0-250.0 fixed | bids: 25
+- skills: Website Design, Data Entry, Sales, Leads, Web Search, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Specialist-Needed-Web
+- Lead Generation Specialist Needed – UK Web Design Enquiries I'm looking for a reliable lead generat
+
+## F8288 STAR Multi-Model AI API Provider Needed
+- found: 2026-12-24 13:32 | USD 30.0-250.0 fixed | bids: 56
+- skills: Cloud Computing, Azure, Amazon Web Services, API, Google Cloud Platform, OpenAI
+- url: https://www.freelancer.com/projects/ai-integration/Multi-Model-API-Provider-Needed
+- Hi I will share the details with the shortlisted candidates. thanks
+
+## F8287 Intensive AI Engineering Mentorship Programme
+- found: 2026-12-24 13:32 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Python, Matlab and Mathematica, Machine Learning (ML), Mathematics, Tensorflow, Pytorch
+- url: https://www.freelancer.com/projects/deep-learning/Intensive-Engineering-Mentorship
+- I am looking for an experienced AI Engineer and personal mentor who can teach me AI Engineering from
+
+## F8286 AI Search Visibility for Consulting
+- found: 2026-12-24 13:32 | USD 15.0-25.0 hourly | bids: 65
+- skills: Internet Marketing, SEO, Link Building, Article Writing, Analytics, Content Writing
+- url: https://www.freelancer.com/projects/internet-marketing/Search-Visibility-for-Consulting
+- I need to improve how often my professional advice or consulting business appears in AI-generated an
 
 ## F8285 Instagram Images for Food or Beauty
 - found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 44
@@ -4746,117 +4818,3 @@ updated: 2026-12-24 12:32 Istanbul
 - skills: Marketing, Email Marketing, Digital Marketing, Hubspot Marketing, Workflow Automation
 - url: https://www.freelancer.com/projects/hubspot-marketing/Marketing-Engineer-martech-marketing
 - We are mapping marketing engineering talent in India for an enterprise programme starting in January
-
-## F7494 Authority Backlinks
-- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 68
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing
-- url: https://www.freelancer.com/projects/seo/Authority-Backlinks
-- I need a backlink outreach and digital PR strategy focused on building trust and authority for my br
-
-## F7493 EU Amazon FBA Compliance Guidance
-- found: 2026-12-21 13:01 | EUR 8.0-30.0 fixed | bids: 8
-- skills: Market Research, Risk Management, Supply Chain, Business Consulting, Product Development
-- url: https://www.freelancer.com/projects/market-research/Amazon-FBA-Compliance-Guidance
-- I need practical compliance guidance for launching a mix of wireless internet equipment, batteries, 
-
-## F7492 JioMart Meesho Product Promotion Articles
-- found: 2026-12-21 13:01 | INR 1500.0-12500.0 fixed | bids: 26
-- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Meesho-Product-Promotion
-- I need engaging product promotion articles for JioMart and Meesho that build trust and awareness aro
-
-## F7491 Recreate Pages in Editable Word
-- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 32
-- skills: Graphic Design, PDF, Adobe InDesign, Word, Content Writing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/microsoft-word/Recreate-Pages-Editable-Word
-- I will upload the original page images and need them recreated as an editable Microsoft Word documen
-
-## F7490 Create Natural Family Photo Edit
-- found: 2026-12-21 13:01 | AUD 10.0-30.0 fixed | bids: 71
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Create-Natural-Family-Photo-Edit
-- I need one photo edited to add my real husband using a photo I will provide, and replace the woman’s
-
-## F7489 NGO Plan and India Registration
-- found: 2026-12-21 13:01 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Project Management, Business Plans, Research Writing, Business Analysis, Compliance, Business Consulting
-- url: https://www.freelancer.com/projects/compliance/NGO-Plan-India-Registration
-- I want to establish an NGO in India and need a complete plan along with practical registration guida
-
-## F7488 Creative E-book Writer Needed for Educational Content Project
-- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 41
-- skills: Editing, Ghostwriting, eBooks, Book Writing, Personal Development, Content Writing
-- url: https://www.freelancer.com/projects/personal-development/Creative-book-Writer-Needed-for
-- I need a creative, engaging educational e-book for teenagers aged 12–17, focused on personal growth 
-
-## F7487 Chemical Laboratory Cleaning Support
-- found: 2026-12-21 13:01 | USD 10.0-25.0 hourly | bids: 3
-- skills: Risk Management, Cleaning & Redrawing
-- url: https://www.freelancer.com/projects/cleaning-redrawing/Chemical-Laboratory-Cleaning-Support
-- I need reliable individuals to provide cleaning and basic maintenance support for chemical laborator
-
-## F7486 Beginner Business How-To Articles
-- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Blog, Marketing, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Business-How-Articles
-- I need helpful how-to blog articles focused on business and marketing for beginners who need simple 
-
-## F7485 Fun Animal Adventure Picture Book
-- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 59
-- skills: Ghostwriting, Illustration, Caricature & Cartoons, Creative Writing, Content Writing, Book Cover Design
-- url: https://www.freelancer.com/projects/character-design/Fun-Animal-Adventure-Picture-Book
-- I need an engaging children’s story for Ages 2–4 centered on friendly animals exploring together on 
-
-## F7484 Personal Assistant for Clark Angeles
-- found: 2026-12-21 13:01 | USD 2.0-8.0 hourly | bids: 0
-- skills: Data Entry, Research, Virtual Assistant, Shopping, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-for-Clark-Angeles
-- I need a dependable personal assistant based in Clark or Angeles, Philippines, to support me with er
-
-## F7483 Parramatta Employment History Verification
-- found: 2026-12-21 13:01 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Report Writing, Documentation, Local Job, Background Research
-- url: https://www.freelancer.com/projects/background-research/Parramatta-Employment-History
-- I need a pre-employment employment check completed for a candidate in Parramatta, Sydney, Australia.
-
-## F7482 Vectorize and Refine Artwork Files
-- found: 2026-12-21 13:01 | EUR 8.0-30.0 fixed | bids: 84
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/vector-design/Vectorize-Refine-Artwork-Files
-- I need someone to take 2x artworks I have and edit it with a few small changes Make it a vector fil
-
-## F7481 Austrian Leather Dropshipping Store
-- found: 2026-12-21 13:01 | EUR 30.0-250.0 fixed | bids: 172
-- skills: Website Design, Branding, eCommerce, Product Descriptions, Shopify, Dropshipping
-- url: https://www.freelancer.com/projects/shopify-site/Austrian-Leather-Dropshipping-Store
-- I need a complete Shopify or online store website for a dropshipping business selling leather produc
-
-## F7480 Highly Effective Freelancer Wanted
-- found: 2026-12-21 13:01 | USD 10.0-30.0 fixed | bids: 1
-- skills: Training, Education & Tutoring, Personal Development, Life Coaching, Workshops, Leadership Development
-- url: https://www.freelancer.com/projects/personal-development/Highly-Effective-Freelancer-Wanted
-- I want to hire a freelancer who actively cultivates and practises Stephen Covey's 7 Habits of Highly
-
-## F7479 Trust-Building Website Content
-- found: 2026-12-21 13:01 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Trust-Building-Website-Content
-- I need original website pages or blog articles written from scratch to build trust with my audience 
-
-## F7478 Entry Level content writers and blog writers needed
-- found: 2026-12-21 13:01 | USD 250.0-750.0 fixed | bids: 0
-- skills: Copywriting, Research, Proofreading, Blog, Marketing, Editing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-content-writers-blog-40877534
-- I need entry-level content and blog writers to create clear, engaging blog articles focused on busin
-
-## F7477 Australian Employer Sponsorship Recruitment Assistance
-- found: 2026-12-21 13:01 | AUD 750.0-1500.0 fixed | bids: 2
-- skills: Human Resources, Recruitment, Employment Law, Market Research, Talent Acquisition
-- url: https://www.freelancer.com/projects/recruitment/Australian-Employer-Sponsorship
-- Seeking Australian Recruitment Consultant – Job Placement & Employer-Sponsored Work Visa Assistance 
-
-## F7476 Global Software Project Lead Partners
-- found: 2026-12-21 13:01 | INR 35000.0-50000.0 fixed | bids: 6
-- skills: Sales, Marketing, Technical Writing, Education & Tutoring, Software Development, Payroll Sales
-- url: https://www.freelancer.com/projects/business-development/Global-Software-Project-Lead-Partners
-- Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Ba
