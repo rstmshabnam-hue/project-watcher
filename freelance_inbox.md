@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 11:32 Istanbul
+updated: 2026-12-24 12:32 Istanbul
+
+## F8285 Instagram Images for Food or Beauty
+- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 44
+- skills: Graphic Design, Photography, Photoshop, Illustrator, Illustration, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Instagram-Images-for-Food-Beauty
+- I need engaging Instagram images to promote food or beauty products. The visuals should be polished,
+
+## F8284 Engaging Social Media Content
+- found: 2026-12-24 12:32 | INR 750.0-1250.0 hourly | bids: 48
+- skills: Copywriting, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-writing/Engaging-Social-Media-Content-40881746
+- I need help writing engaging social media posts. The content should be clear, well written, and suit
+
+## F8283 Payment Collection Tracking System
+- found: 2026-12-24 12:32 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Payment Consulting, Payment Processing
+- url: https://www.freelancer.com/projects/payment-processing/Payment-Collection-Tracking-System
+- I need a simple payment monitoring system to help me follow up with clients, track dues, and manage 
+
+## F8282 Complete apartment GFC Sets 
+- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: AutoCAD, Interior Design, Autodesk Revit, Construction
+- url: https://www.freelancer.com/projects/3d-modelling/Complete-Apartment-Finishing-Work
+- We are looking for an experienced Interior GFC (Good for Construction) Drafting Specialist to prepar
+
+## F8281 Commission-Based Tech Client Acquisition
+- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Sales, Advertising, Agile Development, Account Management, Account Receivables Management, Account Payables Management
+- url: https://www.freelancer.com/projects/sales/Commission-Based-Tech-Client-Acquisition
+- I need commission-based client acquisition support to bring in professional service clients that nee
+
+## F8280 Design Ladakh Expedition Handbook
+- found: 2026-12-24 12:32 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Graphic Design, Photoshop, Adobe InDesign, Travel Writing, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/book-design/Design-Ladakh-Expedition-Handbook
+- # Complete Book Design & Typesetting for a 104-Page Travel Expedition Handbook **Project Type:** Fi
+
+## F8279 Chatters Wanted (Remote)
+- found: 2026-12-24 12:32 | USD 10.0-30.0 fixed | bids: 13
+- skills: Customer Service, Social Media Management
+- url: https://www.freelancer.com/projects/customer-service/Chatters-Wanted-Remote
+- Chatters Wanted (Remote). Hi, I'm ZEO KIM from SNS MASTER. We're looking for chatters to reply to 1:
+
+## F8278 B2B Product Catalogue Design
+- found: 2026-12-24 12:32 | INR 600.0-1500.0 fixed | bids: 24
+- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator, Visual Design
+- url: https://www.freelancer.com/projects/catalog-design/Product-Catalogue-Design-40881786
+- I need a professional B2B product catalogue designed, specifically for trade shows and as a download
+
+## F8277 Employment Verification Site Visit Toulon
+- found: 2026-12-24 12:32 | USD 50.0-70.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, Business Analysis, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/field-research/Employment-Verification-Site-Visit
+- Employment Verification – Site Visit Need a Local representative to conduct a vist at the given loca
+
+## F8276 Creative Packaging Designer (CorelDRAW) for Pharma, Nutra, Ayurvedic and Cosmetics
+- found: 2026-12-24 12:32 | INR 600.0-1200.0 fixed | bids: 11
+- skills: Label Design, Packaging Design, CorelDRAW
+- url: https://www.freelancer.com/projects/packaging-design/Creative-Packaging-Designer-CorelDRAW
+- Wings Biotech LLP (Head Office: New Delhi), a pharmaceutical manufacturer, is looking for India-base
+
+## F8275 HOT STAR Cari Kerja Paruh Waktu Admin
+- found: 2026-12-24 12:32 | USD 2.0-8.0 hourly | bids: 1
+- skills: Data Processing, Data Entry, Excel, Web Search, Customer Service, Email Handling
+- url: https://www.freelancer.com/projects/administrative-support/Cari-Kerja-Paruh-Waktu-Admin
+- Saya mencari pekerjaan paruh waktu di bidang administrasi dan input data. Saya dapat membantu membal
+
+## F8274 Type English PDF Into Word
+- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Proofreading, Word, Content Writing, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/content-writing/Type-English-PDF-Into-Word
+- I need a simple English text PDF typed accurately into a Microsoft Word document. The final file sho
+
+## F8273 Tingkatkan Followers Instagram Bisnis -- 2
+- found: 2026-12-24 12:32 | USD 15.0-25.0 hourly | bids: 8
+- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Tingkatkan-Followers-Instagram-Bisnis
+- Saya mencari seorang spesialis Instagram yang dapat membantu menaikkan jumlah pengikut akun saya sec
+
+## F8272 STAR Rekap Data Dokumen dan Laporan
+- found: 2026-12-24 12:32 | USD 250.0-750.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Excel, Report Writing, Word, Data Analysis
+- url: https://www.freelancer.com/projects/microsoft-word/Rekap-Data-Dokumen-dan-Laporan
+- Saya membutuhkan bantuan untuk merekap dan mengolah data dokumen, laporan, atau administrasi menggun
+
+## F8271 STAR Google Sheets Text Entry online posting
+- found: 2026-12-24 12:32 | EUR 2.0-6.0 hourly | bids: 62
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Integration, Google Sheets
+- url: https://www.freelancer.com/projects/data-processing/Google-Sheets-Text-Entry-online
+- Google Sheets Text Entry—processing online accounts—fill forms accurately . online posting
+
+## F8270 HOT STAR Input Data Produk dan Stok
+- found: 2026-12-24 12:32 | USD 30.0-250.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/Input-Data-Produk-dan-Stok
+- Saya butuh pekerjaan paruh waktu jarak jauh, menginput dan mengelola data produk, stok, serta pesana
+
+## F8269 Remote European Software Developer Partnership
+- found: 2026-12-24 12:32 | USD 1500.0-3000.0 fixed | bids: 126
+- skills: Cloud Computing, Machine Learning (ML), Agile Development, Software Development, Data Science, Web Development
+- url: https://www.freelancer.com/projects/software-development/Remote-European-Software-Developer
+- Hi, I hope you're doing well. I'm reaching out to explore a potential long-term collaboration wit
 
 ## F8268 Critical Information Literacy Proposal
 - found: 2026-12-24 11:32 | USD 30.0-250.0 fixed | bids: 16
@@ -4758,63 +4860,3 @@ updated: 2026-12-24 11:32 Istanbul
 - skills: Sales, Marketing, Technical Writing, Education & Tutoring, Software Development, Payroll Sales
 - url: https://www.freelancer.com/projects/business-development/Global-Software-Project-Lead-Partners
 - Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Ba
-
-## F7475 Residential Land-Use Master Plan
-- found: 2026-12-21 12:03 | INR 125000.0-135000.0 fixed | bids: 9
-- skills: Building Design, Landscape Design, Geographical Information System (GIS), Building Regulations, Urban Planning, Architecture
-- url: https://www.freelancer.com/projects/urban-planning/Residential-Land-Use-Master-Plan
-- I need a land-use master plan prepared for a residential neighborhood. The plan should provide a cle
-
-## F7474 STAR Equity Research for Growth Stocks
-- found: 2026-12-21 12:03 | USD 15.0-25.0 hourly | bids: 21
-- skills: Copywriting, Data Processing, Data Entry, Excel, Microsoft Access, Virtual Assistant
-- url: https://www.freelancer.com/projects/equity-research/Equity-Research-for-Growth-Stocks
-- I need fundamental equity research on small or fast-growing companies to support clear buy, hold, or
-
-## F7473 STAR Daily Excel Data Updates
-- found: 2026-12-21 12:03 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Daily-Excel-Data-Updates-40877302
-- I need help with daily Excel work involving entering and updating data from another Excel file or an
-
-## F7472 STAR Excel Data Report Conversion
-- found: 2026-12-21 12:03 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Visual Basic, Data Processing, Data Entry, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/excel-macros/Excel-Data-Report-Conversion
-- I need all data from an existing Excel file transferred into a new Excel workbook with a new report-
-
-## F7471 STAR Daily Inventory Excel Updates
-- found: 2026-12-21 12:03 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Inventory Management, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Daily-Inventory-Excel-Updates
-- I need daily inventory or stock updates entered into Excel from paper notes or receipts. Each item r
-
-## F7470 STAR Complete Export Documents in Spreadsheets
-- found: 2026-12-21 12:03 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Data Processing, Data Entry, Excel, Web Search, Documentation, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Complete-Export-Documents-Spreadsheets
-- I need commercial invoices and packing lists accurately entered and completed in an Excel or Google 
-
-## F7469 Shape a Fashion AI Startup
-- found: 2026-12-21 12:03 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Business Plans, Finance, Business Analysis, Market Research, Financial Analysis, Startup Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Shape-Fashion-Startup
-- I need support shaping and structuring a Fashion AI startup from a business, product, and growth per
-
-## F7468 Executive Personal Brand Website Copywriter
-- found: 2026-12-21 12:03 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Website Design, Copywriting, SEO, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo/Executive-Personal-Brand-Website
-- I am looking for an experienced Website Copywriter / Personal Brand Content Strategist to develop co
-
-## F7467 STAR Anthropic AI Architect for Enterprise Solutions
-- found: 2026-12-21 12:03 | INR 12500.0-37500.0 fixed | bids: 31
-- skills: Python, Cloud Computing, Software Architecture, Amazon Web Services, REST API, AI Model Development
-- url: https://www.freelancer.com/projects/rest-api/Anthropic-Architect-for-Enterprise
-- Job Role- Anthropic AI Architect Must-have 2+ years building production applications on Claude (Ant
-
-## F7466 STAR BusinessOptix Workflow Configuration Specialist
-- found: 2026-12-21 12:03 | USD 30.0-250.0 fixed | bids: 33
-- skills: Project Management, Training, Troubleshooting, Biotechnology, Technical Support, Business Analysis
-- url: https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration
-- Looking for a Freelance BusinessOptix Developer / Configuration Specialist I’m looking for an exper
