@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 01:31 Istanbul
+updated: 2026-12-25 02:31 Istanbul
+
+## F8423 STAR Vendedores a comisión — sistema para restaurantes con IA, 20% recurrente
+- found: 2026-12-25 02:31 | USD 100.0-1000.0 fixed | bids: 19
+- skills: Sales, CRM, Digital Marketing, Lead Generation, AI Automation
+- url: https://www.freelancer.com/projects/sales/Vendedores-comisi-sistema-para-40882538
+- Buscamos vendedores a comisión para Restaurante IA de MarketRin, sistema que capta clientes y mantie
+
+## F8422 Basement Floor Inspection
+- found: 2026-12-25 02:31 | USD 750.0-1500.0 fixed | bids: 31
+- skills: Report Writing, Civil Engineering, Structural Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/building-inspection/Basement-Floor-Inspection
+- I need a thorough inspection of my basement's floor. The surfaces are sagging, uneven, and soft in s
+
+## F8421 US-based TikTok Business Setup & Spark Ad
+- found: 2026-12-25 02:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/tiktok/based-TikTok-Business-Setup-Spark
+- We need a US-based freelancer to set up a TikTok for Business account and an Ads account for our new
+
+## F8420 Write Clear, Engaging Content
+- found: 2026-12-25 02:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Write-Clear-Engaging-Content-40882552
+- I need help writing polished, engaging content. Please create clear copy that communicates the inten
+
+## F8419 Professional Copywriter Needed for Business Marketing Content
+- found: 2026-12-25 02:31 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Marketing, Email Marketing, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Professional-Copywriter-Needed-for
+- I need persuasive email campaign copy designed to bring past customers back through helpful tips and
+
+## F8418 STAR Data Entry and Web Research Assistant Needed
+- found: 2026-12-25 02:31 | USD 8.0-15.0 hourly | bids: 43
+- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Web-Research-Assistant-40882540
+- I'm looking for a reliable freelancer to help with a small data-entry and web-research project. The
+
+## F8417 STAR Excel Data Cleaning, Formatting & Duplicate Removal
+- found: 2026-12-25 02:31 | USD 8.0-15.0 hourly | bids: 47
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Visualization
+- url: https://www.freelancer.com/projects/google-sheets/Excel-Data-Cleaning-Formatting-Duplicate
+- I'm looking for an experienced Excel or Google Sheets specialist to help clean, organize and improve
+
+## F8416 STAR Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics
+- found: 2026-12-25 02:31 | USD 750.0-1500.0 fixed | bids: 59
+- skills: Web Security, Software Architecture, OCR, Data Analytics, Full Stack Development, Database Design
+- url: https://www.freelancer.com/projects/full-stack-development/Pengembangan-Aplikasi-Web-Rekrutmen
+- Judul Proyek: Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API 
 
 ## F8415 Increase BookMyShow Event Interest
 - found: 2026-12-25 01:31 | INR 1500.0-12500.0 fixed | bids: 13
@@ -4608,33 +4656,3 @@ updated: 2026-12-25 01:31 Istanbul
 - skills: Graphic Design, Software Architecture, Software Testing, Software Engineering, Data Annotating, AI Model Development
 - url: https://www.freelancer.com/projects/ai-development/Looking-for-Based-Professionals-for
 - Hi there! I'm looking to connect with reliable, US-based professionals who are interested in explo
-
-## F7647 Practical Autism Routine Guide
-- found: 2026-12-22 02:03 | USD 15.0-25.0 hourly | bids: 17
-- skills: Content Writing, Time Management, Home Organization, Writing, Educational Research, Instructional Design
-- url: https://www.freelancer.com/projects/content-writing/Practical-Autism-Routine-Guide
-- I need a practical, easy-to-follow guide for parents of preschool-aged children who are newly naviga
-
-## F7646 Rock/Indie Vocal Melody & Lyrics
-- found: 2026-12-22 02:03 | CAD 30.0-250.0 fixed | bids: 12
-- skills: Audio Services, Music, Voice Talent, Sound Design, Creative Writing, Audio Production
-- url: https://www.freelancer.com/projects/music-production/Rock-Indie-Vocal-Melody-Lyrics
-- I'm seeking a talented vocal ghostwriter to create a vocal melody and lyrics for a song. Requireme
-
-## F7645 Test Travel App With Your Trip
-- found: 2026-12-22 02:03 | USD 10.0-30.0 fixed | bids: 8
-- skills: Photography, Travel Writing, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/blog-writing/Test-Travel-App-With-Your
-- Beta tester for a new travel social app: share one real trip you've taken (English) We're launching
-
-## F7644 Local SEO + AI search Link Building Campaign
-- found: 2026-12-22 02:03 | USD 10.0-30.0 fixed | bids: 41
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-search-Link-Building
-- Small local photography website. I need a targeted SEO + AI link-building campaign to improve: 
-
-## F7643 Commission Sales Partner for WryveAI
-- found: 2026-12-22 02:03 | USD 2.0-8.0 hourly | bids: 2
-- skills: Internet Marketing, SEO, Sales, Marketing Strategy, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Commission-Sales-Partner-for-WryveAI
-- WryveAI is an AI SEO and AEO platform that helps teams rank on Google and get cited by AI answers. W
