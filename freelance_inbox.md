@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 13:32 Istanbul
+updated: 2026-12-24 14:31 Istanbul
+
+## F8305 Monthly Identity and Address Verification
+- found: 2026-12-24 14:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Data Cleansing, Data Collection, Data Management, Document Checking
+- url: https://www.freelancer.com/projects/background-research/Monthly-Identity-Address-Verification
+- I need ongoing monthly bulk background verification focused on identity and address checks for indiv
+
+## F8304 STAR E-commerce Website with Shopping Features - 24/12/2026 05:27 EST
+- found: 2026-12-24 14:31 | INR 750.0-1250.0 hourly | bids: 130
+- skills: JavaScript, Website Design, CSS, eCommerce, HTML
+- url: https://www.freelancer.com/projects/css/commerce-Website-with-Shopping-Features-40881853
+- I am seeking an experienced web developer to create an e-commerce website for me. The main aim of th
+
+## F8303 STAR Digitize This Year’s Financial Records
+- found: 2026-12-24 14:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Accounting, Excel, Payroll, Inventory Management, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Digitize-This-Year-Financial-Records
+- I need to transition my paper financial records into a digital accounting system with a clear, well-
+
+## F8302 Hardware Door Fittings Catalog Design
+- found: 2026-12-24 14:31 | INR 12500.0-37500.0 fixed | bids: 45
+- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Creative Design, Design
+- url: https://www.freelancer.com/projects/catalog-design/Hardware-Door-Fittings-Catalog-Design
+- I'm seeking a talented catalog designer to create a comprehensive catalog for our hardware door fitt
+
+## F8301 Real Estate Company Profile
+- found: 2026-12-24 14:31 | INR 1500.0-12500.0 fixed | bids: 6
+- skills: Graphic Design, Copywriting, Marketing, Ghostwriting, Article Writing, Real Estate
+- url: https://www.freelancer.com/projects/graphic-design/Real-Estate-Company-Profile-40881924
+- I need a polished, persuasive company profile for my real estate company, designed to help win new c
+
+## F8300 Require Senior Meta Ads Specialist - Audit and Advisory
+- found: 2026-12-24 14:31 | USD 250.0-750.0 fixed | bids: 97
+- skills: Copywriting, Internet Marketing, Google Adwords, Advertising, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Require-Senior-Meta-Ads-Specialist
+- About us We are a top Martial Arts Club in Dubai, offering professional martial arts training for c
+
+## F8299 Executive Cybersecurity CV Rewrite
+- found: 2026-12-24 14:31 | SGD 12.0-30.0 fixed | bids: 41
+- skills: Copywriting, Project Management, Technical Writing, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/risk-management/Executive-Cybersecurity-Rewrite
+- I need my existing CV professionally rewritten for Senior Cybersecurity Manager roles in Singapore. 
+
+## F8298 STAR Online Store Content and Design Ideas
+- found: 2026-12-24 14:31 | INR 750.0-1250.0 hourly | bids: 52
+- skills: Website Design, Graphic Design, eCommerce, HTML, Content Writing, Web Design
+- url: https://www.freelancer.com/projects/website-design/Online-Store-Content-Design-Ideas
+- I need AI-assisted website content and design ideas for an online store. Please use Claude and ChatG
 
 ## F8297 Boost Handmade Etsy Store Sales
 - found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 38
@@ -4698,123 +4746,3 @@ updated: 2026-12-24 13:32 Istanbul
 - skills: Proofreading, Editing, Ghostwriting, Article Writing, Fiction, Book Writing
 - url: https://www.freelancer.com/projects/creative-writing/Rewrite-Expand-Word-Novel
 - I have a fiction book where which is around 48k words currently. I want you to extend it to 80K word
-
-## F7514 LinkedIn Profile and Content Management
-- found: 2026-12-21 14:02 | USD 20000.0-50000.0 fixed | bids: 4
-- skills: SEO, Digital Marketing, Social Media Management, Brand Management, Content Strategy, Lead Generation
-- url: https://www.freelancer.com/projects/social-media-management/LinkedIn-Profile-Content-Management
-- I need my LinkedIn profile and content managed to help attract new clients and business opportunitie
-
-## F7513 Custom BJD Doll Clothing Tailor
-- found: 2026-12-21 14:02 | USD 750.0-1500.0 fixed | bids: 0
-- skills: Graphic Design, Fashion Design, Corporate Identity, Pattern Making, Fashion Modeling, Sewing
-- url: https://www.freelancer.com/projects/sewing/Custom-BJD-Doll-Clothing-Tailor
-- I need finished, customized BJD doll clothes for my small business, sized specifically for small dol
-
-## F7512 STAR Build Django Talent Agency Platform
-- found: 2026-12-21 14:02 | USD 250.0-750.0 fixed | bids: 149
-- skills: Python, Website Design, Django, HTML, Web Development, Full Stack Development
-- url: https://www.freelancer.com/projects/web-development/Build-Django-Talent-Agency-Platform
-- Talent Agency Website with Django
-
-## F7511 Classic Oil-Painting Family Portrait
-- found: 2026-12-21 14:02 | USD 250.0-750.0 fixed | bids: 50
-- skills: Illustration, Visual Arts, Creative Design, Painting, Art Consulting, Oil Painting
-- url: https://www.freelancer.com/projects/oil-painting/Classic-Oil-Painting-Family-Portrait
-- I'm looking for a skilled artist to create a classic oil painting of my father, grandfather,my uncle
-
-## F7510 Design a Professional NGO Annual Report
-- found: 2026-12-21 14:02 | USD 10.0-30.0 fixed | bids: 29
-- skills: Graphic Design, Photoshop, Typography, PDF, Stationery Design, Corporate Identity
-- url: https://www.freelancer.com/projects/pdf/Design-Professional-NGO-Annual-Report
-- I need a professionally designed 2025 annual report for a charity/NGO, delivered as a polished PDF. 
-
-## F7509 Social Media Strategist, India based, remote
-- found: 2026-12-21 14:02 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Strategist-India-based
-- We are mapping senior social media strategy talent in India for an enterprise programme starting in 
-
-## F7508 Sales Development Representative, B2B outbound, India based
-- found: 2026-12-21 14:02 | INR 400.0-750.0 hourly | bids: 1
-- skills: Sales, Inside Sales, Lead Generation, B2B Marketing, Sales Calling
-- url: https://www.freelancer.com/projects/lead-generation/Sales-Development-Representative-40877606
-- We are mapping SDR talent in India for an enterprise programme starting in January. This round is fo
-
-## F7507 UX Portfolio on Readymag
-- found: 2026-12-21 14:02 | USD 30.0-250.0 fixed | bids: 106
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Content Strategy, Visual Design
-- url: https://www.freelancer.com/projects/web-design/Portfolio-Readymag
-- I'm seeking assistance to design and build a professional portfolio on Readymag to showcase my user 
-
-## F7506 HOT STAR RTL/LTR Corporate Website UI Design
-- found: 2026-12-21 14:02 | USD 50.0-100.0 fixed | bids: 1
-- skills: Website Design, Graphic Design, User Interface / IA, HTML5, HTML, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/RTL-LTR-Corporate-Website-Design
-- Project Description: We have a corporate website project consisting of 7 to 20 pages (including the 
-
-## F7505 NGO Annual Report Design
-- found: 2026-12-21 14:02 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Graphic Design, Photoshop, Report Writing, Adobe InDesign, Brochure Design, Infographics
-- url: https://www.freelancer.com/projects/indesign/NGO-Annual-Report-Design
-- I need a polished, modern annual report designed for an NGO. The report should use professional layo
-
-## F7504 Microsoft Certified: Power BI Data Analyst Associate PL-300 - Learning profile association -- 2
-- found: 2026-12-21 14:02 | GBP 20.0-250.0 fixed | bids: 22
-- skills: SQL, Data Warehousing, Business Intelligence, Data Analytics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analytics/Microsoft-Certified-Power-Data-Analyst-40877613
-- We are seeking professionals with an active Microsoft Certified: Power BI Data Analyst Associate (PL
-
-## F7503 STAR Excel File Synchronization
-- found: 2026-12-21 14:02 | INR 12500.0-37500.0 fixed | bids: 33
-- skills: Visual Basic, Data Processing, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/excel-macros/Excel-File-Synchronization
-- I need two Excel files connected so that data from the main file is transferred to a second file aut
-
-## F7502 STAR Web Developer With Strong Network
-- found: 2026-12-21 14:02 | USD 20000.0-50000.0 fixed | bids: 28
-- skills: Website Design, CSS, HTML, Web Development, Full Stack Development, Backend Development
-- url: https://www.freelancer.com/projects/web-development/Web-Developer-With-Strong-Network
-- I need a citizen of the US, UK, Canada, Australia, Ireland, or New Zealand who has 300+ LinkedIn con
-
-## F7501 HOT STAR Rapikan Data Pelanggan dan Produk
-- found: 2026-12-21 14:02 | USD 15.0-25.0 hourly | bids: 5
-- skills: Data Processing, Data Entry, Data Cleansing, Data Analysis, Google Sheets, Data Management
-- url: https://www.freelancer.com/projects/google-sheets/Rapikan-Data-Pelanggan-dan-Produk
-- Saya membutuhkan bantuan administrasi dan input data untuk merapikan serta memperbarui data pelangga
-
-## F7500 Performance Marketer, Apple Search Ads, Google Ads and Meta Ads, India based
-- found: 2026-12-21 14:02 | INR 1250.0-2500.0 hourly | bids: 7
-- skills: Search Engine Marketing, Digital Marketing, PPC Marketing, Google Ads, Facebook Ads
-- url: https://www.freelancer.com/projects/google-ads/Performance-Marketer-Apple-Search-Ads
-- We are mapping performance marketing talent in India for an enterprise programme starting in January
-
-## F7499 Sales Engineer, pre sales and solution consulting, India based
-- found: 2026-12-21 14:02 | INR 1250.0-2500.0 hourly | bids: 0
-- skills: Sales, SaaS Sales, Technology Sales, Enterprise Sales, Software Sales
-- url: https://www.freelancer.com/projects/technology-sales/Sales-Engineer-pre-sales-solution
-- We are mapping sales engineering talent in India for an enterprise programme starting in January. Th
-
-## F7498 SEO Specialist for Shopify Jewelry Website – Long-Term Project
-- found: 2026-12-21 14:02 | INR 12500.0-37500.0 fixed | bids: 72
-- skills: Internet Marketing, SEO, Link Building, Marketing, Shopify, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/shopify-site/SEO-Specialist-for-Shopify-Jewelry
-- We are Lustraa Luxe, an international fine jewelry brand specializing in lab-grown diamond and moiss
-
-## F7497 STAR Microsoft Certified: Dynamics 365 Sales AI Consultant Associate AB-210 -- 4
-- found: 2026-12-21 14:02 | GBP 20.0-250.0 fixed | bids: 12
-- skills: Training, Sales, Dynamics, Business Development, AI Consulting, AI Development
-- url: https://www.freelancer.com/projects/training/Microsoft-Certified-Dynamics-Sales-40877609
-- We are seeking professionals holding an active Microsoft Certified: Dynamics 365 Sales AI Consultant
-
-## F7496 STAR Microsoft Certified: Agentic AI Business Solutions Architect Expert AB-100 Needed -- 4
-- found: 2026-12-21 14:02 | GBP 20.0-250.0 fixed | bids: 19
-- skills: Microsoft Azure, AI Consulting, AI Model Development, AI Development, AI Integration, AI Ethics
-- url: https://www.freelancer.com/projects/ai-consulting/Microsoft-Certified-Agentic-Business-40877616
-- We are seeking professionals holding an active Microsoft Certified: Agentic AI Business Solutions Ar
-
-## F7495 HOT STAR Marketing Engineer, martech and marketing automation, India based
-- found: 2026-12-21 14:02 | INR 1250.0-2500.0 hourly | bids: 1
-- skills: Marketing, Email Marketing, Digital Marketing, Hubspot Marketing, Workflow Automation
-- url: https://www.freelancer.com/projects/hubspot-marketing/Marketing-Engineer-martech-marketing
-- We are mapping marketing engineering talent in India for an enterprise programme starting in January
