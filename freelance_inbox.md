@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 17:32 Istanbul
+updated: 2026-12-24 18:31 Istanbul
+
+## F8343 STAR Extract Website Contact Details
+- found: 2026-12-24 18:31 | USD 10.0-100.0 fixed | bids: 137
+- skills: Python, Data Entry, Excel, Web Scraping, Data Mining, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Website-Contact-Details
+- I need contact details collected from website pages, including names, email addresses, and phone num
+
+## F8342 Health and Lifestyle Content Writers
+- found: 2026-12-24 18:31 | INR 750.0-1250.0 hourly | bids: 36
+- skills: Copywriting, Ghostwriting, Article Writing, Health, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Health-Lifestyle-Content-Writers
+- I need skilled English content writers to create clear, engaging, and well-researched content for th
+
+## F8341 HOT STAR Complete OPC MCA Compliance Support
+- found: 2026-12-24 18:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Compliance
+- url: https://www.freelancer.com/projects/tax/Complete-OPC-MCA-Compliance-Support
+- I need complete annual compliance support for my One Person Company (OPC), including ROC filings, ta
+
+## F8340 Custom Pole Barn Construction
+- found: 2026-12-24 18:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Building Architecture, Building Design, Architecture
+- url: https://www.freelancer.com/projects/building-architecture/Custom-Pole-Barn-Construction
+- I need a pole barn built primarily for storing one or two vehicles or large pieces of equipment. E
+
+## F8339 CV Typing Service
+- found: 2026-12-24 18:31 | USD 250.0-750.0 fixed | bids: 64
+- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Resumes
+- url: https://www.freelancer.com/projects/copy-typing/Typing-Service-40882138
+- I need my rough draft CV typed up smoothly. It's currently in a Word document. Please type it exactl
+
+## F8338 Publish Content on Instagram
+- found: 2026-12-24 18:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing, Content Strategy, Social Media Copy
+- url: https://www.freelancer.com/projects/content-creation/Publish-Content-Instagram
+- I have content ready to publish on my Instagram page. I need it uploaded and formatted appropriately
+
+## F8337 Grape Drying Oil Label Design
+- found: 2026-12-24 18:31 | INR 600.0-25000.0 fixed | bids: 30
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Product Design, Label Design
+- url: https://www.freelancer.com/projects/label-design/Grape-Drying-Oil-Label-Design
+- I need a clear, professional product label for a cleaning or treatment product: fruit drying oil use
+
+## F8336 Remote Online Chat Specialist ( Nigeria )
+- found: 2026-12-24 18:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Training, Ghostwriting, Article Writing, Research Writing, Content Writing, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Remote-Online-Chat-Specialist
+- Andelu Global Careers is a company based in Singapore that offers online services globally, focusing
+
+## F8335 HOT STAR Data Entry and Copywriting Support
+- found: 2026-12-24 18:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Copywriting, Data Entry, Proofreading, Excel, Technical Writing, Copy Typing
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882172
+- I need help with data entry and copywriting tasks. The work may involve accurately organizing inform
+
+## F8334 Rewrite Academic Paper Content
+- found: 2026-12-24 18:31 | USD 8.0-15.0 hourly | bids: 64
+- skills: Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/ai-content-editing/Rewrite-Academic-Paper-Content
+- I need AI-generated content rewritten for an academic paper. The revised writing should be clear, or
+
+## F8333 STAR AI Technical Communication Specialist – Code Evaluation & Interview Coaching
+- found: 2026-12-24 18:31 | USD 250.0-750.0 fixed | bids: 60
+- skills: Python, Technical Writing, AI Chatbot Development, AI Chatbot, AI Model Development, AI Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Technical-Communication-Specialist-Code
+- I'm looking for someone who understands AI-powered software development, code evaluation, and techni
 
 ## F8332 Freelance Marketing Proposal Writing
 - found: 2026-12-24 17:32 | INR 750.0-1250.0 hourly | bids: 27
@@ -4566,81 +4632,3 @@ updated: 2026-12-24 17:32 Istanbul
 - skills: Sales, Marketing, Technical Writing, Education & Tutoring, Software Development, Payroll Sales
 - url: https://www.freelancer.com/projects/sales/Global-Software-Project-Lead-Partners
 - Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Ba
-
-## F7571 Marketing Document Content Writing - 21/12/2026 09:18 EST
-- found: 2026-12-21 18:03 | USD 15.0-25.0 hourly | bids: 48
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
-- url: https://www.freelancer.com/projects/article-writing/Marketing-Document-Content-Writing-EST
-- I need help writing or editing Business or marketing documents with the main goal of promoting a pro
-
-## F7570 STAR Business Support for Shop Operations
-- found: 2026-12-21 18:03 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Project Management, Business Analysis, Process Automation, Business Strategy, Business Consulting, Operations Management
-- url: https://www.freelancer.com/projects/business-consultant/Business-Support-for-Shop-Operations
-- I run a shop and store business and also work as a middleman. I need practical support to improve an
-
-## F7569 Corporate Presentation Design
-- found: 2026-12-21 18:03 | INR 600.0-1500.0 fixed | bids: 29
-- skills: Graphic Design, Copywriting, Powerpoint, Marketing, Brochure Design, Marketing Strategy
-- url: https://www.freelancer.com/projects/b2b-marketing/Corporate-Presentation-Design
-- I'm seeking a skilled designer to create a corporate presentation aimed at marketing our products to
-
-## F7568 Reorganize and Format Word Document
-- found: 2026-12-21 18:03 | USD 30.0-250.0 fixed | bids: 93
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Reorganize-Format-Word-Document
-- I need a MS WORD EXPERT to reorganize a long document according to an outline I will provide. The do
-
-## F7567 Polish My Office Resume
-- found: 2026-12-21 18:03 | USD 10.0-200.0 fixed | bids: 79
-- skills: Copywriting, Technical Writing, Editing, Product Descriptions, Resumes, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Polish-Office-Resume
-- I need help creating a polished, professional resume for office or business roles. I plan to use it 
-
-## F7566 Transform Business Notes Into Stories
-- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 56
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/business-writing/Transform-Business-Notes-Into-Stories
-- I need business lecture notes rewritten into a clear, engaging story that makes the material easier 
-
-## F7565 Pakistan Payment Partner for Subscriptions
-- found: 2026-12-21 18:03 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Customer Service, Payment Gateway Integration, Account Management, Customer Retention, Financial Consulting, Billing
-- url: https://www.freelancer.com/projects/account-management/Pakistan-Payment-Partner-for
-- I need a reliable business partner in Pakistan to manage local payment collection and subscription a
-
-## F7564 Project Requirements Needed
-- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 27
-- skills: Project Management, Business Analysis, Agile Development, Risk Management, Documentation, Project Planning
-- url: https://www.freelancer.com/projects/project-management/Project-Requirements-Needed
-- I need help defining the scope and requirements for this project. Please share how you would approac
-
-## F7563 Sales Closer | US, UK, EU, Australia, Middle East | 10% Commission -- 2
-- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 0
-- skills: Sales, Market Research, Sales Account Management, Account Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Sales-Closer-Australia-Middle-East-40877850
-- Sales Partner | US, UK, EU, Australia, Middle East | 10% Commission Growth Bricks is looking for a 
-
-## F7562 Daily Xero Bookkeeping and Reports
-- found: 2026-12-21 18:03 | USD 250.0-750.0 fixed | bids: 24
-- skills: Accounting, MYOB, Financial Analysis, Bookkeeping, Xero, Financial Planning
-- url: https://www.freelancer.com/projects/financial-analysis/Daily-Xero-Bookkeeping-Reports
-- I need daily bookkeeping completed in Xero, including recording sales, purchases, and bank transacti
-
-## F7561 STAR Word and Excel File Editing
-- found: 2026-12-21 18:03 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Data Entry, Proofreading, Excel, Word, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/Word-Excel-File-Editing
-- I need help editing both Word documents and Excel spreadsheets. The work involves data entry, format
-
-## F7560 STAR Convert Excel Workbook to PDF
-- found: 2026-12-21 18:03 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40877790
-- I need my Excel workbook converted into a PDF, including all sheets in the file. Please preserve the
-
-## F7559 Grow AIRBNB Bookings Globally
-- found: 2026-12-21 18:03 | USD 750.0-1500.0 fixed | bids: 20
-- skills: Facebook Marketing, Airbnb, Digital Marketing, Instagram Marketing, Market Analysis, Google Ads
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-AIRBNB-Bookings-Globally
-- International Sales, Digital Marketing & Revenue Management Specialist for Luxury Vacation Rentals i
