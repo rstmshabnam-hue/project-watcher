@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 02:01 Istanbul
+updated: 2026-12-24 04:01 Istanbul
+
+## J1558 Arka Ofis Yöneticisi
+- Nordic Mobile Solution GmbH | Istanbul, Türkiye | LinkedIn | found 2026-12-24 04:01
+- url: https://www.linkedin.com/jobs/view/4503843517
+
+## J1557 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-24 04:01
+- url: https://www.linkedin.com/jobs/view/4504951119
 
 ## J1556 Sales Specialist - Life Sciences (Asian side)
 - Beckman Coulter Life Sciences | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 02:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-24 02:01 Istanbul
 ## J1259 Senior Performance Marketing Manager (Meta · Google · TikTok Ads)
 - boosterwizard | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
 - url: https://www.linkedin.com/jobs/view/4502088872
-
-## J1258 Key Account & Dealer Sales Specialist (m/f/d)
-- Electrolux Professional Group | Greater Istanbul | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502091656
-
-## J1257 International Trade & Business Development Specialist
-- Storennom Group | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502082980

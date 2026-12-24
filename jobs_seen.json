@@ -1793,32 +1793,15 @@
 "li:4503834755": 1798059682,
 "li:4506111041": 1798059682,
 "li:4503837659": 1798059682,
-"li:4504925594": 1798066880
+"li:4504925594": 1798066880,
+"li:4504951119": 1798074060,
+"li:4503843517": 1798074060,
+"li:4503816051": 1798074060
 },
-"counter": 1556,
-"last_run": 1798066880.6246045,
+"counter": 1558,
+"last_run": 1798074060.4074936,
 "initialized": true,
 "sent": [
-{
-"num": "J1257",
-"title": "International Trade & Business Development Specialist",
-"company": "Storennom Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502082980",
-"location": "Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1258",
-"title": "Key Account & Dealer Sales Specialist (m/f/d)",
-"company": "Electrolux Professional Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502091656",
-"location": "Greater Istanbul",
-"t": 1797584464,
-"asian": false
-},
 {
 "num": "J1259",
 "title": "Senior Performance Marketing Manager (Meta · Google · TikTok Ads)",
@@ -4798,6 +4781,26 @@
 "location": "Ataşehir, Istanbul, Türkiye",
 "t": 1798066880,
 "asian": true
+},
+{
+"num": "J1557",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504951119",
+"location": "Greater Istanbul",
+"t": 1798074060,
+"asian": false
+},
+{
+"num": "J1558",
+"title": "Arka Ofis Yöneticisi",
+"company": "Nordic Mobile Solution GmbH",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503843517",
+"location": "Istanbul, Türkiye",
+"t": 1798074060,
+"asian": false
 }
 ]
 }
