@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 20:31 Istanbul
+updated: 2026-12-24 21:32 Istanbul
+
+## F8384 Trucking Dispatch Support Needed
+- found: 2026-12-24 21:32 | USD 2.0-8.0 hourly | bids: 6
+- skills: Logistics, Customer Service, Time Management, Documentation, Trucking, Supply Chain
+- url: https://www.freelancer.com/projects/logistics-shipping/Trucking-Dispatch-Support-Needed
+- I need reliable dispatch support for my trucking business. The work includes finding and booking sui
+
+## F8383 New Employee Training Presentation
+- found: 2026-12-24 21:32 | USD 15.0-25.0 hourly | bids: 121
+- skills: Website Design, Graphic Design, Powerpoint, Presentations, Training Development, Teaching/Lecturing
+- url: https://www.freelancer.com/projects/training-development/New-Employee-Training-Presentation
+- I need a professional PowerPoint presentation designed for training or teaching an audience of new e
+
+## F8382 STAR Legal Intake Specialist Genealogist Research
+- found: 2026-12-24 21:32 | USD 15.0-25.0 hourly | bids: 38
+- skills: Data Processing, Excel, Word, Web Search
+- url: https://www.freelancer.com/projects/excel/Legal-Intake-Specialist-Genealogist
+- I need help screening potential heirs who submit intake forms through www.indianlandrecoveryact.com.
+
+## F8381 Prepare Medical Operations Interview Answers
+- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 12
+- skills: Human Resources, Management, Conflict Resolution
+- url: https://www.freelancer.com/projects/management/Prepare-Medical-Operations-Interview
+- I need help preparing strong, clear answers to common job interview questions for an Office Medical 
+
+## F8380 STAR Restaurant Onboarding Partner for LokalNeeds (India)
+- found: 2026-12-24 21:32 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Website Design, Graphic Design, Sales, HTML, Social Media Marketing, Field Sales
+- url: https://www.freelancer.com/projects/business-development/Restaurant-Onboarding-Partner-for
+- We are looking for freelancers to help onboard restaurants, cafes, bakeries and cloud kitchens onto 
+
+## F8379 Beginner-Friendly Informative Blog Articles
+- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 30
+- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Informative-Blog
+- I need informative blog articles that explain topics clearly for general readers who are new to the 
+
+## F8378 Write a Treasure Adventure Story
+- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 37
+- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Book Writing
+- url: https://www.freelancer.com/projects/editing/Write-Treasure-Adventure-Story
+- I need a fun adventure story for children ages 6–8 centered on finding a hidden treasure. The story 
+
+## F8377 Find Buyers for Export Business
+- found: 2026-12-24 21:32 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Internet Marketing, Research, Sales, Buyer Sourcing, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Find-Buyers-for-Export-Business
+- I want to start an export business and need support finding genuine international buyers. Please hel
+
+## F8376 Part-Time Customer Account Support
+- found: 2026-12-24 21:32 | USD 750.0-1500.0 fixed | bids: 19
+- skills: Data Entry, Customer Support, Time Management, Account Management
+- url: https://www.freelancer.com/projects/data-entry/Part-Time-Customer-Account-Support
+- I need part-time support managing my business email and customer accounts. The main task will be add
+
+## F8375 STAR Collaborative Support Specialist
+- found: 2026-12-24 21:32 | CAD 1500.0-3000.0 fixed | bids: 13
+- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Time Management
+- url: https://www.freelancer.com/projects/project-management/Collaborative-Support-Specialist
+- I’m looking for a reliable collaborator to support me in day-to-day work and help keep projects movi
+
+## F8374 Ongoing Virtual Event Coordination
+- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 10
+- skills: Project Management, Virtual Assistant, Logistics, Time Management, Event Management
+- url: https://www.freelancer.com/projects/virtual-assistant/Ongoing-Virtual-Event-Coordination
+- Looking for a reliable and experienced Virtual Event Coordinator to assist with an on going project.
+
+## F8373 Elegant A5 Clinic Booklet Design in Canva – 12 Pages
+- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 139
+- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Flyer Design
+- url: https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva
+- I need a polished 12-page A5 booklet for an aesthetic clinic, designed to introduce treatments and p
+
+## F8372 STAR Proactive Virtual Assistant for Client Communication(in US, CA, UK
+- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 38
+- skills: Project Management, Sales, Customer Support, Virtual Assistant, Odd Jobs, Software Development
+- url: https://www.freelancer.com/projects/ai-chatbot/Proactive-Virtual-Assistant-for-Client
+- We’re looking for a reliable and proactive Virtual Assistant to handle client communication for our 
+
+## F8371 STAR Website AI Customer Support Assistant
+- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 77
+- skills: Python, Website Design, Graphic Design, HTML, Web Development, User Experience Research
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Website-Customer-Support-Assistant
+- I need a professional AI application developer to build an AI assistant for a website chat window. T
+
+## F8370 HOT STAR AI Business Development Partner Wanted
+- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 4
+- skills: Project Management, Sales, Market Research, Lead Generation, Business Development, Generative AI
+- url: https://www.freelancer.com/projects/ai-chatbot/Business-Development-Partner-Wanted
+- We are WindAI Solutions, a dedicated team of AI engineers and machine learning specialists seeking a
 
 ## F8369 Print and Scan Two PDF Pages
 - found: 2026-12-24 20:31 | USD 10.0-30.0 fixed | bids: 55
@@ -4590,69 +4680,3 @@ updated: 2026-12-24 20:31 Istanbul
 - skills: SEO, Legal Writing, Generative AI, AI Chatbot Development, AI Content Creation, Generative Engine Optimization (GEO)
 - url: https://www.freelancer.com/projects/ai-content-creation/Global-Legal-Visibility-Strategy
 - I need to improve my law firm’s visibility in AI-generated search and answer tools so it is more lik
-
-## F7604 Half Bath to Full Bath Conversion
-- found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 92
-- skills: CAD/CAM, AutoCAD, Building Design, Plumbing
-- url: https://www.freelancer.com/projects/plumbing/Half-Bath-Full-Bath-Conversion
-- I need a professional to convert my half bath into a full bath by adding a corner prefabricated walk
-
-## F7603 Load Bearing Wall Assessment
-- found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 32
-- skills: Civil Engineering, Structural Engineering, Building Design, Building Regulations, Construction Engineering, Construction Management
-- url: https://www.freelancer.com/projects/structural-engineering/Load-Bearing-Wall-Assessment-40878022
-- I need a professional to check if an inside wall between rooms in my single-family house is load-bea
-
-## F7602 Secure Instagram Brand Sponsorships | Instagram Brand Deal & Sponsorship Acquisition
-- found: 2026-12-21 21:01 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/influencer-marketing/Secure-Instagram-Brand-Sponsorships
-- I am a comedy content creator looking for a freelancer who can help me secure paid brand collaborati
-
-## F7601 Optimize Amazon Listing and PPC
-- found: 2026-12-21 21:01 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Copywriting, Internet Marketing, SEO, Google Adwords, Advertising, Amazon App Development
-- url: https://www.freelancer.com/projects/amazon/Optimize-Amazon-Listing-PPC
-- I need to increase sales for an existing Amazon product by improving both the listing and PPC perfor
-
-## F7600 Photo Editing: Item Removal
-- found: 2026-12-21 21:01 | USD 10.0-30.0 fixed | bids: 119
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/image-processing/Photo-Editing-Item-Removal
-- I need a skilled photo editor to remove an item from one photo. The item is near a person or face an
-
-## F7599 Background Removal Photo Editing - 21/12/2026 12:34 EST
-- found: 2026-12-21 21:01 | USD 250.0-750.0 fixed | bids: 71
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-lightroom/Background-Removal-Photo-Editing-EST
-- I have a batch of photos that need the backgrounds professionally removed. My main focus is clean, p
-
-## F7598 Professional Fitness Membership Presentation
-- found: 2026-12-21 21:01 | USD 30.0-250.0 fixed | bids: 145
-- skills: Website Design, Graphic Design, Powerpoint, Typography, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/typography/Professional-Fitness-Membership
-- We are looking for a creative graphic designer to create a modern, attractive presentation introduci
-
-## F7597 Drive White Label Sales Growth
-- found: 2026-12-21 21:01 | USD 30.0-250.0 fixed | bids: 5
-- skills: Sales, Social Media Marketing, Marketing Strategy, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/sales/Drive-White-Label-Sales-Growth
-- I need support finding new customers and closing sales for a white label manufacturing business. The
-
-## F7596 Samsung Display Vehicle Integration Bridge
-- found: 2026-12-21 21:01 | INR 1500.0-12500.0 fixed | bids: 4
-- skills: Engineering, Electrical Engineering, Software Development, Documentation, Embedded Systems, Signal Processing
-- url: https://www.freelancer.com/projects/engineering/Samsung-Display-Vehicle-Integration
-- I need a custom engineering bridge that makes a 14.53-inch Samsung Neo QLED display work with the Ma
-
-## F7595 Fitness Platform AI Integration & Microservices
-- found: 2026-12-21 21:01 | INR 12500.0-37500.0 fixed | bids: 40
-- skills: Java, Website Design, RESTful, Git, Docker, Microservices
-- url: https://www.freelancer.com/projects/distributed-systems/Fitness-Platform-Integration
-- AI-Powered Fitness Platform (Microservices) Key Skills: Distributed Systems, Microservices, AI Integ
-
-## F7594 AI-Generated Moody Boudoir Art
-- found: 2026-12-21 21:01 | USD 30.0-250.0 fixed | bids: 107
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-image-generation/Generated-Moody-Boudoir-Art
-- I'm seeking an AI artist to create a series of artistic and moody boudoir images for my private coll
