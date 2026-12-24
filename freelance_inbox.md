@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 06:31 Istanbul
+updated: 2026-12-24 07:31 Istanbul
+
+## F8222 STAR Profitable Beauty Dropshipping Store
+- found: 2026-12-24 07:31 | CAD 250.0-750.0 fixed | bids: 195
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Shopify Templates, Shopify Development
+- url: https://www.freelancer.com/projects/dropshipping/Profitable-Beauty-Dropshipping-Store
+- I want a fully set up Shopify dropshipping store focused on unique, top-rated beauty and personal ca
+
+## F8221 Combine Images Into One PDF
+- found: 2026-12-24 07:31 | USD 250.0-750.0 fixed | bids: 104
+- skills: Graphic Design, Photoshop, Illustrator, PDF, Image Processing, Adobe Acrobat
+- url: https://www.freelancer.com/projects/image-processing/Combine-Images-Into-One-PDF-40881443
+- I need my existing images combined into a single PDF. Please keep the images in their current order 
+
+## F8220 Edit and Format Print-Ready Manuscript
+- found: 2026-12-24 07:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Proofreading, Editing, Publishing, English Grammar, Copy Editing, Print Design
+- url: https://www.freelancer.com/projects/copy-editing/Edit-Format-Print-Ready-Manuscript
+- I need a detailed line edit of my 157,458-word manuscript, including both detailed language editing 
+
+## F8219 STAR Copy Website Text to Excel
+- found: 2026-12-24 07:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Data Processing, Data Entry, Web Scraping, Data Extraction, Data Management, Data Annotation
+- url: https://www.freelancer.com/projects/data-annotation/Copy-Website-Text-Excel
+- I need website text copied accurately into an Excel file. Please extract the content carefully, keep
 
 ## F8218 STAR Reliable Physical Products Online Store
 - found: 2026-12-24 06:31 | INR 750.0-1250.0 hourly | bids: 45
@@ -4884,39 +4908,3 @@ updated: 2026-12-24 06:31 Istanbul
 - skills: Email Marketing, Sales Management, Lead Generation, B2B Marketing, Business Development, Generative AI
 - url: https://www.freelancer.com/projects/email-marketing/Business-Development-Partner
 - We are WindAI Solutions, a dedicated team of AI engineers and machine learning specialists seeking a
-
-## F7404 Luxury PDF Product Catalog Design
-- found: 2026-12-21 07:01 | AUD 30.0-250.0 fixed | bids: 123
-- skills: Graphic Design, Photoshop, Illustrator, Brochure Design, Catalog Design
-- url: https://www.freelancer.com/projects/catalog-design/Luxury-PDF-Product-Catalog-Design
-- I need a luxury and premium PDF catalog designed for online sharing. I will provide product photos, 
-
-## F7403 Browse and Test Online Content
-- found: 2026-12-21 07:01 | HKD 2000.0-6000.0 fixed | bids: 32
-- skills: Technical Writing, Report Writing, Article Writing, Research Writing, Content Creation, Content Management System (CMS)
-- url: https://www.freelancer.com/projects/content-audit/Browse-Test-Online-Content
-- I need someone to browse through the provided online content and test it carefully. Please explore w
-
-## F7402 Australian Brand Name Trademark Clearance
-- found: 2026-12-21 07:01 | AUD 30.0-250.0 fixed | bids: 2
-- skills: Legal, Contracts, Legal Research, Patents, Trademark, Trademark Registration
-- url: https://www.freelancer.com/projects/trademark/Australian-Brand-Name-Trademark
-- I need an Australian trademark attorney to check whether my proposed brand name is available to use 
-
-## F7401 Freelance Apparel Production Merchandiser & Quality Inspector – Delhi NCR, India
-- found: 2026-12-21 07:01 | USD 250.0-750.0 fixed | bids: 0
-- skills: Manufacturing, Supplier Sourcing, Textile Engineering, Procurement, Quality and Reliability Testing, Supply Chain
-- url: https://www.freelancer.com/projects/quality-and-reliability-testing/Freelance-Apparel-Production
-- Summary We are a US-based founding team launching a premium women’s activewear brand in India. We ar
-
-## F7400 STAR Extract Online price data
-- found: 2026-12-21 07:01 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Data Entry, Excel, Web Scraping, Data Mining, Data Extraction, Data Analysis
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Online-price-data
-- I need market data information extracted from NSE website and compiled into a clean, accurate data f
-
-## F7399 Google Cloud Run Migration Setup
-- found: 2026-12-21 07:01 | USD 10.0-30.0 fixed | bids: 41
-- skills: Cloud Computing, PostgreSQL, Google Cloud Platform, Cloud Security, DevOps, GitHub
-- url: https://www.freelancer.com/projects/google-cloud-platform/Google-Cloud-Run-Migration-Setup
-- create a google server for lovble migration One-time setup Billing: In the Cloud console, open Bil
