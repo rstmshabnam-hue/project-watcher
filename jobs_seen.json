@@ -1823,62 +1823,17 @@
 "li:4503886218": 1798110092,
 "li:4482285243": 1798110092,
 "li:4506145863": 1798110092,
-"li:4503898662": 1798110092
+"li:4503898662": 1798110092,
+"li:4504997216": 1798117280,
+"li:4504214244": 1798117280,
+"li:4506162491": 1798117280,
+"li:4494640537": 1798117280,
+"li:4503597097": 1798117280
 },
-"counter": 1585,
-"last_run": 1798110092.3888319,
+"counter": 1590,
+"last_run": 1798117280.8206065,
 "initialized": true,
 "sent": [
-{
-"num": "J1286",
-"title": "SALES AGENT (Labeling Sector)",
-"company": "TWIN INVERSORS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4436363190",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797613290,
-"asian": false
-},
-{
-"num": "J1287",
-"title": "Business Development & Marketing Manager – Diabetes Care",
-"company": "Tech Recruit",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503967204",
-"location": "Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1288",
-"title": "Sales Manager",
-"company": "Vanden Recycling",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493718270",
-"location": "Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1289",
-"title": "Inside Sales Representative",
-"company": "PEI-Genesis",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504111246",
-"location": "Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1290",
-"title": "Senior Performance Marketing Specialist",
-"company": "Organiclick",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502535537",
-"location": "Bahçelievler, Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
 {
 "num": "J1291",
 "title": "Performance Marketing Specialist",
@@ -4827,6 +4782,56 @@
 "url": "https://www.linkedin.com/jobs/view/4503898662",
 "location": "Bakırköy, Istanbul, Türkiye",
 "t": 1798110092,
+"asian": false
+},
+{
+"num": "J1586",
+"title": "Consumer Account Manager",
+"company": "ASUS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504997216",
+"location": "Istanbul, Türkiye",
+"t": 1798117280,
+"asian": false
+},
+{
+"num": "J1587",
+"title": "Technical Sales Specialist",
+"company": "ELECTRA IC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504214244",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798117280,
+"asian": false
+},
+{
+"num": "J1588",
+"title": "Bütçe ve Planlama Uzmanı",
+"company": "Arkas Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506162491",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798117280,
+"asian": true
+},
+{
+"num": "J1589",
+"title": "Product Marketing Executive",
+"company": "Assan Panel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4494640537",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798117280,
+"asian": true
+},
+{
+"num": "J1590",
+"title": "Inside Sales Representative",
+"company": "Forcerta",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503597097",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798117280,
 "asian": false
 }
 ]

@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 14:01 Istanbul
+updated: 2026-12-24 16:01 Istanbul
+
+## J1590 Inside Sales Representative
+- Forcerta | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-24 16:01
+- url: https://www.linkedin.com/jobs/view/4503597097
+
+## J1589 Product Marketing Executive (Asian side)
+- Assan Panel | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
+- url: https://www.linkedin.com/jobs/view/4494640537
+
+## J1588 Bütçe ve Planlama Uzmanı (Asian side)
+- Arkas Holding | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
+- url: https://www.linkedin.com/jobs/view/4506162491
+
+## J1587 Technical Sales Specialist
+- ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
+- url: https://www.linkedin.com/jobs/view/4504214244
+
+## J1586 Consumer Account Manager
+- ASUS | Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
+- url: https://www.linkedin.com/jobs/view/4504997216
 
 ## J1585 Sales Consultant - Dental Department
 - Hair Center of Turkey | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-24 14:01 Istanbul
 ## J1291 Performance Marketing Specialist
 - Organiclick | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
 - url: https://www.linkedin.com/jobs/view/4502526842
-
-## J1290 Senior Performance Marketing Specialist
-- Organiclick | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4502535537
-
-## J1289 Inside Sales Representative
-- PEI-Genesis | Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4504111246
-
-## J1288 Sales Manager
-- Vanden Recycling | Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4493718270
-
-## J1287 Business Development & Marketing Manager – Diabetes Care
-- Tech Recruit | Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4503967204
-
-## J1286 SALES AGENT (Labeling Sector)
-- TWIN INVERSORS | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
-- url: https://www.linkedin.com/jobs/view/4436363190
