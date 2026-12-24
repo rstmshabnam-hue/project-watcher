@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 20:01 Istanbul
+updated: 2026-12-24 22:01 Istanbul
+
+## J1608 Retail & E-Commerce Manager – Mother & Baby Care
+- Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 22:01
+- url: https://www.linkedin.com/jobs/view/4504215885
+
+## J1607 Satış Geliştirme Müdürü
+- İzibiz Bilişim Teknolojileri A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 22:01
+- url: https://www.linkedin.com/jobs/view/4504220760
 
 ## J1606 İhracat Müşteri Temsilcisi
 - ÇELİK ÇORAP SAN. VE TİC. A.Ş. | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-24 20:01 Istanbul
 ## J1309 Global Managing Partner - FMCG/ Automotive/ Banking
 - SAP | Greater Istanbul | LinkedIn | found 2026-12-19 14:01
 - url: https://www.linkedin.com/jobs/view/4502518352
-
-## J1308 Medikal & Pazarlama Müdürü
-- VeNatura | Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
-- url: https://www.linkedin.com/jobs/view/4502537461
-
-## J1307 Müşteri Yöneticisi
-- Trenkwalder Turkey | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4502536473
