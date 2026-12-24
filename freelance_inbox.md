@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 00:31 Istanbul
+updated: 2026-12-25 01:31 Istanbul
+
+## F8415 Increase BookMyShow Event Interest
+- found: 2026-12-25 01:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing/Increase-BookMyShow-Event-Interest
+- I need to increase genuine interest and visibility for my music concerts and live shows listed on Bo
+
+## F8414 USPS Pickup, Packing and Drop-Off
+- found: 2026-12-25 01:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Logistics, Inventory Management, Delivery, Customer Service, Packing & Shipping, Shipping
+- url: https://www.freelancer.com/projects/logistics-shipping/USPS-Pickup-Packing-Drop-Off
+- I need someone in the US to pick up a shipment from a business or office, securely pack the items, a
+
+## F8413 Check Active US Arrest Warrant
+- found: 2026-12-25 01:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Legal Research, Compliance, Legal Writing, Legal Assistance, Criminal Law, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-consultation/Check-Active-Arrest-Warrant
+- I need help checking whether I have an active arrest warrant in the United States using legitimate, 
+
+## F8412 Riscrittura Articolo Wikipedia Neutrale
+- found: 2026-12-25 01:31 | EUR 250.0-750.0 fixed | bids: 26
+- skills: Research, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/proofreading/Riscrittura-Articolo-Wikipedia-Neutrale
+- You rewrite a Wikipedia article from scratch, improving its style and clarity without altering the v
+
+## F8411 UAE Legal Help for Loan Recovery
+- found: 2026-12-25 01:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Corporate Law
+- url: https://www.freelancer.com/projects/litigation-expert/UAE-Legal-Help-for-Loan
+- I'm seeking a lawyer based in Dubai, UAE, to assist in recovering a business loan that has not been 
+
+## F8410 Label Text Sentiment for AI
+- found: 2026-12-25 01:31 | USD 15.0-25.0 hourly | bids: 44
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Sentiment Analysis, AI Development
+- url: https://www.freelancer.com/projects/data-annotation/Label-Text-Sentiment-for
+- I need help labeling text content, such as messages, reviews, or documents, to support AI training. 
 
 ## F8409 Restore VitalPBX and Phone Service
 - found: 2026-12-25 00:31 | AUD 30.0-250.0 fixed | bids: 29
@@ -4602,33 +4638,3 @@ updated: 2026-12-25 00:31 Istanbul
 - skills: Internet Marketing, SEO, Sales, Marketing Strategy, Lead Generation, B2B Marketing
 - url: https://www.freelancer.com/projects/b2b-marketing/Commission-Sales-Partner-for-WryveAI
 - WryveAI is an AI SEO and AEO platform that helps teams rank on Google and get cited by AI answers. W
-
-## F7642 Virtual Assistant Freight abd overall assistance with small business
-- found: 2026-12-22 01:01 | USD 2.0-8.0 hourly | bids: 22
-- skills: Sales, Virtual Assistant, Leads, Logistics, Customer Service, Sales Management
-- url: https://www.freelancer.com/projects/logistics-shipping/Virtual-Assistant-Freight-abd-overall
-- I need proactive virtual assistance for customer acquisition, carrier onboarding, sales support, and
-
-## F7641 Personal Lifestyle Content Creator
-- found: 2026-12-22 01:01 | USD 8.0-15.0 hourly | bids: 41
-- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Instagram, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Personal-Lifestyle-Content-Creator
-- I'm looking for a creative and engaging social media manager to help me curate and share content on 
-
-## F7640 Website Copy for Business Promotion
-- found: 2026-12-22 01:01 | USD 30.0-250.0 fixed | bids: 47
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Website-Copy-for-Business-Promotion
-- I need website pages written to promote my business or service. The copy should be clear, engaging, 
-
-## F7639 Scrape Data From Sources Online
-- found: 2026-12-22 01:01 | USD 30.0-250.0 fixed | bids: 122
-- skills: Web Scraping, Data Mining, Data Scraping, Data Extraction
-- url: https://www.freelancer.com/projects/data-mining/Scrape-Data-From-Sources-Online
-- Need contractors with or without phone/email for the following service providers nationwide. Tree 
-
-## F7638 Migrate Python ERP to Linux
-- found: 2026-12-22 01:01 | USD 250.0-750.0 fixed | bids: 115
-- skills: Python, Linux, Software Architecture, ERP, MySQL, Database Administration
-- url: https://www.freelancer.com/projects/sqlite/Migrate-Python-ERP-Linux
-- I need to move my custom-made ERP from a Windows PC to a Linux workstation. The system is built with
