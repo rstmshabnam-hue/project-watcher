@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 22:32 Istanbul
+updated: 2026-12-24 23:31 Istanbul
+
+## F8401 Adobe Acrobat Training in Mulgrave
+- found: 2026-12-24 23:31 | AUD 30.0-250.0 fixed | bids: 16
+- skills: Adobe Flash, Graphic Design, Training, Education & Tutoring, PDF, Adobe InDesign
+- url: https://www.freelancer.com/projects/adobe-acrobat/Adobe-Acrobat-Training-Mulgrave
+- Need one on one training in person
+
+## F8400 Rubbish Removal From Paddington
+- found: 2026-12-24 23:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Removal Services, General Labor, Sustainability
+- url: https://www.freelancer.com/projects/removalist/Rubbish-Removal-From-Paddington
+- I need a trailer load of household items and general waste collected from Paddington, QLD and taken 
+
+## F8399 Pan-India B2B Sales Partners(100% commission)
+- found: 2026-12-24 23:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Accounting, Finance, Intuit QuickBooks, Bookkeeping
+- url: https://www.freelancer.com/projects/accounting/Pan-India-Sales-Partners-commission
+- Title Pan-India Sales Partners for EraAcc – Earn 100% of the First Month’s Fee Description We’re loo
+
+## F8398 Executive Assistant for Meetings
+- found: 2026-12-24 23:31 | USD 8.0-15.0 hourly | bids: 21
+- skills: Project Management, Data Entry, Report Writing, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Executive-Assistant-for-Meetings
+- Executive Assistance: Need a new hire who is flexible and able to be part of a team of a home care c
+
+## F8397 Promotional Content Writing
+- found: 2026-12-24 23:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Promotional-Content-Writing
+- I need writing support to create persuasive text that promotes my product, service, or business. The
+
+## F8396 Men's Wardrobe Styling Lookbook Creation
+- found: 2026-12-24 23:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Fashion Design, Fashion Consulting, Fashion Writing
+- url: https://www.freelancer.com/projects/fashion-consulting/Men-Wardrobe-Styling-Lookbook-Creation
+- I am looking for a creative, fashion-forward personal stylist for an ongoing, project-based collabor
+
+## F8395 Python TCP Decryption and Export Tool
+- found: 2026-12-24 23:31 | INR 37500.0-75000.0 fixed | bids: 20
+- skills: Software Development, Reverse Engineering
+- url: https://www.freelancer.com/projects/reverse-engineering/Python-TCP-Decryption-Export-Tool
+- I need a Python tool developed by reverse-engineering the file encryption method used in Tally Devel
+
+## F8394 STAR Update Shopify and Amazon Data
+- found: 2026-12-24 23:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Amazon Web Services, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/amazon-web-services/Update-Shopify-Amazon-Data
+- I need ongoing support updating sales and customer data from online sales platforms such as Shopify 
+
+## F8393 Global SEO, GEO & AEO Growth
+- found: 2026-12-24 23:31 | USD 250.0-750.0 fixed | bids: 113
+- skills: JavaScript, SEO, Analytics, Content Writing, Conversion Rate Optimization, Content Marketing
+- url: https://www.freelancer.com/projects/seo/Global-SEO-GEO-AEO-Growth
+- Global SEO, GEO & AEO for Exhibition and Event Marketplaces 1. Project Overview We seek an experien
+
+## F8392 STAR Remote Assistant 6 hours/day
+- found: 2026-12-24 23:31 | USD 199.0-200.0 fixed | bids: 13
+- skills: Data Entry, Customer Support, Virtual Assistant, Technical Support, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Remote-Assistant-hours-day
+- Remote Assistant 6 hours/day Pariston is hiring a Remote Assistant to work from home. Schedule: 6 
 
 ## F8391 New Employee Training Presentation
 - found: 2026-12-24 22:32 | USD 250.0-750.0 fixed | bids: 101
@@ -4572,81 +4632,3 @@ updated: 2026-12-24 22:32 Istanbul
 - skills: Graphic Design, Banner Design, Photoshop, Illustrator, Advertisement Design, Social Media Marketing
 - url: https://www.freelancer.com/projects/advertisement-design/Create-High-Converting-Product-Ads
 - I need 40 polished photo ads that highlight our product and are designed to drive online sales. The 
-
-## F7629 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-21 23:01 | USD 250.0-750.0 fixed | bids: 67
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Marketing Strategy, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/are-looking-for-skilled-English-40878141
-- I need clear, persuasive English product descriptions and sales copy for professional or local servi
-
-## F7628 Investment-Ready Pitch Deck Design
-- found: 2026-12-21 23:01 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Creative Writing, Content Writing, Data Visualization, Business Consulting, Content Creation
-- url: https://www.freelancer.com/projects/graphic-design/Investment-Ready-Pitch-Deck-Design-40878148
-- I'm seeking an experienced designer to create a compelling pitch deck aimed at securing investment. 
-
-## F7627 Write Engaging New Content
-- found: 2026-12-21 23:01 | USD 15.0-25.0 hourly | bids: 47
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Write-Engaging-New-Content
-- I need new written content created. Please provide clear, well-written copy tailored to my needs, wi
-
-## F7626 Graduate Outreach and Business Development
-- found: 2026-12-21 23:01 | USD 2.0-8.0 hourly | bids: 2
-- skills: Data Entry, Research, Leads, Linkedin, Email Marketing, Account Management
-- url: https://www.freelancer.com/projects/business-development/Graduate-Outreach-Business-Development
-- I need support with hiring outreach and business development focused on recent graduates seeking car
-
-## F7625 Book Editing, Formatting, and Marketing for Romantic Fiction Ebook and Paperback
-- found: 2026-12-21 23:01 | USD 125.0-250.0 fixed | bids: 49
-- skills: Proofreading, Editing, eBooks, Amazon Kindle, Book Writing
-- url: https://www.freelancer.com/projects/amazon-kindle/Book-Editing-Formatting-Marketing-for
-- I am looking for a freelancer to edit and format my completed romantic fiction manuscript, then prod
-
-## F7624 20–25 Page Company Profile & Product Catalogue for Sai Enterprises
-- found: 2026-12-21 23:01 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Graphic Design, Adobe InDesign, Corporate Identity, Covers & Packaging, Brochure Design, Infographics
-- url: https://www.freelancer.com/projects/indesign/Page-Company-Profile-Product-Catalogue
-- Looking for an experienced graphic designer to design a premium, modern and professional company pro
-
-## F7623 Looking for recruiter to hire US developers
-- found: 2026-12-21 23:01 | USD 10.0-30.0 fixed | bids: 3
-- skills: Sales, Human Resources, Account Management, Talent Acquisition, Customer Strategy, Business Consulting
-- url: https://www.freelancer.com/projects/talent-acquisition/Looking-for-recruiter-hire-developers
-- Hi, all. I am finding some recruiters who can be helpful to hire US developers for my own business.
-
-## F7622 File Bankruptcy Motion in Las Vegas Federal Court
-- found: 2026-12-21 23:01 | USD 30.0-250.0 fixed | bids: 7
-- skills: Legal, Legal Research, Compliance, Legal Writing, Paralegal Services, Litigation
-- url: https://www.freelancer.com/projects/legal/File-Bankruptcy-Motion-Las-Vegas
-- I need a paralegal in Las Vegas, Nevada to electronically file a prepared Motion for Relief From Aut
-
-## F7621 STAR Web Research and Data Entry Specialist
-- found: 2026-12-21 23:01 | USD 2.0-8.0 hourly | bids: 37
-- skills: Data Entry, Research, Excel, Web Search, Real Estate, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Web-Research-Data-Entry-Specialist-40878167
-- I'm looking for a detail-oriented freelancer to conduct web research and enter data into an existing
-
-## F7620 Federated Learning DDoS Survey
-- found: 2026-12-21 23:01 | USD 30.0-250.0 fixed | bids: 24
-- skills: Research, Computer Security, Research Writing, Machine Learning (ML), Deep Learning, Survey Research
-- url: https://www.freelancer.com/projects/deep-learning/Federated-Learning-DDoS-Survey
-- Federated Learning for DDoS Attack Detection in Smart City Environments: A Comprehensive Survey 1. 
-
-## F7619 Professional Trading Data Analysis Tool
-- found: 2026-12-21 23:01 | INR 1500.0-12500.0 fixed | bids: 21
-- skills: Data Processing, Data Mining, Software Development, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Trading-Data-Analysis-Tool
--  I'm looking for an experienced TradingView (meta4/5) Pine Script developer to build a professional
-
-## F7618 AI Training Business Support
-- found: 2026-12-21 23:01 | USD 250.0-750.0 fixed | bids: 31
-- skills: Virtual Assistant, Business Analysis, Business Management
-- url: https://www.freelancer.com/projects/business-management/Training-Business-Support
-- I need ongoing business support for my AI training business, with the immediate focus on organizing 
-
-## F7617 STAR Automate Store-to-Accounting Data Flow
-- found: 2026-12-21 23:01 | NZD 50.0-90.0 fixed | bids: 61
-- skills: Accounting, Excel, Software Architecture, Documentation, Data Integration, Google Sheets
-- url: https://www.freelancer.com/projects/Make-com/Automate-Store-Accounting-Data-Flow
-- I need a Make.com automation that moves information automatically from a google sheet to my accounti
