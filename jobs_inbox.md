@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 18:01 Istanbul
+updated: 2026-12-24 20:01 Istanbul
+
+## J1606 İhracat Müşteri Temsilcisi
+- ÇELİK ÇORAP SAN. VE TİC. A.Ş. | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4504205796
+
+## J1605 Technical Marketing Specialist
+- ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4504208707
+
+## J1604 Dijital Reklam Yöneticisi
+- Closer ONE | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4503187187
+
+## J1603 Digital Marketing Specialist (Asian side)
+- Mükellef | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4504210273
+
+## J1602 E-Ticaret ve Dijital Pazarlama Yöneticisi
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4504200931
+
+## J1601 E-Commerce & Digital Marketing Specialist
+- Nethouse | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4504212622
+
+## J1600 Performans ve Dijital Pazarlama Uzmanı
+- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
+- url: https://www.linkedin.com/jobs/view/4504219128
 
 ## J1599 International Sales Executive (English Speaking)
 - DCI - Dental Center International | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-24 18:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-24 18:01 Istanbul
 ## J1307 Müşteri Yöneticisi
 - Trenkwalder Turkey | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-19 12:01
 - url: https://www.linkedin.com/jobs/view/4502536473
-
-## J1306 E-Commerce & Digital Marketing Specialist
-- Alfa Laval | Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4503969573
-
-## J1305 E-ticaret Uzmanı
-- JUVECO (Juvera - Radix) | Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4503983756
-
-## J1304 İş Geliştirme Uzmanı – CEO Ofisi
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4502562176
-
-## J1303 Sales Support Team Leader (Asian side)
-- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4502975240
-
-## J1302 Kurumsal Pazarlama Müdür Yardımcısı
-- misyon.bank | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4502932905
-
-## J1301 Key Account Manager - Vodafone Turkey
-- Hewlett Packard Enterprise | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4504194203
-
-## J1300 Senior Regional Sales Manager, Dermatological Beauty
-- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
-- url: https://www.linkedin.com/jobs/view/4502957724
