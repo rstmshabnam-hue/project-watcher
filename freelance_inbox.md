@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 21:32 Istanbul
+updated: 2026-12-24 22:32 Istanbul
+
+## F8391 New Employee Training Presentation
+- found: 2026-12-24 22:32 | USD 250.0-750.0 fixed | bids: 101
+- skills: Graphic Design, Powerpoint, Word, Presentations, Business Writing, Training Development
+- url: https://www.freelancer.com/projects/training-development/New-Employee-Training-Presentation-40882361
+- I need a professional PowerPoint presentation designed for training or teaching an audience of new e
+
+## F8390 Virtual Assistant for Tech Operations
+- found: 2026-12-24 22:32 | USD 15.0-25.0 hourly | bids: 16
+- skills: Data Entry, Research, Customer Support, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Tech-Operations
+- I need a reliable, organized, and proactive virtual assistant to support our growing technology comp
+
+## F8389 Data Research Specialist | Data Mining, Extraction & Analysis
+- found: 2026-12-24 22:32 | USD 750.0-1500.0 fixed | bids: 24
+- skills: Research, Data Mining, Market Research, Analytics, Internet Research, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Data-Research-Specialist-Data-Mining
+- Freelancers based in the US, UK or Canada are welcome Freelancers in Australia, New Zealand and Irel
+
+## F8388 Entry level blog Writers and article writing task
+- found: 2026-12-24 22:32 | USD 250.0-750.0 fixed | bids: 36
+- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-Writers-article-40882379
+- I need entry-level writers to create engaging General lifestyle and entertainment posts focused on T
+
+## F8387 Instagram Trend Research & Reel Strategy
+- found: 2026-12-24 22:32 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Research, Article Writing, Market Research, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Trend-Research-Reel-Strategy
+- Hiring: Instagram Trend Researcher & Content Strategist Brand: Balaji Gutte | Om Platform: Instagra
+
+## F8386 Google Ads Lead Generation Setup
+- found: 2026-12-24 22:32 | GBP 250.0-750.0 fixed | bids: 52
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Setup-40882388
+- I need help creating and managing Google Ads campaigns for my local service business. The main goal 
+
+## F8385 Sell Exhibitor Booth Space
+- found: 2026-12-24 22:32 | CAD 30.0-250.0 fixed | bids: 6
+- skills: Sales, Marketing, Account Management, Business Strategy, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/sales/Sell-Exhibitor-Booth-Space
+- I am looking for some sales and marketing people to join our team to help us sell booths for our vir
 
 ## F8384 Trucking Dispatch Support Needed
 - found: 2026-12-24 21:32 | USD 2.0-8.0 hourly | bids: 6
@@ -4608,75 +4650,3 @@ updated: 2026-12-24 21:32 Istanbul
 - skills: Accounting, Excel, Software Architecture, Documentation, Data Integration, Google Sheets
 - url: https://www.freelancer.com/projects/Make-com/Automate-Store-Accounting-Data-Flow
 - I need a Make.com automation that moves information automatically from a google sheet to my accounti
-
-## F7616 Create a Fresh Brand Identity
-- found: 2026-12-21 22:03 | INR 12500.0-37500.0 fixed | bids: 33
-- skills: Graphic Design, Photoshop, Branding, Corporate Identity, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/branding/Create-Fresh-Brand-Identity
-- I need a complete logo and brand look created within 6 days. The work should establish a clear, prof
-
-## F7615 Ask Creator About Similar Work
-- found: 2026-12-21 22:03 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Copywriting, Proposal Writing, Creative Writing, Content Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Ask-Creator-About-Similar-Work
-- I want to contact a creator to ask whether they can make something similar to their existing work. P
-
-## F7614 Research Tulsa Massacre Family History
-- found: 2026-12-21 22:03 | USD 15.0-25.0 hourly | bids: 18
-- skills: Data Entry, Research, Genealogy, Market Research, Internet Research, Data Collection
-- url: https://www.freelancer.com/projects/genealogy/Research-Tulsa-Massacre-Family-History
-- I need genealogical virtual research focused on ancestors connected to the 1921 Tulsa, Oklahoma Blac
-
-## F7613 Wedding Photo Hair Touch-Up
-- found: 2026-12-21 22:03 | GBP 20.0-250.0 fixed | bids: 117
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
-- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Hair-Touch
-- I need help with a few selected wedding photos. Flyaway hairs need to be removed from the man Requi
-
-## F7612 Four-Season Room Addition
-- found: 2026-12-21 22:03 | USD 250.0-750.0 fixed | bids: 52
-- skills: Structural Engineering, Construction Engineering
-- url: https://www.freelancer.com/projects/structural-engineering/Four-Season-Room-Addition
-- Point of connection -- from 4-season walls to house. Structural engineered plan on how to connect th
-
-## F7611 Sports Card Artwork Creation -- 2
-- found: 2026-12-21 22:03 | GBP 250.0-750.0 fixed | bids: 138
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photoshop Design, Design
-- url: https://www.freelancer.com/projects/illustration/Sports-Card-Artwork-Creation
-- I need a talented designer to create artwork and designs for a full set of fishing trading cards. Th
-
-## F7610 Permit-Ready Restaurant TI Plans
-- found: 2026-12-21 22:03 | USD 250.0-750.0 fixed | bids: 60
-- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Drafting, Building Design
-- url: https://www.freelancer.com/projects/architectural-engineering/Permit-Ready-Restaurant-Plans
-- I have existing plans for a commercial tenant improvement project under 1,000 sq ft in Yolo County, 
-
-## F7609 Format Guide for Amazon Print
-- found: 2026-12-21 22:03 | USD 30.0-250.0 fixed | bids: 87
-- skills: Graphic Design, Typography, Publishing, Adobe InDesign, Interior Design, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/book-design/Format-Guide-for-Amazon-Print
-- I need to turn my existing Guide, self-help, or business book ebook into a polished paperback editio
-
-## F7608 Retrieve Pictures from Computer
-- found: 2026-12-21 22:03 | USD 30.0-250.0 fixed | bids: 24
-- skills: Technical Support, Data Extraction, Computer Repair, Data Analysis, Data Management, Data Backup
-- url: https://www.freelancer.com/projects/data-recovery/Retrieve-Pictures-from-Computer
-- I need assistance in recovering pictures that are currently in possession of someone else. The pictu
-
-## F7607 STAR Excel Stock Tracking Setup
-- found: 2026-12-21 22:03 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Data Analysis
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Stock-Tracking-Setup
-- I need a practical Excel workbook to track stock as I expand my warehouse operations. The system wil
-
-## F7606 Setup Akun Google Organisasi
-- found: 2026-12-21 22:03 | USD 30.0-250.0 fixed | bids: 5
-- skills: Cloud Computing, Technical Support, Account Management, IT strategy, Cloud Security, Google APIs
-- url: https://www.freelancer.com/projects/account-management/Setup-Akun-Google-Organisasi
-- Saya membutuhkan bantuan untuk menyiapkan akun Google bagi organisasi yang akan digunakan untuk pend
-
-## F7605 STAR Global Legal AI Visibility Strategy
-- found: 2026-12-21 22:03 | EUR 30.0-250.0 fixed | bids: 118
-- skills: SEO, Legal Writing, Generative AI, AI Chatbot Development, AI Content Creation, Generative Engine Optimization (GEO)
-- url: https://www.freelancer.com/projects/ai-content-creation/Global-Legal-Visibility-Strategy
-- I need to improve my law firm’s visibility in AI-generated search and answer tools so it is more lik
