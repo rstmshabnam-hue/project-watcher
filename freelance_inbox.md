@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 15:31 Istanbul
+updated: 2026-12-24 16:31 Istanbul
+
+## F8321 B2B Export Lead Generation
+- found: 2026-12-24 16:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Internet Marketing, Sales, Marketing, Leads, Marketing Strategy, Account Management
+- url: https://www.freelancer.com/projects/b2b-marketing/Export-Lead-Generation
+- I need a B2B marketing campaign focused on generating qualified sales leads for export companies. T
+
+## F8320 Help me buy a small item in the US and ship it to China
+- found: 2026-12-24 16:31 | USD 30.0-50.0 fixed | bids: 1
+- skills: Product Sourcing, Logistics, Order Processing, Inventory Management, Customer Service, Shipping
+- url: https://www.freelancer.com/projects/shipping/Help-buy-small-item-the
+- Hi, I'm a university student in China. I need help buying a small item that is only sold in the US a
+
+## F8319 Business Development Partner for IT Projects
+- found: 2026-12-24 16:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Internet Marketing, Project Management, SEO, Market Research, Proposal Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-for-40882017
+- Bridgexia – Bridging Ideas With Technology We are a newly established IT startup based in Agra, Ind
+
+## F8318 Article Writing Needed
+- found: 2026-12-24 16:31 | USD 250.0-750.0 fixed | bids: 52
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/editing/Article-Writing-Needed-40882029
+- I need well-written, engaging articles that are clear, accurate, and tailored to the intended topic.
+
+## F8317 STAR Copy Website Content to Excel
+- found: 2026-12-24 16:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Copywriting, Data Processing, Data Entry, Excel, Web Scraping, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Copy-Website-Content-Excel
+- I need website text copied accurately into an Excel file. Please transfer the content carefully, pre
+
+## F8316 Egypt Market Researcher (Arabic + English): Tile Importers & Distributors List
+- found: 2026-12-24 16:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Data Entry, Research, Web Search, Market Research, Data Scraping, Data Analysis
+- url: https://www.freelancer.com/projects/data-scraping/Egypt-Tile-Importer-Market-Research
+- Egypt Market Researcher (Arabic + English): Tile Importers & Distributors List مطلوب باحث تسويق في 
+
+## F8315 Meta Ads Audit for Real Estate Leads
+- found: 2026-12-24 16:31 | INR 1000.0-5000.0 fixed | bids: 28
+- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Marketing Strategy, Content Strategy
+- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Audit-for-Real
+- # One-Time Meta Ads Audit & Lead Generation Funnel Review – Real Estate Project I am looking for an
+
+## F8314 AI SEO, GEO & Analytics Optimization
+- found: 2026-12-24 16:31 | USD 10.0-30.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Website Analytics
+- url: https://www.freelancer.com/projects/google-analytics/SEO-GEO-Analytics-Optimization
+- AI Search Visibility, GEO, SEO & Google Analytics Optimization for NEXPEED.de We are looking for an 
 
 ## F8313 We are looking for skilled English content writers Urgently needed
 - found: 2026-12-24 15:31 | USD 250.0-750.0 fixed | bids: 40
@@ -4596,99 +4644,3 @@ updated: 2026-12-24 15:31 Istanbul
 - skills: Machine Learning (ML), Machine Learning Algorithms, AI Design, AI Development, AI App Development, AI Image Generation
 - url: https://www.freelancer.com/projects/ai-image-generation/Build-Tpixel-Photo-Generator
 - I need Tpixel AI developed to create realistic photos from user-provided descriptions. Users should 
-
-## F7547 STAR Professional Content Writer Needed for Website Content Development
-- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 66
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, SEO Writing
-- url: https://www.freelancer.com/projects/content-development/Professional-Content-Writer-Needed-for
-- I need professional website content for my service pages and landing pages, written to generate more
-
-## F7546 Mechanical and Industrial Product Design – Innovative Desktop Catalog
-- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 34
-- skills: Industrial Design, Mechanical Engineering, Concept Design, Product Design, DFM (Design for Manufacturing), Prototyping
-- url: https://www.freelancer.com/projects/mechanical-engineering/Mechanical-Industrial-Product-Design
-- # Innovative Desktop Catalog – Mechanical and Industrial Product Design We are working on a new ver
-
-## F7545 Kenya & Nigeria Affiliate Marketing
-- found: 2026-12-21 16:03 | GBP 10.0-15.0 hourly | bids: 8
-- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Affiliate Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Kenya-Nigeria-Affiliate-Marketing
-- I need experienced affiliate marketing experts with strong knowledge of the Kenya and Nigeria market
-
-## F7544 Manage 245D Home Care Operations
-- found: 2026-12-21 16:03 | USD 8.0-15.0 hourly | bids: 14
-- skills: Project Management, Payroll, Compliance, Customer Service, Documentation, Administrative Support
-- url: https://www.freelancer.com/projects/operations-management/Manage-Home-Care-Operations
-- I need an experienced remote operations manager to support the day-to-day administration of my Minne
-
-## F7543 Kenya & Nigeria Affiliate Marketing -- 2
-- found: 2026-12-21 16:03 | USD 2.0-8.0 hourly | bids: 9
-- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Affiliate Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Kenya-Nigeria-Affiliate-Marketing
-- I need experienced affiliate marketing experts with strong knowledge of the Kenya and Nigeria market
-
-## F7542 Manage Meta Ads for Product Sales
-- found: 2026-12-21 16:03 | EUR 30.0-250.0 fixed | bids: 65
-- skills: Facebook Marketing, Social Media Marketing, Instagram Marketing, B2B Marketing, Instagram Ads, Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Manage-Meta-Ads-for-Product
-- I need ongoing management of our Meta campaigns to generate more sales. Responsibilities: Please ha
-
-## F7541 Part-Time Operations Coordinator | Extra income | Growing Startup
-- found: 2026-12-21 16:03 | USD 750.0-1500.0 fixed | bids: 19
-- skills: Project Management, Data Entry, Customer Service, Email Handling, Account Management, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Part-Time-Operations-Coordinator-Extra
-- US, UK or Canada ONLY! Independent individuals only. No agencies or outsourcing companies! I'm a te
-
-## F7540 Maharashtra District Event Coordinators
-- found: 2026-12-21 16:03 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Project Management, Logistics, Event Planning, Public Relations, Event Management, Event Coordination
-- url: https://www.freelancer.com/projects/event-management/Maharashtra-District-Event-Coordinators
-- I need event coordinators and planners for a two-month project covering all districts( one coordinat
-
-## F7539 Accurate PDF to Word Typing
-- found: 2026-12-21 16:03 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Accurate-PDF-Word-Typing-40877717
-- I need PDF content typed accurately into editable Microsoft Word documents. Please ensure the text i
-
-## F7538 Drive Website Signups Through Affiliate Marketing
-- found: 2026-12-21 16:03 | USD 2.0-8.0 hourly | bids: 23
-- skills: Internet Marketing, SEO, Link Building, Advertising, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Drive-Website-Signups-Through-Affiliate
-- I need affiliate marketers to bring targeted traffic and genuine signups to my website. This is an o
-
-## F7537 Redraw Electrical Interconnection Diagram
-- found: 2026-12-21 16:03 | GBP 20.0-250.0 fixed | bids: 18
-- skills: Electrical Engineering, Engineering Drawing, Technical Drawing / Tech Pack
-- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Redraw-Electrical-Interconnection
-- We need an electrical interconnecting diagram redrawn from a marked-up copy. The final drawing must 
-
-## F7536 Online Sales Data Reconciliation Specialist
-- found: 2026-12-21 16:03 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Data Processing, Data Entry, Accounting, Finance, Intuit QuickBooks, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Online-Sales-Data-Reconciliation
-- I need a freelancer to help reconcile data while I sell online, specifically focusing on sales order
-
-## F7535 Manage Orthotic Brand Marketplaces
-- found: 2026-12-21 16:03 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Internet Marketing, Sales, eCommerce, Product Descriptions, eBay, Product Management
-- url: https://www.freelancer.com/projects/amazon/Manage-Orthotic-Brand-Marketplaces
-- I need end-to-end support managing the online operations for my orthotic support brand across Amazon
-
-## F7534 USA Google Ads Lead Generation
-- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 48
-- skills: Internet Marketing, Sales, Google Adwords, Advertising, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/USA-Google-Ads-Lead-Generation
-- I need ongoing Google Ads setup, management, and optimization for professional or business services 
-
-## F7533 Agent of Insurance
-- found: 2026-12-21 16:03 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Marketing, Insurance, Leads, Recruitment
-- url: https://www.freelancer.com/projects/lead-generation/Agent-Insurance
-- # Recruitment Lead Generation – Insurance Advisors (Mumbai) **Job Title:** Insurance Advisor Recrui
-
-## F7532 Long-Term Digital Project Collaboration
-- found: 2026-12-21 16:03 | USD 250.0-750.0 fixed | bids: 25
-- skills: Project Management, Virtual Assistant, Communications, Administrative Support, Technology Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-development/Long-Term-Digital-Project-Collaboration
-- We are looking for a motivated, reliable, and professional individual interested in a long-term busi
