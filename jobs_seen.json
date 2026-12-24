@@ -1803,112 +1803,22 @@
 "li:4503879853": 1798095762,
 "li:4506137881": 1798095762,
 "li:4503893084": 1798095762,
-"li:4503887277": 1798095762
+"li:4503887277": 1798095762,
+"li:4491641544": 1798102903,
+"li:4503575991": 1798102903,
+"li:4506145443": 1798102903,
+"li:4503882592": 1798102903,
+"li:4503880723": 1798102903,
+"li:4506144481": 1798102903,
+"li:4506149431": 1798102903,
+"li:4506138994": 1798102903,
+"li:4503886659": 1798102903,
+"li:4506155552": 1798102903
 },
-"counter": 1565,
-"last_run": 1798095762.7940402,
+"counter": 1575,
+"last_run": 1798102903.6548727,
 "initialized": true,
 "sent": [
-{
-"num": "J1266",
-"title": "İhracat Satış Müdürü",
-"company": "Reform Sports ®",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503952939",
-"location": "Greater Istanbul",
-"t": 1797591665,
-"asian": false
-},
-{
-"num": "J1267",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503933756",
-"location": "Greater Istanbul",
-"t": 1797591665,
-"asian": false
-},
-{
-"num": "J1268",
-"title": "Argon Kaynakçısı",
-"company": "Cresco Human Resources Management & Consultancy Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503980012",
-"location": "Umraniye, Istanbul, Türkiye",
-"t": 1797591665,
-"asian": false
-},
-{
-"num": "J1269",
-"title": "Gaming Business Development Manager (Mobile Gaming)",
-"company": "Transsion",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502523229",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797598876,
-"asian": false
-},
-{
-"num": "J1270",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Apryco",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4497451240",
-"location": "Gaziosmanpasa, Istanbul, Türkiye",
-"t": 1797598876,
-"asian": false
-},
-{
-"num": "J1271",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502503779",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797598876,
-"asian": false
-},
-{
-"num": "J1272",
-"title": "Hizmet Satış Uzmanı",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502095018",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797598876,
-"asian": false
-},
-{
-"num": "J1273",
-"title": "Satış Sorumlusu",
-"company": "İş ve Çözüm Danışmanlık",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502526067",
-"location": "Konya, Konya, Türkiye",
-"t": 1797598876,
-"asian": false
-},
-{
-"num": "J1274",
-"title": "Business Development Manager",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502523810",
-"location": "Istanbul, Türkiye",
-"t": 1797606064,
-"asian": false
-},
-{
-"num": "J1275",
-"title": "Dental Sales Consultant",
-"company": "Inci Dis International",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501698585",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1797606064,
-"asian": false
-},
 {
 "num": "J1276",
 "title": "Müşteri Yöneticisi",
@@ -4807,6 +4717,106 @@
 "url": "https://www.linkedin.com/jobs/view/4503887277",
 "location": "Istanbul, Türkiye",
 "t": 1798095762,
+"asian": false
+},
+{
+"num": "J1566",
+"title": "İş Geliştirme ve Satış Yöneticisi",
+"company": "Medya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491641544",
+"location": "Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1567",
+"title": "Busıness Unıt Manager",
+"company": "Gizli Firma",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503575991",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1568",
+"title": "Filo Kiralama Satış Yöneticisi",
+"company": "SETCARD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506145443",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798102903,
+"asian": true
+},
+{
+"num": "J1569",
+"title": "Sales Account Manager",
+"company": "Bulutistan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503882592",
+"location": "Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1570",
+"title": "Sales Account Manager",
+"company": "Ivanti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503880723",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1571",
+"title": "Senior Key Account Manager - Modern Channel",
+"company": "Sanipak",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506144481",
+"location": "Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1572",
+"title": "Account Manager - Modern Channel",
+"company": "Sanipak",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506149431",
+"location": "Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1573",
+"title": "Customer Relations Responsible, Account Manager – Cloud Technologies",
+"company": "Kartaca",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506138994",
+"location": "Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1574",
+"title": "Revenue Growth Management Executive",
+"company": "FELLAS FOODS",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503886659",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798102903,
+"asian": false
+},
+{
+"num": "J1575",
+"title": "Marketing Manager",
+"company": "Phenome Longevity Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506155552",
+"location": "Istanbul, Türkiye",
+"t": 1798102903,
 "asian": false
 }
 ]

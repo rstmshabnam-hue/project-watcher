@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 10:02 Istanbul
+updated: 2026-12-24 12:01 Istanbul
+
+## J1575 Marketing Manager
+- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4506155552
+
+## J1574 Revenue Growth Management Executive
+- FELLAS FOODS | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4503886659
+
+## J1573 Customer Relations Responsible, Account Manager – Cloud Technologies
+- Kartaca | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4506138994
+
+## J1572 Account Manager - Modern Channel
+- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4506149431
+
+## J1571 Senior Key Account Manager - Modern Channel
+- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4506144481
+
+## J1570 Sales Account Manager
+- Ivanti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4503880723
+
+## J1569 Sales Account Manager
+- Bulutistan | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4503882592
+
+## J1568 Filo Kiralama Satış Yöneticisi (Asian side)
+- SETCARD | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4506145443
+
+## J1567 Busıness Unıt Manager
+- Gizli Firma | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4503575991
+
+## J1566 İş Geliştirme ve Satış Yöneticisi
+- Medya | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
+- url: https://www.linkedin.com/jobs/view/4491641544
 
 ## J1565 Dijital Pazarlama ve E-Ticaret Uzmanı
 - Kameya | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
@@ -1160,43 +1200,3 @@ updated: 2026-12-24 10:02 Istanbul
 ## J1276 Müşteri Yöneticisi
 - Trenkwalder Turkey | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 20:01
 - url: https://www.linkedin.com/jobs/view/4502541257
-
-## J1275 Dental Sales Consultant
-- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-18 18:01
-- url: https://www.linkedin.com/jobs/view/4501698585
-
-## J1274 Business Development Manager
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-18 18:01
-- url: https://www.linkedin.com/jobs/view/4502523810
-
-## J1273 Satış Sorumlusu
-- İş ve Çözüm Danışmanlık | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-18 16:01
-- url: https://www.linkedin.com/jobs/view/4502526067
-
-## J1272 Hizmet Satış Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
-- url: https://www.linkedin.com/jobs/view/4502095018
-
-## J1271 Satış ve Pazarlama Uzmanı
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
-- url: https://www.linkedin.com/jobs/view/4502503779
-
-## J1270 Satış ve Pazarlama Uzmanı
-- Apryco | Gaziosmanpasa, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
-- url: https://www.linkedin.com/jobs/view/4497451240
-
-## J1269 Gaming Business Development Manager (Mobile Gaming)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 16:01
-- url: https://www.linkedin.com/jobs/view/4502523229
-
-## J1268 Argon Kaynakçısı
-- Cresco Human Resources Management & Consultancy Ltd. | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-18 14:01
-- url: https://www.linkedin.com/jobs/view/4503980012
-
-## J1267 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-18 14:01
-- url: https://www.linkedin.com/jobs/view/4503933756
-
-## J1266 İhracat Satış Müdürü
-- Reform Sports ® | Greater Istanbul | LinkedIn | found 2026-12-18 14:01
-- url: https://www.linkedin.com/jobs/view/4503952939
