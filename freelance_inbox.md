@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 14:31 Istanbul
+updated: 2026-12-24 15:31 Istanbul
+
+## F8313 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-24 15:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40881906
+- I need well-written English blog articles focused on technology and software for business owners and
+
+## F8312 Student Resume for Business Internship
+- found: 2026-12-24 15:31 | USD 10.0-30.0 fixed | bids: 37
+- skills: Copywriting, Marketing, Editing, Finance, Resumes, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship
+- I need a polished student or internship resume tailored for Business, marketing, or finance opportun
+
+## F8311 Accurate PDF to Word Typing
+- found: 2026-12-24 15:31 | USD 15.0-25.0 hourly | bids: 21
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Accurate-PDF-Word-Typing-40881932
+- I need mostly plain-text PDF documents typed into editable Microsoft Word files. The final documents
+
+## F8310 Revise Narration Into Complete Sentences
+- found: 2026-12-24 15:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Proofreading, Technical Writing, Editing, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Revise-Narration-Into-Complete-Sentences
+- I need the existing narration revised so it reads clearly and naturally using simple, complete sente
+
+## F8309 Renewable Energy Innovation Strategy
+- found: 2026-12-24 15:31 | USD 25.0-50.0 hourly | bids: 10
+- skills: Research, Technical Writing, Business Plans, Research Writing, Market Research, Environmental Consulting
+- url: https://www.freelancer.com/projects/market-research/Renewable-Energy-Innovation-Strategy
+- I want to develop a practical, innovative solution that makes renewable energy easier to use and can
+
+## F8308 STAR Business Support and Data Entry
+- found: 2026-12-24 15:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Accounting, Excel, Data Analysis, Administrative Support
+- url: https://www.freelancer.com/projects/accounting/Business-Support-Data-Entry
+- I need help with business support or data entry work. Please provide accurate, well-organized result
+
+## F8307 STAR PDF Data Entry to Excel
+- found: 2026-12-24 15:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40881966
+- I need accurate data entry support to transfer information from PDF or scanned documents into an Exc
+
+## F8306 STAR Google Sheets Social Post Drafting
+- found: 2026-12-24 15:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Twitter, Facebook Marketing, Social Media Marketing, Facebook API, Instagram API
+- url: https://www.freelancer.com/projects/social-media-management/Google-Sheets-Social-Post-Drafting
+- I need social media post text entered from Google Sheets and saved as drafts on Facebook and Instagr
 
 ## F8305 Monthly Identity and Address Verification
 - found: 2026-12-24 14:31 | USD 250.0-750.0 fixed | bids: 12
@@ -4644,105 +4692,3 @@ updated: 2026-12-24 14:31 Istanbul
 - skills: Project Management, Virtual Assistant, Communications, Administrative Support, Technology Consulting, Business Development
 - url: https://www.freelancer.com/projects/business-development/Long-Term-Digital-Project-Collaboration
 - We are looking for a motivated, reliable, and professional individual interested in a long-term busi
-
-## F7531 Secure Laptop Storage in Enfield
-- found: 2026-12-21 15:01 | GBP 20.0-250.0 fixed | bids: 1
-- skills: Logistics, Inventory Management, Packing & Shipping, General Labor, Shipping, Logistics Company
-- url: https://www.freelancer.com/projects/security/Secure-Laptop-Storage-Enfield
-- I need someone based in Enfield, London, to receive my laptop and keep it safely until I can collect
-
-## F7530 Accurate Scanned PDF Word Typing
-- found: 2026-12-21 15:01 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Accurate-Scanned-PDF-Word-Typing
-- I need scanned pages or handwritten text accurately typed into editable Microsoft Word documents. Th
-
-## F7529 US TikTok Setup and Ads Management
-- found: 2026-12-21 15:01 | USD 250.0-750.0 fixed | bids: 26
-- skills: Internet Marketing, Facebook Marketing, Advertising, Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/tiktok-ads/TikTok-Setup-Ads-Management
-- I need help setting up and managing TikTok for a new brand. Our goal is to drive more website sales 
-
-## F7528 Pembuatan Surat dan Dokumen Resmi
-- found: 2026-12-21 15:01 | USD 250.0-750.0 fixed | bids: 3
-- skills: Proofreading, Technical Writing, Editing, Content Writing, Word Processing, Business Writing
-- url: https://www.freelancer.com/projects/word-processing/Pembuatan-Surat-dan-Dokumen-Resmi
-- Saya membutuhkan bantuan untuk mengetik dan menyusun surat serta dokumen resmi berdasarkan bahan yan
-
-## F7527 Write Trust-Building Website Content
-- found: 2026-12-21 15:01 | USD 30.0-250.0 fixed | bids: 54
-- skills: Copywriting, Branding, Ghostwriting, Article Writing, Content Writing, Marketing Strategy
-- url: https://www.freelancer.com/projects/branding/Write-Trust-Building-Website-Content
-- I need complete website copy that clearly explains my business and builds trust with visitors. The c
-
-## F7526 Part-Time Social Media Promotion Assistant
-- found: 2026-12-21 15:01 | USD 30.0-250.0 fixed | bids: 34
-- skills: Facebook Marketing, YouTube, Social Media Marketing, Instagram, Sales Promotion, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Promotion
-- Part-Time Social Media Promotion on Instagram, Facebook, YouTube Shorts and optionally TikTok. You 
-
-## F7525 Bishkek Employment Verification Site Visit
-- found: 2026-12-21 15:01 | USD 40.0-55.0 fixed | bids: 0
-- skills: Photography, Report Writing, Business Analysis, Customer Service, Time Management, Documentation
-- url: https://www.freelancer.com/projects/field-research/Bishkek-Employment-Verification-Site
-- Hello, I hope you're doing well. My name is Muhammad Subhan, We are looking for a reliable local fr
-
-## F7524 Monthly Bookkeeping and Software Setup
-- found: 2026-12-21 15:01 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Financial Planning
-- url: https://www.freelancer.com/projects/financial-analysis/Monthly-Bookkeeping-Software-Setup
-- I need ongoing monthly bookkeeping support and help setting up a suitable bookkeeping system, as I a
-
-## F7523 Pool Drain Code Compliance Detail
-- found: 2026-12-21 15:01 | USD 30.0-500.0 fixed | bids: 24
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Drafting, Building Design
-- url: https://www.freelancer.com/projects/construction/Pool-Drain-Code-Compliance-Detail
-- I need a Florida code-compliance detail for permit approval regarding the main drain of a residentia
-
-## F7522 Social Media Management for Coaching
-- found: 2026-12-21 15:01 | AUD 15.0-25.0 hourly | bids: 46
-- skills: Graphic Design, Copywriting, Facebook Marketing, Marketing, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Management-for-Coaching
-- I'm seeking an experienced social media manager to help grow my life/relationship coaching business 
-
-## F7521 Madhu Bank Simulation App
-- found: 2026-12-21 15:01 | INR 750.0-1250.0 hourly | bids: 59
-- skills: Python, Web Security, Software Architecture, Database Programming, Web Development, Backend Development
-- url: https://www.freelancer.com/projects/mongodb/Madhu-Bank-Simulation-App
-- # Madhu Bank – Full-Stack Banking Simulation Application I want to develop and present a profession
-
-## F7520 STAR Convert PDF Tables to Excel
-- found: 2026-12-21 15:01 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/excel/Convert-PDF-Tables-Excel-40877673
-- I need a digital PDF with selectable text converted into an editable Excel workbook. Extract the tab
-
-## F7519 Promote Research Articles to Improve Scholar and Scopus Citations
-- found: 2026-12-21 15:01 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Research, Article Writing, Social Media Marketing, Content Marketing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Promote-Research-Articles-Improve
-- I want to improve the citations of my published research articles in Google Scholar. I need a specia
-
-## F7518 Nationwide Google Ads Lead Generation in USA , Good Campaign Generator
-- found: 2026-12-21 15:01 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Internet Marketing, Sales, Marketing, Advertising, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Nationwide-Google-Ads-Lead-Generation-40877654
-- I need ongoing setup, management, and optimization of Google Ads Search campaigns for professional b
-
-## F7517 STAR Trading Application Programmer needed
-- found: 2026-12-21 15:01 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Python, Software Architecture, Metatrader, Financial Analysis, NumPy, Data Analysis
-- url: https://www.freelancer.com/projects/python/Trading-Application-Programmer-needed
-- I need a solid Python script that connects to my Brokers account through the official API, automates
-
-## F7516 Full-Stack AI/ML Developer Needed
-- found: 2026-12-21 15:01 | USD 8.0-15.0 hourly | bids: 96
-- skills: Java, Python, Web Scraping, Machine Learning (ML), Data Mining, Full Stack Development
-- url: https://www.freelancer.com/projects/machine-learning/Full-Stack-Developer-Needed-40877628
-- I need an individual full-stack developer for a long-term, full-time collaboration of 40 hours per w
-
-## F7515 Rewrite and Expand to a 80K-Word Fiction Novel
-- found: 2026-12-21 15:01 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/creative-writing/Rewrite-Expand-Word-Novel
-- I have a fiction book where which is around 48k words currently. I want you to extend it to 80K word
