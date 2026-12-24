@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 04:01 Istanbul
+updated: 2026-12-24 06:01 Istanbul
 
 ## J1558 Arka Ofis Yöneticisi
 - Nordic Mobile Solution GmbH | Istanbul, Türkiye | LinkedIn | found 2026-12-24 04:01
