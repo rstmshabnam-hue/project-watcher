@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 10:31 Istanbul
+updated: 2026-12-24 11:32 Istanbul
+
+## F8268 Critical Information Literacy Proposal
+- found: 2026-12-24 11:32 | USD 30.0-250.0 fixed | bids: 16
+- skills: Research, Technical Writing, Report Writing, Research Writing, Proposal Writing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Critical-Information-Literacy-Proposal
+- I need a research proposal in the Social sciences area, focused on critical information literacy amo
+
+## F8267 Beginner Article Writer Needed
+- found: 2026-12-24 11:32 | USD 250.0-750.0 fixed | bids: 49
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/creative-writing/Beginner-Article-Writer-Needed
+- I need a new beginner-level article writer to create clear, engaging written content. Please have st
+
+## F8266 Informative Health Article Writer for Students
+- found: 2026-12-24 11:32 | USD 30.0-250.0 fixed | bids: 41
+- skills: Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Informative-Health-Article-Writer-for-40881693
+- I'm seeking a skilled writer to create an informative article on a health and wellness topic, specif
+
+## F8265 Convert Word Document to PDF
+- found: 2026-12-24 11:32 | INR 1250.0-2500.0 hourly | bids: 18
+- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Word-Document-PDF-40881694
+- I need a Word document converted into a PDF while preserving the text and basic formatting accuratel
+
+## F8264 Contextual Backlinks for Hentai Manga
+- found: 2026-12-24 11:32 | INR 4000.0-8000.0 fixed | bids: 23
+- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Contextual-Backlinks-for-Hentai-Manga
+- I need high-quality, permanent contextual dofollow backlinks for my hentai manga website. Links must
+
+## F8263 Business Skills eBook Writing -- 2
+- found: 2026-12-24 11:32 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Marketing, Ghostwriting, eBooks, Business Analysis, Book Writing, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Business-Skills-eBook-Writing
+- I need a well-written eBook focused on Business and marketing that teaches useful business skills to
+
+## F8262 Eye-Catching YouTube Promotional Designs
+- found: 2026-12-24 11:32 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Graphic Design, Photoshop, Marketing, YouTube, Advertisement Design, Creative Writing
+- url: https://www.freelancer.com/projects/youtube/Eye-Catching-YouTube-Promotional-Designs
+- I need modern, colourful, and professional YouTube designs to promote my products or services. The i
+
+## F8261 STAR Personal AI Photo Editing Tool
+- found: 2026-12-24 11:32 | USD 250.0-750.0 fixed | bids: 63
+- skills: Graphic Design, Photoshop, Illustrator, User Interface / IA, Photo Editing, AI Image Editing
+- url: https://www.freelancer.com/projects/ai-image-editing/Personal-Photo-Editing-Tool
+- I need a simple AI-powered tool for my own personal use that can edit photos. The tool should make p
+
+## F8260 STAR Prompt Engineering Research Internship
+- found: 2026-12-24 11:32 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Engineering, Research, Research Writing, AI Chatbot, AI Model Development, AI Research
+- url: https://www.freelancer.com/projects/ai-chatbot/Prompt-Engineering-Research-Internship
+- I need an intern to research and document effective prompt-writing methods, with a focus on prompts 
 
 ## F8259 International University Accreditation Research
 - found: 2026-12-24 10:31 | USD 10.0-30.0 fixed | bids: 22
@@ -4764,129 +4818,3 @@ updated: 2026-12-24 10:31 Istanbul
 - skills: Project Management, Training, Troubleshooting, Biotechnology, Technical Support, Business Analysis
 - url: https://www.freelancer.com/projects/workflow-automation/BusinessOptix-Workflow-Configuration
 - Looking for a Freelance BusinessOptix Developer / Configuration Specialist I’m looking for an exper
-
-## F7465 STAR Custom Surfboard Laminate Shopify Store
-- found: 2026-12-21 11:01 | USD 30.0-250.0 fixed | bids: 242
-- skills: Graphic Design, Shopping Cart Integration, eCommerce, HTML, Web Design
-- url: https://www.freelancer.com/projects/web-design/Custom-Surfboard-Laminate-Shopify-Store
-- I need a Shopify e-commerce site focused on custom surfboard laminate designs. The site should showc
-
-## F7464 Beauty Product Promotional Articles
-- found: 2026-12-21 11:01 | INR 1500.0-12500.0 fixed | bids: 45
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/marketing/Beauty-Product-Promotional-Articles
-- I need engaging, persuasive articles that encourage women interested in hair and beauty care to buy 
-
-## F7463 Freelance Digital Marketing Sales Executive
-- found: 2026-12-21 11:01 | INR 6000.0-10000.0 fixed | bids: 20
-- skills: Internet Marketing, SEO, Sales, Leads, Social Media Management, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Freelance-Digital-Marketing-Sales
-- # Freelance Sales & Marketing Executive – Digital Marketing Agency **Company:** Digital Marketing A
-
-## F7462 Ali Omar Askar Hospital, located at Qaser Bin Ghashir Rd – Tarhuna, Espiaa (Plus Code: H55H+3QM), Tripoli District, Libya.
-- found: 2026-12-21 11:01 | USD 10.0-35.0 fixed | bids: 0
-- skills: Photography, iPhone, Report Writing, Geolocation, Documentation, Data Collection
-- url: https://www.freelancer.com/projects/photography/Ali-Omar-Askar-Hospital-located
-- 1. Site Visit & Photography: Physically visit the institution and take at least 5 to 6 clear, geota
-
-## F7461 Cybersecurity Power Systems MATLAB Project
-- found: 2026-12-21 11:01 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Engineering, Research, Matlab and Mathematica, Technical Writing, Electrical Engineering, Data Analysis
-- url: https://www.freelancer.com/projects/matlab/Cybersecurity-Power-Systems-MATLAB
-- Project Title: College Final Year Project: Cybersecurity in Power Systems (MATLAB/Simulink + Journal
-
-## F7460 Ongoing HR Recruitment & Virtual Assistant
-- found: 2026-12-21 11:01 | USD 2.0-8.0 hourly | bids: 22
-- skills: Virtual Assistant, Recruitment, Administrative Support, Candidate Screening
-- url: https://www.freelancer.com/projects/recruitment/Ongoing-Recruitment-Virtual-Assistant
-- We are looking for an HR Assistant who has the following skills: - Relevant HR or administrative exp
-
-## F7459 Pune and Delhi Address Verification
-- found: 2026-12-21 11:01 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Photography, Research, Survey Research, Data Collection, Field Research, Site Inspection
-- url: https://www.freelancer.com/projects/field-research/Pune-Delhi-Address-Verification
-- I need on-ground address or location verification support in Pune and Delhi. At each assigned addre
-
-## F7458 Comprehensive Proofreading and Formatting
-- found: 2026-12-21 11:01 | INR 600.0-75000.0 fixed | bids: 9
-- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/microsoft-word/Comprehensive-Proofreading-Formatting
-- I need a professional to proofread and fix formatting issues in both MS Word and PDF documents. The 
-
-## F7457 Comprehensive Proofreading and Formatting -- 2
-- found: 2026-12-21 11:01 | INR 600.0-75000.0 fixed | bids: 9
-- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, English Grammar
-- url: https://www.freelancer.com/projects/microsoft-word/Comprehensive-Proofreading-Formatting-40877365
-- I need a professional to proofread and fix formatting issues in both MS Word and PDF documents. The 
-
-## F7456 YouTube Channel Growth Strategy
-- found: 2026-12-21 11:01 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-strategy/YouTube-Channel-Growth-Strategy-40877376
-- I need a practical YouTube content growth strategy tailored to my channel. The work should identify 
-
-## F7455 Instagram Promotion for Vintage Collectibles
-- found: 2026-12-21 11:01 | USD 30.0-250.0 fixed | bids: 24
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Promotion-for-Vintage
-- I need Instagram promoters with a strong, engaged following to help drive more sales for my physical
-
-## F7454 Indonesia Technology Market Research
-- found: 2026-12-21 11:01 | USD 10.0-30.0 fixed | bids: 7
-- skills: Research, Marketing, Business Analysis, Market Research, Digital Marketing, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Indonesia-Technology-Market-Research
-- I need market research on customer demand and target audiences for technology and digital services i
-
-## F7453 STAR Power BI Salesforce Reporting Dashboard
-- found: 2026-12-21 11:01 | INR 750.0-1250.0 hourly | bids: 18
-- skills: CRM, SAP, Salesforce.com, Salesforce App Development, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/power-bi/Power-Salesforce-Reporting-Dashboard
-- I need a Power BI developer to create a reporting dashboard connected to Salesforce. The dashboard s
-
-## F7452 Motor Control Panel Electrical Design
-- found: 2026-12-21 11:01 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Engineering, CAD/CAM, Electrical Engineering, AutoCAD, Power Generation, Motor Control
-- url: https://www.freelancer.com/projects/autocad/Motor-Control-Panel-Electrical-Design
-- I need a complete AutoCAD or EPLAN electrical design package for a motor control panel serving more 
-
-## F7451 STAR Create Excel-Filled PDF Form
-- found: 2026-12-21 11:01 | INR 12500.0-37500.0 fixed | bids: 38
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/excel-macros/Create-Excel-Filled-PDF-Form
-- I need a new PDF form created and set up to be filled with data from an Excel file. The form should 
-
-## F7450 SEO SPECIALIST
-- found: 2026-12-21 11:01 | INR 1500.0-12500.0 fixed | bids: 65
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-analytics/SEO-SPECIALIST-40877341
-- I need to improve my search rankings, increase organic traffic, generate more enquiries, and strengt
-
-## F7449 HR & Talent Acquisition Specialist (Remote, Full-Time) —
-- found: 2026-12-21 11:01 | USD 1000.0-2000.0 fixed | bids: 3
-- skills: Human Resources, Talent Acquisition, Sourcing
-- url: https://www.freelancer.com/projects/human-resources/Talent-Acquisition-Specialist-Remote
-- We are a growing AI startup focused on financial technology, and we are hiring a hands-on HR & Talen
-
-## F7448 Cybersecurity Expert, AI Red Teaming
-- found: 2026-12-21 11:01 | USD 150.0-200.0 hourly | bids: 4
-- skills: Computer Security, Technical Writing, Article Writing, Research Writing, Artificial Intelligence, Penetration Testing
-- url: https://www.freelancer.com/projects/ai-red-teaming/Cybersecurity-Expert-Red-Teaming
-- Applied Work is hiring a Cybersecurity Expert for AI red teaming. Remote contract, 15-30 hrs/week, o
-
-## F7447 Interactive Brokers Trading Tutoring Needed
-- found: 2026-12-21 11:01 | USD 15.0-25.0 hourly | bids: 6
-- skills: Financial Markets, Risk Management, Financial Analysis, Investment Research, Trading, Investment Management
-- url: https://www.freelancer.com/projects/trading/Interactive-Brokers-Trading-Tutoring
-- looking for TUTORING on online TRADING via INTERACTIVE BROKERS. What I want to learn is this 1. How
-
-## F7446 Finance Expert — Fundamental Equity Research
-- found: 2026-12-21 11:01 | USD 150.0-200.0 hourly | bids: 2
-- skills: Accounting, Financial Research, Finance, Audit, Market Research, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-modeling/Finance-Expert-Fundamental-Equity
-- Applied Work is hiring a Finance Expert for fundamental equity research. Remote contract, 10-30 hrs/
-
-## F7445 STAR Cybersecurity Expert Interview for Agentic AI
-- found: 2026-12-21 11:01 | USD 10.0-30.0 fixed | bids: 16
-- skills: Computer Security, Research Writing, Security, AI Integration, AI Automation, AI Ethics
-- url: https://www.freelancer.com/projects/incident-response/Cybersecurity-Expert-Interview-for
-- This interview aims to explore actual organizational cybersecurity practices and the implementation 
