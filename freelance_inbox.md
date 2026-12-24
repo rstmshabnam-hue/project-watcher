@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 19:31 Istanbul
+updated: 2026-12-24 20:31 Istanbul
+
+## F8369 Print and Scan Two PDF Pages
+- found: 2026-12-24 20:31 | USD 10.0-30.0 fixed | bids: 55
+- skills: Graphic Design, Data Entry, Photoshop, PDF, Image Processing
+- url: https://www.freelancer.com/projects/pdf/Print-Scan-Two-PDF-Pages
+- I need a two-page PDF printed in black and white, then scanned back as two separate PDF files, one f
+
+## F8368 STAR US-Based Virtual Assistant Needed – US Residents Only
+- found: 2026-12-24 20:31 | USD 3.0-15.0 hourly | bids: 9
+- skills: Project Management, Data Entry, Excel, Virtual Assistant, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Based-Virtual-Assistant-Needed-Residents
+- I am looking for a reliable, responsible, and professional virtual assistant who currently lives in 
+
+## F8367 Create Professional PowerPoint Presentation
+- found: 2026-12-24 20:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Graphic Design, Powerpoint, Editing, Word, Presentations, Microsoft Office
+- url: https://www.freelancer.com/projects/content-development/Create-Professional-PowerPoint
+- I need a PowerPoint presentation created with a clear, professional layout and well-organized conten
+
+## F8366 Mail Wyoming Trade Name Registration
+- found: 2026-12-24 20:31 | USD 130.0-170.0 fixed | bids: 3
+- skills: Virtual Assistant, Print, Delivery, Administrative Support
+- url: https://www.freelancer.com/projects/delivery/Mail-Wyoming-Trade-Name-Registration
+- I need a US-based freelancer to mail my signed Wyoming Trade Name registration form. The signed form
+
+## F8365 Collect Final U.S. Court Judgment
+- found: 2026-12-24 20:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-consultation/Collect-Final-Court-Judgment
+- I need legal assistance collecting on a final U.S. court judgment where the debtor has not paid. The
+
+## F8364 Customer Service Training Presentation
+- found: 2026-12-24 20:31 | USD 15.0-25.0 hourly | bids: 35
+- skills: Graphic Design, Powerpoint, Customer Service, Training Development, Instructional Design, Public Speaking
+- url: https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation
+- I need a clear, engaging training presentation designed to improve customer service skills for new c
+
+## F8363 Printed Pages to PDF Typing
+- found: 2026-12-24 20:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/document-checking/Printed-Pages-PDF-Typing
+- I need printed documents typed accurately and delivered as PDF files. Please retain the original hea
+
+## F8362 STAR NIQ SaaS-Style Financial Model
+- found: 2026-12-24 20:31 | INR 600.0-1500.0 hourly | bids: 10
+- skills: Data Processing, Excel, Financial Analysis, Data Visualization, Financial Modeling
+- url: https://www.freelancer.com/projects/excel/NIQ-SaaS-Style-Financial-Model
+- Overview & Horizon 7-tab SaaS-adapted Excel model for NIQ Global Intelligence (NYSE: NIQ) spanning 
+
+## F8361 Comprehensive Market Analysis Report -- 2
+- found: 2026-12-24 20:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Research, Research Writing, Business Analysis, Market Research, Statistical Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Comprehensive-Market-Analysis-Report
+- I’m commissioning an in-depth market analysis that pinpoints three core areas: current market trends
+
+## F8360 Optimize Google Ads Nursing Leads
+- found: 2026-12-24 20:31 | CAD 30.0-250.0 fixed | bids: 89
+- skills: SEO, Advertising, Google Analytics, Digital Marketing, PPC Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-Nursing-Leads
+- I need my Google Ads setup improved for Compassion Complex Care Inc., a private in-home nursing comp
+
+## F8359 Build Browser-Based Music Studio MVP
+- found: 2026-12-24 20:31 | USD 100.0-500.0 fixed | bids: 186
+- skills: Project Management, Software Development, Audio Production, Web Development, Full Stack Development, Audio Editing
+- url: https://www.freelancer.com/projects/full-stack-development/Build-Browser-Based-Music-Studio
+- Project: Build a Full BandLab Alternative – Online Music Production Platform (Subscription-Based) I
+
+## F8358 Growth Lead for Streetwear Marketplace
+- found: 2026-12-24 20:31 | USD 30.0-250.0 fixed | bids: 33
+- skills: SEO, Analytics, Email Marketing, Social Media Marketing, Growth Hacking, Digital Marketing
+- url: https://www.freelancer.com/projects/growth-hacking/Growth-Lead-for-Streetwear-Marketplace
+- We are building Garmlo (garmlo.com), a mobile-first global streetwear marketplace connecting thrift/
 
 ## F8357 STAR Power Automate Planner Task Flow
 - found: 2026-12-24 19:31 | USD 10.0-30.0 fixed | bids: 82
@@ -4584,57 +4656,3 @@ updated: 2026-12-24 19:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-image-generation/Generated-Moody-Boudoir-Art
 - I'm seeking an AI artist to create a series of artistic and moody boudoir images for my private coll
-
-## F7593 Promotional Study Content Writing
-- found: 2026-12-21 20:03 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Copywriting, Marketing, Advertising, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/editing/Promotional-Study-Content-Writing
-- I need writing or editing support for study-related content that promotes a product or service. The 
-
-## F7592 Professional Editing Needed
-- found: 2026-12-21 20:03 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Copywriting, Proofreading, Editing, Content Writing, English Grammar, Copy Editing
-- url: https://www.freelancer.com/projects/content-writing/Professional-Editing-Needed
-- I need a professional editor to review and improve my written content. Please correct spelling, gram
-
-## F7591 Professional Administrative Resume Creation
-- found: 2026-12-21 20:03 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Copywriting, Proofreading, Editing, Resumes, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume
-- I need a polished, professional, and well-organized resume tailored for Administrative or office sup
-
-## F7590 Mastercam 5-Axis Reach Review
-- found: 2026-12-21 20:03 | USD 15.0-25.0 hourly | bids: 4
-- skills: CAD/CAM, Mechanical Engineering, Assembly, CNC Programming, Manufacturing Engineering, Mastercam
-- url: https://www.freelancer.com/projects/master-cam/Mastercam-Axis-Reach-Review
-- I need a one-hour screen-sharing consultation for a 7075 aluminum part programmed in Mastercam on an
-
-## F7589 Polish a Haunted House Story
-- found: 2026-12-21 20:03 | USD 15.0-25.0 hourly | bids: 32
-- skills: Editing, Ghostwriting, Fiction, Creative Writing, Content Writing, Writing Tutoring
-- url: https://www.freelancer.com/projects/content-writing/Polish-Haunted-House-Story
-- I want my haunted-house draft, “THE HAUNTED HOUSE,” polished into a compelling short story while pre
-
-## F7588 ConfTool Setup Audit Needed
-- found: 2026-12-21 20:03 | EUR 30.0-250.0 fixed | bids: 23
-- skills: Technical Support, Payment Processing, System Administration
-- url: https://www.freelancer.com/projects/payment-processing/ConfTool-Setup-Audit-Needed
-- I need an experienced ConfTool Standard administrator to review our existing conference setup and co
-
-## F7587 Real Estate Branding & Marketing Material Design -- 2
-- found: 2026-12-21 20:03 | INR 1500.0-12500.0 fixed | bids: 33
-- skills: Graphic Design, Photoshop, Illustrator, Branding, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/graphic-design/Real-Estate-Branding-Marketing-Material
-- ### Real Estate Graphic Designer Required – Brochure & Marketing Materials We are looking for an ex
-
-## F7586 STAR AI Response Review Collaboration -- 2
-- found: 2026-12-21 20:03 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Software Testing, AI Model Development, AI Research, AI Writing, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-code-review/Response-Review-Collaboration
-- I need ongoing support with AI and software development projects, with the main focus on reviewing A
-
-## F7585 STAR Offline ETT Workflow Automation Desktop App -- 2
-- found: 2026-12-21 20:03 | EUR 250.0-750.0 fixed | bids: 176
-- skills: Java, Python, C# Programming, Software Development, Automation, Software Engineering
-- url: https://www.freelancer.com/projects/desktop-appl/Offline-ETT-Workflow-Automation-Desktop
-- Datos del proyecto €350,00 – 650,00 EUR PROJECT: COMPLETE OFFLINE DESKTOP APPLICATION FOR ETT ADMI
