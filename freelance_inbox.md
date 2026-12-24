@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 02:31 Istanbul
+updated: 2026-12-24 03:31 Istanbul
+
+## F8195 Permit-Ready Front and Rear Deck Plans
+- found: 2026-12-24 03:31 | USD 250.0-750.0 fixed | bids: 76
+- skills: CAD/CAM, Building Design, 2D Drafting, Construction
+- url: https://www.freelancer.com/projects/2d-drafting/Permit-Ready-Front-Rear-Deck
+- I need permit-ready plans for a remodel of both the front and rear decks. The plans must include acc
+
+## F8194 Commission Sales Partner for Advertisers
+- found: 2026-12-24 03:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Marketing, Advertising, Sales Promotion, Account Management
+- url: https://www.freelancer.com/projects/business-development/Commission-Sales-Partner-for-Advertisers
+- I need a commission-only sales partner to sell our advertising services to small and large companies
+
+## F8193 Attend PhD Law Supervisor Meeting
+- found: 2026-12-24 03:31 | USD 750.0-1500.0 fixed | bids: 7
+- skills: Legal, Research, Legal Research, Property Law, Employment Law, Proposal Writing
+- url: https://www.freelancer.com/projects/research/Attend-PhD-Law-Supervisor-Meeting
+- I need someone to attend a 15 to 30-minute meeting on my behalf with my PhD supervisor regarding my 
+
+## F8192 USACO Silver Programming Help
+- found: 2026-12-24 03:31 | USD 30.0-250.0 fixed | bids: 71
+- skills: C Programming, Python, Engineering, Algorithm, C++ Programming, Mathematics
+- url: https://www.freelancer.com/projects/programming/USACO-Silver-Programming-Help
+- I need assistance preparing for the upcoming USACO Silver competition. I would like to see how exper
+
+## F8191 STAR Accurate Invoice Data Entry
+- found: 2026-12-24 03:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: Data Processing, Data Entry, Accounting, Excel, PDF, Data Extraction
+- url: https://www.freelancer.com/projects/accounting/Accurate-Invoice-Data-Entry
+- I need numbers, invoices, or financial records from PDF files entered into Excel or Word exactly as 
+
+## F8190 STAR Part-Time Virtual Assistant Needed
+- found: 2026-12-24 03:31 | USD 8.0-15.0 hourly | bids: 20
+- skills: Data Entry, Excel, Virtual Assistant, Web Search, Time Management, Microsoft Office
+- url: https://www.freelancer.com/projects/administrative-support/Part-Time-Virtual-Assistant-Needed-40881300
+- We are looking for a reliable, organized, and detail-oriented Virtual Assistant to help with daily a
+
+## F8189 Creative Presentation Designer Needed
+- found: 2026-12-24 03:31 | USD 15.0-25.0 hourly | bids: 92
+- skills: Graphic Design, Illustrator, Powerpoint, Typography, Infographics, Creative Design
+- url: https://www.freelancer.com/projects/google-slides/Creative-Presentation-Designer-Needed
+- We are looking for a creative and detail-oriented Presentation Designer to help us create profession
 
 ## F8188 Nationwide Classified Ads Campaign
 - found: 2026-12-24 02:31 | USD 10.0-30.0 fixed | bids: 2
@@ -4896,39 +4938,3 @@ updated: 2026-12-24 02:31 Istanbul
 - skills: Legal, Contracts, Family Law, Corporate Law, Data Protection, Technology Law
 - url: https://www.freelancer.com/projects/legal/solicitor-SRA-regulated-fixed-fee
 - I'm a UK founder launching a web product called Left in Charge. It keeps one private file for each p
-
-## F7372 Launch and Manage TikTok Ads
-- found: 2026-12-21 02:31 | USD 30.0-250.0 fixed | bids: 10
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/tiktok-ads/Launch-Manage-TikTok-Ads
-- I need help setting up and managing TikTok for a new US LLC during its first month on the platform. 
-
-## F7371 Mumbai DLSA Mediation Case Coordination
-- found: 2026-12-21 02:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Legal, Legal Research, Legal Writing, Documentation, Administrative Support, Conflict Resolution
-- url: https://www.freelancer.com/projects/legal/Mumbai-DLSA-Mediation-Case-Coordination
-- I am looking for a passionate, disciplined, and coachable individual based in or around Mumbai (law 
-
-## F7370 Social Media Outreach for Four Brands
-- found: 2026-12-21 02:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-for-Four
-- $47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and y
-
-## F7369 Article and Website Content Writing
-- found: 2026-12-21 02:31 | EUR 30.0-250.0 fixed | bids: 26
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/editing/Article-Website-Content-Writing
-- I need clear, engaging written content for articles and websites. The writing should be well-structu
-
-## F7368 Social Media Outreach for Four Brands -- 2
-- found: 2026-12-21 02:31 | USD 30.0-250.0 fixed | bids: 21
-- skills: Twitter, Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/twitter/Social-Media-Outreach-for-Four
-- $47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and y
-
-## F7367 SEO Expert Needed for Website Optimization & Google Rankings
-- found: 2026-12-21 02:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Keyword Research
-- url: https://www.freelancer.com/projects/google-analytics/SEO-Expert-Needed-for-Website-40876823
-- I am looking for an experienced SEO specialist or agency to improve my website's organic visibility,
