@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 23:31 Istanbul
+updated: 2026-12-25 00:31 Istanbul
+
+## F8409 Restore VitalPBX and Phone Service
+- found: 2026-12-25 00:31 | AUD 30.0-250.0 fixed | bids: 29
+- skills: Troubleshooting, Technical Support, VoIP, Telecommunications Engineering, Network Administration, SIP
+- url: https://www.freelancer.com/projects/voip/Restore-VitalPBX-Phone-Service
+- Our VitalPBX installation on an IONOS private server is down, and we currently have no landline acce
+
+## F8408 STAR Oji Luxe Online Shop Website
+- found: 2026-12-25 00:31 | USD 10.0-30.0 fixed | bids: 85
+- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, Interior Design, HTML
+- url: https://www.freelancer.com/projects/web-design/Oji-Luxe-Online-Shop-Website
+- I need a polished website for Oji Luxe Designs to showcase home decor, furniture, or luxury items. 
+
+## F8407 Health & Lifestyle Blog Writer
+- found: 2026-12-25 00:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Research, Blog, Ghostwriting, Article Writing, Health, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Health-Lifestyle-Blog-Writer
+- I need informative health and lifestyle blog articles written for general readers with little knowle
+
+## F8406 Niche Industry Backlink Specialist -- 2
+- found: 2026-12-25 00:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Niche-Industry-Backlink-Specialist-40882450
+- I'm seeking an expert in backlink building to enhance my website's visibility. Goals: - Attract bus
+
+## F8405 Niche Industry Backlink Specialist
+- found: 2026-12-25 00:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Niche-Industry-Backlink-Specialist
+- I'm seeking an expert in backlink building to enhance my website's visibility. Goals: - Attract bus
+
+## F8404 Illustrate Pip’s Helping Hat Storybook
+- found: 2026-12-25 00:31 | USD 15.0-25.0 hourly | bids: 14
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Creative Writing
+- url: https://www.freelancer.com/projects/character-design/Illustrate-Pip-Helping-Hat-Storybook
+- Pip’s Helping Hat ​Page 1 In the middle of Sunny Meadow lived a little bear named Pip. Pip wore a br
+
+## F8403 Custom Steel French Door Analysis
+- found: 2026-12-25 00:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Engineering, Building Architecture, Mechanical Engineering, Materials Engineering, Civil Engineering, Structural Engineering
+- url: https://www.freelancer.com/projects/materials-engineering/Custom-Steel-French-Door-Analysis
+- I need a comprehensive rational analysis for a custom double French-style front entry door. The door
+
+## F8402 Looking for a Contributor for AI Training Work
+- found: 2026-12-25 00:31 | USD 750.0-1500.0 fixed | bids: 2
+- skills: Communications, Account Management, Business Management
+- url: https://www.freelancer.com/projects/communications/Looking-for-Contributor-for-Training
+- Hi. Hope you are doing well. I am seeking a contributor to support AI training work for a growing p
 
 ## F8401 Adobe Acrobat Training in Mulgrave
 - found: 2026-12-24 23:31 | AUD 30.0-250.0 fixed | bids: 16
@@ -4584,51 +4632,3 @@ updated: 2026-12-24 23:31 Istanbul
 - skills: Python, Linux, Software Architecture, ERP, MySQL, Database Administration
 - url: https://www.freelancer.com/projects/sqlite/Migrate-Python-ERP-Linux
 - I need to move my custom-made ERP from a Windows PC to a Linux workstation. The system is built with
-
-## F7637 Design 230VAC Static Stabilizer
-- found: 2026-12-22 00:03 | USD 250.0-750.0 fixed | bids: 42
-- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Circuit Board Layout, Embedded Systems
-- url: https://www.freelancer.com/projects/electrical-engineering/Design-VAC-Static-Stabilizer-fix
-- I need a new static stabilizer circuit designed for a 230VAC, 5KW application. The circuit should ac
-
-## F7636 Neat Secondary School Handwritten Notes
-- found: 2026-12-22 00:03 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Education & Tutoring, Content Writing, Academic Writing, Writing, Teaching/Lecturing, Educational Research
-- url: https://www.freelancer.com/projects/writing/Neat-Secondary-School-Handwritten-Notes
-- I need neat, clear handwritten notes prepared for secondary school level across several different su
-
-## F7635 Need a Marketing and Promotion Assistant
-- found: 2026-12-22 00:03 | CAD 30.0-250.0 fixed | bids: 61
-- skills: Internet Marketing, SEO, Sales, Marketing, Advertising, Email Marketing
-- url: https://www.freelancer.com/projects/event-management/Need-Marketing-Promotion-Assistant
-- I need support promoting a events to reach the right audience and sell booths. The events are virtua
-
-## F7634 Greek Building Tender Cost Review
-- found: 2026-12-22 00:03 | GBP 250.0-750.0 fixed | bids: 33
-- skills: Project Management, Building Certification, Building Design, Building Regulations, Building Engineering, Construction
-- url: https://www.freelancer.com/projects/construction/Greek-Building-Tender-Cost-Review
-- I need a detailed review of a small to mid-size Greek building development tender package and the pr
-
-## F7633 Replace Images in PDF
-- found: 2026-12-22 00:03 | USD 10.0-30.0 fixed | bids: 42
-- skills: Graphic Design, Photoshop, PDF, Photo Editing, Adobe Illustrator, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Replace-Images-PDF-40878217
-- I need help editing an existing PDF by replacing images within the document. The replacement images 
-
-## F7632 Privacy Policy and Terms Legal Review
-- found: 2026-12-22 00:03 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Legal, Contracts, Legal Research, Compliance, Legal Writing, Legal Analysis
-- url: https://www.freelancer.com/projects/compliance/Privacy-Policy-Terms-Legal-Review
-- Legal review of Privacy Policy and Terms for an online music academy (India, with students in USA, U
-
-## F7631 STAR Retail Pro to Shopify Migration
-- found: 2026-12-22 00:03 | USD 250.0-750.0 fixed | bids: 128
-- skills: Website Design, HTML, Shopify Templates, Shopify, Shopify Development, Database Management
-- url: https://www.freelancer.com/projects/shopify-development/Retail-Pro-Shopify-Migration
-- I need help moving my entire store from Retail Pro to Shopify. Requirements: - Migrate everything:
-
-## F7630 Create 40 High-Converting Product Ads
-- found: 2026-12-22 00:03 | USD 10.0-30.0 fixed | bids: 74
-- skills: Graphic Design, Banner Design, Photoshop, Illustrator, Advertisement Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertisement-design/Create-High-Converting-Product-Ads
-- I need 40 polished photo ads that highlight our product and are designed to drive online sales. The 
