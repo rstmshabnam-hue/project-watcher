@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 07:31 Istanbul
+updated: 2026-12-24 08:32 Istanbul
+
+## F8233 Call Centre Training Presentation
+- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Graphic Design, Powerpoint, Customer Service, Training Development, Instructional Design, Public Speaking
+- url: https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation
+- I need a clear, engaging presentation created from the provided call centre information for new call
+
+## F8232 STAR Boutique Brand Showcase Website
+- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 98
+- skills: Website Design, Graphic Design, HTML, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Boutique-Brand-Showcase-Website
+- I need a polished web page for my boutique that presents our products and communicates our brand sto
+
+## F8231 STAR Online Store Website Development
+- found: 2026-12-24 08:32 | INR 12500.0-37500.0 fixed | bids: 118
+- skills: Website Design, Graphic Design, SEO, eCommerce, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Online-Store-Website-Development-40881486
+- I'm looking for an experienced website builder to create an online store for me. The store will prim
+
+## F8230 Design Study Notes Into PDF
+- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 40
+- skills: Graphic Design, Technical Writing, PDF, Adobe InDesign, Word, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Design-Study-Notes-Into-PDF
+- I need my typed study or educational notes converted into a polished, professional PDF. Please organ
+
+## F8229 Generate EdTech Degree Program Leads
+- found: 2026-12-24 08:32 | INR 1500.0-15000.0 fixed | bids: 7
+- skills: Sales, Marketing, CRM, Market Research, Email Marketing, Communications
+- url: https://www.freelancer.com/projects/lead-generation/Generate-EdTech-Degree-Program-Leads
+- I need qualified leads in the edtech domain for online Business and management degree programs. The 
+
+## F8228 Convert Scanned PDFs to Word
+- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDFs-Word-40881521
+- I need scanned PDFs containing mostly plain text typed into editable Microsoft Word documents. The W
+
+## F8227 Online Store Content Creation
+- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 22
+- skills: Copywriting, Ghostwriting, Product Descriptions, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-creation/Online-Store-Content-Creation
+- I need engaging written content for an online store, including clear, persuasive product description
+
+## F8226 Activewear Tech Packs for Production
+- found: 2026-12-24 08:32 | AUD 30.0-250.0 fixed | bids: 27
+- skills: Graphic Design, Photoshop, Fashion Design, Covers & Packaging, Pattern Making, Textile Engineering
+- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Activewear-Tech-Packs-for-Production
+- I need detailed, production-ready tech packs for an activewear brand, starting with leggings and spo
+
+## F8225 FiBrand Instagram Reels Collaboration
+- found: 2026-12-24 08:32 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Affiliate Marketing, Content Writing, Social Media Marketing, Instagram Marketing, Content Creation
+- url: https://www.freelancer.com/projects/affiliate-marketing/FiBrand-Instagram-Reels-Collaboration
+- I need Instagram content creators and affiliate marketers to promote FiBrand and build stronger bran
+
+## F8224 Google SEO, AEO & Ads Management
+- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 58
+- skills: Internet Marketing, SEO, Link Building, Advertising, Analytics, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/google-ads/Google-SEO-AEO-Ads-Management
+- I need ongoing Google SEO, AEO, GEO, and Google Ads support to generate more leads and enquiries acr
+
+## F8223 Personal Assistant / Right Hand for Solo Founder — Communication, Outreach & Research
+- found: 2026-12-24 08:32 | USD 3.0-8.0 hourly | bids: 16
+- skills: Project Management, Research, Virtual Assistant, Customer Service, Email Handling, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-Right-Hand-for
+- I'm a solo founder looking for a flexible Personal Assistant / Right Hand who takes on changing work
 
 ## F8222 STAR Profitable Beauty Dropshipping Store
 - found: 2026-12-24 07:31 | CAD 250.0-750.0 fixed | bids: 195
@@ -4830,81 +4896,3 @@ updated: 2026-12-24 07:31 Istanbul
 - skills: PLC & SCADA, Electrical Engineering, Process Automation, Embedded Systems, Technical Documentation, Alarm Management
 - url: https://www.freelancer.com/projects/automation/Eurotherm-PAC-SCADA-Automation
 - We are looking for an experienced Industrial Automation Developer / Company for the development of a
-
-## F7417 UiTM On-Site Identity Verification
-- found: 2026-12-21 08:03 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Documentation, Local Job, Physical Site Survey, Data Collection, Investigation, Compliance Auditing
-- url: https://www.freelancer.com/projects/compliance-auditing/UiTM-Site-Identity-Verification
-- I need an on-site visit at UiTM to verify a person's identity and attendance at a specific faculty o
-
-## F7416 Photo Enhancement for Low-Light Images
-- found: 2026-12-21 08:03 | USD 10.0-30.0 fixed | bids: 72
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Photo-Enhancement-for-Low-Light
-- I need help salvaging several low-light indoor photos. The main goal is to bring out details in the 
-
-## F7415 Boost Shopify Store Conversions
-- found: 2026-12-21 08:03 | USD 100.0-1000.0 fixed | bids: 160
-- skills: SEO, Facebook Marketing, Advertising, eCommerce, Google Ads
-- url: https://www.freelancer.com/projects/seo/Boost-Shopify-Store-Conversions
-- I need help improving my existing Shopify store to increase sales by turning more visitors into buye
-
-## F7414 Rs.10 INR per page typing
-- found: 2026-12-21 08:03 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Data Entry, Transcription, Virtual Assistant, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/data-entry/INR-per-page-typing-40877135
-- I will give you image files, and you need to copy type them into word document. i will give you 10 r
-
-## F7413 Handwritten Notes to Word
-- found: 2026-12-21 08:03 | USD 250.0-750.0 fixed | bids: 7
-- skills: Data Entry, Proofreading, Transcription, Virtual Assistant, Content Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/proofreading/Handwritten-Notes-Word-40877138
-- I need handwritten notes accurately typed into a Microsoft Word document. The finished file should u
-
-## F7412 Wellness Email and Outreach Assistant
-- found: 2026-12-21 08:03 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Project Management, CRM, Email Marketing, Customer Service, Time Management, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Wellness-Email-Outreach-Assistant
-- I need support managing emails, follow-ups, and client communication for my growing wellness busines
-
-## F7411 Ontario Sewer Connection Review and Stamp
-- found: 2026-12-21 08:03 | CAD 30.0-250.0 fixed | bids: 16
-- skills: Graphic Design, CAD/CAM, Building Architecture, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/building-designer/Ontario-Sewer-Connection-Review-Stamp
-- I need an Ontario-licensed engineer to review and stamp the existing drawings for a private sewer co
-
-## F7410 Sports Betting Predictions Paid Subscriber Ad Campaign (India)
-- found: 2026-12-21 08:03 | INR 4000.0-5000.0 fixed | bids: 7
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Sports-Betting-Subscribers
-- Run a one-week advertising campaign in India to grow paying subscribers for my sports betting predic
-
-## F7409 SPSS PhD Analysis and FIML
-- found: 2026-12-21 08:03 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Statistics, Analytics, Statistical Analysis, SPSS Statistics, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/SPSS-PhD-Analysis-FIML
-- I need a complete PhD-level statistical analysis completed in SPSS within 48–72 hours. The work incl
-
-## F7408 STAR Off-Page SEO & Link Building Specialist Required – USA (20 Keywords)
-- found: 2026-12-21 08:03 | INR 1500.0-12500.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Email Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Link-Building-40877099
-- 1. On-Page SEO - Audit all 20 target landing pages. - Provide recommendations for meta tags, heading
-
-## F7407 Reinstate Google Ads Account Legitimately
-- found: 2026-12-21 08:03 | USD 30.0-250.0 fixed | bids: 39
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Reinstate-Google-Ads-Account
-- I own a family-run restaurant chain in the UAE with several dine-in branches. Every branch is verifi
-
-## F7406 Custom Figma Homepage Redesign
-- found: 2026-12-21 08:03 | USD 30.0-100.0 fixed | bids: 34
-- skills: Website Design, Graphic Design, User Interface / IA, Icon Design, Sketch, Figma
-- url: https://www.freelancer.com/projects/figma/Custom-Figma-Homepage-Redesign
-- READ CAREFULLY Generic/AI bids will be rejected immediately. I need a Figma UI Designer (Design ONL
-
-## F7405 HOT STAR AI Business Development Partner
-- found: 2026-12-21 08:03 | USD 30.0-250.0 fixed | bids: 3
-- skills: Email Marketing, Sales Management, Lead Generation, B2B Marketing, Business Development, Generative AI
-- url: https://www.freelancer.com/projects/email-marketing/Business-Development-Partner
-- We are WindAI Solutions, a dedicated team of AI engineers and machine learning specialists seeking a
