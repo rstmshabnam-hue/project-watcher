@@ -1828,102 +1828,21 @@
 "li:4504214244": 1798117280,
 "li:4506162491": 1798117280,
 "li:4494640537": 1798117280,
-"li:4503597097": 1798117280
+"li:4503597097": 1798117280,
+"li:4504209674": 1798124472,
+"li:4504209346": 1798124472,
+"li:4504223118": 1798124472,
+"li:4504203744": 1798124472,
+"li:4458698788": 1798124472,
+"li:4505206091": 1798124472,
+"li:4506179650": 1798124472,
+"li:4504217402": 1798124472,
+"li:4503893926": 1798124472
 },
-"counter": 1590,
-"last_run": 1798117280.8206065,
+"counter": 1599,
+"last_run": 1798124472.5613694,
 "initialized": true,
 "sent": [
-{
-"num": "J1291",
-"title": "Performance Marketing Specialist",
-"company": "Organiclick",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502526842",
-"location": "Bahçelievler, Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1292",
-"title": "Kıdemli Dijital Pazarlama Uzmanı",
-"company": "Tatilsepeti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502504911",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1293",
-"title": "Performance Marketing Specialist",
-"company": "Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502526484",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1294",
-"title": "Performance Marketing Specialist – Google Ads, Meta, TikTok",
-"company": "MEDISERA HEALTH TECHNOLOGY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502543978",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1295",
-"title": "HİZMET SATIŞ UZMANI",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502078611",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797620470,
-"asian": false
-},
-{
-"num": "J1296",
-"title": "Dijital Pazarlama Operasyon Uzmanı",
-"company": "Tatilsepeti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502524331",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1797634860,
-"asian": false
-},
-{
-"num": "J1297",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502577286",
-"location": "Greater Istanbul",
-"t": 1797642058,
-"asian": false
-},
-{
-"num": "J1298",
-"title": "Inside Sales Specialist (Microsoft)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502572630",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797642058,
-"asian": false
-},
-{
-"num": "J1299",
-"title": "Google & Meta & Agentic Marketing Expert",
-"company": "E-trink Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502562853",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797642058,
-"asian": false
-},
 {
 "num": "J1300",
 "title": "Senior Regional Sales Manager, Dermatological Beauty",
@@ -4832,6 +4751,96 @@
 "url": "https://www.linkedin.com/jobs/view/4503597097",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1798117280,
+"asian": false
+},
+{
+"num": "J1591",
+"title": "Sales & Business Development Manager / CIS Region",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504209674",
+"location": "Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1592",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504209346",
+"location": "Greater Istanbul",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1593",
+"title": "Sales Manager",
+"company": "Daniya Technology",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504223118",
+"location": "Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1594",
+"title": "Satış Yöneticisi OT/VT & Bilişim Donanımları",
+"company": "POSSIFY",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504203744",
+"location": "Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1595",
+"title": "Key Account Sales Manager",
+"company": "Levi Strauss & Co.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4458698788",
+"location": "Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1596",
+"title": "Partner Business Development Professionals",
+"company": "Uber Eats Trendyol Go",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505206091",
+"location": "Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1597",
+"title": "Fransızca Konuşan Dış Ticaret",
+"company": "Luxury Line Furniture",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506179650",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1598",
+"title": "Portuguese - Speaking International Sales Consultant",
+"company": "ESTECAPELLI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504217402",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1798124472,
+"asian": false
+},
+{
+"num": "J1599",
+"title": "International Sales Executive (English Speaking)",
+"company": "DCI - Dental Center International",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503893926",
+"location": "Antalya, Antalya, Türkiye",
+"t": 1798124472,
 "asian": false
 }
 ]

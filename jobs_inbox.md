@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 16:01 Istanbul
+updated: 2026-12-24 18:01 Istanbul
+
+## J1599 International Sales Executive (English Speaking)
+- DCI - Dental Center International | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4503893926
+
+## J1598 Portuguese - Speaking International Sales Consultant
+- ESTECAPELLI | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4504217402
+
+## J1597 Fransızca Konuşan Dış Ticaret
+- Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4506179650
+
+## J1596 Partner Business Development Professionals
+- Uber Eats Trendyol Go | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4505206091
+
+## J1595 Key Account Sales Manager
+- Levi Strauss & Co. | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4458698788
+
+## J1594 Satış Yöneticisi OT/VT & Bilişim Donanımları
+- POSSIFY | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4504203744
+
+## J1593 Sales Manager
+- Daniya Technology | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4504223118
+
+## J1592 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4504209346
+
+## J1591 Sales & Business Development Manager / CIS Region
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
+- url: https://www.linkedin.com/jobs/view/4504209674
 
 ## J1590 Inside Sales Representative
 - Forcerta | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-24 16:01
@@ -1164,39 +1200,3 @@ updated: 2026-12-24 16:01 Istanbul
 ## J1300 Senior Regional Sales Manager, Dermatological Beauty
 - L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 12:01
 - url: https://www.linkedin.com/jobs/view/4502957724
-
-## J1299 Google & Meta & Agentic Marketing Expert
-- E-trink Global | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 04:00
-- url: https://www.linkedin.com/jobs/view/4502562853
-
-## J1298 Inside Sales Specialist (Microsoft)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 04:00
-- url: https://www.linkedin.com/jobs/view/4502572630
-
-## J1297 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-19 04:00
-- url: https://www.linkedin.com/jobs/view/4502577286
-
-## J1296 Dijital Pazarlama Operasyon Uzmanı
-- Tatilsepeti | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-19 02:01
-- url: https://www.linkedin.com/jobs/view/4502524331
-
-## J1295 HİZMET SATIŞ UZMANI
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4502078611
-
-## J1294 Performance Marketing Specialist – Google Ads, Meta, TikTok
-- MEDISERA HEALTH TECHNOLOGY | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4502543978
-
-## J1293 Performance Marketing Specialist
-- Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4502526484
-
-## J1292 Kıdemli Dijital Pazarlama Uzmanı
-- Tatilsepeti | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4502504911
-
-## J1291 Performance Marketing Specialist
-- Organiclick | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-18 22:01
-- url: https://www.linkedin.com/jobs/view/4502526842
