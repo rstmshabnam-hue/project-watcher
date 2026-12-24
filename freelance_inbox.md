@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 16:31 Istanbul
+updated: 2026-12-24 17:32 Istanbul
+
+## F8332 Freelance Marketing Proposal Writing
+- found: 2026-12-24 17:32 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Copywriting, Marketing, Advertising, Research Writing, Proposal Writing, Content Writing
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Freelance-Marketing-Proposal-Writing
+- I need a polished freelance service proposal for marketing or social media services. The content sho
+
+## F8331 Instagram Outreach for Fitness Creators
+- found: 2026-12-24 17:32 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Instagram, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Outreach-for-Fitness-Creators
+- I need remote Instagram DM outreach assistants to help expand my Creator Monetization Agency. You wi
+
+## F8330 Email Creation and Inbox Management
+- found: 2026-12-24 17:32 | USD 250.0-750.0 fixed | bids: 53
+- skills: Virtual Assistant, Email Marketing, Drafting, Content Writing, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/email-marketing/Email-Creation-Inbox-Management
+- I need help creating clear, professional personal and business communication emails. I also need ong
+
+## F8329 STAR Build Shopify Physical Product Store
+- found: 2026-12-24 17:32 | INR 37500.0-75000.0 fixed | bids: 95
+- skills: Website Design, eCommerce, HTML, Product Management, Shopify, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-design/Build-Shopify-Physical-Product-Store
+- I need a Shopify ecommerce store created for selling physical products. The store will launch with 1
+
+## F8328 Entry level article writers and blog writing candidates needed
+- found: 2026-12-24 17:32 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-article-writers-blog-40882114
+- I need entry-level writers to create engaging articles and blog posts focused on small business grow
+
+## F8327 STAR PDFs to Organized Excel
+- found: 2026-12-24 17:32 | INR 12500.0-37500.0 fixed | bids: 39
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/excel/PDFs-Organized-Excel
+- I need text-based PDFs with selectable text converted into Excel. Please extract all text and tables
+
+## F8326 Comprehensive Bima GFC Package
+- found: 2026-12-24 17:32 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: AutoCAD, Interior Design, Autodesk Revit, Technical Documentation
+- url: https://www.freelancer.com/projects/interior-design/Comprehensive-Bima-GFC-Package
+- 1. Entrance Lobby / Reception 1. Flooring layout plan 2. Ceiling layout / RCP 3. Lighting layout 4. 
+
+## F8325 STAR Upgrade Fashion Store to Luxury Platform
+- found: 2026-12-24 17:32 | INR 600.0-1500.0 fixed | bids: 24
+- skills: Website Design, Graphic Design, eCommerce, HTML, Node.js, UI / User Interface
+- url: https://www.freelancer.com/projects/ecommerce/Upgrade-Fashion-Store-Luxury-Platform
+- I want you to upgrade my existing Fashion E-commerce Website into a premium, futuristic, luxury-leve
+
+## F8324 STAR Build Automated Address Verification Page
+- found: 2026-12-24 17:32 | USD 250.0-750.0 fixed | bids: 150
+- skills: Website Design, Cloud Computing, User Interface / IA, Test Automation, Database Development, Web Development
+- url: https://www.freelancer.com/projects/api-developmet/Build-Automated-Address-Verification
+- I need a “VerifyMy” page that allows users to submit a proof of address document for identity verifi
+
+## F8323 STAR Integrate Grok AI into CRM
+- found: 2026-12-24 17:32 | USD 30.0-250.0 fixed | bids: 70
+- skills: API Integration, Replit, Grok Bot
+- url: https://www.freelancer.com/projects/grok-bot/Integrate-Grok-into-CRM
+- We are looking for an experienced AI integration and backend developer to integrate Grok Bot into an
+
+## F8322 STAR Build Autonomous AI Sales Intelligence Platform
+- found: 2026-12-24 17:32 | USD 10.0-30.0 fixed | bids: 69
+- skills: Data Science, Full Stack Development, Data Analysis, API Development, AI Chatbot Development, AI Integration
+- url: https://www.freelancer.com/projects/full-stack-development/Build-Autonomous-Sales-Intelligence
+- Full-Stack Development – NEXPEED Autonomous AI Sales & Competitive Intelligence Engine 360° Find. An
 
 ## F8321 B2B Export Lead Generation
 - found: 2026-12-24 16:31 | USD 250.0-750.0 fixed | bids: 20
@@ -4578,69 +4644,3 @@ updated: 2026-12-24 16:31 Istanbul
 - skills: Facebook Marketing, Airbnb, Digital Marketing, Instagram Marketing, Market Analysis, Google Ads
 - url: https://www.freelancer.com/projects/digital-marketing/Grow-AIRBNB-Bookings-Globally
 - International Sales, Digital Marketing & Revenue Management Specialist for Luxury Vacation Rentals i
-
-## F7558 Affiliate Marketers for Fiction E-Books
-- found: 2026-12-21 17:01 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Internet Marketing, Facebook Marketing, YouTube, eBooks, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Fiction-Books
-- I am looking for affiliate marketers to promote a catalog of 5–6 fictional e-books across three genr
-
-## F7557 Boggoza Health And Nutrition Consultant -- 2
-- found: 2026-12-21 17:01 | USD 15.0-25.0 hourly | bids: 24
-- skills: Health, Nutrition, Content Writing, Public Health, Food Safety
-- url: https://www.freelancer.com/projects/nutrition/Boggoza-Health-And-Nutrition-Consultant
-- I need a series of clear, helpful nutrition posts for my consultancy that build trust by offering pr
-
-## F7556 Urgent Florida Foreclosure Motion Filing
-- found: 2026-12-21 17:01 | USD 30.0-250.0 fixed | bids: 7
-- skills: Legal, Legal Writing, Attorney, Litigation, Legal Analysis, Legal Consultation
-- url: https://www.freelancer.com/projects/legal/Urgent-Florida-Foreclosure-Motion-Filing
-- I need a Florida-licensed attorney to urgently review, correct if necessary, and file an Emergency M
-
-## F7555 Native Spanish High-Ticket Sales Closer
-- found: 2026-12-21 17:01 | EUR 250.0-750.0 fixed | bids: 4
-- skills: Sales, Customer Service, Time Management, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Native-Spanish-High-Ticket-Sales
-- Native Spanish-speaking high-ticket sales closer (remote, commission-based) for Built From Health (b
-
-## F7554 STAR Create Business Tracking Spreadsheets
-- found: 2026-12-21 17:01 | USD 250.0-750.0 fixed | bids: 81
-- skills: Data Processing, Data Entry, Accounting, Excel, Data Analysis, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Create-Business-Tracking-Spreadsheets
-- I need administrative support creating clear, professional documents, reports, or spreadsheets to tr
-
-## F7553 Florida Garage Plan Sealing
-- found: 2026-12-21 17:01 | USD 30.0-250.0 fixed | bids: 31
-- skills: Engineering, Building Architecture, Civil Engineering, Architecture
-- url: https://www.freelancer.com/projects/engineering/Florida-Garage-Plan-Sealing
-- I need an appropriately licensed Florida engineer or architect to review, sign, and seal existing co
-
-## F7552 STAR Fashion Online Store Development
-- found: 2026-12-21 17:01 | USD 15.0-25.0 hourly | bids: 115
-- skills: JavaScript, Website Design, Shopping Cart Integration, CSS, eCommerce, MySQL
-- url: https://www.freelancer.com/projects/web-development/Fashion-Online-Store-Development
-- I need an online store developed for DIMAS WIJAYA to sell clothing or fashion items. The site should
-
-## F7551 Experienced YouTube Documentary Scriptwriter Needed – Research-Based, Storytelling & Engaging Scripts
-- found: 2026-12-21 17:01 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Copywriting, Research, Editing, YouTube, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/script-writing/Experienced-YouTube-Documentary
-- ### About the Project I am looking for a talented and experienced YouTube documentary scriptwriter 
-
-## F7550 Hinglish YouTube Documentary Scriptwriter Needed
-- found: 2026-12-21 17:01 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Research, Editing, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/research/Hinglish-YouTube-Documentary
-- ### About the Project I am looking for a talented and experienced YouTube documentary scriptwriter 
-
-## F7549 STAR Improve Client-Facing Spreadsheet Layout
-- found: 2026-12-21 17:01 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Data Processing, Data Entry, Word, Data Visualization, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Improve-Client-Facing-Spreadsheet-Layout
-- I need an Excel or Google Sheets spreadsheet redesigned to make the layout clearer, easier to use, a
-
-## F7548 STAR Build Tpixel AI Photo Generator
-- found: 2026-12-21 17:01 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Machine Learning (ML), Machine Learning Algorithms, AI Design, AI Development, AI App Development, AI Image Generation
-- url: https://www.freelancer.com/projects/ai-image-generation/Build-Tpixel-Photo-Generator
-- I need Tpixel AI developed to create realistic photos from user-provided descriptions. Users should 
