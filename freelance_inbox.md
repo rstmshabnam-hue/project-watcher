@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-24 18:31 Istanbul
+updated: 2026-12-24 19:31 Istanbul
+
+## F8357 STAR Power Automate Planner Task Flow
+- found: 2026-12-24 19:31 | USD 10.0-30.0 fixed | bids: 82
+- skills: Project Management, Software Development, Automation, API Integration, Data Management, Power Automate
+- url: https://www.freelancer.com/projects/power-automate/Power-Automate-Planner-Task-Flow
+- I need a Power Automate flow for a Planner plan that triggers when a task is completed in Bucket 1. 
+
+## F8356 Three-Wheeler Vehicle Catalogue Design
+- found: 2026-12-24 19:31 | INR 600.0-1000.0 fixed | bids: 10
+- skills: Graphic Design, Photoshop, Technical Writing, Adobe InDesign, Covers & Packaging, Brochure Design
+- url: https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design
+- I'm looking for a skilled designer to create a comprehensive catalogue for our three-wheeler vehicle
+
+## F8355 Create Amazon UK Kitchen Listing
+- found: 2026-12-24 19:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Copywriting, SEO, Product Descriptions, Content Writing, Amazon App Development, Amazon
+- url: https://www.freelancer.com/projects/amazon/Create-Amazon-Kitchen-Listing
+- I need a new Amazon UK product listing written from scratch for a home or kitchen product. I will pr
+
+## F8354 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-24 19:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40882209
+- I need helpful how-to blog articles written for beginners who are new to the topic. Each article sho
+
+## F8353 Virtual Assistant for IT Business
+- found: 2026-12-24 19:31 | USD 8.0-15.0 hourly | bids: 6
+- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, General Office, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Business-40882228
+- I need a reliable virtual assistant based in the Philippines or Vietnam to support my IT business wi
+
+## F8352 Mechanical Engineering Review of Rolling Machine Design Calculations and FEA Methodology
+- found: 2026-12-24 19:31 | USD 10.0-20.0 fixed | bids: 3
+- skills: Engineering, Finite Element Analysis, FEA / Structural Analysis
+- url: https://www.freelancer.com/projects/engineering/Mechanical-Engineering-Review-Rolling
+- I am seeking a qualified Mechanical Engineer with experience in machine design, mechanical calculati
+
+## F8351 Entry Level Article Writing and Blog Writing task
+- found: 2026-12-24 19:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Article-Writing-Blog-40882212
+- I need entry-level blog posts and articles focused on Technology and business for general readers in
+
+## F8350 STAR Data Entry and Copywriting Support -- 2
+- found: 2026-12-24 19:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Copywriting, Data Entry, Excel, Editing, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882232
+- I need support with data entry and copywriting tasks. The work may involve organizing information ac
+
+## F8349 Build 150 Tech Industry Backlinks
+- found: 2026-12-24 19:31 | USD 30.0-250.0 fixed | bids: 55
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Tech-Industry-Backlinks
+- I need 150 new dofollow backlinks placed exclusively on technology-focused Edutech industry-specific
+
+## F8348 Amazon and Website SEO Growth
+- found: 2026-12-24 19:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Keyword Research
+- url: https://www.freelancer.com/projects/amazon/Amazon-Website-SEO-Growth
+- I need SEO support for my physical products across both Amazon and my website. The work should impro
+
+## F8347 STAR Meta Pixel Integration for Shopify
+- found: 2026-12-24 19:31 | INR 400.0-750.0 hourly | bids: 53
+- skills: Website Design, HTML, Shopify Templates, Analytics, Shopify, Web Development
+- url: https://www.freelancer.com/projects/shopify-development/Meta-Pixel-Integration-for-Shopify
+- I need an expert to integrate the Meta Pixel on my Shopify website. This is essential for tracking u
+
+## F8346 Photo Person Removal
+- found: 2026-12-24 19:31 | GBP 10.0-20.0 fixed | bids: 87
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Person-Removal-40882221
+- I need a skilled photo editor to remove a person from a single photo. It's important that the surrou
+
+## F8345 Bluesy Vocalist for AI Songs -- 2
+- found: 2026-12-24 19:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Audio Services, Music, Voice Talent, Sound Design, Voice Over, Audio Engineering
+- url: https://www.freelancer.com/projects/voice-over/Bluesy-Vocalist-for-Songs-40882227
+- I'm seeking a smokey alto American female vocalist to bring my AI-generated songs to life. Require
+
+## F8344 Bluesy Vocalist for AI Songs
+- found: 2026-12-24 19:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Audio Services, Music, Voice Talent, Sound Design, Voice Over, Audio Engineering
+- url: https://www.freelancer.com/projects/voice-over/Bluesy-Vocalist-for-Songs
+- I'm seeking a smokey alto American female vocalist to bring my AI-generated songs to life. Require
 
 ## F8343 STAR Extract Website Contact Details
 - found: 2026-12-24 18:31 | USD 10.0-100.0 fixed | bids: 137
@@ -4554,81 +4638,3 @@ updated: 2026-12-24 18:31 Istanbul
 - skills: Java, Python, C# Programming, Software Development, Automation, Software Engineering
 - url: https://www.freelancer.com/projects/desktop-appl/Offline-ETT-Workflow-Automation-Desktop
 - Datos del proyecto €350,00 – 650,00 EUR PROJECT: COMPLETE OFFLINE DESKTOP APPLICATION FOR ETT ADMI
-
-## F7584 Polish and Format School Document
-- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Polish-Format-School-Document
-- I need my school or college Word document corrected and saved properly in Microsoft Word. Please fix
-
-## F7583 Looking for an Experienced Meta Ads Expert for Practical E-commerce Training I am looking for an experienced Meta Ads Specialist who has personally managed advertising accounts with a total ad spend of ₹50 Lakh to ₹1 Crore or more. My Objective: I want to
-- found: 2026-12-21 19:01 | INR 600.0-1000.0 fixed | bids: 7
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/digital-marketing/Looking-for-Experienced-Meta-Ads
-- : I want to learn advanced, practical Meta Ads strategies specifically for E-commerce businesses. 
-
-## F7582 Urgent Document Typing Required
-- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Urgent-Document-Typing-Required
-- I need documents typed accurately and delivered urgently. Please ensure the final text is clear, err
-
-## F7581 Deepen Characters and Fiction Story
-- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Editing, Fiction, Poetry, Creative Writing, Writing Tutoring, Beta Reading
-- url: https://www.freelancer.com/projects/conflict-resolution/Deepen-Characters-Fiction-Story
-- I want to develop my fiction manuscript into a more engaging, polished, and well-structured book whi
-
-## F7580 STAR Organize Accounts and Monthly Reports
-- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Bookkeeping
-- url: https://www.freelancer.com/projects/bookkeeping/Organize-Accounts-Monthly-Reports
-- I need help bringing my accounts up to date using paper receipts and invoices. The work includes acc
-
-## F7579 Energetic Radio Intro/Outro
-- found: 2026-12-21 19:01 | USD 30.0-250.0 fixed | bids: 4
-- skills: Voice Talent, Voice Over
-- url: https://www.freelancer.com/projects/voice-over/Energetic-Radio-Intro-Outro
-- I need a fast and energetic 20-second intro and outro for my radio project. Requirements: - Record
-
-## F7578 STAR Convert Selected Excel Sheets to PDF
-- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Selected-Excel-Sheets-PDF-40877901
-- I need selected worksheets from an Excel file converted into a PDF. The final PDF must match the Exc
-
-## F7577 STAR Research Assistant for Business Finance Providers
-- found: 2026-12-21 19:01 | USD 3.0-7.0 hourly | bids: 23
-- skills: Data Entry, Research, Excel, Report Writing, Public Relations, Market Research
-- url: https://www.freelancer.com/projects/google-sheets/Research-Assistant-for-Business-Finance
-- We're a small business building referral relationships with invoice-factoring companies that serve i
-
-## F7576 HOT STAR Data Entry & Website Copywriting
-- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Copywriting, Data Processing, Data Entry, Excel, CRM, Web Search
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40877927
-- I have two parallel tasks that need to move quickly and accurately. First, I’ll supply a stack of 
-
-## F7575 HOT STAR Data Entry & Website Copywriting -- 2
-- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Copywriting, Data Processing, Data Entry, Excel, CRM, Web Search
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40877929
-- I have two parallel tasks that need to move quickly and accurately. First, I’ll supply a stack of 
-
-## F7574 STAR AI Stock Market Paper Trading Platform
-- found: 2026-12-21 19:01 | INR 12500.0-37500.0 fixed | bids: 56
-- skills: Python, Machine Learning (ML), HTML, Risk Management, Web Development, Full Stack Development
-- url: https://www.freelancer.com/projects/full-stack-development/Stock-Market-Paper-Trading-Platform
-- Develop a professional, full-stack Python web application for an AI-powered Indian stock market trad
-
-## F7573 STAR Senior ASP.NET MVC Developer Available
-- found: 2026-12-21 19:01 | INR 750.0-1250.0 hourly | bids: 19
-- skills: .NET, C# Programming, HTML, MVC, ASP.NET, ADO.NET
-- url: https://www.freelancer.com/projects/asp-dot-net-mvc/Senior-ASP-NET-MVC-Developer
-- Hi, I am an ASP.NET MVC / .NET Developer with 8+ years of experience in software development, speci
-
-## F7572 Global Software Project Lead Partners -- 2
-- found: 2026-12-21 19:01 | INR 35000.0-45000.0 fixed | bids: 8
-- skills: Sales, Marketing, Technical Writing, Education & Tutoring, Software Development, Payroll Sales
-- url: https://www.freelancer.com/projects/sales/Global-Software-Project-Lead-Partners
-- Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Ba
