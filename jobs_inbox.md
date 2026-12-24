@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 00:01 Istanbul
+updated: 2026-12-25 02:01 Istanbul
 
 ## J1611 Business Development Manager
 - Limo Miami | Türkiye | LinkedIn remote | found 2026-12-25 00:01
