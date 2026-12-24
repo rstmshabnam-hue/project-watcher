@@ -1796,82 +1796,19 @@
 "li:4504925594": 1798066880,
 "li:4504951119": 1798074060,
 "li:4503843517": 1798074060,
-"li:4503816051": 1798074060
+"li:4503816051": 1798074060,
+"li:4453849321": 1798095762,
+"li:4506143459": 1798095762,
+"li:4503895187": 1798095762,
+"li:4503879853": 1798095762,
+"li:4506137881": 1798095762,
+"li:4503893084": 1798095762,
+"li:4503887277": 1798095762
 },
-"counter": 1558,
-"last_run": 1798088477.2345314,
+"counter": 1565,
+"last_run": 1798095762.7940402,
 "initialized": true,
 "sent": [
-{
-"num": "J1259",
-"title": "Senior Performance Marketing Manager (Meta · Google · TikTok Ads)",
-"company": "boosterwizard",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502088872",
-"location": "Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1260",
-"title": "Dijital Pazarlama Uzmanı (Performans Pazarlama)",
-"company": "Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503947483",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1261",
-"title": "Junior Performance Marketing Executive",
-"company": "ROIPUBLIC - ROI Driven Performance & SEO Agency",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502095678",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1262",
-"title": "FİZYOTERAPİST",
-"company": "Op. Dr. Fatih Kırar / Kırar Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502503124",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1263",
-"title": "Ftr Teknikleri (Kadın)",
-"company": "Fizyopathy Plus",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502098369",
-"location": "Beylikdüzü, Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1264",
-"title": "Pazarlama Müdürü / Yöneticisi",
-"company": "Palmet Finansal Hizmetler A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502088659",
-"location": "Istanbul, Türkiye",
-"t": 1797584464,
-"asian": false
-},
-{
-"num": "J1265",
-"title": "Regional Sales Manager",
-"company": "Groot Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502501020",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797591665,
-"asian": false
-},
 {
 "num": "J1266",
 "title": "İhracat Satış Müdürü",
@@ -4800,6 +4737,76 @@
 "url": "https://www.linkedin.com/jobs/view/4503843517",
 "location": "Istanbul, Türkiye",
 "t": 1798074060,
+"asian": false
+},
+{
+"num": "J1559",
+"title": "Yurtiçi Satış ve Operasyon Uzmanı",
+"company": "Hammam Design Radiator",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4453849321",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798095762,
+"asian": false
+},
+{
+"num": "J1560",
+"title": "Sales Finance Senior Specialist",
+"company": "Sanipak",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506143459",
+"location": "Istanbul, Türkiye",
+"t": 1798095762,
+"asian": false
+},
+{
+"num": "J1561",
+"title": "E-Ticaret ve İş Geliştirme Uzmanı",
+"company": "Mts Hijyen",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503895187",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798095762,
+"asian": false
+},
+{
+"num": "J1562",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503879853",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798095762,
+"asian": true
+},
+{
+"num": "J1563",
+"title": "Trade Marketing Specialist/Senior Specialist",
+"company": "Sanipak",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506137881",
+"location": "Istanbul, Türkiye",
+"t": 1798095762,
+"asian": false
+},
+{
+"num": "J1564",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503893084",
+"location": "Greater Istanbul",
+"t": 1798095762,
+"asian": false
+},
+{
+"num": "J1565",
+"title": "Dijital Pazarlama ve E-Ticaret Uzmanı",
+"company": "Kameya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503887277",
+"location": "Istanbul, Türkiye",
+"t": 1798095762,
 "asian": false
 }
 ]

@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-24 08:01 Istanbul
+updated: 2026-12-24 10:02 Istanbul
+
+## J1565 Dijital Pazarlama ve E-Ticaret Uzmanı
+- Kameya | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4503887277
+
+## J1564 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4503893084
+
+## J1563 Trade Marketing Specialist/Senior Specialist
+- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4506137881
+
+## J1562 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4503879853
+
+## J1561 E-Ticaret ve İş Geliştirme Uzmanı
+- Mts Hijyen | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4503895187
+
+## J1560 Sales Finance Senior Specialist
+- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4506143459
+
+## J1559 Yurtiçi Satış ve Operasyon Uzmanı
+- Hammam Design Radiator | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
+- url: https://www.linkedin.com/jobs/view/4453849321
 
 ## J1558 Arka Ofis Yöneticisi
 - Nordic Mobile Solution GmbH | Istanbul, Türkiye | LinkedIn | found 2026-12-24 04:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-24 08:01 Istanbul
 ## J1266 İhracat Satış Müdürü
 - Reform Sports ® | Greater Istanbul | LinkedIn | found 2026-12-18 14:01
 - url: https://www.linkedin.com/jobs/view/4503952939
-
-## J1265 Regional Sales Manager
-- Groot Logistics | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-18 14:01
-- url: https://www.linkedin.com/jobs/view/4502501020
-
-## J1264 Pazarlama Müdürü / Yöneticisi
-- Palmet Finansal Hizmetler A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502088659
-
-## J1263 Ftr Teknikleri (Kadın)
-- Fizyopathy Plus | Beylikdüzü, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502098369
-
-## J1262 FİZYOTERAPİST
-- Op. Dr. Fatih Kırar / Kırar Holding | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502503124
-
-## J1261 Junior Performance Marketing Executive
-- ROIPUBLIC - ROI Driven Performance & SEO Agency | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502095678
-
-## J1260 Dijital Pazarlama Uzmanı (Performans Pazarlama)
-- Magna Dijital Pazarlama Ajansı ve Danışmanlık Hizmetleri Ltd.Şti | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4503947483
-
-## J1259 Senior Performance Marketing Manager (Meta · Google · TikTok Ads)
-- boosterwizard | Istanbul, Türkiye | LinkedIn | found 2026-12-18 12:01
-- url: https://www.linkedin.com/jobs/view/4502088872
