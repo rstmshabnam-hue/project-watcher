@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 04:31 Istanbul
+updated: 2026-12-25 05:31 Istanbul
+
+## F8441 Recover Instagram Account Locked by 2FA
+- found: 2026-12-25 05:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Customer Support, Technical Support, Social Media Marketing, Instagram, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/instagram/Recover-Instagram-Account-Locked
+- Job Title: Need Expert Help Recovering Instagram Accounts Locked by 2FA Hello, I need an experien
+
+## F8440 Type Printed Pages Into PDF
+- found: 2026-12-25 05:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/document-checking/Type-Printed-Pages-Into-PDF
+- I need English books or handwritten notes typed into a clean, readable PDF. The final document shoul
+
+## F8439 Type Printed Pages Into PDF -- 2
+- found: 2026-12-25 05:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/Type-Printed-Pages-Into-PDF-40882629
+- I need English books or handwritten notes typed into a clean, readable PDF. The final document shoul
+
+## F8438 Age-Based Youth Wellbeing Programs
+- found: 2026-12-25 05:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Research, Report Writing, Ghostwriting, Research Writing, Psychology, Personal Development
+- url: https://www.freelancer.com/projects/psychology/Age-Based-Youth-Wellbeing-Programs
+- I need age-appropriate programs for children and teenagers aged 8–16, along with supporting content 
+
+## F8437 STAR Organize Financial Records
+- found: 2026-12-25 05:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Data Entry, Accounting, Excel, Financial Analysis, Data Cleansing, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Organize-Financial-Records
+- I need admin support focused on data entry and document organization. The work involves organizing r
 
 ## F8436 Write and Create Wiki Page and Media Articles
 - found: 2026-12-25 04:31 | USD 30.0-250.0 fixed | bids: 14
