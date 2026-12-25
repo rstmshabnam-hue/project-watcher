@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 03:31 Istanbul
+updated: 2026-12-25 04:31 Istanbul
+
+## F8436 Write and Create Wiki Page and Media Articles
+- found: 2026-12-25 04:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Ghostwriting
+- url: https://www.freelancer.com/projects/article-rewriting/Write-Create-Wiki-Page-Media
+- We need a well-researched Wiki page created for a website platform, clearly explaining what the busi
+
+## F8435 Searchable 5th DCA Case PDF
+- found: 2026-12-25 04:31 | USD 15.0-25.0 hourly | bids: 41
+- skills: Data Entry, Editing, PDF, Legal Research, Word, Legal Writing
+- url: https://www.freelancer.com/projects/adobe-acrobat/Searchable-DCA-Case-PDF
+- I need a searchable Adobe Acrobat PDF prepared for a 5th DCA case. The file should include court fil
+
+## F8434 Fix SAP GTS Denied Party Screening
+- found: 2026-12-25 04:31 | INR 2500.0-? hourly | bids: 1
+- skills: Troubleshooting, Risk Management, Data Management
+- url: https://www.freelancer.com/projects/data-management/Fix-SAP-GTS-Denied-Party
+- I need support to improve or fix an existing SAP GTS Compliance Management and denied party screenin
 
 ## F8433 Cafe Lightbox Dessert Advertisement
 - found: 2026-12-25 03:31 | INR 600.0-1500.0 fixed | bids: 16
@@ -4632,39 +4650,3 @@ updated: 2026-12-25 03:31 Istanbul
 - skills: Data Analytics, Data Visualization, Application Performance Monitoring, Performance Tuning, Cloud Monitoring
 - url: https://www.freelancer.com/projects/application-performance-monitoring/Datadog-Dashboard-Setup
 - I need a comprehensive Datadog dashboard to monitor application performance and errors. The dashboar
-
-## F7661 CNC Router Program for Wood Furniture
-- found: 2026-12-22 04:03 | GBP 18.0-36.0 hourly | bids: 37
-- skills: CAD/CAM, Solidworks, Manufacturing Design, Product Design, Furniture Design, CNC Programming
-- url: https://www.freelancer.com/projects/cnc-programming/CNC-Router-Program-for-Wood
-- I'm looking for a skilled CNC programmer to create precise programs for a CNC router or plasma cutte
-
-## F7660 Beginner-Friendly Finance Blog Articles
-- found: 2026-12-22 04:03 | USD 250.0-750.0 fixed | bids: 46
-- skills: Copywriting, Blog, Article Writing, Article Rewriting, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Finance-Blog-Articles
-- I need educational blog articles focused on business and personal finance for readers with little or
-
-## F7659 Kindness Picture Book for Ages 3–6
-- found: 2026-12-22 04:03 | USD 250.0-750.0 fixed | bids: 63
-- skills: Graphic Design, Illustrator, Editing, Illustration, Caricature & Cartoons, Book Writing
-- url: https://www.freelancer.com/projects/creative-writing/Kindness-Picture-Book-for-Ages
-- I need a warm, engaging picture book for children ages 3–6 centered on the importance of being kind 
-
-## F7658 Edit and Prepare Book Release
-- found: 2026-12-22 04:03 | USD 30.0-250.0 fixed | bids: 69
-- skills: Proofreading, Editing, Ghostwriting, eBooks, Content Writing, eBook Design
-- url: https://www.freelancer.com/projects/book-design/Edit-Prepare-Book-Release
-- I need help taking my manuscript from its current draft stage through to print and ebook readiness. 
-
-## F7657 Finalize Packaging Artwork
-- found: 2026-12-22 04:03 | NZD 15.0-35.0 hourly | bids: 86
-- skills: Graphic Design, Illustrator, Corporate Identity, Brochure Design, Adobe Illustrator, Packaging Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Finalize-Packaging-Artwork-40878381
-- I need an experienced graphic designer proficient in Adobe Illustrator to complete the final 10% of 
-
-## F7656 Human-Written PhD CV
-- found: 2026-12-22 04:03 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Research, Proofreading, Editing, Research Writing, Resumes, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Human-Written-PhD
-- I need my CV professionally drafted and refined for a Social Sciences or Humanities PhD application.
