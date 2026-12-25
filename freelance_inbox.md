@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 14:31 Istanbul
+updated: 2026-12-25 15:31 Istanbul
+
+## F8547 Onyx Thrive 21 Printer Setup
+- found: 2026-12-25 15:31 | USD 30.0-250.0 fixed | bids: 22
+- skills: Technical Writing, Software Architecture, Systems Engineering
+- url: https://www.freelancer.com/projects/systems-engineering/Onyx-Thrive-Printer-Setup
+- I need an experienced technician to remotely set up my UV flatbed printer's control software rypc an
+
+## F8546 Luxury Fashion Descriptions That Convert -- 2
+- found: 2026-12-25 15:31 | USD 8.0-15.0 hourly | bids: 17
+- skills: Copywriting, Data Processing, Data Entry, Marketing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/copywriting/Luxury-Fashion-Descriptions-That-Convert
+- I need compelling product descriptions for clothing and outfits with a luxury and elegant tone. Each
+
+## F8545 Format Word Document Professionally
+- found: 2026-12-25 15:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Word, Format and Layout
+- url: https://www.freelancer.com/projects/word-processing/Format-Word-Document-Professionally
+- I need a Word document formatted in a formal academic or report style. Please improve the text, hea
+
+## F8544 Referral partners wanted: subscription businesses losing renewals to failed payments
+- found: 2026-12-25 15:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Sales, Affiliate Marketing, Account Management, Business Development
+- url: https://www.freelancer.com/projects/sales/Referral-partners-wanted-subscription
+- Referral partners wanted: subscription businesses losing renewals to failed payments AgentDeploy co
+
+## F8543 Safe Yoga Plan for Kids
+- found: 2026-12-25 15:31 | USD 30.0-250.0 fixed | bids: 5
+- skills: Education & Tutoring, Teaching/Lecturing, Childrens Book Illustration, Yoga
+- url: https://www.freelancer.com/projects/yoga/Safe-Yoga-Plan-for-Kids
+- I need a simple plan to teach yoga safely to kids my age. The plan should include a mix of easy yoga
+
+## F8542 Grow Inkvale to 10K Downloads through 50-50 partnership
+- found: 2026-12-25 15:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Growth Hacking
+- url: https://www.freelancer.com/projects/content-marketing/Grow-Inkvale-Downloads-through
+- I’m building Inkvale as a 50-50 partnership and want to grow the app to 10,000 downloads. You will t
+
+## F8541 ChatGPT Business Blog Articles
+- found: 2026-12-25 15:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Blog, Ghostwriting, Article Writing, Content Writing, Business Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/ChatGPT-Business-Blog-Articles
+- I need informative blog posts on business and marketing topics, created with support from ChatGPT. E
+
+## F8540 Modern Training Presentation Designer
+- found: 2026-12-25 15:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Website Design, Graphic Design, Powerpoint, Brochure Design, Adobe Illustrator, Adobe Creative Suite
+- url: https://www.freelancer.com/projects/visual-design/Modern-Training-Presentation-Designer
+- I need polished, engaging training or internal team presentations designed on an ongoing part-time r
+
+## F8539 Drive Targeted USA Website Traffic
+- found: 2026-12-25 15:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Facebook Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Targeted-USA-Website-Traffic
+- Need USA Website Traffic – Real Human Visitors Project Type: Website Traffic Generation Target Audi
+
+## F8538 Senior Security Engineer – Zero Trust, Auth0, JWT, Python, AWS & Terraform
+- found: 2026-12-25 15:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: OAuth, Docker, Kubernetes, RabbitMQ, Terraform, CI/CD
+- url: https://www.freelancer.com/projects/oauth/Senior-Security-Engineer-Zero-Trust
+- I am looking for an experienced Senior Security Software Engineer or Security Architect to help desi
+
+## F8537 Deep-Tech Fundraising Strategy Partner
+- found: 2026-12-25 15:31 | GBP 20.0-250.0 fixed | bids: 11
+- skills: SEO, Market Research, Fundraising, Aerospace Engineering, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/fundraising/Deep-Tech-Fundraising-Strategy-Partner
+- # CAPITAL RAISING & CROWDFUNDING AGENCY – NEXORA GROUP **Company:** NEXORA GROUP – Proposed UK Tech
+
+## F8536 STAR Claude AI Agents for Amazon Operations
+- found: 2026-12-25 15:31 | USD 15.0-25.0 hourly | bids: 87
+- skills: Data Analysis, Amazon Ads, AI Development, AI Agents, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-agents/Claude-Agents-for-Amazon-Operations
+- I need Claude AI agents built to support my Amazon Seller Central and Amazon Ads operations across N
 
 ## F8535 Konten Sosial Media dan Blog
 - found: 2026-12-25 14:31 | USD 15.0-25.0 hourly | bids: 8
@@ -4566,75 +4638,3 @@ updated: 2026-12-25 14:31 Istanbul
 - skills: AI Chatbot, AI Development, AI Agents, AI Integration, AI Automation, Workflow Automation
 - url: https://www.freelancer.com/projects/ai-automation/Automation-Specialist-Network
 - I am building a long-term network of reliable AI and automation specialists for ongoing and future p
-
-## F7774 Scanned PDF to Word Conversion
-- found: 2026-12-22 14:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Data Entry, Proofreading, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Scanned-PDF-Word-Conversion-40878995
-- I need a scanned PDF accurately typed into an editable Microsoft Word document. The finished file mu
-
-## F7773 Arduino Nano Timer with dwin display
-- found: 2026-12-22 14:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: C Programming, Electronics, Microcontroller, Software Architecture, C++ Programming, Arduino
-- url: https://www.freelancer.com/projects/cplusplus-programming/Arduino-Nano-Timer-with-dwin
-- I need an Arduino Nano project with a DWIN display to run two timer steps in sequence. The timing cy
-
-## F7772 Boost Etsy Digital Product Sales
-- found: 2026-12-22 14:31 | USD 10.0-30.0 fixed | bids: 37
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Etsy
-- url: https://www.freelancer.com/projects/etsy/Boost-Etsy-Digital-Product-Sales
-- I need to improve the SEO and conversion performance of my existing Etsy listings for digital files 
-
-## F7771 HOT STAR On-Site Education Certificate Verification
-- found: 2026-12-22 14:31 | USD 30.0-40.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Excel, Freelance, Education & Tutoring
-- url: https://www.freelancer.com/projects/documentation/Site-Education-Certificate-Verification
-- I need an on-site education certificate verification completed at: 58 Gagarina Kant Chuy Region Kyr
-
-## F7770 Men's Casual Wear Design
-- found: 2026-12-22 14:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Graphic Design, Fashion Design, Photoshop Design, T-Shirts, Pattern Making, Textile Design
-- url: https://www.freelancer.com/projects/garment-construction/Men-Casual-Wear-Design-40879049
-- I'm looking for a talented and creative freelance fashion designer to create a line of men's casual 
-
-## F7769 Weight Loss Nutrition Blog Writer
-- found: 2026-12-22 14:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Blog, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Writer-40879051
-- I need engaging health and lifestyle blog posts focused on nutrition and healthy eating for people t
-
-## F7768 Fun Animal Story for Children
-- found: 2026-12-22 14:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Editing, Publishing, Ghostwriting, Illustration, Fiction, Poetry
-- url: https://www.freelancer.com/projects/writing/Fun-Animal-Story-for-Children
-- I need an original children’s story for ages 5–7 featuring an animal with a big personality. The sto
-
-## F7767 PDF to Word Copy Typing
-- found: 2026-12-22 14:31 | CAD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Proofreading, Editing, PDF, Article Writing, Word
-- url: https://www.freelancer.com/projects/proofreading/PDF-Word-Copy-Typing
-- Please read the attached document thoroughly for complete information about the project and the task
-
-## F7766 Algeria Education Credential Verification
-- found: 2026-12-22 14:31 | USD 10.0-60.0 fixed | bids: 3
-- skills: Data Processing, Data Entry, Research, Data Analysis, Education Consulting, Data Collection
-- url: https://www.freelancer.com/projects/background-research/Algeria-Education-Credential
-- I need pre-employment vetting support in Algeria focused on verifying candidates’ work history and e
-
-## F7765 STAR Remote Data Entry Support
-- found: 2026-12-22 14:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Entry, Excel
-- url: https://www.freelancer.com/projects/excel/Remote-Data-Entry-Support
-- I need dependable work-from-home support for data entry and administrative tasks. The work should be
-
-## F7764 STAR Daily Jio Mart - Data Entry
-- found: 2026-12-22 14:31 | CAD 250.0-750.0 fixed | bids: 55
-- skills: Copywriting, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/google-sheets/Daily-Jio-Mart-Data-Entry
-- Note-->> Kindly go through the attached document to learn more about the project, including its sco
-
-## F7763 Tauri SQLite Desktop App Development
-- found: 2026-12-22 14:31 | INR 37500.0-75000.0 fixed | bids: 57
-- skills: User Interface / IA, Software Development, SQLite, Frontend Development, Database Management
-- url: https://www.freelancer.com/projects/sqlite/Tauri-SQLite-Desktop-App-Development
-- I'm looking for a skilled developer to create a Tauri application with SQLite integration. The app w
