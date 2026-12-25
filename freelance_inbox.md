@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 11:31 Istanbul
+updated: 2026-12-25 12:31 Istanbul
+
+## F8512 T-Shirt Brand Design Specialist
+- found: 2026-12-25 12:31 | INR 1500.0-12500.0 fixed | bids: 31
+- skills: Graphic Design, Photoshop, Branding, Fashion Design, Photoshop Design, T-Shirts
+- url: https://www.freelancer.com/projects/coreldraw/Shirt-Brand-Design-Specialist
+- I am starting a new T-shirt business and need ongoing graphic design support for customer projects a
+
+## F8511 STAR Upload Shopify Products from Spreadsheet
+- found: 2026-12-25 12:31 | USD 8.0-15.0 hourly | bids: 80
+- skills: Copywriting, Data Processing, Data Entry, Excel, Word, Microsoft Exchange
+- url: https://www.freelancer.com/projects/product-management/Upload-Shopify-Products-from-Spreadsheet
+- I need product listings uploaded to my Shopify store using a spreadsheet that includes titles, descr
+
+## F8510 Grow Guest Blog Service Users for my client
+- found: 2026-12-25 12:31 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Internet Marketing, SEO, Link Building, Blog, Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Guest-Blog-Service-Users
+- I need to bring more users to my guest blog service, which provides access to 5 websites for 133 rup
+
+## F8509 Luxury Fashion Descriptions That Convert
+- found: 2026-12-25 12:31 | USD 8.0-15.0 hourly | bids: 25
+- skills: Copywriting, Data Processing, Data Entry, Marketing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/fashion-writing/Luxury-Fashion-Descriptions-That-Convert
+- I need compelling product descriptions for clothing and outfits with a luxury and elegant tone. Each
+
+## F8508 Build Google Reviews
+- found: 2026-12-25 12:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: SEO, Marketing, Digital Marketing, Brand Management, Brand Marketing, Content Strategy
+- url: https://www.freelancer.com/projects/customer-experience/Build-Google-Reviews
+- I need support improving the visibility and trust of my business or service across different countri
+
+## F8507 Research Abstract for Academic Submission
+- found: 2026-12-25 12:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Engineering, Research, Scientific Research, Technical Writing, Report Writing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/Research-Abstract-for-Academic
+- I need a well-written research abstract for submission to a journal, conference, or university. The 
+
+## F8506 Abstract Refinement for Submission
+- found: 2026-12-25 12:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Copywriting, Research, Proofreading, Editing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/academic-writing/Abstract-Refinement-for-Submission
+- I need an experienced academic writer to refine my research abstract to ensure it is rejection-free.
 
 ## F8505 Wedding Card
 - found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 11
@@ -4650,99 +4692,3 @@ updated: 2026-12-25 11:31 Istanbul
 - skills: Product Management, Business Strategy
 - url: https://www.freelancer.com/projects/product-management/Revamp-Resume-for-Product-Management
 - I want you to completely revamp my resume and position it as a strong **Product Management / Associa
-
-## F7730 Build a Digital Product
-- found: 2026-12-22 11:31 | USD 2.0-8.0 hourly | bids: 53
-- skills: Project Management, Cloud Computing, Agile Development, Software Development, Web Development, Backend Development
-- url: https://www.freelancer.com/projects/software-development/Build-Digital-Product
-- I need a finished digital product developed. Please share your proposed approach, recommended platfo
-
-## F7729 Natural Photo Enhancement for Social Media
-- found: 2026-12-22 11:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Enhancement-for-Social
-- I need professional photo editing focused on improving lighting, color, and sharpness while keeping 
-
-## F7728 Convert PDFs to Editable Word
-- found: 2026-12-22 11:31 | INR 750.0-1250.0 hourly | bids: 19
-- skills: Data Entry, Proofreading, Technical Writing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/content-writing/Convert-PDFs-Editable-Word
-- I need PDF documents converted into editable Microsoft Word files. The content should be transferred
-
-## F7727 Write Professional Reports and Notes
-- found: 2026-12-22 11:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/writing/Write-Professional-Reports-Notes
-- I need reports, notes, and other formal documents written clearly from my notes or ideas. The final 
-
-## F7726 Telegram Growth Manager for Forex Channels
-- found: 2026-12-22 11:31 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Graphic Design, Internet Marketing, Twitter, Facebook Marketing, Financial Markets, Market Research
-- url: https://www.freelancer.com/projects/content-creation/Telegram-Growth-Manager-for-Forex
-- Telegram Channel Manager – Financial Markets & Organic Growth We are looking for an experienced Tel
-
-## F7725 Business Tips Blog Writer
-- found: 2026-12-22 11:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Blog, Marketing, Ghostwriting, Article Writing, Business Analysis, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Tips-Blog-Writer
-- I need engaging blog posts focused on business and marketing for new business owners. The content sh
-
-## F7724 Pre-vetting employment verification, Germany
-- found: 2026-12-22 11:31 | USD 10.0-70.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Audit, Customer Service, Local Job, Data Analysis
-- url: https://www.freelancer.com/projects/data-entry/Pre-vetting-employment-verification-40878843
-- need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy 
-
-## F7723 Glasgow Employment Vetting
-- found: 2026-12-22 11:31 | USD 10.0-70.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Time Management, Documentation, Local Job
-- url: https://www.freelancer.com/projects/background-research/Glasgow-Employment-Vetting
-- I need pre-employment vetting completed for a candidate based in Glasgow, United Kingdom. The scope 
-
-## F7722 Send Job Apply Links
-- found: 2026-12-22 11:31 | USD 10.0-30.0 fixed | bids: 10
-- skills: Data Entry, Research, Virtual Assistant, Web Search, Online Writing, Internet Research
-- url: https://www.freelancer.com/projects/web-search/Send-Job-Apply-Links
-- I want job apply links. Tell me when u want me to award you, milestone, when to set up or fund miles
-
-## F7721 Friendly Story Content Writing
-- found: 2026-12-22 11:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Friendly-Story-Content-Writing
-- I need engaging, friendly story content written with clear, natural language and a reader-focused ap
-
-## F7720 Entry-Level Content Writers Needed
-- found: 2026-12-22 11:31 | EUR 30.0-250.0 fixed | bids: 19
-- skills: Ghostwriting, Article Writing, Article Rewriting, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Content-Writers-Needed
-- I need entry-level content and blog writers for ongoing writing work. You should be able to create c
-
-## F7719 STAR Evening Excel Sales Data Entry
-- found: 2026-12-22 11:31 | USD 40.0-65.0 fixed | bids: 29
-- skills: Data Processing, Data Entry, Excel, Word, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Evening-Excel-Sales-Data-Entry
-- I need help entering sales, invoice, and financial information into Excel during evening hours. The 
-
-## F7718 Australian Timber Frame, and structural engineering
-- found: 2026-12-22 11:31 | AUD 750.0-1500.0 fixed | bids: 30
-- skills: CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Geotechnical Engineering
-- url: https://www.freelancer.com/projects/geotechnical-engineering/Australian-Timber-Frame-structural
-- I am seeking an experienced architectural draftsman and suitably qualified structural engineer to pr
-
-## F7717 Update Product Label Artwork
-- found: 2026-12-22 11:31 | USD 20.0-30.0 fixed | bids: 108
-- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Label Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Update-Product-Label-Artwork
-- I need minor updates made to an existing Adobe Illustrator (.ai) product label and die-cut file. The
-
-## F7716 Creative Content & Social Media Agency for AI SaaS Product
-- found: 2026-12-22 11:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Social-Marketing-Agency-for-SaaS-40878841
-- We are looking for a creative content creator or agency to handle end-to-end social media content pr
-
-## F7715 AI, Python and Data Solutions Expert
-- found: 2026-12-22 11:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Python, Software Architecture, Machine Learning (ML), Data Mining, Data Science, Artificial Intelligence
-- url: https://www.freelancer.com/projects/artificial-intelligence/Python-Data-Solutions-Expert
-- I am looking for professional assistance with Python programming, Artificial Intelligence, Machine L
