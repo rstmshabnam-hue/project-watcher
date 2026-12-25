@@ -1867,82 +1867,19 @@
 "li:4503898751": 1798189268,
 "li:4504214255": 1798189268,
 "li:4504258369": 1798189268,
-"li:4504246809": 1798189268
+"li:4504246809": 1798189268,
+"li:4505233676": 1798196491,
+"li:4504247911": 1798196491,
+"li:4506336457": 1798196491,
+"li:4506342420": 1798196491,
+"li:4503889437": 1798196491,
+"li:4504213887": 1798196491,
+"li:4504234120": 1798196491
 },
-"counter": 1625,
-"last_run": 1798189268.6893625,
+"counter": 1632,
+"last_run": 1798196491.0594158,
 "initialized": true,
 "sent": [
-{
-"num": "J1326",
-"title": "E-ticaret Uzmanı",
-"company": "Vi-Vet Kozmetik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502527219",
-"location": "Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1327",
-"title": "Fizik Öğretmeni",
-"company": "Medicana Eğitim Grubu - MBA Okulları",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502559755",
-"location": "Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1328",
-"title": "Clinical Support Specialist, Spark",
-"company": "Ormco",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502558208",
-"location": "Greater Istanbul",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1329",
-"title": "Clinical Sales Manager",
-"company": "Edge Medical Co., Ltd.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493260674",
-"location": "Istanbul, Türkiye",
-"t": 1797699661,
-"asian": false
-},
-{
-"num": "J1330",
-"title": "Contract Manufacturing Manager",
-"company": "DEVA Holding A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502591075",
-"location": "Küçükçekmece, Istanbul, Türkiye",
-"t": 1797699661,
-"asian": false
-},
-{
-"num": "J1331",
-"title": "Content Ecosystem Operation Manager - TikTok LIVE - Istanbul (Turkish Speaking)",
-"company": "TikTok",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502991736",
-"location": "Istanbul, Türkiye",
-"t": 1797699661,
-"asian": false
-},
-{
-"num": "J1332",
-"title": "Consumer & Market Insight Manager, CDMO",
-"company": "L'Oréal",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4489257998",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797699661,
-"asian": false
-},
 {
 "num": "J1333",
 "title": "Sales Enablement Manager, Digital Pathology",
@@ -4871,6 +4808,76 @@
 "url": "https://www.linkedin.com/jobs/view/4504246809",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1798189268,
+"asian": false
+},
+{
+"num": "J1626",
+"title": "Sales Manager(MJ001731)",
+"company": "GRG Banking Equipment (HK) Co. Limited.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505233676",
+"location": "Istanbul, Türkiye",
+"t": 1798196491,
+"asian": false
+},
+{
+"num": "J1627",
+"title": "KEY ACCOUNT MANAGER",
+"company": "Kozmoklinik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504247911",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1798196491,
+"asian": false
+},
+{
+"num": "J1628",
+"title": "Satış Yöneticisi",
+"company": "Özak GYO",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506336457",
+"location": "Istanbul, Türkiye",
+"t": 1798196491,
+"asian": false
+},
+{
+"num": "J1629",
+"title": "Media Advertising Sales Executive",
+"company": "Persiana Media Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506342420",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798196491,
+"asian": false
+},
+{
+"num": "J1630",
+"title": "EBYS Satış Uzmanı / Satış Yöneticisi",
+"company": "Disun Yazılım Hizmetleri",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4503889437",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1798196491,
+"asian": false
+},
+{
+"num": "J1631",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Catering Network Türkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504213887",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1798196491,
+"asian": false
+},
+{
+"num": "J1632",
+"title": "Satış Sorumlusu",
+"company": "Selcuk Metal Group Company",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504234120",
+"location": "Karatay, Konya, Türkiye",
+"t": 1798196491,
 "asian": false
 }
 ]

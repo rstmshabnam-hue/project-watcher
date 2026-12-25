@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 12:01 Istanbul
+updated: 2026-12-25 14:01 Istanbul
+
+## J1632 Satış Sorumlusu
+- Selcuk Metal Group Company | Karatay, Konya, Türkiye | LinkedIn remote | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4504234120
+
+## J1631 Satış ve Pazarlama Uzmanı
+- Catering Network Türkiye | Atasehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4504213887
+
+## J1630 EBYS Satış Uzmanı / Satış Yöneticisi
+- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4503889437
+
+## J1629 Media Advertising Sales Executive
+- Persiana Media Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4506342420
+
+## J1628 Satış Yöneticisi
+- Özak GYO | Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4506336457
+
+## J1627 KEY ACCOUNT MANAGER
+- Kozmoklinik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4504247911
+
+## J1626 Sales Manager(MJ001731)
+- GRG Banking Equipment (HK) Co. Limited. | Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
+- url: https://www.linkedin.com/jobs/view/4505233676
 
 ## J1625 Key Account Manager
 - Fuodix | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-25 12:01 Istanbul
 ## J1333 Sales Enablement Manager, Digital Pathology
 - Leica Biosystems | Greater Istanbul | LinkedIn | found 2026-12-19 20:01
 - url: https://www.linkedin.com/jobs/view/4471415675
-
-## J1332 Consumer & Market Insight Manager, CDMO
-- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4489257998
-
-## J1331 Content Ecosystem Operation Manager - TikTok LIVE - Istanbul (Turkish Speaking)
-- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4502991736
-
-## J1330 Contract Manufacturing Manager
-- DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4502591075
-
-## J1329 Clinical Sales Manager
-- Edge Medical Co., Ltd. | Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4493260674
-
-## J1328 Clinical Support Specialist, Spark
-- Ormco | Greater Istanbul | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4502558208
-
-## J1327 Fizik Öğretmeni
-- Medicana Eğitim Grubu - MBA Okulları | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4502559755
-
-## J1326 E-ticaret Uzmanı
-- Vi-Vet Kozmetik | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4502527219
