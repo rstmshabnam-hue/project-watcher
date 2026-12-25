@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 06:00 Istanbul
+updated: 2026-12-25 08:01 Istanbul
+
+## J1614 Medical Sales Representative
+- Promed Clinic | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 08:01
+- url: https://www.linkedin.com/jobs/view/4504220809
 
 ## J1613 Marketing Manager - Neuromodulation
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 06:00
@@ -1196,7 +1200,3 @@ updated: 2026-12-25 06:00 Istanbul
 ## J1315 Business Development Specialist
 - DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
 - url: https://www.linkedin.com/jobs/view/4503365245
-
-## J1314 Pazaryeri Satış ve Operasyon Uzmanı
-- BB Perakende | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4504332822

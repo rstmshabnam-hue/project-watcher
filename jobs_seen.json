@@ -1855,22 +1855,13 @@
 "li:4505205487": 1798146070,
 "li:4504211353": 1798153272,
 "li:4503880806": 1798160458,
-"li:4504233091": 1798167658
+"li:4504233091": 1798167658,
+"li:4504220809": 1798174868
 },
-"counter": 1613,
-"last_run": 1798167658.2003107,
+"counter": 1614,
+"last_run": 1798174868.0365388,
 "initialized": true,
 "sent": [
-{
-"num": "J1314",
-"title": "Pazaryeri Satış ve Operasyon Uzmanı",
-"company": "BB Perakende",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504332822",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797685261,
-"asian": false
-},
 {
 "num": "J1315",
 "title": "Business Development Specialist",
@@ -4859,6 +4850,16 @@
 "url": "https://www.linkedin.com/jobs/view/4504233091",
 "location": "Greater Istanbul",
 "t": 1798167658,
+"asian": false
+},
+{
+"num": "J1614",
+"title": "Medical Sales Representative",
+"company": "Promed Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504220809",
+"location": "Avcilar, Istanbul, Türkiye",
+"t": 1798174868,
 "asian": false
 }
 ]
