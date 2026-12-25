@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 17:31 Istanbul
+updated: 2026-12-25 18:31 Istanbul
+
+## F8581 North American or European Developer Partner
+- found: 2026-12-25 18:31 | USD 8.0-15.0 hourly | bids: 40
+- skills: Software Development, Full Stack Development
+- url: https://www.freelancer.com/projects/software-development/North-American-European-Developer
+- I need a North America or Europe-based software developer who already has a full-time role and is in
+
+## F8580 Texas Personal Assistant for Home Organization
+- found: 2026-12-25 18:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Project Management, Virtual Assistant, Home Design, Event Planning, House Cleaning, Customer Service
+- url: https://www.freelancer.com/projects/eventplanning/Texas-Personal-Assistant-for-Home
+- I need an official assistant based in Texas to help with personal errands and local tasks, with a pr
+
+## F8579 Create a Clear Project Scope sI specialize in persuasive copywriting that drives engagement, including ad copies, website cntent & brand messages
+- found: 2026-12-25 18:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Internet Marketing, Project Management, Marketing, Branding, Advertising, Content Writing
+- url: https://www.freelancer.com/projects/project-management/Create-Clear-Project-Scope-specialize
+- I need a clear, well-structured project scope that outlines the main tasks, expected results, requir
+
+## F8578 Find Profitable Shopify Brand Owners
+- found: 2026-12-25 18:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Data Entry, Sales, Business Analysis, Market Research, Lead Generation, Data Collection
+- url: https://www.freelancer.com/projects/market-research/Find-Profitable-Shopify-Brand-Owners
+- I need a targeted list of established physical-product brands in the US, UK, Canada, EU, and UAE, pr
+
+## F8577 US Client Representative for Software Agency
+- found: 2026-12-25 18:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Customer Service, Account Management, Customer Experience
+- url: https://www.freelancer.com/projects/customer-service/Client-Representative-for-Software
+- My teammates and I are launching a software agency, and we need a US-based native American English s
+
+## F8576 Find UAE Market Research Buyers
+- found: 2026-12-25 18:31 | INR 4000.0-5000.0 fixed | bids: 8
+- skills: Internet Marketing, Data Entry, Research, Internet Research, Lead Generation, Data Collection
+- url: https://www.freelancer.com/projects/lead-generation/Find-UAE-Market-Research-Buyers
+- I am looking for an experienced web researcher to find 50 active intent-based leads in the UAE—speci
+
+## F8575 STAR Organize Contact Data Accurately
+- found: 2026-12-25 18:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Organize-Contact-Data-Accurately
+- I need contact information collected from emails, websites, or online lists and organized into a cle
+
+## F8574 Restaurant Onboarding Partners for LokalNeeds
+- found: 2026-12-25 18:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, Marketing, Social Media Marketing, Customer Service, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/sales/Restaurant-Onboarding-Partners-for
+- We are looking for freelancers, field sales executives and restaurant onboarding partners to onboard
+
+## F8573 Accurate Image-to-Form Text Entry
+- found: 2026-12-25 18:31 | EUR 8.0-30.0 fixed | bids: 7
+- skills: Data Entry, Data Extraction, Document Checking, Content Verification, Data Annotation
+- url: https://www.freelancer.com/projects/data-entry/Accurate-Image-Form-Text-Entry
+- I need text transcribed from page images displayed on the left side of a web page and entered into t
+
+## F8572 Launch Meta Ads for AI Photos
+- found: 2026-12-25 18:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, AI Content Creation, AI App Development
+- url: https://www.freelancer.com/projects/ai-app-development/Launch-Meta-Ads-for-Photos
+- I need help promoting my AI photoshoot web app, cinemetiqai.online, to get its first users in India.
+
+## F8571 STAR Professional AI Bid Message
+- found: 2026-12-25 18:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Content Writing, AI Consulting, AI Chatbot Development, AI Model Development, AI Content Writing, AI Development
+- url: https://www.freelancer.com/projects/ai-content-writing/Professional-Bid-Message
+- I need a complete bid message created with AI for a project application. The message should use a pr
+
+## F8570 STAR Job Research and Data Collection (Manual + Basic Python)
+- found: 2026-12-25 18:31 | INR 5000.0-10000.0 fixed | bids: 20
+- skills: Python, Data Entry, Excel, Branding, Internet Research, Google Sheets
+- url: https://www.freelancer.com/projects/content-creation/Job-Research-Data-Collection-Manual
+- I am looking for a detail-oriented freelancer to research, verify and organise publicly available jo
 
 ## F8569 STAR US Researcher for Clinic Page Screenshots
 - found: 2026-12-25 17:31 | HKD 80.0-240.0 fixed | bids: 10
@@ -4476,111 +4548,3 @@ updated: 2026-12-25 17:31 Istanbul
 - skills: C Programming, Java, Project Management, Software Architecture, Software Testing, Real Estate
 - url: https://www.freelancer.com/projects/software-development/Skilled-Software-engineer-Business
 - Aemetis based on California is looking for a skilled software engineer and business developer for my
-
-## F7823 Boost Young Adult Novel Sales
-- found: 2026-12-22 17:31 | GBP 250.0-750.0 fixed | bids: 44
-- skills: Internet Marketing, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Boost-Young-Adult-Novel-Sales
-- I need a focused promotion strategy for my self-published novel with the main goal of increasing boo
-
-## F7822 Healthcare Sales Executives & Paid Interns for Chennai & Bangalore
-- found: 2026-12-22 17:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Sales, Marketing, Presentations, Digital Marketing, Healthcare Sales, Field Sales
-- url: https://www.freelancer.com/projects/sales/Healthcare-Sales-Executives-Paid-Interns
-- Medical Representatives / Healthcare Sales Executives / Paid Marketing & Sales Interns – Chennai & B
-
-## F7821 Remote Job Application Assistant Needed
-- found: 2026-12-22 17:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Data Entry, Linkedin, Email Handling, Career Consulting, Data Management
-- url: https://www.freelancer.com/projects/data-entry/Remote-Job-Application-Assistant-Needed-40879269
-- ## Job Assistant for Applying to Remote Jobs Project Info: I'll looking an individual who can apply
-
-## F7820 Writing Task
-- found: 2026-12-22 17:31 | USD 30.0-250.0 fixed | bids: 58
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Research Writing, Creative Writing
-- url: https://www.freelancer.com/projects/writing/Writing-Task-40879270
-- I need writing completed based on my requirements. Please create clear, polished content with accura
-
-## F7819 STAR Professional Website Design
-- found: 2026-12-22 17:31 | EUR 250.0-750.0 fixed | bids: 159
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Professional-Website-Design-40879272
-- I need a professional website design that is clean, engaging, and easy to navigate. The final design
-
-## F7818 COMSOL Battery Charging Analysis
-- found: 2026-12-22 17:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Engineering, Mechanical Engineering, Electrical Engineering, Finite Element Analysis, Thermal Analysis, Data Analysis
-- url: https://www.freelancer.com/projects/thermal-analysis/COMSOL-Battery-Charging-Analysis
-- I need a COMSOL Multiphysics model to evaluate battery charging and discharging behavior, with a foc
-
-## F7817 Meta Gambling Ads Launch Namibia Zambia
-- found: 2026-12-22 17:31 | USD 2.0-8.0 hourly | bids: 12
-- skills: Internet Marketing, Facebook Marketing, Advertising, Creative Design, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Gambling-Ads-Launch-Namibia
-- Meta Ads Expert Needed – Sports Betting & Online Casino Advertising Project Description We are loo
-
-## F7816 Business Debt Restructuring Analysis
-- found: 2026-12-22 17:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Accounting, Financial Research, Business Plans, Finance, Business Analysis, Financial Modeling
-- url: https://www.freelancer.com/projects/financial-consulting/Business-Debt-Restructuring-Analysis
-- I need a financial research and analysis project focused on reducing or restructuring existing busin
-
-## F7815 Make My Proposal More Persuasive
-- found: 2026-12-22 17:31 | USD 15.0-25.0 hourly | bids: 28
-- skills: Report Writing, Research Writing, Proposal Writing, Content Writing, Business Writing, Content Strategy
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Make-Proposal-More-Persuasive
-- I have an existing proposal that is already in good shape, but I want to make it more persuasive wit
-
-## F7814 Relatable Lifestyle Blog Writer
-- found: 2026-12-22 17:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Proofreading, Blog, Editing, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Relatable-Lifestyle-Blog-Writer
-- I need engaging personal stories and opinion pieces focused on lifestyle, relationships, and everyda
-
-## F7813 Entry level content writer and blog writers needed
-- found: 2026-12-22 17:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40879299
-- I need entry-level content writers to create blog posts for a website focused on business and market
-
-## F7812 Python & Machine Learning Developer Needed – Build Complete Prompt Injection Detection System from Scratch (Including Streamlit App + Full Documentation)
-- found: 2026-12-22 17:31 | GBP 250.0-750.0 fixed | bids: 201
-- skills: Java, Python, Software Architecture, Machine Learning (ML), Pytorch, Pandas
-- url: https://www.freelancer.com/projects/natural-language-processing/Python-Machine-Learning-Developer-Needed
-- I need an experienced Python and machine learning developer to design, build, test, and fully docume
-
-## F7811 Social media manager and Meta ads for a new family organiser app
-- found: 2026-12-22 17:31 | INR 12500.0-37500.0 fixed | bids: 29
-- skills: Graphic Design, Facebook Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-media-manager-Meta-ads
-- Pronoyah is a new app that helps Indian families keep all their important documents and assets in on
-
-## F7810 Chemistry Educational Content Creation - 22/12/2026 08:55 EST
-- found: 2026-12-22 17:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Graphic Design, Research, Proofreading, Illustration, Content Writing, Image Processing
-- url: https://www.freelancer.com/projects/academic-writing/Chemistry-Educational-Content-Creation-40879275
-- I’m developing a set of chemistry learning materials and need a writer-creator who can deliver clear
-
-## F7809 Affiliate Partners for Digital Products
-- found: 2026-12-22 17:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Internet Marketing, Marketing, Advertising, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Partners-for-Digital-Products
-- Affiliate Marketing Partners Wanted – Zynera Digital Earn 30% Commission on Every Sale! Zynera Dig
-
-## F7808 Interactive Knowledge & AI-Assisted Discussion Project
-- found: 2026-12-22 17:31 | USD 8.0-15.0 hourly | bids: 46
-- skills: Python, Research, Technical Writing, Education & Tutoring, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/ai-content-creation/Interactive-Knowledge-Assisted
-- I'm looking for a knowledgeable and engaging freelancer to participate in structured, text-based dis
-
-## F7807 Professional Technical Content Writer Needed for a Long-Term Collaboration
-- found: 2026-12-22 17:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Research, Cloud Computing, Technical Writing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Professional-Technical-Content-Writer-40879302
-- I need ongoing technical writing support for white papers and case studies focused on software, clou
-
-## F7806 STAR AI Recruitment Workflow Automation
-- found: 2026-12-22 17:31 | NZD 30.0-250.0 fixed | bids: 40
-- skills: Data Processing, Artificial Intelligence, Data Management, Data Protection, AI Chatbot Development, AI Chatbot
-- url: https://www.freelancer.com/projects/artificial-intelligence/Recruitment-Workflow-Automation
-- Hi I will share the details with the shortlisted candidates. thanks
