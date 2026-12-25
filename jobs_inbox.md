@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 08:01 Istanbul
+updated: 2026-12-25 10:01 Istanbul
+
+## J1619 Sous Chef
+- Zorlu Performans Sanatları Merkezi | Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
+- url: https://www.linkedin.com/jobs/view/4505238225
+
+## J1618 Acenteler satış yetkilisi
+- Gazella Turizm | Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
+- url: https://www.linkedin.com/jobs/view/4506336358
+
+## J1617 Key Account Manager
+- Gurvita | Doğal Kolajenli Gıda Üreticisi | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
+- url: https://www.linkedin.com/jobs/view/4506345207
+
+## J1616 Saha Satış Müdürü (Asian side)
+- İzibiz Bilişim Teknolojileri A.Ş. | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
+- url: https://www.linkedin.com/jobs/view/4506343177
+
+## J1615 Kurumsal Satış ve Bayi Geliştirme Müdürü
+- PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
+- url: https://www.linkedin.com/jobs/view/4486244341
 
 ## J1614 Medical Sales Representative
 - Promed Clinic | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 08:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-25 08:01 Istanbul
 ## J1320 Satış Elemanı
 - Op. Dr. Erhan Gezer Kliniği | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
 - url: https://www.linkedin.com/jobs/view/4333354014
-
-## J1319 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4503331890
-
-## J1318 Senior Group Brand Manager, Aptamil
-- Danone | Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4495546046
-
-## J1317 E-Ticaret Müdürü
-- Jolly Tur | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4500814607
-
-## J1316 Marketing Manager - Hematology
-- Nobel Ilac A.S | Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4502535313
-
-## J1315 Business Development Specialist
-- DEVA Holding A.Ş. | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4503365245

@@ -1856,62 +1856,17 @@
 "li:4504211353": 1798153272,
 "li:4503880806": 1798160458,
 "li:4504233091": 1798167658,
-"li:4504220809": 1798174868
+"li:4504220809": 1798174868,
+"li:4486244341": 1798182101,
+"li:4506343177": 1798182101,
+"li:4506345207": 1798182101,
+"li:4506336358": 1798182101,
+"li:4505238225": 1798182101
 },
-"counter": 1614,
-"last_run": 1798174868.0365388,
+"counter": 1619,
+"last_run": 1798182101.086206,
 "initialized": true,
 "sent": [
-{
-"num": "J1315",
-"title": "Business Development Specialist",
-"company": "DEVA Holding A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503365245",
-"location": "Küçükçekmece, Istanbul, Türkiye",
-"t": 1797685261,
-"asian": false
-},
-{
-"num": "J1316",
-"title": "Marketing Manager - Hematology",
-"company": "Nobel Ilac A.S",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502535313",
-"location": "Istanbul, Türkiye",
-"t": 1797685261,
-"asian": false
-},
-{
-"num": "J1317",
-"title": "E-Ticaret Müdürü",
-"company": "Jolly Tur",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4500814607",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797685261,
-"asian": false
-},
-{
-"num": "J1318",
-"title": "Senior Group Brand Manager, Aptamil",
-"company": "Danone",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495546046",
-"location": "Istanbul, Türkiye",
-"t": 1797685261,
-"asian": false
-},
-{
-"num": "J1319",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503331890",
-"location": "Greater Istanbul",
-"t": 1797685261,
-"asian": false
-},
 {
 "num": "J1320",
 "title": "Satış Elemanı",
@@ -4860,6 +4815,56 @@
 "url": "https://www.linkedin.com/jobs/view/4504220809",
 "location": "Avcilar, Istanbul, Türkiye",
 "t": 1798174868,
+"asian": false
+},
+{
+"num": "J1615",
+"title": "Kurumsal Satış ve Bayi Geliştirme Müdürü",
+"company": "PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4486244341",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798182101,
+"asian": false
+},
+{
+"num": "J1616",
+"title": "Saha Satış Müdürü",
+"company": "İzibiz Bilişim Teknolojileri A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506343177",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1798182101,
+"asian": true
+},
+{
+"num": "J1617",
+"title": "Key Account Manager",
+"company": "Gurvita | Doğal Kolajenli Gıda Üreticisi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506345207",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1798182101,
+"asian": false
+},
+{
+"num": "J1618",
+"title": "Acenteler satış yetkilisi",
+"company": "Gazella Turizm",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506336358",
+"location": "Istanbul, Türkiye",
+"t": 1798182101,
+"asian": false
+},
+{
+"num": "J1619",
+"title": "Sous Chef",
+"company": "Zorlu Performans Sanatları Merkezi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505238225",
+"location": "Istanbul, Türkiye",
+"t": 1798182101,
 "asian": false
 }
 ]
