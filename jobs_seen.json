@@ -1861,72 +1861,18 @@
 "li:4506343177": 1798182101,
 "li:4506345207": 1798182101,
 "li:4506336358": 1798182101,
-"li:4505238225": 1798182101
+"li:4505238225": 1798182101,
+"li:4505228697": 1798189268,
+"li:4506340253": 1798189268,
+"li:4503898751": 1798189268,
+"li:4504214255": 1798189268,
+"li:4504258369": 1798189268,
+"li:4504246809": 1798189268
 },
-"counter": 1619,
-"last_run": 1798182101.086206,
+"counter": 1625,
+"last_run": 1798189268.6893625,
 "initialized": true,
 "sent": [
-{
-"num": "J1320",
-"title": "Satış Elemanı",
-"company": "Op. Dr. Erhan Gezer Kliniği",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4333354014",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797685261,
-"asian": false
-},
-{
-"num": "J1321",
-"title": "B2B Satış Müdürü",
-"company": "Bonne Nuit",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502575855",
-"location": "Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1322",
-"title": "Operator & License Owner, Istanbul",
-"company": "Stranger Soccer",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504324706",
-"location": "Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1323",
-"title": "Bölge Satış Sorumlusu",
-"company": "Intra Medical",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504336531",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1324",
-"title": "Business Operations & Coordination Associate",
-"company": "Storennom Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502585184",
-"location": "Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
-{
-"num": "J1325",
-"title": "Sosyal Medya",
-"company": "Garaj Furniture",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502576898",
-"location": "Kucukcekmece, Istanbul, Türkiye",
-"t": 1797692478,
-"asian": false
-},
 {
 "num": "J1326",
 "title": "E-ticaret Uzmanı",
@@ -4865,6 +4811,66 @@
 "url": "https://www.linkedin.com/jobs/view/4505238225",
 "location": "Istanbul, Türkiye",
 "t": 1798182101,
+"asian": false
+},
+{
+"num": "J1620",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505228697",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798189268,
+"asian": true
+},
+{
+"num": "J1621",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506340253",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798189268,
+"asian": true
+},
+{
+"num": "J1622",
+"title": "Pazarlama Uzmanı",
+"company": "OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503898751",
+"location": "Istanbul, Türkiye",
+"t": 1798189268,
+"asian": false
+},
+{
+"num": "J1623",
+"title": "E-Ticaret Satış ve Pazarlama Kıdemli Uzmanı/Yönetmeni",
+"company": "TURK EGITIM VAKFI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504214255",
+"location": "Istanbul, Türkiye",
+"t": 1798189268,
+"asian": false
+},
+{
+"num": "J1624",
+"title": "İhracat Satış Yöneticisi",
+"company": "Balmy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504258369",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798189268,
+"asian": false
+},
+{
+"num": "J1625",
+"title": "Key Account Manager",
+"company": "Fuodix",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504246809",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798189268,
 "asian": false
 }
 ]

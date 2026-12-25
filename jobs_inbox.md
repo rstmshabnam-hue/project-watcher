@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 10:01 Istanbul
+updated: 2026-12-25 12:01 Istanbul
+
+## J1625 Key Account Manager
+- Fuodix | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
+- url: https://www.linkedin.com/jobs/view/4504246809
+
+## J1624 İhracat Satış Yöneticisi
+- Balmy | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
+- url: https://www.linkedin.com/jobs/view/4504258369
+
+## J1623 E-Ticaret Satış ve Pazarlama Kıdemli Uzmanı/Yönetmeni
+- TURK EGITIM VAKFI | Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
+- url: https://www.linkedin.com/jobs/view/4504214255
+
+## J1622 Pazarlama Uzmanı
+- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
+- url: https://www.linkedin.com/jobs/view/4503898751
+
+## J1621 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
+- url: https://www.linkedin.com/jobs/view/4506340253
+
+## J1620 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
+- url: https://www.linkedin.com/jobs/view/4505228697
 
 ## J1619 Sous Chef
 - Zorlu Performans Sanatları Merkezi | Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-25 10:01 Istanbul
 ## J1326 E-ticaret Uzmanı
 - Vi-Vet Kozmetik | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
 - url: https://www.linkedin.com/jobs/view/4502527219
-
-## J1325 Sosyal Medya
-- Garaj Furniture | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4502576898
-
-## J1324 Business Operations & Coordination Associate
-- Storennom Group | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4502585184
-
-## J1323 Bölge Satış Sorumlusu
-- Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4504336531
-
-## J1322 Operator & License Owner, Istanbul
-- Stranger Soccer | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4504324706
-
-## J1321 B2B Satış Müdürü
-- Bonne Nuit | Istanbul, Türkiye | LinkedIn | found 2026-12-19 18:01
-- url: https://www.linkedin.com/jobs/view/4502575855
-
-## J1320 Satış Elemanı
-- Op. Dr. Erhan Gezer Kliniği | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-19 16:01
-- url: https://www.linkedin.com/jobs/view/4333354014
