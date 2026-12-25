@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 22:01 Istanbul
+updated: 2026-12-26 00:01 Istanbul
+
+## J1661 Kurumsal Satış ve İş Geliştirme Uzmanı
+- Akmut Digital | Mersin, İçel, Türkiye | LinkedIn remote | found 2026-12-26 00:01
+- url: https://www.linkedin.com/jobs/view/4504278235
+
+## J1660 International Dental Sales Consultants
+- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-26 00:01
+- url: https://www.linkedin.com/jobs/view/4504264630
+
+## J1659 Postdoctoral Researcher
+- Yıldız Technical University | Istanbul, Türkiye | LinkedIn | found 2026-12-26 00:01
+- url: https://www.linkedin.com/jobs/view/4504280143
+
+## J1658 Satış Operasyonları Sorumlusu (Asian side)
+- İzibiz Bilişim Teknolojileri A.Ş. | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-26 00:01
+- url: https://www.linkedin.com/jobs/view/4504273212
 
 ## J1657 Marketing Manager - Neuromodulation
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 22:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-25 22:01 Istanbul
 ## J1362 Gayrimenkul Acentesi (Asian side)
 - TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
 - url: https://www.linkedin.com/jobs/view/4502804131
-
-## J1361 Gayrimenkul Danışmanı Girişimciliği
-- Coldwell Banker Pera Gayrimenkul | Umraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
-- url: https://www.linkedin.com/jobs/view/4502823207
-
-## J1360 Halkla İlişkiler Yönetmeni
-- AKare İletişim Yönetimi | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
-- url: https://www.linkedin.com/jobs/view/4504520400
-
-## J1359 İhracat Bölge Satış Müdürü
-- Peopool Executive | Çayırova District, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
-- url: https://www.linkedin.com/jobs/view/4500816402
-
-## J1358 Satış Danışmanı
-- Nevalife Alacaatlı | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-20 16:00
-- url: https://www.linkedin.com/jobs/view/4504328483

@@ -1902,52 +1902,16 @@
 "li:4506363241": 1798218071,
 "li:4506367146": 1798218071,
 "li:4504270536": 1798225273,
-"li:4504272436": 1798225273
+"li:4504272436": 1798225273,
+"li:4504273212": 1798232466,
+"li:4504280143": 1798232466,
+"li:4504264630": 1798232466,
+"li:4504278235": 1798232466
 },
-"counter": 1657,
-"last_run": 1798225273.1667407,
+"counter": 1661,
+"last_run": 1798232466.7353609,
 "initialized": true,
 "sent": [
-{
-"num": "J1358",
-"title": "Satış Danışmanı",
-"company": "Nevalife Alacaatlı",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4504328483",
-"location": "Ankara, Ankara, Türkiye",
-"t": 1797771657,
-"asian": false
-},
-{
-"num": "J1359",
-"title": "İhracat Bölge Satış Müdürü",
-"company": "Peopool Executive",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4500816402",
-"location": "Çayırova District, Kocaeli, Türkiye",
-"t": 1797771657,
-"asian": false
-},
-{
-"num": "J1360",
-"title": "Halkla İlişkiler Yönetmeni",
-"company": "AKare İletişim Yönetimi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504520400",
-"location": "Beylikduzu, Istanbul, Türkiye",
-"t": 1797778868,
-"asian": false
-},
-{
-"num": "J1361",
-"title": "Gayrimenkul Danışmanı Girişimciliği",
-"company": "Coldwell Banker Pera Gayrimenkul",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502823207",
-"location": "Umraniye, Istanbul, Türkiye",
-"t": 1797778868,
-"asian": false
-},
 {
 "num": "J1362",
 "title": "Gayrimenkul Acentesi",
@@ -4906,6 +4870,46 @@
 "url": "https://www.linkedin.com/jobs/view/4504272436",
 "location": "Greater Istanbul",
 "t": 1798225273,
+"asian": false
+},
+{
+"num": "J1658",
+"title": "Satış Operasyonları Sorumlusu",
+"company": "İzibiz Bilişim Teknolojileri A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504273212",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1798232466,
+"asian": true
+},
+{
+"num": "J1659",
+"title": "Postdoctoral Researcher",
+"company": "Yıldız Technical University",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504280143",
+"location": "Istanbul, Türkiye",
+"t": 1798232466,
+"asian": false
+},
+{
+"num": "J1660",
+"title": "International Dental Sales Consultants",
+"company": "Inci Dis International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504264630",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1798232466,
+"asian": false
+},
+{
+"num": "J1661",
+"title": "Kurumsal Satış ve İş Geliştirme Uzmanı",
+"company": "Akmut Digital",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504278235",
+"location": "Mersin, İçel, Türkiye",
+"t": 1798232466,
 "asian": false
 }
 ]
