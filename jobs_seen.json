@@ -1874,82 +1874,21 @@
 "li:4506342420": 1798196491,
 "li:4503889437": 1798196491,
 "li:4504213887": 1798196491,
-"li:4504234120": 1798196491
+"li:4504234120": 1798196491,
+"li:4504255677": 1798203669,
+"li:4506345926": 1798203669,
+"li:4506348855": 1798203669,
+"li:4504258600": 1798203669,
+"li:4505248268": 1798203669,
+"li:4504251949": 1798203669,
+"li:4506358013": 1798203669,
+"li:4504252860": 1798203669,
+"li:4487868388": 1798203669
 },
-"counter": 1632,
-"last_run": 1798196491.0594158,
+"counter": 1639,
+"last_run": 1798203669.3030427,
 "initialized": true,
 "sent": [
-{
-"num": "J1333",
-"title": "Sales Enablement Manager, Digital Pathology",
-"company": "Leica Biosystems",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4471415675",
-"location": "Greater Istanbul",
-"t": 1797699661,
-"asian": false
-},
-{
-"num": "J1334",
-"title": "Assistente alle vendite internazionali e allo sviluppo commerciale (part-time/tirocinio)",
-"company": "Umt Endüstriyel Ürünleri San Tic Ltd Şti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504168296",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797699661,
-"asian": false
-},
-{
-"num": "J1335",
-"title": "Corporate Sales Specialist",
-"company": "Randstad Türkiye",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4337461488",
-"location": "Istanbul, Türkiye",
-"t": 1797699661,
-"asian": false
-},
-{
-"num": "J1336",
-"title": "B2B PARTNERSHIP MANAGER",
-"company": "TRU PROPERTY TURKEY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502808053",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797706885,
-"asian": true
-},
-{
-"num": "J1337",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502802114",
-"location": "Greater Istanbul",
-"t": 1797706885,
-"asian": false
-},
-{
-"num": "J1338",
-"title": "Influencer Marketing Uzmanı (Junior)",
-"company": "Superlike",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504355470",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1797706885,
-"asian": false
-},
-{
-"num": "J1339",
-"title": "B2B Saha Satış Temsilcisi",
-"company": "Bonne Nuit",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502574935",
-"location": "Istanbul, Türkiye",
-"t": 1797714057,
-"asian": false
-},
 {
 "num": "J1340",
 "title": "JUNIOR PROPERTY ADVISOR",
@@ -4878,6 +4817,76 @@
 "url": "https://www.linkedin.com/jobs/view/4504234120",
 "location": "Karatay, Konya, Türkiye",
 "t": 1798196491,
+"asian": false
+},
+{
+"num": "J1633",
+"title": "İhracat Müdürü",
+"company": "PınarOnline",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504255677",
+"location": "Istanbul, Türkiye",
+"t": 1798203669,
+"asian": false
+},
+{
+"num": "J1634",
+"title": "Havayolu Satış Uzmanı - İstanbul",
+"company": "Yusen Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506345926",
+"location": "Istanbul, Türkiye",
+"t": 1798203669,
+"asian": false
+},
+{
+"num": "J1635",
+"title": "Denizyolu Satış Uzmanı - İstanbul",
+"company": "Yusen Logistics",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506348855",
+"location": "Istanbul, Türkiye",
+"t": 1798203669,
+"asian": false
+},
+{
+"num": "J1636",
+"title": "Uluslararası Satış ve İş Geliştirme Uzmanı - Havacılık Teknolojileri",
+"company": "Junosis Technology",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504258600",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798203669,
+"asian": false
+},
+{
+"num": "J1637",
+"title": "Export Sales Jr. Specialist",
+"company": "Sincanlı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505248268",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798203669,
+"asian": true
+},
+{
+"num": "J1638",
+"title": "-Sales Specialist",
+"company": "KTM",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504251949",
+"location": "Kadıköy, Istanbul, Türkiye",
+"t": 1798203669,
+"asian": true
+},
+{
+"num": "J1639",
+"title": "Veritabanı Teknik Hizmet Danışmanı",
+"company": "KoçSistem",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504252860",
+"location": "Istanbul, Türkiye",
+"t": 1798203669,
 "asian": false
 }
 ]

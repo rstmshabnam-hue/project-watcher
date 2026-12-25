@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 14:01 Istanbul
+updated: 2026-12-25 16:01 Istanbul
+
+## J1639 Veritabanı Teknik Hizmet Danışmanı
+- KoçSistem | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4504252860
+
+## J1638 -Sales Specialist (Asian side)
+- KTM | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4504251949
+
+## J1637 Export Sales Jr. Specialist (Asian side)
+- Sincanlı | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4505248268
+
+## J1636 Uluslararası Satış ve İş Geliştirme Uzmanı - Havacılık Teknolojileri
+- Junosis Technology | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4504258600
+
+## J1635 Denizyolu Satış Uzmanı - İstanbul
+- Yusen Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4506348855
+
+## J1634 Havayolu Satış Uzmanı - İstanbul
+- Yusen Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4506345926
+
+## J1633 İhracat Müdürü
+- PınarOnline | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
+- url: https://www.linkedin.com/jobs/view/4504255677
 
 ## J1632 Satış Sorumlusu
 - Selcuk Metal Group Company | Karatay, Konya, Türkiye | LinkedIn remote | found 2026-12-25 14:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-25 14:01 Istanbul
 ## J1340 JUNIOR PROPERTY ADVISOR (Asian side)
 - TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
 - url: https://www.linkedin.com/jobs/view/4502585929
-
-## J1339 B2B Saha Satış Temsilcisi
-- Bonne Nuit | Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
-- url: https://www.linkedin.com/jobs/view/4502574935
-
-## J1338 Influencer Marketing Uzmanı (Junior)
-- Superlike | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-19 22:01
-- url: https://www.linkedin.com/jobs/view/4504355470
-
-## J1337 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-19 22:01
-- url: https://www.linkedin.com/jobs/view/4502802114
-
-## J1336 B2B PARTNERSHIP MANAGER (Asian side)
-- TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-19 22:01
-- url: https://www.linkedin.com/jobs/view/4502808053
-
-## J1335 Corporate Sales Specialist
-- Randstad Türkiye | Istanbul, Türkiye | LinkedIn remote | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4337461488
-
-## J1334 Assistente alle vendite internazionali e allo sviluppo commerciale (part-time/tirocinio)
-- Umt Endüstriyel Ürünleri San Tic Ltd Şti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4504168296
-
-## J1333 Sales Enablement Manager, Digital Pathology
-- Leica Biosystems | Greater Istanbul | LinkedIn | found 2026-12-19 20:01
-- url: https://www.linkedin.com/jobs/view/4471415675
