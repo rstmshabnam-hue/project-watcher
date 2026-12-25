@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 02:01 Istanbul
+updated: 2026-12-25 04:00 Istanbul
+
+## J1612 Sales Manager
+- idenfit | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-25 04:00
+- url: https://www.linkedin.com/jobs/view/4503880806
 
 ## J1611 Business Development Manager
 - Limo Miami | Türkiye | LinkedIn remote | found 2026-12-25 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-25 02:01 Istanbul
 ## J1313 ERP UZMANI (Asian side)
 - Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
 - url: https://www.linkedin.com/jobs/view/4502515438
-
-## J1312 Ferroalloys Trader – Türkiye
-- Established international metals trading house with five decades' legacy | Istanbul, Türkiye | LinkedIn | found 2026-12-19 14:01
-- url: https://www.linkedin.com/jobs/view/4503351875
