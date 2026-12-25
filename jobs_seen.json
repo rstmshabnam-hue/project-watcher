@@ -1883,152 +1883,27 @@
 "li:4504251949": 1798203669,
 "li:4506358013": 1798203669,
 "li:4504252860": 1798203669,
-"li:4487868388": 1798203669
+"li:4487868388": 1798203669,
+"li:4506342726": 1798210881,
+"li:4504250611": 1798210881,
+"li:4506354111": 1798210881,
+"li:4506354281": 1798210881,
+"li:4446577248": 1798210881,
+"li:4506344585": 1798210881,
+"li:4504263535": 1798210881,
+"li:4506353119": 1798210881,
+"li:4506343618": 1798210881,
+"li:4504245829": 1798210881,
+"li:4495472736": 1798210881,
+"li:4504255899": 1798210881,
+"li:4504252684": 1798210881,
+"li:4504259577": 1798210881,
+"li:4504268296": 1798210881
 },
-"counter": 1639,
-"last_run": 1798203669.3030427,
+"counter": 1653,
+"last_run": 1798210881.6304822,
 "initialized": true,
 "sent": [
-{
-"num": "J1340",
-"title": "JUNIOR PROPERTY ADVISOR",
-"company": "TRU PROPERTY TURKEY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502585929",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797714057,
-"asian": true
-},
-{
-"num": "J1341",
-"title": "Pilates Eğitmeni",
-"company": "Evren Aydın Pilates&Functional Training Studio",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502594645",
-"location": "Beşiktaş, Istanbul, Türkiye",
-"t": 1797714057,
-"asian": false
-},
-{
-"num": "J1342",
-"title": "bölge satış yöneticisi",
-"company": "VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502587891",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797721261,
-"asian": false
-},
-{
-"num": "J1343",
-"title": "Satış ve Pazarlama Uzmanı (Yurt İçi)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502810017",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797721261,
-"asian": true
-},
-{
-"num": "J1344",
-"title": "Student Marketeer - İstanbul Okan Üniversitesi",
-"company": "Red Bull",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4434485505",
-"location": "Greater Istanbul",
-"t": 1797721261,
-"asian": false
-},
-{
-"num": "J1345",
-"title": "Marketing Procurement Manager",
-"company": "Diageo Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495836815",
-"location": "Istanbul, Türkiye",
-"t": 1797728455,
-"asian": false
-},
-{
-"num": "J1346",
-"title": "Satış mütəxəssisi",
-"company": "Claimont Gıda Sanayi A.Ş",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502806157",
-"location": "Esenyurt, Istanbul, Türkiye",
-"t": 1797728455,
-"asian": false
-},
-{
-"num": "J1347",
-"title": "Product Manager",
-"company": "Carrier",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503370918",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797735653,
-"asian": true
-},
-{
-"num": "J1348",
-"title": "Sales Representative - Şanlıurfa",
-"company": "Reckitt",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4495887586",
-"location": "Şanlıurfa, Şanliurfa, Türkiye",
-"t": 1797742861,
-"asian": false
-},
-{
-"num": "J1349",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502802898",
-"location": "Greater Istanbul",
-"t": 1797750082,
-"asian": false
-},
-{
-"num": "J1350",
-"title": "Sağlık Sigortası Temsilcisi",
-"company": "Solara Sigorta Aracılık Hizmetleri Limited Şirketi - Çetaş Otomativ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501678407",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797764459,
-"asian": false
-},
-{
-"num": "J1351",
-"title": "Almanca Bilen Satış Temsilcisi",
-"company": "TELUS Digital",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4416635942",
-"location": "Greater Istanbul",
-"t": 1797764459,
-"asian": false
-},
-{
-"num": "J1352",
-"title": "Performans Pazarlaması Uzmanı",
-"company": "Interval",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502821465",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797764459,
-"asian": false
-},
-{
-"num": "J1353",
-"title": "Online Content Specialist, Professional Products",
-"company": "L'Oréal",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4495326220",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797764459,
-"asian": false
-},
 {
 "num": "J1354",
 "title": "Araştırmacı",
@@ -4887,6 +4762,146 @@
 "url": "https://www.linkedin.com/jobs/view/4504252860",
 "location": "Istanbul, Türkiye",
 "t": 1798203669,
+"asian": false
+},
+{
+"num": "J1640",
+"title": "Business Excellence Executive",
+"company": "Viatris",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506342726",
+"location": "Ortaköy, Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1641",
+"title": "Strateji ve İş Geliştirme Uzmanı",
+"company": "İlko Pharmaceuticals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504250611",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1642",
+"title": "Dijital Pazarlama Uzmanı",
+"company": "Allbatross Securities",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506354111",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1643",
+"title": "GROWTH MARKETING MANAGER",
+"company": "Astera Career and Consultancy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506354281",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1644",
+"title": "Growth Manager - New Grad",
+"company": "Good Job Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4446577248",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1645",
+"title": "Marketing Specialist",
+"company": "ABB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506344585",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1646",
+"title": "Growth Specialist (New Grad)",
+"company": "Agave Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504263535",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1647",
+"title": "E-ticaret Uzmanı",
+"company": "Ticaretus E-ticaret Danışmanlığı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506353119",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1648",
+"title": "Sales & Trade Marketing Planner",
+"company": "Mondelēz International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506343618",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1649",
+"title": "Marketing Communication Lead",
+"company": "Groupe SEB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504245829",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1650",
+"title": "Service Sales Support Representative (German Speaker)",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495472736",
+"location": "Greater Istanbul",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1651",
+"title": "Sales Representative (English)",
+"company": "Think Teknoloji Danışmanlık",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504255899",
+"location": "Istanbul, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1652",
+"title": "Kilit Müşteri Yöneticisi(Ankara)",
+"company": "MultiSport Türkiye",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504259577",
+"location": "Ankara, Türkiye",
+"t": 1798210881,
+"asian": false
+},
+{
+"num": "J1653",
+"title": "Saha Satış Personeli",
+"company": "HMS Hotel Software",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504268296",
+"location": "Denizli, Denizli, Türkiye",
+"t": 1798210881,
 "asian": false
 }
 ]

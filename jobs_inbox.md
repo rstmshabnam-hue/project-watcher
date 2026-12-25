@@ -1,5 +1,61 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 16:01 Istanbul
+updated: 2026-12-25 18:01 Istanbul
+
+## J1653 Saha Satış Personeli
+- HMS Hotel Software | Denizli, Denizli, Türkiye | LinkedIn remote | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4504268296
+
+## J1652 Kilit Müşteri Yöneticisi(Ankara)
+- MultiSport Türkiye | Ankara, Türkiye | LinkedIn remote | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4504259577
+
+## J1651 Sales Representative (English)
+- Think Teknoloji Danışmanlık | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4504255899
+
+## J1650 Service Sales Support Representative (German Speaker)
+- Eaton | Greater Istanbul | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4495472736
+
+## J1649 Marketing Communication Lead
+- Groupe SEB | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4504245829
+
+## J1648 Sales & Trade Marketing Planner
+- Mondelēz International | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4506343618
+
+## J1647 E-ticaret Uzmanı
+- Ticaretus E-ticaret Danışmanlığı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4506353119
+
+## J1646 Growth Specialist (New Grad)
+- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4504263535
+
+## J1645 Marketing Specialist
+- ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4506344585
+
+## J1644 Growth Manager - New Grad
+- Good Job Games | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4446577248
+
+## J1643 GROWTH MARKETING MANAGER
+- Astera Career and Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4506354281
+
+## J1642 Dijital Pazarlama Uzmanı
+- Allbatross Securities | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4506354111
+
+## J1641 Strateji ve İş Geliştirme Uzmanı
+- İlko Pharmaceuticals | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4504250611
+
+## J1640 Business Excellence Executive
+- Viatris | Ortaköy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
+- url: https://www.linkedin.com/jobs/view/4506342726
 
 ## J1639 Veritabanı Teknik Hizmet Danışmanı
 - KoçSistem | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
@@ -1144,59 +1200,3 @@ updated: 2026-12-25 16:01 Istanbul
 ## J1354 Araştırmacı
 - Remax/Hazine | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 16:00
 - url: https://www.linkedin.com/jobs/view/4502814905
-
-## J1353 Online Content Specialist, Professional Products
-- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
-- url: https://www.linkedin.com/jobs/view/4495326220
-
-## J1352 Performans Pazarlaması Uzmanı
-- Interval | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
-- url: https://www.linkedin.com/jobs/view/4502821465
-
-## J1351 Almanca Bilen Satış Temsilcisi
-- TELUS Digital | Greater Istanbul | LinkedIn | found 2026-12-20 14:00
-- url: https://www.linkedin.com/jobs/view/4416635942
-
-## J1350 Sağlık Sigortası Temsilcisi
-- Solara Sigorta Aracılık Hizmetleri Limited Şirketi - Çetaş Otomativ | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-20 14:00
-- url: https://www.linkedin.com/jobs/view/4501678407
-
-## J1349 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-20 10:01
-- url: https://www.linkedin.com/jobs/view/4502802898
-
-## J1348 Sales Representative - Şanlıurfa
-- Reckitt | Şanlıurfa, Şanliurfa, Türkiye | LinkedIn remote | found 2026-12-20 08:01
-- url: https://www.linkedin.com/jobs/view/4495887586
-
-## J1347 Product Manager (Asian side)
-- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 06:00
-- url: https://www.linkedin.com/jobs/view/4503370918
-
-## J1346 Satış mütəxəssisi
-- Claimont Gıda Sanayi A.Ş | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-20 04:00
-- url: https://www.linkedin.com/jobs/view/4502806157
-
-## J1345 Marketing Procurement Manager
-- Diageo Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-20 04:00
-- url: https://www.linkedin.com/jobs/view/4495836815
-
-## J1344 Student Marketeer - İstanbul Okan Üniversitesi
-- Red Bull | Greater Istanbul | LinkedIn | found 2026-12-20 02:01
-- url: https://www.linkedin.com/jobs/view/4434485505
-
-## J1343 Satış ve Pazarlama Uzmanı (Yurt İçi) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-20 02:01
-- url: https://www.linkedin.com/jobs/view/4502810017
-
-## J1342 bölge satış yöneticisi
-- VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 02:01
-- url: https://www.linkedin.com/jobs/view/4502587891
-
-## J1341 Pilates Eğitmeni
-- Evren Aydın Pilates&Functional Training Studio | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
-- url: https://www.linkedin.com/jobs/view/4502594645
-
-## J1340 JUNIOR PROPERTY ADVISOR (Asian side)
-- TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 00:00
-- url: https://www.linkedin.com/jobs/view/4502585929
