@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 05:31 Istanbul
+updated: 2026-12-25 06:31 Istanbul
+
+## F8445 Prepare Family Court Filing Documents
+- found: 2026-12-25 06:31 | AUD 30.0-250.0 fixed | bids: 14
+- skills: Legal Research, Legal Writing, Family Law, Legal Assistance, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-writing/Prepare-Family-Court-Filing-Documents
+- I need an affidavit and amended initiating application prepared and ready to file in the Federal Cir
+
+## F8444 Executive Assistant for Online Research
+- found: 2026-12-25 06:31 | USD 2.0-8.0 hourly | bids: 16
+- skills: Data Entry, Research, Report Writing, Web Search, Internet Research, Data Analysis
+- url: https://www.freelancer.com/projects/data-collection/Executive-Assistant-for-Online-Research
+- I need executive assistant support focused on research work, specifically online research for target
+
+## F8443 Network Technician Needed to Diagnose and Fix Slow Ethernet Connection at High School
+- found: 2026-12-25 06:31 | USD 30.0-250.0 fixed | bids: 17
+- skills: Wireless, Computer Security, Troubleshooting, Cisco, Network Administration, Network Security
+- url: https://www.freelancer.com/projects/network-engineer/Network-Technician-Needed-Diagnose-Fix
+- We are looking for an experienced network technician to investigate and resolve a slow wired network
+
+## F8442 Local Distributor Partnership for Crystal Pet Collars
+- found: 2026-12-25 06:31 | SGD 30.0-250.0 fixed | bids: 2
+- skills: Sales, Marketing, Brand Management, Retail Sales, Account Management, Customer Retention
+- url: https://www.freelancer.com/projects/sales/Local-Distributor-Partnership-for
+- I am a Chinese manufacturer and supplier of crystal pet collars, genuine leather magnetic pet collar
 
 ## F8441 Recover Instagram Account Locked by 2FA
 - found: 2026-12-25 05:31 | USD 10.0-30.0 fixed | bids: 0
@@ -4644,39 +4668,3 @@ updated: 2026-12-25 05:31 Istanbul
 - skills: Sales, Statistics, Analytics, Statistical Analysis, SPSS Statistics, Digital Marketing
 - url: https://www.freelancer.com/projects/lead-generation/Academic-Services-Client-Acquisition
 - Commission-Based Client Acquisition Agent – Academic & Research Services Position: Freelance Busine
-
-## F7667 Sales Komisi untuk Solusi E-Commerce
-- found: 2026-12-22 05:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Internet Marketing, SEO, Link Building, Sales, Advertising, Account Management
-- url: https://www.freelancer.com/projects/account-management/Sales-Komisi-untuk-Solusi-Commerce
-- Judul Proyek: Dibutuhkan Tenaga Penjualan Berbasis Komisi - Solusi E-Commerce & Aplikasi Manajemen T
-
-## F7666 Local Lead Generation Marketing Project
-- found: 2026-12-22 05:31 | USD 30.0-250.0 fixed | bids: 74
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Advertising, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Local-Lead-Generation-Marketing-Project
-- I need ongoing digital marketing support focused on generating more qualified leads and enquiries fr
-
-## F7665 STAR Virtual Recruiter for hiring support
-- found: 2026-12-22 05:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Human Resources, Recruitment
-- url: https://www.freelancer.com/projects/human-resources/Virtual-Recruiter-for-hiring-support
-- Hi, I am looking for a recruiter who can hire North America developers to work for our company in sa
-
-## F7664 STAR Verified US Wealth Manager CFO Leads
-- found: 2026-12-22 05:31 | USD 30.0-250.0 fixed | bids: 26
-- skills: Data Entry, Excel, CRM, Leads, Web Search, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/Verified-Wealth-Manager-CFO-Leads
-- I need a large, verified lead list of 5,000000 contacts in the United States, with a mix of wealth m
-
-## F7663 Wedding Portrait Shadow Retouch
-- found: 2026-12-22 05:31 | USD 10.0-30.0 fixed | bids: 62
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Portrait-Shadow-Retouch
-- I need a skilled photo retoucher to enhance a wedding group portrait. The image has unusual lighting
-
-## F7662 STAR Datadog Dashboard Setup
-- found: 2026-12-22 05:31 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Data Analytics, Data Visualization, Application Performance Monitoring, Performance Tuning, Cloud Monitoring
-- url: https://www.freelancer.com/projects/application-performance-monitoring/Datadog-Dashboard-Setup
-- I need a comprehensive Datadog dashboard to monitor application performance and errors. The dashboar
