@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 09:32 Istanbul
+updated: 2026-12-25 10:31 Istanbul
+
+## F8490 Art Sales Lead Generation Manager
+- found: 2026-12-25 10:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Marketing, Advertising, Leads, Account Management
+- url: https://www.freelancer.com/projects/lead-generation/Art-Sales-Lead-Generation-Manager
+- I need support promoting and selling my original paintings and drawings by finding interested buyers
+
+## F8489 Qualified Business Lead Research
+- found: 2026-12-25 10:31 | EUR 250.0-750.0 fixed | bids: 30
+- skills: Data Entry, Research, Leads, Business Analysis, Market Research, Internet Research
+- url: https://www.freelancer.com/projects/business-analysis/Qualified-Business-Lead-Research
+- I need help finding qualified business leads for my outreach efforts. Please research and compile re
+
+## F8488 STAR Easy Online Store for Handmade Goods
+- found: 2026-12-25 10:31 | INR 12500.0-37500.0 fixed | bids: 119
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-design/Easy-Online-Store-for-Handmade
+- I need a website or online store designed to sell food, handmade items, or custom-made products onli
+
+## F8487 Fashion Product Descriptions That Sell
+- found: 2026-12-25 10:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Copywriting, Branding, Advertising, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/fashion-writing/Fashion-Product-Descriptions-That-Sell
+- I need engaging product descriptions for clothing and fashion items in an online store. The content 
+
+## F8486 Business Market Research Report
+- found: 2026-12-25 10:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Research, Technical Writing, Report Writing, Business Analysis, Market Research, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Business-Market-Research-Report
+- I need a well-written research report or article focused on a business or market topic. The final pi
+
+## F8485 End-to-End Startup Fundraising Support
+- found: 2026-12-25 10:31 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Business Plans, Business Analysis, Market Research, Fundraising, Business Writing, Pitch Deck Writing
+- url: https://www.freelancer.com/projects/fundraising/End-End-Startup-Fundraising-Support
+- I need end-to-end support to raise funding for an operating business that already has customers or s
+
+## F8484 Data Cabling Work Reports
+- found: 2026-12-25 10:31 | HKD 115.0-200.0 hourly | bids: 41
+- skills: Project Management, Technical Writing, Report Writing, Content Strategy, Documentation, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Data-Cabling-Work-Reports
+- I need help creating clear, professional work reports and progress updates for data cabling projects
+
+## F8483 Optimize Two Retail Google Profiles
+- found: 2026-12-25 10:31 | INR 600.0-1500.0 fixed | bids: 27
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Optimize-Two-Retail-Google-Profiles
+- I need SEO support for two retail shop Google Business Profiles. The main goal is to increase store 
+
+## F8482 HOT STAR Convert Excel Workbook to PDF
+- found: 2026-12-25 10:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40882885
+- I need an Excel workbook converted to a PDF, including all sheets in the workbook. The PDF should pr
+
+## F8481 AI Local SEO Setup
+- found: 2026-12-25 10:31 | USD 10.0-30.0 fixed | bids: 91
+- skills: Internet Marketing, SEO, Link Building, Marketing, Keyword Research, Website Optimization
+- url: https://www.freelancer.com/projects/ai-content-creation/Local-SEO-Setup
+- I need an AI-powered SEO setup to improve my local search visibility for a service business that vis
+
+## F8480 Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation
+- found: 2026-12-25 10:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Python, Scientific Research, Quantum, Mathematics, Physics, NumPy
+- url: https://www.freelancer.com/projects/quantum/Quantum-Optics-Multiphoton-Entanglement
+- Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation I am
 
 ## F8479 Employee Fire Safety Training
 - found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 2
@@ -4698,69 +4764,3 @@ updated: 2026-12-25 09:32 Istanbul
 - skills: Python, Web Scraping, Software Architecture, Salesforce.com, AI Text-to-text, AI Chatbot Development
 - url: https://www.freelancer.com/projects/ai-chatbot-development/Customer-Retention-Automation
 - My priority is clear: use AI to unlock new revenue by keeping more customers engaged, satisfied, and
-
-## F7696 Improve Website and Business Copy
-- found: 2026-12-22 09:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/copy-editing/Improve-Website-Business-Copy
-- I need my existing website or business text checked and improved for clarity, grammar, tone, and ove
-
-## F7695 STAR Create a Bold Product Thumbnail
-- found: 2026-12-22 09:31 | INR 600.0-1500.0 fixed | bids: 30
-- skills: Website Design, Graphic Design, Photoshop, HTML, Advertisement Design, Visual Design
-- url: https://www.freelancer.com/projects/advertisement-design/Create-Bold-Product-Thumbnail
-- I need one unpaid thumbnail sample that is bold and eye-catching with large text. The design should 
-
-## F7694 Article and Website Content Writing
-- found: 2026-12-22 09:31 | USD 15.0-25.0 hourly | bids: 74
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Article-Website-Content-Writing-40878612
-- I need high-quality article or website content written clearly, accurately, and professionally. The 
-
-## F7693 STAR US-Based Company Owner or CFO for Non-Binding Letter of Interest
-- found: 2026-12-22 09:31 | USD 150.0-300.0 fixed | bids: 13
-- skills: Accounting, Excel, Financial Research, Finance, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Based-Company-Owner-CFO-for
-- I am seeking a US-based company owner or CFO to provide a non-binding letter of interest for my fina
-
-## F7692 Drive New Sales for Fashion Store
-- found: 2026-12-22 09:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Internet Marketing, Sales, Marketing, Advertising, eCommerce, Affiliate Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-New-Sales-for-Fashion
-- I need marketing support for my e-commerce website selling Clothing and fashion items, with the main
-
-## F7691 Review NSW Duplex Plans
-- found: 2026-12-22 09:31 | AUD 30.0-250.0 fixed | bids: 1
-- skills: Building Architecture, Home Design, AutoCAD, Autodesk Revit, Compliance, Building Design
-- url: https://www.freelancer.com/projects/architectural-engineering/Review-NSW-Duplex-Plans
-- I need an experienced architect to review detailed floor plans and elevations for a side-by-side sem
-
-## F7690 STAR Advanced Excel Attendance Report -- 2
-- found: 2026-12-22 09:31 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Advanced-Excel-Attendance-Report
-- I need an Advanced Excel employee attendance report built with accurate formulas and clear reporting
-
-## F7689 STAR Extract Online Prices to Excel
-- found: 2026-12-22 09:31 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Extraction, Data Analysis
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Online-Prices-Excel
-- I need product pricing collected from a website or online store and organized into an Excel file. Fo
-
-## F7688 Wholesaler Exhibitor Booth Sell Agent for virual events
-- found: 2026-12-22 09:31 | CAD 30.0-250.0 fixed | bids: 15
-- skills: Sales, Marketing, Market Research, Social Media Marketing, Digital Marketing, Sales Promotion
-- url: https://www.freelancer.com/projects/sales/Wholesaler-Exhibitor-Booth-Sell-Agent
-- I am looking for someone to help us sell booths to the wholesalers from Asian market, Indian market 
-
-## F7687 STAR AI WhatsApp Lead Automation
-- found: 2026-12-22 09:31 | INR 1500.0-12500.0 fixed | bids: 45
-- skills: Lead Generation, API Development, AI Chatbot, AI Content Creation, AI Development, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot/WhatsApp-Lead-Automation
-- I need a complete AI-powered automation that finds businesses on Google based on business type and c
-
-## F7686 STAR Claude Marketing Automation for Beauty Brand
-- found: 2026-12-22 09:31 | AUD 30.0-250.0 fixed | bids: 92
-- skills: AI Chatbot, AI Content Creation, AI Writing, Claude (Anthropic), AI Automation, AI Workflow Automation
-- url: https://www.freelancer.com/projects/ai-content-creation/Claude-Marketing-Automation-for-Beauty
-- I need a Claude automation setup to streamline marketing content creation for my beauty business, wi
