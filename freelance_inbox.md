@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 07:31 Istanbul
+updated: 2026-12-25 08:31 Istanbul
+
+## F8464 Global Business Contact List Research
+- found: 2026-12-25 08:31 | CAD 30.0-250.0 fixed | bids: 60
+- skills: Data Entry, Research, Web Scraping, Web Search, Market Research, Data Extraction
+- url: https://www.freelancer.com/projects/data-collection/Global-Business-Contact-List-Research
+- I need the following of the company name, addres, phone, email and website. 1. List of Wholesalers c
+
+## F8463 Skopje Institution Verification Visit
+- found: 2026-12-25 08:31 | USD 40.0-45.0 fixed | bids: 0
+- skills: Photography, Project Management, Research, Report Writing, Customer Service, Administrative Support
+- url: https://www.freelancer.com/projects/photography/Skopje-Institution-Verification-Visit
+- I need an in-person visit completed at an assigned institution in Skopje, North Macedonia. During th
+
+## F8462 STAR OCR and text Extraction for 600 PDFs
+- found: 2026-12-25 08:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Data Entry, Excel, PDF, OCR, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/OCR-text-Extraction-for-PDFs
+- I need text extracted from approximately 600 PDF files containing multiple-choice questions, includi
+
+## F8461 Convert Scanned PDF to Word
+- found: 2026-12-25 08:31 | USD 2.0-8.0 hourly | bids: 9
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Microsoft Office
+- url: https://www.freelancer.com/projects/data-entry/Convert-Scanned-PDF-Word-40882733
+- I need an English scanned PDF accurately typed and converted into an editable Microsoft Word documen
+
+## F8460 Design UI/UX for Property Records App
+- found: 2026-12-25 08:31 | USD 30.0-250.0 fixed | bids: 70
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/ui-design/Design-for-Property-Records-App
+- Title: UI/UX Designer Needed for a Property Records Web App (Any Design Tool) ABOUT THE PROJECT I 
+
+## F8459 STAR Accurate Document-to-Sheets Data Entry
+- found: 2026-12-25 08:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Google Sheets, Data Collection
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Document-Sheets-Data-Entry
+- I need text from documents or images copied and entered into Google Sheets. The text must be typed e
+
+## F8458 STAR PDF Contacts Data Entry
+- found: 2026-12-25 08:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/PDF-Contacts-Data-Entry
+- I need data copied accurately from PDF files into Excel or Google Sheets. The PDFs mainly contain li
+
+## F8457 Optimize Google Ads Performance
+- found: 2026-12-25 08:31 | INR 12500.0-37500.0 fixed | bids: 33
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/advertising/Optimize-Google-Ads-Performance
+- I need help improving Google Ads performance while reducing wasted spend. The focus is on Search ads
 
 ## F8456 Grow Organic Traffic and Brand Reach
 - found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 21
@@ -4656,51 +4704,3 @@ updated: 2026-12-25 07:31 Istanbul
 - skills: Financial Research, Report Writing, Finance, Research Writing, Business Analysis, Market Research
 - url: https://www.freelancer.com/projects/data-collection/Debt-Management-Capital-Financing
 - Conducted an academic research project on Debt Management and Capital Financing as part of my MBA in
-
-## F7680 STAR Find Qualified Business Leads
-- found: 2026-12-22 07:31 | USD 10.0-30.0 fixed | bids: 25
-- skills: Data Entry, Excel, Sales, Leads, Web Search, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/Find-Qualified-Business-Leads
-- I need a targeted lead list of medium-sized growing businesses that may buy my product or service. 
-
-## F7679 Custom Graphite Garden Portrait UNDER 500 RS IF POSSIBL EONLY THEN BID
-- found: 2026-12-22 07:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Sketching, Art Consulting
-- url: https://www.freelancer.com/projects/drawing/Custom-Graphite-Garden-Portrait-UNDER
-- I need an original hand-drawn graphite pencil portrait in a polished sketchbook illustration style, 
-
-## F7678 Verify School Certificate in Lima
-- found: 2026-12-22 07:31 | INR 1250.0-2500.0 hourly | bids: 2
-- skills: Research, Legal Research, Public Relations, Compliance, Documentation, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Verify-School-Certificate-Lima
-- I need help verifying an educational certificate issued by a school or high school in Lima, Peru. Th
-
-## F7677 STAR Convert Figma Designs to Bootstrap
-- found: 2026-12-22 07:31 | INR 1500.0-12500.0 fixed | bids: 69
-- skills: AJAX, CSS, PSD to HTML, HTML, Bootstrap, Frontend Development
-- url: https://www.freelancer.com/projects/figma/Convert-Figma-Designs-Bootstrap
-- I need several website pages converted from a Figma or Adobe XD design file into clean, responsive B
-
-## F7676 STAR Extract Product Prices to Excel
-- found: 2026-12-22 07:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Extraction, Data Visualization
-- url: https://www.freelancer.com/projects/data-collection/Extract-Product-Prices-Excel
-- I need price data collected from specific websites that I will provide. Please compile the results i
-
-## F7675 STAR Accurate Multi-Format Data Entry
-- found: 2026-12-22 07:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Multi-Format-Data-Entry
-- I need data entered from Word documents, PDFs, images, and other mixed file types into Excel or Goog
-
-## F7674 Legal Review for Writing Platform
-- found: 2026-12-22 07:31 | USD 30.0-250.0 fixed | bids: 8
-- skills: Legal, Contracts, Legal Research, Legal Writing, Legal Consultation, Legal Review
-- url: https://www.freelancer.com/projects/legal-review/Legal-Review-for-Writing-Platform
-- I need an experienced lawyer to revise and strengthen the legal framework for an international onlin
-
-## F7673 AI-Assisted Remote Job Research & Career Support
-- found: 2026-12-22 07:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Data Entry, Research, Virtual Assistant, Web Search, Recruitment, Internet Research
-- url: https://www.freelancer.com/projects/data-collection/Assisted-Remote-Job-Research-Career
-- I'm looking for skilled freelancers to research and verify genuine remote job opportunities for appl
