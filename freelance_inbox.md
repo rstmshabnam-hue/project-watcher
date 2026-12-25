@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 22:31 Istanbul
+updated: 2026-12-25 23:31 Istanbul
+
+## F8627 Joint Venture for Mixed-Use Development
+- found: 2026-12-25 23:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Project Management, Financial Consulting, Construction, Construction Management
+- url: https://www.freelancer.com/projects/construction/Joint-Venture-for-Mixed-Use
+- I own a regional shopping center and am planning a major mixed-use expansion, including residential 
+
+## F8626 Blog and article writing
+- found: 2026-12-25 23:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Blog-article-writing-40883541
+- I need well-researched, easy-to-read blog posts and articles on client-provided topics, written for 
+
+## F8625 Manage Amazon and Shopify Stores -- 2
+- found: 2026-12-25 23:31 | USD 8.0-15.0 hourly | bids: 18
+- skills: Order Processing, Inventory Management, Product Management, Shopify, Customer Service, Digital Marketing
+- url: https://www.freelancer.com/projects/amazon/Manage-Amazon-Shopify-Stores
+- I need ongoing management for both my Amazon and Shopify stores, with a primary focus on handling da
+
+## F8624 Student Resume for Business Internship
+- found: 2026-12-25 23:31 | EUR 8.0-30.0 fixed | bids: 29
+- skills: Copywriting, Marketing, Editing, Finance, Resumes, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship
+- I need a polished student or internship resume tailored for Business, marketing, or finance opportun
+
+## F8623 STAR Software Engineering Technical Consultant
+- found: 2026-12-25 23:31 | USD 22.0-25.0 hourly | bids: 109
+- skills: JavaScript, Python, Cloud Computing, Software Architecture, Test Automation, Software Development
+- url: https://www.freelancer.com/projects/software-development/Software-Engineering-Technical
+- We are looking for an experienced Software Engineering Technical Consultant to provide technical gui
+
+## F8622 HOT STAR TallyPrime Bookkeeping for Multiple Companies
+- found: 2026-12-25 23:31 | USD 750.0-1500.0 fixed | bids: 4
+- skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Accounting
+- url: https://www.freelancer.com/projects/bookkeeping/TallyPrime-Bookkeeping-for-Multiple
+- I need ongoing TallyPrime accounting support for more than five companies, covering accurate day-to-
 
 ## F8621 Top 10 U.S. Lumber Dividend Stocks
 - found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 63
@@ -4314,87 +4350,3 @@ updated: 2026-12-25 22:31 Istanbul
 - skills: Graphic Design, Photoshop, Branding, YouTube, Photo Editing, Creative Design
 - url: https://www.freelancer.com/projects/youtube/Luxury-Travel-Thumbnail-Designer
 - I'm looking for a sharp, reliable designer to create thumbnails for my luxury solo travel brand www.
-
-## F7902 SDR B2B Freelance – Captación de clientes para empresa tecnológica española
-- found: 2026-12-22 22:31 | EUR 30.0-250.0 fixed | bids: 2
-- skills: Sales, Market Research, Email Marketing, Digital Marketing, SaaS Sales, Account Management
-- url: https://www.freelancer.com/projects/b2b-marketing/SDR-Freelance-Captaci-clientes-para
-- En BlackHold Consulting estamos ampliando nuestro departamento comercial y buscamos profesionales es
-
-## F7901 In-Person HR Interviewer in Greensboro, NC
-- found: 2026-12-22 22:31 | USD 59.0-60.0 fixed | bids: 3
-- skills: Human Resources, Recruitment, Local Job, Talent Acquisition, Interviewing
-- url: https://www.freelancer.com/projects/human-resources/Person-Interviewer-Greensboro
-- CSE Proclean needs a local HR professional for one in-person session in Greensboro, North Carolina. 
-
-## F7900 Canva Children’s Book PDF Layout
-- found: 2026-12-22 22:31 | USD 30.0-250.0 fixed | bids: 198
-- skills: Graphic Design, Photoshop, Illustrator, PDF, Illustration, Canva
-- url: https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout
-- I will send 24 illustrations along with a page-by-page layout guide. Please place them in Canva and 
-
-## F7899 G+3 Structural and MEP Drawings
-- found: 2026-12-22 22:31 | USD 10.0-30.0 fixed | bids: 27
-- skills: Building Architecture, Electrical Engineering, Civil Engineering, Structural Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/electrical-engineering/Structural-MEP-Drawings
-- I need complete structural, electrical, and plumbing drawings for a G+3 residential building in Beng
-
-## F7898 Set Up ESP32 Small-Series Production
-- found: 2026-12-22 22:31 | EUR 30.0-250.0 fixed | bids: 25
-- skills: Electronics, Manufacturing, Logistics, PCB Layout, Manufacturing Design, Product Design
-- url: https://www.freelancer.com/projects/manufacturing/Set-ESP-Small-Series-Production
-- I have a working ESP32 product and need help taking it into small-series production of 100–500 units
-
-## F7897 Improve Existing Project
-- found: 2026-12-22 22:31 | USD 250.0-750.0 fixed | bids: 105
-- skills: Project Management, User Interface / IA, Software Testing, Agile Development, Debugging, Software Development
-- url: https://www.freelancer.com/projects/project-management/Improve-Existing-Project-40879671
-- I need help fixing or improving an existing project. Please review the current work, identify the is
-
-## F7896 Family Caricature Creation
-- found: 2026-12-22 22:31 | USD 10.0-30.0 fixed | bids: 70
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Art Consulting, Digital Art
-- url: https://www.freelancer.com/projects/art-direction-bijutsu-kantoku/Family-Caricature-Creation
-- I'm seeking an artist to create a realistic yet playful caricature of my son, daughter, and myself. 
-
-## F7895 Drive Organic B2B Leads India for School ERP software
-- found: 2026-12-22 22:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Internet Marketing, SEO, Link Building, Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Drive-Organic-Leads-India-for
-- I need to promote our product website to generate more qualified organic leads across India. The cam
-
-## F7894 Convert PDFs to Editable Word
-- found: 2026-12-22 22:31 | INR 400.0-750.0 hourly | bids: 9
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Editable-Word-40879687
-- I need PDF documents converted into editable Microsoft Word files. Please ensure the converted files
-
-## F7893 USA Recruiter-Candidate Agreement
-- found: 2026-12-22 22:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Legal, Human Resources, Contracts, Legal Research, Recruitment, Compliance
-- url: https://www.freelancer.com/projects/recruitment/USA-Recruiter-Candidate-Agreement
-- I need a legally sound job recruitment agreement for use in the USA between a recruiter and a job ca
-
-## F7892 Entry level content writer and blog writers needed
-- found: 2026-12-22 22:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Blog, Marketing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40879689
-- I need entry-level content writers to create Blog articles for your website focused on Business and 
-
-## F7891 STAR Automated Food Product Image Dataset
-- found: 2026-12-22 22:31 | GBP 10.0-20.0 fixed | bids: 37
-- skills: Photography, Photoshop, Web Scraping, Photo Editing, Image Processing, Data Extraction
-- url: https://www.freelancer.com/projects/data-collection/Automated-Food-Product-Image-Dataset
-- Food Product Image Collection, Google Image Search & Background Removal I'm developing a food-scann
-
-## F7890 STAR Looking for a Frontend Developer
-- found: 2026-12-22 22:31 | USD 15.0-25.0 hourly | bids: 196
-- skills: JavaScript, Website Design, HTML5, HTML, UI / User Interface, Typescript
-- url: https://www.freelancer.com/projects/frontend-development/Looking-for-Frontend-Developer-40879693
-- I need to improve an existing platform’s interface and build modern, responsive features that delive
-
-## F7889 STAR Excel Automation and Reporting Specialist
-- found: 2026-12-22 22:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Visual Basic, Data Processing, Data Entry, Excel VBA, Data Analytics, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Excel-Automation-Reporting-Specialist
-- I need an Excel expert to help me build advanced reports, charts, and dashboards. The ideal candidat
