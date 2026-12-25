@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 18:31 Istanbul
+updated: 2026-12-25 19:32 Istanbul
+
+## F8591 Esteem Projects Business Support
+- found: 2026-12-25 19:32 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Project Management, Business Analysis, Business Intelligence, Business Strategy, Business Consulting, Operations Management
+- url: https://www.freelancer.com/projects/business-analysis/Esteem-Projects-Business-Support
+- I need support for Esteem Projects Pvt Ltd. Please share your relevant expertise and proposed approa
+
+## F8590 Convert PDF to Editable Word
+- found: 2026-12-25 19:32 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Editing, PDF, Word, Content Writing, Microsoft Office, Office 365
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Editable-Word-40883294
+- I need an English PDF converted into a Word document, including all pages and all content. The PDF c
+
+## F8589 B2B Business Development Commission Partner (Accounting and related Services)
+- found: 2026-12-25 19:32 | INR 10000.0-1000000.0 fixed | bids: 0
+- skills: Internet Marketing, Sales, Social Networking, Marketing, Leads
+- url: https://www.freelancer.com/projects/sales/Business-Development-Commission-Partner
+- We are looking for an independent professional who can take ownership of identifying prospective cli
+
+## F8588 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-25 19:32 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40883328
+- I need well-written English blog articles for a new business. The initial focus is on creating infor
+
+## F8587 STAR Completed Cabling Work Records
+- found: 2026-12-25 19:32 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Processing, Project Management, Data Entry, Excel, Report Writing, Electrical Engineering
+- url: https://www.freelancer.com/projects/documentation/Completed-Cabling-Work-Records
+- I need clear, professional completed data cabling work records that accurately document finished ins
+
+## F8586 STAR Excel Sales Performance Dashboard
+- found: 2026-12-25 19:32 | USD 30.0-250.0 fixed | bids: 71
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-visualization/Excel-Sales-Performance-Dashboard-40883320
+- I need an Excel dashboard that clearly tracks sales and revenue performance, with an emphasis on pro
+
+## F8585 STAR PDF Data Entry to Excel
+- found: 2026-12-25 19:32 | EUR 30.0-250.0 fixed | bids: 37
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40883350
+- I need information from PDF files entered accurately into an Excel spreadsheet. Please transfer the 
+
+## F8584 إعداد أسئلة ألعاب ثقافية تفاعلية
+- found: 2026-12-25 19:32 | USD 30.0-250.0 fixed | bids: 10
+- skills: Creative Writing, Content Strategy, Content Creation, Content Development
+- url: https://www.freelancer.com/projects/content-creation/project-40883317
+- السلام عليكم ورحمة الله وبركاته، نمتلك موقعًا إلكترونيًا متخصصًا في الألعاب الثقافية والترفيهية الج
+
+## F8583 STAR Create a Stunning E-commerce Page
+- found: 2026-12-25 19:32 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-design/Create-Stunning-commerce-Page
+- I'm looking for a skilled developer to design an aesthetically pleasing e-commerce page. Key Requi
+
+## F8582 STAR Remote Technical Operations Assistant
+- found: 2026-12-25 19:32 | USD 15.0-25.0 hourly | bids: 9
+- skills: Project Management, Technical Support, Internet Research, Email Handling, Digital Marketing, Administrative Support
+- url: https://www.freelancer.com/projects/technical-support/Remote-Technical-Operations-Assistant
+- Technical & Operations Assistant Company: Global Bridge Lab Job Type: Full-time / Part-time Work Mo
 
 ## F8581 North American or European Developer Partner
 - found: 2026-12-25 18:31 | USD 8.0-15.0 hourly | bids: 40
@@ -4434,117 +4494,3 @@ updated: 2026-12-25 18:31 Istanbul
 - skills: System Admin, Linux, Technical Writing, Cisco, Technical Support, Network Administration
 - url: https://www.freelancer.com/projects/kubernetes/GPU-Cloud-Architect-for-GPUaaS
 - We are establishing an international GPU-as-a-Service (GPUaaS) business and already have infrastruct
-
-## F7842 STAR Shopify Store for Digital Products
-- found: 2026-12-22 18:32 | AUD 8.0-15.0 hourly | bids: 250
-- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-for-Digital-Products-40879328
-- I need a Shopify website built to sell digital products, specifically design templates, software, or
-
-## F7841 Experienced Europe-Based Journalist Needed
-- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 16
-- skills: Research, Blog, Technical Writing, Article Writing, Content Writing, Journalism
-- url: https://www.freelancer.com/projects/journalist/Experienced-Europe-Based-Journalist
-- I need an experienced journalist able to work in Europe, with a strong background in media and subst
-
-## F7840 Professional Fitness Membership Presentatio
-- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 197
-- skills: Website Design, Graphic Design, Powerpoint, Typography, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/website-design/Professional-Fitness-Membership
-- We are looking for a creative graphic designer to create a modern, attractive presentation introduci
-
-## F7839 Launch Growth for E-Commerce/Service Platform
-- found: 2026-12-22 18:32 | CAD 250.0-750.0 fixed | bids: 67
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Affiliate Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/saas/Launch-Growth-for-Commerce-Service
-- # SaaS Growth Marketing Manager – Viral Global Commerce Platform Launch **Company:** Prozuo **Web
-
-## F7838 PowerPoint for Training Lessons
-- found: 2026-12-22 18:32 | USD 15.0-25.0 hourly | bids: 70
-- skills: Graphic Design, Powerpoint, Adobe InDesign, Word, Educational Research, Instructional Design
-- url: https://www.freelancer.com/projects/content-development/PowerPoint-for-Training-Lessons
-- I need a new PowerPoint presentation created for a school or training lesson. The presentation shoul
-
-## F7837 Personal Greeting Assistance
-- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Branding, Personal Development, Creative Writing, Content Writing, Writing
-- url: https://www.freelancer.com/projects/branding/Personal-Greeting-Assistance
-- I have a personal project and would like help creating a simple, thoughtful greeting or message. I’m
-
-## F7836 Recruit North American Franchise Partners
-- found: 2026-12-22 18:32 | CAD 250.0-750.0 fixed | bids: 22
-- skills: Internet Marketing, SEO, Sales, Marketing, Recruitment, Entrepreneurship
-- url: https://www.freelancer.com/projects/business-development/Recruit-North-American-Franchise
-- # Marketplace Expansion & Territory Partner Recruitment Manager **Company:** Mr. Tend **Website:*
-
-## F7835 LinkedIn Profile Overhaul for Client Attraction
-- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 64
-- skills: Copywriting, SEO, Marketing, Ghostwriting, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/marketing/LinkedIn-Profile-Overhaul-for-Client
-- I'm seeking a skilled professional to rewrite my LinkedIn page. My primary goal is to attract client
-
-## F7834 Harrisburg Civil Litigation Attorney Needed
-- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 5
-- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Harrisburg-Civil-Litigation-Attorney
-- I need a skilled civil litigation attorney in Harrisburg, PA, to help enforce a replevin contract. 
-
-## F7833 Recruitment Ad Design for Plumbing, Electrical & HVAC Technicians
-- found: 2026-12-22 18:32 | USD 30.0-250.0 fixed | bids: 66
-- skills: Graphic Design, Marketing, Branding, Advertising, Advertisement Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Recruitment-Design-for-Plumbing
-- Project Title: Recruitment Ad Design for Plumbing, Electrical & HVAC Technicians I am looking for a
-
-## F7832 Generate Web Development Client Leads -- 3
-- found: 2026-12-22 18:32 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Research, Sales, Advertising, Email Marketing, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/research/Generate-Web-Development-Client-Leads
-- I am looking for an experienced lead generator for an ongoing partnership targeting global web devel
-
-## F7831 Drive Test Engineers Needed: United Kingdom and Greece
-- found: 2026-12-22 18:32 | USD 8.0-15.0 hourly | bids: 3
-- skills: Technical Support, Telecommunications Engineering, Telecom, Field Technical Support
-- url: https://www.freelancer.com/projects/telecome/Drive-Test-Engineers-Needed-United
-- We are looking for Drive Test Engineers in the UK and Greece for an upcoming telecom network benchma
-
-## F7830 Book-to-Film Screenwriter Needed
-- found: 2026-12-22 18:32 | USD 30.0-250.0 fixed | bids: 23
-- skills: Editing, Screenwriting, Film Production, Film Editing
-- url: https://www.freelancer.com/projects/screenwriting/Book-Film-Screenwriter-Needed
-- I'm seeking an experienced screenwriter to adapt my memoir into a feature film script. The adaptatio
-
-## F7829 Airbnb Operations Assistant
-- found: 2026-12-22 18:32 | USD 2.0-8.0 hourly | bids: 43
-- skills: Virtual Assistant, Property Management, Customer Service, Time Management, Airbnb, Documentation
-- url: https://www.freelancer.com/projects/customer-service/Airbnb-Operations-Assistant
-- Job Description: Airbnb Operations Assistant Location: Remote Employment type: Flexible, part-time 
-
-## F7828 Increase Google Maps Reviews -- 2
-- found: 2026-12-22 18:32 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Internet Marketing, SEO, Google Analytics, Social Media Marketing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Increase-Google-Maps-Reviews
-- I need to increase the number of reviews on my Google Maps business profile in bulk. The work must f
-
-## F7827 Eliminar Fotos Ofensivas de Google
-- found: 2026-12-22 18:32 | EUR 30.0-250.0 fixed | bids: 22
-- skills: SEO, Customer Support, Content Writing, Customer Service, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-moderation/Eliminar-Fotos-Ofensivas-Google
-- Necesito eliminar fotos ofensivas o inapropiadas publicadas por clientes o usuarios en mi ficha de G
-
-## F7826 Global Website Traffic Boost
-- found: 2026-12-22 18:32 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Internet Marketing, SEO, Marketing, Advertising, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Global-Website-Traffic-Boost
-- I need a comprehensive digital marketing campaign aimed at increasing my website visitors. The targe
-
-## F7825 Licensed Auto Insurance Content Reviewer - US License Required
-- found: 2026-12-22 18:32 | USD 30.0-250.0 fixed | bids: 3
-- skills: Proofreading, Editing, Insurance
-- url: https://www.freelancer.com/projects/insurance/Licensed-Auto-Insurance-Content-Reviewer
-- Experienced Auto Insurance Professional Needed – Content Review - US agenct licence required I am l
-
-## F7824 Skilled Software engineer and Business developer
-- found: 2026-12-22 18:32 | USD 250.0-750.0 fixed | bids: 49
-- skills: C Programming, Java, Project Management, Software Architecture, Software Testing, Real Estate
-- url: https://www.freelancer.com/projects/software-development/Skilled-Software-engineer-Business
-- Aemetis based on California is looking for a skilled software engineer and business developer for my
