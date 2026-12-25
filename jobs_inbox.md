@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 20:01 Istanbul
+updated: 2026-12-25 22:01 Istanbul
+
+## J1657 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 22:01
+- url: https://www.linkedin.com/jobs/view/4504272436
+
+## J1656 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 22:01
+- url: https://www.linkedin.com/jobs/view/4504270536
 
 ## J1655 Medical Advisor (Asian side)
 - Zenrota | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 20:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-25 20:01 Istanbul
 ## J1358 Satış Danışmanı
 - Nevalife Alacaatlı | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-20 16:00
 - url: https://www.linkedin.com/jobs/view/4504328483
-
-## J1357 Yapı Kimyasalları Müşteri Temsilcisi
-- PillarRise | Yönetim Danışmanlığı | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
-- url: https://www.linkedin.com/jobs/view/4502595350
-
-## J1356 Commercial Manager
-- DP World | İzmit, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
-- url: https://www.linkedin.com/jobs/view/4462420789

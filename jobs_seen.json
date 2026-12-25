@@ -1900,32 +1900,14 @@
 "li:4504259577": 1798210881,
 "li:4504268296": 1798210881,
 "li:4506363241": 1798218071,
-"li:4506367146": 1798218071
+"li:4506367146": 1798218071,
+"li:4504270536": 1798225273,
+"li:4504272436": 1798225273
 },
-"counter": 1655,
-"last_run": 1798218071.5798998,
+"counter": 1657,
+"last_run": 1798225273.1667407,
 "initialized": true,
 "sent": [
-{
-"num": "J1356",
-"title": "Commercial Manager",
-"company": "DP World",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4462420789",
-"location": "İzmit, Kocaeli, Türkiye",
-"t": 1797771657,
-"asian": false
-},
-{
-"num": "J1357",
-"title": "Yapı Kimyasalları Müşteri Temsilcisi",
-"company": "PillarRise | Yönetim Danışmanlığı",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502595350",
-"location": "Gebze, Kocaeli, Türkiye",
-"t": 1797771657,
-"asian": false
-},
 {
 "num": "J1358",
 "title": "Satış Danışmanı",
@@ -4905,6 +4887,26 @@
 "location": "Üsküdar, Istanbul, Türkiye",
 "t": 1798218071,
 "asian": true
+},
+{
+"num": "J1656",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504270536",
+"location": "Greater Istanbul",
+"t": 1798225273,
+"asian": false
+},
+{
+"num": "J1657",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504272436",
+"location": "Greater Istanbul",
+"t": 1798225273,
+"asian": false
 }
 ]
 }
