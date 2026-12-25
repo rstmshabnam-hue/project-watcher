@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 15:31 Istanbul
+updated: 2026-12-25 16:31 Istanbul
+
+## F8558 STAR ChatGPT Business Blog Writing
+- found: 2026-12-25 16:31 | USD 15.0-25.0 hourly | bids: 45
+- skills: Blog, Marketing, Article Writing, Content Writing, Business Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/ChatGPT-Business-Blog-Writing
+- I need engaging business blog articles that build trust and demonstrate expertise with practical, ac
+
+## F8557 Grow My YouTube Channel Organically
+- found: 2026-12-25 16:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Marketing, YouTube, Digital Marketing
+- url: https://www.freelancer.com/projects/youtube/Grow-YouTube-Channel-Organically-40883164
+- # Job Title: YouTube Channel SEO Expert Needed for Organic Growth **Job Description:** I am lookin
+
+## F8556 STAR Classic Holding Company Website Design
+- found: 2026-12-25 16:31 | GBP 20.0-250.0 fixed | bids: 235
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Figma
+- url: https://www.freelancer.com/projects/web-design/Classic-Holding-Company-Website-Design
+- I need a website design only, not a live website or development work, for my start-up family conglom
+
+## F8555 Natural Scene Photo Merge
+- found: 2026-12-25 16:31 | GBP 20.0-250.0 fixed | bids: 114
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Natural-Scene-Photo-Merge
+- I need three photos merged into one natural-looking scene. Requirements: - Blend two photos into t
+
+## F8554 Sales Hunters for Restaurant Web Clients
+- found: 2026-12-25 16:31 | USD 25.0-50.0 hourly | bids: 3
+- skills: Data Entry, Sales, Marketing, Leads, Email Marketing, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/Sales-Hunters-for-Restaurant-Web
+- I need commission-based sales hunters to bring in local restaurant, café, and food business clients 
+
+## F8553 STAR Test Java Desktop GUI Flows
+- found: 2026-12-25 16:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Java, JavaScript, JavaFX, Software Architecture, Software Testing, Test Automation
+- url: https://www.freelancer.com/projects/javafx/Test-Java-Desktop-GUI-Flows
+- I need thorough testing for a Java desktop application built with Swing or JavaFX. The work should v
+
+## F8552 Fire Sprinkler System design package
+- found: 2026-12-25 16:31 | GBP 250.0-750.0 fixed | bids: 17
+- skills: Structural Engineering, Architectural Engineering, Fire Fighting, Fire Safety Assessment
+- url: https://www.freelancer.com/projects/fire-safety-assessment/Fire-Sprinkler-System-design-package
+- I need a ceiling sprinkler system to be design for warehouse dedicated to paper sheet and carton sto
+
+## F8551 Organic USA Website Traffic Needed
+- found: 2026-12-25 16:31 | USD 10.0-15.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Organic-USA-Website-Traffic-Needed
+- Need 100% Organic USA Website Traffic – $10 Budget I am looking for an experienced SEO specialist o
+
+## F8550 Administrative Assistant Preferred US ONLY
+- found: 2026-12-25 16:31 | USD 8.0-15.0 hourly | bids: 4
+- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Administrative-Assistant-Preferred-ONLY
+- !!!US ONLY I’m looking for a freelance administrative assistant located in the United States to help
+
+## F8549 Oncologist or haematologist needed: judge which clinical trials you would raise (40 minutes, $150)
+- found: 2026-12-25 16:31 | USD 100.0-150.0 fixed | bids: 1
+- skills: Medical, Medical Research
+- url: https://www.freelancer.com/projects/medical-research/Oncologist-haematologist-needed-judge
+- We need up to eight cancer specialists who treat adults, each for one online sitting at a time of yo
+
+## F8548 Format SEO Data for Tools
+- found: 2026-12-25 16:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Internet Marketing, Data Processing, SEO, Link Building, Marketing, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Format-SEO-Data-for-Tools
+- I need raw SEO and AI visibility data transformed into clear, actionable reporting formats for an SE
 
 ## F8547 Onyx Thrive 21 Printer Setup
 - found: 2026-12-25 15:31 | USD 30.0-250.0 fixed | bids: 22
@@ -4554,87 +4620,3 @@ updated: 2026-12-25 15:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Social Media Marketing, Adobe Creative Cloud
 - url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Social-Media-Print-Designer
 - Need Photoshop Expert for Social Media Designs, and Print. Please NO CANVA, NO Ai Flyers. Send your 
-
-## F7788 STAR Maintainance of Physical Products E-commerce Website
-- found: 2026-12-22 15:31 | INR 1500.0-12500.0 fixed | bids: 106
-- skills: Website Design, Shopping Cart Integration, eCommerce, Test Automation, Website Testing, HTML
-- url: https://www.freelancer.com/projects/web-development/Maintainance-Physical-Products-commerce
-- I need an e-commerce website where customers can browse and buy physical products online, with shipp
-
-## F7787 STAR Build Shopify Store and Products
-- found: 2026-12-22 15:31 | GBP 20.0-250.0 fixed | bids: 336
-- skills: Website Design, HTML, Shopify Templates, Shopify, Web Hosting, Web Development
-- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Store-Products
-- I need a Shopify website set up for selling physical products that will be shipped to customers. I n
-
-## F7786 Original Funny Animal T-Shirt Character
-- found: 2026-12-22 15:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Graphic Design, Photoshop, Illustration, T-Shirts, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/character-design/Original-Funny-Animal-Shirt-Character
-- I need an original, humorous animal character with a unique personality for my T-shirt brand. The de
-
-## F7785 STAR Proofread Articles and Website Content
-- found: 2026-12-22 15:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Copywriting, Data Entry, Proofreading, Excel, Editing, PDF
-- url: https://www.freelancer.com/projects/content-writing/Proofread-Articles-Website-Content
-- I need articles, blog posts, and website pages proofread for spelling, grammar, and punctuation erro
-
-## F7784 High-Quality Content Writing
-- found: 2026-12-22 15:31 | EUR 30.0-250.0 fixed | bids: 66
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-creation/High-Quality-Content-Writing
-- I need high-quality content writing support for ongoing content needs. The writing should be clear, 
-
-## F7783 Promotional Study Content Writer
-- found: 2026-12-22 15:31 | EUR 30.0-250.0 fixed | bids: 46
-- skills: Copywriting, Marketing, Technical Writing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Promotional-Study-Content-Writer
-- I need engaging promotional content for study-related materials or services. The writing should be c
-
-## F7782 High-Quality Content Writing
-- found: 2026-12-22 15:31 | EUR 30.0-250.0 fixed | bids: 0
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/High-Quality-Content-Writing
-- I need high-quality, engaging written content that is clear, polished, and tailored to my requiremen
-
-## F7781 HOT STAR Surat Penawaran dan Formulir Pemesanan
-- found: 2026-12-22 15:31 | USD 2.0-8.0 hourly | bids: 2
-- skills: Data Processing, Data Entry, Excel, Technical Writing, Web Search, Proposal Writing
-- url: https://www.freelancer.com/projects/business-writing/Surat-Penawaran-dan-Formulir-Pemesanan
-- Saya membutuhkan penyusunan dokumen resmi perusahaan berupa surat penawaran dan formulir pemesanan y
-
-## F7780 STAR Scanned Text Entry in Excel
-- found: 2026-12-22 15:31 | INR 2500.0-? hourly | bids: 32
-- skills: Visual Basic, Data Processing, Data Entry, Excel, OCR, Data Extraction
-- url: https://www.freelancer.com/projects/optical-character-recognition/Scanned-Text-Entry-Excel-40879070
-- I need the text from a collection of scanned documents transferred into a well-structured Excel work
-
-## F7779 Google Ads Expert – High-Ticket Dating Agency – Results-Oriented Lead Generation
-- found: 2026-12-22 15:31 | USD 30.0-250.0 fixed | bids: 58
-- skills: Conversion Rate Optimization, Lead Generation, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Expert-High-Ticket
-- # Google Ads Expert – High-Ticket Dating Agency – Results-Oriented Lead Generation ## About the bus
-
-## F7778 STAR Trading Application Programing expert
-- found: 2026-12-22 15:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Python, Software Architecture, Metatrader, Financial Analysis, NumPy, Data Analysis
-- url: https://www.freelancer.com/projects/python/Trading-Application-Programing-expert
-- I need a solid Python script that connects to my Brokers account through the official API, automates
-
-## F7777 Authorized Turnitin Instructor Account Partnership
-- found: 2026-12-22 15:31 | USD 10.0-100.0 fixed | bids: 1
-- skills: Customer Support, Supplier Sourcing, Technical Support, Market Research, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/supplier-sourcing/Authorized-Turnitin-Instructor-Account
-- **Looking for Genuine Turnitin Instructor Account Supplier – Long-Term Business Partnership** Hello
-
-## F7776 Convert Product Images to Editable PSDs
-- found: 2026-12-22 15:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Photoshop Design, Digital Art
-- url: https://www.freelancer.com/projects/adobe-creative-cloud/Convert-Product-Images-Editable-PSDs
-- I need more than 10 AI-generated product images recreated as fully editable Adobe Photoshop PSD file
-
-## F7775 STAR AI Automation Specialist Network
-- found: 2026-12-22 15:31 | USD 750.0-1500.0 fixed | bids: 173
-- skills: AI Chatbot, AI Development, AI Agents, AI Integration, AI Automation, Workflow Automation
-- url: https://www.freelancer.com/projects/ai-automation/Automation-Specialist-Network
-- I am building a long-term network of reliable AI and automation specialists for ongoing and future p
