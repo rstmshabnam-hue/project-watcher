@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 12:31 Istanbul
+updated: 2026-12-25 13:32 Istanbul
+
+## F8521 STAR Interior Design Portfolio Website
+- found: 2026-12-25 13:32 | INR 12500.0-37500.0 fixed | bids: 106
+- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Interior-Design-Portfolio-Website-40882998
+- I need a decorative interior design portfolio website built with HTML and CSS. The website should pr
+
+## F8520 Long-Term Freelance Account Handler (US only)
+- found: 2026-12-25 13:32 | USD 15.0-25.0 hourly | bids: 1
+- skills: Freelance, Customer Service, Account Management, Business Strategy, Consulting, Conflict Resolution
+- url: https://www.freelancer.com/projects/account-management/Long-Term-Freelance-Account-Handler
+- We’re a small team of experienced software developers looking for someone based in the US to work wi
+
+## F8519 STAR Upload Shopify Products from Spreadsheet -- 2
+- found: 2026-12-25 13:32 | USD 10.0-30.0 fixed | bids: 36
+- skills: Copywriting, Data Processing, Data Entry, Excel, Word, Microsoft Exchange
+- url: https://www.freelancer.com/projects/copywriting/Upload-Shopify-Products-from-Spreadsheet
+- I need product listings uploaded to my Shopify store using a spreadsheet that includes titles, descr
+
+## F8518 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-25 13:32 | USD 250.0-750.0 fixed | bids: 28
+- skills: Copywriting, Marketing, Technical Writing, Article Writing, Product Descriptions, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40883023
+- I need clear, persuasive English product descriptions and sales copy for physical products sold onli
+
+## F8517 Onsite Cybersecurity Engineer – Windows Server Recovery, Sophos Firewall & VPN Hardening
+- found: 2026-12-25 13:32 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: System Admin, Web Security, Computer Security, Active Directory, IIS, Windows Server
+- url: https://www.freelancer.com/projects/active-directory/Onsite-Cybersecurity-Engineer-Windows
+- We require an experienced Senior Cybersecurity and IT Infrastructure Engineer for an onsite project 
+
+## F8516 Entry level content writer and blog writer needed
+- found: 2026-12-25 13:32 | USD 250.0-750.0 fixed | bids: 32
+- skills: Research, Blog, Marketing, Editing, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40883027
+- I need an entry-level content and blog writer to create clear, engaging articles about Business and 
+
+## F8515 STAR Copy Product Details to Excel
+- found: 2026-12-25 13:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, Word, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/microsoft-word/Copy-Product-Details-Excel
+- I need product or service details copied from a website into both an Excel file and an MS Word docum
+
+## F8514 Build a Steady Side Income
+- found: 2026-12-25 13:32 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Business Plans, Business Strategy, Business Consulting, Financial Consulting, Consulting
+- url: https://www.freelancer.com/projects/consulting/Build-Steady-Side-Income
+- Hey , I am a software engineer whose looking for a way to earn 5k rs per month consistently from as
+
+## F8513 Writing Blog Posts Using chatgpt
+- found: 2026-12-25 13:32 | USD 30.0-250.0 fixed | bids: 68
+- skills: Blog, Ghostwriting, Article Writing, Content Writing, Blog Writing, AI Content Creation
+- url: https://www.freelancer.com/projects/blog/Writing-Blog-Posts-Using-chatgpt
+- I need help creating website blog posts with ChatGPT. The content should build trust with readers by
 
 ## F8512 T-Shirt Brand Design Specialist
 - found: 2026-12-25 12:31 | INR 1500.0-12500.0 fixed | bids: 31
@@ -4608,87 +4662,3 @@ updated: 2026-12-25 12:31 Istanbul
 - skills: Python, Software Architecture, Machine Learning (ML), C++ Programming, OpenCV, Computer Vision
 - url: https://www.freelancer.com/projects/computer-vision/Real-Time-Pest-Detection
 - I need an AI/ML computer vision solution for an FMCG manufacturing facility that can detect pests in
-
-## F7744 Curate 10 Relevant Job Links
-- found: 2026-12-22 12:31 | USD 10.0-30.0 fixed | bids: 14
-- skills: Data Entry, Link Building, Research, Web Scraping, Content Writing, Data Collection
-- url: https://www.freelancer.com/projects/link-building/Curate-Relevant-Job-Links
-- TL;DR.: I want 1 job apply link. Details: I will setup and fund $10 milestone. Send 1 job apply lin
-
-## F7743 Per-Page Typing Work
-- found: 2026-12-22 12:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Proofreading, Editing, Transcription, Content Writing
-- url: https://www.freelancer.com/projects/typing/Per-Page-Typing-Work
-- I need pages typed accurately at Rs.10 INR per page. Please ensure the typed content is clear, error
-
-## F7742 Academic Medical Literature Review
-- found: 2026-12-22 12:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Research, Medical, Research Writing, Medical Writing, Academic Writing, Scientific Writing
-- url: https://www.freelancer.com/projects/academic-writing/Academic-Medical-Literature-Review
-- I need a well-researched medical literature review for an academic journal or university submission.
-
-## F7741 Beginner Fitness Blog Content
-- found: 2026-12-22 12:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Ghostwriting, Article Writing, Health, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Fitness-Blog-Content
-- I need engaging health and wellness blog posts focused on fitness and exercise for beginners startin
-
-## F7740 High-Quality Content Writing Support
-- found: 2026-12-22 12:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/High-Quality-Content-Writing-Support
-- I need support with writing or editing content. The work should be high quality, follow my instructi
-
-## F7739 Meesho & JioMart Product Content
-- found: 2026-12-22 12:31 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Copywriting, eCommerce, Article Writing, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/ecommerce/Meesho-JioMart-Product-Content
-- I need product content for Meesho and JioMart, including both short, clear listing descriptions and 
-
-## F7738 Recover Embedded Device Source Code
-- found: 2026-12-22 12:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Embedded Software, Firmware, Embedded Systems, Reverse Engineering, Firmware Development, Embedded C++
-- url: https://www.freelancer.com/projects/embedded-systems/Recover-Embedded-Device-Source-Code
-- I need to decompile a TCP file from a device or embedded system and recover the original source code
-
-## F7737 Wellness Articles for Busy Professionals
-- found: 2026-12-22 12:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/research/Wellness-Articles-for-Busy-Professionals
-- I need engaging, informative, and well-structured health and wellness articles focused on mental hea
-
-## F7736 HOT STAR Handwrite 50-Page Lab Manual
-- found: 2026-12-22 12:31 | INR 600.0-1000.0 fixed | bids: 3
-- skills: Copywriting, Data Entry, Excel, Technical Writing, Editing, Transcription
-- url: https://www.freelancer.com/projects/copywriting/Handwrite-Page-Lab-Manual
-- I need someone to handwrite the contents of a PDF into a physical lab manual I will provide. The PDF
-
-## F7735 US Licensed Plan Review Stamps
-- found: 2026-12-22 12:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Electrical Engineering, Civil Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/architectural-engineering/Licensed-Plan-Review-Stamps
-- I need a US-licensed architect or professional engineer to review and stamp my existing plans for a 
-
-## F7734 STAR Windows Indian Mobile Number Optimizer
-- found: 2026-12-22 12:31 | INR 1500.0-12500.0 fixed | bids: 43
-- skills: Windows Desktop, Data Processing, Excel, Software Architecture, C++ Programming, Software Development
-- url: https://www.freelancer.com/projects/data-processing/Windows-Indian-Mobile-Number-Optimizer
-- We require a standalone Windows executable application named Number Optimization. The primary object
-
-## F7733 STAR Evening Excel Sales Data Entry
-- found: 2026-12-22 12:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, Word, Data Analysis
-- url: https://www.freelancer.com/projects/data-processing/Evening-Excel-Sales-Data-Entry
-- I need help entering sales, invoice, and financial information into Excel during evening hours. The 
-
-## F7732 STAR Accurate Data Entry Support
-- found: 2026-12-22 12:31 | USD 10.0-30.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Support-40878873
-- I need reliable administrative support to accurately enter and organize information from documents, 
-
-## F7731 Revamp Resume for Product Management
-- found: 2026-12-22 12:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Product Management, Business Strategy
-- url: https://www.freelancer.com/projects/product-management/Revamp-Resume-for-Product-Management
-- I want you to completely revamp my resume and position it as a strong **Product Management / Associa
