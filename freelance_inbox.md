@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 00:31 Istanbul
+updated: 2026-12-26 01:31 Istanbul
+
+## F8634 Add products on Shopify
+- found: 2026-12-26 01:31 | USD 30.0-250.0 fixed | bids: 170
+- skills: Shopify Templates, Shopify, Web Development, Frontend Development, Shopify Development, Web Design
+- url: https://www.freelancer.com/projects/shopify-development/Add-products-Shopify
+- I will provide you with a list of products you need to add them to Shopify, pictures with white back
+
+## F8633 Entry level content writer and blog writer...
+- found: 2026-12-26 01:31 | USD 250.0-750.0 fixed | bids: 53
+- skills: Copywriting, SEO, Research, Blog, Article Writing, Health
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40883583
+- I need engaging health and lifestyle blog articles designed to bring more visitors to my website. Th
+
+## F8632 Commission Sales for Birth Charts
+- found: 2026-12-26 01:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Sales, Market Research, Affiliate Marketing, Email Marketing, Digital Marketing, Account Management
+- url: https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-Birth-Charts
+- I am launching an online spiritual business offering birth chart services and need a commission-base
 
 ## F8631 Streetwear T-Shirt Designer Needed
 - found: 2026-12-26 00:31 | INR 1500.0-12500.0 fixed | bids: 21
@@ -4260,69 +4278,3 @@ updated: 2026-12-26 00:31 Istanbul
 - skills: CAD/CAM, Building Architecture, AutoCAD, Autodesk Revit, Revit, Building Information Modeling
 - url: https://www.freelancer.com/projects/revit/Construction-Ready-Retail-Revit-BIM
 - I need a construction-ready Revit BIM project for a retail store, created from an existing AutoCAD f
-
-## F7921 LinkedIn Profile for Insurance Leads
-- found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Copywriting, Insurance, Article Writing, Creative Writing, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/insurance/LinkedIn-Profile-for-Insurance-Leads
-- I need my LinkedIn profile optimized to attract more insurance clients, with a clear focus on reachi
-
-## F7920 Ubiquiti UDM Pro Configuration Specialist - UK based onsite
-- found: 2026-12-23 00:31 | GBP 10.0-15.0 hourly | bids: 28
-- skills: System Admin, Computer Security, Cisco, Network Administration, Internet Security, Network Security
-- url: https://www.freelancer.com/projects/ubiquiti/Ubiquiti-UDM-Pro-Configuration
-- I need an expert to configure a Ubiquiti Dream Machine Pro (UDM Pro) to replace our current WatchGua
-
-## F7919 Securely Repair Vintage Wooden Sled
-- found: 2026-12-23 00:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Carpentry, Handyman, Construction, Woodworking
-- url: https://www.freelancer.com/projects/woodworking/Securely-Repair-Vintage-Wooden-Sled
-- I need to securely reattach the loose front piece on my very old, approximately 4-foot-long solid wo
-
-## F7918 Power system study with Easypower
-- found: 2026-12-23 00:31 | CAD 2.0-8.0 hourly | bids: 11
-- skills: Engineering, Electrical Engineering
-- url: https://www.freelancer.com/projects/engineering/Power-system-study-with-Easypower
-- I need a skilled engineer to assist for Easypower studies on hourly basis.
-
-## F7917 Business Operations Assistant
-- found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Project Management, Research, Proposal Writing, Email Marketing, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/customer-service/Business-Operations-Assistant
-- As our company grows, we are looking for a reliable, organized assistant, who can help our engineeri
-
-## F7916 Sailing Boat Rigging Repair
-- found: 2026-12-23 00:31 | USD 250.0-750.0 fixed | bids: 1
-- skills: Marine Engineering, Boat
-- url: https://www.freelancer.com/projects/boat/Sailing-Boat-Rigging-Repair
-- I'm seeking an experienced sailor or rigger to fix the running rigging on my sailing boat. Key tas
-
-## F7915 Wedding Marquee Sign Update
-- found: 2026-12-23 00:31 | USD 10.0-30.0 fixed | bids: 82
-- skills: Graphic Design, Banner Design, Photoshop, Branding, Typography, Photoshop Design
-- url: https://www.freelancer.com/projects/design/Wedding-Marquee-Sign-Update
-- I need a freelancer to change the text on a marquee sign to display our wedding save-the-date inform
-
-## F7914 STAR Clases de Excel para Capturista
-- found: 2026-12-23 00:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Data Processing, Data Entry, Excel, Word, Excel VBA, Data Visualization
-- url: https://www.freelancer.com/projects/excel-vba/Clases-Excel-para-Capturista
-- Quiero aprender el oficio de capturista de datos enfocado en Excel y hojas de cálculo. Mi nivel actu
-
-## F7913 Three-Year Financial Health Review
-- found: 2026-12-23 00:31 | USD 30.0-250.0 fixed | bids: 48
-- skills: Accounting, Financial Research, Finance, Financial Analysis, Financial Planning, Financial Forecasting
-- url: https://www.freelancer.com/projects/financial-consulting/Three-Year-Financial-Health-Review
-- I need a financial risk review to understand the company’s overall financial health over the last th
-
-## F7912 Commercial SEO for Global Enquiries
-- found: 2026-12-23 00:31 | USD 10.0-30.0 fixed | bids: 36
-- skills: Internet Marketing, SEO, Marketing, Digital Marketing, Content Strategy, Keyword Research
-- url: https://www.freelancer.com/projects/keyword-research/Commercial-SEO-for-Global-Enquiries
-- I need an experienced commercial SEO specialist to improve the Google visibility, organic rankings, 
-
-## F7911 English AI Text Writing Review
-- found: 2026-12-23 00:31 | AUD 250.0-750.0 fixed | bids: 56
-- skills: Content Writing, Artificial Intelligence, Content Development, Natural Language Processing, AI Content Creation, AI Content Editing
-- url: https://www.freelancer.com/projects/ai-writing/English-Text-Writing-Review
-- I need support for a generative AI project focused on Writing and reviewing text in English. The wo
