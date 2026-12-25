@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 19:32 Istanbul
+updated: 2026-12-25 20:31 Istanbul
+
+## F8606 Grow Genuine G2 Reviews
+- found: 2026-12-25 20:31 | EUR 8.0-30.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/content-strategy/Grow-Genuine-Reviews
+- I need help increasing genuine customer reviews for my product on G2.
+
+## F8605 At-Home Weight Loss Coaching
+- found: 2026-12-25 20:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Nutrition, Physical Fitness Training
+- url: https://www.freelancer.com/projects/nutrition/Home-Weight-Loss-Coaching
+- I want personalized personal training and nutrition guidance to help me lose weight and improve fitn
+
+## F8604 New Business Plan With Logistics
+- found: 2026-12-25 20:31 | USD 15.0-25.0 hourly | bids: 21
+- skills: Business Plans, Research Writing, Logistics, Business Analysis, Business Writing, Supply Chain
+- url: https://www.freelancer.com/projects/business-plan-writing/New-Business-Plan-With-Logistics
+- I need a clear, practical business plan and strategy to support the launch of a new business. The pl
+
+## F8603 Fix Windows Performance Issues
+- found: 2026-12-25 20:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Troubleshooting, Technical Support, Computer Support, Computer Repair, System Analysis, Performance Tuning
+- url: https://www.freelancer.com/projects/troubleshooting/Fix-Windows-Performance-Issues
+- I need support to diagnose and fix Windows computers that are slow, freezing, or crashing. Please id
+
+## F8602 Texas Personal Assistant for Home Organization -- 2
+- found: 2026-12-25 20:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Project Management, Virtual Assistant, Home Design, Event Planning, House Cleaning, Customer Service
+- url: https://www.freelancer.com/projects/project-management/Texas-Personal-Assistant-for-Home
+- I need an official assistant based in Texas to help with personal errands and local tasks, with a pr
+
+## F8601 B2B SaaS Review Team
+- found: 2026-12-25 20:31 | EUR 8.0-30.0 fixed | bids: 20
+- skills: Business Analysis, Content Writing, Business Writing, Business Intelligence, Business Consulting, Content Creation
+- url: https://www.freelancer.com/projects/business-analysis/SaaS-Review-Team
+- I need a group of reviewers to test my B2B SaaS product and provide honest, useful feedback. The rev
+
+## F8600 Earn 40% of every subscription you bring, every month, for as long as the subscriber pays
+- found: 2026-12-25 20:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Marketing, Market Research, Affiliate Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Earn-every-subscription-you-bring
+- I Hate Finding Job (ihatefindingjob.com) sends job seekers only the jobs that fit their resume. The 
+
+## F8599 professional content writer needed for website articles
+- found: 2026-12-25 20:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/professional-content-writer-needed-for
+- I need professionally written website articles that clearly explain our digital products or software
+
+## F8598 Selesaikan Proposal Kerja Sama
+- found: 2026-12-25 20:31 | USD 100000.0-? fixed | bids: 1
+- skills: Business Analysis, Proposal Writing, Content Writing, Business Writing, Business Consulting, Business Plan Writing
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Selesaikan-Proposal-Kerja-Sama
+- Saya membutuhkan proposal bisnis atau kerja sama yang lengkap dan profesional untuk diajukan kepada 
+
+## F8597 STAR Excel Product Data Formatting
+- found: 2026-12-25 20:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, Inventory Management, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Product-Data-Formatting
+- I need support with Excel data entry and formatting for product lists, inventory, or online research
+
+## F8596 XAUUSD 5-Minute Pine Strategy
+- found: 2026-12-25 20:31 | EUR 30.0-250.0 fixed | bids: 31
+- skills: Risk Management, Financial Analysis, Pine Script, Market Analysis, Backtesting, Algorithmic Trading
+- url: https://www.freelancer.com/projects/pine-script/XAUUSD-Minute-Pine-Strategy
+- I need a TradingView Pine Script strategy for XAUUSD designed for quick intraday trades on the 5-min
+
+## F8595 Tour Business Flyer Design on Ocean Background
+- found: 2026-12-25 20:31 | USD 25.0-50.0 fixed | bids: 146
+- skills: Graphic Design, Photoshop, Photoshop Design, Brochure Design, Flyer Design
+- url: https://www.freelancer.com/projects/brochure-design/Tour-Business-Flyer-Design-Ocean
+- Vertical 8.5 x 11 inch tour business flyer on an ocean background. The top section has our logo and 
+
+## F8594 STAR Create ChatGPT Coding Learning Guide
+- found: 2026-12-25 20:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: C Programming, Java, Algorithm, C++ Programming, Artificial Intelligence, Programming
+- url: https://www.freelancer.com/projects/chatbot/Create-ChatGPT-Coding-Learning-Guide
+- How to Use ChatGPT to Understand Difficult Coding Concepts Easily Learning coding can be difficult 
+
+## F8593 Lead Ethereum-to-Arbitrum Migration
+- found: 2026-12-25 20:31 | GBP 10.0-15.0 hourly | bids: 54
+- skills: Python, Node.js, Typescript, Blockchain, Ethereum, Solidity
+- url: https://www.freelancer.com/projects/blockchain/Lead-Ethereum-Arbitrum-Migration
+- Senior Blockchain Migration Engineer – Ethereum L1 to Arbitrum L2 Project: AI-Powered Hybrid Tradin
+
+## F8592 STAR Configure Jarvis for macOS Automation
+- found: 2026-12-25 20:31 | INR 12500.0-37500.0 fixed | bids: 47
+- skills: Software Development, Applescript, Scripting, Technical Documentation, Automation, App Development
+- url: https://www.freelancer.com/projects/automation/Configure-Jarvis-for-macOS-Automation
+- I need Jarvis configured on macOS to automate everyday computer tasks. The setup should reliably han
 
 ## F8591 Esteem Projects Business Support
 - found: 2026-12-25 19:32 | INR 750.0-1250.0 hourly | bids: 0
@@ -4392,105 +4482,3 @@ updated: 2026-12-25 19:32 Istanbul
 - skills: Social Media Marketing, Content Marketing, Instagram API, Social Media Management, Lead Generation, Automation
 - url: https://www.freelancer.com/projects/social-media-management/Automate-Instagram-WhatsApp-Engagement
 - I need automation set up for Instagram and WhatsApp to streamline content publishing and customer in
-
-## F7859 Cannabis brand
-- found: 2026-12-22 19:31 | USD 30.0-250.0 fixed | bids: 85
-- skills: Graphic Design, Marketing, Branding, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/business-development/Cannabis-brand
-- More details: Is this project for business or personal use? For starting a new enterprise What info
-
-## F7858 Simplify Odoo Sales and Rental UI
-- found: 2026-12-22 19:31 | USD 2.0-8.0 hourly | bids: 113
-- skills: Python, User Interface / IA, Software Architecture, ERP, PostgreSQL, Odoo
-- url: https://www.freelancer.com/projects/odoo/Simplify-Odoo-Sales-Rental
-- I need to customize the appearance and user interface of Odoo, with no functionality changes. The in
-
-## F7857 Architect Job Application Portfolio
-- found: 2026-12-22 19:31 | HKD 65.0-115.0 hourly | bids: 68
-- skills: Website Design, Graphic Design, Building Architecture, Adobe InDesign, Interior Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/print-design/Architect-Job-Application-Portfolio
-- I need a polished printed PDF portfolio for my architect job applications. The portfolio should pres
-
-## F7856 Job Interview Preparation Support
-- found: 2026-12-22 19:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Technical Writing, Article Writing, Research Writing, Content Writing, Time Management, Career Coaching
-- url: https://www.freelancer.com/projects/interview-coaching/Job-Interview-Preparation-Support
-- I need help preparing for a job interview as part of my job application. I want practical guidance t
-
-## F7855 Roof Safety Load Calculation
-- found: 2026-12-22 19:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Civil Engineering, Structural Engineering
-- url: https://www.freelancer.com/projects/structural-engineering/Roof-Safety-Load-Calculation
-- I need a professional to calculate the load on an existing flat roof for safety assessment. The only
-
-## F7854 Connect HP 2600 Printer to Network
-- found: 2026-12-22 19:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: System Admin, Troubleshooting, Technical Writing, Cisco, Technical Support, Network Administration
-- url: https://www.freelancer.com/projects/technical-support/Connect-Printer-Network
-- I'm looking for assistance to reconnect my HP 2600 printer to my home network. It was previously con
-
-## F7853 Roof Snow Load Assessment Needed
-- found: 2026-12-22 19:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Building Architecture, Mechanical Engineering, Civil Engineering, Building Design, Building Engineering, Building Inspection
-- url: https://www.freelancer.com/projects/building-engineering/Roof-Snow-Load-Assessment-Needed
-- Structural engineer to tell me the snow load capability of a roof
-
-## F7852 YouTube Channel Growth Strategy
-- found: 2026-12-22 19:31 | USD 15.0-25.0 hourly | bids: 46
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/YouTube-Channel-Growth-Strategy-40879456
-- I need a practical YouTube content growth strategy tailored to my channel. The work should identify 
-
-## F7851 A-Frame House Two-Story Addition
-- found: 2026-12-22 19:31 | USD 250.0-750.0 fixed | bids: 94
-- skills: Building Architecture, Home Design, Electrical Engineering, AutoCAD, Interior Design, Drafting
-- url: https://www.freelancer.com/projects/drafting/Frame-House-Two-Story-Addition
-- I need a two-story addition to my existing A-frame house (24x30 plus loft on a slab). The addition s
-
-## F7850 Assistant for a New Project | Flexible Schedule | Stable long-term secondary income
-- found: 2026-12-22 19:31 | USD 750.0-1500.0 fixed | bids: 15
-- skills: Virtual Assistant, Personal Development, Customer Service, Administrative Support, Business Development
-- url: https://www.freelancer.com/projects/customer-service/Virtual-Assistant-for-New-Project
-- Freelancers residing in the United States, the United Kingdom or Canada are given priority I'm putt
-
-## F7849 STAR Refinitiv Data Collection by Date
-- found: 2026-12-22 19:31 | USD 50.0-150.0 fixed | bids: 45
-- skills: Data Processing, Data Entry, Excel, Data Mining, Data Visualization, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Refinitiv-Data-Collection-Date
-- I need three variables collected from Refinitiv and matched to countries, industries, or dates. The 
-
-## F7848 Fix Google Maps Business Visibility
-- found: 2026-12-22 19:31 | GBP 20.0-250.0 fixed | bids: 88
-- skills: SEO, Google Analytics, Social Media Marketing, Digital Marketing, Content Marketing, Google Cloud Platform
-- url: https://www.freelancer.com/projects/seo/Fix-Google-Maps-Business-Visibility
-- I need help improving my Google Business Profile so my business appears properly in Google Maps. we
-
-## F7847 2BHK Carpentry Working Drawings
-- found: 2026-12-22 19:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: AutoCAD, Interior Design, Carpentry, Building Design, 2D Drafting, Construction
-- url: https://www.freelancer.com/projects/2d-drafting/BHK-Carpentry-Working-Drawings
-- Title: Carpentry working drawings and false ceiling plan, small 2BHK apartment Description: I need
-
-## F7846 STAR White-Label Certification Platform Development
-- found: 2026-12-22 19:31 | INR 37500.0-75000.0 fixed | bids: 40
-- skills: Project Management, Testing / QA, Software Architecture, Software Development, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/software-development/White-Label-Certification-Platform
-- White-Label Certification Management Software – Development and Customisation Client: CPD Intercont
-
-## F7845 Commission-Based Sales Executive Needed
-- found: 2026-12-22 19:31 | USD 1500.0-3000.0 fixed | bids: 6
-- skills: Electronics, Sales, Electrical Engineering, Manufacturing Design, Product Design, Sales Promotion
-- url: https://www.freelancer.com/projects/sales/Commission-Based-Sales-Executive-Needed-40879411
-- Hi, to put everything clearly in one place: Who we are: Model of Engineering is our parent company 
-
-## F7844 STAR 寻找官方AI模型合作渠道
-- found: 2026-12-22 19:31 | USD 2.0-8.0 hourly | bids: 12
-- skills: AI Chatbot, AI Model Development, AI Content Creation, AI Development, AI Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot/project-40879485
-- 我计划通过官方合作伙伴或授权渠道采购 OpenAI、Gemini、Claude、Azure、AWS 等 AI 大模型的合规访问服务，用于为客户提供稳定的 AI 能力。 服务将覆盖： - 聊天机器人和
-
-## F7843 STAR GPU Cloud Architect for GPUaaS Platform
-- found: 2026-12-22 19:31 | USD 25.0-50.0 hourly | bids: 71
-- skills: System Admin, Linux, Technical Writing, Cisco, Technical Support, Network Administration
-- url: https://www.freelancer.com/projects/kubernetes/GPU-Cloud-Architect-for-GPUaaS
-- We are establishing an international GPU-as-a-Service (GPUaaS) business and already have infrastruct
