@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 13:32 Istanbul
+updated: 2026-12-25 14:31 Istanbul
+
+## F8535 Konten Sosial Media dan Blog
+- found: 2026-12-25 14:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Copywriting, Article Writing, Content Writing, Social Media Management, Blog Writing, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Konten-Sosial-Media-dan-Blog
+- Saya membutuhkan bantuan untuk membuat konten bagi media sosial dan website/blog. Ruang lingkup pek
+
+## F8534 Improve Canva Text Clarity
+- found: 2026-12-25 14:31 | USD 10.0-30.0 fixed | bids: 57
+- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Content Writing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity
+- I need the existing design at https://canva.link/g1qjw4x85z3fwmz edited and improved, with the main 
+
+## F8533 Convert PDF to Editable Word
+- found: 2026-12-25 14:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Editing, PDF, Word, Word Processing
+- url: https://www.freelancer.com/projects/editing/Convert-PDF-Editable-Word-40883057
+- I need a text-based PDF converted into a fully editable Microsoft Word document. Please recreate the
+
+## F8532 Virtual Assistant for Custom Gifts
+- found: 2026-12-25 14:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Data Entry, Research, Virtual Assistant, Web Search, Supplier Sourcing, Creative Design
+- url: https://www.freelancer.com/projects/product-research/Virtual-Assistant-for-Custom-Gifts
+- I need a reliable, creative, and proactive personal virtual assistant to support my online product r
+
+## F8531 STAR Review and Correct PDF Forms
+- found: 2026-12-25 14:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Entry, Proofreading, Excel, Technical Writing, PDF, Word
+- url: https://www.freelancer.com/projects/document-checking/Review-Correct-PDF-Forms
+- I need existing information in a document or PDF form reviewed and corrected for accuracy. Please ca
+
+## F8530 Facebook Security Checkpoint – Account Verification Assistance
+- found: 2026-12-25 14:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Facebook Marketing, Customer Support, Technical Support, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/account-management/Facebook-Security-Checkpoint-Account
+- Facebook Security Checkpoint – Account Verification Assistance We are looking for a specialist who 
+
+## F8529 Band Photo Color Correction -- 2
+- found: 2026-12-25 14:31 | USD 30.0-250.0 fixed | bids: 84
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Band-Photo-Color-Correction-40883082
+- I need a professional to color correct a band photo for our website and press kit. The final image s
+
+## F8528 Band Photo Color Correction
+- found: 2026-12-25 14:31 | USD 30.0-250.0 fixed | bids: 86
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Band-Photo-Color-Correction
+- I need a professional to color correct a band photo for our website and press kit. The final image s
+
+## F8527 Ongoing Social Media Creative Support
+- found: 2026-12-25 14:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Graphic Design, Copywriting, Photoshop, Facebook Marketing, Social Media Marketing, Content Creation
+- url: https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support
+- I need ongoing creative support focused on graphic design for social media and marketing. The work w
+
+## F8526 HOT STAR GST DRC-01 Reply and Representation
+- found: 2026-12-25 14:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax Law, Tax Compliance
+- url: https://www.freelancer.com/projects/tax-compliance/GST-DRC-Reply-Representation
+- I am a manufacturer based in Mumbai and have received a GST DRC-01 notice concerning differences in 
+
+## F8525 STAR Urutkan Nama A sampai Z
+- found: 2026-12-25 14:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Urutkan-Nama-sampai
+- Saya membutuhkan bantuan untuk mengurutkan daftar nama atau kata secara alfabetis dari A sampai Z da
+
+## F8524 STAR Thiết Kế Robot Cứu Hộ AI
+- found: 2026-12-25 14:31 | USD 750.0-1500.0 fixed | bids: 28
+- skills: Machine Learning (ML), Robotics, Computer Vision, Robot Operating System (ROS), AI Chatbot, AI Model Development
+- url: https://www.freelancer.com/projects/robotics/Thi-Robot
+- Tôi cần thiết kế và chế tạo robot cứu hộ phục vụ tìm kiếm nạn nhân trong tòa nhà bị sập hoặc không g
+
+## F8523 Drive Gen AI Olympiad Registrations
+- found: 2026-12-25 14:31 | INR 150000.0-250000.0 fixed | bids: 2
+- skills: Sales, Facebook Marketing, Leads, Social Media Marketing, Marketing Strategy, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Drive-Gen-Olympiad-Registrations
+- I need support promoting the National Gen AI Olympiad & Championship, with the main focus on college
+
+## F8522 STAR Build a complete AI system that runs my web design sales process
+- found: 2026-12-25 14:31 | GBP 20.0-250.0 fixed | bids: 146
+- skills: Website Design, Software Architecture, HTML, Backend Development, API Development, AI Model Development
+- url: https://www.freelancer.com/projects/ai-agents/Build-complete-system-that-runs
+- I run Chalkline Websites. We build websites with built-in lead forms for service businesses. I want 
 
 ## F8521 STAR Interior Design Portfolio Website
 - found: 2026-12-25 13:32 | INR 12500.0-37500.0 fixed | bids: 106
@@ -4554,111 +4638,3 @@ updated: 2026-12-25 13:32 Istanbul
 - skills: User Interface / IA, Software Development, SQLite, Frontend Development, Database Management
 - url: https://www.freelancer.com/projects/sqlite/Tauri-SQLite-Desktop-App-Development
 - I'm looking for a skilled developer to create a Tauri application with SQLite integration. The app w
-
-## F7762 Email Customer Support Assistant
-- found: 2026-12-22 13:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Customer Support, Email Marketing, Customer Service, Email Handling, Customer Retention, Customer Experience
-- url: https://www.freelancer.com/projects/customer-service/Email-Customer-Support-Assistant-40878940
-- I need a customer support assistant for email that can help customers efficiently and clearly. It sh
-
-## F7761 STAR Shopify Shampoo Store Design
-- found: 2026-12-22 13:31 | INR 600.0-1500.0 fixed | bids: 83
-- skills: Website Design, Graphic Design, CSS, HTML, Shopify Templates, Shopify
-- url: https://www.freelancer.com/projects/web-design/Shopify-Shampoo-Store-Design
-- I need a Shopify website designed and built for a shampoo brand selling a single SKU. Please customi
-
-## F7760 Showcase My Completed Projects
-- found: 2026-12-22 13:31 | INR 400.0-750.0 hourly | bids: 28
-- skills: Website Design, Graphic Design, Photoshop, Powerpoint, Adobe InDesign, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Showcase-Completed-Projects
-- I want to create a professional presentation that showcases the projects I have completed and highli
-
-## F7759 Daily Healthy Eating Blog Posts
-- found: 2026-12-22 13:31 | USD 250.0-750.0 fixed | bids: 56
-- skills: Copywriting, Editing, PDF, Article Writing, Word, Microsoft
-- url: https://www.freelancer.com/projects/blog-writing/Daily-Healthy-Eating-Blog-Posts
-- Indian Freelancers: >> Please read the attached document thoroughly for complete information about t
-
-## F7758 Horse Riding Trouser Jeans Design
-- found: 2026-12-22 13:31 | AUD 15.0-25.0 hourly | bids: 18
-- skills: Graphic Design, Fashion Design, Product Design, Pattern Making, Fashion Modeling, Textile Engineering
-- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Horse-Riding-Trouser-Jeans-Design
-- I'm seeking a skilled designer to create a tech pack and design for a unique pair of trouser jeans t
-
-## F7757 Horse Riding Trouser Jeans Design -- 2
-- found: 2026-12-22 13:31 | AUD 15.0-25.0 hourly | bids: 19
-- skills: Graphic Design, Fashion Design, Product Design, Pattern Making, Fashion Modeling, Textile Engineering
-- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Horse-Riding-Trouser-Jeans-Design-40878964
-- I'm seeking a skilled designer to create a tech pack and design for a unique pair of trouser jeans t
-
-## F7756 Natural Photo Color Correction
-- found: 2026-12-22 13:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/color-grading/Natural-Photo-Color-Correction-40878966
-- I need photo editing focused on color correction and color grading. The final images should have a n
-
-## F7755 Promotional Graphic Design Needed
-- found: 2026-12-22 13:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Graphic Design, Banner Design, Photoshop, Adobe InDesign, Brochure Design, Advertisement Design
-- url: https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed
-- I need a compelling graphic design to promote my product or service. The final design should be visu
-
-## F7754 Transcribe Notes Into PDF
-- found: 2026-12-22 13:31 | USD 15.0-25.0 hourly | bids: 12
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, LaTeX
-- url: https://www.freelancer.com/projects/copy-typing/Transcribe-Notes-Into-PDF
-- I need my handwritten class or meeting notes converted into a clean PDF with typed text that accurat
-
-## F7753 STAR Perbaiki Status Bergabung Halaman
-- found: 2026-12-22 13:31 | USD 50.0-? hourly | bids: 25
-- skills: JavaScript, Data Processing, Data Entry, Excel, Word, Web Development
-- url: https://www.freelancer.com/projects/backend-development/Perbaiki-Status-Bergabung-Halaman
-- Saya ingin memperbaiki logika status interaksi “0 dari 4 bergabung” pada halaman agar terhubung deng
-
-## F7752 EViews Economic Data Analysis
-- found: 2026-12-22 13:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Research, Statistics, Research Writing, Statistical Analysis, SPSS Statistics, Econometrics
-- url: https://www.freelancer.com/projects/econometrics/EViews-Economic-Data-Analysis
-- I need analysis of data for an economic paper using EViews. The work should apply appropriate econom
-
-## F7751 Dubai Real Estate Team Presence
-- found: 2026-12-22 13:31 | USD 250.0-750.0 fixed | bids: 104
-- skills: Graphic Design, SEO, Marketing, Branding, Real Estate, Content Writing
-- url: https://www.freelancer.com/projects/branding/Dubai-Real-Estate-Team-Presence
-- I need a clear, professional online presence for Viviana Team, a collective of experienced real esta
-
-## F7750 STAR Accurate Contact Data Entry
-- found: 2026-12-22 13:31 | USD 15.0-25.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Accurate-Contact-Data-Entry-40878986
-- I need customer or contact details accurately entered from PDF or Word files. Please carefully trans
-
-## F7749 SEO Packages for Better Rankings
-- found: 2026-12-22 13:31 | INR 12500.0-37500.0 fixed | bids: 84
-- skills: Internet Marketing, Link Building, Marketing, Analytics, Conversion Rate Optimization, SEO Auditing
-- url: https://www.freelancer.com/projects/seo-auditing/SEO-Packages-for-Better-Rankings
-- I want to review your SEO packages and pricing for improving Google rankings on my client website. 
-
-## F7748 STAR Google Document Copywriting & Editing
-- found: 2026-12-22 13:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Copywriting, Data Entry, Proofreading, Excel, Editing, Copy Typing
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Google-Document-Copywriting-Editing
-- Important Note for Indian Freelancers--:>> Please read the attached document thoroughly for complete
-
-## F7747 HOT STAR Accurate Data Entry Into Spreadsheets
-- found: 2026-12-22 13:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Into-Spreadsheets
-- I need data entered accurately from Word documents and mixed file types into Excel or Google Sheets.
-
-## F7746 STAR LLM Engineer Needed to Improve and Fine-Tune a Self-Hosted Assistant for Ollama
-- found: 2026-12-22 13:31 | USD 30.0-250.0 fixed | bids: 140
-- skills: Python, Data Processing, Machine Learning (ML), Natural Language Processing, AI Chatbot Development, AI Model Development
-- url: https://www.freelancer.com/projects/ai-model-development/LLM-Engineer-Needed-Improve-Fine
-- We are looking for an experienced LLM engineer to improve a conversational assistant powered by an o
-
-## F7745 Real-Time AI Pest Detection
-- found: 2026-12-22 13:31 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Python, Software Architecture, Machine Learning (ML), C++ Programming, OpenCV, Computer Vision
-- url: https://www.freelancer.com/projects/computer-vision/Real-Time-Pest-Detection
-- I need an AI/ML computer vision solution for an FMCG manufacturing facility that can detect pests in
