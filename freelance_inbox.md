@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 10:31 Istanbul
+updated: 2026-12-25 11:31 Istanbul
+
+## F8505 Wedding Card
+- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Graphic Design, Banner Design, Illustration, Stationery Design, Adobe Illustrator, Canva
+- url: https://www.freelancer.com/projects/graphic-design/Wedding-Card-40882940
+- More details: Is this project for business or personal use? Personal What information should succes
+
+## F8504 UX/UI Designer for Travel eSIM Homepage Redesign (Tablet, Desktop & Mobile) 
+- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 112
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Telecom
+- url: https://www.freelancer.com/projects/website-design/Designer-for-Travel-eSIM-Homepage
+- We are an international travel eSIM provider serving travelers across 195+ destinations. We are rede
+
+## F8503 STAR Shopify Product Listing Upload
+- found: 2026-12-25 11:31 | USD 10.0-30.0 fixed | bids: 29
+- skills: Data Processing, Data Entry, Excel, Inventory Management, Product Management, Shopify
+- url: https://www.freelancer.com/projects/product-management/Shopify-Product-Listing-Upload
+- I need products added to my Shopify store using supplier links or spreadsheets that contain the prod
+
+## F8502 Convert Scanned Books to Word
+- found: 2026-12-25 11:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Proofreading, Editing, PDF, Word, OCR
+- url: https://www.freelancer.com/projects/data-entry/Convert-Scanned-Books-Word
+- I need scanned books, reports, or image-based documents converted into fully editable Microsoft Word
+
+## F8501 JioMart Promotion Article Writing
+- found: 2026-12-25 11:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/JioMart-Promotion-Article-Writing
+- I need engaging promotional articles that explain JioMart offers and benefits for families buying ev
+
+## F8500 Convert Notes and PDFs to Word
+- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
+- url: https://www.freelancer.com/projects/content-writing/Convert-Notes-PDFs-Word
+- I need my English typed notes and PDFs transcribed into editable Microsoft Word documents. The text 
+
+## F8499 Type Scanned PDFs Into Word
+- found: 2026-12-25 11:31 | INR 400.0-750.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/Type-Scanned-PDFs-Into-Word-40882922
+- I need scanned English PDF pages or photos typed into a fully editable Microsoft Word document. Plea
+
+## F8498 Instagram Traffic VA - Post Reels, Paid Weekly on Clicks
+- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 17
+- skills: Internet Marketing, Facebook Marketing, YouTube, Analytics, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Traffic-Post-Reels-Paid
+- Instagram Traffic VA: Post Ready-Made Reels. Paid Every Week on Clicks. Muse Agency is a social med
+
+## F8497 Threads Traffic VA - Daily Posts & Hooks, Paid Weekly on Clicks
+- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Internet Marketing, SEO, Link Building, Twitter, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Threads-Traffic-Daily-Posts-Hooks
+- Threads Traffic VA: Daily Posts & Hooks. We Supply the Content. Paid Weekly on Clicks. Muse Agency 
+
+## F8496 X (Twitter) Traffic VA - We Supply the Content, Paid Weekly on Clicks
+- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Internet Marketing, Facebook Marketing, Content Writing, Social Media Marketing, Content Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Twitter-Traffic-Supply-the-Content
+- X (Twitter) Traffic VA: We Supply the Content. Paid Every Week on Clicks. Muse Agency is a social m
+
+## F8495 Company Email Workspace Setup
+- found: 2026-12-25 11:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: DNS, Email Marketing, Email Handling, Email Developer, Email Campaign
+- url: https://www.freelancer.com/projects/email-marketing/Company-Email-Workspace-Setup
+- I need help setting up company email accounts for my small proprietor firm. There is no website invo
+
+## F8494 STAR PDF and Image Data Entry
+- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Excel, PDF, Image Processing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/PDF-Image-Data-Entry-40882879
+- I need data from PDF files or images entered accurately into spreadsheets or forms. Please transfer 
+
+## F8493 STAR Convert Excel Tables to PDF
+- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Entry, Excel, Report Writing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Tables-PDF
+- I need an Excel sheet converted into a PDF containing a table from the spreadsheet. Please create on
+
+## F8492 HOT STAR Extract Website Text to Excel
+- found: 2026-12-25 11:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Excel, Content Writing, Web Development, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Website-Text-Excel
+- I need all visible text copied from every page that can be reached through the website’s links and o
+
+## F8491 Shopify Store Manager + Digital Marketing for a Devotional Clothing Brand (Raasbihari)
+- found: 2026-12-25 11:31 | INR 5000.0-6000.0 fixed | bids: 25
+- skills: SEO, eCommerce, Shopify, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Shopify-Store-Manager-Digital-Marketing
+- THE STORE Raasbihari (raasbihari.in) is a small Indian D2C brand from Kolkata selling hand-embroide
 
 ## F8490 Art Sales Lead Generation Manager
 - found: 2026-12-25 10:31 | INR 1500.0-12500.0 fixed | bids: 3
@@ -4656,111 +4746,3 @@ updated: 2026-12-25 10:31 Istanbul
 - skills: Python, Software Architecture, Machine Learning (ML), Data Mining, Data Science, Artificial Intelligence
 - url: https://www.freelancer.com/projects/artificial-intelligence/Python-Data-Solutions-Expert
 - I am looking for professional assistance with Python programming, Artificial Intelligence, Machine L
-
-## F7714 Create Crowdfunding Campaign for Titanium Sunglasses
-- found: 2026-12-22 10:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Advertising, Product Design, Market Research, Digital Marketing, Marketing Strategy, Content Marketing
-- url: https://www.freelancer.com/projects/crowdfunding/Create-Crowdfunding-Campaign-for
-- Titanium Air Sunglasses 1. Project Overview & Core Positioning Titanium Air Sunglasses is a lightwei
-
-## F7713 Copywriting for Business Professionals
-- found: 2026-12-22 10:31 | USD 50.0-? hourly | bids: 7
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Copywriting-for-Business-Professionals
-- I need clear, engaging, and accurate copywriting tailored to business owners or professional clients
-
-## F7712 Review of a UK GAE (Temporary Work) internship job description by a UK-regulated immigration adviser
-- found: 2026-12-22 10:31 | EUR 30.0-250.0 fixed | bids: 4
-- skills: Proofreading, Legal Research, Employment Law, Visa / Immigration, Proposal Writing, Business Writing
-- url: https://www.freelancer.com/projects/legal-writing/Review-GAE-Temporary-Work-internship
-- I'm a recent EU graduate applying for a UK Temporary Work – Government Authorised Exchange (GAE) vis
-
-## F7711 Executive of Sales and customer acquisition
-- found: 2026-12-22 10:31 | USD 8.0-15.0 hourly | bids: 4
-- skills: Internet Marketing, Sales, Marketing, Business Analysis, Brand Management, Reseller
-- url: https://www.freelancer.com/projects/business-development/Executive-Sales-customer-acquisition
-- I need support selling a physical product to executive-level decision-makers. The product is custom 
-
-## F7710 Hong Kong Telecom Survey Assistant
-- found: 2026-12-22 10:31 | EUR 12.0-18.0 hourly | bids: 4
-- skills: Data Entry, Research, Report Writing, Virtual Assistant, Market Research, Customer Service
-- url: https://www.freelancer.com/projects/data-collection/Hong-Kong-Telecom-Survey-Assistant
-- I need a Hong Kong-based virtual assistant (people outside of Honk-Kong are not welcome) to support 
-
-## F7709 Premium E-commerce UI/UX Redesign
-- found: 2026-12-22 10:31 | INR 600.0-1500.0 fixed | bids: 46
-- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Premium-commerce-Redesign
-- I need a fresh, modern UI/UX redesign for my existing e-commerce website. This is a design-only proj
-
-## F7708 Meta Ads Partner for Supplement Brand (Profit Share)
-- found: 2026-12-22 10:31 | CAD 30.0-250.0 fixed | bids: 36
-- skills: Internet Marketing, Sales, Facebook Marketing, Marketing, Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Meta-Ads-Partner-for-Supplement
-- Small, early-stage US supplement brand for people who go out a lot. Products are US$49.99 to US$129.
-
-## F7707 Stamp Wireless Tower Structural Plans
-- found: 2026-12-22 10:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Project Management, CAD/CAM, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD
-- url: https://www.freelancer.com/projects/structural-engineering/Stamp-Wireless-Tower-Structural-Plans
-- I need professional stamping for a high volume of cell tower or wireless site plan packages within o
-
-## F7706 Convert Files to Editable Vectors
-- found: 2026-12-22 10:31 | INR 600.0-1500.0 fixed | bids: 26
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, Vector Tracing
-- url: https://www.freelancer.com/projects/adobe-illustrator/Convert-Files-Editable-Vectors
-- I need a PDF, CorelDRAW, or Illustrator file converted or vector traced accurately. The final artwor
-
-## F7705 Book Demos for Kriyah Platform - High Commission
-- found: 2026-12-22 10:31 | USD 1500.0-3000.0 fixed | bids: 4
-- skills: Internet Marketing, Data Entry, Sales, Leads
-- url: https://www.freelancer.com/projects/internet-marketing/Book-Demos-for-Kriyah-Platform
-- I need support introducing Kriyah, our subscription-based influencer marketing platform, to customer
-
-## F7704 Patient-Focused Medical Summary Writing
-- found: 2026-12-22 10:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Research, Technical Writing, Medical, Research Writing, Medical Writing, Content Writing
-- url: https://www.freelancer.com/projects/medical-research/Patient-Focused-Medical-Summary-Writing
-- I need support with medical research and writing to create clear, accurate clinical reports or medic
-
-## F7703 PC-ABS Molding Plant Setup Consultant
-- found: 2026-12-22 10:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Engineering, Manufacturing, Mechanical Engineering, Electrical Engineering, Manufacturing Design, Industrial Engineering
-- url: https://www.freelancer.com/projects/manufacturing/ABS-Molding-Plant-Setup-Consultant
-- I need end-to-end consulting support to set up a PC-ABS injection molding plant in Rajasthan for man
-
-## F7702 Entry level content writer and blog writers needed
-- found: 2026-12-22 10:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Copywriting, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40878732
-- I need entry-level content writers to create clear, engaging blog posts for my website focused on bu
-
-## F7701 STAR Virtual Assistant for Daily Operations
-- found: 2026-12-22 10:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Microsoft Outlook, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-office/Virtual-Assistant-for-Daily-Operations-40878694
-- I need ongoing virtual assistance with daily administrative and customer-facing tasks. This includes
-
-## F7700 Google & Meta Ads for Gummies
-- found: 2026-12-22 10:31 | INR 1500.0-12500.0 fixed | bids: 55
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Meta-Ads-for-Gummies
-- I need Google and Meta advertising campaigns for www.myrallys.com focused on driving more online sal
-
-## F7699 Google Ads Setup for Forex Leads
-- found: 2026-12-22 10:31 | EUR 8.0-30.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Google Adwords, Search Engine Marketing, PPC Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Forex
-- I need help setting up Google PPC campaigns for forex lead generation in Germany. I already have a w
-
-## F7698 Realistic Couple Photo Merge
-- found: 2026-12-22 10:31 | USD 30.0-250.0 fixed | bids: 120
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-image-generation/Realistic-Couple-Photo-Merge
-- I need an AI-generated couple's photo. The final image should look realistic and depict two people h
-
-## F7697 STAR AI Customer Retention Automation
-- found: 2026-12-22 10:31 | INR 750.0-1250.0 hourly | bids: 25
-- skills: Python, Web Scraping, Software Architecture, Salesforce.com, AI Text-to-text, AI Chatbot Development
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Customer-Retention-Automation
-- My priority is clear: use AI to unlock new revenue by keeping more customers engaged, satisfied, and
