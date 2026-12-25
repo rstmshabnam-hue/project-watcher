@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 08:31 Istanbul
+updated: 2026-12-25 09:32 Istanbul
+
+## F8479 Employee Fire Safety Training
+- found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Training, Risk Management, Training Development, Employee Training, Safety Consulting, Instructional Design
+- url: https://www.freelancer.com/projects/training/Employee-Fire-Safety-Training
+- I need a clear, practical fire safety training program designed for all employees. The training shou
+
+## F8478 Launch Instagram for Wellness Brand
+- found: 2026-12-25 09:32 | INR 1500.0-12500.0 fixed | bids: 30
+- skills: Graphic Design, Branding, Digital Marketing, Marketing Strategy, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Launch-Instagram-for-Wellness-Brand
+- I need a polished Instagram launch for my product-based brand in the Food, drinks or wellness produc
+
+## F8477 Instagram Content and Account Management
+- found: 2026-12-25 09:32 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Graphic Design, Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Content-Account-Management-40882781
+- I need ongoing Instagram management and content creation to keep my account active, polished, and en
+
+## F8476 Bring Fabrication, Machining or any other challengeing manufacturing Orders
+- found: 2026-12-25 09:32 | USD 10000.0-20000.0 fixed | bids: 5
+- skills: Industrial Design, Manufacturing, Mechanical Engineering, Manufacturing Design, Assembly, CNC Programming
+- url: https://www.freelancer.com/projects/cnc/Bring-Fabrication-Machining-any-other
+- I need commission-based support to bring fabricatoon, machining and industrial parts or any challeng
+
+## F8475 Create Professional Promotional Ads
+- found: 2026-12-25 09:32 | USD 250.0-750.0 fixed | bids: 62
+- skills: Graphic Design, Marketing, Branding, Advertisement Design, Creative Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/advertisement-design/Create-Professional-Promotional-Ads
+- I need attractive, professional advertisements and promotional posts for my business. The designs sh
+
+## F8474 Language Education Scheduling Assistant
+- found: 2026-12-25 09:32 | USD 25.0-50.0 hourly | bids: 13
+- skills: Project Management, Customer Support, Virtual Assistant, Customer Service, Email Handling, Customer Experience
+- url: https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant
+- I need support managing student messages and schedules for my language education work. This includes
+
+## F8473 12V Countdown Timer with Car Horn
+- found: 2026-12-25 09:32 | SGD 30.0-250.0 fixed | bids: 24
+- skills: Electronics, Microcontroller, Electrical Engineering, Arduino, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/circuit-design/Countdown-Timer-with-Car-Horn
+- I'm looking for a 12V variable countdown timer project. The timer should sound a car horn for the la
+
+## F8472 GST Document Checklist for Shop
+- found: 2026-12-25 09:32 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Legal, Accounting, Contracts, Employment Law, Legal Writing, Business Consulting
+- url: https://www.freelancer.com/projects/accounting/GST-Document-Checklist-for-Shop
+- I need help preparing to apply for a GST number for my small shop in Morthikri, Derabassi, Punjab. M
+
+## F8471 India GST Registration Assistance
+- found: 2026-12-25 09:32 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Legal, Accounting, eCommerce, Contracts, Tax Compliance, Business Consulting
+- url: https://www.freelancer.com/projects/tax-compliance/India-GST-Registration-Assistance
+- I need help registering for a new GST number in India for my small shop. I plan to sell cosmetics, b
+
+## F8470 STAR Accurate Tally Sales Invoice Entry
+- found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Photo Editing, Customer Service
+- url: https://www.freelancer.com/projects/bookkeeping/Accurate-Tally-Sales-Invoice-Entry
+- I need sales invoices entered into Tally from scanned or photographed invoice copies. Each entry mus
+
+## F8469 UAE Short-Term Visit Visa Legal Assistance
+- found: 2026-12-25 09:32 | USD 250.0-750.0 fixed | bids: 6
+- skills: Legal, Contracts, Legal Research, Legal Writing, Immigration Law, Legal Consultation
+- url: https://www.freelancer.com/projects/immigration-law/UAE-Short-Term-Visit-Visa
+- I need a lawyer familiar with UAE immigration regulations, particularly the entry approval procedure
+
+## F8468 STAR Australian Skip-Bin Market Research
+- found: 2026-12-25 09:32 | AUD 250.0-750.0 fixed | bids: 42
+- skills: Internet Marketing, Research, Excel, Business Analysis, Market Research, Search Engine Marketing
+- url: https://www.freelancer.com/projects/competitor-analysis/Australian-Skip-Bin-Market-Research
+- Australian Skip-Bin Competitor Research: Pricing, Service Zones, Waste Rules and Booking Flows Proj
+
+## F8467 STAR PDF Data to Excel
+- found: 2026-12-25 09:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/data-entry/PDF-Data-Excel-40882806
+- I need data transferred from Text-based PDFs where text can be selected into an Excel workbook. Each
+
+## F8466 STAR Tally Sales Invoice Data Entry
+- found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Tax Compliance
+- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Data-Entry
+- I need sales invoices entered accurately into Tally using data provided in Excel or CSV files. Each 
+
+## F8465 STAR AI Document Processing in Power Automate
+- found: 2026-12-25 09:32 | INR 75000.0-150000.0 fixed | bids: 30
+- skills: Data Processing, Process Automation, Data Management, Power Automate, AI Model Development, AI Agents
+- url: https://www.freelancer.com/projects/power-automate/Document-Processing-Power-Automate
+- I need an AI agent integrated with Power Automate to process documents and update our business syste
 
 ## F8464 Global Business Contact List Research
 - found: 2026-12-25 08:31 | CAD 30.0-250.0 fixed | bids: 60
@@ -4674,33 +4764,3 @@ updated: 2026-12-25 08:31 Istanbul
 - skills: AI Chatbot, AI Content Creation, AI Writing, Claude (Anthropic), AI Automation, AI Workflow Automation
 - url: https://www.freelancer.com/projects/ai-content-creation/Claude-Marketing-Automation-for-Beauty
 - I need a Claude automation setup to streamline marketing content creation for my beauty business, wi
-
-## F7685 Global Maritime Security Compliance Research
-- found: 2026-12-22 08:31 | CAD 50.0-? hourly | bids: 8
-- skills: Legal Research, Business Analysis, Market Research, Business Consulting, Consulting, Business Development
-- url: https://www.freelancer.com/projects/business-consultant/Global-Maritime-Security-Compliance
-- **Maritime Security Industry Consultant – Business and Regulatory Research** We are conducting a co
-
-## F7684 Verify Recent Employment in Badalgama Sri Lanka
-- found: 2026-12-22 08:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Report Writing, Local Job
-- url: https://www.freelancer.com/projects/report-writing/Verify-Recent-Employment-Badalgama-Sri
-- I need a pre-employment employment check completed for a candidate in Badalgama, Sri Lanka. Please v
-
-## F7683 HOT STAR Bantuan Administrasi Harian
-- found: 2026-12-22 08:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Data Processing, Project Management, Data Entry, Excel, Web Search, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Bantuan-Administrasi-Harian
-- Saya ingin membuat proyek dan menerima penawaran untuk bantuan tugas administrasi harian. Pekerjaan 
-
-## F7682 STAR BMS Maintenance Tracking Excel Sheet
-- found: 2026-12-22 08:31 | INR 12500.0-37500.0 fixed | bids: 34
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Documentation, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/BMS-Maintenance-Tracking-Excel-Sheet
-- I need an Excel sheet to track maintenance records for BMS equipment, with a clear and practical lay
-
-## F7681 Debt Management and Capital Financing – Financial Research & Analysis Project
-- found: 2026-12-22 08:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Financial Research, Report Writing, Finance, Research Writing, Business Analysis, Market Research
-- url: https://www.freelancer.com/projects/data-collection/Debt-Management-Capital-Financing
-- Conducted an academic research project on Debt Management and Capital Financing as part of my MBA in
