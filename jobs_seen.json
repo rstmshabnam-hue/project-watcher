@@ -1898,32 +1898,14 @@
 "li:4504255899": 1798210881,
 "li:4504252684": 1798210881,
 "li:4504259577": 1798210881,
-"li:4504268296": 1798210881
+"li:4504268296": 1798210881,
+"li:4506363241": 1798218071,
+"li:4506367146": 1798218071
 },
-"counter": 1653,
-"last_run": 1798210881.6304822,
+"counter": 1655,
+"last_run": 1798218071.5798998,
 "initialized": true,
 "sent": [
-{
-"num": "J1354",
-"title": "Araştırmacı",
-"company": "Remax/Hazine",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502814905",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797771657,
-"asian": false
-},
-{
-"num": "J1355",
-"title": "Psikolog",
-"company": "V Psikoterapi Kliniği",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502827316",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797771657,
-"asian": false
-},
 {
 "num": "J1356",
 "title": "Commercial Manager",
@@ -4903,6 +4885,26 @@
 "location": "Denizli, Denizli, Türkiye",
 "t": 1798210881,
 "asian": false
+},
+{
+"num": "J1654",
+"title": "Marmara Region Sales Manager",
+"company": "ABB",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506363241",
+"location": "Istanbul, Türkiye",
+"t": 1798218071,
+"asian": false
+},
+{
+"num": "J1655",
+"title": "Medical Advisor",
+"company": "Zenrota",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506367146",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1798218071,
+"asian": true
 }
 ]
 }

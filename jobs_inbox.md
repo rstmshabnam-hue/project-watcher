@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-25 18:01 Istanbul
+updated: 2026-12-25 20:01 Istanbul
+
+## J1655 Medical Advisor (Asian side)
+- Zenrota | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 20:01
+- url: https://www.linkedin.com/jobs/view/4506367146
+
+## J1654 Marmara Region Sales Manager
+- ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-25 20:01
+- url: https://www.linkedin.com/jobs/view/4506363241
 
 ## J1653 Saha Satış Personeli
 - HMS Hotel Software | Denizli, Denizli, Türkiye | LinkedIn remote | found 2026-12-25 18:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-25 18:01 Istanbul
 ## J1356 Commercial Manager
 - DP World | İzmit, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-20 16:00
 - url: https://www.linkedin.com/jobs/view/4462420789
-
-## J1355 Psikolog
-- V Psikoterapi Kliniği | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-20 16:00
-- url: https://www.linkedin.com/jobs/view/4502827316
-
-## J1354 Araştırmacı
-- Remax/Hazine | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 16:00
-- url: https://www.linkedin.com/jobs/view/4502814905
