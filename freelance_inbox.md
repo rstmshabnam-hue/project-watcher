@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 21:31 Istanbul
+updated: 2026-12-25 22:31 Istanbul
+
+## F8621 Top 10 U.S. Lumber Dividend Stocks
+- found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Market Research
+- url: https://www.freelancer.com/projects/research/Top-Lumber-Dividend-Stocks
+- I need a well-researched, beginner-friendly article of at least 500 words ranking the top 10 lumber 
+
+## F8620 Set Up Optimized Social Accounts
+- found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 54
+- skills: Internet Marketing, Facebook Marketing, Marketing, Branding, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Set-Optimized-Social-Accounts
+- I need a freelancer to create and optimize an email account and social media profiles for my new web
+
+## F8619 STAR Shopify Modern Luxury Redesign
+- found: 2026-12-25 22:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/website-design/Shopify-Modern-Luxury-Redesign
+- I'm seeking a skilled Shopify developer to completely renovate my website. The goal is to modernize 
+
+## F8618 STAR Shopify Modern Luxury Redesign -- 2
+- found: 2026-12-25 22:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Shopify Development
+- url: https://www.freelancer.com/projects/website-design/Shopify-Modern-Luxury-Redesign-40883512
+- I'm seeking a skilled Shopify developer to completely renovate my website. The goal is to modernize 
+
+## F8617 Gym Fitness Plan for Weight Loss
+- found: 2026-12-25 22:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Nutrition, Fitness, Yoga, Physical Fitness Training, Motivational Speaking
+- url: https://www.freelancer.com/projects/fitness/Gym-Fitness-Plan-for-Weight
+- I need a personalized fitness plan focused on losing weight and improving overall fitness through gy
+
+## F8616 Growth Marketer Needed to Get First Paying Customers for B2B SaaS (Developer Tool)
+- found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Growth-Marketer-Needed-Get-First
+- I'm the founder of Seiri (https://seiri.app), an early-stage SaaS product for developers and enginee
+
+## F8615 we are after customer feedbacks, google and trust pi lot
+- found: 2026-12-25 22:31 | GBP 10.0-20.0 fixed | bids: 18
+- skills: Market Research, Data Analysis, Customer Experience, Business Strategy, Survey Research, Data Collection
+- url: https://www.freelancer.com/projects/market-research/are-after-customer-feedbacks-google
+- More details: Is this project for business or personal use? For starting a new enterprise What info
+
+## F8614 STAR AI Workspace Marketing Specialist
+- found: 2026-12-25 22:31 | EUR 250.0-750.0 fixed | bids: 42
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Workspace-Marketing-Specialist
+- I need an experienced marketing specialist to drive subscriptions for my AI workspace. The platform 
 
 ## F8613 Natural Photo Enhancement -- 2
 - found: 2026-12-25 21:31 | GBP 10.0-20.0 fixed | bids: 41
@@ -4350,63 +4398,3 @@ updated: 2026-12-25 21:31 Istanbul
 - skills: Visual Basic, Data Processing, Data Entry, Excel VBA, Data Analytics, Excel Macros
 - url: https://www.freelancer.com/projects/excel-macros/Excel-Automation-Reporting-Specialist
 - I need an Excel expert to help me build advanced reports, charts, and dashboards. The ideal candidat
-
-## F7888 UK E-Commerce Account Manager Needed
-- found: 2026-12-22 21:32 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Marketing, eCommerce, eBay, Shopify
-- url: https://www.freelancer.com/projects/shopify-site/Commerce-Account-Manager-Needed
-- Hiring: UK E-commerce Account Manager (Freelancer) We are looking for an experienced E-commerce Acc
-
-## F7887 Collect Sortlist Reviews for LatAIm
-- found: 2026-12-22 21:32 | USD 30.0-250.0 fixed | bids: 22
-- skills: Project Management, Customer Support, Email Marketing, Account Management, Customer Retention, Customer Experience
-- url: https://www.freelancer.com/projects/customer-experience/Collect-Sortlist-Reviews-for-LatAIm
-- I need help collecting customer reviews for my agency, LatAIm, on Sortlist. The review requests sho
-
-## F7886 STAR File Chapter 7 Stay Relief Motion and Appear at Hearing
-- found: 2026-12-22 21:32 | USD 250.0-750.0 fixed | bids: 10
-- skills: Legal, Legal Research, Property Law, Legal Writing, Attorney, Litigation
-- url: https://www.freelancer.com/projects/legal/File-Chapter-Stay-Relief-Motion
-- I need a licensed Las Vegas, Nevada attorney to file an already prepared Motion to Lift Automatic St
-
-## F7885 Bridal Zaffa of “Champagne Coast”
-- found: 2026-12-22 21:32 | USD 30.0-250.0 fixed | bids: 7
-- skills: Audio Services, Music, Event Planning, Sound Design, Audio Production, Audio Editing
-- url: https://www.freelancer.com/projects/music-production/Bridal-Zaffa-Champagne-Coast
-- I need a custom bridal entrance zaffa for an engagement, based on the attached “Champagne Coast - Th
-
-## F7884 Modern IVF Center Website Redesign
-- found: 2026-12-22 21:32 | INR 12500.0-37500.0 fixed | bids: 80
-- skills: Graphic Design, SEO, Branding, Website Management, Content Writing, Web Development
-- url: https://www.freelancer.com/projects/web-design/Modern-IVF-Center-Website-Redesign
-- I need a complete redesign of my IVF center website. The goal is to modernize its look and build tru
-
-## F7883 Secure Buyer for Wholesale Deal
-- found: 2026-12-22 21:32 | USD 10.0-30.0 fixed | bids: 1
-- skills: Real Estate, Property Management
-- url: https://www.freelancer.com/projects/real-estate/Secure-Buyer-for-Wholesale-Deal
-- I need to move quickly on a wholesale real estate deal within 24 hours. You must already have a secu
-
-## F7882 Business Essay or Report Writing
-- found: 2026-12-22 21:32 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Report Writing, Research Writing, Business Analysis, Business Writing, Academic Writing, Business Strategy
-- url: https://www.freelancer.com/projects/academic-writing/Business-Essay-Report-Writing
-- I need a well-written essay or report on a business or management topic, focused on clearly explaini
-
-## F7881 University Science Assessment Writing
-- found: 2026-12-22 21:32 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Technical Writing, Article Writing
-- url: https://www.freelancer.com/projects/technical-writing/University-Science-Assessment-Writing
-- I need a comprehensive and challenging assessment for university-level science or maths students. Th
-
-## F7880 STAR Agent IA Claude sur mesure
-- found: 2026-12-22 21:32 | EUR 30.0-250.0 fixed | bids: 49
-- skills: AI Chatbot, AI Model Development, AI Development, AI Agents, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-chatbot/Agent-Claude-sur-mesure
-- Je souhaite mettre en place un agent IA basé sur Claude IA capable de répondre automatiquement aux c
-
-## F7879 HOT STAR Microsoft Certified: Dynamics 365 Sales AI Consultant Associate AB-210
-- found: 2026-12-22 21:32 | EUR 2.0-6.0 hourly | bids: 5
-- skills: Training, Sales, Dynamics, Business Development, AI Consulting, AI Development
-- url: https://www.freelancer.com/projects/training/Microsoft-Certified-Dynamics-Sales-40879587
-- We are seeking professionals holding an active Microsoft Certified: Dynamics 365 Sales AI Consultant
