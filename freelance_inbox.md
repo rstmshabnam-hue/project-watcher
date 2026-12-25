@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 01:31 Istanbul
+updated: 2026-12-26 02:31 Istanbul
+
+## F8640 STAR Convert Scanned PDFs to Word
+- found: 2026-12-26 02:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Data Entry, Excel, PDF, Word, Content Writing, Copy Editing
+- url: https://www.freelancer.com/projects/content-writing/Convert-Scanned-PDFs-Word
+- I need scanned PDFs converted into fully editable Microsoft Word documents. The files mainly contain
+
+## F8639 Contract Dispute Resolution
+- found: 2026-12-26 02:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/Contract-Dispute-Resolution
+- I need assistance resolving a contract dispute over an unpaid invoice. I want to get the full amount
+
+## F8638 Contract Dispute Resolution -- 2
+- found: 2026-12-26 02:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Contract Management
+- url: https://www.freelancer.com/projects/contract-management/Contract-Dispute-Resolution-40883623
+- I need assistance resolving a contract dispute over an unpaid invoice. I want to get the full amount
+
+## F8637 Engaging Blog Article Writing
+- found: 2026-12-26 02:31 | USD 30.0-250.0 fixed | bids: 29
+- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Article-Writing-40883625
+- I need a well-written blog post or article that is clear, engaging, and easy to read. Please create 
+
+## F8636 Write Clear, Engaging Content
+- found: 2026-12-26 02:31 | USD 30.0-250.0 fixed | bids: 28
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40883628
+- I need a skilled writer to create polished, engaging content based on my brief. The writing should b
+
+## F8635 Experienced English Children and Adults Self Help Books writer
+- found: 2026-12-26 02:31 | USD 2.0-8.0 hourly | bids: 10
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/writing/Experienced-English-Children-Adults-Self
+- Budget is strictly AUD$2/hr I need an experienced English-language writer to create a self-help book
 
 ## F8634 Add products on Shopify
 - found: 2026-12-26 01:31 | USD 30.0-250.0 fixed | bids: 170
@@ -4230,51 +4266,3 @@ updated: 2026-12-26 01:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Conversion Rate Optimization
 - url: https://www.freelancer.com/projects/digital-marketing/Increase-Digital-Product-Sales
 - I need a reliable partner to help increase actual sales of my digital products and online downloads 
-
-## F7929 Accurate Handwritten Notes Transcription
-- found: 2026-12-23 01:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Proofreading, Editing, Transcription, Writing
-- url: https://www.freelancer.com/projects/proofreading/Accurate-Handwritten-Notes-Transcription-40879800
-- I need handwritten notes typed into a plain text file with complete accuracy. Please preserve the wo
-
-## F7928 Pune MTO Buyer Market Survey
-- found: 2026-12-23 01:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Market Research, Statistical Analysis, Data Analysis, Market Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-analysis/Pune-MTO-Buyer-Market-Survey
-- I need a focused market survey for Industrial Mineral Turpentine Oil (MTO) in the Pune region. The m
-
-## F7927 Long Formal Coat Tech Pack
-- found: 2026-12-23 01:31 | GBP 20.0-250.0 fixed | bids: 29
-- skills: Graphic Design, Fashion Design, Illustration, Product Design, Pattern Making, Textile Engineering
-- url: https://www.freelancer.com/projects/garment-construction/Long-Formal-Coat-Tech-Pack
-- I'm looking for a detailed tech pack for a long formal coat. The tech pack should include comprehens
-
-## F7926 STAR Recreate Scans in Editable Word
-- found: 2026-12-23 01:31 | EUR 8.0-30.0 fixed | bids: 10
-- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/document-checking/Recreate-Scans-Editable-Word
-- I need scanned documents accurately recreated as editable Microsoft Word files. Please preserve the 
-
-## F7925 Medical Billing & RCM Support
-- found: 2026-12-23 01:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Account Receivables Management, Medical Billing and Coding
-- url: https://www.freelancer.com/projects/medical-billing-and-coding/Medical-Billing-RCM-Support
-- **Comprehensive Medical Billing & RCM Solutions — Exclusive Holiday Season Offers.** Start 2027 wit
-
-## F7924 Industrial MTO Market Research & Feasibility Survey – Pune, Maharashtra, India
-- found: 2026-12-23 01:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Research, Sales, Business Analysis, Market Research, Internet Research, Sales Management
-- url: https://www.freelancer.com/projects/sales/Industrial-MTO-Market-Research
-- Job Title Industrial MTO Market Research & Feasibility Survey – Pune, Maharashtra, India Job Descrip
-
-## F7923 Rank My Business Higher on Google
-- found: 2026-12-23 01:31 | GBP 20.0-250.0 fixed | bids: 94
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/google-website-optimizer/Rank-Business-Higher-Google
-- I want to improve my visibility on Google for the main professional or business services I offer, wi
-
-## F7922 Construction-Ready Retail Revit BIM Model
-- found: 2026-12-23 01:31 | INR 37500.0-75000.0 fixed | bids: 6
-- skills: CAD/CAM, Building Architecture, AutoCAD, Autodesk Revit, Revit, Building Information Modeling
-- url: https://www.freelancer.com/projects/revit/Construction-Ready-Retail-Revit-BIM
-- I need a construction-ready Revit BIM project for a retail store, created from an existing AutoCAD f
