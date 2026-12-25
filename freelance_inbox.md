@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 16:31 Istanbul
+updated: 2026-12-25 17:31 Istanbul
+
+## F8569 STAR US Researcher for Clinic Page Screenshots
+- found: 2026-12-25 17:31 | HKD 80.0-240.0 fixed | bids: 10
+- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Internet Research
+- url: https://www.freelancer.com/projects/web-scraping/Researcher-for-Clinic-Page-Screenshots
+- Title: US-based researcher — screenshot 7 public clinic webpages (screenshots only) I need a US-bas
+
+## F8568 Build My Public Creator Profile
+- found: 2026-12-25 17:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Copywriting, Branding, Ghostwriting, Article Writing, Public Relations, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Build-Public-Creator-Profile
+- I am Karan Barman from Madhya Pradesh, India, and I want to create a public content creator presence
+
+## F8567 Professional Content Editing
+- found: 2026-12-25 17:31 | CAD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Academic Writing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Professional-Content-Editing
+- I need help editing written content to improve its overall quality. Please review the text carefully
+
+## F8566 On-Camera Content Creator Intern
+- found: 2026-12-25 17:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Copywriting, Article Writing, Automotive, Content Writing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Camera-Content-Creator-Intern
+- Company Description: Deepee Enterprises is engaged in manufacturing and supplying a wide range of ve
+
+## F8565 Type Handwritten Documents into Word
+- found: 2026-12-25 17:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: Data Entry, Technical Writing, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Type-Handwritten-Documents-into-Word
+- I need handwritten notes or documents typed accurately into a Word document. Please keep the origina
+
+## F8564 Generate CRM (Lead management tool) Leads and Demo Bookings
+- found: 2026-12-25 17:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Sales, CRM, Leads, Market Research, Email Marketing, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/Generate-CRM-Lead-management-tool
+- I need targeted lead generation and demo booking for our CRM (Lead management tool) platform SAAS, f
+
+## F8563 Transfer Music to SSD
+- found: 2026-12-25 17:31 | USD 250.0-750.0 fixed | bids: 19
+- skills: Microsoft Access, Mac OS, Music, Audio Production, Data Cleansing, Data Management
+- url: https://www.freelancer.com/projects/data-management/Transfer-Music-SSD
+- I need help transferring music from a 5 TB external hard drive to an 8 TB solid-state drive. Requi
+
+## F8562 STAR Extract Product Details Into Excel
+- found: 2026-12-25 17:31 | INR 12500.0-37500.0 fixed | bids: 31
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Image Processing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-Product-Details-Into-Excel
+- I need product details extracted from images or scanned documents and organized accurately in an Exc
+
+## F8561 Native Mexican Spanish Speakers Needed for Sentence Recording Task – Flexible Schedule (45–60 Minutes 15 dollar)
+- found: 2026-12-25 17:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Audio Production, Voice Over, Voice Acting, Speech Recognition
+- url: https://www.freelancer.com/projects/audio-production/Native-Mexican-Spanish-Speakers-Needed
+- I’m looking for native Mexican Spanish speakers based in Mexico to help complete a voice-recording t
+
+## F8560 Native Peruvian Spanish Speakers Needed for Sentence Recording Task – Flexible Schedule (45–60 Minutes 18 dollar )
+- found: 2026-12-25 17:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Audio Services, Voice Talent, Audio Editing, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Native-Peruvian-Spanish-Speakers-Needed
+- I’m looking for native Peruvian Spanish speakers based in Peru to help complete a voice-recording ta
+
+## F8559 STAR AI Chatbot Training and Development
+- found: 2026-12-25 17:31 | USD 3000.0-5000.0 fixed | bids: 92
+- skills: Chatbot, Natural Language Processing, AI Chatbot Development, AI Model Development, Conversational AI, AI Integration
+- url: https://www.freelancer.com/projects/ai-chatbot-development/Chatbot-Training-Development
+- I need an AI chatbot developed and trained for my business. The work should include setting up the c
 
 ## F8558 STAR ChatGPT Business Blog Writing
 - found: 2026-12-25 16:31 | USD 15.0-25.0 hourly | bids: 45
@@ -4518,105 +4584,3 @@ updated: 2026-12-25 16:31 Istanbul
 - skills: Data Processing, Artificial Intelligence, Data Management, Data Protection, AI Chatbot Development, AI Chatbot
 - url: https://www.freelancer.com/projects/artificial-intelligence/Recruitment-Workflow-Automation
 - Hi I will share the details with the shortlisted candidates. thanks
-
-## F7805 Create Warm Company Introduction Images
-- found: 2026-12-22 16:32 | USD 2.0-20.0 hourly | bids: 101
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Adobe Illustrator
-- url: https://www.freelancer.com/projects/visual-design/Create-Warm-Company-Introduction-Images
-- I need a set of warm and friendly graphics or illustrations created from the company information I w
-
-## F7804 Customer Product Catalogue PDF
-- found: 2026-12-22 16:32 | INR 600.0-1500.0 fixed | bids: 31
-- skills: Graphic Design, Adobe InDesign, Product Descriptions, Covers & Packaging, Brochure Design, Product Design
-- url: https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF
-- I need a visually appealing and organized downloadable PDF product catalogue for my customers. The c
-
-## F7803 In-Person Employment Verification Peru
-- found: 2026-12-22 16:32 | USD 40.0-50.0 fixed | bids: 0
-- skills: Data Entry, Research, Freelance, Report Writing, Human Resources, Customer Service
-- url: https://www.freelancer.com/projects/human-resources/Person-Employment-Verification-Peru
-- I need an in-person employment verification completed at Av. Alfredo Benavides 5440, Urb. Las Garden
-
-## F7802 Pakistan Luxury Perfume Influencer Campaign
-- found: 2026-12-22 16:32 | GBP 20.0-250.0 fixed | bids: 25
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Brand Management
-- url: https://www.freelancer.com/projects/influencer-marketing/Pakistan-Luxury-Perfume-Influencer
-- I’m launching a new luxury perfume in Pakistan and need a micro-influencer based in Pakistan who und
-
-## F7801 Freelance Proposal Document Drafting
-- found: 2026-12-22 16:32 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Proposal Writing, Content Writing, Business Writing, Business Strategy, Business Consulting, Business Development
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Freelance-Proposal-Document-Drafting
-- I need a clear, professional proposal document to send to clients before signing a formal contract. 
-
-## F7800 Create School-Style Handwritten Notes
-- found: 2026-12-22 16:32 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Graphic Design, Data Entry, PDF, Illustration, Word, Copy Typing
-- url: https://www.freelancer.com/projects/graphic-design/Create-School-Style-Handwritten-Notes
-- I need my text converted into neat school-style handwritten notes, organized with clear headings, ke
-
-## F7799 Scan-to-Word Exact Document Recreation
-- found: 2026-12-22 16:32 | INR 750.0-1250.0 hourly | bids: 11
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Scan-Word-Exact-Document-Recreation
-- I need a scanned PDF accurately typed and recreated in an editable Microsoft Word document. The fini
-
-## F7798 Expert Business Writer for Long-Term Work
-- found: 2026-12-22 16:32 | USD 8.0-15.0 hourly | bids: 34
-- skills: Proofreading, Editing, Report Writing, Business Analysis, Proposal Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Expert-Business-Writer-for-Long
-- We are looking for a skilled and reliable business writer who can create clear, persuasive, and prof
-
-## F7797 Source and Forward Four US Blackberry Bare-Root Plants to England
-- found: 2026-12-22 16:32 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Logistics, Inventory Management, Customer Service, Shipping, Horticulture
-- url: https://www.freelancer.com/projects/sourcing/Source-Forward-Four-Blackberry-Bare-40879237
-- Applicants must be physically based in the United States and have a US address capable of receiving 
-
-## F7796 Minimalist Logo Label Design
-- found: 2026-12-22 16:32 | USD 30.0-250.0 fixed | bids: 36
-- skills: Graphic Design, Photoshop, Illustrator, Adobe Illustrator, Packaging Design
-- url: https://www.freelancer.com/projects/adobe-illustrator/Minimalist-Logo-Label-Design
-- I need a simple yet professional label design that features our logo and product name. Requirement
-
-## F7795 Data Entry and Website Copy
-- found: 2026-12-22 16:32 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Website Design, Copywriting, Data Entry, Article Writing, Website Management, Content Writing
-- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copy-40879175
-- I need support with data entry and website copywriting. The work should be completed accurately, wit
-
-## F7794 STAR Banking risk expert: review a draft risk-management requirements file (banks and development funds)
-- found: 2026-12-22 16:32 | USD 30.0-50.0 fixed | bids: 9
-- skills: Accounting, Finance, Business Analysis, Risk Management, Financial Analysis, Financial Consulting
-- url: https://www.freelancer.com/projects/risk-management/Banking-risk-expert-review-draft
-- I need an expert in banking risk management to review one Excel file: a draft set of risk-management
-
-## F7793 STAR Web Scraping for Business Leads
-- found: 2026-12-22 16:32 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Web-Scraping-for-Business-Leads
-- I need business information collected from several different websites where I already have authorize
-
-## F7792 STAR Convert Excel Sheets to PDFs
-- found: 2026-12-22 16:32 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Copywriting, Data Processing, Data Entry, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/excel-macros/Convert-Excel-Sheets-PDFs
-- I need an Excel workbook converted into separate PDF files, with one PDF created for each sheet. Eac
-
-## F7791 STAR Customer Support AI Assistant
-- found: 2026-12-22 16:32 | INR 750.0-1250.0 hourly | bids: 37
-- skills: User Interface / IA, Chatbot Prompt Writing, AI Chatbot, AI Content Creation, Chatbot Integration, AI Development
-- url: https://www.freelancer.com/projects/ai-chatbot/Customer-Support-Assistant
-- I am creating an AI assistant to answer customer questions on a laptop-based interface. The assista
-
-## F7790 Modern Class of 2027 T-Shirt
-- found: 2026-12-22 16:32 | USD 2.0-8.0 hourly | bids: 25
-- skills: Graphic Design, Typography, Fashion Design, Photoshop Design, T-Shirts, Creative Design
-- url: https://www.freelancer.com/projects/print-design/Modern-Class-Shirt
-- T-Shirt Design Contest – CLASS OF 2027 SENIOR Create an Outstanding Typography T-Shirt Design! I'm
-
-## F7789 Photoshop Social Media & Print Designer
-- found: 2026-12-22 16:32 | USD 30.0-250.0 fixed | bids: 87
-- skills: Graphic Design, Photoshop, Illustrator, Photoshop Design, Social Media Marketing, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Social-Media-Print-Designer
-- Need Photoshop Expert for Social Media Designs, and Print. Please NO CANVA, NO Ai Flyers. Send your 
