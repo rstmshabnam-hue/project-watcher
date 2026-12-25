@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 06:31 Istanbul
+updated: 2026-12-25 07:31 Istanbul
+
+## F8456 Grow Organic Traffic and Brand Reach
+- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/keyword-research/Grow-Organic-Traffic-Brand-Reach
+- I need to increase organic search traffic to my product or service pages, with the main goal of grow
+
+## F8455 Transfer 11 Australian Domains
+- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 25
+- skills: Website Design, Technical Support, Website Management, Web Hosting, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/web-hosting/Transfer-Australian-Domains
+- I need 11 Australian domains transferred from my current registrar to a new registrar. I have login 
+
+## F8454 Edit Text on Product Image
+- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 22
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Digital Design, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Edit-Text-Product-Image
+- I need a Photoshop edit for a product or item photo. The task is to change existing text or add new 
+
+## F8453 HKICPA执业CPA — 离岸利润豁免指导与报税复核（配合内部会计）HKICPA CPA (Practising) — Offshore Profits Tax Exemption Guidance & Tax Filing Review (with In-House Accountant)
+- found: 2026-12-25 07:31 | AUD 80.0-250.0 fixed | bids: 4
+- skills: Accounting, Statistics, Customs and Global Trade Services, CPA Services
+- url: https://www.freelancer.com/projects/accounting/HKICPA-CPA-HKICPA-CPA-Practising
+- **【项目制/年度顾问】HKICPA执业CPA — 离岸利润税务豁免指导与报税复核（配合内部会计）** **我们的情况：** 香港有限公司，利润源自跨境贸易，业务在香港境外完成。**公司已有内部
+
+## F8452 Edit Text on Product Images
+- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Graphic Design, Photoshop, Editing, Photo Editing, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Edit-Text-Product-Images
+- I need a Photoshop edit for a product or item photo. The task is to change existing text or add new 
+
+## F8451 STAR Online Data Entry Assistance
+- found: 2026-12-25 07:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Accounting, Excel, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Online-Data-Entry-Assistance
+- I need support with online data entry tasks. The work requires careful handling of information, accu
+
+## F8450 HOT STAR Proofread English Spreadsheet Data
+- found: 2026-12-25 07:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/data-entry/Proofread-English-Spreadsheet-Data
+- I need my English spreadsheet data reviewed and corrected for spelling, grammar, and punctuation. Pl
+
+## F8449 STAR Administrasi Excel dan Dokumen Resmi
+- found: 2026-12-25 07:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Data Processing, Data Entry, Excel, Word, Proposal Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/proposal-bid-writing/Administrasi-Excel-dan-Dokumen-Resmi
+- Saya membutuhkan bantuan untuk administrasi dan pengelolaan data, khususnya input data menggunakan M
+
+## F8448 STAR Ai central document
+- found: 2026-12-25 07:31 | USD 23.0-24.0 hourly | bids: 14
+- skills: Graphic Design, Data Processing, Data Entry, Excel, Illustrator, PDF
+- url: https://www.freelancer.com/projects/data-management/central-document
+- I need a completed spreadsheet or data file. Please prepare a clean, well-organized file with accura
+
+## F8447 Natural Photo Edit
+- found: 2026-12-25 07:31 | USD 10.0-30.0 fixed | bids: 64
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Edit-40882693
+- I need a skilled Photoshop artist to create a natural-looking photo of my dad and his grandson toget
+
+## F8446 Natural Photo Edit -- 2
+- found: 2026-12-25 07:31 | USD 10.0-30.0 fixed | bids: 45
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Edit-40882694
+- I need a skilled Photoshop artist to create a natural-looking photo of my dad and his grandson toget
 
 ## F8445 Prepare Family Court Filing Documents
 - found: 2026-12-25 06:31 | AUD 30.0-250.0 fixed | bids: 14
@@ -4638,33 +4704,3 @@ updated: 2026-12-25 06:31 Istanbul
 - skills: Data Entry, Research, Virtual Assistant, Web Search, Recruitment, Internet Research
 - url: https://www.freelancer.com/projects/data-collection/Assisted-Remote-Job-Research-Career
 - I'm looking for skilled freelancers to research and verify genuine remote job opportunities for appl
-
-## F7672 SEO Casino Reviews for Malaysia
-- found: 2026-12-22 06:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Link Building, Research, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/SEO-Casino-Reviews-for-Malaysia
-- I need experienced casino copywriting for SEO-focused casino review articles targeting players in Ma
-
-## F7671 Realistic Face Swap for Group Photo
-- found: 2026-12-22 06:31 | USD 30.0-250.0 fixed | bids: 89
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Digital Art
-- url: https://www.freelancer.com/projects/adobe-photoshop/Realistic-Face-Swap-for-Group
-- I need a skilled Photoshop expert to swap one face onto a group photo. The result should be a realis
-
-## F7670 Social Media Manager Needed
-- found: 2026-12-22 06:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-Needed-40878481
-- We are looking for a creative Social Media Manager to manage and grow our brand's social media prese
-
-## F7669 HOT STAR Delta SCARA Pick-and-Place Programming
-- found: 2026-12-22 06:31 | INR 12500.0-37500.0 fixed | bids: 4
-- skills: Manufacturing, Troubleshooting, Mechanical Engineering, Electrical Engineering, Robotics, Programming
-- url: https://www.freelancer.com/projects/robotics/Delta-SCARA-Pick-Place-Programming
-- Looking for an experienced Delta SCARA Robot engineer for initial robot configuration, motion setup,
-
-## F7668 Academic Services Client Acquisition Partner
-- found: 2026-12-22 06:31 | USD 10.0-100.0 fixed | bids: 5
-- skills: Sales, Statistics, Analytics, Statistical Analysis, SPSS Statistics, Digital Marketing
-- url: https://www.freelancer.com/projects/lead-generation/Academic-Services-Client-Acquisition
-- Commission-Based Client Acquisition Agent – Academic & Research Services Position: Freelance Busine
