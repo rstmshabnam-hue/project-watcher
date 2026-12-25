@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 02:31 Istanbul
+updated: 2026-12-25 03:31 Istanbul
+
+## F8433 Cafe Lightbox Dessert Advertisement
+- found: 2026-12-25 03:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Graphic Design, Photoshop, Brochure Design, Advertisement Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement
+- I need a professionally designed advertisement for a cafe lightbox display, focused on promoting a s
+
+## F8432 Discord Cyber Harassment Forensic Investigation
+- found: 2026-12-25 03:31 | USD 50.0-100.0 fixed | bids: 12
+- skills: Research, Technical Writing, Report Writing, Research Writing, Digital Forensics, Discord
+- url: https://www.freelancer.com/projects/digital-forensics/Discord-Cyber-Harassment-Forensic
+- Digital Forensics & Cyber Harassment Investigation – Discord Evidence Collection I am seeking an ex
+
+## F8431 Developer Partner and Virtual Assistant
+- found: 2026-12-25 03:31 | USD 250.0-750.0 fixed | bids: 98
+- skills: Website Design, Project Management, Virtual Assistant, Marketing Strategy, Web Development, Sales Management
+- url: https://www.freelancer.com/projects/web-development/Developer-Partner-Virtual-Assistant
+- I need an all-round partner who can support both the technical and day-to-day side of my project. Th
+
+## F8430 Preserve Mungandi Namakando’s Family History
+- found: 2026-12-25 03:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/biography-writing/Preserve-Mungandi-Namakando-Family
+- I want to document the life story of Mungandi Namakando in a thoughtful, accurate biography that pre
+
+## F8429 On-Demand Virtual Assistant Needed
+- found: 2026-12-25 03:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Copywriting, Virtual Assistant, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/copywriting/Demand-Virtual-Assistant-Needed
+- I need reliable help with simple tasks whenever they arise, including copywriting, typing, organizin
+
+## F8428 STAR Full-Time Word Data Entry
+- found: 2026-12-25 03:31 | USD 30.0-250.0 fixed | bids: 44
+- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Typing
+- url: https://www.freelancer.com/projects/data-management/Full-Time-Word-Data-Entry
+- I need ongoing, full-time support copying data from Word documents into a spreadsheet. The required 
+
+## F8427 STAR Recreate Indian Momentum Stock Screener
+- found: 2026-12-25 03:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Python, Excel, Data Analysis, Equity Research, TradingView
+- url: https://www.freelancer.com/projects/data-analysis/Recreate-Indian-Momentum-Stock-Screener
+- I need an existing spreadsheet reverse engineered and recreated for identifying explosive momentum s
+
+## F8426 US AI Content Evaluators Needed
+- found: 2026-12-25 03:31 | GBP 5.0-10.0 hourly | bids: 7
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, AI Model Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-content-creation/Content-Evaluators-Needed
+- We are looking for a reliable, US-based freelance collaborator to support AI training and evaluation
+
+## F8425 STAR English AI Response Evaluator(US ONLY)
+- found: 2026-12-25 03:31 | USD 8.0-15.0 hourly | bids: 16
+- skills: Writing, Natural Language Processing, AI Chatbot, AI Content Creation, AI Content Editing, AI Research
+- url: https://www.freelancer.com/projects/writing/English-Response-Evaluator-ONLY
+- Hi there! I’m a software engineer working on AI and language-model evaluation projects, and I’m loo
+
+## F8424 STAR AI Windows Document Drafting App
+- found: 2026-12-25 03:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: .NET, C# Programming, Microsoft Access, Word, AI Model Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-app-development/Windows-Document-Drafting-App
+- I need an integrated Windows application that uses AI to draft letters, forms and certificates. The
 
 ## F8423 STAR Vendedores a comisión — sistema para restaurantes con IA, 20% recurrente
 - found: 2026-12-25 02:31 | USD 100.0-1000.0 fixed | bids: 19
@@ -4608,51 +4668,3 @@ updated: 2026-12-25 02:31 Istanbul
 - skills: Research, Proofreading, Editing, Research Writing, Resumes, Content Writing
 - url: https://www.freelancer.com/projects/academic-writing/Human-Written-PhD
 - I need my CV professionally drafted and refined for a Social Sciences or Humanities PhD application.
-
-## F7655 Enhance Distant Ring Camera Conversation Audio
-- found: 2026-12-22 03:01 | USD 10.0-30.0 fixed | bids: 8
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Enhance-Distant-Ring-Camera-Conversation
-- I need a Ring camera recording professionally enhanced to make a muffled conversation from the next 
-
-## F7654 Optimize YouTube Shorts for Views
-- found: 2026-12-22 03:01 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Internet Marketing, SEO, Facebook Marketing, YouTube, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/youtube/Optimize-YouTube-Shorts-for-Views
-- I need help boosting the views on my YouTube Shorts through stronger optimization. Please improve th
-
-## F7653 Female Lifestyle Model for Social Media
-- found: 2026-12-22 03:01 | USD 30.0-250.0 fixed | bids: 18
-- skills: Photography, Facebook Marketing, Branding, Photo Editing, Visual Arts, Social Media Marketing
-- url: https://www.freelancer.com/projects/photography/Female-Lifestyle-Model-for-Social
-- Accepting frmales from the Usa Canada Caribean islands Venezuela spain portugal mexico Jamaica not a
-
-## F7652 STAR Verified Accounting Lead Database
-- found: 2026-12-22 03:01 | USD 200.0-450.0 fixed | bids: 34
-- skills: Data Entry, Research, Excel, Web Search, Data Analysis, Lead Generation
-- url: https://www.freelancer.com/projects/data-collection/Verified-Accounting-Lead-Database
-- I need a large, verified database of approximately 200,000 to 500,000 work-email contacts from CPA, 
-
-## F7651 PhD CV for Business Application
-- found: 2026-12-22 03:01 | USD 10.0-30.0 fixed | bids: 19
-- skills: Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/PhD-for-Business-Application
-- I need a professionally written, human-crafted CV for a PhD application in Business or social scienc
-
-## F7650 Buffalo LinkStation NAS Setup -- 3
-- found: 2026-12-22 03:01 | USD 10.0-40.0 fixed | bids: 19
-- skills: Troubleshooting, Network Administration, Technical Documentation, Network Security, Data Management, VPN
-- url: https://www.freelancer.com/projects/troubleshooting/Buffalo-LinkStation-NAS-Setup-40878334
-- I have a functioning Buffalo LinkStation and need it properly configured so our small family (1–5 us
-
-## F7649 Build an AI-Native Drone VAM
-- found: 2026-12-22 03:01 | USD 30.0-250.0 fixed | bids: 44
-- skills: Machine Learning (ML), Robotics, Computer Vision, Deep Learning, Simulation, Autonomous AI
-- url: https://www.freelancer.com/projects/machine-learning/Build-Native-Drone-VAM
-- I need an end-to-end Physical AI-native Vision-Action Model (VAM) for an autonomous drone system, in
-
-## F7648 Looking for US-Based Professionals for AI Training Collaboration
-- found: 2026-12-22 03:01 | USD 750.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Software Architecture, Software Testing, Software Engineering, Data Annotating, AI Model Development
-- url: https://www.freelancer.com/projects/ai-development/Looking-for-Based-Professionals-for
-- Hi there! I'm looking to connect with reliable, US-based professionals who are interested in explo
