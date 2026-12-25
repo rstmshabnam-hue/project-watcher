@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-25 20:31 Istanbul
+updated: 2026-12-25 21:31 Istanbul
+
+## F8613 Natural Photo Enhancement -- 2
+- found: 2026-12-25 21:31 | GBP 10.0-20.0 fixed | bids: 41
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Enhancement-40883449
+- I need 3 photos edited to improve lighting, color, and skin tone. Requirements: - Apply natural an
+
+## F8612 Natural Photo Enhancement
+- found: 2026-12-25 21:31 | GBP 10.0-20.0 fixed | bids: 43
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Natural-Photo-Enhancement-40883448
+- I need 3 photos edited to improve lighting, color, and skin tone. Requirements: - Apply natural an
+
+## F8611 Configure Bulk Email + mailwizz + Verification Server on my VPS
+- found: 2026-12-25 21:31 | USD 30.0-250.0 fixed | bids: 27
+- skills: Linux, Bulk Marketing, VPS, Email Marketing, Email Handling, Postfix
+- url: https://www.freelancer.com/projects/virtual-private-server/Configure-Bulk-Email-Verification-Server
+- I need my VPS configured for bulk email sending and high-speed email verification using PowerMTA or 
+
+## F8610 Shopify Store Redesign
+- found: 2026-12-25 21:31 | INR 12500.0-37500.0 fixed | bids: 52
+- skills: Website Design, eCommerce, Shopify Templates, Shopify, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/user-experience-design/Shopify-Store-Redesign-40883454
+- I'm looking for an experienced Shopify designer to help redesign my current store. The main goal of 
+
+## F8609 Test EDA and find problems
+- found: 2026-12-25 21:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Electronics, Testing / QA, Electrical Engineering, PCB Layout, Circuit Design, Circuit Board Layout
+- url: https://www.freelancer.com/projects/testing-qa/Test-EDA-find-problems
+- More details: visit www.urbanproto.com and make accoud and test my own EDA in Design tool of Dashboa
+
+## F8608 Resolve Late Partnership Filings and Dissolution
+- found: 2026-12-25 21:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Accounting, Tax, Tax Law, Financial Analysis, Tax Compliance, Tax Reporting
+- url: https://www.freelancer.com/projects/accounting/Resolve-Late-Partnership-Filings
+- US CPA or Enrolled Agent needed: late Form 1065 filings, penalty relief and closing a Wyoming LLC H
+
+## F8607 STAR Build Evidence-Based Growth Intelligence Platform
+- found: 2026-12-25 21:31 | USD 10.0-30.0 fixed | bids: 48
+- skills: Cloud Computing, Business Analysis, Machine Learning (ML), Software Development, Data Science, Business Intelligence
+- url: https://www.freelancer.com/projects/data-analysis/Build-Evidence-Based-Growth-Intelligence
+- Growth Intelligence – Critical Improvements and Required Corrections Developer specification | htt
 
 ## F8606 Grow Genuine G2 Reviews
 - found: 2026-12-25 20:31 | EUR 8.0-30.0 fixed | bids: 16
@@ -4368,117 +4410,3 @@ updated: 2026-12-25 20:31 Istanbul
 - skills: Training, Sales, Dynamics, Business Development, AI Consulting, AI Development
 - url: https://www.freelancer.com/projects/training/Microsoft-Certified-Dynamics-Sales-40879587
 - We are seeking professionals holding an active Microsoft Certified: Dynamics 365 Sales AI Consultant
-
-## F7878 Publish Healthcare Articles on Reddit
-- found: 2026-12-22 20:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Research, Blog, Article Writing, Medical Writing, Health, Content Writing
-- url: https://www.freelancer.com/projects/reddit-marketing/Publish-Healthcare-Articles-Reddit
-- Project Overview: We are looking for an experienced freelancer with a well-established, trustworthy 
-
-## F7877 Corporate Governance Stakeholder Theory
-- found: 2026-12-22 20:31 | USD 15.0-25.0 hourly | bids: 25
-- skills: Research, Report Writing, Research Writing, Business Analysis, Writing, Business Strategy
-- url: https://www.freelancer.com/projects/business-analysis/Corporate-Governance-Stakeholder-Theory
-- I need support with a corporate governance project focused on stakeholder theory in action. The work
-
-## F7876 Wrongful Termination Case Review
-- found: 2026-12-22 20:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Legal, Human Resources, Legal Research, Employment Law, Legal Writing, Litigation
-- url: https://www.freelancer.com/projects/legal-consultation/Wrongful-Termination-Case-Review
-- I need a lawyer to review my wrongful termination case and explain my legal options. Key Details: 
-
-## F7875 Expert Audio Producer for Ongoing Work
-- found: 2026-12-22 20:31 | USD 2.0-8.0 hourly | bids: 8
-- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Ableton
-- url: https://www.freelancer.com/projects/audio-engineering/Expert-Audio-Producer-for-Ongoing
-- We are looking for a talented and experienced audio engineer and music producer to join our team on 
-
-## F7874 Delhi NCR Nursery Sales Outreach
-- found: 2026-12-22 20:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Sales, Market Research, Sales Promotion, Field Sales, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Delhi-NCR-Nursery-Sales-Outreach
-- I need on-ground sales outreach across Delhi NCR to introduce our organic manure to large commercial
-
-## F7873 Reader Enthusiast 31 - 6
-- found: 2026-12-22 20:31 | USD 30.0-250.0 fixed | bids: 39
-- skills: Proofreading, eBooks, Book Writing, Book Artist, Copy Editing, eBook Design
-- url: https://www.freelancer.com/projects/proofreading/Reader-Enthusiast-40879557
-- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
-
-## F7872 Band Sound Setup for Bar Event
-- found: 2026-12-22 20:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Audio Services, Music, Sound Design, Audio Production, A/V Engineering, Audio Engineering
-- url: https://www.freelancer.com/projects/av-engineering/Band-Sound-Setup-for-Bar
-- I'm looking for a sound technician to supply and manage sound equipment for a small band at an indoo
-
-## F7871 Document Verification Task - Gibraltar
-- found: 2026-12-22 20:31 | USD 10.0-40.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Proofreading, Compliance, Local Job
-- url: https://www.freelancer.com/projects/background-research/Document-Verification-Task-Gibraltar
-- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
-
-## F7870 Fix Microsoft 365 2FA Issues
-- found: 2026-12-22 20:31 | CAD 250.0-750.0 fixed | bids: 11
-- skills: Cloud Computing, Troubleshooting, Microsoft Exchange, Microsoft Office, Account Management, Microsoft Azure
-- url: https://www.freelancer.com/projects/account-management/Fix-Microsoft-Issues
-- I need help fixing two-factor authentication for our Microsoft 365 accounts. Currently, users are no
-
-## F7869 STAR Data Entry and Website Copyright
-- found: 2026-12-22 20:31 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Data Processing, Data Entry, Excel, Web Search, Website Management, Content Writing
-- url: https://www.freelancer.com/projects/website-management/Data-Entry-Website-Copyright
-- I need support with data entry and website copyright-related work. The exact scope will be shared on
-
-## F7868 US Virtual Assistant for Daily Support
-- found: 2026-12-22 20:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Data Entry, Training, Customer Support, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Daily-Support
-- Hi, everyone We are looking for a reliable, motivated Virtual Assistant based in the United States t
-
-## F7867 تصنيف تغريدات أمراض القلب يدوياَ
-- found: 2026-12-22 20:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Research, Classification
-- url: https://www.freelancer.com/projects/classification/project-40879535
-- احتاج للعمل مع عدد من الأطباء، للمشاركة في عملية التصنيف اليدوي (Manual Annotation) لعينة تتكون من 5
-
-## F7866 STAR Bulk Number Optimization, Deduplication & Filtering Software
-- found: 2026-12-22 20:31 | INR 1500.0-12500.0 fixed | bids: 38
-- skills: Data Processing, Excel, Debugging, Software Development, Programming, Data Cleansing
-- url: https://www.freelancer.com/projects/excel/Bulk-Number-Optimization-Deduplication
-- I need a standalone Windows EXE application that can process multiple Excel and CSV files in one bat
-
-## F7865 STAR Custom Excel Sales Invoice Template
-- found: 2026-12-22 20:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Visual Basic, Data Entry, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Custom-Excel-Sales-Invoice-Template
-- I need a well-structured Excel template that will let me raise professional sales invoices for my cu
-
-## F7864 STAR Long-Term Bookkeeping and Accounting Support
-- found: 2026-12-22 20:31 | USD 2.0-8.0 hourly | bids: 23
-- skills: Accounting, Excel, Finance, Financial Analysis, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/financial-analysis/Long-Term-Bookkeeping-Accounting-Support
-- We are looking for a reliable and detail-oriented accounting and bookkeeping professional to manage 
-
-## F7863 STAR Looking for Reliable Multi-Model AI API Providers (OpenAI, Claude, Gemini, Azure, AWS) – Long-Term Weekly/Monthly Billing
-- found: 2026-12-22 20:31 | USD 100.0-300.0 fixed | bids: 39
-- skills: Cloud Computing, Azure, Amazon Web Services, API, Google Cloud Platform, OpenAI
-- url: https://www.freelancer.com/projects/api/Looking-for-Reliable-Multi-Model
-- We are looking for experienced overseas individuals, teams, or cloud partners who have direct access
-
-## F7862 STAR AI Training Partner based in North America - Long-Term Collaboration
-- found: 2026-12-22 20:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Management, AI Training Data
-- url: https://www.freelancer.com/projects/ai-training-data/Training-Partner-based-North-America
-- We are looking for a reliable and detail-oriented individual based in North America to join our team
-
-## F7861 Existing Finance Datasets Wanted for AI Training Licence
-- found: 2026-12-22 20:31 | USD 250.0-10000.0 fixed | bids: 2
-- skills: Finance, Financial Markets, Financial Modeling, Data Collection, AI Training Data, Dataset Curation
-- url: https://www.freelancer.com/projects/ai-training-data/Existing-Finance-Datasets-Wanted-for
-- We want to license finance datasets that already exist and are ready to share. This is not a data cr
-
-## F7860 STAR Automate Instagram and WhatsApp Engagement
-- found: 2026-12-22 20:31 | INR 1500.0-12500.0 fixed | bids: 29
-- skills: Social Media Marketing, Content Marketing, Instagram API, Social Media Management, Lead Generation, Automation
-- url: https://www.freelancer.com/projects/social-media-management/Automate-Instagram-WhatsApp-Engagement
-- I need automation set up for Instagram and WhatsApp to streamline content publishing and customer in
