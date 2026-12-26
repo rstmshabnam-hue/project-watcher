@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 22:01 Istanbul
+updated: 2026-12-27 00:01 Istanbul
+
+## J1691 Özel Eğitim Öğretmeni
+- MUTLULUĞUN ADRESİ ÖZEL EĞİTİM VE REHABİLİTASYON MERKEZİ | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-27 00:01
+- url: https://www.linkedin.com/jobs/view/4504285920
+
+## J1690 Expert Opportunity - Native Kyrgyz Speaker ($20/hr)
+- Begun | Greater Istanbul | LinkedIn | found 2026-12-27 00:01
+- url: https://www.linkedin.com/jobs/view/4498536061
+
+## J1689 Satış ve aplikasyon uzmani
+- Mekics Medical limited Sirketi | Buyukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-27 00:01
+- url: https://www.linkedin.com/jobs/view/4504704631
 
 ## J1688 Vozač (Asian side)
 - AS Holding | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-26 22:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-26 22:01 Istanbul
 ## J1392 Marketing Manager - Neuromodulation
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502841914
-
-## J1391 Ticari Pazarlama Kategori Yöneticisi
-- Sütaş Group | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502842937
-
-## J1390 LCV Sales Region Manager
-- Toyota Türkiye Pazarlama ve Satış A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4492610975
-
-## J1389 Sales Manager (Mobile Gaming)
-- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502864193
