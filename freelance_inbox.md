@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 18:31 Istanbul
+updated: 2026-12-26 19:31 Istanbul
+
+## F8812 Copywriting and Accounting Support
+- found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 28
+- skills: Copywriting, Accounting, Technical Writing, Content Writing, Business Writing, Financial Analysis
+- url: https://www.freelancer.com/projects/copywriting/Copywriting-Accounting-Support
+- I need support with copywriting and accounting-related work. Please help create clear, professional 
+
+## F8811 Wikipedia Page and Media Content
+- found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Copywriting, Proofreading, Article Writing, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/article-rewriting/Wikipedia-Page-Media-Content
+- I need a Wikipedia page and supporting media articles focused on an individual professional or publi
+
+## F8810 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-26 19:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40884451
+- I need skilled English content writers to create clear, engaging blog articles and website pages for
+
+## F8809 Informative Blog Article Writing
+- found: 2026-12-26 19:31 | USD 25.0-50.0 hourly | bids: 34
+- skills: Blog, Editing, Article Rewriting, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Informative-Blog-Article-Writing-40884462
+- I need engaging, plagiarism-free blog or article content that teaches readers useful information. Th
+
+## F8808 Medical Device Sales Catalogue
+- found: 2026-12-26 19:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Technical Writing, Medical Writing, Brochure Design, Digital Design, Print Design
+- url: https://www.freelancer.com/projects/technical-writing/Medical-Device-Sales-Catalogue
+- I need a comprehensive product catalogue for my medical device startup. The catalogue will be used p
+
+## F8807 Medical Device Sales Catalogue -- 2
+- found: 2026-12-26 19:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Graphic Design, Technical Writing, Medical Writing, Brochure Design, Digital Design, Print Design
+- url: https://www.freelancer.com/projects/technical-writing/Medical-Device-Sales-Catalogue-40884474
+- I need a comprehensive product catalogue for my medical device startup. The catalogue will be used p
+
+## F8806 Convert Scanned PDF to Word
+- found: 2026-12-26 19:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Proofreading, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40884472
+- I need an English scanned PDF converted into a fully editable Microsoft Word document. Please recrea
+
+## F8805 50 Educational Children’s Stories Collection
+- found: 2026-12-26 19:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Ghostwriting, Fiction, Book Writing, Short Stories, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Educational-Children-Stories-Collection
+- Are you looking for engaging, educational, and creative short stories for children? I have a collec
+
+## F8804 Secure Paid Venue Promotion Leads
+- found: 2026-12-26 19:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Internet Marketing, Sales, Advertising, Leads, Market Research, Account Management
+- url: https://www.freelancer.com/projects/lead-generation/Secure-Paid-Venue-Promotion-Leads
+- I need support identifying and securing paid promotion opportunities with venues in one specific cit
+
+## F8803 Port 433 MHz Code to ESP32-C5
+- found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 34
+- skills: C Programming, Arduino, Debugging, Software Development, Programming, Embedded Systems
+- url: https://www.freelancer.com/projects/embedded-systems/Port-MHz-Code-ESP
+- I need existing 433 MHz functionality from a WT32-ETH01 module adapted for an ESP32-C5. I just need
+
+## F8802 STAR Download 200 Website Reports Now
+- found: 2026-12-26 19:31 | USD 3.0-5.0 hourly | bids: 46
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Report Writing, PDF
+- url: https://www.freelancer.com/projects/pdf/Download-Website-Reports-Now
+- I need immediate help for the next 4-6 hours extracting approximately 200 reports from a website. I 
+
+## F8801 Original Research Paper Writer
+- found: 2026-12-26 19:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Research, Scientific Research, Technical Writing, Mechanical Engineering, Research Writing, Statistical Analysis
+- url: https://www.freelancer.com/projects/academic-writing/Original-Research-Paper-Writer-40884508
+- Freelance Academic Research Paper Writer Required Seeking an experienced freelance academic researc
+
+## F8800 STAR Data Entry and Research Support
+- found: 2026-12-26 19:31 | USD 250.0-750.0 fixed | bids: 39
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Web Search
+- url: https://www.freelancer.com/projects/data-entry/Data-Entry-Research-Support
+- I need reliable support across ongoing projects, starting with data entry, document conversion, and 
+
+## F8799 Susun Daftar 10 Poin
+- found: 2026-12-26 19:31 | USD 50000.0-100000.0 fixed | bids: 3
+- skills: Report Writing, Content Writing
+- url: https://www.freelancer.com/projects/report-writing/Susun-Daftar-Poin
+- Saya membutuhkan bantuan untuk mengolah data atau menyusun daftar 10 poin yang akan digunakan untuk 
 
 ## F8798 Warm Romance Novel Cover Design
 - found: 2026-12-26 18:31 | INR 600.0-1500.0 fixed | bids: 18
@@ -4116,99 +4200,3 @@ updated: 2026-12-26 18:31 Istanbul
 - skills: API Integration, Amazon Ads, AI Chatbot, AI Model Development, AI Agents, AI Automation
 - url: https://www.freelancer.com/projects/ai-agents/Marin-Amazon
 - I need Claude AI agents built to manage Amazon Ads workflows, with the primary goal of increasing sa
-
-## F8112 Prioritize Features for Product Growth
-- found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Business Analysis, Market Research, Product Management, Agile Development, User Experience Research, Product Development
-- url: https://www.freelancer.com/projects/product-management/Prioritize-Features-for-Product-Growth
-- I need help improving an existing product by determining which new features should be built first. T
-
-## F8111 Europe Travel Guide Content Writer
-- found: 2026-12-23 18:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/research/Europe-Travel-Guide-Content-Writer
-- I need engaging, well-researched travel guides for European cities and countries, written primarily 
-
-## F8110 Magical Picture Book Adventure
-- found: 2026-12-23 18:31 | USD 250.0-750.0 fixed | bids: 70
-- skills: Graphic Design, Illustrator, Editing, Illustration, Caricature & Cartoons, Book Writing
-- url: https://www.freelancer.com/projects/creative-writing/Magical-Picture-Book-Adventure
-- I need an original picture book for children ages 3–6, built around a fun adventure in a magical for
-
-## F8109 Flexible Remote Administrative Support
-- found: 2026-12-23 18:31 | INR 2500.0-? hourly | bids: 7
-- skills: Data Processing, Project Management, Data Entry, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Flexible-Remote-Administrative-Support
-- I’m developing a business idea and would like ongoing remote support with general administration, co
-
-## F8108 Low-Risk Online Business Ideas
-- found: 2026-12-23 18:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Business Plans, Business Analysis, Market Research, Entrepreneurship, Business Strategy, Startup Consulting
-- url: https://www.freelancer.com/projects/business-consultant/Low-Risk-Online-Business-Ideas
-- I need practical online business ideas that I can test with low risk while continuing my current wor
-
-## F8107 Create Shreyash 10 Social Graphic
-- found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Graphic Design, Photoshop, Illustrator, Poster Design, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Create-Shreyash-Social-Graphic
-- I need a poster or social media graphic for “Shreyash 10.” Please create a visually appealing, polis
-
-## F8106 Coaching Institute Brochure Design
-- found: 2026-12-23 18:31 | INR 1500.0-12500.0 fixed | bids: 44
-- skills: Graphic Design, Copywriting, Branding, Advertising, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design
-- I need an engaging brochure to attract new student admissions to my coaching institute, specifically
-
-## F8105 Launch Isquat on Amazon UK
-- found: 2026-12-23 18:31 | USD 10.0-80.0 fixed | bids: 49
-- skills: Copywriting, SEO, Product Descriptions, eBay, Amazon, Amazon FBA
-- url: https://www.freelancer.com/projects/amazon/Launch-Isquat-Amazon
-- I need support setting up my Amazon Seller Central account and launching Isquat, a specially designe
-
-## F8104 Modify Architectural PDF Drawings
-- found: 2026-12-23 18:31 | INR 3000.0-5000.0 fixed | bids: 18
-- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design
-- url: https://www.freelancer.com/projects/building-designer/Modify-Architectural-PDF-Drawings
-- We need someone to adjust an existing architect drawing. We only have the drawing as a PDF; the orig
-
-## F8103 STAR Data Entry and Website Copy
-- found: 2026-12-23 18:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Copywriting, Excel
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40880806
-- I need support with both data entry and website copywriting for my business’s products or services. 
-
-## F8102 STAR T-Shirt Print Text and Excel Entry gungun '
-- found: 2026-12-23 18:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Graphic Design, Excel, Photoshop, Creative Writing, Word Processing, Time Management
-- url: https://www.freelancer.com/projects/adobe-illustrator/Shirt-Print-Text-Excel-Entry
-- I need accurate support with T-shirt print text and design ideas, along with Excel data entry. The m
-
-## F8101 STAR MS Word Personalized Email Mail Merge
-- found: 2026-12-23 18:31 | USD 10.0-30.0 fixed | bids: 53
-- skills: Data Processing, Data Entry, Excel, Word, Email Marketing, Automation
-- url: https://www.freelancer.com/projects/microsoft-word/Word-Personalized-Email-Mail-Merge
-- I need a mail merge set up in MS Word to create personalized emails using recipient information from
-
-## F8100 Tyre Brand Digital Marketing Strategy -- 2
-- found: 2026-12-23 18:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Tyre-Brand-Digital-Marketing-Strategy
-- I need a complete, practical digital marketing strategy to grow awareness, generate qualified leads,
-
-## F8099 Sales-Focused Shopify Dropshipping Manager
-- found: 2026-12-23 18:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Business Analysis, Market Research, Shopify, Sales Management
-- url: https://www.freelancer.com/projects/shopify-site/Sales-Focused-Shopify-Dropshipping
-- Urgently Looking for an Experienced Dropshipping Specialist – Sales-Focused Store Management Projec
-
-## F8098 Off-Page SEO, Singapore Backlinks, Local Citations & Digital PR -- 2
-- found: 2026-12-23 18:31 | SGD 100.0-200.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Link Building, Digital Marketing, White Hat SEO
-- url: https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Singapore-Backlinks
-- POSTING 2: OFF-PAGE SEO, SINGAPORE BACKLINKS, LOCAL CITATIONS AND DIGITAL PR About us: Arise Servic
-
-## F8097 STAR Edit Event Photos in Lightroom
-- found: 2026-12-23 18:31 | USD 10.0-30.0 fixed | bids: 59
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-lightroom/Edit-Event-Photos-Lightroom
-- I need event or party photos edited in Adobe Lightroom using AI Aftershoot as part of the workflow. 
