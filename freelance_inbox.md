@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 07:31 Istanbul
+updated: 2026-12-26 08:31 Istanbul
+
+## F8689 Fix Active Directory Replication Lab
+- found: 2026-12-26 08:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: System Admin, Troubleshooting, Active Directory, DNS, Windows Server, VMware
+- url: https://www.freelancer.com/projects/troubleshooting/Fix-Active-Directory-Replication-Lab
+- I need help troubleshooting Active Directory migration health issues in a VMware Workstation lab env
+
+## F8688 Global Publishing of Entrepreneur's Life
+- found: 2026-12-26 08:31 | USD 10000.0-20000.0 fixed | bids: 4
+- skills: Ghostwriting, Book Writing, Content Writing, Print & Publishing Prep
+- url: https://www.freelancer.com/projects/ghostwriting/Global-Publishing-Entrepreneur-Life
+- I need a skilled freelancer to manage worldwide publishing for a book about a 78-year-old entreprene
+
+## F8687 Jaipur eProc Tender Submission Support
+- found: 2026-12-26 08:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Project Management, Market Research, Proposal Writing, Compliance, Business Development, Contract Management
+- url: https://www.freelancer.com/projects/bid-writing/Jaipur-eProc-Tender-Submission-Support
+- I need a Jaipur-based expert to manage the full government tender submission process on the eProc po
+
+## F8686 Convert PDF to Editable Word -- 2
+- found: 2026-12-26 08:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Editing, PDF, Word, Content Writing, Microsoft Office, Office 365
+- url: https://www.freelancer.com/projects/editing/Convert-PDF-Editable-Word-40883828
+- I need an English PDF converted into a Word document, including all pages and all content. The PDF c
+
+## F8685 Fire Sprinkler Design Package
+- found: 2026-12-26 08:31 | AUD 8.0-15.0 hourly | bids: 2
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Architectural Engineering, Fire Fighting
+- url: https://www.freelancer.com/projects/fire-safety-assessment/Fire-Sprinkler-Design-Package
+- I need a ceiling sprinkler system to be design for warehouse dedicated to paper sheet and carton sto
+
+## F8684 STAR Convert Excel Worksheets to PDFs
+- found: 2026-12-26 08:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Worksheets-PDFs
+- I need an Excel file converted into PDFs, with every worksheet exported as a separate PDF file. Eac
+
+## F8683 Traditional Wedding Album Design
+- found: 2026-12-26 08:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Brochure Design, Album Design
+- url: https://www.freelancer.com/projects/photo-editing/Traditional-Wedding-Album-Design
+- I have around 180 to 200 pics in G drive and i already selected and catagorized as individual folder
+
+## F8682 Commission-Based IT Sales Partner
+- found: 2026-12-26 08:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Internet Marketing, SEO, Link Building, Sales, Leads, Digital Marketing
+- url: https://www.freelancer.com/projects/sales/Commission-Based-Sales-Partner-40883835
+- Commission-Based Sales Executive for Website Development – Earn 25% Per Deal Project Budget ₹12,50
+
+## F8681 STAR Facebook Monetization Support
+- found: 2026-12-26 08:31 | NZD 250.0-750.0 fixed | bids: 49
+- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Facebook API, Digital Marketing
+- url: https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support
+- I am originally from India and currently living in New Zealand. I am looking for an experienced and 
+
+## F8680 Hiring: Instagram Reel Script Writer
+- found: 2026-12-26 08:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Copywriting, Ghostwriting, Article Writing, Fiction, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Hiring-Instagram-Reel-Script-Writer
+- # Looking for a Script Writer for Instagram Reels I'm looking for a creative script writer who can 
+
+## F8679 STAR Power Automate AI Document Processing
+- found: 2026-12-26 08:31 | USD 1500.0-3000.0 fixed | bids: 37
+- skills: Graphic Design, Engineering, Electronics, Illustrator, Power Automate, AI Development
+- url: https://www.freelancer.com/projects/power-automate/Power-Automate-Document-Processing
+- I need an AI-powered document processing workflow built in Power Automate. The solution should be ab
+
+## F8678 Test an AI text detector with 3 texts and share your feedback
+- found: 2026-12-26 08:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Testing / QA, Software Testing, Usability Testing
+- url: https://www.freelancer.com/projects/software-testing/Test-text-detector-with-texts
+- We're looking for people who regularly write or review text (students, teachers, editors, content wr
+
+## F8677 Expert Digital Marketing Practitioner for AI-Driven Course Guidance and Review
+- found: 2026-12-26 08:31 | INR 2000.0-5000.0 fixed | bids: 21
+- skills: SEO, Google Analytics, Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Expert-Digital-Marketing-Practitioner
+- We are developing a comprehensive Digital Marketing course covering Beginner and Advanced levels for
 
 ## F8676 Product Description Content Writing
 - found: 2026-12-26 07:31 | USD 250.0-750.0 fixed | bids: 44
@@ -4308,69 +4386,3 @@ updated: 2026-12-26 07:31 Istanbul
 - skills: AI Consulting, AI Model Development, AI Content Creation, AI Ethics, AI Quality Assurance, AI Training Data
 - url: https://www.freelancer.com/projects/ai-consulting/Powered-Remote-Career-Support
 - I need support with researching remote job opportunities and strengthening my overall job-search str
-
-## F7958 Drive Website Traffic Through Social Media
-- found: 2026-12-23 07:32 | INR 37500.0-75000.0 fixed | bids: 17
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Drive-Website-Traffic-Through-Social
-- I need part-time support promoting my brand across Instagram, Facebook, and TikTok, with the main go
-
-## F7957 Build B2B Founder Authority
-- found: 2026-12-23 07:32 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Content Strategy, B2B Marketing
-- url: https://www.freelancer.com/projects/article-writing/Build-Founder-Authority
-- I need a clear, consistent content engine for our B2B founder that builds trust and industry authori
-
-## F7956 Etsy Store Revamp
-- found: 2026-12-23 07:32 | USD 15.0-25.0 hourly | bids: 63
-- skills: Internet Marketing, SEO, Marketing, Social Media Marketing, Etsy, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Etsy-Store-Revamp
-- I need to boost my existing Etsy store's visibility and sales. Key areas of focus: - **Etsy Search
-
-## F7955 Guidance for Calling Work
-- found: 2026-12-23 07:32 | INR 1000.0-10000.0 hourly | bids: 0
-- skills: Customer Support, Customer Service, Call Center, Customer Experience
-- url: https://www.freelancer.com/projects/customer-service/Guidance-for-Calling-Work
-- I need guidance on work related to calling. I can make calls without any issues, but I would like cl
-
-## F7954 Strategic Backlinks for Keyword Rankings
-- found: 2026-12-23 07:32 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Strategic-Backlinks-for-Keyword-Rankings
-- I need an off-page SEO and backlink-building strategy focused on improving rankings for specific key
-
-## F7953 STAR Copy Website Text to Excel -- 3
-- found: 2026-12-23 07:32 | USD 15.0-25.0 hourly | bids: 35
-- skills: Copywriting, Data Processing, Data Entry, Excel, Web Search, Data Extraction
-- url: https://www.freelancer.com/projects/copywriting/Copy-Website-Text-Excel-40880081
-- I need all text from a website copied accurately into an Excel spreadsheet. Please preserve the orig
-
-## F7952 Full-Time FB Ads Specialist
-- found: 2026-12-23 07:32 | USD 250.0-750.0 fixed | bids: 20
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Digital Marketing, Data Analysis
-- url: https://www.freelancer.com/projects/facebook-ads/Full-Time-Ads-Specialist
-- Saya membuka posisi full-time remote untuk FB Ads Specialist yang berpengalaman minimal 1–2 tahun da
-
-## F7951 STAR Razorpay Live Payment Integration Fix
-- found: 2026-12-23 07:32 | INR 600.0-1500.0 fixed | bids: 37
-- skills: JavaScript, Web Development, Payment Gateway Integration, Backend Development, Frontend Development, GitHub
-- url: https://www.freelancer.com/projects/nextjs/Razorpay-Live-Payment-Integration-Fix
-- I need the existing Pingakasha Eye Health V9 application updated from Razorpay Test Mode to Live Mod
-
-## F7950 AI Search Visibility for Consulting
-- found: 2026-12-23 07:32 | INR 12500.0-37500.0 fixed | bids: 40
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Search-Visibility-for-Consulting
-- I need to improve how often my professional advice or consulting business appears in AI-generated an
-
-## F7949 Tailor CVs for Remote IT Roles
-- found: 2026-12-23 07:32 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Copywriting, Technical Writing, Product Descriptions, Resumes, Content Writing, AI Assisted Research
-- url: https://www.freelancer.com/projects/ai-assisted-research/Tailor-CVs-for-Remote-Roles
-- I need help tailoring my CV and job applications for remote Technology and IT roles. The goal is to 
-
-## F7948 Strategic Partnerships on a Profit-Sharing Basis
-- found: 2026-12-23 07:32 | INR 1250.0-2500.0 hourly | bids: 1
-- skills: Accounting, Financial Research, Finance, Tax, Business Analysis, Audit
-- url: https://www.freelancer.com/projects/financial-analysis/Strategic-Partnerships-Profit-Sharing
-- I am a CA Finalist with extensive cross-industry experience in Taxation, Audit, Financial Reporting,
