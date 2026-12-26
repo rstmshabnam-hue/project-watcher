@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 13:31 Istanbul
+updated: 2026-12-26 14:32 Istanbul
+
+## F8756 need graphic designer for product catalogue and website developer for garments and apparel
+- found: 2026-12-26 14:32 | INR 1500.0-12500.0 fixed | bids: 41
+- skills: Website Design, Graphic Design, Photoshop, Illustrator
+- url: https://www.freelancer.com/projects/graphic-design/need-graphic-designer-for-product-40884165
+- need graphic designer for product catalogue and website developer for garments and apparel
+
+## F8755 Grow U.S. Contractor Partnership Network
+- found: 2026-12-26 14:32 | USD 2.0-8.0 hourly | bids: 8
+- skills: Data Entry, Research, Sales, Market Research, Lead Generation, HVAC
+- url: https://www.freelancer.com/projects/business-development/Grow-Contractor-Partnership-Network
+- I need ongoing support growing our United States home improvement contractor network. The work invol
+
+## F8754 Voodoo Couture Outerwear Design
+- found: 2026-12-26 14:32 | GBP 190.0-220.0 fixed | bids: 15
+- skills: Graphic Design, Manufacturing, Fashion Design, Product Design, Fashion Modeling, Textile Engineering
+- url: https://www.freelancer.com/projects/garment-construction/Voodoo-Couture-Outerwear-Design
+- I need design and manufacturing support to expand my existing Voodoo couture range with jackets, coa
+
+## F8753 Contractor Partnership & Onboarding Specialist
+- found: 2026-12-26 14:32 | USD 30.0-250.0 fixed | bids: 5
+- skills: Project Management, Sales, Market Research, Customer Service, Account Management, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Contractor-Partnership-Onboarding
+- We are looking for an experienced business development specialist to establish long-term partnership
+
+## F8752 Streamline Accounts Payable Operations
+- found: 2026-12-26 14:32 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Data Entry, Accounting, Intuit QuickBooks, Tax Compliance, Bank Reconciliation, Business Consulting
+- url: https://www.freelancer.com/projects/accounting/Streamline-Accounts-Payable-Operations
+- I need support with end-to-end accounts payable and vendor payment operations. The work includes che
+
+## F8751 Manufacture Luxury Silk T-Shirts
+- found: 2026-12-26 14:32 | GBP 120.0-130.0 fixed | bids: 15
+- skills: Graphic Design, Photoshop, Manufacturing, Fashion Design, T-Shirts, Pattern Making
+- url: https://www.freelancer.com/projects/manufacturing/Manufacture-Luxury-Silk-Shirts
+- I need a garment manufacturer to produce a women’s luxury T-shirt for Voodoo Couture. This is a manu
+
+## F8750 Convert Text PDFs to Word
+- found: 2026-12-26 14:32 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Data Processing, Editing, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40884220
+- I need text-only PDF documents converted into editable Microsoft Word files. Please keep headings an
+
+## F8749 US Word to PDF Conversion
+- found: 2026-12-26 14:32 | USD 250.0-750.0 fixed | bids: 12
+- skills: PDF, Word Processing
+- url: https://www.freelancer.com/projects/pdf/Word-PDF-Conversion-40884218
+- I need Word documents converted to high-quality PDF files. The final PDFs must preserve the original
+
+## F8748 I'm seeking help. Attackers got into my company's server and encrypted all our files. Every file now ends with .sorry
+- found: 2026-12-26 14:32 | USD 30.0-250.0 fixed | bids: 17
+- skills: Windows Desktop, Computer Security, Network Administration, Internet Security, Growth Hacking, Certified Ethical Hacking
+- url: https://www.freelancer.com/projects/network-administration/seeking-help-Attackers-got-into
+- Our server or shared network folders have been encrypted by ransomware, with files showing the .sorr
+
+## F8747 Entry level content writing and blog writing task
+- found: 2026-12-26 14:32 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Research, Editing, Article Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/research/Entry-level-content-writing-blog
+- I need clear, engaging content writing support for my existing business. This will include blog-focu
+
+## F8746 STAR Enter 100+ Google Form Responses
+- found: 2026-12-26 14:32 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Google-Form-Responses
+- I need more than 100 responses entered into my Google Form as soon as possible. I will provide the a
 
 ## F8745 HOT STAR Indeed Job Posting Support
 - found: 2026-12-26 13:31 | INR 600.0-1500.0 fixed | bids: 1
@@ -4248,93 +4314,3 @@ updated: 2026-12-26 13:31 Istanbul
 - skills: Audio Services, Voice Talent, Commercials, Audio Production, Artificial Intelligence, ElevenLabs
 - url: https://www.freelancer.com/projects/ai-voiceover/ElevenLabs-Voiceover-Expert-for-YouTube
 - Project Title: AI Voiceover Generator / ElevenLabs Expert for YouTube Channel I am looking for a re
-
-## F8037 Cross-Border Investment Licensing Roadmap
-- found: 2026-12-23 13:32 | NZD 200.0-400.0 fixed | bids: 6
-- skills: Financial Research, Business Plans, Business Analysis, Risk Management, Financial Analysis, Investment Management
-- url: https://www.freelancer.com/projects/financial-consulting/Cross-Border-Investment-Licensing
-- # Senior Financial Services Regulatory & Licensing Consultant – International Investment Firm **Com
-
-## F8036 Beginner Guide to Investment Diversification
-- found: 2026-12-23 13:32 | INR 400.0-750.0 hourly | bids: 15
-- skills: Ghostwriting, Article Writing, Article Rewriting, Content Writing, Financial Planning, Investment Management
-- url: https://www.freelancer.com/projects/article-rewriting/Beginner-Guide-Investment
-- I need a clear, beginner-friendly article focused on Building a long-term investment plan for People
-
-## F8035 Retype Printed Pages Accurately
-- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 60
-- skills: Copywriting, Proofreading, Editing, Word
-- url: https://www.freelancer.com/projects/proofreading/Retype-Printed-Pages-Accurately-40880447
-- I need printed documents retyped accurately into clean, plain text. No formatting or layout matching
-
-## F8034 STAR Create Client Invoices in Tally
-- found: 2026-12-23 13:32 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Data Processing, Data Entry, Accounting, Excel, PDF, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Create-Client-Invoices-Tally
-- I need client invoices created manually in Tally. Each invoice must accurately include the client na
-
-## F8033 Beginner How-To Blog Writer
-- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 48
-- skills: Copywriting, Blog, Article Writing, Research Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Writer-40880503
-- I need clear, helpful how-to blog articles written for Beginners with little experience. Each articl
-
-## F8032 Fun Adventure Story for Kids
-- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 40
-- skills: Editing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Fun-Adventure-Story-for-Kids
-- I need an engaging children’s adventure story written for readers aged 6–8. The story should feature
-
-## F8031 Instagram Electronics Sales Expert -- 2
-- found: 2026-12-23 13:32 | INR 12500.0-37500.0 fixed | bids: 22
-- skills: Internet Marketing, Twitter, Facebook Marketing, Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/facebook-marketing/Instagram-Electronics-Sales-Expert-40880508
-- I'm looking to venture into selling electronics on Instagram and need an experienced social media ma
-
-## F8030 Accurate PDF-to-Word Typing
-- found: 2026-12-23 13:32 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Proofreading, Editing, Transcription, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Accurate-PDF-Word-Typing-40880494
-- I need scanned PDF pages transcribed accurately into a Microsoft Word document. The source material 
-
-## F8029 Product-Focused Website Copywriting
-- found: 2026-12-23 13:32 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Website Design, Copywriting, Editing, Product Descriptions, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/Product-Focused-Website-Copywriting
-- I need clear, persuasive copy written or edited for website pages that support selling products onli
-
-## F8028 Nutrition Blog Content for Busy Adults
-- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 39
-- skills: Copywriting, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Nutrition-Blog-Content-for-Busy-40880514
-- I need engaging health and wellness blog articles focused on nutrition and healthy eating for busy a
-
-## F8027 Young Adult Fantasy Adventure Novel
-- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 21
-- skills: Proofreading, Editing, Publishing, Ghostwriting, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/editing/Young-Adult-Fantasy-Adventure-Novel
-- I need a compelling fantasy or science fiction novel written for young adults, centered on an epic a
-
-## F8026 Wikipedia Article Creation for Public Figure
-- found: 2026-12-23 13:32 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Copywriting, Research, Editing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Article-Creation-for-Public-40880525
-- I need an experienced Wikipedia editor to create a new article about a notable public figure. Requ
-
-## F8025 Recover Hacked Instagram Account
-- found: 2026-12-23 13:32 | GBP 20.0-250.0 fixed | bids: 22
-- skills: Internet Marketing, Web Security, Computer Security, Technical Support, Internet Security, Social Media Management
-- url: https://www.freelancer.com/projects/account-management/Recover-Hacked-Instagram-Account-40880532
-- I need help recovering access to my Instagram account. I cannot log in because the password or email
-
-## F8024 STAR Rapikan Data Excel dan Sheets
-- found: 2026-12-23 13:32 | USD 250.0-750.0 fixed | bids: 15
-- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Visualization
-- url: https://www.freelancer.com/projects/google-sheets/Rapikan-Data-Excel-dan-Sheets
-- Saya membutuhkan bantuan untuk memasukkan dan merapikan data yang tersimpan dalam file Excel atau Go
-
-## F8023 Global ERP Client Lead Generation
-- found: 2026-12-23 13:32 | INR 40000.0-50000.0 fixed | bids: 10
-- skills: Sales, Software Architecture, CRM, Business Analysis, Software Development, HR Sales
-- url: https://www.freelancer.com/projects/b2b-marketing/Global-ERP-Client-Lead-Generation
-- Project Title: Global B2B Lead Generation for Custom ERP Software Development We are looking for ex
