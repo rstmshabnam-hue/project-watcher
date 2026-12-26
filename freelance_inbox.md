@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 19:31 Istanbul
+updated: 2026-12-26 20:31 Istanbul
+
+## F8826 Website Profile Editing Feature
+- found: 2026-12-26 20:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Copywriting, Ghostwriting, Book Writing
+- url: https://www.freelancer.com/projects/copywriting/Website-Profile-Editing-Feature
+- I need a website feature that allows visitors to create or manage an account, with a focus on editin
+
+## F8825 Word Document Correction and Formatting
+- found: 2026-12-26 20:31 | USD 10.0-500.0 fixed | bids: 19
+- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Correction-Formatting
+- I need help with a set of Word documents. The task involves correcting errors and formatting to matc
+
+## F8824 Word Document Correction and Formatting -- 2
+- found: 2026-12-26 20:31 | AUD 2.0-300.0 hourly | bids: 11
+- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, Microsoft Office
+- url: https://www.freelancer.com/projects/proofreading/Word-Document-Correction-Formatting
+- I need help with a set of Word documents. The task involves correcting errors and formatting to matc
+
+## F8823 STAR Convert Handwritten Notes to Word
+- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Proofreading, Excel, PDF, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40884245
+- I need handwritten notes converted into a clean, organized Microsoft Word document while keeping all
+
+## F8822 UAE Business Setup Authority Research
+- found: 2026-12-26 20:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Research, Business Analysis, Market Research, Customer Service, Internet Research, Business Consulting
+- url: https://www.freelancer.com/projects/business-consultant/UAE-Business-Setup-Authority-Research
+- I have a list of people interested in setting up businesses in the UAE. I will provide each person’s
+
+## F8821 STAR Type Paper Surveys Into Phone
+- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Proofreading, Excel, Word, Copy Typing
+- url: https://www.freelancer.com/projects/typing/Type-Paper-Surveys-Into-Phone
+- I need paper survey forms or handwritten documents typed accurately using a phone. The information s
+
+## F8820 Promote A-Level Anki Decks
+- found: 2026-12-26 20:31 | GBP 10.0-20.0 fixed | bids: 4
+- skills: Twitter, Facebook Marketing, YouTube, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Level-Anki-Decks
+- I sell GCSE and A-level Anki flashcard decks on Gumroad, created by an Imperial College Computing st
+
+## F8819 B2B SaaS Launch Campaign Setup
+- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Internet Marketing, Sales, Marketing, Market Research, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/SaaS-Launch-Campaign-Setup
+- I need a practical B2B SaaS marketing strategy and an initial campaign setup for my early-stage recr
+
+## F8818 Article on Education’s Social Impact
+- found: 2026-12-26 20:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: Research, Ghostwriting, Article Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/research/Article-Education-Social-Impact
+- I need a well-written article on the importance of education in life for general readers. The articl
+
+## F8817 Blog writing and article writing task new joined freelancers
+- found: 2026-12-26 20:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Blog-writing-article-writing-task
+- I need clear, engaging business and marketing articles that explain products or services to people w
+
+## F8816 STAR Clean PDF Data Into Excel
+- found: 2026-12-26 20:31 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Clean-PDF-Data-Into-Excel
+- I need raw data from PDFs or scanned documents entered accurately into Microsoft Excel. Please clean
+
+## F8815 STAR Convert Product Catalogues to Excel
+- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Data Processing, Data Entry, Excel, PDF, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/data-analysis/Convert-Product-Catalogues-Excel
+- I need product information copied from PDF files or catalogues into a well-organized Excel spreadshe
+
+## F8814 STAR Multi-Cloud DevOps Control Plane Consultation
+- found: 2026-12-26 20:31 | USD 25.0-50.0 hourly | bids: 13
+- skills: Linux, Cloud Computing, Azure, Amazon Web Services, Continuous Integration, Kubernetes
+- url: https://www.freelancer.com/projects/devops/Multi-Cloud-DevOps-Control-Plane
+- Is your engineering or DevOps team spending too much time juggling separate consoles across AWS, Azu
+
+## F8813 Luxury Nightclub Social Media Designer — 12 posts/month, ongoing
+- found: 2026-12-26 20:31 | USD 100.0-250.0 fixed | bids: 107
+- skills: Graphic Design, Photoshop, Flyer Design, Instagram, Social Media Post Design
+- url: https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer
+- Blondies Cabaret is a high-end lounge/club in Calgary. We need 12 designs per month, each delivered 
 
 ## F8812 Copywriting and Accounting Support
 - found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 28
@@ -4092,111 +4176,3 @@ updated: 2026-12-26 19:31 Istanbul
 - skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, GIMP
 - url: https://www.freelancer.com/projects/gimp/Photo-Edit-Add-Arm-Remove
 - I need a skilled photo editor to remove a person from an old picture and seamlessly add the arm of t
-
-## F8130 Ejecutivo de Ventas para CRM InmobiliarioFreelancer Sales Executive – Software para inmobiliarias (100% remoto, comisiones)
-- found: 2026-12-23 19:32 | USD 750.0-1500.0 fixed | bids: 6
-- skills: Sales, Customer Support, CRM, Market Research, Real Estate, Software Development
-- url: https://www.freelancer.com/projects/sales/Ejecutivo-Ventas-para-CRM
-- Freelancer Sales Executive – Software para inmobiliarias (100% remoto, comisiones) Sobre el Proyect
-
-## F8129 Elite Product Color Change Editing
-- found: 2026-12-23 19:32 | CAD 10.0-30.0 fixed | bids: 87
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Elite-Product-Color-Change-Editing
-- need someone who's elite at editing pictures changing colours of items. need it done in 1-2 hours ma
-
-## F8128 Create Family Travel Itinerary
-- found: 2026-12-23 19:32 | INR 400.0-750.0 hourly | bids: 16
-- skills: Data Entry, Research, Web Search, Event Planning, Internet Research
-- url: https://www.freelancer.com/projects/eventplanning/Create-Family-Travel-Itinerary
-- I need a well-researched, day-by-day holiday itinerary for a family trip with children to one destin
-
-## F8127 Complete Flat MEP Planning
-- found: 2026-12-23 19:32 | USD 100000.0-? fixed | bids: 4
-- skills: CAD/CAM, Building Architecture, Mechanical Engineering, Civil Engineering, AutoCAD, Building Design
-- url: https://www.freelancer.com/projects/plumbing/Complete-Flat-MEP-Planning
-- I need a complete electromechanical planning package for a flat, covering the electrical layout, plu
-
-## F8126 Edit and Polish My Autobiography
-- found: 2026-12-23 19:32 | USD 2.0-20.0 hourly | bids: 59
-- skills: Copywriting, Proofreading, Editing, Book Writing, Personal Development, Creative Writing
-- url: https://www.freelancer.com/projects/writing/Edit-Polish-Autobiography
-- I have a draft of my autobiography that I would like edited and improved into a clear, polished pers
-
-## F8125 Microsoft Partner Enrollment Support
-- found: 2026-12-23 19:32 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Microsoft Exchange, Microsoft, Microsoft Office, Microsoft SQL Server, Account Management, Microsoft Azure
-- url: https://www.freelancer.com/projects/microsoft/Microsoft-Partner-Enrollment-Support
-- I want to become a Microsoft partner so I can sell Microsoft products and licenses, with a focus on 
-
-## F8124 STAR Daily Office Assistant Needed -- 2
-- found: 2026-12-23 19:32 | USD 10.0-30.0 fixed | bids: 27
-- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Daily-Office-Assistant-Needed
-- I need an official assistant to support me on a regular daily schedule. The work will involve helpin
-
-## F8123 Promote Fiction Ebook Sales
-- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 60
-- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, eBooks, Email Marketing
-- url: https://www.freelancer.com/projects/advertising/Promote-Fiction-Ebook-Sales
-- I need to promote my random short story fiction ebook on Amazon Kindle with the main goal of increas
-
-## F8122 Promote Fiction Ebook Sales -- 2
-- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 31
-- skills: Internet Marketing, SEO, Facebook Marketing, Advertising, eBooks, Email Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/Promote-Fiction-Ebook-Sales
-- I need to promote my random short story fiction ebook on Amazon Kindle with the main goal of increas
-
-## F8121 STAR Virtual Assistant for Email Management
-- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 61
-- skills: Data Entry, Excel, Virtual Assistant, HTML, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Email-Management-40880917
-- I need a virtual assistant to support me with email management. The main focus will be sorting incom
-
-## F8120 Remote Customer Support Assistant
-- found: 2026-12-23 19:32 | USD 250.0-750.0 fixed | bids: 16
-- skills: Customer Support, Virtual Assistant, Phone Support, Customer Service, Email Handling, Customer Retention
-- url: https://www.freelancer.com/projects/customer-service/Remote-Customer-Support-Assistant-40880927
-- I need a reliable work-from-home personal assistant to handle customer communications through Email,
-
-## F8119 Remove Cat Urine From Mattress
-- found: 2026-12-23 19:32 | EUR 8.0-30.0 fixed | bids: 0
-- skills: House Cleaning, Carpet Cleaning, Upholstery Cleaning, Cleaning & Redrawing
-- url: https://www.freelancer.com/projects/cleaning-redrawing/Remove-Cat-Urine-From-Mattress
-- I need a spring or hybrid mattress professionally cleaned after a house cat urinated on it. The stai
-
-## F8118 Budapest DJ Booking Promotion Campaign
-- found: 2026-12-23 19:32 | USD 30.0-250.0 fixed | bids: 21
-- skills: Internet Marketing, Research, Leads, Market Research, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Budapest-Booking-Promotion-Campaign
-- I need genuine promotion and booking outreach for AST DJ, a Budapest-based DJ focused primarily on t
-
-## F8117 Mow Small Apartment Lawn
-- found: 2026-12-23 19:32 | EUR 8.0-30.0 fixed | bids: 0
-- skills: Gardening, Lawn Mowing, Landscaping, Pest Control, Yard Work & Removal, Landscape Design
-- url: https://www.freelancer.com/projects/lawn-mowing/Mow-Small-Apartment-Lawn
-- I need a small grass section at my ground-floor apartment mowed. The grass is currently short and ea
-
-## F8116 STAR Coordenadas WGS 84 en Chiclayo
-- found: 2026-12-23 19:32 | USD 10.0-30.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, Word, Geolocation, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Coordenadas-WGS-Chiclayo
-- Tengo una lista en Excel con nombres de zonas o sectores de usuarios en la ciudad de Chiclayo y nece
-
-## F8115 STAR Copy Data Into Excel Sheet
-- found: 2026-12-23 19:32 | USD 15.0-25.0 hourly | bids: 37
-- skills: Data Processing, Data Entry, Excel, Word, Word Processing, Data Cleansing
-- url: https://www.freelancer.com/projects/word-processing/Copy-Data-Into-Excel-Sheet
-- I need data copied from PDF, Word, or image files into an Excel sheet. The work should be accurate, 
-
-## F8114 Undercover agent required
-- found: 2026-12-23 19:32 | GBP 10.0-20.0 hourly | bids: 0
-- skills: Investigative Journalism, Field Research
-- url: https://www.freelancer.com/projects/field-research/Undercover-agent-required
-- We are seeking a person(s) to help us find evidence of "Skimming" also know as "Carding". We are par
-
-## F8113 STAR Marin Amazon
-- found: 2026-12-23 19:32 | USD 15.0-25.0 hourly | bids: 120
-- skills: API Integration, Amazon Ads, AI Chatbot, AI Model Development, AI Agents, AI Automation
-- url: https://www.freelancer.com/projects/ai-agents/Marin-Amazon
-- I need Claude AI agents built to manage Amazon Ads workflows, with the primary goal of increasing sa
