@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 22:31 Istanbul
+updated: 2026-12-26 23:31 Istanbul
+
+## F8852 STAR Buat Toko Online Sederhana
+- found: 2026-12-26 23:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: JavaScript, Website Design, CSS, User Interface / IA, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Buat-Toko-Online-Sederhana-40884727
+- Saya ingin membuat toko online sederhana menggunakan HTML, CSS, dan JavaScript. Website perlu memili
+
+## F8851 Write a Kindness Story for Children
+- found: 2026-12-26 23:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Illustration, Article Writing
+- url: https://www.freelancer.com/projects/book-writing/Write-Kindness-Story-for-Children-40884720
+- I need an engaging children's story for readers ages 9-12 centered on sharing, with the key message 
+
+## F8850 Book Astrology Consultation Appointments
+- found: 2026-12-26 23:31 | INR 5000.0-20000.0 fixed | bids: 1
+- skills: Sales, Market Research, Social Media Marketing, Customer Service, Marketing Strategy, Sales Promotion
+- url: https://www.freelancer.com/projects/business-development/Book-Astrology-Consultation-Appointments
+- I need support with end-to-end business development and sales for astrology consultations across a v
+
+## F8849 Urgent Furniture and Box Move
+- found: 2026-12-26 23:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Logistics, Interior Design, Delivery, Moving, Furniture Removal, Furniture
+- url: https://www.freelancer.com/projects/moving/Urgent-Furniture-Box-Move
+- I need help moving my personal belongings and furniture from my former apartment to my new apartment
+
+## F8848 Diseño de sistema de bloqueo mecánico para portón corredizo de doble hoja pesado
+- found: 2026-12-26 23:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Mechanical Engineering, Mechanical Design, CAD / SolidWorks
+- url: https://www.freelancer.com/projects/mechanical-design/Dise-sistema-bloqueo-mec-nico
+- Descripción del proyecto: Se busca un profesional para diseñar un sistema de bloqueo mecánico para u
+
+## F8847 Convert PDFs to Editable Word
+- found: 2026-12-26 23:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Editable-Word-40884733
+- I need mostly text-based PDF documents converted into editable Microsoft Word files. Please retain t
+
+## F8846 Male Native Greek Voice Recording Contributors
+- found: 2026-12-26 23:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Audio Services, Voice Talent, Voice Over, Voice Acting
+- url: https://www.freelancer.com/projects/voice-acting/Male-Native-Greek-Voice-Recording
+- Job Title: Freelance Male Native Greek Voice Contributor (Remote, Project-Based) Workplace Type: Re
+
+## F8845 STAR Weight Management
+- found: 2026-12-26 23:31 | INR 1500.0-12500.0 fixed | bids: 31
+- skills: User Interface / IA, Web Development, Full Stack Development, Backend Development, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/full-stack-development/Weight-Management
+- I need a full-stack developer to build both the customer-facing pages and the behind-the-scenes syst
 
 ## F8844 Bright & Airy Wedding Photo Edits
 - found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 90
@@ -4080,81 +4128,3 @@ updated: 2026-12-26 22:31 Istanbul
 - skills: Data Collection, AI Development, AI Agents, AI Training Data, Data Annotation, Data Labeling
 - url: https://www.freelancer.com/projects/ai-training-data/Canada-Training-Data-Contributors
 - AI Agent Training Data Contributor (Canada-Based | Remote) We are an IT and AI development team look
-
-## F8164 Convert Typed Notes to PDF
-- found: 2026-12-23 22:31 | INR 400.0-750.0 hourly | bids: 28
-- skills: Proofreading, Technical Writing, Transcription, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Convert-Typed-Notes-PDF
-- I need my typed notes accurately transcribed into a text-only PDF. Please ensure the content is comp
-
-## F8163 [US only] Desktop Software Testing Assistant
-- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Technical Writing, Software Testing, Technical Support, Software Development, Installation, Documentation
-- url: https://www.freelancer.com/projects/software-testing/only-Desktop-Software-Testing-Assistant
-- I need a reliable technical assistant currently residing in the United States to support ongoing sof
-
-## F8162 STAR Create 1,000 Marketplace Listings
-- found: 2026-12-23 22:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Data Processing, Excel, eCommerce, Web Search, Product Management, Content Management System (CMS)
-- url: https://www.freelancer.com/projects/ecommerce/Create-Marketplace-Listings
-- I need 1,000 product listings created for Flipkart and Shopsy. The work should include accurately en
-
-## F8161 STAR Convert Printed Forms to Word
-- found: 2026-12-23 22:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Graphic Design, Data Entry, Editing, PDF, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Printed-Forms-Word
-- I need simple one-page printed forms typed into Microsoft Word. Please keep all text accurate while 
-
-## F8160 RAG Evaluation Tutorial Project
-- found: 2026-12-23 22:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Machine Learning Algorithms, Retrieval-Augmented Generation (RAG)
-- url: https://www.freelancer.com/projects/machine-learning-algorithms/RAG-Evaluation-Tutorial-Project
-- I need a complete, RAG tutorial built as a working sample project with clear explanations throughout
-
-## F8159 Zikri Maualan Writing Support
-- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Proofreading, Technical Writing, Editing, Article Writing, Research Writing, Creative Writing
-- url: https://www.freelancer.com/projects/writing/Zikri-Maualan-Writing-Support
-- I need help with writing or editing text related to “zikri maualan.” Please provide clear, well-writ
-
-## F8158 Zoho CRM Developer Collaboration
-- found: 2026-12-23 22:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: CRM, Zoho CRM
-- url: https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Developer-Collaboration
-- I'm seeking a Zoho CRM developer to help grow and support my Zoho CRM service plug-in, 360 SMS app 
-
-## F8157 Junior Cloud Security Engineer Roles
-- found: 2026-12-23 22:31 | USD 15.0-25.0 hourly | bids: 5
-- skills: Azure, Compliance, Risk Management, Penetration Testing, Computer Science, Cloud Security
-- url: https://www.freelancer.com/projects/cloud-security/Junior-Cloud-Security-Engineer-Roles
-- I’m sharing entry-level Junior Cloud Security Engineer openings across the US for December 2025 and 
-
-## F8156 Find Junior AWS Security Roles
-- found: 2026-12-23 22:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Web Security, Computer Security, Cloud Computing, Amazon Web Services, Internet Security, Cloud Security
-- url: https://www.freelancer.com/projects/cloud-security/Find-Junior-AWS-Security-Roles
-- I need help finding suitable job openings for junior cloud security engineer roles, with a focus on 
-
-## F8155 STAR Remote Customer Service Admin Support
-- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Excel, Microsoft Access, Virtual Assistant, Research Writing, Database Administration, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Remote-Customer-Service-Admin-Support-40881089
-- Customer Service and Administrative Assistant (Remote) Needs to hire 2 Freelancers We require two 
-
-## F8154 Client Communication Specialist for Software Team
-- found: 2026-12-23 22:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Project Management, Customer Support, Virtual Assistant, Research Writing, Software Development, Customer Service
-- url: https://www.freelancer.com/projects/project-management/Client-Communication-Specialist-for
-- We are looking for a reliable, professional, and proactive Client-Facing Communication Specialist to
-
-## F8153 STAR Build Python API Workflow Automation -- 2
-- found: 2026-12-23 22:31 | INR 12500.0-37500.0 fixed | bids: 59
-- skills: JavaScript, Python, Software Architecture, Google App Engine, Software Development, Automation
-- url: https://www.freelancer.com/projects/api-developmet/Build-Python-API-Workflow-Automation
-- Python Developer Needed for API Workflow Automation (Burp Suite Analysis) Project Description I am l
-
-## F8152 STAR Automate Google Sheets to Zoho Books
-- found: 2026-12-23 22:31 | NZD 30.0-60.0 fixed | bids: 57
-- skills: Zoho, Google Sheets, Automation, Payment Processing, Make.com, Workflow Automation
-- url: https://www.freelancer.com/projects/google-sheets/Automate-Google-Sheets-Zoho-Books
-- E-commerce automation 1) M1 Discuss and confirm the scope of the project $5 2) M2 is map di
