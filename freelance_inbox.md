@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 00:31 Istanbul
+updated: 2026-12-27 01:31 Istanbul
+
+## F8861 I am looking for Marketing Expert.
+- found: 2026-12-27 01:31 | USD 8.0-15.0 hourly | bids: 17
+- skills: Internet Marketing, Facebook Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/looking-for-Marketing-Expert-40884383
+- More details: Is this project for business or personal use? Personal What information should succes
+
+## F8860 STAR Premium Shopify Pre-Launch Website
+- found: 2026-12-27 01:31 | AUD 30.0-250.0 fixed | bids: 170
+- skills: Website Design, HTML, Shopify Templates, Shopify, Email Marketing, Shopify Development
+- url: https://www.freelancer.com/projects/web-design/Premium-Shopify-Pre-Launch-Website
+- I need a simple, premium-looking Shopify pre-launch website for an India-based home and lifestyle br
+
+## F8859 History Report Specialist
+- found: 2026-12-27 01:31 | GBP 10.0-15.0 hourly | bids: 43
+- skills: Research, Technical Writing, Report Writing, Research Writing, History, Content Writing
+- url: https://www.freelancer.com/projects/writing/History-Report-Specialist
+- I need help writing a report or summary on a history or social studies topic. Ideal skills and exp
+
+## F8858 Convert Handwritten Notes to Word
+- found: 2026-12-27 01:31 | EUR 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Data Entry, Proofreading, Editing, Transcription, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40884777
+- I need handwritten notes or pages converted into a clear, well-organized Microsoft Word document. Pl
+
+## F8857 Grow Local Business on Pinterest
+- found: 2026-12-27 01:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Internet Marketing, Twitter, Branding, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Grow-Local-Business-Pinterest
+- I need support using Pinterest to promote my local service business. The work should help build a pr
+
+## F8856 Create Amazon FBA Shipment Plan
+- found: 2026-12-27 01:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Logistics, Inventory Management, Product Management, Sales Management, Shipping, Packaging Design
+- url: https://www.freelancer.com/projects/amazon-fba/Create-Amazon-FBA-Shipment-Plan
+- I need an Amazon US FBA shipment plan created in Seller Central for five GTIN products, totaling 495
+
+## F8855 Create Graduate Business Resume
+- found: 2026-12-27 01:31 | EUR 12.0-18.0 hourly | bids: 35
+- skills: Proofreading, Editing, Research Writing, Resumes, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/content-writing/Create-Graduate-Business-Resume
+- I need a new, polished resume for a student or recent graduate applying for office or business roles
+
+## F8854 Entry level content writing and blog writing task
+- found: 2026-12-27 01:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Marketing, Article Writing, Article Rewriting, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writing-blog-40884786
+- I need entry-level content and blog articles focused on Business and marketing. The writing should b
+
+## F8853 Native English Client Interview Representative
+- found: 2026-12-27 01:31 | USD 8.0-15.0 hourly | bids: 11
+- skills: Virtual Assistant, Software Development, Customer Service, Interviewing, Voice Over, Public Speaking
+- url: https://www.freelancer.com/projects/zoom/Native-English-Client-Interview
+- We are looking for native English guy who can conduct interview with our customers. I co-founded LLC
 
 ## F8852 STAR Buat Toko Online Sederhana
 - found: 2026-12-26 23:31 | USD 10.0-30.0 fixed | bids: 30
@@ -4038,39 +4092,3 @@ updated: 2026-12-27 00:31 Istanbul
 - skills: Graphic Design, Facebook Marketing, Marketing, Social Media Marketing, Social Media Management, Brand Management
 - url: https://www.freelancer.com/projects/social-media-management/Social-Media-Coordinator-for-Public
 - PHILIPPINES-BASED FREELANCERS ONLY. INDIVIDUALS ONLY, NO AGENCIES. We are a public adjusting firm l
-
-## F8179 Prepare Book for Lightning Source
-- found: 2026-12-24 00:31 | GBP 20.0-250.0 fixed | bids: 75
-- skills: Publishing, Adobe Creative Suite, Book Design, Print Design
-- url: https://www.freelancer.com/projects/book-design/Prepare-Book-for-Lightning-Source
-- I have a small 28,500-word book with approximately 24 colour diagrams that need to be placed togethe
-
-## F8178 Audit of Property Management Company
-- found: 2026-12-24 00:31 | USD 250.0-750.0 fixed | bids: 15
-- skills: Accounting, Financial Research, Finance, Business Analysis, Audit, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Audit-Property-Management-Company
-- I need a thorough audit of a property management company suspected of financial misconduct. The goal
-
-## F8177 STAR Enhance RUM Root Cause Analysis
-- found: 2026-12-24 00:31 | CAD 10.0-30.0 fixed | bids: 35
-- skills: AI Agents, Agentic AI
-- url: https://www.freelancer.com/projects/ai-agents/Enhance-RUM-Root-Cause-Analysis
-- I need to improve root cause analysis for our real user monitoring (RUM) metrics. The work should ma
-
-## F8176 STAR PDF Tables to Excel Conversion
-- found: 2026-12-24 00:31 | USD 10.0-30.0 fixed | bids: 40
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Tables-Excel-Conversion-40881179
-- I need data from a PDF containing tables with rows and columns copied accurately into an Excel sprea
-
-## F8175 Looking for a collaborator to do AI training together
-- found: 2026-12-24 00:31 | USD 8.0-15.0 hourly | bids: 22
-- skills: Customer Support, Virtual Assistant, Communications, AI Content Creation, AI Research, AI Strategy
-- url: https://www.freelancer.com/projects/customer-support/Looking-for-collaborator-training
-- I'm a software developer with experience in artificial intelligence, and I'm looking for individuals
-
-## F8174 AI Content Quality Evaluators Needed
-- found: 2026-12-24 00:31 | AUD 15.0-25.0 hourly | bids: 42
-- skills: Content Writing, Content Creation, AI Content Creation, AI Content Editing, AI Writing, AI Development
-- url: https://www.freelancer.com/projects/ai-content-editing/Content-Quality-Evaluators-Needed
-- I'm looking for dependable individuals to help evaluate and improve the quality of AI-generated writ
