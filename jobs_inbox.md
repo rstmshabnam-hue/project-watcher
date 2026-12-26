@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 20:01 Istanbul
+updated: 2026-12-26 22:01 Istanbul
+
+## J1688 Vozač (Asian side)
+- AS Holding | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-26 22:01
+- url: https://www.linkedin.com/jobs/view/4505266461
+
+## J1687 Chef De Cuisine
+- Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2026-12-26 22:01
+- url: https://www.linkedin.com/jobs/view/4506385820
+
+## J1686 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-26 22:01
+- url: https://www.linkedin.com/jobs/view/4504703689
 
 ## J1685 Sales Associate Part Time
 - Tommy Hilfiger | Greater Istanbul | LinkedIn | found 2026-12-26 20:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-26 20:01 Istanbul
 ## J1389 Sales Manager (Mobile Gaming)
 - Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502864193
-
-## J1388 Influencer
-- I Stalk In | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502828737
-
-## J1387 Sales Manager - Turkey
-- Nextcount | Greater Istanbul | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502865039
-
-## J1386 Ofis Kiralama Yöneticisi
-- Rönesans Gayrimenkul Yatırım | Istanbul, Türkiye | LinkedIn | found 2026-12-21 08:00
-- url: https://www.linkedin.com/jobs/view/4501966452

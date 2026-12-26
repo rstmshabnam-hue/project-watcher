@@ -1937,42 +1937,16 @@
 "li:4385048344": 1798304471,
 "li:4504271601": 1798304471,
 "li:4465016767": 1798304471,
-"li:4505297421": 1798304471
+"li:4505297421": 1798304471,
+"li:4504703689": 1798311669,
+"li:4496124874": 1798311669,
+"li:4506385820": 1798311669,
+"li:4505266461": 1798311669
 },
-"counter": 1685,
-"last_run": 1798304471.6317134,
+"counter": 1688,
+"last_run": 1798311669.1346045,
 "initialized": true,
 "sent": [
-{
-"num": "J1386",
-"title": "Ofis Kiralama Yöneticisi",
-"company": "Rönesans Gayrimenkul Yatırım",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501966452",
-"location": "Istanbul, Türkiye",
-"t": 1797829259,
-"asian": false
-},
-{
-"num": "J1387",
-"title": "Sales Manager - Turkey",
-"company": "Nextcount",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502865039",
-"location": "Greater Istanbul",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1388",
-"title": "Influencer",
-"company": "I Stalk In",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502828737",
-"location": "Beyoglu, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
 {
 "num": "J1389",
 "title": "Sales Manager (Mobile Gaming)",
@@ -4942,6 +4916,36 @@
 "location": "Greater Istanbul",
 "t": 1798304471,
 "asian": false
+},
+{
+"num": "J1686",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504703689",
+"location": "Greater Istanbul",
+"t": 1798311669,
+"asian": false
+},
+{
+"num": "J1687",
+"title": "Chef De Cuisine",
+"company": "Raffles Hotels & Resorts",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506385820",
+"location": "Istanbul, Türkiye",
+"t": 1798311669,
+"asian": false
+},
+{
+"num": "J1688",
+"title": "Vozač",
+"company": "AS Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505266461",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798311669,
+"asian": true
 }
 ]
 }
