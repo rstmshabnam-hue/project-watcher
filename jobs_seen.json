@@ -1933,52 +1933,16 @@
 "li:4504299779": 1798297271,
 "li:4504275608": 1798297271,
 "li:4504704309": 1798297271,
-"li:4504712134": 1798297271
+"li:4504712134": 1798297271,
+"li:4385048344": 1798304471,
+"li:4504271601": 1798304471,
+"li:4465016767": 1798304471,
+"li:4505297421": 1798304471
 },
-"counter": 1681,
-"last_run": 1798297271.6189897,
+"counter": 1685,
+"last_run": 1798304471.6317134,
 "initialized": true,
 "sent": [
-{
-"num": "J1382",
-"title": "İş Geliştirme ve Stratejik Ortaklıklar Yöneticisi",
-"company": "İdeal Sigorta",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502830762",
-"location": "Ankara, Türkiye",
-"t": 1797807657,
-"asian": false
-},
-{
-"num": "J1383",
-"title": "Satış ve İş Geliştirme Müdürü",
-"company": "Kurtas Vinc Crane",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4496125324",
-"location": "Bursa, Bursa, Türkiye",
-"t": 1797807657,
-"asian": false
-},
-{
-"num": "J1384",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502835612",
-"location": "Greater Istanbul",
-"t": 1797814857,
-"asian": false
-},
-{
-"num": "J1385",
-"title": "Ekip Üyesi",
-"company": "Terapiko",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502820972",
-"location": "Istanbul, Türkiye",
-"t": 1797814857,
-"asian": false
-},
 {
 "num": "J1386",
 "title": "Ofis Kiralama Yöneticisi",
@@ -4938,6 +4902,46 @@
 "location": "Kartal, Istanbul, Türkiye",
 "t": 1798297271,
 "asian": true
+},
+{
+"num": "J1682",
+"title": "EY Parthenon Türkiye - Valuation, Modelling and Economics Manager",
+"company": "EY-Parthenon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4385048344",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798304471,
+"asian": false
+},
+{
+"num": "J1683",
+"title": "Sigorta Satış ve İş Geliştirme Uzmanı",
+"company": "Vitrus Sigorta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504271601",
+"location": "Istanbul, Türkiye",
+"t": 1798304471,
+"asian": false
+},
+{
+"num": "J1684",
+"title": "Senior Regional Sourcing Specialist - Automotive",
+"company": "Schaeffler",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4465016767",
+"location": "Greater Istanbul",
+"t": 1798304471,
+"asian": false
+},
+{
+"num": "J1685",
+"title": "Sales Associate Part Time",
+"company": "Tommy Hilfiger",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505297421",
+"location": "Greater Istanbul",
+"t": 1798304471,
+"asian": false
 }
 ]
 }

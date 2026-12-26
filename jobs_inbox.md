@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 18:01 Istanbul
+updated: 2026-12-26 20:01 Istanbul
+
+## J1685 Sales Associate Part Time
+- Tommy Hilfiger | Greater Istanbul | LinkedIn | found 2026-12-26 20:01
+- url: https://www.linkedin.com/jobs/view/4505297421
+
+## J1684 Senior Regional Sourcing Specialist - Automotive
+- Schaeffler | Greater Istanbul | LinkedIn | found 2026-12-26 20:01
+- url: https://www.linkedin.com/jobs/view/4465016767
+
+## J1683 Sigorta Satış ve İş Geliştirme Uzmanı
+- Vitrus Sigorta | Istanbul, Türkiye | LinkedIn | found 2026-12-26 20:01
+- url: https://www.linkedin.com/jobs/view/4504271601
+
+## J1682 EY Parthenon Türkiye - Valuation, Modelling and Economics Manager
+- EY-Parthenon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-26 20:01
+- url: https://www.linkedin.com/jobs/view/4385048344
 
 ## J1681 3D GÜZERGAH VE GABARİ SİMÜLASYON UZMANI (Asian side)
 - PİVOTRA PROJE LOJİSTİĞİ VE AĞIR NAKLİYE SAN. TİC. LTD. ŞTİ. | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-26 18:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-26 18:01 Istanbul
 ## J1386 Ofis Kiralama Yöneticisi
 - Rönesans Gayrimenkul Yatırım | Istanbul, Türkiye | LinkedIn | found 2026-12-21 08:00
 - url: https://www.linkedin.com/jobs/view/4501966452
-
-## J1385 Ekip Üyesi
-- Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-21 04:00
-- url: https://www.linkedin.com/jobs/view/4502820972
-
-## J1384 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-21 04:00
-- url: https://www.linkedin.com/jobs/view/4502835612
-
-## J1383 Satış ve İş Geliştirme Müdürü
-- Kurtas Vinc Crane | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-21 02:00
-- url: https://www.linkedin.com/jobs/view/4496125324
-
-## J1382 İş Geliştirme ve Stratejik Ortaklıklar Yöneticisi
-- İdeal Sigorta | Ankara, Türkiye | LinkedIn remote | found 2026-12-21 02:00
-- url: https://www.linkedin.com/jobs/view/4502830762
