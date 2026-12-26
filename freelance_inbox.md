@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 14:32 Istanbul
+updated: 2026-12-26 15:31 Istanbul
+
+## F8768 DRIPPINNFIRE IS LOOKING FOR AFFILIATE PARTNERS!
+- found: 2026-12-26 15:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Internet Marketing, SEO, Sales, Marketing, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/DRIPPINNFIRE-LOOKING-FOR-AFFILIATE
+- Are you good at marketing, creating content, driving traffic, or turning audiences into customers? 
+
+## F8767 STAR Fast Full Online Store Build
+- found: 2026-12-26 15:31 | EUR 8.0-30.0 fixed | bids: 131
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Payment Gateway Integration, Website Optimization
+- url: https://www.freelancer.com/projects/website-development/Fast-Full-Online-Store-Build
+- I need a complete online store built quickly for selling physical products that require shipping. Th
+
+## F8766 Sell Education Marketplace Website
+- found: 2026-12-26 15:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Website Design, Internet Marketing, Sales, Marketing, Education & Tutoring, Computer Science
+- url: https://www.freelancer.com/projects/sales/Sell-Education-Marketplace-Website
+- I am looking for someone from US, Europe based country who can sell my website. It's an education ba
+
+## F8765 Photo Retouching and Scenery Addition
+- found: 2026-12-26 15:31 | USD 10.0-30.0 fixed | bids: 19
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Visual Design
+- url: https://www.freelancer.com/projects/image-processing/Photo-Retouching-Scenery-Addition
+- I need an image edited to improve its overall quality through professional photo retouching. I also 
+
+## F8764 Children’s Story on Sharing
+- found: 2026-12-26 15:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Illustration, Creative Writing
+- url: https://www.freelancer.com/projects/writing-tutoring/Children-Story-Sharing
+- I need an engaging educational children’s story centered on kindness and good behavior, with a clear
+
+## F8763 Tennis Event Assistant Needed in Marrakesh
+- found: 2026-12-26 15:31 | USD 8.0-15.0 hourly | bids: 4
+- skills: Virtual Assistant, English Spelling
+- url: https://www.freelancer.com/projects/english-spelling/Tennis-Event-Assistant-Needed-Marrakesh
+- I need a reliable person based in or near Marrakesh to attend a tennis event for 6 days, starting to
+
+## F8762 STAR Accurate Data Entry Required
+- found: 2026-12-26 15:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Required
+- I need data entered accurately and efficiently. Please ensure all information is transferred careful
+
+## F8761 STAR Israeli GDS & Flight API Research
+- found: 2026-12-26 15:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Research, Web Search, Business Analysis, Market Research, Internet Research, API
+- url: https://www.freelancer.com/projects/api/Israeli-GDS-Flight-API-Research
+- I need someone from Israel or other part of world to do research, OSINT and help our business find r
+
+## F8760 Rewrite SEO Category Page Content for artificial plants webshop
+- found: 2026-12-26 15:31 | EUR 30.0-250.0 fixed | bids: 48
+- skills: Copywriting, Content Writing, SEO Auditing, Content Strategy, SEO Writing, Content Development
+- url: https://www.freelancer.com/projects/content-development/Rewrite-SEO-Category-Page-Content
+- I need the English content on my webshop category pages rewritten to replace existing AI-generated c
+
+## F8759 Broker Needed to Sell AI Platform
+- found: 2026-12-26 15:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Sales, Marketing, Sales Promotion, Business Development
+- url: https://www.freelancer.com/projects/sales/Broker-Needed-Sell-Platform
+- Looking for an Experienced Sales Broker to Sell My AI-Powered Software Project – 10% Commission on S
+
+## F8758 AI Blog Writing System Setup
+- found: 2026-12-26 15:31 | USD 10.0-30.0 fixed | bids: 33
+- skills: SEO, Content Strategy, Blog Writing, Content Management System (CMS), Content Development, AI Model Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Blog-Writing-System-Setup
+- I need someone who has used and can develop blog writing system for our two websites that gives high
+
+## F8757 HOT STAR Industrial Electrical Automation Engineer Needed
+- found: 2026-12-26 15:31 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Troubleshooting, Technical Support, Automation, Programming Help, PLC, Siemens NX
+- url: https://www.freelancer.com/projects/automation/Industrial-Electrical-Automation
+- We are looking for an experienced and proactive Electrical and Automation Engineer to join our team.
 
 ## F8756 need graphic designer for product catalogue and website developer for garments and apparel
 - found: 2026-12-26 14:32 | INR 1500.0-12500.0 fixed | bids: 41
@@ -4218,99 +4290,3 @@ updated: 2026-12-26 14:32 Istanbul
 - skills: Data Processing, Data Entry, Excel, JSON, Data Extraction, Data Analysis
 - url: https://www.freelancer.com/projects/data-annotation/Create-Test-Questions-Answers-for
 - We are looking for a reliable freelancer to help us create test datasets for our existing Document-B
-
-## F8053 Build Authority With Quality Backlinks
-- found: 2026-12-23 14:32 | INR 600.0-1500.0 fixed | bids: 65
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/white-hat-seo/Build-Authority-With-Quality-Backlinks
-- I need an off-page SEO backlink campaign focused on improving the authority of my new website. Plea
-
-## F8052 Windows DMA Firmware Compatibility Testing
-- found: 2026-12-23 14:32 | USD 10.0-30.0 fixed | bids: 21
-- skills: C Programming, Microcontroller, C++ Programming, Network Administration, Documentation, Embedded Systems
-- url: https://www.freelancer.com/projects/firmware-development/Windows-DMA-Firmware-Compatibility
-- I need Windows-compatible DMA card firmware for legitimate hardware testing and device compatibility
-
-## F8051 Low-Cost Home Mushroom Growing Plan
-- found: 2026-12-23 14:32 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Gardening, Agronomy, Horticulture, Environmental Science, Sustainability
-- url: https://www.freelancer.com/projects/agronomy/Low-Cost-Home-Mushroom-Growing
-- I need a practical, low-cost plan to grow mushrooms for my household in a small outdoor covered area
-
-## F8050 Educational Certificate verification - Brussels, Belgium
-- found: 2026-12-23 14:32 | USD 10.0-45.0 fixed | bids: 0
-- skills: Photography, Data Entry, Research, Human Resources, Compliance, Documentation
-- url: https://www.freelancer.com/projects/data-entry/Educational-Certificate-verification-40880560
-- Project Details I need a reliable freelancer for a document verification task. Requirements: - Verif
-
-## F8049 Meesho Product Promotion Articles
-- found: 2026-12-23 14:32 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Meesho-Product-Promotion-Articles
-- I need engaging product promotion articles for Meesho that help shoppers discover and buy products. 
-
-## F8048 Business Website Copywriting
-- found: 2026-12-23 14:32 | INR 2500.0-? hourly | bids: 22
-- skills: Copywriting, Ghostwriting, Product Descriptions, Content Writing, Content Strategy, SEO Writing
-- url: https://www.freelancer.com/projects/content-development/Business-Website-Copywriting
-- I need clear, persuasive website or service-page copy for my business. The content should communicat
-
-## F8047 Personal Loan Article Writer Needed
-- found: 2026-12-23 14:32 | USD 30.0-250.0 fixed | bids: 42
-- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/research/Personal-Loan-Article-Writer-Needed
-- I need clear, accurate, and engaging financial articles focused on personal loans. The content will 
-
-## F8046 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-23 14:32 | USD 250.0-750.0 fixed | bids: 51
-- skills: Copywriting, Branding, Article Writing, Creative Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/branding/are-looking-for-skilled-English
-- I need skilled English content writers to create persuasive product descriptions and sales copy that
-
-## F8045 Remote PTIN Tax Preparers Wanted
-- found: 2026-12-23 14:32 | USD 10.0-11.0 fixed | bids: 4
-- skills: Accounting, Sales, Tax Law, Entrepreneurship, Financial Planning, Tax Compliance
-- url: https://www.freelancer.com/projects/tax-preparation/Remote-PTIN-Tax-Preparers-Wanted
-- Job Summary: ART Infinite Services LLC is partnering with self-motivated PTIN-holding Tax Preparers
-
-## F8044 STAR DPDP Compliance Software for Healthcare
-- found: 2026-12-23 14:32 | INR 1500.0-12500.0 fixed | bids: 20
-- skills: Data Processing, Project Management, Software Development, Compliance, Security, Data Governance
-- url: https://www.freelancer.com/projects/software-development/DPDP-Compliance-Software-for-Healthcare
-- I need a software solution for DPDP compliance in the Indian healthcare sector, required ASAP. The s
-
-## F8043 Entry level content writer and blog writers needed
-- found: 2026-12-23 14:32 | USD 250.0-750.0 fixed | bids: 51
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40880566
-- I need entry-level content and blog writers to create clear, engaging articles about Business and ma
-
-## F8042 STAR Data Entry and Website Copywriting
-- found: 2026-12-23 14:32 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Copywriting, Data Entry, Excel, Editing, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40880579
-- I need support with data entry and website copywriting. The work may involve accurately organizing i
-
-## F8041 UAE Villa Quantity Takeoff & BOQ
-- found: 2026-12-23 14:32 | USD 30.0-250.0 fixed | bids: 20
-- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Information Modeling
-- url: https://www.freelancer.com/projects/quantity-surveying/UAE-Villa-Quantity-Takeoff-BOQ
-- Project Title: Quantity Takeoff and BOQ Preparation – Villa Project (UAE) Project Description: I a
-
-## F8040 Promuovere la Mia Attività Online
-- found: 2026-12-23 14:32 | EUR 12.0-18.0 hourly | bids: 46
-- skills: SEO, Email Marketing, Social Media Marketing, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/seo/Promuovere-Mia-Attivit-Online
-- Voglio far conoscere meglio la mia attività attraverso Google e i motori di ricerca. Mi serve un sup
-
-## F8039 Creator Acquisition Sales Closer Needed
-- found: 2026-12-23 14:32 | INR 75000.0-100000.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Facebook Marketing, Social Media Marketing, SaaS Sales, Account Management
-- url: https://www.freelancer.com/projects/b2b-marketing/Creator-Acquisition-Sales-Closer-Needed
-- Role Type: Part-Time / Freelance (100% Performance-Based Commission) Expected Hours: ~30 hours per w
-
-## F8038 ElevenLabs Voiceover Expert for YouTube
-- found: 2026-12-23 14:32 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Artificial Intelligence, ElevenLabs
-- url: https://www.freelancer.com/projects/ai-voiceover/ElevenLabs-Voiceover-Expert-for-YouTube
-- Project Title: AI Voiceover Generator / ElevenLabs Expert for YouTube Channel I am looking for a re
