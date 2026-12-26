@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 16:32 Istanbul
+updated: 2026-12-26 17:32 Istanbul
+
+## F8782 Need developers who can help with building jumping india IP system model for my project. Every minute differeNt IP indian
+- found: 2026-12-26 17:32 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Website Design, Web Development
+- url: https://www.freelancer.com/projects/web-development/Need-developers-who-can-help
+- More details: Is this project for business or personal use? Personal What information should succes
+
+## F8781 Magical Sharing Story for Children
+- found: 2026-12-26 17:32 | USD 250.0-750.0 fixed | bids: 25
+- skills: Editing, Ghostwriting, Article Writing, Fiction, Poetry, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Magical-Sharing-Story-for-Children
+- I need an engaging children’s story for Ages 9–12 set in A magical world, with sharing as its centra
+
+## F8780 Ottoman Archive Istanbul (BOA) — retrieve scans of 3 known registers
+- found: 2026-12-26 17:32 | USD 30.0-250.0 fixed | bids: 0
+- skills: Research, Genealogy, Academic Research, Field Research
+- url: https://www.freelancer.com/projects/research/Ottoman-Archive-Istanbul-BOA-retrieve
+- Ottoman Archive, Istanbul (BOA Kâğıthane) — retrieve full scans of three known registers. Retrieval 
+
+## F8779 Clear Beginner-Friendly Blog Articles
+- found: 2026-12-26 17:32 | USD 250.0-750.0 fixed | bids: 16
+- skills: Proofreading, Blog, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Clear-Beginner-Friendly-Blog-Articles
+- I need informative blog articles for personal use that make unfamiliar topics easy for general reade
+
+## F8778 Google Maps Marketing Specialist for an F&B Business in Saudi Arabia
+- found: 2026-12-26 17:32 | USD 250.0-500.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Google Analytics, Social Media Marketing, Search Engine Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Maps-Marketing-Specialist-for
+- We need a specialist to improve our visibility on Google Maps and increase calls and visits from loc
+
+## F8777 Hand paint black and white painting for me book
+- found: 2026-12-26 17:32 | EUR 250.0-750.0 fixed | bids: 11
+- skills: Painting, Corel Painter, Drawing Artist
+- url: https://www.freelancer.com/projects/painting/Hand-paint-black-white-painting
+- Looking for an illustrator: 20 hand-drawn black & white illustrations for a memoir I'm a Slovak aut
 
 ## F8776 Global Yachting Backlinks
 - found: 2026-12-26 16:32 | USD 8.0-15.0 hourly | bids: 68
@@ -4182,57 +4218,3 @@ updated: 2026-12-26 16:32 Istanbul
 - skills: Python, Web Scraping, Django, Software Architecture, Web Development, Backend Development
 - url: https://www.freelancer.com/projects/api-developmet/Python-Developer-Needed-for-Web
 - I am looking for an experienced Python developer to convert an existing web-based workflow into a fu
-
-## F8079 Convert Handwritten Notes to Word
-- found: 2026-12-23 16:32 | USD 15.0-25.0 hourly | bids: 42
-- skills: Data Entry, Editing, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Convert-Handwritten-Notes-Word-40880674
-- I need handwritten notes in English converted into an editable Microsoft Word document. The handwrit
-
-## F8078 Professional Content Writer Needed for Website Content Development
-- found: 2026-12-23 16:32 | GBP 250.0-750.0 fixed | bids: 82
-- skills: Copywriting, SEO, eCommerce, Product Descriptions, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Professional-Content-Writer-Needed-for-40880682
-- I need compelling, customer-focused website content for service or product pages aimed at online sho
-
-## F8077 Luxury Leasther Jacket Affiliate Marketers Needed
-- found: 2026-12-23 16:32 | USD 30.0-250.0 fixed | bids: 4
-- skills: Internet Marketing, Twitter, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Luxury-Leasther-Jacket-Affiliate
-- Affiliate Marketing Specialists for Luxury Leather Jacket Brand About Our Brand We are a luxury le
-
-## F8076 STAR Remote support partner | Stable second income | Long-term collaboration
-- found: 2026-12-23 16:32 | USD 750.0-1500.0 fixed | bids: 6
-- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Customer Service
-- url: https://www.freelancer.com/projects/administrative-support/Remote-support-partner-Stable-second
-- Freelancers based in the US, UK or Canada are welcome I'm currently exploring a business idea and l
-
-## F8075 Persuasive Product Description Writing
-- found: 2026-12-23 16:32 | USD 250.0-750.0 fixed | bids: 60
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/marketing/Persuasive-Product-Description-Writing
-- I need clear, persuasive product or service descriptions that encourage new customers to take the ne
-
-## F8074 Accounting and GST/TDS Filing Expert - 23/12/2026 07:55 EST
-- found: 2026-12-23 16:32 | INR 150000.0-250000.0 fixed | bids: 6
-- skills: Accounting, Finance, Tax, Tax Law, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Accounting-GST-TDS-Filing-Expert-40880691
-- I am in need of an experienced accountant to handle my financial matters. The services I require inc
-
-## F8073 Weekly Sound Technician for Church Sanctuary in Howell, NJ
-- found: 2026-12-23 16:32 | USD 25.0-50.0 fixed | bids: 0
-- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production
-- url: https://www.freelancer.com/projects/audio-production/Weekly-Sound-Technician-for-Church
-- We need an experienced on-site audio technician in Howell, NJ or nearby to fix microphone and speake
-
-## F8072 Meta Business Manager Expert Needed I require a small test before committing to a long-term partnership.
-- found: 2026-12-23 16:32 | USD 10.0-30.0 fixed | bids: 22
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Business-Manager-Expert-Needed
-- I need an experienced Facebook Business Manager (BM) specialist to help me establish a reliable adve
-
-## F8071 STAR Build Multi-Agent B2B Outreach System
-- found: 2026-12-23 16:32 | USD 10.0-30.0 fixed | bids: 23
-- skills: Cloud Computing, Email Marketing, B2B Marketing, API Development, Data Management, AI Chatbot Development
-- url: https://www.freelancer.com/projects/ai-automation/Build-Multi-Agent-Outreach-System
-- # Experienced AI Developer Required – Multi-Agent AI System for Automated B2B Lead Generation & Emai
