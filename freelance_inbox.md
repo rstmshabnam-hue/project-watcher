@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 15:31 Istanbul
+updated: 2026-12-26 16:32 Istanbul
+
+## F8776 Global Yachting Backlinks
+- found: 2026-12-26 16:32 | USD 8.0-15.0 hourly | bids: 68
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Global-Yachting-Backlinks
+- I'm looking for high-quality backlinks to improve my search rankings. These backlinks should be from
+
+## F8775 Correct Scraped Word Document
+- found: 2026-12-26 16:32 | USD 2.0-450.0 hourly | bids: 17
+- skills: Proofreading, Editing, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Correct-Scraped-Word-Document
+- I need a scraped Microsoft Word document checked against a separate correct Word document. Please id
+
+## F8774 STAR Convert PDF Tables and Forms
+- found: 2026-12-26 16:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Tables-Forms
+- I need documents with tables and forms converted from PDF to Microsoft Word. Please recreate the tab
+
+## F8773 Meta Ads Campaigns for Product Sales
+- found: 2026-12-26 16:32 | INR 2000.0-10000.0 fixed | bids: 33
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Campaigns-for-Product
+- I need Meta Ads campaigns focused on generating more product sales. This includes setting up and opt
+
+## F8772 Iraq Brand Awareness Campaign Strategy
+- found: 2026-12-26 16:32 | USD 500.0-5000.0 fixed | bids: 23
+- skills: Internet Marketing, Marketing, Advertising, Business Analysis, Market Research, Marketing Strategy
+- url: https://www.freelancer.com/projects/brand-management/Iraq-Brand-Awareness-Campaign-Strategy
+- Looking for a Professional Marketing Agency or Team Specialized in Brand Building and Advertising Ca
+
+## F8771 Corporate Sales Kit for QA Services
+- found: 2026-12-26 16:32 | USD 10.0-30.0 fixed | bids: 18
+- skills: Graphic Design, Sales, Marketing, Corporate Identity, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/graphic-design/Corporate-Sales-Kit-for-Services
+- I need a polished, professional corporate sales kit for my IT software testing company, designed to 
+
+## F8770 Copy tayping
+- found: 2026-12-26 16:32 | USD 30.0-250.0 fixed | bids: 46
+- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/ai-content-writing/Copy-tayping
+- I need engaging, well-structured blog posts focused on Technology and AI. Content should be AI-assis
+
+## F8769 AI Maybelline Makeup Preview
+- found: 2026-12-26 16:32 | USD 750.0-1500.0 fixed | bids: 70
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-art-creation/Maybelline-Makeup-Preview
+- I need an AI-generated before-and-after makeup preview featuring a Maybelline-inspired look. The tra
 
 ## F8768 DRIPPINNFIRE IS LOOKING FOR AFFILIATE PARTNERS!
 - found: 2026-12-26 15:31 | USD 30.0-250.0 fixed | bids: 9
@@ -4188,105 +4236,3 @@ updated: 2026-12-26 15:31 Istanbul
 - skills: Cloud Computing, Email Marketing, B2B Marketing, API Development, Data Management, AI Chatbot Development
 - url: https://www.freelancer.com/projects/ai-automation/Build-Multi-Agent-Outreach-System
 - # Experienced AI Developer Required – Multi-Agent AI System for Automated B2B Lead Generation & Emai
-
-## F8070 Pre-Employment Vetting in Cypress -- 2
-- found: 2026-12-23 15:32 | USD 30.0-250.0 fixed | bids: 0
-- skills: Photography, Data Processing, Project Management, Report Writing, Photo Editing, Compliance
-- url: https://www.freelancer.com/projects/photography/Pre-Employment-Vetting-Cypress
-- We need 3 things from you: 1-7-8 Geo tagged site visit pictures with signage visible(internal and ex
-
-## F8069 Service Selling Web App Development
-- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 126
-- skills: Website Design, Graphic Design, Web Development, Backend Development, Frontend Development, Web Application
-- url: https://www.freelancer.com/projects/web-development/Service-Selling-Web-App-Development
-- I need a website or web app built to sell services such as consulting, design, or repairs online. Th
-
-## F8068 Pre-vetting employment verification, Bristol
-- found: 2026-12-23 15:32 | USD 10.0-70.0 fixed | bids: 2
-- skills: Data Entry, Research, Proofreading, Compliance, Local Job, Data Analysis
-- url: https://www.freelancer.com/projects/data-entry/Pre-vetting-employment-verification-40880613
-- need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy an
-
-## F8067 Logbook Pre-Vetting in Bremen
-- found: 2026-12-23 15:32 | USD 10.0-60.0 fixed | bids: 1
-- skills: Data Entry, Research, Proofreading, Technical Writing, Editing, Report Writing
-- url: https://www.freelancer.com/projects/document-checking/Logbook-Pre-Vetting-Bremen
-- need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy an
-
-## F8066 Publish Personal Story on Medium
-- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 18
-- skills: Copywriting, Publishing, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/publishing/Publish-Personal-Story-Medium
-- I want to publish a personal story or opinion article on an established Medium publication to reach 
-
-## F8065 HOT STAR US Client Communication Specialist Needed
-- found: 2026-12-23 15:32 | USD 8.0-15.0 hourly | bids: 3
-- skills: Data Entry, Excel, Virtual Assistant, Technical Support, Software Development, Customer Service
-- url: https://www.freelancer.com/projects/customer-success/Client-Communication-Specialist-Needed
-- We are a growing software development team looking for a US-based Client Communication Specialist to
-
-## F8064 Amazon and Flipkart Selling Support
-- found: 2026-12-23 15:32 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: eCommerce, Product Descriptions, eBay, Amazon Web Services
-- url: https://www.freelancer.com/projects/amazon-web-services/Amazon-Flipkart-Selling-Support
-- I am starting to sell products on Amazon and Flipkart and need hands-on support to get my marketplac
-
-## F8063 Choir Room Acoustics Consultation
-- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 3
-- skills: Audio Services, Music, Sound Design, Audio Production, Acoustical Engineering, Audio Processing
-- url: https://www.freelancer.com/projects/acoustical-engineering/Choir-Room-Acoustics-Consultation
-- I'm looking for a professional to enhance the sound quality in our choir practice room. We primarily
-
-## F8062 Educational How-To Blog Writer
-- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 0
-- skills: Copywriting, Blog, Technical Writing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Educational-How-Blog-Writer
-- I need clear, engaging educational how-to articles for readers who already have some knowledge of th
-
-## F8061 STAR LabVIEW Software for Production Machine
-- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Electronics, Software Architecture, PLC & SCADA, LabVIEW, Embedded Systems, Alarm Systems
-- url: https://www.freelancer.com/projects/alarm-systems/LabVIEW-Software-for-Production-Machine
-- I need a LabVIEW software developer to create a control system for a production or assembly machine.
-
-## F8060 Legal Review of Consultancy Agreement
-- found: 2026-12-23 15:32 | GBP 20.0-250.0 fixed | bids: 19
-- skills: Legal, Contracts, Legal Research, Employment Law, Legal Writing
-- url: https://www.freelancer.com/projects/legal/Legal-Review-Consultancy-Agreement
-- I need a detailed legal review of a consultancy agreement. Key focus areas: - Fixed term commitmen
-
-## F8059 SEO for High-Profit Products
-- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 71
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/SEO-for-High-Profit-Products
-- I need SEO improvements for my website to get more visitors from Google, with the main focus on my o
-
-## F8058 STAR Find Honey Buyers in Europe
-- found: 2026-12-23 15:32 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Entry, Excel, Sales, Leads, Web Search, Market Research
-- url: https://www.freelancer.com/projects/market-research/Find-Honey-Buyers-Europe
-- I export processed and filtered honey from India and need support finding genuine buyers in Europe a
-
-## F8057 SEO Blog Content Specialist Needed for Ongoing Projects
-- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 60
-- skills: Copywriting, Internet Marketing, SEO, Link Building, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/SEO-Blog-Content-Specialist-Needed
-- I need ongoing SEO-focused content for product or service pages, with the main goal of helping these
-
-## F8056 STAR Modern Fashion & Clothing Brand Website Development
-- found: 2026-12-23 15:32 | INR 1500.0-12500.0 fixed | bids: 60
-- skills: JavaScript, Website Design, Graphic Design, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/nextjs/Modern-Fashion-Clothing-Brand-Website
-- I am looking for a skilled website developer to design and develop a premium, modern website for a f
-
-## F8055 STAR Claude AI Agents for Amazon Seller Central & Amazon Ads
-- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 83
-- skills: Cloud Computing, Natural Language, API, Data Analysis, Amazon, Amazon FBA
-- url: https://www.freelancer.com/projects/amazon/Claude-Agents-for-Amazon-Seller
-- Hello, We are a young company selling dietary supplements across Europe through Amazon FBA. We oper
-
-## F8054 STAR Create Test Questions and Answers for an AI Document-Based Q&A System
-- found: 2026-12-23 15:32 | USD 250.0-750.0 fixed | bids: 63
-- skills: Data Processing, Data Entry, Excel, JSON, Data Extraction, Data Analysis
-- url: https://www.freelancer.com/projects/data-annotation/Create-Test-Questions-Answers-for
-- We are looking for a reliable freelancer to help us create test datasets for our existing Document-B
