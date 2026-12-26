@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 08:01 Istanbul
+updated: 2026-12-26 10:01 Istanbul
+
+## J1663 Satış Operasyon Personeli
+- DİFAŞ Fırça ve Plastik Sanayi ve Ticaret A.Ş. | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-26 10:01
+- url: https://www.linkedin.com/jobs/view/4504258659
+
+## J1662 Tüketici Lastikleri İstanbul Bölge Satış Müdürü
+- YUKE | Istanbul, Türkiye | LinkedIn | found 2026-12-26 10:01
+- url: https://www.linkedin.com/jobs/view/4504262605
 
 ## J1661 Kurumsal Satış ve İş Geliştirme Uzmanı
 - Akmut Digital | Mersin, İçel, Türkiye | LinkedIn remote | found 2026-12-26 00:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-26 08:01 Istanbul
 ## J1364 Strategic Business Partner in China
 - ideaskop | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
 - url: https://www.linkedin.com/jobs/view/4477729095
-
-## J1363 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502825716
-
-## J1362 Gayrimenkul Acentesi (Asian side)
-- TRU PROPERTY TURKEY | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-20 18:01
-- url: https://www.linkedin.com/jobs/view/4502804131

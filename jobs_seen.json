@@ -1906,32 +1906,14 @@
 "li:4504273212": 1798232466,
 "li:4504280143": 1798232466,
 "li:4504264630": 1798232466,
-"li:4504278235": 1798232466
+"li:4504278235": 1798232466,
+"li:4504262605": 1798268485,
+"li:4504258659": 1798268485
 },
-"counter": 1661,
-"last_run": 1798261280.5513942,
+"counter": 1663,
+"last_run": 1798268485.1655674,
 "initialized": true,
 "sent": [
-{
-"num": "J1362",
-"title": "Gayrimenkul Acentesi",
-"company": "TRU PROPERTY TURKEY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502804131",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797778868,
-"asian": true
-},
-{
-"num": "J1363",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502825716",
-"location": "Greater Istanbul",
-"t": 1797793261,
-"asian": false
-},
 {
 "num": "J1364",
 "title": "Strategic Business Partner in China",
@@ -4910,6 +4892,26 @@
 "url": "https://www.linkedin.com/jobs/view/4504278235",
 "location": "Mersin, İçel, Türkiye",
 "t": 1798232466,
+"asian": false
+},
+{
+"num": "J1662",
+"title": "Tüketici Lastikleri İstanbul Bölge Satış Müdürü",
+"company": "YUKE",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504262605",
+"location": "Istanbul, Türkiye",
+"t": 1798268485,
+"asian": false
+},
+{
+"num": "J1663",
+"title": "Satış Operasyon Personeli",
+"company": "DİFAŞ Fırça ve Plastik Sanayi ve Ticaret A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504258659",
+"location": "Esenyurt, Istanbul, Türkiye",
+"t": 1798268485,
 "asian": false
 }
 ]
