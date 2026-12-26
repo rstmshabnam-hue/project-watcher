@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 10:31 Istanbul
+updated: 2026-12-26 11:31 Istanbul
+
+## F8726 Digital Product Description Writing
+- found: 2026-12-26 11:31 | USD 8.0-15.0 hourly | bids: 36
+- skills: Copywriting, Ghostwriting, Product Descriptions, Content Writing, Digital Marketing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Digital-Product-Description-Writing
+- I need clear, engaging product descriptions for a digital product, with the main focus on explaining
+
+## F8725 Trust-Building Website Content
+- found: 2026-12-26 11:31 | USD 15.0-25.0 hourly | bids: 33
+- skills: Copywriting, Marketing, Branding, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/marketing/Trust-Building-Website-Content
+- I need writing and marketing content for website pages that build awareness and trust in my brand. T
+
+## F8724 Delhi Software Demo Presenter Needed
+- found: 2026-12-26 11:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Project Management, User Interface / IA, Technical Support, Software Development, Web Development, Software Documentation
+- url: https://www.freelancer.com/projects/software-development/Delhi-Software-Demo-Presenter-Needed
+- I need someone based in Delhi to give an in-person software or website demo to our client at A 92 , 
+
+## F8723 Entry level content writing and blog writing task
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writing-blog-40884014
+- I need clear, engaging blog articles focused on Business and marketing. The content should explain p
+
+## F8722 Fire Sprinkler Design Package -- 2
+- found: 2026-12-26 11:31 | AUD 8.0-15.0 hourly | bids: 2
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Architectural Engineering, Fire Fighting
+- url: https://www.freelancer.com/projects/cad-cam/Fire-Sprinkler-Design-Package
+- I need a ceiling sprinkler system to be design for warehouse dedicated to paper sheet and carton sto
+
+## F8721 Entry-Level Blog Content Writer Needed
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Blog-Content-Writer
+- I need clear, engaging blog articles focused on Business and marketing. The content should explain p
+
+## F8720 HOT STAR Expert Assistance with Saudi Government Platforms
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Project Management, Compliance, Risk Management, Documentation, Process Automation, Data Management
+- url: https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government
+- Thanks for sharing the project details. I can help you assess fit and outline how I’d approach this 
+
+## F8719 HOT STAR Expert Assistance with Saudi Government Platforms - 09/02/2026 05:33 EST
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Project Management, Compliance, Risk Management, Documentation, Process Automation, Data Management
+- url: https://www.freelancer.com/projects/compliance/Expert-Assistance-with-Saudi-Government-40216425
+- Thanks for sharing the project details. I can help you assess fit and outline how I’d approach this 
+
+## F8718 HOT STAR Convert Excel Worksheets to PDF
+- found: 2026-12-26 11:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Data Entry, Excel, PDF, Word, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Worksheets-PDF
+- I need an Excel file converted into a clean, well-formatted PDF. Include all worksheets and fit each
+
+## F8717 STAR Jio_Mart Product Data Entry
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Data Entry, Proofreading, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/copywriting/Jio-Mart-Product-Data-Entry
+- **Note for Freelancers:** Please review the attached file carefully to understand the complete proje
+
+## F8716 Expand Global Organic Brand Reach
+- found: 2026-12-26 11:31 | USD 10.0-30.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-creation/Expand-Global-Organic-Brand-Reach
+- I want to grow organic traffic primarily to help more people know my brand across several countries.
+
+## F8715 STAR Enter Survey Data Into Sheets
+- found: 2026-12-26 11:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/copy-typing/Enter-Survey-Data-Into-Sheets
+- I need accurate data entry from scanned PDF forms or surveys into a spreadsheet. Please capture the 
+
+## F8714 Drive Bulk Sanitaryware Orders
+- found: 2026-12-26 11:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Facebook Marketing, Market Research, Social Media Marketing, Digital Marketing, Lead Generation, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Drive-Bulk-Sanitaryware-Orders
+- Looking for a B2B Marketing Expert to Grow My Sanitary Ware & Brass Bathroom Parts Business I own a
+
+## F8713 Escalate Disabled Instagram Account Case
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/instagram/Escalate-Disabled-Instagram-Account-Case
+- I need help escalating an Instagram account issue through the Meta Verified support team. The accoun
+
+## F8712 AI/GPU Infrastructure Specialist Required
+- found: 2026-12-26 11:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Electrical Engineering, GPGPU, Machine Learning (ML), Artificial Intelligence, Docker, AI (Artificial Intelligence) HW/SW
+- url: https://www.freelancer.com/projects/ai-hw-sw/GPU-Infrastructure-Specialist-Required-40625761
+- We are seeking an experienced AI/GPU Infrastructure Specialist with expertise in high-performance co
 
 ## F8711 Virtual Assistant for Custom Gifts
 - found: 2026-12-26 10:31 | EUR 8.0-30.0 fixed | bids: 7
@@ -4284,99 +4374,3 @@ updated: 2026-12-26 10:31 Istanbul
 - skills: SEO, Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing, Marketing Strategy
 - url: https://www.freelancer.com/projects/digital-marketing/Integrated-Digital-Marketing-Curriculum
 - I am launching a skill development centre and looking for an experienced digital marketing practitio
-
-## F7997 STAR Publicar Landing Inmobiliaria en IONOS
-- found: 2026-12-23 10:31 | EUR 30.0-250.0 fixed | bids: 166
-- skills: JavaScript, Website Design, CSS, HTML, Website Management, Web Hosting
-- url: https://www.freelancer.com/projects/web-development/Publicar-Landing-Inmobiliaria-IONOS
-- https://docs.google.com/document/d/17UKfV0SuW-P43HR77BypyH2EE_DEFz4URM2kTIZNYis/edit?usp=sharing
-
-## F7996 STAR Online Estate Object Sales Platform
-- found: 2026-12-23 10:31 | USD 250.0-750.0 fixed | bids: 307
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, Web Development, User Experience Research
-- url: https://www.freelancer.com/projects/web-development/Online-Estate-Object-Sales-Platform
-- I'm looking to create an online platform for selling estate objects. The site should be user-friendl
-
-## F7995 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-23 10:31 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Blog, Technical Writing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40880269
-- I need skilled English content writers to create engaging blog articles focused on technology and so
-
-## F7994 Restore and Retouch Wedding Photo
-- found: 2026-12-23 10:31 | USD 10.0-30.0 fixed | bids: 72
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
-- url: https://www.freelancer.com/projects/photo-restoration/Restore-Retouch-Wedding-Photo
-- I need a scanned wedding photograph professionally restored and retouched. Please reduce grain, dust
-
-## F7993 We are looking for skilled English content writers Urgently needed -- 2
-- found: 2026-12-23 10:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40880298
-- I need engaging English product descriptions for beauty and personal care products. Each description
-
-## F7992 Write a Sincere Apology Message -- 2
-- found: 2026-12-23 10:31 | INR 75000.0-150000.0 fixed | bids: 20
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/writing/Write-Sincere-Apology-Message
-- I need help writing or editing a personal message to apologize and make things right. The message sh
-
-## F7991 Recruit EV Owners for Market Research in Madrid, Spain
-- found: 2026-12-23 10:31 | EUR 250.0-750.0 fixed | bids: 8
-- skills: Data Entry, Web Search, Recruitment, Data Collection, Event Coordination
-- url: https://www.freelancer.com/projects/recruitment/Recruit-Owners-for-Market-Research
-- Title: Freelance Recruiter EV Owners for Market Research in Madrid (January 2027) About the projec
-
-## F7990 Proactive Pet Care Article
-- found: 2026-12-23 10:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Medical Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Proactive-Pet-Care-Article
-- I'm seeking a veterinarian to write an article aimed at pet owners. The focus is on using proactive 
-
-## F7989 Find a US Judgment Collection Agency
-- found: 2026-12-23 10:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Legal Research, Compliance, Attorney, Account Management, Business Consulting, Financial Consulting
-- url: https://www.freelancer.com/projects/account-management/Find-Judgment-Collection-Agency
-- I have received a judgment against a business or company located in the same state as the judgment, 
-
-## F7988 Content Writer for Business
-- found: 2026-12-23 10:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Copywriting, SEO, Proofreading, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/seo/Content-Writer-for-Business
-- Summary I am looking for a skilled and reliable content writer to create high-quality, original, and
-
-## F7987 HOT STAR SharePoint Design Inspiration Hub
-- found: 2026-12-23 10:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Website Design, Graphic Design, Project Management, C# Programming, Sharepoint, Technical Documentation
-- url: https://www.freelancer.com/projects/content-management-system/SharePoint-Design-Inspiration-Hub
-- I need a SharePoint site for internal users focused on secure document storage and sharing, specific
-
-## F7986 STAR Sistem Manajemen Data Karyawan
-- found: 2026-12-23 10:31 | USD 15.0-25.0 hourly | bids: 41
-- skills: Website Design, Graphic Design, Data Entry, HTML, Web Development, Backend Development
-- url: https://www.freelancer.com/projects/web-development/Sistem-Manajemen-Data-Karyawan
-- Saya ingin membuat sistem web untuk mengelola data karyawan atau anggota. Sistem perlu memudahkan pe
-
-## F7985 STAR Rekap Data Excel dan Word
-- found: 2026-12-23 10:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Data Processing, Data Entry, Excel, Word, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/microsoft-word/Rekap-Data-Excel-dan-Word
-- Saya membutuhkan bantuan untuk mengolah data dari dokumen Word atau PDF menjadi tabel rekap yang rap
-
-## F7984 Native Tamil and Telugu speakers for paid remote voice recording
-- found: 2026-12-23 10:31 | INR 75000.0-150000.0 fixed | bids: 0
-- skills: Audio Services, Voice Talent, Audio Production, Audio Editing, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/audio-services/Native-Tamil-Telugu-speakers-for
-- Paid remote voice work for native Tamil and Telugu speakers (Rs 1,500-3000 per approved hour). Real
-
-## F7983 HOT STAR Find Remote Data and AI Roles
-- found: 2026-12-23 10:31 | INR 400.0-750.0 hourly | bids: 4
-- skills: Data Entry, Research, Excel, Web Search, Data Science, Data Analytics
-- url: https://www.freelancer.com/projects/data-analysis/Find-Remote-Data-Roles
-- I need focused support finding suitable remote job openings in data analysis, data science, and AI. 
-
-## F7982 STAR Build AI-Powered SaaS Sales Engine
-- found: 2026-12-23 10:31 | INR 500000.0-1000000.0 fixed | bids: 51
-- skills: API Integration, AI Development, AI Agents, AI Workflow Automation
-- url: https://www.freelancer.com/projects/api-integration/Build-Powered-SaaS-Sales-Engine
-- PROJECT SCOPE – AI-LED SALES ENGINE FOR A SaaS PLATFORM Project Title: Design, Development & Implem
