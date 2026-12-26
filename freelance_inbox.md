@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 03:31 Istanbul
+updated: 2026-12-26 04:31 Istanbul
+
+## F8648 Victorian Engineer: Garage Slab Drainage Detail
+- found: 2026-12-26 04:31 | AUD 320.0-350.0 fixed | bids: 14
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
+- url: https://www.freelancer.com/projects/construction-engineering/Victorian-Engineer-Garage-Slab-Drainage
+- Need a Victorian registered structural or civil engineer for a small desk job in Point Cook, VIC. I
+
+## F8647 STAR Build Shopify Online Stores
+- found: 2026-12-26 04:31 | EUR 250.0-750.0 fixed | bids: 163
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Frontend Development
+- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Online-Stores
+- I want to create professional Shopify online stores for my clients. Each store should be user-friend
+
+## F8646 Health and Fitness Blog Articles
+- found: 2026-12-26 04:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Copywriting, Research, Blog, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Health-Fitness-Blog-Articles
+- I need original, well-researched, ready-to-publish blog articles focused on fitness and weight manag
+
+## F8645 Popular Men’s Style Guide -- 2
+- found: 2026-12-26 04:31 | USD 250.0-750.0 fixed | bids: 10
+- skills: Fashion Design, Content Writing, Fashion Consulting
+- url: https://www.freelancer.com/projects/fashion-consulting/Popular-Men-Style-Guide
+- I need a clear, well-organized list of popular men’s clothing styles. The guide should be practical 
+
+## F8644 STAR Build Business App Generator
+- found: 2026-12-26 04:31 | USD 10.0-300.0 fixed | bids: 134
+- skills: User Interface / IA, Software Development, Web Development, Backend Development, Frontend Development, Database Management
+- url: https://www.freelancer.com/projects/app-development/Build-Business-App-Generator
+- I need a user-friendly program that lets people create simple business applications without coding. 
+
+## F8643 Gmail Account Recovery Assistance
+- found: 2026-12-26 04:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Customer Support, Troubleshooting, Technical Support, Helpdesk, Account Management, Data Recovery
+- url: https://www.freelancer.com/projects/account-management/Gmail-Account-Recovery-Assistance-40883669
+- I need help recovering my Gmail account. I've lost access to my data and login. I can still access 
 
 ## F8642 Sales Data Trends Analysis
 - found: 2026-12-26 03:31 | INR 750.0-1250.0 hourly | bids: 16
@@ -4248,27 +4284,3 @@ updated: 2026-12-26 03:31 Istanbul
 - skills: Research, CAD/CAM, Technical Writing, Mechanical Engineering, Materials Engineering, Web Search
 - url: https://www.freelancer.com/projects/market-research/Road-Bicycle-Research-Durable-Equipment
 - I'm looking for a knowledgeable and resourceful freelancer to help research affordable, durable and 
-
-## F7934 Configure Kamailio SIP Trunk SBC
-- found: 2026-12-23 03:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Linux, Asterisk PBX, Cisco, VoIP, Telecommunications Engineering, Telecom Sales
-- url: https://www.freelancer.com/projects/sip/Configure-Kamailio-SIP-Trunk-SBC
-- I need Kamailio configured as a Session Border Controller (SBC) to securely connect one SIP trunk fr
-
-## F7933 Build 10-Week Sterile Technician Curriculum
-- found: 2026-12-23 03:31 | USD 250.0-350.0 fixed | bids: 10
-- skills: Learning Management Systems (LMS), Training Development, Educational Research, Instructional Design, Healthcare Education
-- url: https://www.freelancer.com/projects/educational-research/Build-Week-Sterile-Technician-Curriculum
-- I need a complete 10-week curriculum for healthcare workers wanting to change roles into sterile pro
-
-## F7932 Drive Digital Product Sales Socially
-- found: 2026-12-23 03:31 | USD 10.0-30.0 fixed | bids: 17
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Digital-Product-Sales-Socially
-- I want to increase sales of my downloadable digital products, such as ebooks, templates, or guides, 
-
-## F7931 STAR Virtual PBX Text Management
-- found: 2026-12-23 03:31 | USD 250.0-750.0 fixed | bids: 194
-- skills: JavaScript, Python, Software Development, Coding, Web Development, API
-- url: https://www.freelancer.com/projects/google-sheets/Virtual-PBX-Text-Management
-- 1. When a user presses a phone button, text blobs are removed from greeting text fields within Virtu
