@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 16:01 Istanbul
+updated: 2026-12-26 18:01 Istanbul
+
+## J1681 3D GÜZERGAH VE GABARİ SİMÜLASYON UZMANI (Asian side)
+- PİVOTRA PROJE LOJİSTİĞİ VE AĞIR NAKLİYE SAN. TİC. LTD. ŞTİ. | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-26 18:01
+- url: https://www.linkedin.com/jobs/view/4504712134
+
+## J1680 Dijital Pazarlama Uzmanı
+- DijiSEO | 360° Dijital Medya ve Teknoloji Ajansı | Gaziosmanpasa, Istanbul, Türkiye | LinkedIn | found 2026-12-26 18:01
+- url: https://www.linkedin.com/jobs/view/4504299779
+
+## J1679 Co-Founder — Commercial Strategy, Partnerships & Business Development (AI / ML / Scientific Software)
+- Turan-Cybernetics | Istanbul, Türkiye | LinkedIn | found 2026-12-26 18:01
+- url: https://www.linkedin.com/jobs/view/4506394906
+
+## J1678 License Owner / Operator, Istanbul
+- Stranger Soccer | Istanbul, Türkiye | LinkedIn | found 2026-12-26 18:01
+- url: https://www.linkedin.com/jobs/view/4506390417
 
 ## J1677 Diş Hekimi
 - Esatpaşa Sağlık Hizmetleri Ltd. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-26 16:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-26 16:01 Istanbul
 ## J1382 İş Geliştirme ve Stratejik Ortaklıklar Yöneticisi
 - İdeal Sigorta | Ankara, Türkiye | LinkedIn remote | found 2026-12-21 02:00
 - url: https://www.linkedin.com/jobs/view/4502830762
-
-## J1381 Bölge Satış Yöneticisi
-- VINOKS PASLANMAZ MUTFAK EŞYALARI SAN. VE TİC. A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 02:00
-- url: https://www.linkedin.com/jobs/view/4502829817
-
-## J1380 Satış Temsilcisi
-- Closer ONE | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 02:00
-- url: https://www.linkedin.com/jobs/view/4502841396
-
-## J1379 Business Development Executive
-- Gartner | Greater Istanbul | LinkedIn | found 2026-12-21 02:00
-- url: https://www.linkedin.com/jobs/view/4503626395
-
-## J1378 Dijital Pazarlama Uzmanı
-- KAV TEKSTİL | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 00:00
-- url: https://www.linkedin.com/jobs/view/4455087343
