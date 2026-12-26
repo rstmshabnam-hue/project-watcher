@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 10:01 Istanbul
+updated: 2026-12-26 12:01 Istanbul
+
+## J1667 Mutfak Personeli (Asian side)
+- İyibiris.com.tr | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-26 12:01
+- url: https://www.linkedin.com/jobs/view/4504276348
+
+## J1666 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-26 12:01
+- url: https://www.linkedin.com/jobs/view/4504295412
+
+## J1665 Kurumsal Satış Temsilcisi
+- Figensoft | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-26 12:01
+- url: https://www.linkedin.com/jobs/view/4506332942
+
+## J1664 Maslak Özel Bankacılık Müşteri İlişkileri Yöneticisi
+- ING Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-26 12:01
+- url: https://www.linkedin.com/jobs/view/4493867894
 
 ## J1663 Satış Operasyon Personeli
 - DİFAŞ Fırça ve Plastik Sanayi ve Ticaret A.Ş. | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-26 10:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-26 10:01 Istanbul
 ## J1368 Manager Indirect Procurement
 - adidas | Greater Istanbul | LinkedIn | found 2026-12-20 22:01
 - url: https://www.linkedin.com/jobs/view/4422286214
-
-## J1367 Senior Financial Planning & Analysis Specialist
-- Diageo Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4487525153
-
-## J1366 Sigorta Uzmanı (Asian side)
-- Akay Sigorta Ümraniye | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4504509971
-
-## J1365 Inside Sales Specialist (IBM)
-- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502841233
-
-## J1364 Strategic Business Partner in China
-- ideaskop | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4477729095

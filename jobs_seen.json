@@ -1908,52 +1908,17 @@
 "li:4504264630": 1798232466,
 "li:4504278235": 1798232466,
 "li:4504262605": 1798268485,
-"li:4504258659": 1798268485
+"li:4504258659": 1798268485,
+"li:4493867894": 1798275671,
+"li:4506332942": 1798275671,
+"li:4504295412": 1798275671,
+"li:4504289521": 1798275671,
+"li:4504276348": 1798275671
 },
-"counter": 1663,
-"last_run": 1798268485.1655674,
+"counter": 1667,
+"last_run": 1798275671.8594754,
 "initialized": true,
 "sent": [
-{
-"num": "J1364",
-"title": "Strategic Business Partner in China",
-"company": "ideaskop",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4477729095",
-"location": "Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1365",
-"title": "Inside Sales Specialist (IBM)",
-"company": "TD SYNNEX Turkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502841233",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1366",
-"title": "Sigorta Uzmanı",
-"company": "Akay Sigorta Ümraniye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504509971",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797793261,
-"asian": true
-},
-{
-"num": "J1367",
-"title": "Senior Financial Planning & Analysis Specialist",
-"company": "Diageo Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4487525153",
-"location": "Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
 {
 "num": "J1368",
 "title": "Manager Indirect Procurement",
@@ -4913,6 +4878,46 @@
 "location": "Esenyurt, Istanbul, Türkiye",
 "t": 1798268485,
 "asian": false
+},
+{
+"num": "J1664",
+"title": "Maslak Özel Bankacılık Müşteri İlişkileri Yöneticisi",
+"company": "ING Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4493867894",
+"location": "Istanbul, Türkiye",
+"t": 1798275671,
+"asian": false
+},
+{
+"num": "J1665",
+"title": "Kurumsal Satış Temsilcisi",
+"company": "Figensoft",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506332942",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798275671,
+"asian": false
+},
+{
+"num": "J1666",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504295412",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798275671,
+"asian": true
+},
+{
+"num": "J1667",
+"title": "Mutfak Personeli",
+"company": "İyibiris.com.tr",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504276348",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1798275671,
+"asian": true
 }
 ]
 }
