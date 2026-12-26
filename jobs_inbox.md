@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 06:01 Istanbul
+updated: 2026-12-26 08:01 Istanbul
 
 ## J1661 Kurumsal Satış ve İş Geliştirme Uzmanı
 - Akmut Digital | Mersin, İçel, Türkiye | LinkedIn remote | found 2026-12-26 00:01
