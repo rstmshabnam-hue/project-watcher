@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 14:01 Istanbul
+updated: 2026-12-26 16:01 Istanbul
+
+## J1677 Diş Hekimi
+- Esatpaşa Sağlık Hizmetleri Ltd. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-26 16:01
+- url: https://www.linkedin.com/jobs/view/4504258994
+
+## J1676 Менеджер по продажам стоматологических услуг (Dental Sales Consultant)
+- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-26 16:01
+- url: https://www.linkedin.com/jobs/view/4504265660
+
+## J1675 Service Sales Support Representative (German Speaker)
+- Eaton | Greater Istanbul | LinkedIn | found 2026-12-26 16:01
+- url: https://www.linkedin.com/jobs/view/4495785928
+
+## J1674 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-26 16:01
+- url: https://www.linkedin.com/jobs/view/4504710036
+
+## J1673 SEO, Content & AI Visibility Specialist
+- Ticimax | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-26 16:01
+- url: https://www.linkedin.com/jobs/view/4490596863
+
+## J1672 Media Specialist (Disabled), Consumer Products
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-26 16:01
+- url: https://www.linkedin.com/jobs/view/4489213124
 
 ## J1671 Almanca Tercüman
 - Hospitadent Dental Group | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-26 14:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-26 14:01 Istanbul
 ## J1378 Dijital Pazarlama Uzmanı
 - KAV TEKSTİL | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 00:00
 - url: https://www.linkedin.com/jobs/view/4455087343
-
-## J1377 Satış Koordinatörü
-- Befitistanbul Saglık | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 00:00
-- url: https://www.linkedin.com/jobs/view/4504540282
-
-## J1376 İş Geliştirme Temsilcisi
-- Vinca Systems | Ankara, Türkiye | LinkedIn remote | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502822937
-
-## J1375 Satış ve Pazarlama Uzmanı
-- CFAVET MEDİKAL | Altınordu, Ordu, Türkiye | LinkedIn remote | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4501197794
-
-## J1374 Healthcare Sales Specialist
-- Wide and Wise | Ankara, Türkiye | LinkedIn remote | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4503608599
-
-## J1373 Satış ve Tanıtım Temsilcisi
-- Human Resources Turkey | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502825773
-
-## J1372 Gönüllü Ekip Üyesi
-- Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4496144012

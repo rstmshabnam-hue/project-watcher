@@ -1917,72 +1917,21 @@
 "li:4472729006": 1798282882,
 "li:4502859616": 1798282882,
 "li:4504299466": 1798282882,
-"li:4504290655": 1798282882
+"li:4504290655": 1798282882,
+"li:4489213124": 1798290082,
+"li:4490596863": 1798290082,
+"li:4505255434": 1798290082,
+"li:4504256868": 1798290082,
+"li:4505262097": 1798290082,
+"li:4504710036": 1798290082,
+"li:4495785928": 1798290082,
+"li:4504265660": 1798290082,
+"li:4504258994": 1798290082
 },
-"counter": 1671,
-"last_run": 1798282882.1517026,
+"counter": 1677,
+"last_run": 1798290082.6904836,
 "initialized": true,
 "sent": [
-{
-"num": "J1372",
-"title": "Gönüllü Ekip Üyesi",
-"company": "Terapiko",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496144012",
-"location": "Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1373",
-"title": "Satış ve Tanıtım Temsilcisi",
-"company": "Human Resources Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502825773",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1374",
-"title": "Healthcare Sales Specialist",
-"company": "Wide and Wise",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503608599",
-"location": "Ankara, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1375",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "CFAVET MEDİKAL",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4501197794",
-"location": "Altınordu, Ordu, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1376",
-"title": "İş Geliştirme Temsilcisi",
-"company": "Vinca Systems",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502822937",
-"location": "Ankara, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1377",
-"title": "Satış Koordinatörü",
-"company": "Befitistanbul Saglık",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504540282",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797800459,
-"asian": false
-},
 {
 "num": "J1378",
 "title": "Dijital Pazarlama Uzmanı",
@@ -4921,6 +4870,66 @@
 "url": "https://www.linkedin.com/jobs/view/4504290655",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1798282882,
+"asian": false
+},
+{
+"num": "J1672",
+"title": "Media Specialist (Disabled), Consumer Products",
+"company": "L'Oréal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489213124",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798290082,
+"asian": false
+},
+{
+"num": "J1673",
+"title": "SEO, Content & AI Visibility Specialist",
+"company": "Ticimax",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490596863",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798290082,
+"asian": false
+},
+{
+"num": "J1674",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504710036",
+"location": "Greater Istanbul",
+"t": 1798290082,
+"asian": false
+},
+{
+"num": "J1675",
+"title": "Service Sales Support Representative (German Speaker)",
+"company": "Eaton",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4495785928",
+"location": "Greater Istanbul",
+"t": 1798290082,
+"asian": false
+},
+{
+"num": "J1676",
+"title": "Менеджер по продажам стоматологических услуг (Dental Sales Consultant)",
+"company": "Inci Dis International",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504265660",
+"location": "Kagithane, Istanbul, Türkiye",
+"t": 1798290082,
+"asian": false
+},
+{
+"num": "J1677",
+"title": "Diş Hekimi",
+"company": "Esatpaşa Sağlık Hizmetleri Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504258994",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1798290082,
 "asian": false
 }
 ]
