@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 11:31 Istanbul
+updated: 2026-12-26 12:31 Istanbul
+
+## F8734 Social Media Content Management
+- found: 2026-12-26 12:31 | INR 600.0-1500.0 fixed | bids: 31
+- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Management-40884046
+- I need ongoing social media management for Instagram and Facebook, including creating and scheduling
+
+## F8733 Sales-Focused Beauty Product Articles
+- found: 2026-12-26 12:31 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing/Sales-Focused-Beauty-Product-Articles
+- I need promotional articles for beauty and personal care products that are written to encourage more
+
+## F8732 Beginner Content Writers Wanted
+- found: 2026-12-26 12:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Wanted-40884055
+- I need beginner content writers for ongoing writing work. Clear communication, good grammar, and the
+
+## F8731 Remote Customer Support Assistant Brazil
+- found: 2026-12-26 12:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: SQL, Customer Support, Virtual Assistant, Phone Support, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/conflict-resolution/Remote-Customer-Support-Assistant-Brazil
+- I need a remote assistant based in Brazil to handle customer service and follow-ups. You will commun
+
+## F8730 Convert English PDFs to Word
+- found: 2026-12-26 12:31 | INR 12500.0-37500.0 fixed | bids: 15
+- skills: Data Entry, Proofreading, Editing, PDF, Adobe InDesign, Word
+- url: https://www.freelancer.com/projects/indesign/Convert-English-PDFs-Word
+- I need English PDF files converted into editable Word documents. Please accurately transfer all text
+
+## F8729 Commission-Based Social Media Marketing
+- found: 2026-12-26 12:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Content Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/tiktok/Commission-Based-Social-Media-Marketing
+- I need social media marketing for my business services company, with TikTok and Facebook as the main
+
+## F8728 We are looking for skilled English content writers Urgently needed
+- found: 2026-12-26 12:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40884087
+- I need clear, well-written English content, primarily for blog articles. You should be able to resea
+
+## F8727 Professional ATS-Friendly Resume Design and Formatting
+- found: 2026-12-26 12:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Resumes
+- url: https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design
+- I am looking for an experienced freelancer to create a professional, modern, and ATS-friendly resume
 
 ## F8726 Digital Product Description Writing
 - found: 2026-12-26 11:31 | USD 8.0-15.0 hourly | bids: 36
@@ -4308,69 +4356,3 @@ updated: 2026-12-26 11:31 Istanbul
 - skills: Internet Marketing, Sales, Facebook Marketing, Affiliate Marketing, Social Media Marketing, Digital Marketing
 - url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Masterclass-Affiliate-Links
 - I need affiliates to promote the Trovixo AI Logo Masterclass by sharing a free PDF and ready-made ca
-
-## F8008 HOT STAR CA UDIN UFCE Certificate
-- found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Accounting, Excel, Intuit QuickBooks, Tax, Audit, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/UDIN-UFCE-Certificate
-- I need an Annual Unhedged Foreign Currency Exposure (UFCE) certificate issued by a Chartered Account
-
-## F8007 Duplicate House Key Needed
-- found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Locksmith, Security Systems
-- url: https://www.freelancer.com/projects/locksmith/Duplicate-House-Key-Needed
-- I need one spare copy made for my house or apartment key. I have the original key available for copy
-
-## F8006 Drive Enterprise Leads With Founder Content
-- found: 2026-12-23 11:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Advertising, Content Marketing, Brand Management, Content Strategy, Account Management, Lead Generation
-- url: https://www.freelancer.com/projects/b2b-marketing/Drive-Enterprise-Leads-With-Founder
-- I need to build a consistent B2B founder content engine focused on generating more qualified sales l
-
-## F8005 Exclusive Rights for Quran Audio
-- found: 2026-12-23 11:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/audio-editing/Exclusive-Rights-for-Quran-Audio
-- I need exclusive rights to copyright-free audio recitations of 4 Surahs for use in YouTube or social
-
-## F8004 Permission-Based Global Email Database
-- found: 2026-12-23 11:31 | USD 10.0-30.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Market Research, Email Marketing, Email Handling, Database Development
-- url: https://www.freelancer.com/projects/database-development/Permission-Based-Global-Email-Database
-- I need a large, permission-based email database with at least 1 million consumer contacts worldwide 
-
-## F8003 Custom Off-Page SEO for 15 Keywords
-- found: 2026-12-23 11:31 | AUD 30.0-250.0 fixed | bids: 159
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Custom-Off-Page-SEO-for
-- I need a custom off-page SEO strategy for https://personalitypeek.com/ focused on helping 15 keyword
-
-## F8002 Nationwide Digital Brand Growth
-- found: 2026-12-23 11:31 | USD 30.0-250.0 fixed | bids: 89
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Nationwide-Digital-Brand-Growth
-- I need a digital marketing strategy focused on building brand awareness and growing followers across
-
-## F8001 Boost SEO for Global Rankings
-- found: 2026-12-23 11:31 | USD 30.0-250.0 fixed | bids: 120
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
-- url: https://www.freelancer.com/projects/keyword-research/Boost-SEO-for-Global-Rankings
-- # Boost SEO for Global Rankings – Complete SEO Optimization & International Growth ## Project Overv
-
-## F8000 Source Premium Fashion Clothing Suppliers
-- found: 2026-12-23 11:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Product Sourcing, Manufacturing, Fashion Design, Supplier Sourcing, Textile Engineering, Supply Chain
-- url: https://www.freelancer.com/projects/fashion-consulting/Source-Premium-Fashion-Clothing
-- I need a sourcing agent to identify and connect me with reliable manufacturers for a high-end clothi
-
-## F7999 STAR AI Body Measurement System Development
-- found: 2026-12-23 11:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: Python, Machine Learning (ML), Image Processing, OpenCV, Tensorflow, Pytorch
-- url: https://www.freelancer.com/projects/computer-vision/Body-Measurement-System-Development
-- We are looking for an experienced AI/ML and Computer Vision Developer to develop an AI-powered body 
-
-## F7998 AI-Integrated Digital Marketing Curriculum Designer
-- found: 2026-12-23 11:31 | INR 5000.0-8000.0 fixed | bids: 28
-- skills: SEO, Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/Integrated-Digital-Marketing-Curriculum
-- I am launching a skill development centre and looking for an experienced digital marketing practitio
