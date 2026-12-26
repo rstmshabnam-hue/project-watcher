@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 09:31 Istanbul
+updated: 2026-12-26 10:31 Istanbul
+
+## F8711 Virtual Assistant for Custom Gifts
+- found: 2026-12-26 10:31 | EUR 8.0-30.0 fixed | bids: 7
+- skills: Internet Marketing, Virtual Assistant, eCommerce, Product Management, Shopify, Customer Service
+- url: https://www.freelancer.com/projects/etsy/Virtual-Assistant-for-Custom-Gifts
+- I need ongoing support with my custom gift business, focused on custom home decor and keepsakes, as 
+
+## F8710 General Public Survey Participants Needed
+- found: 2026-12-26 10:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Data Entry, Market Research, Statistical Analysis, Data Analysis, Survey Research, Data Collection
+- url: https://www.freelancer.com/projects/survey-research/General-Public-Survey-Participants
+- I need real participants from the general public to complete a simple survey through an online surve
+
+## F8709 Convert Handwritten Notes to Word
+- found: 2026-12-26 10:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Image Processing
+- url: https://www.freelancer.com/projects/proofreading/Convert-Handwritten-Notes-Word-40883945
+- I need clear handwritten notes on plain pages converted from phone photos into an editable Microsoft
+
+## F8708 Public Survey Sharing Setup
+- found: 2026-12-26 10:31 | USD 30.0-250.0 fixed | bids: 79
+- skills: User Interface / IA, Web Hosting, Mobile Development, Content Management System (CMS), Web Application, User Experience Research
+- url: https://www.freelancer.com/projects/user-experience-research/Public-Survey-Sharing-Setup
+- I need a simple online setup that lets anyone using a public link answer surveys and view the result
+
+## F8707 Polish Articles and Academic Writing
+- found: 2026-12-26 10:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/Polish-Articles-Academic-Writing
+- I need existing articles, reports, or academic writing edited and improved, with the main focus on g
+
+## F8706 HOT STAR Dubai Instagram Influencer that has an 'EQ' audience 
+- found: 2026-12-26 10:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Social Media Marketing, Instagram API, Social Media Management, Instagram Marketing, Content Strategy, Leadership Development
+- url: https://www.freelancer.com/projects/influencer-marketing/Dubai-Influencer-for-Team-Leadership
+- I need a Dubai-based nano or micro Instagram influencer to support emotional quotient work focused o
+
+## F8705 Need CA for ROC Annual Compliance Filing
+- found: 2026-12-26 10:31 | INR 1500.0-12500.0 fixed | bids: 3
+- skills: Accounting, Tax, Audit, Compliance, Bookkeeping, Xero
+- url: https://www.freelancer.com/projects/accounting/Need-for-ROC-Annual-Compliance
+- Title: Need CA for Pvt Ltd Company – ROC Filing + ITR (India) Description: I am looking for a Char
+
+## F8704 STAR DF Data Entry & file Editing
+- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Copywriting, Data Entry, Proofreading, Excel, PDF, Article Writing
+- url: https://www.freelancer.com/projects/data-processing/Data-Entry-file-Editing
+- Note for Freelancers:>>> Please review the attached file carefully to understand the complete projec
+
+## F8703 STAR Scrape Product Prices and Details
+- found: 2026-12-26 10:31 | USD 30.0-250.0 fixed | bids: 55
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Scraping, Data Analysis
+- url: https://www.freelancer.com/projects/data-scraping/Scrape-Product-Prices-Details
+- I need product prices and detailed product information collected from a website. The data should inc
+
+## F8702 Convert Google Docs to Word
+- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 58
+- skills: Copywriting, Editing, PDF, Article Writing, Word, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Google-Docs-Word
+- **Important Note for Freelancers:** Kindly go through the attached document to learn more about the 
+
+## F8701 STAR Jio-Mart Product Data Entry
+- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Copywriting, Data Entry, Proofreading, Excel, PDF, Word
+- url: https://www.freelancer.com/projects/google-sheets/Jio-Mart-Product-Data-Entry
+- **Note for Freelancers:** Please review the attached file carefully to understand the complete proje
+
+## F8700 Convert Google File to Word
+- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Editing, PDF, Article Writing, Word, Content Writing
+- url: https://www.freelancer.com/projects/copywriting/Convert-Google-File-Word
+- **Important Note for Freelancers:** Kindly go through the attached document to learn more about the 
 
 ## F8699 Wozo.co App Downloads
 - found: 2026-12-26 09:31 | INR 12500.0-37500.0 fixed | bids: 21
@@ -4308,69 +4380,3 @@ updated: 2026-12-26 09:31 Istanbul
 - skills: API Integration, AI Development, AI Agents, AI Workflow Automation
 - url: https://www.freelancer.com/projects/api-integration/Build-Powered-SaaS-Sales-Engine
 - PROJECT SCOPE – AI-LED SALES ENGINE FOR A SaaS PLATFORM Project Title: Design, Development & Implem
-
-## F7981 Write High-Converting Product Pages
-- found: 2026-12-23 09:31 | USD 15.0-25.0 hourly | bids: 34
-- skills: Copywriting, Data Entry, Ghostwriting, Article Writing, Book Writing, Copy Typing
-- url: https://www.freelancer.com/projects/seo-writing/Write-High-Converting-Product-Pages
-- I need professional website copy for product or service detail pages that encourages visitors to buy
-
-## F7980 Colorful Animal Crossword for Kids
-- found: 2026-12-23 09:31 | USD 250.0-750.0 fixed | bids: 63
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Illustration, Creative Writing
-- url: https://www.freelancer.com/projects/adobe-illustrator/Colorful-Animal-Crossword-for-Kids
-- I need a fun, age-appropriate crossword puzzle for children ages 7–9, centered on an Animals and nat
-
-## F7979 Promote Virtual Trade Expos Worldwide
-- found: 2026-12-23 09:31 | CAD 30.0-250.0 fixed | bids: 44
-- skills: Internet Marketing, SEO, Sales, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promote-Virtual-Trade-Expos-Worldwide
-- I need marketing support to promote fully online business trade expos that connect Asian wholesalers
-
-## F7978 PMG Expert for Low RPM Optimization
-- found: 2026-12-23 09:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Mechanical Engineering, Electrical Engineering, Power Generation, Motor Control
-- url: https://www.freelancer.com/projects/electrical-engineering/PMG-Expert-for-Low-RPM
-- I'm seeking a skilled PMG (Permanent Magnet Generator) expert to assist with testing and fixing a ge
-
-## F7977 Fashion Brand Backlink Outreach
-- found: 2026-12-23 09:31 | USD 30.0-250.0 fixed | bids: 79
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Fashion-Brand-Backlink-Outreach
-- I need quality backlinks to build brand awareness for my fashion products or clothing brand. The pla
-
-## F7976 Article and Website Content Writing
-- found: 2026-12-23 09:31 | INR 750.0-1250.0 hourly | bids: 24
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/content-development/Article-Website-Content-Writing
-- I need well-written content for articles and website pages that is clear, engaging, and tailored to 
-
-## F7975 STAR QR Visitor Check-In Platform -- 2
-- found: 2026-12-23 09:31 | INR 750.0-1250.0 hourly | bids: 51
-- skills: Java, PostgreSQL, Redis, Typescript, Docker, Web Development
-- url: https://www.freelancer.com/projects/spring-boot/Visitor-Check-Platform
-- I need a visitor and workforce management platform with the main focus on QR-based visitor passes an
-
-## F7974 STAR Excel Dashboard for Product Insights
-- found: 2026-12-23 09:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-visualization/Excel-Dashboard-for-Product-Insights
-- I need an Excel retail sales dashboard built from one Excel file containing sales records. The dashb
-
-## F7973 Traditional Manga Comic Pages
-- found: 2026-12-23 09:31 | USD 10.0-200.0 fixed | bids: 26
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, 2D Drawing, Manga
-- url: https://www.freelancer.com/projects/manga/Traditional-Manga-Comic-Pages
-- I need black-and-white traditional manga comic pages with clear, engaging panel layouts. For each pa
-
-## F7972 Algorithm Development -- 2
-- found: 2026-12-23 09:31 | USD 150.0-200.0 fixed | bids: 59
-- skills: Linux, Algorithm, Machine Learning (ML), Data Mining, Robotics, Data Science
-- url: https://www.freelancer.com/projects/algorithm/Algorithm-Development-40880184
-- I’m looking for highly skilled individuals with deep technical expertise in Bio-Inspired Algorithms,
-
-## F7971 Prepare and License Your Existing Finance Dataset for AI Training
-- found: 2026-12-23 09:31 | USD 250.0-10000.0 fixed | bids: 11
-- skills: Finance, Financial Markets, Financial Modeling, Data Collection, AI Training Data, Dataset Curation
-- url: https://www.freelancer.com/projects/ai-training-data/Prepare-License-Your-Existing-Finance
-- We are looking for finance datasets that already exist and that you have the right to license for AI
