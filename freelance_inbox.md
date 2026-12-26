@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 04:31 Istanbul
+updated: 2026-12-26 05:31 Istanbul
+
+## F8653 Proofread Hypnosis Audio Recordings
+- found: 2026-12-26 05:31 | AUD 30.0-250.0 fixed | bids: 16
+- skills: Audio Services, Proofreading, Editing, Transcription, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Proofread-Hypnosis-Audio-Recordings
+- I need 10 English-language hypnosis audio recordings reviewed manually for audio quality and obvious
+
+## F8652 Article, Report, or Research Writing
+- found: 2026-12-26 05:31 | USD 2.0-8.0 hourly | bids: 16
+- skills: Research, Proofreading, Editing, Report Writing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/content-writing/Article-Report-Research-Writing
+- I need help with writing or document work focused on an article, report, or research paper. The fina
+
+## F8651 Practical Healthy Eating Blog Articles
+- found: 2026-12-26 05:31 | USD 8.0-15.0 hourly | bids: 16
+- skills: Copywriting, Data Processing, Data Entry, Ghostwriting, Article Writing, Health
+- url: https://www.freelancer.com/projects/blog-writing/Practical-Healthy-Eating-Blog-Articles
+- I need engaging health and fitness blog articles that teach readers practical wellness tips, with a 
+
+## F8650 cPanel Hosting and Email Consolidation
+- found: 2026-12-26 05:31 | USD 250.0-750.0 fixed | bids: 108
+- skills: Linux, Technical Support, DNS, Website Management, Web Hosting, IMAP
+- url: https://www.freelancer.com/projects/cpanel/cPanel-Hosting-Email-Consolidation
+- I am looking for an experienced cPanel / web hosting administrator to review and resolve a hosting c
+
+## F8649 Engaging YouTube Story Scriptwriter Needed
+- found: 2026-12-26 05:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Audio Services, Proofreading, Editing, Ghostwriting, Voice Talent, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Engaging-YouTube-Story-Scriptwriter
+- About the Project I'm looking for a talented writer to create original, engaging stories for my You
 
 ## F8648 Victorian Engineer: Garage Slab Drainage Detail
 - found: 2026-12-26 04:31 | AUD 320.0-350.0 fixed | bids: 14
@@ -4272,15 +4302,3 @@ updated: 2026-12-26 04:31 Istanbul
 - skills: JavaScript, Python, .NET, Django, C++ Programming, Typescript
 - url: https://www.freelancer.com/projects/dot-net/Senior-NET-Python-GKE-Backend
 - The ideal candidate for this role has 5 to 10 years of relevant work experience. Designs, modifies, 
-
-## F7936 Strategic Islamic History Book Marketing
-- found: 2026-12-23 04:31 | CAD 50.0-350.0 fixed | bids: 28
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Strategic-Islamic-History-Book-Marketing
-- I'm looking for an experienced book marketing professional or agency to help promote my published bo
-
-## F7935 Road Bicycle Research & Durable Equipment Recommendations
-- found: 2026-12-23 04:31 | USD 10.0-30.0 fixed | bids: 22
-- skills: Research, CAD/CAM, Technical Writing, Mechanical Engineering, Materials Engineering, Web Search
-- url: https://www.freelancer.com/projects/market-research/Road-Bicycle-Research-Durable-Equipment
-- I'm looking for a knowledgeable and resourceful freelancer to help research affordable, durable and 
