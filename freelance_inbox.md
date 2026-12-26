@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-26 21:31 Istanbul
+updated: 2026-12-26 22:31 Istanbul
+
+## F8844 Bright & Airy Wedding Photo Edits
+- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 90
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Bright-Airy-Wedding-Photo-Edits
+- I'm looking for a skilled photo editor to enhance my wedding photos with a bright and airy style. 
+
+## F8843 Beginner Content Writing Opportunities
+- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 50
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writing-Opportunities-40884666
+- I need beginner-friendly content writing support for an upcoming project. Please provide clear, well
+
+## F8842 Clear Lime Functional Beverage Formulation
+- found: 2026-12-26 22:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Research, Product Sourcing, Testing / QA, Scientific Research, Chemical Engineering, Microbiology
+- url: https://www.freelancer.com/projects/technical-documentation/Clear-Lime-Functional-Beverage
+- Title: Beverage Formulation Specialist – R&D, Stability Testing & Commercial Production We are look
+
+## F8841 Traditional Astrology Brochure Design
+- found: 2026-12-26 22:31 | INR 700.0-3000.0 fixed | bids: 19
+- skills: Graphic Design, Photoshop, Marketing, Branding, Adobe InDesign, Brochure Design
+- url: https://www.freelancer.com/projects/print-design/Traditional-Astrology-Brochure-Design
+- I need my ready brochure content designed into a professional, attractive A4 astrology consultation 
+
+## F8840 Magical Cloud Kingdom Children’s Story
+- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Editing, Publishing, Ghostwriting, Illustration, Fiction, Book Writing
+- url: https://www.freelancer.com/projects/editing/Magical-Cloud-Kingdom-Children-Story
+- I need an original, engaging children’s story for readers ages 9–12, set in a kingdom in the clouds.
+
+## F8839 Write a Kindness Story for Children
+- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Editing, Publishing, Ghostwriting, Illustration, Article Writing, Book Writing
+- url: https://www.freelancer.com/projects/book-writing/Write-Kindness-Story-for-Children
+- I need an engaging children’s story for readers ages 9–12 centered on sharing, with the key message 
+
+## F8838 Incentive-Based Share Market Client Acquisition
+- found: 2026-12-26 22:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Sales, Facebook Marketing, Marketing, Social Media Marketing, Customer Service, Account Management
+- url: https://www.freelancer.com/projects/lead-generation/Incentive-Based-Share-Market-Client
+- I run a licensed share market office and need incentive-based freelancers to help grow our client ba
+
+## F8837 Staffing Associate Recruiter
+- found: 2026-12-26 22:31 | USD 2.0-8.0 hourly | bids: 15
+- skills: Data Entry, Human Resources, Recruitment, English Spelling, English Grammar, Time Management
+- url: https://www.freelancer.com/projects/human-resources/Staffing-Recruiter
+- I need an organized, tech–savvy assistant who can take in day-to-day tasks and keep staffing moving 
+
+## F8836 Healthcare Patient Outcomes Reporting
+- found: 2026-12-26 22:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Statistics, Research Writing, Health, Statistical Analysis, Data Analytics, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Healthcare-Patient-Outcomes-Reporting
+- I need healthcare data analytics support to create clear, accurate patient care and outcomes reports
+
+## F8835 Python developer for offline crypto backtesting
+- found: 2026-12-26 22:31 | USD 249.0-250.0 fixed | bids: 50
+- skills: Python, Software Architecture, Statistics, Financial Analysis, Statistical Analysis, Data Science
+- url: https://www.freelancer.com/projects/backtesting/Python-developer-for-offline-crypto
+- I'm looking for a Python developer to backtest six crypto spot strategies across 380 configurations.
+
+## F8834 HOT STAR Data entry work
+- found: 2026-12-26 22:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Data-entry-work-40884687
+- I need customer or contact details entered accurately into an online form or database. Please ensure
 
 ## F8833 SEO for More Client Enquiries
 - found: 2026-12-26 21:31 | USD 30.0-250.0 fixed | bids: 106
@@ -4092,87 +4158,3 @@ updated: 2026-12-26 21:31 Istanbul
 - skills: Zoho, Google Sheets, Automation, Payment Processing, Make.com, Workflow Automation
 - url: https://www.freelancer.com/projects/google-sheets/Automate-Google-Sheets-Zoho-Books
 - E-commerce automation 1) M1 Discuss and confirm the scope of the project $5 2) M2 is map di
-
-## F8151 Informational Multi-Page Website Design
-- found: 2026-12-23 21:32 | USD 250.0-750.0 fixed | bids: 323
-- skills: Website Design, Graphic Design, UI / User Interface, Web Design
-- url: https://www.freelancer.com/projects/web-design/Informational-Multi-Page-Website-Design
-- NOTE: initial guiding design and identity already exist. I need a frontend design for a multi-page 
-
-## F8150 Playful A3 Event Poster Design
-- found: 2026-12-23 21:32 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Graphic Design, Photoshop, Adobe InDesign, Poster Design, Flyer Design, Creative Design
-- url: https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design
-- I need a beautiful, creative, and professional A3 poster designed to promote a music, party, or ente
-
-## F8149 Find Fast Travel Exchange Rates - USD to USDT Urgent
-- found: 2026-12-23 21:32 | USD 250.0-750.0 fixed | bids: 6
-- skills: Financial Research, Financial Markets, Market Research, Financial Services Tax, Trading, Cryptocurrency
-- url: https://www.freelancer.com/projects/market-research/Find-Fast-Travel-Exchange-Rates
-- I need help finding the best exchange rates for exchanging cash for travel. Speed matters most, so I
-
-## F8148 Retype Handwritten Notes Accurately
-- found: 2026-12-23 21:32 | USD 15.0-25.0 hourly | bids: 23
-- skills: Data Entry, Proofreading, Microsoft Word
-- url: https://www.freelancer.com/projects/microsoft-word/Retype-Handwritten-Notes-Accurately
-- I need handwritten notes or forms retyped accurately into Microsoft Word documents. Please preserve 
-
-## F8147 Accurate PDF to Word Typing
-- found: 2026-12-23 21:32 | EUR 30.0-250.0 fixed | bids: 53
-- skills: Proofreading, Editing, PDF, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/proofreading/Accurate-PDF-Word-Typing-40881045
-- I need PDF content typed accurately into an editable Microsoft Word document. The final file should 
-
-## F8146 Webflow Client Acquisition Partnership
-- found: 2026-12-23 21:32 | USD 250.0-750.0 fixed | bids: 69
-- skills: Website Design, Graphic Design, Sales, Marketing, Web Development, Webflow
-- url: https://www.freelancer.com/projects/webflow/Webflow-Client-Acquisition-Partnership
-- I need a motivated sales, lead generation, or business development partner to bring in new paying cl
-
-## F8145 Website Content and Graphic Design
-- found: 2026-12-23 21:32 | EUR 30.0-250.0 fixed | bids: 137
-- skills: Website Design, Graphic Design, Copywriting, Content Writing, Adobe Illustrator, Web Development
-- url: https://www.freelancer.com/projects/web-development/Website-Content-Graphic-Design
-- I need website content and graphic design that work together to create a clear, polished online pres
-
-## F8144 Update Five Knitting Book PDFs
-- found: 2026-12-23 21:32 | USD 10.0-30.0 fixed | bids: 63
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Instructional Design, Canva
-- url: https://www.freelancer.com/projects/canva/Update-Five-Knitting-Book-PDFs
-- I'm posting on behalf of the Adrenal Foundation, a nonprofit. Proceeds from the 50 Shades of Stitche
-
-## F8143 Persuasive Product Description Copy
-- found: 2026-12-23 21:32 | EUR 30.0-250.0 fixed | bids: 24
-- skills: Copywriting, Sales, Advertising, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-marketing/Persuasive-Product-Description-Copy-40881082
-- I need a compelling product description that clearly communicates the value of my offering and encou
-
-## F8142 STAR Data Entry and Website Copywriting
-- found: 2026-12-23 21:32 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Data Entry, Excel, Editing, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copywriting-40881019
-- I need support with data entry and website copywriting. The work may involve accurately organizing i
-
-## F8141 ADU Site Elevation Survey - This is a Reposting since Freelancer was removed from this project
-- found: 2026-12-23 21:32 | USD 30.0-250.0 fixed | bids: 30
-- skills: Building Architecture, Civil Engineering, Structural Engineering, Building Certification, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/architectural-engineering/ADU-Site-Elevation-Survey-This
-- You should be a certified Engineer and/or Architect to Certify this project All preliminary work is
-
-## F8140 STAR Resolve Meta WhatsApp Verification Lookup
-- found: 2026-12-23 21:32 | INR 1500.0-12500.0 fixed | bids: 19
-- skills: Customer Support, Troubleshooting, Technical Support, Compliance, Documentation, Account Management
-- url: https://www.freelancer.com/projects/technical-support/Resolve-Meta-WhatsApp-Verification
-- **Title: Hiring Experienced Meta WhatsApp Business API Expert – Business Verification Lookup Issue**
-
-## F8139 STAR Power BI Dashboard Development -- 2
-- found: 2026-12-23 21:32 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: .NET, Excel, C# Programming, Sharepoint, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/power-bi/Power-Dashboard-Development-40881079
-- I'm seeking an experienced Power BI developer to create a dynamic dashboard using Excel data stored 
-
-## F8138 STAR Power BI Dashboard Development
-- found: 2026-12-23 21:32 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: .NET, Excel, C# Programming, Sharepoint, Business Intelligence, Data Visualization
-- url: https://www.freelancer.com/projects/power-bi/Power-Dashboard-Development-40881078
-- I'm seeking an experienced Power BI developer to create a dynamic dashboard using Excel data stored 
