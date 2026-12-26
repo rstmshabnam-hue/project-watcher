@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-26 12:01 Istanbul
+updated: 2026-12-26 14:01 Istanbul
+
+## J1671 Almanca Tercüman
+- Hospitadent Dental Group | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-26 14:01
+- url: https://www.linkedin.com/jobs/view/4504290655
+
+## J1670 tersane personel (Asian side)
+- KALAYCI DENİZCİLİK | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-26 14:01
+- url: https://www.linkedin.com/jobs/view/4504299466
+
+## J1669 Ortak Kurucu
+- North Saturn | Istanbul, Türkiye | LinkedIn | found 2026-12-26 14:01
+- url: https://www.linkedin.com/jobs/view/4502859616
+
+## J1668 Öz Markalar Müdürü (Asian side)
+- Rossmann Türkiye | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-26 14:01
+- url: https://www.linkedin.com/jobs/view/4472729006
 
 ## J1667 Mutfak Personeli (Asian side)
 - İyibiris.com.tr | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-26 12:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-26 12:01 Istanbul
 ## J1372 Gönüllü Ekip Üyesi
 - Terapiko | Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
 - url: https://www.linkedin.com/jobs/view/4496144012
-
-## J1371 Sınav yapıcı
-- Belgemer Belgelendirme ve Gözetim Hiz. Orman Ürünleri San. Tic. Ltd. Şti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502832578
-
-## J1370 Patient Care Coordinator
-- Teoman Dogan, MD PhD | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502833404
-
-## J1369 mutfak Komisi
-- Bagel Bake | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4502825718
-
-## J1368 Manager Indirect Procurement
-- adidas | Greater Istanbul | LinkedIn | found 2026-12-20 22:01
-- url: https://www.linkedin.com/jobs/view/4422286214

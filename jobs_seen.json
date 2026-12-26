@@ -1913,52 +1913,16 @@
 "li:4506332942": 1798275671,
 "li:4504295412": 1798275671,
 "li:4504289521": 1798275671,
-"li:4504276348": 1798275671
+"li:4504276348": 1798275671,
+"li:4472729006": 1798282882,
+"li:4502859616": 1798282882,
+"li:4504299466": 1798282882,
+"li:4504290655": 1798282882
 },
-"counter": 1667,
-"last_run": 1798275671.8594754,
+"counter": 1671,
+"last_run": 1798282882.1517026,
 "initialized": true,
 "sent": [
-{
-"num": "J1368",
-"title": "Manager Indirect Procurement",
-"company": "adidas",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4422286214",
-"location": "Greater Istanbul",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1369",
-"title": "mutfak Komisi",
-"company": "Bagel Bake",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502825718",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1370",
-"title": "Patient Care Coordinator",
-"company": "Teoman Dogan, MD PhD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502833404",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
-{
-"num": "J1371",
-"title": "Sınav yapıcı",
-"company": "Belgemer Belgelendirme ve Gözetim Hiz. Orman Ürünleri San. Tic. Ltd. Şti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502832578",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797793261,
-"asian": false
-},
 {
 "num": "J1372",
 "title": "Gönüllü Ekip Üyesi",
@@ -4918,6 +4882,46 @@
 "location": "Ataşehir, Istanbul, Türkiye",
 "t": 1798275671,
 "asian": true
+},
+{
+"num": "J1668",
+"title": "Öz Markalar Müdürü",
+"company": "Rossmann Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4472729006",
+"location": "Kadıköy, Istanbul, Türkiye",
+"t": 1798282882,
+"asian": true
+},
+{
+"num": "J1669",
+"title": "Ortak Kurucu",
+"company": "North Saturn",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502859616",
+"location": "Istanbul, Türkiye",
+"t": 1798282882,
+"asian": false
+},
+{
+"num": "J1670",
+"title": "tersane personel",
+"company": "KALAYCI DENİZCİLİK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504299466",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798282882,
+"asian": true
+},
+{
+"num": "J1671",
+"title": "Almanca Tercüman",
+"company": "Hospitadent Dental Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504290655",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798282882,
+"asian": false
 }
 ]
 }
