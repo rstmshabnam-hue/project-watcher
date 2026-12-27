@@ -1966,82 +1966,20 @@
 "li:4504727593": 1798383676,
 "li:4505513659": 1798383676,
 "li:4504733561": 1798383676,
-"li:4504724994": 1798383676
+"li:4504724994": 1798383676,
+"li:4506648601": 1798390898,
+"li:4504702559": 1798390898,
+"li:4506639905": 1798390898,
+"li:4504745407": 1798390898,
+"li:4504731892": 1798390898,
+"li:4504741461": 1798390898,
+"li:4504732804": 1798390898,
+"li:4480067424": 1798390898
 },
-"counter": 1709,
-"last_run": 1798383676.0080552,
+"counter": 1716,
+"last_run": 1798390898.8402648,
 "initialized": true,
 "sent": [
-{
-"num": "J1410",
-"title": "B2B Technical Business Development Manager",
-"company": "Turan-Cybernetics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504569618",
-"location": "Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
-{
-"num": "J1411",
-"title": "YURT İÇİ PİYASALAR YÖNETMENİ",
-"company": "İntegral Yatırım Menkul Değerler A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494348012",
-"location": "Sarıyer, Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
-{
-"num": "J1412",
-"title": "Inside Sales & Marketing Specialist",
-"company": "Noranet",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502851878",
-"location": "Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
-{
-"num": "J1413",
-"title": "Arapça YouTube Kanal Yöneticisi",
-"company": "Wediacorp",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502871072",
-"location": "Kadıköy, Istanbul, Türkiye",
-"t": 1797843666,
-"asian": true
-},
-{
-"num": "J1414",
-"title": "Patient Coordinator",
-"company": "Plastic Surgery Turkey Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502858651",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
-{
-"num": "J1415",
-"title": "İş Geliştirme Müdürü",
-"company": "Santa Farma Pharmaceuticals",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502871674",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797850861,
-"asian": false
-},
-{
-"num": "J1416",
-"title": "Hizmet Satış Yöneticisi",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502882067",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797850861,
-"asian": false
-},
 {
 "num": "J1417",
 "title": "Key Account Manager",
@@ -4970,6 +4908,76 @@
 "url": "https://www.linkedin.com/jobs/view/4504724994",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1798383676,
+"asian": false
+},
+{
+"num": "J1710",
+"title": "Sales Support Specialist (M/F)",
+"company": "Air Liquide",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506648601",
+"location": "Greater Istanbul",
+"t": 1798390898,
+"asian": false
+},
+{
+"num": "J1711",
+"title": "Hukukçu - Avukat Legal Partner (Apilex)",
+"company": "Apilex",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504702559",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798390898,
+"asian": false
+},
+{
+"num": "J1712",
+"title": "Karma Proje Deneyimli Mimar",
+"company": "Horeca Architectural Project Applications and Equipment Ltd. Co.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504745407",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798390898,
+"asian": true
+},
+{
+"num": "J1713",
+"title": "PAYLAŞIMLI OFİS DİYETİSYEN",
+"company": "Uzman Diyetisyen Sümeyye Aktürk",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504731892",
+"location": "Beykoz, Istanbul, Türkiye",
+"t": 1798390898,
+"asian": true
+},
+{
+"num": "J1714",
+"title": "Uluslararası Gayrimenkul ve Yatırım Danışmanı",
+"company": "Keller Williams Platin&Karma",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504741461",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1798390898,
+"asian": false
+},
+{
+"num": "J1715",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "İdeal Sigorta",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504732804",
+"location": "Ankara, Türkiye",
+"t": 1798390898,
+"asian": false
+},
+{
+"num": "J1716",
+"title": "Sales Manager - Implants",
+"company": "Straumann Group",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4480067424",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1798390898,
 "asian": false
 }
 ]

@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 18:01 Istanbul
+updated: 2026-12-27 20:01 Istanbul
+
+## J1716 Sales Manager - Implants
+- Straumann Group | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4480067424
+
+## J1715 Satış ve Pazarlama Uzmanı
+- İdeal Sigorta | Ankara, Türkiye | LinkedIn remote | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4504732804
+
+## J1714 Uluslararası Gayrimenkul ve Yatırım Danışmanı
+- Keller Williams Platin&Karma | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4504741461
+
+## J1713 PAYLAŞIMLI OFİS DİYETİSYEN (Asian side)
+- Uzman Diyetisyen Sümeyye Aktürk | Beykoz, Istanbul, Türkiye | LinkedIn | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4504731892
+
+## J1712 Karma Proje Deneyimli Mimar (Asian side)
+- Horeca Architectural Project Applications and Equipment Ltd. Co. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4504745407
+
+## J1711 Hukukçu - Avukat Legal Partner (Apilex)
+- Apilex | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4504702559
+
+## J1710 Sales Support Specialist (M/F)
+- Air Liquide | Greater Istanbul | LinkedIn | found 2026-12-27 20:01
+- url: https://www.linkedin.com/jobs/view/4506648601
 
 ## J1709 Precision Oncology Scientist (PhD) | Kanser Araştırmacıları İçin Klinik Genomik Kariyeri
 - MDT Molecular Decision Technologies | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-27 18:01 Istanbul
 ## J1417 Key Account Manager
 - Kaspersky | Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
 - url: https://www.linkedin.com/jobs/view/4503672160
-
-## J1416 Hizmet Satış Yöneticisi
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4502882067
-
-## J1415 İş Geliştirme Müdürü
-- Santa Farma Pharmaceuticals | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4502871674
-
-## J1414 Patient Coordinator
-- Plastic Surgery Turkey Group | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4502858651
-
-## J1413 Arapça YouTube Kanal Yöneticisi (Asian side)
-- Wediacorp | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4502871072
-
-## J1412 Inside Sales & Marketing Specialist
-- Noranet | Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4502851878
-
-## J1411 YURT İÇİ PİYASALAR YÖNETMENİ
-- İntegral Yatırım Menkul Değerler A.Ş. | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4494348012
-
-## J1410 B2B Technical Business Development Manager
-- Turan-Cybernetics | Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4504569618
