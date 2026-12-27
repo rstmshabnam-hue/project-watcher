@@ -296,7 +296,8 @@ def price(p, quick):
         v = hi * (0.5 if quick else 0.7)
     else:
         v = lo if quick else lo + 0.25 * (hi - lo)
-    step = 50_000 if v < 3_000_000 else (100_000 if v < 10_000_000 else 500_000)
+    # round prices only (Shabnam, 25 Dec 2026): 100K steps under 2M, 500K up to 10M, 1M above
+    step = 100_000 if v < 2_000_000 else (500_000 if v <= 10_000_000 else 1_000_000)
     return int(min(hi, max(lo, math.ceil(v / step) * step)))
 
 
