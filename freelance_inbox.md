@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 08:31 Istanbul
+updated: 2026-12-27 09:31 Istanbul
+
+## F8919 Estrategia TikTok para Monetizar
+- found: 2026-12-27 09:31 | USD 10.0-30.0 fixed | bids: 8
+- skills: Blog, Marketing, Article Writing, Article Rewriting, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Estrategia-TikTok-para-Monetizar
+- Quiero desarrollar mi presencia en TikTok como creadora de contenido enfocada en consejos, tutoriale
+
+## F8918 Find European Buyers for Agri Exports.
+- found: 2026-12-27 09:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Internet Marketing, Sales, Marketing, Leads, Buyer Sourcing, Market Research
+- url: https://www.freelancer.com/projects/b2b-marketing/Find-European-Buyers-for-Agri
+- I need support growing my merchant export business by finding and connecting with qualified buyers i
+
+## F8917 Clear Edge Band Packaging Redesign
+- found: 2026-12-27 09:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/packaging-design/Clear-Edge-Band-Packaging-Redesign
+- I need to redesign the packaging for our edge band manufacturing products, with the main focus on ma
+
+## F8916 Virtual Expo Booth Sales Specialist
+- found: 2026-12-27 09:31 | CAD 10.0-30.0 fixed | bids: 8
+- skills: Sales, Marketing, Virtual Assistant, Customer Service, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/sales/Virtual-Expo-Booth-Sales-Specialist
+- We are hiring sales and marketing professionals to recruit exhibitors for our fully online B2B trade
+
+## F8915 Affiliate Marketers for Uprolance
+- found: 2026-12-27 09:31 | USD 2.0-8.0 hourly | bids: 5
+- skills: Internet Marketing, SEO, Marketing, Advertising, Affiliate Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Uprolance
+- I need independent affiliate marketers to promote Uprolance.com and drive new user sign-ups from fre
+
+## F8914 STAR Organize and Rename PDF Documents
+- found: 2026-12-27 09:31 | USD 2.0-1000.0 hourly | bids: 13
+- skills: Project Management, Data Entry, Excel, PDF, Word, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Organize-Rename-PDF-Documents
+- I need my PDF documents professionally organized, renamed, and sorted into folders using document ty
+
+## F8913 STAR Organize and Rename PDF Documents -- 2
+- found: 2026-12-27 09:31 | USD 10.0-2000.0 fixed | bids: 11
+- skills: Project Management, Data Entry, Excel, PDF, Word, Time Management
+- url: https://www.freelancer.com/projects/project-management/Organize-Rename-PDF-Documents
+- I need my PDF documents professionally organized, renamed, and sorted into folders using document ty
+
+## F8912 Konten TikTok untuk Tingkatkan Interaksi
+- found: 2026-12-27 09:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Copywriting, Data Entry, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/article-writing/Konten-TikTok-untuk-Tingkatkan-Interaksi
+- Saya membutuhkan penulisan konten media sosial untuk TikTok dengan tujuan meningkatkan interaksi pen
+
+## F8911 Scan PDF Into Editable Word
+- found: 2026-12-27 09:31 | INR 400.0-750.0 hourly | bids: 3
+- skills: Proofreading, Editing, Transcription, Word, Copy Typing, Content Writing
+- url: https://www.freelancer.com/projects/microsoft-word/Scan-PDF-Into-Editable-Word
+- I need a scanned PDF converted into a fully editable Microsoft Word document. The PDF consists mostl
+
+## F8910 Commission Sales for Maths App
+- found: 2026-12-27 09:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Marketing, Sales Account Management, Account Management, Sales Management, Customer Strategy
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-for-Maths-App
+- I need a commission-based salesperson to introduce and sell my mathematics practice app to private s
+
+## F8909 STAR Product Inventory Data Entry
+- found: 2026-12-27 09:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Proofreading, Excel, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Product-Inventory-Data-Entry-40885072
+- I need product or inventory information entered accurately from paper documents or photos into a cle
+
+## F8908 Meta Ads Lead Generation Expert
+- found: 2026-12-27 09:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Lead-Generation-Expert-40885111
+- Meta Ads Specialist – Facebook & Instagram Advertising Project Overview We are looking for an expe
 
 ## F8907 Product Image Box Annotation
 - found: 2026-12-27 08:31 | INR 750.0-1250.0 hourly | bids: 7
@@ -4044,69 +4116,3 @@ updated: 2026-12-27 08:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, 2D Drawing
 - url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Design-CMYK-Vector
 - I need the attached front and back sample recreated in Adobe Illustrator (.ai) or CorelDRAW vector f
-
-## F8233 Call Centre Training Presentation
-- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Graphic Design, Powerpoint, Customer Service, Training Development, Instructional Design, Public Speaking
-- url: https://www.freelancer.com/projects/training-development/Call-Centre-Training-Presentation
-- I need a clear, engaging presentation created from the provided call centre information for new call
-
-## F8232 STAR Boutique Brand Showcase Website
-- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 98
-- skills: Website Design, Graphic Design, HTML, UX / User Experience, UI / User Interface
-- url: https://www.freelancer.com/projects/ui-design/Boutique-Brand-Showcase-Website
-- I need a polished web page for my boutique that presents our products and communicates our brand sto
-
-## F8231 STAR Online Store Website Development
-- found: 2026-12-24 08:32 | INR 12500.0-37500.0 fixed | bids: 118
-- skills: Website Design, Graphic Design, SEO, eCommerce, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Online-Store-Website-Development-40881486
-- I'm looking for an experienced website builder to create an online store for me. The store will prim
-
-## F8230 Design Study Notes Into PDF
-- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 40
-- skills: Graphic Design, Technical Writing, PDF, Adobe InDesign, Word, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Design-Study-Notes-Into-PDF
-- I need my typed study or educational notes converted into a polished, professional PDF. Please organ
-
-## F8229 Generate EdTech Degree Program Leads
-- found: 2026-12-24 08:32 | INR 1500.0-15000.0 fixed | bids: 7
-- skills: Sales, Marketing, CRM, Market Research, Email Marketing, Communications
-- url: https://www.freelancer.com/projects/lead-generation/Generate-EdTech-Degree-Program-Leads
-- I need qualified leads in the edtech domain for online Business and management degree programs. The 
-
-## F8228 Convert Scanned PDFs to Word
-- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDFs-Word-40881521
-- I need scanned PDFs containing mostly plain text typed into editable Microsoft Word documents. The W
-
-## F8227 Online Store Content Creation
-- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 22
-- skills: Copywriting, Ghostwriting, Product Descriptions, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-creation/Online-Store-Content-Creation
-- I need engaging written content for an online store, including clear, persuasive product description
-
-## F8226 Activewear Tech Packs for Production
-- found: 2026-12-24 08:32 | AUD 30.0-250.0 fixed | bids: 27
-- skills: Graphic Design, Photoshop, Fashion Design, Covers & Packaging, Pattern Making, Textile Engineering
-- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Activewear-Tech-Packs-for-Production
-- I need detailed, production-ready tech packs for an activewear brand, starting with leggings and spo
-
-## F8225 FiBrand Instagram Reels Collaboration
-- found: 2026-12-24 08:32 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Affiliate Marketing, Content Writing, Social Media Marketing, Instagram Marketing, Content Creation
-- url: https://www.freelancer.com/projects/affiliate-marketing/FiBrand-Instagram-Reels-Collaboration
-- I need Instagram content creators and affiliate marketers to promote FiBrand and build stronger bran
-
-## F8224 Google SEO, AEO & Ads Management
-- found: 2026-12-24 08:32 | INR 750.0-1250.0 hourly | bids: 58
-- skills: Internet Marketing, SEO, Link Building, Advertising, Analytics, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/google-ads/Google-SEO-AEO-Ads-Management
-- I need ongoing Google SEO, AEO, GEO, and Google Ads support to generate more leads and enquiries acr
-
-## F8223 Personal Assistant / Right Hand for Solo Founder — Communication, Outreach & Research
-- found: 2026-12-24 08:32 | USD 3.0-8.0 hourly | bids: 16
-- skills: Project Management, Research, Virtual Assistant, Customer Service, Email Handling, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-Right-Hand-for
-- I'm a solo founder looking for a flexible Personal Assistant / Right Hand who takes on changing work
