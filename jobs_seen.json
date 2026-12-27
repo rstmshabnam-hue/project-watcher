@@ -1950,62 +1950,17 @@
 "li:4504717756": 1798354887,
 "li:4503838572": 1798362094,
 "li:4505505931": 1798362094,
-"li:4504720945": 1798362094
+"li:4504720945": 1798362094,
+"li:4502977015": 1798369268,
+"li:4489093891": 1798369268,
+"li:4477789263": 1798369268,
+"li:4504719987": 1798369268,
+"li:4505506622": 1798369268
 },
-"counter": 1696,
-"last_run": 1798362094.511665,
+"counter": 1701,
+"last_run": 1798369268.314954,
 "initialized": true,
 "sent": [
-{
-"num": "J1397",
-"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502844891",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": true
-},
-{
-"num": "J1398",
-"title": "E-Ticaret Uzmanı",
-"company": "Mts Hijyen",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502861057",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1399",
-"title": "Marka Pazarlama Uzmanı",
-"company": "Gözalan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4491605829",
-"location": "Sariyer, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1400",
-"title": "Pazarlama Uzmanı / Kıdemli Uzmanı",
-"company": "GİZLİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4471854791",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1401",
-"title": "Product Specialist",
-"company": "Toyota Türkiye Pazarlama ve Satış A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4455847008",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
 {
 "num": "J1402",
 "title": "Satış Destek Sorumlusu(Yurtdışı Müşteri İlişkileri)",
@@ -4954,6 +4909,56 @@
 "url": "https://www.linkedin.com/jobs/view/4504720945",
 "location": "Ankara, Ankara, Türkiye",
 "t": 1798362094,
+"asian": false
+},
+{
+"num": "J1697",
+"title": "Bakım Operasyon Uzmanı- Ticari Ürünler",
+"company": "Carrier",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4502977015",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798369268,
+"asian": true
+},
+{
+"num": "J1698",
+"title": "Ürün Uzmanı, Allergan Aesthetics",
+"company": "Allergan Aesthetics, an AbbVie Company",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4489093891",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798369268,
+"asian": false
+},
+{
+"num": "J1699",
+"title": "Coordinatrice patients internationaux",
+"company": "Oumnia Fertility Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4477789263",
+"location": "Beyoglu, Istanbul, Türkiye",
+"t": 1798369268,
+"asian": false
+},
+{
+"num": "J1700",
+"title": "Store Manager",
+"company": "Morad Yousuf Behbehani",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504719987",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1798369268,
+"asian": true
+},
+{
+"num": "J1701",
+"title": "Turkish KOL BD",
+"company": "MEXC",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505506622",
+"location": "Türkiye",
+"t": 1798369268,
 "asian": false
 }
 ]

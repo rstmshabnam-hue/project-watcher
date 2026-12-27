@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 12:01 Istanbul
+updated: 2026-12-27 14:01 Istanbul
+
+## J1701 Turkish KOL BD
+- MEXC | Türkiye | LinkedIn remote | found 2026-12-27 14:01
+- url: https://www.linkedin.com/jobs/view/4505506622
+
+## J1700 Store Manager (Asian side)
+- Morad Yousuf Behbehani | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-27 14:01
+- url: https://www.linkedin.com/jobs/view/4504719987
+
+## J1699 Coordinatrice patients internationaux
+- Oumnia Fertility Turkey | Beyoglu, Istanbul, Türkiye | LinkedIn | found 2026-12-27 14:01
+- url: https://www.linkedin.com/jobs/view/4477789263
+
+## J1698 Ürün Uzmanı, Allergan Aesthetics
+- Allergan Aesthetics, an AbbVie Company | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-27 14:01
+- url: https://www.linkedin.com/jobs/view/4489093891
+
+## J1697 Bakım Operasyon Uzmanı- Ticari Ürünler (Asian side)
+- Carrier | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-27 14:01
+- url: https://www.linkedin.com/jobs/view/4502977015
 
 ## J1696 İş Geliştirme Uzmanı – Yenilenebilir Enerji ve Enerji Altyapısı
 - Enexus Renewable Energy | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-27 12:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-27 12:01 Istanbul
 ## J1402 Satış Destek Sorumlusu(Yurtdışı Müşteri İlişkileri)
 - ALKUR KAPI SİSTEMLERİ A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502853453
-
-## J1401 Product Specialist
-- Toyota Türkiye Pazarlama ve Satış A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4455847008
-
-## J1400 Pazarlama Uzmanı / Kıdemli Uzmanı
-- GİZLİ | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4471854791
-
-## J1399 Marka Pazarlama Uzmanı
-- Gözalan | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4491605829
-
-## J1398 E-Ticaret Uzmanı
-- Mts Hijyen | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502861057
-
-## J1397 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502844891
