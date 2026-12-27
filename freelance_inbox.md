@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 20:31 Istanbul
+updated: 2026-12-27 21:32 Istanbul
+
+## F9070 STAR Lawn Service Lead Generation
+- found: 2026-12-27 21:32 | EUR 12.0-18.0 hourly | bids: 12
+- skills: Data Entry, Excel, Leads, Web Search, Market Research, Customer Service
+- url: https://www.freelancer.com/projects/lead-generation/Lawn-Service-Lead-Generation
+- I need qualified leads for lawn service customers. Each lead must include the customer’s name, phone
+
+## F9069 Mencari Investor Ide Bisnis
+- found: 2026-12-27 21:32 | USD 250.0-750.0 fixed | bids: 2
+- skills: Market Research, Fundraising, Risk Management, Financial Analysis, Business Strategy, Startup Consulting
+- url: https://www.freelancer.com/projects/business-development/Mencari-Investor-Ide-Bisnis
+- Saya sedang sangat membutuhkan dana tambahan dan memilih jalur investasi sebagai solusinya. Fokus ut
+
+## F9068 Professional Product Promotion Banner
+- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 37
+- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Advertisement Design, Digital Marketing
+- url: https://www.freelancer.com/projects/advertisement-design/Professional-Product-Promotion-Banner
+- I need a creative graphic designer to create a professional, high-quality poster or banner that prom
+
+## F9067 Remove Eye Shadow From Headshot
+- found: 2026-12-27 21:32 | USD 10.0-30.0 fixed | bids: 42
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Remove-Eye-Shadow-From-Headshot
+- I need a quick edit on two headshot photos. Please fully remove the shadow from one eye so it has an
+
+## F9066 Looking to Buy Slash Virtual Cards (VCC)
+- found: 2026-12-27 21:32 | USD 10.0-30.0 fixed | bids: 6
+- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Supplier Sourcing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Looking-Buy-Slash-Virtual-Cards
+- I am looking for a reliable supplier of Slash virtual Visa cards for Facebook Ads. I need virtual c
+
+## F9065 US B2B Software Lead Generation Specialist
+- found: 2026-12-27 21:32 | USD 3000.0-5000.0 fixed | bids: 2
+- skills: Internet Marketing, Sales, Leads, Market Research, Proposal Writing, Email Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Software-Lead-Generation-Specialist
+- We are hiring a US-based B2B marketing and business development specialist or agency to generate sof
+
+## F9064 STAR Quick Commerce Web App Development
+- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 45
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-development/Quick-Commerce-Web-App-Development
+- I'm looking for an experienced developer to create a quick commerce web app. The app will facilitate
+
+## F9063 STAR Quick Commerce Web App Development -- 2
+- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 48
+- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-development/Quick-Commerce-Web-App-Development-40885848
+- I'm looking for an experienced developer to create a quick commerce web app. The app will facilitate
+
+## F9062 Pan Masala Brand Launch Strategy
+- found: 2026-12-27 21:32 | CAD 30.0-250.0 fixed | bids: 8
+- skills: Research, Marketing, Business Analysis, Market Research, Marketing Strategy, Packaging Design
+- url: https://www.freelancer.com/projects/packaging-design/Pan-Masala-Brand-Launch-Strategy
+- I need a detailed market research and brand strategy roadmap to launch a new brand offering a mix of
+
+## F9061 Compliant Facebook Ads for injections
+- found: 2026-12-27 21:32 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Internet Marketing, Bulk Marketing, Advertising, Leads, Compliance, Social Media Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Compliant-Facebook-Ads-for-injections
+- I need Facebook advertising campaigns to increase bulk orders of painkiller injections from healthca
+
+## F9060 Facebook Ads campaign for Medicine Orders
+- found: 2026-12-27 21:32 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-campaign-for-Medicine
+- I need a Facebook ads campaign designed to increase online orders for prescription medicine injectio
+
+## F9059 Professional Accountant Business Profile
+- found: 2026-12-27 21:32 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Bank Reconciliation
+- url: https://www.freelancer.com/projects/bank-reconciliation/Professional-Accountant-Business-Profile
+- I need a professional business profile that presents my freelance accounting services clearly and bu
+
+## F9058 Capital Partner for XAUUSD Bot
+- found: 2026-12-27 21:32 | USD 250.0-750.0 fixed | bids: 6
+- skills: Financial Research, Financial Markets, Financial Analysis, Trading, Investment Management, Financial Consulting
+- url: https://www.freelancer.com/projects/algorithmic-trading/Capital-Partner-for-XAUUSD-Bot
+- I have a proven XAUUSD trading bot and need support connecting with an Individual investor who can p
+
+## F9057 Analyze Historical Personal Records
+- found: 2026-12-27 21:32 | GBP 5.0-10.0 hourly | bids: 36
+- skills: Research, Content Writing, Data Extraction, Data Visualization, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/research/Analyze-Historical-Personal-Records
+- I need analysis of historical personal records, excluding current birth and death certificates. The 
+
+## F9056 STAR PDF Data Entry Into Excel
+- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Processing, Data Entry, Excel, PDF, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Into-Excel-40885843
+- I need data from PDF documents entered accurately into an Excel spreadsheet. Please create a clean, 
+
+## F9055 E-Commerce Digital Marketer & Social Media Growth Specialist (Drive Website Sales & Orders)
+- found: 2026-12-27 21:32 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Graphic Design, SEO, Photoshop, Branding, Adobe Illustrator, Digital Marketing
+- url: https://www.freelancer.com/projects/adobe-illustrator/Commerce-Digital-Marketer-Social-Media
+- About the Role We have an active e-commerce website and are looking for an experienced, results-driv
+
+## F9054 Google Play Console Setup Guidance
+- found: 2026-12-27 21:32 | INR 37500.0-75000.0 fixed | bids: 5
+- skills: Project Management, Technical Support, Compliance, Documentation, Account Management, Consulting
+- url: https://www.freelancer.com/projects/account-management/Google-Play-Console-Setup-Guidance
+- Hello, I am looking for an experienced Google Play Console specialist who can provide professional 
+
+## F9053 E-commerce Website Development
+- found: 2026-12-27 21:32 | USD 30.0-250.0 fixed | bids: 189
+- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/ui-design/commerce-Website-Development-40885869
+- I need a website to sell physical products. The website should allow customers to choose product opt
+
+## F9052 Expert Online Trainers Across Multiple Domains
+- found: 2026-12-27 21:32 | INR 400.0-750.0 hourly | bids: 7
+- skills: Content Writing, Web Development
+- url: https://www.freelancer.com/projects/web-development/Expert-Online-Trainers-Across-Multiple
+- 1. Web Development Trainer We are looking for an experienced Web Development professional to conduc
 
 ## F9051 No-Code Website Update Specialist
 - found: 2026-12-27 20:31 | INR 1500.0-12500.0 fixed | bids: 44
@@ -4092,75 +4206,3 @@ updated: 2026-12-27 20:31 Istanbul
 - skills: Project Management, Sales, Market Research, Lead Generation, Business Development, Generative AI
 - url: https://www.freelancer.com/projects/ai-chatbot/Business-Development-Partner-Wanted
 - We are WindAI Solutions, a dedicated team of AI engineers and machine learning specialists seeking a
-
-## F8369 Print and Scan Two PDF Pages
-- found: 2026-12-24 20:31 | USD 10.0-30.0 fixed | bids: 55
-- skills: Graphic Design, Data Entry, Photoshop, PDF, Image Processing
-- url: https://www.freelancer.com/projects/pdf/Print-Scan-Two-PDF-Pages
-- I need a two-page PDF printed in black and white, then scanned back as two separate PDF files, one f
-
-## F8368 STAR US-Based Virtual Assistant Needed – US Residents Only
-- found: 2026-12-24 20:31 | USD 3.0-15.0 hourly | bids: 9
-- skills: Project Management, Data Entry, Excel, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Based-Virtual-Assistant-Needed-Residents
-- I am looking for a reliable, responsible, and professional virtual assistant who currently lives in 
-
-## F8367 Create Professional PowerPoint Presentation
-- found: 2026-12-24 20:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Graphic Design, Powerpoint, Editing, Word, Presentations, Microsoft Office
-- url: https://www.freelancer.com/projects/content-development/Create-Professional-PowerPoint
-- I need a PowerPoint presentation created with a clear, professional layout and well-organized conten
-
-## F8366 Mail Wyoming Trade Name Registration
-- found: 2026-12-24 20:31 | USD 130.0-170.0 fixed | bids: 3
-- skills: Virtual Assistant, Print, Delivery, Administrative Support
-- url: https://www.freelancer.com/projects/delivery/Mail-Wyoming-Trade-Name-Registration
-- I need a US-based freelancer to mail my signed Wyoming Trade Name registration form. The signed form
-
-## F8365 Collect Final U.S. Court Judgment
-- found: 2026-12-24 20:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Legal Assistance
-- url: https://www.freelancer.com/projects/legal-consultation/Collect-Final-Court-Judgment
-- I need legal assistance collecting on a final U.S. court judgment where the debtor has not paid. The
-
-## F8364 Customer Service Training Presentation
-- found: 2026-12-24 20:31 | USD 15.0-25.0 hourly | bids: 35
-- skills: Graphic Design, Powerpoint, Customer Service, Training Development, Instructional Design, Public Speaking
-- url: https://www.freelancer.com/projects/training-development/Customer-Service-Training-Presentation
-- I need a clear, engaging training presentation designed to improve customer service skills for new c
-
-## F8363 Printed Pages to PDF Typing
-- found: 2026-12-24 20:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/document-checking/Printed-Pages-PDF-Typing
-- I need printed documents typed accurately and delivered as PDF files. Please retain the original hea
-
-## F8362 STAR NIQ SaaS-Style Financial Model
-- found: 2026-12-24 20:31 | INR 600.0-1500.0 hourly | bids: 10
-- skills: Data Processing, Excel, Financial Analysis, Data Visualization, Financial Modeling
-- url: https://www.freelancer.com/projects/excel/NIQ-SaaS-Style-Financial-Model
-- Overview & Horizon 7-tab SaaS-adapted Excel model for NIQ Global Intelligence (NYSE: NIQ) spanning 
-
-## F8361 Comprehensive Market Analysis Report -- 2
-- found: 2026-12-24 20:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Research, Research Writing, Business Analysis, Market Research, Statistical Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Comprehensive-Market-Analysis-Report
-- I’m commissioning an in-depth market analysis that pinpoints three core areas: current market trends
-
-## F8360 Optimize Google Ads Nursing Leads
-- found: 2026-12-24 20:31 | CAD 30.0-250.0 fixed | bids: 89
-- skills: SEO, Advertising, Google Analytics, Digital Marketing, PPC Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-Nursing-Leads
-- I need my Google Ads setup improved for Compassion Complex Care Inc., a private in-home nursing comp
-
-## F8359 Build Browser-Based Music Studio MVP
-- found: 2026-12-24 20:31 | USD 100.0-500.0 fixed | bids: 186
-- skills: Project Management, Software Development, Audio Production, Web Development, Full Stack Development, Audio Editing
-- url: https://www.freelancer.com/projects/full-stack-development/Build-Browser-Based-Music-Studio
-- Project: Build a Full BandLab Alternative – Online Music Production Platform (Subscription-Based) I
-
-## F8358 Growth Lead for Streetwear Marketplace
-- found: 2026-12-24 20:31 | USD 30.0-250.0 fixed | bids: 33
-- skills: SEO, Analytics, Email Marketing, Social Media Marketing, Growth Hacking, Digital Marketing
-- url: https://www.freelancer.com/projects/growth-hacking/Growth-Lead-for-Streetwear-Marketplace
-- We are building Garmlo (garmlo.com), a mobile-first global streetwear marketplace connecting thrift/
