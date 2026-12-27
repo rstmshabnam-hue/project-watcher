@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 10:01 Istanbul
+updated: 2026-12-27 12:01 Istanbul
+
+## J1696 İş Geliştirme Uzmanı – Yenilenebilir Enerji ve Enerji Altyapısı
+- Enexus Renewable Energy | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-27 12:01
+- url: https://www.linkedin.com/jobs/view/4504720945
+
+## J1695 Vozač (Asian side)
+- AS Holding | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-27 12:01
+- url: https://www.linkedin.com/jobs/view/4505505931
+
+## J1694 Spa Terapisti
+- UG Akademi | Istanbul, Türkiye | LinkedIn | found 2026-12-27 12:01
+- url: https://www.linkedin.com/jobs/view/4503838572
 
 ## J1693 Marketing Manager - Neuromodulation
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-27 10:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-27 10:01 Istanbul
 ## J1397 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
 - MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502844891
-
-## J1396 Account Executive
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4493984908
-
-## J1395 Sales & Business Development Executive – Türkiye & Europe
-- Virasoft Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4501698394
-
-## J1394 Satış ve Pazarlama Uzmanı
-- Barsan Global Logistics | Boyalık, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502845633

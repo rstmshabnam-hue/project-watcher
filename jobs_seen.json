@@ -1947,42 +1947,15 @@
 "li:4498536061": 1798318873,
 "li:4504285920": 1798318873,
 "li:4504704847": 1798333266,
-"li:4504717756": 1798354887
+"li:4504717756": 1798354887,
+"li:4503838572": 1798362094,
+"li:4505505931": 1798362094,
+"li:4504720945": 1798362094
 },
-"counter": 1693,
-"last_run": 1798354887.2435653,
+"counter": 1696,
+"last_run": 1798362094.511665,
 "initialized": true,
 "sent": [
-{
-"num": "J1394",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Barsan Global Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502845633",
-"location": "Boyalık, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1395",
-"title": "Sales & Business Development Executive – Türkiye & Europe",
-"company": "Virasoft Corporation",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4501698394",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1396",
-"title": "Account Executive",
-"company": "WIN SOURCE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493984908",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
 {
 "num": "J1397",
 "title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
@@ -4951,6 +4924,36 @@
 "url": "https://www.linkedin.com/jobs/view/4504717756",
 "location": "Greater Istanbul",
 "t": 1798354887,
+"asian": false
+},
+{
+"num": "J1694",
+"title": "Spa Terapisti",
+"company": "UG Akademi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4503838572",
+"location": "Istanbul, Türkiye",
+"t": 1798362094,
+"asian": false
+},
+{
+"num": "J1695",
+"title": "Vozač",
+"company": "AS Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505505931",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798362094,
+"asian": true
+},
+{
+"num": "J1696",
+"title": "İş Geliştirme Uzmanı – Yenilenebilir Enerji ve Enerji Altyapısı",
+"company": "Enexus Renewable Energy",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504720945",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1798362094,
 "asian": false
 }
 ]
