@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 22:31 Istanbul
+updated: 2026-12-27 23:31 Istanbul
+
+## F9090 STAR Combine Code Into Complete Workflow
+- found: 2026-12-27 23:31 | INR 750.0-1250.0 hourly | bids: 30
+- skills: Debugging, Software Development, Coding, Backend Development, Application Performance Monitoring, Automation
+- url: https://www.freelancer.com/projects/coding/Combine-Code-Into-Complete-Workflow
+- I need separate pieces of existing code rejoined into one working task that can run as a complete pr
+
+## F9089 iCloud Account Security Guidance
+- found: 2026-12-27 23:31 | EUR 250.0-750.0 fixed | bids: 19
+- skills: Technical Support, Compliance, Risk Management, Account Management, Security, Digital Forensics
+- url: https://www.freelancer.com/projects/account-management/iCloud-Account-Security-Guidance
+- I need guidance on addressing concerns about possible unauthorized access involving an iCloud accoun
+
+## F9088 Article Writing for General Readers -- 2
+- found: 2026-12-27 23:31 | USD 10.0-30.0 fixed | bids: 31
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/editing/Article-Writing-for-General-Readers
+- I need a well-written article tailored to general readers. The content should be clear, accurate, ea
+
+## F9087 Create a Creative Resume
+- found: 2026-12-27 23:31 | EUR 12.0-18.0 hourly | bids: 74
+- skills: Graphic Design, Copywriting, Editing, Resumes, Creative Design, Content Writing
+- url: https://www.freelancer.com/projects/creative-design/Create-Creative-Resume
+- I need a new resume created from scratch for job applications in a creative field. The resume should
+
+## F9086 STAR Convert PDF Into Editable Word
+- found: 2026-12-27 23:31 | USD 250.0-750.0 fixed | bids: 54
+- skills: Graphic Design, Data Entry, Excel, PDF, Adobe InDesign, Word
+- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Into-Editable-Word
+- Select Other (please specify) and write: “I need the Word document to match the original PDF as clo
+
+## F9085 International Relations Event Application Writer
+- found: 2026-12-27 23:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: Research, Proofreading, Technical Writing, Editing, Grant Writing, Proposal Writing
+- url: https://www.freelancer.com/projects/writing/International-Relations-Event
+- I need a compelling application for an International Relations event. The application is to attend a
+
+## F9084 Email and Calendar Management
+- found: 2026-12-27 23:31 | EUR 10.0-20.0 hourly | bids: 13
+- skills: Project Management, Virtual Assistant, Customer Service, Time Management, Email Handling, Account Management
+- url: https://www.freelancer.com/projects/administrative-support/Email-Calendar-Management-40885982
+- I need administrative support focused on managing my email and calendar. The main task is scheduling
+
+## F9083 Meta Ads Pilot for siwan gopalganj chhapda Bihar Leads
+- found: 2026-12-27 23:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Pilot-for-siwan
+- Looking for an experienced Meta Ads (Facebook & Instagram) freelancer for a 7-day local pilot campai
+
+## F9082 Transcribe Handwritten Novel Draft
+- found: 2026-12-27 23:31 | USD 30.0-250.0 fixed | bids: 22
+- skills: Data Entry, Transcription, Typing, Google Docs
+- url: https://www.freelancer.com/projects/transcription/Transcribe-Handwritten-Novel-Draft
+- I need my handwritten novel draft transcribed from journal pages into a Google Docs document. Each h
 
 ## F9081 Improve an Existing Project
 - found: 2026-12-27 22:31 | INR 1250.0-2500.0 hourly | bids: 27
@@ -4140,45 +4194,3 @@ updated: 2026-12-27 22:31 Istanbul
 - skills: Data Entry, Customer Support, Virtual Assistant, Technical Support, Customer Service, Time Management
 - url: https://www.freelancer.com/projects/administrative-support/Remote-Assistant-hours-day
 - Remote Assistant 6 hours/day Pariston is hiring a Remote Assistant to work from home. Schedule: 6 
-
-## F8391 New Employee Training Presentation
-- found: 2026-12-24 22:32 | USD 250.0-750.0 fixed | bids: 101
-- skills: Graphic Design, Powerpoint, Word, Presentations, Business Writing, Training Development
-- url: https://www.freelancer.com/projects/training-development/New-Employee-Training-Presentation-40882361
-- I need a professional PowerPoint presentation designed for training or teaching an audience of new e
-
-## F8390 Virtual Assistant for Tech Operations
-- found: 2026-12-24 22:32 | USD 15.0-25.0 hourly | bids: 16
-- skills: Data Entry, Research, Customer Support, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Tech-Operations
-- I need a reliable, organized, and proactive virtual assistant to support our growing technology comp
-
-## F8389 Data Research Specialist | Data Mining, Extraction & Analysis
-- found: 2026-12-24 22:32 | USD 750.0-1500.0 fixed | bids: 24
-- skills: Research, Data Mining, Market Research, Analytics, Internet Research, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/Data-Research-Specialist-Data-Mining
-- Freelancers based in the US, UK or Canada are welcome Freelancers in Australia, New Zealand and Irel
-
-## F8388 Entry level blog Writers and article writing task
-- found: 2026-12-24 22:32 | USD 250.0-750.0 fixed | bids: 36
-- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-blog-Writers-article-40882379
-- I need entry-level writers to create engaging General lifestyle and entertainment posts focused on T
-
-## F8387 Instagram Trend Research & Reel Strategy
-- found: 2026-12-24 22:32 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Research, Article Writing, Market Research, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Trend-Research-Reel-Strategy
-- Hiring: Instagram Trend Researcher & Content Strategist Brand: Balaji Gutte | Om Platform: Instagra
-
-## F8386 Google Ads Lead Generation Setup
-- found: 2026-12-24 22:32 | GBP 250.0-750.0 fixed | bids: 52
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Digital Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Setup-40882388
-- I need help creating and managing Google Ads campaigns for my local service business. The main goal 
-
-## F8385 Sell Exhibitor Booth Space
-- found: 2026-12-24 22:32 | CAD 30.0-250.0 fixed | bids: 6
-- skills: Sales, Marketing, Account Management, Business Strategy, Lead Generation, B2B Marketing
-- url: https://www.freelancer.com/projects/sales/Sell-Exhibitor-Booth-Space
-- I am looking for some sales and marketing people to join our team to help us sell booths for our vir
