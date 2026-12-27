@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 23:31 Istanbul
+updated: 2026-12-28 00:31 Istanbul
+
+## F9100 Revise Housing Construction Drawings
+- found: 2026-12-28 00:31 | USD 30.0-250.0 fixed | bids: 32
+- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Drafting
+- url: https://www.freelancer.com/projects/drafting/Revise-Housing-Construction-Drawings
+- ## Scope of Works – Amendment of Architectural and Construction Drawings **1. Building and Layout A
+
+## F9099 Build a High-Performing SDR Team
+- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Account Management, Sales Management, Training Development, Lead Generation, Performance Management, Business Development
+- url: https://www.freelancer.com/projects/sales-management/Build-High-Performing-SDR-Team
+- I need support building a new sales development team focused on engaging mid-sized company decision-
+
+## F9098 Have Website Projects You Can't Take On? Let's Partner! -- 2
+- found: 2026-12-28 00:31 | USD 1500.0-3000.0 fixed | bids: 45
+- skills: Website Design, Graphic Design, Project Management, User Interface / IA, Website Management, Digital Marketing
+- url: https://www.freelancer.com/projects/website-design/Have-Website-Projects-You-Can
+- Do you have more website projects than you can handle? Or clients looking for website development se
+
+## F9097 Ghostwrite Professional Non-Fiction Book
+- found: 2026-12-28 00:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Technical Writing, Ghostwriting, Book Writing, Creative Writing, Content Writing, Non-Fiction Writing
+- url: https://www.freelancer.com/projects/non-fiction-writing/Ghostwrite-Professional-Non-Fiction-Book
+- I need an experienced English-language ghostwriter to turn my ideas and outline into a polished prac
+
+## F9096 Improve Web App UX and Features
+- found: 2026-12-28 00:31 | USD 250.0-750.0 fixed | bids: 89
+- skills: User Interface / IA, UI / User Interface, Web Development, Web Application, User Experience Research, Web Design
+- url: https://www.freelancer.com/projects/ui-design/Improve-Web-App-Features
+- I need my website or web app improved with priority given to design and user experience, especially 
+
+## F9095 Subject Matter Expert (BDR)
+- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 12
+- skills: Project Management, Training, Research, Technical Writing, Technical Support, Business Analysis
+- url: https://www.freelancer.com/projects/technical-writing/Subject-Matter-Expert-BDR
+- A Subject Matter Expert (SME) is a professional with deep, specialized knowledge who provides expert
+
+## F9094 SDR Subject Matter Expertise
+- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 12
+- skills: Wireless, Engineering, Electronics, Training, Sales, Technical Writing
+- url: https://www.freelancer.com/projects/sales/SDR-Subject-Matter-Expertise
+- A Subject Matter Expert (SME) is a professional with deep, specialized knowledge who provides expert
+
+## F9093 Set Up US TikTok Shop
+- found: 2026-12-28 00:31 | USD 30.0-250.0 fixed | bids: 39
+- skills: eCommerce, Inventory Management, Shopify, Social Media Marketing, Digital Marketing, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/account-management/Set-TikTok-Shop
+- I need a new TikTok Shop account set up and registered for the United States. Please handle the acco
+
+## F9092 Lead and Develop Sales Team
+- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 8
+- skills: Sales, Account Management, Sales Management, Data Analysis, Performance Management, Business Development
+- url: https://www.freelancer.com/projects/business-development/Lead-Develop-Sales-Team
+- I need a Business Development Team Lead to manage and improve our current sales team, with a strong 
+
+## F9091 Senior Financial Modelling Expert | Multi-Country Manufacturing, Fundraising & Investor-Grade Model
+- found: 2026-12-28 00:31 | GBP 250.0-750.0 fixed | bids: 16
+- skills: Manufacturing, Risk Management, Financial Analysis, Financial Modeling, Startup Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/manufacturing/Senior-Financial-Modelling-Expert-Multi
+- ****DO NOT APPLY IF YOU DO NOT MEET REQUIREMENTS**** Job Description We are seeking an experienced
 
 ## F9090 STAR Combine Code Into Complete Workflow
 - found: 2026-12-27 23:31 | INR 750.0-1250.0 hourly | bids: 30
@@ -4134,63 +4194,3 @@ updated: 2026-12-27 23:31 Istanbul
 - skills: Communications, Account Management, Business Management
 - url: https://www.freelancer.com/projects/communications/Looking-for-Contributor-for-Training
 - Hi. Hope you are doing well. I am seeking a contributor to support AI training work for a growing p
-
-## F8401 Adobe Acrobat Training in Mulgrave
-- found: 2026-12-24 23:31 | AUD 30.0-250.0 fixed | bids: 16
-- skills: Adobe Flash, Graphic Design, Training, Education & Tutoring, PDF, Adobe InDesign
-- url: https://www.freelancer.com/projects/adobe-acrobat/Adobe-Acrobat-Training-Mulgrave
-- Need one on one training in person
-
-## F8400 Rubbish Removal From Paddington
-- found: 2026-12-24 23:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Removal Services, General Labor, Sustainability
-- url: https://www.freelancer.com/projects/removalist/Rubbish-Removal-From-Paddington
-- I need a trailer load of household items and general waste collected from Paddington, QLD and taken 
-
-## F8399 Pan-India B2B Sales Partners(100% commission)
-- found: 2026-12-24 23:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Accounting, Finance, Intuit QuickBooks, Bookkeeping
-- url: https://www.freelancer.com/projects/accounting/Pan-India-Sales-Partners-commission
-- Title Pan-India Sales Partners for EraAcc – Earn 100% of the First Month’s Fee Description We’re loo
-
-## F8398 Executive Assistant for Meetings
-- found: 2026-12-24 23:31 | USD 8.0-15.0 hourly | bids: 21
-- skills: Project Management, Data Entry, Report Writing, Virtual Assistant, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Executive-Assistant-for-Meetings
-- Executive Assistance: Need a new hire who is flexible and able to be part of a team of a home care c
-
-## F8397 Promotional Content Writing
-- found: 2026-12-24 23:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Promotional-Content-Writing
-- I need writing support to create persuasive text that promotes my product, service, or business. The
-
-## F8396 Men's Wardrobe Styling Lookbook Creation
-- found: 2026-12-24 23:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Fashion Design, Fashion Consulting, Fashion Writing
-- url: https://www.freelancer.com/projects/fashion-consulting/Men-Wardrobe-Styling-Lookbook-Creation
-- I am looking for a creative, fashion-forward personal stylist for an ongoing, project-based collabor
-
-## F8395 Python TCP Decryption and Export Tool
-- found: 2026-12-24 23:31 | INR 37500.0-75000.0 fixed | bids: 20
-- skills: Software Development, Reverse Engineering
-- url: https://www.freelancer.com/projects/reverse-engineering/Python-TCP-Decryption-Export-Tool
-- I need a Python tool developed by reverse-engineering the file encryption method used in Tally Devel
-
-## F8394 STAR Update Shopify and Amazon Data
-- found: 2026-12-24 23:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Amazon Web Services, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/amazon-web-services/Update-Shopify-Amazon-Data
-- I need ongoing support updating sales and customer data from online sales platforms such as Shopify 
-
-## F8393 Global SEO, GEO & AEO Growth
-- found: 2026-12-24 23:31 | USD 250.0-750.0 fixed | bids: 113
-- skills: JavaScript, SEO, Analytics, Content Writing, Conversion Rate Optimization, Content Marketing
-- url: https://www.freelancer.com/projects/seo/Global-SEO-GEO-AEO-Growth
-- Global SEO, GEO & AEO for Exhibition and Event Marketplaces 1. Project Overview We seek an experien
-
-## F8392 STAR Remote Assistant 6 hours/day
-- found: 2026-12-24 23:31 | USD 199.0-200.0 fixed | bids: 13
-- skills: Data Entry, Customer Support, Virtual Assistant, Technical Support, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Remote-Assistant-hours-day
-- Remote Assistant 6 hours/day Pariston is hiring a Remote Assistant to work from home. Schedule: 6 
