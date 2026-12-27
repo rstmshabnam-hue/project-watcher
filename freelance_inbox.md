@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 03:31 Istanbul
+updated: 2026-12-27 04:31 Istanbul
+
+## F8878 Build Strength and Muscle Plan
+- found: 2026-12-27 04:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Nutrition, Fitness, Physical Fitness Training
+- url: https://www.freelancer.com/projects/fitness/Build-Strength-Muscle-Plan
+- I need a personalized health and fitness plan focused on building strength or muscle. I will train p
+
+## F8877 Ongoing Social Media Growth Management
+- found: 2026-12-27 04:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: SEO, Twitter, Facebook Marketing, Website Management, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Ongoing-Social-Media-Growth-Management
+- I need ongoing management of my Instagram and Facebook accounts to build brand awareness, grow follo
+
+## F8876 Create eBay and Website Listings
+- found: 2026-12-27 04:31 | AUD 30.0-250.0 fixed | bids: 34
+- skills: Website Design, Data Entry, Product Descriptions, eBay, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-writing/Create-eBay-Website-Listings
+- I need complete listings created for physical products I already have in stock, for both eBay and my
+
+## F8875 Fashion Designer – Premium 6-Piece Capsule | Portugal Preferred
+- found: 2026-12-27 04:31 | EUR 1000.0-3000.0 fixed | bids: 9
+- skills: Graphic Design, Fashion Design, T-Shirts, Pattern Making, Textile Design, Fashion Consulting
+- url: https://www.freelancer.com/projects/garment-construction/Fashion-Designer-Premium-Piece-Capsule
+- No. 86 Studio is an independent London-based fashion brand inspired by cocktail culture, bars, hospi
+
+## F8874 Deep Dramatic Documentary Narration
+- found: 2026-12-27 04:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-over/Deep-Dramatic-Documentary-Narration
+- > Looking for a **calm, deep, grounded male documentary narrator** (native/neutral US, UK, Canadian,
+
+## F8873 Steel Beam Support Installation
+- found: 2026-12-27 04:31 | GBP 20.0-250.0 fixed | bids: 8
+- skills: Structural Engineering, Building Design
+- url: https://www.freelancer.com/projects/structural-engineering/Steel-Beam-Support-Installation
+- I need a skilled structural engineer to assist with installing a steel beam to support purlins after
+
+## F8872 Social Media CRM Integration Build
+- found: 2026-12-27 04:31 | USD 15.0-25.0 hourly | bids: 51
+- skills: CRM, Social Media Management
+- url: https://www.freelancer.com/projects/crm/Social-Media-CRM-Integration-Build
+- CRM (Zoho) Connection and Buildout for Social Media Accounts (FB & Instagram)
 
 ## F8871 Streamline Freelancer Job Posting
 - found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 83
@@ -4056,45 +4098,3 @@ updated: 2026-12-27 03:31 Istanbul
 - skills: Illustrator, Image Processing, Adobe Illustrator, Embroidery, Computerized Embroidery
 - url: https://www.freelancer.com/projects/embroidery/Refine-Embroidery-Details-using-PXF
 - Our first try did not work. We went direct from ai file to dst but quality was lost. I do not thin
-
-## F8195 Permit-Ready Front and Rear Deck Plans
-- found: 2026-12-24 03:31 | USD 250.0-750.0 fixed | bids: 76
-- skills: CAD/CAM, Building Design, 2D Drafting, Construction
-- url: https://www.freelancer.com/projects/2d-drafting/Permit-Ready-Front-Rear-Deck
-- I need permit-ready plans for a remodel of both the front and rear decks. The plans must include acc
-
-## F8194 Commission Sales Partner for Advertisers
-- found: 2026-12-24 03:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Internet Marketing, Sales, Marketing, Advertising, Sales Promotion, Account Management
-- url: https://www.freelancer.com/projects/business-development/Commission-Sales-Partner-for-Advertisers
-- I need a commission-only sales partner to sell our advertising services to small and large companies
-
-## F8193 Attend PhD Law Supervisor Meeting
-- found: 2026-12-24 03:31 | USD 750.0-1500.0 fixed | bids: 7
-- skills: Legal, Research, Legal Research, Property Law, Employment Law, Proposal Writing
-- url: https://www.freelancer.com/projects/research/Attend-PhD-Law-Supervisor-Meeting
-- I need someone to attend a 15 to 30-minute meeting on my behalf with my PhD supervisor regarding my 
-
-## F8192 USACO Silver Programming Help
-- found: 2026-12-24 03:31 | USD 30.0-250.0 fixed | bids: 71
-- skills: C Programming, Python, Engineering, Algorithm, C++ Programming, Mathematics
-- url: https://www.freelancer.com/projects/programming/USACO-Silver-Programming-Help
-- I need assistance preparing for the upcoming USACO Silver competition. I would like to see how exper
-
-## F8191 STAR Accurate Invoice Data Entry
-- found: 2026-12-24 03:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: Data Processing, Data Entry, Accounting, Excel, PDF, Data Extraction
-- url: https://www.freelancer.com/projects/accounting/Accurate-Invoice-Data-Entry
-- I need numbers, invoices, or financial records from PDF files entered into Excel or Word exactly as 
-
-## F8190 STAR Part-Time Virtual Assistant Needed
-- found: 2026-12-24 03:31 | USD 8.0-15.0 hourly | bids: 20
-- skills: Data Entry, Excel, Virtual Assistant, Web Search, Time Management, Microsoft Office
-- url: https://www.freelancer.com/projects/administrative-support/Part-Time-Virtual-Assistant-Needed-40881300
-- We are looking for a reliable, organized, and detail-oriented Virtual Assistant to help with daily a
-
-## F8189 Creative Presentation Designer Needed
-- found: 2026-12-24 03:31 | USD 15.0-25.0 hourly | bids: 92
-- skills: Graphic Design, Illustrator, Powerpoint, Typography, Infographics, Creative Design
-- url: https://www.freelancer.com/projects/google-slides/Creative-Presentation-Designer-Needed
-- We are looking for a creative and detail-oriented Presentation Designer to help us create profession
