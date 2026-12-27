@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 04:01 Istanbul
+updated: 2026-12-27 06:01 Istanbul
 
 ## J1692 Spor Eğitmeni
 - BOS TRAINING PRIVATE CLUB | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-27 04:01
