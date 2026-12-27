@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 11:31 Istanbul
+updated: 2026-12-27 12:33 Istanbul
+
+## F8959 STAR WhatsApp Business Setup Expert
+- found: 2026-12-27 12:33 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Internet Marketing, SEO, Marketing, Business Plans, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/account-management/WhatsApp-Business-Setup-Expert
+- I need help setting up and improving my WhatsApp Business account for marketing purposes. The work s
+
+## F8958 Professional Print Marketing Design
+- found: 2026-12-27 12:33 | USD 250.0-750.0 fixed | bids: 68
+- skills: Graphic Design, Photoshop, Brochure Design, Adobe Creative Suite, Print Design
+- url: https://www.freelancer.com/projects/print-design/Professional-Print-Marketing-Design
+- I need polished graphic design for flyers, brochures, or posters that makes my business look profess
+
+## F8957 Bold Instagram Captions That Engage
+- found: 2026-12-27 12:33 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Audio Services, Branding, Voice Talent, Creative Writing, Catch Phrases
+- url: https://www.freelancer.com/projects/copywriting/Bold-Instagram-Captions-That-Engage
+- I need short, memorable, and witty Instagram lines for brand or product posts. The captions should f
+
+## F8956 Engaging Product Description Writing
+- found: 2026-12-27 12:33 | INR 750.0-1250.0 hourly | bids: 28
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Product Descriptions, Creative Writing
+- url: https://www.freelancer.com/projects/seo-writing/Engaging-Product-Description-Writing
+- I need product descriptions written for my online listings. The content should be clear, engaging, a
+
+## F8955 STAR Add Multi-Day Tours to Viator
+- found: 2026-12-27 12:33 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, Web Search, Travel Writing, Content Creation
+- url: https://www.freelancer.com/projects/content-management-system/Add-Multi-Day-Tours-Viator
+- I need multi-day trips with accommodation added to my Viator supplier account. I already have the r
+
+## F8954 Natural Clothing Photo Enhancement
+- found: 2026-12-27 12:33 | USD 250.0-750.0 fixed | bids: 78
+- skills: Graphic Design, Photoshop, eCommerce, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/ecommerce/Natural-Clothing-Photo-Enhancement
+- I need my ecommerce clothing images enhanced for use on online store product pages. The work should 
+
+## F8953 Shared Passenger Ride Service
+- found: 2026-12-27 12:33 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Pickup, Dropshipping
+- url: https://www.freelancer.com/projects/dropshipping/Shared-Passenger-Ride-Service
+- I need a pickup and drop service focused on Passenger transport for People needing a ride. The core 
+
+## F8952 Create a Personal Account
+- found: 2026-12-27 12:33 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Customer Support, Virtual Assistant, Account Management, Administrative Support, Account Migration
+- url: https://www.freelancer.com/projects/account-management/Create-Personal-Account
+- I need help creating a new personal account. The setup should be completed accurately, with all requ
+
+## F8951 Luxury Small-Batch Garment Manufacturing
+- found: 2026-12-27 12:33 | GBP 20.0-250.0 fixed | bids: 12
+- skills: Graphic Design, Fashion Design, T-Shirts, Pattern Making, Fashion Modeling, Textile Engineering
+- url: https://www.freelancer.com/projects/textile-engineering/Luxury-Small-Batch-Garment-Manufacturing
+- I need a micro-batch clothing manufacturer to produce a limited-edition luxury garment launch. The i
+
+## F8950 Australian Visa Application Assistance
+- found: 2026-12-27 12:33 | GBP 250.0-750.0 fixed | bids: 6
+- skills: Proofreading, Accounting, Editing, Employment Law, Legal Writing, Immigration Law
+- url: https://www.freelancer.com/projects/legal-assistance/Australian-Visa-Application-Assistance
+- I need help preparing and checking documents for my Australian visa application to join my partner/f
+
+## F8949 Australian Visa Application Assistance -- 2
+- found: 2026-12-27 12:33 | GBP 250.0-750.0 fixed | bids: 4
+- skills: Proofreading, Accounting, Editing, Employment Law, Legal Writing, Immigration Law
+- url: https://www.freelancer.com/projects/legal-assistance/Australian-Visa-Application-Assistance-40885306
+- I need help preparing and checking documents for my Australian visa application to join my partner/f
+
+## F8948 Luxury Attar Perfume Micro-Batch
+- found: 2026-12-27 12:33 | GBP 250.0-750.0 fixed | bids: 25
+- skills: Graphic Design, Manufacturing, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/manufacturing/Luxury-Attar-Perfume-Micro-Batch
+- I need a manufacturer to produce an initial micro-batch of 20 x 50 ml luxury attar perfumes using a 
+
+## F8947 HOT STAR White-Label Postal & Listmonk Deployment
+- found: 2026-12-27 12:33 | USD 100.0-200.0 fixed | bids: 0
+- skills: Linux, VoIP, Amazon Web Services, Email Marketing, Ubuntu, Debian
+- url: https://www.freelancer.com/projects/devops/White-Label-Postal-Listmonk-Deployment
+- We are looking for an experienced Linux SysAdmin / DevOps Engineer to deploy, secure, and white-labe
+
+## F8946 Clean Australian Banking Transaction Data
+- found: 2026-12-27 12:33 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Data Cleansing, Data Extraction, Data Analysis, Data Integration
+- url: https://www.freelancer.com/projects/data-cleansing/Clean-Australian-Banking-Transaction
+- I need existing banking transaction and payment data cleaned and organised for an Australian client.
+
+## F8945 Instagram Reels Scripts for Business
+- found: 2026-12-27 12:33 | USD 250.0-750.0 fixed | bids: 34
+- skills: Copywriting, Slogans, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/copywriting/Instagram-Reels-Scripts-for-Business
+- I need original, engaging Instagram Reel scripts focused on business and marketing content for small
+
+## F8944 Multilingual AI Response Reviewers
+- found: 2026-12-27 12:33 | USD 15.0-25.0 hourly | bids: 20
+- skills: Proofreading, Editing, Content Creation, Content Development, Natural Language Processing, AI Content Editing
+- url: https://www.freelancer.com/projects/ai-content-editing/Multilingual-Response-Reviewers
+- I need multilingual freelancers to support a Generative AI project by reviewing and correcting AI-ge
 
 ## F8943 Primavera P6 Airport Device Schedule
 - found: 2026-12-27 11:31 | USD 250.0-750.0 fixed | bids: 4
@@ -3948,159 +4044,3 @@ updated: 2026-12-27 11:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Article Writing, Analytics, Content Writing
 - url: https://www.freelancer.com/projects/internet-marketing/Search-Visibility-for-Consulting
 - I need to improve how often my professional advice or consulting business appears in AI-generated an
-
-## F8285 Instagram Images for Food or Beauty
-- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 44
-- skills: Graphic Design, Photography, Photoshop, Illustrator, Illustration, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Instagram-Images-for-Food-Beauty
-- I need engaging Instagram images to promote food or beauty products. The visuals should be polished,
-
-## F8284 Engaging Social Media Content
-- found: 2026-12-24 12:32 | INR 750.0-1250.0 hourly | bids: 48
-- skills: Copywriting, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-writing/Engaging-Social-Media-Content-40881746
-- I need help writing engaging social media posts. The content should be clear, well written, and suit
-
-## F8283 Payment Collection Tracking System
-- found: 2026-12-24 12:32 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Payment Consulting, Payment Processing
-- url: https://www.freelancer.com/projects/payment-processing/Payment-Collection-Tracking-System
-- I need a simple payment monitoring system to help me follow up with clients, track dues, and manage 
-
-## F8282 Complete apartment GFC Sets 
-- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: AutoCAD, Interior Design, Autodesk Revit, Construction
-- url: https://www.freelancer.com/projects/3d-modelling/Complete-Apartment-Finishing-Work
-- We are looking for an experienced Interior GFC (Good for Construction) Drafting Specialist to prepar
-
-## F8281 Commission-Based Tech Client Acquisition
-- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Sales, Advertising, Agile Development, Account Management, Account Receivables Management, Account Payables Management
-- url: https://www.freelancer.com/projects/sales/Commission-Based-Tech-Client-Acquisition
-- I need commission-based client acquisition support to bring in professional service clients that nee
-
-## F8280 Design Ladakh Expedition Handbook
-- found: 2026-12-24 12:32 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Graphic Design, Photoshop, Adobe InDesign, Travel Writing, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/book-design/Design-Ladakh-Expedition-Handbook
-- # Complete Book Design & Typesetting for a 104-Page Travel Expedition Handbook **Project Type:** Fi
-
-## F8279 Chatters Wanted (Remote)
-- found: 2026-12-24 12:32 | USD 10.0-30.0 fixed | bids: 13
-- skills: Customer Service, Social Media Management
-- url: https://www.freelancer.com/projects/customer-service/Chatters-Wanted-Remote
-- Chatters Wanted (Remote). Hi, I'm ZEO KIM from SNS MASTER. We're looking for chatters to reply to 1:
-
-## F8278 B2B Product Catalogue Design
-- found: 2026-12-24 12:32 | INR 600.0-1500.0 fixed | bids: 24
-- skills: Graphic Design, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator, Visual Design
-- url: https://www.freelancer.com/projects/catalog-design/Product-Catalogue-Design-40881786
-- I need a professional B2B product catalogue designed, specifically for trade shows and as a download
-
-## F8277 Employment Verification Site Visit Toulon
-- found: 2026-12-24 12:32 | USD 50.0-70.0 fixed | bids: 0
-- skills: Photography, Project Management, Report Writing, Business Analysis, Customer Service, Documentation
-- url: https://www.freelancer.com/projects/field-research/Employment-Verification-Site-Visit
-- Employment Verification – Site Visit Need a Local representative to conduct a vist at the given loca
-
-## F8276 Creative Packaging Designer (CorelDRAW) for Pharma, Nutra, Ayurvedic and Cosmetics
-- found: 2026-12-24 12:32 | INR 600.0-1200.0 fixed | bids: 11
-- skills: Label Design, Packaging Design, CorelDRAW
-- url: https://www.freelancer.com/projects/packaging-design/Creative-Packaging-Designer-CorelDRAW
-- Wings Biotech LLP (Head Office: New Delhi), a pharmaceutical manufacturer, is looking for India-base
-
-## F8275 HOT STAR Cari Kerja Paruh Waktu Admin
-- found: 2026-12-24 12:32 | USD 2.0-8.0 hourly | bids: 1
-- skills: Data Processing, Data Entry, Excel, Web Search, Customer Service, Email Handling
-- url: https://www.freelancer.com/projects/administrative-support/Cari-Kerja-Paruh-Waktu-Admin
-- Saya mencari pekerjaan paruh waktu di bidang administrasi dan input data. Saya dapat membantu membal
-
-## F8274 Type English PDF Into Word
-- found: 2026-12-24 12:32 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Proofreading, Word, Content Writing, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/content-writing/Type-English-PDF-Into-Word
-- I need a simple English text PDF typed accurately into a Microsoft Word document. The final file sho
-
-## F8273 Tingkatkan Followers Instagram Bisnis -- 2
-- found: 2026-12-24 12:32 | USD 15.0-25.0 hourly | bids: 8
-- skills: Internet Marketing, SEO, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Tingkatkan-Followers-Instagram-Bisnis
-- Saya mencari seorang spesialis Instagram yang dapat membantu menaikkan jumlah pengikut akun saya sec
-
-## F8272 STAR Rekap Data Dokumen dan Laporan
-- found: 2026-12-24 12:32 | USD 250.0-750.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, Report Writing, Word, Data Analysis
-- url: https://www.freelancer.com/projects/microsoft-word/Rekap-Data-Dokumen-dan-Laporan
-- Saya membutuhkan bantuan untuk merekap dan mengolah data dokumen, laporan, atau administrasi menggun
-
-## F8271 STAR Google Sheets Text Entry online posting
-- found: 2026-12-24 12:32 | EUR 2.0-6.0 hourly | bids: 62
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Integration, Google Sheets
-- url: https://www.freelancer.com/projects/data-processing/Google-Sheets-Text-Entry-online
-- Google Sheets Text Entry—processing online accounts—fill forms accurately . online posting
-
-## F8270 HOT STAR Input Data Produk dan Stok
-- found: 2026-12-24 12:32 | USD 30.0-250.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, Web Search, Inventory Management, Data Cleansing
-- url: https://www.freelancer.com/projects/google-sheets/Input-Data-Produk-dan-Stok
-- Saya butuh pekerjaan paruh waktu jarak jauh, menginput dan mengelola data produk, stok, serta pesana
-
-## F8269 Remote European Software Developer Partnership
-- found: 2026-12-24 12:32 | USD 1500.0-3000.0 fixed | bids: 126
-- skills: Cloud Computing, Machine Learning (ML), Agile Development, Software Development, Data Science, Web Development
-- url: https://www.freelancer.com/projects/software-development/Remote-European-Software-Developer
-- Hi, I hope you're doing well. I'm reaching out to explore a potential long-term collaboration wit
-
-## F8268 Critical Information Literacy Proposal
-- found: 2026-12-24 11:32 | USD 30.0-250.0 fixed | bids: 16
-- skills: Research, Technical Writing, Report Writing, Research Writing, Proposal Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Critical-Information-Literacy-Proposal
-- I need a research proposal in the Social sciences area, focused on critical information literacy amo
-
-## F8267 Beginner Article Writer Needed
-- found: 2026-12-24 11:32 | USD 250.0-750.0 fixed | bids: 49
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/creative-writing/Beginner-Article-Writer-Needed
-- I need a new beginner-level article writer to create clear, engaging written content. Please have st
-
-## F8266 Informative Health Article Writer for Students
-- found: 2026-12-24 11:32 | USD 30.0-250.0 fixed | bids: 41
-- skills: Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Informative-Health-Article-Writer-for-40881693
-- I'm seeking a skilled writer to create an informative article on a health and wellness topic, specif
-
-## F8265 Convert Word Document to PDF
-- found: 2026-12-24 11:32 | INR 1250.0-2500.0 hourly | bids: 18
-- skills: Data Processing, Data Entry, Proofreading, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Word-Document-PDF-40881694
-- I need a Word document converted into a PDF while preserving the text and basic formatting accuratel
-
-## F8264 Contextual Backlinks for Hentai Manga
-- found: 2026-12-24 11:32 | INR 4000.0-8000.0 fixed | bids: 23
-- skills: Internet Marketing, SEO, Link Building, Content Writing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Contextual-Backlinks-for-Hentai-Manga
-- I need high-quality, permanent contextual dofollow backlinks for my hentai manga website. Links must
-
-## F8263 Business Skills eBook Writing -- 2
-- found: 2026-12-24 11:32 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Marketing, Ghostwriting, eBooks, Business Analysis, Book Writing, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Business-Skills-eBook-Writing
-- I need a well-written eBook focused on Business and marketing that teaches useful business skills to
-
-## F8262 Eye-Catching YouTube Promotional Designs
-- found: 2026-12-24 11:32 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Graphic Design, Photoshop, Marketing, YouTube, Advertisement Design, Creative Writing
-- url: https://www.freelancer.com/projects/youtube/Eye-Catching-YouTube-Promotional-Designs
-- I need modern, colourful, and professional YouTube designs to promote my products or services. The i
-
-## F8261 STAR Personal AI Photo Editing Tool
-- found: 2026-12-24 11:32 | USD 250.0-750.0 fixed | bids: 63
-- skills: Graphic Design, Photoshop, Illustrator, User Interface / IA, Photo Editing, AI Image Editing
-- url: https://www.freelancer.com/projects/ai-image-editing/Personal-Photo-Editing-Tool
-- I need a simple AI-powered tool for my own personal use that can edit photos. The tool should make p
-
-## F8260 STAR Prompt Engineering Research Internship
-- found: 2026-12-24 11:32 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Engineering, Research, Research Writing, AI Chatbot, AI Model Development, AI Research
-- url: https://www.freelancer.com/projects/ai-chatbot/Prompt-Engineering-Research-Internship
-- I need an intern to research and document effective prompt-writing methods, with a focus on prompts 
