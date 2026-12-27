@@ -1,5 +1,33 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 16:01 Istanbul
+updated: 2026-12-27 18:01 Istanbul
+
+## J1709 Precision Oncology Scientist (PhD) | Kanser Araştırmacıları İçin Klinik Genomik Kariyeri
+- MDT Molecular Decision Technologies | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4504724994
+
+## J1708 Fundraising & Investor Relations
+- Bounlu Labs | Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4504733561
+
+## J1707 Satış Elemanı
+- Atasa Danışmanlık | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4504727593
+
+## J1706 Regional Sales Executive-Aegean
+- Sonova Group | Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4475043554
+
+## J1705 موظف مبيعات
+- The Elite | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4504728433
+
+## J1704 Medical Head, Turkey
+- Medison Pharma | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4481684506
+
+## J1703 B2B Sales Manager
+- BlackBird Training Centre (BTC) | Istanbul, Türkiye | LinkedIn | found 2026-12-27 18:01
+- url: https://www.linkedin.com/jobs/view/4504733658
 
 ## J1702 Satış Temsilcisi
 - Dunapack Packaging - Prinzhorn Group | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-27 16:01
@@ -1172,31 +1200,3 @@ updated: 2026-12-27 16:01 Istanbul
 ## J1410 B2B Technical Business Development Manager
 - Turan-Cybernetics | Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
 - url: https://www.linkedin.com/jobs/view/4504569618
-
-## J1409 Area Sales Manager
-- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4502866481
-
-## J1408 Sales Group Manager (Retail)
-- Colin's | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4502854691
-
-## J1407 Sales & Business Development Manager (Influencer Marketing)
-- Circle9 Agency | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-21 12:01
-- url: https://www.linkedin.com/jobs/view/4502855787
-
-## J1406 Account Executive
-- WIN SOURCE | Türkiye | LinkedIn remote | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4493991682
-
-## J1405 Visa Operations Specialist (Polish Speaker)
-- VFS Global | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4504554972
-
-## J1404 Payroll and Personnel Administration Specialist, Expat
-- Karadeniz Holding | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4493892739
-
-## J1403 Satış Sonrası Hizmetler Bölge Yöneticisi
-- Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502858318

@@ -1958,82 +1958,20 @@
 "li:4505506622": 1798369268,
 "li:4506637633": 1798376476,
 "li:4485457931": 1798376476,
-"li:4498551650": 1798376476
+"li:4498551650": 1798376476,
+"li:4504733658": 1798383676,
+"li:4481684506": 1798383676,
+"li:4504728433": 1798383676,
+"li:4475043554": 1798383676,
+"li:4504727593": 1798383676,
+"li:4505513659": 1798383676,
+"li:4504733561": 1798383676,
+"li:4504724994": 1798383676
 },
-"counter": 1702,
-"last_run": 1798376476.803178,
+"counter": 1709,
+"last_run": 1798383676.0080552,
 "initialized": true,
 "sent": [
-{
-"num": "J1403",
-"title": "Satış Sonrası Hizmetler Bölge Yöneticisi",
-"company": "Randstad Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502858318",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1404",
-"title": "Payroll and Personnel Administration Specialist, Expat",
-"company": "Karadeniz Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4493892739",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1405",
-"title": "Visa Operations Specialist (Polish Speaker)",
-"company": "VFS Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504554972",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1406",
-"title": "Account Executive",
-"company": "WIN SOURCE",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493991682",
-"location": "Türkiye",
-"t": 1797836458,
-"asian": false
-},
-{
-"num": "J1407",
-"title": "Sales & Business Development Manager (Influencer Marketing)",
-"company": "Circle9 Agency",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502855787",
-"location": "Besiktas, Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
-{
-"num": "J1408",
-"title": "Sales Group Manager (Retail)",
-"company": "Colin's",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502854691",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
-{
-"num": "J1409",
-"title": "Area Sales Manager",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502866481",
-"location": "Istanbul, Türkiye",
-"t": 1797843666,
-"asian": false
-},
 {
 "num": "J1410",
 "title": "B2B Technical Business Development Manager",
@@ -4962,6 +4900,76 @@
 "url": "https://www.linkedin.com/jobs/view/4498551650",
 "location": "Bursa, Bursa, Türkiye",
 "t": 1798376476,
+"asian": false
+},
+{
+"num": "J1703",
+"title": "B2B Sales Manager",
+"company": "BlackBird Training Centre (BTC)",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504733658",
+"location": "Istanbul, Türkiye",
+"t": 1798383676,
+"asian": false
+},
+{
+"num": "J1704",
+"title": "Medical Head, Turkey",
+"company": "Medison Pharma",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4481684506",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798383676,
+"asian": false
+},
+{
+"num": "J1705",
+"title": "موظف مبيعات",
+"company": "The Elite",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504728433",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798383676,
+"asian": false
+},
+{
+"num": "J1706",
+"title": "Regional Sales Executive-Aegean",
+"company": "Sonova Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4475043554",
+"location": "Istanbul, Türkiye",
+"t": 1798383676,
+"asian": false
+},
+{
+"num": "J1707",
+"title": "Satış Elemanı",
+"company": "Atasa Danışmanlık",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504727593",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798383676,
+"asian": false
+},
+{
+"num": "J1708",
+"title": "Fundraising & Investor Relations",
+"company": "Bounlu Labs",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504733561",
+"location": "Istanbul, Türkiye",
+"t": 1798383676,
+"asian": false
+},
+{
+"num": "J1709",
+"title": "Precision Oncology Scientist (PhD) | Kanser Araştırmacıları İçin Klinik Genomik Kariyeri",
+"company": "MDT Molecular Decision Technologies",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504724994",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798383676,
 "asian": false
 }
 ]
