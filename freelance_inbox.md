@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 00:31 Istanbul
+updated: 2026-12-28 01:31 Istanbul
+
+## F9106 Capture India’s Everyday Moments
+- found: 2026-12-28 01:31 | GBP 10.0-20.0 fixed | bids: 2
+- skills: Photography, Branding, Photo Editing, Visual Arts, Sound Design, Creative Design
+- url: https://www.freelancer.com/projects/photography/Capture-India-Everyday-Moments
+- I need stunning and beautiful/unique, authentic photos from anywhere in India that capture real mome
+
+## F9105 STAR Shopify Subscription Growth Expert Needed
+- found: 2026-12-28 01:31 | INR 1500.0-12500.0 fixed | bids: 44
+- skills: Website Design, HTML, Shopify Templates, Shopify, Email Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing-strategy/Shopify-Subscription-Growth-Expert
+- Subscription expert for a new shopify store to add new monthly subscribers
+
+## F9104 Manage LinkedIn Engagement and Leads
+- found: 2026-12-28 01:31 | CAD 30.0-250.0 fixed | bids: 39
+- skills: Market Research, Digital Marketing, Content Marketing, Social Media Management, Brand Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Manage-LinkedIn-Engagement-Leads
+- I need support managing my LinkedIn account by monitoring messages and comments, responding appropri
+
+## F9103 Ready to Start Immediately
+- found: 2026-12-28 01:31 | USD 15.0-25.0 hourly | bids: 4
+- skills: Project Management, Time Management, Project Planning
+- url: https://www.freelancer.com/projects/project-management/Ready-Start-Immediately
+- I’m ready to award the project and begin right away. Please review the requirements with me once awa
+
+## F9102 Drive 1,000 Ebook Sales
+- found: 2026-12-28 01:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Advertising, Digital Marketing
+- url: https://www.freelancer.com/projects/amazon-ads/Drive-Ebook-Sales
+- I need a focused Amazon Ads campaign to help my ebook reach 1,000 sales, with the main priority of i
+
+## F9101 STAR Fix Python Appointment Bot Errors
+- found: 2026-12-28 01:31 | CAD 30.0-250.0 fixed | bids: 74
+- skills: Python, Linux, Web Scraping, Troubleshooting, Software Architecture, Software Testing
+- url: https://www.freelancer.com/projects/python/Fix-Python-Appointment-Bot-Errors
+- I am looking for an experienced developer to troubleshoot an existing Python-based appointment sched
 
 ## F9100 Revise Housing Construction Drawings
 - found: 2026-12-28 00:31 | USD 30.0-250.0 fixed | bids: 32
@@ -4146,51 +4182,3 @@ updated: 2026-12-28 00:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Sentiment Analysis, AI Development
 - url: https://www.freelancer.com/projects/data-annotation/Label-Text-Sentiment-for
 - I need help labeling text content, such as messages, reviews, or documents, to support AI training. 
-
-## F8409 Restore VitalPBX and Phone Service
-- found: 2026-12-25 00:31 | AUD 30.0-250.0 fixed | bids: 29
-- skills: Troubleshooting, Technical Support, VoIP, Telecommunications Engineering, Network Administration, SIP
-- url: https://www.freelancer.com/projects/voip/Restore-VitalPBX-Phone-Service
-- Our VitalPBX installation on an IONOS private server is down, and we currently have no landline acce
-
-## F8408 STAR Oji Luxe Online Shop Website
-- found: 2026-12-25 00:31 | USD 10.0-30.0 fixed | bids: 85
-- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, Interior Design, HTML
-- url: https://www.freelancer.com/projects/web-design/Oji-Luxe-Online-Shop-Website
-- I need a polished website for Oji Luxe Designs to showcase home decor, furniture, or luxury items. 
-
-## F8407 Health & Lifestyle Blog Writer
-- found: 2026-12-25 00:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Research, Blog, Ghostwriting, Article Writing, Health, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Health-Lifestyle-Blog-Writer
-- I need informative health and lifestyle blog articles written for general readers with little knowle
-
-## F8406 Niche Industry Backlink Specialist -- 2
-- found: 2026-12-25 00:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Niche-Industry-Backlink-Specialist-40882450
-- I'm seeking an expert in backlink building to enhance my website's visibility. Goals: - Attract bus
-
-## F8405 Niche Industry Backlink Specialist
-- found: 2026-12-25 00:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Niche-Industry-Backlink-Specialist
-- I'm seeking an expert in backlink building to enhance my website's visibility. Goals: - Attract bus
-
-## F8404 Illustrate Pip’s Helping Hat Storybook
-- found: 2026-12-25 00:31 | USD 15.0-25.0 hourly | bids: 14
-- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Creative Writing
-- url: https://www.freelancer.com/projects/character-design/Illustrate-Pip-Helping-Hat-Storybook
-- Pip’s Helping Hat ​Page 1 In the middle of Sunny Meadow lived a little bear named Pip. Pip wore a br
-
-## F8403 Custom Steel French Door Analysis
-- found: 2026-12-25 00:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Engineering, Building Architecture, Mechanical Engineering, Materials Engineering, Civil Engineering, Structural Engineering
-- url: https://www.freelancer.com/projects/materials-engineering/Custom-Steel-French-Door-Analysis
-- I need a comprehensive rational analysis for a custom double French-style front entry door. The door
-
-## F8402 Looking for a Contributor for AI Training Work
-- found: 2026-12-25 00:31 | USD 750.0-1500.0 fixed | bids: 2
-- skills: Communications, Account Management, Business Management
-- url: https://www.freelancer.com/projects/communications/Looking-for-Contributor-for-Training
-- Hi. Hope you are doing well. I am seeking a contributor to support AI training work for a growing p
