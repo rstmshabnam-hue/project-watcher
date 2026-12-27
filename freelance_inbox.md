@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 18:31 Istanbul
+updated: 2026-12-27 19:32 Istanbul
+
+## F9039 Fix ChatGPT Business Visibility
+- found: 2026-12-27 19:32 | EUR 8.0-30.0 fixed | bids: 37
+- skills: SEO, Social Media Marketing, Search Engine Marketing, Digital Marketing, Content Marketing, Google Ads
+- url: https://www.freelancer.com/projects/chatgpt/Fix-ChatGPT-Business-Visibility
+- ChatGPT Ads Not Working Everything is set up correctly, including the prompts, but when we enter th
+
+## F9038 Clean Modern Novel Typesetting
+- found: 2026-12-27 19:32 | INR 750.0-1250.0 hourly | bids: 4
+- skills: Publishing, Adobe InDesign, Brochure Design, Book Cover Design, Book Design, Print Design
+- url: https://www.freelancer.com/projects/book-design/Clean-Modern-Novel-Typesetting
+- I need a roughly 200-page novel or fiction book professionally typeset and laid out in Adobe InDesig
+
+## F9037 Poster Health Program
+- found: 2026-12-27 19:32 | USD 10.0-30.0 fixed | bids: 67
+- skills: Graphic Design, Poster Design, Canva
+- url: https://www.freelancer.com/projects/graphic-design/Poster-Health-Program
+- I need a clean, informative promotional poster in Malay for a health program. The design should look
+
+## F9036 Educational Toy Label Design
+- found: 2026-12-27 19:32 | INR 1500.0-12500.0 fixed | bids: 33
+- skills: Graphic Design, Illustration, Corporate Identity, Covers & Packaging, Brochure Design, Creative Design
+- url: https://www.freelancer.com/projects/label-design/Educational-Toy-Label-Design
+- I'm looking for a creative designer to create a label for an educational or craft toy. The label sho
+
+## F9035 Amend Family Court Parenting Application
+- found: 2026-12-27 19:32 | AUD 10.0-30.0 fixed | bids: 11
+- skills: Legal Research, Legal Writing, Family Law, Legal Assistance, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-writing/Amend-Family-Court-Parenting-Application
+- I need an amended initiating application prepared for the Family Court, Division 2. The amendment mu
+
+## F9034 Authorized Vehicle Connection Search
+- found: 2026-12-27 19:32 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Data Processing, Data Entry, Research, Data Visualization, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/research/Authorized-Vehicle-Connection-Search
+- I need an authorized vehicle records investigation to identify vehicles connected to a person or bus
+
+## F9033 Website Copy for Online Sales
+- found: 2026-12-27 19:32 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Website-Copy-for-Online-Sales
+- I need clear, professional website content written in simple, engaging language for my Home, About, 
+
+## F9032 Bold Maybelline Lipstick Story Ad
+- found: 2026-12-27 19:32 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Graphic Design, Photoshop, Branding, Illustration, Advertisement Design, Creative Writing
+- url: https://www.freelancer.com/projects/advertisement-design/Bold-Maybelline-Lipstick-Story
+- I need a compelling Maybelline lipstick story ad designed to encourage young adults who follow beaut
+
+## F9031 Formal Business Support Letter
+- found: 2026-12-27 19:32 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Proposal Writing, Content Writing
+- url: https://www.freelancer.com/projects/business-writing/Formal-Business-Support-Letter
+- I need a formal business letter written or edited to request information or support. The final docum
+
+## F9030 STAR Excel Data Entry from Scans
+- found: 2026-12-27 19:32 | USD 15.0-25.0 hourly | bids: 36
+- skills: Data Processing, Data Entry, Excel, Transcription, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-from-Scans-40885710
+- I have a collection of scanned images that need to be transcribed accurately into an Excel spreadshe
+
+## F9029 Fix ChatGPT Google Business Visibility
+- found: 2026-12-27 19:32 | EUR 8.0-30.0 fixed | bids: 43
+- skills: Internet Marketing, SEO, Marketing, Google Analytics, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/chatgpt/Fix-ChatGPT-Google-Business-Visibility
+- CHATGPT is not finding my Google My Business. When somebody gets my company recommended in Chatgpt
+
+## F9028 Promote My Engineering Udemy Course
+- found: 2026-12-27 19:32 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Internet Marketing, Twitter, Facebook Marketing, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Promote-Engineering-Udemy-Course
+- I need to promote and sell my Udemy course on AI and simulation engineering for mechanical engineeri
+
+## F9027 STAR Multi-Agent AI Workplace Platform
+- found: 2026-12-27 19:32 | USD 250.0-750.0 fixed | bids: 114
+- skills: AI Chatbot Development, AI Model Development, AI Development, AI Agents, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-agents/Multi-Agent-Workplace-Platform
+- I need a workplace platform where internal team members and selected clients can easily set up, conn
 
 ## F9026 Manual Vyapar Sales Invoice Creation
 - found: 2026-12-27 18:31 | INR 750.0-1250.0 hourly | bids: 6
@@ -4098,69 +4176,3 @@ updated: 2026-12-27 18:31 Istanbul
 - skills: Audio Services, Music, Voice Talent, Sound Design, Voice Over, Audio Engineering
 - url: https://www.freelancer.com/projects/voice-over/Bluesy-Vocalist-for-Songs
 - I'm seeking a smokey alto American female vocalist to bring my AI-generated songs to life. Require
-
-## F8343 STAR Extract Website Contact Details
-- found: 2026-12-24 18:31 | USD 10.0-100.0 fixed | bids: 137
-- skills: Python, Data Entry, Excel, Web Scraping, Data Mining, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Website-Contact-Details
-- I need contact details collected from website pages, including names, email addresses, and phone num
-
-## F8342 Health and Lifestyle Content Writers
-- found: 2026-12-24 18:31 | INR 750.0-1250.0 hourly | bids: 36
-- skills: Copywriting, Ghostwriting, Article Writing, Health, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Health-Lifestyle-Content-Writers
-- I need skilled English content writers to create clear, engaging, and well-researched content for th
-
-## F8341 HOT STAR Complete OPC MCA Compliance Support
-- found: 2026-12-24 18:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Accounting, Excel, Finance, Intuit QuickBooks, Tax, Compliance
-- url: https://www.freelancer.com/projects/tax/Complete-OPC-MCA-Compliance-Support
-- I need complete annual compliance support for my One Person Company (OPC), including ROC filings, ta
-
-## F8340 Custom Pole Barn Construction
-- found: 2026-12-24 18:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Building Architecture, Building Design, Architecture
-- url: https://www.freelancer.com/projects/building-architecture/Custom-Pole-Barn-Construction
-- I need a pole barn built primarily for storing one or two vehicles or large pieces of equipment. E
-
-## F8339 CV Typing Service
-- found: 2026-12-24 18:31 | USD 250.0-750.0 fixed | bids: 64
-- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Resumes
-- url: https://www.freelancer.com/projects/copy-typing/Typing-Service-40882138
-- I need my rough draft CV typed up smoothly. It's currently in a Word document. Please type it exactl
-
-## F8338 Publish Content on Instagram
-- found: 2026-12-24 18:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing, Content Strategy, Social Media Copy
-- url: https://www.freelancer.com/projects/content-creation/Publish-Content-Instagram
-- I have content ready to publish on my Instagram page. I need it uploaded and formatted appropriately
-
-## F8337 Grape Drying Oil Label Design
-- found: 2026-12-24 18:31 | INR 600.0-25000.0 fixed | bids: 30
-- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Product Design, Label Design
-- url: https://www.freelancer.com/projects/label-design/Grape-Drying-Oil-Label-Design
-- I need a clear, professional product label for a cleaning or treatment product: fruit drying oil use
-
-## F8336 Remote Online Chat Specialist ( Nigeria )
-- found: 2026-12-24 18:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Training, Ghostwriting, Article Writing, Research Writing, Content Writing, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Remote-Online-Chat-Specialist
-- Andelu Global Careers is a company based in Singapore that offers online services globally, focusing
-
-## F8335 HOT STAR Data Entry and Copywriting Support
-- found: 2026-12-24 18:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Copywriting, Data Entry, Proofreading, Excel, Technical Writing, Copy Typing
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882172
-- I need help with data entry and copywriting tasks. The work may involve accurately organizing inform
-
-## F8334 Rewrite Academic Paper Content
-- found: 2026-12-24 18:31 | USD 8.0-15.0 hourly | bids: 64
-- skills: Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/ai-content-editing/Rewrite-Academic-Paper-Content
-- I need AI-generated content rewritten for an academic paper. The revised writing should be clear, or
-
-## F8333 STAR AI Technical Communication Specialist – Code Evaluation & Interview Coaching
-- found: 2026-12-24 18:31 | USD 250.0-750.0 fixed | bids: 60
-- skills: Python, Technical Writing, AI Chatbot Development, AI Chatbot, AI Model Development, AI Development
-- url: https://www.freelancer.com/projects/ai-chatbot/Technical-Communication-Specialist-Code
-- I'm looking for someone who understands AI-powered software development, code evaluation, and techni
