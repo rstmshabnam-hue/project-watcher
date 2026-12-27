@@ -1,5 +1,25 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 22:01 Istanbul
+updated: 2026-12-28 00:01 Istanbul
+
+## J1727 Satış ve Pazarlama Uzmanı
+- Mekem Robot | Kayseri, Kayseri, Türkiye | LinkedIn remote | found 2026-12-28 00:01
+- url: https://www.linkedin.com/jobs/view/4504732861
+
+## J1726 KIDEMLİ ENERJİ YÖNETİM SİSTEMLERİ SATIŞ VE İŞ GELİŞTİRME UZMANI
+- FOA Yazılım A.Ş. – Konya | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-28 00:01
+- url: https://www.linkedin.com/jobs/view/4497944518
+
+## J1725 Müşteri İlişkileri Sorumlusu
+- Joker Ofis | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-28 00:01
+- url: https://www.linkedin.com/jobs/view/4504736860
+
+## J1724 Proje Satış Uzmanı
+- Dekorlim | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 00:01
+- url: https://www.linkedin.com/jobs/view/4504736892
+
+## J1723 Saha Satış ve Partner Geliştirme Uzmanı
+- Hobiva | Istanbul, Türkiye | LinkedIn | found 2026-12-28 00:01
+- url: https://www.linkedin.com/jobs/view/4504747481
 
 ## J1722 Senior AI/LLM Data Scientist in Agentic AI
 - ING Hubs Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-27 22:01
@@ -1180,23 +1200,3 @@ updated: 2026-12-27 22:01 Istanbul
 ## J1428 Müşteri İlişkileri Uzmanı (Outbound / B2B) (Asian side)
 - Farmazon | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
 - url: https://www.linkedin.com/jobs/view/4502880364
-
-## J1427 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4502874681
-
-## J1426 İhracat Satış Sorumlusu
-- Ermak Gıda | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4504592237
-
-## J1425 Perakende Kanal Uzmanı (Key Account Executive) (Asian side)
-- WIWIFY | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4502873074
-
-## J1424 Trakya Bölgesi / Ticari Müşteri İlişkileri Yöneticisi
-- TEB | Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4502871756
-
-## J1423 Territory & Digital Engagement Executive - Malatya
-- Philip Morris International | Malatya, Türkiye | LinkedIn remote | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4504587226
