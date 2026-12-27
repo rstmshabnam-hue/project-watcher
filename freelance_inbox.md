@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 02:31 Istanbul
+updated: 2026-12-27 03:31 Istanbul
+
+## F8871 Streamline Freelancer Job Posting
+- found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 83
+- skills: Project Management, User Interface / IA, Agile Development, Web Development, Content Management System (CMS), User Experience Research
+- url: https://www.freelancer.com/projects/user-experience-research/Streamline-Freelancer-Job-Posting
+- I need to improve an existing freelancer platform, with a focus on making it easier for clients to c
+
+## F8870 STAR Build a Modern Online Store
+- found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 80
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Product Management, Website Management
+- url: https://www.freelancer.com/projects/web-development/Build-Modern-Online-Store-40884835
+- I need an online store built with a clean, user-friendly design that makes it easy for customers to 
+
+## F8869 STAR Otomatisasi Status Pesanan WhatsApp
+- found: 2026-12-27 03:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Project Management, Software Development, Web Development, Backend Development, Automation, Database Management
+- url: https://www.freelancer.com/projects/automation/Otomatisasi-Status-Pesanan-WhatsApp
+- Saya membutuhkan sistem otomatisasi WhatsApp untuk mengirim pembaruan status pesanan kepada pelangga
+
+## F8868 STAR Virtual Assistant for Admin Support
+- found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Project Management, Data Entry, Excel, Report Writing, Virtual Assistant, CRM
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Admin-Support-40884827
+- I need reliable administrative and virtual assistant support to keep daily operations organized and 
+
+## F8867 STAR Shopify Store Setup for Physical Products
+- found: 2026-12-27 03:31 | AUD 250.0-750.0 fixed | bids: 161
+- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-for-Physical-40884838
+- I need a complete Shopify store setup to sell physical products. I want to sell radios and need help
+
+## F8866 STAR Estimate Private Business Collaboration Platform
+- found: 2026-12-27 03:31 | USD 10.0-30.0 fixed | bids: 78
+- skills: Project Management, Software Architecture, Software Development, Database Development, Web Development, Full Stack Development
+- url: https://www.freelancer.com/projects/full-stack-development/Estimate-Private-Business-Collaboration
+- I am seeking an experienced full-stack developer or development team to provide a comprehensive deve
 
 ## F8865 Find Buyers for Writing Projects
 - found: 2026-12-27 02:31 | USD 250.0-750.0 fixed | bids: 16
@@ -4062,33 +4098,3 @@ updated: 2026-12-27 02:31 Istanbul
 - skills: Graphic Design, Illustrator, Powerpoint, Typography, Infographics, Creative Design
 - url: https://www.freelancer.com/projects/google-slides/Creative-Presentation-Designer-Needed
 - We are looking for a creative and detail-oriented Presentation Designer to help us create profession
-
-## F8188 Nationwide Classified Ads Campaign
-- found: 2026-12-24 02:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Advertising, Classifieds Posting, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Nationwide-Classified-Ads-Campaign
-- I need a classified ads specialist to create and manage an effective campaign that helps my local bu
-
-## F8187 Organic Cotton Sleepwear Tech Pack
-- found: 2026-12-24 02:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Graphic Design, Fashion Design, Pattern Making, Textile Engineering, Embroidery, Fashion Consulting
-- url: https://www.freelancer.com/projects/garment-construction/Organic-Cotton-Sleepwear-Tech-Pack
-- Looking for an experienced technical fashion designer and tech pack specialist for a women’s organic
-
-## F8186 STAR Personal Assistant for Online Data Entry
-- found: 2026-12-24 02:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-for-Online-Data
-- I need a reliable personal assistant to support me with online research and data entry. The main foc
-
-## F8185 Boost Pest Control Maps Ranking
-- found: 2026-12-24 02:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-Pest-Control-Maps-Ranking
-- I need to improve my pest control business’s visibility on Google Maps, with the main goal of genera
-
-## F8184 STAR UAE Local SEO & AI Search Expert
-- found: 2026-12-24 02:31 | INR 12500.0-37500.0 fixed | bids: 36
-- skills: Internet Marketing, SEO, Link Building, HTML, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/nextjs/UAE-Local-SEO-Search-Expert
-- Local SEO, Google Maps & AI Search Specialist Location: Remote (India) – Supporting UAE Operations E
