@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 01:31 Istanbul
+updated: 2026-12-28 02:31 Istanbul
+
+## F9111 Custom Drone Software Setup
+- found: 2026-12-28 02:31 | USD 750.0-1500.0 fixed | bids: 30
+- skills: Troubleshooting, Software Architecture, Technical Support, Debugging, Drone Inspection, Drone Piloting
+- url: https://www.freelancer.com/projects/drone-inspection/Custom-Drone-Software-Setup
+- I need an expert to help set up software, test a heavy-lift drone, assembling and wiring the drone. 
+
+## F9110 Ecological Impact Assessment Fieldwork
+- found: 2026-12-28 02:31 | AUD 250.0-750.0 fixed | bids: 0
+- skills: Ecological Consulting, Environmental Assessment
+- url: https://www.freelancer.com/projects/ecological-consulting/Ecological-Impact-Assessment-Fieldwork
+- I need ecology fieldwork completed to assess the environmental impact of a building, housing, or com
+
+## F9109 STAR Business Website Design
+- found: 2026-12-28 02:31 | USD 250.0-750.0 fixed | bids: 117
+- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-design/Business-Website-Design-40886096
+- I need a business website designed to present my company professionally online. The site should have
+
+## F9108 STAR Generate Medium Business Decision-Maker Leads
+- found: 2026-12-28 02:31 | USD 8.0-15.0 hourly | bids: 26
+- skills: Data Entry, Excel, Leads, Web Search, Email Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Generate-Medium-Business-Decision-Maker
+- I need a targeted lead list of business owners and decision-makers at medium-sized companies. Each v
+
+## F9107 Post the replies we write on our brand's X account, 10 minutes a day
+- found: 2026-12-28 02:31 | USD 30.0-75.0 fixed | bids: 21
+- skills: Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Post-the-replies-write-our
+- I'm looking for someone to post replies on X for our brand, about 10 minutes a day. We find the post
 
 ## F9106 Capture India’s Everyday Moments
 - found: 2026-12-28 01:31 | GBP 10.0-20.0 fixed | bids: 2
@@ -4146,39 +4176,3 @@ updated: 2026-12-28 01:31 Istanbul
 - skills: Web Security, Software Architecture, OCR, Data Analytics, Full Stack Development, Database Design
 - url: https://www.freelancer.com/projects/full-stack-development/Pengembangan-Aplikasi-Web-Rekrutmen
 - Judul Proyek: Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API 
-
-## F8415 Increase BookMyShow Event Interest
-- found: 2026-12-25 01:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing/Increase-BookMyShow-Event-Interest
-- I need to increase genuine interest and visibility for my music concerts and live shows listed on Bo
-
-## F8414 USPS Pickup, Packing and Drop-Off
-- found: 2026-12-25 01:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Logistics, Inventory Management, Delivery, Customer Service, Packing & Shipping, Shipping
-- url: https://www.freelancer.com/projects/logistics-shipping/USPS-Pickup-Packing-Drop-Off
-- I need someone in the US to pick up a shipment from a business or office, securely pack the items, a
-
-## F8413 Check Active US Arrest Warrant
-- found: 2026-12-25 01:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Legal Research, Compliance, Legal Writing, Legal Assistance, Criminal Law, Legal Analysis
-- url: https://www.freelancer.com/projects/legal-consultation/Check-Active-Arrest-Warrant
-- I need help checking whether I have an active arrest warrant in the United States using legitimate, 
-
-## F8412 Riscrittura Articolo Wikipedia Neutrale
-- found: 2026-12-25 01:31 | EUR 250.0-750.0 fixed | bids: 26
-- skills: Research, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/proofreading/Riscrittura-Articolo-Wikipedia-Neutrale
-- You rewrite a Wikipedia article from scratch, improving its style and clarity without altering the v
-
-## F8411 UAE Legal Help for Loan Recovery
-- found: 2026-12-25 01:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Corporate Law
-- url: https://www.freelancer.com/projects/litigation-expert/UAE-Legal-Help-for-Loan
-- I'm seeking a lawyer based in Dubai, UAE, to assist in recovering a business loan that has not been 
-
-## F8410 Label Text Sentiment for AI
-- found: 2026-12-25 01:31 | USD 15.0-25.0 hourly | bids: 44
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Sentiment Analysis, AI Development
-- url: https://www.freelancer.com/projects/data-annotation/Label-Text-Sentiment-for
-- I need help labeling text content, such as messages, reviews, or documents, to support AI training. 
