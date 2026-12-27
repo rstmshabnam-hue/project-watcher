@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 10:31 Istanbul
+updated: 2026-12-27 11:31 Istanbul
+
+## F8943 Primavera P6 Airport Device Schedule
+- found: 2026-12-27 11:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Environmental Engineering, Project Planning
+- url: https://www.freelancer.com/projects/project-planning/Primavera-Airport-Device-Schedule
+- I need a Primavera P6 schedule for installing environmental monitoring and RVM devices at an airport
+
+## F8942 HOT STAR Worldwide Job Search Research & Direct Application Links
+- found: 2026-12-27 11:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Project Management, Data Entry, Research, Excel, Virtual Assistant, Web Search
+- url: https://www.freelancer.com/projects/linkedin/Worldwide-Job-Search-Research-Direct
+- I am looking for a freelancer to research and provide employment opportunities from any available so
+
+## F8941 Transcribe Handwritten PDF to Word
+- found: 2026-12-27 11:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Transcribe-Handwritten-PDF-Word-40885218
+- I need a handwritten PDF transcribed accurately into a Microsoft Word document. The handwriting is m
+
+## F8940 Promotional Articles for Physical Products
+- found: 2026-12-27 11:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Copywriting, Sales, Marketing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/sales/Promotional-Articles-for-Physical
+- I need engaging, sales-focused articles to promote a physical product and encourage purchases from n
+
+## F8939 Sales Partner | US, UK, EU, Australia, Middle East | 10% Commission
+- found: 2026-12-27 11:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Research, Sales, Business Analysis, Market Research, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/business-development/Sales-Partner-Australia-Middle-East
+- Sales Partner | US, UK, EU, Australia, Middle East | 10% Commission Growth Bricks builds booking sy
+
+## F8938 Close Global B2B Web Projects
+- found: 2026-12-27 11:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Website Design, Internet Marketing, Shopping Cart Integration, Sales, eCommerce, Web Development
+- url: https://www.freelancer.com/projects/sales/Close-Global-Web-Projects
+- I need a self-motivated Sales Closer to help my growing web development agency secure international 
+
+## F8937 STAR Excel Data Cleanup and Dashboard
+- found: 2026-12-27 11:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Excel-Data-Cleanup-Dashboard
+- I need my raw Excel/CSV data cleaned, organized, and converted into a clear summary report with an i
+
+## F8936 STAR Excel Date Validation Setup
+- found: 2026-12-27 11:31 | USD 15.0-25.0 hourly | bids: 23
+- skills: Visual Basic, Data Processing, Excel, Software Architecture, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Date-Validation-Setup-40885255
+- I need data validation configured in an Excel file so users can enter dates only in MM/DD/YYYY forma
+
+## F8935 White-Hat Google Reviews Growth Specialist
+- found: 2026-12-27 11:31 | USD 2.0-8.0 hourly | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/White-Hat-Google-Reviews-Growth
+- Google reviews specialist, white hat only I run a mobile mechanic business with locations in severa
+
+## F8934 Local SEO for Home Services
+- found: 2026-12-27 11:31 | USD 2.0-8.0 hourly | bids: 47
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-website-optimizer/Local-SEO-for-Home-Services
+- I need local SEO support for my home and repair services business to generate more local calls and e
+
+## F8933 تطوير منصة عربية لخدمات الذكاء الاصطناعي
+- found: 2026-12-27 11:31 | USD 5000.0-10000.0 fixed | bids: 100
+- skills: Website Design, Web Security, Website Testing, Social Media Marketing, Social Media Management, Backend Development
+- url: https://www.freelancer.com/projects/website-design/project-40885216
+- # طلب عرض فني ومالي (RFP) ## تطوير منصة عربية متكاملة لخدمات الذكاء الاصطناعي ### 1. نبذة عن المشرو
+
+## F8932 Review Agents and Hiring Options
+- found: 2026-12-27 11:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Project Management, Research, Technical Writing, Report Writing, Research Writing, Account Management
+- url: https://www.freelancer.com/projects/project-management/Review-Agents-Hiring-Options
+- I need you to review freelancer.com/agents and help me understand the available options for completi
+
+## F8931 HOT STAR Workflow Productivity Assistant / Deep Work / Virtual Assistance
+- found: 2026-12-27 11:31 | INR 400.0-750.0 hourly | bids: 5
+- skills: Project Management, Time Management, Microsoft Office, Google Sheets, Automation, AI Consulting
+- url: https://www.freelancer.com/projects/ai-workflow-automation/Workflow-Productivity-Assistant-Deep
+- Virtual Assistance / Deep Work / IT / AI With over 14 years of experience , I have successfully dr
+
+## F8930 Voyage Rituals T-Shirt Illustration
+- found: 2026-12-27 11:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Graphic Design, Photoshop, Illustration, T-Shirts, Creative Design, Digital Art
+- url: https://www.freelancer.com/projects/vector-design/Voyage-Rituals-Shirt-Illustration
+- Hi! I'd like to commission a single illustration for a T-shirt for my travel page, Voyage Rituals (@
 
 ## F8929 Fix PDF Form Layout
 - found: 2026-12-27 10:31 | INR 750.0-1250.0 hourly | bids: 27
@@ -4020,99 +4104,3 @@ updated: 2026-12-27 10:31 Istanbul
 - skills: Engineering, Research, Research Writing, AI Chatbot, AI Model Development, AI Research
 - url: https://www.freelancer.com/projects/ai-chatbot/Prompt-Engineering-Research-Internship
 - I need an intern to research and document effective prompt-writing methods, with a focus on prompts 
-
-## F8259 International University Accreditation Research
-- found: 2026-12-24 10:31 | USD 10.0-30.0 fixed | bids: 22
-- skills: Research, Research Writing, Web Search, Internet Research, Academic Research
-- url: https://www.freelancer.com/projects/academic-research/International-University-Accreditation
-- I need help identifying a recognized international accreditation body that can accredit my entire TR
-
-## F8258 Teach UPSC CSE Online
-- found: 2026-12-24 10:31 | INR 400.0-750.0 hourly | bids: 0
-- skills: Education & Tutoring, Educational Research, Content Creation, Public Speaking
-- url: https://www.freelancer.com/projects/education-tutoring/Teach-UPSC-CSE-Online
-- I need dynamic educators to teach UPSC CSE subjects remotely, with subject allocation based on your 
-
-## F8257 STAR Digital Fraud Recovery Platform
-- found: 2026-12-24 10:31 | USD 250.0-750.0 fixed | bids: 83
-- skills: Machine Learning (ML), Software Development, Blockchain, Data Analysis, Fraud Detection, Digital Forensics
-- url: https://www.freelancer.com/projects/fraud-detection/Digital-Fraud-Recovery-Platform
-- There are far too many digital scams and fraudsters operating in Kenya, and the situation is becomin
-
-## F8256 English PDF Copy Typing
-- found: 2026-12-24 10:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Copy Typing
-- url: https://www.freelancer.com/projects/proofreading/English-PDF-Copy-Typing
-- I need English PDF content copied accurately into an editable file. Please ensure the text is typed 
-
-## F8255 Freelance SaaS Sales Partner – Inventory, Invoice & POS Software
-- found: 2026-12-24 10:31 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: Research, Sales, Marketing, Sales Promotion, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/saas/Freelance-SaaS-Sales-Partner-Inventory
-- MAMUSHITH TECH WORLD is a SaaS company helping businesses streamline their operations with practical
-
-## F8254 STAR Drive Website Purchases With Meta Ads
-- found: 2026-12-24 10:31 | INR 12500.0-37500.0 fixed | bids: 51
-- skills: Graphic Design, Advertising, Landing Pages, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Drive-Website-Purchases-With-Meta
-- I need Meta sales ads set up and optimized to generate more online purchases for my services or book
-
-## F8253 Create My Income Growth Plan
-- found: 2026-12-24 10:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Data Entry, Customer Support, Powerpoint, Microsoft Office
-- url: https://www.freelancer.com/projects/data-entry/Create-Income-Growth-Plan
-- I need a practical plan to increase my income by finding a better-paying job. I am not currently wor
-
-## F8252 Inspiring Healthcare Articles writer Required
-- found: 2026-12-24 10:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Inspiring-Healthcare-Articles-writer-40881661
-- I'm seeking skilled writers to create original articles on healthcare targeting the general public t
-
-## F8251 JioMart Skincare Listing Proofreading
-- found: 2026-12-24 10:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/content-writing/JioMart-Skincare-Listing-Proofreading
-- I need JioMart skincare product listings reviewed for data accuracy and proofreading, with careful a
-
-## F8250 STAR Copy Website Content Into Excel
-- found: 2026-12-24 10:31 | USD 250.0-750.0 fixed | bids: 33
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Extraction, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Copy-Website-Content-Into-Excel-40881644
-- I need all text from every page of a website copied accurately into an Excel file. Please create a s
-
-## F8249 STAR Excel Worksheets to PDFs
-- found: 2026-12-24 10:31 | INR 12500.0-37500.0 fixed | bids: 20
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Excel-Worksheets-PDFs
-- I need an Excel workbook converted into separate PDF files, with each worksheet saved as its own PDF
-
-## F8248 Drive Store Visits With GMB Ads
-- found: 2026-12-24 10:31 | INR 600.0-1500.0 fixed | bids: 31
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Drive-Store-Visits-With-GMB
-- I need Google Business Profile ads set up and managed for my shop or retail store. The main goal is 
-
-## F8247 Google Ads Campaign for Kerala Leads
-- found: 2026-12-24 10:31 | INR 600.0-1500.0 fixed | bids: 31
-- skills: Google Adwords, Marketing, Advertising, Google Analytics, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Campaign-for-Kerala
-- I need to advertise my businesss on google for a specific region in Kerala, India. It should show a 
-
-## F8246 Improve Brand Name Google Rankings
-- found: 2026-12-24 10:31 | USD 30.0-250.0 fixed | bids: 105
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Search Engine Marketing
-- url: https://www.freelancer.com/projects/search-engine-marketing/Improve-Brand-Name-Google-Rankings
-- I need SEO support to improve my brand-name search visibility on Google. Currently, my website does 
-
-## F8245 STAR Medical Claims API Platform
-- found: 2026-12-24 10:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Azure, .NET Core, API Development, Microservices
-- url: https://www.freelancer.com/projects/dot-net-core/Medical-Claims-API-Platform
-- I need an end-to-end REST API for a medical insurance claims and adjudication platform, built with .
-
-## F8244 Modern Birthday Invitation Design -- 2
-- found: 2026-12-24 10:31 | INR 600.0-1000.0 fixed | bids: 40
-- skills: Graphic Design, Branding, Typography, Invitation Design, Digital Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/invitation-design/Modern-Birthday-Invitation-Design-40881618
-- I’m looking for a talented designer to craft a sleek, modern birthday invitation that feels fresh an
