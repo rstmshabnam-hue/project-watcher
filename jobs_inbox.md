@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 02:01 Istanbul
+updated: 2026-12-27 04:01 Istanbul
+
+## J1692 Spor Eğitmeni
+- BOS TRAINING PRIVATE CLUB | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-27 04:01
+- url: https://www.linkedin.com/jobs/view/4504704847
 
 ## J1691 Özel Eğitim Öğretmeni
 - MUTLULUĞUN ADRESİ ÖZEL EĞİTİM VE REHABİLİTASYON MERKEZİ | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-27 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-27 02:01 Istanbul
 ## J1393 Sales Executive – Türkiye
 - Virasoft Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502853560
-
-## J1392 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502841914
