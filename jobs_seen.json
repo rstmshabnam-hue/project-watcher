@@ -1974,72 +1974,18 @@
 "li:4504731892": 1798390898,
 "li:4504741461": 1798390898,
 "li:4504732804": 1798390898,
-"li:4480067424": 1798390898
+"li:4480067424": 1798390898,
+"li:4504752055": 1798398069,
+"li:4504742505": 1798398069,
+"li:4504745364": 1798398069,
+"li:4499136855": 1798398069,
+"li:4504733972": 1798398069,
+"li:4504748232": 1798398069
 },
-"counter": 1716,
-"last_run": 1798390898.8402648,
+"counter": 1722,
+"last_run": 1798398069.256909,
 "initialized": true,
 "sent": [
-{
-"num": "J1417",
-"title": "Key Account Manager",
-"company": "Kaspersky",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503672160",
-"location": "Istanbul, Türkiye",
-"t": 1797850861,
-"asian": false
-},
-{
-"num": "J1418",
-"title": "Account Executive",
-"company": "ÜNİTE Edelman",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502861570",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797850861,
-"asian": false
-},
-{
-"num": "J1419",
-"title": "Üretim Müdürü",
-"company": "ARFEN CONSTRUCTION",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502856968",
-"location": "Boyalık, Istanbul, Türkiye",
-"t": 1797850861,
-"asian": false
-},
-{
-"num": "J1420",
-"title": "Finans Yöneticisi",
-"company": "RK YAPİ MÜHENDİSLİK",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502875429",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797850861,
-"asian": true
-},
-{
-"num": "J1421",
-"title": "Full-Cycle Account Executive (TR)",
-"company": "Hardal",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503649811",
-"location": "Türkiye",
-"t": 1797850861,
-"asian": false
-},
-{
-"num": "J1422",
-"title": "Account Executive（Cleaning Equipment）",
-"company": "Pudu Robotics",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4477804356",
-"location": "Türkiye",
-"t": 1797850861,
-"asian": false
-},
 {
 "num": "J1423",
 "title": "Territory & Digital Engagement Executive - Malatya",
@@ -4978,6 +4924,66 @@
 "url": "https://www.linkedin.com/jobs/view/4480067424",
 "location": "Ankara, Ankara, Türkiye",
 "t": 1798390898,
+"asian": false
+},
+{
+"num": "J1717",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504752055",
+"location": "Greater Istanbul",
+"t": 1798398069,
+"asian": false
+},
+{
+"num": "J1718",
+"title": "Expert Lead Transformation",
+"company": "ING Hubs Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504742505",
+"location": "Istanbul, Türkiye",
+"t": 1798398069,
+"asian": false
+},
+{
+"num": "J1719",
+"title": "Creative Account & AI Production Lead",
+"company": "Future is Now",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504745364",
+"location": "Istanbul, Türkiye",
+"t": 1798398069,
+"asian": false
+},
+{
+"num": "J1720",
+"title": "Dijital Medya ve WordPress Uzmanı",
+"company": "Gold City Medical Center",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499136855",
+"location": "Istanbul, Türkiye",
+"t": 1798398069,
+"asian": false
+},
+{
+"num": "J1721",
+"title": "Müşteri Operasyon Uzmanı",
+"company": "Home&endra",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504733972",
+"location": "Istanbul, Türkiye",
+"t": 1798398069,
+"asian": false
+},
+{
+"num": "J1722",
+"title": "Senior AI/LLM Data Scientist in Agentic AI",
+"company": "ING Hubs Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504748232",
+"location": "Istanbul, Türkiye",
+"t": 1798398069,
 "asian": false
 }
 ]

@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 20:01 Istanbul
+updated: 2026-12-27 22:01 Istanbul
+
+## J1722 Senior AI/LLM Data Scientist in Agentic AI
+- ING Hubs Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-27 22:01
+- url: https://www.linkedin.com/jobs/view/4504748232
+
+## J1721 Müşteri Operasyon Uzmanı
+- Home&endra | Istanbul, Türkiye | LinkedIn | found 2026-12-27 22:01
+- url: https://www.linkedin.com/jobs/view/4504733972
+
+## J1720 Dijital Medya ve WordPress Uzmanı
+- Gold City Medical Center | Istanbul, Türkiye | LinkedIn | found 2026-12-27 22:01
+- url: https://www.linkedin.com/jobs/view/4499136855
+
+## J1719 Creative Account & AI Production Lead
+- Future is Now | Istanbul, Türkiye | LinkedIn | found 2026-12-27 22:01
+- url: https://www.linkedin.com/jobs/view/4504745364
+
+## J1718 Expert Lead Transformation
+- ING Hubs Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-27 22:01
+- url: https://www.linkedin.com/jobs/view/4504742505
+
+## J1717 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-27 22:01
+- url: https://www.linkedin.com/jobs/view/4504752055
 
 ## J1716 Sales Manager - Implants
 - Straumann Group | Ankara, Ankara, Türkiye | LinkedIn remote | found 2026-12-27 20:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-27 20:01 Istanbul
 ## J1423 Territory & Digital Engagement Executive - Malatya
 - Philip Morris International | Malatya, Türkiye | LinkedIn remote | found 2026-12-21 14:01
 - url: https://www.linkedin.com/jobs/view/4504587226
-
-## J1422 Account Executive（Cleaning Equipment）
-- Pudu Robotics | Türkiye | LinkedIn remote | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4477804356
-
-## J1421 Full-Cycle Account Executive (TR)
-- Hardal | Türkiye | LinkedIn remote | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4503649811
-
-## J1420 Finans Yöneticisi (Asian side)
-- RK YAPİ MÜHENDİSLİK | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4502875429
-
-## J1419 Üretim Müdürü
-- ARFEN CONSTRUCTION | Boyalık, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4502856968
-
-## J1418 Account Executive
-- ÜNİTE Edelman | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4502861570
-
-## J1417 Key Account Manager
-- Kaspersky | Istanbul, Türkiye | LinkedIn | found 2026-12-21 14:01
-- url: https://www.linkedin.com/jobs/view/4503672160
