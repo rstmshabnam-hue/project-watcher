@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 17:31 Istanbul
+updated: 2026-12-27 18:31 Istanbul
+
+## F9026 Manual Vyapar Sales Invoice Creation
+- found: 2026-12-27 18:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Entry, Accounting, Financial Analysis, Sales Management, Billing, Data Management
+- url: https://www.freelancer.com/projects/accounting/Manual-Vyapar-Sales-Invoice-Creation
+- I need sales invoices for customers generated manually in the Vyapar app. Each invoice should be en
+
+## F9025 UK Self-Employed Tax Return - 2025 to 2026 tax year
+- found: 2026-12-27 18:31 | GBP 20.0-250.0 fixed | bids: 8
+- skills: Accounting, Freelance, Tax, Financial Analysis, Tax Accounting, Tax Preparation
+- url: https://www.freelancer.com/projects/tax/Self-Employed-Tax-Return-tax
+- I need help working out the income, allowable expenses, and tax owed for UK self-employed tax return
+
+## F9024 Optimize Indeed Job Location Details
+- found: 2026-12-27 18:31 | USD 10.0-100.0 fixed | bids: 23
+- skills: Copywriting, Proofreading, Editing, Recruitment, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/content-creation/Optimize-Indeed-Job-Location-Details
+- I need an existing Indeed job post improved, with the focus on updating the work location or remote 
+
+## F9023 SEO Health Blog Content Writing
+- found: 2026-12-27 18:31 | INR 12500.0-37500.0 fixed | bids: 34
+- skills: Copywriting, SEO, Editing, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Health-Blog-Content-Writing
+- I need multiple health and lifestyle blog or article posts written and edited to improve search engi
+
+## F9022 Facebook Content for Digital Products
+- found: 2026-12-27 18:31 | USD 250.0-750.0 fixed | bids: 40
+- skills: Graphic Design, Copywriting, Facebook Marketing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Facebook-Content-for-Digital-Products
+- I need ready-to-post Facebook content that promotes my digital products or online services. The work
+
+## F9021 Configure Maipu and Huawei Switches
+- found: 2026-12-27 18:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: System Admin, Wireless, Cisco, Network Administration, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/network-engineer/Configure-Maipu-Huawei-Switches
+- I need a complete L2/L3 configuration for a small network using 10G Maipu and Huawei switches. The s
+
+## F9020 Animal Crossword Activity Book for Kids Ages 7-9 (10 Pages)
+- found: 2026-12-27 18:31 | USD 50.0-100.0 fixed | bids: 22
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Caricature & Cartoons
+- url: https://www.freelancer.com/projects/caricature-cartoons/Animal-Crossword-Activity-Book-for
+- I need an original 10-page animal-themed crossword activity book for children ages 7 to 9. The pages
+
+## F9019 STAR Tally Sales Invoice Entry
+- found: 2026-12-27 18:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Sales Management
+- url: https://www.freelancer.com/projects/data-processing/Tally-Sales-Invoice-Entry-40885635
+- I need sales invoice data entered accurately into a new Tally company file. Each invoice should incl
+
+## F9018 HOT STAR Convert Scanned Documents to Spreadsheets
+- found: 2026-12-27 18:31 | USD 50000.0-100000.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-management/Convert-Scanned-Documents-Spreadsheets
+- I need information from paper documents or scanned images entered accurately into organized spreadsh
+
+## F9017 STAR Freight File Opening and AP Entry
+- found: 2026-12-27 18:31 | USD 8.0-15.0 hourly | bids: 19
+- skills: Data Processing, Data Entry, Accounting, Excel, Logistics, Data Management
+- url: https://www.freelancer.com/projects/logistics-shipping/Freight-File-Opening-Entry
+- I need ongoing support with two regular tasks in our freight forwarding system: opening shipment fil
+
+## F9016 Refine Existing Design Style
+- found: 2026-12-27 18:31 | USD 10.0-30.0 fixed | bids: 57
+- skills: Graphic Design, Photoshop, Illustrator, Digital Design, Adobe Illustrator, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-illustrator/Refine-Existing-Design-Style
+- I need small, polished updates to an existing design. The work will focus on adjusting the alignment
+
+## F9015 STAR AI Automation for Finance Marketing Data
+- found: 2026-12-27 18:31 | GBP 20.0-250.0 fixed | bids: 87
+- skills: Data Processing, Finance, Data Analytics, Data Analysis, Data Management, AI Development
+- url: https://www.freelancer.com/projects/ai-automation/Automation-for-Finance-Marketing-Data
+- Ai automation integration Finance Marketing Data review
 
 ## F9014 Amazon Store Owner Partnership
 - found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 4
@@ -4092,69 +4164,3 @@ updated: 2026-12-27 17:31 Istanbul
 - skills: Python, Technical Writing, AI Chatbot Development, AI Chatbot, AI Model Development, AI Development
 - url: https://www.freelancer.com/projects/ai-chatbot/Technical-Communication-Specialist-Code
 - I'm looking for someone who understands AI-powered software development, code evaluation, and techni
-
-## F8332 Freelance Marketing Proposal Writing
-- found: 2026-12-24 17:32 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Copywriting, Marketing, Advertising, Research Writing, Proposal Writing, Content Writing
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Freelance-Marketing-Proposal-Writing
-- I need a polished freelance service proposal for marketing or social media services. The content sho
-
-## F8331 Instagram Outreach for Fitness Creators
-- found: 2026-12-24 17:32 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Facebook Marketing, Social Media Marketing, Instagram, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Outreach-for-Fitness-Creators
-- I need remote Instagram DM outreach assistants to help expand my Creator Monetization Agency. You wi
-
-## F8330 Email Creation and Inbox Management
-- found: 2026-12-24 17:32 | USD 250.0-750.0 fixed | bids: 53
-- skills: Virtual Assistant, Email Marketing, Drafting, Content Writing, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/email-marketing/Email-Creation-Inbox-Management
-- I need help creating clear, professional personal and business communication emails. I also need ong
-
-## F8329 STAR Build Shopify Physical Product Store
-- found: 2026-12-24 17:32 | INR 37500.0-75000.0 fixed | bids: 95
-- skills: Website Design, eCommerce, HTML, Product Management, Shopify, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-design/Build-Shopify-Physical-Product-Store
-- I need a Shopify ecommerce store created for selling physical products. The store will launch with 1
-
-## F8328 Entry level article writers and blog writing candidates needed
-- found: 2026-12-24 17:32 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-article-writers-blog-40882114
-- I need entry-level writers to create engaging articles and blog posts focused on small business grow
-
-## F8327 STAR PDFs to Organized Excel
-- found: 2026-12-24 17:32 | INR 12500.0-37500.0 fixed | bids: 39
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/excel/PDFs-Organized-Excel
-- I need text-based PDFs with selectable text converted into Excel. Please extract all text and tables
-
-## F8326 Comprehensive Bima GFC Package
-- found: 2026-12-24 17:32 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: AutoCAD, Interior Design, Autodesk Revit, Technical Documentation
-- url: https://www.freelancer.com/projects/interior-design/Comprehensive-Bima-GFC-Package
-- 1. Entrance Lobby / Reception 1. Flooring layout plan 2. Ceiling layout / RCP 3. Lighting layout 4. 
-
-## F8325 STAR Upgrade Fashion Store to Luxury Platform
-- found: 2026-12-24 17:32 | INR 600.0-1500.0 fixed | bids: 24
-- skills: Website Design, Graphic Design, eCommerce, HTML, Node.js, UI / User Interface
-- url: https://www.freelancer.com/projects/ecommerce/Upgrade-Fashion-Store-Luxury-Platform
-- I want you to upgrade my existing Fashion E-commerce Website into a premium, futuristic, luxury-leve
-
-## F8324 STAR Build Automated Address Verification Page
-- found: 2026-12-24 17:32 | USD 250.0-750.0 fixed | bids: 150
-- skills: Website Design, Cloud Computing, User Interface / IA, Test Automation, Database Development, Web Development
-- url: https://www.freelancer.com/projects/api-developmet/Build-Automated-Address-Verification
-- I need a “VerifyMy” page that allows users to submit a proof of address document for identity verifi
-
-## F8323 STAR Integrate Grok AI into CRM
-- found: 2026-12-24 17:32 | USD 30.0-250.0 fixed | bids: 70
-- skills: API Integration, Replit, Grok Bot
-- url: https://www.freelancer.com/projects/grok-bot/Integrate-Grok-into-CRM
-- We are looking for an experienced AI integration and backend developer to integrate Grok Bot into an
-
-## F8322 STAR Build Autonomous AI Sales Intelligence Platform
-- found: 2026-12-24 17:32 | USD 10.0-30.0 fixed | bids: 69
-- skills: Data Science, Full Stack Development, Data Analysis, API Development, AI Chatbot Development, AI Integration
-- url: https://www.freelancer.com/projects/full-stack-development/Build-Autonomous-Sales-Intelligence
-- Full-Stack Development – NEXPEED Autonomous AI Sales & Competitive Intelligence Engine 360° Find. An
