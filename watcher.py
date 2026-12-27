@@ -221,18 +221,20 @@ def fetch_parscoders():
     return out
 
 
-# ---------------- Claude: is it deliverable, what kind, how many hours ----------------
+# ---------------- Claude: is it deliverable, what kind ----------------
 PROMPT = """تو آگهی‌های فریلنسری رو برای شبنم غربال می‌کنی. هدف فعلی: گرفتن اولین نظرها و ستاره‌ها. قیمت کم یا زیاد هیچ‌وقت دلیل رد یا کم کردن امتیاز نیست.
 
 کارهایی که تحویل میده:
 - ربات (تلگرام، بله، روبیکا، واتساپ)، اتوماسیون، n8n، اتصال API، اسکرپ، پنل، داشبورد، سامانه‌ی تحت وب، CRM/ERP، Power BI
 - اکسل، گوگل شیت، ماکرو و VBA، پاک‌سازی و پردازش داده، گزارش‌گیری
 - سایت و لندینگ (وردپرس، ووکامرس، Next.js)، رفع خطا، سرعت سایت، سئوی فنی، ورود انبوه محصول، UI/UX وب
-- پژوهشی: تحلیل آماری، SPSS، پرسشنامه، جستجوی منابع، کمک به مرور ادبیات، ویراستاری، فرمت‌بندی، ارائه، آموزش تخصصی، کدنویسی پژوهشی، اپلای
-- متن و کسب‌وکار: ویراستاری انگلیسی/فارسی، تحقیق بازار، پروفایل شرکت در سایت‌های خارجی، لیست مشتری B2B، بیزینس پلن، KPI و سیستم‌سازی، سناریو و محتوای متنی
+- پژوهشی: تحلیل آماری، SPSS، پرسشنامه، جستجوی منابع، کمک به مرور ادبیات، فرمت‌بندی، ارائه، آموزش تخصصی، کدنویسی پژوهشی، اپلای
+- متن و کسب‌وکار: تحقیق بازار، پروفایل شرکت در سایت‌های خارجی، لیست مشتری B2B، بیزینس پلن، KPI و سیستم‌سازی، سناریو و محتوای متنی
 
 ok=false فقط برای این‌ها:
 - هر آگهی‌ای که کار اصلیش ترجمه‌ی متنه (سند، مقاله، کتاب، زیرنویس، از هر زبانی به هر زبانی، با هر قیمتی). سایت یا ربات یا پنل چندزبانه ترجمه حساب نمی‌شه.
+- ویراستاری و اصلاح متن، به هر زبانی.
+- بزرگ بودن پروژه یا زیاد بودن کار هیچ‌وقت دلیل رد یا کم کردن امتیاز نیست.
 - چیزی بیرون از کارهای بالا، کار حضوری، استخدام، پورسانتی، اپ موبایل، ویدیو، سه‌بعدی، نقشه، گرافیک خالص، مدیریت روزانه‌ی پیج
 - انجام کامل کار نمره‌دار به جای دانشجو (امتحان، تمرین، نوشتن کل پایان‌نامه/مقاله/پروژه‌ی درسی)، داده‌سازی، دور زدن تشخیص سرقت ادبی. دانشجو بودن کارفرما به‌تنهایی دلیل رد نیست.
 - غیرقانونی یا خلاف قوانین: هک، ساخت یا خرید اکانت، ممبر و نظر جعلی، پیام انبوه، ربات ترید، فروش کانفیگ یا CP، تأیید هویت بدون مدرک
@@ -241,7 +243,7 @@ ok=false فقط برای این‌ها:
 کلمه‌ی منفی به‌تنهایی دلیل رد نیست؛ معنی آگهی رو بسنج.
 
 خروجی فقط JSON:
-{"ok": true/false, "fit": تناسب با کارهای بالا ۰ تا ۱۰, "clear": وضوح شرح و خروجی ۰ تا ۱۰, "hours": ساعت واقعی کار شامل هماهنگی و تست و اصلاح, "core": true اگر ربات/اتوماسیون/پنل/داشبورد/داده یا سایت است، وگرنه false, "why": "حداکثر ۱۰ کلمه‌ی فارسی"}"""
+{"ok": true/false, "fit": تناسب با کارهای بالا ۰ تا ۱۰, "clear": وضوح شرح و خروجی ۰ تا ۱۰, "core": true اگر ربات/اتوماسیون/پنل/داشبورد/داده یا سایت است، وگرنه false, "why": "حداکثر ۱۰ کلمه‌ی فارسی"}"""
 
 
 def assess(p, cfg):
@@ -260,13 +262,14 @@ def assess(p, cfg):
         raise RuntimeError(f"no JSON in answer (stop={r.get('stop_reason')}, types={[b.get('type') for b in r.get('content', [])]})")
     d = json.loads(m.group(0), strict=False)
     return {"ok": bool(d.get("ok", True)), "fit": to_int(d.get("fit")), "clear": to_int(d.get("clear")),
-            "hours": max(1, to_int(d.get("hours"))), "core": bool(d.get("core")), "why": str(d.get("why", ""))[:120]}
+            "core": bool(d.get("core")), "why": str(d.get("why", ""))[:120]}
 
 
 # ---------------- priority, price, days (agreed with GPT, 22 Dec 2026; 7-day test) ----------------
-#            fit fresh rivals clear hours client token
-W_OTHER = (25, 25, 20, 20, 10, 0, 0)
-W_KARL = (25, 15, 10, 10, 5, 25, 10)
+# No hour estimates anywhere (Shabnam, 23 and 27 Dec 2026).
+#            fit fresh rivals clear client token
+W_OTHER = (35, 25, 20, 20, 0, 0)
+W_KARL = (30, 15, 10, 10, 25, 10)
 RIVALS = {"پونیشا": (10, 80), "پارس‌کدرز": (5, 40)}   # (full points up to, zero points from)
 
 
@@ -279,30 +282,26 @@ def priority(p, d):
     lo, hi = RIVALS.get(p["site"], (10, 80))
     client = 0.0 if p.get("low_hire") else (1.0 if p.get("client_reviews") else 0.5)
     parts = (d["fit"] / 10, ramp(age, 1, 48), 0.5 if p["bids"] is None else ramp(p["bids"], lo, hi),
-             d["clear"] / 10, ramp(d["hours"], 4, 60), client, ramp(p.get("cost") or 0, 1, 10))
+             d["clear"] / 10, client, ramp(p.get("cost") or 0, 1, 10))
     return round(sum(w * x for w, x in zip(W_KARL if p["key"].startswith("karlancer") else W_OTHER, parts)))
 
 
 def tag(d):
-    return "QUICK" if d["hours"] <= 4 else ("CORE" if d["core"] else "TEST")
+    return "CORE" if d["core"] else "TEST"
 
 
-def price(p, quick):
-    """Client's floor + 25% of the range; quick-review jobs at the floor. Parscoders only shows a maximum."""
+def price(p):
+    """Client's floor + 25% of the range. Parscoders only shows a maximum."""
     lo, hi = p["budget_min"], p["budget_max"]
     if not hi:
         return 0
     if not lo:
-        v = hi * (0.5 if quick else 0.7)
+        v = hi * 0.7
     else:
-        v = lo if quick else lo + 0.25 * (hi - lo)
+        v = lo + 0.25 * (hi - lo)
     # round prices only (Shabnam, 25 Dec 2026): 100K steps under 2M, 500K up to 10M, 1M above
     step = 100_000 if v < 2_000_000 else (500_000 if v <= 10_000_000 else 1_000_000)
     return int(min(hi, max(lo, math.ceil(v / step) * step)))
-
-
-def min_days(hours):
-    return max(1, math.ceil(hours * 1.3 / 6))
 
 
 # ---------------- telegram ----------------
@@ -417,8 +416,8 @@ def main():
         seen["__n"] = n
         t = tag(d) if d else "CHECK"
         item = {"n": n, "key": p["key"], "site": p["site"], "title": p["title"], "url": p["url"], "t": now, "tag": t,
-                "score": priority(p, d) if d else None, "why": d["why"] if d else "", "hours": d["hours"] if d else None,
-                "price": price(p, t == "QUICK"), "min_days": min_days(d["hours"]) if d else None,
+                "score": priority(p, d) if d else None, "why": d["why"] if d else "",
+                "price": price(p),
                 "bmin": p["budget_min"], "bmax": p["budget_max"], "client_days": p["days"], "bids": p["bids"],
                 "token": p.get("cost"), "low_hire": p.get("low_hire"), "skills": p["skills"][:8],
                 "desc": "" if p["key"].startswith("ponisha") else p["description"][:1500]}
@@ -428,7 +427,7 @@ def main():
                         "d": " ".join(sorted(words(p["description"][:400])))}
         added += 1
         if dry:
-            print("ADD", item["score"], t, item["price"], item["min_days"], "|", p["title"])
+            print("ADD", item["score"], t, item["price"], "|", p["title"])
     print(f"checked={len(projects)} added={added} ai={calls} errors={errors}")
     if dry:
         return
