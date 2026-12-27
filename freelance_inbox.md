@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 07:31 Istanbul
+updated: 2026-12-27 08:31 Istanbul
+
+## F8907 Product Image Box Annotation
+- found: 2026-12-27 08:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Image Processing, Data Cleansing, Data Analysis, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/data-annotation/Product-Image-Box-Annotation
+- I need product and object images annotated remotely from home. Please draw accurate bounding boxes a
+
+## F8906 STAR Odoo Website Redesign & SEO
+- found: 2026-12-27 08:31 | INR 1500.0-12500.0 fixed | bids: 33
+- skills: Website Design, SEO, HTML, Odoo, Web Development, Visual Design
+- url: https://www.freelancer.com/projects/odoo/Odoo-Website-Redesign-SEO
+- Odoo Website Redesign & SEO Optimisation – Block-Level Customisation Only Project Overview We are 
+
+## F8905 Transfer 11 Australian Domain Registrations
+- found: 2026-12-27 08:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: System Admin, Linux, DNS, Website Management, Web Hosting, Domain Research
+- url: https://www.freelancer.com/projects/dns/Transfer-Australian-Domain-Registrations
+- I need to transfer the registration of 11 Australian domains. This is for domain registration only, 
+
+## F8904 Convert Scanned PDF to Editable Word
+- found: 2026-12-27 08:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Data Entry, PDF, Word, OCR, Microsoft Office, Image Processing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Editable-Word-40885033
+- I need a scanned PDF converted into an editable Microsoft Word document. Please preserve the text an
+
+## F8903 Transfer Domain to Lower-Cost Registrar
+- found: 2026-12-27 08:31 | AUD 10.0-30.0 fixed | bids: 36
+- skills: Customer Support, Technical Support, Website Management, Web Hosting, Network Administration, Web Development
+- url: https://www.freelancer.com/projects/website-management/Transfer-Domain-Lower-Cost-Registrar
+- I need to move a .com, .net, or .org domain to a different registrar to reduce renewal costs. We h
+
+## F8902 Health Blog Writing and Editing
+- found: 2026-12-27 08:31 | CAD 250.0-750.0 fixed | bids: 3
+- skills: Proofreading, Editing, Article Writing, Article Rewriting, Health, Nutrition
+- url: https://www.freelancer.com/projects/content-writing/Health-Blog-Writing-Editing
+- I need clear, engaging health blog articles and careful editing that help people new to healthy livi
+
+## F8901 STAR Data Entry and Website Copywriting
+- found: 2026-12-27 08:31 | INR 12500.0-37500.0 fixed | bids: 11
+- skills: Copywriting, Data Processing, Data Entry, Excel, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting-40885005
+- I need support with data entry and website copywriting. The work may involve entering information ac
+
+## F8900 Build PPSSPP Mod for PlayStation Classic
+- found: 2026-12-27 08:31 | USD 10.0-30.0 fixed | bids: 37
+- skills: C Programming, Python, Linux, Project Management, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/arm/Build-PPSSPP-Mod-for-PlayStation
+- I need an experienced ARM/embedded Linux developer to find what I'm missing and show me the correct,
 
 ## F8899 Facebook Ads for Diclofenac Sales
 - found: 2026-12-27 07:31 | INR 600.0-1500.0 fixed | bids: 3
@@ -4062,27 +4110,3 @@ updated: 2026-12-27 07:31 Istanbul
 - skills: Project Management, Research, Virtual Assistant, Customer Service, Email Handling, Administrative Support
 - url: https://www.freelancer.com/projects/administrative-support/Personal-Assistant-Right-Hand-for
 - I'm a solo founder looking for a flexible Personal Assistant / Right Hand who takes on changing work
-
-## F8222 STAR Profitable Beauty Dropshipping Store
-- found: 2026-12-24 07:31 | CAD 250.0-750.0 fixed | bids: 195
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Shopify Templates, Shopify Development
-- url: https://www.freelancer.com/projects/dropshipping/Profitable-Beauty-Dropshipping-Store
-- I want a fully set up Shopify dropshipping store focused on unique, top-rated beauty and personal ca
-
-## F8221 Combine Images Into One PDF
-- found: 2026-12-24 07:31 | USD 250.0-750.0 fixed | bids: 104
-- skills: Graphic Design, Photoshop, Illustrator, PDF, Image Processing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/image-processing/Combine-Images-Into-One-PDF-40881443
-- I need my existing images combined into a single PDF. Please keep the images in their current order 
-
-## F8220 Edit and Format Print-Ready Manuscript
-- found: 2026-12-24 07:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Proofreading, Editing, Publishing, English Grammar, Copy Editing, Print Design
-- url: https://www.freelancer.com/projects/copy-editing/Edit-Format-Print-Ready-Manuscript
-- I need a detailed line edit of my 157,458-word manuscript, including both detailed language editing 
-
-## F8219 STAR Copy Website Text to Excel
-- found: 2026-12-24 07:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Data Processing, Data Entry, Web Scraping, Data Extraction, Data Management, Data Annotation
-- url: https://www.freelancer.com/projects/data-annotation/Copy-Website-Text-Excel
-- I need website text copied accurately into an Excel file. Please extract the content carefully, keep
