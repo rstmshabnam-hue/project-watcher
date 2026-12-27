@@ -1985,22 +1985,13 @@
 "li:4504736892": 1798405280,
 "li:4504736860": 1798405280,
 "li:4497944518": 1798405280,
-"li:4504732861": 1798405280
+"li:4504732861": 1798405280,
+"li:4504747514": 1798412468
 },
-"counter": 1727,
-"last_run": 1798405280.9002328,
+"counter": 1728,
+"last_run": 1798412468.6173668,
 "initialized": true,
 "sent": [
-{
-"num": "J1428",
-"title": "Müşteri İlişkileri Uzmanı (Outbound / B2B)",
-"company": "Farmazon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502880364",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797858075,
-"asian": true
-},
 {
 "num": "J1429",
 "title": "Foreign Markets Regional Sales Executive",
@@ -4989,6 +4980,16 @@
 "url": "https://www.linkedin.com/jobs/view/4504732861",
 "location": "Kayseri, Kayseri, Türkiye",
 "t": 1798405280,
+"asian": false
+},
+{
+"num": "J1728",
+"title": "Co-Founder / Marketing Lead",
+"company": "Vondel Excellence",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504747514",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798412468,
 "asian": false
 }
 ]

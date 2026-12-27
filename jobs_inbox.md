@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 00:01 Istanbul
+updated: 2026-12-28 02:01 Istanbul
+
+## J1728 Co-Founder / Marketing Lead
+- Vondel Excellence | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 02:01
+- url: https://www.linkedin.com/jobs/view/4504747514
 
 ## J1727 Satış ve Pazarlama Uzmanı
 - Mekem Robot | Kayseri, Kayseri, Türkiye | LinkedIn remote | found 2026-12-28 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-28 00:01 Istanbul
 ## J1429 Foreign Markets Regional Sales Executive (Asian side)
 - FUCHS Lubricants Türkiye | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
 - url: https://www.linkedin.com/jobs/view/4441800941
-
-## J1428 Müşteri İlişkileri Uzmanı (Outbound / B2B) (Asian side)
-- Farmazon | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4502880364
