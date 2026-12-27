@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 12:33 Istanbul
+updated: 2026-12-27 13:31 Istanbul
+
+## F8969 Professional Full-Body Photo Replacement
+- found: 2026-12-27 13:31 | INR 600.0-1500.0 fixed | bids: 18
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Professional-Full-Body-Photo-Replacement
+- I need a full-body photo manipulation using my original photo and a target photo, replacing the pers
+
+## F8968 Business How-To Blog Writer
+- found: 2026-12-27 13:31 | USD 250.0-750.0 fixed | bids: 43
+- skills: Copywriting, Blog, Marketing, Article Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-How-Blog-Writer-40885333
+- I need clear, engaging how-to and educational blog articles focused on business and marketing for pe
+
+## F8967 Gentle Animal Bedtime Story
+- found: 2026-12-27 13:31 | USD 250.0-750.0 fixed | bids: 61
+- skills: Proofreading, Editing, Ghostwriting, Illustration, Fiction, Poetry
+- url: https://www.freelancer.com/projects/content-writing/Gentle-Animal-Bedtime-Story
+- I need an original, soothing bedtime story for children Ages 0–3, centered on animals going to sleep
+
+## F8966 Audio Clarity Enhancement -- 2
+- found: 2026-12-27 13:31 | GBP 20.0-250.0 fixed | bids: 11
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Audio-Clarity-Enhancement-40885351
+- I need several audio recordings edited for clarity. These are conversations that need to be clear, w
+
+## F8965 Audio Clarity Enhancement
+- found: 2026-12-27 13:31 | GBP 20.0-250.0 fixed | bids: 13
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Audio-Clarity-Enhancement-40885350
+- I need several audio recordings edited for clarity. These are conversations that need to be clear, w
+
+## F8964 Basement Bedroom Layout and Closet Plans
+- found: 2026-12-27 13:31 | CAD 30.0-250.0 fixed | bids: 46
+- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Interior Design, Furniture Design
+- url: https://www.freelancer.com/projects/2d-drafting/Basement-Bedroom-Layout-Closet-Plans
+- Our goal is to transform our basement storage room into a comfortable and functional bedroom for our
+
+## F8963 Revise Research Paper and Analyze Data -- 2
+- found: 2026-12-27 13:31 | EUR 30.0-250.0 fixed | bids: 34
+- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Academic Writing
+- url: https://www.freelancer.com/projects/data-analysis/Revise-Research-Paper-Analyze-Data-40885322
+- I need a comprehensive review and revision of my research paper based on reviewer comments. This inc
+
+## F8962 Revise Research Paper and Analyze Data
+- found: 2026-12-27 13:31 | EUR 30.0-250.0 fixed | bids: 39
+- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Academic Writing
+- url: https://www.freelancer.com/projects/data-analysis/Revise-Research-Paper-Analyze-Data
+- I need a comprehensive review and revision of my research paper based on reviewer comments. This inc
+
+## F8961 International SEO for Google Growth
+- found: 2026-12-27 13:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
+- url: https://www.freelancer.com/projects/google-analytics/International-SEO-for-Google-Growth
+- I need SEO work for my website to increase organic traffic from Google, with a focus on attracting v
+
+## F8960 Urgent Family Photo Print Editing
+- found: 2026-12-27 13:31 | INR 600.0-1500.0 fixed | bids: 6
+- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Photo Retouching, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Family-Photo-Print-Editing
+- **Project Title:** Professional Photoshop Photo Editor – Family Photos, Background Replacement & Lar
 
 ## F8959 STAR WhatsApp Business Setup Expert
 - found: 2026-12-27 12:33 | INR 1500.0-12500.0 fixed | bids: 22
