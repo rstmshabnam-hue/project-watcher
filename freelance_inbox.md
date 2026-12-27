@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 13:31 Istanbul
+updated: 2026-12-27 14:31 Istanbul
+
+## F8981 IT Support, Windows Troubleshooting & Networking Services
+- found: 2026-12-27 14:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: System Admin, Computer Security, Troubleshooting, Technical Support, Windows Server, Network Administration
+- url: https://www.freelancer.com/projects/troubleshooting/Support-Windows-Troubleshooting
+- I need step-by-step IT support to diagnose and resolve slow performance on a Windows 10 or Windows 1
+
+## F8980 STAR Rename PDFs From Spreadsheet
+- found: 2026-12-27 14:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Data Processing, Data Entry, Excel, PDF, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Rename-PDFs-From-Spreadsheet
+- I need a set of PDF documents organized and renamed using names from a provided list or spreadsheet.
+
+## F8979 Type Phone-Photo Notes
+- found: 2026-12-27 14:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Typing
+- url: https://www.freelancer.com/projects/content-writing/Type-Phone-Photo-Notes
+- I need handwritten notes from photos taken with a phone typed into a digital document. Please preser
+
+## F8978 Design a Pharmaceutical Catalog
+- found: 2026-12-27 14:31 | INR 600.0-25000.0 fixed | bids: 15
+- skills: Graphic Design, Adobe InDesign, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/catalog-design/Design-Pharmaceutical-Catalog
+- I need a pharmaceutical catalog designed to showcase our products to customers. The catalog should i
+
+## F8977 Promote GitHub repo and LinkedIn Posts
+- found: 2026-12-27 14:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Promote-GitHub-repo-LinkedIn-Posts
+- I need to promote my GitHub repository and LinkedIn posts to help my template, guide, or learning re
+
+## F8976 JioMart Sales Promotion Articles
+- found: 2026-12-27 14:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/marketing/JioMart-Sales-Promotion-Articles
+- I need engaging promotional articles for JioMart designed to increase product sales among families c
+
+## F8975 EmailOctopus España – configuración y prueba
+- found: 2026-12-27 14:31 | EUR 30.0-50.0 fixed | bids: 4
+- skills: Email Marketing, Email Handling, Email Developer, Email Campaign
+- url: https://www.freelancer.com/projects/email-marketing/EmailOctopus-Espa-configuraci-prueba
+- Configurar y probar una campaña de EmailOctopus en español (50 € precio fijo). Tenemos un inventario
+
+## F8974 Freelance Wedding Photography Client Acquisition Specialist -- 2
+- found: 2026-12-27 14:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Photography, Sales, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/photography/Freelance-Wedding-Photography-Client
+- Lumeora Studios, a luxury wedding photography and cinematography studio in Bengaluru, is looking for
+
+## F8973 Dual Business Social Media Campaign
+- found: 2026-12-27 14:31 | USD 30.0-250.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Facebook Marketing, Advertisement Design, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign
+- I need engaging social media posts and ads for both a logistics company and a concierge business. Th
+
+## F8972 STAR Creating Romanian Company Database -- 2
+- found: 2026-12-27 14:31 | USD 10.0-30.0 fixed | bids: 29
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Mining, Database Development
+- url: https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database
+- I need aautomatically-scraped database of Romanian companies broken down into five sectors: design 
+
+## F8971 Recreate AI Song With Real Instruments
+- found: 2026-12-27 14:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/ai-music/Recreate-Song-With-Real-Instruments
+- I need my AI-generated song recreated as a fully human-composed production using real instruments an
+
+## F8970 Market Research, B2B Customer Acquisition & UK Innovator Founder Business Plan for a SaaS Startup
+- found: 2026-12-27 14:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Research, Business Plans, Business Analysis, Market Research, Financial Forecasting, Financial Modeling
+- url: https://www.freelancer.com/projects/business-development/Market-Research-Customer-Acquisition
+- I am seeking an experienced market research, business development and business planning professional
 
 ## F8969 Professional Full-Body Photo Replacement
 - found: 2026-12-27 13:31 | INR 600.0-1500.0 fixed | bids: 18
@@ -4032,75 +4104,3 @@ updated: 2026-12-27 13:31 Istanbul
 - skills: Website Design, Graphic Design, eCommerce, HTML, Content Writing, Web Design
 - url: https://www.freelancer.com/projects/website-design/Online-Store-Content-Design-Ideas
 - I need AI-assisted website content and design ideas for an online store. Please use Claude and ChatG
-
-## F8297 Boost Handmade Etsy Store Sales
-- found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 38
-- skills: Internet Marketing, SEO, Link Building, Marketing, Etsy, Digital Marketing
-- url: https://www.freelancer.com/projects/etsy/Boost-Handmade-Etsy-Store-Sales
-- I need support improving sales for my handmade products on Etsy through effective SEO and marketing.
-
-## F8296 Online Hypnotherapy for Anxiety
-- found: 2026-12-24 13:32 | INR 2500.0-? hourly | bids: 6
-- skills: Research, Report Writing, Article Writing, Research Writing, Personal Development, Life Coaching
-- url: https://www.freelancer.com/projects/hypnotherapy/Online-Hypnotherapy-for-Anxiety
-- I need one-to-one online hypnotherapy sessions focused on anxiety or stress. My main goal is to bett
-
-## F8295 Set Up Business Accounts
-- found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Accounting, Financial Analysis, Bookkeeping, Financial Planning, Tax Compliance, Financial Consulting
-- url: https://www.freelancer.com/projects/accounting/Set-Business-Accounts
-- My small business has grown into a proper product-selling business, and I need help setting up organ
-
-## F8294 Genuine Subclass 771 Visa Assistance -- 2
-- found: 2026-12-24 13:32 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Legal Research, Public Relations, Compliance, Customer Service, Legal Writing, Immigration Law
-- url: https://www.freelancer.com/projects/immigration-law/Genuine-Subclass-Visa-Assistance
-- I need assistance with a genuine Australian Subclass 771 Transit Visa application. I am changing fli
-
-## F8293 Fire & Hydraulic Design Manager Needed
-- found: 2026-12-24 13:32 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Mechanical Engineering, AutoCAD, Metro, Mechanical Design
-- url: https://www.freelancer.com/projects/autocad/Fire-Hydraulic-Design-Manager-Needed
-- Apply for Design Manager – Fire & Hydraulic Systems We are looking for a Fire & Hydraulic Systems D
-
-## F8292 Microsoft Partner Registration Support
-- found: 2026-12-24 13:32 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Sales, Microsoft Exchange, Microsoft, Microsoft Office, Microsoft SQL Server, Microsoft Azure
-- url: https://www.freelancer.com/projects/microsoft/Microsoft-Partner-Registration-Support
-- I need help becoming a Microsoft partner so I can sell Microsoft products and licenses to medium and
-
-## F8291 Grow Banking YouTube Channel Organically
-- found: 2026-12-24 13:32 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Google Adwords, YouTube, Digital Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Grow-Banking-YouTube-Channel-Organically
-- Hiring: YouTube Growth Expert (Freelance) | 3-Month Trial Looking for an experienced YouTube Growth
-
-## F8290 Business Marketing Support Needed
-- found: 2026-12-24 13:32 | USD 15.0-25.0 hourly | bids: 22
-- skills: Internet Marketing, Data Entry, Marketing, Business Plans, Business Analysis, Social Media Management
-- url: https://www.freelancer.com/projects/data-entry/Business-Marketing-Support-Needed
-- I need help with a business-focused marketing and social media task, with support for data entry and
-
-## F8289 Lead Generation Specialist Needed – UK Web Design Enquiries
-- found: 2026-12-24 13:32 | GBP 20.0-250.0 fixed | bids: 25
-- skills: Website Design, Data Entry, Sales, Leads, Web Search, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Specialist-Needed-Web
-- Lead Generation Specialist Needed – UK Web Design Enquiries I'm looking for a reliable lead generat
-
-## F8288 STAR Multi-Model AI API Provider Needed
-- found: 2026-12-24 13:32 | USD 30.0-250.0 fixed | bids: 56
-- skills: Cloud Computing, Azure, Amazon Web Services, API, Google Cloud Platform, OpenAI
-- url: https://www.freelancer.com/projects/ai-integration/Multi-Model-API-Provider-Needed
-- Hi I will share the details with the shortlisted candidates. thanks
-
-## F8287 Intensive AI Engineering Mentorship Programme
-- found: 2026-12-24 13:32 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Python, Matlab and Mathematica, Machine Learning (ML), Mathematics, Tensorflow, Pytorch
-- url: https://www.freelancer.com/projects/deep-learning/Intensive-Engineering-Mentorship
-- I am looking for an experienced AI Engineer and personal mentor who can teach me AI Engineering from
-
-## F8286 AI Search Visibility for Consulting
-- found: 2026-12-24 13:32 | USD 15.0-25.0 hourly | bids: 65
-- skills: Internet Marketing, SEO, Link Building, Article Writing, Analytics, Content Writing
-- url: https://www.freelancer.com/projects/internet-marketing/Search-Visibility-for-Consulting
-- I need to improve how often my professional advice or consulting business appears in AI-generated an
