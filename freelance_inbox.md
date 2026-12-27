@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 09:31 Istanbul
+updated: 2026-12-27 10:31 Istanbul
+
+## F8929 Fix PDF Form Layout
+- found: 2026-12-27 10:31 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Graphic Design, Photoshop, PDF, Adobe InDesign, Adobe Illustrator, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/Fix-PDF-Form-Layout
+- I need the layout of an existing PDF form corrected. Please review the form, identify the spacing, a
+
+## F8928 STAR Organize and Rename PDF Documents
+- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Project Management, Data Entry, Excel, PDF, Word, Time Management
+- url: https://www.freelancer.com/projects/project-management/Organize-Rename-PDF-Documents-40885137
+- I need my PDF documents professionally organized, renamed, and sorted into folders using document ty
+
+## F8927 Handwritten PDF Transcription to Word
+- found: 2026-12-27 10:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Proofreading, Editing, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-PDF-Transcription-Word
+- I need handwritten PDF documents transcribed accurately into editable Microsoft Word files. Please p
+
+## F8926 Thermal & Mechanical Engineer — High-Temp Insulation Design (800 °C, Weight-Critical)
+- found: 2026-12-27 10:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Mechanical Engineering, Manufacturing Design, Thermal Analysis, Mechanical Design, Ansys, Manufacturing Engineering
+- url: https://www.freelancer.com/projects/cad-solidworks/Thermal-Mechanical-Engineer-High-Temp
+- Scope: Need a lightweight insulation package for a solid ceramic block heated to 800 °C, (approx. 50
+
+## F8925 Meta Ads Specialist – Review, Optimise & Launch 3 Campaigns
+- found: 2026-12-27 10:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Facebook Marketing, Facebook Ads
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Specialist-Review-Optimise
+- I have prepared 3 small Meta advertising campaigns for a UAE-based hair and beauty website and am lo
+
+## F8924 Faith-Based Blessings Blog Writing - 27/12/2026 01:46 EST
+- found: 2026-12-27 10:31 | USD 15.0-25.0 hourly | bids: 29
+- skills: Copywriting, Research, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Faith-Based-Blessings-Blog-Writing-40885146
+- I’m commissioning an uplifting blog article that shows readers how blessings flow through faith and 
+
+## F8923 Creative Content Creator Fellowship
+- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Copywriting, Research, Ghostwriting, Creative Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Creative-Content-Creator-Fellowship
+- YOUVA CREATIVE FELLOWSHIP Good ideas don't need years of experience. We're looking for curious min
+
+## F8922 STAR Excel आणि ऑनलाइन डेटा एंट्री
+- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Excel-40885140
+- माझ्याकडे असलेली माहिती अचूकपणे टाइप करून Excel शीट किंवा ऑनलाइन फॉर्ममध्ये भरायची आहे. डेटा एंट्री 
+
+## F8921 STAR Recreate Screenshot Tables in Excel
+- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Microsoft Office, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Recreate-Screenshot-Tables-Excel
+- I need the data from screenshots containing tables with rows and columns entered into an Excel workb
+
+## F8920 UI/UX Designer for New Personal Expense Tracker Web App
+- found: 2026-12-27 10:31 | INR 1500.0-12500.0 fixed | bids: 33
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Design
+- url: https://www.freelancer.com/projects/ui-design/Designer-for-New-Personal-Expense
+- I am looking for an experienced UI/UX designer to create a brand-new web design for a personal expen
 
 ## F8919 Estrategia TikTok para Monetizar
 - found: 2026-12-27 09:31 | USD 10.0-30.0 fixed | bids: 8
@@ -4056,63 +4116,3 @@ updated: 2026-12-27 09:31 Istanbul
 - skills: Graphic Design, Branding, Typography, Invitation Design, Digital Design, Adobe Illustrator
 - url: https://www.freelancer.com/projects/invitation-design/Modern-Birthday-Invitation-Design-40881618
 - I’m looking for a talented designer to craft a sleek, modern birthday invitation that feels fresh an
-
-## F8243 Customer Email Support Assistant
-- found: 2026-12-24 09:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Customer Support, Email Marketing, Customer Service, Email Handling, Customer Retention, Customer Experience
-- url: https://www.freelancer.com/projects/administrative-support/Customer-Email-Support-Assistant
-- I need remote admin support focused on answering customer emails. Most enquiries relate to order sta
-
-## F8242 Honest Writing and Editing Help
-- found: 2026-12-24 09:31 | INR 750.0-1250.0 hourly | bids: 44
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/writing/Honest-Writing-Editing-Help
-- I need help with writing or editing content. Please provide clear, honest, and high-quality work, wi
-
-## F8241 Customer Loyalty Campaign Strategy
-- found: 2026-12-24 09:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Internet Marketing, SEO, Sales, Marketing, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing-strategy/Customer-Loyalty-Campaign-Strategy
-- I need urgent support with marketing strategy and campaigns across multiple projects, starting with 
-
-## F8240 Transcribe Handwritten Notes to Word
-- found: 2026-12-24 09:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Data Entry, Proofreading, Transcription, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-Notes-Word-40881602
-- I need handwritten notes or an old document typed into a Microsoft Word file. The document should be
-
-## F8239 STAR Tally Sales Invoice Entry
-- found: 2026-12-24 09:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Sales Management
-- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Entry
-- I need help entering sales, purchases, and expenses in Tally, with a primary focus on recording sale
-
-## F8238 STAR Tally Sales Invoice Entry - 24/12/2026 00:57 EST
-- found: 2026-12-24 09:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Sales Management
-- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Entry-EST
-- I need help entering sales, purchases, and expenses in Tally, with a primary focus on recording sale
-
-## F8237 STAR Data Entry and Website Copy -- 2
-- found: 2026-12-24 09:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Copywriting, Data Entry, Excel, Web Scraping, Web Search, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy-40881581
-- I need support with data entry and website copywriting. The work will involve accurately organizing 
-
-## F8236 Improve Google Rating for Online Brand
-- found: 2026-12-24 09:31 | USD 30.0-250.0 fixed | bids: 68
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-strategy/Improve-Google-Rating-for-Online
-- I need support improving the overall Google rating for my online business or brand. Please assess th
-
-## F8235 STAR Trading Data Entry
-- found: 2026-12-24 09:31 | USD 30.0-250.0 fixed | bids: 83
-- skills: Excel, Artificial Intelligence, Data Scraping, Google Sheets, Trading, Automation
-- url: https://www.freelancer.com/projects/data-collection/Trading-Data-Entry
-- I need to collect trading data from an external website, with a focus on trade entry and exit detail
-
-## F8234 Recreate Design in CMYK Vector
-- found: 2026-12-24 09:31 | INR 600.0-2000.0 fixed | bids: 25
-- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Adobe Illustrator, 2D Drawing
-- url: https://www.freelancer.com/projects/adobe-illustrator/Recreate-Design-CMYK-Vector
-- I need the attached front and back sample recreated in Adobe Illustrator (.ai) or CorelDRAW vector f
