@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 14:01 Istanbul
+updated: 2026-12-27 16:01 Istanbul
+
+## J1702 Satış Temsilcisi
+- Dunapack Packaging - Prinzhorn Group | Bursa, Bursa, Türkiye | LinkedIn remote | found 2026-12-27 16:01
+- url: https://www.linkedin.com/jobs/view/4498551650
 
 ## J1701 Turkish KOL BD
 - MEXC | Türkiye | LinkedIn remote | found 2026-12-27 14:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-27 14:01 Istanbul
 ## J1403 Satış Sonrası Hizmetler Bölge Yöneticisi
 - Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502858318
-
-## J1402 Satış Destek Sorumlusu(Yurtdışı Müşteri İlişkileri)
-- ALKUR KAPI SİSTEMLERİ A.Ş. | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502853453

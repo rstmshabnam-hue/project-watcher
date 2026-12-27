@@ -1955,22 +1955,15 @@
 "li:4489093891": 1798369268,
 "li:4477789263": 1798369268,
 "li:4504719987": 1798369268,
-"li:4505506622": 1798369268
+"li:4505506622": 1798369268,
+"li:4506637633": 1798376476,
+"li:4485457931": 1798376476,
+"li:4498551650": 1798376476
 },
-"counter": 1701,
-"last_run": 1798369268.314954,
+"counter": 1702,
+"last_run": 1798376476.803178,
 "initialized": true,
 "sent": [
-{
-"num": "J1402",
-"title": "Satış Destek Sorumlusu(Yurtdışı Müşteri İlişkileri)",
-"company": "ALKUR KAPI SİSTEMLERİ A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502853453",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
 {
 "num": "J1403",
 "title": "Satış Sonrası Hizmetler Bölge Yöneticisi",
@@ -4959,6 +4952,16 @@
 "url": "https://www.linkedin.com/jobs/view/4505506622",
 "location": "Türkiye",
 "t": 1798369268,
+"asian": false
+},
+{
+"num": "J1702",
+"title": "Satış Temsilcisi",
+"company": "Dunapack Packaging - Prinzhorn Group",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4498551650",
+"location": "Bursa, Bursa, Türkiye",
+"t": 1798376476,
 "asian": false
 }
 ]
