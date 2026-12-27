@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 14:31 Istanbul
+updated: 2026-12-27 15:31 Istanbul
+
+## F8988 STAR Business Contact Research and Organization
+- found: 2026-12-27 15:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Research, Excel, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-annotation/Business-Contact-Research-Organization
+- I need business contacts researched and organized into a clear, accurate contact list. Please gather
+
+## F8987 220 kV Substation Design Review Expert
+- found: 2026-12-27 15:31 | USD 8.0-15.0 hourly | bids: 12
+- skills: Project Management, Technical Writing, Electrical Engineering, AutoCAD, Risk Assessment
+- url: https://www.freelancer.com/projects/technical-writing/Substation-Design-Review-Expert
+- Job Title: Remote Senior Electrical Engineer – 220 kV Substation & Transmission Line Design + Tende
+
+## F8986 SEO Business Marketing Article
+- found: 2026-12-27 15:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Marketing, Article Writing, Content Marketing, Blog Writing, AI Content Writing
+- url: https://www.freelancer.com/projects/ai-content-writing/SEO-Business-Marketing-Article
+- I need a well-written blog or article focused on business and marketing, created to attract readers 
+
+## F8985 How-To Blog Articles Needed
+- found: 2026-12-27 15:31 | USD 250.0-750.0 fixed | bids: 32
+- skills: Copywriting, Technical Writing, Editing, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/How-Blog-Articles-Needed
+- I need clear, well-structured helpful how-to articles for readers who already have some knowledge of
+
+## F8984 Educational Children’s Story Writer
+- found: 2026-12-27 15:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Proofreading, Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing
+- url: https://www.freelancer.com/projects/book-writing/Educational-Children-Story-Writer
+- I need an engaging educational children’s story for readers ages 5–7, centered on kindness and good 
+
+## F8983 STAR Financial Data Cleaning and Reporting
+- found: 2026-12-27 15:31 | INR 12500.0-37500.0 fixed | bids: 26
+- skills: Python, Data Processing, Excel, SQL, SAS, Statistical Analysis
+- url: https://www.freelancer.com/projects/sql/Financial-Data-Cleaning-Reporting
+- I need financial and expense data cleaned, organized, and prepared for reliable reporting. The work 
+
+## F8982 Engaging Home-Page Copywriting - 24/12/2026 21:29 EST
+- found: 2026-12-27 15:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Website Design, Copywriting, SEO, Branding, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Engaging-Home-Page-Copywriting-EST
+- I’m refreshing my website and need a concise, compelling Home page that instantly tells visitors who
 
 ## F8981 IT Support, Windows Troubleshooting & Networking Services
 - found: 2026-12-27 14:31 | INR 600.0-1500.0 fixed | bids: 9
@@ -4056,51 +4098,3 @@ updated: 2026-12-27 14:31 Istanbul
 - skills: Data Entry, Twitter, Facebook Marketing, Social Media Marketing, Facebook API, Instagram API
 - url: https://www.freelancer.com/projects/social-media-management/Google-Sheets-Social-Post-Drafting
 - I need social media post text entered from Google Sheets and saved as drafts on Facebook and Instagr
-
-## F8305 Monthly Identity and Address Verification
-- found: 2026-12-24 14:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Data Cleansing, Data Collection, Data Management, Document Checking
-- url: https://www.freelancer.com/projects/background-research/Monthly-Identity-Address-Verification
-- I need ongoing monthly bulk background verification focused on identity and address checks for indiv
-
-## F8304 STAR E-commerce Website with Shopping Features - 24/12/2026 05:27 EST
-- found: 2026-12-24 14:31 | INR 750.0-1250.0 hourly | bids: 130
-- skills: JavaScript, Website Design, CSS, eCommerce, HTML
-- url: https://www.freelancer.com/projects/css/commerce-Website-with-Shopping-Features-40881853
-- I am seeking an experienced web developer to create an e-commerce website for me. The main aim of th
-
-## F8303 STAR Digitize This Year’s Financial Records
-- found: 2026-12-24 14:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Entry, Accounting, Excel, Payroll, Inventory Management, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Digitize-This-Year-Financial-Records
-- I need to transition my paper financial records into a digital accounting system with a clear, well-
-
-## F8302 Hardware Door Fittings Catalog Design
-- found: 2026-12-24 14:31 | INR 12500.0-37500.0 fixed | bids: 45
-- skills: Graphic Design, Adobe InDesign, Corporate Identity, Brochure Design, Creative Design, Design
-- url: https://www.freelancer.com/projects/catalog-design/Hardware-Door-Fittings-Catalog-Design
-- I'm seeking a talented catalog designer to create a comprehensive catalog for our hardware door fitt
-
-## F8301 Real Estate Company Profile
-- found: 2026-12-24 14:31 | INR 1500.0-12500.0 fixed | bids: 6
-- skills: Graphic Design, Copywriting, Marketing, Ghostwriting, Article Writing, Real Estate
-- url: https://www.freelancer.com/projects/graphic-design/Real-Estate-Company-Profile-40881924
-- I need a polished, persuasive company profile for my real estate company, designed to help win new c
-
-## F8300 Require Senior Meta Ads Specialist - Audit and Advisory
-- found: 2026-12-24 14:31 | USD 250.0-750.0 fixed | bids: 97
-- skills: Copywriting, Internet Marketing, Google Adwords, Advertising, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Require-Senior-Meta-Ads-Specialist
-- About us We are a top Martial Arts Club in Dubai, offering professional martial arts training for c
-
-## F8299 Executive Cybersecurity CV Rewrite
-- found: 2026-12-24 14:31 | SGD 12.0-30.0 fixed | bids: 41
-- skills: Copywriting, Project Management, Technical Writing, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/risk-management/Executive-Cybersecurity-Rewrite
-- I need my existing CV professionally rewritten for Senior Cybersecurity Manager roles in Singapore. 
-
-## F8298 STAR Online Store Content and Design Ideas
-- found: 2026-12-24 14:31 | INR 750.0-1250.0 hourly | bids: 52
-- skills: Website Design, Graphic Design, eCommerce, HTML, Content Writing, Web Design
-- url: https://www.freelancer.com/projects/website-design/Online-Store-Content-Design-Ideas
-- I need AI-assisted website content and design ideas for an online store. Please use Claude and ChatG
