@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 16:31 Istanbul
+updated: 2026-12-27 17:31 Istanbul
+
+## F9014 Amazon Store Owner Partnership
+- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Data Entry, Market Research, Compliance, Customer Service, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/amazon/Amazon-Store-Owner-Partnership
+- I need a U.S. citizen with a U.S. LLC to legally own and operate a new Amazon Seller account for sel
+
+## F9013 Improve a Business Document
+- found: 2026-12-27 17:31 | USD 10.0-30.0 fixed | bids: 41
+- skills: Proofreading, Technical Writing, Editing, Report Writing, Business Plans, Content Writing
+- url: https://www.freelancer.com/projects/business-plans/Improve-Business-Document
+- I need an existing business document or report edited and improved for clarity, structure, tone, gra
+
+## F9012 STAR Manage Rental Applications
+- found: 2026-12-27 17:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Project Management, Data Entry, Customer Support, Customer Service, Process Automation, Customer Experience
+- url: https://www.freelancer.com/projects/administrative-support/Manage-Rental-Applications
+- I need support handling renter inquiries and applications for my rental property listings, with a fo
+
+## F9011 Write Clear, Engaging Content
+- found: 2026-12-27 17:31 | USD 30.0-250.0 fixed | bids: 57
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40885573
+- I need help writing content based on my instructions. I will provide the topic, purpose, tone, and a
+
+## F9010 Online Business Partner Needed
+- found: 2026-12-27 17:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Project Management, eCommerce, Business Plans, Business Analysis, Market Research, Product Management
+- url: https://www.freelancer.com/projects/business-development/Online-Business-Partner-Needed
+- I want to start an online store or digital service and need a business partner who can invest money 
+
+## F9009 Assistant job for my business
+- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, CRM, Customer Service
+- url: https://www.freelancer.com/projects/account-management/Assistant-job-for-business
+- I need a virtual assistant to support my business with both client account management and client int
+
+## F9008 Activate Tello eSIM on iPhone
+- found: 2026-12-27 17:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: iPhone, Computer Support
+- url: https://www.freelancer.com/projects/iphone-app-development/Activate-Tello-eSIM-iPhone
+- Hi! I need a quick 5-minute task done from inside the United States to activate a new Tello eSIM on 
+
+## F9007 Write a Magical Cloud Kingdom Tale
+- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Ghostwriting, Illustration, Article Writing, Fiction, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/worldbuilding/Write-Magical-Cloud-Kingdom-Tale
+- I need an original children’s story set in a magical Cloud Kingdom. The adventure should focus on he
+
+## F9006 STAR Tally Sales Invoice Entry
+- found: 2026-12-27 17:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Sales Management
+- url: https://www.freelancer.com/projects/sales-management/Tally-Sales-Invoice-Entry
+- I need sales invoice data entered accurately into a new Tally company file. Each invoice should incl
+
+## F9005 STAR Tally Sales Invoice Entry
+- found: 2026-12-27 17:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Sales Management
+- url: https://www.freelancer.com/projects/data-processing/Tally-Sales-Invoice-Entry
+- I need sales invoice data entered accurately into a new Tally company file. Each invoice should incl
+
+## F9004 Health and Lifestyle Blog Writing
+- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 14
+- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Health-Lifestyle-Blog-Writing
+- I need entry-level content and blog writing focused on health and lifestyle topics. The articles sho
+
+## F9003 STAR PDF Data Entry to Excel
+- found: 2026-12-27 17:31 | INR 400.0-750.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-processing/PDF-Data-Entry-Excel-40883699
+- I need accurate data entry support to transfer information from PDF or scanned documents into an Exc
+
+## F9002 Google Play Console Account Termination Expert Required – Account Reinstatement & Appeal Support
+- found: 2026-12-27 17:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Technical Support, Compliance, Risk Management, Customer Service, Digital Marketing, Documentation
+- url: https://www.freelancer.com/projects/digital-marketing/Google-Play-Console-Account-Termination
+- We are looking for an experienced Google Play Console Expert who has a proven track record in handli
+
+## F9001 AI Maybelline Lip Product Ad
+- found: 2026-12-27 17:31 | EUR 8.0-30.0 fixed | bids: 44
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Photoshop, AI Art Creation
+- url: https://www.freelancer.com/projects/ai-art-creation/Maybelline-Lip-Product
+- I need an AI-generated, realistic product advertisement featuring a Maybelline lipstick or lip gloss
 
 ## F9000 Explore Business Investment Opportunities
 - found: 2026-12-27 16:31 | INR 12500.0-37500.0 fixed | bids: 1
@@ -4074,51 +4158,3 @@ updated: 2026-12-27 16:31 Istanbul
 - skills: Data Science, Full Stack Development, Data Analysis, API Development, AI Chatbot Development, AI Integration
 - url: https://www.freelancer.com/projects/full-stack-development/Build-Autonomous-Sales-Intelligence
 - Full-Stack Development – NEXPEED Autonomous AI Sales & Competitive Intelligence Engine 360° Find. An
-
-## F8321 B2B Export Lead Generation
-- found: 2026-12-24 16:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Internet Marketing, Sales, Marketing, Leads, Marketing Strategy, Account Management
-- url: https://www.freelancer.com/projects/b2b-marketing/Export-Lead-Generation
-- I need a B2B marketing campaign focused on generating qualified sales leads for export companies. T
-
-## F8320 Help me buy a small item in the US and ship it to China
-- found: 2026-12-24 16:31 | USD 30.0-50.0 fixed | bids: 1
-- skills: Product Sourcing, Logistics, Order Processing, Inventory Management, Customer Service, Shipping
-- url: https://www.freelancer.com/projects/shipping/Help-buy-small-item-the
-- Hi, I'm a university student in China. I need help buying a small item that is only sold in the US a
-
-## F8319 Business Development Partner for IT Projects
-- found: 2026-12-24 16:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Internet Marketing, Project Management, SEO, Market Research, Proposal Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-for-40882017
-- Bridgexia – Bridging Ideas With Technology We are a newly established IT startup based in Agra, Ind
-
-## F8318 Article Writing Needed
-- found: 2026-12-24 16:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/editing/Article-Writing-Needed-40882029
-- I need well-written, engaging articles that are clear, accurate, and tailored to the intended topic.
-
-## F8317 STAR Copy Website Content to Excel
-- found: 2026-12-24 16:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Copywriting, Data Processing, Data Entry, Excel, Web Scraping, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Copy-Website-Content-Excel
-- I need website text copied accurately into an Excel file. Please transfer the content carefully, pre
-
-## F8316 Egypt Market Researcher (Arabic + English): Tile Importers & Distributors List
-- found: 2026-12-24 16:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Data Entry, Research, Web Search, Market Research, Data Scraping, Data Analysis
-- url: https://www.freelancer.com/projects/data-scraping/Egypt-Tile-Importer-Market-Research
-- Egypt Market Researcher (Arabic + English): Tile Importers & Distributors List مطلوب باحث تسويق في 
-
-## F8315 Meta Ads Audit for Real Estate Leads
-- found: 2026-12-24 16:31 | INR 1000.0-5000.0 fixed | bids: 28
-- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Marketing Strategy, Content Strategy
-- url: https://www.freelancer.com/projects/lead-generation/Meta-Ads-Audit-for-Real
-- # One-Time Meta Ads Audit & Lead Generation Funnel Review – Real Estate Project I am looking for an
-
-## F8314 AI SEO, GEO & Analytics Optimization
-- found: 2026-12-24 16:31 | USD 10.0-30.0 fixed | bids: 39
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Website Analytics
-- url: https://www.freelancer.com/projects/google-analytics/SEO-GEO-Analytics-Optimization
-- AI Search Visibility, GEO, SEO & Google Analytics Optimization for NEXPEED.de We are looking for an 
