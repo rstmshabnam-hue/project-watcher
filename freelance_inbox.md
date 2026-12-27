@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 15:31 Istanbul
+updated: 2026-12-27 16:31 Istanbul
+
+## F9000 Explore Business Investment Opportunities
+- found: 2026-12-27 16:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Financial Research, Business Plans, Research Writing, Business Analysis, Market Research, Investment Research
+- url: https://www.freelancer.com/projects/business-consultant/Explore-Business-Investment
+- I want support exploring business or investment opportunities that may be worth pursuing. Please hel
+
+## F8999 Rework Creative Service Pricing
+- found: 2026-12-27 16:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Project Management, Business Analysis, Market Research, Financial Analysis, Financial Planning, Business Consulting
+- url: https://www.freelancer.com/projects/business-analysis/Rework-Creative-Service-Pricing
+- Hello. I am seeking a freelancer who is a Native English speaker who resides in the United States an
+
+## F8998 Professional Content Writer Needed for Ongoing Projects
+- found: 2026-12-27 16:31 | USD 250.0-750.0 fixed | bids: 56
+- skills: Copywriting, SEO, Research, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo/Professional-Content-Writer-Needed-for
+- I need ongoing support creating professional blog articles and website pages designed to bring more 
+
+## F8997 Garage to Office Conversion Plans
+- found: 2026-12-27 16:31 | GBP 20.0-250.0 fixed | bids: 55
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Architectural Engineering
+- url: https://www.freelancer.com/projects/building-designer/Garage-Office-Conversion-Plans
+- I need detailed drawings for Building Control for converting my garage into a home office/studio. 
+
+## F8996 Convert English PDF to Word
+- found: 2026-12-27 16:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Data Entry, Proofreading, PDF, Word, Microsoft Office, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-English-PDF-Word-40883658
+- I need an English PDF converted into an editable Microsoft Word document. The PDF contains a mix of 
+
+## F8995 Bengaluru FMCG Supermarket Listing Specialist
+- found: 2026-12-27 16:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Market Research, Retail Sales, Sales Management, Lead Generation, Market Analysis, Business Development
+- url: https://www.freelancer.com/projects/retail-sales/Bengaluru-FMCG-Supermarket-Listing
+- # Freelance FMCG Sales Executive – Supermarket Product Listings (Bengaluru) **Company:** NutraSeed 
+
+## F8994 STAR Convert Excel Workbook to PDF
+- found: 2026-12-27 16:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40885493
+- I need an Excel file converted into a PDF, including all worksheets in the workbook. Please preserve
+
+## F8993 Drive Organic Growth for PersonalityPeek
+- found: 2026-12-27 16:31 | AUD 250.0-750.0 fixed | bids: 65
+- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Drive-Organic-Growth-for-PersonalityPeek
+- I need a top-tier SEO team to take https://personalitypeek.com/ to the next level, with the first pr
+
+## F8992 Dance School Ads Setup
+- found: 2026-12-27 16:31 | GBP 20.0-250.0 fixed | bids: 60
+- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Content Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/google-ads/Dance-School-Ads-Setup
+- I need social media advertising and Google Ads set up for my dance school, with the main focus on ge
+
+## F8991 Dance School Ads Setup
+- found: 2026-12-27 16:31 | INR 400.0-750.0 hourly | bids: 7
+- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Content Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/advertising/Dance-School-Ads-Setup
+- I need social media advertising and Google Ads set up for my dance school, with the main focus on ge
+
+## F8990 Need an Experienced International SEO & Google Ads Expert for My E-commerce Store
+- found: 2026-12-27 16:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Market Research
+- url: https://www.freelancer.com/projects/google-ads/Need-Experienced-International-SEO
+- I run a manufacturing and export brand called KIH (www.ksiindiahandicrafts.com). We make and ship au
+
+## F8989 STAR KSA Career Search Support
+- found: 2026-12-27 16:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Project Management, Recruitment, Logistics, Talent Acquisition, Automation, Business Development
+- url: https://www.freelancer.com/projects/career-coaching/KSA-Career-Search-Support
+- I need hands-on support managing my career transition and job search in Saudi Arabia. My background 
 
 ## F8988 STAR Business Contact Research and Organization
 - found: 2026-12-27 15:31 | INR 750.0-1250.0 hourly | bids: 10
@@ -4050,51 +4122,3 @@ updated: 2026-12-27 15:31 Istanbul
 - skills: Internet Marketing, SEO, Link Building, Google Analytics, Search Engine Marketing, Website Analytics
 - url: https://www.freelancer.com/projects/google-analytics/SEO-GEO-Analytics-Optimization
 - AI Search Visibility, GEO, SEO & Google Analytics Optimization for NEXPEED.de We are looking for an 
-
-## F8313 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-24 15:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40881906
-- I need well-written English blog articles focused on technology and software for business owners and
-
-## F8312 Student Resume for Business Internship
-- found: 2026-12-24 15:31 | USD 10.0-30.0 fixed | bids: 37
-- skills: Copywriting, Marketing, Editing, Finance, Resumes, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship
-- I need a polished student or internship resume tailored for Business, marketing, or finance opportun
-
-## F8311 Accurate PDF to Word Typing
-- found: 2026-12-24 15:31 | USD 15.0-25.0 hourly | bids: 21
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Accurate-PDF-Word-Typing-40881932
-- I need mostly plain-text PDF documents typed into editable Microsoft Word files. The final documents
-
-## F8310 Revise Narration Into Complete Sentences
-- found: 2026-12-24 15:31 | INR 750.0-1250.0 hourly | bids: 23
-- skills: Proofreading, Technical Writing, Editing, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Revise-Narration-Into-Complete-Sentences
-- I need the existing narration revised so it reads clearly and naturally using simple, complete sente
-
-## F8309 Renewable Energy Innovation Strategy
-- found: 2026-12-24 15:31 | USD 25.0-50.0 hourly | bids: 10
-- skills: Research, Technical Writing, Business Plans, Research Writing, Market Research, Environmental Consulting
-- url: https://www.freelancer.com/projects/market-research/Renewable-Energy-Innovation-Strategy
-- I want to develop a practical, innovative solution that makes renewable energy easier to use and can
-
-## F8308 STAR Business Support and Data Entry
-- found: 2026-12-24 15:31 | INR 12500.0-37500.0 fixed | bids: 10
-- skills: Data Processing, Data Entry, Accounting, Excel, Data Analysis, Administrative Support
-- url: https://www.freelancer.com/projects/accounting/Business-Support-Data-Entry
-- I need help with business support or data entry work. Please provide accurate, well-organized result
-
-## F8307 STAR PDF Data Entry to Excel
-- found: 2026-12-24 15:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40881966
-- I need accurate data entry support to transfer information from PDF or scanned documents into an Exc
-
-## F8306 STAR Google Sheets Social Post Drafting
-- found: 2026-12-24 15:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Twitter, Facebook Marketing, Social Media Marketing, Facebook API, Instagram API
-- url: https://www.freelancer.com/projects/social-media-management/Google-Sheets-Social-Post-Drafting
-- I need social media post text entered from Google Sheets and saved as drafts on Facebook and Instagr
