@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 05:31 Istanbul
+updated: 2026-12-27 06:31 Istanbul
+
+## F8888 NJ Retaliation Settlement Demand Letter
+- found: 2026-12-27 06:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Contract Management
+- url: https://www.freelancer.com/projects/legal-consultation/Retaliation-Settlement-Demand-Letter
+- I need a professionally drafted settlement demand letter addressing retaliation under New Jersey CEP
+
+## F8887 CNC Programming for Milling and Lathe
+- found: 2026-12-27 06:31 | INR 37500.0-75000.0 fixed | bids: 6
+- skills: CAD/CAM, Solidworks, Mechanical Engineering, Manufacturing Design, CNC Programming, CNC
+- url: https://www.freelancer.com/projects/cnc-programming/CNC-Programming-for-Milling-Lathe
+- I need a skilled CNC programmer to create ready-to-run CNC programs for both milling and lathe machi
+
+## F8886 STAR Proofread Business Document for PDF
+- found: 2026-12-27 06:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/document-checking/Proofread-Business-Document-for-PDF
+- I need a business document or report proofread in Word before it is converted to PDF. Please correct
+
+## F8885 Engaging Children’s Short Story Writing
+- found: 2026-12-27 06:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing-tutoring/Engaging-Children-Short-Story-Writing
+- Hello, I am excited to submit my proposal for your children's short story project. I have a strong
+
+## F8884 Migrate MSSQL, MySQL, Oracle etc. Database to PostgreSQL
+- found: 2026-12-27 06:31 | USD 2.0-8.0 hourly | bids: 64
+- skills: SQL, MySQL, Database Administration, PostgreSQL, Database Development, Database Design
+- url: https://www.freelancer.com/projects/postgresql/Migrate-MSSQL-MySQL-Oracle-etc
+- I need to migrate an existing MSSQL, MySQL database to PostgreSQL. The scope includes transferring t
+
+## F8883 STAR South Korea Survey Data Entry
+- found: 2026-12-27 06:31 | USD 250.0-750.0 fixed | bids: 13
+- skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/South-Korea-Survey-Data-Entry
+- I need reliable, detail-oriented data entry professionals based in South Korea to support market res
 
 ## F8882 STAR Responsive Browser Task Manager
 - found: 2026-12-27 05:31 | INR 600.0-1500.0 fixed | bids: 33
@@ -4008,75 +4044,3 @@ updated: 2026-12-27 05:31 Istanbul
 - skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Visual Arts, Photo Restoration
 - url: https://www.freelancer.com/projects/adobe-photoshop/Family-Photo-Editing-for-Wall
 - Project Title: Professional Photoshop Photo Editor – Family Photos, Background Replacement & Large-F
-
-## F8214 Produce a Natural Child Vocal Song
-- found: 2026-12-24 05:31 | NZD 30.0-250.0 fixed | bids: 3
-- skills: Audio Services, Music, Audio Production, Audio Processing, Audio Editing, Audio Mastering
-- url: https://www.freelancer.com/projects/audio-editing/Produce-Natural-Child-Vocal-Song
-- I need raw child vocal recordings professionally edited and turned into a completed, polished song u
-
-## F8213 HR & Technical Call Supporter
-- found: 2026-12-24 05:31 | USD 15.0-25.0 hourly | bids: 6
-- skills: Research, Technical Writing, Report Writing, Research Writing, Technical Support, Software Development
-- url: https://www.freelancer.com/projects/technical-support/Technical-Call-Supporter
-- Role 1: HR Call Coordinator Schedule: 3–5 calls per week Responsibilities: Conduct HR-style in
-
-## F8212 STAR Typing and Document Formatting
-- found: 2026-12-24 05:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Typing-Document-Formatting
-- I need help typing and formatting letters, reports, and resumes. The finished documents should be si
-
-## F8211 Event Promotion Marketing Copy
-- found: 2026-12-24 05:31 | INR 1250.0-2500.0 hourly | bids: 6
-- skills: Copywriting, Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/copywriting/Event-Promotion-Marketing-Copy
-- I need engaging social media or marketing text to promote an event, offer, or launch. The copy shoul
-
-## F8210 Create December Template Sales Post
-- found: 2026-12-24 05:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Copywriting, Photoshop, Marketing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Create-December-Template-Sales-Post
-- I need a clear, engaging social media sales message to promote my template offer for December 2026. 
-
-## F8209 Post Intern Jobs on LinkedIn (India, Remote, Simple Copy-Paste Task)
-- found: 2026-12-24 05:31 | EUR 8.0-30.0 fixed | bids: 2
-- skills: Human Resources, Recruitment, Technical Recruiter, LinkedIn Recruiting, LinkedIn Profile
-- url: https://www.freelancer.com/projects/linkedin-profile/Post-Intern-Jobs-LinkedIn-India
-- We're an early-stage startup hiring unpaid, remote interns in India for about 10 roles. This is a sm
-
-## F8208 HOT STAR BUSCAMOS VENDEDORES COMISIONISTAS
-- found: 2026-12-24 05:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Sales, Appointment Setting
-- url: https://www.freelancer.com/projects/sales/BUSCAMOS-VENDEDORES-COMISIONISTAS
-- BUSCAMOS VENDEDORES COMISIONISTAS DE SOFTWARE, APPS, WEB Y AUTOMATIZACION (Esquema 100 % Comisiones 
-
-## F8207 I need usa only agents to generate their own inbound leads by using our proven blueprint, and fill out the provided forms and submit customer orders for cable. Internet and home phone services, including their homes or apartments. They will be paid after 
-- found: 2026-12-24 05:31 | USD 1000.0-1200.0 hourly | bids: 1
-- skills: Sales, Facebook Marketing, Customer Support, Leads, Order Processing, Social Media Marketing
-- url: https://www.freelancer.com/projects/customer-service/need-usa-only-agents-generate
-- Location: Remote – United States Position Type: Independent Contractor Compensation: Commission-Base
-
-## F8206 STAR Full Stack Web Application Development
-- found: 2026-12-24 05:31 | USD 250.0-750.0 fixed | bids: 214
-- skills: Java, JavaScript, Python, SQL, NoSQL Couch & Mongo, Node.js
-- url: https://www.freelancer.com/projects/full-stack-development/Full-Stack-Web-Application-Development-40881356
-- I need support designing, developing, and maintaining scalable web applications across both frontend
-
-## F8205 Urgent Indigenous Rights OpEd Rewrite
-- found: 2026-12-24 05:31 | USD 10.0-30.0 fixed | bids: 24
-- skills: Editing, Ghostwriting, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/ai-content-editing/Urgent-Indigenous-Rights-OpEd-Rewrite
-- I am looking for an experienced writer or editor to revise an AI-generated opinion-editorial (op-ed)
-
-## F8204 Boost Google and Bing Rankings
-- found: 2026-12-24 05:31 | GBP 10.0-20.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Link Building, Marketing, SEO Auditing, Content Strategy
-- url: https://www.freelancer.com/projects/seo-auditing/Boost-Google-Bing-Rankings
-- I need SEO work to improve my rankings on Google and Bing, with the main goal of generating more onl
-
-## F8203 AI Interview Copilot Platform
-- found: 2026-12-24 05:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: Python, PostgreSQL, Redis, Web Development, Full Stack Development, Audio Processing
-- url: https://www.freelancer.com/projects/audio-processing/Interview-Copilot-Platform
-- We are building a subscription-based AI Interview Copilot & Practice Platform designed for practice,
