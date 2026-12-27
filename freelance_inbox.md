@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 19:32 Istanbul
+updated: 2026-12-27 20:31 Istanbul
+
+## F9051 No-Code Website Update Specialist
+- found: 2026-12-27 20:31 | INR 1500.0-12500.0 fixed | bids: 44
+- skills: Website Design, Graphic Design, Website Management, Web Development, Kajabi, Website Development
+- url: https://www.freelancer.com/projects/web-development/Code-Website-Update-Specialist
+- I have a kajabi website that I need pages build for.
+
+## F9050 Natural Formal Photo Enhancement
+- found: 2026-12-27 20:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Natural-Formal-Photo-Enhancement
+- I need a professional edit for my photo that keeps my face exactly the same while improving the over
+
+## F9049 Hand-Drawn Kitchen Organizer Design
+- found: 2026-12-27 20:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Graphic Design, Building Architecture, Illustration, Corporate Identity, Interior Design, Product Design
+- url: https://www.freelancer.com/projects/illustration/Hand-Drawn-Kitchen-Organizer-Design
+- I need a detailed handmade design for a multipurpose kitchen item focused on storing or organizing k
+
+## F9048 Vastu Solutions for Corporate Offices
+- found: 2026-12-27 20:31 | INR 11000.0-10000000.0 fixed | bids: 0
+- skills: Project Management, Corporate Identity, Interior Design, Business Consulting, Consulting, Corporate Law
+- url: https://www.freelancer.com/projects/consulting/Vastu-Solutions-for-Corporate-Offices
+- I need support establishing a Vastu consultancy business focused on helping large companies and corp
+
+## F9047 High-Quality SEO Backlink Building
+- found: 2026-12-27 20:31 | INR 600.0-1500.0 fixed | bids: 13
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/white-hat-seo/High-Quality-SEO-Backlink-Building
+- I need high-quality, relevant backlinks for my website to strengthen its SEO performance. The work s
+
+## F9046 STAR PDF Price Adjustment Specialist -- 2
+- found: 2026-12-27 20:31 | GBP 25.0-75.0 fixed | bids: 31
+- skills: Data Entry, Excel, PDF, Adobe InDesign, Adobe Illustrator, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Price-Adjustment-Specialist-40885819
+- I need a freelancer to edit a PDF document. The task involves changing prices, totals, or invoice in
+
+## F9045 STAR PDF Price Adjustment Specialist
+- found: 2026-12-27 20:31 | GBP 25.0-75.0 fixed | bids: 44
+- skills: Data Entry, Excel, PDF, Adobe InDesign, Adobe Illustrator, Adobe Acrobat
+- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Price-Adjustment-Specialist
+- I need a freelancer to edit a PDF document. The task involves changing prices, totals, or invoice in
+
+## F9044 STAR Export and Analyze Financial Data
+- found: 2026-12-27 20:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Excel, Statistics, Business Analysis, Financial Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Export-Analyze-Financial-Data
+- I need sales or financial data exported and analyzed. The data source has not been finalized, so the
+
+## F9043 Entry-level Article Writers and Blog Writers needed Now
+- found: 2026-12-27 20:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Article-Writers-Blog-40885797
+- I need entry-level writers to create engaging articles and blog posts on general lifestyle and every
+
+## F9042 Copyright Ownership Review for Writing
+- found: 2026-12-27 20:31 | USD 2.0-8.0 hourly | bids: 22
+- skills: Copywriting, Ghostwriting, Article Writing, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/copyright/Copyright-Ownership-Review-for-Writing
+- I need help checking who owns the copyright for my written content, such as a book, article, or scri
+
+## F9041 STAR Complete Frappe ERP and full setup with their Ai
+- found: 2026-12-27 20:31 | SGD 30.0-250.0 fixed | bids: 84
+- skills: Cloud Computing, Software Architecture, SAP, ERP, VMware, System Administration
+- url: https://www.freelancer.com/projects/erp/Complete-Frappe-ERP-full-setup
+- I need the complete Frappe ERP system installed, configured, and ready for my team to use, including
+
+## F9040 License Unused Indonesian CAM/CNC Project Files
+- found: 2026-12-27 20:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: CNC Programming, Fusion 360, CNC, Mastercam
+- url: https://www.freelancer.com/projects/cnc/License-Unused-Indonesian-CAM-CNC
+- Looking for CNC Operators / CNC Workshop Owners / CAD Designers with Old Unused Project FilesHello, 
 
 ## F9039 Fix ChatGPT Business Visibility
 - found: 2026-12-27 19:32 | EUR 8.0-30.0 fixed | bids: 37
@@ -4092,87 +4164,3 @@ updated: 2026-12-27 19:32 Istanbul
 - skills: SEO, Analytics, Email Marketing, Social Media Marketing, Growth Hacking, Digital Marketing
 - url: https://www.freelancer.com/projects/growth-hacking/Growth-Lead-for-Streetwear-Marketplace
 - We are building Garmlo (garmlo.com), a mobile-first global streetwear marketplace connecting thrift/
-
-## F8357 STAR Power Automate Planner Task Flow
-- found: 2026-12-24 19:31 | USD 10.0-30.0 fixed | bids: 82
-- skills: Project Management, Software Development, Automation, API Integration, Data Management, Power Automate
-- url: https://www.freelancer.com/projects/power-automate/Power-Automate-Planner-Task-Flow
-- I need a Power Automate flow for a Planner plan that triggers when a task is completed in Bucket 1. 
-
-## F8356 Three-Wheeler Vehicle Catalogue Design
-- found: 2026-12-24 19:31 | INR 600.0-1000.0 fixed | bids: 10
-- skills: Graphic Design, Photoshop, Technical Writing, Adobe InDesign, Covers & Packaging, Brochure Design
-- url: https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design
-- I'm looking for a skilled designer to create a comprehensive catalogue for our three-wheeler vehicle
-
-## F8355 Create Amazon UK Kitchen Listing
-- found: 2026-12-24 19:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Copywriting, SEO, Product Descriptions, Content Writing, Amazon App Development, Amazon
-- url: https://www.freelancer.com/projects/amazon/Create-Amazon-Kitchen-Listing
-- I need a new Amazon UK product listing written from scratch for a home or kitchen product. I will pr
-
-## F8354 Beginner-Friendly How-To Blog Articles
-- found: 2026-12-24 19:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40882209
-- I need helpful how-to blog articles written for beginners who are new to the topic. Each article sho
-
-## F8353 Virtual Assistant for IT Business
-- found: 2026-12-24 19:31 | USD 8.0-15.0 hourly | bids: 6
-- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, General Office, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Business-40882228
-- I need a reliable virtual assistant based in the Philippines or Vietnam to support my IT business wi
-
-## F8352 Mechanical Engineering Review of Rolling Machine Design Calculations and FEA Methodology
-- found: 2026-12-24 19:31 | USD 10.0-20.0 fixed | bids: 3
-- skills: Engineering, Finite Element Analysis, FEA / Structural Analysis
-- url: https://www.freelancer.com/projects/engineering/Mechanical-Engineering-Review-Rolling
-- I am seeking a qualified Mechanical Engineer with experience in machine design, mechanical calculati
-
-## F8351 Entry Level Article Writing and Blog Writing task
-- found: 2026-12-24 19:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Article-Writing-Blog-40882212
-- I need entry-level blog posts and articles focused on Technology and business for general readers in
-
-## F8350 STAR Data Entry and Copywriting Support -- 2
-- found: 2026-12-24 19:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Copywriting, Data Entry, Excel, Editing, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Data-Entry-Copywriting-Support-40882232
-- I need support with data entry and copywriting tasks. The work may involve organizing information ac
-
-## F8349 Build 150 Tech Industry Backlinks
-- found: 2026-12-24 19:31 | USD 30.0-250.0 fixed | bids: 55
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Build-Tech-Industry-Backlinks
-- I need 150 new dofollow backlinks placed exclusively on technology-focused Edutech industry-specific
-
-## F8348 Amazon and Website SEO Growth
-- found: 2026-12-24 19:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Keyword Research
-- url: https://www.freelancer.com/projects/amazon/Amazon-Website-SEO-Growth
-- I need SEO support for my physical products across both Amazon and my website. The work should impro
-
-## F8347 STAR Meta Pixel Integration for Shopify
-- found: 2026-12-24 19:31 | INR 400.0-750.0 hourly | bids: 53
-- skills: Website Design, HTML, Shopify Templates, Analytics, Shopify, Web Development
-- url: https://www.freelancer.com/projects/shopify-development/Meta-Pixel-Integration-for-Shopify
-- I need an expert to integrate the Meta Pixel on my Shopify website. This is essential for tracking u
-
-## F8346 Photo Person Removal
-- found: 2026-12-24 19:31 | GBP 10.0-20.0 fixed | bids: 87
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Photo-Person-Removal-40882221
-- I need a skilled photo editor to remove a person from a single photo. It's important that the surrou
-
-## F8345 Bluesy Vocalist for AI Songs -- 2
-- found: 2026-12-24 19:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Audio Services, Music, Voice Talent, Sound Design, Voice Over, Audio Engineering
-- url: https://www.freelancer.com/projects/voice-over/Bluesy-Vocalist-for-Songs-40882227
-- I'm seeking a smokey alto American female vocalist to bring my AI-generated songs to life. Require
-
-## F8344 Bluesy Vocalist for AI Songs
-- found: 2026-12-24 19:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Audio Services, Music, Voice Talent, Sound Design, Voice Over, Audio Engineering
-- url: https://www.freelancer.com/projects/voice-over/Bluesy-Vocalist-for-Songs
-- I'm seeking a smokey alto American female vocalist to bring my AI-generated songs to life. Require
