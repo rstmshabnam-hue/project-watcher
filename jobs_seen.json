@@ -1946,22 +1946,13 @@
 "li:4504703756": 1798318873,
 "li:4498536061": 1798318873,
 "li:4504285920": 1798318873,
-"li:4504704847": 1798333266
+"li:4504704847": 1798333266,
+"li:4504717756": 1798354887
 },
-"counter": 1692,
-"last_run": 1798347684.5170336,
+"counter": 1693,
+"last_run": 1798354887.2435653,
 "initialized": true,
 "sent": [
-{
-"num": "J1393",
-"title": "Sales Executive – Türkiye",
-"company": "Virasoft Corporation",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502853560",
-"location": "Istanbul, Türkiye",
-"t": 1797836458,
-"asian": false
-},
 {
 "num": "J1394",
 "title": "Satış ve Pazarlama Uzmanı",
@@ -4950,6 +4941,16 @@
 "url": "https://www.linkedin.com/jobs/view/4504704847",
 "location": "Kadikoy, Istanbul, Türkiye",
 "t": 1798333266,
+"asian": false
+},
+{
+"num": "J1693",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504717756",
+"location": "Greater Istanbul",
+"t": 1798354887,
 "asian": false
 }
 ]

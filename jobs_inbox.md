@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-27 08:01 Istanbul
+updated: 2026-12-27 10:01 Istanbul
+
+## J1693 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-27 10:01
+- url: https://www.linkedin.com/jobs/view/4504717756
 
 ## J1692 Spor Eğitmeni
 - BOS TRAINING PRIVATE CLUB | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-27 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-27 08:01 Istanbul
 ## J1394 Satış ve Pazarlama Uzmanı
 - Barsan Global Logistics | Boyalık, Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
 - url: https://www.linkedin.com/jobs/view/4502845633
-
-## J1393 Sales Executive – Türkiye
-- Virasoft Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-21 10:00
-- url: https://www.linkedin.com/jobs/view/4502853560
