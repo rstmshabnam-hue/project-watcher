@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-27 21:32 Istanbul
+updated: 2026-12-27 22:31 Istanbul
+
+## F9081 Improve an Existing Project
+- found: 2026-12-27 22:31 | INR 1250.0-2500.0 hourly | bids: 27
+- skills: Project Management, User Interface / IA, Software Testing, Agile Development, Debugging, Software Development
+- url: https://www.freelancer.com/projects/project-management/Improve-Existing-Project-40885896
+- I need help fixing or improving something that already exists. Please review the current work, ident
+
+## F9080 500 High-Authority EdTech Backlinks DA 50+
+- found: 2026-12-27 22:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/High-Authority-EdTech-Backlinks
+- I need 500 do-follow backlinks for an edtech website, each from domains with a DA of 50 or higher. T
+
+## F9079 Looking for Slash Virtual Visa Card Provider
+- found: 2026-12-27 22:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Research, Financial Research, Report Writing, Market Research, Financial Analysis, Documentation
+- url: https://www.freelancer.com/projects/financial-analysis/Looking-for-Slash-Virtual-Visa
+- Hi, I need Slash virtual Visa cards only, without purchasing an account. • Currency: USD • Purpose:
+
+## F9078 Post-Construction Retaining Wall Plan
+- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Building Architecture, Civil Engineering, AutoCAD, Engineering Drawing, Building Design, Engineering Mathematics
+- url: https://www.freelancer.com/projects/engineering-drawing/Post-Construction-Retaining-Wall-Plan
+- I need a detailed design plan for a stone retaining wall. This is required by the county and must in
+
+## F9077 Drive Service Enquiries on Instagram
+- found: 2026-12-27 22:31 | USD 30.0-250.0 fixed | bids: 42
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Service-Enquiries-Instagram
+- I need an Instagram promotion strategy focused on increasing sales or enquiries for my service. The 
+
+## F9076 Beginner-Friendly How-To Blog Articles
+- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40885924
+- I need helpful how-to blog articles written for beginners with little experience. Each article shoul
+
+## F9075 Playful Voices for Animated Series
+- found: 2026-12-27 22:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Voice Over
+- url: https://www.freelancer.com/projects/voice-acting/Playful-Voices-for-Animated-Series
+- I need voice-over work for my Amy Animates series, created for families and all ages. The main chara
+
+## F9074 Fun Adventure Story for Preschoolers
+- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Copywriting, Ghostwriting, Illustration, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/illustration/Fun-Adventure-Story-for-Preschoolers-40885932
+- I need an original, engaging fun adventure story for children ages 3–5, featuring a brave child as t
+
+## F9073 Entry level content writing and blog writing task
+- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 55
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writing-blog-40885892
+- I need blog articles written for a website. This is an entry-level content writing task, so I value 
+
+## F9072 STAR Personal Assistant for Research Tasks
+- found: 2026-12-27 22:31 | USD 30.0-250.0 fixed | bids: 53
+- skills: Research, Excel, Report Writing, Virtual Assistant, Content Writing, Internet Research
+- url: https://www.freelancer.com/projects/report-writing/Personal-Assistant-for-Research-Tasks
+- I need ongoing personal assistant support focused on researching and organizing personal, travel, an
+
+## F9071 STAR Tally Sales Invoice Data Entry
+- found: 2026-12-27 22:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Tally-Sales-Invoice-Data-Entry
+- I need sales invoices from Zoho Books or QuickBooks entered accurately into Tally. Each entry must 
 
 ## F9070 STAR Lawn Service Lead Generation
 - found: 2026-12-27 21:32 | EUR 12.0-18.0 hourly | bids: 12
@@ -4116,93 +4182,3 @@ updated: 2026-12-27 21:32 Istanbul
 - skills: Sales, Marketing, Account Management, Business Strategy, Lead Generation, B2B Marketing
 - url: https://www.freelancer.com/projects/sales/Sell-Exhibitor-Booth-Space
 - I am looking for some sales and marketing people to join our team to help us sell booths for our vir
-
-## F8384 Trucking Dispatch Support Needed
-- found: 2026-12-24 21:32 | USD 2.0-8.0 hourly | bids: 6
-- skills: Logistics, Customer Service, Time Management, Documentation, Trucking, Supply Chain
-- url: https://www.freelancer.com/projects/logistics-shipping/Trucking-Dispatch-Support-Needed
-- I need reliable dispatch support for my trucking business. The work includes finding and booking sui
-
-## F8383 New Employee Training Presentation
-- found: 2026-12-24 21:32 | USD 15.0-25.0 hourly | bids: 121
-- skills: Website Design, Graphic Design, Powerpoint, Presentations, Training Development, Teaching/Lecturing
-- url: https://www.freelancer.com/projects/training-development/New-Employee-Training-Presentation
-- I need a professional PowerPoint presentation designed for training or teaching an audience of new e
-
-## F8382 STAR Legal Intake Specialist Genealogist Research
-- found: 2026-12-24 21:32 | USD 15.0-25.0 hourly | bids: 38
-- skills: Data Processing, Excel, Word, Web Search
-- url: https://www.freelancer.com/projects/excel/Legal-Intake-Specialist-Genealogist
-- I need help screening potential heirs who submit intake forms through www.indianlandrecoveryact.com.
-
-## F8381 Prepare Medical Operations Interview Answers
-- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 12
-- skills: Human Resources, Management, Conflict Resolution
-- url: https://www.freelancer.com/projects/management/Prepare-Medical-Operations-Interview
-- I need help preparing strong, clear answers to common job interview questions for an Office Medical 
-
-## F8380 STAR Restaurant Onboarding Partner for LokalNeeds (India)
-- found: 2026-12-24 21:32 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Website Design, Graphic Design, Sales, HTML, Social Media Marketing, Field Sales
-- url: https://www.freelancer.com/projects/business-development/Restaurant-Onboarding-Partner-for
-- We are looking for freelancers to help onboard restaurants, cafes, bakeries and cloud kitchens onto 
-
-## F8379 Beginner-Friendly Informative Blog Articles
-- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Informative-Blog
-- I need informative blog articles that explain topics clearly for general readers who are new to the 
-
-## F8378 Write a Treasure Adventure Story
-- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 37
-- skills: Proofreading, Editing, Publishing, Ghostwriting, eBooks, Book Writing
-- url: https://www.freelancer.com/projects/editing/Write-Treasure-Adventure-Story
-- I need a fun adventure story for children ages 6–8 centered on finding a hidden treasure. The story 
-
-## F8377 Find Buyers for Export Business
-- found: 2026-12-24 21:32 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Internet Marketing, Research, Sales, Buyer Sourcing, Market Research, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Find-Buyers-for-Export-Business
-- I want to start an export business and need support finding genuine international buyers. Please hel
-
-## F8376 Part-Time Customer Account Support
-- found: 2026-12-24 21:32 | USD 750.0-1500.0 fixed | bids: 19
-- skills: Data Entry, Customer Support, Time Management, Account Management
-- url: https://www.freelancer.com/projects/data-entry/Part-Time-Customer-Account-Support
-- I need part-time support managing my business email and customer accounts. The main task will be add
-
-## F8375 STAR Collaborative Support Specialist
-- found: 2026-12-24 21:32 | CAD 1500.0-3000.0 fixed | bids: 13
-- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Time Management
-- url: https://www.freelancer.com/projects/project-management/Collaborative-Support-Specialist
-- I’m looking for a reliable collaborator to support me in day-to-day work and help keep projects movi
-
-## F8374 Ongoing Virtual Event Coordination
-- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 10
-- skills: Project Management, Virtual Assistant, Logistics, Time Management, Event Management
-- url: https://www.freelancer.com/projects/virtual-assistant/Ongoing-Virtual-Event-Coordination
-- Looking for a reliable and experienced Virtual Event Coordinator to assist with an on going project.
-
-## F8373 Elegant A5 Clinic Booklet Design in Canva – 12 Pages
-- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 139
-- skills: Graphic Design, Photoshop, Typography, Adobe InDesign, Brochure Design, Flyer Design
-- url: https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva
-- I need a polished 12-page A5 booklet for an aesthetic clinic, designed to introduce treatments and p
-
-## F8372 STAR Proactive Virtual Assistant for Client Communication(in US, CA, UK
-- found: 2026-12-24 21:32 | USD 250.0-750.0 fixed | bids: 38
-- skills: Project Management, Sales, Customer Support, Virtual Assistant, Odd Jobs, Software Development
-- url: https://www.freelancer.com/projects/ai-chatbot/Proactive-Virtual-Assistant-for-Client
-- We’re looking for a reliable and proactive Virtual Assistant to handle client communication for our 
-
-## F8371 STAR Website AI Customer Support Assistant
-- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 77
-- skills: Python, Website Design, Graphic Design, HTML, Web Development, User Experience Research
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Website-Customer-Support-Assistant
-- I need a professional AI application developer to build an AI assistant for a website chat window. T
-
-## F8370 HOT STAR AI Business Development Partner Wanted
-- found: 2026-12-24 21:32 | USD 30.0-250.0 fixed | bids: 4
-- skills: Project Management, Sales, Market Research, Lead Generation, Business Development, Generative AI
-- url: https://www.freelancer.com/projects/ai-chatbot/Business-Development-Partner-Wanted
-- We are WindAI Solutions, a dedicated team of AI engineers and machine learning specialists seeking a
