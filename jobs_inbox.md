@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 06:01 Istanbul
+updated: 2026-12-28 08:01 Istanbul
+
+## J1735 Satış Müşteri Yöneticisi (Asian side)
+- Teksan | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-28 08:01
+- url: https://www.linkedin.com/jobs/view/4506666986
 
 ## J1734 SAHA SATIŞ VE İŞ GELİŞTİRME UZMANI
 - CW Enerji Plus – Antalya | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-28 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-28 06:01 Istanbul
 ## J1436 Account Manager
 - SNI | Esenler, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
 - url: https://www.linkedin.com/jobs/view/4502887849
-
-## J1435 Senior Account Manager
-- Cyberwise | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4502881985

@@ -1992,22 +1992,13 @@
 "li:4504733557": 1798419664,
 "li:4506664346": 1798419664,
 "li:4504757021": 1798419664,
-"li:4504746566": 1798419664
+"li:4504746566": 1798419664,
+"li:4506666986": 1798434066
 },
-"counter": 1734,
-"last_run": 1798426868.3271303,
+"counter": 1735,
+"last_run": 1798434066.4782312,
 "initialized": true,
 "sent": [
-{
-"num": "J1435",
-"title": "Senior Account Manager",
-"company": "Cyberwise",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502881985",
-"location": "Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
 {
 "num": "J1436",
 "title": "Account Manager",
@@ -4997,6 +4988,16 @@
 "location": "Antalya, Antalya, Türkiye",
 "t": 1798419664,
 "asian": false
+},
+{
+"num": "J1735",
+"title": "Satış Müşteri Yöneticisi",
+"company": "Teksan",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506666986",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1798434066,
+"asian": true
 }
 ]
 }
