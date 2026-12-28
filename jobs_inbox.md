@@ -1,5 +1,53 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 10:01 Istanbul
+updated: 2026-12-28 12:01 Istanbul
+
+## J1757 International Account Manager
+- Artekya - Nasiol Nano Coatings | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504777586
+
+## J1756 Kurumsal Pazarlama Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504776669
+
+## J1755 Senior Support SAP CO/PS Consultant
+- Solvia Digital Solutions | Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504785366
+
+## J1754 Yatılı Ev Personeli - Yemek ve Profesyonel Ev Düzeni
+- SERVICO HR - Servico İnsan Kaynakları | Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504793134
+
+## J1753 Tercüman (Asian side)
+- Vera Clinic | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504777740
+
+## J1752 Czech-Speaking Sales Representative
+- Esvita Clinic | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504774650
+
+## J1751 Commercial Operation Specialist
+- Ravago Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504783352
+
+## J1750 Satış ve İş Geliştirme Uzmanı
+- Atlas Port | Güngören, Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504789284
+
+## J1749 CRM Executive
+- Kalyon Construction Group | Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504788444
+
+## J1748 International Markets Brand Manager
+- ORZAX | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4506689362
+
+## J1747 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4504767920
+
+## J1746 Elementer Satış Müdürü-İstanbul
+- Ünlem Sigorta | Istanbul, Türkiye | LinkedIn | found 2026-12-28 12:01
+- url: https://www.linkedin.com/jobs/view/4499946497
 
 ## J1745 International Sales and Marketing Specialist
 - Volkan Fire Fighting Vehicles | İzmir, Türkiye | LinkedIn remote | found 2026-12-28 10:01
@@ -1152,51 +1200,3 @@ updated: 2026-12-28 10:01 Istanbul
 ## J1458 Pazarlama Uzmanı
 - Live Consulting and Academy | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
 - url: https://www.linkedin.com/jobs/view/4504821265
-
-## J1457 E-Commerce & Digital Marketing Specialist
-- Alfa Laval | Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504580553
-
-## J1456 Marketing Manager, Türkiye Marketing Team
-- Amazon | Greater Istanbul | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504846824
-
-## J1455 Trade Marketing Out of Home Channel Manager
-- Ferrero | Greater Istanbul | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504598476
-
-## J1454 Growth Manager
-- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4503113340
-
-## J1453 Kıdemli Dijital Pazarlama ve Performans Yöneticisi (Asian side)
-- Turgut Reis Denizcilik Eğitim Kurumu | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4502895261
-
-## J1452 Digital Marketing Manager
-- Shule Bags | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504043040
-
-## J1451 Senior Performance Marketing Executive
-- Hype | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4502889356
-
-## J1450 Satış Yöneticisi
-- KG Sports Partners | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4502832395
-
-## J1449 Sales Executive – Beauty & Care
-- KURA LTD | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504841313
-
-## J1448 Business Development Manager (Rental Properties)
-- Colife Global | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4503119429
-
-## J1447 Satış ve İş Geliştirme Uzmanı
-- Nop Digital | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-21 20:01
-- url: https://www.linkedin.com/jobs/view/4503107017
-
-## J1446 ULUSLARARASI PAZARLAMA VE DIŞ TİCARET YÖNETİCİSİ (Asian side)
-- Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 20:01
-- url: https://www.linkedin.com/jobs/view/4504033231

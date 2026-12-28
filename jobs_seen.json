@@ -2003,132 +2003,25 @@
 "li:4504775447": 1798441288,
 "li:4504772633": 1798441288,
 "li:4504749882": 1798441288,
-"li:4506667998": 1798441288
+"li:4506667998": 1798441288,
+"li:4499946497": 1798448485,
+"li:4504767920": 1798448485,
+"li:4506689362": 1798448485,
+"li:4504788444": 1798448485,
+"li:4504789284": 1798448485,
+"li:4504783352": 1798448485,
+"li:4504774650": 1798448485,
+"li:4504777740": 1798448485,
+"li:4504793134": 1798448485,
+"li:4506355470": 1798448485,
+"li:4504785366": 1798448485,
+"li:4504776669": 1798448485,
+"li:4504777586": 1798448485
 },
-"counter": 1745,
-"last_run": 1798441288.3385775,
+"counter": 1757,
+"last_run": 1798448485.482573,
 "initialized": true,
 "sent": [
-{
-"num": "J1446",
-"title": "ULUSLARARASI PAZARLAMA VE DIŞ TİCARET YÖNETİCİSİ",
-"company": "Efor Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504033231",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797872475,
-"asian": true
-},
-{
-"num": "J1447",
-"title": "Satış ve İş Geliştirme Uzmanı",
-"company": "Nop Digital",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503107017",
-"location": "İzmir, İzmir, Türkiye",
-"t": 1797872475,
-"asian": false
-},
-{
-"num": "J1448",
-"title": "Business Development Manager (Rental Properties)",
-"company": "Colife Global",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503119429",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1449",
-"title": "Sales Executive – Beauty & Care",
-"company": "KURA LTD",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504841313",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1450",
-"title": "Satış Yöneticisi",
-"company": "KG Sports Partners",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502832395",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1451",
-"title": "Senior Performance Marketing Executive",
-"company": "Hype",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502889356",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1452",
-"title": "Digital Marketing Manager",
-"company": "Shule Bags",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504043040",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1453",
-"title": "Kıdemli Dijital Pazarlama ve Performans Yöneticisi",
-"company": "Turgut Reis Denizcilik Eğitim Kurumu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502895261",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": true
-},
-{
-"num": "J1454",
-"title": "Growth Manager",
-"company": "Agave Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503113340",
-"location": "Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1455",
-"title": "Trade Marketing Out of Home Channel Manager",
-"company": "Ferrero",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504598476",
-"location": "Greater Istanbul",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1456",
-"title": "Marketing Manager, Türkiye Marketing Team",
-"company": "Amazon",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504846824",
-"location": "Greater Istanbul",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1457",
-"title": "E-Commerce & Digital Marketing Specialist",
-"company": "Alfa Laval",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504580553",
-"location": "Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
 {
 "num": "J1458",
 "title": "Pazarlama Uzmanı",
@@ -5007,6 +4900,126 @@
 "url": "https://www.linkedin.com/jobs/view/4506667998",
 "location": "İzmir, Türkiye",
 "t": 1798441288,
+"asian": false
+},
+{
+"num": "J1746",
+"title": "Elementer Satış Müdürü-İstanbul",
+"company": "Ünlem Sigorta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499946497",
+"location": "Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1747",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504767920",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798448485,
+"asian": true
+},
+{
+"num": "J1748",
+"title": "International Markets Brand Manager",
+"company": "ORZAX",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506689362",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1749",
+"title": "CRM Executive",
+"company": "Kalyon Construction Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504788444",
+"location": "Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1750",
+"title": "Satış ve İş Geliştirme Uzmanı",
+"company": "Atlas Port",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504789284",
+"location": "Güngören, Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1751",
+"title": "Commercial Operation Specialist",
+"company": "Ravago Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504783352",
+"location": "Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1752",
+"title": "Czech-Speaking Sales Representative",
+"company": "Esvita Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504774650",
+"location": "Bakirkoy, Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1753",
+"title": "Tercüman",
+"company": "Vera Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504777740",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798448485,
+"asian": true
+},
+{
+"num": "J1754",
+"title": "Yatılı Ev Personeli - Yemek ve Profesyonel Ev Düzeni",
+"company": "SERVICO HR - Servico İnsan Kaynakları",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504793134",
+"location": "Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1755",
+"title": "Senior Support SAP CO/PS Consultant",
+"company": "Solvia Digital Solutions",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504785366",
+"location": "Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1756",
+"title": "Kurumsal Pazarlama Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504776669",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798448485,
+"asian": false
+},
+{
+"num": "J1757",
+"title": "International Account Manager",
+"company": "Artekya - Nasiol Nano Coatings",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504777586",
+"location": "Gebze, Kocaeli, Türkiye",
+"t": 1798448485,
 "asian": false
 }
 ]
