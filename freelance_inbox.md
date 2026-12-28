@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 23:31 Istanbul
+updated: 2026-12-29 00:31 Istanbul
+
+## F9358 STAR Watercolor Art Card E-commerce Site
+- found: 2026-12-29 00:31 | USD 20.0-50.0 hourly | bids: 216
+- skills: JavaScript, Website Design, Graphic Design, Shopping Cart Integration, CSS, eCommerce
+- url: https://www.freelancer.com/projects/web-development/Watercolor-Art-Card-commerce-Site
+- I'm looking for an experienced web developer to create an e-commerce site for my watercolor art card
+
+## F9357 Beverage Formulation Specialist for Premium Clear Lime Functional Drink (R&D, Stability and Production Feasibility)
+- found: 2026-12-29 00:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Manufacturing, Biotechnology, Chemical Engineering, Microbiology, Quality and Reliability Testing, Research and Development
+- url: https://www.freelancer.com/projects/product-development/Beverage-Formulation-Specialist-for
+- We are looking for an experienced Beverage Formulation Specialist or Food Technologist to develop an
+
+## F9356 Parenting Manuscript Enhancement
+- found: 2026-12-29 00:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Proofreading, Editing, Ghostwriting, Article Rewriting, Academic Writing, Copy Editing
+- url: https://www.freelancer.com/projects/academic-writing/Parenting-Manuscript-Enhancement
+- I need help editing and improving an 80-page parenting manuscript aimed at parents of school-age chi
+
+## F9355 Amazon Listings and Website SEO
+- found: 2026-12-29 00:31 | GBP 10.0-20.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Product Descriptions, SEO Auditing, SEO Writing
+- url: https://www.freelancer.com/projects/amazon/Amazon-Listings-Website-SEO
+- I need all 21 LUNAZEE 12 ml essential oils uploaded to Amazon UK under one parent listing, with cust
+
+## F9354 SEO και Instagram για E-shop
+- found: 2026-12-29 00:31 | EUR 30.0-250.0 fixed | bids: 42
+- skills: Website Design, SEO, Google Analytics, Social Media Marketing, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/SEO-Instagram-shop
+- Αναζητούμε έναν έμπειρο συνεργάτη στο SEO και το Digital Marketing, ο οποίος θα αναλάβει την προώθησ
+
+## F9353 Test Project Scheduling App
+- found: 2026-12-29 00:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Project Management, Risk Management, Time Management, Agile Project Management, Project Planning, Change Management
+- url: https://www.freelancer.com/projects/project-management/Test-Project-Scheduling-App
+- I need a project manager who specializes in project scheduling to test Timebars, my browser-based pr
 
 ## F9352 Dietician Recipe Review for Families
 - found: 2026-12-28 23:31 | INR 1500.0-12500.0 fixed | bids: 0
@@ -4350,39 +4386,3 @@ updated: 2026-12-28 23:31 Istanbul
 - skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
 - url: https://www.freelancer.com/projects/content-creation/Static-Agent-Bullet-Points
 - I need a few clear bullet points describing a static agent. The content should explain the fixed inf
-
-## F8627 Joint Venture for Mixed-Use Development
-- found: 2026-12-25 23:31 | USD 15.0-25.0 hourly | bids: 7
-- skills: Project Management, Financial Consulting, Construction, Construction Management
-- url: https://www.freelancer.com/projects/construction/Joint-Venture-for-Mixed-Use
-- I own a regional shopping center and am planning a major mixed-use expansion, including residential 
-
-## F8626 Blog and article writing
-- found: 2026-12-25 23:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Blog-article-writing-40883541
-- I need well-researched, easy-to-read blog posts and articles on client-provided topics, written for 
-
-## F8625 Manage Amazon and Shopify Stores -- 2
-- found: 2026-12-25 23:31 | USD 8.0-15.0 hourly | bids: 18
-- skills: Order Processing, Inventory Management, Product Management, Shopify, Customer Service, Digital Marketing
-- url: https://www.freelancer.com/projects/amazon/Manage-Amazon-Shopify-Stores
-- I need ongoing management for both my Amazon and Shopify stores, with a primary focus on handling da
-
-## F8624 Student Resume for Business Internship
-- found: 2026-12-25 23:31 | EUR 8.0-30.0 fixed | bids: 29
-- skills: Copywriting, Marketing, Editing, Finance, Resumes, Content Writing
-- url: https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship
-- I need a polished student or internship resume tailored for Business, marketing, or finance opportun
-
-## F8623 STAR Software Engineering Technical Consultant
-- found: 2026-12-25 23:31 | USD 22.0-25.0 hourly | bids: 109
-- skills: JavaScript, Python, Cloud Computing, Software Architecture, Test Automation, Software Development
-- url: https://www.freelancer.com/projects/software-development/Software-Engineering-Technical
-- We are looking for an experienced Software Engineering Technical Consultant to provide technical gui
-
-## F8622 HOT STAR TallyPrime Bookkeeping for Multiple Companies
-- found: 2026-12-25 23:31 | USD 750.0-1500.0 fixed | bids: 4
-- skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Accounting
-- url: https://www.freelancer.com/projects/bookkeeping/TallyPrime-Bookkeeping-for-Multiple
-- I need ongoing TallyPrime accounting support for more than five companies, covering accurate day-to-
