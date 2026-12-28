@@ -2016,72 +2016,19 @@
 "li:4506355470": 1798448485,
 "li:4504785366": 1798448485,
 "li:4504776669": 1798448485,
-"li:4504777586": 1798448485
+"li:4504777586": 1798448485,
+"li:4504779815": 1798455674,
+"li:4506697416": 1798455674,
+"li:4506686790": 1798455674,
+"li:4504782460": 1798455674,
+"li:4205614878": 1798455674,
+"li:4504796159": 1798455674,
+"li:4506692767": 1798455674
 },
-"counter": 1757,
-"last_run": 1798448485.482573,
+"counter": 1763,
+"last_run": 1798455674.4479718,
 "initialized": true,
 "sent": [
-{
-"num": "J1458",
-"title": "Pazarlama Uzmanı",
-"company": "Live Consulting and Academy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504821265",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1459",
-"title": "Pazarlama Lideri",
-"company": "MedSalus Sağlık Hizmetleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502863847",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797879656,
-"asian": true
-},
-{
-"num": "J1460",
-"title": "App Measurement Specialist, Large Customer Sales (English, Turkish)",
-"company": "Google",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504035909",
-"location": "Greater Istanbul",
-"t": 1797879656,
-"asian": false
-},
-{
-"num": "J1461",
-"title": "Growth Marketing Specialist (Digital)",
-"company": "Pergrowth",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503116792",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797901253,
-"asian": true
-},
-{
-"num": "J1462",
-"title": "KURUMSAL SATIŞ UZMANI",
-"company": "RASYONEL DANIŞMANLIK VE DENETİM",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4502885772",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797908456,
-"asian": false
-},
-{
-"num": "J1463",
-"title": "Growth Marketing Manager",
-"company": "Opinnate",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504423607",
-"location": "Istanbul, Türkiye",
-"t": 1797922872,
-"asian": false
-},
 {
 "num": "J1464",
 "title": "Satış Sorumlusu",
@@ -5020,6 +4967,66 @@
 "url": "https://www.linkedin.com/jobs/view/4504777586",
 "location": "Gebze, Kocaeli, Türkiye",
 "t": 1798448485,
+"asian": false
+},
+{
+"num": "J1758",
+"title": "Business Development Manager – Renewable Energy",
+"company": "Entek Elektrik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504779815",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1798455674,
+"asian": true
+},
+{
+"num": "J1759",
+"title": "Channel Manager",
+"company": "Check Point Software",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506697416",
+"location": "Greater Istanbul",
+"t": 1798455674,
+"asian": false
+},
+{
+"num": "J1760",
+"title": "Senior Regional Sales Manager - Turkey",
+"company": "Fuller",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506686790",
+"location": "Greater Istanbul",
+"t": 1798455674,
+"asian": false
+},
+{
+"num": "J1761",
+"title": "Sales & Business Development Specialist",
+"company": "Neon Apps",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504782460",
+"location": "Istanbul, Türkiye",
+"t": 1798455674,
+"asian": false
+},
+{
+"num": "J1762",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "refrom polymers A.Ş",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4205614878",
+"location": "Istanbul, Türkiye",
+"t": 1798455674,
+"asian": false
+},
+{
+"num": "J1763",
+"title": "Marketing Communications Manager",
+"company": "Mars Athletic Club",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506692767",
+"location": "Besiktas, Istanbul, Türkiye",
+"t": 1798455674,
 "asian": false
 }
 ]

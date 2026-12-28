@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 12:01 Istanbul
+updated: 2026-12-28 14:01 Istanbul
+
+## J1763 Marketing Communications Manager
+- Mars Athletic Club | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-28 14:01
+- url: https://www.linkedin.com/jobs/view/4506692767
+
+## J1762 Satış ve Pazarlama Uzmanı
+- refrom polymers A.Ş | Istanbul, Türkiye | LinkedIn | found 2026-12-28 14:01
+- url: https://www.linkedin.com/jobs/view/4205614878
+
+## J1761 Sales & Business Development Specialist
+- Neon Apps | Istanbul, Türkiye | LinkedIn | found 2026-12-28 14:01
+- url: https://www.linkedin.com/jobs/view/4504782460
+
+## J1760 Senior Regional Sales Manager - Turkey
+- Fuller | Greater Istanbul | LinkedIn | found 2026-12-28 14:01
+- url: https://www.linkedin.com/jobs/view/4506686790
+
+## J1759 Channel Manager
+- Check Point Software | Greater Istanbul | LinkedIn | found 2026-12-28 14:01
+- url: https://www.linkedin.com/jobs/view/4506697416
+
+## J1758 Business Development Manager – Renewable Energy (Asian side)
+- Entek Elektrik | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-28 14:01
+- url: https://www.linkedin.com/jobs/view/4504779815
 
 ## J1757 International Account Manager
 - Artekya - Nasiol Nano Coatings | Gebze, Kocaeli, Türkiye | LinkedIn remote | found 2026-12-28 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-28 12:01 Istanbul
 ## J1464 Satış Sorumlusu
 - Detay Gıda Sanayi ve Ticaret A.Ş. | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-22 10:01
 - url: https://www.linkedin.com/jobs/view/4505162124
-
-## J1463 Growth Marketing Manager
-- Opinnate | Istanbul, Türkiye | LinkedIn | found 2026-12-22 10:01
-- url: https://www.linkedin.com/jobs/view/4504423607
-
-## J1462 KURUMSAL SATIŞ UZMANI
-- RASYONEL DANIŞMANLIK VE DENETİM | Sisli, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 06:00
-- url: https://www.linkedin.com/jobs/view/4502885772
-
-## J1461 Growth Marketing Specialist (Digital) (Asian side)
-- Pergrowth | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 04:00
-- url: https://www.linkedin.com/jobs/view/4503116792
-
-## J1460 App Measurement Specialist, Large Customer Sales (English, Turkish)
-- Google | Greater Istanbul | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504035909
-
-## J1459 Pazarlama Lideri (Asian side)
-- MedSalus Sağlık Hizmetleri | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4502863847
-
-## J1458 Pazarlama Uzmanı
-- Live Consulting and Academy | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 22:00
-- url: https://www.linkedin.com/jobs/view/4504821265
