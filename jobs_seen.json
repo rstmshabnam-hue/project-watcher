@@ -1986,72 +1986,18 @@
 "li:4504736860": 1798405280,
 "li:4497944518": 1798405280,
 "li:4504732861": 1798405280,
-"li:4504747514": 1798412468
+"li:4504747514": 1798412468,
+"li:4506655833": 1798419664,
+"li:4506663533": 1798419664,
+"li:4504733557": 1798419664,
+"li:4506664346": 1798419664,
+"li:4504757021": 1798419664,
+"li:4504746566": 1798419664
 },
-"counter": 1728,
-"last_run": 1798412468.6173668,
+"counter": 1734,
+"last_run": 1798419664.4041529,
 "initialized": true,
 "sent": [
-{
-"num": "J1429",
-"title": "Foreign Markets Regional Sales Executive",
-"company": "FUCHS Lubricants Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4441800941",
-"location": "Üsküdar, Istanbul, Türkiye",
-"t": 1797858075,
-"asian": true
-},
-{
-"num": "J1430",
-"title": "Commodity Trader and Administrator",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502865188",
-"location": "Istanbul, Türkiye",
-"t": 1797858075,
-"asian": false
-},
-{
-"num": "J1431",
-"title": "Business Development Executive (B2B)",
-"company": "Grafton Recruitment",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4504013468",
-"location": "Istanbul, Türkiye",
-"t": 1797858075,
-"asian": false
-},
-{
-"num": "J1432",
-"title": "Account Executive",
-"company": "WIN SOURCE",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4493999454",
-"location": "Istanbul, Türkiye",
-"t": 1797858075,
-"asian": false
-},
-{
-"num": "J1433",
-"title": "Sales and Business Development Manager",
-"company": "Co Print",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503109028",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": true
-},
-{
-"num": "J1434",
-"title": "Satış Yöneticisi",
-"company": "GFC Loyalty",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502897057",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
 {
 "num": "J1435",
 "title": "Senior Account Manager",
@@ -4990,6 +4936,66 @@
 "url": "https://www.linkedin.com/jobs/view/4504747514",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1798412468,
+"asian": false
+},
+{
+"num": "J1729",
+"title": "License Owner, Istanbul",
+"company": "Stranger Soccer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506655833",
+"location": "Istanbul, Türkiye",
+"t": 1798419664,
+"asian": false
+},
+{
+"num": "J1730",
+"title": "Site Manager - Construction (Buildings) - Djibouti",
+"company": "Liberal Construction, LLC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506663533",
+"location": "Istanbul, Türkiye",
+"t": 1798419664,
+"asian": false
+},
+{
+"num": "J1731",
+"title": "Lehçe Tercüman",
+"company": "Luma Clinic Turkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504733557",
+"location": "Esenler, Istanbul, Türkiye",
+"t": 1798419664,
+"asian": false
+},
+{
+"num": "J1732",
+"title": "Site Manager - Electrical (Power) - Djibouti",
+"company": "Liberal Construction, LLC",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506664346",
+"location": "Istanbul, Türkiye",
+"t": 1798419664,
+"asian": false
+},
+{
+"num": "J1733",
+"title": "SAHA SATIŞ VE İŞ GELİŞTİRME UZMANI",
+"company": "CW Enerji Plus – Konya",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504757021",
+"location": "Konya, Konya, Türkiye",
+"t": 1798419664,
+"asian": false
+},
+{
+"num": "J1734",
+"title": "SAHA SATIŞ VE İŞ GELİŞTİRME UZMANI",
+"company": "CW Enerji Plus – Antalya",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504746566",
+"location": "Antalya, Antalya, Türkiye",
+"t": 1798419664,
 "asian": false
 }
 ]

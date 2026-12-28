@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 02:01 Istanbul
+updated: 2026-12-28 04:01 Istanbul
+
+## J1734 SAHA SATIŞ VE İŞ GELİŞTİRME UZMANI
+- CW Enerji Plus – Antalya | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-28 04:01
+- url: https://www.linkedin.com/jobs/view/4504746566
+
+## J1733 SAHA SATIŞ VE İŞ GELİŞTİRME UZMANI
+- CW Enerji Plus – Konya | Konya, Konya, Türkiye | LinkedIn remote | found 2026-12-28 04:01
+- url: https://www.linkedin.com/jobs/view/4504757021
+
+## J1732 Site Manager - Electrical (Power) - Djibouti
+- Liberal Construction, LLC | Istanbul, Türkiye | LinkedIn | found 2026-12-28 04:01
+- url: https://www.linkedin.com/jobs/view/4506664346
+
+## J1731 Lehçe Tercüman
+- Luma Clinic Turkiye | Esenler, Istanbul, Türkiye | LinkedIn | found 2026-12-28 04:01
+- url: https://www.linkedin.com/jobs/view/4504733557
+
+## J1730 Site Manager - Construction (Buildings) - Djibouti
+- Liberal Construction, LLC | Istanbul, Türkiye | LinkedIn | found 2026-12-28 04:01
+- url: https://www.linkedin.com/jobs/view/4506663533
+
+## J1729 License Owner, Istanbul
+- Stranger Soccer | Istanbul, Türkiye | LinkedIn | found 2026-12-28 04:01
+- url: https://www.linkedin.com/jobs/view/4506655833
 
 ## J1728 Co-Founder / Marketing Lead
 - Vondel Excellence | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 02:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-28 02:01 Istanbul
 ## J1435 Senior Account Manager
 - Cyberwise | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
 - url: https://www.linkedin.com/jobs/view/4502881985
-
-## J1434 Satış Yöneticisi
-- GFC Loyalty | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4502897057
-
-## J1433 Sales and Business Development Manager (Asian side)
-- Co Print | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4503109028
-
-## J1432 Account Executive
-- WIN SOURCE | Istanbul, Türkiye | LinkedIn remote | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4493999454
-
-## J1431 Business Development Executive (B2B)
-- Grafton Recruitment | Istanbul, Türkiye | LinkedIn remote | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4504013468
-
-## J1430 Commodity Trader and Administrator
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4502865188
-
-## J1429 Foreign Markets Regional Sales Executive (Asian side)
-- FUCHS Lubricants Türkiye | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-21 16:01
-- url: https://www.linkedin.com/jobs/view/4441800941
