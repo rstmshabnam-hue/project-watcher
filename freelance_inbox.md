@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 07:31 Istanbul
+updated: 2026-12-28 08:32 Istanbul
+
+## F9156 Ventas B2B de software contable por comisión en Colombia (remoto)
+- found: 2026-12-28 08:32 | USD 10.0-30.0 fixed | bids: 3
+- skills: Sales, Account Management, Lead Generation, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/sales/Ventas-software-contable-por-comisi
+- Buscamos a una persona que contacte empresas de Colombia, a distancia y por comisión, para ofrecerle
+
+## F9155 STAR Website Profil Perusahaan Profesional
+- found: 2026-12-28 08:32 | USD 250.0-750.0 fixed | bids: 50
+- skills: Website Design, Graphic Design, Data Entry, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-design/Website-Profil-Perusahaan-Profesional
+- Saya ingin membuat website profil bisnis atau perusahaan untuk menampilkan layanan dan informasi per
+
+## F9154 Transcribe Handwritten PDF to Word
+- found: 2026-12-28 08:32 | USD 2.0-8.0 hourly | bids: 2
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-PDF-Word
+- I need a handwritten English PDF transcribed into a Microsoft Word document. Please provide an exact
+
+## F9153 Organic Instagram Growth Expert Needed
+- found: 2026-12-28 08:32 | INR 1500.0-12500.0 fixed | bids: 43
+- skills: Internet Marketing, Social Media Marketing, Digital Marketing, Content Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Organic-Instagram-Growth-Expert-Needed-40886369
+- Instagram growth specialist to increase organic reach
+
+## F9152 Forensic Accounting for Embezzlement Case
+- found: 2026-12-28 08:32 | USD 250.0-750.0 fixed | bids: 18
+- skills: Accounting, Financial Research, Report Writing, Finance, Research Writing, Financial Analysis
+- url: https://www.freelancer.com/projects/report-writing/Forensic-Accounting-for-Embezzlement
+- I need a skilled forensic accountant to help recoup my losses from an embezzlement case. I have the 
+
+## F9151 Elegant Bag and Wallet Descriptions
+- found: 2026-12-28 08:32 | USD 250.0-750.0 fixed | bids: 1
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Elegant-Bag-Wallet-Descriptions
+- I need professional, attractive product descriptions for my online store selling women’s bags and wa
+
+## F9150 Build Trusted Local SEO Backlinks
+- found: 2026-12-28 08:32 | USD 10.0-30.0 fixed | bids: 2
+- skills: Link Building, Social Media Marketing, Digital Marketing, Content Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/content-marketing/Build-Trusted-Local-SEO-Backlinks
+- I need off-page SEO focused on building trusted, high-quality backlinks to my website from local bus
+
+## F9149 STAR Data Entry From PDF Files
+- found: 2026-12-28 08:32 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Word Processing
+- url: https://www.freelancer.com/projects/pdf/Data-Entry-From-PDF-Files
+- I need accurate data entry and list creation for 1,000 Tabassum Begum records. The source data is cu
+
+## F9148 STAR Workbook-Wide Excel Date Validation
+- found: 2026-12-28 08:32 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-vba/Workbook-Wide-Excel-Date-Validation
+- I need date validation set up across all date-entry cells in my Excel workbook. The validation shoul
+
+## F9147 STAR Excel Date Validation Rules
+- found: 2026-12-28 08:32 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Date-Validation-Rules
+- I need an Excel sheet configured with date validation so users can enter only dates before or after 
+
+## F9146 Recruit Italian Voice Recording Participants
+- found: 2026-12-28 08:32 | USD 15.0-25.0 hourly | bids: 0
+- skills: Recruitment, Voice Talent
+- url: https://www.freelancer.com/projects/recruitment/Recruit-Italian-Voice-Recording
+- I need help recruiting native Italian speakers who currently live in Italy for an AI voice recording
 
 ## F9145 Explain Civil Court Judgment
 - found: 2026-12-28 07:31 | USD 30.0-250.0 fixed | bids: 9
@@ -4134,69 +4200,3 @@ updated: 2026-12-28 07:31 Istanbul
 - skills: Internet Marketing, SEO, Google Adwords, Advertising, Analytics, Digital Marketing
 - url: https://www.freelancer.com/projects/advertising/Optimize-Google-Ads-Performance
 - I need help improving Google Ads performance while reducing wasted spend. The focus is on Search ads
-
-## F8456 Grow Organic Traffic and Brand Reach
-- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Grow-Organic-Traffic-Brand-Reach
-- I need to increase organic search traffic to my product or service pages, with the main goal of grow
-
-## F8455 Transfer 11 Australian Domains
-- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 25
-- skills: Website Design, Technical Support, Website Management, Web Hosting, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/web-hosting/Transfer-Australian-Domains
-- I need 11 Australian domains transferred from my current registrar to a new registrar. I have login 
-
-## F8454 Edit Text on Product Image
-- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 22
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Digital Design, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Edit-Text-Product-Image
-- I need a Photoshop edit for a product or item photo. The task is to change existing text or add new 
-
-## F8453 HKICPA执业CPA — 离岸利润豁免指导与报税复核（配合内部会计）HKICPA CPA (Practising) — Offshore Profits Tax Exemption Guidance & Tax Filing Review (with In-House Accountant)
-- found: 2026-12-25 07:31 | AUD 80.0-250.0 fixed | bids: 4
-- skills: Accounting, Statistics, Customs and Global Trade Services, CPA Services
-- url: https://www.freelancer.com/projects/accounting/HKICPA-CPA-HKICPA-CPA-Practising
-- **【项目制/年度顾问】HKICPA执业CPA — 离岸利润税务豁免指导与报税复核（配合内部会计）** **我们的情况：** 香港有限公司，利润源自跨境贸易，业务在香港境外完成。**公司已有内部
-
-## F8452 Edit Text on Product Images
-- found: 2026-12-25 07:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Graphic Design, Photoshop, Editing, Photo Editing, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Edit-Text-Product-Images
-- I need a Photoshop edit for a product or item photo. The task is to change existing text or add new 
-
-## F8451 STAR Online Data Entry Assistance
-- found: 2026-12-25 07:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Accounting, Excel, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Online-Data-Entry-Assistance
-- I need support with online data entry tasks. The work requires careful handling of information, accu
-
-## F8450 HOT STAR Proofread English Spreadsheet Data
-- found: 2026-12-25 07:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
-- url: https://www.freelancer.com/projects/data-entry/Proofread-English-Spreadsheet-Data
-- I need my English spreadsheet data reviewed and corrected for spelling, grammar, and punctuation. Pl
-
-## F8449 STAR Administrasi Excel dan Dokumen Resmi
-- found: 2026-12-25 07:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Data Processing, Data Entry, Excel, Word, Proposal Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Administrasi-Excel-dan-Dokumen-Resmi
-- Saya membutuhkan bantuan untuk administrasi dan pengelolaan data, khususnya input data menggunakan M
-
-## F8448 STAR Ai central document
-- found: 2026-12-25 07:31 | USD 23.0-24.0 hourly | bids: 14
-- skills: Graphic Design, Data Processing, Data Entry, Excel, Illustrator, PDF
-- url: https://www.freelancer.com/projects/data-management/central-document
-- I need a completed spreadsheet or data file. Please prepare a clean, well-organized file with accura
-
-## F8447 Natural Photo Edit
-- found: 2026-12-25 07:31 | USD 10.0-30.0 fixed | bids: 64
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Edit-40882693
-- I need a skilled Photoshop artist to create a natural-looking photo of my dad and his grandson toget
-
-## F8446 Natural Photo Edit -- 2
-- found: 2026-12-25 07:31 | USD 10.0-30.0 fixed | bids: 45
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Edit-40882694
-- I need a skilled Photoshop artist to create a natural-looking photo of my dad and his grandson toget
