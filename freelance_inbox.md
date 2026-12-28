@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 03:31 Istanbul
+updated: 2026-12-28 04:31 Istanbul
+
+## F9125 Modern Presentation Organizer
+- found: 2026-12-28 04:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Graphic Design, Powerpoint, Presentations, Adobe Illustrator, Adobe Creative Suite, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-creative-suite/Modern-Presentation-Organizer
+- I need assistance organizing a PowerPoint presentation for a student/general audience. The goal is t
+
+## F9124 Remote Eyewear Affiliate Promoters Wanted
+- found: 2026-12-28 04:31 | AUD 10.0-30.0 fixed | bids: 0
+- skills: Internet Marketing, Sales, Advertising, Affiliate Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-creation/Remote-Eyewear-Affiliate-Promoters
+- WANT TO EARN EXTRA INCOME FROM HOME? Turn your social media skills into extra cash! Australia & Ne
+
+## F9123 Travel Photo Editing for Instagram
+- found: 2026-12-28 04:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Visual Design
+- url: https://www.freelancer.com/projects/visual-design/Travel-Photo-Editing-for-Instagram
+- I need a skilled photo editor to enhance my travel landscape photos. The goal is to make them bright
+
+## F9122 Publisher Controller 10 -- 4
+- found: 2026-12-28 04:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Project Management, Technical Writing, Editing, Ghostwriting, Research Writing, Project Scheduling
+- url: https://www.freelancer.com/projects/ghostwriting/Publisher-Controller
+- Greetings Freelancer, I am coordinating a client project that will expand across multiple regional 
+
+## F9121 Edgy Parody Song Vocalist - 27/12/2026 20:04 EST
+- found: 2026-12-28 04:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Audio Services, Music, Voice Talent, Audio Production, Comedy Writing, Audio Engineering
+- url: https://www.freelancer.com/projects/audio-engineering/Edgy-Parody-Song-Vocalist-EST
+- I'm seeking a talented female singer for an edgy parody of "My Boyfriend's Back" by The Angels. Re
+
+## F9120 STAR Integración Shopify-SYSCOM en Tiempo Real
+- found: 2026-12-28 04:31 | USD 30.0-250.0 fixed | bids: 89
+- skills: Inventory Management, Product Management, Shopify, Web Development, API, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Integraci-Shopify-SYSCOM-Tiempo-Real
+- Necesito desarrollar una app en español que conecte mi tienda Shopify con la API de SYSCOM, con resp
+
+## F9119 STAR Twilio Toll-Free SMS Resubmission
+- found: 2026-12-28 04:31 | CAD 10.0-30.0 fixed | bids: 36
+- skills: Project Management, Customer Support, Business Analysis, Compliance, Web Development, API
+- url: https://www.freelancer.com/projects/twilio/Twilio-Toll-Free-SMS-Resubmission
+- 1- I have two Canadian toll-free numbers on Twilio (one English, one French). Both texting verificat
 
 ## F9118 Clear and Level Sandy Patch
 - found: 2026-12-28 03:31 | AUD 30.0-250.0 fixed | bids: 0
@@ -4110,63 +4152,3 @@ updated: 2026-12-28 03:31 Istanbul
 - skills: Troubleshooting, Risk Management, Data Management
 - url: https://www.freelancer.com/projects/data-management/Fix-SAP-GTS-Denied-Party
 - I need support to improve or fix an existing SAP GTS Compliance Management and denied party screenin
-
-## F8433 Cafe Lightbox Dessert Advertisement
-- found: 2026-12-25 03:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Graphic Design, Photoshop, Brochure Design, Advertisement Design, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement
-- I need a professionally designed advertisement for a cafe lightbox display, focused on promoting a s
-
-## F8432 Discord Cyber Harassment Forensic Investigation
-- found: 2026-12-25 03:31 | USD 50.0-100.0 fixed | bids: 12
-- skills: Research, Technical Writing, Report Writing, Research Writing, Digital Forensics, Discord
-- url: https://www.freelancer.com/projects/digital-forensics/Discord-Cyber-Harassment-Forensic
-- Digital Forensics & Cyber Harassment Investigation – Discord Evidence Collection I am seeking an ex
-
-## F8431 Developer Partner and Virtual Assistant
-- found: 2026-12-25 03:31 | USD 250.0-750.0 fixed | bids: 98
-- skills: Website Design, Project Management, Virtual Assistant, Marketing Strategy, Web Development, Sales Management
-- url: https://www.freelancer.com/projects/web-development/Developer-Partner-Virtual-Assistant
-- I need an all-round partner who can support both the technical and day-to-day side of my project. Th
-
-## F8430 Preserve Mungandi Namakando’s Family History
-- found: 2026-12-25 03:31 | USD 15.0-25.0 hourly | bids: 26
-- skills: Copywriting, Research, Proofreading, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/biography-writing/Preserve-Mungandi-Namakando-Family
-- I want to document the life story of Mungandi Namakando in a thoughtful, accurate biography that pre
-
-## F8429 On-Demand Virtual Assistant Needed
-- found: 2026-12-25 03:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Copywriting, Virtual Assistant, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/copywriting/Demand-Virtual-Assistant-Needed
-- I need reliable help with simple tasks whenever they arise, including copywriting, typing, organizin
-
-## F8428 STAR Full-Time Word Data Entry
-- found: 2026-12-25 03:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: Data Processing, Data Entry, Excel, Word, Microsoft Office, Typing
-- url: https://www.freelancer.com/projects/data-management/Full-Time-Word-Data-Entry
-- I need ongoing, full-time support copying data from Word documents into a spreadsheet. The required 
-
-## F8427 STAR Recreate Indian Momentum Stock Screener
-- found: 2026-12-25 03:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Python, Excel, Data Analysis, Equity Research, TradingView
-- url: https://www.freelancer.com/projects/data-analysis/Recreate-Indian-Momentum-Stock-Screener
-- I need an existing spreadsheet reverse engineered and recreated for identifying explosive momentum s
-
-## F8426 US AI Content Evaluators Needed
-- found: 2026-12-25 03:31 | GBP 5.0-10.0 hourly | bids: 7
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, AI Model Development, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-content-creation/Content-Evaluators-Needed
-- We are looking for a reliable, US-based freelance collaborator to support AI training and evaluation
-
-## F8425 STAR English AI Response Evaluator(US ONLY)
-- found: 2026-12-25 03:31 | USD 8.0-15.0 hourly | bids: 16
-- skills: Writing, Natural Language Processing, AI Chatbot, AI Content Creation, AI Content Editing, AI Research
-- url: https://www.freelancer.com/projects/writing/English-Response-Evaluator-ONLY
-- Hi there! I’m a software engineer working on AI and language-model evaluation projects, and I’m loo
-
-## F8424 STAR AI Windows Document Drafting App
-- found: 2026-12-25 03:31 | INR 12500.0-37500.0 fixed | bids: 32
-- skills: .NET, C# Programming, Microsoft Access, Word, AI Model Development, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-app-development/Windows-Document-Drafting-App
-- I need an integrated Windows application that uses AI to draft letters, forms and certificates. The
