@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 05:31 Istanbul
+updated: 2026-12-28 06:31 Istanbul
+
+## F9137 College Student Marketing Campaign
+- found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/digital-marketing/College-Student-Marketing-Campaign
+- I need a full marketing campaign to promote a product, service, or organization to college students.
+
+## F9136 Business Plan for Funding
+- found: 2026-12-28 06:31 | USD 250.0-750.0 fixed | bids: 16
+- skills: Financial Research, Business Plans, Business Analysis, Market Research, Financial Analysis, Business Strategy
+- url: https://www.freelancer.com/projects/business-plan-writing/Business-Plan-for-Funding
+- I'm seeking an experienced business plan writer to help secure funding from investors or banks for m
+
+## F9135 STAR WhatsApp Privacy and Reporting Guidance
+- found: 2026-12-28 06:31 | EUR 8.0-30.0 fixed | bids: 13
+- skills: Legal, Legal Research, Compliance, Legal Writing, Documentation, Data Protection
+- url: https://www.freelancer.com/projects/legal/WhatsApp-Privacy-Reporting-Guidance
+- I need clear guidance on the legal and privacy options available for handling a WhatsApp-related sit
+
+## F9134 SEO Health & Lifestyle Content Writer
+- found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Editing, Article Writing, Content Writing, Blog Writing, Keyword Research
+- url: https://www.freelancer.com/projects/article-writing/SEO-Health-Lifestyle-Content-Writer
+- # PROJECT BLUEPRINT ## Health & Lifestyle Blog and Article Writing ### 1. Project Overview The obje
+
+## F9133 Agricultural Business Plan Development
+- found: 2026-12-28 06:31 | USD 250.0-750.0 fixed | bids: 18
+- skills: Financial Research, Business Plans, Business Analysis, Market Research, Financial Analysis
+- url: https://www.freelancer.com/projects/business-analysis/Agricultural-Business-Plan-Development
+- I need a detailed business plan for an agricultural processing and selling venture in the Philippine
+
+## F9132 Thermal System Design
+- found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 6
+- skills: Engineering, CAD/CAM, Solidworks, Mechanical Engineering, Mechanical Design, Ansys
+- url: https://www.freelancer.com/projects/cad-solidworks/Thermal-System-Design
+- Mechanical / Thermal Engineer We are looking for a freelance Mechanical Engineer with experience in
+
+## F9131 STAR Data Entry & Data Annotation Specialist
+- found: 2026-12-28 06:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/data-annotation/Data-Entry-Data-Annotation-Specialist
+- Summary We are looking for a reliable and detail-oriented freelancer to assist with data entry and d
+
+## F9130 STAR Google Sheets Payment Totals Button
+- found: 2026-12-28 06:31 | NZD 14.0-30.0 fixed | bids: 37
+- skills: JavaScript, Data Processing, Software Architecture, Data Visualization, Data Analysis, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Google-Sheets-Payment-Totals-Button
+- Google Sheets Payment Totals Button I need an Google Sheets solution that calculates cumulative ecom
 
 ## F9129 Sales Partner for SME Growth
 - found: 2026-12-28 05:31 | INR 600.0-1500.0 fixed | bids: 2
@@ -4128,33 +4176,3 @@ updated: 2026-12-28 05:31 Istanbul
 - skills: Sales, Marketing, Brand Management, Retail Sales, Account Management, Customer Retention
 - url: https://www.freelancer.com/projects/sales/Local-Distributor-Partnership-for
 - I am a Chinese manufacturer and supplier of crystal pet collars, genuine leather magnetic pet collar
-
-## F8441 Recover Instagram Account Locked by 2FA
-- found: 2026-12-25 05:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Customer Support, Technical Support, Social Media Marketing, Instagram, Social Media Management, Account Management
-- url: https://www.freelancer.com/projects/instagram/Recover-Instagram-Account-Locked
-- Job Title: Need Expert Help Recovering Instagram Accounts Locked by 2FA Hello, I need an experien
-
-## F8440 Type Printed Pages Into PDF
-- found: 2026-12-25 05:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/document-checking/Type-Printed-Pages-Into-PDF
-- I need English books or handwritten notes typed into a clean, readable PDF. The final document shoul
-
-## F8439 Type Printed Pages Into PDF -- 2
-- found: 2026-12-25 05:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/Type-Printed-Pages-Into-PDF-40882629
-- I need English books or handwritten notes typed into a clean, readable PDF. The final document shoul
-
-## F8438 Age-Based Youth Wellbeing Programs
-- found: 2026-12-25 05:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Research, Report Writing, Ghostwriting, Research Writing, Psychology, Personal Development
-- url: https://www.freelancer.com/projects/psychology/Age-Based-Youth-Wellbeing-Programs
-- I need age-appropriate programs for children and teenagers aged 8–16, along with supporting content 
-
-## F8437 STAR Organize Financial Records
-- found: 2026-12-25 05:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Data Entry, Accounting, Excel, Financial Analysis, Data Cleansing, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Organize-Financial-Records
-- I need admin support focused on data entry and document organization. The work involves organizing r
