@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 12:32 Istanbul
+updated: 2026-12-28 13:31 Istanbul
+
+## F9223 Amazon SEO Product Listings
+- found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Product Descriptions, Content Writing, Amazon App Development
+- url: https://www.freelancer.com/projects/amazon-ads/Amazon-SEO-Product-Listings
+- I need new Amazon Seller Central product listings created with SEO-friendly titles, bullet points, a
+
+## F9222 Manage Instagram and Facebook Growth
+- found: 2026-12-28 13:31 | INR 1500.0-12500.0 fixed | bids: 34
+- skills: Twitter, Facebook Marketing, Marketing, Pinterest, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Manage-Instagram-Facebook-Growth
+- I need ongoing social media management for my client’s Instagram and Facebook accounts, with a stron
+
+## F9221 Premium 29-Page Portfolio Design
+- found: 2026-12-28 13:31 | USD 30.0-250.0 fixed | bids: 115
+- skills: Graphic Design, Photoshop, Branding, Adobe InDesign, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/adobe-creative-suite/Premium-Page-Portfolio-Design
+- I need my prepared company portfolio assembled into a polished 29-page Adobe InDesign document with 
+
+## F9220 Verify Professional Certificate Authenticity-Dearborn, USA
+- found: 2026-12-28 13:31 | USD 10.0-100.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Research, Compliance, Data Analysis, Administrative Support
+- url: https://www.freelancer.com/projects/data-entry/Verify-Professional-Certificate
+- I need a reliable freelancer for a document verification task. Requirements -Attention to detail -E
+
+## F9219 Clear Articles and Reports
+- found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/academic-writing/Clear-Articles-Reports
+- I need professional article and report writing for a general-public audience. The content must be cl
+
+## F9218 STAR Enter Customer Data From PDFs
+- found: 2026-12-28 13:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Enter-Customer-Data-From-PDFs
+- I need customer or contact details extracted from PDFs or scanned documents and entered accurately i
+
+## F9217 Entry level context writing and blog writing task
+- found: 2026-12-28 13:31 | USD 250.0-750.0 fixed | bids: 45
+- skills: Copywriting, Research, Proofreading, Blog, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/content-writing/Entry-level-context-writing-blog
+- I need entry-level blog and content writing focused on business and marketing trends for small busin
+
+## F9216 STAR Creating Romanian Company Database -- 3
+- found: 2026-12-28 13:31 | USD 10.0-30.0 fixed | bids: 34
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Database Development
+- url: https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database-40886740
+- I need automatically-scraped database of Romanian companies broken down into five sectors: design o
+
+## F9215 STAR Virtual Assistant–Administration,Procurement&Accounts Support
+- found: 2026-12-28 13:31 | AUD 15.0-25.0 hourly | bids: 23
+- skills: Data Entry, Accounting, Excel, Virtual Assistant, MYOB, Microsoft Office
+- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-Administration-40886788
+- Project Overview I'm looking for a reliable, organised and experienced Virtual Assistant to provide
+
+## F9214 STAR Accurate Data Entry and Typing
+- found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Excel, Copy Typing, Data Cleansing, Google Sheets, Data Management
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Typing
+- I need reliable support with accurate data entry and typing, primarily converting information from p
+
+## F9213 I am looking for an artist to recreate this reference image as a digital oil painting
+- found: 2026-12-28 13:31 | USD 30.0-250.0 fixed | bids: 65
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
+- url: https://www.freelancer.com/projects/digital-art/looking-for-artist-recreate-this
+- I am looking for an artist to recreate this reference image as a digital oil painting for my upcomin
+
+## F9212 Source Authentic Estonian Documents
+- found: 2026-12-28 13:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Legal Writing, Documentation, Sourcing
+- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Estonian-Documents
+- We are looking for native Estonian speakers or experienced document sourcing specialists to collect 
+
+## F9211 Hindi/Hinglish Research Content Writer
+- found: 2026-12-28 13:31 | INR 400.0-750.0 hourly | bids: 9
+- skills: Copywriting, Ghostwriting, Article Writing, Research Writing, Content Writing, Academic Writing
+- url: https://www.freelancer.com/projects/research-writing/Hindi-Hinglish-Research-Content-Writer
+- I need original Hindi/Hinglish content for PPT/PDF-style research reports and data-based explainers.
+
+## F9210 STAR Web Scraping & Lead Generation Specialist – Pentecostal and Apostolic Churches in Africa
+- found: 2026-12-28 13:31 | CAD 30.0-250.0 fixed | bids: 57
+- skills: Data Processing, Web Scraping, Data Mining, Data Cleansing, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/web-scraping/Web-Scraping-Lead-Generation-Specialist
+- I am looking for an experienced web scraping and lead generation specialist who can use Apify, AI-po
+
+## F9209 Document Sourcing- Hiligaynon (AI Training Project)_3
+- found: 2026-12-28 13:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Data Entry, Web Search, Sourcing
+- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Hiligaynon-Training
+- Summary: We are looking for native Hiligaynon speakers or experienced document sourcing specialists 
 
 ## F9208 Hand-Drawn Product Illustration
 - found: 2026-12-28 12:32 | INR 1500.0-12500.0 fixed | bids: 14
@@ -4176,45 +4266,3 @@ updated: 2026-12-28 12:32 Istanbul
 - skills: Blog, Ghostwriting, Article Writing, Content Writing, Blog Writing, AI Content Creation
 - url: https://www.freelancer.com/projects/blog/Writing-Blog-Posts-Using-chatgpt
 - I need help creating website blog posts with ChatGPT. The content should build trust with readers by
-
-## F8512 T-Shirt Brand Design Specialist
-- found: 2026-12-25 12:31 | INR 1500.0-12500.0 fixed | bids: 31
-- skills: Graphic Design, Photoshop, Branding, Fashion Design, Photoshop Design, T-Shirts
-- url: https://www.freelancer.com/projects/coreldraw/Shirt-Brand-Design-Specialist
-- I am starting a new T-shirt business and need ongoing graphic design support for customer projects a
-
-## F8511 STAR Upload Shopify Products from Spreadsheet
-- found: 2026-12-25 12:31 | USD 8.0-15.0 hourly | bids: 80
-- skills: Copywriting, Data Processing, Data Entry, Excel, Word, Microsoft Exchange
-- url: https://www.freelancer.com/projects/product-management/Upload-Shopify-Products-from-Spreadsheet
-- I need product listings uploaded to my Shopify store using a spreadsheet that includes titles, descr
-
-## F8510 Grow Guest Blog Service Users for my client
-- found: 2026-12-25 12:31 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Internet Marketing, SEO, Link Building, Blog, Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Grow-Guest-Blog-Service-Users
-- I need to bring more users to my guest blog service, which provides access to 5 websites for 133 rup
-
-## F8509 Luxury Fashion Descriptions That Convert
-- found: 2026-12-25 12:31 | USD 8.0-15.0 hourly | bids: 25
-- skills: Copywriting, Data Processing, Data Entry, Marketing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/fashion-writing/Luxury-Fashion-Descriptions-That-Convert
-- I need compelling product descriptions for clothing and outfits with a luxury and elegant tone. Each
-
-## F8508 Build Google Reviews
-- found: 2026-12-25 12:31 | INR 1500.0-12500.0 fixed | bids: 18
-- skills: SEO, Marketing, Digital Marketing, Brand Management, Brand Marketing, Content Strategy
-- url: https://www.freelancer.com/projects/customer-experience/Build-Google-Reviews
-- I need support improving the visibility and trust of my business or service across different countri
-
-## F8507 Research Abstract for Academic Submission
-- found: 2026-12-25 12:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Engineering, Research, Scientific Research, Technical Writing, Report Writing, Research Writing
-- url: https://www.freelancer.com/projects/academic-writing/Research-Abstract-for-Academic
-- I need a well-written research abstract for submission to a journal, conference, or university. The 
-
-## F8506 Abstract Refinement for Submission
-- found: 2026-12-25 12:31 | INR 600.0-1500.0 fixed | bids: 15
-- skills: Copywriting, Research, Proofreading, Editing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/academic-writing/Abstract-Refinement-for-Submission
-- I need an experienced academic writer to refine my research abstract to ensure it is rejection-free.
