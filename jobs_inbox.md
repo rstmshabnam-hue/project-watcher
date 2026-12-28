@@ -1,5 +1,77 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 14:01 Istanbul
+updated: 2026-12-28 16:01 Istanbul
+
+## J1781 Turkey BD Team Lead-Istanbul
+- Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504790309
+
+## J1780 FIELD SALES MANAGER
+- DHL Global Forwarding | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4506818232
+
+## J1779 PEYZAJ MİMARLIĞI-MİMARLIK ÇİFT ANADAL(ÇAP) MEZUNU
+- Aartı Planlama Peyzaj Mimarlık İnşaat San. ve Tic.Ltd.Şti. | Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504797778
+
+## J1778 Fizyoterapist (Asian side)
+- Ritim Pilates PT Studio | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4506385886
+
+## J1777 Growth Manager
+- Arc Labs | Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504787871
+
+## J1776 Kıdemli Meta Reklam Uzmanı
+- Zülal Uçar Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4505002356
+
+## J1775 User Acquisition Manager - Turkey
+- Tamatem Games | Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4506800732
+
+## J1774 2.El Operasyon Uzmanı- Beykoz (Asian side)
+- Enterprise Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4506818046
+
+## J1773 Regional Export Sales Executive (Asian side)
+- Farmasi | Çekmeköy, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504788882
+
+## J1772 Viatris Representative - CV (Bursa)
+- Viatris | Greater Istanbul | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4506691952
+
+## J1771 Satış ve Pazarlama Uzmanı
+- GERGER OTOMOTİV TAŞIMACILIK | Esenyurt, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504799228
+
+## J1770 İhracat Satış Uzmanı - İngilizce
+- Kenan Metal | Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4505010056
+
+## J1769 Sales Specialist
+- NovusBT Bilişim A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504773647
+
+## J1768 Key Account Sales Representative
+- dormakaba | Greater Istanbul | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4505574555
+
+## J1767 B2B Sales Manager
+- Heltia | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504781999
+
+## J1766 Saha Satış Müdürü
+- DHL Express Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4506805599
+
+## J1765 İhracat Müdürü (Asian side)
+- Name Gıda | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504261768
+
+## J1764 İhracat Bölge Müdürü (Orta Doğu)
+- AGT Ağaç Sanayi ve Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-28 16:01
+- url: https://www.linkedin.com/jobs/view/4504798592
 
 ## J1763 Marketing Communications Manager
 - Mars Athletic Club | Besiktas, Istanbul, Türkiye | LinkedIn | found 2026-12-28 14:01
@@ -1128,75 +1200,3 @@ updated: 2026-12-28 14:01 Istanbul
 ## J1482 Sales Specialist (B2B)
 - MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 14:01
 - url: https://www.linkedin.com/jobs/view/4503174754
-
-## J1481 Technical Sales Specialist
-- D Tech Cloud | Bağcılar, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 14:01
-- url: https://www.linkedin.com/jobs/view/4483558767
-
-## J1480 Kamu Satış Uzmanı
-- Gardiyan | Çankaya, Ankara, Türkiye | LinkedIn remote | found 2026-12-22 14:01
-- url: https://www.linkedin.com/jobs/view/4503178630
-
-## J1479 Sales Manager (Medical Device & Surgical Robot)(Based in Turkey support BALKANS)
-- MicroPort | Istanbul, Türkiye | LinkedIn | found 2026-12-22 14:01
-- url: https://www.linkedin.com/jobs/view/4504437664
-
-## J1478 Marmara Bölge Satış Müdürü
-- FPS Grup Türkiye | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-22 14:01
-- url: https://www.linkedin.com/jobs/view/3100692655
-
-## J1477 Satış Yöneticisi (Asian side)
-- Gardiyan | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-22 14:01
-- url: https://www.linkedin.com/jobs/view/4503181609
-
-## J1476 Переводчик (русский, турецкий, английский)
-- MIRA CLINIC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4504434600
-
-## J1475 Interprète arabe – français – turc (H/F)
-- MIRA CLINIC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4504442268
-
-## J1474 Business Development Associate (Junior)
-- DigiGuardians | Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503160686
-
-## J1473 Growth Specialist
-- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503175284
-
-## J1472 İLERİ DÜZEY META REKLAMCISI ARANIYOR
-- CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4505169257
-
-## J1471 Growth Executive
-- Skechers Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4504437350
-
-## J1470 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503155809
-
-## J1469 Satış ve Pazarlama Uzmanı
-- Barsan Global Logistics | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503164700
-
-## J1468 Ticaret Uzmanı
-- Alliance Healthcare Turkey | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503106228
-
-## J1467 Satış ve Pazarlama Müdürü
-- SigortaSepeti | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503154838
-
-## J1466 Yurt Dışı Satış ve Pazarlama Müdürü
-- BiletBank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503173358
-
-## J1465 Business Development Manager (Digital) (Asian side)
-- Pergrowth | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 12:02
-- url: https://www.linkedin.com/jobs/view/4503169389
-
-## J1464 Satış Sorumlusu
-- Detay Gıda Sanayi ve Ticaret A.Ş. | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-22 10:01
-- url: https://www.linkedin.com/jobs/view/4505162124

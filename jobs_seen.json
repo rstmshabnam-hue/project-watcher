@@ -2023,192 +2023,32 @@
 "li:4504782460": 1798455674,
 "li:4205614878": 1798455674,
 "li:4504796159": 1798455674,
-"li:4506692767": 1798455674
+"li:4506692767": 1798455674,
+"li:4504798592": 1798462890,
+"li:4504261768": 1798462890,
+"li:4506805599": 1798462890,
+"li:4504781999": 1798462890,
+"li:4505574555": 1798462890,
+"li:4504773647": 1798462890,
+"li:4505010056": 1798462890,
+"li:4504799228": 1798462890,
+"li:4506691952": 1798462890,
+"li:4504788882": 1798462890,
+"li:4506818046": 1798462890,
+"li:4506800732": 1798462890,
+"li:4505002356": 1798462890,
+"li:4504787871": 1798462890,
+"li:4506385886": 1798462890,
+"li:4504797778": 1798462890,
+"li:4504796748": 1798462890,
+"li:4505571346": 1798462890,
+"li:4506818232": 1798462890,
+"li:4504790309": 1798462890
 },
-"counter": 1763,
-"last_run": 1798455674.4479718,
+"counter": 1781,
+"last_run": 1798462890.137374,
 "initialized": true,
 "sent": [
-{
-"num": "J1464",
-"title": "Satış Sorumlusu",
-"company": "Detay Gıda Sanayi ve Ticaret A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505162124",
-"location": "Beyoğlu, Istanbul, Türkiye",
-"t": 1797922872,
-"asian": false
-},
-{
-"num": "J1465",
-"title": "Business Development Manager (Digital)",
-"company": "Pergrowth",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503169389",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": true
-},
-{
-"num": "J1466",
-"title": "Yurt Dışı Satış ve Pazarlama Müdürü",
-"company": "BiletBank",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503173358",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1467",
-"title": "Satış ve Pazarlama Müdürü",
-"company": "SigortaSepeti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503154838",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1468",
-"title": "Ticaret Uzmanı",
-"company": "Alliance Healthcare Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503106228",
-"location": "Bahçelievler, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1469",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Barsan Global Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503164700",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1470",
-"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503155809",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": true
-},
-{
-"num": "J1471",
-"title": "Growth Executive",
-"company": "Skechers Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504437350",
-"location": "Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1472",
-"title": "İLERİ DÜZEY META REKLAMCISI ARANIYOR",
-"company": "CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505169257",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1473",
-"title": "Growth Specialist",
-"company": "Agave Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503175284",
-"location": "Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1474",
-"title": "Business Development Associate (Junior)",
-"company": "DigiGuardians",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503160686",
-"location": "Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1475",
-"title": "Interprète arabe – français – turc (H/F)",
-"company": "MIRA CLINIC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504442268",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1476",
-"title": "Переводчик (русский, турецкий, английский)",
-"company": "MIRA CLINIC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504434600",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797930152,
-"asian": false
-},
-{
-"num": "J1477",
-"title": "Satış Yöneticisi",
-"company": "Gardiyan",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503181609",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797937271,
-"asian": true
-},
-{
-"num": "J1478",
-"title": "Marmara Bölge Satış Müdürü",
-"company": "FPS Grup Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/3100692655",
-"location": "Bakirkoy, Istanbul, Türkiye",
-"t": 1797937271,
-"asian": false
-},
-{
-"num": "J1479",
-"title": "Sales Manager (Medical Device & Surgical Robot)(Based in Turkey support BALKANS)",
-"company": "MicroPort",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504437664",
-"location": "Istanbul, Türkiye",
-"t": 1797937271,
-"asian": false
-},
-{
-"num": "J1480",
-"title": "Kamu Satış Uzmanı",
-"company": "Gardiyan",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503178630",
-"location": "Çankaya, Ankara, Türkiye",
-"t": 1797937271,
-"asian": false
-},
-{
-"num": "J1481",
-"title": "Technical Sales Specialist",
-"company": "D Tech Cloud",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4483558767",
-"location": "Bağcılar, Istanbul, Türkiye",
-"t": 1797937271,
-"asian": false
-},
 {
 "num": "J1482",
 "title": "Sales Specialist (B2B)",
@@ -5027,6 +4867,186 @@
 "url": "https://www.linkedin.com/jobs/view/4506692767",
 "location": "Besiktas, Istanbul, Türkiye",
 "t": 1798455674,
+"asian": false
+},
+{
+"num": "J1764",
+"title": "İhracat Bölge Müdürü (Orta Doğu)",
+"company": "AGT Ağaç Sanayi ve Ticaret A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504798592",
+"location": "Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1765",
+"title": "İhracat Müdürü",
+"company": "Name Gıda",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504261768",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": true
+},
+{
+"num": "J1766",
+"title": "Saha Satış Müdürü",
+"company": "DHL Express Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506805599",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1767",
+"title": "B2B Sales Manager",
+"company": "Heltia",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504781999",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1768",
+"title": "Key Account Sales Representative",
+"company": "dormakaba",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505574555",
+"location": "Greater Istanbul",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1769",
+"title": "Sales Specialist",
+"company": "NovusBT Bilişim A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504773647",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1770",
+"title": "İhracat Satış Uzmanı - İngilizce",
+"company": "Kenan Metal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505010056",
+"location": "Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1771",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "GERGER OTOMOTİV TAŞIMACILIK",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504799228",
+"location": "Esenyurt, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1772",
+"title": "Viatris Representative - CV (Bursa)",
+"company": "Viatris",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506691952",
+"location": "Greater Istanbul",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1773",
+"title": "Regional Export Sales Executive",
+"company": "Farmasi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504788882",
+"location": "Çekmeköy, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": true
+},
+{
+"num": "J1774",
+"title": "2.El Operasyon Uzmanı- Beykoz",
+"company": "Enterprise Turkey",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506818046",
+"location": "Istanbul, Türkiye",
+"t": 1798462890,
+"asian": true
+},
+{
+"num": "J1775",
+"title": "User Acquisition Manager - Turkey",
+"company": "Tamatem Games",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506800732",
+"location": "Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1776",
+"title": "Kıdemli Meta Reklam Uzmanı",
+"company": "Zülal Uçar Reklam Ajansı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505002356",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1777",
+"title": "Growth Manager",
+"company": "Arc Labs",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504787871",
+"location": "Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1778",
+"title": "Fizyoterapist",
+"company": "Ritim Pilates PT Studio",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506385886",
+"location": "Pendik, Istanbul, Türkiye",
+"t": 1798462890,
+"asian": true
+},
+{
+"num": "J1779",
+"title": "PEYZAJ MİMARLIĞI-MİMARLIK ÇİFT ANADAL(ÇAP) MEZUNU",
+"company": "Aartı Planlama Peyzaj Mimarlık İnşaat San. ve Tic.Ltd.Şti.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504797778",
+"location": "Istanbul, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1780",
+"title": "FIELD SALES MANAGER",
+"company": "DHL Global Forwarding",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4506818232",
+"location": "İzmir, İzmir, Türkiye",
+"t": 1798462890,
+"asian": false
+},
+{
+"num": "J1781",
+"title": "Turkey BD Team Lead-Istanbul",
+"company": "Alibaba Cloud",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504790309",
+"location": "İstanbul, Türkiye",
+"t": 1798462890,
 "asian": false
 }
 ]
