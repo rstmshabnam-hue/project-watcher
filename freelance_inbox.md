@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 16:31 Istanbul
+updated: 2026-12-28 17:32 Istanbul
+
+## F9287 Engaging Insurance Deck for Women
+- found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 37
+- skills: Graphic Design, Copywriting, Powerpoint, Insurance, Ghostwriting, Content Writing
+- url: https://www.freelancer.com/projects/insurance/Engaging-Insurance-Deck-for-Women
+- I need a compelling PowerPoint presentation tailored for an insurance broker targeting married women
+
+## F9286 Pelatihan Neraca Keuangan Bisnis -- 2
+- found: 2026-12-28 17:32 | USD 15.0-25.0 hourly | bids: 0
+- skills: Accounting, Business Analysis, Financial Analysis, Financial Planning, Financial Modeling, Financial Accounting
+- url: https://www.freelancer.com/projects/accounting/Pelatihan-Neraca-Keuangan-Bisnis
+- Saya ingin belajar business accounting untuk mengembangkan keterampilan dan memperoleh penghasilan t
+
+## F9285 STAR Build ShopMitra Fashion Store
+- found: 2026-12-28 17:32 | INR 750.0-1250.0 hourly | bids: 54
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Website Management, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-ShopMitra-Fashion-Store
+- I need a complete ecommerce website for ShopMitra, focused on selling fashion and accessories. The s
+
+## F9284 Penulis Artikel Kesehatan dan Gaya Hidup Berbahasa Indonesia
+- found: 2026-12-28 17:32 | USD 2.0-8.0 hourly | bids: 5
+- skills: Copywriting, Research, Editing, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Penulis-Artikel-Kesehatan-dan-Gaya
+- Saya sedang mencari penulis yang mampu membuat artikel menarik dan informatif untuk kebutuhan konten
+
+## F9283 STAR Organize and Rename PDF Files
+- found: 2026-12-28 17:32 | USD 250.0-750.0 fixed | bids: 31
+- skills: Data Processing, Data Entry, Excel, PDF, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Organize-Rename-PDF-Files
+- I need my PDF documents reviewed, renamed, and organized. Please use the names found inside each doc
+
+## F9282 Seeking a New Jersey\-licensed employment attorney to prepare a Voluntary Separation and Retirement Settlement Proposal\. Flat\-fee arrangement preferred\. Immediate availability required\.
+- found: 2026-12-28 17:32 | USD 250.0-750.0 fixed | bids: 11
+- skills: Legal, Accounting, Tax, Contracts, Legal Research, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Seeking-New-Jersey-licensed-employment
+- Seeking a New Jersey\-licensed employment attorney to prepare a Voluntary Separation and Retirement 
+
+## F9281 Build Job Description Assistant
+- found: 2026-12-28 17:32 | INR 750.0-1250.0 hourly | bids: 38
+- skills: Project Management, Technical Writing, User Interface / IA, Software Development, Content Writing, Web Development
+- url: https://www.freelancer.com/projects/content-writing/Build-Job-Description-Assistant
+- I need a tool that streamlines Freelancer job posting by helping me create clear, useful job descrip
+
+## F9280 Editable Word Conversion With Forms
+- found: 2026-12-28 17:32 | USD 30.0-250.0 fixed | bids: 11
+- skills: Graphic Design, Data Entry, PDF, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Editable-Word-Conversion-With-Forms
+- I need a PDF converted into a fully editable Microsoft Word document. The PDF contains text with tab
+
+## F9279 STAR Data entry  - 28/12/2026 08:28 EST
+- found: 2026-12-28 17:32 | USD 2.0-8.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search
+- url: https://www.freelancer.com/projects/data-entry/Data-entry-EST-40887018
+- Data entry
+
+## F9278 Scoping Review on Health Topic - 28/12/2026 09:12 EST
+- found: 2026-12-28 17:32 | AUD 250.0-750.0 fixed | bids: 33
+- skills: Research, Technical Writing, Article Writing, Research Writing, Health, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Scoping-Review-Health-Topic-EST
+- I need a comprehensive scoping review written on a health topic. I have already collected studies an
+
+## F9277 Drive Travel Bookings With Paid Ads
+- found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/google-ads/Drive-Travel-Bookings-With-Paid
+- I need performance marketing support to increase bookings for travel arrangements through targeted p
+
+## F9276 Source Māori School Learning Materials
+- found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Research, Education & Tutoring, Educational Research, Content Creation, Data Collection, Content Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Source-ori-School-Learning-Materials
+- I need Māori educational materials sourced for an AI training project, focused on school learning re
+
+## F9275 STAR NinjaTrader ATM Alert Automation
+- found: 2026-12-28 17:32 | USD 100.0-200.0 fixed | bids: 49
+- skills: C# Programming, Backtesting, NinjaTrader, Trading Bot Development, Algorithmic Trading
+- url: https://www.freelancer.com/projects/Ninjatrader/NinjaTrader-ATM-Alert-Automation
+- I need a NinjaTrader solution that connects alerts generated by a NinjaTrader strategy to automated
 
 ## F9274 Skilled VA for Social Media
 - found: 2026-12-28 16:31 | INR 750.0-1250.0 hourly | bids: 9
@@ -4296,69 +4374,3 @@ updated: 2026-12-28 16:31 Istanbul
 - skills: Chatbot, Natural Language Processing, AI Chatbot Development, AI Model Development, Conversational AI, AI Integration
 - url: https://www.freelancer.com/projects/ai-chatbot-development/Chatbot-Training-Development
 - I need an AI chatbot developed and trained for my business. The work should include setting up the c
-
-## F8558 STAR ChatGPT Business Blog Writing
-- found: 2026-12-25 16:31 | USD 15.0-25.0 hourly | bids: 45
-- skills: Blog, Marketing, Article Writing, Content Writing, Business Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/ChatGPT-Business-Blog-Writing
-- I need engaging business blog articles that build trust and demonstrate expertise with practical, ac
-
-## F8557 Grow My YouTube Channel Organically
-- found: 2026-12-25 16:31 | INR 1500.0-12500.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, YouTube, Digital Marketing
-- url: https://www.freelancer.com/projects/youtube/Grow-YouTube-Channel-Organically-40883164
-- # Job Title: YouTube Channel SEO Expert Needed for Organic Growth **Job Description:** I am lookin
-
-## F8556 STAR Classic Holding Company Website Design
-- found: 2026-12-25 16:31 | GBP 20.0-250.0 fixed | bids: 235
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Figma
-- url: https://www.freelancer.com/projects/web-design/Classic-Holding-Company-Website-Design
-- I need a website design only, not a live website or development work, for my start-up family conglom
-
-## F8555 Natural Scene Photo Merge
-- found: 2026-12-25 16:31 | GBP 20.0-250.0 fixed | bids: 114
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Natural-Scene-Photo-Merge
-- I need three photos merged into one natural-looking scene. Requirements: - Blend two photos into t
-
-## F8554 Sales Hunters for Restaurant Web Clients
-- found: 2026-12-25 16:31 | USD 25.0-50.0 hourly | bids: 3
-- skills: Data Entry, Sales, Marketing, Leads, Email Marketing, Sales Management
-- url: https://www.freelancer.com/projects/lead-generation/Sales-Hunters-for-Restaurant-Web
-- I need commission-based sales hunters to bring in local restaurant, café, and food business clients 
-
-## F8553 STAR Test Java Desktop GUI Flows
-- found: 2026-12-25 16:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Java, JavaScript, JavaFX, Software Architecture, Software Testing, Test Automation
-- url: https://www.freelancer.com/projects/javafx/Test-Java-Desktop-GUI-Flows
-- I need thorough testing for a Java desktop application built with Swing or JavaFX. The work should v
-
-## F8552 Fire Sprinkler System design package
-- found: 2026-12-25 16:31 | GBP 250.0-750.0 fixed | bids: 17
-- skills: Structural Engineering, Architectural Engineering, Fire Fighting, Fire Safety Assessment
-- url: https://www.freelancer.com/projects/fire-safety-assessment/Fire-Sprinkler-System-design-package
-- I need a ceiling sprinkler system to be design for warehouse dedicated to paper sheet and carton sto
-
-## F8551 Organic USA Website Traffic Needed
-- found: 2026-12-25 16:31 | USD 10.0-15.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Organic-USA-Website-Traffic-Needed
-- Need 100% Organic USA Website Traffic – $10 Budget I am looking for an experienced SEO specialist o
-
-## F8550 Administrative Assistant Preferred US ONLY
-- found: 2026-12-25 16:31 | USD 8.0-15.0 hourly | bids: 4
-- skills: Project Management, Data Entry, Virtual Assistant, Customer Service, Microsoft Outlook, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Administrative-Assistant-Preferred-ONLY
-- !!!US ONLY I’m looking for a freelance administrative assistant located in the United States to help
-
-## F8549 Oncologist or haematologist needed: judge which clinical trials you would raise (40 minutes, $150)
-- found: 2026-12-25 16:31 | USD 100.0-150.0 fixed | bids: 1
-- skills: Medical, Medical Research
-- url: https://www.freelancer.com/projects/medical-research/Oncologist-haematologist-needed-judge
-- We need up to eight cancer specialists who treat adults, each for one online sitting at a time of yo
-
-## F8548 Format SEO Data for Tools
-- found: 2026-12-25 16:31 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Internet Marketing, Data Processing, SEO, Link Building, Marketing, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Format-SEO-Data-for-Tools
-- I need raw SEO and AI visibility data transformed into clear, actionable reporting formats for an SE
