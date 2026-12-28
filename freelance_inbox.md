@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 17:32 Istanbul
+updated: 2026-12-28 18:31 Istanbul
+
+## F9301 Country Market Demand Research
+- found: 2026-12-28 18:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: Research, Report Writing, Business Analysis, Market Research, Statistical Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/business-analysis/Country-Market-Demand-Research
+- I need a market research report focused on a specific country to help me understand customer demand 
+
+## F9300 Professional Product YouTube Thumbnail
+- found: 2026-12-28 18:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Graphic Design, Digital Art
+- url: https://www.freelancer.com/projects/graphic-design/Professional-Product-YouTube-Thumbnail
+- I need a clean and professional YouTube thumbnail designed with a product or object as the main focu
+
+## F9299 Airbnb Sourcing and Guest Support
+- found: 2026-12-28 18:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Sales, Virtual Assistant, Market Research, Real Estate, Property Management, Customer Service
+- url: https://www.freelancer.com/projects/lead-generation/Airbnb-Sourcing-Guest-Support-fix
+- We’re expanding our Airbnb real estate management service. We are currently looking for about 10 re
+
+## F9298 Current Employer Verification in Shamkir, Azerbaijan
+- found: 2026-12-28 18:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Research, Report Writing, Documentation, Local Job, Data Collection
+- url: https://www.freelancer.com/projects/report-writing/Current-Employer-Verification-Shamkir
+- I need pre-employment vetting for a candidate based in Shamkir, Azerbaijan. The work is limited to e
+
+## F9297 Webcam Emotional Support Assistant
+- found: 2026-12-28 18:31 | USD 25.0-50.0 hourly | bids: 3
+- skills: Data Entry, Customer Support, Virtual Assistant, Web Search, Life Coaching, Customer Service
+- url: https://www.freelancer.com/projects/customer-service/Webcam-Emotional-Support-Assistant
+- I need a female virtual assistant to provide warm, empathetic webcam conversations that help custome
+
+## F9296 Website Testing and Feedback
+- found: 2026-12-28 18:31 | USD 10.0-30.0 fixed | bids: 43
+- skills: Website Design, Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing
+- url: https://www.freelancer.com/projects/user-experience-research/Website-Testing-Feedback-40887176
+- I'm looking for individuals to review an job search platform and provide honest feedback. The main 
+
+## F9295 HOT STAR Pelatihan Neraca Usaha Jasa
+- found: 2026-12-28 18:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Accounting, Excel, Web Search, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Pelatihan-Neraca-Usaha-Jasa
+- Saya membutuhkan pelatihan neraca keuangan bisnis yang berfokus pada penyusunan neraca untuk bisnis 
+
+## F9294 HOT STAR Home PC, Printer & Smart TV Setup
+- found: 2026-12-28 18:31 | GBP 20.0-250.0 fixed | bids: 1
+- skills: Wireless, Troubleshooting, Technical Support, Network Administration, Home Automation, WiFi
+- url: https://www.freelancer.com/projects/pc-repair/Home-Printer-Smart-Setup
+- I need help setting up and connecting PCs or laptops, a printer or scanner, and a Smart TV with stre
+
+## F9293 Meta Ads, Google Ads & SEO
+- found: 2026-12-28 18:31 | USD 250.0-750.0 fixed | bids: 79
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Facebook Marketing, Marketing
+- url: https://www.freelancer.com/projects/seo/Meta-Ads-Google-Ads-SEO
+- I need ongoing setup and management of Meta Advertising, Google Ads, and SEO for a new travel data e
+
+## F9292 HOT STAR Civil Engineering GIS Profile Summary
+- found: 2026-12-28 18:31 | INR 400.0-750.0 hourly | bids: 5
+- skills: Excel, Building Architecture, Civil Engineering, AutoCAD, Google Earth, Engineering Drawing
+- url: https://www.freelancer.com/projects/drafting/Civil-Engineering-GIS-Profile-Summary
+- I need a polished Freelancer profile summary that presents my 2+ years of civil engineering experien
+
+## F9291 Family Photo Integration
+- found: 2026-12-28 18:31 | USD 10.0-30.0 fixed | bids: 65
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Creative Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Integration-40887155
+- I need a skilled photo editor to add my wife's grandpa to a recent outdoor family photo. He passed a
+
+## F9290 Revamp Screen Porch Insulated Roof
+- found: 2026-12-28 18:31 | USD 250.0-750.0 fixed | bids: 38
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Roofing, Building Design
+- url: https://www.freelancer.com/projects/construction/Revamp-Screen-Porch-Insulated-Roof
+- I need to revamp an existing 612-square-foot screen porch in Ft. Pierce, Florida. The porch currentl
+
+## F9289 One-Month AI Engineering Training
+- found: 2026-12-28 18:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Python, Matlab and Mathematica, Statistics, Machine Learning (ML), Mathematics, Deep Learning
+- url: https://www.freelancer.com/projects/deep-learning/One-Month-Engineering-Training
+- I am looking for an experienced and passionate trainer to teach me AI engineering from scratch withi
+
+## F9288 STAR AI-Powered Task Management App
+- found: 2026-12-28 18:31 | INR 12500.0-37500.0 fixed | bids: 47
+- skills: Project Management, App Development, AI Chatbot, AI Development, AI Integration, AI Automation
+- url: https://www.freelancer.com/projects/ai-app-development/Powered-Task-Management-App
+- I need a complete project plan and a functional app created with AI for managing work, bookings, or 
 
 ## F9287 Engaging Insurance Deck for Women
 - found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 37
@@ -4308,69 +4392,3 @@ updated: 2026-12-28 17:32 Istanbul
 - skills: Python, Data Entry, Excel, Branding, Internet Research, Google Sheets
 - url: https://www.freelancer.com/projects/content-creation/Job-Research-Data-Collection-Manual
 - I am looking for a detail-oriented freelancer to research, verify and organise publicly available jo
-
-## F8569 STAR US Researcher for Clinic Page Screenshots
-- found: 2026-12-25 17:31 | HKD 80.0-240.0 fixed | bids: 10
-- skills: Data Entry, Research, Excel, Web Scraping, Web Search, Internet Research
-- url: https://www.freelancer.com/projects/web-scraping/Researcher-for-Clinic-Page-Screenshots
-- Title: US-based researcher — screenshot 7 public clinic webpages (screenshots only) I need a US-bas
-
-## F8568 Build My Public Creator Profile
-- found: 2026-12-25 17:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Copywriting, Branding, Ghostwriting, Article Writing, Public Relations, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Build-Public-Creator-Profile
-- I am Karan Barman from Madhya Pradesh, India, and I want to create a public content creator presence
-
-## F8567 Professional Content Editing
-- found: 2026-12-25 17:31 | CAD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Academic Writing, Copy Editing
-- url: https://www.freelancer.com/projects/copy-editing/Professional-Content-Editing
-- I need help editing written content to improve its overall quality. Please review the text carefully
-
-## F8566 On-Camera Content Creator Intern
-- found: 2026-12-25 17:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Copywriting, Article Writing, Automotive, Content Writing, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Camera-Content-Creator-Intern
-- Company Description: Deepee Enterprises is engaged in manufacturing and supplying a wide range of ve
-
-## F8565 Type Handwritten Documents into Word
-- found: 2026-12-25 17:31 | USD 30.0-250.0 fixed | bids: 38
-- skills: Data Entry, Technical Writing, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Type-Handwritten-Documents-into-Word
-- I need handwritten notes or documents typed accurately into a Word document. Please keep the origina
-
-## F8564 Generate CRM (Lead management tool) Leads and Demo Bookings
-- found: 2026-12-25 17:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Sales, CRM, Leads, Market Research, Email Marketing, Sales Management
-- url: https://www.freelancer.com/projects/lead-generation/Generate-CRM-Lead-management-tool
-- I need targeted lead generation and demo booking for our CRM (Lead management tool) platform SAAS, f
-
-## F8563 Transfer Music to SSD
-- found: 2026-12-25 17:31 | USD 250.0-750.0 fixed | bids: 19
-- skills: Microsoft Access, Mac OS, Music, Audio Production, Data Cleansing, Data Management
-- url: https://www.freelancer.com/projects/data-management/Transfer-Music-SSD
-- I need help transferring music from a 5 TB external hard drive to an 8 TB solid-state drive. Requi
-
-## F8562 STAR Extract Product Details Into Excel
-- found: 2026-12-25 17:31 | INR 12500.0-37500.0 fixed | bids: 31
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Image Processing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Product-Details-Into-Excel
-- I need product details extracted from images or scanned documents and organized accurately in an Exc
-
-## F8561 Native Mexican Spanish Speakers Needed for Sentence Recording Task – Flexible Schedule (45–60 Minutes 15 dollar)
-- found: 2026-12-25 17:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Audio Production, Voice Over, Voice Acting, Speech Recognition
-- url: https://www.freelancer.com/projects/audio-production/Native-Mexican-Spanish-Speakers-Needed
-- I’m looking for native Mexican Spanish speakers based in Mexico to help complete a voice-recording t
-
-## F8560 Native Peruvian Spanish Speakers Needed for Sentence Recording Task – Flexible Schedule (45–60 Minutes 18 dollar )
-- found: 2026-12-25 17:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Audio Services, Voice Talent, Audio Editing, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Native-Peruvian-Spanish-Speakers-Needed
-- I’m looking for native Peruvian Spanish speakers based in Peru to help complete a voice-recording ta
-
-## F8559 STAR AI Chatbot Training and Development
-- found: 2026-12-25 17:31 | USD 3000.0-5000.0 fixed | bids: 92
-- skills: Chatbot, Natural Language Processing, AI Chatbot Development, AI Model Development, Conversational AI, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot-development/Chatbot-Training-Development
-- I need an AI chatbot developed and trained for my business. The work should include setting up the c
