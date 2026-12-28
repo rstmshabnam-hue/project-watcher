@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 19:31 Istanbul
+updated: 2026-12-28 20:31 Istanbul
+
+## F9324 [US only] Software Testing Assistant
+- found: 2026-12-28 20:31 | USD 250.0-750.0 fixed | bids: 47
+- skills: Testing / QA, Technical Writing, Software Testing, Technical Support, Website Testing, Software Development
+- url: https://www.freelancer.com/projects/technical-support/only-Software-Testing-Assistant
+- I need a reliable technical assistant currently residing in the United States to support ongoing sof
+
+## F9323 STAR Atención WhatsApp Business a Clientes
+- found: 2026-12-28 20:31 | USD 15.0-25.0 hourly | bids: 17
+- skills: Customer Support, Content Writing, Customer Service, Social Media Management, Customer Experience, Chatbot
+- url: https://www.freelancer.com/projects/customer-service/Atenci-WhatsApp-Business-Clientes
+- Necesito gestionar los mensajes de WhatsApp Business y responder consultas de clientes de forma clar
+
+## F9322 STAR Algo Strategy Enhancement with Chartink Webhook
+- found: 2026-12-28 20:31 | INR 1500.0-12500.0 fixed | bids: 23
+- skills: Data Processing, Algorithm, Financial Analysis, Data Analysis, Trading, Financial Consulting
+- url: https://www.freelancer.com/projects/algorithm/Algo-Strategy-Enhancement-with-Chartink
+- I need an improvement on my existing algo trading strategy by integrating a Chartink webhook. Requi
+
+## F9321 STAR Excel Data Cleanup and Dashboard
+- found: 2026-12-28 20:31 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleanup-Dashboard-40886999
+- I need an Excel workbook cleaned up and transformed into a clear, easy-to-use dashboard. The work sh
+
+## F9320 SaaS Lead Generation Marketing Expert
+- found: 2026-12-28 20:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Internet Marketing, SEO, Link Building, Facebook Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/SaaS-Lead-Generation-Marketing-Expert
+- # Digital Marketing Expert Required – SaaS Lead Generation & Customer Acquisition We are looking fo
+
+## F9319 Google Review Insights Management
+- found: 2026-12-28 20:31 | USD 10.0-30.0 fixed | bids: 45
+- skills: Internet Marketing, Marketing, Content Writing, Human Review
+- url: https://www.freelancer.com/projects/content-writing/Google-Review-Insights-Management
+- Hi, I need support managing Google reviews by preparing professional, genuine responses and analyzin
+
+## F9318 STAR Wix Designer for High-Converting Websites
+- found: 2026-12-28 20:31 | USD 30.0-250.0 fixed | bids: 233
+- skills: Website Design, Graphic Design, SEO, CSS, User Interface / IA, HTML
+- url: https://www.freelancer.com/projects/wix/Wix-Designer-for-High-Converting
+- Wix Web Designer Job Title: Wix Web Designer Location: [Remote] Job Type: Freelancer Compensation: $
+
+## F9317 Full-Cycle B2B Sales & Business Development Manager – IT & Software Services
+- found: 2026-12-28 20:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Sales, Software Sales, Sales Management, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/sales/Full-Cycle-Sales-Business-Development
+- ## About Kaelor Technologies Kaelor Technologies is a growing technology business providing customi
 
 ## F9316 Airbnb Sourcing and Guest Management
 - found: 2026-12-28 19:31 | INR 750.0-1250.0 hourly | bids: 6
@@ -4350,63 +4398,3 @@ updated: 2026-12-28 19:31 Istanbul
 - skills: Software Development, Applescript, Scripting, Technical Documentation, Automation, App Development
 - url: https://www.freelancer.com/projects/automation/Configure-Jarvis-for-macOS-Automation
 - I need Jarvis configured on macOS to automate everyday computer tasks. The setup should reliably han
-
-## F8591 Esteem Projects Business Support
-- found: 2026-12-25 19:32 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Project Management, Business Analysis, Business Intelligence, Business Strategy, Business Consulting, Operations Management
-- url: https://www.freelancer.com/projects/business-analysis/Esteem-Projects-Business-Support
-- I need support for Esteem Projects Pvt Ltd. Please share your relevant expertise and proposed approa
-
-## F8590 Convert PDF to Editable Word
-- found: 2026-12-25 19:32 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Editing, PDF, Word, Content Writing, Microsoft Office, Office 365
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Editable-Word-40883294
-- I need an English PDF converted into a Word document, including all pages and all content. The PDF c
-
-## F8589 B2B Business Development Commission Partner (Accounting and related Services)
-- found: 2026-12-25 19:32 | INR 10000.0-1000000.0 fixed | bids: 0
-- skills: Internet Marketing, Sales, Social Networking, Marketing, Leads
-- url: https://www.freelancer.com/projects/sales/Business-Development-Commission-Partner
-- We are looking for an independent professional who can take ownership of identifying prospective cli
-
-## F8588 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-25 19:32 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40883328
-- I need well-written English blog articles for a new business. The initial focus is on creating infor
-
-## F8587 STAR Completed Cabling Work Records
-- found: 2026-12-25 19:32 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Processing, Project Management, Data Entry, Excel, Report Writing, Electrical Engineering
-- url: https://www.freelancer.com/projects/documentation/Completed-Cabling-Work-Records
-- I need clear, professional completed data cabling work records that accurately document finished ins
-
-## F8586 STAR Excel Sales Performance Dashboard
-- found: 2026-12-25 19:32 | USD 30.0-250.0 fixed | bids: 71
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-visualization/Excel-Sales-Performance-Dashboard-40883320
-- I need an Excel dashboard that clearly tracks sales and revenue performance, with an emphasis on pro
-
-## F8585 STAR PDF Data Entry to Excel
-- found: 2026-12-25 19:32 | EUR 30.0-250.0 fixed | bids: 37
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40883350
-- I need information from PDF files entered accurately into an Excel spreadsheet. Please transfer the 
-
-## F8584 إعداد أسئلة ألعاب ثقافية تفاعلية
-- found: 2026-12-25 19:32 | USD 30.0-250.0 fixed | bids: 10
-- skills: Creative Writing, Content Strategy, Content Creation, Content Development
-- url: https://www.freelancer.com/projects/content-creation/project-40883317
-- السلام عليكم ورحمة الله وبركاته، نمتلك موقعًا إلكترونيًا متخصصًا في الألعاب الثقافية والترفيهية الج
-
-## F8583 STAR Create a Stunning E-commerce Page
-- found: 2026-12-25 19:32 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-design/Create-Stunning-commerce-Page
-- I'm looking for a skilled developer to design an aesthetically pleasing e-commerce page. Key Requi
-
-## F8582 STAR Remote Technical Operations Assistant
-- found: 2026-12-25 19:32 | USD 15.0-25.0 hourly | bids: 9
-- skills: Project Management, Technical Support, Internet Research, Email Handling, Digital Marketing, Administrative Support
-- url: https://www.freelancer.com/projects/technical-support/Remote-Technical-Operations-Assistant
-- Technical & Operations Assistant Company: Global Bridge Lab Job Type: Full-time / Part-time Work Mo
