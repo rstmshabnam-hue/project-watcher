@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 08:32 Istanbul
+updated: 2026-12-28 09:31 Istanbul
+
+## F9165 New York Pre-Employment Vetting
+- found: 2026-12-28 09:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Website Design, Graphic Design, Photography, Data Processing, Photo Editing, Business Card Design
+- url: https://www.freelancer.com/projects/photography/New-York-Pre-Employment-Vetting
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F9164 Annotate Industrial Parts Images
+- found: 2026-12-28 09:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Artificial Intelligence, Image Processing, Computer Vision, Deep Learning, Image Recognition, Image Analysis
+- url: https://www.freelancer.com/projects/artificial-intelligence/Annotate-Industrial-Parts-Images
+- I need industrial or machine parts identified and marked in product images. Draw accurate bounding b
+
+## F9163 HOT STAR Build Authority With Media Backlinks
+- found: 2026-12-28 09:31 | USD 15.0-25.0 hourly | bids: 2
+- skills: Offline Conversion Facebook API Integration, Office Add-ins
+- url: https://www.freelancer.com/projects/office-add-ins/Build-Authority-With-Media-Backlinks
+- I need an off-page SEO strategy focused on building website authority through quality backlinks. Th
+
+## F9162 Writing and Rewriting Support
+- found: 2026-12-28 09:31 | INR 750.0-1250.0 hourly | bids: 39
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/article-writing/Writing-Rewriting-Support
+- I need help writing or rewriting content to make it clear, polished, and ready to use. I will provid
+
+## F9161 Heritage Saree Brand Social Media Strategy
+- found: 2026-12-28 09:31 | INR 400.0-750.0 hourly | bids: 16
+- skills: Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/content-creation/Heritage-Saree-Brand-Social-Media
+- I'm launching a premium heritage saree brand and need a social media strategist to build brand aware
+
+## F9160 Heritage Saree Brand Social Media Strategy -- 2
+- found: 2026-12-28 09:31 | INR 400.0-750.0 hourly | bids: 19
+- skills: Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/content-creation/Heritage-Saree-Brand-Social-Media-40886447
+- I'm launching a premium heritage saree brand and need a social media strategist to build brand aware
+
+## F9159 Instagram Outreach for Fitness Creators -- 2
+- found: 2026-12-28 09:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Outreach-for-Fitness-Creators-40886457
+- I’m expanding my Creator Monetization Agency and need remote Instagram DM outreach assistants to con
+
+## F9158 Recruit Spanish Voice Recording Participants
+- found: 2026-12-28 09:31 | USD 15.0-25.0 hourly | bids: 1
+- skills: Audio Services, Recruitment
+- url: https://www.freelancer.com/projects/recruitment/Recruit-Spanish-Voice-Recording
+- We are looking for freelancers based in Spain to help us recruit native speakers of Spanish from Spa
+
+## F9157 STAR Claude Beauty Content Automation
+- found: 2026-12-28 09:31 | INR 12500.0-37500.0 fixed | bids: 66
+- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Content Strategy, AI Chatbot Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Claude-Beauty-Content-Automation
+- I need a Claude automation setup to streamline marketing content creation for my beauty business, wi
 
 ## F9156 Ventas B2B de software contable por comisión en Colombia (remoto)
 - found: 2026-12-28 08:32 | USD 10.0-30.0 fixed | bids: 3
@@ -4152,51 +4206,3 @@ updated: 2026-12-28 08:32 Istanbul
 - skills: Data Processing, Process Automation, Data Management, Power Automate, AI Model Development, AI Agents
 - url: https://www.freelancer.com/projects/power-automate/Document-Processing-Power-Automate
 - I need an AI agent integrated with Power Automate to process documents and update our business syste
-
-## F8464 Global Business Contact List Research
-- found: 2026-12-25 08:31 | CAD 30.0-250.0 fixed | bids: 60
-- skills: Data Entry, Research, Web Scraping, Web Search, Market Research, Data Extraction
-- url: https://www.freelancer.com/projects/data-collection/Global-Business-Contact-List-Research
-- I need the following of the company name, addres, phone, email and website. 1. List of Wholesalers c
-
-## F8463 Skopje Institution Verification Visit
-- found: 2026-12-25 08:31 | USD 40.0-45.0 fixed | bids: 0
-- skills: Photography, Project Management, Research, Report Writing, Customer Service, Administrative Support
-- url: https://www.freelancer.com/projects/photography/Skopje-Institution-Verification-Visit
-- I need an in-person visit completed at an assigned institution in Skopje, North Macedonia. During th
-
-## F8462 STAR OCR and text Extraction for 600 PDFs
-- found: 2026-12-25 08:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Data Entry, Excel, PDF, OCR, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/OCR-text-Extraction-for-PDFs
-- I need text extracted from approximately 600 PDF files containing multiple-choice questions, includi
-
-## F8461 Convert Scanned PDF to Word
-- found: 2026-12-25 08:31 | USD 2.0-8.0 hourly | bids: 9
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/data-entry/Convert-Scanned-PDF-Word-40882733
-- I need an English scanned PDF accurately typed and converted into an editable Microsoft Word documen
-
-## F8460 Design UI/UX for Property Records App
-- found: 2026-12-25 08:31 | USD 30.0-250.0 fixed | bids: 70
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/ui-design/Design-for-Property-Records-App
-- Title: UI/UX Designer Needed for a Property Records Web App (Any Design Tool) ABOUT THE PROJECT I 
-
-## F8459 STAR Accurate Document-to-Sheets Data Entry
-- found: 2026-12-25 08:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Google Sheets, Data Collection
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Document-Sheets-Data-Entry
-- I need text from documents or images copied and entered into Google Sheets. The text must be typed e
-
-## F8458 STAR PDF Contacts Data Entry
-- found: 2026-12-25 08:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/PDF-Contacts-Data-Entry
-- I need data copied accurately from PDF files into Excel or Google Sheets. The PDFs mainly contain li
-
-## F8457 Optimize Google Ads Performance
-- found: 2026-12-25 08:31 | INR 12500.0-37500.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/advertising/Optimize-Google-Ads-Performance
-- I need help improving Google Ads performance while reducing wasted spend. The focus is on Search ads
