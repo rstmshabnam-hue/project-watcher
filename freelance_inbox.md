@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 00:31 Istanbul
+updated: 2026-12-29 01:31 Istanbul
+
+## F9362 Building Regulations Drawing Package
+- found: 2026-12-29 01:31 | GBP 250.0-750.0 fixed | bids: 1
+- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Regulations
+- url: https://www.freelancer.com/projects/2d-drafting/Building-Regulations-Drawing-Package
+- I need a complete construction drawing package for a redevelopment, prepared for building regulation
+
+## F9361 Editable Apparel Wholesale Lookbook
+- found: 2026-12-29 01:31 | USD 250.0-750.0 fixed | bids: 114
+- skills: Graphic Design, Photoshop, Marketing, Branding, Brochure Design, Digital Design
+- url: https://www.freelancer.com/projects/canva/Editable-Apparel-Wholesale-Lookbook
+- I need a polished digital lookbook for an apparel brand that buyers can use to review our offerings 
+
+## F9360 STAR Boost International ChatGPT Traffic
+- found: 2026-12-29 01:31 | USD 25.0-50.0 hourly | bids: 58
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Strategy, AI Chatbot
+- url: https://www.freelancer.com/projects/ai-content-creation/Boost-International-ChatGPT-Traffic
+- I want to improve my business visibility in ChatGPT so that it drives more website visits and custom
+
+## F9359 STAR AI Business Virtual Assistant
+- found: 2026-12-29 01:31 | USD 250.0-750.0 fixed | bids: 22
+- skills: Project Management, Data Entry, Accounting, Virtual Assistant, Business Analysis, AI Automation
+- url: https://www.freelancer.com/projects/project-management/Business-Virtual-Assistant
+- I am seeking an approachable and highly organized Virtual Assistant to assist me with both client an
 
 ## F9358 STAR Watercolor Art Card E-commerce Site
 - found: 2026-12-29 00:31 | USD 20.0-50.0 hourly | bids: 216
@@ -4362,27 +4386,3 @@ updated: 2026-12-29 00:31 Istanbul
 - skills: Sales, Market Research, Affiliate Marketing, Email Marketing, Digital Marketing, Account Management
 - url: https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-Birth-Charts
 - I am launching an online spiritual business offering birth chart services and need a commission-base
-
-## F8631 Streetwear T-Shirt Designer Needed
-- found: 2026-12-26 00:31 | INR 1500.0-12500.0 fixed | bids: 21
-- skills: Graphic Design, Photoshop, Fashion Design, Illustration, T-Shirts, Visual Arts
-- url: https://www.freelancer.com/projects/fashion-design/Streetwear-Shirt-Designer-Needed
-- I'm looking for a skilled T-shirt designer for my streetwear brand. I need oversized tee designs wit
-
-## F8630 Personal Assistant for Supplier Calls
-- found: 2026-12-26 00:31 | USD 30.0-250.0 fixed | bids: 7
-- skills: Project Management, Data Entry, Research, Virtual Assistant, Web Search, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Personal-Assistant-for-Supplier-Calls
-- I need a reliable personal assistant to support me with web searches and phone calls. The main focus
-
-## F8629 STAR WhatsApp Promotional Message Campaign
-- found: 2026-12-26 00:31 | USD 30.0-250.0 fixed | bids: 52
-- skills: Advertising, Email Marketing, Digital Marketing, Marketing Strategy, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/api/WhatsApp-Promotional-Message-Campaign
-- I manage the social media for a large company and they have over 10 thousand customers. I need an ap
-
-## F8628 Static Agent Bullet Points
-- found: 2026-12-26 00:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/content-creation/Static-Agent-Bullet-Points
-- I need a few clear bullet points describing a static agent. The content should explain the fixed inf
