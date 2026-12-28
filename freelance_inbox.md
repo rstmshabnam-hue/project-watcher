@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 15:31 Istanbul
+updated: 2026-12-28 16:31 Istanbul
+
+## F9274 Skilled VA for Social Media
+- found: 2026-12-28 16:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Entry, Virtual Assistant, Social Media Marketing, Customer Service
+- url: https://www.freelancer.com/projects/data-entry/Skilled-for-Social-Media
+- I need a highly skilled, dependable virtual assistant who takes ownership of tasks and delivers cons
+
+## F9273 Fixed-Supply ERC-20 Token Deployment
+- found: 2026-12-28 16:31 | USD 10.0-30.0 fixed | bids: 11
+- skills: Blockchain, Ethereum, Solidity, Smart Contracts, Cryptocurrency
+- url: https://www.freelancer.com/projects/ethereum/Fixed-Supply-ERC-Token-Deployment
+- I need a stand-alone ERC-20 cryptocurrency created on the Ethereum blockchain for private wallet-to-
+
+## F9272 Improve My Project Listing
+- found: 2026-12-28 16:31 | USD 15.0-25.0 hourly | bids: 34
+- skills: Copywriting, Project Management, Editing, Proposal Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/content-writing/Improve-Project-Listing
+- I need my existing project post improved so it attracts more bids from suitable freelancers. Please 
+
+## F9271 Insurance Referral Network Partners
+- found: 2026-12-28 16:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Internet Marketing, Leads, Market Research, Social Media Marketing, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/lead-generation/Insurance-Referral-Network-Partners
+- I am expanding my insurance business and inviting freelancers, students, working professionals, and 
+
+## F9270 Office Canvas Painting Design
+- found: 2026-12-28 16:31 | INR 37500.0-75000.0 fixed | bids: 1
+- skills: Graphic Design, Illustration, Visual Arts, Creative Design, Painting, Design
+- url: https://www.freelancer.com/projects/art-consulting/Office-Canvas-Painting-Design
+- I need a custom canvas painting design for an office or business space that creates a calm and profe
+
+## F9269 Google Ads Leads for Consulting
+- found: 2026-12-28 16:31 | INR 1500.0-12500.0 fixed | bids: 54
+- skills: Internet Marketing, SEO, Google Adwords, Marketing, Conversion Rate Optimization, Keyword Research
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Leads-for-Consulting
+- I need a Google Ads lead generation campaign for my consulting or coaching service, including a high
+
+## F9268 Boost Attar Sales With SEO
+- found: 2026-12-28 16:31 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Strategy
+- url: https://www.freelancer.com/projects/keyword-research/Boost-Attar-Sales-With-SEO
+- I need SEO for kannaujperfume focused on increasing online sales from the website. The initial prior
+
+## F9267 HOT STAR Hotel Listings on Indian Business Directories, Google, and AI Platforms
+- found: 2026-12-28 16:31 | INR 600.0-950.0 fixed | bids: 5
+- skills: Internet Marketing, Data Entry, Excel, Marketing, Web Search
+- url: https://www.freelancer.com/projects/data-entry/Hotel-Listings-Indian-Business
+- I need my hotel listed on Justdial, Sulekha, Travaly, EaseMyTrip, and similar Indian directory and t
+
+## F9266 # AI Project Contributors Wanted – American Culture & Everyday Life ($100/hr)
+- found: 2026-12-28 16:31 | USD 80.0-100.0 hourly | bids: 15
+- skills: User Experience Research, AI Research, AI Development
+- url: https://www.freelancer.com/projects/ai-research/Project-Contributors-Wanted-American
+- ### About Us We're SolutionX, a team working on AI development and training projects. Our current 
 
 ## F9265 Work-From-Home Fashion Model Photos
 - found: 2026-12-28 15:31 | USD 250.0-750.0 fixed | bids: 28
@@ -4308,75 +4362,3 @@ updated: 2026-12-28 15:31 Istanbul
 - skills: Internet Marketing, Data Processing, SEO, Link Building, Marketing, Data Visualization
 - url: https://www.freelancer.com/projects/data-analysis/Format-SEO-Data-for-Tools
 - I need raw SEO and AI visibility data transformed into clear, actionable reporting formats for an SE
-
-## F8547 Onyx Thrive 21 Printer Setup
-- found: 2026-12-25 15:31 | USD 30.0-250.0 fixed | bids: 22
-- skills: Technical Writing, Software Architecture, Systems Engineering
-- url: https://www.freelancer.com/projects/systems-engineering/Onyx-Thrive-Printer-Setup
-- I need an experienced technician to remotely set up my UV flatbed printer's control software rypc an
-
-## F8546 Luxury Fashion Descriptions That Convert -- 2
-- found: 2026-12-25 15:31 | USD 8.0-15.0 hourly | bids: 17
-- skills: Copywriting, Data Processing, Data Entry, Marketing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/copywriting/Luxury-Fashion-Descriptions-That-Convert
-- I need compelling product descriptions for clothing and outfits with a luxury and elegant tone. Each
-
-## F8545 Format Word Document Professionally
-- found: 2026-12-25 15:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Word, Format and Layout
-- url: https://www.freelancer.com/projects/word-processing/Format-Word-Document-Professionally
-- I need a Word document formatted in a formal academic or report style. Please improve the text, hea
-
-## F8544 Referral partners wanted: subscription businesses losing renewals to failed payments
-- found: 2026-12-25 15:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Sales, Affiliate Marketing, Account Management, Business Development
-- url: https://www.freelancer.com/projects/sales/Referral-partners-wanted-subscription
-- Referral partners wanted: subscription businesses losing renewals to failed payments AgentDeploy co
-
-## F8543 Safe Yoga Plan for Kids
-- found: 2026-12-25 15:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Education & Tutoring, Teaching/Lecturing, Childrens Book Illustration, Yoga
-- url: https://www.freelancer.com/projects/yoga/Safe-Yoga-Plan-for-Kids
-- I need a simple plan to teach yoga safely to kids my age. The plan should include a mix of easy yoga
-
-## F8542 Grow Inkvale to 10K Downloads through 50-50 partnership
-- found: 2026-12-25 15:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Social Media Marketing, Growth Hacking
-- url: https://www.freelancer.com/projects/content-marketing/Grow-Inkvale-Downloads-through
-- I’m building Inkvale as a 50-50 partnership and want to grow the app to 10,000 downloads. You will t
-
-## F8541 ChatGPT Business Blog Articles
-- found: 2026-12-25 15:31 | USD 15.0-25.0 hourly | bids: 27
-- skills: Blog, Ghostwriting, Article Writing, Content Writing, Business Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/ChatGPT-Business-Blog-Articles
-- I need informative blog posts on business and marketing topics, created with support from ChatGPT. E
-
-## F8540 Modern Training Presentation Designer
-- found: 2026-12-25 15:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Website Design, Graphic Design, Powerpoint, Brochure Design, Adobe Illustrator, Adobe Creative Suite
-- url: https://www.freelancer.com/projects/visual-design/Modern-Training-Presentation-Designer
-- I need polished, engaging training or internal team presentations designed on an ongoing part-time r
-
-## F8539 Drive Targeted USA Website Traffic
-- found: 2026-12-25 15:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Internet Marketing, SEO, Link Building, Facebook Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-Targeted-USA-Website-Traffic
-- Need USA Website Traffic – Real Human Visitors Project Type: Website Traffic Generation Target Audi
-
-## F8538 Senior Security Engineer – Zero Trust, Auth0, JWT, Python, AWS & Terraform
-- found: 2026-12-25 15:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: OAuth, Docker, Kubernetes, RabbitMQ, Terraform, CI/CD
-- url: https://www.freelancer.com/projects/oauth/Senior-Security-Engineer-Zero-Trust
-- I am looking for an experienced Senior Security Software Engineer or Security Architect to help desi
-
-## F8537 Deep-Tech Fundraising Strategy Partner
-- found: 2026-12-25 15:31 | GBP 20.0-250.0 fixed | bids: 11
-- skills: SEO, Market Research, Fundraising, Aerospace Engineering, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/fundraising/Deep-Tech-Fundraising-Strategy-Partner
-- # CAPITAL RAISING & CROWDFUNDING AGENCY – NEXORA GROUP **Company:** NEXORA GROUP – Proposed UK Tech
-
-## F8536 STAR Claude AI Agents for Amazon Operations
-- found: 2026-12-25 15:31 | USD 15.0-25.0 hourly | bids: 87
-- skills: Data Analysis, Amazon Ads, AI Development, AI Agents, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-agents/Claude-Agents-for-Amazon-Operations
-- I need Claude AI agents built to support my Amazon Seller Central and Amazon Ads operations across N
