@@ -2053,22 +2053,13 @@
 "li:1330027324": 1798470089,
 "li:4505008413": 1798470089,
 "li:4027743049": 1798470089,
-"li:4506806551": 1798470089
+"li:4506806551": 1798470089,
+"li:4504799960": 1798477279
 },
-"counter": 1791,
-"last_run": 1798470089.9033146,
+"counter": 1792,
+"last_run": 1798477279.764956,
 "initialized": true,
 "sent": [
-{
-"num": "J1492",
-"title": "Romence Tercüman",
-"company": "Apera Health Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503175606",
-"location": "Ümraniye, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": true
-},
 {
 "num": "J1493",
 "title": "French or Spanish speaker sales representative",
@@ -5057,6 +5048,16 @@
 "url": "https://www.linkedin.com/jobs/view/4506806551",
 "location": "Greater Istanbul",
 "t": 1798470089,
+"asian": false
+},
+{
+"num": "J1792",
+"title": "Dijital Reklam Uzmanı",
+"company": "Istanbul E-pass",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504799960",
+"location": "Istanbul, Türkiye",
+"t": 1798477279,
 "asian": false
 }
 ]

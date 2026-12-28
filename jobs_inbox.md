@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 18:01 Istanbul
+updated: 2026-12-28 20:01 Istanbul
+
+## J1792 Dijital Reklam Uzmanı
+- Istanbul E-pass | Istanbul, Türkiye | LinkedIn | found 2026-12-28 20:01
+- url: https://www.linkedin.com/jobs/view/4504799960
 
 ## J1791 Sales Agent - R.ussian
 - Seren Clinic | Greater Istanbul | LinkedIn | found 2026-12-28 18:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-28 18:01 Istanbul
 ## J1493 French or Spanish speaker sales representative
 - Interstar Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
 - url: https://www.linkedin.com/jobs/view/4425778263
-
-## J1492 Romence Tercüman (Asian side)
-- Apera Health Group | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503175606
