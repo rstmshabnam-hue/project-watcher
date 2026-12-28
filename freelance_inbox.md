@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 06:31 Istanbul
+updated: 2026-12-28 07:31 Istanbul
+
+## F9145 Explain Civil Court Judgment
+- found: 2026-12-28 07:31 | USD 30.0-250.0 fixed | bids: 9
+- skills: Legal Research, Legal Writing, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-writing/Explain-Civil-Court-Judgment
+- I need a clear review of a court judgment or final decision from a complex civil case. Please explai
+
+## F9144 Boost UAE, India, USA Tax Book Sales
+- found: 2026-12-28 07:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Boost-UAE-India-USA-Tax
+- I need to increase online sales of my book covering taxation in the UAE, India, and the USA. The mai
+
+## F9143 STAR Convert Scanned Images to Word
+- found: 2026-12-28 07:31 | USD 2.0-8.0 hourly | bids: 7
+- skills: Data Entry, Proofreading, Excel, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-Images-Word
+- I need English text from images or scanned pages typed accurately into a Microsoft Word document. Th
+
+## F9142 Social Media VA for Growth
+- found: 2026-12-28 07:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/content-creation/Social-Media-for-Growth
+- I need ongoing support managing Instagram, Facebook, and TikTok to grow followers and reach more peo
+
+## F9141 Spoken English Trainer in Koramangala
+- found: 2026-12-28 07:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Training, Teaching/Lecturing, Instructional Design, English Teaching, Language Tutoring, Public Speaking
+- url: https://www.freelancer.com/projects/teaching-lecturing/Spoken-English-Trainer-Koramangala
+- I need a part-time/freelance Spoken English trainer for an in-person six-month training program in K
+
+## F9140 Engaging E-Commerce Product Descriptions
+- found: 2026-12-28 07:31 | USD 250.0-750.0 fixed | bids: 9
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Engaging-Commerce-Product-Descriptions
+- I need help with writing clear and professional product descriptions for online stores. The descript
+
+## F9139 STAR Shopify Pre-Launch Technical Audit (Quiz Flow, Tracking & Bilingual SEO)
+- found: 2026-12-28 07:31 | USD 30.0-250.0 fixed | bids: 109
+- skills: SEO, Website Testing, Google Analytics, HTML, Shopify, A/B Testing
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Pre-Launch-Technical-Audit
+- Pre-launch technical audit for the Shopify store (Estimated 3–4 hours). Mandatory Requirement: Appl
+
+## F9138 Operations Coordinator for Home Services
+- found: 2026-12-28 07:31 | AUD 10.0-25.0 hourly | bids: 10
+- skills: Project Management, Data Entry, Recruitment, Technical Support, Customer Service, Time Management
+- url: https://www.freelancer.com/projects/customer-service/Operations-Coordinator-for-Home-Services
+- Freelance Operations Coordinator | Australian Home Services Remote · 40 hours per week · Ongoing fr
 
 ## F9137 College Student Marketing Campaign
 - found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 14
@@ -4152,27 +4200,3 @@ updated: 2026-12-28 06:31 Istanbul
 - skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
 - url: https://www.freelancer.com/projects/adobe-photoshop/Natural-Photo-Edit-40882694
 - I need a skilled Photoshop artist to create a natural-looking photo of my dad and his grandson toget
-
-## F8445 Prepare Family Court Filing Documents
-- found: 2026-12-25 06:31 | AUD 30.0-250.0 fixed | bids: 14
-- skills: Legal Research, Legal Writing, Family Law, Legal Assistance, Legal Analysis, Legal Consultation
-- url: https://www.freelancer.com/projects/legal-writing/Prepare-Family-Court-Filing-Documents
-- I need an affidavit and amended initiating application prepared and ready to file in the Federal Cir
-
-## F8444 Executive Assistant for Online Research
-- found: 2026-12-25 06:31 | USD 2.0-8.0 hourly | bids: 16
-- skills: Data Entry, Research, Report Writing, Web Search, Internet Research, Data Analysis
-- url: https://www.freelancer.com/projects/data-collection/Executive-Assistant-for-Online-Research
-- I need executive assistant support focused on research work, specifically online research for target
-
-## F8443 Network Technician Needed to Diagnose and Fix Slow Ethernet Connection at High School
-- found: 2026-12-25 06:31 | USD 30.0-250.0 fixed | bids: 17
-- skills: Wireless, Computer Security, Troubleshooting, Cisco, Network Administration, Network Security
-- url: https://www.freelancer.com/projects/network-engineer/Network-Technician-Needed-Diagnose-Fix
-- We are looking for an experienced network technician to investigate and resolve a slow wired network
-
-## F8442 Local Distributor Partnership for Crystal Pet Collars
-- found: 2026-12-25 06:31 | SGD 30.0-250.0 fixed | bids: 2
-- skills: Sales, Marketing, Brand Management, Retail Sales, Account Management, Customer Retention
-- url: https://www.freelancer.com/projects/sales/Local-Distributor-Partnership-for
-- I am a Chinese manufacturer and supplier of crystal pet collars, genuine leather magnetic pet collar
