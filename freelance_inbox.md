@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 04:31 Istanbul
+updated: 2026-12-28 05:31 Istanbul
+
+## F9129 Sales Partner for SME Growth
+- found: 2026-12-28 05:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Sales, Marketing Strategy, Sales Promotion, Account Management, Sales Management, Customer Strategy
+- url: https://www.freelancer.com/projects/sales/Sales-Partner-for-SME-Growth
+- I need a business partner who can help me find customers and grow sales, with a clear focus on reach
+
+## F9128 Fikadu  Zewdu
+- found: 2026-12-28 05:31 | USD 250.0-750.0 fixed | bids: 21
+- skills: Copywriting, Marketing, Human Resources, Finance, Recruitment, Content Writing
+- url: https://www.freelancer.com/projects/ab-testing/Fikadu-Zewdu
+- I’m getting ready to bring a new full-time professional into my finance team and I need a polished v
+
+## F9127 STAR Excel Payment Totals Button
+- found: 2026-12-28 05:31 | NZD 14.0-30.0 fixed | bids: 46
+- skills: Visual Basic, Data Processing, Excel, Excel VBA, Excel Macros, Data Visualization
+- url: https://www.freelancer.com/projects/excel-vba/Excel-Payment-Totals-Button
+- I need an Excel solution that calculates cumulative ecommerce order totals by payment method. Sheet
+
+## F9126 STAR Broker Statements and Connection Link
+- found: 2026-12-28 05:31 | USD 10.0-30.0 fixed | bids: 15
+- skills: Data Processing, Web Development, API, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Build-Broker-Statement-Import-Tool
+- I'm building a website that works out investors' real returns. I need testers WHO HAVE THEIR OWN ACC
 
 ## F9125 Modern Presentation Organizer
 - found: 2026-12-28 04:31 | USD 250.0-750.0 fixed | bids: 46
@@ -4134,21 +4158,3 @@ updated: 2026-12-28 04:31 Istanbul
 - skills: Data Entry, Accounting, Excel, Financial Analysis, Data Cleansing, Administrative Support
 - url: https://www.freelancer.com/projects/administrative-support/Organize-Financial-Records
 - I need admin support focused on data entry and document organization. The work involves organizing r
-
-## F8436 Write and Create Wiki Page and Media Articles
-- found: 2026-12-25 04:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Ghostwriting
-- url: https://www.freelancer.com/projects/article-rewriting/Write-Create-Wiki-Page-Media
-- We need a well-researched Wiki page created for a website platform, clearly explaining what the busi
-
-## F8435 Searchable 5th DCA Case PDF
-- found: 2026-12-25 04:31 | USD 15.0-25.0 hourly | bids: 41
-- skills: Data Entry, Editing, PDF, Legal Research, Word, Legal Writing
-- url: https://www.freelancer.com/projects/adobe-acrobat/Searchable-DCA-Case-PDF
-- I need a searchable Adobe Acrobat PDF prepared for a 5th DCA case. The file should include court fil
-
-## F8434 Fix SAP GTS Denied Party Screening
-- found: 2026-12-25 04:31 | INR 2500.0-? hourly | bids: 1
-- skills: Troubleshooting, Risk Management, Data Management
-- url: https://www.freelancer.com/projects/data-management/Fix-SAP-GTS-Denied-Party
-- I need support to improve or fix an existing SAP GTS Compliance Management and denied party screenin
