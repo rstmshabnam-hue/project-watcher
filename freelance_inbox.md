@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 10:32 Istanbul
+updated: 2026-12-28 11:31 Istanbul
+
+## F9192 Cat Food Packaging Design
+- found: 2026-12-28 11:31 | INR 1500.0-12500.0 fixed | bids: 50
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/packaging-design/Cat-Food-Packaging-Design
+- I need cohesive packaging designs for my cat food and treat brand. I already have the logo and refer
+
+## F9191 Recover Files From Formatted Drive
+- found: 2026-12-28 11:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Data Processing, Data Cleansing, Data Extraction, Computer Repair, Data Management, Data Backup
+- url: https://www.freelancer.com/projects/data-recovery/Recover-Files-From-Formatted-Drive
+- I need to recover all file types from a computer hard drive or SSD that was formatted. The drive has
+
+## F9190 Product Articles for Jiomart and Meesho
+- found: 2026-12-28 11:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Product-Articles-for-Jiomart-Meesho
+- I need clear, engaging product description and promotional articles for Jiomart and Meesho that help
+
+## F9189 IEEE Article on Tech News
+- found: 2026-12-28 11:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Research, Technical Writing, Editing, Article Writing, Research Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/editing/IEEE-Article-Tech-News
+- I need an experienced journalist to craft a technology news article for IEEE Spectrum/MIT technology
+
+## F9188 Children’s Story Editing Needed
+- found: 2026-12-28 11:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Proofreading, Editing, REALbasic, Short Stories, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/ai-upskilling/Children-Story-Editing-Needed
+- The Blue Folder On Tuesday morning, Maya’s hands felt slightly damp as she zipped her backpack. At t
+
+## F9187 Promote my ebook: $10 for every 2 sales
+- found: 2026-12-28 11:31 | USD 10.0-20.0 fixed | bids: 0
+- skills: Internet Marketing, Sales, Affiliate Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-ebook-for-every-sales
+- I need people to promote my ebook, The Side Hustle Code (2027 Edition), a beginner-friendly guide to
+
+## F9186 Flipkart Festival Sale Articles
+- found: 2026-12-28 11:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/seo-writing/Flipkart-Festival-Sale-Articles
+- I need engaging promotional articles for Flipkart festival and seasonal sales, focused on fashion an
+
+## F9185 Writers for Human Rights Reporting
+- found: 2026-12-28 11:31 | USD 250.0-750.0 fixed | bids: 37
+- skills: Copywriting, Research, Report Writing, Article Writing, Public Relations, Journalism
+- url: https://www.freelancer.com/projects/journalist/Writers-for-Human-Rights-Reporting
+- Freelance Journalists, Writers & Researchers Needed – Human Rights, Social Issues & International Af
+
+## F9184 NVivo Qualitative Data Analysis – Scope of Work and Required Deliverables
+- found: 2026-12-28 11:31 | USD 200.0-300.0 fixed | bids: 27
+- skills: Statistics, Data Mining, Statistical Analysis, SPSS Statistics, Coding, Qualitative Research
+- url: https://www.freelancer.com/projects/qualitative-research/NVivo-Qualitative-Data-Analysis-Scope
+- Dataset Overview - Number of qualitative questions: 10 - Number of participants: 25 - Total textual 
+
+## F9183 Remove Fake Google Review after appeal has been rejected
+- found: 2026-12-28 11:31 | AUD 250.0-750.0 fixed | bids: 16
+- skills: Research, Content Writing, Customer Service, Legal Writing, Documentation, Customer Strategy
+- url: https://www.freelancer.com/projects/content-writing/Appeal-Rejected-Fake-Google-Review
+- I need help escalating the removal of a fake Google review after my initial report and review was re
+
+## F9182 Document Sourcing- Hawaiian (AI Training Project)_3
+- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Data Entry, Research, Web Search, Sourcing
+- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Hawaiian-Training
+- Summary We are looking for native Hawaiian speakers or experienced document sourcing specialists to
+
+## F9181 Document Sourcing- Māori (AI Training Project)_3
+- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 6
+- skills: Data Entry, Web Search, Documentation, Sourcing
+- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-ori-Training-Project
+- Summary We are looking for native Māori speakers or experienced document sourcing specialists to co
+
+## F9180 AI Lifestyle Images for Fashion Products
+- found: 2026-12-28 11:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, AI Art Creation, AI Image Editing
+- url: https://www.freelancer.com/projects/ai-image-generation/Lifestyle-Images-for-Fashion-Products
+- I need an AI photo editor to create high-quality lifestyle images for clothing, footwear, and fashio
+
+## F9179 Document Sourcing- Corsican (AI Training Project)_3
+- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Data Entry, PDF, Web Search, Sourcing
+- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Corsican-Training
+- Summary We are looking for native Corsican speakers or experienced document sourcing specialists to
+
+## F9178 Document Sourcing- Sardinian (AI Training Project)_3
+- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 4
+- skills: Data Entry, PDF, Web Search, Sourcing
+- url: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Sardinian-Training
+- Summary We are looking for native Sardinian speakers or experienced document sourcing specialists t
 
 ## F9177 Skincare And serums
 - found: 2026-12-28 10:32 | INR 750.0-1250.0 hourly | bids: 40
@@ -4122,69 +4212,3 @@ updated: 2026-12-28 10:32 Istanbul
 - skills: SEO, eCommerce, Shopify, Social Media Marketing, Digital Marketing, Instagram Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Shopify-Store-Manager-Digital-Marketing
 - THE STORE Raasbihari (raasbihari.in) is a small Indian D2C brand from Kolkata selling hand-embroide
-
-## F8490 Art Sales Lead Generation Manager
-- found: 2026-12-25 10:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Marketing, Advertising, Leads, Account Management
-- url: https://www.freelancer.com/projects/lead-generation/Art-Sales-Lead-Generation-Manager
-- I need support promoting and selling my original paintings and drawings by finding interested buyers
-
-## F8489 Qualified Business Lead Research
-- found: 2026-12-25 10:31 | EUR 250.0-750.0 fixed | bids: 30
-- skills: Data Entry, Research, Leads, Business Analysis, Market Research, Internet Research
-- url: https://www.freelancer.com/projects/business-analysis/Qualified-Business-Lead-Research
-- I need help finding qualified business leads for my outreach efforts. Please research and compile re
-
-## F8488 STAR Easy Online Store for Handmade Goods
-- found: 2026-12-25 10:31 | INR 12500.0-37500.0 fixed | bids: 119
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/web-design/Easy-Online-Store-for-Handmade
-- I need a website or online store designed to sell food, handmade items, or custom-made products onli
-
-## F8487 Fashion Product Descriptions That Sell
-- found: 2026-12-25 10:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Copywriting, Branding, Advertising, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/fashion-writing/Fashion-Product-Descriptions-That-Sell
-- I need engaging product descriptions for clothing and fashion items in an online store. The content 
-
-## F8486 Business Market Research Report
-- found: 2026-12-25 10:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Research, Technical Writing, Report Writing, Business Analysis, Market Research, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Business-Market-Research-Report
-- I need a well-written research report or article focused on a business or market topic. The final pi
-
-## F8485 End-to-End Startup Fundraising Support
-- found: 2026-12-25 10:31 | INR 37500.0-75000.0 fixed | bids: 1
-- skills: Business Plans, Business Analysis, Market Research, Fundraising, Business Writing, Pitch Deck Writing
-- url: https://www.freelancer.com/projects/fundraising/End-End-Startup-Fundraising-Support
-- I need end-to-end support to raise funding for an operating business that already has customers or s
-
-## F8484 Data Cabling Work Reports
-- found: 2026-12-25 10:31 | HKD 115.0-200.0 hourly | bids: 41
-- skills: Project Management, Technical Writing, Report Writing, Content Strategy, Documentation, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Data-Cabling-Work-Reports
-- I need help creating clear, professional work reports and progress updates for data cabling projects
-
-## F8483 Optimize Two Retail Google Profiles
-- found: 2026-12-25 10:31 | INR 600.0-1500.0 fixed | bids: 27
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/keyword-research/Optimize-Two-Retail-Google-Profiles
-- I need SEO support for two retail shop Google Business Profiles. The main goal is to increase store 
-
-## F8482 HOT STAR Convert Excel Workbook to PDF
-- found: 2026-12-25 10:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40882885
-- I need an Excel workbook converted to a PDF, including all sheets in the workbook. The PDF should pr
-
-## F8481 AI Local SEO Setup
-- found: 2026-12-25 10:31 | USD 10.0-30.0 fixed | bids: 91
-- skills: Internet Marketing, SEO, Link Building, Marketing, Keyword Research, Website Optimization
-- url: https://www.freelancer.com/projects/ai-content-creation/Local-SEO-Setup
-- I need an AI-powered SEO setup to improve my local search visibility for a service business that vis
-
-## F8480 Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation
-- found: 2026-12-25 10:31 | USD 30.0-250.0 fixed | bids: 27
-- skills: Python, Scientific Research, Quantum, Mathematics, Physics, NumPy
-- url: https://www.freelancer.com/projects/quantum/Quantum-Optics-Multiphoton-Entanglement
-- Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation I am
