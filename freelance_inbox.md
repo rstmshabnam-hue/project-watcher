@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 20:31 Istanbul
+updated: 2026-12-28 21:31 Istanbul
+
+## F9333 Social Media Manager for Udibawa
+- found: 2026-12-28 21:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Graphic Design, Twitter, Facebook Marketing, Creative Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-for-Udibawa
+- Job Title Social Media Manager for Online Service Booking Platform (Udibawa) Job Description (Copy-
+
+## F9332 STAR Resolve Card Addition Rejection
+- found: 2026-12-28 21:31 | USD 15.0-25.0 hourly | bids: 51
+- skills: Troubleshooting, Technical Support, Software Development, Web Development, Payment Gateway Integration, API Integration
+- url: https://www.freelancer.com/projects/api-integration/Resolve-Card-Addition-Rejection
+- My card is being rejected when I try to add it to the system. The message says: “Your card is reject
+
+## F9331 Crispy Chicken Recipe Content Writer
+- found: 2026-12-28 21:31 | USD 750.0-1500.0 fixed | bids: 20
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Food Safety
+- url: https://www.freelancer.com/projects/food-safety/Crispy-Chicken-Recipe-Content-Writer
+- Here's that same crispy chicken recipe, super crunchy like the street stalls: *Ingredients:* - 500g
+
+## F9330 STAR Ecommerce Website for Physical Products
+- found: 2026-12-28 21:31 | USD 750.0-1500.0 fixed | bids: 188
+- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/web-design/Ecommerce-Website-for-Physical-Products
+- I need a professional business website designed to sell physical products that require shipping. The
+
+## F9329 Original Character Costume Creation -- 2
+- found: 2026-12-28 21:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Graphic Design, Fashion Design, Illustration, Product Design, Sewing, Costume Design
+- url: https://www.freelancer.com/projects/costume-design/Original-Character-Costume-Creation-40887368
+- I'm seeking a skilled costume maker to bring an original character design to life. The project invol
+
+## F9328 Original Character Costume Creation
+- found: 2026-12-28 21:31 | USD 250.0-750.0 fixed | bids: 48
+- skills: Graphic Design, Fashion Design, Illustration, Product Design, Sewing, Costume Design
+- url: https://www.freelancer.com/projects/costume-design/Original-Character-Costume-Creation
+- I'm seeking a skilled costume maker to bring an original character design to life. The project invol
+
+## F9327 Buenos Aires Local Assistant
+- found: 2026-12-28 21:31 | USD 8.0-15.0 hourly | bids: 3
+- skills: Project Management, Logistics, Customer Service, Time Management, Administrative Support, Appointment Setting
+- url: https://www.freelancer.com/projects/administrative-support/Buenos-Aires-Local-Assistant
+- I need ongoing help with small local errands and coordination in Buenos Aires, Argentina. This inclu
+
+## F9326 Virtual Expo Booth Sales Specialist -- 2
+- found: 2026-12-28 21:31 | CAD 10.0-30.0 fixed | bids: 7
+- skills: Sales, Marketing, Virtual Assistant, Customer Service, Sales Promotion, Sales Management
+- url: https://www.freelancer.com/projects/sales/Virtual-Expo-Booth-Sales-Specialist-40887374
+- We are hiring sales and marketing professionals to recruit exhibitors for our fully online B2B trade
+
+## F9325 Build Basketball Plays Drill Library
+- found: 2026-12-28 21:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Training, Software Testing, Sports
+- url: https://www.freelancer.com/projects/sports/Build-Basketball-Plays-Drill-Library
+- Build a Basketball Plays & Drills Library in Athleon Tactics Studio (+ QA and product feedback) Wha
 
 ## F9324 [US only] Software Testing Assistant
 - found: 2026-12-28 20:31 | USD 250.0-750.0 fixed | bids: 47
@@ -4308,93 +4362,3 @@ updated: 2026-12-28 20:31 Istanbul
 - skills: Cloud Computing, Business Analysis, Machine Learning (ML), Software Development, Data Science, Business Intelligence
 - url: https://www.freelancer.com/projects/data-analysis/Build-Evidence-Based-Growth-Intelligence
 - Growth Intelligence – Critical Improvements and Required Corrections Developer specification | htt
-
-## F8606 Grow Genuine G2 Reviews
-- found: 2026-12-25 20:31 | EUR 8.0-30.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/content-strategy/Grow-Genuine-Reviews
-- I need help increasing genuine customer reviews for my product on G2.
-
-## F8605 At-Home Weight Loss Coaching
-- found: 2026-12-25 20:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Nutrition, Physical Fitness Training
-- url: https://www.freelancer.com/projects/nutrition/Home-Weight-Loss-Coaching
-- I want personalized personal training and nutrition guidance to help me lose weight and improve fitn
-
-## F8604 New Business Plan With Logistics
-- found: 2026-12-25 20:31 | USD 15.0-25.0 hourly | bids: 21
-- skills: Business Plans, Research Writing, Logistics, Business Analysis, Business Writing, Supply Chain
-- url: https://www.freelancer.com/projects/business-plan-writing/New-Business-Plan-With-Logistics
-- I need a clear, practical business plan and strategy to support the launch of a new business. The pl
-
-## F8603 Fix Windows Performance Issues
-- found: 2026-12-25 20:31 | INR 1500.0-12500.0 fixed | bids: 8
-- skills: Troubleshooting, Technical Support, Computer Support, Computer Repair, System Analysis, Performance Tuning
-- url: https://www.freelancer.com/projects/troubleshooting/Fix-Windows-Performance-Issues
-- I need support to diagnose and fix Windows computers that are slow, freezing, or crashing. Please id
-
-## F8602 Texas Personal Assistant for Home Organization -- 2
-- found: 2026-12-25 20:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Project Management, Virtual Assistant, Home Design, Event Planning, House Cleaning, Customer Service
-- url: https://www.freelancer.com/projects/project-management/Texas-Personal-Assistant-for-Home
-- I need an official assistant based in Texas to help with personal errands and local tasks, with a pr
-
-## F8601 B2B SaaS Review Team
-- found: 2026-12-25 20:31 | EUR 8.0-30.0 fixed | bids: 20
-- skills: Business Analysis, Content Writing, Business Writing, Business Intelligence, Business Consulting, Content Creation
-- url: https://www.freelancer.com/projects/business-analysis/SaaS-Review-Team
-- I need a group of reviewers to test my B2B SaaS product and provide honest, useful feedback. The rev
-
-## F8600 Earn 40% of every subscription you bring, every month, for as long as the subscriber pays
-- found: 2026-12-25 20:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Sales, Marketing, Market Research, Affiliate Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Earn-every-subscription-you-bring
-- I Hate Finding Job (ihatefindingjob.com) sends job seekers only the jobs that fit their resume. The 
-
-## F8599 professional content writer needed for website articles
-- found: 2026-12-25 20:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/professional-content-writer-needed-for
-- I need professionally written website articles that clearly explain our digital products or software
-
-## F8598 Selesaikan Proposal Kerja Sama
-- found: 2026-12-25 20:31 | USD 100000.0-? fixed | bids: 1
-- skills: Business Analysis, Proposal Writing, Content Writing, Business Writing, Business Consulting, Business Plan Writing
-- url: https://www.freelancer.com/projects/proposal-bid-writing/Selesaikan-Proposal-Kerja-Sama
-- Saya membutuhkan proposal bisnis atau kerja sama yang lengkap dan profesional untuk diajukan kepada 
-
-## F8597 STAR Excel Product Data Formatting
-- found: 2026-12-25 20:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Data Processing, Data Entry, Excel, Inventory Management, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Product-Data-Formatting
-- I need support with Excel data entry and formatting for product lists, inventory, or online research
-
-## F8596 XAUUSD 5-Minute Pine Strategy
-- found: 2026-12-25 20:31 | EUR 30.0-250.0 fixed | bids: 31
-- skills: Risk Management, Financial Analysis, Pine Script, Market Analysis, Backtesting, Algorithmic Trading
-- url: https://www.freelancer.com/projects/pine-script/XAUUSD-Minute-Pine-Strategy
-- I need a TradingView Pine Script strategy for XAUUSD designed for quick intraday trades on the 5-min
-
-## F8595 Tour Business Flyer Design on Ocean Background
-- found: 2026-12-25 20:31 | USD 25.0-50.0 fixed | bids: 146
-- skills: Graphic Design, Photoshop, Photoshop Design, Brochure Design, Flyer Design
-- url: https://www.freelancer.com/projects/brochure-design/Tour-Business-Flyer-Design-Ocean
-- Vertical 8.5 x 11 inch tour business flyer on an ocean background. The top section has our logo and 
-
-## F8594 STAR Create ChatGPT Coding Learning Guide
-- found: 2026-12-25 20:31 | INR 12500.0-37500.0 fixed | bids: 28
-- skills: C Programming, Java, Algorithm, C++ Programming, Artificial Intelligence, Programming
-- url: https://www.freelancer.com/projects/chatbot/Create-ChatGPT-Coding-Learning-Guide
-- How to Use ChatGPT to Understand Difficult Coding Concepts Easily Learning coding can be difficult 
-
-## F8593 Lead Ethereum-to-Arbitrum Migration
-- found: 2026-12-25 20:31 | GBP 10.0-15.0 hourly | bids: 54
-- skills: Python, Node.js, Typescript, Blockchain, Ethereum, Solidity
-- url: https://www.freelancer.com/projects/blockchain/Lead-Ethereum-Arbitrum-Migration
-- Senior Blockchain Migration Engineer – Ethereum L1 to Arbitrum L2 Project: AI-Powered Hybrid Tradin
-
-## F8592 STAR Configure Jarvis for macOS Automation
-- found: 2026-12-25 20:31 | INR 12500.0-37500.0 fixed | bids: 47
-- skills: Software Development, Applescript, Scripting, Technical Documentation, Automation, App Development
-- url: https://www.freelancer.com/projects/automation/Configure-Jarvis-for-macOS-Automation
-- I need Jarvis configured on macOS to automate everyday computer tasks. The setup should reliably han
