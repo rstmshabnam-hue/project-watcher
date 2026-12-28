@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 11:31 Istanbul
+updated: 2026-12-28 12:32 Istanbul
+
+## F9208 Hand-Drawn Product Illustration
+- found: 2026-12-28 12:32 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Illustration, Caricature & Cartoons, Creative Design, 2D Drawing, Drawing Artist, Art Direction (Bijutsu Kantoku)
+- url: https://www.freelancer.com/projects/drawing/Hand-Drawn-Product-Illustration
+- I need a hand-drawn illustration of a physical product, such as a tool or package. The drawing shoul
+
+## F9207 STAR Improve Website Business Content
+- found: 2026-12-28 12:32 | USD 3000.0-5000.0 fixed | bids: 12
+- skills: Data Entry, Excel, Word, Data Analytics
+- url: https://www.freelancer.com/projects/data-entry/Improve-Website-Business-Content
+- I need help writing or improving website or business content. The content should be clear, professio
+
+## F9206 STAR USA Based Company Owner or CFO for Non-Binding Letter of Interest and Collaboration
+- found: 2026-12-28 12:32 | USD 100.0-200.0 fixed | bids: 11
+- skills: Accounting, Excel, Financial Research, Finance, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/USA-Based-Company-Owner-CFO
+- I am looking for a USA based company owner or CFO to provide a non-binding letter of interest in con
+
+## F9205 Clear Content for Important Ideas
+- found: 2026-12-28 12:32 | INR 750.0-1250.0 hourly | bids: 20
+- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/article-writing/Clear-Content-for-Important-Ideas
+- I need writing or editing support to explain an important idea clearly for a first-time audience. Th
+
+## F9204 Dark Moody Album Art & Socials
+- found: 2026-12-28 12:32 | INR 3500.0-7000.0 fixed | bids: 20
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Album Design
+- url: https://www.freelancer.com/projects/album-design/Dark-Moody-Album-Art-Socials
+- I'm seeking a talented designer to create an album cover and accompanying social media graphics. The
+
+## F9203 Personal Story for Collaborative Book
+- found: 2026-12-28 12:32 | CAD 250.0-750.0 fixed | bids: 30
+- skills: Proofreading, Editing, Ghostwriting, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Personal-Story-for-Collaborative-Book
+- I need a heartfelt 10,000-word personal narrative for a five-chapter collaborative book. My contribu
+
+## F9202 Proofread My Book Naturally
+- found: 2026-12-28 12:32 | GBP 20.0-250.0 fixed | bids: 39
+- skills: Proofreading, Editing, Publishing, Creative Writing, English Spelling, English Grammar
+- url: https://www.freelancer.com/projects/editing/Proofread-Book-Naturally-fix
+- I need my book proofread for general adult readers. Please correct spelling, grammar, and punctuatio
+
+## F9201 One-to-One British English Conversation Lessons
+- found: 2026-12-28 12:32 | USD 10.0-60.0 fixed | bids: 0
+- skills: English Teaching, Language Tutoring, Public Speaking
+- url: https://www.freelancer.com/projects/english-teaching/One-One-British-English-Conversation
+- I want personalized one-to-one English speaking lessons to build my everyday conversation skills and
+
+## F9200 Business Blog Content Writer
+- found: 2026-12-28 12:32 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Blog, Marketing, Article Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/blog-writing/Business-Blog-Content-Writer
+- I need engaging blog posts focused on Business and marketing for Small business owners. The content 
+
+## F9199 Meta Ads Audit & Growth Manager
+- found: 2026-12-28 12:32 | USD 2.0-8.0 hourly | bids: 42
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Audit-Growth-Manager
+- # Meta Ads Specialist Needed – Campaign Audit & Ongoing Management (Hourly Payment) I am looking fo
+
+## F9198 Set Up Multi-Brand TR-069 ACS
+- found: 2026-12-28 12:32 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Linux, Computer Security, Cloud Computing, Cisco, Telecommunications Engineering, Network Administration
+- url: https://www.freelancer.com/projects/network-engineer/Set-Multi-Brand-ACS
+- I need a TR-069 ACS set up to remotely manage and configure customer routers across a mix of differe
+
+## F9197 Fun Adventure Children’s Book
+- found: 2026-12-28 12:32 | USD 250.0-750.0 fixed | bids: 35
+- skills: Editing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/editing/Fun-Adventure-Children-Book-40886712
+- I need an original children’s book written for Ages 6–8. The story should be a fun adventure led by 
+
+## F9196 STAR Enter Invoice and Receipt Data
+- found: 2026-12-28 12:32 | INR 400.0-750.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Accounting, Excel, Photo Editing, Copy Typing
+- url: https://www.freelancer.com/projects/data-management/Enter-Invoice-Receipt-Data
+- I need accounting data entered from invoices and receipts currently provided as paper documents or p
+
+## F9195 HOT STAR Administrative Support, Scheduling & Communication
+- found: 2026-12-28 12:32 | USD 30.0-250.0 fixed | bids: 2
+- skills: Excel, Human Resources, Management, Time Management, Google Sheets, Administrative Support
+- url: https://www.freelancer.com/projects/administrative-support/Administrative-Support-Scheduling
+- My retail operation is expanding into a small training arm, and daily coordination is starting to sl
+
+## F9194 STAR Windows Remote Desktop Application Development
+- found: 2026-12-28 12:32 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: C# Programming, User Interface / IA, Software Development, Network Administration, Network Security, Software Engineering
+- url: https://www.freelancer.com/projects/network-security/Windows-Remote-Desktop-Application
+- I'm looking for a skilled developer to create a remote desktop application specifically for Windows 
+
+## F9193 SEO for my tour and travel website.
+- found: 2026-12-28 12:32 | INR 1500.0-12500.0 fixed | bids: 76
+- skills: SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing, SEO Auditing
+- url: https://www.freelancer.com/projects/seo/SEO-for-tour-travel-website
+- I need SEO work for my website to increase organic traffic from Google / AI and attract clients/cust
 
 ## F9192 Cat Food Packaging Design
 - found: 2026-12-28 11:31 | INR 1500.0-12500.0 fixed | bids: 50
@@ -4122,93 +4218,3 @@ updated: 2026-12-28 11:31 Istanbul
 - skills: Copywriting, Research, Proofreading, Editing, Research Writing, Article Rewriting
 - url: https://www.freelancer.com/projects/academic-writing/Abstract-Refinement-for-Submission
 - I need an experienced academic writer to refine my research abstract to ensure it is rejection-free.
-
-## F8505 Wedding Card
-- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Graphic Design, Banner Design, Illustration, Stationery Design, Adobe Illustrator, Canva
-- url: https://www.freelancer.com/projects/graphic-design/Wedding-Card-40882940
-- More details: Is this project for business or personal use? Personal What information should succes
-
-## F8504 UX/UI Designer for Travel eSIM Homepage Redesign (Tablet, Desktop & Mobile) 
-- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 112
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Telecom
-- url: https://www.freelancer.com/projects/website-design/Designer-for-Travel-eSIM-Homepage
-- We are an international travel eSIM provider serving travelers across 195+ destinations. We are rede
-
-## F8503 STAR Shopify Product Listing Upload
-- found: 2026-12-25 11:31 | USD 10.0-30.0 fixed | bids: 29
-- skills: Data Processing, Data Entry, Excel, Inventory Management, Product Management, Shopify
-- url: https://www.freelancer.com/projects/product-management/Shopify-Product-Listing-Upload
-- I need products added to my Shopify store using supplier links or spreadsheets that contain the prod
-
-## F8502 Convert Scanned Books to Word
-- found: 2026-12-25 11:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Proofreading, Editing, PDF, Word, OCR
-- url: https://www.freelancer.com/projects/data-entry/Convert-Scanned-Books-Word
-- I need scanned books, reports, or image-based documents converted into fully editable Microsoft Word
-
-## F8501 JioMart Promotion Article Writing
-- found: 2026-12-25 11:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo-writing/JioMart-Promotion-Article-Writing
-- I need engaging promotional articles that explain JioMart offers and benefits for families buying ev
-
-## F8500 Convert Notes and PDFs to Word
-- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/content-writing/Convert-Notes-PDFs-Word
-- I need my English typed notes and PDFs transcribed into editable Microsoft Word documents. The text 
-
-## F8499 Type Scanned PDFs Into Word
-- found: 2026-12-25 11:31 | INR 400.0-750.0 hourly | bids: 3
-- skills: Data Processing, Data Entry, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/copy-typing/Type-Scanned-PDFs-Into-Word-40882922
-- I need scanned English PDF pages or photos typed into a fully editable Microsoft Word document. Plea
-
-## F8498 Instagram Traffic VA - Post Reels, Paid Weekly on Clicks
-- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 17
-- skills: Internet Marketing, Facebook Marketing, YouTube, Analytics, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Instagram-Traffic-Post-Reels-Paid
-- Instagram Traffic VA: Post Ready-Made Reels. Paid Every Week on Clicks. Muse Agency is a social med
-
-## F8497 Threads Traffic VA - Daily Posts & Hooks, Paid Weekly on Clicks
-- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Twitter, Digital Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Threads-Traffic-Daily-Posts-Hooks
-- Threads Traffic VA: Daily Posts & Hooks. We Supply the Content. Paid Weekly on Clicks. Muse Agency 
-
-## F8496 X (Twitter) Traffic VA - We Supply the Content, Paid Weekly on Clicks
-- found: 2026-12-25 11:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Internet Marketing, Facebook Marketing, Content Writing, Social Media Marketing, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Twitter-Traffic-Supply-the-Content
-- X (Twitter) Traffic VA: We Supply the Content. Paid Every Week on Clicks. Muse Agency is a social m
-
-## F8495 Company Email Workspace Setup
-- found: 2026-12-25 11:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: DNS, Email Marketing, Email Handling, Email Developer, Email Campaign
-- url: https://www.freelancer.com/projects/email-marketing/Company-Email-Workspace-Setup
-- I need help setting up company email accounts for my small proprietor firm. There is no website invo
-
-## F8494 STAR PDF and Image Data Entry
-- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, PDF, Image Processing, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/PDF-Image-Data-Entry-40882879
-- I need data from PDF files or images entered accurately into spreadsheets or forms. Please transfer 
-
-## F8493 STAR Convert Excel Tables to PDF
-- found: 2026-12-25 11:31 | INR 12500.0-37500.0 fixed | bids: 17
-- skills: Data Entry, Excel, Report Writing, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Tables-PDF
-- I need an Excel sheet converted into a PDF containing a table from the spreadsheet. Please create on
-
-## F8492 HOT STAR Extract Website Text to Excel
-- found: 2026-12-25 11:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Processing, Data Entry, Excel, Content Writing, Web Development, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Extract-Website-Text-Excel
-- I need all visible text copied from every page that can be reached through the website’s links and o
-
-## F8491 Shopify Store Manager + Digital Marketing for a Devotional Clothing Brand (Raasbihari)
-- found: 2026-12-25 11:31 | INR 5000.0-6000.0 fixed | bids: 25
-- skills: SEO, eCommerce, Shopify, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Shopify-Store-Manager-Digital-Marketing
-- THE STORE Raasbihari (raasbihari.in) is a small Indian D2C brand from Kolkata selling hand-embroide
