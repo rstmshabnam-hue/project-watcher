@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 00:01 Istanbul
+updated: 2026-12-29 02:01 Istanbul
 
 ## J1798 Database Administrator(ClickHouse & PostgreSQL) (Asian side)
 - P.I. Works, Inc. | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
