@@ -1993,112 +1993,22 @@
 "li:4506664346": 1798419664,
 "li:4504757021": 1798419664,
 "li:4504746566": 1798419664,
-"li:4506666986": 1798434066
+"li:4506666986": 1798434066,
+"li:4479797335": 1798441288,
+"li:4504775544": 1798441288,
+"li:4504768853": 1798441288,
+"li:4504752460": 1798441288,
+"li:4504774435": 1798441288,
+"li:4506683439": 1798441288,
+"li:4504775447": 1798441288,
+"li:4504772633": 1798441288,
+"li:4504749882": 1798441288,
+"li:4506667998": 1798441288
 },
-"counter": 1735,
-"last_run": 1798434066.4782312,
+"counter": 1745,
+"last_run": 1798441288.3385775,
 "initialized": true,
 "sent": [
-{
-"num": "J1436",
-"title": "Account Manager",
-"company": "SNI",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502887849",
-"location": "Esenler, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1437",
-"title": "Consumer Account Specialist",
-"company": "ASUS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504011655",
-"location": "Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1438",
-"title": "Operations & Business Development Specialist",
-"company": "Massive Marine AI",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502885714",
-"location": "Pendik, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": true
-},
-{
-"num": "J1439",
-"title": "Tercüman // Hasta Danışmanı (İtalyanca,İspanyolca,Fransızca,Rusça,Arapça,İngilizce)",
-"company": "Natural Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503674481",
-"location": "Bakırköy, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1440",
-"title": "Müşteri Hizmetleri Satış Temsilcisi / Yabancı Dil",
-"company": "Op. Dr. Fatih Kırar / Kırar Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4502872607",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1441",
-"title": "People Business Partner Turkey",
-"company": "NRF (Nederlandse Radiateuren Fabriek)",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504008761",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1442",
-"title": "Fatih Şube Müdürlüğü - Şb. Girişimci Portföy Yönetmeni",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492684181",
-"location": "Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1443",
-"title": "Güneşliçarşı Şube Müdürlüğü - Şb. Girişimci Portföy Yönetmeni",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4492669908",
-"location": "Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1444",
-"title": "Personel Sorumlusu",
-"company": "Summa Turizm Yatırımcılığı A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504599782",
-"location": "Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
-{
-"num": "J1445",
-"title": "Psikolog",
-"company": "PRISMA-Psychosocial Risk Management Institute",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503107103",
-"location": "Istanbul, Türkiye",
-"t": 1797865285,
-"asian": false
-},
 {
 "num": "J1446",
 "title": "ULUSLARARASI PAZARLAMA VE DIŞ TİCARET YÖNETİCİSİ",
@@ -4998,6 +4908,106 @@
 "location": "Sancaktepe, Istanbul, Türkiye",
 "t": 1798434066,
 "asian": true
+},
+{
+"num": "J1736",
+"title": "Teknik Satış Yöneticisi",
+"company": "GGAtech",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4479797335",
+"location": "Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1737",
+"title": "E-Ticaret ve Dijital Pazarlama Yöneticisi",
+"company": "Michael Page",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504775544",
+"location": "Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1738",
+"title": "Inside Sales Responsible",
+"company": "Ravago Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504768853",
+"location": "Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1739",
+"title": "Tahsilat Uzmanı",
+"company": "ORTAK VARLIK YÖNETİM A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504752460",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1740",
+"title": "Performance Marketing Specialist",
+"company": "Admuch",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504774435",
+"location": "Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1741",
+"title": "Marka Yöneticisi",
+"company": "IPEKYOL GROUP",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506683439",
+"location": "Sisli, Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1742",
+"title": "Advert",
+"company": "Belkonex",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504775447",
+"location": "Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1743",
+"title": "Senior Data Analyst",
+"company": "n11",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504772633",
+"location": "Istanbul, Türkiye",
+"t": 1798441288,
+"asian": false
+},
+{
+"num": "J1744",
+"title": "Seo İçerik Uzmanı",
+"company": "Hermest Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4504749882",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1798441288,
+"asian": true
+},
+{
+"num": "J1745",
+"title": "International Sales and Marketing Specialist",
+"company": "Volkan Fire Fighting Vehicles",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4506667998",
+"location": "İzmir, Türkiye",
+"t": 1798441288,
+"asian": false
 }
 ]
 }

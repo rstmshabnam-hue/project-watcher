@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 08:01 Istanbul
+updated: 2026-12-28 10:01 Istanbul
+
+## J1745 International Sales and Marketing Specialist
+- Volkan Fire Fighting Vehicles | İzmir, Türkiye | LinkedIn remote | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4506667998
+
+## J1744 Seo İçerik Uzmanı (Asian side)
+- Hermest Clinic | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504749882
+
+## J1743 Senior Data Analyst
+- n11 | Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504772633
+
+## J1742 Advert
+- Belkonex | Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504775447
+
+## J1741 Marka Yöneticisi
+- IPEKYOL GROUP | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4506683439
+
+## J1740 Performance Marketing Specialist
+- Admuch | Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504774435
+
+## J1739 Tahsilat Uzmanı
+- ORTAK VARLIK YÖNETİM A.Ş. | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504752460
+
+## J1738 Inside Sales Responsible
+- Ravago Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504768853
+
+## J1737 E-Ticaret ve Dijital Pazarlama Yöneticisi
+- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4504775544
+
+## J1736 Teknik Satış Yöneticisi
+- GGAtech | Istanbul, Türkiye | LinkedIn | found 2026-12-28 10:01
+- url: https://www.linkedin.com/jobs/view/4479797335
 
 ## J1735 Satış Müşteri Yöneticisi (Asian side)
 - Teksan | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-28 08:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-28 08:01 Istanbul
 ## J1446 ULUSLARARASI PAZARLAMA VE DIŞ TİCARET YÖNETİCİSİ (Asian side)
 - Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-21 20:01
 - url: https://www.linkedin.com/jobs/view/4504033231
-
-## J1445 Psikolog
-- PRISMA-Psychosocial Risk Management Institute | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4503107103
-
-## J1444 Personel Sorumlusu
-- Summa Turizm Yatırımcılığı A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4504599782
-
-## J1443 Güneşliçarşı Şube Müdürlüğü - Şb. Girişimci Portföy Yönetmeni
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4492669908
-
-## J1442 Fatih Şube Müdürlüğü - Şb. Girişimci Portföy Yönetmeni
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4492684181
-
-## J1441 People Business Partner Turkey
-- NRF (Nederlandse Radiateuren Fabriek) | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4504008761
-
-## J1440 Müşteri Hizmetleri Satış Temsilcisi / Yabancı Dil
-- Op. Dr. Fatih Kırar / Kırar Holding | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4502872607
-
-## J1439 Tercüman // Hasta Danışmanı (İtalyanca,İspanyolca,Fransızca,Rusça,Arapça,İngilizce)
-- Natural Clinic | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4503674481
-
-## J1438 Operations & Business Development Specialist (Asian side)
-- Massive Marine AI | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4502885714
-
-## J1437 Consumer Account Specialist
-- ASUS | Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4504011655
-
-## J1436 Account Manager
-- SNI | Esenler, Istanbul, Türkiye | LinkedIn | found 2026-12-21 18:01
-- url: https://www.linkedin.com/jobs/view/4502887849
