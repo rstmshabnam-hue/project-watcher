@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 01:31 Istanbul
+updated: 2026-12-29 02:31 Istanbul
+
+## F9365 STAR Tally Prime Voucher Data Entry
+- found: 2026-12-29 02:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Data Entry, Accounting, Excel
+- url: https://www.freelancer.com/projects/excel/Tally-Prime-Voucher-Data-Entry
+- I need existing voucher details from an Excel or CSV file entered accurately into Tally Prime. The w
+
+## F9364 Onyx 18.5 and R2000 Integration
+- found: 2026-12-29 02:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Technical Support, Network Administration, Technical Documentation, Network Security, Network Monitoring
+- url: https://www.freelancer.com/projects/network-administration/Onyx-Integration
+- I need assistance to get my R2000 printer to communicate with Onyx 18.5. Requirements: - Printer co
+
+## F9363 STAR Promote AI Sales Page Generator
+- found: 2026-12-29 02:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Sales, Digital Marketing, AI Chatbot, AI Content Creation, AI Writing, AI Development
+- url: https://www.freelancer.com/projects/ai-content-creation/Promote-Sales-Page-Generator
+- I am personally selling the AI Sales Page Generator. It is a tool that helps users easily create and
 
 ## F9362 Building Regulations Drawing Package
 - found: 2026-12-29 01:31 | GBP 250.0-750.0 fixed | bids: 1
@@ -4368,21 +4386,3 @@ updated: 2026-12-29 01:31 Istanbul
 - skills: Copywriting, Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing
 - url: https://www.freelancer.com/projects/writing/Experienced-English-Children-Adults-Self
 - Budget is strictly AUD$2/hr I need an experienced English-language writer to create a self-help book
-
-## F8634 Add products on Shopify
-- found: 2026-12-26 01:31 | USD 30.0-250.0 fixed | bids: 170
-- skills: Shopify Templates, Shopify, Web Development, Frontend Development, Shopify Development, Web Design
-- url: https://www.freelancer.com/projects/shopify-development/Add-products-Shopify
-- I will provide you with a list of products you need to add them to Shopify, pictures with white back
-
-## F8633 Entry level content writer and blog writer...
-- found: 2026-12-26 01:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Copywriting, SEO, Research, Blog, Article Writing, Health
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40883583
-- I need engaging health and lifestyle blog articles designed to bring more visitors to my website. Th
-
-## F8632 Commission Sales for Birth Charts
-- found: 2026-12-26 01:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Sales, Market Research, Affiliate Marketing, Email Marketing, Digital Marketing, Account Management
-- url: https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-Birth-Charts
-- I am launching an online spiritual business offering birth chart services and need a commission-base
