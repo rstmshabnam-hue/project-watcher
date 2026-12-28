@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 09:31 Istanbul
+updated: 2026-12-28 10:32 Istanbul
+
+## F9177 Skincare And serums
+- found: 2026-12-28 10:32 | INR 750.0-1250.0 hourly | bids: 40
+- skills: Copywriting, Branding, Advertising, Slogans, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/social-media-marketing/Skincare-And-serums
+- I need original, easy-to-understand copywriting for a skincare brand, focused first on serums and tr
+
+## F9176 Teen Mental Health Article Writing
+- found: 2026-12-28 10:32 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writing-40886504
+- I need engaging mental health awareness articles written for teenagers in a friendly and conversatio
+
+## F9175 US Payroll Tax Filing Support
+- found: 2026-12-28 10:32 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Accounting, Payroll, Tax Compliance, US Taxation, Tax Preparation
+- url: https://www.freelancer.com/projects/payroll/Payroll-Tax-Filing-Support
+- I need short-term support over the next 10 to 15 days for US payroll tax compliance for one business
+
+## F9174 NGO Website Content Writing - 28/12/2026 02:14 EST
+- found: 2026-12-28 10:32 | INR 12500.0-37500.0 fixed | bids: 14
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/article-writing/NGO-Website-Content-Writing-EST
+- I need clear, compelling website copy for my NGO that communicates our purpose, work, and impact to 
+
+## F9173 STAR Car Detailing CRM Development
+- found: 2026-12-28 10:32 | INR 12500.0-37500.0 fixed | bids: 114
+- skills: Python, Django, Inventory Management, PostgreSQL, Software Development, Web Development
+- url: https://www.freelancer.com/projects/web-development/Car-Detailing-CRM-Development
+- We need a web-based CRM for a car detailing business. It should manage customers, vehicles, bookings
+
+## F9172 STAR Excel DD/MM/YYYY Date Validation
+- found: 2026-12-28 10:32 | INR 750.0-1250.0 hourly | bids: 26
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/data-entry/Excel-YYYY-Date-Validation
+- I need an Excel date validation setup that only accepts dates entered in the DD/MM/YYYY format (for 
+
+## F9171 STAR Convert PDF Tables to Excel
+- found: 2026-12-28 10:32 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Tables-Excel-40886510
+- I need text-based PDF tables converted accurately into an Excel workbook. The tables can be selected
+
+## F9170 Drive Salon App Bookings
+- found: 2026-12-28 10:32 | INR 1500.0-12500.0 fixed | bids: 25
+- skills: Internet Marketing, SEO, Google Adwords, Marketing, Advertising, Social Media Marketing
+- url: https://www.freelancer.com/projects/google-ads/Drive-Salon-App-Bookings
+- I need a performance marketing strategist for meta & google performance marketing ads focused on inc
+
+## F9169 Document Sourcing- Bodo (AI Training Project)_3
+- found: 2026-12-28 10:32 | USD 10.0-30.0 fixed | bids: 6
+- skills: Data Entry, PDF, Data Mining, Internet Research, Sourcing, Data Collection
+- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Bodo-Training-Project
+- Summary We are looking for native Bodo speakers or experienced document sourcing specialists to col
+
+## F9168 Need someone to get a one month Facebook free Meta one Maxmaxtrial and speak to meta support
+- found: 2026-12-28 10:32 | USD 250.0-750.0 fixed | bids: 13
+- skills: Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/instagram/Need-someone-get-one-month
+- I am looking for someone to get a Facebook Meta one max free one month trial and speak to Meta suppo
+
+## F9167 Document Sourcing- Santali (AI Training Project)_3
+- found: 2026-12-28 10:32 | USD 10.0-30.0 fixed | bids: 4
+- skills: Data Entry, Research, Data Mining, Sourcing, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Document-Sourcing-Santali-Training
+- Summary We are looking for native Santali speakers or experienced document sourcing specialists to 
+
+## F9166 Document Sourcing- Tongan (AI Training Project)_3
+- found: 2026-12-28 10:32 | USD 10.0-30.0 fixed | bids: 4
+- skills: Data Entry, Web Search, Sourcing
+- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Tongan-Training
+- Summary We are looking for native Tongan speakers or experienced document sourcing specialists to c
 
 ## F9165 New York Pre-Employment Vetting
 - found: 2026-12-28 09:31 | USD 10.0-30.0 fixed | bids: 0
@@ -4116,93 +4188,3 @@ updated: 2026-12-28 09:31 Istanbul
 - skills: Python, Scientific Research, Quantum, Mathematics, Physics, NumPy
 - url: https://www.freelancer.com/projects/quantum/Quantum-Optics-Multiphoton-Entanglement
 - Quantum Optics – Multiphoton Entanglement Theory, Mathematical Derivation and QuTiP Simulation I am
-
-## F8479 Employee Fire Safety Training
-- found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Training, Risk Management, Training Development, Employee Training, Safety Consulting, Instructional Design
-- url: https://www.freelancer.com/projects/training/Employee-Fire-Safety-Training
-- I need a clear, practical fire safety training program designed for all employees. The training shou
-
-## F8478 Launch Instagram for Wellness Brand
-- found: 2026-12-25 09:32 | INR 1500.0-12500.0 fixed | bids: 30
-- skills: Graphic Design, Branding, Digital Marketing, Marketing Strategy, Social Media Management, Instagram Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Launch-Instagram-for-Wellness-Brand
-- I need a polished Instagram launch for my product-based brand in the Food, drinks or wellness produc
-
-## F8477 Instagram Content and Account Management
-- found: 2026-12-25 09:32 | INR 1500.0-12500.0 fixed | bids: 28
-- skills: Graphic Design, Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Instagram-Content-Account-Management-40882781
-- I need ongoing Instagram management and content creation to keep my account active, polished, and en
-
-## F8476 Bring Fabrication, Machining or any other challengeing manufacturing Orders
-- found: 2026-12-25 09:32 | USD 10000.0-20000.0 fixed | bids: 5
-- skills: Industrial Design, Manufacturing, Mechanical Engineering, Manufacturing Design, Assembly, CNC Programming
-- url: https://www.freelancer.com/projects/cnc/Bring-Fabrication-Machining-any-other
-- I need commission-based support to bring fabricatoon, machining and industrial parts or any challeng
-
-## F8475 Create Professional Promotional Ads
-- found: 2026-12-25 09:32 | USD 250.0-750.0 fixed | bids: 62
-- skills: Graphic Design, Marketing, Branding, Advertisement Design, Creative Design, Social Media Marketing
-- url: https://www.freelancer.com/projects/advertisement-design/Create-Professional-Promotional-Ads
-- I need attractive, professional advertisements and promotional posts for my business. The designs sh
-
-## F8474 Language Education Scheduling Assistant
-- found: 2026-12-25 09:32 | USD 25.0-50.0 hourly | bids: 13
-- skills: Project Management, Customer Support, Virtual Assistant, Customer Service, Email Handling, Customer Experience
-- url: https://www.freelancer.com/projects/customer-service/Language-Education-Scheduling-Assistant
-- I need support managing student messages and schedules for my language education work. This includes
-
-## F8473 12V Countdown Timer with Car Horn
-- found: 2026-12-25 09:32 | SGD 30.0-250.0 fixed | bids: 24
-- skills: Electronics, Microcontroller, Electrical Engineering, Arduino, Circuit Design, Embedded Systems
-- url: https://www.freelancer.com/projects/circuit-design/Countdown-Timer-with-Car-Horn
-- I'm looking for a 12V variable countdown timer project. The timer should sound a car horn for the la
-
-## F8472 GST Document Checklist for Shop
-- found: 2026-12-25 09:32 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Legal, Accounting, Contracts, Employment Law, Legal Writing, Business Consulting
-- url: https://www.freelancer.com/projects/accounting/GST-Document-Checklist-for-Shop
-- I need help preparing to apply for a GST number for my small shop in Morthikri, Derabassi, Punjab. M
-
-## F8471 India GST Registration Assistance
-- found: 2026-12-25 09:32 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Legal, Accounting, eCommerce, Contracts, Tax Compliance, Business Consulting
-- url: https://www.freelancer.com/projects/tax-compliance/India-GST-Registration-Assistance
-- I need help registering for a new GST number in India for my small shop. I plan to sell cosmetics, b
-
-## F8470 STAR Accurate Tally Sales Invoice Entry
-- found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Accounting, Excel, Intuit QuickBooks, Photo Editing, Customer Service
-- url: https://www.freelancer.com/projects/bookkeeping/Accurate-Tally-Sales-Invoice-Entry
-- I need sales invoices entered into Tally from scanned or photographed invoice copies. Each entry mus
-
-## F8469 UAE Short-Term Visit Visa Legal Assistance
-- found: 2026-12-25 09:32 | USD 250.0-750.0 fixed | bids: 6
-- skills: Legal, Contracts, Legal Research, Legal Writing, Immigration Law, Legal Consultation
-- url: https://www.freelancer.com/projects/immigration-law/UAE-Short-Term-Visit-Visa
-- I need a lawyer familiar with UAE immigration regulations, particularly the entry approval procedure
-
-## F8468 STAR Australian Skip-Bin Market Research
-- found: 2026-12-25 09:32 | AUD 250.0-750.0 fixed | bids: 42
-- skills: Internet Marketing, Research, Excel, Business Analysis, Market Research, Search Engine Marketing
-- url: https://www.freelancer.com/projects/competitor-analysis/Australian-Skip-Bin-Market-Research
-- Australian Skip-Bin Competitor Research: Pricing, Service Zones, Waste Rules and Booking Flows Proj
-
-## F8467 STAR PDF Data to Excel
-- found: 2026-12-25 09:32 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/data-entry/PDF-Data-Excel-40882806
-- I need data transferred from Text-based PDFs where text can be selected into an Excel workbook. Each
-
-## F8466 STAR Tally Sales Invoice Data Entry
-- found: 2026-12-25 09:32 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Tax Compliance
-- url: https://www.freelancer.com/projects/accounting/Tally-Sales-Invoice-Data-Entry
-- I need sales invoices entered accurately into Tally using data provided in Excel or CSV files. Each 
-
-## F8465 STAR AI Document Processing in Power Automate
-- found: 2026-12-25 09:32 | INR 75000.0-150000.0 fixed | bids: 30
-- skills: Data Processing, Process Automation, Data Management, Power Automate, AI Model Development, AI Agents
-- url: https://www.freelancer.com/projects/power-automate/Document-Processing-Power-Automate
-- I need an AI agent integrated with Power Automate to process documents and update our business syste
