@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 20:01 Istanbul
+updated: 2026-12-28 22:01 Istanbul
+
+## J1798 Database Administrator(ClickHouse & PostgreSQL) (Asian side)
+- P.I. Works, Inc. | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
+- url: https://www.linkedin.com/jobs/view/4484023649
+
+## J1797 Human Resources Business Partner
+- P.I. Works, Inc. | Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
+- url: https://www.linkedin.com/jobs/view/4491133471
+
+## J1796 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-28 22:01
+- url: https://www.linkedin.com/jobs/view/4505024431
+
+## J1795 Senior Sales Manager, Corp and ICG, GPS
+- HSBC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
+- url: https://www.linkedin.com/jobs/view/4506856109
+
+## J1794 Leasing Müşteri İlişkileri Yöneticisi - Taksim Şubesi
+- Garanti BBVA Leasing | Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
+- url: https://www.linkedin.com/jobs/view/4506815655
+
+## J1793 Commercial Manager
+- Hilton | Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
+- url: https://www.linkedin.com/jobs/view/4505584704
 
 ## J1792 Dijital Reklam Uzmanı
 - Istanbul E-pass | Istanbul, Türkiye | LinkedIn | found 2026-12-28 20:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-28 20:01 Istanbul
 ## J1499 Account Manager
 - Timo | Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
 - url: https://www.linkedin.com/jobs/view/4505406617
-
-## J1498 Senior Human Resources Business Partner
-- Nizmara Consulting & Executive Search | Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
-- url: https://www.linkedin.com/jobs/view/4504025948
-
-## J1497 Fizyoterapi Teknikeri
-- Atlas Terapi | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
-- url: https://www.linkedin.com/jobs/view/4232272504
-
-## J1496 Product Manager
-- Fidia Pharma | Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
-- url: https://www.linkedin.com/jobs/view/4503197044
-
-## J1495 Teknik Satış Müşteri Yöneticisi (Asian side)
-- Kamarin Ship Supply | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-22 18:01
-- url: https://www.linkedin.com/jobs/view/4503191213
-
-## J1494 MICE Account Manager - Hilton Istanbul Bomonti Hotel & Conference Center
-- Hilton | Greater Istanbul | LinkedIn | found 2026-12-22 18:01
-- url: https://www.linkedin.com/jobs/view/4503196719
-
-## J1493 French or Spanish speaker sales representative
-- Interstar Corporation | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4425778263
