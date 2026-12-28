@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 13:31 Istanbul
+updated: 2026-12-28 14:31 Istanbul
+
+## F9240 Genuine DA 40+ Guest Post Backlinks
+- found: 2026-12-28 14:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Genuine-Guest-Post-Backlinks
+- I need genuine, high-quality guest-post backlinks for my website from reputable news, blog, and maga
+
+## F9239 Sales-Focused Product Description Writer
+- found: 2026-12-28 14:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Copywriting, Proofreading, Sales, Marketing, Ghostwriting, PDF
+- url: https://www.freelancer.com/projects/sales/Sales-Focused-Product-Description-Writer-40886838
+- I need persuasive product or service descriptions designed to increase sales and encourage purchases
+
+## F9238 Nairobi Local Business Liaison Needed -- 2
+- found: 2026-12-28 14:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Project Management, Marketing, Human Resources, Recruitment, Real Estate, Customer Service
+- url: https://www.freelancer.com/projects/project-management/Nairobi-Local-Business-Liaison-Needed
+- We need to recruit a remote worker in Nairobi, Kenya (yes, you must be in this city). We hope you me
+
+## F9237 Website Content and Copywriting Specialist Needed
+- found: 2026-12-28 14:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Copywriting, Article Writing, Email Marketing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Website-Content-Copywriting-Specialist
+- I need engaging, conversion-focused copy for blog posts and email content aimed at existing customer
+
+## F9236 Employee Skills Assessment Questions
+- found: 2026-12-28 14:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Technical Writing, Report Writing, Human Resources, Business Analysis, Training Development, Employee Training
+- url: https://www.freelancer.com/projects/employee-training/Employee-Skills-Assessment-Questions
+- I need an employee skills test focused on communication and teamwork. The assessment should use mult
+
+## F9235 STAR Long-Term Shopify Website Maintenance
+- found: 2026-12-28 14:31 | USD 2.0-8.0 hourly | bids: 65
+- skills: Website Design, Web Security, HTML, Shopify Templates, Shopify, Web Hosting
+- url: https://www.freelancer.com/projects/web-security/Long-Term-Shopify-Website-Maintenance
+- I need ongoing support to improve and maintain my existing Shopify website. The main focus is keepin
+
+## F9234 Mei Cosplay Comedy Meetup
+- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Acting, Cosplay
+- url: https://www.freelancer.com/projects/cosplay/Mei-Cosplay-Comedy-Meetup
+- I need someone who is heavier set to wear a Mei cosplay that I will provide and meet my buddy in per
+
+## F9233 Email search and otreach for web scraping business
+- found: 2026-12-28 14:31 | INR 12500.0-37500.0 fixed | bids: 23
+- skills: Internet Marketing, Sales, Marketing, Web Scraping, Data Mining, Market Research
+- url: https://www.freelancer.com/projects/lead-generation/Email-search-otreach-for-web
+- 1. Find potential clients Identify US businesses that regularly need web scraping service(Data 
+
+## F9232 STAR Excel Data Entry Support
+- found: 2026-12-28 14:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Support-40886671
+- I need data entry work completed using Excel or spreadsheet files. Please handle the information acc
+
+## F9231 Google & Meta Lead Generation Ads -- 2
+- found: 2026-12-28 14:31 | INR 750.0-1250.0 hourly | bids: 28
+- skills: Google Adwords, Advertising, Analytics, A/B Testing, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Google-Meta-Lead-Generation-Ads
+- I need Google Ads and Meta Ads campaigns set up and managed to generate more qualified leads, with c
+
+## F9230 Custom Client Investment & Portfolio Management Software
+- found: 2026-12-28 14:31 | INR 1500.0-12500.0 fixed | bids: 47
+- skills: MySQL, Shopify Templates, Shopify, Software Development, Artificial Intelligence, Web Development
+- url: https://www.freelancer.com/projects/web-development/Custom-Client-Investment-Portfolio
+- Project Description I am associated with Sharekhan (online trading and investment services) and look
+
+## F9229 Source Authentic Georgian Documents
+- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Data Processing, Legal Writing, Documentation, Sourcing
+- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Georgian-Documents
+- We are looking for native Georgian speakers or experienced document sourcing specialists to collect 
+
+## F9228 Source Authentic Amharic Documents
+- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Data Entry, Report Writing, Documentation
+- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Amharic-Documents
+- We are looking for native Amharic speakers or experienced document sourcing specialists to collect a
+
+## F9227 Source Authentic Burmese Documents
+- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Legal Writing, Documentation, Sourcing, Document Checking
+- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Burmese-Documents
+- We are looking for native Burmese/Myanmar speakers or experienced document sourcing specialists to c
+
+## F9226 Source Authentic Khmer Documents for AI
+- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Legal Writing, Documentation, Sourcing
+- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Khmer-Documents-for
+- We are looking for native Khmer speakers or experienced document sourcing specialists to collect aut
+
+## F9225 Source Authentic Lao Documents for AI
+- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Data Processing, Book Writing, Documentation, Sourcing
+- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Lao-Documents-for
+- We are looking for native Lao speakers or experienced document sourcing specialists to collect authe
+
+## F9224 Drive SaaS Paid Customer Growth
+- found: 2026-12-28 14:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: Internet Marketing, SEO, Marketing, Digital Marketing, Content Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-SaaS-Paid-Customer-Growth
+- Retrievia (https://www.retrievia.ai) is a cloud business platform for companies in any industry. It 
 
 ## F9223 Amazon SEO Product Listings
 - found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 37
@@ -4212,57 +4314,3 @@ updated: 2026-12-28 13:31 Istanbul
 - skills: Website Design, Software Architecture, HTML, Backend Development, API Development, AI Model Development
 - url: https://www.freelancer.com/projects/ai-agents/Build-complete-system-that-runs
 - I run Chalkline Websites. We build websites with built-in lead forms for service businesses. I want 
-
-## F8521 STAR Interior Design Portfolio Website
-- found: 2026-12-25 13:32 | INR 12500.0-37500.0 fixed | bids: 106
-- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Interior-Design-Portfolio-Website-40882998
-- I need a decorative interior design portfolio website built with HTML and CSS. The website should pr
-
-## F8520 Long-Term Freelance Account Handler (US only)
-- found: 2026-12-25 13:32 | USD 15.0-25.0 hourly | bids: 1
-- skills: Freelance, Customer Service, Account Management, Business Strategy, Consulting, Conflict Resolution
-- url: https://www.freelancer.com/projects/account-management/Long-Term-Freelance-Account-Handler
-- We’re a small team of experienced software developers looking for someone based in the US to work wi
-
-## F8519 STAR Upload Shopify Products from Spreadsheet -- 2
-- found: 2026-12-25 13:32 | USD 10.0-30.0 fixed | bids: 36
-- skills: Copywriting, Data Processing, Data Entry, Excel, Word, Microsoft Exchange
-- url: https://www.freelancer.com/projects/copywriting/Upload-Shopify-Products-from-Spreadsheet
-- I need product listings uploaded to my Shopify store using a spreadsheet that includes titles, descr
-
-## F8518 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-25 13:32 | USD 250.0-750.0 fixed | bids: 28
-- skills: Copywriting, Marketing, Technical Writing, Article Writing, Product Descriptions, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/are-looking-for-skilled-English-40883023
-- I need clear, persuasive English product descriptions and sales copy for physical products sold onli
-
-## F8517 Onsite Cybersecurity Engineer – Windows Server Recovery, Sophos Firewall & VPN Hardening
-- found: 2026-12-25 13:32 | INR 12500.0-37500.0 fixed | bids: 2
-- skills: System Admin, Web Security, Computer Security, Active Directory, IIS, Windows Server
-- url: https://www.freelancer.com/projects/active-directory/Onsite-Cybersecurity-Engineer-Windows
-- We require an experienced Senior Cybersecurity and IT Infrastructure Engineer for an onsite project 
-
-## F8516 Entry level content writer and blog writer needed
-- found: 2026-12-25 13:32 | USD 250.0-750.0 fixed | bids: 32
-- skills: Research, Blog, Marketing, Editing, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writer-blog-40883027
-- I need an entry-level content and blog writer to create clear, engaging articles about Business and 
-
-## F8515 STAR Copy Product Details to Excel
-- found: 2026-12-25 13:32 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Processing, Data Entry, Excel, Word, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/microsoft-word/Copy-Product-Details-Excel
-- I need product or service details copied from a website into both an Excel file and an MS Word docum
-
-## F8514 Build a Steady Side Income
-- found: 2026-12-25 13:32 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Business Plans, Business Strategy, Business Consulting, Financial Consulting, Consulting
-- url: https://www.freelancer.com/projects/consulting/Build-Steady-Side-Income
-- Hey , I am a software engineer whose looking for a way to earn 5k rs per month consistently from as
-
-## F8513 Writing Blog Posts Using chatgpt
-- found: 2026-12-25 13:32 | USD 30.0-250.0 fixed | bids: 68
-- skills: Blog, Ghostwriting, Article Writing, Content Writing, Blog Writing, AI Content Creation
-- url: https://www.freelancer.com/projects/blog/Writing-Blog-Posts-Using-chatgpt
-- I need help creating website blog posts with ChatGPT. The content should build trust with readers by
