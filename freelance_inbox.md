@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 22:31 Istanbul
+updated: 2026-12-28 23:31 Istanbul
+
+## F9352 Dietician Recipe Review for Families
+- found: 2026-12-28 23:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Nutrition, Food Safety
+- url: https://www.freelancer.com/projects/nutrition/Dietician-Recipe-Review-for-Families
+- I need a dietician to review a set of recipes intended for families with children, with the goal of 
+
+## F9351 Pennsylvania NDA and IP Terms Review
+- found: 2026-12-28 23:31 | USD 250.0-750.0 fixed | bids: 6
+- skills: Legal, Contracts, Legal Research, Legal Writing, Startup Consulting, Corporate Law
+- url: https://www.freelancer.com/projects/contract-management/Pennsylvania-NDA-Terms-Review
+- I need a Pennsylvania-licensed startup attorney to review and refine a fixed-fee NDA and interim IP 
+
+## F9350 Remote Writing Job Research
+- found: 2026-12-28 23:31 | EUR 12.0-18.0 hourly | bids: 18
+- skills: Copywriting, Research, Editing, Content Writing, Content Strategy, Writing
+- url: https://www.freelancer.com/projects/writing/Remote-Writing-Job-Research
+- I need worldwide research into remote writing and editing opportunities, with direct application lin
+
+## F9349 HOT STAR Fix Sonos Speaker Grouping Issue
+- found: 2026-12-28 23:31 | GBP 250.0-750.0 fixed | bids: 0
+- skills: Audio Services, Customer Support, Troubleshooting, Technical Support, Home Automation, Technical Documentation
+- url: https://www.freelancer.com/projects/troubleshooting/Fix-Sonos-Speaker-Grouping-Issue
+- I'm seeking help to resolve a problem with my Sonos system. Here are the details: - Issue: Two spe
+
+## F9348 Instagram DM setter with voice notes (desktop)
+- found: 2026-12-28 23:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Virtual Assistant, Social Media Marketing, Social Media Management, Instagram Marketing, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Instagram-setter-with-voice-notes
+- I need a person to send welcome messages to my Instagram followers. You send 50 messages a day, abou
+
+## F9347 Legal Journal Paper Writing
+- found: 2026-12-28 23:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Legal, Legal Research, Research Writing, Legal Writing, Academic Writing, Legal Analysis
+- url: https://www.freelancer.com/projects/academic-writing/Legal-Journal-Paper-Writing
+- I need a legal paper written in my name for publication in a reputable journal. The paper should foc
+
+## F9346 Legal Journal Paper Writing -- 2
+- found: 2026-12-28 23:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Legal, Legal Research, Research Writing, Legal Writing, Academic Writing, Legal Analysis
+- url: https://www.freelancer.com/projects/academic-writing/Legal-Journal-Paper-Writing-40887495
+- I need a legal paper written in my name for publication in a reputable journal. The paper should foc
+
+## F9345 STAR Migrate Reckon Data to MYOB
+- found: 2026-12-28 23:31 | AUD 250.0-750.0 fixed | bids: 60
+- skills: Data Processing, Accounting, Excel, Intuit QuickBooks, Xero, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Migrate-Reckon-Data-MYOB
+- I need my Reckon Accounts Hosted file fully migrated into MYOB Business. This includes everything, i
+
+## F9344 Local SEO Backlinks for Google Rankings
+- found: 2026-12-28 23:31 | USD 250.0-750.0 fixed | bids: 74
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-Backlinks-for-Google
+- I need high-quality, relevant backlinks to help my website rank higher on Google for local keywords 
+
+## F9343 Finalize Meta Ads eBook Campaign
+- found: 2026-12-28 23:31 | USD 10.0-30.0 fixed | bids: 36
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/ebook-design/Finalize-Meta-Ads-eBook-Campaign
+- We are seeking an experienced Meta Ads specialist to assist with the final technical verification an
+
+## F9342 STAR Export Spreadsheet Data to Template
+- found: 2026-12-28 23:31 | USD 250.0-750.0 fixed | bids: 101
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Automation
+- url: https://www.freelancer.com/projects/data-management/Export-Spreadsheet-Data-Template
+- I need assistance exporting data from a spreadsheet into an Excel or Google Sheets template. Requi
+
+## F9341 Pop/R&B Song Production
+- found: 2026-12-28 23:31 | USD 30.0-250.0 fixed | bids: 30
+- skills: Graphic Design, Audio Services, Music, Audio Production, Audio Editing, Audio Engineering
+- url: https://www.freelancer.com/projects/music-production/Pop-Song-Production-40887457
+- I have used ai to put my lyrics into a song format. I am looking for professional help to create a s
+
+## F9340 Wireless Pump Protection System Design
+- found: 2026-12-28 23:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: C Programming, Wireless, Engineering, Automotive, Embedded Software, Human Sciences
+- url: https://www.freelancer.com/projects/lora/Wireless-Pump-Protection-System-Design
+- Custom 800-Metre Wireless Water Pump Protection System – ESP32, LoRa & IoT Engineer Required Projec
 
 ## F9339 Job Bidder for Suitable Projects
 - found: 2026-12-28 22:31 | USD 30.0-250.0 fixed | bids: 19
@@ -4308,51 +4386,3 @@ updated: 2026-12-28 22:31 Istanbul
 - skills: Accounting, Excel, Intuit QuickBooks, Financial Analysis, Bookkeeping, Tax Accounting
 - url: https://www.freelancer.com/projects/bookkeeping/TallyPrime-Bookkeeping-for-Multiple
 - I need ongoing TallyPrime accounting support for more than five companies, covering accurate day-to-
-
-## F8621 Top 10 U.S. Lumber Dividend Stocks
-- found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 63
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Article Rewriting, Market Research
-- url: https://www.freelancer.com/projects/research/Top-Lumber-Dividend-Stocks
-- I need a well-researched, beginner-friendly article of at least 500 words ranking the top 10 lumber 
-
-## F8620 Set Up Optimized Social Accounts
-- found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 54
-- skills: Internet Marketing, Facebook Marketing, Marketing, Branding, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Set-Optimized-Social-Accounts
-- I need a freelancer to create and optimize an email account and social media profiles for my new web
-
-## F8619 STAR Shopify Modern Luxury Redesign
-- found: 2026-12-25 22:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/website-design/Shopify-Modern-Luxury-Redesign
-- I'm seeking a skilled Shopify developer to completely renovate my website. The goal is to modernize 
-
-## F8618 STAR Shopify Modern Luxury Redesign -- 2
-- found: 2026-12-25 22:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Shopify Development
-- url: https://www.freelancer.com/projects/website-design/Shopify-Modern-Luxury-Redesign-40883512
-- I'm seeking a skilled Shopify developer to completely renovate my website. The goal is to modernize 
-
-## F8617 Gym Fitness Plan for Weight Loss
-- found: 2026-12-25 22:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Nutrition, Fitness, Yoga, Physical Fitness Training, Motivational Speaking
-- url: https://www.freelancer.com/projects/fitness/Gym-Fitness-Plan-for-Weight
-- I need a personalized fitness plan focused on losing weight and improving overall fitness through gy
-
-## F8616 Growth Marketer Needed to Get First Paying Customers for B2B SaaS (Developer Tool)
-- found: 2026-12-25 22:31 | USD 30.0-250.0 fixed | bids: 37
-- skills: Internet Marketing, SEO, Link Building, Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Growth-Marketer-Needed-Get-First
-- I'm the founder of Seiri (https://seiri.app), an early-stage SaaS product for developers and enginee
-
-## F8615 we are after customer feedbacks, google and trust pi lot
-- found: 2026-12-25 22:31 | GBP 10.0-20.0 fixed | bids: 18
-- skills: Market Research, Data Analysis, Customer Experience, Business Strategy, Survey Research, Data Collection
-- url: https://www.freelancer.com/projects/market-research/are-after-customer-feedbacks-google
-- More details: Is this project for business or personal use? For starting a new enterprise What info
-
-## F8614 STAR AI Workspace Marketing Specialist
-- found: 2026-12-25 22:31 | EUR 250.0-750.0 fixed | bids: 42
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Workspace-Marketing-Specialist
-- I need an experienced marketing specialist to drive subscriptions for my AI workspace. The platform 
