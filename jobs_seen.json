@@ -2043,112 +2043,22 @@
 "li:4504796748": 1798462890,
 "li:4505571346": 1798462890,
 "li:4506818232": 1798462890,
-"li:4504790309": 1798462890
+"li:4504790309": 1798462890,
+"li:4506802650": 1798470089,
+"li:4506807748": 1798470089,
+"li:4506699982": 1798470089,
+"li:4505012343": 1798470089,
+"li:4506806625": 1798470089,
+"li:4505585346": 1798470089,
+"li:1330027324": 1798470089,
+"li:4505008413": 1798470089,
+"li:4027743049": 1798470089,
+"li:4506806551": 1798470089
 },
-"counter": 1781,
-"last_run": 1798462890.137374,
+"counter": 1791,
+"last_run": 1798470089.9033146,
 "initialized": true,
 "sent": [
-{
-"num": "J1482",
-"title": "Sales Specialist (B2B)",
-"company": "MINDPICKED",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503174754",
-"location": "Istanbul, Türkiye",
-"t": 1797937271,
-"asian": false
-},
-{
-"num": "J1483",
-"title": "Dijital Ticaret ve İş Geliştirme Yöneticisi / Müdürü",
-"company": "ESFA Grup",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503186776",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": true
-},
-{
-"num": "J1484",
-"title": "Business Line Manager - Service (Sales Marketing & Operations)",
-"company": "Atlas Copco Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504450289",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1485",
-"title": "Large Corporate Clients Manager / Senior Manager",
-"company": "Howden Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504448438",
-"location": "Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1486",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Barsan Global Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503179725",
-"location": "Şişli, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1487",
-"title": "AI Native Project Sales Specialist",
-"company": "D Tech Cloud",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4483571567",
-"location": "Bağcılar, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1488",
-"title": "Yurt Dışı Tur Anlaşmaları ve İş Geliştirme Uzmanı",
-"company": "Gocmenvizesi.com",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503175359",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1489",
-"title": "Senior Growth & Performance Marketing Lead",
-"company": "Less and Romance",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503170533",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1490",
-"title": "Performance Marketing Specialist",
-"company": "Dream Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503162974",
-"location": "Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
-{
-"num": "J1491",
-"title": "Performance Marketing Specialist (New Grad)",
-"company": "Dream Games",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503170586",
-"location": "Istanbul, Türkiye",
-"t": 1797944474,
-"asian": false
-},
 {
 "num": "J1492",
 "title": "Romence Tercüman",
@@ -5047,6 +4957,106 @@
 "url": "https://www.linkedin.com/jobs/view/4504790309",
 "location": "İstanbul, Türkiye",
 "t": 1798462890,
+"asian": false
+},
+{
+"num": "J1782",
+"title": "Satış Yöneticisi",
+"company": "Likit Kimya",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506802650",
+"location": "Ataşehir, Istanbul, Türkiye",
+"t": 1798470089,
+"asian": true
+},
+{
+"num": "J1783",
+"title": "Üye İlişkileri Ticari Gelişim Müdürü",
+"company": "SETCARD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506807748",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1798470089,
+"asian": true
+},
+{
+"num": "J1784",
+"title": "RTM & Commercial Excellence Executive",
+"company": "ADCO GIDA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506699982",
+"location": "Istanbul, Türkiye",
+"t": 1798470089,
+"asian": false
+},
+{
+"num": "J1785",
+"title": "Global İş Geliştirme Uzmanı (Business Development Specialist) (Tuzla DESBAŞ Serbest Bölge)",
+"company": "Legacy Pilates Apparatus",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505012343",
+"location": "Tuzla, Istanbul, Türkiye",
+"t": 1798470089,
+"asian": true
+},
+{
+"num": "J1786",
+"title": "ALTERNATİF KANALLAR SATIŞ UZMANI",
+"company": "Aydınlı Haz.Gıy. A.S.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506806625",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1798470089,
+"asian": false
+},
+{
+"num": "J1787",
+"title": "Influencer Marketing Professionals",
+"company": "Trendyol Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505585346",
+"location": "Istanbul, Türkiye",
+"t": 1798470089,
+"asian": false
+},
+{
+"num": "J1788",
+"title": "İhracat Satış Yöneticisi (Export Sales Manager) – Demir-Çelik ve Tel Sektörü",
+"company": "Güneş Tel Çekme Sanayi ve Ticaret Anonim Şirketi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/1330027324",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798470089,
+"asian": false
+},
+{
+"num": "J1789",
+"title": "Uluslararası Satış Danışmanı (Turizm Sektörü)",
+"company": "Magnero Digital Marketing Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505008413",
+"location": "Istanbul, Türkiye",
+"t": 1798470089,
+"asian": false
+},
+{
+"num": "J1790",
+"title": "İhracat Müşteri Temsilcisi",
+"company": "ÇELİK ÇORAP SAN. VE TİC. A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4027743049",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798470089,
+"asian": false
+},
+{
+"num": "J1791",
+"title": "Sales Agent - R.ussian",
+"company": "Seren Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506806551",
+"location": "Greater Istanbul",
+"t": 1798470089,
 "asian": false
 }
 ]

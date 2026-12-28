@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-28 16:01 Istanbul
+updated: 2026-12-28 18:01 Istanbul
+
+## J1791 Sales Agent - R.ussian
+- Seren Clinic | Greater Istanbul | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4506806551
+
+## J1790 İhracat Müşteri Temsilcisi
+- ÇELİK ÇORAP SAN. VE TİC. A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4027743049
+
+## J1789 Uluslararası Satış Danışmanı (Turizm Sektörü)
+- Magnero Digital Marketing Agency | Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4505008413
+
+## J1788 İhracat Satış Yöneticisi (Export Sales Manager) – Demir-Çelik ve Tel Sektörü
+- Güneş Tel Çekme Sanayi ve Ticaret Anonim Şirketi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/1330027324
+
+## J1787 Influencer Marketing Professionals
+- Trendyol Group | Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4505585346
+
+## J1786 ALTERNATİF KANALLAR SATIŞ UZMANI
+- Aydınlı Haz.Gıy. A.S. | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4506806625
+
+## J1785 Global İş Geliştirme Uzmanı (Business Development Specialist) (Tuzla DESBAŞ Serbest Bölge) (Asian side)
+- Legacy Pilates Apparatus | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4505012343
+
+## J1784 RTM & Commercial Excellence Executive
+- ADCO GIDA | Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4506699982
+
+## J1783 Üye İlişkileri Ticari Gelişim Müdürü (Asian side)
+- SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4506807748
+
+## J1782 Satış Yöneticisi (Asian side)
+- Likit Kimya | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-28 18:01
+- url: https://www.linkedin.com/jobs/view/4506802650
 
 ## J1781 Turkey BD Team Lead-Istanbul
 - Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-28 16:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-28 16:01 Istanbul
 ## J1492 Romence Tercüman (Asian side)
 - Apera Health Group | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
 - url: https://www.linkedin.com/jobs/view/4503175606
-
-## J1491 Performance Marketing Specialist (New Grad)
-- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503170586
-
-## J1490 Performance Marketing Specialist
-- Dream Games | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503162974
-
-## J1489 Senior Growth & Performance Marketing Lead
-- Less and Romance | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503170533
-
-## J1488 Yurt Dışı Tur Anlaşmaları ve İş Geliştirme Uzmanı
-- Gocmenvizesi.com | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503175359
-
-## J1487 AI Native Project Sales Specialist
-- D Tech Cloud | Bağcılar, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4483571567
-
-## J1486 Satış ve Pazarlama Uzmanı
-- Barsan Global Logistics | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503179725
-
-## J1485 Large Corporate Clients Manager / Senior Manager
-- Howden Turkey | Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4504448438
-
-## J1484 Business Line Manager - Service (Sales Marketing & Operations)
-- Atlas Copco Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4504450289
-
-## J1483 Dijital Ticaret ve İş Geliştirme Yöneticisi / Müdürü (Asian side)
-- ESFA Grup | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-22 16:01
-- url: https://www.linkedin.com/jobs/view/4503186776
-
-## J1482 Sales Specialist (B2B)
-- MINDPICKED | Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 14:01
-- url: https://www.linkedin.com/jobs/view/4503174754
