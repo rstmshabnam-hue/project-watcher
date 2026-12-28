@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 02:31 Istanbul
+updated: 2026-12-28 03:31 Istanbul
+
+## F9118 Clear and Level Sandy Patch
+- found: 2026-12-28 03:31 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Gardening, Landscaping, Yard Work & Removal
+- url: https://www.freelancer.com/projects/gardening/Clear-Level-Sandy-Patch
+- I need a sandy patch weeded and cleared of garden waste, including weeds, branches and leaves. Pleas
+
+## F9117 HNI Investor Acquisition for Unlisted NCDs
+- found: 2026-12-28 03:31 | INR 250000.0-500000.0 fixed | bids: 2
+- skills: Sales, Market Research, Social Media Marketing, Sales Promotion, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/HNI-Investor-Acquisition-for-Unlisted
+- I need support acquiring High-net-worth individuals (HNI) for unlisted NCD products. The primary foc
+
+## F9116 Find Email Newsletter Affiliate Partners
+- found: 2026-12-28 03:31 | USD 2.0-8.0 hourly | bids: 10
+- skills: Internet Marketing, Marketing, Bulk Marketing, Market Research, Affiliate Marketing, Email Marketing
+- url: https://www.freelancer.com/projects/affiliate-marketing/Find-Email-Newsletter-Affiliate-Partners
+- I need support finding affiliate partners to promote my business, with a focus on Email newsletter p
+
+## F9115 Grow NGO Awareness on Instagram
+- found: 2026-12-28 03:31 | USD 15.0-25.0 hourly | bids: 21
+- skills: Graphic Design, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/article-writing/Grow-NGO-Awareness-Instagram
+- I need support managing and promoting my NGO on Instagram to help us reach more people and raise awa
+
+## F9114 STAR Shopify Fundraising Snack Store
+- found: 2026-12-28 03:31 | CAD 250.0-750.0 fixed | bids: 155
+- skills: Website Design, HTML, Shopify Templates, Shopify, Payment Gateway Integration, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-development/Shopify-Fundraising-Snack-Store
+- I need a Shopify store built for 13 snack products sold through fundraising campaigns. Customers mu
+
+## F9113 Marketers for a new product with worldwide reach
+- found: 2026-12-28 03:31 | USD 100.0-1000.0 fixed | bids: 13
+- skills: SEO, Sales, Marketing, Advertising, Market Research, Social Media Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Marketers-for-new-product-with
+- **** Important Note: We are recruiting multiple marketing professionals across different countries a
+
+## F9112 Dark Sci-Fi Book Cover Art
+- found: 2026-12-28 03:31 | AUD 250.0-750.0 fixed | bids: 72
+- skills: Graphic Design, Illustration, Concept Art, Digital Art, Book Cover Design
+- url: https://www.freelancer.com/projects/digital-art/Dark-Sci-Book-Cover-Art
+- I'm seeking a talented artist to create a captivating book cover for my sci-fi novel. The cover shou
 
 ## F9111 Custom Drone Software Setup
 - found: 2026-12-28 02:31 | USD 750.0-1500.0 fixed | bids: 30
@@ -4128,51 +4170,3 @@ updated: 2026-12-28 02:31 Istanbul
 - skills: .NET, C# Programming, Microsoft Access, Word, AI Model Development, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-app-development/Windows-Document-Drafting-App
 - I need an integrated Windows application that uses AI to draft letters, forms and certificates. The
-
-## F8423 STAR Vendedores a comisión — sistema para restaurantes con IA, 20% recurrente
-- found: 2026-12-25 02:31 | USD 100.0-1000.0 fixed | bids: 19
-- skills: Sales, CRM, Digital Marketing, Lead Generation, AI Automation
-- url: https://www.freelancer.com/projects/sales/Vendedores-comisi-sistema-para-40882538
-- Buscamos vendedores a comisión para Restaurante IA de MarketRin, sistema que capta clientes y mantie
-
-## F8422 Basement Floor Inspection
-- found: 2026-12-25 02:31 | USD 750.0-1500.0 fixed | bids: 31
-- skills: Report Writing, Civil Engineering, Structural Engineering, Building Inspection
-- url: https://www.freelancer.com/projects/building-inspection/Basement-Floor-Inspection
-- I need a thorough inspection of my basement's floor. The surfaces are sagging, uneven, and soft in s
-
-## F8421 US-based TikTok Business Setup & Spark Ad
-- found: 2026-12-25 02:31 | USD 30.0-250.0 fixed | bids: 12
-- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/tiktok/based-TikTok-Business-Setup-Spark
-- We need a US-based freelancer to set up a TikTok for Business account and an Ads account for our new
-
-## F8420 Write Clear, Engaging Content
-- found: 2026-12-25 02:31 | USD 30.0-250.0 fixed | bids: 37
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Write-Clear-Engaging-Content-40882552
-- I need help writing polished, engaging content. Please create clear copy that communicates the inten
-
-## F8419 Professional Copywriter Needed for Business Marketing Content
-- found: 2026-12-25 02:31 | USD 250.0-750.0 fixed | bids: 30
-- skills: Copywriting, Marketing, Email Marketing, Creative Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/email-marketing/Professional-Copywriter-Needed-for
-- I need persuasive email campaign copy designed to bring past customers back through helpful tips and
-
-## F8418 STAR Data Entry and Web Research Assistant Needed
-- found: 2026-12-25 02:31 | USD 8.0-15.0 hourly | bids: 43
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Cleansing
-- url: https://www.freelancer.com/projects/google-sheets/Data-Entry-Web-Research-Assistant-40882540
-- I'm looking for a reliable freelancer to help with a small data-entry and web-research project. The
-
-## F8417 STAR Excel Data Cleaning, Formatting & Duplicate Removal
-- found: 2026-12-25 02:31 | USD 8.0-15.0 hourly | bids: 47
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Visualization
-- url: https://www.freelancer.com/projects/google-sheets/Excel-Data-Cleaning-Formatting-Duplicate
-- I'm looking for an experienced Excel or Google Sheets specialist to help clean, organize and improve
-
-## F8416 STAR Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics
-- found: 2026-12-25 02:31 | USD 750.0-1500.0 fixed | bids: 59
-- skills: Web Security, Software Architecture, OCR, Data Analytics, Full Stack Development, Database Design
-- url: https://www.freelancer.com/projects/full-stack-development/Pengembangan-Aplikasi-Web-Rekrutmen
-- Judul Proyek: Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API 
