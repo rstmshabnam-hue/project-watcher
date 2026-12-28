@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-28 18:31 Istanbul
+updated: 2026-12-28 19:31 Istanbul
+
+## F9316 Airbnb Sourcing and Guest Management
+- found: 2026-12-28 19:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Sales, Real Estate, Property Management, Customer Service, Time Management, Airbnb
+- url: https://www.freelancer.com/projects/airbnb/Airbnb-Sourcing-Guest-Management
+- I need support with both sourcing profitable Airbnb properties and managing day-to-day guest communi
+
+## F9315 Entrepreneur Memoir Cover Design
+- found: 2026-12-28 19:31 | INR 2500.0-? hourly | bids: 30
+- skills: Graphic Design, Photoshop, Illustrator, Publishing, eBooks, Adobe InDesign
+- url: https://www.freelancer.com/projects/book-design/Entrepreneur-Memoir-Cover-Design
+- I need publishing-ready cover files for my entrepreneur life story, with a Professional and business
+
+## F9314 Ventas B2B de software contable por comisión en Colombia (remoto) -- 2
+- found: 2026-12-28 19:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Sales, Market Research, Email Marketing, Customer Service, Digital Marketing, Sales Promotion
+- url: https://www.freelancer.com/projects/sales/Ventas-software-contable-por-comisi-40887239
+- Buscamos a una persona que contacte empresas de Colombia, a distancia y por comisión, para ofrecerle
+
+## F9313 Multi-Level Residential Building Design
+- found: 2026-12-28 19:31 | USD 100000.0-? fixed | bids: 0
+- skills: Building Architecture, Home Design, Structural Engineering, AutoCAD, Interior Design, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Multi-Level-Residential-Building-Design
+- I need full design and construction planning for a residential home or apartment building with three
+
+## F9312 Multi-Level Residential Building Design -- 2
+- found: 2026-12-28 19:31 | USD 100000.0-? fixed | bids: 0
+- skills: Building Architecture, Home Design, Structural Engineering, AutoCAD, Interior Design, Building Design
+- url: https://www.freelancer.com/projects/architectural-engineering/Multi-Level-Residential-Building-Design-40887192
+- I need full design and construction planning for a residential home or apartment building with three
+
+## F9311 Engaging Short Content Creation
+- found: 2026-12-28 19:31 | INR 1250.0-2500.0 hourly | bids: 30
+- skills: Copywriting, Blog, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Engaging-Short-Content-Creation
+- I'm in need of a skilled content writer who can create engaging, short-form blog posts for my websit
+
+## F9310 Clean Aesthetic Social Media Photo Editing
+- found: 2026-12-28 19:31 | USD 10.0-30.0 fixed | bids: 35
+- skills: Photo Editing, Adobe Lightroom, Image Processing, Color Grading, Image Upscaling
+- url: https://www.freelancer.com/projects/image-processing/Clean-Aesthetic-Social-Media-Photo
+- I need professional editing for social media content photos using Adobe Lightroom Mobile. The prefer
+
+## F9309 Transcribe Handwritten PDF to Word -- 2
+- found: 2026-12-28 19:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/proofreading/Transcribe-Handwritten-PDF-Word
+- I need an English handwritten PDF transcribed accurately into an editable Microsoft Word document. P
+
+## F9308 Canva Company Brochure Design
+- found: 2026-12-28 19:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Graphic Design, Photoshop, Adobe InDesign, Brochure Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design
+- I need a professional business flyer or brochure designed in Canva to share company information clea
+
+## F9307 US tester needed: one real PayPal purchase on my Shopify store
+- found: 2026-12-28 19:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Website Testing, Shopify, Customer Experience, PayPal, Payment Processing, Web Testing
+- url: https://www.freelancer.com/projects/paypal/tester-needed-one-real-PayPal
+- I need one person in the United States to make a single real PayPal purchase on my Shopify store, so
+
+## F9306 Need a Developer to Deploy My Website on a Server and Connect a Domain
+- found: 2026-12-28 19:31 | EUR 8.0-30.0 fixed | bids: 179
+- skills: JavaScript, Linux, DNS, Nginx, Node.js, Web Hosting
+- url: https://www.freelancer.com/projects/web-development/Need-Developer-Deploy-Website-Server
+- I am looking for an experienced web developer to upload, install, and deploy my existing website to 
+
+## F9305 STAR Simple Data Entry and Copy Typing Work
+- found: 2026-12-28 19:31 | USD 10.0-30.0 fixed | bids: 26
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Typing, Excel VBA
+- url: https://www.freelancer.com/projects/microsoft-word/Simple-Data-Entry-Copy-Typing
+- I am looking for a freelancer to help with a simple data entry task. The task involves transferring
+
+## F9304 Google Ads Setup for Online Sales - LIMITED ACCOUNT 18+
+- found: 2026-12-28 19:31 | EUR 30.0-250.0 fixed | bids: 63
+- skills: Internet Marketing, Google Adwords, Google Analytics, Conversion Rate Optimization, Digital Marketing, PPC Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Online
+- I need Google Ads set up and managed for a new Google account to drive more website sales. The campa
+
+## F9303 Original Manga Artist Collaboration Needed
+- found: 2026-12-28 19:31 | USD 30.0-250.0 fixed | bids: 59
+- skills: Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Concept Art, Visual Design
+- url: https://www.freelancer.com/projects/manga/Original-Manga-Artist-Collaboration
+- # Manga Artist Wanted – Long-Term Creative Collaboration for Original Manga I'm currently developin
+
+## F9302 Business Development Manager Needed to Bring Clients (Commission 20%+) - IT Services Sales Only, No Engineers
+- found: 2026-12-28 19:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, Market Research, Software Sales, Account Management, Sales Management, Business Strategy
+- url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-Commission-40887187
+- PLEASE READ: This is a SALES / BUSINESS DEVELOPMENT role only. We are NOT hiring engineers, develope
 
 ## F9301 Country Market Demand Research
 - found: 2026-12-28 18:31 | INR 750.0-1250.0 hourly | bids: 18
@@ -4320,75 +4410,3 @@ updated: 2026-12-28 18:31 Istanbul
 - skills: Project Management, Technical Support, Internet Research, Email Handling, Digital Marketing, Administrative Support
 - url: https://www.freelancer.com/projects/technical-support/Remote-Technical-Operations-Assistant
 - Technical & Operations Assistant Company: Global Bridge Lab Job Type: Full-time / Part-time Work Mo
-
-## F8581 North American or European Developer Partner
-- found: 2026-12-25 18:31 | USD 8.0-15.0 hourly | bids: 40
-- skills: Software Development, Full Stack Development
-- url: https://www.freelancer.com/projects/software-development/North-American-European-Developer
-- I need a North America or Europe-based software developer who already has a full-time role and is in
-
-## F8580 Texas Personal Assistant for Home Organization
-- found: 2026-12-25 18:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Project Management, Virtual Assistant, Home Design, Event Planning, House Cleaning, Customer Service
-- url: https://www.freelancer.com/projects/eventplanning/Texas-Personal-Assistant-for-Home
-- I need an official assistant based in Texas to help with personal errands and local tasks, with a pr
-
-## F8579 Create a Clear Project Scope sI specialize in persuasive copywriting that drives engagement, including ad copies, website cntent & brand messages
-- found: 2026-12-25 18:31 | USD 15.0-25.0 hourly | bids: 27
-- skills: Internet Marketing, Project Management, Marketing, Branding, Advertising, Content Writing
-- url: https://www.freelancer.com/projects/project-management/Create-Clear-Project-Scope-specialize
-- I need a clear, well-structured project scope that outlines the main tasks, expected results, requir
-
-## F8578 Find Profitable Shopify Brand Owners
-- found: 2026-12-25 18:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Data Entry, Sales, Business Analysis, Market Research, Lead Generation, Data Collection
-- url: https://www.freelancer.com/projects/market-research/Find-Profitable-Shopify-Brand-Owners
-- I need a targeted list of established physical-product brands in the US, UK, Canada, EU, and UAE, pr
-
-## F8577 US Client Representative for Software Agency
-- found: 2026-12-25 18:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Customer Service, Account Management, Customer Experience
-- url: https://www.freelancer.com/projects/customer-service/Client-Representative-for-Software
-- My teammates and I are launching a software agency, and we need a US-based native American English s
-
-## F8576 Find UAE Market Research Buyers
-- found: 2026-12-25 18:31 | INR 4000.0-5000.0 fixed | bids: 8
-- skills: Internet Marketing, Data Entry, Research, Internet Research, Lead Generation, Data Collection
-- url: https://www.freelancer.com/projects/lead-generation/Find-UAE-Market-Research-Buyers
-- I am looking for an experienced web researcher to find 50 active intent-based leads in the UAE—speci
-
-## F8575 STAR Organize Contact Data Accurately
-- found: 2026-12-25 18:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Data Entry, Excel, Web Scraping, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Organize-Contact-Data-Accurately
-- I need contact information collected from emails, websites, or online lists and organized into a cle
-
-## F8574 Restaurant Onboarding Partners for LokalNeeds
-- found: 2026-12-25 18:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Sales, Marketing, Social Media Marketing, Customer Service, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/sales/Restaurant-Onboarding-Partners-for
-- We are looking for freelancers, field sales executives and restaurant onboarding partners to onboard
-
-## F8573 Accurate Image-to-Form Text Entry
-- found: 2026-12-25 18:31 | EUR 8.0-30.0 fixed | bids: 7
-- skills: Data Entry, Data Extraction, Document Checking, Content Verification, Data Annotation
-- url: https://www.freelancer.com/projects/data-entry/Accurate-Image-Form-Text-Entry
-- I need text transcribed from page images displayed on the left side of a web page and entered into t
-
-## F8572 Launch Meta Ads for AI Photos
-- found: 2026-12-25 18:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, AI Content Creation, AI App Development
-- url: https://www.freelancer.com/projects/ai-app-development/Launch-Meta-Ads-for-Photos
-- I need help promoting my AI photoshoot web app, cinemetiqai.online, to get its first users in India.
-
-## F8571 STAR Professional AI Bid Message
-- found: 2026-12-25 18:31 | USD 15.0-25.0 hourly | bids: 20
-- skills: Content Writing, AI Consulting, AI Chatbot Development, AI Model Development, AI Content Writing, AI Development
-- url: https://www.freelancer.com/projects/ai-content-writing/Professional-Bid-Message
-- I need a complete bid message created with AI for a project application. The message should use a pr
-
-## F8570 STAR Job Research and Data Collection (Manual + Basic Python)
-- found: 2026-12-25 18:31 | INR 5000.0-10000.0 fixed | bids: 20
-- skills: Python, Data Entry, Excel, Branding, Internet Research, Google Sheets
-- url: https://www.freelancer.com/projects/content-creation/Job-Research-Data-Collection-Manual
-- I am looking for a detail-oriented freelancer to research, verify and organise publicly available jo
