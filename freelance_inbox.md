@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 04:31 Istanbul
+updated: 2026-12-29 05:31 Istanbul
+
+## F9375 Montessori Store Product Sourcing Setup
+- found: 2026-12-29 05:31 | USD 30.0-250.0 fixed | bids: 52
+- skills: Copywriting, Product Sourcing, eCommerce, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/product-sourcing/Montessori-Store-Product-Sourcing-Setup
+- I need 10–15 Montessori products sourced from AliExpress for my store, covering Baby (0–18 months), 
+
+## F9374 STAR Fix Yahoo Finance Python Scraper
+- found: 2026-12-29 05:31 | USD 8.0-15.0 hourly | bids: 133
+- skills: Python, Data Processing, Web Scraping, Software Architecture, Data Extraction, API
+- url: https://www.freelancer.com/projects/data-extraction/Fix-Yahoo-Finance-Python-Scraper
+- I need my existing Python program updated to accommodate changes in Yahoo Finance’s data format. The
+
+## F9373 STAR Organização de Documentos Digitalizados
+- found: 2026-12-29 05:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, Virtual Assistant, PDF, Word
+- url: https://www.freelancer.com/projects/administrative-support/Organiza-Documentos-Digitalizados
+- Preciso organizar e tratar fotos ou documentos digitalizados, principalmente textos, formulários e c
 
 ## F9372 University of Djibouti Verification
 - found: 2026-12-29 04:31 | USD 10.0-40.0 fixed | bids: 0
@@ -4344,39 +4362,3 @@ updated: 2026-12-29 04:31 Istanbul
 - skills: Audio Services, Proofreading, Editing, Ghostwriting, Voice Talent, Creative Writing
 - url: https://www.freelancer.com/projects/content-writing/Engaging-YouTube-Story-Scriptwriter
 - About the Project I'm looking for a talented writer to create original, engaging stories for my You
-
-## F8648 Victorian Engineer: Garage Slab Drainage Detail
-- found: 2026-12-26 04:31 | AUD 320.0-350.0 fixed | bids: 14
-- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Building Engineering
-- url: https://www.freelancer.com/projects/construction-engineering/Victorian-Engineer-Garage-Slab-Drainage
-- Need a Victorian registered structural or civil engineer for a small desk job in Point Cook, VIC. I
-
-## F8647 STAR Build Shopify Online Stores
-- found: 2026-12-26 04:31 | EUR 250.0-750.0 fixed | bids: 163
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Frontend Development
-- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Online-Stores
-- I want to create professional Shopify online stores for my clients. Each store should be user-friend
-
-## F8646 Health and Fitness Blog Articles
-- found: 2026-12-26 04:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Copywriting, Research, Blog, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Health-Fitness-Blog-Articles
-- I need original, well-researched, ready-to-publish blog articles focused on fitness and weight manag
-
-## F8645 Popular Men’s Style Guide -- 2
-- found: 2026-12-26 04:31 | USD 250.0-750.0 fixed | bids: 10
-- skills: Fashion Design, Content Writing, Fashion Consulting
-- url: https://www.freelancer.com/projects/fashion-consulting/Popular-Men-Style-Guide
-- I need a clear, well-organized list of popular men’s clothing styles. The guide should be practical 
-
-## F8644 STAR Build Business App Generator
-- found: 2026-12-26 04:31 | USD 10.0-300.0 fixed | bids: 134
-- skills: User Interface / IA, Software Development, Web Development, Backend Development, Frontend Development, Database Management
-- url: https://www.freelancer.com/projects/app-development/Build-Business-App-Generator
-- I need a user-friendly program that lets people create simple business applications without coding. 
-
-## F8643 Gmail Account Recovery Assistance
-- found: 2026-12-26 04:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Customer Support, Troubleshooting, Technical Support, Helpdesk, Account Management, Data Recovery
-- url: https://www.freelancer.com/projects/account-management/Gmail-Account-Recovery-Assistance-40883669
-- I need help recovering my Gmail account. I've lost access to my data and login. I can still access 
