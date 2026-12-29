@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 08:01 Istanbul
+updated: 2026-12-29 10:01 Istanbul
+
+## J1806 Kurumsal Satış Yöneticisi
+- ÇATI TEKNOLOJİ | Istanbul, Türkiye | LinkedIn remote | found 2026-12-29 10:01
+- url: https://www.linkedin.com/jobs/view/4504782652
+
+## J1805 Kurumsal Satış Temsilcisi
+- BirFatura | Ankara, Türkiye | LinkedIn remote | found 2026-12-29 10:01
+- url: https://www.linkedin.com/jobs/view/4507015361
+
+## J1804 KOL Business Development | Turkey & MENA
+- BingX | Türkiye | LinkedIn remote | found 2026-12-29 10:01
+- url: https://www.linkedin.com/jobs/view/4500650432
+
+## J1803 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-29 10:01
+- url: https://www.linkedin.com/jobs/view/4505068023
+
+## J1802 Senior Marketing Specialist (Asian side)
+- Grup Baby | Sultanbeyli, Istanbul, Türkiye | LinkedIn | found 2026-12-29 10:01
+- url: https://www.linkedin.com/jobs/view/4501684760
+
+## J1801 Marketing Manager - Neuromodulation
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-29 10:01
+- url: https://www.linkedin.com/jobs/view/4505060430
 
 ## J1800 Turkey BD Team Lead-Istanbul
 - Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-29 08:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-29 08:01 Istanbul
 ## J1507 Dijital Pazarlama Sorumlusu (SEO) (Asian side)
 - Acibadem Healthcare Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 00:01
 - url: https://www.linkedin.com/jobs/view/4505157631
-
-## J1506 Air Logistics Sales Representative
-- Kuehne+Nagel | Başakşehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-22 22:01
-- url: https://www.linkedin.com/jobs/view/4505440244
-
-## J1505 MICE Account Manager - Hilton Istanbul Bomonti Hotel & Conference Center
-- Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-22 22:01
-- url: https://www.linkedin.com/jobs/view/4505438269
-
-## J1504 Klinik Koordinasyon ve Uluslararası Hasta İlişkileri Uzmanı
-- Dr Sumer Hair Clinic | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-22 22:01
-- url: https://www.linkedin.com/jobs/view/4503540245
-
-## J1503 Trade, Revenue Management & Supply Chain Lead
-- Roche | Greater Istanbul | LinkedIn | found 2026-12-22 22:01
-- url: https://www.linkedin.com/jobs/view/4505430359
-
-## J1502 Service Product Sales Specialist
-- Rolls-Royce | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-22 22:01
-- url: https://www.linkedin.com/jobs/view/4505419886
-
-## J1501 Oto Boya Ustası (Asian side)
-- Eurorepar Otofix Car | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
-- url: https://www.linkedin.com/jobs/view/4503525429

@@ -2063,72 +2063,18 @@
 "li:4484023649": 1798484471,
 "li:4506804263": 1798498863,
 "li:4501696321": 1798506061,
-"li:4505060083": 1798520470
+"li:4505060083": 1798520470,
+"li:4505060430": 1798527684,
+"li:4501684760": 1798527684,
+"li:4505068023": 1798527684,
+"li:4500650432": 1798527684,
+"li:4507015361": 1798527684,
+"li:4504782652": 1798527684
 },
-"counter": 1800,
-"last_run": 1798520470.608821,
+"counter": 1806,
+"last_run": 1798527684.8152337,
 "initialized": true,
 "sent": [
-{
-"num": "J1501",
-"title": "Oto Boya Ustası",
-"company": "Eurorepar Otofix Car",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503525429",
-"location": "Sancaktepe, Istanbul, Türkiye",
-"t": 1797958894,
-"asian": true
-},
-{
-"num": "J1502",
-"title": "Service Product Sales Specialist",
-"company": "Rolls-Royce",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505419886",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1797966080,
-"asian": false
-},
-{
-"num": "J1503",
-"title": "Trade, Revenue Management & Supply Chain Lead",
-"company": "Roche",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505430359",
-"location": "Greater Istanbul",
-"t": 1797966080,
-"asian": false
-},
-{
-"num": "J1504",
-"title": "Klinik Koordinasyon ve Uluslararası Hasta İlişkileri Uzmanı",
-"company": "Dr Sumer Hair Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503540245",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1797966080,
-"asian": false
-},
-{
-"num": "J1505",
-"title": "MICE Account Manager - Hilton Istanbul Bomonti Hotel & Conference Center",
-"company": "Hilton",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4505438269",
-"location": "Greater Istanbul",
-"t": 1797966080,
-"asian": false
-},
-{
-"num": "J1506",
-"title": "Air Logistics Sales Representative",
-"company": "Kuehne+Nagel",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4505440244",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1797966080,
-"asian": false
-},
 {
 "num": "J1507",
 "title": "Dijital Pazarlama Sorumlusu (SEO)",
@@ -5067,6 +5013,66 @@
 "url": "https://www.linkedin.com/jobs/view/4505060083",
 "location": "İstanbul, Türkiye",
 "t": 1798520470,
+"asian": false
+},
+{
+"num": "J1801",
+"title": "Marketing Manager - Neuromodulation",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505060430",
+"location": "Greater Istanbul",
+"t": 1798527684,
+"asian": false
+},
+{
+"num": "J1802",
+"title": "Senior Marketing Specialist",
+"company": "Grup Baby",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4501684760",
+"location": "Sultanbeyli, Istanbul, Türkiye",
+"t": 1798527684,
+"asian": true
+},
+{
+"num": "J1803",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505068023",
+"location": "Greater Istanbul",
+"t": 1798527684,
+"asian": false
+},
+{
+"num": "J1804",
+"title": "KOL Business Development | Turkey & MENA",
+"company": "BingX",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4500650432",
+"location": "Türkiye",
+"t": 1798527684,
+"asian": false
+},
+{
+"num": "J1805",
+"title": "Kurumsal Satış Temsilcisi",
+"company": "BirFatura",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4507015361",
+"location": "Ankara, Türkiye",
+"t": 1798527684,
+"asian": false
+},
+{
+"num": "J1806",
+"title": "Kurumsal Satış Yöneticisi",
+"company": "ÇATI TEKNOLOJİ",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4504782652",
+"location": "Istanbul, Türkiye",
+"t": 1798527684,
 "asian": false
 }
 ]
