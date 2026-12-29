@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 10:31 Istanbul
+updated: 2026-12-29 11:31 Istanbul
+
+## F9453 Pre-Employment Vetting in Richmond
+- found: 2026-12-29 11:31 | USD 30.0-250.0 fixed | bids: 6
+- skills: Website Design, Graphic Design, Photography, Data Processing, Data Entry, Business Card Design
+- url: https://www.freelancer.com/projects/site-inspection/Pre-Employment-Vetting-Richmond
+- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
+
+## F9452 kausiness Marketing Project Support
+- found: 2026-12-29 11:31 | USD 15.0-25.0 hourly | bids: 10
+- skills: Project Management, SEO, Marketing, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/marketing/kausiness-Marketing-Project-Support
+- I need support with a business or marketing project and want help achieving the result: “wahh.” Plea
+
+## F9451 Im looking for someone to add product hunt and trustpilot reviews 200+ for a web application
+- found: 2026-12-29 11:31 | USD 10.0-30.0 fixed | bids: 21
+- skills: SEO, Content Writing, Social Media Marketing, Digital Marketing, Content Management System (CMS), User Experience Research
+- url: https://www.freelancer.com/projects/content-writing/looking-for-someone-add-product
+- More details: Is this project for business or personal use? For an existing business What informati
+
+## F9450 Handwritten PDF to Word Transcription
+- found: 2026-12-29 11:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-PDF-Word-Transcription-40888126
+- I need a handwritten PDF transcribed into an editable Microsoft Word document. The content consists 
+
+## F9449 Ongoing HR Recruitment & Virtual Assistant -- 2
+- found: 2026-12-29 11:31 | USD 10.0-30.0 fixed | bids: 20
+- skills: Virtual Assistant, Recruitment, Administrative Support, Candidate Screening
+- url: https://www.freelancer.com/projects/virtual-assistant/Ongoing-Recruitment-Virtual-Assistant
+- We are looking for an HR Assistant who has the following skills: - Relevant HR or administrative exp
+
+## F9448 STAR Technical Lead for New Product
+- found: 2026-12-29 11:31 | INR 12500.0-37500.0 fixed | bids: 50
+- skills: Project Management, Cloud Computing, Agile Development, Full Stack Development, Backend Development, Frontend Development
+- url: https://www.freelancer.com/projects/agile-development/Technical-Lead-for-New-Product
+- I need a full-stack technical lead to guide the development of a new web or mobile product from plan
+
+## F9447 Wedding Photo Polish -- 2
+- found: 2026-12-29 11:31 | USD 30.0-250.0 fixed | bids: 76
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Polish-40888137
+- I need a skilled Photoshop editor to enhance my wedding photos. The goal is to achieve a polished bu
+
+## F9446 Wedding Photo Polish
+- found: 2026-12-29 11:31 | USD 30.0-250.0 fixed | bids: 84
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom
+- url: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Polish
+- I need a skilled Photoshop editor to enhance my wedding photos. The goal is to achieve a polished bu
+
+## F9445 Build PDF Document DNA Analyzer
+- found: 2026-12-29 11:31 | USD 30.0-250.0 fixed | bids: 63
+- skills: Data Processing, Software Architecture, PDF, Software Development, Data Extraction, Data Visualization
+- url: https://www.freelancer.com/projects/pdf/Build-PDF-Document-DNA-Analyzer
+- I need one software solution that can extract and analyze the full “DNA” of bank statements and fina
+
+## F9444 US Healthcare RCM Sales Closer
+- found: 2026-12-29 11:31 | INR 25000.0-40000.0 fixed | bids: 1
+- skills: Legal, Sales, Contracts, Legal Research, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Healthcare-RCM-Sales-Closer
+- Business Development Manager – US Healthcare RCM Sales Claimaris is looking for a sales professiona
+
+## F9443 Build PDF Metadata Privacy Tool
+- found: 2026-12-29 11:31 | USD 10.0-30.0 fixed | bids: 48
+- skills: Java, C# Programming, User Interface / IA, PDF, Software Development, Programming
+- url: https://www.freelancer.com/projects/desktop-application/Build-PDF-Metadata-Privacy-Tool
+- I need a simple desktop application with buttons that lets me inspect and update metadata in PDF fil
+
+## F9442 Beauty Product Content Writing
+- found: 2026-12-29 11:31 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Copywriting, Ghostwriting, Product Descriptions, Email Marketing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/creative-writing/Beauty-Product-Content-Writing
+- I need engaging, friendly, and natural content for my beauty and personal care products. The writing
+
+## F9441 Improve My ChatGPT Business Profile
+- found: 2026-12-29 11:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: SEO, Branding, Technical Writing, Article Writing, Research Writing, Content Writing
+- url: https://www.freelancer.com/projects/chatgpt/Improve-ChatGPT-Business-Profile
+- I need to improve how ChatGPT describes my business so that the information it provides is accurate,
+
+## F9440 Clear Product Description Copy
+- found: 2026-12-29 11:31 | USD 15.0-25.0 hourly | bids: 31
+- skills: Copywriting, Proofreading, Editing, Ghostwriting, Product Descriptions, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Clear-Product-Description-Copy
+- I need clear, polished English copy for product or service descriptions. The main goal is to explain
+
+## F9439 Build PDF Change Comparison Tool
+- found: 2026-12-29 11:31 | USD 8.0-15.0 hourly | bids: 55
+- skills: Data Processing, Editing, Software Architecture, PDF, Word, Software Development
+- url: https://www.freelancer.com/projects/software-development/Build-PDF-Change-Comparison-Tool
+- I need a PDF Document DNA Analyzer that compares two PDF files to identify common origins or changes
+
+## F9438 Commission-Based IT Sales Partner
+- found: 2026-12-29 11:31 | INR 1500.0-12500.0 fixed | bids: 0
+- skills: Sales, Market Research, Digital Marketing, Sales Promotion, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/business-development/Commission-Based-Sales-Partner-40888171
+- I need a business development partner to help Zepiq connect with genuine clients for our website dev
+
+## F9437 STAR Modern Responsive Services Landing Page
+- found: 2026-12-29 11:31 | INR 400.0-750.0 hourly | bids: 43
+- skills: JavaScript, Website Design, CSS, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-development/Modern-Responsive-Services-Landing-Page
+- I need a clean, modern, and professional business landing page built with HTML, CSS, and JavaScript.
+
+## F9436 Generate Qualified B2B HR Service Leads
+- found: 2026-12-29 11:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Market Research, Email Marketing, Internet Research, Appointment Setting, Business Consulting, Business Development
+- url: https://www.freelancer.com/projects/business-development/Generate-Qualified-Service-Leads
+- We are looking for an experienced B2B Lead Generation and Business Development Freelancer to generat
+
+## F9435 Geopolitical Research Analyst & Policy Report Writer
+- found: 2026-12-29 11:31 | USD 500.0-1500.0 fixed | bids: 0
+- skills: Research
+- url: https://www.freelancer.com/projects/research/Geopolitical-Research-Analyst-Policy
+- About the Project We are seeking a Geopolitical Research Analyst & Policy Report Writer for a Contra
+
+## F9434 STAR MCP Freelancer Project Management Integration
+- found: 2026-12-29 11:31 | EUR 250.0-750.0 fixed | bids: 165
+- skills: Project Management, Artificial Intelligence, API Integration, AI Chatbot, AI Development, MCP
+- url: https://www.freelancer.com/projects/ai-chatbot/MCP-Freelancer-Project-Management
+- I need an MCP integration for the Freelancer API that I can use through Claude Desktop or another AI
 
 ## F9433 AutoCAD Floor Plan Drafting
 - found: 2026-12-29 10:31 | INR 750.0-1250.0 hourly | bids: 18
@@ -4332,75 +4452,3 @@ updated: 2026-12-29 10:31 Istanbul
 - skills: Electrical Engineering, GPGPU, Machine Learning (ML), Artificial Intelligence, Docker, AI (Artificial Intelligence) HW/SW
 - url: https://www.freelancer.com/projects/ai-hw-sw/GPU-Infrastructure-Specialist-Required-40625761
 - We are seeking an experienced AI/GPU Infrastructure Specialist with expertise in high-performance co
-
-## F8711 Virtual Assistant for Custom Gifts
-- found: 2026-12-26 10:31 | EUR 8.0-30.0 fixed | bids: 7
-- skills: Internet Marketing, Virtual Assistant, eCommerce, Product Management, Shopify, Customer Service
-- url: https://www.freelancer.com/projects/etsy/Virtual-Assistant-for-Custom-Gifts
-- I need ongoing support with my custom gift business, focused on custom home decor and keepsakes, as 
-
-## F8710 General Public Survey Participants Needed
-- found: 2026-12-26 10:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Data Entry, Market Research, Statistical Analysis, Data Analysis, Survey Research, Data Collection
-- url: https://www.freelancer.com/projects/survey-research/General-Public-Survey-Participants
-- I need real participants from the general public to complete a simple survey through an online surve
-
-## F8709 Convert Handwritten Notes to Word
-- found: 2026-12-26 10:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Entry, Proofreading, Editing, PDF, Word, Image Processing
-- url: https://www.freelancer.com/projects/proofreading/Convert-Handwritten-Notes-Word-40883945
-- I need clear handwritten notes on plain pages converted from phone photos into an editable Microsoft
-
-## F8708 Public Survey Sharing Setup
-- found: 2026-12-26 10:31 | USD 30.0-250.0 fixed | bids: 79
-- skills: User Interface / IA, Web Hosting, Mobile Development, Content Management System (CMS), Web Application, User Experience Research
-- url: https://www.freelancer.com/projects/user-experience-research/Public-Survey-Sharing-Setup
-- I need a simple online setup that lets anyone using a public link answer surveys and view the result
-
-## F8707 Polish Articles and Academic Writing
-- found: 2026-12-26 10:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/academic-writing/Polish-Articles-Academic-Writing
-- I need existing articles, reports, or academic writing edited and improved, with the main focus on g
-
-## F8706 HOT STAR Dubai Instagram Influencer that has an 'EQ' audience 
-- found: 2026-12-26 10:31 | USD 10.0-30.0 fixed | bids: 3
-- skills: Social Media Marketing, Instagram API, Social Media Management, Instagram Marketing, Content Strategy, Leadership Development
-- url: https://www.freelancer.com/projects/influencer-marketing/Dubai-Influencer-for-Team-Leadership
-- I need a Dubai-based nano or micro Instagram influencer to support emotional quotient work focused o
-
-## F8705 Need CA for ROC Annual Compliance Filing
-- found: 2026-12-26 10:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Accounting, Tax, Audit, Compliance, Bookkeeping, Xero
-- url: https://www.freelancer.com/projects/accounting/Need-for-ROC-Annual-Compliance
-- Title: Need CA for Pvt Ltd Company – ROC Filing + ITR (India) Description: I am looking for a Char
-
-## F8704 STAR DF Data Entry & file Editing
-- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Copywriting, Data Entry, Proofreading, Excel, PDF, Article Writing
-- url: https://www.freelancer.com/projects/data-processing/Data-Entry-file-Editing
-- Note for Freelancers:>>> Please review the attached file carefully to understand the complete projec
-
-## F8703 STAR Scrape Product Prices and Details
-- found: 2026-12-26 10:31 | USD 30.0-250.0 fixed | bids: 55
-- skills: Data Entry, Excel, Web Scraping, Web Search, Data Scraping, Data Analysis
-- url: https://www.freelancer.com/projects/data-scraping/Scrape-Product-Prices-Details
-- I need product prices and detailed product information collected from a website. The data should inc
-
-## F8702 Convert Google Docs to Word
-- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 58
-- skills: Copywriting, Editing, PDF, Article Writing, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Google-Docs-Word
-- **Important Note for Freelancers:** Kindly go through the attached document to learn more about the 
-
-## F8701 STAR Jio-Mart Product Data Entry
-- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Data Entry, Proofreading, Excel, PDF, Word
-- url: https://www.freelancer.com/projects/google-sheets/Jio-Mart-Product-Data-Entry
-- **Note for Freelancers:** Please review the attached file carefully to understand the complete proje
-
-## F8700 Convert Google File to Word
-- found: 2026-12-26 10:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Editing, PDF, Article Writing, Word, Content Writing
-- url: https://www.freelancer.com/projects/copywriting/Convert-Google-File-Word
-- **Important Note for Freelancers:** Kindly go through the attached document to learn more about the 
