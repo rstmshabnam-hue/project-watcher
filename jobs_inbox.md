@@ -1,5 +1,45 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 16:01 Istanbul
+updated: 2026-12-29 18:01 Istanbul
+
+## J1845 Satış Uzmanı
+- Seoperf | Istanbul, Türkiye | LinkedIn remote | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4507054168
+
+## J1844 Kıdemli Ürün Müdürü (Asian side)
+- Biofarma Pharmaceuticals | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4505073089
+
+## J1843 Onkoloji Ürün Uzmanı - Istanbul
+- Johnson & Johnson Innovative Medicine | Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4507027654
+
+## J1842 International Sales Consultant / Uluslararası Satış Danışmanı
+- Omer Istanbul Dental Clinic | Küçükçekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4506810828
+
+## J1841 Loyalty & Engagement Manager
+- private | Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4507019189
+
+## J1840 Influencer Marketing Manager
+- The Ceel | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4507057005
+
+## J1839 Kıdemli Pazarlama Uzmanı
+- Data Market | Sariyer, Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4505095254
+
+## J1838 Wholesales Area Manager West Türkiye (Asian side)
+- Henkel | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4490912108
+
+## J1837 Publishing Manager - Türkiye
+- Voodoo | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4370366394
+
+## J1836 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-29 18:01
+- url: https://www.linkedin.com/jobs/view/4505074807
 
 ## J1835 BD TL Turkey-META, Istanbul
 - Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-29 16:01
@@ -1160,43 +1200,3 @@ updated: 2026-12-29 16:01 Istanbul
 ## J1546 Satış ve İş Geliştirme Yöneticisi
 - Craft Ajans | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
 - url: https://www.linkedin.com/jobs/view/4503809536
-
-## J1545 Entegre Finansal Çözümler Satış Yöneticisi
-- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
-- url: https://www.linkedin.com/jobs/view/4505950456
-
-## J1544 Yurtdışı Araç Sevk Yöneticisi
-- Sertrans Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4505953324
-
-## J1543 Product Marketing Manager
-- team.blue | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4480964052
-
-## J1542 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4503595853
-
-## J1541 Digital Marketing Specialist
-- Doğuş Hospitality & Retail Group | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4503817169
-
-## J1540 ihracat satış uzmanı
-- Dünya Plastik | Bağcılar, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4122153331
-
-## J1539 Business Unit Support Specialist ( **Engelli Kadrosu/Belonging to disabled categories under Turkish Law / Labor Act no:4857 )
-- Hewlett Packard Enterprise | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4505939228
-
-## J1538 Satış Destek ve Operasyon Uzmanı
-- ITSTACK Bilgi Sistemleri | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4503595348
-
-## J1537 Account Manager
-- Foodhub | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4505938924
-
-## J1536 Regional Sales Manager
-- LIQUI MOLY Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4503831053

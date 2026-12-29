@@ -2102,112 +2102,22 @@
 "li:4507010866": 1798549261,
 "li:4505897034": 1798549261,
 "li:4507028740": 1798549261,
-"li:4505085322": 1798549261
+"li:4505085322": 1798549261,
+"li:4505074807": 1798556480,
+"li:4370366394": 1798556480,
+"li:4490912108": 1798556480,
+"li:4505095254": 1798556480,
+"li:4507057005": 1798556480,
+"li:4507019189": 1798556480,
+"li:4506810828": 1798556480,
+"li:4507027654": 1798556480,
+"li:4505073089": 1798556480,
+"li:4507054168": 1798556480
 },
-"counter": 1835,
-"last_run": 1798549261.167848,
+"counter": 1845,
+"last_run": 1798556480.3227236,
 "initialized": true,
 "sent": [
-{
-"num": "J1536",
-"title": "Regional Sales Manager",
-"company": "LIQUI MOLY Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503831053",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1537",
-"title": "Account Manager",
-"company": "Foodhub",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505938924",
-"location": "Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1538",
-"title": "Satış Destek ve Operasyon Uzmanı",
-"company": "ITSTACK Bilgi Sistemleri",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503595348",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1539",
-"title": "Business Unit Support Specialist ( **Engelli Kadrosu/Belonging to disabled categories under Turkish Law / Labor Act no:4857 )",
-"company": "Hewlett Packard Enterprise",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505939228",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1540",
-"title": "ihracat satış uzmanı",
-"company": "Dünya Plastik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4122153331",
-"location": "Bağcılar, Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1541",
-"title": "Digital Marketing Specialist",
-"company": "Doğuş Hospitality & Retail Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503817169",
-"location": "Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1542",
-"title": "Marketing Manager - Neuromodulation",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503595853",
-"location": "Greater Istanbul",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1543",
-"title": "Product Marketing Manager",
-"company": "team.blue",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4480964052",
-"location": "Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1544",
-"title": "Yurtdışı Araç Sevk Yöneticisi",
-"company": "Sertrans Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505953324",
-"location": "Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1545",
-"title": "Entegre Finansal Çözümler Satış Yöneticisi",
-"company": "Akbank",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505950456",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798045276,
-"asian": false
-},
 {
 "num": "J1546",
 "title": "Satış ve İş Geliştirme Yöneticisi",
@@ -5106,6 +5016,106 @@
 "url": "https://www.linkedin.com/jobs/view/4505085322",
 "location": "İstanbul, Türkiye",
 "t": 1798549261,
+"asian": false
+},
+{
+"num": "J1836",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505074807",
+"location": "Greater Istanbul",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1837",
+"title": "Publishing Manager - Türkiye",
+"company": "Voodoo",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4370366394",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1838",
+"title": "Wholesales Area Manager West Türkiye",
+"company": "Henkel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4490912108",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798556480,
+"asian": true
+},
+{
+"num": "J1839",
+"title": "Kıdemli Pazarlama Uzmanı",
+"company": "Data Market",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505095254",
+"location": "Sariyer, Istanbul, Türkiye",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1840",
+"title": "Influencer Marketing Manager",
+"company": "The Ceel",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507057005",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1841",
+"title": "Loyalty & Engagement Manager",
+"company": "private",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507019189",
+"location": "Istanbul, Türkiye",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1842",
+"title": "International Sales Consultant / Uluslararası Satış Danışmanı",
+"company": "Omer Istanbul Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506810828",
+"location": "Küçükçekmece, Istanbul, Türkiye",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1843",
+"title": "Onkoloji Ürün Uzmanı - Istanbul",
+"company": "Johnson & Johnson Innovative Medicine",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507027654",
+"location": "Istanbul, Türkiye",
+"t": 1798556480,
+"asian": false
+},
+{
+"num": "J1844",
+"title": "Kıdemli Ürün Müdürü",
+"company": "Biofarma Pharmaceuticals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505073089",
+"location": "Sancaktepe, Istanbul, Türkiye",
+"t": 1798556480,
+"asian": true
+},
+{
+"num": "J1845",
+"title": "Satış Uzmanı",
+"company": "Seoperf",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4507054168",
+"location": "Istanbul, Türkiye",
+"t": 1798556480,
 "asian": false
 }
 ]
