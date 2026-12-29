@@ -1,5 +1,49 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 14:01 Istanbul
+updated: 2026-12-29 16:01 Istanbul
+
+## J1835 BD TL Turkey-META, Istanbul
+- Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505085322
+
+## J1834 Sales Executive
+- Hilton | Greater Istanbul | LinkedIn remote | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4507028740
+
+## J1833 Medical Advisor (Russian Speaker)
+- SG İnsan Kaynakları Danışmanlık Şirketi | Beşiktaş, Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505897034
+
+## J1832 Senior Product Manager
+- Bilim İlaç | Beyoğlu, Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4507010866
+
+## J1831 Ürün ve Pazar Geliştirme Yöneticisi/Product & Market Development Manager (Asian side)
+- ADATECH | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505016836
+
+## J1830 Senior Digital Marketing Specialist
+- Dentakay Dental Clinic | Bahçelievler, Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505061945
+
+## J1829 Satış Destek Uzmanı
+- Otkon Mühendislik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505059890
+
+## J1828 EXPORT SALES SPECIALIST
+- Sanera Pharmaceuticals & Research | Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505092377
+
+## J1827 Satış Uzmanı
+- Adecco | Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505070794
+
+## J1826 Cluster Leader & Sr Account Manager (Turkiye & Iran)
+- dsm-firmenich | Greater Istanbul | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505075915
+
+## J1825 Key Account Manager, Discounter, Consumer Products
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 16:01
+- url: https://www.linkedin.com/jobs/view/4505874637
 
 ## J1824 Schedule Control Specialist
 - Pegasus Airlines | Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
@@ -1156,47 +1200,3 @@ updated: 2026-12-29 14:01 Istanbul
 ## J1536 Regional Sales Manager
 - LIQUI MOLY Türkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
 - url: https://www.linkedin.com/jobs/view/4503831053
-
-## J1535 Industry Sales Manager (Middle East)
-- Uplift People Consulting | Istanbul, Türkiye | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4504675955
-
-## J1534 Sales Lead (Defense Industry)
-- HR Effect | Greater Istanbul | LinkedIn | found 2026-12-23 18:01
-- url: https://www.linkedin.com/jobs/view/4505946597
-
-## J1533 Alacak Takip ve Raporlama Uzmanı
-- Arkas Holding | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
-- url: https://www.linkedin.com/jobs/view/4496597763
-
-## J1532 International Sales Professionals
-- Natural Clinic | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
-- url: https://www.linkedin.com/jobs/view/4504663391
-
-## J1531 Kurumsal Satış ve Müşteri İlişkileri Uzmanı
-- Mim And More | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
-- url: https://www.linkedin.com/jobs/view/4503595896
-
-## J1530 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 16:01
-- url: https://www.linkedin.com/jobs/view/4503808208
-
-## J1529 İhracat Satış Yöneticisi
-- Pakel Çikolata | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 16:01
-- url: https://www.linkedin.com/jobs/view/4498722345
-
-## J1528 Satış ve Pazarlama Uzmanı
-- Skymar Logistics | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
-- url: https://www.linkedin.com/jobs/view/4503188912
-
-## J1527 Category & Portfolio Executive
-- Lesaffre | Greater Istanbul | LinkedIn | found 2026-12-23 14:01
-- url: https://www.linkedin.com/jobs/view/4505923221
-
-## J1526 E-commerce Operations
-- ECOVACS ROBOTICS | Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
-- url: https://www.linkedin.com/jobs/view/4504667495
-
-## J1525 Kıdemli Meta Reklam Uzmanı
-- Zülal Uçar Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
-- url: https://www.linkedin.com/jobs/view/4503800127

@@ -2091,122 +2091,23 @@
 "li:4507011900": 1798542093,
 "li:4505085026": 1798542093,
 "li:4507037051": 1798542093,
-"li:4507015855": 1798542093
+"li:4507015855": 1798542093,
+"li:4505874637": 1798549261,
+"li:4505075915": 1798549261,
+"li:4505070794": 1798549261,
+"li:4505092377": 1798549261,
+"li:4505059890": 1798549261,
+"li:4505061945": 1798549261,
+"li:4505016836": 1798549261,
+"li:4507010866": 1798549261,
+"li:4505897034": 1798549261,
+"li:4507028740": 1798549261,
+"li:4505085322": 1798549261
 },
-"counter": 1824,
-"last_run": 1798542093.2386599,
+"counter": 1835,
+"last_run": 1798549261.167848,
 "initialized": true,
 "sent": [
-{
-"num": "J1525",
-"title": "Kıdemli Meta Reklam Uzmanı",
-"company": "Zülal Uçar Reklam Ajansı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503800127",
-"location": "Kadikoy, Istanbul, Türkiye",
-"t": 1798023676,
-"asian": false
-},
-{
-"num": "J1526",
-"title": "E-commerce Operations",
-"company": "ECOVACS ROBOTICS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504667495",
-"location": "Istanbul, Türkiye",
-"t": 1798023676,
-"asian": false
-},
-{
-"num": "J1527",
-"title": "Category & Portfolio Executive",
-"company": "Lesaffre",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505923221",
-"location": "Greater Istanbul",
-"t": 1798023676,
-"asian": false
-},
-{
-"num": "J1528",
-"title": "Satış ve Pazarlama Uzmanı",
-"company": "Skymar Logistics",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503188912",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798023676,
-"asian": false
-},
-{
-"num": "J1529",
-"title": "İhracat Satış Yöneticisi",
-"company": "Pakel Çikolata",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4498722345",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798030899,
-"asian": false
-},
-{
-"num": "J1530",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503808208",
-"location": "Greater Istanbul",
-"t": 1798030899,
-"asian": false
-},
-{
-"num": "J1531",
-"title": "Kurumsal Satış ve Müşteri İlişkileri Uzmanı",
-"company": "Mim And More",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503595896",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1798030899,
-"asian": false
-},
-{
-"num": "J1532",
-"title": "International Sales Professionals",
-"company": "Natural Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504663391",
-"location": "Bakırköy, Istanbul, Türkiye",
-"t": 1798030899,
-"asian": false
-},
-{
-"num": "J1533",
-"title": "Alacak Takip ve Raporlama Uzmanı",
-"company": "Arkas Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496597763",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798030899,
-"asian": false
-},
-{
-"num": "J1534",
-"title": "Sales Lead (Defense Industry)",
-"company": "HR Effect",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505946597",
-"location": "Greater Istanbul",
-"t": 1798038090,
-"asian": false
-},
-{
-"num": "J1535",
-"title": "Industry Sales Manager (Middle East)",
-"company": "Uplift People Consulting",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504675955",
-"location": "Istanbul, Türkiye",
-"t": 1798038090,
-"asian": false
-},
 {
 "num": "J1536",
 "title": "Regional Sales Manager",
@@ -5095,6 +4996,116 @@
 "url": "https://www.linkedin.com/jobs/view/4507015855",
 "location": "Istanbul, Türkiye",
 "t": 1798542093,
+"asian": false
+},
+{
+"num": "J1825",
+"title": "Key Account Manager, Discounter, Consumer Products",
+"company": "L'Oréal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505874637",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1826",
+"title": "Cluster Leader & Sr Account Manager (Turkiye & Iran)",
+"company": "dsm-firmenich",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505075915",
+"location": "Greater Istanbul",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1827",
+"title": "Satış Uzmanı",
+"company": "Adecco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505070794",
+"location": "Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1828",
+"title": "EXPORT SALES SPECIALIST",
+"company": "Sanera Pharmaceuticals & Research",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505092377",
+"location": "Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1829",
+"title": "Satış Destek Uzmanı",
+"company": "Otkon Mühendislik",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505059890",
+"location": "Atasehir, Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1830",
+"title": "Senior Digital Marketing Specialist",
+"company": "Dentakay Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505061945",
+"location": "Bahçelievler, Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1831",
+"title": "Ürün ve Pazar Geliştirme Yöneticisi/Product & Market Development Manager",
+"company": "ADATECH",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505016836",
+"location": "Pendik, Istanbul, Türkiye",
+"t": 1798549261,
+"asian": true
+},
+{
+"num": "J1832",
+"title": "Senior Product Manager",
+"company": "Bilim İlaç",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507010866",
+"location": "Beyoğlu, Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1833",
+"title": "Medical Advisor (Russian Speaker)",
+"company": "SG İnsan Kaynakları Danışmanlık Şirketi",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505897034",
+"location": "Beşiktaş, Istanbul, Türkiye",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1834",
+"title": "Sales Executive",
+"company": "Hilton",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4507028740",
+"location": "Greater Istanbul",
+"t": 1798549261,
+"asian": false
+},
+{
+"num": "J1835",
+"title": "BD TL Turkey-META, Istanbul",
+"company": "Alibaba Cloud",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505085322",
+"location": "İstanbul, Türkiye",
+"t": 1798549261,
 "asian": false
 }
 ]
