@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 12:01 Istanbul
+updated: 2026-12-29 14:01 Istanbul
+
+## J1824 Schedule Control Specialist
+- Pegasus Airlines | Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
+- url: https://www.linkedin.com/jobs/view/4507015855
+
+## J1823 Flight Dispatcher
+- Pegasus Airlines | Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
+- url: https://www.linkedin.com/jobs/view/4507037051
+
+## J1822 Senior International Patient Coordinator & Sales Specialist
+- Fc Plastic Surgery Clinic | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
+- url: https://www.linkedin.com/jobs/view/4505085026
+
+## J1821 Deneyimli Satış Uzmanı – SaaS / Yapay Zeka Çözümleri (Asian side)
+- Supsis Ai | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
+- url: https://www.linkedin.com/jobs/view/4507011900
+
+## J1820 Business Development Professionals (All Levels)
+- Humanis | Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
+- url: https://www.linkedin.com/jobs/view/4505084208
+
+## J1819 Talent & Channel Sales Manager
+- Odisey Talent | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 14:01
+- url: https://www.linkedin.com/jobs/view/4505069579
 
 ## J1818 Kurumsal Satış Ve Pazarlama Uzmanı
 - RASYONEL DANIŞMANLIK VE DENETİM | Istanbul, Türkiye | LinkedIn remote | found 2026-12-29 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-29 12:01 Istanbul
 ## J1525 Kıdemli Meta Reklam Uzmanı
 - Zülal Uçar Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
 - url: https://www.linkedin.com/jobs/view/4503800127
-
-## J1524 Satış Sorumlusu
-- Xcmg Odabaşı | Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
-- url: https://www.linkedin.com/jobs/view/4499955905
-
-## J1523 Senior Account Manager, Energy Services
-- Wärtsilä | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 14:01
-- url: https://www.linkedin.com/jobs/view/4505927477
-
-## J1522 İş Geliştirme Uzmanı
-- Organuca® | Ankara, Türkiye | LinkedIn remote | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503182592
-
-## J1521 International Senior E-Commerce Specialist
-- NOCTURNE | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503502536
-
-## J1520 Ürün ve Pazarlama Uzmanı
-- SpeedWA | Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503538590
-
-## J1519 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503578724

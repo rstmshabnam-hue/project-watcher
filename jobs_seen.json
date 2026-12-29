@@ -2084,72 +2084,19 @@
 "li:4507023014": 1798534885,
 "li:4506831596": 1798534885,
 "li:4505075288": 1798534885,
-"li:4505053999": 1798534885
+"li:4505053999": 1798534885,
+"li:4505069579": 1798542093,
+"li:4505084208": 1798542093,
+"li:4505078201": 1798542093,
+"li:4507011900": 1798542093,
+"li:4505085026": 1798542093,
+"li:4507037051": 1798542093,
+"li:4507015855": 1798542093
 },
-"counter": 1818,
-"last_run": 1798534885.2808406,
+"counter": 1824,
+"last_run": 1798542093.2386599,
 "initialized": true,
 "sent": [
-{
-"num": "J1519",
-"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503578724",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1798016500,
-"asian": true
-},
-{
-"num": "J1520",
-"title": "Ürün ve Pazarlama Uzmanı",
-"company": "SpeedWA",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503538590",
-"location": "Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1521",
-"title": "International Senior E-Commerce Specialist",
-"company": "NOCTURNE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503502536",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1522",
-"title": "İş Geliştirme Uzmanı",
-"company": "Organuca®",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503182592",
-"location": "Ankara, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1523",
-"title": "Senior Account Manager, Energy Services",
-"company": "Wärtsilä",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505927477",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798023676,
-"asian": false
-},
-{
-"num": "J1524",
-"title": "Satış Sorumlusu",
-"company": "Xcmg Odabaşı",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4499955905",
-"location": "Istanbul, Türkiye",
-"t": 1798023676,
-"asian": false
-},
 {
 "num": "J1525",
 "title": "Kıdemli Meta Reklam Uzmanı",
@@ -5088,6 +5035,66 @@
 "url": "https://www.linkedin.com/jobs/view/4505053999",
 "location": "Istanbul, Türkiye",
 "t": 1798534885,
+"asian": false
+},
+{
+"num": "J1819",
+"title": "Talent & Channel Sales Manager",
+"company": "Odisey Talent",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505069579",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798542093,
+"asian": false
+},
+{
+"num": "J1820",
+"title": "Business Development Professionals (All Levels)",
+"company": "Humanis",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505084208",
+"location": "Istanbul, Türkiye",
+"t": 1798542093,
+"asian": false
+},
+{
+"num": "J1821",
+"title": "Deneyimli Satış Uzmanı – SaaS / Yapay Zeka Çözümleri",
+"company": "Supsis Ai",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507011900",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798542093,
+"asian": true
+},
+{
+"num": "J1822",
+"title": "Senior International Patient Coordinator & Sales Specialist",
+"company": "Fc Plastic Surgery Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505085026",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798542093,
+"asian": false
+},
+{
+"num": "J1823",
+"title": "Flight Dispatcher",
+"company": "Pegasus Airlines",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507037051",
+"location": "Istanbul, Türkiye",
+"t": 1798542093,
+"asian": false
+},
+{
+"num": "J1824",
+"title": "Schedule Control Specialist",
+"company": "Pegasus Airlines",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507015855",
+"location": "Istanbul, Türkiye",
+"t": 1798542093,
 "asian": false
 }
 ]
