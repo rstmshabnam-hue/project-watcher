@@ -1,5 +1,101 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 08:31 Istanbul
+updated: 2026-12-29 09:31 Istanbul
+
+## F9416 Unisex T-Shirt & Casual Wear Collection
+- found: 2026-12-29 09:31 | INR 1500.0-12500.0 fixed | bids: 17
+- skills: Graphic Design, Photoshop, Fashion Design, Photoshop Design, T-Shirts, Graphic Art
+- url: https://www.freelancer.com/projects/fashion-design/Unisex-Shirt-Casual-Wear-Collection
+- I need a creative designer to develop a collection of T-shirts and casual wear. The collection shoul
+
+## F9415 Professional Company Profile Creation
+- found: 2026-12-29 09:31 | AUD 30.0-250.0 fixed | bids: 49
+- skills: Copywriting, Technical Writing, Editing, Proposal Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Professional-Company-Profile-Creation-40887950
+- I need a comprehensive company profile that introduces our company to potential clients. The profi
+
+## F9414 Find US & Canada Investment Partners
+- found: 2026-12-29 09:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Research, Business Analysis, Market Research, Internet Research, Investment Research, Lead Generation
+- url: https://www.freelancer.com/projects/investment-research/Find-Canada-Investment-Partners
+- I need to identify and reach suitable family offices and investment firms in the United States and C
+
+## F9413 Handwritten PDF to Word Transcription
+- found: 2026-12-29 09:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Handwritten-PDF-Word-Transcription-40887949
+- I need a handwritten PDF transcribed accurately into an editable Microsoft Word document. The handwr
+
+## F9412 Tailored Social Enterprise Company Profile
+- found: 2026-12-29 09:31 | AUD 30.0-250.0 fixed | bids: 26
+- skills: Proposal Writing, Content Writing, Business Writing, Social Impact
+- url: https://www.freelancer.com/projects/content-writing/Tailored-Social-Enterprise-Company
+- I need my existing two-page company profile rewritten in polished, professional English. I will prov
+
+## F9411 Onsite Certificate Verification in Gambia
+- found: 2026-12-29 09:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Local Job, Document Checking
+- url: https://www.freelancer.com/projects/document-checking/Onsite-Certificate-Verification-Gambia
+- I need a reliable freelancer for a document verification task. Requirements -Attention to detail -E
+
+## F9410 Email Support for Delivery Issues
+- found: 2026-12-29 09:31 | USD 15.0-25.0 hourly | bids: 17
+- skills: Customer Support, Email Marketing, Customer Service, Email Handling, Documentation, Customer Retention
+- url: https://www.freelancer.com/projects/conflict-resolution/Email-Support-for-Delivery-Issues
+- I need email customer service support focused on order and delivery questions, especially missing, d
+
+## F9409 Mumbai Travel Guide for Foreign Tourists
+- found: 2026-12-29 09:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Copywriting, Photography, Research, Proofreading, Ghostwriting, Travel Writing
+- url: https://www.freelancer.com/projects/photography/Mumbai-Travel-Guide-for-Foreign
+- I need a well-written Mumbai travel guide designed for foreign tourists visiting India. The guide sh
+
+## F9408 Build Heritage Saree Brand Awareness
+- found: 2026-12-29 09:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/brand-management/Build-Heritage-Saree-Brand-Awareness
+- I need a social media strategy for a heritage saree brand focused on building brand awareness and gr
+
+## F9407 Global Web Scraping Partner Outreach
+- found: 2026-12-29 09:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Data Entry, Web Scraping, Leads, Email Marketing, Email Handling, Lead Generation
+- url: https://www.freelancer.com/projects/data-collection/Global-Web-Scraping-Partner-Outreach
+- I need email research and outreach support to build a worldwide list of potential business partners 
+
+## F9406 STAR Extract PDF Products to Excel
+- found: 2026-12-29 09:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-PDF-Products-Excel
+- I need product details extracted from a PDF and delivered in an Excel spreadsheet. Please capture th
+
+## F9405 STAR Digitize Scanned Maps to KML
+- found: 2026-12-29 09:31 | INR 12500.0-37500.0 fixed | bids: 9
+- skills: Data Entry, Excel, Cartography & Maps, Geospatial, Geographical Information System (GIS), Data Visualization
+- url: https://www.freelancer.com/projects/data-visualization/Digitize-Scanned-Maps-KML
+- I need paper maps scanned as images digitized into accurate KML files for use in Google Earth. Pleas
+
+## F9404 STAR Frappe/ERPNext developer to take over and maintain our Singapore training TMS (Singpass FAPI 2.0, SSG APIs)
+- found: 2026-12-29 09:31 | SGD 12.0-30.0 fixed | bids: 40
+- skills: Python, Linux, MySQL, Amazon Web Services, MariaDB, Docker
+- url: https://www.freelancer.com/projects/erpnext/Frappe-ERPNext-developer-take-over
+- About us: Arise Services is a Singapore WSQ training provider. We need an experienced developer to t
+
+## F9403 STAR todos contentos
+- found: 2026-12-29 09:31 | USD 250.0-750.0 fixed | bids: 137
+- skills: API Integration, AI Chatbot, AI Development, AI Voice Agents, AI Integration, Chatbot Development
+- url: https://www.freelancer.com/projects/api-integration/todos-contentos
+- I need help connecting the MCP server from https://mcp.freelancer.com/mcp to an AI assistant or chat
+
+## F9402 Commission Sales Partner for College Software
+- found: 2026-12-29 09:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Sales, Advertising, Affiliate Marketing, Account Management, Lead Generation, Business Development
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-College
+- Commission-only sales partner: placement software for colleges (Andhra Pradesh and Telangana) Sell 
+
+## F9401 STAR AI developer - China only
+- found: 2026-12-29 09:31 | GBP 250.0-750.0 fixed | bids: 50
+- skills: Machine Learning (ML), Web Development, Deep Learning, Natural Language Processing, AI Chatbot Development, AI Model Development
+- url: https://www.freelancer.com/projects/ai-development/developer-China-only
+- Looking for a software or AI developer based in China only. Please start proposal with “china” i f y
 
 ## F9400 Premium Print Photo Retouching
 - found: 2026-12-29 08:31 | USD 30.0-250.0 fixed | bids: 111
@@ -4266,81 +4362,3 @@ updated: 2026-12-29 08:31 Istanbul
 - skills: Graphic Design, Illustrator, PDF, Adobe InDesign, AI Model Development, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-content-creation/Document-Reporting-Center
 - I need an AI-powered document center that can process PDFs and Word files and generate combined repo
-
-## F8689 Fix Active Directory Replication Lab
-- found: 2026-12-26 08:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: System Admin, Troubleshooting, Active Directory, DNS, Windows Server, VMware
-- url: https://www.freelancer.com/projects/troubleshooting/Fix-Active-Directory-Replication-Lab
-- I need help troubleshooting Active Directory migration health issues in a VMware Workstation lab env
-
-## F8688 Global Publishing of Entrepreneur's Life
-- found: 2026-12-26 08:31 | USD 10000.0-20000.0 fixed | bids: 4
-- skills: Ghostwriting, Book Writing, Content Writing, Print & Publishing Prep
-- url: https://www.freelancer.com/projects/ghostwriting/Global-Publishing-Entrepreneur-Life
-- I need a skilled freelancer to manage worldwide publishing for a book about a 78-year-old entreprene
-
-## F8687 Jaipur eProc Tender Submission Support
-- found: 2026-12-26 08:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Project Management, Market Research, Proposal Writing, Compliance, Business Development, Contract Management
-- url: https://www.freelancer.com/projects/bid-writing/Jaipur-eProc-Tender-Submission-Support
-- I need a Jaipur-based expert to manage the full government tender submission process on the eProc po
-
-## F8686 Convert PDF to Editable Word -- 2
-- found: 2026-12-26 08:31 | USD 15.0-25.0 hourly | bids: 23
-- skills: Editing, PDF, Word, Content Writing, Microsoft Office, Office 365
-- url: https://www.freelancer.com/projects/editing/Convert-PDF-Editable-Word-40883828
-- I need an English PDF converted into a Word document, including all pages and all content. The PDF c
-
-## F8685 Fire Sprinkler Design Package
-- found: 2026-12-26 08:31 | AUD 8.0-15.0 hourly | bids: 2
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Architectural Engineering, Fire Fighting
-- url: https://www.freelancer.com/projects/fire-safety-assessment/Fire-Sprinkler-Design-Package
-- I need a ceiling sprinkler system to be design for warehouse dedicated to paper sheet and carton sto
-
-## F8684 STAR Convert Excel Worksheets to PDFs
-- found: 2026-12-26 08:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Worksheets-PDFs
-- I need an Excel file converted into PDFs, with every worksheet exported as a separate PDF file. Eac
-
-## F8683 Traditional Wedding Album Design
-- found: 2026-12-26 08:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Brochure Design, Album Design
-- url: https://www.freelancer.com/projects/photo-editing/Traditional-Wedding-Album-Design
-- I have around 180 to 200 pics in G drive and i already selected and catagorized as individual folder
-
-## F8682 Commission-Based IT Sales Partner
-- found: 2026-12-26 08:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Internet Marketing, SEO, Link Building, Sales, Leads, Digital Marketing
-- url: https://www.freelancer.com/projects/sales/Commission-Based-Sales-Partner-40883835
-- Commission-Based Sales Executive for Website Development – Earn 25% Per Deal Project Budget ₹12,50
-
-## F8681 STAR Facebook Monetization Support
-- found: 2026-12-26 08:31 | NZD 250.0-750.0 fixed | bids: 49
-- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Facebook API, Digital Marketing
-- url: https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support
-- I am originally from India and currently living in New Zealand. I am looking for an experienced and 
-
-## F8680 Hiring: Instagram Reel Script Writer
-- found: 2026-12-26 08:31 | INR 600.0-1500.0 fixed | bids: 10
-- skills: Copywriting, Ghostwriting, Article Writing, Fiction, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Hiring-Instagram-Reel-Script-Writer
-- # Looking for a Script Writer for Instagram Reels I'm looking for a creative script writer who can 
-
-## F8679 STAR Power Automate AI Document Processing
-- found: 2026-12-26 08:31 | USD 1500.0-3000.0 fixed | bids: 37
-- skills: Graphic Design, Engineering, Electronics, Illustrator, Power Automate, AI Development
-- url: https://www.freelancer.com/projects/power-automate/Power-Automate-Document-Processing
-- I need an AI-powered document processing workflow built in Power Automate. The solution should be ab
-
-## F8678 Test an AI text detector with 3 texts and share your feedback
-- found: 2026-12-26 08:31 | USD 10.0-30.0 fixed | bids: 9
-- skills: Testing / QA, Software Testing, Usability Testing
-- url: https://www.freelancer.com/projects/software-testing/Test-text-detector-with-texts
-- We're looking for people who regularly write or review text (students, teachers, editors, content wr
-
-## F8677 Expert Digital Marketing Practitioner for AI-Driven Course Guidance and Review
-- found: 2026-12-26 08:31 | INR 2000.0-5000.0 fixed | bids: 21
-- skills: SEO, Google Analytics, Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Expert-Digital-Marketing-Practitioner
-- We are developing a comprehensive Digital Marketing course covering Beginner and Advanced levels for
