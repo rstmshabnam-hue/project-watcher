@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 09:31 Istanbul
+updated: 2026-12-29 10:31 Istanbul
+
+## F9433 AutoCAD Floor Plan Drafting
+- found: 2026-12-29 10:31 | INR 750.0-1250.0 hourly | bids: 18
+- skills: CAD/CAM, Building Architecture, AutoCAD, Drafting, Building Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/AutoCAD-Floor-Plan-Drafting-40888044
+- I need a clean, accurate 2D AutoCAD floor plan created from a PDF or image of an existing plan. The
+
+## F9432 Electrician in Kukatpally: Fotek SSR in 3-phase pump starter
+- found: 2026-12-29 10:31 | INR 1000.0-4000.0 fixed | bids: 0
+- skills: Electrical Engineering, Electric Repair, Local Job
+- url: https://www.freelancer.com/projects/electrical-engineering/Electrician-Kukatpally-Fotek-SSR-phase
+- My water management project controls the motor that fills my overhead tank. I need an electrical eng
+
+## F9431 Hindi-English Handwritten Notes
+- found: 2026-12-29 10:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Data Entry, Research, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/content-writing/Hindi-English-Handwritten-Notes
+- I need photos or scanned pages converted into neat, clearly handwritten notes or study material in b
+
+## F9430 Inspiring Personal Story for Book
+- found: 2026-12-29 10:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Editing, Ghostwriting, eBooks, Book Writing, Personal Development, Life Coaching
+- url: https://www.freelancer.com/projects/writing/Inspiring-Personal-Story-for-Book
+- I need a heartfelt personal story for a collaborative book that inspires readers through a life less
+
+## F9429 Drive Website Traffic Through Social Media
+- found: 2026-12-29 10:31 | USD 750.0-1500.0 fixed | bids: 48
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-management/Drive-Website-Traffic-Through-Social
+- I need ongoing management for my Facebook, Instagram, and TikTok accounts, with daily posting design
+
+## F9428 Design Change Records (CAD + Simulation) – Paid Archive Project -- 3
+- found: 2026-12-29 10:31 | USD 250.0-750.0 fixed | bids: 4
+- skills: Solidworks, Finite Element Analysis, Manufacturing Design, CATIA, Simulation, Abaqus
+- url: https://www.freelancer.com/projects/solidworks/Design-Change-Records-CAD-Simulation
+- We're looking for mechanical design engineers, CAE/FEA analysts, and engineering teams with archives
+
+## F9427 HOT STAR Recruit US Heat Pump Owners
+- found: 2026-12-29 10:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Data Entry, Research, Excel, Web Search, Market Research, Qualitative Research
+- url: https://www.freelancer.com/projects/user-experience-research/Recruit-Heat-Pump-Owners
+- Freelance recruiter needed: find 2 US heat pump owners We need a freelancer to find two homeowners i
+
+## F9426 STAR Beginner Tally Training for Staff
+- found: 2026-12-29 10:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Training, Accounting, Excel, Business Writing
+- url: https://www.freelancer.com/projects/training/Beginner-Tally-Training-for-Staff
+- I need beginner-level Tally training for my staff, focused on helping them confidently handle day-to
+
+## F9425 STAR Excel Numeric Data Entry Cleanup - 29/12/2026 01:29 EST
+- found: 2026-12-29 10:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Visual Basic, Data Processing, Excel, Data Cleansing, Data Analysis, Data Management
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Numeric-Data-Entry-Cleanup-40888030
+- I’ve gathered a batch of spreadsheets and scanned forms that contain raw numerical data. I need thos
+
+## F9424 STAR Excel Data Cleaning and Inventory MIS
+- found: 2026-12-29 10:31 | INR 12500.0-37500.0 fixed | bids: 28
+- skills: Visual Basic, Data Processing, Data Entry, Inventory Management, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleaning-Inventory-MIS
+- I need existing Excel data related to operations, inventory, or staff to be cleaned, organized, and 
+
+## F9423 STAR One-Time Tally Data Entry
+- found: 2026-12-29 10:31 | INR 600.0-1500.0 fixed | bids: 11
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/One-Time-Tally-Data-Entry
+- I need a one-time data entry task completed in Tally using source data provided in Excel or CSV file
+
+## F9422 Instagram Brand Deals Outreach
+- found: 2026-12-29 10:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Brand Management, Lead Generation
+- url: https://www.freelancer.com/projects/brand-management/Instagram-Brand-Deals-Outreach
+- I need targeted Instagram outreach to secure brand deals for fitness creators. The creators I promot
+
+## F9421 Freelancers Required for Customer Feedback & Online Reputation Management
+- found: 2026-12-29 10:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Internet Marketing, SEO, Data Entry, Link Building, Marketing, Market Research
+- url: https://www.freelancer.com/projects/customer-service/Freelancers-Required-for-Customer
+- About MainVPS MainVPS provides VPS hosting solutions designed to deliver reliable performance, dedic
+
+## F9420 Google Search Ads Campaign Setup
+- found: 2026-12-29 10:31 | INR 600.0-1500.0 fixed | bids: 29
+- skills: Internet Marketing, SEO, Google Adwords, Search Engine Marketing, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/google-ads/Google-Search-Ads-Campaign-Setup
+- I am looking for a Google Ads specialist to set up one simple Search campaign to bring leads and enq
+
+## F9419 Multi-Tenant Postal and Listmonk Email Infrastructure Deployment (White-Label, Arabic and English)
+- found: 2026-12-29 10:31 | USD 75.0-150.0 fixed | bids: 47
+- skills: System Admin, Linux, DNS, Ubuntu, Debian
+- url: https://www.freelancer.com/projects/debian/Multi-Tenant-Postal-Listmonk-Email
+- We need an experienced Linux Systems Administrator or DevOps Engineer to deploy, harden, and white-l
+
+## F9418 Boost Local SEO and AI Visibility
+- found: 2026-12-29 10:31 | INR 12500.0-37500.0 fixed | bids: 53
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
+- url: https://www.freelancer.com/projects/google-website-optimizer/Boost-Local-SEO-Visibility-40888076
+- My website needs urgent SEO improvements to rank better on Google for local searches. I'm also looki
+
+## F9417 Science Paper Editing
+- found: 2026-12-29 10:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Research, Proofreading, Scientific Research, Technical Writing, Editing, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Science-Paper-Editing
+- I need help refining my research paper in the science or technology field. Requirements: - Improve
 
 ## F9416 Unisex T-Shirt & Casual Wear Collection
 - found: 2026-12-29 09:31 | INR 1500.0-12500.0 fixed | bids: 17
@@ -4302,63 +4404,3 @@ updated: 2026-12-29 09:31 Istanbul
 - skills: Copywriting, Editing, PDF, Article Writing, Word, Content Writing
 - url: https://www.freelancer.com/projects/copywriting/Convert-Google-File-Word
 - **Important Note for Freelancers:** Kindly go through the attached document to learn more about the 
-
-## F8699 Wozo.co App Downloads
-- found: 2026-12-26 09:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Internet Marketing, Twitter, Facebook Marketing, Viral Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Wozo-App-Downloads
-- I need a social media marketing agency to promote the Wozo.co app and generate more app downloads a
-
-## F8698 Convert Scanned PDF to Editable Word
-- found: 2026-12-26 09:31 | USD 15.0-25.0 hourly | bids: 24
-- skills: Data Entry, Proofreading, Editing, Transcription, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Editable-Word-40883887
-- I need a scanned PDF converted into a fully editable Microsoft Word document. The Word file should m
-
-## F8697 Convert Scanned PDF to Word
-- found: 2026-12-26 09:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Processing, Data Entry, Proofreading, PDF, Word, Microsoft Office
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-Scanned-PDF-Word-40883880
-- I need an 11 to 50-page scanned PDF converted into a Word document. The PDF consists mostly of plain
-
-## F8696 STAR Tally Invoice Entry and Reconciliation
-- found: 2026-12-26 09:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Tax Compliance
-- url: https://www.freelancer.com/projects/financial-analysis/Tally-Invoice-Entry-Reconciliation
-- I need sales invoices entered accurately into our existing Tally records, including invoice details,
-
-## F8695 STAR Daily PDF Data Entry & file Editing
-- found: 2026-12-26 09:31 | USD 250.0-750.0 fixed | bids: 29
-- skills: Data Processing, Data Entry, Proofreading, Excel, PDF, Article Writing
-- url: https://www.freelancer.com/projects/data-management/Daily-PDF-Data-Entry-file
-- Note for Freelancers:>>> Please review the attached file carefully to understand the complete projec
-
-## F8694 STAR Clean Sales Data Power BI Dashboard
-- found: 2026-12-26 09:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Data Processing, Data Entry, Excel, Microsoft Access, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/power-bi/Clean-Sales-Data-Power-Dashboard
-- I need a sales spreadsheet cleaned and analyzed, followed by an interactive Power BI dashboard focus
-
-## F8693 STAR Enter Screenshot Data Into Excel
-- found: 2026-12-26 09:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Screenshot-Data-Into-Excel
-- I need information extracted accurately from photos or screenshots and entered into an Excel spreads
-
-## F8692 Sales Partner Required – Earn 50% on Every Successful Deal
-- found: 2026-12-26 09:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Market Research, Digital Marketing, Sales Promotion, Software Sales, Sales Management, Business Analytics
-- url: https://www.freelancer.com/projects/business-development/Sales-Partner-Required-Earn-Every
-- Project Description: We are looking for a motivated freelancer or business development professional
-
-## F8691 STAR AWS AI Traffic Intelligence Pilot
-- found: 2026-12-26 09:31 | INR 250000.0-500000.0 fixed | bids: 40
-- skills: Cloud Computing, Data Integration, DevOps, Database Design, Data Management, AI Model Development
-- url: https://www.freelancer.com/projects/ai-development/AWS-Traffic-Intelligence-Pilot
-- I need an experienced team to design, build, test, deploy, secure, monitor, and maintain an AI platf
-
-## F8690 STAR AI Document Reporting Center
-- found: 2026-12-26 09:31 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Graphic Design, Illustrator, PDF, Adobe InDesign, AI Model Development, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-content-creation/Document-Reporting-Center
-- I need an AI-powered document center that can process PDFs and Word files and generate combined repo
