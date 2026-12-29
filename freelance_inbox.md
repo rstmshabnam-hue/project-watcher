@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 13:32 Istanbul
+updated: 2026-12-29 14:31 Istanbul
+
+## F9487 STAR Online Jewellery Store With Pickup
+- found: 2026-12-29 14:31 | INR 1500.0-12500.0 fixed | bids: 150
+- skills: JavaScript, Website Design, Shopping Cart Integration, CSS, eCommerce, HTML
+- url: https://www.freelancer.com/projects/web-development/Online-Jewellery-Store-With-Pickup
+- I need a polished jewellery shopping website where customers can browse and buy ready-made rings, ne
+
+## F9486 PCB Design Trainers for BTech Students
+- found: 2026-12-29 14:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Electronics, Training, Education & Tutoring, Electrical Engineering, PCB Layout, Circuit Design
+- url: https://www.freelancer.com/projects/training/PCB-Design-Trainers-for-BTech
+- I need freelance trainers in South India to deliver job-ready practical PCB design training for fina
+
+## F9485 Italy Pre Vetting Employment
+- found: 2026-12-29 14:31 | USD 10.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Proofreading, Editing, Report Writing
+- url: https://www.freelancer.com/projects/document-checking/Italy-Pre-Vetting-Employment
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
+
+## F9484 Transcribe Handwritten PDF to Word
+- found: 2026-12-29 14:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, Transcription, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-PDF-Word-40888329
+- I need a handwritten PDF transcribed into a Microsoft Word document. The handwriting is very clear a
+
+## F9483 Design Industrial Piston Compressor -- 2
+- found: 2026-12-29 14:31 | INR 37500.0-75000.0 fixed | bids: 11
+- skills: Engineering, CAD/CAM, Mechanical Engineering, AutoCAD, Manufacturing Design, Product Design
+- url: https://www.freelancer.com/projects/engineering-drawing/Design-Industrial-Piston-Compressor
+- I need a complete new piston air compressor machine designed for industrial production equipment. T
+
+## F9482 Degree Verification Assistance -- 2
+- found: 2026-12-29 14:31 | USD 30.0-100.0 fixed | bids: 14
+- skills: Data Processing, Data Entry, Compliance, Documentation, Data Analysis, Administrative Support
+- url: https://www.freelancer.com/projects/data-entry/Degree-Verification-Assistance
+- Project Details: I need a reliable freelancer for a degree verification task. Requirements: - Verif
+
+## F9481 Find Industrial Equipment Equivalent
+- found: 2026-12-29 14:31 | GBP 20.0-250.0 fixed | bids: 47
+- skills: Research, Marketing, Supplier Sourcing, Market Research, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/product-research/Find-Industrial-Equipment-Equivalent
+- I need market research to identify an equivalent industrial or technical equipment product for an it
+
+## F9480 Introduce Historical CAD Archive Contacts
+- found: 2026-12-29 14:31 | GBP 10.0-20.0 fixed | bids: 7
+- skills: Engineering, CAD/CAM, Manufacturing, Solidworks, Mechanical Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/cad-solidworks/Introduce-Historical-CAD-Archive
+- We work with a client that licenses historical technical archives from engineering and manufacturing
+
+## F9479 Scan-to-Google Docs Typing - 29/12/2026 05:40 EST
+- found: 2026-12-29 14:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Entry, Editing, Word, Copy Typing, English Spelling, Copyright
+- url: https://www.freelancer.com/projects/copy-typing/Scan-Google-Docs-Typing-EST
+- I need scanned book pages transcribed accurately into Google Docs. The text should be copied from th
 
 ## F9478 Residential Floor Plan CAD Drafting
 - found: 2026-12-29 13:32 | USD 30.0-250.0 fixed | bids: 80
@@ -4398,69 +4452,3 @@ updated: 2026-12-29 13:32 Istanbul
 - skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Analysis, Data Collection
 - url: https://www.freelancer.com/projects/data-management/Enter-Google-Form-Responses
 - I need more than 100 responses entered into my Google Form as soon as possible. I will provide the a
-
-## F8745 HOT STAR Indeed Job Posting Support
-- found: 2026-12-26 13:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Data Entry, Excel, Advertising, Virtual Assistant, Web Search, Recruitment
-- url: https://www.freelancer.com/projects/recruitment/Indeed-Job-Posting-Support-40884104
-- I need support using an active Indeed Employer Account to post 1 to 3 job openings and collect incom
-
-## F8744 Urgent English Content Writers Needed
-- found: 2026-12-26 13:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Research, Technical Writing, Ghostwriting, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/writing/Urgent-English-Content-Writers-Needed
-- I need skilled English content writers to create clear, engaging blog articles and website posts foc
-
-## F8743 Zoho Books Setup
-- found: 2026-12-26 13:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Accounting, Finance, Payroll, Inventory Management, Zoho, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Zoho-Books-Setup-40884110
-- I need our Pvt. Ltd. company’s Zoho Books account set up from scratch and all pending accounting rec
-
-## F8742 Convert PDF Text to Word
-- found: 2026-12-26 13:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Processing, Word
-- url: https://www.freelancer.com/projects/data-processing/Convert-PDF-Text-Word-40884113
-- I need the text from a PDF typed into a simple Microsoft Word document. Please use Calibri font thro
-
-## F8741 Meta Ads for Profitable PDF Sales
-- found: 2026-12-26 13:31 | INR 600.0-1500.0 fixed | bids: 17
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Profitable-PDF
-- I need Meta Ads campaigns for my existing business to sell a ₹41 digital PDF about 7 Digital Product
-
-## F8740 STAR Convert Text PDFs to Word
-- found: 2026-12-26 13:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40884132
-- I need mostly text-based PDF documents converted into editable Microsoft Word files. Please include 
-
-## F8739 STAR Redesign Cloud News ePaper Reader
-- found: 2026-12-26 13:31 | INR 600.0-1500.0 fixed | bids: 44
-- skills: Website Design, Graphic Design, CSS, CMS, HTML, UI / User Interface
-- url: https://www.freelancer.com/projects/web-design/Redesign-Cloud-News-ePaper-Reader
-- I need to customize the Cloud News ePaper CMS reader website with a new look and layout. The redesig
-
-## F8738 Collect Final U.S. Court Judgment -- 3
-- found: 2026-12-26 13:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Legal Assistance
-- url: https://www.freelancer.com/projects/legal/Collect-Final-Court-Judgment-40884141
-- I need legal assistance collecting on a final U.S. court judgment where the debtor has not paid. The
-
-## F8737 STAR Clean and Consolidate Excel Data
-- found: 2026-12-26 13:31 | INR 750.0-1250.0 hourly | bids: 14
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Visualization, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Clean-Consolidate-Excel-Data
-- I need my Excel data cleaned, standardized, and consolidated into a reliable, well-organized dataset
-
-## F8736 Premium Lifestyle E-Commerce Website Design
-- found: 2026-12-26 13:31 | GBP 250.0-750.0 fixed | bids: 168
-- skills: Content Management System (CMS), Web Design, Website Development
-- url: https://www.freelancer.com/projects/web-design/Premium-Lifestyle-Commerce-Website
-- Website Design Project Brief EVERNORTH LIVING Tagline: Better Living, Naturally. 1. Project Overv
-
-## F8735 STAR ERPNext Setup for Healthcare Integration
-- found: 2026-12-26 13:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Accounting, Sales, Payroll, Inventory Management, Data Integration, API Development
-- url: https://www.freelancer.com/projects/erpnext/ERPNext-Setup-for-Healthcare-Integration
-- I need an experienced Frappe ERPNext developer to set up ERPNext for a new multispeciality hospital.
