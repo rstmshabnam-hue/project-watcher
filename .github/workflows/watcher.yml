@@ -25,6 +25,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python watcher.py
+      - name: Small list for the project page
+        run: python export_inbox.py
       - name: Check jobs
         env:
           TELEGRAM_TOKEN: ${{ secrets.JOBS_TELEGRAM_TOKEN || secrets.TELEGRAM_TOKEN }}
@@ -40,6 +42,7 @@ jobs:
           git config user.name "watcher-bot"
           git config user.email "watcher-bot@users.noreply.github.com"
           git add seen.json || true
+          git add inbox.json 2>/dev/null || true
           git add jobs_seen.json 2>/dev/null || true
           git add freelance_seen.json 2>/dev/null || true
           git add freelance_inbox.md 2>/dev/null || true
