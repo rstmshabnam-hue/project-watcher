@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 12:31 Istanbul
+updated: 2026-12-29 13:32 Istanbul
+
+## F9478 Residential Floor Plan CAD Drafting
+- found: 2026-12-29 13:32 | USD 30.0-250.0 fixed | bids: 80
+- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Drafting, Building Design
+- url: https://www.freelancer.com/projects/2d-drafting/Residential-Floor-Plan-CAD-Drafting
+- I’m looking for an experienced architectural CAD designer to convert a fully dimensioned hand-drawn 
+
+## F9477 Content Editing and Transcription Support
+- found: 2026-12-29 13:32 | INR 750.0-1250.0 hourly | bids: 30
+- skills: Proofreading, Editing, Transcription, Article Writing, Article Rewriting, Blog Writing
+- url: https://www.freelancer.com/projects/copy-editing/Content-Editing-Transcription-Support
+- I need ongoing support with blog editing, copywriting, transcription, and document editing to keep m
+
+## F9476 New Year Greeting Message
+- found: 2026-12-29 13:32 | USD 15.0-25.0 hourly | bids: 17
+- skills: Copywriting, Proofreading, Marketing, Editing, Copy Typing, Creative Writing
+- url: https://www.freelancer.com/projects/content-creation/New-Year-Greeting-Message
+- I need a thoughtful New Year greeting message that feels engaging and meaningful. Please create poli
+
+## F9475 M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)
+- found: 2026-12-29 13:32 | USD 250.0-750.0 fixed | bids: 2
+- skills: Sales, Sales Management, Mergers and Acquisitions, Lead Generation, Appointment Setting, Business Development
+- url: https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow
+- Start by setting calls. Grow into closing them. We're hiring a salesperson who will start as our ap
+
+## F9474 Submit Construction Stormwater NOI
+- found: 2026-12-29 13:32 | USD 30.0-250.0 fixed | bids: 25
+- skills: Civil Engineering, Excavation, Construction, Construction Management, Sustainability, Permit Expediting
+- url: https://www.freelancer.com/projects/construction/Submit-Construction-Stormwater-NOI
+- I need a Notice of Intent (NOI) completed and submitted to the State environmental agency for stormw
+
+## F9473 Amazon & Flipkart Sales Growth
+- found: 2026-12-29 13:32 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Advertising, Product Descriptions, Order Processing, Inventory Management, Conversion Rate Optimization, Account Management
+- url: https://www.freelancer.com/projects/amazon/Amazon-Flipkart-Sales-Growth
+- I need ongoing management of my Amazon and Flipkart seller accounts, with equal attention on both ma
+
+## F9472 Sell Fintech Solutions to SMBs
+- found: 2026-12-29 13:32 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Marketing, Leads, Sales Management, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Sell-Fintech-Solutions-SMBs
+- I need a sales professional to help sell Alphaware Next Technologies’ fintech solutions to small and
+
+## F9471 Independent Cloud ERP Migration
+- found: 2026-12-29 13:32 | INR 12500.0-37500.0 fixed | bids: 27
+- skills: Cloud Computing, Microsoft Access, CRM, ERP, Database Administration, Database Programming
+- url: https://www.freelancer.com/projects/cloud/Independent-Cloud-ERP-Migration
+- I need to move the reports, documents, and user settings from my current Bullion ERP/CRM into an ind
+
+## F9470 STAR Copy Product Details into Excel
+- found: 2026-12-29 13:32 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Data Processing, Data Entry, Excel, Web Search, Microsoft Office, Data Cleansing
+- url: https://www.freelancer.com/projects/data-management/Copy-Product-Details-into-Excel
+- I need product details copied accurately into an Excel spreadsheet. Please organize the data clearly
+
+## F9469 Intune User, App & Access Management
+- found: 2026-12-29 13:32 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Microsoft Access, Microsoft Exchange, Microsoft, Windows Server, Cloud Security, IT Project Management
+- url: https://www.freelancer.com/projects/microsoft-365/Intune-User-App-Access-Management
+- I need Microsoft Intune configured to manage users, applications, and access permissions across a mi
+
+## F9468 Scan-to-Google Docs Typing
+- found: 2026-12-29 13:32 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Editing, Transcription, Word, Copy Typing, English Spelling
+- url: https://www.freelancer.com/projects/copy-typing/Scan-Google-Docs-Typing
+- I need scanned book pages transcribed accurately into Google Docs. The text should be copied from th
+
+## F9467 Test Readers Wanted
+- found: 2026-12-29 13:32 | GBP 20.0-250.0 fixed | bids: 7
+- skills: Book Review, Beta Reading
+- url: https://www.freelancer.com/projects/book-review/Test-Readers-Wanted
+- Test readers wanted: is this book hard to put down? I'm looking for people to read my non-fiction bo
 
 ## F9466 STAR Shopify Store Setup
 - found: 2026-12-29 12:31 | INR 5000.0-5500.0 fixed | bids: 120
@@ -4392,51 +4464,3 @@ updated: 2026-12-29 12:31 Istanbul
 - skills: Accounting, Sales, Payroll, Inventory Management, Data Integration, API Development
 - url: https://www.freelancer.com/projects/erpnext/ERPNext-Setup-for-Healthcare-Integration
 - I need an experienced Frappe ERPNext developer to set up ERPNext for a new multispeciality hospital.
-
-## F8734 Social Media Content Management
-- found: 2026-12-26 12:31 | INR 600.0-1500.0 fixed | bids: 31
-- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Instagram, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Management-40884046
-- I need ongoing social media management for Instagram and Facebook, including creating and scheduling
-
-## F8733 Sales-Focused Beauty Product Articles
-- found: 2026-12-26 12:31 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing/Sales-Focused-Beauty-Product-Articles
-- I need promotional articles for beauty and personal care products that are written to encourage more
-
-## F8732 Beginner Content Writers Wanted
-- found: 2026-12-26 12:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writers-Wanted-40884055
-- I need beginner content writers for ongoing writing work. Clear communication, good grammar, and the
-
-## F8731 Remote Customer Support Assistant Brazil
-- found: 2026-12-26 12:31 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: SQL, Customer Support, Virtual Assistant, Phone Support, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/conflict-resolution/Remote-Customer-Support-Assistant-Brazil
-- I need a remote assistant based in Brazil to handle customer service and follow-ups. You will commun
-
-## F8730 Convert English PDFs to Word
-- found: 2026-12-26 12:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Data Entry, Proofreading, Editing, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/indesign/Convert-English-PDFs-Word
-- I need English PDF files converted into editable Word documents. Please accurately transfer all text
-
-## F8729 Commission-Based Social Media Marketing
-- found: 2026-12-26 12:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Facebook Marketing, Google Plus, Social Media Marketing, Digital Marketing, Content Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/tiktok/Commission-Based-Social-Media-Marketing
-- I need social media marketing for my business services company, with TikTok and Facebook as the main
-
-## F8728 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-26 12:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40884087
-- I need clear, well-written English content, primarily for blog articles. You should be able to resea
-
-## F8727 Professional ATS-Friendly Resume Design and Formatting
-- found: 2026-12-26 12:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Data Entry, Proofreading, Transcription, PDF, Word, Resumes
-- url: https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design
-- I am looking for an experienced freelancer to create a professional, modern, and ATS-friendly resume
