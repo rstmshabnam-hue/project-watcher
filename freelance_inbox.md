@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 02:31 Istanbul
+updated: 2026-12-29 03:31 Istanbul
+
+## F9370 Half-Zip Tech Pack Design
+- found: 2026-12-29 03:31 | GBP 20.0-250.0 fixed | bids: 33
+- skills: Graphic Design, Fashion Design, Product Design, Pattern Making, Fashion Modeling, Sketching
+- url: https://www.freelancer.com/projects/technical-drawing-tech-pack/Half-Zip-Tech-Pack-Design
+- I need a detailed, production-ready tech pack created for a minimalist half-zip top as part of an up
+
+## F9369 STAR Joomla Training for Page Creation
+- found: 2026-12-29 03:31 | USD 2.0-8.0 hourly | bids: 60
+- skills: Graphic Design, Training, Joomla, CSS, Templates, HTML
+- url: https://www.freelancer.com/projects/training/Joomla-Training-for-Page-Creation
+- I need a Joomla 6.x expert to train me on creating and editing website pages. My focus is on basic t
+
+## F9368 STAR Enter Sales Invoices in Tally
+- found: 2026-12-29 03:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Sales Management
+- url: https://www.freelancer.com/projects/accounting/Enter-Sales-Invoices-Tally
+- I need sales invoices entered into Tally using paper or scanned invoices as the source documents. Ea
+
+## F9367 STAR Full-Stack AI Training Platform Development
+- found: 2026-12-29 03:31 | USD 8.0-15.0 hourly | bids: 89
+- skills: Full Stack Development, Cloud Development, Database Management, API Development, AI Model Development, AI Integration
+- url: https://www.freelancer.com/projects/full-stack-development/Full-Stack-Training-Platform-Development
+- I’m building AI training platforms and want to collaborate with a full-stack developer who can help 
+
+## F9366 Professional Mascot Redraw & Vector Artwork – EGGNORMUS Eggs
+- found: 2026-12-29 03:31 | AUD 30.0-250.0 fixed | bids: 83
+- skills: Graphic Design, Branding, Illustration, Photoshop Design, Creative Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/graphic-design/Professional-Mascot-Redraw-Vector
+- We are an Australian egg producer developing a new commercial egg brand called EGGNORMUS, specialisi
 
 ## F9365 STAR Tally Prime Voucher Data Entry
 - found: 2026-12-29 02:31 | INR 12500.0-37500.0 fixed | bids: 12
@@ -4350,39 +4380,3 @@ updated: 2026-12-29 02:31 Istanbul
 - skills: API, Automation, Chatbot, API Development, AI Chatbot, Chatbot Integration
 - url: https://www.freelancer.com/projects/automation/Build-WhatsApp-Automation
 - I need help creating or connecting WhatsApp automation. The work should include setting up a reliabl
-
-## F8640 STAR Convert Scanned PDFs to Word
-- found: 2026-12-26 02:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Data Entry, Excel, PDF, Word, Content Writing, Copy Editing
-- url: https://www.freelancer.com/projects/content-writing/Convert-Scanned-PDFs-Word
-- I need scanned PDFs converted into fully editable Microsoft Word documents. The files mainly contain
-
-## F8639 Contract Dispute Resolution
-- found: 2026-12-26 02:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Contract Management
-- url: https://www.freelancer.com/projects/contract-management/Contract-Dispute-Resolution
-- I need assistance resolving a contract dispute over an unpaid invoice. I want to get the full amount
-
-## F8638 Contract Dispute Resolution -- 2
-- found: 2026-12-26 02:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Legal, Contracts, Legal Research, Legal Writing, Conflict Resolution, Contract Management
-- url: https://www.freelancer.com/projects/contract-management/Contract-Dispute-Resolution-40883623
-- I need assistance resolving a contract dispute over an unpaid invoice. I want to get the full amount
-
-## F8637 Engaging Blog Article Writing
-- found: 2026-12-26 02:31 | USD 30.0-250.0 fixed | bids: 29
-- skills: Copywriting, Proofreading, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Article-Writing-40883625
-- I need a well-written blog post or article that is clear, engaging, and easy to read. Please create 
-
-## F8636 Write Clear, Engaging Content
-- found: 2026-12-26 02:31 | USD 30.0-250.0 fixed | bids: 28
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40883628
-- I need a skilled writer to create polished, engaging content based on my brief. The writing should b
-
-## F8635 Experienced English Children and Adults Self Help Books writer
-- found: 2026-12-26 02:31 | USD 2.0-8.0 hourly | bids: 10
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/writing/Experienced-English-Children-Adults-Self
-- Budget is strictly AUD$2/hr I need an experienced English-language writer to create a self-help book
