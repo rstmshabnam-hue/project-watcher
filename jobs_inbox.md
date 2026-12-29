@@ -1,5 +1,53 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 10:01 Istanbul
+updated: 2026-12-29 12:01 Istanbul
+
+## J1818 Kurumsal Satış Ve Pazarlama Uzmanı
+- RASYONEL DANIŞMANLIK VE DENETİM | Istanbul, Türkiye | LinkedIn remote | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505053999
+
+## J1817 Budget and Reporting Supervisor
+- Abdi Ibrahim Pharmaceuticals | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4506831596
+
+## J1816 Ekibimize Saha Satış Müdürü Arıyoruz!
+- KLN ASAV | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4481893257
+
+## J1815 Dijital Pazarlama Müşteri Kazanımı ve Yönetimi Uzmanı/Yetkilisi
+- DenizBank | Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505079017
+
+## J1814 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505071245
+
+## J1813 Kategori Uzmanı (Asian side)
+- Distribution Group | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505048889
+
+## J1812 B2B IT Satış ve Müşteri Geliştirme Uzmanı (SDR) (Asian side)
+- İBT - İstanbul Bilgi Teknolojileri | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505072202
+
+## J1811 Pharma Channel Key Account Manager
+- Randstad Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505070214
+
+## J1810 Kurumsal Satış Sorumlusu
+- Kahve Dünyası | Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4507013727
+
+## J1809 Sales Account Manager
+- Justsnap | Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4507007840
+
+## J1808 Regional Export Manager
+- go4Talent Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4507022131
+
+## J1807 Business Development Manager (Mobile Gaming)
+- Transsion | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-29 12:01
+- url: https://www.linkedin.com/jobs/view/4505058948
 
 ## J1806 Kurumsal Satış Yöneticisi
 - ÇATI TEKNOLOJİ | Istanbul, Türkiye | LinkedIn remote | found 2026-12-29 10:01
@@ -1152,51 +1200,3 @@ updated: 2026-12-29 10:01 Istanbul
 ## J1519 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
 - MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
 - url: https://www.linkedin.com/jobs/view/4503578724
-
-## J1518 Kıdemli Perakende & Mağaza Kanalları Geliştirme Uzmanı
-- EcoFlow Türkiye - BOEMAR | Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503574876
-
-## J1517 Satış Destek Uzmanı
-- KnoHu | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503579983
-
-## J1516 PROJE SATIŞ UZMANI
-- Gizli | Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503596008
-
-## J1515 Portföy Yöneticisi
-- Hedef Filo | Kâğıthane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4481883893
-
-## J1514 Commercial Specialist
-- Sanat Rayan Pars | صنعت رایان پارس | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4503587264
-
-## J1513 KOBİ Müşteri İlişkileri Yöneticisi - İstanbul Anadolu Yakası (Asian side)
-- Akbank | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-23 12:01
-- url: https://www.linkedin.com/jobs/view/4505903802
-
-## J1512 Yurtdışı Operasyon Uzmanı
-- Tat Gıda | Istanbul, Türkiye | LinkedIn | found 2026-12-23 10:01
-- url: https://www.linkedin.com/jobs/view/4503564738
-
-## J1511 Enterprise Sales & Business Development Manager
-- departman.ai | Istanbul, Türkiye | LinkedIn | found 2026-12-23 10:01
-- url: https://www.linkedin.com/jobs/view/4503590119
-
-## J1510 Key Account Manager
-- Pantum | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 06:01
-- url: https://www.linkedin.com/jobs/view/4505616240
-
-## J1509 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-23 04:01
-- url: https://www.linkedin.com/jobs/view/4503554441
-
-## J1508 Enterprise Account Executive
-- GGAtech | Istanbul, Türkiye | LinkedIn remote | found 2026-12-23 02:00
-- url: https://www.linkedin.com/jobs/view/4505455808
-
-## J1507 Dijital Pazarlama Sorumlusu (SEO) (Asian side)
-- Acibadem Healthcare Group | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 00:01
-- url: https://www.linkedin.com/jobs/view/4505157631

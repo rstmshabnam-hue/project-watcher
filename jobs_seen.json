@@ -2069,132 +2069,27 @@
 "li:4505068023": 1798527684,
 "li:4500650432": 1798527684,
 "li:4507015361": 1798527684,
-"li:4504782652": 1798527684
+"li:4504782652": 1798527684,
+"li:4505058948": 1798534885,
+"li:4507022131": 1798534885,
+"li:4507007840": 1798534885,
+"li:4507013727": 1798534885,
+"li:4505070214": 1798534885,
+"li:4505072202": 1798534885,
+"li:4505048889": 1798534885,
+"li:4505071245": 1798534885,
+"li:4505079017": 1798534885,
+"li:4507005863": 1798534885,
+"li:4481893257": 1798534885,
+"li:4507023014": 1798534885,
+"li:4506831596": 1798534885,
+"li:4505075288": 1798534885,
+"li:4505053999": 1798534885
 },
-"counter": 1806,
-"last_run": 1798527684.8152337,
+"counter": 1818,
+"last_run": 1798534885.2808406,
 "initialized": true,
 "sent": [
-{
-"num": "J1507",
-"title": "Dijital Pazarlama Sorumlusu (SEO)",
-"company": "Acibadem Healthcare Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505157631",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1797973271,
-"asian": true
-},
-{
-"num": "J1508",
-"title": "Enterprise Account Executive",
-"company": "GGAtech",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4505455808",
-"location": "Istanbul, Türkiye",
-"t": 1797980459,
-"asian": false
-},
-{
-"num": "J1509",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503554441",
-"location": "Greater Istanbul",
-"t": 1797987663,
-"asian": false
-},
-{
-"num": "J1510",
-"title": "Key Account Manager",
-"company": "Pantum",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4505616240",
-"location": "Istanbul, Türkiye",
-"t": 1797994866,
-"asian": false
-},
-{
-"num": "J1511",
-"title": "Enterprise Sales & Business Development Manager",
-"company": "departman.ai",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503590119",
-"location": "Istanbul, Türkiye",
-"t": 1798009267,
-"asian": false
-},
-{
-"num": "J1512",
-"title": "Yurtdışı Operasyon Uzmanı",
-"company": "Tat Gıda",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503564738",
-"location": "Istanbul, Türkiye",
-"t": 1798009267,
-"asian": false
-},
-{
-"num": "J1513",
-"title": "KOBİ Müşteri İlişkileri Yöneticisi - İstanbul Anadolu Yakası",
-"company": "Akbank",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505903802",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798016500,
-"asian": true
-},
-{
-"num": "J1514",
-"title": "Commercial Specialist",
-"company": "Sanat Rayan Pars | صنعت رایان پارس",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503587264",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1515",
-"title": "Portföy Yöneticisi",
-"company": "Hedef Filo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4481883893",
-"location": "Kâğıthane, Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1516",
-"title": "PROJE SATIŞ UZMANI",
-"company": "Gizli",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503596008",
-"location": "Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1517",
-"title": "Satış Destek Uzmanı",
-"company": "KnoHu",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503579983",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
-{
-"num": "J1518",
-"title": "Kıdemli Perakende & Mağaza Kanalları Geliştirme Uzmanı",
-"company": "EcoFlow Türkiye - BOEMAR",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503574876",
-"location": "Istanbul, Türkiye",
-"t": 1798016500,
-"asian": false
-},
 {
 "num": "J1519",
 "title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
@@ -5073,6 +4968,126 @@
 "url": "https://www.linkedin.com/jobs/view/4504782652",
 "location": "Istanbul, Türkiye",
 "t": 1798527684,
+"asian": false
+},
+{
+"num": "J1807",
+"title": "Business Development Manager (Mobile Gaming)",
+"company": "Transsion",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505058948",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1808",
+"title": "Regional Export Manager",
+"company": "go4Talent Consultancy",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507022131",
+"location": "Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1809",
+"title": "Sales Account Manager",
+"company": "Justsnap",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507007840",
+"location": "Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1810",
+"title": "Kurumsal Satış Sorumlusu",
+"company": "Kahve Dünyası",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507013727",
+"location": "Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1811",
+"title": "Pharma Channel Key Account Manager",
+"company": "Randstad Türkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505070214",
+"location": "Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1812",
+"title": "B2B IT Satış ve Müşteri Geliştirme Uzmanı (SDR)",
+"company": "İBT - İstanbul Bilgi Teknolojileri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505072202",
+"location": "Maltepe, Istanbul, Türkiye",
+"t": 1798534885,
+"asian": true
+},
+{
+"num": "J1813",
+"title": "Kategori Uzmanı",
+"company": "Distribution Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505048889",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798534885,
+"asian": true
+},
+{
+"num": "J1814",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505071245",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798534885,
+"asian": true
+},
+{
+"num": "J1815",
+"title": "Dijital Pazarlama Müşteri Kazanımı ve Yönetimi Uzmanı/Yetkilisi",
+"company": "DenizBank",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505079017",
+"location": "Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1816",
+"title": "Ekibimize Saha Satış Müdürü Arıyoruz!",
+"company": "KLN ASAV",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4481893257",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1817",
+"title": "Budget and Reporting Supervisor",
+"company": "Abdi Ibrahim Pharmaceuticals",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506831596",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798534885,
+"asian": false
+},
+{
+"num": "J1818",
+"title": "Kurumsal Satış Ve Pazarlama Uzmanı",
+"company": "RASYONEL DANIŞMANLIK VE DENETİM",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505053999",
+"location": "Istanbul, Türkiye",
+"t": 1798534885,
 "asian": false
 }
 ]
