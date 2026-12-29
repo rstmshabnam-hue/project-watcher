@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 15:31 Istanbul
+updated: 2026-12-29 16:32 Istanbul
+
+## F9512 Polish Product Photos for Online Listings
+- found: 2026-12-29 16:32 | USD 250.0-750.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Polish-Product-Photos-for-Online
+- I need product photos for food, beauty, or small items professionally edited for online shop or prod
+
+## F9511 Edit YA Romance Novel
+- found: 2026-12-29 16:32 | EUR 30.0-250.0 fixed | bids: 45
+- skills: Proofreading, Editing, Ghostwriting, Creative Writing, Copy Editing, Writing
+- url: https://www.freelancer.com/projects/copy-editing/Edit-Romance-Novel
+- I have written a YA contemporary romance novel of approximately 77,000 words and am looking for thor
+
+## F9510 Create Day 1 Spoken English Lesson
+- found: 2026-12-29 16:32 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Education & Tutoring, Speech Writing, Training Development, Educational Research, Instructional Design, Language Tutoring
+- url: https://www.freelancer.com/projects/education-tutoring/Create-Day-Spoken-English-Lesson
+- I need a Day 1 spoken English lesson for learners who know basic English but need speaking practice.
+
+## F9509 Startup Grant Funding Consultant Needed
+- found: 2026-12-29 16:32 | INR 5000.0-18000.0 fixed | bids: 3
+- skills: Business Plans, Business Analysis, Fundraising, Business Strategy, Startup Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/grant-writing/Startup-Grant-Funding-Consultant-Needed
+- **Requirement: Freelance Funding Consultant for Startup Company** We are looking for an experienced
+
+## F9508 Social Media Marketing Campaign
+- found: 2026-12-29 16:32 | USD 10.0-30.0 fixed | bids: 51
+- skills: Graphic Design, Twitter, Facebook Marketing, Advertising, Google Plus, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-creation/Social-Media-Marketing-Campaign-40888452
+- I need a marketing campaign focused on bringing in more customers through social media posts and ads
+
+## F9507 Classic Rock Synth Sound Capture
+- found: 2026-12-29 16:32 | EUR 30.0-250.0 fixed | bids: 28
+- skills: Audio Services, Music, Software Development, Sound Design, Audio Production, Audio Engineering
+- url: https://www.freelancer.com/projects/audio-engineering/Classic-Rock-Synth-Sound-Capture
+- I'm looking for an experienced synth programmer to capture existing famous synth sounds, specificall
+
+## F9506 Grow Instagram Post Engagement
+- found: 2026-12-29 16:32 | USD 30.0-50.0 fixed | bids: 33
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Grow-Instagram-Post-Engagement
+- I want to increase likes, views, and followers on my Instagram posts, focusing on both recent and fu
+
+## F9505 Car Expert, Online Consultations, Customer Advice
+- found: 2026-12-29 16:32 | USD 2.0-8.0 hourly | bids: 6
+- skills: Customer Support, Technical Writing, Automotive, Technical Support, Customer Service, Customer Experience
+- url: https://www.freelancer.com/projects/automotive/Car-Expert-Online-Consultations-Customer
+- I need expert support to advise customers and help diagnose vehicle problems for cars and SUVs. Advi
+
+## F9504 Copy PDF Text Into Word
+- found: 2026-12-29 16:32 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Copywriting, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copywriting/Copy-PDF-Text-Into-Word-40888462
+- I need regular selectable text copied from PDF files into a Microsoft Word document. Please preserve
+
+## F9503 STAR Copy Text From PDFs
+- found: 2026-12-29 16:32 | INR 400.0-750.0 hourly | bids: 11
+- skills: Data Entry, Excel, PDF, Word, Copy Typing, OCR
+- url: https://www.freelancer.com/projects/copy-typing/Copy-Text-From-PDFs-40888288
+- I need text copied from images or scanned PDFs into a Word or Google document. Please ensure the con
+
+## F9502 HOT STAR Job Application Coordinator
+- found: 2026-12-29 16:32 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Data Processing, Excel
+- url: https://www.freelancer.com/projects/data-processing/Job-Application-Coordinator
+- We are looking for a dedicated and organized candidate to manage daily job applications for our stud
+
+## F9501 Compose and Produce Authentic Traditional Indian Instrumental Music
+- found: 2026-12-29 16:32 | USD 79.0-80.0 fixed | bids: 1
+- skills: Music, Sound Design, Audio Production, Audio Mastering, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/music-production/Compose-Produce-Authentic-Traditional
+- Fixed budget – $80 USD for one completed track Project Description I am looking for a talented and
+
+## F9500 Editorial Christian Journal Interior Design
+- found: 2026-12-29 16:32 | USD 250.0-750.0 fixed | bids: 67
+- skills: Graphic Design, Illustrator, Typography, Illustration, Caricature & Cartoons, Visual Arts
+- url: https://www.freelancer.com/projects/book-design/Editorial-Christian-Journal-Interior
+- Creative Book & Journal Designer Wanted I am seeking a talented book designer to bring a 400-page C
+
+## F9499 Certified Trainer or Physical Therapist to Review a Strength Training Book for Women Over 50
+- found: 2026-12-29 16:32 | USD 10.0-30.0 fixed | bids: 1
+- skills: Health, Nutrition, Health Care Management, Fitness, Physical Fitness Training
+- url: https://www.freelancer.com/projects/health/Certified-Trainer-Physical-Therapist
+- I need a qualified expert to review the manuscript of a strength training book for women over 50. Th
 
 ## F9498 Facebook Ads for Book Sales
 - found: 2026-12-29 15:31 | INR 600.0-1500.0 fixed | bids: 28
@@ -4380,75 +4464,3 @@ updated: 2026-12-29 15:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
 - url: https://www.freelancer.com/projects/ai-art-creation/Maybelline-Makeup-Preview
 - I need an AI-generated before-and-after makeup preview featuring a Maybelline-inspired look. The tra
-
-## F8768 DRIPPINNFIRE IS LOOKING FOR AFFILIATE PARTNERS!
-- found: 2026-12-26 15:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Internet Marketing, SEO, Sales, Marketing, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/DRIPPINNFIRE-LOOKING-FOR-AFFILIATE
-- Are you good at marketing, creating content, driving traffic, or turning audiences into customers? 
-
-## F8767 STAR Fast Full Online Store Build
-- found: 2026-12-26 15:31 | EUR 8.0-30.0 fixed | bids: 131
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Payment Gateway Integration, Website Optimization
-- url: https://www.freelancer.com/projects/website-development/Fast-Full-Online-Store-Build
-- I need a complete online store built quickly for selling physical products that require shipping. Th
-
-## F8766 Sell Education Marketplace Website
-- found: 2026-12-26 15:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Website Design, Internet Marketing, Sales, Marketing, Education & Tutoring, Computer Science
-- url: https://www.freelancer.com/projects/sales/Sell-Education-Marketplace-Website
-- I am looking for someone from US, Europe based country who can sell my website. It's an education ba
-
-## F8765 Photo Retouching and Scenery Addition
-- found: 2026-12-26 15:31 | USD 10.0-30.0 fixed | bids: 19
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Visual Design
-- url: https://www.freelancer.com/projects/image-processing/Photo-Retouching-Scenery-Addition
-- I need an image edited to improve its overall quality through professional photo retouching. I also 
-
-## F8764 Children’s Story on Sharing
-- found: 2026-12-26 15:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Illustration, Creative Writing
-- url: https://www.freelancer.com/projects/writing-tutoring/Children-Story-Sharing
-- I need an engaging educational children’s story centered on kindness and good behavior, with a clear
-
-## F8763 Tennis Event Assistant Needed in Marrakesh
-- found: 2026-12-26 15:31 | USD 8.0-15.0 hourly | bids: 4
-- skills: Virtual Assistant, English Spelling
-- url: https://www.freelancer.com/projects/english-spelling/Tennis-Event-Assistant-Needed-Marrakesh
-- I need a reliable person based in or near Marrakesh to attend a tennis event for 6 days, starting to
-
-## F8762 STAR Accurate Data Entry Required
-- found: 2026-12-26 15:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Accurate-Data-Entry-Required
-- I need data entered accurately and efficiently. Please ensure all information is transferred careful
-
-## F8761 STAR Israeli GDS & Flight API Research
-- found: 2026-12-26 15:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Research, Web Search, Business Analysis, Market Research, Internet Research, API
-- url: https://www.freelancer.com/projects/api/Israeli-GDS-Flight-API-Research
-- I need someone from Israel or other part of world to do research, OSINT and help our business find r
-
-## F8760 Rewrite SEO Category Page Content for artificial plants webshop
-- found: 2026-12-26 15:31 | EUR 30.0-250.0 fixed | bids: 48
-- skills: Copywriting, Content Writing, SEO Auditing, Content Strategy, SEO Writing, Content Development
-- url: https://www.freelancer.com/projects/content-development/Rewrite-SEO-Category-Page-Content
-- I need the English content on my webshop category pages rewritten to replace existing AI-generated c
-
-## F8759 Broker Needed to Sell AI Platform
-- found: 2026-12-26 15:31 | INR 1500.0-12500.0 fixed | bids: 1
-- skills: Sales, Marketing, Sales Promotion, Business Development
-- url: https://www.freelancer.com/projects/sales/Broker-Needed-Sell-Platform
-- Looking for an Experienced Sales Broker to Sell My AI-Powered Software Project – 10% Commission on S
-
-## F8758 AI Blog Writing System Setup
-- found: 2026-12-26 15:31 | USD 10.0-30.0 fixed | bids: 33
-- skills: SEO, Content Strategy, Blog Writing, Content Management System (CMS), Content Development, AI Model Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Blog-Writing-System-Setup
-- I need someone who has used and can develop blog writing system for our two websites that gives high
-
-## F8757 HOT STAR Industrial Electrical Automation Engineer Needed
-- found: 2026-12-26 15:31 | INR 37500.0-75000.0 fixed | bids: 0
-- skills: Troubleshooting, Technical Support, Automation, Programming Help, PLC, Siemens NX
-- url: https://www.freelancer.com/projects/automation/Industrial-Electrical-Automation
-- We are looking for an experienced and proactive Electrical and Automation Engineer to join our team.
