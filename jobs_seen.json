@@ -2062,22 +2062,13 @@
 "li:4491133471": 1798484471,
 "li:4484023649": 1798484471,
 "li:4506804263": 1798498863,
-"li:4501696321": 1798506061
+"li:4501696321": 1798506061,
+"li:4505060083": 1798520470
 },
-"counter": 1799,
-"last_run": 1798513277.1167583,
+"counter": 1800,
+"last_run": 1798520470.608821,
 "initialized": true,
 "sent": [
-{
-"num": "J1500",
-"title": "E-Ticaret Marketing & Growth Yöneticisi",
-"company": "Mim And More",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503520121",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1797958894,
-"asian": false
-},
 {
 "num": "J1501",
 "title": "Oto Boya Ustası",
@@ -5066,6 +5057,16 @@
 "url": "https://www.linkedin.com/jobs/view/4501696321",
 "location": "Antalya, Türkiye",
 "t": 1798506061,
+"asian": false
+},
+{
+"num": "J1800",
+"title": "Turkey BD Team Lead-Istanbul",
+"company": "Alibaba Cloud",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505060083",
+"location": "İstanbul, Türkiye",
+"t": 1798520470,
 "asian": false
 }
 ]

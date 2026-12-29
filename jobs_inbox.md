@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 06:01 Istanbul
+updated: 2026-12-29 08:01 Istanbul
+
+## J1800 Turkey BD Team Lead-Istanbul
+- Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2026-12-29 08:01
+- url: https://www.linkedin.com/jobs/view/4505060083
 
 ## J1799 Satış Elemanı
 - Tbtdata | Antalya, Türkiye | LinkedIn remote | found 2026-12-29 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-29 06:01 Istanbul
 ## J1501 Oto Boya Ustası (Asian side)
 - Eurorepar Otofix Car | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
 - url: https://www.linkedin.com/jobs/view/4503525429
-
-## J1500 E-Ticaret Marketing & Growth Yöneticisi
-- Mim And More | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
-- url: https://www.linkedin.com/jobs/view/4503520121
