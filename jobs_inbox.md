@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 18:01 Istanbul
+updated: 2026-12-29 20:01 Istanbul
+
+## J1847 Satış Operasyonları Müdürü ( Gıda) (Asian side)
+- Cresco Human Resources Management & Consultancy Ltd. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-29 20:01
+- url: https://www.linkedin.com/jobs/view/4507049643
+
+## J1846 Telematics Key Account Sales Manager (Asian side)
+- Trio Mobil | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-29 20:01
+- url: https://www.linkedin.com/jobs/view/4507057549
 
 ## J1845 Satış Uzmanı
 - Seoperf | Istanbul, Türkiye | LinkedIn remote | found 2026-12-29 18:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-29 18:01 Istanbul
 ## J1548 Fotoğrafçı
 - FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
 - url: https://www.linkedin.com/jobs/view/4503825067
-
-## J1547 Area Sales Manager
-- Geberit Türkiye | Greater Istanbul | LinkedIn | found 2026-12-23 20:01
-- url: https://www.linkedin.com/jobs/view/4496299732
-
-## J1546 Satış ve İş Geliştirme Yöneticisi
-- Craft Ajans | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
-- url: https://www.linkedin.com/jobs/view/4503809536

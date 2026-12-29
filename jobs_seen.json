@@ -2112,32 +2112,14 @@
 "li:4506810828": 1798556480,
 "li:4507027654": 1798556480,
 "li:4505073089": 1798556480,
-"li:4507054168": 1798556480
+"li:4507054168": 1798556480,
+"li:4507057549": 1798563696,
+"li:4507049643": 1798563696
 },
-"counter": 1845,
-"last_run": 1798556480.3227236,
+"counter": 1847,
+"last_run": 1798563696.238951,
 "initialized": true,
 "sent": [
-{
-"num": "J1546",
-"title": "Satış ve İş Geliştirme Yöneticisi",
-"company": "Craft Ajans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503809536",
-"location": "Kagithane, Istanbul, Türkiye",
-"t": 1798045276,
-"asian": false
-},
-{
-"num": "J1547",
-"title": "Area Sales Manager",
-"company": "Geberit Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4496299732",
-"location": "Greater Istanbul",
-"t": 1798045276,
-"asian": false
-},
 {
 "num": "J1548",
 "title": "Fotoğrafçı",
@@ -5117,6 +5099,26 @@
 "location": "Istanbul, Türkiye",
 "t": 1798556480,
 "asian": false
+},
+{
+"num": "J1846",
+"title": "Telematics Key Account Sales Manager",
+"company": "Trio Mobil",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507057549",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798563696,
+"asian": true
+},
+{
+"num": "J1847",
+"title": "Satış Operasyonları Müdürü ( Gıda)",
+"company": "Cresco Human Resources Management & Consultancy Ltd.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507049643",
+"location": "Ümraniye, Istanbul, Türkiye",
+"t": 1798563696,
+"asian": true
 }
 ]
 }
