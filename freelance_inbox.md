@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 01:31 Istanbul
+updated: 2026-12-30 02:33 Istanbul
+
+## F9617 UK Company Setup and Bank Account
+- found: 2026-12-30 02:33 | USD 30.0-250.0 fixed | bids: 7
+- skills: Tax Compliance, Business Strategy, Business Consulting, Financial Consulting, Business Plan Writing, Business Development
+- url: https://www.freelancer.com/projects/business-consultant/Company-Setup-Bank-Account
+- I need to register a United Kingdom company for an online business or e-commerce operation and arran
+
+## F9616 Wikipedia Biography Page Creation
+- found: 2026-12-30 02:33 | USD 30.0-250.0 fixed | bids: 35
+- skills: Copywriting, Research, Editing, Article Writing, Research Writing, Wikipedia
+- url: https://www.freelancer.com/projects/article-writing/Wikipedia-Biography-Page-Creation
+- I need a Wikipedia page created for a person or public figure. The article should be written in a ne
+
+## F9615 Family Photo Enhancement
+- found: 2026-12-30 02:33 | USD 10.0-30.0 fixed | bids: 72
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Enhancement-40889062
+- I need two family photos edited with specific enhancements. I want to have them made into canvas pic
+
+## F9614 Bilingual B2B Appointment Setting Assistant
+- found: 2026-12-30 02:33 | USD 2.0-8.0 hourly | bids: 2
+- skills: Sales, Phone Support, Market Research, Customer Service, Time Management, Lead Generation
+- url: https://www.freelancer.com/projects/customer-service/Bilingual-Appointment-Setting-Assistant
+- Bilingual business development assistant (Spanish/English), hourly, remote. NEXO Elite Global LLC is
+
+## F9613 send on off status of a switch to microcontroller switch->on/off - - bluetooth -- microcontroller
+- found: 2026-12-30 02:33 | CAD 10.0-30.0 fixed | bids: 4
+- skills: Microcontroller, Arduino, Bluetooth Low Energy (BLE)
+- url: https://www.freelancer.com/projects/microcontroller/send-off-status-switch-microcontroller
+- I need a simple student-project design that sends an ON/OFF switch status over Bluetooth to another 
+
+## F9612 Validación estadística de los criterios de aprobación de proveedores
+- found: 2026-12-30 02:33 | USD 30.0-250.0 fixed | bids: 28
+- skills: Statistical Analysis, Data Analytics, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Validaci-estad-stica-los-criterios
+- Objetivo del proyecto: Determinar, con evidencia estadística, si los umbrales y reglas de decisión a
+
+## F9611 STAR Move small school uniform shop from BigCommerce to Shopify + simple website pages
+- found: 2026-12-30 02:33 | AUD 250.0-750.0 fixed | bids: 216
+- skills: Website Design, eCommerce, HTML, Shopify Templates, BigCommerce, Shopify
+- url: https://www.freelancer.com/projects/cloudflare/Move-small-school-uniform-shop
+- Budget: Fixed price, $250–$750 AUD Description: We're a volunteer-run school Parents & Citizens as
 
 ## F9610 Subtle Double Chin Photo Edit -- 2
 - found: 2026-12-30 01:31 | GBP 10.0-20.0 fixed | bids: 42
@@ -4470,81 +4512,3 @@ updated: 2026-12-30 01:31 Istanbul
 - skills: Project Management, Software Architecture, Software Development, Database Development, Web Development, Full Stack Development
 - url: https://www.freelancer.com/projects/full-stack-development/Estimate-Private-Business-Collaboration
 - I am seeking an experienced full-stack developer or development team to provide a comprehensive deve
-
-## F8865 Find Buyers for Writing Projects
-- found: 2026-12-27 02:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Research Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Find-Buyers-for-Writing-Projects
-- I need help bringing in serious, genuine clients who require document-writing and professional writi
-
-## F8864 Expert Event Speakers Needed
-- found: 2026-12-27 02:31 | USD 750.0-1500.0 fixed | bids: 6
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Business Consulting, Public Speaking
-- url: https://www.freelancer.com/projects/public-speaking/Expert-Event-Speakers-Needed
-- I'm organizing an event and need to find expert speakers on interesting, non-lifestyle or motivation
-
-## F8863 Set Up Custom Business Email
-- found: 2026-12-27 02:31 | USD 30.0-250.0 fixed | bids: 44
-- skills: Website Management, Web Hosting, Email Marketing, Email Handling, Email Developer, Domain Research
-- url: https://www.freelancer.com/projects/email-marketing/Set-Custom-Business-Email
-- I need a custom business email account created using my own domain. Please handle the setup so the e
-
-## F8862 Press Release for New Service - SEO and Backlinks and Guest posts
-- found: 2026-12-27 02:31 | GBP 20.0-250.0 fixed | bids: 35
-- skills: Copywriting, Internet Marketing, SEO, Article Writing, Public Relations, Press Releases
-- url: https://www.freelancer.com/projects/content-writing/Press-Release-for-New-Service
-- DO NOT ASK BUDGET - PLEASE GIVE YOUR PRICES AND NUMBER OF LINKS I need a compelling press release 
-
-## F8861 I am looking for Marketing Expert.
-- found: 2026-12-27 01:31 | USD 8.0-15.0 hourly | bids: 17
-- skills: Internet Marketing, Facebook Marketing
-- url: https://www.freelancer.com/projects/internet-marketing/looking-for-Marketing-Expert-40884383
-- More details: Is this project for business or personal use? Personal What information should succes
-
-## F8860 STAR Premium Shopify Pre-Launch Website
-- found: 2026-12-27 01:31 | AUD 30.0-250.0 fixed | bids: 170
-- skills: Website Design, HTML, Shopify Templates, Shopify, Email Marketing, Shopify Development
-- url: https://www.freelancer.com/projects/web-design/Premium-Shopify-Pre-Launch-Website
-- I need a simple, premium-looking Shopify pre-launch website for an India-based home and lifestyle br
-
-## F8859 History Report Specialist
-- found: 2026-12-27 01:31 | GBP 10.0-15.0 hourly | bids: 43
-- skills: Research, Technical Writing, Report Writing, Research Writing, History, Content Writing
-- url: https://www.freelancer.com/projects/writing/History-Report-Specialist
-- I need help writing a report or summary on a history or social studies topic. Ideal skills and exp
-
-## F8858 Convert Handwritten Notes to Word
-- found: 2026-12-27 01:31 | EUR 250.0-750.0 fixed | bids: 33
-- skills: Copywriting, Data Entry, Proofreading, Editing, Transcription, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40884777
-- I need handwritten notes or pages converted into a clear, well-organized Microsoft Word document. Pl
-
-## F8857 Grow Local Business on Pinterest
-- found: 2026-12-27 01:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Internet Marketing, Twitter, Branding, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Grow-Local-Business-Pinterest
-- I need support using Pinterest to promote my local service business. The work should help build a pr
-
-## F8856 Create Amazon FBA Shipment Plan
-- found: 2026-12-27 01:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Logistics, Inventory Management, Product Management, Sales Management, Shipping, Packaging Design
-- url: https://www.freelancer.com/projects/amazon-fba/Create-Amazon-FBA-Shipment-Plan
-- I need an Amazon US FBA shipment plan created in Seller Central for five GTIN products, totaling 495
-
-## F8855 Create Graduate Business Resume
-- found: 2026-12-27 01:31 | EUR 12.0-18.0 hourly | bids: 35
-- skills: Proofreading, Editing, Research Writing, Resumes, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/content-writing/Create-Graduate-Business-Resume
-- I need a new, polished resume for a student or recent graduate applying for office or business roles
-
-## F8854 Entry level content writing and blog writing task
-- found: 2026-12-27 01:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Copywriting, Marketing, Article Writing, Article Rewriting, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writing-blog-40884786
-- I need entry-level content and blog articles focused on Business and marketing. The writing should b
-
-## F8853 Native English Client Interview Representative
-- found: 2026-12-27 01:31 | USD 8.0-15.0 hourly | bids: 11
-- skills: Virtual Assistant, Software Development, Customer Service, Interviewing, Voice Over, Public Speaking
-- url: https://www.freelancer.com/projects/zoom/Native-English-Client-Interview
-- We are looking for native English guy who can conduct interview with our customers. I co-founded LLC
