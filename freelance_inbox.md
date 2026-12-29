@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 16:32 Istanbul
+updated: 2026-12-29 17:31 Istanbul
+
+## F9521 Portrait Retouching and Background Editing
+- found: 2026-12-29 17:31 | USD 25.0-50.0 hourly | bids: 26
+- skills: Graphic Design, Photoshop, Photoshop Design, Adobe Lightroom, Image Processing, Image Consultation
+- url: https://www.freelancer.com/projects/image-processing/Portrait-Retouching-Background-Editing
+- I need photos retouched with light touch-ups, including skin smoothing and brightness adjustments, t
+
+## F9520 Transparent Background Portrait Editing
+- found: 2026-12-29 17:31 | INR 400.0-750.0 hourly | bids: 25
+- skills: Graphic Design, Photoshop, Photoshop Design, Image Processing, Image Consultation, Digital Art
+- url: https://www.freelancer.com/projects/background-removal/Transparent-Background-Portrait-Editing
+- I need the backgrounds removed from people or portrait photos and replaced with a transparent backgr
+
+## F9519 Drive Personal Care Sales Online
+- found: 2026-12-29 17:31 | INR 1500.0-12500.0 fixed | bids: 20
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Personal-Care-Sales-Online
+- I need a digital marketing strategy and execution support for my personal care start-up, focused on 
+
+## F9518 Statutory Auditor Needed for Hyderabad Company
+- found: 2026-12-29 17:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Accounting, Finance, Intuit QuickBooks, Tax, Financial Analysis, Tax Compliance
+- url: https://www.freelancer.com/projects/financial-accounting/Statutory-Auditor-Needed-for-Hyderabad
+- Practising Chartered Accountant (India) needed for yearly statutory audit of a company We are a sma
+
+## F9517 Editing and Proofreading Support
+- found: 2026-12-29 17:31 | CAD 250.0-750.0 fixed | bids: 36
+- skills: Proofreading, Editing, Content Writing, English Spelling, English Grammar, Copy Editing
+- url: https://www.freelancer.com/projects/content-writing/Editing-Proofreading-Support
+- I need help editing written content to improve its overall quality. Please review the material caref
+
+## F9516 STAR ADHD Resource and Product Website
+- found: 2026-12-29 17:31 | INR 1500.0-12500.0 fixed | bids: 76
+- skills: JavaScript, CSS, eCommerce, HTML, Payment Gateway Integration, Backend Development
+- url: https://www.freelancer.com/projects/web-design/ADHD-Resource-Product-Website
+- I'm looking to create a comprehensive website dedicated to ADHD and Autism resources, self-reflectio
+
+## F9515 STAR AI-Powered Medical Document Processing Website
+- found: 2026-12-29 17:31 | INR 1500.0-12500.0 fixed | bids: 34
+- skills: Python, Artificial Intelligence, Server to Server Facebook API Integration, NLP, Generative AI, Streamlit
+- url: https://www.freelancer.com/projects/python/Powered-Medical-Document-Processing
+- Project Title: AI-Powered Medical Document Processing Tool ##Project Overview I am looking for an 
+
+## F9514 STAR Automate AWS Container Deployments
+- found: 2026-12-29 17:31 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Linux, Cloud Computing, Amazon Web Services, Hadoop, Docker, AWS Lambda
+- url: https://www.freelancer.com/projects/amazon-web-services/Automate-AWS-Container-Deployments
+- I need to automate deployment of a container-based application to our existing AWS services. The wor
+
+## F9513 STAR Configure 3 AI Agents Using Claude Code, OpenAI & n8n
+- found: 2026-12-29 17:31 | AUD 30.0-250.0 fixed | bids: 86
+- skills: OpenAI, AI Chatbot Development, AI Model Development, AI Agents, Claude (Anthropic), AI Agent Swarms
+- url: https://www.freelancer.com/projects/ai-automation/Configure-Agents-Using-Claude-Code
+- We are looking for an experienced AI automation developer to configure and integrate three specialis
 
 ## F9512 Polish Product Photos for Online Listings
 - found: 2026-12-29 16:32 | USD 250.0-750.0 fixed | bids: 53
@@ -4416,51 +4470,3 @@ updated: 2026-12-29 16:32 Istanbul
 - skills: Painting, Corel Painter, Drawing Artist
 - url: https://www.freelancer.com/projects/painting/Hand-paint-black-white-painting
 - Looking for an illustrator: 20 hand-drawn black & white illustrations for a memoir I'm a Slovak aut
-
-## F8776 Global Yachting Backlinks
-- found: 2026-12-26 16:32 | USD 8.0-15.0 hourly | bids: 68
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Global-Yachting-Backlinks
-- I'm looking for high-quality backlinks to improve my search rankings. These backlinks should be from
-
-## F8775 Correct Scraped Word Document
-- found: 2026-12-26 16:32 | USD 2.0-450.0 hourly | bids: 17
-- skills: Proofreading, Editing, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Correct-Scraped-Word-Document
-- I need a scraped Microsoft Word document checked against a separate correct Word document. Please id
-
-## F8774 STAR Convert PDF Tables and Forms
-- found: 2026-12-26 16:32 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Tables-Forms
-- I need documents with tables and forms converted from PDF to Microsoft Word. Please recreate the tab
-
-## F8773 Meta Ads Campaigns for Product Sales
-- found: 2026-12-26 16:32 | INR 2000.0-10000.0 fixed | bids: 33
-- skills: Internet Marketing, SEO, Google Adwords, Advertising, Conversion Rate Optimization, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Campaigns-for-Product
-- I need Meta Ads campaigns focused on generating more product sales. This includes setting up and opt
-
-## F8772 Iraq Brand Awareness Campaign Strategy
-- found: 2026-12-26 16:32 | USD 500.0-5000.0 fixed | bids: 23
-- skills: Internet Marketing, Marketing, Advertising, Business Analysis, Market Research, Marketing Strategy
-- url: https://www.freelancer.com/projects/brand-management/Iraq-Brand-Awareness-Campaign-Strategy
-- Looking for a Professional Marketing Agency or Team Specialized in Brand Building and Advertising Ca
-
-## F8771 Corporate Sales Kit for QA Services
-- found: 2026-12-26 16:32 | USD 10.0-30.0 fixed | bids: 18
-- skills: Graphic Design, Sales, Marketing, Corporate Identity, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/graphic-design/Corporate-Sales-Kit-for-Services
-- I need a polished, professional corporate sales kit for my IT software testing company, designed to 
-
-## F8770 Copy tayping
-- found: 2026-12-26 16:32 | USD 30.0-250.0 fixed | bids: 46
-- skills: Copywriting, Proofreading, Editing, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/ai-content-writing/Copy-tayping
-- I need engaging, well-structured blog posts focused on Technology and AI. Content should be AI-assis
-
-## F8769 AI Maybelline Makeup Preview
-- found: 2026-12-26 16:32 | USD 750.0-1500.0 fixed | bids: 70
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, AI Art Creation, AI Content Creation
-- url: https://www.freelancer.com/projects/ai-art-creation/Maybelline-Makeup-Preview
-- I need an AI-generated before-and-after makeup preview featuring a Maybelline-inspired look. The tra
