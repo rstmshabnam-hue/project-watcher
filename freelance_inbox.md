@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 22:31 Istanbul
+updated: 2026-12-29 23:31 Istanbul
+
+## F9590 Shopify Email, Metafields & SEO Setup
+- found: 2026-12-29 23:31 | USD 30.0-250.0 fixed | bids: 145
+- skills: Internet Marketing, SEO, Link Building, Marketing, Shopify Templates, Shopify
+- url: https://www.freelancer.com/projects/shopify-site/Shopify-Email-Metafields-SEO-Setup
+- I need my Shopify store email configured so email marketing works properly. I also need help improvi
+
+## F9589 Primavera P6 Job Interview Training
+- found: 2026-12-29 23:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Project Management, Engineering, Project Scheduling, Risk Management, Time Management, Agile Project Management
+- url: https://www.freelancer.com/projects/project-management/Primavera-Job-Interview-Training
+- I need practical Primavera P6 training to prepare for a job interview or day-to-day work on engineer
+
+## F9588 Research Collaborator Needed --- 011
+- found: 2026-12-29 23:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
+- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40888886
+- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
+
+## F9587 Create or Update Primavera P6 Schedule
+- found: 2026-12-29 23:31 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Project Management, C# Programming, Research Writing, Project Scheduling, Risk Management, Time Management
+- url: https://www.freelancer.com/projects/project-planning/Create-Update-Primavera-Schedule
+- I need support creating or updating a project schedule in Primavera P6. The schedule should be well 
+
+## F9586 STAR Convert PDF Documents into Microsoft Word
+- found: 2026-12-29 23:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/data-entry/Convert-PDF-Documents-into-Microsoft
+- Project Description: I am looking for a reliable freelancer to convert PDF documents into editable M
+
+## F9585 Romance Stories With Original Images
+- found: 2026-12-29 23:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Ghostwriting, Illustration, Fiction, Creative Writing, Content Writing, Content Creation
+- url: https://www.freelancer.com/projects/illustration/Romance-Stories-With-Original-Images
+- I need engaging romance or drama stories created for readers of all ages, along with original images
+
+## F9584 Reader Enthusiast 31 - 7
+- found: 2026-12-29 23:31 | USD 10.0-30.0 fixed | bids: 20
+- skills: Research, Proofreading, Editing, Education & Tutoring, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/english-tutoring/Reader-Enthusiast
+- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
+
+## F9583 Volunteer Fire Department Financial Audit
+- found: 2026-12-29 23:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Accounting, Financial Research, Finance, Business Analysis, Audit, Data Analysis
+- url: https://www.freelancer.com/projects/audit/Volunteer-Fire-Department-Financial
+- I need a comprehensive audit of a volunteer fire department focused primarily on financial integrity
+
+## F9582 Accurate Customer Data Entry
+- found: 2026-12-29 23:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Article Writing, Book Writing, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Accurate-Customer-Data-Entry-40888907
+- I need customer or contact details entered accurately into my system. Please ensure all information 
+
+## F9581 Google Ads Setup for B2B Leads
+- found: 2026-12-29 23:31 | INR 600.0-1500.0 fixed | bids: 17
+- skills: Internet Marketing, SEO, Google Adwords, Search Engine Marketing, Digital Marketing, Keyword Research
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Leads-40888899
+- Google Ads Expert Needed to Set Up and Manage Campaign for B2B I am looking for an experienced Goog
+
+## F9580 Human Edit YA Paranormal Novel
+- found: 2026-12-29 23:31 | USD 250.0-300.0 fixed | bids: 46
+- skills: Proofreading, Editing, Publishing, Copy Editing, Microsoft Word
+- url: https://www.freelancer.com/projects/copy-editing/Human-Edit-Paranormal-Novel
+- I am looking for professional human copyediting and proofreading for my completed young adult parano
 
 ## F9579 Urgent VirtualBox / Linux Independent QA Observer — $25 Fixed Price
 - found: 2026-12-29 22:31 | USD 10.0-25.0 fixed | bids: 21
@@ -4410,69 +4476,3 @@ updated: 2026-12-29 22:31 Istanbul
 - skills: User Interface / IA, Web Development, Full Stack Development, Backend Development, Frontend Development, Database Management
 - url: https://www.freelancer.com/projects/full-stack-development/Weight-Management
 - I need a full-stack developer to build both the customer-facing pages and the behind-the-scenes syst
-
-## F8844 Bright & Airy Wedding Photo Edits
-- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 90
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Bright-Airy-Wedding-Photo-Edits
-- I'm looking for a skilled photo editor to enhance my wedding photos with a bright and airy style. 
-
-## F8843 Beginner Content Writing Opportunities
-- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/writing/Beginner-Content-Writing-Opportunities-40884666
-- I need beginner-friendly content writing support for an upcoming project. Please provide clear, well
-
-## F8842 Clear Lime Functional Beverage Formulation
-- found: 2026-12-26 22:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Research, Product Sourcing, Testing / QA, Scientific Research, Chemical Engineering, Microbiology
-- url: https://www.freelancer.com/projects/technical-documentation/Clear-Lime-Functional-Beverage
-- Title: Beverage Formulation Specialist – R&D, Stability Testing & Commercial Production We are look
-
-## F8841 Traditional Astrology Brochure Design
-- found: 2026-12-26 22:31 | INR 700.0-3000.0 fixed | bids: 19
-- skills: Graphic Design, Photoshop, Marketing, Branding, Adobe InDesign, Brochure Design
-- url: https://www.freelancer.com/projects/print-design/Traditional-Astrology-Brochure-Design
-- I need my ready brochure content designed into a professional, attractive A4 astrology consultation 
-
-## F8840 Magical Cloud Kingdom Children’s Story
-- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Editing, Publishing, Ghostwriting, Illustration, Fiction, Book Writing
-- url: https://www.freelancer.com/projects/editing/Magical-Cloud-Kingdom-Children-Story
-- I need an original, engaging children’s story for readers ages 9–12, set in a kingdom in the clouds.
-
-## F8839 Write a Kindness Story for Children
-- found: 2026-12-26 22:31 | USD 250.0-750.0 fixed | bids: 31
-- skills: Editing, Publishing, Ghostwriting, Illustration, Article Writing, Book Writing
-- url: https://www.freelancer.com/projects/book-writing/Write-Kindness-Story-for-Children
-- I need an engaging children’s story for readers ages 9–12 centered on sharing, with the key message 
-
-## F8838 Incentive-Based Share Market Client Acquisition
-- found: 2026-12-26 22:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Sales, Facebook Marketing, Marketing, Social Media Marketing, Customer Service, Account Management
-- url: https://www.freelancer.com/projects/lead-generation/Incentive-Based-Share-Market-Client
-- I run a licensed share market office and need incentive-based freelancers to help grow our client ba
-
-## F8837 Staffing Associate Recruiter
-- found: 2026-12-26 22:31 | USD 2.0-8.0 hourly | bids: 15
-- skills: Data Entry, Human Resources, Recruitment, English Spelling, English Grammar, Time Management
-- url: https://www.freelancer.com/projects/human-resources/Staffing-Recruiter
-- I need an organized, tech–savvy assistant who can take in day-to-day tasks and keep staffing moving 
-
-## F8836 Healthcare Patient Outcomes Reporting
-- found: 2026-12-26 22:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Statistics, Research Writing, Health, Statistical Analysis, Data Analytics, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Healthcare-Patient-Outcomes-Reporting
-- I need healthcare data analytics support to create clear, accurate patient care and outcomes reports
-
-## F8835 Python developer for offline crypto backtesting
-- found: 2026-12-26 22:31 | USD 249.0-250.0 fixed | bids: 50
-- skills: Python, Software Architecture, Statistics, Financial Analysis, Statistical Analysis, Data Science
-- url: https://www.freelancer.com/projects/backtesting/Python-developer-for-offline-crypto
-- I'm looking for a Python developer to backtest six crypto spot strategies across 380 configurations.
-
-## F8834 HOT STAR Data entry work
-- found: 2026-12-26 22:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Data-entry-work-40884687
-- I need customer or contact details entered accurately into an online form or database. Please ensure
