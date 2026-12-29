@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 20:01 Istanbul
+updated: 2026-12-29 22:01 Istanbul
+
+## J1849 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-29 22:01
+- url: https://www.linkedin.com/jobs/view/4505305583
+
+## J1848 Sales Manager – Keep Me Akıllı Yüzük
+- Pusula Kurumsal İş Çözümleri | Greater Istanbul | LinkedIn | found 2026-12-29 22:01
+- url: https://www.linkedin.com/jobs/view/4505302662
 
 ## J1847 Satış Operasyonları Müdürü ( Gıda) (Asian side)
 - Cresco Human Resources Management & Consultancy Ltd. | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-29 20:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-29 20:01 Istanbul
 ## J1550 Satış Uzmanı (Asian side)
 - BOEMAR Grup | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
 - url: https://www.linkedin.com/jobs/view/4503576742
-
-## J1549 Senior Account Executive – Public Sector
-- Genesys | Greater Istanbul | LinkedIn remote | found 2026-12-23 20:01
-- url: https://www.linkedin.com/jobs/view/4504902519
-
-## J1548 Fotoğrafçı
-- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-23 20:01
-- url: https://www.linkedin.com/jobs/view/4503825067
