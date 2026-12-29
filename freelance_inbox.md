@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 06:31 Istanbul
+updated: 2026-12-29 07:31 Istanbul
+
+## F9388 Lead Generation Representative – Property Management
+- found: 2026-12-29 07:31 | USD 8.0-15.0 hourly | bids: 8
+- skills: Internet Marketing, Data Entry, Bulk Marketing, Leads, Email Marketing, Customer Service
+- url: https://www.freelancer.com/projects/lead-generation/Lead-Generation-Representative-Property
+- VPM is seeking a motivated, organized, and results-driven Lead Generation Representative to support 
+
+## F9387 Realistic Face Swap Photo Editing
+- found: 2026-12-29 07:31 | AUD 10.0-30.0 fixed | bids: 56
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Realistic-Face-Swap-Photo-Editing
+- I need a high-quality, realistic face swap for a photo. The face to be transferred is in the first p
+
+## F9386 Realistic Face Swap Photo Editing -- 2
+- found: 2026-12-29 07:31 | AUD 10.0-30.0 fixed | bids: 56
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Realistic-Face-Swap-Photo-Editing-40887819
+- I need a high-quality, realistic face swap for a photo. The face to be transferred is in the first p
+
+## F9385 Investor-Ready Company Profile Copy
+- found: 2026-12-29 07:31 | INR 600.0-1500.0 fixed | bids: 16
+- skills: Copywriting, Proposal Writing, Content Writing, Business Writing, Business Strategy, Business Consulting
+- url: https://www.freelancer.com/projects/business-writing/Investor-Ready-Company-Profile-Copy
+- I need a clear, professional company profile for a professional or business services company. The pr
+
+## F9384 Set Up Digital Etsy Store
+- found: 2026-12-29 07:31 | USD 30.0-250.0 fixed | bids: 95
+- skills: Website Design, eCommerce, Product Descriptions, eBay, Product Management, Etsy
+- url: https://www.freelancer.com/projects/etsy/Set-Digital-Etsy-Store
+- I need a new Etsy store set up for selling digital downloads, specifically business or social media 
+
+## F9383 Advanced AWS Hands-On Training
+- found: 2026-12-29 07:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Python, System Admin, Linux, Cloud Computing, Amazon Web Services, Redshift
+- url: https://www.freelancer.com/projects/aws-lambda/Advanced-AWS-Hands-Training
+- I need real-time, hands-on AWS training tailored for someone who has already used AWS and now wants 
+
+## F9382 Safety Improvement PowerPoint Presentation
+- found: 2026-12-29 07:31 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Graphic Design, Powerpoint, Corporate Identity, Brochure Design, Presentations, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/Safety-Improvement-PowerPoint
+- I need an engaging, professional PowerPoint presentation built from the content I provide. The prese
+
+## F9381 STAR Freight AP Invoice Entry
+- found: 2026-12-29 07:31 | INR 12500.0-37500.0 fixed | bids: 7
+- skills: Data Processing, Data Entry, Accounting, Excel, Financial Analysis, Documentation
+- url: https://www.freelancer.com/projects/financial-analysis/Freight-Invoice-Entry
+- I need supplier invoices entered accurately into accounts payable for freight shipments. I will prov
+
+## F9380 STAR Off-Page SEO & Link Building Specialist Required – USA (20 Keywords) -- 2
+- found: 2026-12-29 07:31 | INR 1500.0-12500.0 fixed | bids: 37
+- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Email Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Link-Building-40887829
+- 1. On-Page SEO - Audit all 20 target landing pages. - Provide recommendations for meta tags, heading
 
 ## F9379 Desain Poster Promosi Canva
 - found: 2026-12-29 06:31 | USD 15.0-25.0 hourly | bids: 11
@@ -4338,21 +4392,3 @@ updated: 2026-12-29 06:31 Istanbul
 - skills: Sales, Artificial Intelligence, Sales Promotion
 - url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Automation
 - I need a commission-based sales partner who earns commission after each deal is successfully closed.
-
-## F8656 Collect Final U.S. Court Judgment -- 2
-- found: 2026-12-26 06:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Legal, Contracts, Legal Research, Legal Writing, Attorney, Legal Assistance
-- url: https://www.freelancer.com/projects/legal/Collect-Final-Court-Judgment
-- I need legal assistance collecting on a final U.S. court judgment where the debtor has not paid. The
-
-## F8655 D2C Brand Engagement Growth Strategist
-- found: 2026-12-26 06:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Facebook Marketing, Branding, Google Plus, Social Media Marketing, Growth Hacking, Digital Marketing
-- url: https://www.freelancer.com/projects/brand-management/Brand-Engagement-Growth-Strategist
-- Social media growth expert for D2C brands. Only apply who have grown customer engagement from beginn
-
-## F8654 Graffiti Airbrush Design for Speaker
-- found: 2026-12-26 06:31 | GBP 20.0-250.0 fixed | bids: 34
-- skills: Graphic Design, Photoshop, Illustration, Photo Editing, Photoshop Design, Creative Design
-- url: https://www.freelancer.com/projects/airbrush/Graffiti-Airbrush-Design-for-Speaker
-- I need a graffiti or street-art style airbrushed design created on a speaker. The artwork should be 
