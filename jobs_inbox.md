@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 22:01 Istanbul
+updated: 2026-12-30 00:01 Istanbul
+
+## J1850 Kıdemli Satış ve Pazarlama Uzmanı
+- WifiSpot Network Yönetim Çözümleri | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 00:01
+- url: https://www.linkedin.com/jobs/view/4505317311
 
 ## J1849 Territory Manager, Cardio Pulmonary
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-29 22:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-29 22:01 Istanbul
 ## J1551 Channel Partner Sales Executive
 - Canonical | Greater Istanbul | LinkedIn | found 2026-12-23 22:01
 - url: https://www.linkedin.com/jobs/view/4489181786
-
-## J1550 Satış Uzmanı (Asian side)
-- BOEMAR Grup | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
-- url: https://www.linkedin.com/jobs/view/4503576742

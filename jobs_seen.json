@@ -2118,22 +2118,13 @@
 "li:4505302662": 1798570870,
 "li:4505305583": 1798570870,
 "li:4507027841": 1798570870,
-"li:4505066946": 1798570870
+"li:4505066946": 1798570870,
+"li:4505317311": 1798578067
 },
-"counter": 1849,
-"last_run": 1798570870.183573,
+"counter": 1850,
+"last_run": 1798578067.5479906,
 "initialized": true,
 "sent": [
-{
-"num": "J1550",
-"title": "Satış Uzmanı",
-"company": "BOEMAR Grup",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503576742",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1798052491,
-"asian": true
-},
 {
 "num": "J1551",
 "title": "Channel Partner Sales Executive",
@@ -5122,6 +5113,16 @@
 "url": "https://www.linkedin.com/jobs/view/4505305583",
 "location": "Greater Istanbul",
 "t": 1798570870,
+"asian": false
+},
+{
+"num": "J1850",
+"title": "Kıdemli Satış ve Pazarlama Uzmanı",
+"company": "WifiSpot Network Yönetim Çözümleri",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505317311",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798578067,
 "asian": false
 }
 ]
