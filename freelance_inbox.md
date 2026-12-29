@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 07:31 Istanbul
+updated: 2026-12-29 08:31 Istanbul
+
+## F9400 Premium Print Photo Retouching
+- found: 2026-12-29 08:31 | USD 30.0-250.0 fixed | bids: 111
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Premium-Print-Photo-Retouching
+- I need one photo professionally retouched for use in a printed flyer, brochure, or poster. The main 
+
+## F9399 STAR Improve ABB PLC Program
+- found: 2026-12-29 08:31 | INR 1500.0-12500.0 fixed | bids: 8
+- skills: Electrical Engineering, Robotics, Process Automation, Embedded Systems, Control Engineering, Automation
+- url: https://www.freelancer.com/projects/plc/Improve-ABB-PLC-Program
+- I need to fix and improve an existing ABB PLC program by adding or changing machine functionality. T
+
+## F9398 STAR Polish Wix Studio Website Responsiveness
+- found: 2026-12-29 08:31 | AUD 30.0-250.0 fixed | bids: 173
+- skills: Website Design, Graphic Design, HTML, Wix, Web Development, Website Optimization
+- url: https://www.freelancer.com/projects/wix/Polish-Wix-Studio-Website-Responsiveness
+- Important: This is an adult-oriented website. There are no explicit graphics, but adult language is 
+
+## F9397 Home-textile brand in Cairo needs its range audited before we approach manufacturers.
+- found: 2026-12-29 08:31 | USD 10.0-20.0 hourly | bids: 2
+- skills: Manufacturing, Textile Engineering, Textile Design, Product Development
+- url: https://www.freelancer.com/projects/textile-engineering/Home-textile-brand-Cairo-needs
+- We have a range of towels and bed linen specified in detail and no factory yet. I need someone with 
+
+## F9396 Social Media VA for Growth
+- found: 2026-12-29 08:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/twitter/Social-Media-for-Growth
+- I need ongoing support managing Instagram, Facebook, and TikTok to grow followers and reach more peo
+
+## F9395 SEO Blog Posts for Beginners
+- found: 2026-12-29 08:31 | INR 600.0-1500.0 fixed | bids: 21
+- skills: SEO, Link Building, Research, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/SEO-Blog-Posts-for-Beginners
+- I need engaging blog posts for my website that bring more visitors from search engines. The content 
+
+## F9394 Source Recent Hiligaynon News
+- found: 2026-12-29 08:31 | USD 8.0-15.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, PDF, Research Writing, Word, Microsoft Exchange
+- url: https://www.freelancer.com/projects/content-writing/Source-Recent-Hiligaynon-News
+- I need Hiligaynon news articles and local stories sourced from the last 2 years for a training proje
+
+## F9393 STAR Automate Freight Invoice Entry
+- found: 2026-12-29 08:31 | INR 750.0-1250.0 hourly | bids: 17
+- skills: Data Entry, Accounting, PDF, ERP, OCR, Data Extraction
+- url: https://www.freelancer.com/projects/accounting/Automate-Freight-Invoice-Entry
+- I need freight invoice details extracted automatically from PDF or scanned invoices and entered into
+
+## F9392 STAR Extract PDF Product Details
+- found: 2026-12-29 08:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, Word, Word Processing, Data Cleansing
+- url: https://www.freelancer.com/projects/word-processing/Extract-PDF-Product-Details
+- I need product details and descriptions extracted from PDF files and entered accurately into a Word 
+
+## F9391 STAR PDF Data Entry to Excel
+- found: 2026-12-29 08:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-cleansing/PDF-Data-Entry-Excel-40887898
+- I need information copied from printed documents or PDFs into an Excel spreadsheet. Please enter onl
+
+## F9390 ESP32-S3 Industrial 8-DI Pulse Counter Firmware (Wi-Fi + Flash/SD Outage Buffer) & Layer 1 MQTT/SQL Pipeline
+- found: 2026-12-29 08:31 | INR 75000.0-150000.0 fixed | bids: 32
+- skills: C Programming, Electronics, Microcontroller, C++ Programming, Arduino, MQTT
+- url: https://www.freelancer.com/projects/mqtt/ESP-Industrial-Pulse-Counter-Firmware
+- We are digitalising a woven-sack manufacturing plant (426 machines total, starting with a 5-loom pil
+
+## F9389 STAR Gas City AI Coding Setup
+- found: 2026-12-29 08:31 | USD 15.0-25.0 hourly | bids: 54
+- skills: AI Chatbot Development, AI Model Development, AI Development, AI Integration, AI Automation, AI Ethics
+- url: https://www.freelancer.com/projects/ai-development/Gas-City-Coding-Setup
+- Gas City Setup for AI Coding all
 
 ## F9388 Lead Generation Representative – Property Management
 - found: 2026-12-29 07:31 | USD 8.0-15.0 hourly | bids: 8
@@ -4272,123 +4344,3 @@ updated: 2026-12-29 07:31 Istanbul
 - skills: SEO, Google Analytics, Email Marketing, Social Media Marketing, Artificial Intelligence, Digital Marketing
 - url: https://www.freelancer.com/projects/digital-marketing/Expert-Digital-Marketing-Practitioner
 - We are developing a comprehensive Digital Marketing course covering Beginner and Advanced levels for
-
-## F8676 Product Description Content Writing
-- found: 2026-12-26 07:31 | USD 250.0-750.0 fixed | bids: 44
-- skills: Copywriting, Editing, Product Descriptions, Creative Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Product-Description-Content-Writing
-- I need engaging, accurate product descriptions written from only the product name and basic details 
-
-## F8675 Research County-Level 211 Contact Data
-- found: 2026-12-26 07:31 | USD 10.0-30.0 fixed | bids: 35
-- skills: Data Entry, Research, Web Search, Data Analysis, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-collection/Research-County-Level-Contact-Data
-- Find county-level 211 helpline data for US states where I don't have it yet. It's fine to use AI aut
-
-## F8674 Correct PDF Form Layout
-- found: 2026-12-26 07:31 | INR 750.0-1250.0 hourly | bids: 15
-- skills: Graphic Design, PDF, Adobe Acrobat, Document Checking
-- url: https://www.freelancer.com/projects/adobe-acrobat/Correct-PDF-Form-Layout
-- I need existing PDF forms reviewed and corrected, with attention to text, spelling, and layout issue
-
-## F8673 STAR Build an Online Saree Store
-- found: 2026-12-26 07:31 | INR 600.0-1500.0 fixed | bids: 28
-- skills: Website Design, Shopping Cart Integration, CSS, eCommerce, HTML, Product Management
-- url: https://www.freelancer.com/projects/web-development/Build-Online-Saree-Store
-- I need a responsive e-commerce website for selling sarees directly online. The site should present s
-
-## F8672 Ecommerce Clothing Photo Enhancement
-- found: 2026-12-26 07:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Photoshop, eCommerce, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Ecommerce-Clothing-Photo-Enhancement
-- I need clothing and fashion product photos edited for ecommerce use. Please improve the colors, ligh
-
-## F8671 Ethereum Token for Private Transfers
-- found: 2026-12-26 07:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Cryptography, Blockchain, Ethereum, Solidity, Smart Contracts, Cryptocurrency
-- url: https://www.freelancer.com/projects/ethereum/Ethereum-Token-for-Private-Transfers
-- I need an ERC-20 crypto token created on the Ethereum blockchain to function as a stand-alone crypto
-
-## F8670 STAR Research and Organize Contact Records
-- found: 2026-12-26 07:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Research, Excel, Web Search, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Research-Organize-Contact-Records
-- I need support with researching and organizing information into an organized list of contacts or rec
-
-## F8669 Luxury Clothing Photo Enhancement
-- found: 2026-12-26 07:31 | INR 1500.0-12500.0 fixed | bids: 13
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
-- url: https://www.freelancer.com/projects/photography/Luxury-Clothing-Photo-Enhancement
-- I need clothing product photos enhanced to achieve a premium, elegant, marketplace-ready fashion cat
-
-## F8668 STAR Fix Meta Portfolio Authentication Setup
-- found: 2026-12-26 07:31 | GBP 10.0-20.0 fixed | bids: 39
-- skills: Web Security, Digital Marketing, Web Development, Data Analytics, Account Management, Security
-- url: https://www.freelancer.com/projects/api-integration/Fix-Meta-Portfolio-Authentication-Setup
-- I need help resolving a Meta Business Portfolio authentication issue that is preventing my existing 
-
-## F8667 Transcribe Handwritten PDFs to Word
-- found: 2026-12-26 07:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Proofreading, Transcription, Microsoft Access, PDF
-- url: https://www.freelancer.com/projects/data-entry/Transcribe-Handwritten-PDFs-Word
-- I need scanned PDFs containing handwritten notes or a mix of handwriting and printed text transcribe
-
-## F8666 STAR Modern Local Service Business Website
-- found: 2026-12-26 07:31 | INR 1500.0-12500.0 fixed | bids: 36
-- skills: JavaScript, Website Design, HTML, Web Development, Web Design
-- url: https://www.freelancer.com/projects/web-design/Modern-Local-Service-Business-Website
-- I need a modern, responsive website that showcases my local service business and its services in a p
-
-## F8665 Press Release Distribution to US Media
-- found: 2026-12-26 07:31 | USD 30.0-250.0 fixed | bids: 5
-- skills: Marketing, Article Writing, Public Relations, Press Releases, Business Writing, Content Marketing
-- url: https://www.freelancer.com/projects/public-relations/Press-Release-Distribution-Media
-- I need a press release published on credible national or international news websites to build brand 
-
-## F8664 Boost YouTube Watch Hours
-- found: 2026-12-26 07:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, YouTube, Social Media Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Boost-YouTube-Watch-Hours-40883747
-- I'm looking for an expert to help increase my YouTube public watch hours. My channel focuses on long
-
-## F8663 Boost YouTube Watch Hours -- 2
-- found: 2026-12-26 07:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, SEO, YouTube, Social Media Marketing, SEO Auditing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Boost-YouTube-Watch-Hours-40883748
-- I'm looking for an expert to help increase my YouTube public watch hours. My channel focuses on long
-
-## F8662 Fire Sprinkler System design package -- 2
-- found: 2026-12-26 07:31 | GBP 20.0-250.0 fixed | bids: 10
-- skills: Structural Engineering, Architectural Engineering, Fire Fighting, Fire Safety Assessment
-- url: https://www.freelancer.com/projects/structural-engineering/Fire-Sprinkler-System-design-package
-- I need a ceiling sprinkler system to be design for warehouse dedicated to paper sheet and carton sto
-
-## F8661 STAR Excel Date Entry Validation - 25/12/2026 22:16 EST
-- found: 2026-12-26 07:31 | USD 15.0-25.0 hourly | bids: 22
-- skills: Data Processing, Excel
-- url: https://www.freelancer.com/projects/data-processing/Excel-Date-Entry-Validation-EST
-- I need an Excel spreadsheet set up for date entry with validation that only allows real calendar dat
-
-## F8660 STAR Excel Date Entry Validation -- 2
-- found: 2026-12-26 07:31 | USD 15.0-25.0 hourly | bids: 22
-- skills: Visual Basic, Data Processing, Excel, Software Architecture, Microsoft Office, Excel VBA
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Date-Entry-Validation
-- I need an Excel spreadsheet set up for date entry with validation that only allows real calendar dat
-
-## F8659 STAR Sales Executive for Web Development Leads
-- found: 2026-12-26 07:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Website Design, Sales, Digital Marketing, Web Development, Full Stack Development, Lead Generation
-- url: https://www.freelancer.com/projects/sales/Sales-Executive-for-Web-Development-40883774
-- Project Title Commission-Based Sales Executive for Website Development – Earn 25% Per Deal Project
-
-## F8658 AI Workshop Referral Partner Program
-- found: 2026-12-26 07:31 | INR 600.0-1500.0 fixed | bids: 0
-- skills: Sales, Sales Promotion, Social Sales, Network Sales, Channel Sales
-- url: https://www.freelancer.com/projects/sales/Workshop-Referral-Partner-Program
-- I’m building a network of independent sales referral partners to promote our practical Hermes AI Age
-
-## F8657 HOT STAR Commission Sales Partner for AI Automation
-- found: 2026-12-26 07:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Sales, Artificial Intelligence, Sales Promotion
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Automation
-- I need a commission-based sales partner who earns commission after each deal is successfully closed.
