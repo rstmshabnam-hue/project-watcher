@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 03:31 Istanbul
+updated: 2026-12-29 04:31 Istanbul
+
+## F9372 University of Djibouti Verification
+- found: 2026-12-29 04:31 | USD 10.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, PDF, Photo Editing, Documentation, Physical Site Survey
+- url: https://www.freelancer.com/projects/photography/University-Djibouti-Verification
+- 1- Task is to visit university of djibouti- physically and take atleast 10-15 geotagged photos of th
+
+## F9371 STAR India Business Data Collection
+- found: 2026-12-29 04:31 | EUR 250.0-750.0 fixed | bids: 42
+- skills: Data Entry, Excel, Web Scraping, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/India-Business-Data-Collection
+- I need data collected from Indian websites for businesses, including business names, contact details
 
 ## F9370 Half-Zip Tech Pack Design
 - found: 2026-12-29 03:31 | GBP 20.0-250.0 fixed | bids: 33
@@ -4368,15 +4380,3 @@ updated: 2026-12-29 03:31 Istanbul
 - skills: Customer Support, Troubleshooting, Technical Support, Helpdesk, Account Management, Data Recovery
 - url: https://www.freelancer.com/projects/account-management/Gmail-Account-Recovery-Assistance-40883669
 - I need help recovering my Gmail account. I've lost access to my data and login. I can still access 
-
-## F8642 Sales Data Trends Analysis
-- found: 2026-12-26 03:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Python, SQL, MySQL, Database Administration, Database Programming, Data Analytics
-- url: https://www.freelancer.com/projects/data-analysis/Sales-Data-Trends-Analysis
-- I need an end-to-end data analytics project using sales or customer data to uncover meaningful trend
-
-## F8641 STAR Build WhatsApp Automation
-- found: 2026-12-26 03:31 | GBP 10.0-20.0 fixed | bids: 62
-- skills: API, Automation, Chatbot, API Development, AI Chatbot, Chatbot Integration
-- url: https://www.freelancer.com/projects/automation/Build-WhatsApp-Automation
-- I need help creating or connecting WhatsApp automation. The work should include setting up a reliabl
