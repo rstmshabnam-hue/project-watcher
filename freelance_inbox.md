@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 20:31 Istanbul
+updated: 2026-12-29 21:31 Istanbul
+
+## F9570 Natural Wedding Photo Retouching
+- found: 2026-12-29 21:31 | USD 30.0-250.0 fixed | bids: 144
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Visual Arts, Adobe Lightroom
+- url: https://www.freelancer.com/projects/photo-retouching/Natural-Wedding-Photo-Retouching-40888790
+- I need one wedding photo professionally retouched with a natural polished finish. Please tidy all vi
+
+## F9569 Fix Refrigerator Cooling Issue
+- found: 2026-12-29 21:31 | USD 30.0-250.0 fixed | bids: 7
+- skills: Engineering, Electronics, Troubleshooting, Mechanical Engineering, Electrical Engineering, Technical Support
+- url: https://www.freelancer.com/projects/appliance-repair/Fix-Refrigerator-Cooling-Issue
+- My refrigerator’s fridge section has not been cooling enough for more than a week, while the freezer
+
+## F9568 Texas residential permit: REScheck report, HVAC design and fire sprinkler plans (Southlake, TX)
+- found: 2026-12-29 21:31 | SGD 30.0-250.0 fixed | bids: 7
+- skills: CAD/CAM, Building Architecture, Home Design, Mechanical Engineering, AutoCAD, Thermal Analysis
+- url: https://www.freelancer.com/projects/mechanical-engineering/Texas-residential-permit-REScheck-report
+- We need help completing a city permit resubmission for a new two-story single-family home in Southla
+
+## F9567 Revit BIM Content for Building Products
+- found: 2026-12-29 21:31 | USD 250.0-750.0 fixed | bids: 82
+- skills: CAD/CAM, Building Architecture, AutoCAD, Autodesk Revit, Drafting, Time Management
+- url: https://www.freelancer.com/projects/revit/Revit-BIM-Content-for-Building
+- Autodesk Revit Specialist for Architectural Details and Building Products We're a building material
+
+## F9566 Professional Portrait Photography
+- found: 2026-12-29 21:31 | CAD 30.0-250.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Visual Arts, Photo Retouching
+- url: https://www.freelancer.com/projects/event-photography/Professional-Portrait-Photography
+- I need polished and professional portrait or event photos for use on social media or a professional 
+
+## F9565 Shopify Store for Collectible Stamps
+- found: 2026-12-29 21:31 | USD 250.0-750.0 fixed | bids: 262
+- skills: JavaScript, Website Design, Graphic Design, CSS, eCommerce, Shopify Templates
+- url: https://www.freelancer.com/projects/web-design/Shopify-Store-for-Collectible-Stamps
+- I need a polished Shopify store template for selling vintage and collectible postage stamps online. 
+
+## F9564 Recover Lua Scripts from ENC3
+- found: 2026-12-29 21:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Lua, Decompilation
+- url: https://www.freelancer.com/projects/lua/Recover-Lua-Scripts-from-ENC
+- I own the ENC3 files and need to recover my Lua scripts from OTCv8 ENC3 format into readable Lua sou
+
+## F9563 Comprar e enviar um cartão postal de Bissau para o Brasil, tarefa local 20 USD tudo incluído / Buy and send a postcard from Bissau to Brazil
+- found: 2026-12-29 21:31 | USD 19.0-20.0 fixed | bids: 0
+- skills: Graphic Design, Photography, Project Management, Photo Editing, Logistics, Delivery
+- url: https://www.freelancer.com/projects/photography/Comprar-enviar-cart-postal-Bissau
+- Comprar e enviar um cartão postal de Bissau para o Brasil, tarefa local 20 USD tudo incluído / Buy a
+
+## F9562 Automotive CAN Message Modification
+- found: 2026-12-29 21:31 | AUD 250.0-750.0 fixed | bids: 65
+- skills: C Programming, Automotive, C++ Programming, Software Development, Embedded Systems, Network Engineering
+- url: https://www.freelancer.com/projects/automotive/Automotive-CAN-Message-Modification
+- I'm looking for a skilled developer to program a PCAN router for automotive CAN bridges. The router 
+
+## F9561 STAR Enter Contact Details in Google Sheets
+- found: 2026-12-29 21:31 | USD 15.0-25.0 hourly | bids: 19
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Management
+- url: https://www.freelancer.com/projects/data-management/Enter-Contact-Details-Google-Sheets
+- I need contact details from a list or document I will provide entered accurately into a Google Sheet
+
+## F9560 Build Institutional AI Trading Platform
+- found: 2026-12-29 21:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Python, Financial Markets, Machine Learning (ML), Risk Management, Financial Analysis, Artificial Intelligence
+- url: https://www.freelancer.com/projects/fintech/Build-Institutional-Trading-Platform
+- # Build JALHANS QUANT AI – Institutional-Grade AI Autonomous Trading Platform for NSE India We are 
 
 ## F9559 Wix Recurring Service Booking Setup - leading to ongoing maintainance of website
 - found: 2026-12-29 20:31 | GBP 20.0-250.0 fixed | bids: 183
@@ -4398,87 +4464,3 @@ updated: 2026-12-29 20:31 Istanbul
 - skills: Audio Services, Music, Voice Talent, Audio Production, Audio Editing, Sound Engineering
 - url: https://www.freelancer.com/projects/music-production/Compose-Sing-Telugu-Ghazal
 - I have 8 Telugu ghazal couplets ready and need them composed into a slow, peaceful and reflective or
-
-## F8826 Website Profile Editing Feature
-- found: 2026-12-26 20:31 | INR 12500.0-37500.0 fixed | bids: 15
-- skills: Copywriting, Ghostwriting, Book Writing
-- url: https://www.freelancer.com/projects/copywriting/Website-Profile-Editing-Feature
-- I need a website feature that allows visitors to create or manage an account, with a focus on editin
-
-## F8825 Word Document Correction and Formatting
-- found: 2026-12-26 20:31 | USD 10.0-500.0 fixed | bids: 19
-- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Word-Document-Correction-Formatting
-- I need help with a set of Word documents. The task involves correcting errors and formatting to matc
-
-## F8824 Word Document Correction and Formatting -- 2
-- found: 2026-12-26 20:31 | AUD 2.0-300.0 hourly | bids: 11
-- skills: Proofreading, Technical Writing, Editing, Word, Content Writing, Microsoft Office
-- url: https://www.freelancer.com/projects/proofreading/Word-Document-Correction-Formatting
-- I need help with a set of Word documents. The task involves correcting errors and formatting to matc
-
-## F8823 STAR Convert Handwritten Notes to Word
-- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 13
-- skills: Data Entry, Proofreading, Excel, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40884245
-- I need handwritten notes converted into a clean, organized Microsoft Word document while keeping all
-
-## F8822 UAE Business Setup Authority Research
-- found: 2026-12-26 20:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Research, Business Analysis, Market Research, Customer Service, Internet Research, Business Consulting
-- url: https://www.freelancer.com/projects/business-consultant/UAE-Business-Setup-Authority-Research
-- I have a list of people interested in setting up businesses in the UAE. I will provide each person’s
-
-## F8821 STAR Type Paper Surveys Into Phone
-- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Proofreading, Excel, Word, Copy Typing
-- url: https://www.freelancer.com/projects/typing/Type-Paper-Surveys-Into-Phone
-- I need paper survey forms or handwritten documents typed accurately using a phone. The information s
-
-## F8820 Promote A-Level Anki Decks
-- found: 2026-12-26 20:31 | GBP 10.0-20.0 fixed | bids: 4
-- skills: Twitter, Facebook Marketing, YouTube, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-Level-Anki-Decks
-- I sell GCSE and A-level Anki flashcard decks on Gumroad, created by an Imperial College Computing st
-
-## F8819 B2B SaaS Launch Campaign Setup
-- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 9
-- skills: Internet Marketing, Sales, Marketing, Market Research, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/SaaS-Launch-Campaign-Setup
-- I need a practical B2B SaaS marketing strategy and an initial campaign setup for my early-stage recr
-
-## F8818 Article on Education’s Social Impact
-- found: 2026-12-26 20:31 | INR 600.0-1500.0 fixed | bids: 21
-- skills: Research, Ghostwriting, Article Writing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/research/Article-Education-Social-Impact
-- I need a well-written article on the importance of education in life for general readers. The articl
-
-## F8817 Blog writing and article writing task new joined freelancers
-- found: 2026-12-26 20:31 | USD 250.0-750.0 fixed | bids: 12
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Blog-writing-article-writing-task
-- I need clear, engaging business and marketing articles that explain products or services to people w
-
-## F8816 STAR Clean PDF Data Into Excel
-- found: 2026-12-26 20:31 | INR 12500.0-37500.0 fixed | bids: 34
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-analysis/Clean-PDF-Data-Into-Excel
-- I need raw data from PDFs or scanned documents entered accurately into Microsoft Excel. Please clean
-
-## F8815 STAR Convert Product Catalogues to Excel
-- found: 2026-12-26 20:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Data Processing, Data Entry, Excel, PDF, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-analysis/Convert-Product-Catalogues-Excel
-- I need product information copied from PDF files or catalogues into a well-organized Excel spreadshe
-
-## F8814 STAR Multi-Cloud DevOps Control Plane Consultation
-- found: 2026-12-26 20:31 | USD 25.0-50.0 hourly | bids: 13
-- skills: Linux, Cloud Computing, Azure, Amazon Web Services, Continuous Integration, Kubernetes
-- url: https://www.freelancer.com/projects/devops/Multi-Cloud-DevOps-Control-Plane
-- Is your engineering or DevOps team spending too much time juggling separate consoles across AWS, Azu
-
-## F8813 Luxury Nightclub Social Media Designer — 12 posts/month, ongoing
-- found: 2026-12-26 20:31 | USD 100.0-250.0 fixed | bids: 107
-- skills: Graphic Design, Photoshop, Flyer Design, Instagram, Social Media Post Design
-- url: https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer
-- Blondies Cabaret is a high-end lounge/club in Calgary. We need 12 designs per month, each delivered 
