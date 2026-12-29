@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 17:31 Istanbul
+updated: 2026-12-29 18:31 Istanbul
+
+## F9527 Building Bill of Quantities
+- found: 2026-12-29 18:31 | USD 250.0-750.0 fixed | bids: 0
+- skills: Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Building Design, Bill of Materials (BOM) Analysis
+- url: https://www.freelancer.com/projects/autocad/Building-Bill-Quantities
+- I need a detailed bill of quantities for a building or house project. I will provide architectural d
+
+## F9526 STAR Convert PDF Documents into Microsoft Word
+- found: 2026-12-29 18:31 | USD 2.0-8.0 hourly | bids: 36
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Documents-into-Microsoft
+- Project Description: I am looking for a reliable freelancer to convert PDF documents into editable M
+
+## F9525 STAR Build Shopify Cushion Store
+- found: 2026-12-29 18:31 | GBP 250.0-750.0 fixed | bids: 336
+- skills: Website Design, CSS, HTML, Shopify Templates, Shopify, Web Development
+- url: https://www.freelancer.com/projects/shopify-development/Build-Shopify-Cushion-Store
+- I need a Shopify store built using the design and layout shown in this reference: https://cushions-b
+
+## F9524 Write a Payment Request Message
+- found: 2026-12-29 18:31 | USD 30.0-250.0 fixed | bids: 43
+- skills: Copywriting, Technical Writing, Editing, Proposal Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/copywriting/Write-Payment-Request-Message
+- I need a clear, well-written message or proposal to request payment. The wording should be persuasiv
+
+## F9523 Professional Devotional Singers Required for Bhajans, Chalisa & Hindu Devotional Songs
+- found: 2026-12-29 18:31 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Audio Services, Music, Voice Talent, Audio Production, Audio Editing, Sound Engineering
+- url: https://www.freelancer.com/projects/music-production/Professional-Devotional-Singers-Required
+- We are looking for talented and experienced Devotional Singers (Male & Female) to record high-qualit
+
+## F9522 Build Shopify Store for Custom Gifts
+- found: 2026-12-29 18:31 | INR 1500.0-12500.0 fixed | bids: 70
+- skills: Website Design, SEO, Shopify, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/shopify-site/Build-Shopify-Store-for-Custom
+- Project Title Shopify E-commerce Website Development – Custom Gifts, Fancy Stationery & Birthday Ite
 
 ## F9521 Portrait Retouching and Background Editing
 - found: 2026-12-29 17:31 | USD 25.0-50.0 hourly | bids: 26
@@ -4434,39 +4470,3 @@ updated: 2026-12-29 17:31 Istanbul
 - skills: Web Security, Testing / QA, Computer Security, Network Security, Digital Forensics, Certified Ethical Hacking
 - url: https://www.freelancer.com/projects/security-auditing/Mobile-Computer-Security-Audit
 - I need a thorough security audit on both my phone and computer. I've noticed unusual account logins,
-
-## F8782 Need developers who can help with building jumping india IP system model for my project. Every minute differeNt IP indian
-- found: 2026-12-26 17:32 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Website Design, Web Development
-- url: https://www.freelancer.com/projects/web-development/Need-developers-who-can-help
-- More details: Is this project for business or personal use? Personal What information should succes
-
-## F8781 Magical Sharing Story for Children
-- found: 2026-12-26 17:32 | USD 250.0-750.0 fixed | bids: 25
-- skills: Editing, Ghostwriting, Article Writing, Fiction, Poetry, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Magical-Sharing-Story-for-Children
-- I need an engaging children’s story for Ages 9–12 set in A magical world, with sharing as its centra
-
-## F8780 Ottoman Archive Istanbul (BOA) — retrieve scans of 3 known registers
-- found: 2026-12-26 17:32 | USD 30.0-250.0 fixed | bids: 0
-- skills: Research, Genealogy, Academic Research, Field Research
-- url: https://www.freelancer.com/projects/research/Ottoman-Archive-Istanbul-BOA-retrieve
-- Ottoman Archive, Istanbul (BOA Kâğıthane) — retrieve full scans of three known registers. Retrieval 
-
-## F8779 Clear Beginner-Friendly Blog Articles
-- found: 2026-12-26 17:32 | USD 250.0-750.0 fixed | bids: 16
-- skills: Proofreading, Blog, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Clear-Beginner-Friendly-Blog-Articles
-- I need informative blog articles for personal use that make unfamiliar topics easy for general reade
-
-## F8778 Google Maps Marketing Specialist for an F&B Business in Saudi Arabia
-- found: 2026-12-26 17:32 | USD 250.0-500.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Google Analytics, Social Media Marketing, Search Engine Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/google-ads/Google-Maps-Marketing-Specialist-for
-- We need a specialist to improve our visibility on Google Maps and increase calls and visits from loc
-
-## F8777 Hand paint black and white painting for me book
-- found: 2026-12-26 17:32 | EUR 250.0-750.0 fixed | bids: 11
-- skills: Painting, Corel Painter, Drawing Artist
-- url: https://www.freelancer.com/projects/painting/Hand-paint-black-white-painting
-- Looking for an illustrator: 20 hand-drawn black & white illustrations for a memoir I'm a Slovak aut
