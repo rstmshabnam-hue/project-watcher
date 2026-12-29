@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 00:32 Istanbul
+updated: 2026-12-30 01:31 Istanbul
+
+## F9610 Subtle Double Chin Photo Edit -- 2
+- found: 2026-12-30 01:31 | GBP 10.0-20.0 fixed | bids: 42
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Subtle-Double-Chin-Photo-Edit-40888996
+- I need a professional photo editor to enhance one photo. The goal is to make my double chin less not
+
+## F9609 Subtle Double Chin Photo Edit
+- found: 2026-12-30 01:31 | GBP 10.0-20.0 fixed | bids: 75
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-processing/Subtle-Double-Chin-Photo-Edit
+- I need a professional photo editor to enhance one photo. The goal is to make my double chin less not
+
+## F9608 LinkedIn Course Sign-Up Campaign
+- found: 2026-12-30 01:31 | USD 50.0-100.0 fixed | bids: 45
+- skills: Advertising, Email Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/LinkedIn-Course-Sign-Campaign
+- I need a focused LinkedIn campaign to drive sign-ups for a specialized course designed for working p
+
+## F9607 Organise Course Materials in Word
+- found: 2026-12-30 01:31 | AUD 10.0-30.0 fixed | bids: 31
+- skills: Proofreading, Powerpoint, Technical Writing, Word, Microsoft, Microsoft Office
+- url: https://www.freelancer.com/projects/microsoft-word/Organise-Course-Materials-Word
+- I need all course material downloaded and compiled into a clean, usable Microsoft Word document. The
+
+## F9606 Iowa Contractor Dispute Amendment Review
+- found: 2026-12-30 01:31 | USD 10.0-100.0 fixed | bids: 8
+- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-consultation/Iowa-Contractor-Dispute-Amendment-Review
+- I need a legal review of my situation with a painting contractor in Linn County, Iowa. The contracto
+
+## F9605 Structural Confirmation for Garage Permit
+- found: 2026-12-30 01:31 | USD 250.0-750.0 fixed | bids: 20
+- skills: Civil Engineering, Building Inspection
+- url: https://www.freelancer.com/projects/civil-engineering/Structural-Confirmation-for-Garage
+- I need a professional engineer or architect to provide a letter and sketch certifying that an existi
+
+## F9604 STAR Excel Payment Recap
+- found: 2026-12-30 01:31 | USD 30.0-250.0 fixed | bids: 87
+- skills: Data Processing, Data Entry, Accounting, Excel, Finance, Financial Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Excel-Payment-Recap
+- I need an Excel sheet to recap payment history. Requirements: - Monthly summaries of payments, incl
+
+## F9603 Accountant with UAE experience for a short test, $20
+- found: 2026-12-30 01:31 | USD 20.0-21.0 fixed | bids: 8
+- skills: Data Processing, Data Entry, Accounting, Bookkeeping, Account Management, Data Analysis
+- url: https://www.freelancer.com/projects/account-management/Accountant-with-UAE-experience-for
+- You'll check 12 invented suppliers on a web page while the page times you, then answer a few questio
+
+## F9602 Amazon India Listing & SEO Expert
+- found: 2026-12-30 01:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Amazon, Competitor Analysis
+- url: https://www.freelancer.com/projects/amazon/Amazon-India-Listing-SEO-Expert
+- # Amazon India Expert – Product Listing, Catalogue Management, SEO ##Share Quote for Listing 10 prod
+
+## F9601 STAR Setup Copilot Agents for Automation
+- found: 2026-12-30 01:31 | GBP 18.0-36.0 hourly | bids: 124
+- skills: Automation, Chatbot, Microsoft Word, AI Chatbot Development, AI Content Creation, AI Content Writing
+- url: https://www.freelancer.com/projects/ai-automation/Setup-Copilot-Agents-for-Automation
+- I need assistance in setting up copilot agents to automate responses to repetitive questions found i
+
+## F9600 Full-Cycle B2B IT Sales Closer
+- found: 2026-12-30 01:31 | USD 30.0-250.0 fixed | bids: 3
+- skills: Website Design, Sales, Software Architecture, CRM, Market Research, Account Management
+- url: https://www.freelancer.com/projects/sales-management/Full-Cycle-Sales-Closer
+- B2B Sales Closer Wanted for IT Services (Long-Term Partnership) ABOUT NIXIOTECH Nixiotech builds cu
 
 ## F9599 Renovation Structural Engineer Needed
 - found: 2026-12-30 00:32 | CAD 250.0-750.0 fixed | bids: 30
