@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 14:31 Istanbul
+updated: 2026-12-29 15:31 Istanbul
+
+## F9498 Facebook Ads for Book Sales
+- found: 2026-12-29 15:31 | INR 600.0-1500.0 fixed | bids: 28
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Conversion Rate Optimization, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-for-Book-Sales-40888378
+- I need a Facebook ads campaign that drives direct sales of my book about recovering from narcissisti
+
+## F9497 STAR Dynamic Nail Salon Store Website
+- found: 2026-12-29 15:31 | USD 30.0-250.0 fixed | bids: 164
+- skills: Website Design, Graphic Design, eCommerce, HTML, UI / User Interface, Web Development
+- url: https://www.freelancer.com/projects/web-development/Dynamic-Nail-Salon-Store-Website
+- I need an extremely dynamic website for my nail salon that is focused on selling nail products onlin
+
+## F9496 Digital Furniture Catalogue Design
+- found: 2026-12-29 15:31 | INR 1500.0-12500.0 fixed | bids: 53
+- skills: Graphic Design, Photoshop, Illustrator, Adobe InDesign, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/catalog-design/Digital-Furniture-Catalogue-Design
+- I need a digital PDF catalogue showcasing our furniture. The catalogue is primarily for retail custo
+
+## F9495 Programmable AC Voltage Protection Circuit
+- found: 2026-12-29 15:31 | INR 1500.0-12500.0 fixed | bids: 11
+- skills: Electronics, Microcontroller, Electrical Engineering, PCB Layout, Circuit Design, Embedded Systems
+- url: https://www.freelancer.com/projects/circuit-design/Programmable-Voltage-Protection-Circuit
+- I need a complete circuit design and program for a single-phase AC mains voltage and load-current pr
+
+## F9494 Taiwan Employment Verification Site Visit
+- found: 2026-12-29 15:31 | USD 30.0-40.0 fixed | bids: 0
+- skills: Data Processing, Freelance, Report Writing, Compliance, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/field-research/Taiwan-Employment-Verification-Site
+- Employment Verification – Site Visit Need a Local representative to conduct a vist at the given loca
+
+## F9493 Illustrate a Realistic Safari Story
+- found: 2026-12-29 15:31 | AUD 250.0-750.0 fixed | bids: 75
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Painting
+- url: https://www.freelancer.com/projects/character-design/Illustrate-Realistic-Safari-Story
+- I’m creating a children’s book inspired by a true safari story and need detailed, realistic painted-
+
+## F9492 Publish SEO Brand Mentions
+- found: 2026-12-29 15:31 | USD 10.0-30.0 fixed | bids: 25
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Publish-SEO-Brand-Mentions
+- I need 10–15 live brand-mention placements across Facebook, Threads, Reddit, Quora, and Discord, wit
+
+## F9491 STAR Data expert, Victory Live Insights / Automatiq / SeatData.io
+- found: 2026-12-29 15:31 | USD 2.0-8.0 hourly | bids: 20
+- skills: Market Research, Statistical Analysis, Business Intelligence, Data Analytics, Data Visualization, Data Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Data-expert-Victory-Live-Insights
+- Looking for a data expert who understands Victory Live Insights, Automatiq, and SeatData.io. The goa
+
+## F9490 STAR PDF Text Entry into Word
+- found: 2026-12-29 15:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Entry, Proofreading, Excel, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/copy-typing/PDF-Text-Entry-into-Word
+- I need text and paragraphs extracted accurately from PDF files and entered into a Microsoft Word doc
+
+## F9489 STAR Clean Numeric Data in Excel
+- found: 2026-12-29 15:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Scraping
+- url: https://www.freelancer.com/projects/data-analysis/Clean-Numeric-Data-Excel
+- I need one specific worksheet in my Excel file cleaned and standardized. Please fix incorrect or inc
+
+## F9488 STAR Handwritten Notes to Google Docs
+- found: 2026-12-29 15:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Data Entry, Proofreading, Excel, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/google-docs/Handwritten-Notes-Google-Docs-40888405
+- I need scanned handwritten notes typed into Google Docs. The handwriting is very clear and easy to r
 
 ## F9487 STAR Online Jewellery Store With Pickup
 - found: 2026-12-29 14:31 | INR 1500.0-12500.0 fixed | bids: 150
@@ -4386,69 +4452,3 @@ updated: 2026-12-29 14:31 Istanbul
 - skills: Troubleshooting, Technical Support, Automation, Programming Help, PLC, Siemens NX
 - url: https://www.freelancer.com/projects/automation/Industrial-Electrical-Automation
 - We are looking for an experienced and proactive Electrical and Automation Engineer to join our team.
-
-## F8756 need graphic designer for product catalogue and website developer for garments and apparel
-- found: 2026-12-26 14:32 | INR 1500.0-12500.0 fixed | bids: 41
-- skills: Website Design, Graphic Design, Photoshop, Illustrator
-- url: https://www.freelancer.com/projects/graphic-design/need-graphic-designer-for-product-40884165
-- need graphic designer for product catalogue and website developer for garments and apparel
-
-## F8755 Grow U.S. Contractor Partnership Network
-- found: 2026-12-26 14:32 | USD 2.0-8.0 hourly | bids: 8
-- skills: Data Entry, Research, Sales, Market Research, Lead Generation, HVAC
-- url: https://www.freelancer.com/projects/business-development/Grow-Contractor-Partnership-Network
-- I need ongoing support growing our United States home improvement contractor network. The work invol
-
-## F8754 Voodoo Couture Outerwear Design
-- found: 2026-12-26 14:32 | GBP 190.0-220.0 fixed | bids: 15
-- skills: Graphic Design, Manufacturing, Fashion Design, Product Design, Fashion Modeling, Textile Engineering
-- url: https://www.freelancer.com/projects/garment-construction/Voodoo-Couture-Outerwear-Design
-- I need design and manufacturing support to expand my existing Voodoo couture range with jackets, coa
-
-## F8753 Contractor Partnership & Onboarding Specialist
-- found: 2026-12-26 14:32 | USD 30.0-250.0 fixed | bids: 5
-- skills: Project Management, Sales, Market Research, Customer Service, Account Management, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Contractor-Partnership-Onboarding
-- We are looking for an experienced business development specialist to establish long-term partnership
-
-## F8752 Streamline Accounts Payable Operations
-- found: 2026-12-26 14:32 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Data Entry, Accounting, Intuit QuickBooks, Tax Compliance, Bank Reconciliation, Business Consulting
-- url: https://www.freelancer.com/projects/accounting/Streamline-Accounts-Payable-Operations
-- I need support with end-to-end accounts payable and vendor payment operations. The work includes che
-
-## F8751 Manufacture Luxury Silk T-Shirts
-- found: 2026-12-26 14:32 | GBP 120.0-130.0 fixed | bids: 15
-- skills: Graphic Design, Photoshop, Manufacturing, Fashion Design, T-Shirts, Pattern Making
-- url: https://www.freelancer.com/projects/manufacturing/Manufacture-Luxury-Silk-Shirts
-- I need a garment manufacturer to produce a women’s luxury T-shirt for Voodoo Couture. This is a manu
-
-## F8750 Convert Text PDFs to Word
-- found: 2026-12-26 14:32 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Data Processing, Editing, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40884220
-- I need text-only PDF documents converted into editable Microsoft Word files. Please keep headings an
-
-## F8749 US Word to PDF Conversion
-- found: 2026-12-26 14:32 | USD 250.0-750.0 fixed | bids: 12
-- skills: PDF, Word Processing
-- url: https://www.freelancer.com/projects/pdf/Word-PDF-Conversion-40884218
-- I need Word documents converted to high-quality PDF files. The final PDFs must preserve the original
-
-## F8748 I'm seeking help. Attackers got into my company's server and encrypted all our files. Every file now ends with .sorry
-- found: 2026-12-26 14:32 | USD 30.0-250.0 fixed | bids: 17
-- skills: Windows Desktop, Computer Security, Network Administration, Internet Security, Growth Hacking, Certified Ethical Hacking
-- url: https://www.freelancer.com/projects/network-administration/seeking-help-Attackers-got-into
-- Our server or shared network folders have been encrypted by ransomware, with files showing the .sorr
-
-## F8747 Entry level content writing and blog writing task
-- found: 2026-12-26 14:32 | USD 250.0-750.0 fixed | bids: 29
-- skills: Copywriting, Research, Editing, Article Writing, Content Writing, Content Creation
-- url: https://www.freelancer.com/projects/research/Entry-level-content-writing-blog
-- I need clear, engaging content writing support for my existing business. This will include blog-focu
-
-## F8746 STAR Enter 100+ Google Form Responses
-- found: 2026-12-26 14:32 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Enter-Google-Form-Responses
-- I need more than 100 responses entered into my Google Form as soon as possible. I will provide the a
