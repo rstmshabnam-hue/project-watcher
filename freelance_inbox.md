@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 23:31 Istanbul
+updated: 2026-12-30 00:32 Istanbul
+
+## F9599 Renovation Structural Engineer Needed
+- found: 2026-12-30 00:32 | CAD 250.0-750.0 fixed | bids: 30
+- skills: Structural Engineering, AutoCAD, Compliance
+- url: https://www.freelancer.com/projects/autocad/Renovation-Structural-Engineer-Needed
+- I'm looking for a skilled structural engineer to create a plan for renovating my building. The proje
+
+## F9598 Engaging Copywriting Needed
+- found: 2026-12-30 00:32 | USD 15.0-25.0 hourly | bids: 43
+- skills: Copywriting, Ghostwriting, Creative Writing, Content Writing, Content Strategy, SEO Writing
+- url: https://www.freelancer.com/projects/content-development/Engaging-Copywriting-Needed-40888909
+- I need compelling, clear copywriting for my project. The content should be well written, aligned wit
+
+## F9597 Trifold Self-Mailer Design
+- found: 2026-12-30 00:32 | USD 125.0-150.0 fixed | bids: 145
+- skills: Graphic Design, Adobe InDesign, Stationery Design, Brochure Design, Flyer Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Trifold-Self-Mailer-Design
+- I need a trifold self-mailer that folds into thirds. This mailer will be used to announce an event o
+
+## F9596 HR Freelancer to Partner with a Housekeeping Staffing Agency and Hire Hotel Management Staff for Hotel in Naka Hindola, Lucknow
+- found: 2026-12-30 00:32 | INR 600.0-1000.0 fixed | bids: 1
+- skills: Human Resources, Sales Management, Compensation and Benefits, Talent Acquisition, Interviewing, Performance Management
+- url: https://www.freelancer.com/projects/human-resources/Freelancer-Partner-with-Housekeeping
+- I need an HR professional to find and negotiate with a housekeeping staffing agency on my behalf for
+
+## F9595 STAR Windows Instagram Username Auto-Claimer
+- found: 2026-12-30 00:32 | GBP 250.0-750.0 fixed | bids: 84
+- skills: Java, JavaScript, Python, Windows Desktop, C# Programming, Software Architecture
+- url: https://www.freelancer.com/projects/software-development/Windows-Instagram-Username-Auto-Claimer
+- I need a Windows-based tool that monitors and automatically attempts to claim available 1-character 
+
+## F9594 Artistic Album Cover Design
+- found: 2026-12-30 00:32 | USD 30.0-250.0 fixed | bids: 134
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Concept Art
+- url: https://www.freelancer.com/projects/album-design/Artistic-Album-Cover-Design
+- I'm seeking a talented artist to create a colorful and artistic album cover. The artwork should focu
+
+## F9593 Off-Grid 35 kWh Generator System
+- found: 2026-12-30 00:32 | USD 750.0-1500.0 fixed | bids: 28
+- skills: Project Management, Engineering, Electronics, Matlab and Mathematica, Mechanical Engineering, Electrical Engineering
+- url: https://www.freelancer.com/projects/power-generation/Off-Grid-kWh-Generator-System
+- I'm looking for an expert to design and install a 35 kWh off-grid permanent magnet generator system 
+
+## F9592 Christian Dark Fantasy Series Editing
+- found: 2026-12-30 00:32 | USD 250.0-750.0 fixed | bids: 29
+- skills: Proofreading, Editing, Fiction, Book Writing, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Christian-Dark-Fantasy-Series-Editing
+- I'm seeking an experienced editor to refine my 5-volume Christian dark fantasy novel series. Key F
+
+## F9591 Amazon India Listing & Growth Expert
+- found: 2026-12-30 00:32 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Keyword Research, Amazon, Product Research, AI Image Generation
+- url: https://www.freelancer.com/projects/amazon/Amazon-India-Listing-Growth-Expert
+- # Amazon India Expert – Product Listing, Catalogue Management, SEO ##Share Quote for Listing 10 prod
 
 ## F9590 Shopify Email, Metafields & SEO Setup
 - found: 2026-12-29 23:31 | USD 30.0-250.0 fixed | bids: 145
@@ -4428,51 +4482,3 @@ updated: 2026-12-29 23:31 Istanbul
 - skills: Virtual Assistant, Software Development, Customer Service, Interviewing, Voice Over, Public Speaking
 - url: https://www.freelancer.com/projects/zoom/Native-English-Client-Interview
 - We are looking for native English guy who can conduct interview with our customers. I co-founded LLC
-
-## F8852 STAR Buat Toko Online Sederhana
-- found: 2026-12-26 23:31 | USD 10.0-30.0 fixed | bids: 30
-- skills: JavaScript, Website Design, CSS, User Interface / IA, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-development/Buat-Toko-Online-Sederhana-40884727
-- Saya ingin membuat toko online sederhana menggunakan HTML, CSS, dan JavaScript. Website perlu memili
-
-## F8851 Write a Kindness Story for Children
-- found: 2026-12-26 23:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Illustration, Article Writing
-- url: https://www.freelancer.com/projects/book-writing/Write-Kindness-Story-for-Children-40884720
-- I need an engaging children's story for readers ages 9-12 centered on sharing, with the key message 
-
-## F8850 Book Astrology Consultation Appointments
-- found: 2026-12-26 23:31 | INR 5000.0-20000.0 fixed | bids: 1
-- skills: Sales, Market Research, Social Media Marketing, Customer Service, Marketing Strategy, Sales Promotion
-- url: https://www.freelancer.com/projects/business-development/Book-Astrology-Consultation-Appointments
-- I need support with end-to-end business development and sales for astrology consultations across a v
-
-## F8849 Urgent Furniture and Box Move
-- found: 2026-12-26 23:31 | USD 250.0-750.0 fixed | bids: 2
-- skills: Logistics, Interior Design, Delivery, Moving, Furniture Removal, Furniture
-- url: https://www.freelancer.com/projects/moving/Urgent-Furniture-Box-Move
-- I need help moving my personal belongings and furniture from my former apartment to my new apartment
-
-## F8848 Diseño de sistema de bloqueo mecánico para portón corredizo de doble hoja pesado
-- found: 2026-12-26 23:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Mechanical Engineering, Mechanical Design, CAD / SolidWorks
-- url: https://www.freelancer.com/projects/mechanical-design/Dise-sistema-bloqueo-mec-nico
-- Descripción del proyecto: Se busca un profesional para diseñar un sistema de bloqueo mecánico para u
-
-## F8847 Convert PDFs to Editable Word
-- found: 2026-12-26 23:31 | INR 12500.0-37500.0 fixed | bids: 13
-- skills: Data Processing, Data Entry, PDF, Word, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-PDFs-Editable-Word-40884733
-- I need mostly text-based PDF documents converted into editable Microsoft Word files. Please retain t
-
-## F8846 Male Native Greek Voice Recording Contributors
-- found: 2026-12-26 23:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Audio Services, Voice Talent, Voice Over, Voice Acting
-- url: https://www.freelancer.com/projects/voice-acting/Male-Native-Greek-Voice-Recording
-- Job Title: Freelance Male Native Greek Voice Contributor (Remote, Project-Based) Workplace Type: Re
-
-## F8845 STAR Weight Management
-- found: 2026-12-26 23:31 | INR 1500.0-12500.0 fixed | bids: 31
-- skills: User Interface / IA, Web Development, Full Stack Development, Backend Development, Frontend Development, Database Management
-- url: https://www.freelancer.com/projects/full-stack-development/Weight-Management
-- I need a full-stack developer to build both the customer-facing pages and the behind-the-scenes syst
