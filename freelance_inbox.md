@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 05:31 Istanbul
+updated: 2026-12-29 06:31 Istanbul
+
+## F9379 Desain Poster Promosi Canva
+- found: 2026-12-29 06:31 | USD 15.0-25.0 hourly | bids: 11
+- skills: Graphic Design, Photoshop, Brochure Design, Poster Design, Flyer Design, Creative Design
+- url: https://www.freelancer.com/projects/canva/Desain-Poster-Promosi-Canva-40887782
+- Saya membutuhkan desain poster atau brosur promosi produk atau jasa menggunakan Canva. Desain perlu 
+
+## F9378 STAR Enter Customer Sales Invoices in Tally
+- found: 2026-12-29 06:31 | INR 1500.0-12500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Accounting, Excel, PDF, Microsoft Office
+- url: https://www.freelancer.com/projects/accounting/Enter-Customer-Sales-Invoices-Tally
+- I need regular customer sales invoices entered accurately in Tally from scanned PDF files. For each
+
+## F9377 Comprehensive Health Research Paper - 28/12/2026 21:36 EST
+- found: 2026-12-29 06:31 | USD 30.0-250.0 fixed | bids: 51
+- skills: Research, Editing, Report Writing, Research Writing, Medical Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Comprehensive-Health-Research-Paper-EST
+- Produce a paper that is written in APA 7th edition style formatting, including in-text citations, an
+
+## F9376 24/7 Audio Relay Setup on Ubuntu
+- found: 2026-12-29 06:31 | USD 30.0-250.0 fixed | bids: 53
+- skills: System Admin, Linux, Ubuntu, Debian, Documentation, Audio Processing
+- url: https://www.freelancer.com/projects/digitalocean/Audio-Relay-Setup-Ubuntu
+- I need a Linux expert to set up a 24/7 audio relay on an Ubuntu 24.04 VPS (DigitalOcean/Linode). Thi
 
 ## F9375 Montessori Store Product Sourcing Setup
 - found: 2026-12-29 05:31 | USD 30.0-250.0 fixed | bids: 52
@@ -4332,33 +4356,3 @@ updated: 2026-12-29 05:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustration, Photo Editing, Photoshop Design, Creative Design
 - url: https://www.freelancer.com/projects/airbrush/Graffiti-Airbrush-Design-for-Speaker
 - I need a graffiti or street-art style airbrushed design created on a speaker. The artwork should be 
-
-## F8653 Proofread Hypnosis Audio Recordings
-- found: 2026-12-26 05:31 | AUD 30.0-250.0 fixed | bids: 16
-- skills: Audio Services, Proofreading, Editing, Transcription, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Proofread-Hypnosis-Audio-Recordings
-- I need 10 English-language hypnosis audio recordings reviewed manually for audio quality and obvious
-
-## F8652 Article, Report, or Research Writing
-- found: 2026-12-26 05:31 | USD 2.0-8.0 hourly | bids: 16
-- skills: Research, Proofreading, Editing, Report Writing, Article Writing, Research Writing
-- url: https://www.freelancer.com/projects/content-writing/Article-Report-Research-Writing
-- I need help with writing or document work focused on an article, report, or research paper. The fina
-
-## F8651 Practical Healthy Eating Blog Articles
-- found: 2026-12-26 05:31 | USD 8.0-15.0 hourly | bids: 16
-- skills: Copywriting, Data Processing, Data Entry, Ghostwriting, Article Writing, Health
-- url: https://www.freelancer.com/projects/blog-writing/Practical-Healthy-Eating-Blog-Articles
-- I need engaging health and fitness blog articles that teach readers practical wellness tips, with a 
-
-## F8650 cPanel Hosting and Email Consolidation
-- found: 2026-12-26 05:31 | USD 250.0-750.0 fixed | bids: 108
-- skills: Linux, Technical Support, DNS, Website Management, Web Hosting, IMAP
-- url: https://www.freelancer.com/projects/cpanel/cPanel-Hosting-Email-Consolidation
-- I am looking for an experienced cPanel / web hosting administrator to review and resolve a hosting c
-
-## F8649 Engaging YouTube Story Scriptwriter Needed
-- found: 2026-12-26 05:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Audio Services, Proofreading, Editing, Ghostwriting, Voice Talent, Creative Writing
-- url: https://www.freelancer.com/projects/content-writing/Engaging-YouTube-Story-Scriptwriter
-- About the Project I'm looking for a talented writer to create original, engaging stories for my You
