@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 04:01 Istanbul
+updated: 2026-12-29 06:01 Istanbul
 
 ## J1799 Satış Elemanı
 - Tbtdata | Antalya, Türkiye | LinkedIn remote | found 2026-12-29 04:01
