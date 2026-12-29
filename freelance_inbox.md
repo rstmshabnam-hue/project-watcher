@@ -1,5 +1,95 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 18:31 Istanbul
+updated: 2026-12-29 19:32 Istanbul
+
+## F9542 Portuguese Website Copywriting
+- found: 2026-12-29 19:32 | INR 750.0-1250.0 hourly | bids: 21
+- skills: Website Design, Copywriting, Internet Marketing, SEO, Website Management, Content Writing
+- url: https://www.freelancer.com/projects/content-development/Portuguese-Website-Copywriting
+- I need clear, engaging website copy written in Portuguese. The content should suit my brand, communi
+
+## F9541 Toddler Action Rhyme Audio
+- found: 2026-12-29 19:32 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Editing, Music Production
+- url: https://www.freelancer.com/projects/music-production/Toddler-Action-Rhyme-Audio
+- I need audio rhymes with music designed for babies and toddlers aged 0–3 years. The songs should use
+
+## F9540 2D Mumbai Office Space Layout
+- found: 2026-12-29 19:32 | INR 1500.0-12500.0 fixed | bids: 22
+- skills: Building Architecture, AutoCAD, Furniture Design, 2D Drawing, 2D Drafting, 2D Layout
+- url: https://www.freelancer.com/projects/2d-drafting/Mumbai-Office-Space-Layout
+- I need 2 to 3 practical 2D furniture layout options for a 21 ft × 16 ft (336 sq. ft.) office in Mumb
+
+## F9539 Find Web Development Clients
+- found: 2026-12-29 19:32 | USD 15.0-25.0 hourly | bids: 12
+- skills: CRM, Market Research, Email Marketing, Social Media Marketing, Web Development, Lead Generation
+- url: https://www.freelancer.com/projects/web-development/Find-Web-Development-Clients
+- I need support finding potential clients for my web development business and sending the first outre
+
+## F9538 Build Trust on Social Media
+- found: 2026-12-29 19:32 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Build-Trust-Social-Media
+- I need ongoing Instagram and Facebook content that builds trust through regular posting and meaningf
+
+## F9537 Educational Website Content Writing
+- found: 2026-12-29 19:32 | USD 2.0-8.0 hourly | bids: 7
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Educational-Website-Content-Writing
+- I need website or blog content that teaches readers about a topic in a clear, engaging, and easy-to-
+
+## F9536 PDF Text Rewriting into Word
+- found: 2026-12-29 19:32 | USD 30.0-250.0 fixed | bids: 8
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Article Rewriting
+- url: https://www.freelancer.com/projects/document-checking/PDF-Text-Rewriting-into-Word
+- I need text from PDF files accurately rewritten into a Word document. Please preserve the original w
+
+## F9535 Entry level article writer and blog writers needed urgently
+- found: 2026-12-29 19:32 | USD 250.0-750.0 fixed | bids: 20
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-article-writer-blog
+- I need entry-level writers to create clear, engaging articles and blog posts about business and mark
+
+## F9534 Full time job to maintance Amazon shop
+- found: 2026-12-29 19:32 | USD 30.0-250.0 fixed | bids: 34
+- skills: Data Entry, Product Descriptions, Audit, Amazon Web Services, Data Analysis, Amazon
+- url: https://www.freelancer.com/projects/data-entry/Full-time-job-maintance-Amazon
+- My Amazon Account Health Rating has slipped because several Health & Beauty listings were flagged fo
+
+## F9533 STAR Enter PDF Data into Excel
+- found: 2026-12-29 19:32 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-cleansing/Enter-PDF-Data-into-Excel
+- I need data entered accurately from PDF files into an Excel or spreadsheet format. The work should i
+
+## F9532 Design and Development of 20-Element Cylindrical Switched-Beam Antenna (1.35–2.7 GHz) – RF/Antenna Design Expert Required
+- found: 2026-12-29 19:32 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Project Management, Wireless, Engineering, Electronics, Electrical Engineering, Circuit Design
+- url: https://www.freelancer.com/projects/antenna-design/Design-Development-Element-Cylindrical
+- I need a complete design and development package for a compact cylindrical, 20-element broadband ant
+
+## F9531 Accountant in the UAE for a 30-minute test, AED 150
+- found: 2026-12-29 19:32 | USD 40.0-41.0 fixed | bids: 9
+- skills: Data Entry, Accounting, Account Management, Data Analysis
+- url: https://www.freelancer.com/projects/accounting/Accountant-the-UAE-for-minute
+- You'll check 12 invented suppliers on a web page while the page times you, then answer a few questio
+
+## F9530 Create Hindi AI Songs with Suno
+- found: 2026-12-29 19:32 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Audio Services, Music, Sound Design, Audio Production, FL Studio, Audio Editing
+- url: https://www.freelancer.com/projects/audio-editing/Create-Hindi-Songs-with-Suno
+- Freelance AI Music Creator: 3 Hindi songs, work from home (freshers and music students welcome) IDBP
+
+## F9529 Realistic Cheekbone Photo Retouching
+- found: 2026-12-29 19:32 | USD 10.0-30.0 fixed | bids: 65
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/photo-retouching/Realistic-Cheekbone-Photo-Retouching
+- I need one photo professionally retouched with noticeable but still realistic facial changes in the 
+
+## F9528 Client Voice Support for Massage Clinic
+- found: 2026-12-29 19:32 | USD 2.0-8.0 hourly | bids: 14
+- skills: Data Entry, Virtual Assistant, Phone Support, Customer Service, Time Management, Email Handling
+- url: https://www.freelancer.com/projects/customer-service/Client-Voice-Support-for-Massage
+- Freelance Client Voice Callback (Massage Clinic) Location: Remote Position Type: Freelance / Contra
 
 ## F9527 Building Bill of Quantities
 - found: 2026-12-29 18:31 | USD 250.0-750.0 fixed | bids: 0
@@ -4374,99 +4464,3 @@ updated: 2026-12-29 18:31 Istanbul
 - skills: Report Writing, Content Writing
 - url: https://www.freelancer.com/projects/report-writing/Susun-Daftar-Poin
 - Saya membutuhkan bantuan untuk mengolah data atau menyusun daftar 10 poin yang akan digunakan untuk 
-
-## F8798 Warm Romance Novel Cover Design
-- found: 2026-12-26 18:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Creative Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-photoshop/Warm-Romance-Novel-Cover-Design
-- I'm seeking a talented designer to create a warm and sweet romance novel cover. The design should fe
-
-## F8797 STAR Convert Text PDFs to Word -- 2
-- found: 2026-12-26 18:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Word Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-40884409
-- I need mostly text-based PDF documents converted into editable Microsoft Word files. The output shou
-
-## F8796 Magical Friendship Story for Children
-- found: 2026-12-26 18:31 | USD 250.0-750.0 fixed | bids: 51
-- skills: Editing, Publishing, Illustration, Fiction, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Magical-Friendship-Story-for-Children
-- I need an original children’s story for ages 9–12 set in a hidden kingdom. The story should use a ma
-
-## F8795 Website Content Writer Needed
-- found: 2026-12-26 18:31 | USD 250.0-750.0 fixed | bids: 50
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Website-Content-Writer-Needed
-- I’m launching a new enterprise and need clear, persuasive website content focused on product or serv
-
-## F8794 Custom Stamp Quote Website
-- found: 2026-12-26 18:31 | INR 1500.0-12500.0 fixed | bids: 68
-- skills: Web Development, Web Design
-- url: https://www.freelancer.com/projects/web-design/Custom-Stamp-Quote-Website
-- I need a professional website for my small stamp business, showcasing rubber stamps, pre-inked stamp
-
-## F8793 Create PDF From Scanned Notes
-- found: 2026-12-26 18:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Entry, Editing, Transcription, PDF, Copy Typing, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Create-PDF-From-Scanned-Notes
-- I need photos or scans of notes converted into a clear, well-typed PDF document. Please accurately t
-
-## F8792 Edit and Rewrite Existing Content
-- found: 2026-12-26 18:31 | USD 250.0-750.0 fixed | bids: 52
-- skills: Copywriting, Proofreading, Article Rewriting, Content Writing, Content Strategy, Copy Editing
-- url: https://www.freelancer.com/projects/content-writing/Edit-Rewrite-Existing-Content
-- I need existing text edited or rewritten into clear, polished, professional content. Please improve 
-
-## F8791 Social Media Designs for Digital Services
-- found: 2026-12-26 18:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Graphic Design, Banner Design, Photoshop, Advertisement Design, Poster Design, Flyer Design
-- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Designs-for-Digital
-- I need professional, creative graphic designs to promote digital products or online services across 
-
-## F8790 Custom Procreate Comic Brush Set
-- found: 2026-12-26 18:31 | USD 100.0-350.0 fixed | bids: 20
-- skills: Illustration, Digital Art, Procreate, Character Design
-- url: https://www.freelancer.com/projects/procreate/Custom-Procreate-Comic-Brush-Set
-- Hello. I am looking for someone near Howard County, Maryland to create a custom set of Procreate bru
-
-## F8789 Contractor Partnership & Onboarding Specialist
-- found: 2026-12-26 18:31 | USD 10.0-20.0 fixed | bids: 0
-- skills: Project Management, Sales, Market Research, Customer Service, Account Management, Lead Generation
-- url: https://www.freelancer.com/projects/project-management/Contractor-Partnership-Onboarding
-- We are looking for an experienced business development specialist to establish long-term partnership
-
-## F8788 STAR Responsive Task Management Website
-- found: 2026-12-26 18:31 | USD 10.0-30.0 fixed | bids: 76
-- skills: JavaScript, Website Design, CSS, User Interface / IA, HTML, Web Development
-- url: https://www.freelancer.com/projects/frontend-development/Responsive-Task-Management-Website
-- I need a simple, responsive website built with HTML, CSS, and JavaScript for completing and managing
-
-## F8787 baritone singer and pianist who can record a piece of music for me that I will supply
-- found: 2026-12-26 18:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Audio Services, Music, Voice Talent, Audio Production
-- url: https://www.freelancer.com/projects/music/baritone-singer-pianist-who-can
-- More details: What kind of recording would you like from the singer and pianist? A simple live-styl
-
-## F8786 Retrieve Ottoman Family Records Istanbul
-- found: 2026-12-26 18:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Research, Genealogy, History, Documentation, Data Analysis, Research and Development
-- url: https://www.freelancer.com/projects/data-analysis/Retrieve-Ottoman-Family-Records-Istanbul
-- I need assistance retrieving family or personal records from Ottoman archives in Istanbul. The work 
-
-## F8785 Create Ads, Flyers, or Emails
-- found: 2026-12-26 18:31 | USD 2.0-8.0 hourly | bids: 19
-- skills: Graphic Design, Internet Marketing, Advertising, Advertisement Design, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/content-creation/Create-Ads-Flyers-Emails
-- I need help getting started with creating content or marketing materials, with a focus on Ads, flyer
-
-## F8784 E-Commerce GST Training Expert
-- found: 2026-12-26 18:31 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Training, Accounting, eCommerce, Finance, Intuit QuickBooks, Tax Compliance
-- url: https://www.freelancer.com/projects/training/Commerce-GST-Training-Expert
-- I need practical, professional training in e-commerce GST returns and reconciliation to prepare me f
-
-## F8783 Mobile and Computer Security Audit
-- found: 2026-12-26 18:31 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Web Security, Testing / QA, Computer Security, Network Security, Digital Forensics, Certified Ethical Hacking
-- url: https://www.freelancer.com/projects/security-auditing/Mobile-Computer-Security-Audit
-- I need a thorough security audit on both my phone and computer. I've noticed unusual account logins,
