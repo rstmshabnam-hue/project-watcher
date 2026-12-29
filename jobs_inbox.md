@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-29 02:01 Istanbul
+updated: 2026-12-29 04:01 Istanbul
+
+## J1799 Satış Elemanı
+- Tbtdata | Antalya, Türkiye | LinkedIn remote | found 2026-12-29 04:01
+- url: https://www.linkedin.com/jobs/view/4501696321
 
 ## J1798 Database Administrator(ClickHouse & PostgreSQL) (Asian side)
 - P.I. Works, Inc. | Pendik, Istanbul, Türkiye | LinkedIn | found 2026-12-28 22:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-29 02:01 Istanbul
 ## J1500 E-Ticaret Marketing & Growth Yöneticisi
 - Mim And More | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
 - url: https://www.linkedin.com/jobs/view/4503520121
-
-## J1499 Account Manager
-- Timo | Istanbul, Türkiye | LinkedIn | found 2026-12-22 20:01
-- url: https://www.linkedin.com/jobs/view/4505406617

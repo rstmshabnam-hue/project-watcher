@@ -2061,22 +2061,13 @@
 "li:4505024431": 1798484471,
 "li:4491133471": 1798484471,
 "li:4484023649": 1798484471,
-"li:4506804263": 1798498863
+"li:4506804263": 1798498863,
+"li:4501696321": 1798506061
 },
-"counter": 1798,
-"last_run": 1798498863.672789,
+"counter": 1799,
+"last_run": 1798506061.6267152,
 "initialized": true,
 "sent": [
-{
-"num": "J1499",
-"title": "Account Manager",
-"company": "Timo",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505406617",
-"location": "Istanbul, Türkiye",
-"t": 1797958894,
-"asian": false
-},
 {
 "num": "J1500",
 "title": "E-Ticaret Marketing & Growth Yöneticisi",
@@ -5066,6 +5057,16 @@
 "location": "Pendik, Istanbul, Türkiye",
 "t": 1798484471,
 "asian": true
+},
+{
+"num": "J1799",
+"title": "Satış Elemanı",
+"company": "Tbtdata",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4501696321",
+"location": "Antalya, Türkiye",
+"t": 1798506061,
+"asian": false
 }
 ]
 }
