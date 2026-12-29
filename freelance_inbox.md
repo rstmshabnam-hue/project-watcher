@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-29 19:32 Istanbul
+updated: 2026-12-29 20:31 Istanbul
+
+## F9559 Wix Recurring Service Booking Setup - leading to ongoing maintainance of website
+- found: 2026-12-29 20:31 | GBP 20.0-250.0 fixed | bids: 183
+- skills: Technical Support, Website Management, Wix, Website Optimization, Website Development
+- url: https://www.freelancer.com/projects/wix/Wix-Recurring-Service-Booking-Setup
+- I need improvements to my already established Wix website for my full-time therapy practice, with th
+
+## F9558 Convert Scanned PDFs to Word
+- found: 2026-12-29 20:31 | INR 1500.0-12500.0 fixed | bids: 24
+- skills: Data Processing, Editing, PDF, Word, Copy Typing, Microsoft Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDFs-Word-40888673
+- I need text copied from scanned document images and delivered in an editable Word document. The cont
+
+## F9557 Virtual Assistant for Tech Operations
+- found: 2026-12-29 20:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Project Management, Data Entry, Proofreading, Virtual Assistant, Research Writing, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Tech-Operations-40888705
+- I need reliable, organized support with daily operations for my growing technology company. This is 
+
+## F9556 South African Fresh Produce Export Partner
+- found: 2026-12-29 20:31 | GBP 20.0-250.0 fixed | bids: 8
+- skills: Logistics, Inventory Management, Market Research, Packaging Design, Sourcing, Market Analysis
+- url: https://www.freelancer.com/projects/logistics-shipping/South-African-Fresh-Produce-Export
+- Seeking South African Exporter – Fresh Grapes and Apples SOH Group is seeking an experienced and re
+
+## F9555 Publish Two Books on Kindle KDP
+- found: 2026-12-29 20:31 | USD 30.0-250.0 fixed | bids: 62
+- skills: eBooks, Book Cover Design
+- url: https://www.freelancer.com/projects/book-cover-design/Publish-Two-Books-Kindle-KDP
+- I need help completing the Kindle KDP publication process for two books I have already written. For
+
+## F9554 Build C++ Matrix Calculator
+- found: 2026-12-29 20:31 | USD 10.0-15.0 fixed | bids: 42
+- skills: C Programming, Algorithm, C# Programming, C++ Programming, Software Development, Programming
+- url: https://www.freelancer.com/projects/programming/Build-Matrix-Calculator
+- I need a C++ matrix calculator that supports addition, subtraction, multiplication, and transpose op
+
+## F9553 STAR Football Club Logistics Strategy
+- found: 2026-12-29 20:31 | USD 30.0-250.0 fixed | bids: 15
+- skills: Project Management, Logistics, Compliance, Risk Management, Documentation, Process Automation
+- url: https://www.freelancer.com/projects/logistics-shipping/Football-Club-Logistics-Strategy
+- I need a complete logistics management strategy, procedures, and KPI framework for a football club. 
+
+## F9552 Identify Metal Phases Using Jade
+- found: 2026-12-29 20:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Research, Scientific Research, Materials Engineering
+- url: https://www.freelancer.com/projects/materials-engineering/Identify-Metal-Phases-Using-Jade
+- I need a Jade Software XRD analysis of a metal or alloy sample to identify the crystal phases presen
+
+## F9551 Traditional Blended Masala Pouch Designs
+- found: 2026-12-29 20:31 | INR 1500.0-12500.0 fixed | bids: 21
+- skills: Graphic Design, Corporate Identity, Covers & Packaging, Brochure Design, Product Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/packaging-design/Traditional-Blended-Masala-Pouch-Designs
+- I need package designs for a range of blended masalas in stand-up pouch format. The designs should h
+
+## F9550 Купить и отправить открытку из Душанбе в Бразилию, местное задание 10 USD всё включено / Buy and send a postcard from Dushanbe to Brazil
+- found: 2026-12-29 20:31 | USD 10.0-11.0 fixed | bids: 0
+- skills: Photography, Delivery, Local Job
+- url: https://www.freelancer.com/projects/local-job/USD-Buy-send-postcard-from-40888758
+- Купить и отправить открытку из Душанбе в Бразилию, местное задание 10 USD всё включено / Buy and sen
+
+## F9549 ICSE/CBSE Content Validation Teachers
+- found: 2026-12-29 20:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Education & Tutoring, Academic Writing, Content Strategy, Teaching/Lecturing, Academic Research, Instructional Design
+- url: https://www.freelancer.com/projects/education-tutoring/ICSE-CBSE-Content-Validation-Teachers
+- I need experienced ICSE/CBSE teachers to validate textbook or lesson material across multiple subjec
+
+## F9548 STAR Extract PDF Data Into Excel
+- found: 2026-12-29 20:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, PDF, Helpdesk, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Extract-PDF-Data-Into-Excel
+- I need data extracted from PDF documents and entered accurately into an Excel spreadsheet. Please ca
+
+## F9547 STAR Design Two Telehealth Sales Pages
+- found: 2026-12-29 20:31 | USD 250.0-750.0 fixed | bids: 263
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, Conversion Rate Optimization, UI / User Interface
+- url: https://www.freelancer.com/projects/web-design/Design-Two-Telehealth-Sales-Pages
+- I need two modern, technology-focused telehealth sales landing page designs aimed at patients and fa
+
+## F9546 STAR Coordinador/a senior de Operaciones y Finanzas (remoto, Argentina/Uruguay)
+- found: 2026-12-29 20:31 | EUR 11.0-14.0 hourly | bids: 7
+- skills: Accounting, Excel, Financial Analysis, Data Visualization, Data Analysis, Business Strategy
+- url: https://www.freelancer.com/projects/financial-analysis/Coordinador-senior-Operaciones-Finanzas
+- Coordinador/a senior de Operaciones y Finanzas, en remoto desde Argentina o Uruguay, para un centro 
+
+## F9545 Create Content Writing SKILL.md
+- found: 2026-12-29 20:31 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-development/Create-Content-Writing-SKILL
+- I need a SKILL.md file created from scratch for a Freelancer.com Agent. The skill should guide the a
+
+## F9544 STAR Python CSV and Excel Merger
+- found: 2026-12-29 20:31 | USD 10.0-15.0 fixed | bids: 56
+- skills: Python, Data Processing, Data Entry, Excel, Data Mining, Scripting
+- url: https://www.freelancer.com/projects/python/Python-CSV-Excel-Merger
+- I need a Python automation tool using pandas and openpyxl to process multiple CSV and Excel files fr
+
+## F9543 STAR Bulk Apollo.io and Hunter.io scraping
+- found: 2026-12-29 20:31 | USD 250.0-750.0 fixed | bids: 33
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Mining, Data Extraction
+- url: https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping
+- I need bulk contact lists for hotels and resorts, sourced through Apollo.io and Hunter.io. The data 
 
 ## F9542 Portuguese Website Copywriting
 - found: 2026-12-29 19:32 | INR 750.0-1250.0 hourly | bids: 21
@@ -4380,87 +4482,3 @@ updated: 2026-12-29 19:32 Istanbul
 - skills: Graphic Design, Photoshop, Flyer Design, Instagram, Social Media Post Design
 - url: https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer
 - Blondies Cabaret is a high-end lounge/club in Calgary. We need 12 designs per month, each delivered 
-
-## F8812 Copywriting and Accounting Support
-- found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 28
-- skills: Copywriting, Accounting, Technical Writing, Content Writing, Business Writing, Financial Analysis
-- url: https://www.freelancer.com/projects/copywriting/Copywriting-Accounting-Support
-- I need support with copywriting and accounting-related work. Please help create clear, professional 
-
-## F8811 Wikipedia Page and Media Content
-- found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Copywriting, Proofreading, Article Writing, Research Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/article-rewriting/Wikipedia-Page-Media-Content
-- I need a Wikipedia page and supporting media articles focused on an individual professional or publi
-
-## F8810 We are looking for skilled English content writers Urgently needed
-- found: 2026-12-26 19:31 | USD 250.0-750.0 fixed | bids: 36
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40884451
-- I need skilled English content writers to create clear, engaging blog articles and website pages for
-
-## F8809 Informative Blog Article Writing
-- found: 2026-12-26 19:31 | USD 25.0-50.0 hourly | bids: 34
-- skills: Blog, Editing, Article Rewriting, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Informative-Blog-Article-Writing-40884462
-- I need engaging, plagiarism-free blog or article content that teaches readers useful information. Th
-
-## F8808 Medical Device Sales Catalogue
-- found: 2026-12-26 19:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Graphic Design, Technical Writing, Medical Writing, Brochure Design, Digital Design, Print Design
-- url: https://www.freelancer.com/projects/technical-writing/Medical-Device-Sales-Catalogue
-- I need a comprehensive product catalogue for my medical device startup. The catalogue will be used p
-
-## F8807 Medical Device Sales Catalogue -- 2
-- found: 2026-12-26 19:31 | INR 600.0-1500.0 fixed | bids: 12
-- skills: Graphic Design, Technical Writing, Medical Writing, Brochure Design, Digital Design, Print Design
-- url: https://www.freelancer.com/projects/technical-writing/Medical-Device-Sales-Catalogue-40884474
-- I need a comprehensive product catalogue for my medical device startup. The catalogue will be used p
-
-## F8806 Convert Scanned PDF to Word
-- found: 2026-12-26 19:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Proofreading, PDF, Word, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Word-40884472
-- I need an English scanned PDF converted into a fully editable Microsoft Word document. Please recrea
-
-## F8805 50 Educational Children’s Stories Collection
-- found: 2026-12-26 19:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Ghostwriting, Fiction, Book Writing, Short Stories, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-writing/Educational-Children-Stories-Collection
-- Are you looking for engaging, educational, and creative short stories for children? I have a collec
-
-## F8804 Secure Paid Venue Promotion Leads
-- found: 2026-12-26 19:31 | INR 1500.0-12500.0 fixed | bids: 3
-- skills: Internet Marketing, Sales, Advertising, Leads, Market Research, Account Management
-- url: https://www.freelancer.com/projects/lead-generation/Secure-Paid-Venue-Promotion-Leads
-- I need support identifying and securing paid promotion opportunities with venues in one specific cit
-
-## F8803 Port 433 MHz Code to ESP32-C5
-- found: 2026-12-26 19:31 | USD 10.0-30.0 fixed | bids: 34
-- skills: C Programming, Arduino, Debugging, Software Development, Programming, Embedded Systems
-- url: https://www.freelancer.com/projects/embedded-systems/Port-MHz-Code-ESP
-- I need existing 433 MHz functionality from a WT32-ETH01 module adapted for an ESP32-C5. I just need
-
-## F8802 STAR Download 200 Website Reports Now
-- found: 2026-12-26 19:31 | USD 3.0-5.0 hourly | bids: 46
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Report Writing, PDF
-- url: https://www.freelancer.com/projects/pdf/Download-Website-Reports-Now
-- I need immediate help for the next 4-6 hours extracting approximately 200 reports from a website. I 
-
-## F8801 Original Research Paper Writer
-- found: 2026-12-26 19:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Research, Scientific Research, Technical Writing, Mechanical Engineering, Research Writing, Statistical Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Original-Research-Paper-Writer-40884508
-- Freelance Academic Research Paper Writer Required Seeking an experienced freelance academic researc
-
-## F8800 STAR Data Entry and Research Support
-- found: 2026-12-26 19:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Web Search
-- url: https://www.freelancer.com/projects/data-entry/Data-Entry-Research-Support
-- I need reliable support across ongoing projects, starting with data entry, document conversion, and 
-
-## F8799 Susun Daftar 10 Poin
-- found: 2026-12-26 19:31 | USD 50000.0-100000.0 fixed | bids: 3
-- skills: Report Writing, Content Writing
-- url: https://www.freelancer.com/projects/report-writing/Susun-Daftar-Poin
-- Saya membutuhkan bantuan untuk mengolah data atau menyusun daftar 10 poin yang akan digunakan untuk 
