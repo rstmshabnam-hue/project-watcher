@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 08:32 Istanbul
+updated: 2026-12-30 09:31 Istanbul
+
+## F9665 Red Light Areas India Presentation
+- found: 2026-12-30 09:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Research, Powerpoint, Article Writing, Content Writing, Data Visualization, Educational Research
+- url: https://www.freelancer.com/projects/public-health/Red-Light-Areas-India-Presentation
+- I need a professional, research-based presentation on Red Light Areas in India, focused on public he
+
+## F9664 STAR Convert PDF Tables to Excel
+- found: 2026-12-30 09:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-annotation/Convert-PDF-Tables-Excel-40889390
+- I need data from PDF files containing tables with rows and columns entered accurately into an Excel 
+
+## F9663 Google Ads Lead Generation Campaign
+- found: 2026-12-30 09:31 | USD 30.0-250.0 fixed | bids: 73
+- skills: Internet Marketing, SEO, Google Adwords, Advertising, Search Engine Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Lead-Generation-Campaign-40889368
+- I run a financial education brand, Heard On Wall Street, and I'm looking for a Google Ads specialist
 
 ## F9662 Research Presentation on India’s Red-Light Areas
 - found: 2026-12-30 08:32 | INR 750.0-1250.0 hourly | bids: 25
@@ -4530,51 +4548,3 @@ updated: 2026-12-30 08:32 Istanbul
 - skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Lead Generation
 - url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Lead-Generation-Expert-40885111
 - Meta Ads Specialist – Facebook & Instagram Advertising Project Overview We are looking for an expe
-
-## F8907 Product Image Box Annotation
-- found: 2026-12-27 08:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Data Entry, Image Processing, Data Cleansing, Data Analysis, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-annotation/Product-Image-Box-Annotation
-- I need product and object images annotated remotely from home. Please draw accurate bounding boxes a
-
-## F8906 STAR Odoo Website Redesign & SEO
-- found: 2026-12-27 08:31 | INR 1500.0-12500.0 fixed | bids: 33
-- skills: Website Design, SEO, HTML, Odoo, Web Development, Visual Design
-- url: https://www.freelancer.com/projects/odoo/Odoo-Website-Redesign-SEO
-- Odoo Website Redesign & SEO Optimisation – Block-Level Customisation Only Project Overview We are 
-
-## F8905 Transfer 11 Australian Domain Registrations
-- found: 2026-12-27 08:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: System Admin, Linux, DNS, Website Management, Web Hosting, Domain Research
-- url: https://www.freelancer.com/projects/dns/Transfer-Australian-Domain-Registrations
-- I need to transfer the registration of 11 Australian domains. This is for domain registration only, 
-
-## F8904 Convert Scanned PDF to Editable Word
-- found: 2026-12-27 08:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Entry, PDF, Word, OCR, Microsoft Office, Image Processing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-PDF-Editable-Word-40885033
-- I need a scanned PDF converted into an editable Microsoft Word document. Please preserve the text an
-
-## F8903 Transfer Domain to Lower-Cost Registrar
-- found: 2026-12-27 08:31 | AUD 10.0-30.0 fixed | bids: 36
-- skills: Customer Support, Technical Support, Website Management, Web Hosting, Network Administration, Web Development
-- url: https://www.freelancer.com/projects/website-management/Transfer-Domain-Lower-Cost-Registrar
-- I need to move a .com, .net, or .org domain to a different registrar to reduce renewal costs. We h
-
-## F8902 Health Blog Writing and Editing
-- found: 2026-12-27 08:31 | CAD 250.0-750.0 fixed | bids: 3
-- skills: Proofreading, Editing, Article Writing, Article Rewriting, Health, Nutrition
-- url: https://www.freelancer.com/projects/content-writing/Health-Blog-Writing-Editing
-- I need clear, engaging health blog articles and careful editing that help people new to healthy livi
-
-## F8901 STAR Data Entry and Website Copywriting
-- found: 2026-12-27 08:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Copywriting, Data Processing, Data Entry, Excel, Content Writing, Content Strategy
-- url: https://www.freelancer.com/projects/content-development/Data-Entry-Website-Copywriting-40885005
-- I need support with data entry and website copywriting. The work may involve entering information ac
-
-## F8900 Build PPSSPP Mod for PlayStation Classic
-- found: 2026-12-27 08:31 | USD 10.0-30.0 fixed | bids: 37
-- skills: C Programming, Python, Linux, Project Management, C++ Programming, Software Development
-- url: https://www.freelancer.com/projects/arm/Build-PPSSPP-Mod-for-PlayStation
-- I need an experienced ARM/embedded Linux developer to find what I'm missing and show me the correct,
