@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 19:31 Istanbul
+updated: 2026-12-30 20:31 Istanbul
+
+## F9831 Create Content for Web App
+- found: 2026-12-30 20:31 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Copywriting, Proofreading, Ghostwriting, Article Writing, Content Writing, Content Strategy
+- url: https://www.freelancer.com/projects/content-creation/Create-Content-for-Web-App
+- I need new written content created for a working website or app. The content should be clear, well-s
+
+## F9830 Fix Laptop Freezing Hardware Issue
+- found: 2026-12-30 20:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Data Entry, Troubleshooting, Technical Support, Data Mining, Big Data Sales, Computer Support
+- url: https://www.freelancer.com/projects/pc-repair/Fix-Laptop-Freezing-Hardware-Issue
+- My laptop has been slow and frequently freezes for the past one to two weeks. I need the hardware is
+
+## F9829 Convert Handwritten Notes to Word
+- found: 2026-12-30 20:31 | USD 250.0-750.0 fixed | bids: 46
+- skills: Proofreading, Editing, PDF, Word, Copy Typing, Typing
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Handwritten-Notes-Word-40890238
+- I need my handwritten document converted into a typed Microsoft Word file. Please preserve the origi
+
+## F9828 Secure Instagram Brand Sponsorships | Instagram Brand Deal & Sponsorship Acquisition -- 2
+- found: 2026-12-30 20:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Internet Marketing, Twitter, Facebook Marketing, Market Research, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Secure-Instagram-Brand-Sponsorships
+- I am a comedy content creator looking for a freelancer who can help me secure paid brand collaborati
+
+## F9827 Instagram Social Media Poster Design
+- found: 2026-12-30 20:31 | INR 600.0-1500.0 fixed | bids: 31
+- skills: Graphic Design, Photoshop, Facebook Marketing, Poster Design, Social Media Marketing, Adobe Illustrator
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Social-Media-Poster-Design
+- I need a professionally designed social media poster for Instagram. The design should be visually en
+
+## F9826 Reader Enthusiast 31 - 9
+- found: 2026-12-30 20:31 | USD 10.0-30.0 fixed | bids: 14
+- skills: Proofreading, Technical Writing, Research Writing, Book Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/reading-tutoring/Reader-Enthusiast
+- Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking f
+
+## F9825 Drive ChargeProof EV Software Sales
+- found: 2026-12-30 20:31 | INR 5000000.0-? fixed | bids: 0
+- skills: Research, Sales, Business Analysis, Market Research, Account Management, B2B Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Drive-ChargeProof-Software-Sales
+- We are looking for an experienced B2B Sales & Business Development Specialist who can help us introd
+
+## F9824 International Business Development Partner – BI & Data Analytics (10% Commission)
+- found: 2026-12-30 20:31 | USD 50.0-180.0 fixed | bids: 2
+- skills: Leads, Data Analytics, Sales Promotion, Analytics Sales, Enterprise Sales, B2B Marketing
+- url: https://www.freelancer.com/projects/business-development/International-Business-Development-40890271
+- Independent Business Development Consultant – BI & Analytics Engagement: Freelance | Remote | Commi
+
+## F9823 STAR Ongoing Financial Data Analysis
+- found: 2026-12-30 20:31 | INR 600.0-1500.0 fixed | bids: 15
+- skills: Data Processing, Excel, Financial Research, Finance, Business Analysis, Data Visualization
+- url: https://www.freelancer.com/projects/business-analysis/Ongoing-Financial-Data-Analysis
+- I need ongoing support analyzing financial or business performance data currently stored in Excel or
+
+## F9822 STAR Ongoing Virtual Assistant Support
+- found: 2026-12-30 20:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Project Management, Data Entry, Excel, Customer Support, Virtual Assistant, Time Management
+- url: https://www.freelancer.com/projects/administrative-support/Ongoing-Virtual-Assistant-Support-40890176
+- I need ongoing virtual assistant support focused on keeping my administrative work organized and up 
+
+## F9821 SEO Project for TWO websites -- 23761
+- found: 2026-12-30 20:31 | SGD 12.0-30.0 fixed | bids: 30
+- skills: Internet Marketing, SEO, Link Building, Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/SEO-Project-for-TWO-websites-40890280
+- For TWO websites. We need to be in TOP ranking, first page for GOOGLE Singapore for 2 WEBSITES. We
+
+## F9820 Connect With European Employers
+- found: 2026-12-30 20:31 | USD 250.0-750.0 fixed | bids: 27
+- skills: Data Entry, Sales, Leads, Market Research, Internet Research, Account Management
+- url: https://www.freelancer.com/projects/business-development/Connect-With-European-Employers
+- I need support connecting my career consultancy with companies in Europe that hire candidates for se
+
+## F9819 HOT STAR Commission Sales for New Clients
+- found: 2026-12-30 20:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Excel, Market Research, Compliance, Business Strategy, Power BI, Financial Modeling
+- url: https://www.freelancer.com/projects/lead-generation/Commission-Sales-for-New-Clients
+- I am looking for a results-driven sales professional to help expand my client base for a range of fi
+
+## F9818 Post the replies we write on our brand's X account, 10 minutes a day -- 2
+- found: 2026-12-30 20:31 | USD 30.0-75.0 fixed | bids: 26
+- skills: Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Post-the-replies-write-our-40890268
+- I'm looking for someone to post replies on X for our brand, about 10 minutes a day. We find the post
 
 ## F9817 CPA Letter for Mortgage Verification
 - found: 2026-12-30 19:31 | USD 30.0-250.0 fixed | bids: 13
@@ -4668,81 +4752,3 @@ updated: 2026-12-30 19:31 Istanbul
 - skills: CNC Programming, Fusion 360, CNC, Mastercam
 - url: https://www.freelancer.com/projects/cnc/License-Unused-Indonesian-CAM-CNC
 - Looking for CNC Operators / CNC Workshop Owners / CAD Designers with Old Unused Project FilesHello, 
-
-## F9039 Fix ChatGPT Business Visibility
-- found: 2026-12-27 19:32 | EUR 8.0-30.0 fixed | bids: 37
-- skills: SEO, Social Media Marketing, Search Engine Marketing, Digital Marketing, Content Marketing, Google Ads
-- url: https://www.freelancer.com/projects/chatgpt/Fix-ChatGPT-Business-Visibility
-- ChatGPT Ads Not Working Everything is set up correctly, including the prompts, but when we enter th
-
-## F9038 Clean Modern Novel Typesetting
-- found: 2026-12-27 19:32 | INR 750.0-1250.0 hourly | bids: 4
-- skills: Publishing, Adobe InDesign, Brochure Design, Book Cover Design, Book Design, Print Design
-- url: https://www.freelancer.com/projects/book-design/Clean-Modern-Novel-Typesetting
-- I need a roughly 200-page novel or fiction book professionally typeset and laid out in Adobe InDesig
-
-## F9037 Poster Health Program
-- found: 2026-12-27 19:32 | USD 10.0-30.0 fixed | bids: 67
-- skills: Graphic Design, Poster Design, Canva
-- url: https://www.freelancer.com/projects/graphic-design/Poster-Health-Program
-- I need a clean, informative promotional poster in Malay for a health program. The design should look
-
-## F9036 Educational Toy Label Design
-- found: 2026-12-27 19:32 | INR 1500.0-12500.0 fixed | bids: 33
-- skills: Graphic Design, Illustration, Corporate Identity, Covers & Packaging, Brochure Design, Creative Design
-- url: https://www.freelancer.com/projects/label-design/Educational-Toy-Label-Design
-- I'm looking for a creative designer to create a label for an educational or craft toy. The label sho
-
-## F9035 Amend Family Court Parenting Application
-- found: 2026-12-27 19:32 | AUD 10.0-30.0 fixed | bids: 11
-- skills: Legal Research, Legal Writing, Family Law, Legal Assistance, Legal Analysis, Legal Consultation
-- url: https://www.freelancer.com/projects/legal-writing/Amend-Family-Court-Parenting-Application
-- I need an amended initiating application prepared for the Family Court, Division 2. The amendment mu
-
-## F9034 Authorized Vehicle Connection Search
-- found: 2026-12-27 19:32 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Data Processing, Data Entry, Research, Data Visualization, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/research/Authorized-Vehicle-Connection-Search
-- I need an authorized vehicle records investigation to identify vehicles connected to a person or bus
-
-## F9033 Website Copy for Online Sales
-- found: 2026-12-27 19:32 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Website Design, Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Website-Copy-for-Online-Sales
-- I need clear, professional website content written in simple, engaging language for my Home, About, 
-
-## F9032 Bold Maybelline Lipstick Story Ad
-- found: 2026-12-27 19:32 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Graphic Design, Photoshop, Branding, Illustration, Advertisement Design, Creative Writing
-- url: https://www.freelancer.com/projects/advertisement-design/Bold-Maybelline-Lipstick-Story
-- I need a compelling Maybelline lipstick story ad designed to encourage young adults who follow beaut
-
-## F9031 Formal Business Support Letter
-- found: 2026-12-27 19:32 | INR 12500.0-37500.0 fixed | bids: 8
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Proposal Writing, Content Writing
-- url: https://www.freelancer.com/projects/business-writing/Formal-Business-Support-Letter
-- I need a formal business letter written or edited to request information or support. The final docum
-
-## F9030 STAR Excel Data Entry from Scans
-- found: 2026-12-27 19:32 | USD 15.0-25.0 hourly | bids: 36
-- skills: Data Processing, Data Entry, Excel, Transcription, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Excel-Data-Entry-from-Scans-40885710
-- I have a collection of scanned images that need to be transcribed accurately into an Excel spreadshe
-
-## F9029 Fix ChatGPT Google Business Visibility
-- found: 2026-12-27 19:32 | EUR 8.0-30.0 fixed | bids: 43
-- skills: Internet Marketing, SEO, Marketing, Google Analytics, Search Engine Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/chatgpt/Fix-ChatGPT-Google-Business-Visibility
-- CHATGPT is not finding my Google My Business. When somebody gets my company recommended in Chatgpt
-
-## F9028 Promote My Engineering Udemy Course
-- found: 2026-12-27 19:32 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Twitter, Facebook Marketing, Email Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Promote-Engineering-Udemy-Course
-- I need to promote and sell my Udemy course on AI and simulation engineering for mechanical engineeri
-
-## F9027 STAR Multi-Agent AI Workplace Platform
-- found: 2026-12-27 19:32 | USD 250.0-750.0 fixed | bids: 114
-- skills: AI Chatbot Development, AI Model Development, AI Development, AI Agents, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-agents/Multi-Agent-Workplace-Platform
-- I need a workplace platform where internal team members and selected clients can easily set up, conn
