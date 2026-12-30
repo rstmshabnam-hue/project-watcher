@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 14:32 Istanbul
+updated: 2026-12-30 15:32 Istanbul
+
+## F9769 Indian Stock Market Advanced Coaching
+- found: 2026-12-30 15:32 | INR 37500.0-75000.0 fixed | bids: 3
+- skills: Market Research, Risk Management, Financial Analysis, Financial Planning, Trading, Investment Management
+- url: https://www.freelancer.com/projects/financial-consulting/Indian-Stock-Market-Advanced-Coaching
+- I need structured coaching on Indian stock market investment topics, with a focus on improving my ad
+
+## F9768 Strategi Penghasilan dari Website
+- found: 2026-12-30 15:32 | USD 250.0-750.0 fixed | bids: 7
+- skills: Website Design, SEO, Digital Marketing, Business Consulting, Business Development, Website Development
+- url: https://www.freelancer.com/projects/business-consultant/Strategi-Penghasilan-dari-Website
+- Saya ingin mengetahui cara menghasilkan penghasilan tambahan melalui website atau aplikasi dengan me
+
+## F9767 Mamoudzou Hospital Document Verification Visit
+- found: 2026-12-30 15:32 | USD 30.0-250.0 fixed | bids: 0
+- skills: Research, Technical Writing, Report Writing, Research Writing, Public Relations, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Mamoudzou-Hospital-Document-Verification
+- I'm looking for a reliable freelancer based in or near Mamoudzou to carry out a simple in-person ver
+
+## F9766 Japan Educational Verification Site Visit
+- found: 2026-12-30 15:32 | USD 35.0-45.0 fixed | bids: 0
+- skills: Photography, Project Management, Research, Compliance, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/photography/Japan-Educational-Verification-Site
+- Educational Verification – Site Visit Need a Local representative to conduct a vist at the given loc
+
+## F9765 Commission-Based Website Lead Generation
+- found: 2026-12-30 15:32 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Sales, Marketing, Email Marketing, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Commission-Based-Website-Lead-Generation-40889897
+- I build websites and need help finding qualified clients who are ready to purchase web design servic
+
+## F9764 Urgent Indian B2B Consultation Needed
+- found: 2026-12-30 15:32 | INR 750.0-1000.0 hourly | bids: 0
+- skills: Business Consulting, Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Urgent-Indian-Consultation-Needed
+- I am starting a B2B consulting business in India and need a one-hour consultation with an experience
+
+## F9763 Rebuild Broken Photo Pieces
+- found: 2026-12-30 15:32 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, Digital Design, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Rebuild-Broken-Photo-Pieces
+- I need broken photo or image pieces carefully joined to rebuild one complete image. The finished res
+
+## F9762 Commission-Based IT Recruiter for GCC
+- found: 2026-12-30 15:32 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Technical Writing, Recruitment, Data Science, Talent Acquisition
+- url: https://www.freelancer.com/projects/data-science/Commission-Based-Recruiter-for-GCC
+- I need a freelance technical recruiter to source, screen, and present qualified IT candidates for hi
+
+## F9761 I need done - 30/12/2026 06:58 EST
+- found: 2026-12-30 15:32 | INR 400.0-750.0 hourly | bids: 3
+- skills: System Admin, Data Entry, Technical Support, Desktop Support
+- url: https://www.freelancer.com/projects/data-entry/need-done-EST
+- I am looking for a freelancer who can help me with typing and networking tasks for a short-term proj
+
+## F9760 TaskRabbit account registration assistance
+- found: 2026-12-30 15:32 | CAD 10.0-30.0 fixed | bids: 4
+- skills: Data Entry, Customer Support, Virtual Assistant, Account Management, Administrative Support, Data Management
+- url: https://www.freelancer.com/projects/account-management/TaskRabbit-account-registration
+- Need someone to register an account in TaskRabbit with my personal data.
+
+## F9759 Meta and Google Lead Generation for Education Clients
+- found: 2026-12-30 15:32 | INR 12500.0-37500.0 fixed | bids: 45
+- skills: Advertising, Email Marketing, Digital Marketing, Marketing Strategy, Content Marketing, Data Analysis
+- url: https://www.freelancer.com/projects/google-ads/Meta-Google-Lead-Generation-for
+- I am looking for a freelancer to run Meta and Google lead generation campaigns for my edtech educati
+
+## F9758 Collect Rural Street Images Globally
+- found: 2026-12-30 15:32 | INR 12500.0-37500.0 fixed | bids: 8
+- skills: Photoshop, Illustrator, Illustration, Photo Editing, Image Processing, Computer Vision
+- url: https://www.freelancer.com/projects/computer-vision/Collect-Rural-Street-Images-Globally
+- I need a global collection of real-world images for AI training, with the main focus on street scene
+
+## F9757 Test Lathe AI Product Flows
+- found: 2026-12-30 15:32 | USD 30.0-250.0 fixed | bids: 58
+- skills: User Interface / IA, UX / User Experience, Web Development, Web Application, User Experience Research, Web Design
+- url: https://www.freelancer.com/projects/ai-app-development/Test-Lathe-Product-Flows
+- hii I'm Dominic the founder of Lathe AI, a design canvas that helps users make websites and apps. I'
 
 ## F9756 AWS SES Marketing Campaign
 - found: 2026-12-30 14:32 | USD 30.0-250.0 fixed | bids: 37
