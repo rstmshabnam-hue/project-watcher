@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 20:31 Istanbul
+updated: 2026-12-30 21:31 Istanbul
+
+## F9839 Manufacture Caffeine Energy Pouches
+- found: 2026-12-30 21:31 | USD 250.0-750.0 fixed | bids: 43
+- skills: CAD/CAM, Manufacturing, Mechanical Engineering, Chemical Engineering, Product Design, Packaging Design
+- url: https://www.freelancer.com/projects/manufacturing/Manufacture-Caffeine-Energy-Pouches
+- I already have a formula for a caffeine energy pouch and need a manufacturer to produce it. The work
+
+## F9838 Electronic Components Salesperson -- 2
+- found: 2026-12-30 21:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Electronics, Sales, Marketing, Sales Promotion, Retail Sales, Product Marketing
+- url: https://www.freelancer.com/projects/electronics/Electronic-Components-Salesperson
+- I have a small lot of quality drone hardware that needs to find a new owner quickly. The package inc
+
+## F9837 Drive Massage therapist Bookings on Social Media
+- found: 2026-12-30 21:31 | USD 30.0-250.0 fixed | bids: 65
+- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social
+- I need social media posts and advertising that help generate more massage therapist bookings. The fo
+
+## F9836 Web App Product Content Writing
+- found: 2026-12-30 21:31 | INR 12500.0-37500.0 fixed | bids: 21
+- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
+- url: https://www.freelancer.com/projects/seo-writing/Web-App-Product-Content-Writing
+- I need clear, engaging, and well-structured content for a web app that sells products or services on
+
+## F9835 HOT STAR Penyusunan Neraca & Analisis Profit -- 2
+- found: 2026-12-30 21:31 | USD 15.0-25.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Accounting, Excel, Intuit QuickBooks, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Penyusunan-Neraca-Analisis-Profit-40890313
+- Saya membutuhkan bantuan untuk menyusun satu set neraca yang tersaji rapi dan mudah dipahami untuk s
+
+## F9834 Meta Ads for Jewelry Store Growth
+- found: 2026-12-30 21:31 | USD 250.0-750.0 fixed | bids: 96
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-for-Jewelry-Store
+- Meta Ads Specialist Needed for Jewelry Store – Campaign Setup & Optimization We are looking for an 
+
+## F9833 STAR Full-Stack Python Web Application
+- found: 2026-12-30 21:31 | INR 12500.0-37500.0 fixed | bids: 59
+- skills: Python, SQL, RESTful, Full Stack Development, Backend Development, Frontend Development
+- url: https://www.freelancer.com/projects/api-developmet/Full-Stack-Python-Web-Application
+- I need a Python-based web application that supports user accounts and online services. The work incl
+
+## F9832 STAR Math Graduate to Create One AI Agent STEM Task Package (Paid Sample)
+- found: 2026-12-30 21:31 | USD 20.0-40.0 hourly | bids: 36
+- skills: Data Processing, Excel, Illustrator, Machine Learning (ML), Mathematics, Data Analysis
+- url: https://www.freelancer.com/projects/excel/Math-Graduate-Create-One-Agent
+- I'm Anna from Kallitech, a US-based AI data team in Texas. We are building expert task packages for 
 
 ## F9831 Create Content for Web App
 - found: 2026-12-30 20:31 | INR 750.0-1250.0 hourly | bids: 27
@@ -4680,75 +4728,3 @@ updated: 2026-12-30 20:31 Istanbul
 - skills: Content Writing, Web Development
 - url: https://www.freelancer.com/projects/web-development/Expert-Online-Trainers-Across-Multiple
 - 1. Web Development Trainer We are looking for an experienced Web Development professional to conduc
-
-## F9051 No-Code Website Update Specialist
-- found: 2026-12-27 20:31 | INR 1500.0-12500.0 fixed | bids: 44
-- skills: Website Design, Graphic Design, Website Management, Web Development, Kajabi, Website Development
-- url: https://www.freelancer.com/projects/web-development/Code-Website-Update-Specialist
-- I have a kajabi website that I need pages build for.
-
-## F9050 Natural Formal Photo Enhancement
-- found: 2026-12-27 20:31 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Natural-Formal-Photo-Enhancement
-- I need a professional edit for my photo that keeps my face exactly the same while improving the over
-
-## F9049 Hand-Drawn Kitchen Organizer Design
-- found: 2026-12-27 20:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Graphic Design, Building Architecture, Illustration, Corporate Identity, Interior Design, Product Design
-- url: https://www.freelancer.com/projects/illustration/Hand-Drawn-Kitchen-Organizer-Design
-- I need a detailed handmade design for a multipurpose kitchen item focused on storing or organizing k
-
-## F9048 Vastu Solutions for Corporate Offices
-- found: 2026-12-27 20:31 | INR 11000.0-10000000.0 fixed | bids: 0
-- skills: Project Management, Corporate Identity, Interior Design, Business Consulting, Consulting, Corporate Law
-- url: https://www.freelancer.com/projects/consulting/Vastu-Solutions-for-Corporate-Offices
-- I need support establishing a Vastu consultancy business focused on helping large companies and corp
-
-## F9047 High-Quality SEO Backlink Building
-- found: 2026-12-27 20:31 | INR 600.0-1500.0 fixed | bids: 13
-- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/white-hat-seo/High-Quality-SEO-Backlink-Building
-- I need high-quality, relevant backlinks for my website to strengthen its SEO performance. The work s
-
-## F9046 STAR PDF Price Adjustment Specialist -- 2
-- found: 2026-12-27 20:31 | GBP 25.0-75.0 fixed | bids: 31
-- skills: Data Entry, Excel, PDF, Adobe InDesign, Adobe Illustrator, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Price-Adjustment-Specialist-40885819
-- I need a freelancer to edit a PDF document. The task involves changing prices, totals, or invoice in
-
-## F9045 STAR PDF Price Adjustment Specialist
-- found: 2026-12-27 20:31 | GBP 25.0-75.0 fixed | bids: 44
-- skills: Data Entry, Excel, PDF, Adobe InDesign, Adobe Illustrator, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/PDF-Price-Adjustment-Specialist
-- I need a freelancer to edit a PDF document. The task involves changing prices, totals, or invoice in
-
-## F9044 STAR Export and Analyze Financial Data
-- found: 2026-12-27 20:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Data Processing, Excel, Statistics, Business Analysis, Financial Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Export-Analyze-Financial-Data
-- I need sales or financial data exported and analyzed. The data source has not been finalized, so the
-
-## F9043 Entry-level Article Writers and Blog Writers needed Now
-- found: 2026-12-27 20:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Copywriting, Proofreading, Blog, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Article-Writers-Blog-40885797
-- I need entry-level writers to create engaging articles and blog posts on general lifestyle and every
-
-## F9042 Copyright Ownership Review for Writing
-- found: 2026-12-27 20:31 | USD 2.0-8.0 hourly | bids: 22
-- skills: Copywriting, Ghostwriting, Article Writing, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/copyright/Copyright-Ownership-Review-for-Writing
-- I need help checking who owns the copyright for my written content, such as a book, article, or scri
-
-## F9041 STAR Complete Frappe ERP and full setup with their Ai
-- found: 2026-12-27 20:31 | SGD 30.0-250.0 fixed | bids: 84
-- skills: Cloud Computing, Software Architecture, SAP, ERP, VMware, System Administration
-- url: https://www.freelancer.com/projects/erp/Complete-Frappe-ERP-full-setup
-- I need the complete Frappe ERP system installed, configured, and ready for my team to use, including
-
-## F9040 License Unused Indonesian CAM/CNC Project Files
-- found: 2026-12-27 20:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: CNC Programming, Fusion 360, CNC, Mastercam
-- url: https://www.freelancer.com/projects/cnc/License-Unused-Indonesian-CAM-CNC
-- Looking for CNC Operators / CNC Workshop Owners / CAD Designers with Old Unused Project FilesHello, 
