@@ -1,5 +1,119 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 12:32 Istanbul
+updated: 2026-12-30 13:31 Istanbul
+
+## F9742 Cost-Effective 9-Suite Rooming House Plan
+- found: 2026-12-30 13:31 | AUD 30.0-250.0 fixed | bids: 46
+- skills: Building Architecture, Home Design, AutoCAD, Interior Design, Building Design, Floor Plan
+- url: https://www.freelancer.com/projects/building-designer/Cost-Effective-Suite-Rooming-House
+- I need a concept design for a 9-suite Class 1b rooming house that is simple, practical, and cost-eff
+
+## F9741 Research Paper Writing
+- found: 2026-12-30 13:31 | AUD 10.0-30.0 fixed | bids: 27
+- skills: Research, Proofreading, Technical Writing, Editing, Report Writing, Research Writing
+- url: https://www.freelancer.com/projects/writing/Research-Paper-Writing
+- I need assistance with writing a well-researched paper. The final work should be clearly structured,
+
+## F9740 Veterinary Content Writing Support
+- found: 2026-12-30 13:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Copywriting, Ghostwriting, Article Writing, Email Marketing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/blog-writing/Veterinary-Content-Writing-Support
+- I am a veterinarian looking for help setting up and presenting my services on Freelancer as a veteri
+
+## F9739 Project Details Needed
+- found: 2026-12-30 13:31 | INR 37500.0-75000.0 fixed | bids: 7
+- skills: Project Management, Business Strategy, Business Consulting, Development Consulting, Consulting, Project Planning
+- url: https://www.freelancer.com/projects/project-management/Project-Details-Needed-40889741
+- I have a project in mind and would like to discuss the requirements before getting started. Please s
+
+## F9738 Document Verification in Germany
+- found: 2026-12-30 13:31 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Research, Proofreading, Human Resources, Documentation, Local Job
+- url: https://www.freelancer.com/projects/photography/Document-Verification-Germany
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
+
+## F9737 STAR Build Shopify Online Stores
+- found: 2026-12-30 13:31 | USD 30.0-250.0 fixed | bids: 86
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Frontend Development
+- url: https://www.freelancer.com/projects/ecommerce/Build-Shopify-Online-Stores
+- I want to create professional Shopify online stores for my clients. Each store should be user-friend
+
+## F9736 STAR Luxury Shopify Store Design
+- found: 2026-12-30 13:31 | USD 30.0-250.0 fixed | bids: 75
+- skills: Website Design, Graphic Design, Branding, eCommerce, HTML, Product Management
+- url: https://www.freelancer.com/projects/branding/Luxury-Shopify-Store-Design
+- I need a professional Shopify e-commerce store designed and customized with a luxury and premium loo
+
+## F9735 Consumer-Focused Wellness Product Articles
+- found: 2026-12-30 13:31 | INR 1500.0-12500.0 fixed | bids: 16
+- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Consumer-Focused-Wellness-Product
+- I need engaging promotional articles for a beauty, health, or wellness product aimed at everyday con
+
+## F9734 Drive Sales for Electronic Product Development
+- found: 2026-12-30 13:31 | INR 6000.0-30000.0 fixed | bids: 0
+- skills: Sales, Market Research, Sales Promotion, Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/Drive-Sales-for-Electronic-Product
+- I need someone to manage the full sales process for our ODM electronic development services, from id
+
+## F9733 Find Profitable Clothing Resale Products
+- found: 2026-12-30 13:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: eCommerce, Business Analysis, Data Mining, Market Research, Data Analysis, Data Collection
+- url: https://www.freelancer.com/projects/market-research/Find-Profitable-Clothing-Resale-Products
+- I need help identifying profitable Clothing and accessories to resell through Online marketplaces su
+
+## F9732 Law Student Project Assistance
+- found: 2026-12-30 13:31 | INR 12500.0-37500.0 fixed | bids: 5
+- skills: Legal, Legal Research, Research Writing, Employment Law, Legal Assistance, Legal Analysis
+- url: https://www.freelancer.com/projects/legal-analysis/Law-Student-Project-Assistance
+- I need assistance with a law student project. The exact scope, area of law, and final deliverable wi
+
+## F9731 Information Security Lecture Materials
+- found: 2026-12-30 13:31 | INR 600.0-1500.0 fixed | bids: 5
+- skills: Technical Writing, Article Writing, Research Writing, Article Rewriting, Content Writing, Teaching/Lecturing
+- url: https://www.freelancer.com/projects/content-development/Information-Security-Lecture-Materials
+- I need well-structured lecture notes and a presentation on information security for intermediate stu
+
+## F9730 STAR Build PDF DNA Editor
+- found: 2026-12-30 13:31 | USD 30.0-250.0 fixed | bids: 91
+- skills: JavaScript, Python, Editing, User Interface / IA, Software Architecture, PDF
+- url: https://www.freelancer.com/projects/software-development/Build-PDF-DNA-Editor
+- I need a PDF DNA Editor designed for developers working with PDF data. The tool should support detai
+
+## F9729 STAR Text Entry into Google Sheets
+- found: 2026-12-30 13:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Text-Entry-into-Google-Sheets-40889758
+- I need names, addresses, and contact details extracted from PDF or scanned documents and entered acc
+
+## F9728 Artikel Feature Tren Budaya
+- found: 2026-12-30 13:31 | USD 250.0-750.0 fixed | bids: 3
+- skills: Copywriting, Proofreading, Editing, Article Writing, Research Writing, Creative Writing
+- url: https://www.freelancer.com/projects/article-writing/Artikel-Feature-Tren-Budaya
+- Saya membutuhkan 1 artikel feature berbahasa Indonesia tentang tren gaya hidup atau budaya, ditujuka
+
+## F9727 HOT STAR Text Entry into Google Sheets -- 2
+- found: 2026-12-30 13:31 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Extraction, Google Sheets
+- url: https://www.freelancer.com/projects/data-processing/Text-Entry-into-Google-Sheets-40889779
+- I need names, addresses, and contact details extracted from PDF or scanned documents and entered acc
+
+## F9726 STAR Australian Racing Data Backfill
+- found: 2026-12-30 13:31 | AUD 250.0-750.0 fixed | bids: 100
+- skills: Python, Web Scraping, MySQL, Data Mining, SQLite, Data Extraction
+- url: https://www.freelancer.com/projects/sqlite/Australian-Racing-Data-Backfill
+- Job Title Backfill Missing Form Fields (2022–2026 Australian Horse Racing) into Existing SQLite Data
+
+## F9725 AI-Powered Bulk Email Campaign
+- found: 2026-12-30 13:31 | USD 250.0-750.0 fixed | bids: 42
+- skills: Internet Marketing, Marketing, Email Marketing, Email Handling, Digital Marketing, SMTP
+- url: https://www.freelancer.com/projects/ai-content-creation/Powered-Bulk-Email-Campaign
+- I need a bulk email campaign set up to promote a product, service, or event to new potential custome
+
+## F9724 AI-Powered Bulk Email Campaign -- 2
+- found: 2026-12-30 13:31 | USD 10.0-30.0 fixed | bids: 26
+- skills: Marketing, Web Scraping, Email Marketing, Email Handling, Digital Marketing, SMTP
+- url: https://www.freelancer.com/projects/marketing/Powered-Bulk-Email-Campaign
+- I need a bulk email campaign set up to promote a product, service, or event to new potential custome
 
 ## F9723 Prepare Family Law Filing Documents
 - found: 2026-12-30 12:32 | AUD 10.0-50.0 fixed | bids: 8
@@ -4584,99 +4698,3 @@ updated: 2026-12-30 12:32 Istanbul
 - skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Photo Retouching, Adobe Photoshop
 - url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Family-Photo-Print-Editing
 - **Project Title:** Professional Photoshop Photo Editor – Family Photos, Background Replacement & Lar
-
-## F8959 STAR WhatsApp Business Setup Expert
-- found: 2026-12-27 12:33 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Internet Marketing, SEO, Marketing, Business Plans, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/account-management/WhatsApp-Business-Setup-Expert
-- I need help setting up and improving my WhatsApp Business account for marketing purposes. The work s
-
-## F8958 Professional Print Marketing Design
-- found: 2026-12-27 12:33 | USD 250.0-750.0 fixed | bids: 68
-- skills: Graphic Design, Photoshop, Brochure Design, Adobe Creative Suite, Print Design
-- url: https://www.freelancer.com/projects/print-design/Professional-Print-Marketing-Design
-- I need polished graphic design for flyers, brochures, or posters that makes my business look profess
-
-## F8957 Bold Instagram Captions That Engage
-- found: 2026-12-27 12:33 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Copywriting, Audio Services, Branding, Voice Talent, Creative Writing, Catch Phrases
-- url: https://www.freelancer.com/projects/copywriting/Bold-Instagram-Captions-That-Engage
-- I need short, memorable, and witty Instagram lines for brand or product posts. The captions should f
-
-## F8956 Engaging Product Description Writing
-- found: 2026-12-27 12:33 | INR 750.0-1250.0 hourly | bids: 28
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Product Descriptions, Creative Writing
-- url: https://www.freelancer.com/projects/seo-writing/Engaging-Product-Description-Writing
-- I need product descriptions written for my online listings. The content should be clear, engaging, a
-
-## F8955 STAR Add Multi-Day Tours to Viator
-- found: 2026-12-27 12:33 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Data Processing, Data Entry, Excel, Web Search, Travel Writing, Content Creation
-- url: https://www.freelancer.com/projects/content-management-system/Add-Multi-Day-Tours-Viator
-- I need multi-day trips with accommodation added to my Viator supplier account. I already have the r
-
-## F8954 Natural Clothing Photo Enhancement
-- found: 2026-12-27 12:33 | USD 250.0-750.0 fixed | bids: 78
-- skills: Graphic Design, Photoshop, eCommerce, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/ecommerce/Natural-Clothing-Photo-Enhancement
-- I need my ecommerce clothing images enhanced for use on online store product pages. The work should 
-
-## F8953 Shared Passenger Ride Service
-- found: 2026-12-27 12:33 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Pickup, Dropshipping
-- url: https://www.freelancer.com/projects/dropshipping/Shared-Passenger-Ride-Service
-- I need a pickup and drop service focused on Passenger transport for People needing a ride. The core 
-
-## F8952 Create a Personal Account
-- found: 2026-12-27 12:33 | INR 750.0-1250.0 hourly | bids: 3
-- skills: Data Entry, Customer Support, Virtual Assistant, Account Management, Administrative Support, Account Migration
-- url: https://www.freelancer.com/projects/account-management/Create-Personal-Account
-- I need help creating a new personal account. The setup should be completed accurately, with all requ
-
-## F8951 Luxury Small-Batch Garment Manufacturing
-- found: 2026-12-27 12:33 | GBP 20.0-250.0 fixed | bids: 12
-- skills: Graphic Design, Fashion Design, T-Shirts, Pattern Making, Fashion Modeling, Textile Engineering
-- url: https://www.freelancer.com/projects/textile-engineering/Luxury-Small-Batch-Garment-Manufacturing
-- I need a micro-batch clothing manufacturer to produce a limited-edition luxury garment launch. The i
-
-## F8950 Australian Visa Application Assistance
-- found: 2026-12-27 12:33 | GBP 250.0-750.0 fixed | bids: 6
-- skills: Proofreading, Accounting, Editing, Employment Law, Legal Writing, Immigration Law
-- url: https://www.freelancer.com/projects/legal-assistance/Australian-Visa-Application-Assistance
-- I need help preparing and checking documents for my Australian visa application to join my partner/f
-
-## F8949 Australian Visa Application Assistance -- 2
-- found: 2026-12-27 12:33 | GBP 250.0-750.0 fixed | bids: 4
-- skills: Proofreading, Accounting, Editing, Employment Law, Legal Writing, Immigration Law
-- url: https://www.freelancer.com/projects/legal-assistance/Australian-Visa-Application-Assistance-40885306
-- I need help preparing and checking documents for my Australian visa application to join my partner/f
-
-## F8948 Luxury Attar Perfume Micro-Batch
-- found: 2026-12-27 12:33 | GBP 250.0-750.0 fixed | bids: 25
-- skills: Graphic Design, Manufacturing, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
-- url: https://www.freelancer.com/projects/manufacturing/Luxury-Attar-Perfume-Micro-Batch
-- I need a manufacturer to produce an initial micro-batch of 20 x 50 ml luxury attar perfumes using a 
-
-## F8947 HOT STAR White-Label Postal & Listmonk Deployment
-- found: 2026-12-27 12:33 | USD 100.0-200.0 fixed | bids: 0
-- skills: Linux, VoIP, Amazon Web Services, Email Marketing, Ubuntu, Debian
-- url: https://www.freelancer.com/projects/devops/White-Label-Postal-Listmonk-Deployment
-- We are looking for an experienced Linux SysAdmin / DevOps Engineer to deploy, secure, and white-labe
-
-## F8946 Clean Australian Banking Transaction Data
-- found: 2026-12-27 12:33 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Data Cleansing, Data Extraction, Data Analysis, Data Integration
-- url: https://www.freelancer.com/projects/data-cleansing/Clean-Australian-Banking-Transaction
-- I need existing banking transaction and payment data cleaned and organised for an Australian client.
-
-## F8945 Instagram Reels Scripts for Business
-- found: 2026-12-27 12:33 | USD 250.0-750.0 fixed | bids: 34
-- skills: Copywriting, Slogans, Creative Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/copywriting/Instagram-Reels-Scripts-for-Business
-- I need original, engaging Instagram Reel scripts focused on business and marketing content for small
-
-## F8944 Multilingual AI Response Reviewers
-- found: 2026-12-27 12:33 | USD 15.0-25.0 hourly | bids: 20
-- skills: Proofreading, Editing, Content Creation, Content Development, Natural Language Processing, AI Content Editing
-- url: https://www.freelancer.com/projects/ai-content-editing/Multilingual-Response-Reviewers
-- I need multilingual freelancers to support a Generative AI project by reviewing and correcting AI-ge
