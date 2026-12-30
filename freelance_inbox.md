@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 05:31 Istanbul
+updated: 2026-12-30 06:31 Istanbul
+
+## F9640 Desain Poster Instagram Canva
+- found: 2026-12-30 06:31 | USD 15.0-25.0 hourly | bids: 24
+- skills: Graphic Design, Photoshop, Advertisement Design, Poster Design, Flyer Design, Social Media Marketing
+- url: https://www.freelancer.com/projects/canva/Desain-Poster-Instagram-Canva
+- Saya membutuhkan desain poster Canva untuk konten media sosial Instagram. Poster harus menarik, rapi
+
+## F9639 Boost TikTok and Instagram Followers
+- found: 2026-12-30 06:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Growth Hacking, Social Media Management
+- url: https://www.freelancer.com/projects/instagram-marketing/Boost-TikTok-Instagram-Followers
+- I want to increase the follower count on both my TikTok and Instagram accounts to make them look mor
+
+## F9638 Repair Sprinter Bonnet Stay
+- found: 2026-12-30 06:31 | AUD 250.0-750.0 fixed | bids: 1
+- skills: Mechanical Engineering, Mechanical Design, Automotive Engineering, Welding
+- url: https://www.freelancer.com/projects/automotive-engineering/Repair-Sprinter-Bonnet-Stay
+- I need repairs completed on the damaged bonnet stay for my Mercedes-Benz Sprinter van in Mt. Eliza, 
+
+## F9637 Interrogatories Response Legal Assistance
+- found: 2026-12-30 06:31 | USD 250.0-750.0 fixed | bids: 12
+- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-consultation/Interrogatories-Response-Legal
+- I need help responding to judgment debtor interrogatories. The focus is on objecting to improper or 
+
+## F9636 Children's Book Clip Art Illustrator
+- found: 2026-12-30 06:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Visual Arts, Digital Art
+- url: https://www.freelancer.com/projects/caricature-cartoons/Children-Book-Clip-Art-Illustrator
+- I need illustrations for a children’s book in a minimalist, simple clip art colour outline style. I 
+
+## F9635 Secure CMS Website for Muslim Educators
+- found: 2026-12-30 06:31 | GBP 250.0-750.0 fixed | bids: 151
+- skills: Website Design, Web Security, User Interface / IA, CMS, UX / User Experience, Web Development
+- url: https://www.freelancer.com/projects/website-design/Secure-CMS-Website-for-Muslim
+- MTA website redevelopment Developer project brief Organisation: Muslim Teachers’ Association (MTA) C
+
+## F9634 STAR Invoice Data Entry in Excel
+- found: 2026-12-30 06:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Processing, Data Entry, Accounting, Excel, Word, Financial Analysis
+- url: https://www.freelancer.com/projects/accounting/Invoice-Data-Entry-Excel
+- I need invoice or financial record data entered accurately into an Excel spreadsheet. Please transfe
 
 ## F9633 Instagram Carousel Design
 - found: 2026-12-30 05:31 | INR 600.0-1500.0 fixed | bids: 22
@@ -4506,27 +4548,3 @@ updated: 2026-12-30 05:31 Istanbul
 - skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
 - url: https://www.freelancer.com/projects/google-sheets/South-Korea-Survey-Data-Entry
 - I need reliable, detail-oriented data entry professionals based in South Korea to support market res
-
-## F8882 STAR Responsive Browser Task Manager
-- found: 2026-12-27 05:31 | INR 600.0-1500.0 fixed | bids: 33
-- skills: JavaScript, Website Design, CSS, User Interface / IA, HTML, Web Development
-- url: https://www.freelancer.com/projects/css/Responsive-Browser-Task-Manager
-- I need a responsive task-management website built with HTML, CSS, and JavaScript. Tasks should be sa
-
-## F8881 Website Screenshot Taker
-- found: 2026-12-27 05:31 | USD 15.0-25.0 hourly | bids: 19
-- skills: Data Entry, Virtual Assistant
-- url: https://www.freelancer.com/projects/data-entry/Website-Screenshot-Taker-40884886
-- Job Overview: We are looking for a dedicated and reliable freelancer to take website screenshots for
-
-## F8880 OSCP/CREST Web App Pen Test
-- found: 2026-12-27 05:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Web Security, Penetration Testing
-- url: https://www.freelancer.com/projects/penetration-testing/OSCP-CREST-Web-App-Pen
-- I need an authorized penetration test for a public web application to support an OSCP or CREST secur
-
-## F8879 50 short stories for children aged 1 to 13 are available for sale..
-- found: 2026-12-27 05:31 | INR 12500.0-37500.0 fixed | bids: 0
-- skills: Education & Tutoring, eBooks, Book Writing, Bookkeeping, Book Artist, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/short-stories-for-children-aged
-- Are you looking for engaging, educational, and creative short stories for children? (50 short stori
