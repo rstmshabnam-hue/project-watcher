@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 08:01 Istanbul
+updated: 2026-12-30 10:01 Istanbul
+
+## J1855 Professeur de mathématiques
+- Özel Notre Dame de Sion Fransız Lisesi | Lycée Français Notre Dame de Sion | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-30 10:01
+- url: https://www.linkedin.com/jobs/view/4505353095
+
+## J1854 İhracat Bölge Müdürü
+- Anadolu Mikronize | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 10:01
+- url: https://www.linkedin.com/jobs/view/4505347532
+
+## J1853 Seafreight Sales Support
+- BATI Group of Shipping Companies | Istanbul, Türkiye | LinkedIn | found 2026-12-30 10:01
+- url: https://www.linkedin.com/jobs/view/4505336953
+
+## J1852 Kurumsal Satış ve İş Geliştirme Müdürü(Özel Güvenlik Hizmetleri)
+- Gözen Security | Bakirkoy, Istanbul, Türkiye | LinkedIn | found 2026-12-30 10:01
+- url: https://www.linkedin.com/jobs/view/4505343735
 
 ## J1851 Senior Media Specialist/Media Lead, Consumer Products
 - L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 06:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-30 08:01 Istanbul
 ## J1556 Sales Specialist - Life Sciences (Asian side)
 - Beckman Coulter Life Sciences | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 02:01
 - url: https://www.linkedin.com/jobs/view/4504925594
-
-## J1555 Peyzaj Mimarı
-- PTM Proje Tasarım Merkezi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 00:01
-- url: https://www.linkedin.com/jobs/view/4503837659
-
-## J1554 Sales Executive – Events & Sponsorships
-- IDC | Istanbul, Türkiye | LinkedIn | found 2026-12-24 00:01
-- url: https://www.linkedin.com/jobs/view/4506111041
-
-## J1553 J&J Electrophysiology - Field Product Manager, Emerging Markets
-- Johnson & Johnson MedTech | Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
-- url: https://www.linkedin.com/jobs/view/4497002170
-
-## J1552 Field Technical Sales Representative (Asian side)
-- Bralo - Global Expertise in Fastening Solutions | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
-- url: https://www.linkedin.com/jobs/view/4503826189
