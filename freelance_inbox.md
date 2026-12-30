@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 07:31 Istanbul
+updated: 2026-12-30 08:32 Istanbul
+
+## F9662 Research Presentation on India’s Red-Light Areas
+- found: 2026-12-30 08:32 | INR 750.0-1250.0 hourly | bids: 25
+- skills: Graphic Design, Research, Powerpoint, Editing, Research Writing, Market Research
+- url: https://www.freelancer.com/projects/content-writing/Research-Presentation-India-Red-Light
+- I need an informative, well-structured PowerPoint presentation based on research into red-light area
+
+## F9661 Enhance Clothing Photos Professionally
+- found: 2026-12-30 08:32 | INR 1500.0-12500.0 fixed | bids: 28
+- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing, Adobe Photoshop
+- url: https://www.freelancer.com/projects/adobe-lightroom/Enhance-Clothing-Photos-Professionally
+- I need personal clothing photos enhanced for a polished ecommerce-style look. Please remove or repla
+
+## F9660 Off-Page SEO for Business Courses
+- found: 2026-12-30 08:32 | INR 1500.0-12500.0 fixed | bids: 61
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/white-hat-seo/Off-Page-SEO-for-Business
+- I need off-page SEO support to improve rankings for specific business and finance course and subject
+
+## F9659 Cybersecurity PhD Synopsis on Zero-Trust Architecture for Healthcare Networks
+- found: 2026-12-30 08:32 | INR 600.0-900.0 fixed | bids: 5
+- skills: Research, Technical Writing, Medical, Research Writing, Medical Writing
+- url: https://www.freelancer.com/projects/medical/Cybersecurity-PhD-Synopsis-Zero-Trust
+- I need a PhD admission research synopsis on a Zero-Trust Architecture (ZTA) framework to protect hos
+
+## F9658 HOT STAR Install Three-Phase EV Charger
+- found: 2026-12-30 08:32 | AUD 30.0-250.0 fixed | bids: 0
+- skills: Home Design, Home Automation, Installation, Power Supply
+- url: https://www.freelancer.com/projects/installation/Install-Three-Phase-Charger
+- I already have a three-phase EV charger and need it professionally fitted on an outside wall of my h
+
+## F9657 Ongoing T-Shirt Designer Needed for Creative Concepts, Print-Ready Files, and Branding
+- found: 2026-12-30 08:32 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Graphic Design, Photoshop, Branding, Fashion Design, Photoshop Design, T-Shirts
+- url: https://www.freelancer.com/projects/adobe-illustrator/Ongoing-Shirt-Designer-Needed-for
+- I am seeking a talented freelance designer with experience in both fashion and graphic design to wor
+
+## F9656 Qualified vets only apply Vet-Formulated Natural Pet Treats
+- found: 2026-12-30 08:32 | AUD 250.0-750.0 fixed | bids: 5
+- skills: Market Research, Packaging Design, Food Safety
+- url: https://www.freelancer.com/projects/product-development/Vet-Formulated-Natural-Pet-Treats
+- I need a qualified veterinarian to help formulate a line of natural pet treats with simple ingredien
+
+## F9655 Korean SocialMedia-Marketing
+- found: 2026-12-30 08:32 | USD 10.0-30.0 fixed | bids: 5
+- skills: Copywriting, Market Research, Content Writing, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Korean-SocialMedia-Marketing
+- Looking for a native South Korean speaker (entry-level / students / new freelancers welcome!) for a 
+
+## F9654 Instagram Reels Scripts for Beauty Brands
+- found: 2026-12-30 08:32 | INR 600.0-1500.0 fixed | bids: 14
+- skills: Copywriting, Research Writing, Creative Writing, Content Writing, Social Media Marketing, Instagram
+- url: https://www.freelancer.com/projects/content-writing/Instagram-Reels-Scripts-for-Beauty
+- I need engaging Instagram Reels scripts to promote my beauty, fashion, or lifestyle products and ser
+
+## F9653 Drive Car Bookings With Google & Meta Ads
+- found: 2026-12-30 08:32 | USD 30.0-250.0 fixed | bids: 54
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Car-Bookings-With-Google
+- Looking for a Google & Meta Ads Specialist – Lead Generation for Car Booking Business We are lookin
+
+## F9652 Digital marketing And Social Media Marketing Assistants
+- found: 2026-12-30 08:32 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Internet Marketing, Twitter, Voice Talent, Social Media Marketing, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/digital-marketing/Digital-marketing-And-Social-Media
+- Looking for a creative Indian college student / entry-level freelancer (0 reviews totally fine!) for
+
+## F9651 Indonesian Socials-Marketing
+- found: 2026-12-30 08:32 | USD 10.0-30.0 fixed | bids: 3
+- skills: Copywriting, Content Writing, Social Media Marketing, Instagram, Digital Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/social-media-marketing/Indonesian-Socials-Marketing
+- Looking for a native Indonesian speaker (college students / entry-level / 0-review freelancers very 
+
+## F9650 Manual Academic Management Article Rewrite
+- found: 2026-12-30 08:32 | USD 10.0-30.0 fixed | bids: 34
+- skills: Editing, Article Writing, Finance, Research Writing, Article Rewriting, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Manual-Academic-Management-Article
+- Academic Prose Rewrite Title: Academic Editor Needed to Manually Rewrite 5,000-Word Management & Fi
 
 ## F9649 Accounting and GST/TDS Support
 - found: 2026-12-30 07:31 | INR 750.0-1250.0 hourly | bids: 5
@@ -4500,69 +4578,3 @@ updated: 2026-12-30 07:31 Istanbul
 - skills: C Programming, Python, Linux, Project Management, C++ Programming, Software Development
 - url: https://www.freelancer.com/projects/arm/Build-PPSSPP-Mod-for-PlayStation
 - I need an experienced ARM/embedded Linux developer to find what I'm missing and show me the correct,
-
-## F8899 Facebook Ads for Diclofenac Sales
-- found: 2026-12-27 07:31 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Facebook Marketing, Advertising, Compliance, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-for-Diclofenac-Sales
-- I need a compliant, high-performing Facebook ad campaign for our diclofenac injection, aimed strictl
-
-## F8898 Build Physical Products Ecommerce Store
-- found: 2026-12-27 07:31 | INR 750.0-1250.0 hourly | bids: 33
-- skills: Java, Website Design, Shopping Cart Integration, eCommerce, Payment Gateway Integration, Microservices
-- url: https://www.freelancer.com/projects/website-development/Build-Physical-Products-Ecommerce-Store
-- I need an ecommerce website for selling physical products that require shipping. The store should pr
-
-## F8897 Magical Cloud Kingdom Adventure
-- found: 2026-12-27 07:31 | USD 8.0-15.0 hourly | bids: 18
-- skills: Data Entry, Proofreading, Editing, Ghostwriting, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/book-design/Magical-Cloud-Kingdom-Adventure
-- I need a children’s storybook set in a Magical Cloud Kingdom, written for readers ages 9–12. The sto
-
-## F8896 Skilled VA for Social Media
-- found: 2026-12-27 07:31 | AUD 10.0-30.0 fixed | bids: 10
-- skills: Data Entry, Virtual Assistant, Social Media Marketing, Customer Service
-- url: https://www.freelancer.com/projects/virtual-assistant/Skilled-for-Social-Media
-- I need a highly skilled, dependable virtual assistant who takes ownership of tasks and delivers cons
-
-## F8895 Artikel Iman Hari Kiamat SD
-- found: 2026-12-27 07:31 | USD 30.0-250.0 fixed | bids: 3
-- skills: Copywriting, Research, Proofreading, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Artikel-Iman-Hari-Kiamat
-- Artikel Iman Hari Kiamat untuk SD Masuk Strong Faith in the Day of Judgment The Day of Judgment is 
-
-## F8894 Trust-Building Skincare Articles
-- found: 2026-12-27 07:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Article Writing, Creative Writing, Content Writing, Marketing Strategy, Blog Writing, SEO Writing
-- url: https://www.freelancer.com/projects/seo-writing/Trust-Building-Skincare-Articles
-- I need engaging, sales-focused articles that promote skincare products while helping build trust in 
-
-## F8893 Motivational Health Blog Writing
-- found: 2026-12-27 07:31 | USD 250.0-750.0 fixed | bids: 17
-- skills: Blog, Ghostwriting, Article Writing, Health, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Motivational-Health-Blog-Writing
-- I need entry-level blog and content writing focused on health and lifestyle topics for fitness and w
-
-## F8892 STAR Excel Date Validation Setup
-- found: 2026-12-27 07:31 | INR 750.0-1250.0 hourly | bids: 7
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Microsoft Office, Excel VBA
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Date-Validation-Setup
-- I need an Excel date-entry validation setup that accepts dates only in the MM/DD/YYYY format, such a
-
-## F8891 Zero Trust Security Architecture Expert
-- found: 2026-12-27 07:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: OAuth, Terraform
-- url: https://www.freelancer.com/projects/oauth/Zero-Trust-Security-Architecture-Expert
-- Senior Security Engineer / Security Architect – Zero Trust, Auth0, JWT, Python, AWS & Terraform Pro
-
-## F8890 Reddit posts from an established account of your own
-- found: 2026-12-27 07:31 | USD 30.0-75.0 fixed | bids: 7
-- skills: Social Media Marketing, Social Media Management, Reddit Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Reddit-posts-from-established-account
-- I need someone to make 1-10 Reddit posts per week from your own established Reddit account, one in g
-
-## F8889 STAR AI Customer Support Assistant
-- found: 2026-12-27 07:31 | USD 15.0-25.0 hourly | bids: 37
-- skills: AI Chatbot Development, AI Chatbot, AI Content Creation, AI Development, AI Voice Agents, AI Integration
-- url: https://www.freelancer.com/projects/ai-chatbot/Customer-Support-Assistant-40884974
-- I need an AI solution that can answer customer questions accurately and naturally. The system should
