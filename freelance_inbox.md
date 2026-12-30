@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 17:31 Istanbul
+updated: 2026-12-30 18:31 Istanbul
+
+## F9808 Boots UK Partnership & RangeMe Setup
+- found: 2026-12-30 18:31 | GBP 20.0-250.0 fixed | bids: 30
+- skills: Market Research, Product Management, Proposal Writing, Marketing Strategy, Brand Management, Brand Marketing
+- url: https://www.freelancer.com/projects/market-research/Boots-Partnership-RangeMe-Setup
+- LUNAZEE – Boots UK Retail Partnership & RangeMe Setup Set up and optimise our LUNAZEE RangeMe accou
+
+## F9807 Middle East Pharma Logistics Research
+- found: 2026-12-30 18:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Research, Supplier Sourcing, Logistics, Business Analysis, Market Research, Data Analysis
+- url: https://www.freelancer.com/projects/logistics-shipping/Middle-East-Pharma-Logistics-Research
+- I need targeted market research on pharmaceutical and vaccine logistics companies across all Middle 
+
+## F9806 Restore LLC Tax Status and Trademark
+- found: 2026-12-30 18:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Legal, Tax, Contracts, Legal Research, Patents, Tax Law
+- url: https://www.freelancer.com/projects/tax/Restore-LLC-Tax-Status-Trademark
+- I need to restore both the federal tax-exempt status and Texas tax/franchise tax standing for my Tex
+
+## F9805 Fashion & Culture Instagram to Magazine
+- found: 2026-12-30 18:31 | GBP 10.0-300.0 fixed | bids: 33
+- skills: Facebook Marketing, Fashion Design, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/fashion-writing/Fashion-Culture-Instagram-Magazine
+- I'm looking to create an engaging Instagram account centered around fashion, music culture, and film
+
+## F9804 Fashion & Culture Instagram to Magazine -- 2
+- found: 2026-12-30 18:31 | GBP 10.0-300.0 fixed | bids: 38
+- skills: Facebook Marketing, Fashion Design, Creative Writing, Content Writing, Social Media Marketing, Social Media Management
+- url: https://www.freelancer.com/projects/fashion-writing/Fashion-Culture-Instagram-Magazine-40890092
+- I'm looking to create an engaging Instagram account centered around fashion, music culture, and film
+
+## F9803 Draft Three California Bar Complaints
+- found: 2026-12-30 18:31 | USD 10.0-30.0 fixed | bids: 23
+- skills: Legal Research, Compliance, Legal Writing, Legal Assistance, Legal Analysis, Legal Consultation
+- url: https://www.freelancer.com/projects/legal-writing/Draft-Three-California-Bar-Complaints
+- I need three separate, well-organized complaints prepared for submission to the California State Bar
+
+## F9802 Launch Turmeric Powder on Meesho
+- found: 2026-12-30 18:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Advertising, eCommerce, Market Research, Product Management, Label Design, Digital Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Launch-Turmeric-Powder-Meesho
+- I need help setting up a new Meesho seller account and launching my turmeric powder products for sal
+
+## F9801 Background Removal Photo Editing - 30/12/2026 09:59 EST
+- found: 2026-12-30 18:31 | USD 250.0-750.0 fixed | bids: 60
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/adobe-lightroom/Background-Removal-Photo-Editing-EST-40890111
+- I have a batch of photos that need the backgrounds professionally removed. My main focus is clean, p
+
+## F9800 Virtual Cards for Daily Business Payments
+- found: 2026-12-30 18:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Supplier Sourcing, Payment Gateway Integration, Account Management, Business Consulting, Financial Consulting, Payment Consulting
+- url: https://www.freelancer.com/projects/payment-processing/Virtual-Cards-for-Daily-Business
+- I need an authorized, reliable virtual card provider for an ongoing business partnership. I will use
+
+## F9799 Commission Sales Partner for Canadian Bookkeeping Firms
+- found: 2026-12-30 18:31 | CAD 1500.0-3000.0 fixed | bids: 6
+- skills: Accounting, Sales, Intuit QuickBooks, Tax, Bookkeeping, Sales Promotion
+- url: https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Canadian
+- Commission Sales Partner for Canadian Bookkeeping Firms — Infinitium (infinitiumsales.com) seeks a r
+
+## F9798 Publish New White Pages Listing
+- found: 2026-12-30 18:31 | USD 10.0-30.0 fixed | bids: 48
+- skills: SEO, Website Management, Content Writing, Social Media Marketing, Digital Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/seo/Publish-New-White-Pages-Listing
+- I need a new White Pages business listing published with the business name, and website Please incl
+
+## F9797 Collect 400 Pan-India Survey Responses
+- found: 2026-12-30 18:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Augmented Reality, Blockchain, Data Collection, Virtual Reality, Cryptocurrency
+- url: https://www.freelancer.com/projects/blockchain/Collect-Pan-India-Survey-Responses
+- I need 400 completed Google Form responses from people across India who have used AR or VR, used blo
+
+## F9796 Fix YouTube AdSense Step 2 Disapproval
+- found: 2026-12-30 18:31 | USD 10.0-15.0 fixed | bids: 3
+- skills: YouTube, Google Adsense, Digital Marketing, Google Ads
+- url: https://www.freelancer.com/projects/google-ads/Fix-YouTube-AdSense-Step-Disapproval
+- Project Title: Fix Google AdSense for YouTube – Step 2 Account Disapproval I am looking for an expe
+
+## F9795 STAR AI Document Processing Model
+- found: 2026-12-30 18:31 | SGD 30.0-250.0 fixed | bids: 121
+- skills: Data Processing, Machine Learning (ML), Data Extraction, Data Management, Natural Language Processing, AI Model Development
+- url: https://www.freelancer.com/projects/ai-model-development/Document-Processing-Model
+- I need an AI model that processes documents from an existing folder. The solution should classify do
 
 ## F9794 Outdoor Fashion Model Photography
 - found: 2026-12-30 17:31 | INR 1500.0-12500.0 fixed | bids: 12
@@ -4680,87 +4764,3 @@ updated: 2026-12-30 17:31 Istanbul
 - skills: Data Processing, Finance, Data Analytics, Data Analysis, Data Management, AI Development
 - url: https://www.freelancer.com/projects/ai-automation/Automation-for-Finance-Marketing-Data
 - Ai automation integration Finance Marketing Data review
-
-## F9014 Amazon Store Owner Partnership
-- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 4
-- skills: Data Entry, Market Research, Compliance, Customer Service, Account Management, Sales Management
-- url: https://www.freelancer.com/projects/amazon/Amazon-Store-Owner-Partnership
-- I need a U.S. citizen with a U.S. LLC to legally own and operate a new Amazon Seller account for sel
-
-## F9013 Improve a Business Document
-- found: 2026-12-27 17:31 | USD 10.0-30.0 fixed | bids: 41
-- skills: Proofreading, Technical Writing, Editing, Report Writing, Business Plans, Content Writing
-- url: https://www.freelancer.com/projects/business-plans/Improve-Business-Document
-- I need an existing business document or report edited and improved for clarity, structure, tone, gra
-
-## F9012 STAR Manage Rental Applications
-- found: 2026-12-27 17:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Project Management, Data Entry, Customer Support, Customer Service, Process Automation, Customer Experience
-- url: https://www.freelancer.com/projects/administrative-support/Manage-Rental-Applications
-- I need support handling renter inquiries and applications for my rental property listings, with a fo
-
-## F9011 Write Clear, Engaging Content
-- found: 2026-12-27 17:31 | USD 30.0-250.0 fixed | bids: 57
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing
-- url: https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content-40885573
-- I need help writing content based on my instructions. I will provide the topic, purpose, tone, and a
-
-## F9010 Online Business Partner Needed
-- found: 2026-12-27 17:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Project Management, eCommerce, Business Plans, Business Analysis, Market Research, Product Management
-- url: https://www.freelancer.com/projects/business-development/Online-Business-Partner-Needed
-- I want to start an online store or digital service and need a business partner who can invest money 
-
-## F9009 Assistant job for my business
-- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 20
-- skills: Project Management, Data Entry, Customer Support, Virtual Assistant, CRM, Customer Service
-- url: https://www.freelancer.com/projects/account-management/Assistant-job-for-business
-- I need a virtual assistant to support my business with both client account management and client int
-
-## F9008 Activate Tello eSIM on iPhone
-- found: 2026-12-27 17:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: iPhone, Computer Support
-- url: https://www.freelancer.com/projects/iphone-app-development/Activate-Tello-eSIM-iPhone
-- Hi! I need a quick 5-minute task done from inside the United States to activate a new Tello eSIM on 
-
-## F9007 Write a Magical Cloud Kingdom Tale
-- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Ghostwriting, Illustration, Article Writing, Fiction, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/worldbuilding/Write-Magical-Cloud-Kingdom-Tale
-- I need an original children’s story set in a magical Cloud Kingdom. The adventure should focus on he
-
-## F9006 STAR Tally Sales Invoice Entry
-- found: 2026-12-27 17:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Sales Management
-- url: https://www.freelancer.com/projects/sales-management/Tally-Sales-Invoice-Entry
-- I need sales invoice data entered accurately into a new Tally company file. Each invoice should incl
-
-## F9005 STAR Tally Sales Invoice Entry
-- found: 2026-12-27 17:31 | INR 12500.0-37500.0 fixed | bids: 18
-- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Sales Management
-- url: https://www.freelancer.com/projects/data-processing/Tally-Sales-Invoice-Entry
-- I need sales invoice data entered accurately into a new Tally company file. Each invoice should incl
-
-## F9004 Health and Lifestyle Blog Writing
-- found: 2026-12-27 17:31 | USD 250.0-750.0 fixed | bids: 14
-- skills: Proofreading, Blog, Editing, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Health-Lifestyle-Blog-Writing
-- I need entry-level content and blog writing focused on health and lifestyle topics. The articles sho
-
-## F9003 STAR PDF Data Entry to Excel
-- found: 2026-12-27 17:31 | INR 400.0-750.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-processing/PDF-Data-Entry-Excel-40883699
-- I need accurate data entry support to transfer information from PDF or scanned documents into an Exc
-
-## F9002 Google Play Console Account Termination Expert Required – Account Reinstatement & Appeal Support
-- found: 2026-12-27 17:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: Technical Support, Compliance, Risk Management, Customer Service, Digital Marketing, Documentation
-- url: https://www.freelancer.com/projects/digital-marketing/Google-Play-Console-Account-Termination
-- We are looking for an experienced Google Play Console Expert who has a proven track record in handli
-
-## F9001 AI Maybelline Lip Product Ad
-- found: 2026-12-27 17:31 | EUR 8.0-30.0 fixed | bids: 44
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Photoshop, AI Art Creation
-- url: https://www.freelancer.com/projects/ai-art-creation/Maybelline-Lip-Product
-- I need an AI-generated, realistic product advertisement featuring a Maybelline lipstick or lip gloss
