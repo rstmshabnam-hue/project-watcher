@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 18:01 Istanbul
+updated: 2026-12-30 20:01 Istanbul
+
+## J1877 Business Development Specialist
+- Proceutica İlaç Paz. ve Dan. A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-30 20:01
+- url: https://www.linkedin.com/jobs/view/4505371557
+
+## J1876 Yurtdışı Satış Operasyon Uzmanı (Asian side)
+- Panasonic Electric Works Türkiye | Sancaktepe, Istanbul, Türkiye | LinkedIn | found 2026-12-30 20:01
+- url: https://www.linkedin.com/jobs/view/4507378436
+
+## J1875 Sales & Operations Support Specialist (Asian side)
+- Quantum Technical Marine Services S.A. | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-30 20:01
+- url: https://www.linkedin.com/jobs/view/4505383417
 
 ## J1874 Fransızca Konuşan Dış Ticaret Personeli
 - Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 18:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-30 18:01 Istanbul
 ## J1578 Sales Specialist - Account Management
 - Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
 - url: https://www.linkedin.com/jobs/view/4504990090
-
-## J1577 Sales Executive - Account Management
-- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4504988201
-
-## J1576 İş Geliştirme ve Ekosistem Sigortacılığı Yönetmeni
-- Aksigorta | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4503894900
-
-## J1575 Marketing Manager
-- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4506155552
