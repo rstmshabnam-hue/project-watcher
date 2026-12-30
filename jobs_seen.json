@@ -2149,32 +2149,14 @@
 "li:4507379637": 1798642879,
 "li:4505383417": 1798650098,
 "li:4507378436": 1798650098,
-"li:4505371557": 1798650098
+"li:4505371557": 1798650098,
+"li:4505392042": 1798657298,
+"li:4505023138": 1798657298
 },
-"counter": 1877,
-"last_run": 1798650098.8238692,
+"counter": 1879,
+"last_run": 1798657298.6384206,
 "initialized": true,
 "sent": [
-{
-"num": "J1578",
-"title": "Sales Specialist - Account Management",
-"company": "Yemeksepeti",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504990090",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
-{
-"num": "J1579",
-"title": "Kurumsal Satış ve Etkinlik Uzmanı",
-"company": "Usla Akademi",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503885765",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
 {
 "num": "J1580",
 "title": "Sales Specialist",
@@ -5153,6 +5135,26 @@
 "url": "https://www.linkedin.com/jobs/view/4505371557",
 "location": "Istanbul, Türkiye",
 "t": 1798650098,
+"asian": false
+},
+{
+"num": "J1878",
+"title": "Proje Satış Yöneticisi",
+"company": "LETA",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505392042",
+"location": "Istanbul, Türkiye",
+"t": 1798657298,
+"asian": false
+},
+{
+"num": "J1879",
+"title": "AERTE – Kurumsal Satış ve Uluslararası Bayi Geliştirme Yöneticisi",
+"company": "PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505023138",
+"location": "Istanbul, Türkiye",
+"t": 1798657298,
 "asian": false
 }
 ]

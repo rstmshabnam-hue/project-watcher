@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 20:01 Istanbul
+updated: 2026-12-30 22:01 Istanbul
+
+## J1879 AERTE – Kurumsal Satış ve Uluslararası Bayi Geliştirme Yöneticisi
+- PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI | Istanbul, Türkiye | LinkedIn | found 2026-12-30 22:01
+- url: https://www.linkedin.com/jobs/view/4505023138
+
+## J1878 Proje Satış Yöneticisi
+- LETA | Istanbul, Türkiye | LinkedIn | found 2026-12-30 22:01
+- url: https://www.linkedin.com/jobs/view/4505392042
 
 ## J1877 Business Development Specialist
 - Proceutica İlaç Paz. ve Dan. A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-30 20:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-30 20:01 Istanbul
 ## J1580 Sales Specialist
 - PaMaRa Group | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
 - url: https://www.linkedin.com/jobs/view/4504212052
-
-## J1579 Kurumsal Satış ve Etkinlik Uzmanı
-- Usla Akademi | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4503885765
-
-## J1578 Sales Specialist - Account Management
-- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4504990090
