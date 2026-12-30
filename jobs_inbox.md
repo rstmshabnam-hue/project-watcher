@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 02:01 Istanbul
+updated: 2026-12-30 04:01 Istanbul
 
 ## J1850 Kıdemli Satış ve Pazarlama Uzmanı
 - WifiSpot Network Yönetim Çözümleri | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 00:01
