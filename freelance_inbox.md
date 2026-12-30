@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 03:31 Istanbul
+updated: 2026-12-30 04:31 Istanbul
+
+## F9626 Urgent Toronto downtown courier on Dec. 30
+- found: 2026-12-30 04:31 | CAD 30.0-250.0 fixed | bids: 1
+- skills: Delivery, Pickup, Shipping, Courier, Parcel Delivery
+- url: https://www.freelancer.com/projects/courier/Urgent-Toronto-downtown-courier-Dec
+- I need a courier in downtown Toronto on Dec 30 at 9am for a quick 1 to 2 hour pickup and FedEx drop-
+
+## F9625 File 2025 Ontario T2 Return
+- found: 2026-12-30 04:31 | CAD 30.0-250.0 fixed | bids: 11
+- skills: Accounting, Tax Law, Bookkeeping, Tax Compliance, Corporate Income Tax, Tax Preparation
+- url: https://www.freelancer.com/projects/tax-preparation/File-Ontario-Return
+- **Canadian T2 Corporate Tax Return – Inactive Corporation (2025)** I am looking for an experienced 
+
+## F9624 Independent Electrical Control Panel Designers / Functional Safety Engineers
+- found: 2026-12-30 04:31 | USD 50.0-150.0 fixed | bids: 8
+- skills: Electrical Engineering, AutoCAD, Circuit Design, Motor Control, PLC
+- url: https://www.freelancer.com/projects/electrical-engineering/Independent-Electrical-Control-Panel
+- We are an industrial machinery OEM manufacturing 50–100 custom industrial mixers and grinding mills 
+
+## F9623 STAR Build Noodly Neurodivergence Platform
+- found: 2026-12-30 04:31 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: JavaScript, Website Design, SEO, CSS, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Noodly-Neurodivergence-Platform
+- Website Developer Required — Noodly We are looking for an experienced website developer to build an
+
+## F9622 STAR Senior AI/ML Engineer (LLM) -- 2
+- found: 2026-12-30 04:31 | USD 15.0-25.0 hourly | bids: 66
+- skills: Python, Machine Learning (ML), Prompt Engineering, AI Model Development, AI Research, AI Development
+- url: https://www.freelancer.com/projects/python/Senior-Engineer-LLM
+- Level: Senior About the role You'll own the AI reasoning core of ScheduleForce: the pipeline that t
+
+## F9621 AI Based Engineering Drawing Interpretation -- 2
+- found: 2026-12-30 04:31 | USD 15.0-25.0 hourly | bids: 39
+- skills: Python, Graphic Design, LaTeX, OCR, Geospatial, Computer Vision
+- url: https://www.freelancer.com/projects/python/Based-Engineering-Drawing-Interpretation
+- Computer Vision / Document AI Engineer · Level: Mid–Senior About the role Reading engineering drawi
 
 ## F9620 Update Numbers and Text in PDF
 - found: 2026-12-30 03:31 | AUD 10.0-30.0 fixed | bids: 54
@@ -4494,39 +4530,3 @@ updated: 2026-12-30 03:31 Istanbul
 - skills: CRM, Social Media Management
 - url: https://www.freelancer.com/projects/crm/Social-Media-CRM-Integration-Build
 - CRM (Zoho) Connection and Buildout for Social Media Accounts (FB & Instagram)
-
-## F8871 Streamline Freelancer Job Posting
-- found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 83
-- skills: Project Management, User Interface / IA, Agile Development, Web Development, Content Management System (CMS), User Experience Research
-- url: https://www.freelancer.com/projects/user-experience-research/Streamline-Freelancer-Job-Posting
-- I need to improve an existing freelancer platform, with a focus on making it easier for clients to c
-
-## F8870 STAR Build a Modern Online Store
-- found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 80
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Product Management, Website Management
-- url: https://www.freelancer.com/projects/web-development/Build-Modern-Online-Store-40884835
-- I need an online store built with a clean, user-friendly design that makes it easy for customers to 
-
-## F8869 STAR Otomatisasi Status Pesanan WhatsApp
-- found: 2026-12-27 03:31 | USD 30.0-250.0 fixed | bids: 37
-- skills: Project Management, Software Development, Web Development, Backend Development, Automation, Database Management
-- url: https://www.freelancer.com/projects/automation/Otomatisasi-Status-Pesanan-WhatsApp
-- Saya membutuhkan sistem otomatisasi WhatsApp untuk mengirim pembaruan status pesanan kepada pelangga
-
-## F8868 STAR Virtual Assistant for Admin Support
-- found: 2026-12-27 03:31 | USD 15.0-25.0 hourly | bids: 11
-- skills: Project Management, Data Entry, Excel, Report Writing, Virtual Assistant, CRM
-- url: https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Admin-Support-40884827
-- I need reliable administrative and virtual assistant support to keep daily operations organized and 
-
-## F8867 STAR Shopify Store Setup for Physical Products
-- found: 2026-12-27 03:31 | AUD 250.0-750.0 fixed | bids: 161
-- skills: Website Design, eCommerce, HTML, Shopify, Web Development, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-for-Physical-40884838
-- I need a complete Shopify store setup to sell physical products. I want to sell radios and need help
-
-## F8866 STAR Estimate Private Business Collaboration Platform
-- found: 2026-12-27 03:31 | USD 10.0-30.0 fixed | bids: 78
-- skills: Project Management, Software Architecture, Software Development, Database Development, Web Development, Full Stack Development
-- url: https://www.freelancer.com/projects/full-stack-development/Estimate-Private-Business-Collaboration
-- I am seeking an experienced full-stack developer or development team to provide a comprehensive deve
