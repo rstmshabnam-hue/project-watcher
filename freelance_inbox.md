@@ -1,5 +1,143 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 10:32 Istanbul
+updated: 2026-12-30 11:31 Istanbul
+
+## F9708 Stand-Up Pouch Design for Dried Fruits -- 2
+- found: 2026-12-30 11:31 | INR 600.0-1500.0 fixed | bids: 12
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/packaging-design/Stand-Pouch-Design-for-Dried-40889566
+- I'm seeking a talented designer to create an appealing and functional stand-up pouch with a zip lock
+
+## F9707 Stand-Up Pouch Design for Dried Fruits
+- found: 2026-12-30 11:31 | INR 600.0-1500.0 fixed | bids: 26
+- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
+- url: https://www.freelancer.com/projects/packaging-design/Stand-Pouch-Design-for-Dried
+- I'm seeking a talented designer to create an appealing and functional stand-up pouch with a zip lock
+
+## F9706 Sales-Focused Fashion Product Copy
+- found: 2026-12-30 11:31 | USD 11.0-13.0 fixed | bids: 27
+- skills: Copywriting, Advertising, Product Descriptions, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/advertising/Sales-Focused-Fashion-Product-Copy
+- I need compelling product descriptions for clothing and accessories that are written to increase onl
+
+## F9705 Enhance School Report Design
+- found: 2026-12-30 11:31 | AUD 15.0-25.0 hourly | bids: 88
+- skills: Graphic Design, Powerpoint, Typography, Editing, Report Writing, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Enhance-School-Report-Design
+- I need my research reports in Microsoft Word to look more polished, engaging, and professional. The 
+
+## F9704 STAR B2B Website UX Audit & Figma
+- found: 2026-12-30 11:31 | INR 1500.0-12500.0 fixed | bids: 82
+- skills: Website Design, Graphic Design, eCommerce, HTML, Content Strategy, Figma
+- url: https://www.freelancer.com/projects/figma/Website-Audit-Figma
+- I need a full UI/UX audit of handicraftscompany.com, reviewing every page for content quality, layou
+
+## F9703 Instagram Profile Revamp
+- found: 2026-12-30 11:31 | AUD 750.0-1500.0 fixed | bids: 55
+- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Profile-Revamp
+- I'm seeking a creative expert to enhance my Instagram profile to make it more visually appealing and
+
+## F9702 Instagram Profile Revamp -- 2
+- found: 2026-12-30 11:31 | AUD 750.0-1500.0 fixed | bids: 60
+- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/social-media-management/Instagram-Profile-Revamp-40889596
+- I'm seeking a creative expert to enhance my Instagram profile to make it more visually appealing and
+
+## F9701 Build Electronics Prototype for Demonstration -- 2
+- found: 2026-12-30 11:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Electronics, Electrical Engineering, PCB Layout, Product Design, Circuit Design, Documentation
+- url: https://www.freelancer.com/projects/prototyping/Build-Electronics-Prototype-for
+- I need a working electronics prototype built to demonstrate the product to investors or customers. T
+
+## F9700 Strategic Social Media Manager for Ethnic Wear
+- found: 2026-12-30 11:31 | INR 12500.0-37500.0 fixed | bids: 12
+- skills: Internet Marketing, Facebook Marketing, Slogans, Social Media Marketing, Social Media Management, Brand Management
+- url: https://www.freelancer.com/projects/social-media-management/Strategic-Social-Media-Manager-for
+- I'm launching a B2C ethnic wear brand, focusing on festive and wedding attire. I need a creative and
+
+## F9699 Product Social Media Post Design
+- found: 2026-12-30 11:31 | INR 1500.0-12500.0 fixed | bids: 32
+- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Social Media Management, Content Creation
+- url: https://www.freelancer.com/projects/social-media-management/Product-Social-Media-Post-Design
+- I need engaging social media post designs that showcase our products and help promote sales. The pos
+
+## F9698 Vvvvbvvccccćc Project
+- found: 2026-12-30 11:31 | USD 15.0-25.0 hourly | bids: 16
+- skills: C Programming, Project Management, Research, C# Programming, Software Architecture, C++ Programming
+- url: https://www.freelancer.com/projects/project-management/Vvvvbvvcccc-Project
+- I need help with a project related to “Vvvvbvvccccćc.” Please share how you would approach the work 
+
+## F9697 Beauty Product Promotional Articles
+- found: 2026-12-30 11:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/marketing/Beauty-Product-Promotional-Articles-40889619
+- I need engaging promotional articles designed to increase product sales among Women buying personal 
+
+## F9696 Natural Glamour Photo Enhancement
+- found: 2026-12-30 11:31 | GBP 20.0-250.0 fixed | bids: 68
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/graphic-design/Natural-Glamour-Photo-Enhancement
+- I need a skilled photo editor to enhance portraits. The goal is to achieve a natural yet glamorous l
+
+## F9695 HOT STAR CA Review for Pending ICAI APRs
+- found: 2026-12-30 11:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Accounting, Excel, Finance, Audit, Compliance, Financial Analysis
+- url: https://www.freelancer.com/projects/financial-analysis/Review-for-Pending-ICAI-APRs
+- I need a Practising Chartered Accountant to review and verify five years of pending Annual Performan
+
+## F9694 HOT STAR Riset Pasar Fashion Ekspor
+- found: 2026-12-30 11:31 | USD 250.0-750.0 fixed | bids: 2
+- skills: Data Processing, Data Entry, Excel, Fashion Design, Web Search, Business Analysis
+- url: https://www.freelancer.com/projects/market-research/Riset-Pasar-Fashion-Ekspor
+- Saya membutuhkan riset pasar untuk menemukan peluang produk Indonesia yang laris di Amerika Serikat 
+
+## F9693 STAR Data Entry Into Excel Within 3 Days
+- found: 2026-12-30 11:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Data-Entry-Into-Excel-Within
+- I need company information entered into Excel or spreadsheet files within a maximum of 3 days. The s
+
+## F9692 STAR Solana Node.js (ESM) Trading Strategy Script for Pump.fun — Clean Trading Logic Only
+- found: 2026-12-30 11:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Java, JavaScript, NoSQL Couch & Mongo, Node.js, VPS, RUST Programming
+- url: https://www.freelancer.com/projects/solana/Solana-Node-ESM-Trading-Strategy
+- I am looking for an experienced Solana developer (Node.js ESM) to write a single trading strategy fi
+
+## F9691 STAR Secure Shopify Store Warning Fix
+- found: 2026-12-30 11:31 | INR 12500.0-37500.0 fixed | bids: 101
+- skills: Website Design, eCommerce, HTML, Website Management, Shopify, Website Optimization
+- url: https://www.freelancer.com/projects/google-website-optimizer/Secure-Shopify-Store-Warning-Fix
+- My Shopify online store is showing a security warning in Google or web browsers, and I need the issu
+
+## F9690 STAR Type Printed Scans into Google Docs
+- found: 2026-12-30 11:31 | INR 600.0-1500.0 fixed | bids: 10
+- skills: Data Processing, Data Entry, Excel, Editing, Transcription, PDF
+- url: https://www.freelancer.com/projects/google-docs/Type-Printed-Scans-into-Google-40889549
+- I need printed scanned pages accurately typed into Google Docs. Each document should match the origi
+
+## F9689 STAR Jio Mart Product Data Entry
+- found: 2026-12-30 11:31 | INR 750.0-1250.0 hourly | bids: 12
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/google-sheets/Jio-Mart-Product-Data-Entry-40889551
+- I need Jio Mart product information entered accurately into Excel or Google Sheets. The data will in
+
+## F9688 STAR Test entry in the Google sheets
+- found: 2026-12-30 11:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, Data Analysis, Google Sheets, Google Docs
+- url: https://www.freelancer.com/projects/google-sheets/Test-entry-the-Google-sheets
+- I need a test entry added to my Google Sheet using sample customer details. Please enter the data ne
+
+## F9687 STAR WhatsApp Business Loan CRM Integration
+- found: 2026-12-30 11:31 | INR 12500.0-37500.0 fixed | bids: 106
+- skills: Python, Software Architecture, CRM, Salesforce.com, Software Development, Web Development
+- url: https://www.freelancer.com/projects/api-integration/WhatsApp-Business-Loan-CRM-Integration
+- I need to integrate the official WhatsApp Business Platform with my existing custom-built Loan CRM t
+
+## F9686 STAR Dairy Records Automation in Excel
+- found: 2026-12-30 11:31 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Visual Basic, Data Processing, Excel, Software Architecture, Financial Analysis, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Dairy-Records-Automation-Excel
+- I need help updating and managing multiple records for my dairy shop and farm using an Excel file on
 
 ## F9685 Writing and Business Support
 - found: 2026-12-30 10:32 | INR 750.0-1250.0 hourly | bids: 13
@@ -4536,63 +4674,3 @@ updated: 2026-12-30 10:32 Istanbul
 - skills: Graphic Design, Photoshop, Illustration, T-Shirts, Creative Design, Digital Art
 - url: https://www.freelancer.com/projects/vector-design/Voyage-Rituals-Shirt-Illustration
 - Hi! I'd like to commission a single illustration for a T-shirt for my travel page, Voyage Rituals (@
-
-## F8929 Fix PDF Form Layout
-- found: 2026-12-27 10:31 | INR 750.0-1250.0 hourly | bids: 27
-- skills: Graphic Design, Photoshop, PDF, Adobe InDesign, Adobe Illustrator, Adobe Acrobat
-- url: https://www.freelancer.com/projects/adobe-acrobat/Fix-PDF-Form-Layout
-- I need the layout of an existing PDF form corrected. Please review the form, identify the spacing, a
-
-## F8928 STAR Organize and Rename PDF Documents
-- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Project Management, Data Entry, Excel, PDF, Word, Time Management
-- url: https://www.freelancer.com/projects/project-management/Organize-Rename-PDF-Documents-40885137
-- I need my PDF documents professionally organized, renamed, and sorted into folders using document ty
-
-## F8927 Handwritten PDF Transcription to Word
-- found: 2026-12-27 10:31 | INR 750.0-1250.0 hourly | bids: 5
-- skills: Proofreading, Editing, Transcription, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Handwritten-PDF-Transcription-Word
-- I need handwritten PDF documents transcribed accurately into editable Microsoft Word files. Please p
-
-## F8926 Thermal & Mechanical Engineer — High-Temp Insulation Design (800 °C, Weight-Critical)
-- found: 2026-12-27 10:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Mechanical Engineering, Manufacturing Design, Thermal Analysis, Mechanical Design, Ansys, Manufacturing Engineering
-- url: https://www.freelancer.com/projects/cad-solidworks/Thermal-Mechanical-Engineer-High-Temp
-- Scope: Need a lightweight insulation package for a solid ceramic block heated to 800 °C, (approx. 50
-
-## F8925 Meta Ads Specialist – Review, Optimise & Launch 3 Campaigns
-- found: 2026-12-27 10:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Facebook Marketing, Facebook Ads
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Specialist-Review-Optimise
-- I have prepared 3 small Meta advertising campaigns for a UAE-based hair and beauty website and am lo
-
-## F8924 Faith-Based Blessings Blog Writing - 27/12/2026 01:46 EST
-- found: 2026-12-27 10:31 | USD 15.0-25.0 hourly | bids: 29
-- skills: Copywriting, Research, Ghostwriting, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Faith-Based-Blessings-Blog-Writing-40885146
-- I’m commissioning an uplifting blog article that shows readers how blessings flow through faith and 
-
-## F8923 Creative Content Creator Fellowship
-- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 7
-- skills: Copywriting, Research, Ghostwriting, Creative Writing, Content Writing, Content Creation
-- url: https://www.freelancer.com/projects/content-creation/Creative-Content-Creator-Fellowship
-- YOUVA CREATIVE FELLOWSHIP Good ideas don't need years of experience. We're looking for curious min
-
-## F8922 STAR Excel आणि ऑनलाइन डेटा एंट्री
-- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Excel-40885140
-- माझ्याकडे असलेली माहिती अचूकपणे टाइप करून Excel शीट किंवा ऑनलाइन फॉर्ममध्ये भरायची आहे. डेटा एंट्री 
-
-## F8921 STAR Recreate Screenshot Tables in Excel
-- found: 2026-12-27 10:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Microsoft Office, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Recreate-Screenshot-Tables-Excel
-- I need the data from screenshots containing tables with rows and columns entered into an Excel workb
-
-## F8920 UI/UX Designer for New Personal Expense Tracker Web App
-- found: 2026-12-27 10:31 | INR 1500.0-12500.0 fixed | bids: 33
-- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Design
-- url: https://www.freelancer.com/projects/ui-design/Designer-for-New-Personal-Expense
-- I am looking for an experienced UI/UX designer to create a brand-new web design for a personal expen
