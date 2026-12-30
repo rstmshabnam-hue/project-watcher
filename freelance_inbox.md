@@ -1,5 +1,11 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 23:31 Istanbul
+updated: 2026-12-31 00:31 Istanbul
+
+## F9852 STAR AI Research Writing Training -- 2
+- found: 2026-12-31 00:31 | INR 5000.0-20000.0 fixed | bids: 15
+- skills: Research, Technical Writing, Education & Tutoring, Research Writing, Academic Writing, AI Chatbot
+- url: https://www.freelancer.com/projects/research/Research-Writing-Training
+- I need personalised coaching that shows me, step by step, how to write a solid technical / scientifi
 
 ## F9851 Promoción con Influencers para Casino
 - found: 2026-12-30 23:31 | HKD 80.0-240.0 fixed | bids: 3
@@ -4566,57 +4572,3 @@ updated: 2026-12-30 23:31 Istanbul
 - skills: Manufacturing, Risk Management, Financial Analysis, Financial Modeling, Startup Consulting, Financial Consulting
 - url: https://www.freelancer.com/projects/manufacturing/Senior-Financial-Modelling-Expert-Multi
 - ****DO NOT APPLY IF YOU DO NOT MEET REQUIREMENTS**** Job Description We are seeking an experienced
-
-## F9090 STAR Combine Code Into Complete Workflow
-- found: 2026-12-27 23:31 | INR 750.0-1250.0 hourly | bids: 30
-- skills: Debugging, Software Development, Coding, Backend Development, Application Performance Monitoring, Automation
-- url: https://www.freelancer.com/projects/coding/Combine-Code-Into-Complete-Workflow
-- I need separate pieces of existing code rejoined into one working task that can run as a complete pr
-
-## F9089 iCloud Account Security Guidance
-- found: 2026-12-27 23:31 | EUR 250.0-750.0 fixed | bids: 19
-- skills: Technical Support, Compliance, Risk Management, Account Management, Security, Digital Forensics
-- url: https://www.freelancer.com/projects/account-management/iCloud-Account-Security-Guidance
-- I need guidance on addressing concerns about possible unauthorized access involving an iCloud accoun
-
-## F9088 Article Writing for General Readers -- 2
-- found: 2026-12-27 23:31 | USD 10.0-30.0 fixed | bids: 31
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Article-Writing-for-General-Readers
-- I need a well-written article tailored to general readers. The content should be clear, accurate, ea
-
-## F9087 Create a Creative Resume
-- found: 2026-12-27 23:31 | EUR 12.0-18.0 hourly | bids: 74
-- skills: Graphic Design, Copywriting, Editing, Resumes, Creative Design, Content Writing
-- url: https://www.freelancer.com/projects/creative-design/Create-Creative-Resume
-- I need a new resume created from scratch for job applications in a creative field. The resume should
-
-## F9086 STAR Convert PDF Into Editable Word
-- found: 2026-12-27 23:31 | USD 250.0-750.0 fixed | bids: 54
-- skills: Graphic Design, Data Entry, Excel, PDF, Adobe InDesign, Word
-- url: https://www.freelancer.com/projects/adobe-acrobat/Convert-PDF-Into-Editable-Word
-- Select Other (please specify) and write: “I need the Word document to match the original PDF as clo
-
-## F9085 International Relations Event Application Writer
-- found: 2026-12-27 23:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: Research, Proofreading, Technical Writing, Editing, Grant Writing, Proposal Writing
-- url: https://www.freelancer.com/projects/writing/International-Relations-Event
-- I need a compelling application for an International Relations event. The application is to attend a
-
-## F9084 Email and Calendar Management
-- found: 2026-12-27 23:31 | EUR 10.0-20.0 hourly | bids: 13
-- skills: Project Management, Virtual Assistant, Customer Service, Time Management, Email Handling, Account Management
-- url: https://www.freelancer.com/projects/administrative-support/Email-Calendar-Management-40885982
-- I need administrative support focused on managing my email and calendar. The main task is scheduling
-
-## F9083 Meta Ads Pilot for siwan gopalganj chhapda Bihar Leads
-- found: 2026-12-27 23:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Internet Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Pilot-for-siwan
-- Looking for an experienced Meta Ads (Facebook & Instagram) freelancer for a 7-day local pilot campai
-
-## F9082 Transcribe Handwritten Novel Draft
-- found: 2026-12-27 23:31 | USD 30.0-250.0 fixed | bids: 22
-- skills: Data Entry, Transcription, Typing, Google Docs
-- url: https://www.freelancer.com/projects/transcription/Transcribe-Handwritten-Novel-Draft
-- I need my handwritten novel draft transcribed from journal pages into a Google Docs document. Each h
