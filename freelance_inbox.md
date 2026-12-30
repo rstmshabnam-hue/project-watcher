@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 01:31 Istanbul
+updated: 2026-12-31 02:31 Istanbul
+
+## F9868 Teks Promosi untuk Semua Platform
+- found: 2026-12-31 02:31 | USD 30.0-250.0 fixed | bids: 10
+- skills: Copywriting, Internet Marketing, Advertising, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Teks-Promosi-untuk-Semua-Platform
+- Saya membutuhkan teks promosi yang menarik dan efektif untuk bisnis atau media sosial. Konten akan d
+
+## F9867 Get Paid $50 for Every Student You Bring - Forex & Gold Trading Course
+- found: 2026-12-31 02:31 | INR 1500.0-12500.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Marketing, Leads, Affiliate Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/lead-generation/Get-Paid-for-Every-Student
+- Project Overview I'm looking for freelancers, marketers, affiliates and individuals who can help me 
+
+## F9866 Close B2B Deals for Revenue Studio -- 2
+- found: 2026-12-31 02:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Internet Marketing, Sales, Marketing, Leads, Market Research, Sales Promotion
+- url: https://www.freelancer.com/projects/internet-marketing/Close-Deals-for-Revenue-Studio
+- I need a focused 2-week B2B sales and lead-generation trial for Revenue Studio, with the primary goa
+
+## F9865 ADU Structural Plans for Permits
+- found: 2026-12-31 02:31 | USD 250.0-750.0 fixed | bids: 23
+- skills: Building Architecture, Home Design, Civil Engineering, AutoCAD, Building Design, Building Information Modeling
+- url: https://www.freelancer.com/projects/building-designer/ADU-Structural-Plans-for-Permits
+- I need my existing plans for a detached backyard cottage ADU transformed into the structural documen
+
+## F9864 Straighten White Carpet in Wedding Photos
+- found: 2026-12-31 02:31 | EUR 30.0-250.0 fixed | bids: 64
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Restoration
+- url: https://www.freelancer.com/projects/adobe-photoshop/Straighten-White-Carpet-Wedding-Photos
+- I need approximately 20 personal wedding photos edited to straighten a crooked white carpet. Please 
+
+## F9863 STAR Professional Web Design & Development – 3 New Pages for NEXPEED
+- found: 2026-12-31 02:31 | USD 10.0-30.0 fixed | bids: 109
+- skills: JavaScript, Website Design, Graphic Design, SEO, CSS, User Interface / IA
+- url: https://www.freelancer.com/projects/web-design/Professional-Web-Design-Development-New
+- Professional Web Design & Development – 3 New Pages for NEXPEED We are looking for an experienced We
 
 ## F9862 Pre-Employment Vetting in Kissimmee
 - found: 2026-12-31 01:31 | USD 10.0-30.0 fixed | bids: 1
@@ -4536,39 +4572,3 @@ updated: 2026-12-31 01:31 Istanbul
 - skills: Social Media Marketing, Social Media Management
 - url: https://www.freelancer.com/projects/social-media-marketing/Post-the-replies-write-our
 - I'm looking for someone to post replies on X for our brand, about 10 minutes a day. We find the post
-
-## F9106 Capture India’s Everyday Moments
-- found: 2026-12-28 01:31 | GBP 10.0-20.0 fixed | bids: 2
-- skills: Photography, Branding, Photo Editing, Visual Arts, Sound Design, Creative Design
-- url: https://www.freelancer.com/projects/photography/Capture-India-Everyday-Moments
-- I need stunning and beautiful/unique, authentic photos from anywhere in India that capture real mome
-
-## F9105 STAR Shopify Subscription Growth Expert Needed
-- found: 2026-12-28 01:31 | INR 1500.0-12500.0 fixed | bids: 44
-- skills: Website Design, HTML, Shopify Templates, Shopify, Email Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/marketing-strategy/Shopify-Subscription-Growth-Expert
-- Subscription expert for a new shopify store to add new monthly subscribers
-
-## F9104 Manage LinkedIn Engagement and Leads
-- found: 2026-12-28 01:31 | CAD 30.0-250.0 fixed | bids: 39
-- skills: Market Research, Digital Marketing, Content Marketing, Social Media Management, Brand Management, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Manage-LinkedIn-Engagement-Leads
-- I need support managing my LinkedIn account by monitoring messages and comments, responding appropri
-
-## F9103 Ready to Start Immediately
-- found: 2026-12-28 01:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Project Management, Time Management, Project Planning
-- url: https://www.freelancer.com/projects/project-management/Ready-Start-Immediately
-- I’m ready to award the project and begin right away. Please review the requirements with me once awa
-
-## F9102 Drive 1,000 Ebook Sales
-- found: 2026-12-28 01:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Internet Marketing, Sales, Google Adwords, Marketing, Advertising, Digital Marketing
-- url: https://www.freelancer.com/projects/amazon-ads/Drive-Ebook-Sales
-- I need a focused Amazon Ads campaign to help my ebook reach 1,000 sales, with the main priority of i
-
-## F9101 STAR Fix Python Appointment Bot Errors
-- found: 2026-12-28 01:31 | CAD 30.0-250.0 fixed | bids: 74
-- skills: Python, Linux, Web Scraping, Troubleshooting, Software Architecture, Software Testing
-- url: https://www.freelancer.com/projects/python/Fix-Python-Appointment-Bot-Errors
-- I am looking for an experienced developer to troubleshoot an existing Python-based appointment sched
