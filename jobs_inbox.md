@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 00:01 Istanbul
+updated: 2026-12-31 02:01 Istanbul
+
+## J1880 Senior End Users & Strategic Customers Field Sales Representative
+- Schneider Electric | Ankara, Türkiye | LinkedIn remote | found 2026-12-31 02:01
+- url: https://www.linkedin.com/jobs/view/4505370373
 
 ## J1879 AERTE – Kurumsal Satış ve Uluslararası Bayi Geliştirme Yöneticisi
 - PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI | Istanbul, Türkiye | LinkedIn | found 2026-12-30 22:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-31 00:01 Istanbul
 ## J1581 Retail Product & Marketing Manager
 - Groupe SEB | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
 - url: https://www.linkedin.com/jobs/view/4504202554
-
-## J1580 Sales Specialist
-- PaMaRa Group | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4504212052

@@ -2151,22 +2151,13 @@
 "li:4507378436": 1798650098,
 "li:4505371557": 1798650098,
 "li:4505392042": 1798657298,
-"li:4505023138": 1798657298
+"li:4505023138": 1798657298,
+"li:4505370373": 1798671665
 },
-"counter": 1879,
-"last_run": 1798664482.9182177,
+"counter": 1880,
+"last_run": 1798671665.4331665,
 "initialized": true,
 "sent": [
-{
-"num": "J1580",
-"title": "Sales Specialist",
-"company": "PaMaRa Group",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504212052",
-"location": "Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
 {
 "num": "J1581",
 "title": "Retail Product & Marketing Manager",
@@ -5155,6 +5146,16 @@
 "url": "https://www.linkedin.com/jobs/view/4505023138",
 "location": "Istanbul, Türkiye",
 "t": 1798657298,
+"asian": false
+},
+{
+"num": "J1880",
+"title": "Senior End Users & Strategic Customers Field Sales Representative",
+"company": "Schneider Electric",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505370373",
+"location": "Ankara, Türkiye",
+"t": 1798671665,
 "asian": false
 }
 ]
