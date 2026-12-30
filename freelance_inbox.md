@@ -1,5 +1,125 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 09:31 Istanbul
+updated: 2026-12-30 10:32 Istanbul
+
+## F9685 Writing and Business Support
+- found: 2026-12-30 10:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Technical Writing, Article Writing, Research Writing, Business Analysis, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Writing-Business-Support
+- I need support with a writing or business-related project. Please share your relevant experience and
+
+## F9684 Sales-Focused Product Promotion Articles
+- found: 2026-12-30 10:32 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Copywriting, Marketing, Article Writing, Creative Writing, Content Writing, Blog Writing
+- url: https://www.freelancer.com/projects/marketing/Sales-Focused-Product-Promotion-Articles
+- I need engaging promotional articles for physical products, written to increase product sales while 
+
+## F9683 Freelance Marketing & Business Tutor (Remote)
+- found: 2026-12-30 10:32 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Internet Marketing, Sales, Marketing, Business Coaching, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/business-coaching/Freelance-Marketing-Business-Tutor
+- MarkoCaptain is an online learning platform based in Jaipur. We help college students and fresh grad
+
+## F9682 Winnipeg Employment Verification Checks
+- found: 2026-12-30 10:32 | USD 10.0-60.0 fixed | bids: 0
+- skills: Photography, Report Writing, Documentation, Local Job, Data Collection
+- url: https://www.freelancer.com/projects/report-writing/Winnipeg-Employment-Verification-Checks
+- I need pre-employment employment verification completed for candidates based in Winnipeg, Canada. Pl
+
+## F9681 Natural Portrait Photo Enhancement
+- found: 2026-12-30 10:32 | INR 12500.0-37500.0 fixed | bids: 20
+- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/image-consultation/Natural-Portrait-Photo-Enhancement
+- I need portrait or people photos professionally enhanced with Natural, true-to-life colors. Please c
+
+## F9680 STAR Modern Webinar Landing Page Design
+- found: 2026-12-30 10:32 | USD 250.0-750.0 fixed | bids: 108
+- skills: Website Design, SEO, Email Marketing, Conversion Rate Optimization, Web Development, Lead Generation
+- url: https://www.freelancer.com/projects/ab-testing/Modern-Webinar-Landing-Page-Design
+- Project Overview Designed and developed a professional, modern, and responsive landing page for an 
+
+## F9679 Copy PDF Text Into Word
+- found: 2026-12-30 10:32 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Copywriting, Data Entry, Proofreading, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/copywriting/Copy-PDF-Text-Into-Word-40889473
+- I need text from a PDF copied into an editable Microsoft Word document. Please ensure the content is
+
+## F9678 Furniture Transportation Assistance
+- found: 2026-12-30 10:32 | AUD 15.0-25.0 hourly | bids: 0
+- skills: Logistics, Furniture Design, Delivery, Furniture Assembly, Moving, Packing & Shipping
+- url: https://www.freelancer.com/projects/moving/Furniture-Transportation-Assistance
+- I need help transporting furniture and household items to a new location. Key Requirements: - Expe
+
+## F9677 UI/UX Design for a Local Salon Appointment Booking Website
+- found: 2026-12-30 10:32 | USD 100.0-150.0 fixed | bids: 165
+- skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface
+- url: https://www.freelancer.com/projects/ui-design/Design-for-Local-Salon-Appointment
+- I'm working on a small online appointment booking platform for a local salon and need someone to des
+
+## F9676 Amazon FBA Product Research
+- found: 2026-12-30 10:32 | AUD 30.0-250.0 fixed | bids: 36
+- skills: Business Analysis, Data Analytics, Keyword Research, Data Analysis, Amazon FBA, Market Analysis
+- url: https://www.freelancer.com/projects/amazon-fba/Amazon-FBA-Product-Research-40889457
+- I need end-to-end product research for an Amazon FBA private label launch from scratch, starting wit
+
+## F9675 Shopify E-commerce Marketing Specialist
+- found: 2026-12-30 10:32 | INR 1500.0-12500.0 fixed | bids: 47
+- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
+- url: https://www.freelancer.com/projects/digital-marketing/Shopify-commerce-Marketing-Specialist
+- I need an experienced e-commerce manager to improve sales and marketing for my Shopify store. Key 
+
+## F9674 Conference Paper for Software Project
+- found: 2026-12-30 10:32 | INR 750.0-1250.0 hourly | bids: 10
+- skills: Project Management, Engineering, Research, Matlab and Mathematica, Technical Writing, Research Writing
+- url: https://www.freelancer.com/projects/academic-writing/Conference-Paper-for-Software-Project
+- I need a well-written conference paper based on my completed computer science project in the softwar
+
+## F9673 STAR Online Business Contact Data Collection
+- found: 2026-12-30 10:32 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Entry, Excel, Leads, Web Search, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Online-Business-Contact-Data-Collection
+- I need accurate contact details collected for online businesses across multiple locations. For each 
+
+## F9672 Experienced Research Assistant for Academic Article - 30/12/2026 02:16 EST
+- found: 2026-12-30 10:32 | USD 30.0-250.0 fixed | bids: 17
+- skills: Research, Research Writing, Business Analysis, Business Writing, Qualitative Research, Academic Writing
+- url: https://www.freelancer.com/projects/academic-writing/Experienced-Research-Assistant-for-40889506
+- Research Assistant Needed for a Q1 Journal Article (Qualitative Multiple Case Study) I am looking f
+
+## F9671 STAR Convert PDF Data to Excel
+- found: 2026-12-30 10:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Data-Excel-40889461
+- I need data from PDF files entered accurately into an Excel spreadsheet. Please preserve the informa
+
+## F9670 STAR Accurate Invoice Data Entry
+- found: 2026-12-30 10:32 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Accurate-Invoice-Data-Entry
+- I need invoice data entered accurately into an Excel spreadsheet. Please ensure all information is t
+
+## F9669 SEO for Forex & Crypto Leads
+- found: 2026-12-30 10:32 | EUR 30.0-250.0 fixed | bids: 86
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, SEO Auditing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-for-Forex-Crypto-Leads
+- I need SEO for www.forexcryptoleads.com to improve Google rankings for lead-generation keywords in t
+
+## F9668 Guest Posting and SEO Services
+- found: 2026-12-30 10:32 | USD 30.0-250.0 fixed | bids: 50
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-for-Business
+- Hello, I have carefully reviewed your project requirements, and I am confident I can manage your On
+
+## F9667 SEO & AI Search Growth Specialist
+- found: 2026-12-30 10:32 | CAD 30.0-250.0 fixed | bids: 106
+- skills: SEO, Analytics, Content Strategy, Competitor Analysis
+- url: https://www.freelancer.com/projects/seo/SEO-Search-Growth-Specialist
+- We are looking for an experienced SEO and AI search optimization specialist to manage and grow the o
+
+## F9666 STAR AI Crypto Trading Assistant
+- found: 2026-12-30 10:32 | USD 30.0-250.0 fixed | bids: 61
+- skills: API Integration, Cryptocurrency, AI Chatbot, AI Model Development, AI Development, AI Automation
+- url: https://www.freelancer.com/projects/api-integration/Crypto-Trading-Assistant
+- I need an AI-powered crypto trading assistant connected to Kraken that monitors the top 10 largest c
 
 ## F9665 Red Light Areas India Presentation
 - found: 2026-12-30 09:31 | INR 750.0-1250.0 hourly | bids: 11
@@ -4476,75 +4596,3 @@ updated: 2026-12-30 09:31 Istanbul
 - skills: Website Design, Graphic Design, User Interface / IA, UX / User Experience, UI / User Interface, Web Design
 - url: https://www.freelancer.com/projects/ui-design/Designer-for-New-Personal-Expense
 - I am looking for an experienced UI/UX designer to create a brand-new web design for a personal expen
-
-## F8919 Estrategia TikTok para Monetizar
-- found: 2026-12-27 09:31 | USD 10.0-30.0 fixed | bids: 8
-- skills: Blog, Marketing, Article Writing, Article Rewriting, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-marketing/Estrategia-TikTok-para-Monetizar
-- Quiero desarrollar mi presencia en TikTok como creadora de contenido enfocada en consejos, tutoriale
-
-## F8918 Find European Buyers for Agri Exports.
-- found: 2026-12-27 09:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Internet Marketing, Sales, Marketing, Leads, Buyer Sourcing, Market Research
-- url: https://www.freelancer.com/projects/b2b-marketing/Find-European-Buyers-for-Agri
-- I need support growing my merchant export business by finding and connecting with qualified buyers i
-
-## F8917 Clear Edge Band Packaging Redesign
-- found: 2026-12-27 09:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
-- url: https://www.freelancer.com/projects/packaging-design/Clear-Edge-Band-Packaging-Redesign
-- I need to redesign the packaging for our edge band manufacturing products, with the main focus on ma
-
-## F8916 Virtual Expo Booth Sales Specialist
-- found: 2026-12-27 09:31 | CAD 10.0-30.0 fixed | bids: 8
-- skills: Sales, Marketing, Virtual Assistant, Customer Service, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/sales/Virtual-Expo-Booth-Sales-Specialist
-- We are hiring sales and marketing professionals to recruit exhibitors for our fully online B2B trade
-
-## F8915 Affiliate Marketers for Uprolance
-- found: 2026-12-27 09:31 | USD 2.0-8.0 hourly | bids: 5
-- skills: Internet Marketing, SEO, Marketing, Advertising, Affiliate Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Uprolance
-- I need independent affiliate marketers to promote Uprolance.com and drive new user sign-ups from fre
-
-## F8914 STAR Organize and Rename PDF Documents
-- found: 2026-12-27 09:31 | USD 2.0-1000.0 hourly | bids: 13
-- skills: Project Management, Data Entry, Excel, PDF, Word, Time Management
-- url: https://www.freelancer.com/projects/administrative-support/Organize-Rename-PDF-Documents
-- I need my PDF documents professionally organized, renamed, and sorted into folders using document ty
-
-## F8913 STAR Organize and Rename PDF Documents -- 2
-- found: 2026-12-27 09:31 | USD 10.0-2000.0 fixed | bids: 11
-- skills: Project Management, Data Entry, Excel, PDF, Word, Time Management
-- url: https://www.freelancer.com/projects/project-management/Organize-Rename-PDF-Documents
-- I need my PDF documents professionally organized, renamed, and sorted into folders using document ty
-
-## F8912 Konten TikTok untuk Tingkatkan Interaksi
-- found: 2026-12-27 09:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Copywriting, Data Entry, Article Writing, Content Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/article-writing/Konten-TikTok-untuk-Tingkatkan-Interaksi
-- Saya membutuhkan penulisan konten media sosial untuk TikTok dengan tujuan meningkatkan interaksi pen
-
-## F8911 Scan PDF Into Editable Word
-- found: 2026-12-27 09:31 | INR 400.0-750.0 hourly | bids: 3
-- skills: Proofreading, Editing, Transcription, Word, Copy Typing, Content Writing
-- url: https://www.freelancer.com/projects/microsoft-word/Scan-PDF-Into-Editable-Word
-- I need a scanned PDF converted into a fully editable Microsoft Word document. The PDF consists mostl
-
-## F8910 Commission Sales for Maths App
-- found: 2026-12-27 09:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Sales, Marketing, Sales Account Management, Account Management, Sales Management, Customer Strategy
-- url: https://www.freelancer.com/projects/sales/Commission-Sales-for-Maths-App
-- I need a commission-based salesperson to introduce and sell my mathematics practice app to private s
-
-## F8909 STAR Product Inventory Data Entry
-- found: 2026-12-27 09:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Processing, Data Entry, Proofreading, Excel, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-management/Product-Inventory-Data-Entry-40885072
-- I need product or inventory information entered accurately from paper documents or photos into a cle
-
-## F8908 Meta Ads Lead Generation Expert
-- found: 2026-12-27 09:31 | INR 1500.0-12500.0 fixed | bids: 9
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Lead-Generation-Expert-40885111
-- Meta Ads Specialist – Facebook & Instagram Advertising Project Overview We are looking for an expe
