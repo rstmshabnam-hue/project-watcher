@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 12:01 Istanbul
+updated: 2026-12-30 14:01 Istanbul
+
+## J1865 Bölge Satış Uzmanı
+- KDID GLOBAL | Ankara, Türkiye | LinkedIn remote | found 2026-12-30 14:01
+- url: https://www.linkedin.com/jobs/view/4505352461
+
+## J1864 KIDEMLİ İŞ GELİŞTİRME UZMANI
+- Adisa | Consulting-Training-Research-Analytics | Istanbul, Türkiye | LinkedIn remote | found 2026-12-30 14:01
+- url: https://www.linkedin.com/jobs/view/4505367341
+
+## J1863 Business Development Manager
+- Hikvision MEA | Ankara, Türkiye | LinkedIn remote | found 2026-12-30 14:01
+- url: https://www.linkedin.com/jobs/view/4505351492
+
+## J1862 YURTDIŞI EĞİTİM DANIŞMANI / FRANKOFON EĞİTİM DANIŞMANI (Asian side)
+- Veritas Academy | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-30 14:01
+- url: https://www.linkedin.com/jobs/view/4507357752
+
+## J1861 PPC Specialist (Remote)
+- Puffy | Istanbul, Türkiye | LinkedIn | found 2026-12-30 14:01
+- url: https://www.linkedin.com/jobs/view/4505342882
+
+## J1860 Marmara Bölge Satış Yöneticisi – Soğuk Zincir ve Gıda Lojistiği
+- CBN Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-30 14:01
+- url: https://www.linkedin.com/jobs/view/4505346949
 
 ## J1859 Alternatif Kanallar Satış Uzmanı
 - FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-30 12:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-30 12:01 Istanbul
 ## J1566 İş Geliştirme ve Satış Yöneticisi
 - Medya | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
 - url: https://www.linkedin.com/jobs/view/4491641544
-
-## J1565 Dijital Pazarlama ve E-Ticaret Uzmanı
-- Kameya | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4503887277
-
-## J1564 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4503893084
-
-## J1563 Trade Marketing Specialist/Senior Specialist
-- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4506137881
-
-## J1562 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4503879853
-
-## J1561 E-Ticaret ve İş Geliştirme Uzmanı
-- Mts Hijyen | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4503895187
-
-## J1560 Sales Finance Senior Specialist
-- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4506143459
