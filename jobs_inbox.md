@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 06:01 Istanbul
+updated: 2026-12-30 08:01 Istanbul
 
 ## J1851 Senior Media Specialist/Media Lead, Consumer Products
 - L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 06:01
