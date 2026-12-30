@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 06:31 Istanbul
+updated: 2026-12-30 07:31 Istanbul
+
+## F9649 Accounting and GST/TDS Support
+- found: 2026-12-30 07:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Accounting, Finance, Intuit QuickBooks, Payroll, Tax Compliance, Financial Accounting
+- url: https://www.freelancer.com/projects/tax-compliance/Accounting-GST-TDS-Support
+- I need assistance with accounting and tax compliance, including GST and TDS-related filing support. 
+
+## F9648 Convert Jewellery Images to CorelDRAW
+- found: 2026-12-30 07:31 | INR 600.0-1500.0 fixed | bids: 8
+- skills: Graphic Design, Photoshop, Illustrator, Illustration, Photoshop Design, 2D Drawing
+- url: https://www.freelancer.com/projects/coreldraw/Convert-Jewellery-Images-CorelDRAW
+- I need detailed jewellery design images converted into CorelDRAW files for laser cutting or engravin
+
+## F9647 FPGA PCIe Storage Device Emulation
+- found: 2026-12-30 07:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Electronics, Verilog / VHDL, Microcontroller, Arduino, Digital Design, FPGA
+- url: https://www.freelancer.com/projects/fpga/FPGA-PCIe-Storage-Device-Emulation
+- I need firmware for an FPGA-based PCIe setup that can appear as a Storage drive or controller to one
+
+## F9646 HOT STAR Format Excel Berwarna Menarik
+- found: 2026-12-30 07:31 | USD 50000.0-100000.0 fixed | bids: 3
+- skills: Data Processing, Data Entry, Excel, Word, Excel VBA, Excel Macros
+- url: https://www.freelancer.com/projects/excel-macros/Format-Excel-Berwarna-Menarik
+- Saya ingin merapikan tampilan data Excel atau spreadsheet, dengan fokus pada desain tabel dan penggu
+
+## F9645 STAR Convert PDF Tables to Excel
+- found: 2026-12-30 07:31 | INR 12500.0-37500.0 fixed | bids: 25
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-annotation/Convert-PDF-Tables-Excel-40889236
+- I need tables with rows and columns transferred from PDF files into a single Excel worksheet. Please
+
+## F9644 Generate Local Business Enquiries
+- found: 2026-12-30 07:31 | USD 30.0-250.0 fixed | bids: 62
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/google-ads/Generate-Local-Business-Enquiries
+- I need help marketing my new business to generate more leads and enquiries from local customers near
+
+## F9643 STAR Office Assistant for Admin Support
+- found: 2026-12-30 07:31 | INR 37500.0-75000.0 fixed | bids: 6
+- skills: Data Entry, Accounting, Excel, Time Management, Microsoft Office, Bookkeeping
+- url: https://www.freelancer.com/projects/microsoft-office/Office-Assistant-for-Admin-Support
+- I need an office assistant to support my day-to-day administrative work. The role will include creat
+
+## F9642 STAR Amazon India Listing & Image Expert
+- found: 2026-12-30 07:31 | INR 600.0-1500.0 fixed | bids: 7
+- skills: Data Entry, Excel, Web Search, Amazon, Product Research
+- url: https://www.freelancer.com/projects/amazon/Amazon-India-Listing-Image-Expert
+- # Amazon India Expert – Product Listing & Bulk Listing Excel **Share quotation for listing 10 produ
+
+## F9641 STAR Automate Freight Invoice Processing
+- found: 2026-12-30 07:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Visual Basic, Data Processing, Excel, Software Architecture, Email Handling, Data Extraction
+- url: https://www.freelancer.com/projects/automation/Automate-Freight-Invoice-Processing
+- I need an automation that reads freight invoices received as email attachments in PDF or image forma
 
 ## F9640 Desain Poster Instagram Canva
 - found: 2026-12-30 06:31 | USD 15.0-25.0 hourly | bids: 24
@@ -4512,39 +4566,3 @@ updated: 2026-12-30 06:31 Istanbul
 - skills: AI Chatbot Development, AI Chatbot, AI Content Creation, AI Development, AI Voice Agents, AI Integration
 - url: https://www.freelancer.com/projects/ai-chatbot/Customer-Support-Assistant-40884974
 - I need an AI solution that can answer customer questions accurately and naturally. The system should
-
-## F8888 NJ Retaliation Settlement Demand Letter
-- found: 2026-12-27 06:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Legal, Contracts, Legal Research, Legal Writing, Litigation, Contract Management
-- url: https://www.freelancer.com/projects/legal-consultation/Retaliation-Settlement-Demand-Letter
-- I need a professionally drafted settlement demand letter addressing retaliation under New Jersey CEP
-
-## F8887 CNC Programming for Milling and Lathe
-- found: 2026-12-27 06:31 | INR 37500.0-75000.0 fixed | bids: 6
-- skills: CAD/CAM, Solidworks, Mechanical Engineering, Manufacturing Design, CNC Programming, CNC
-- url: https://www.freelancer.com/projects/cnc-programming/CNC-Programming-for-Milling-Lathe
-- I need a skilled CNC programmer to create ready-to-run CNC programs for both milling and lathe machi
-
-## F8886 STAR Proofread Business Document for PDF
-- found: 2026-12-27 06:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
-- url: https://www.freelancer.com/projects/document-checking/Proofread-Business-Document-for-PDF
-- I need a business document or report proofread in Word before it is converted to PDF. Please correct
-
-## F8885 Engaging Children’s Short Story Writing
-- found: 2026-12-27 06:31 | USD 250.0-750.0 fixed | bids: 11
-- skills: Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing-tutoring/Engaging-Children-Short-Story-Writing
-- Hello, I am excited to submit my proposal for your children's short story project. I have a strong
-
-## F8884 Migrate MSSQL, MySQL, Oracle etc. Database to PostgreSQL
-- found: 2026-12-27 06:31 | USD 2.0-8.0 hourly | bids: 64
-- skills: SQL, MySQL, Database Administration, PostgreSQL, Database Development, Database Design
-- url: https://www.freelancer.com/projects/postgresql/Migrate-MSSQL-MySQL-Oracle-etc
-- I need to migrate an existing MSSQL, MySQL database to PostgreSQL. The scope includes transferring t
-
-## F8883 STAR South Korea Survey Data Entry
-- found: 2026-12-27 06:31 | USD 250.0-750.0 fixed | bids: 13
-- skills: Data Entry, Research, Excel, Web Search, Market Research, Data Analysis
-- url: https://www.freelancer.com/projects/google-sheets/South-Korea-Survey-Data-Entry
-- I need reliable, detail-oriented data entry professionals based in South Korea to support market res
