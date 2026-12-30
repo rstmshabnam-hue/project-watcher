@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 15:32 Istanbul
+updated: 2026-12-30 16:31 Istanbul
+
+## F9781 Car design programming job
+- found: 2026-12-30 16:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Time Management, Career Coaching
+- url: https://www.freelancer.com/projects/time-management/Car-design-programming-job
+- I am changing to a new career field and need a practical career plan with job search guidance focuse
+
+## F9780 Urgent Business Plan Financial Patch
+- found: 2026-12-30 16:31 | INR 600.0-1500.0 fixed | bids: 9
+- skills: Business Plans, Finance, Business Analysis, Financial Analysis, Financial Forecasting, Financial Modeling
+- url: https://www.freelancer.com/projects/business-plan-writing/Urgent-Business-Plan-Financial-Patch
+- I need an existing business plan draft quickly reviewed and completed, with the main focus on correc
+
+## F9779 Recover Facebook Page Ownership
+- found: 2026-12-30 16:31 | USD 10.0-1000.0 fixed | bids: 18
+- skills: Facebook Marketing, Customer Support, Business Analysis, Social Media Management, Account Management, Business Strategy
+- url: https://www.freelancer.com/projects/facebook-developer/Recover-Facebook-Page-Ownership
+- I need help resolving a long-running Facebook Page ownership dispute and transferring full ownership
+
+## F9778 Grow Traffic for Miami Car Broker
+- found: 2026-12-30 16:31 | USD 250.0-750.0 fixed | bids: 91
+- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-Traffic-for-Miami-Car
+- How do you create more traffic on a website? I run a car broker website, miamitopbroker.com, in Miam
+
+## F9777 Premium Sleep Mist Packaging Design
+- found: 2026-12-30 16:31 | INR 1500.0-12500.0 fixed | bids: 37
+- skills: Graphic Design, Typography, Illustration, Product Design, Label Design, Packaging Design
+- url: https://www.freelancer.com/projects/packaging-design/Premium-Sleep-Mist-Packaging-Design
+- Premium Packaging Design Required – 50 ml Sleep Mist | Bottle Label & Monocarton | CorelDRAW (CDR) 
+
+## F9776 Australia Telecom Coordination Support
+- found: 2026-12-30 16:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Project Management, Logistics, Customer Service, Time Management, Procurement, Documentation
+- url: https://www.freelancer.com/projects/telecome/Australia-Telecom-Coordination-Support
+- Location: Australia (Remote with local coordination) Positions Available: 2 All Expenses Covered Ab
+
+## F9775 Drive Traffic to Miami Real Estate Site
+- found: 2026-12-30 16:31 | USD 250.0-750.0 fixed | bids: 96
+- skills: Internet Marketing, SEO, Link Building, Marketing, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Drive-Traffic-Miami-Real-Estate
+- How do you create more traffic on a website? I run a Miami real estate website, www.magiccitygroupmi
+
+## F9774 Science Research Paper With Data Analysis
+- found: 2026-12-30 16:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Data Science
+- url: https://www.freelancer.com/projects/data-analysis/Science-Research-Paper-With-Data
+- I need an original research paper in the science and technology field also i have the topic but it h
+
+## F9773 Kannada, Tamil and Telugu Voice-over and Dubbing Artists
+- found: 2026-12-30 16:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Editing, Voice Over
+- url: https://www.freelancer.com/projects/voice-acting/Kannada-Tamil-Telugu-Voice-over
+- PixelVaani Studios is an independent creative studio based in Bangalore, specializing in regional-la
+
+## F9772 Native sound record (script voice)
+- found: 2026-12-30 16:31 | USD 10.0-30.0 fixed | bids: 0
+- skills: Voice Talent, Audio Production, Social Media Management, Voice Over, Voice Acting, Social Media Post Design
+- url: https://www.freelancer.com/projects/voice-over/anadil-Ses-Kayd
+- I need natural-sounding voice recordings (80–120 words each) for use in advertisements or social med
+
+## F9771 Draft Product Promotion Email - Gmail
+- found: 2026-12-30 16:31 | USD 10.0-30.0 fixed | bids: 52
+- skills: Internet Marketing, Marketing, Email Marketing, Creative Writing, Content Writing, Digital Marketing
+- url: https://www.freelancer.com/projects/content-writing/Draft-Product-Promotion-Email-fix
+- I am looking to hire a freelancer who speaks English fluently and has strong marketing and communica
+
+## F9770 STAR Instagram Automation Bot & Dashboard
+- found: 2026-12-30 16:31 | USD 250.0-750.0 fixed | bids: 15
+- skills: Python, Software Architecture, C++ Programming, Automation, Bot Development
+- url: https://www.freelancer.com/projects/bot-development/Instagram-Automation-Bot-Dashboard
+- Bot developer for Social Media promotions. We have several business accounts for which we need an a
 
 ## F9769 Indian Stock Market Advanced Coaching
 - found: 2026-12-30 15:32 | INR 37500.0-75000.0 fixed | bids: 3
@@ -4686,45 +4758,3 @@ updated: 2026-12-30 15:32 Istanbul
 - skills: Project Management, Recruitment, Logistics, Talent Acquisition, Automation, Business Development
 - url: https://www.freelancer.com/projects/career-coaching/KSA-Career-Search-Support
 - I need hands-on support managing my career transition and job search in Saudi Arabia. My background 
-
-## F8988 STAR Business Contact Research and Organization
-- found: 2026-12-27 15:31 | INR 750.0-1250.0 hourly | bids: 10
-- skills: Data Entry, Research, Excel, Web Search, Data Cleansing, Data Collection
-- url: https://www.freelancer.com/projects/data-annotation/Business-Contact-Research-Organization
-- I need business contacts researched and organized into a clear, accurate contact list. Please gather
-
-## F8987 220 kV Substation Design Review Expert
-- found: 2026-12-27 15:31 | USD 8.0-15.0 hourly | bids: 12
-- skills: Project Management, Technical Writing, Electrical Engineering, AutoCAD, Risk Assessment
-- url: https://www.freelancer.com/projects/technical-writing/Substation-Design-Review-Expert
-- Job Title: Remote Senior Electrical Engineer – 220 kV Substation & Transmission Line Design + Tende
-
-## F8986 SEO Business Marketing Article
-- found: 2026-12-27 15:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Marketing, Article Writing, Content Marketing, Blog Writing, AI Content Writing
-- url: https://www.freelancer.com/projects/ai-content-writing/SEO-Business-Marketing-Article
-- I need a well-written blog or article focused on business and marketing, created to attract readers 
-
-## F8985 How-To Blog Articles Needed
-- found: 2026-12-27 15:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Technical Writing, Editing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/How-Blog-Articles-Needed
-- I need clear, well-structured helpful how-to articles for readers who already have some knowledge of
-
-## F8984 Educational Children’s Story Writer
-- found: 2026-12-27 15:31 | USD 250.0-750.0 fixed | bids: 35
-- skills: Proofreading, Editing, Ghostwriting, Article Writing, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/book-writing/Educational-Children-Story-Writer
-- I need an engaging educational children’s story for readers ages 5–7, centered on kindness and good 
-
-## F8983 STAR Financial Data Cleaning and Reporting
-- found: 2026-12-27 15:31 | INR 12500.0-37500.0 fixed | bids: 26
-- skills: Python, Data Processing, Excel, SQL, SAS, Statistical Analysis
-- url: https://www.freelancer.com/projects/sql/Financial-Data-Cleaning-Reporting
-- I need financial and expense data cleaned, organized, and prepared for reliable reporting. The work 
-
-## F8982 Engaging Home-Page Copywriting - 24/12/2026 21:29 EST
-- found: 2026-12-27 15:31 | INR 750.0-1250.0 hourly | bids: 16
-- skills: Website Design, Copywriting, SEO, Branding, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Engaging-Home-Page-Copywriting-EST
-- I’m refreshing my website and need a concise, compelling Home page that instantly tells visitors who
