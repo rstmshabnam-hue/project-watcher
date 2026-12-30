@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 04:01 Istanbul
+updated: 2026-12-30 06:01 Istanbul
+
+## J1851 Senior Media Specialist/Media Lead, Consumer Products
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 06:01
+- url: https://www.linkedin.com/jobs/view/4506242245
 
 ## J1850 Kıdemli Satış ve Pazarlama Uzmanı
 - WifiSpot Network Yönetim Çözümleri | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 00:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-30 04:01 Istanbul
 ## J1552 Field Technical Sales Representative (Asian side)
 - Bralo - Global Expertise in Fastening Solutions | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-23 22:01
 - url: https://www.linkedin.com/jobs/view/4503826189
-
-## J1551 Channel Partner Sales Executive
-- Canonical | Greater Istanbul | LinkedIn | found 2026-12-23 22:01
-- url: https://www.linkedin.com/jobs/view/4489181786
