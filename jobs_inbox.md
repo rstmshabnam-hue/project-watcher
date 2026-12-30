@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 22:01 Istanbul
+updated: 2026-12-31 00:01 Istanbul
 
 ## J1879 AERTE – Kurumsal Satış ve Uluslararası Bayi Geliştirme Yöneticisi
 - PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI | Istanbul, Türkiye | LinkedIn | found 2026-12-30 22:01
