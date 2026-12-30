@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 21:31 Istanbul
+updated: 2026-12-30 22:32 Istanbul
+
+## F9846 Michigan CMH Contracting Specialist Needed
+- found: 2026-12-30 22:32 | USD 250.0-750.0 fixed | bids: 14
+- skills: Project Management, Research, Grant Writing, Public Relations, Proposal Writing, Consulting
+- url: https://www.freelancer.com/projects/consulting/Michigan-CMH-Contracting-Specialist
+- I need an experienced consultant to help me find and apply for Michigan CMH contract opportunities s
+
+## F9845 Seeking U.S. and Latin American Citizens to Work With Me
+- found: 2026-12-30 22:32 | USD 250.0-750.0 fixed | bids: 1
+- skills: Communications, English Teaching
+- url: https://www.freelancer.com/projects/english-teaching/Seeking-Latin-American-Citizens-Work
+- I'm looking for U.S. and Latin American citizens to work with me on various projects. I'm building a
+
+## F9844 COO Executive Documentation Support
+- found: 2026-12-30 22:32 | USD 10.0-30.0 fixed | bids: 38
+- skills: Copywriting, Research Writing, Content Writing, Business Writing, Leadership Development, Business Consulting
+- url: https://www.freelancer.com/projects/strategic-planning/COO-Executive-Documentation-Support
+- I need support creating an Executive Value Proposition Brief and Leadership Impact Summary to streng
+
+## F9843 U.S. Tax Guidance and Assistance
+- found: 2026-12-30 22:32 | USD 250.0-750.0 fixed | bids: 14
+- skills: Accounting, Technical Writing, Finance, Tax, Research Writing, Tax Compliance
+- url: https://www.freelancer.com/projects/tax/Tax-Guidance-Assistance
+- I need guidance and assistance with U.S. tax matters from a U.S. citizen who is knowledgeable about 
+
+## F9842 Freelance Creator and Outreach Partner (Monthly Retainer)
+- found: 2026-12-30 22:32 | USD 250.0-750.0 fixed | bids: 30
+- skills: Internet Marketing, SEO, Twitter, Facebook Marketing, Linkedin, Social Media Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Freelance-Creator-Outreach-Partner
+- Part 1: LinkedIn and X (monthly) - Publish a few posts a month (3 or 4) from your own following - i
+
+## F9841 NinjaTrader Bollinger Band Entry Update
+- found: 2026-12-30 22:32 | USD 100.0-250.0 fixed | bids: 57
+- skills: C# Programming, Trading, Backtesting, NinjaTrader, Algorithmic Trading
+- url: https://www.freelancer.com/projects/Ninjatrader/NinjaTrader-Bollinger-Band-Entry-Update
+- I need an update to my existing NinjaTrader strategy to add a new entry condition based on the Bolli
+
+## F9840 BrightGauge ConnectWise Migration Specialist
+- found: 2026-12-30 22:32 | USD 250.0-750.0 fixed | bids: 37
+- skills: SQL, Database Administration, Database Programming, Database Development, Data Analysis, Data Architecture
+- url: https://www.freelancer.com/projects/data-architecture/BrightGauge-ConnectWise-Migration
+- BrightGauge & ConnectWise PSA Migration Expert Needed I'm looking for an experienced BrightGauge an
 
 ## F9839 Manufacture Caffeine Energy Pouches
 - found: 2026-12-30 21:31 | USD 250.0-750.0 fixed | bids: 43
@@ -4614,117 +4656,3 @@ updated: 2026-12-30 21:31 Istanbul
 - skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Data Analysis
 - url: https://www.freelancer.com/projects/data-management/Tally-Sales-Invoice-Data-Entry
 - I need sales invoices from Zoho Books or QuickBooks entered accurately into Tally. Each entry must 
-
-## F9070 STAR Lawn Service Lead Generation
-- found: 2026-12-27 21:32 | EUR 12.0-18.0 hourly | bids: 12
-- skills: Data Entry, Excel, Leads, Web Search, Market Research, Customer Service
-- url: https://www.freelancer.com/projects/lead-generation/Lawn-Service-Lead-Generation
-- I need qualified leads for lawn service customers. Each lead must include the customer’s name, phone
-
-## F9069 Mencari Investor Ide Bisnis
-- found: 2026-12-27 21:32 | USD 250.0-750.0 fixed | bids: 2
-- skills: Market Research, Fundraising, Risk Management, Financial Analysis, Business Strategy, Startup Consulting
-- url: https://www.freelancer.com/projects/business-development/Mencari-Investor-Ide-Bisnis
-- Saya sedang sangat membutuhkan dana tambahan dan memilih jalur investasi sebagai solusinya. Fokus ut
-
-## F9068 Professional Product Promotion Banner
-- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Graphic Design, Banner Design, Photoshop, Photoshop Design, Advertisement Design, Digital Marketing
-- url: https://www.freelancer.com/projects/advertisement-design/Professional-Product-Promotion-Banner
-- I need a creative graphic designer to create a professional, high-quality poster or banner that prom
-
-## F9067 Remove Eye Shadow From Headshot
-- found: 2026-12-27 21:32 | USD 10.0-30.0 fixed | bids: 42
-- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
-- url: https://www.freelancer.com/projects/image-processing/Remove-Eye-Shadow-From-Headshot
-- I need a quick edit on two headshot photos. Please fully remove the shadow from one eye so it has an
-
-## F9066 Looking to Buy Slash Virtual Cards (VCC)
-- found: 2026-12-27 21:32 | USD 10.0-30.0 fixed | bids: 6
-- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Supplier Sourcing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Looking-Buy-Slash-Virtual-Cards
-- I am looking for a reliable supplier of Slash virtual Visa cards for Facebook Ads. I need virtual c
-
-## F9065 US B2B Software Lead Generation Specialist
-- found: 2026-12-27 21:32 | USD 3000.0-5000.0 fixed | bids: 2
-- skills: Internet Marketing, Sales, Leads, Market Research, Proposal Writing, Email Marketing
-- url: https://www.freelancer.com/projects/b2b-marketing/Software-Lead-Generation-Specialist
-- We are hiring a US-based B2B marketing and business development specialist or agency to generate sof
-
-## F9064 STAR Quick Commerce Web App Development
-- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 45
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-development/Quick-Commerce-Web-App-Development
-- I'm looking for an experienced developer to create a quick commerce web app. The app will facilitate
-
-## F9063 STAR Quick Commerce Web App Development -- 2
-- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 48
-- skills: Website Design, Graphic Design, User Interface / IA, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-development/Quick-Commerce-Web-App-Development-40885848
-- I'm looking for an experienced developer to create a quick commerce web app. The app will facilitate
-
-## F9062 Pan Masala Brand Launch Strategy
-- found: 2026-12-27 21:32 | CAD 30.0-250.0 fixed | bids: 8
-- skills: Research, Marketing, Business Analysis, Market Research, Marketing Strategy, Packaging Design
-- url: https://www.freelancer.com/projects/packaging-design/Pan-Masala-Brand-Launch-Strategy
-- I need a detailed market research and brand strategy roadmap to launch a new brand offering a mix of
-
-## F9061 Compliant Facebook Ads for injections
-- found: 2026-12-27 21:32 | INR 600.0-1500.0 fixed | bids: 3
-- skills: Internet Marketing, Bulk Marketing, Advertising, Leads, Compliance, Social Media Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Compliant-Facebook-Ads-for-injections
-- I need Facebook advertising campaigns to increase bulk orders of painkiller injections from healthca
-
-## F9060 Facebook Ads campaign for Medicine Orders
-- found: 2026-12-27 21:32 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Graphic Design, Internet Marketing, Facebook Marketing, Advertising, Social Media Marketing, Conversion Rate Optimization
-- url: https://www.freelancer.com/projects/facebook-ads/Facebook-Ads-campaign-for-Medicine
-- I need a Facebook ads campaign designed to increase online orders for prescription medicine injectio
-
-## F9059 Professional Accountant Business Profile
-- found: 2026-12-27 21:32 | INR 1500.0-12500.0 fixed | bids: 5
-- skills: Accounting, Finance, Intuit QuickBooks, Financial Analysis, Bookkeeping, Bank Reconciliation
-- url: https://www.freelancer.com/projects/bank-reconciliation/Professional-Accountant-Business-Profile
-- I need a professional business profile that presents my freelance accounting services clearly and bu
-
-## F9058 Capital Partner for XAUUSD Bot
-- found: 2026-12-27 21:32 | USD 250.0-750.0 fixed | bids: 6
-- skills: Financial Research, Financial Markets, Financial Analysis, Trading, Investment Management, Financial Consulting
-- url: https://www.freelancer.com/projects/algorithmic-trading/Capital-Partner-for-XAUUSD-Bot
-- I have a proven XAUUSD trading bot and need support connecting with an Individual investor who can p
-
-## F9057 Analyze Historical Personal Records
-- found: 2026-12-27 21:32 | GBP 5.0-10.0 hourly | bids: 36
-- skills: Research, Content Writing, Data Extraction, Data Visualization, Data Analysis, Data Collection
-- url: https://www.freelancer.com/projects/research/Analyze-Historical-Personal-Records
-- I need analysis of historical personal records, excluding current birth and death certificates. The 
-
-## F9056 STAR PDF Data Entry Into Excel
-- found: 2026-12-27 21:32 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Processing, Data Entry, Excel, PDF, Microsoft Office, Data Cleansing
-- url: https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Into-Excel-40885843
-- I need data from PDF documents entered accurately into an Excel spreadsheet. Please create a clean, 
-
-## F9055 E-Commerce Digital Marketer & Social Media Growth Specialist (Drive Website Sales & Orders)
-- found: 2026-12-27 21:32 | INR 1500.0-12500.0 fixed | bids: 11
-- skills: Graphic Design, SEO, Photoshop, Branding, Adobe Illustrator, Digital Marketing
-- url: https://www.freelancer.com/projects/adobe-illustrator/Commerce-Digital-Marketer-Social-Media
-- About the Role We have an active e-commerce website and are looking for an experienced, results-driv
-
-## F9054 Google Play Console Setup Guidance
-- found: 2026-12-27 21:32 | INR 37500.0-75000.0 fixed | bids: 5
-- skills: Project Management, Technical Support, Compliance, Documentation, Account Management, Consulting
-- url: https://www.freelancer.com/projects/account-management/Google-Play-Console-Setup-Guidance
-- Hello, I am looking for an experienced Google Play Console specialist who can provide professional 
-
-## F9053 E-commerce Website Development
-- found: 2026-12-27 21:32 | USD 30.0-250.0 fixed | bids: 189
-- skills: Website Design, Graphic Design, User Interface / IA, eCommerce, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/ui-design/commerce-Website-Development-40885869
-- I need a website to sell physical products. The website should allow customers to choose product opt
-
-## F9052 Expert Online Trainers Across Multiple Domains
-- found: 2026-12-27 21:32 | INR 400.0-750.0 hourly | bids: 7
-- skills: Content Writing, Web Development
-- url: https://www.freelancer.com/projects/web-development/Expert-Online-Trainers-Across-Multiple
-- 1. Web Development Trainer We are looking for an experienced Web Development professional to conduc
