@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 13:31 Istanbul
+updated: 2026-12-30 14:32 Istanbul
+
+## F9756 AWS SES Marketing Campaign
+- found: 2026-12-30 14:32 | USD 30.0-250.0 fixed | bids: 37
+- skills: Internet Marketing, Marketing, Amazon Web Services, Email Marketing, Email Handling, Email Developer
+- url: https://www.freelancer.com/projects/email-marketing/AWS-SES-Marketing-Campaign
+- I need an AWS SES marketing email campaign created and sent to promote a product, service, or specia
+
+## F9755 Wikipedia Biography Draft and Submission
+- found: 2026-12-30 14:32 | EUR 30.0-250.0 fixed | bids: 28
+- skills: Research, Proofreading, Editing, Research Writing, Article Rewriting, Wikipedia
+- url: https://www.freelancer.com/projects/content-writing/Wikipedia-Biography-Draft-Submission
+- I need a Wikipedia page prepared and submitted for a person or public figure. The content must be ba
+
+## F9754 Personal Statement for Medical School
+- found: 2026-12-30 14:32 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Proofreading, Report Writing, Ghostwriting, Research Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Personal-Statement-for-Medical-School
+- I need a well-written personal statement for my visit to the School of Medicine University. The stat
+
+## F9753 B2B Consulting Startup Strategy Session
+- found: 2026-12-30 14:32 | INR 800.0-1000.0 hourly | bids: 1
+- skills: Business Analysis, Business Consulting
+- url: https://www.freelancer.com/projects/business-analysis/Consulting-Startup-Strategy-Session
+- Looking for an Experienced B2B Business Consultant for 1-Hour Consultation I am planning to start a
+
+## F9752 Tools to make the work done
+- found: 2026-12-30 14:32 | USD 100000.0-? fixed | bids: 4
+- skills: Home Design, Interior Design
+- url: https://www.freelancer.com/projects/interior-design/Tools-make-the-work-done
+- More details: What kind of work should these tools help you complete? In building design What info
+
+## F9751 Local Outreach Assistant, Mobile Car Repair (Remote)
+- found: 2026-12-30 14:32 | USD 2.0-8.0 hourly | bids: 14
+- skills: Internet Marketing, SEO, Marketing, Advertising, Digital Marketing, Content Marketing
+- url: https://www.freelancer.com/projects/content-marketing/Local-Outreach-Assistant-Mobile-Car
+- Our dispatchers give US drivers free advice on car repair and buying a car. Your job is to find peop
+
+## F9750 Printing packaging expert to fix color and size
+- found: 2026-12-30 14:32 | INR 12500.0-37500.0 fixed | bids: 29
+- skills: Graphic Design, Photoshop, Corporate Identity, Covers & Packaging, Brochure Design
+- url: https://www.freelancer.com/projects/brochure-design/Printing-packaging-expert-fix-color
+- I am looking for a printing packaging expert who can fix the color and size of my packaging bags. 
+
+## F9749 Custom Algorithm and Market Screener
+- found: 2026-12-30 14:32 | INR 600.0-1500.0 fixed | bids: 4
+- skills: C Programming, Algorithm, Machine Learning (ML), C++ Programming, Mathematics, Financial Analysis
+- url: https://www.freelancer.com/projects/data-analysis/Custom-Algorithm-Market-Screener
+- I need " AUTO ORDER PUNCHING "algorithm with a "STOCK SCREENER " that can identify opportunities 
+
+## F9748 Data Science & Analytics Training Required
+- found: 2026-12-30 14:32 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Statistics, Data Mining, R Programming Language, Statistical Analysis, Data Science
+- url: https://www.freelancer.com/projects/data-mining/Data-Science-Analytics-Training-Required
+- I'm seeking a skilled data science and analytics trainer to empower my large team of over 50 members
+
+## F9747 STAR PDF Text Data Entry to Excel
+- found: 2026-12-30 14:32 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Extraction, Data Management
+- url: https://www.freelancer.com/projects/data-management/PDF-Text-Data-Entry-Excel
+- I need text data copied from PDF documents into an Excel spreadsheet, including details such as name
+
+## F9746 STAR Enter PDF Invoice Data into Sheets
+- found: 2026-12-30 14:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Enter-PDF-Invoice-Data-into
+- I need numbers, invoices, or financial records from PDF files or scanned documents entered accuratel
+
+## F9745 Build Google Reviews for Water Services
+- found: 2026-12-30 14:32 | USD 30.0-250.0 fixed | bids: 55
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Social Media Marketing
+- url: https://www.freelancer.com/projects/google-ads/Build-Google-Reviews-for-Water
+- I need support building an authentic, high-quality Google review strategy for my water delivery and 
+
+## F9744 HOT STAR Pembuatan Dokumen Resmi Google Docs
+- found: 2026-12-30 14:32 | USD 2.0-8.0 hourly | bids: 2
+- skills: Data Processing, Data Entry, Excel, Technical Writing, Word, Content Writing
+- url: https://www.freelancer.com/projects/google-docs/Pembuatan-Dokumen-Resmi-Google-Docs
+- Saya membutuhkan bantuan untuk membuat atau merapikan surat maupun dokumen resmi menggunakan softwar
+
+## F9743 Polish Local SEO for Water Delivery
+- found: 2026-12-30 14:32 | USD 30.0-250.0 fixed | bids: 34
+- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Writing
+- url: https://www.freelancer.com/projects/keyword-research/Polish-Local-SEO-for-Water
+- I need an SEO specialist for a Polish company from Gdansk that delivers bottled water and water disp
 
 ## F9742 Cost-Effective 9-Suite Rooming House Plan
 - found: 2026-12-30 13:31 | AUD 30.0-250.0 fixed | bids: 46
@@ -4566,135 +4650,3 @@ updated: 2026-12-30 13:31 Istanbul
 - skills: Website Design, Copywriting, SEO, Branding, Article Writing, Content Writing
 - url: https://www.freelancer.com/projects/article-writing/Engaging-Home-Page-Copywriting-EST
 - I’m refreshing my website and need a concise, compelling Home page that instantly tells visitors who
-
-## F8981 IT Support, Windows Troubleshooting & Networking Services
-- found: 2026-12-27 14:31 | INR 600.0-1500.0 fixed | bids: 9
-- skills: System Admin, Computer Security, Troubleshooting, Technical Support, Windows Server, Network Administration
-- url: https://www.freelancer.com/projects/troubleshooting/Support-Windows-Troubleshooting
-- I need step-by-step IT support to diagnose and resolve slow performance on a Windows 10 or Windows 1
-
-## F8980 STAR Rename PDFs From Spreadsheet
-- found: 2026-12-27 14:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Data Processing, Data Entry, Excel, PDF, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Rename-PDFs-From-Spreadsheet
-- I need a set of PDF documents organized and renamed using names from a provided list or spreadsheet.
-
-## F8979 Type Phone-Photo Notes
-- found: 2026-12-27 14:31 | INR 12500.0-37500.0 fixed | bids: 9
-- skills: Data Entry, Proofreading, Editing, Transcription, Content Writing, Typing
-- url: https://www.freelancer.com/projects/content-writing/Type-Phone-Photo-Notes
-- I need handwritten notes from photos taken with a phone typed into a digital document. Please preser
-
-## F8978 Design a Pharmaceutical Catalog
-- found: 2026-12-27 14:31 | INR 600.0-25000.0 fixed | bids: 15
-- skills: Graphic Design, Adobe InDesign, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
-- url: https://www.freelancer.com/projects/catalog-design/Design-Pharmaceutical-Catalog
-- I need a pharmaceutical catalog designed to showcase our products to customers. The catalog should i
-
-## F8977 Promote GitHub repo and LinkedIn Posts
-- found: 2026-12-27 14:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Promote-GitHub-repo-LinkedIn-Posts
-- I need to promote my GitHub repository and LinkedIn posts to help my template, guide, or learning re
-
-## F8976 JioMart Sales Promotion Articles
-- found: 2026-12-27 14:31 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/marketing/JioMart-Sales-Promotion-Articles
-- I need engaging promotional articles for JioMart designed to increase product sales among families c
-
-## F8975 EmailOctopus España – configuración y prueba
-- found: 2026-12-27 14:31 | EUR 30.0-50.0 fixed | bids: 4
-- skills: Email Marketing, Email Handling, Email Developer, Email Campaign
-- url: https://www.freelancer.com/projects/email-marketing/EmailOctopus-Espa-configuraci-prueba
-- Configurar y probar una campaña de EmailOctopus en español (50 € precio fijo). Tenemos un inventario
-
-## F8974 Freelance Wedding Photography Client Acquisition Specialist -- 2
-- found: 2026-12-27 14:31 | INR 12500.0-37500.0 fixed | bids: 3
-- skills: Photography, Sales, Lead Generation, Business Development
-- url: https://www.freelancer.com/projects/photography/Freelance-Wedding-Photography-Client
-- Lumeora Studios, a luxury wedding photography and cinematography studio in Bengaluru, is looking for
-
-## F8973 Dual Business Social Media Campaign
-- found: 2026-12-27 14:31 | USD 30.0-250.0 fixed | bids: 53
-- skills: Graphic Design, Photoshop, Facebook Marketing, Advertisement Design, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign
-- I need engaging social media posts and ads for both a logistics company and a concierge business. Th
-
-## F8972 STAR Creating Romanian Company Database -- 2
-- found: 2026-12-27 14:31 | USD 10.0-30.0 fixed | bids: 29
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Mining, Database Development
-- url: https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database
-- I need aautomatically-scraped database of Romanian companies broken down into five sectors: design 
-
-## F8971 Recreate AI Song With Real Instruments
-- found: 2026-12-27 14:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
-- url: https://www.freelancer.com/projects/ai-music/Recreate-Song-With-Real-Instruments
-- I need my AI-generated song recreated as a fully human-composed production using real instruments an
-
-## F8970 Market Research, B2B Customer Acquisition & UK Innovator Founder Business Plan for a SaaS Startup
-- found: 2026-12-27 14:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Research, Business Plans, Business Analysis, Market Research, Financial Forecasting, Financial Modeling
-- url: https://www.freelancer.com/projects/business-development/Market-Research-Customer-Acquisition
-- I am seeking an experienced market research, business development and business planning professional
-
-## F8969 Professional Full-Body Photo Replacement
-- found: 2026-12-27 13:31 | INR 600.0-1500.0 fixed | bids: 18
-- skills: Graphic Design, Photography, Photoshop, Photo Editing, Photoshop Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Professional-Full-Body-Photo-Replacement
-- I need a full-body photo manipulation using my original photo and a target photo, replacing the pers
-
-## F8968 Business How-To Blog Writer
-- found: 2026-12-27 13:31 | USD 250.0-750.0 fixed | bids: 43
-- skills: Copywriting, Blog, Marketing, Article Writing, Article Rewriting, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-How-Blog-Writer-40885333
-- I need clear, engaging how-to and educational blog articles focused on business and marketing for pe
-
-## F8967 Gentle Animal Bedtime Story
-- found: 2026-12-27 13:31 | USD 250.0-750.0 fixed | bids: 61
-- skills: Proofreading, Editing, Ghostwriting, Illustration, Fiction, Poetry
-- url: https://www.freelancer.com/projects/content-writing/Gentle-Animal-Bedtime-Story
-- I need an original, soothing bedtime story for children Ages 0–3, centered on animals going to sleep
-
-## F8966 Audio Clarity Enhancement -- 2
-- found: 2026-12-27 13:31 | GBP 20.0-250.0 fixed | bids: 11
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Audio-Clarity-Enhancement-40885351
-- I need several audio recordings edited for clarity. These are conversations that need to be clear, w
-
-## F8965 Audio Clarity Enhancement
-- found: 2026-12-27 13:31 | GBP 20.0-250.0 fixed | bids: 13
-- skills: Audio Services, Voice Talent, Sound Design, Audio Production, Audio Processing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Audio-Clarity-Enhancement-40885350
-- I need several audio recordings edited for clarity. These are conversations that need to be clear, w
-
-## F8964 Basement Bedroom Layout and Closet Plans
-- found: 2026-12-27 13:31 | CAD 30.0-250.0 fixed | bids: 46
-- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Interior Design, Furniture Design
-- url: https://www.freelancer.com/projects/2d-drafting/Basement-Bedroom-Layout-Closet-Plans
-- Our goal is to transform our basement storage room into a comfortable and functional bedroom for our
-
-## F8963 Revise Research Paper and Analyze Data -- 2
-- found: 2026-12-27 13:31 | EUR 30.0-250.0 fixed | bids: 34
-- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Academic Writing
-- url: https://www.freelancer.com/projects/data-analysis/Revise-Research-Paper-Analyze-Data-40885322
-- I need a comprehensive review and revision of my research paper based on reviewer comments. This inc
-
-## F8962 Revise Research Paper and Analyze Data
-- found: 2026-12-27 13:31 | EUR 30.0-250.0 fixed | bids: 39
-- skills: Research, Technical Writing, Report Writing, Research Writing, Statistical Analysis, Academic Writing
-- url: https://www.freelancer.com/projects/data-analysis/Revise-Research-Paper-Analyze-Data
-- I need a comprehensive review and revision of my research paper based on reviewer comments. This inc
-
-## F8961 International SEO for Google Growth
-- found: 2026-12-27 13:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Internet Marketing, SEO, Link Building, Marketing, Google Analytics, Content Marketing
-- url: https://www.freelancer.com/projects/google-analytics/International-SEO-for-Google-Growth
-- I need SEO work for my website to increase organic traffic from Google, with a focus on attracting v
-
-## F8960 Urgent Family Photo Print Editing
-- found: 2026-12-27 13:31 | INR 600.0-1500.0 fixed | bids: 6
-- skills: Photoshop, Illustrator, Photo Editing, Photoshop Design, Photo Retouching, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-photoshop/Urgent-Family-Photo-Print-Editing
-- **Project Title:** Professional Photoshop Photo Editor – Family Photos, Background Replacement & Lar
