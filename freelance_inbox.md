@@ -1,5 +1,59 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 18:31 Istanbul
+updated: 2026-12-30 19:31 Istanbul
+
+## F9817 CPA Letter for Mortgage Verification
+- found: 2026-12-30 19:31 | USD 30.0-250.0 fixed | bids: 13
+- skills: Accounting, Business Writing, Financial Analysis, Financial Services Tax, Tax Compliance, Tax Preparation
+- url: https://www.freelancer.com/projects/cpa-services/CPA-Letter-for-Mortgage-Verification
+- I need a CPA to sign a letter confirming my business name ownership, address, and phone number for m
+
+## F9816 Sales Copy That Drives Conversions
+- found: 2026-12-30 19:31 | USD 50.0-? hourly | bids: 6
+- skills: Copywriting, Internet Marketing, Sales, Marketing, Advertising, Content Writing
+- url: https://www.freelancer.com/projects/sales/Sales-Copy-That-Drives-Conversions
+- I need marketing or sales copy written or improved to help increase sales of my product or service. 
+
+## F9815 Photoshop Photo Compositing and Effects
+- found: 2026-12-30 19:31 | USD 30.0-250.0 fixed | bids: 133
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Image Processing, Photo Retouching
+- url: https://www.freelancer.com/projects/photo-retouching/Photoshop-Photo-Compositing-Effects
+- I need photos edited or retouched in Photoshop, with a focus on combining images and adding text or 
+
+## F9814 CA for Audit and Tax Compliance
+- found: 2026-12-30 19:31 | INR 1500.0-12500.0 fixed | bids: 5
+- skills: Accounting, Finance, Intuit QuickBooks, Tax, Audit, Financial Analysis
+- url: https://www.freelancer.com/projects/tax-compliance/for-Audit-Tax-Compliance
+- I need a practising CA for a Private Limited Company to handle services outside our existing Startup
+
+## F9813 STAR Build Interactive Movie Discovery Website
+- found: 2026-12-30 19:31 | INR 12500.0-37500.0 fixed | bids: 82
+- skills: JavaScript, Website Design, CSS, User Interface / IA, HTML, Web Development
+- url: https://www.freelancer.com/projects/web-development/Build-Interactive-Movie-Discovery
+- I want to build a movie discovery website inspired by Letterboxd, with an interactive world map as t
+
+## F9812 STAR Web Application Penetration Test
+- found: 2026-12-30 19:31 | USD 30.0-250.0 fixed | bids: 83
+- skills: Web Security, Testing / QA, Website Testing, Usability Testing, Penetration Testing, Network Security
+- url: https://www.freelancer.com/projects/penetration-testing/Web-Application-Penetration-Test-40890187
+- I need a penetration test for a newly developed web application, completed by January 3rd. The asses
+
+## F9811 Meta Ads Specialist Needed for Construction Company – Campaign Setup & Optimization
+- found: 2026-12-30 19:31 | USD 30.0-250.0 fixed | bids: 55
+- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Specialist-Needed-for-40890209
+- Meta Ads Specialist Needed for Construction Company – Campaign Setup & Optimization We are looking 
+
+## F9810 STAR Convert PDF Data Into Excel
+- found: 2026-12-30 19:31 | INR 750.0-1250.0 hourly | bids: 7
+- skills: Data Processing, PDF, Data Cleansing, Data Extraction, Data Management, Data Annotation
+- url: https://www.freelancer.com/projects/data-annotation/Convert-PDF-Data-Into-Excel
+- I need data from PDF files entered into an Excel workbook. Please create a separate worksheet for ea
+
+## F9809 Arizona Engineer for Two-Structure Permit
+- found: 2026-12-30 19:31 | USD 10.0-10000.0 fixed | bids: 21
+- skills: Engineering, CAD/CAM, Civil Engineering, Structural Engineering, AutoCAD, Engineering Drawing
+- url: https://www.freelancer.com/projects/engineering/Arizona-Engineer-for-Two-Structure
+- Arizona-licensed engineer needed for a custom home remodel, two structures, one fixed price I need 
 
 ## F9808 Boots UK Partnership & RangeMe Setup
 - found: 2026-12-30 18:31 | GBP 20.0-250.0 fixed | bids: 30
@@ -4692,75 +4746,3 @@ updated: 2026-12-30 18:31 Istanbul
 - skills: AI Chatbot Development, AI Model Development, AI Development, AI Agents, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-agents/Multi-Agent-Workplace-Platform
 - I need a workplace platform where internal team members and selected clients can easily set up, conn
-
-## F9026 Manual Vyapar Sales Invoice Creation
-- found: 2026-12-27 18:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Entry, Accounting, Financial Analysis, Sales Management, Billing, Data Management
-- url: https://www.freelancer.com/projects/accounting/Manual-Vyapar-Sales-Invoice-Creation
-- I need sales invoices for customers generated manually in the Vyapar app. Each invoice should be en
-
-## F9025 UK Self-Employed Tax Return - 2025 to 2026 tax year
-- found: 2026-12-27 18:31 | GBP 20.0-250.0 fixed | bids: 8
-- skills: Accounting, Freelance, Tax, Financial Analysis, Tax Accounting, Tax Preparation
-- url: https://www.freelancer.com/projects/tax/Self-Employed-Tax-Return-tax
-- I need help working out the income, allowable expenses, and tax owed for UK self-employed tax return
-
-## F9024 Optimize Indeed Job Location Details
-- found: 2026-12-27 18:31 | USD 10.0-100.0 fixed | bids: 23
-- skills: Copywriting, Proofreading, Editing, Recruitment, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-creation/Optimize-Indeed-Job-Location-Details
-- I need an existing Indeed job post improved, with the focus on updating the work location or remote 
-
-## F9023 SEO Health Blog Content Writing
-- found: 2026-12-27 18:31 | INR 12500.0-37500.0 fixed | bids: 34
-- skills: Copywriting, SEO, Editing, Article Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/SEO-Health-Blog-Content-Writing
-- I need multiple health and lifestyle blog or article posts written and edited to improve search engi
-
-## F9022 Facebook Content for Digital Products
-- found: 2026-12-27 18:31 | USD 250.0-750.0 fixed | bids: 40
-- skills: Graphic Design, Copywriting, Facebook Marketing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/content-creation/Facebook-Content-for-Digital-Products
-- I need ready-to-post Facebook content that promotes my digital products or online services. The work
-
-## F9021 Configure Maipu and Huawei Switches
-- found: 2026-12-27 18:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: System Admin, Wireless, Cisco, Network Administration, Network Security, Network Engineering
-- url: https://www.freelancer.com/projects/network-engineer/Configure-Maipu-Huawei-Switches
-- I need a complete L2/L3 configuration for a small network using 10G Maipu and Huawei switches. The s
-
-## F9020 Animal Crossword Activity Book for Kids Ages 7-9 (10 Pages)
-- found: 2026-12-27 18:31 | USD 50.0-100.0 fixed | bids: 22
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Caricature & Cartoons
-- url: https://www.freelancer.com/projects/caricature-cartoons/Animal-Crossword-Activity-Book-for
-- I need an original 10-page animal-themed crossword activity book for children ages 7 to 9. The pages
-
-## F9019 STAR Tally Sales Invoice Entry
-- found: 2026-12-27 18:31 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Sales Management
-- url: https://www.freelancer.com/projects/data-processing/Tally-Sales-Invoice-Entry-40885635
-- I need sales invoice data entered accurately into a new Tally company file. Each invoice should incl
-
-## F9018 HOT STAR Convert Scanned Documents to Spreadsheets
-- found: 2026-12-27 18:31 | USD 50000.0-100000.0 fixed | bids: 0
-- skills: Data Processing, Data Entry, Excel, Data Cleansing, Data Collection, Data Management
-- url: https://www.freelancer.com/projects/data-management/Convert-Scanned-Documents-Spreadsheets
-- I need information from paper documents or scanned images entered accurately into organized spreadsh
-
-## F9017 STAR Freight File Opening and AP Entry
-- found: 2026-12-27 18:31 | USD 8.0-15.0 hourly | bids: 19
-- skills: Data Processing, Data Entry, Accounting, Excel, Logistics, Data Management
-- url: https://www.freelancer.com/projects/logistics-shipping/Freight-File-Opening-Entry
-- I need ongoing support with two regular tasks in our freight forwarding system: opening shipment fil
-
-## F9016 Refine Existing Design Style
-- found: 2026-12-27 18:31 | USD 10.0-30.0 fixed | bids: 57
-- skills: Graphic Design, Photoshop, Illustrator, Digital Design, Adobe Illustrator, Adobe Creative Cloud
-- url: https://www.freelancer.com/projects/adobe-illustrator/Refine-Existing-Design-Style
-- I need small, polished updates to an existing design. The work will focus on adjusting the alignment
-
-## F9015 STAR AI Automation for Finance Marketing Data
-- found: 2026-12-27 18:31 | GBP 20.0-250.0 fixed | bids: 87
-- skills: Data Processing, Finance, Data Analytics, Data Analysis, Data Management, AI Development
-- url: https://www.freelancer.com/projects/ai-automation/Automation-for-Finance-Marketing-Data
-- Ai automation integration Finance Marketing Data review
