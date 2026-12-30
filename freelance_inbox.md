@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 04:31 Istanbul
+updated: 2026-12-30 05:31 Istanbul
+
+## F9633 Instagram Carousel Design
+- found: 2026-12-30 05:31 | INR 600.0-1500.0 fixed | bids: 22
+- skills: Graphic Design, Branding, Social Media Marketing, Digital Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/canva/Instagram-Carousel-Design
+- I am looking for a creative and experienced graphic designer to design premium Instagram carousels f
+
+## F9632 Strengthen My Social Media Presence
+- found: 2026-12-30 05:31 | USD 15.0-25.0 hourly | bids: 27
+- skills: Facebook Marketing, Marketing, Branding, Research Writing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/branding/Strengthen-Social-Media-Presence
+- I need support with online marketing and branding, with the main focus on improving my social media 
+
+## F9631 Copy PDF Text Into Word
+- found: 2026-12-30 05:31 | INR 750.0-1250.0 hourly | bids: 8
+- skills: Copywriting, Data Entry, Proofreading, Editing, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copywriting/Copy-PDF-Text-Into-Word-40889172
+- I need all text copied from PDF files exactly as shown and delivered in a Microsoft Word document. A
+
+## F9630 Structural Engineering of Custom Tensile Shade Sails and Bolt-Down Steel Pole Systems
+- found: 2026-12-30 05:31 | USD 250.0-750.0 fixed | bids: 35
+- skills: Project Management, Engineering, CAD/CAM, Civil Engineering, Structural Engineering, AutoCAD
+- url: https://www.freelancer.com/projects/technical-documentation/Structural-Engineering-Custom-Tensile
+- ABOUT SUNVAULT SHADES SunVault Shades designs and installs custom residential and commercial shade 
+
+## F9629 STAR Lucky Jet Telegram Predictor Bot
+- found: 2026-12-30 05:31 | USD 15.0-25.0 hourly | bids: 51
+- skills: JavaScript, Python, Data Processing, Data Mining, Node.js, Data Visualization
+- url: https://www.freelancer.com/projects/api-integration/Lucky-Jet-Telegram-Predictor-Bot
+- I need a Telegram bot for 1Win Lucky Jet that connects to an official 1Win data source to retrieve g
+
+## F9628 Google Ads Visa Compliance Approval
+- found: 2026-12-30 05:31 | AUD 30.0-250.0 fixed | bids: 39
+- skills: Internet Marketing, Google Adwords, Marketing, Advertising, Compliance, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Visa-Compliance-Approval
+- I need help resolving repeated Google Ads rejections for my holiday visa assistance business. We hel
+
+## F9627 STAR Python Backend Engineer for Azure -- 2
+- found: 2026-12-30 05:31 | USD 15.0-25.0 hourly | bids: 130
+- skills: Python, Django, Software Architecture, Azure, Amazon Web Services, Backend Development
+- url: https://www.freelancer.com/projects/python/Python-Backend-Engineer-for-Azure
+- I’m extending our construction-tech platform and need a seasoned backend specialist to own everythin
 
 ## F9626 Urgent Toronto downtown courier on Dec. 30
 - found: 2026-12-30 04:31 | CAD 30.0-250.0 fixed | bids: 1
@@ -4488,45 +4530,3 @@ updated: 2026-12-30 04:31 Istanbul
 - skills: Education & Tutoring, eBooks, Book Writing, Bookkeeping, Book Artist, Content Marketing
 - url: https://www.freelancer.com/projects/content-marketing/short-stories-for-children-aged
 - Are you looking for engaging, educational, and creative short stories for children? (50 short stori
-
-## F8878 Build Strength and Muscle Plan
-- found: 2026-12-27 04:31 | USD 250.0-750.0 fixed | bids: 0
-- skills: Nutrition, Fitness, Physical Fitness Training
-- url: https://www.freelancer.com/projects/fitness/Build-Strength-Muscle-Plan
-- I need a personalized health and fitness plan focused on building strength or muscle. I will train p
-
-## F8877 Ongoing Social Media Growth Management
-- found: 2026-12-27 04:31 | INR 600.0-1500.0 fixed | bids: 5
-- skills: SEO, Twitter, Facebook Marketing, Website Management, Content Writing, Social Media Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Ongoing-Social-Media-Growth-Management
-- I need ongoing management of my Instagram and Facebook accounts to build brand awareness, grow follo
-
-## F8876 Create eBay and Website Listings
-- found: 2026-12-27 04:31 | AUD 30.0-250.0 fixed | bids: 34
-- skills: Website Design, Data Entry, Product Descriptions, eBay, Content Writing, SEO Writing
-- url: https://www.freelancer.com/projects/content-writing/Create-eBay-Website-Listings
-- I need complete listings created for physical products I already have in stock, for both eBay and my
-
-## F8875 Fashion Designer – Premium 6-Piece Capsule | Portugal Preferred
-- found: 2026-12-27 04:31 | EUR 1000.0-3000.0 fixed | bids: 9
-- skills: Graphic Design, Fashion Design, T-Shirts, Pattern Making, Textile Design, Fashion Consulting
-- url: https://www.freelancer.com/projects/garment-construction/Fashion-Designer-Premium-Piece-Capsule
-- No. 86 Studio is an independent London-based fashion brand inspired by cocktail culture, bars, hospi
-
-## F8874 Deep Dramatic Documentary Narration
-- found: 2026-12-27 04:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Audio Services, Voice Talent, Commercials, Audio Production, Audio Editing, Voice Over
-- url: https://www.freelancer.com/projects/voice-over/Deep-Dramatic-Documentary-Narration
-- > Looking for a **calm, deep, grounded male documentary narrator** (native/neutral US, UK, Canadian,
-
-## F8873 Steel Beam Support Installation
-- found: 2026-12-27 04:31 | GBP 20.0-250.0 fixed | bids: 8
-- skills: Structural Engineering, Building Design
-- url: https://www.freelancer.com/projects/structural-engineering/Steel-Beam-Support-Installation
-- I need a skilled structural engineer to assist with installing a steel beam to support purlins after
-
-## F8872 Social Media CRM Integration Build
-- found: 2026-12-27 04:31 | USD 15.0-25.0 hourly | bids: 51
-- skills: CRM, Social Media Management
-- url: https://www.freelancer.com/projects/crm/Social-Media-CRM-Integration-Build
-- CRM (Zoho) Connection and Buildout for Social Media Accounts (FB & Instagram)
