@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 00:31 Istanbul
+updated: 2026-12-31 01:31 Istanbul
+
+## F9862 Pre-Employment Vetting in Kissimmee
+- found: 2026-12-31 01:31 | USD 10.0-30.0 fixed | bids: 1
+- skills: Photography, Data Processing, Project Management, Geolocation, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/site-inspection/Pre-Employment-Vetting-Kissimmee
+- We need 3 things from you: 1-7-8 Geo tagged site visit pictures with signage visible(internal and ex
+
+## F9861 Optimize 18 Shopify Product Listings
+- found: 2026-12-31 01:31 | USD 10.0-30.0 fixed | bids: 69
+- skills: SEO, Product Descriptions, Shopify, Content Writing, Shopify Development
+- url: https://www.freelancer.com/projects/shopify-site/Optimize-Shopify-Product-Listings
+- I need 18 child and parenting product listings optimized directly in my Shopify admin. All products 
+
+## F9860 Realistic Nude Sketch
+- found: 2026-12-31 01:31 | USD 30.0-250.0 fixed | bids: 38
+- skills: Fashion Design, Illustration, Caricature & Cartoons, Visual Arts, Art Consulting, 2D Drawing
+- url: https://www.freelancer.com/projects/drawing/Realistic-Nude-Sketch
+- I need an artist to create a realistic nude sketch. The sketch should be done in pencil. Can be done
+
+## F9859 Creative Poster Design
+- found: 2026-12-31 01:31 | USD 10.0-30.0 fixed | bids: 77
+- skills: Graphic Design, Banner Design, Photoshop, Marketing, Poster Design, Creative Design
+- url: https://www.freelancer.com/projects/adobe-illustrator/Creative-Poster-Design-40890513
+- We currently need a qualified graphic designer to create a marketing poster. Here are the requireme
+
+## F9858 Premium Food Carton Box Designs
+- found: 2026-12-31 01:31 | USD 10.0-30.0 fixed | bids: 71
+- skills: Graphic Design, Branding, Covers & Packaging, Product Design, Adobe Illustrator, Packaging Design
+- url: https://www.freelancer.com/projects/packaging-design/Premium-Food-Carton-Box-Designs
+- I need premium and elegant carton box designs for my food products. I will provide all print-ready c
+
+## F9857 US CPA for Foreign-Owned Company Closure
+- found: 2026-12-31 01:31 | USD 1500.0-3000.0 fixed | bids: 0
+- skills: Accounting, Intuit QuickBooks, Tax, Bookkeeping, Tax Compliance, Tax Reporting
+- url: https://www.freelancer.com/projects/cpa-services/CPA-for-Foreign-Owned-Company
+- I am looking for an experienced, US-licensed CPA to handle the accounting, tax filings, and complian
+
+## F9856 HVAC / VRF Engineer – Full Design, Load Calculations, BOQ and Shop Drawings for Wedding Hall
+- found: 2026-12-31 01:31 | USD 250.0-500.0 fixed | bids: 14
+- skills: Engineering, CAD/CAM, Mechanical Engineering, AutoCAD, Engineering Drawing, Air Conditioning
+- url: https://www.freelancer.com/projects/hvac/HVAC-VRF-Engineer-Full-Design
+- HVAC / VRF Engineer – Full Design, Load Calculations, BOQ and Shop Drawings for Wedding Hall We nee
+
+## F9855 STAR UK Recruitment Research and Outreach Specialist
+- found: 2026-12-31 01:31 | USD 3.0-7.0 hourly | bids: 8
+- skills: Data Entry, Research, Excel, Web Search, Recruitment, Market Research
+- url: https://www.freelancer.com/projects/recruitment/Recruitment-Research-Outreach-Specialist
+- Summary Key responsibilities • Research and identify UK companies that are hiring or likely to hire 
+
+## F9854 STAR Dedicated Administrative Support Agency Partner
+- found: 2026-12-31 01:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Data Entry, Excel, Customer Support, Virtual Assistant, Sharepoint, Customer Service
+- url: https://www.freelancer.com/projects/administrative-support/Dedicated-Administrative-Support-Agency
+- Full-Time Administrative Assistant & Customer Support – Managed Outsourcing Agency We are an establ
+
+## F9853 Compact Power Device Prototype Engineering
+- found: 2026-12-31 01:31 | USD 250.0-750.0 fixed | bids: 44
+- skills: Electronics, Electrical Engineering, PCB Layout, Manufacturing Design, Product Design, Embedded Systems
+- url: https://www.freelancer.com/projects/pcb-design-and-layout/Compact-Power-Device-Prototype
+- Electronics engineer needed to design and build a working prototype of a compact desktop power and d
 
 ## F9852 STAR AI Research Writing Training -- 2
 - found: 2026-12-31 00:31 | INR 5000.0-20000.0 fixed | bids: 15
@@ -4512,63 +4572,3 @@ updated: 2026-12-31 00:31 Istanbul
 - skills: Python, Linux, Web Scraping, Troubleshooting, Software Architecture, Software Testing
 - url: https://www.freelancer.com/projects/python/Fix-Python-Appointment-Bot-Errors
 - I am looking for an experienced developer to troubleshoot an existing Python-based appointment sched
-
-## F9100 Revise Housing Construction Drawings
-- found: 2026-12-28 00:31 | USD 30.0-250.0 fixed | bids: 32
-- skills: Project Management, Building Architecture, Civil Engineering, Structural Engineering, AutoCAD, Drafting
-- url: https://www.freelancer.com/projects/drafting/Revise-Housing-Construction-Drawings
-- ## Scope of Works – Amendment of Architectural and Construction Drawings **1. Building and Layout A
-
-## F9099 Build a High-Performing SDR Team
-- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 4
-- skills: Account Management, Sales Management, Training Development, Lead Generation, Performance Management, Business Development
-- url: https://www.freelancer.com/projects/sales-management/Build-High-Performing-SDR-Team
-- I need support building a new sales development team focused on engaging mid-sized company decision-
-
-## F9098 Have Website Projects You Can't Take On? Let's Partner! -- 2
-- found: 2026-12-28 00:31 | USD 1500.0-3000.0 fixed | bids: 45
-- skills: Website Design, Graphic Design, Project Management, User Interface / IA, Website Management, Digital Marketing
-- url: https://www.freelancer.com/projects/website-design/Have-Website-Projects-You-Can
-- Do you have more website projects than you can handle? Or clients looking for website development se
-
-## F9097 Ghostwrite Professional Non-Fiction Book
-- found: 2026-12-28 00:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Technical Writing, Ghostwriting, Book Writing, Creative Writing, Content Writing, Non-Fiction Writing
-- url: https://www.freelancer.com/projects/non-fiction-writing/Ghostwrite-Professional-Non-Fiction-Book
-- I need an experienced English-language ghostwriter to turn my ideas and outline into a polished prac
-
-## F9096 Improve Web App UX and Features
-- found: 2026-12-28 00:31 | USD 250.0-750.0 fixed | bids: 89
-- skills: User Interface / IA, UI / User Interface, Web Development, Web Application, User Experience Research, Web Design
-- url: https://www.freelancer.com/projects/ui-design/Improve-Web-App-Features
-- I need my website or web app improved with priority given to design and user experience, especially 
-
-## F9095 Subject Matter Expert (BDR)
-- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 12
-- skills: Project Management, Training, Research, Technical Writing, Technical Support, Business Analysis
-- url: https://www.freelancer.com/projects/technical-writing/Subject-Matter-Expert-BDR
-- A Subject Matter Expert (SME) is a professional with deep, specialized knowledge who provides expert
-
-## F9094 SDR Subject Matter Expertise
-- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 12
-- skills: Wireless, Engineering, Electronics, Training, Sales, Technical Writing
-- url: https://www.freelancer.com/projects/sales/SDR-Subject-Matter-Expertise
-- A Subject Matter Expert (SME) is a professional with deep, specialized knowledge who provides expert
-
-## F9093 Set Up US TikTok Shop
-- found: 2026-12-28 00:31 | USD 30.0-250.0 fixed | bids: 39
-- skills: eCommerce, Inventory Management, Shopify, Social Media Marketing, Digital Marketing, Payment Gateway Integration
-- url: https://www.freelancer.com/projects/account-management/Set-TikTok-Shop
-- I need a new TikTok Shop account set up and registered for the United States. Please handle the acco
-
-## F9092 Lead and Develop Sales Team
-- found: 2026-12-28 00:31 | USD 15.0-25.0 hourly | bids: 8
-- skills: Sales, Account Management, Sales Management, Data Analysis, Performance Management, Business Development
-- url: https://www.freelancer.com/projects/business-development/Lead-Develop-Sales-Team
-- I need a Business Development Team Lead to manage and improve our current sales team, with a strong 
-
-## F9091 Senior Financial Modelling Expert | Multi-Country Manufacturing, Fundraising & Investor-Grade Model
-- found: 2026-12-28 00:31 | GBP 250.0-750.0 fixed | bids: 16
-- skills: Manufacturing, Risk Management, Financial Analysis, Financial Modeling, Startup Consulting, Financial Consulting
-- url: https://www.freelancer.com/projects/manufacturing/Senior-Financial-Modelling-Expert-Multi
-- ****DO NOT APPLY IF YOU DO NOT MEET REQUIREMENTS**** Job Description We are seeking an experienced
