@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 10:01 Istanbul
+updated: 2026-12-30 12:01 Istanbul
+
+## J1859 Alternatif Kanallar Satış Uzmanı
+- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-30 12:01
+- url: https://www.linkedin.com/jobs/view/4505332949
+
+## J1858 Category Specialist/Supervisor
+- n11 | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-30 12:01
+- url: https://www.linkedin.com/jobs/view/4505356367
+
+## J1857 External Consultant
+- Study Group | Istanbul, Türkiye | LinkedIn | found 2026-12-30 12:01
+- url: https://www.linkedin.com/jobs/view/4506505810
+
+## J1856 Kurumsal Satış Yöneticisi
+- Live Consulting and Academy | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-30 12:01
+- url: https://www.linkedin.com/jobs/view/4507064344
 
 ## J1855 Professeur de mathématiques
 - Özel Notre Dame de Sion Fransız Lisesi | Lycée Français Notre Dame de Sion | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-30 10:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-30 10:01 Istanbul
 ## J1560 Sales Finance Senior Specialist
 - Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
 - url: https://www.linkedin.com/jobs/view/4506143459
-
-## J1559 Yurtiçi Satış ve Operasyon Uzmanı
-- Hammam Design Radiator | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 10:02
-- url: https://www.linkedin.com/jobs/view/4453849321
-
-## J1558 Arka Ofis Yöneticisi
-- Nordic Mobile Solution GmbH | Istanbul, Türkiye | LinkedIn | found 2026-12-24 04:01
-- url: https://www.linkedin.com/jobs/view/4503843517
-
-## J1557 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-24 04:01
-- url: https://www.linkedin.com/jobs/view/4504951119
-
-## J1556 Sales Specialist - Life Sciences (Asian side)
-- Beckman Coulter Life Sciences | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 02:01
-- url: https://www.linkedin.com/jobs/view/4504925594
