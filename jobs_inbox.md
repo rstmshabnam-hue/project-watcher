@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 16:01 Istanbul
+updated: 2026-12-30 18:01 Istanbul
+
+## J1874 Fransızca Konuşan Dış Ticaret Personeli
+- Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-30 18:01
+- url: https://www.linkedin.com/jobs/view/4505388000
+
+## J1873 Key Account Manager
+- MINDPICKED | Istanbul, Türkiye | LinkedIn | found 2026-12-30 18:01
+- url: https://www.linkedin.com/jobs/view/4505382459
+
+## J1872 Clinical Business Development Manager
+- Milestone One | Greater Istanbul | LinkedIn | found 2026-12-30 18:01
+- url: https://www.linkedin.com/jobs/view/4505382360
 
 ## J1871 French sales representative
 - Dr. Wonder Health | Istanbul, Türkiye | LinkedIn | found 2026-12-30 16:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-30 16:01 Istanbul
 ## J1575 Marketing Manager
 - Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
 - url: https://www.linkedin.com/jobs/view/4506155552
-
-## J1574 Revenue Growth Management Executive
-- FELLAS FOODS | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4503886659
-
-## J1573 Customer Relations Responsible, Account Manager – Cloud Technologies
-- Kartaca | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4506138994
-
-## J1572 Account Manager - Modern Channel
-- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4506149431
