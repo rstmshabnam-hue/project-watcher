@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 16:31 Istanbul
+updated: 2026-12-30 17:31 Istanbul
+
+## F9794 Outdoor Fashion Model Photography
+- found: 2026-12-30 17:31 | INR 1500.0-12500.0 fixed | bids: 12
+- skills: Graphic Design, Photography, Photoshop, Photo Editing, Social Media Marketing, Product Photography
+- url: https://www.freelancer.com/projects/social-media-marketing/Outdoor-Fashion-Model-Photography
+- I need product photos for my online fashion store, featuring clothes shown on a model in an outdoor 
+
+## F9793 Verify Employment Documents
+- found: 2026-12-30 17:31 | USD 20.0-40.0 fixed | bids: 0
+- skills: Photography, Data Entry, Research, Compliance, Legal Assistance, Document Checking
+- url: https://www.freelancer.com/projects/document-checking/Verify-Employment-Documents
+- Project Details: I need a reliable freelancer for a employment verification task. Requirements: - V
+
+## F9792 Speed Up My Computer or Server
+- found: 2026-12-30 17:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: Cloud Computing, Troubleshooting, Computer Support, Virtualization, System Analysis, Performance Tuning
+- url: https://www.freelancer.com/projects/performance-tuning/Speed-Computer-Server
+- I need to improve the performance of a computer or server. Please identify the causes of the slowdow
+
+## F9791 Find Pharmaceutical PCM Buyers
+- found: 2026-12-30 17:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Research, Leads, Supplier Sourcing, Market Research, Procurement, Data Analysis
+- url: https://www.freelancer.com/projects/procurement/Find-Pharmaceutical-PCM-Buyers
+- I need targeted market research to identify pharmaceutical and vaccine logistics companies that may 
+
+## F9790 STAR Elementor Website Modernization
+- found: 2026-12-30 17:31 | GBP 250.0-750.0 fixed | bids: 191
+- skills: Website Design, Graphic Design, Branding, User Interface / IA, HTML, UI / User Interface
+- url: https://www.freelancer.com/projects/elementor/Elementor-Website-Modernization
+- I'm looking for an experienced Elementor designer to refresh my website. The main goal is to modern
+
+## F9789 Online Reading Comprehension Tutor Needed - 30/12/2026 09:11 EST
+- found: 2026-12-30 17:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Education & Tutoring, Creative Writing, Academic Writing, Academic Research, Educational Research, Childrens Book Illustration
+- url: https://www.freelancer.com/projects/academic-research/Online-Reading-Comprehension-Tutor
+- I need an online tutor to help my 9-year-old son strengthen his reading comprehension skills and und
+
+## F9788 Master’s Study Abroad SOP
+- found: 2026-12-30 17:31 | INR 750.0-1250.0 hourly | bids: 5
+- skills: Proofreading, Editing, Ghostwriting, Research Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/academic-writing/Master-Study-Abroad-SOP
+- I need a compelling Statement of Purpose (SOP) for my master's degree student visa application. The 
+
+## F9787 Fix Infor SCE Templates and Reports
+- found: 2026-12-30 17:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Troubleshooting, Report Development, Data Analysis, Infor, WMS
+- url: https://www.freelancer.com/projects/infor/Fix-Infor-SCE-Templates-Reports
+- I need help troubleshooting and correcting existing Infor SCE (WMS) templates where the layout or di
+
+## F9786 Entry level article writer and blog writers needed urgently
+- found: 2026-12-30 17:31 | EUR 250.0-750.0 fixed | bids: 11
+- skills: Copywriting, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
+- url: https://www.freelancer.com/projects/blog-writing/Entry-level-article-writer-blog-40890067
+- I need entry-level article and blog writers to create clear, engaging content about business and mar
+
+## F9785 STAR Ongoing Business Operations Support
+- found: 2026-12-30 17:31 | USD 15.0-25.0 hourly | bids: 38
+- skills: Data Entry, Excel, Editing, Transcription, Logistics, Copy Typing
+- url: https://www.freelancer.com/projects/business-writing/Ongoing-Business-Operations-Support
+- I need reliable, detail-oriented support across ongoing business operations, with the initial focus 
+
+## F9784 STAR Type Handwritten Notes Into Google Docs
+- found: 2026-12-30 17:31 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Processing, Data Entry, Proofreading, Excel, Editing, PDF
+- url: https://www.freelancer.com/projects/google-docs/Type-Handwritten-Notes-Into-Google
+- I need scanned handwritten notes accurately typed into Google Docs. Please reproduce the original la
+
+## F9783 i need a writer who can write quick proposals for me without using ai. hook, solution, cta/// very short maybe 200-300 words max...must write fast...if successful it will be long term weekly
+- found: 2026-12-30 17:31 | USD 10.0-30.0 fixed | bids: 46
+- skills: Copywriting, Technical Writing, Editing, Proposal Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-writing/need-writer-who-can-write-40890025
+- i need a writer who can write quick proposals for me without using ai. hook, solution, cta/// very s
+
+## F9782 STAR AI Interview and Backend Support
+- found: 2026-12-30 17:31 | USD 250.0-750.0 fixed | bids: 114
+- skills: Python, Golang, Node.js, Backend Development, API Development, Software Engineering
+- url: https://www.freelancer.com/projects/backend-development/Interview-Backend-Support
+- I need a software engineer who can successfully pass an AI interview and then provide ongoing engine
 
 ## F9781 Car design programming job
 - found: 2026-12-30 16:31 | INR 750.0-1250.0 hourly | bids: 0
@@ -4686,75 +4764,3 @@ updated: 2026-12-30 16:31 Istanbul
 - skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Photoshop, AI Art Creation
 - url: https://www.freelancer.com/projects/ai-art-creation/Maybelline-Lip-Product
 - I need an AI-generated, realistic product advertisement featuring a Maybelline lipstick or lip gloss
-
-## F9000 Explore Business Investment Opportunities
-- found: 2026-12-27 16:31 | INR 12500.0-37500.0 fixed | bids: 1
-- skills: Financial Research, Business Plans, Research Writing, Business Analysis, Market Research, Investment Research
-- url: https://www.freelancer.com/projects/business-consultant/Explore-Business-Investment
-- I want support exploring business or investment opportunities that may be worth pursuing. Please hel
-
-## F8999 Rework Creative Service Pricing
-- found: 2026-12-27 16:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Project Management, Business Analysis, Market Research, Financial Analysis, Financial Planning, Business Consulting
-- url: https://www.freelancer.com/projects/business-analysis/Rework-Creative-Service-Pricing
-- Hello. I am seeking a freelancer who is a Native English speaker who resides in the United States an
-
-## F8998 Professional Content Writer Needed for Ongoing Projects
-- found: 2026-12-27 16:31 | USD 250.0-750.0 fixed | bids: 56
-- skills: Copywriting, SEO, Research, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/seo/Professional-Content-Writer-Needed-for
-- I need ongoing support creating professional blog articles and website pages designed to bring more 
-
-## F8997 Garage to Office Conversion Plans
-- found: 2026-12-27 16:31 | GBP 20.0-250.0 fixed | bids: 55
-- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Building Design, Architectural Engineering
-- url: https://www.freelancer.com/projects/building-designer/Garage-Office-Conversion-Plans
-- I need detailed drawings for Building Control for converting my garage into a home office/studio. 
-
-## F8996 Convert English PDF to Word
-- found: 2026-12-27 16:31 | USD 250.0-750.0 fixed | bids: 24
-- skills: Data Entry, Proofreading, PDF, Word, Microsoft Office, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-English-PDF-Word-40883658
-- I need an English PDF converted into an editable Microsoft Word document. The PDF contains a mix of 
-
-## F8995 Bengaluru FMCG Supermarket Listing Specialist
-- found: 2026-12-27 16:31 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Market Research, Retail Sales, Sales Management, Lead Generation, Market Analysis, Business Development
-- url: https://www.freelancer.com/projects/retail-sales/Bengaluru-FMCG-Supermarket-Listing
-- # Freelance FMCG Sales Executive – Supermarket Product Listings (Bengaluru) **Company:** NutraSeed 
-
-## F8994 STAR Convert Excel Workbook to PDF
-- found: 2026-12-27 16:31 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Data Processing, Data Entry, Excel, PDF, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-office/Convert-Excel-Workbook-PDF-40885493
-- I need an Excel file converted into a PDF, including all worksheets in the workbook. Please preserve
-
-## F8993 Drive Organic Growth for PersonalityPeek
-- found: 2026-12-27 16:31 | AUD 250.0-750.0 fixed | bids: 65
-- skills: Internet Marketing, SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing
-- url: https://www.freelancer.com/projects/content-marketing/Drive-Organic-Growth-for-PersonalityPeek
-- I need a top-tier SEO team to take https://personalitypeek.com/ to the next level, with the first pr
-
-## F8992 Dance School Ads Setup
-- found: 2026-12-27 16:31 | GBP 20.0-250.0 fixed | bids: 60
-- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Content Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/google-ads/Dance-School-Ads-Setup
-- I need social media advertising and Google Ads set up for my dance school, with the main focus on ge
-
-## F8991 Dance School Ads Setup
-- found: 2026-12-27 16:31 | INR 400.0-750.0 hourly | bids: 7
-- skills: Advertising, Social Media Marketing, Conversion Rate Optimization, Digital Marketing, Content Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/advertising/Dance-School-Ads-Setup
-- I need social media advertising and Google Ads set up for my dance school, with the main focus on ge
-
-## F8990 Need an Experienced International SEO & Google Ads Expert for My E-commerce Store
-- found: 2026-12-27 16:31 | INR 1500.0-12500.0 fixed | bids: 12
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Google Analytics, Market Research
-- url: https://www.freelancer.com/projects/google-ads/Need-Experienced-International-SEO
-- I run a manufacturing and export brand called KIH (www.ksiindiahandicrafts.com). We make and ship au
-
-## F8989 STAR KSA Career Search Support
-- found: 2026-12-27 16:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Project Management, Recruitment, Logistics, Talent Acquisition, Automation, Business Development
-- url: https://www.freelancer.com/projects/career-coaching/KSA-Career-Search-Support
-- I need hands-on support managing my career transition and job search in Saudi Arabia. My background 
