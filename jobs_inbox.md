@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-30 14:01 Istanbul
+updated: 2026-12-30 16:01 Istanbul
+
+## J1871 French sales representative
+- Dr. Wonder Health | Istanbul, Türkiye | LinkedIn | found 2026-12-30 16:01
+- url: https://www.linkedin.com/jobs/view/4507362611
+
+## J1870 KURUMSAL FİNANSMAN MÜDÜRÜ (Asian side)
+- Efor Holding | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-30 16:01
+- url: https://www.linkedin.com/jobs/view/4505380192
+
+## J1869 Customer Success Manager (Asian side)
+- Trio Mobil | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-30 16:01
+- url: https://www.linkedin.com/jobs/view/4507368519
+
+## J1868 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-30 16:01
+- url: https://www.linkedin.com/jobs/view/4505372238
+
+## J1867 TikTok LIVE Agency Account Manager - Turkey (Turkish Speaking)
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2026-12-30 16:01
+- url: https://www.linkedin.com/jobs/view/4506527347
+
+## J1866 İç Piyasa Satış Müşteri Yöneticisi
+- SCA Flexible Packaging Co. | Beylikduzu, Istanbul, Türkiye | LinkedIn | found 2026-12-30 16:01
+- url: https://www.linkedin.com/jobs/view/4507368221
 
 ## J1865 Bölge Satış Uzmanı
 - KDID GLOBAL | Ankara, Türkiye | LinkedIn remote | found 2026-12-30 14:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-30 14:01 Istanbul
 ## J1572 Account Manager - Modern Channel
 - Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
 - url: https://www.linkedin.com/jobs/view/4506149431
-
-## J1571 Senior Key Account Manager - Modern Channel
-- Sanipak | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4506144481
-
-## J1570 Sales Account Manager
-- Ivanti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4503880723
-
-## J1569 Sales Account Manager
-- Bulutistan | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4503882592
-
-## J1568 Filo Kiralama Satış Yöneticisi (Asian side)
-- SETCARD | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4506145443
-
-## J1567 Busıness Unıt Manager
-- Gizli Firma | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4503575991
-
-## J1566 İş Geliştirme ve Satış Yöneticisi
-- Medya | Istanbul, Türkiye | LinkedIn | found 2026-12-24 12:01
-- url: https://www.linkedin.com/jobs/view/4491641544
