@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-30 22:32 Istanbul
+updated: 2026-12-30 23:31 Istanbul
+
+## F9851 Promoción con Influencers para Casino
+- found: 2026-12-30 23:31 | HKD 80.0-240.0 fixed | bids: 3
+- skills: Internet Marketing, Research, Marketing, Advertising, Social Media Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/influencer-marketing/Promoci-con-Influencers-para-Casino
+- Busco impulsar nuestro casino en línea mediante colaboraciones con influencers que nos ayuden a atra
+
+## F9850 Multi-Brand Outreach Sales Lead Generation
+- found: 2026-12-30 23:31 | USD 30.0-250.0 fixed | bids: 35
+- skills: Sales, Marketing, Advertising, Digital Marketing, Account Management, Lead Generation
+- url: https://www.freelancer.com/projects/lead-generation/Multi-Brand-Outreach-Sales-Lead
+- whos the best at out reach for 4 brands and to get sales and leads
+
+## F9849 IBD Research Summary
+- found: 2026-12-30 23:31 | USD 30.0-250.0 fixed | bids: 40
+- skills: Research, Medical, Research Writing, Medical Writing, Data Analysis, Scientific Writing
+- url: https://www.freelancer.com/projects/medical-research/IBD-Research-Summary
+- I need a comprehensive research summary on inflammatory bowel disease (IBD), specifically Crohn's di
+
+## F9848 STAR Automated Manufacturing Excel Dashboard
+- found: 2026-12-30 23:31 | INR 12500.0-37500.0 fixed | bids: 18
+- skills: Visual Basic, Data Processing, Excel, Microsoft Access, Inventory Management, Data Visualization
+- url: https://www.freelancer.com/projects/data-visualization/Automated-Manufacturing-Excel-Dashboard
+- I need an automated, executive-ready Excel dashboard built from a mix of existing spreadsheets and m
+
+## F9847 Full-Stack SEO Growth Manager
+- found: 2026-12-30 23:31 | USD 250.0-750.0 fixed | bids: 169
+- skills: JavaScript, SEO, Google Analytics, Website Management, Node.js, Social Media Marketing
+- url: https://www.freelancer.com/projects/full-stack-development/Full-Stack-SEO-Growth-Manager
+- Senior Full-Stack Developer, SEO Expert & Website Growth Manager Growth Manager - Long-Term Position
 
 ## F9846 Michigan CMH Contracting Specialist Needed
 - found: 2026-12-30 22:32 | USD 250.0-750.0 fixed | bids: 14
@@ -4590,69 +4620,3 @@ updated: 2026-12-30 22:32 Istanbul
 - skills: Data Entry, Transcription, Typing, Google Docs
 - url: https://www.freelancer.com/projects/transcription/Transcribe-Handwritten-Novel-Draft
 - I need my handwritten novel draft transcribed from journal pages into a Google Docs document. Each h
-
-## F9081 Improve an Existing Project
-- found: 2026-12-27 22:31 | INR 1250.0-2500.0 hourly | bids: 27
-- skills: Project Management, User Interface / IA, Software Testing, Agile Development, Debugging, Software Development
-- url: https://www.freelancer.com/projects/project-management/Improve-Existing-Project-40885896
-- I need help fixing or improving something that already exists. Please review the current work, ident
-
-## F9080 500 High-Authority EdTech Backlinks DA 50+
-- found: 2026-12-27 22:31 | INR 1500.0-12500.0 fixed | bids: 15
-- skills: Internet Marketing, SEO, Link Building, Search Engine Marketing, Digital Marketing, Content Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/High-Authority-EdTech-Backlinks
-- I need 500 do-follow backlinks for an edtech website, each from domains with a DA of 50 or higher. T
-
-## F9079 Looking for Slash Virtual Visa Card Provider
-- found: 2026-12-27 22:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Research, Financial Research, Report Writing, Market Research, Financial Analysis, Documentation
-- url: https://www.freelancer.com/projects/financial-analysis/Looking-for-Slash-Virtual-Visa
-- Hi, I need Slash virtual Visa cards only, without purchasing an account. • Currency: USD • Purpose:
-
-## F9078 Post-Construction Retaining Wall Plan
-- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Building Architecture, Civil Engineering, AutoCAD, Engineering Drawing, Building Design, Engineering Mathematics
-- url: https://www.freelancer.com/projects/engineering-drawing/Post-Construction-Retaining-Wall-Plan
-- I need a detailed design plan for a stone retaining wall. This is required by the county and must in
-
-## F9077 Drive Service Enquiries on Instagram
-- found: 2026-12-27 22:31 | USD 30.0-250.0 fixed | bids: 42
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Drive-Service-Enquiries-Instagram
-- I need an Instagram promotion strategy focused on increasing sales or enquiries for my service. The 
-
-## F9076 Beginner-Friendly How-To Blog Articles
-- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 25
-- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Articles-40885924
-- I need helpful how-to blog articles written for beginners with little experience. Each article shoul
-
-## F9075 Playful Voices for Animated Series
-- found: 2026-12-27 22:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: Audio Services, Music, Voice Talent, Sound Design, Audio Production, Voice Over
-- url: https://www.freelancer.com/projects/voice-acting/Playful-Voices-for-Animated-Series
-- I need voice-over work for my Amy Animates series, created for families and all ages. The main chara
-
-## F9074 Fun Adventure Story for Preschoolers
-- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 23
-- skills: Copywriting, Ghostwriting, Illustration, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/illustration/Fun-Adventure-Story-for-Preschoolers-40885932
-- I need an original, engaging fun adventure story for children ages 3–5, featuring a brave child as t
-
-## F9073 Entry level content writing and blog writing task
-- found: 2026-12-27 22:31 | USD 250.0-750.0 fixed | bids: 55
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-content-writing-blog-40885892
-- I need blog articles written for a website. This is an entry-level content writing task, so I value 
-
-## F9072 STAR Personal Assistant for Research Tasks
-- found: 2026-12-27 22:31 | USD 30.0-250.0 fixed | bids: 53
-- skills: Research, Excel, Report Writing, Virtual Assistant, Content Writing, Internet Research
-- url: https://www.freelancer.com/projects/report-writing/Personal-Assistant-for-Research-Tasks
-- I need ongoing personal assistant support focused on researching and organizing personal, travel, an
-
-## F9071 STAR Tally Sales Invoice Data Entry
-- found: 2026-12-27 22:31 | INR 750.0-1250.0 hourly | bids: 6
-- skills: Data Processing, Data Entry, Accounting, Excel, Bookkeeping, Data Analysis
-- url: https://www.freelancer.com/projects/data-management/Tally-Sales-Invoice-Data-Entry
-- I need sales invoices from Zoho Books or QuickBooks entered accurately into Tally. Each entry must 
