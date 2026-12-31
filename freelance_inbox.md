@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 02:31 Istanbul
+updated: 2026-12-31 03:31 Istanbul
+
+## F9871 Register Copyright for Written Work
+- found: 2026-12-31 03:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Editing, Legal Research, Proposal Writing, Legal Writing, Copyright, Legal Consultation
+- url: https://www.freelancer.com/projects/copyright/Register-Copyright-for-Written-Work
+- I need help registering copyright for a written work, such as a book, article, or website content. I
+
+## F9870 Gmail Account Recovery Assistance
+- found: 2026-12-31 03:31 | USD 30.0-250.0 fixed | bids: 12
+- skills: Technical Support, Helpdesk, Email Handling, Account Management, Security, Certified Ethical Hacking
+- url: https://www.freelancer.com/projects/account-management/Gmail-Account-Recovery-Assistance-40890574
+- I need assistance recovering access to my personal Gmail account after forgetting my password. Pleas
+
+## F9869 Staffing Associate Recruiters
+- found: 2026-12-31 03:31 | USD 2.0-8.0 hourly | bids: 1
+- skills: Project Management, Human Resources, Recruitment, English Spelling, English Grammar, Time Management
+- url: https://www.freelancer.com/projects/human-resources/Staffing-Associate-Recruiter
+- I need an organized, tech–savvy assistant who can take in day-to-day tasks and keep staffing moving 
 
 ## F9868 Teks Promosi untuk Semua Platform
 - found: 2026-12-31 02:31 | USD 30.0-250.0 fixed | bids: 10
@@ -4542,33 +4560,3 @@ updated: 2026-12-31 02:31 Istanbul
 - skills: Graphic Design, Illustration, Concept Art, Digital Art, Book Cover Design
 - url: https://www.freelancer.com/projects/digital-art/Dark-Sci-Book-Cover-Art
 - I'm seeking a talented artist to create a captivating book cover for my sci-fi novel. The cover shou
-
-## F9111 Custom Drone Software Setup
-- found: 2026-12-28 02:31 | USD 750.0-1500.0 fixed | bids: 30
-- skills: Troubleshooting, Software Architecture, Technical Support, Debugging, Drone Inspection, Drone Piloting
-- url: https://www.freelancer.com/projects/drone-inspection/Custom-Drone-Software-Setup
-- I need an expert to help set up software, test a heavy-lift drone, assembling and wiring the drone. 
-
-## F9110 Ecological Impact Assessment Fieldwork
-- found: 2026-12-28 02:31 | AUD 250.0-750.0 fixed | bids: 0
-- skills: Ecological Consulting, Environmental Assessment
-- url: https://www.freelancer.com/projects/ecological-consulting/Ecological-Impact-Assessment-Fieldwork
-- I need ecology fieldwork completed to assess the environmental impact of a building, housing, or com
-
-## F9109 STAR Business Website Design
-- found: 2026-12-28 02:31 | USD 250.0-750.0 fixed | bids: 117
-- skills: Website Design, Graphic Design, CSS, HTML, UI / User Interface, Web Development
-- url: https://www.freelancer.com/projects/web-design/Business-Website-Design-40886096
-- I need a business website designed to present my company professionally online. The site should have
-
-## F9108 STAR Generate Medium Business Decision-Maker Leads
-- found: 2026-12-28 02:31 | USD 8.0-15.0 hourly | bids: 26
-- skills: Data Entry, Excel, Leads, Web Search, Email Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Generate-Medium-Business-Decision-Maker
-- I need a targeted lead list of business owners and decision-makers at medium-sized companies. Each v
-
-## F9107 Post the replies we write on our brand's X account, 10 minutes a day
-- found: 2026-12-28 02:31 | USD 30.0-75.0 fixed | bids: 21
-- skills: Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-marketing/Post-the-replies-write-our
-- I'm looking for someone to post replies on X for our brand, about 10 minutes a day. We find the post
