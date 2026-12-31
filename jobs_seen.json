@@ -2152,22 +2152,13 @@
 "li:4505371557": 1798650098,
 "li:4505392042": 1798657298,
 "li:4505023138": 1798657298,
-"li:4505370373": 1798671665
+"li:4505370373": 1798671665,
+"li:4505383377": 1798678863
 },
-"counter": 1880,
-"last_run": 1798671665.4331665,
+"counter": 1881,
+"last_run": 1798678863.5242617,
 "initialized": true,
 "sent": [
-{
-"num": "J1581",
-"title": "Retail Product & Marketing Manager",
-"company": "Groupe SEB",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504202554",
-"location": "Sarıyer, Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
 {
 "num": "J1582",
 "title": "Piyano Öğretmeni",
@@ -5156,6 +5147,16 @@
 "url": "https://www.linkedin.com/jobs/view/4505370373",
 "location": "Ankara, Türkiye",
 "t": 1798671665,
+"asian": false
+},
+{
+"num": "J1881",
+"title": "Sales Team Leader (Russian-Speaking)",
+"company": "Naya Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505383377",
+"location": "Kucukcekmece, Istanbul, Türkiye",
+"t": 1798678863,
 "asian": false
 }
 ]

@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 02:01 Istanbul
+updated: 2026-12-31 04:01 Istanbul
+
+## J1881 Sales Team Leader (Russian-Speaking)
+- Naya Clinic | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-31 04:01
+- url: https://www.linkedin.com/jobs/view/4505383377
 
 ## J1880 Senior End Users & Strategic Customers Field Sales Representative
 - Schneider Electric | Ankara, Türkiye | LinkedIn remote | found 2026-12-31 02:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-31 02:01 Istanbul
 ## J1582 Piyano Öğretmeni
 - Öztürk Güzel Sanatlar Akademisi ve Müzik Organizasyonları | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
 - url: https://www.linkedin.com/jobs/view/4503886218
-
-## J1581 Retail Product & Marketing Manager
-- Groupe SEB | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4504202554
