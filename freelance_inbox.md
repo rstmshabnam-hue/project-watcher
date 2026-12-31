@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 21:31 Istanbul
+updated: 2026-12-31 22:31 Istanbul
+
+## F10058 Kostikkostik Project Support
+- found: 2026-12-31 22:31 | USD 15.0-25.0 hourly | bids: 21
+- skills: Project Management, Business Analysis, Agile Development, Documentation, App Development, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/project-management/Kostikkostik-Project-Support
+- I need help with a project called “kostikkostik.” I already have an existing website, app, or docume
+
+## F10057 Configure FortiGate NAT, Policies & VPN
+- found: 2026-12-31 22:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: System Admin, Computer Security, Cisco, Network Administration, Network Security, Network Engineering
+- url: https://www.freelancer.com/projects/system-admin/Configure-FortiGate-NAT-Policies-VPN
+- I need a Fortinet FortiGate firewall configured, including NAT rules for internet access or publishe
+
+## F10056 Fix Postfix Email Issue
+- found: 2026-12-31 22:31 | USD 30.0-250.0 fixed | bids: 21
+- skills: Linux, Troubleshooting, Technical Support, Network Administration, Email Handling, Postfix
+- url: https://www.freelancer.com/projects/linux/Fix-Postfix-Email-Issue
+- I'm looking for an experienced Linux administrator to troubleshoot and correct issues with our Postf
+
+## F10055 STAR Enter 200 Contacts into Excel
+- found: 2026-12-31 22:31 | USD 250.0-750.0 fixed | bids: 31
+- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Enter-Contacts-into-Excel-40891581
+- I need 200 contacts transferred from a PDF or Word document into an Excel spreadsheet. Please captur
+
+## F10054 Grow PrintWithQR Across India
+- found: 2026-12-31 22:31 | INR 600.0-1500.0 fixed | bids: 2
+- skills: Internet Marketing, SEO, Link Building, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/marketing-strategy/Grow-PrintWithQR-Across-India
+- I'm looking for someone who can help promote my website, **PrintWithQR (https://printwithqr.in)**, a
+
+## F10053 HOT STAR need communication engineer to connect terrestrial network data with non terrestrial network e.g. Orbit network. CanadaTronix Automation based on Canada, Toronto ON
+- found: 2026-12-31 22:31 | CAD 250.0-750.0 fixed | bids: 1
+- skills: Wireless, Communications
+- url: https://www.freelancer.com/projects/wireless/need-communication-engineer-connect
+- I need a communication engineer to design a resilient backup communication system connecting terrest
 
 ## F10052 Post Tech Internship on LinkedIn in India
 - found: 2026-12-31 21:31 | EUR 8.0-30.0 fixed | bids: 5
@@ -4314,57 +4350,3 @@ updated: 2026-12-31 21:31 Istanbul
 - skills: Website Design, Graphic Design, CSS, HTML, Frontend Development, SVG
 - url: https://www.freelancer.com/projects/web-design/Home-Inspection-Landing-Page-Design
 - I need a polished, mobile-optimized landing page for a home inspection business, with the primary go
-
-## F9333 Social Media Manager for Udibawa
-- found: 2026-12-28 21:31 | INR 1500.0-12500.0 fixed | bids: 24
-- skills: Graphic Design, Twitter, Facebook Marketing, Creative Writing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-for-Udibawa
-- Job Title Social Media Manager for Online Service Booking Platform (Udibawa) Job Description (Copy-
-
-## F9332 STAR Resolve Card Addition Rejection
-- found: 2026-12-28 21:31 | USD 15.0-25.0 hourly | bids: 51
-- skills: Troubleshooting, Technical Support, Software Development, Web Development, Payment Gateway Integration, API Integration
-- url: https://www.freelancer.com/projects/api-integration/Resolve-Card-Addition-Rejection
-- My card is being rejected when I try to add it to the system. The message says: “Your card is reject
-
-## F9331 Crispy Chicken Recipe Content Writer
-- found: 2026-12-28 21:31 | USD 750.0-1500.0 fixed | bids: 20
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, Food Safety
-- url: https://www.freelancer.com/projects/food-safety/Crispy-Chicken-Recipe-Content-Writer
-- Here's that same crispy chicken recipe, super crunchy like the street stalls: *Ingredients:* - 500g
-
-## F9330 STAR Ecommerce Website for Physical Products
-- found: 2026-12-28 21:31 | USD 750.0-1500.0 fixed | bids: 188
-- skills: Website Design, Graphic Design, eCommerce, HTML, Web Development, Website Optimization
-- url: https://www.freelancer.com/projects/web-design/Ecommerce-Website-for-Physical-Products
-- I need a professional business website designed to sell physical products that require shipping. The
-
-## F9329 Original Character Costume Creation -- 2
-- found: 2026-12-28 21:31 | USD 250.0-750.0 fixed | bids: 27
-- skills: Graphic Design, Fashion Design, Illustration, Product Design, Sewing, Costume Design
-- url: https://www.freelancer.com/projects/costume-design/Original-Character-Costume-Creation-40887368
-- I'm seeking a skilled costume maker to bring an original character design to life. The project invol
-
-## F9328 Original Character Costume Creation
-- found: 2026-12-28 21:31 | USD 250.0-750.0 fixed | bids: 48
-- skills: Graphic Design, Fashion Design, Illustration, Product Design, Sewing, Costume Design
-- url: https://www.freelancer.com/projects/costume-design/Original-Character-Costume-Creation
-- I'm seeking a skilled costume maker to bring an original character design to life. The project invol
-
-## F9327 Buenos Aires Local Assistant
-- found: 2026-12-28 21:31 | USD 8.0-15.0 hourly | bids: 3
-- skills: Project Management, Logistics, Customer Service, Time Management, Administrative Support, Appointment Setting
-- url: https://www.freelancer.com/projects/administrative-support/Buenos-Aires-Local-Assistant
-- I need ongoing help with small local errands and coordination in Buenos Aires, Argentina. This inclu
-
-## F9326 Virtual Expo Booth Sales Specialist -- 2
-- found: 2026-12-28 21:31 | CAD 10.0-30.0 fixed | bids: 7
-- skills: Sales, Marketing, Virtual Assistant, Customer Service, Sales Promotion, Sales Management
-- url: https://www.freelancer.com/projects/sales/Virtual-Expo-Booth-Sales-Specialist-40887374
-- We are hiring sales and marketing professionals to recruit exhibitors for our fully online B2B trade
-
-## F9325 Build Basketball Plays Drill Library
-- found: 2026-12-28 21:31 | USD 30.0-250.0 fixed | bids: 15
-- skills: Training, Software Testing, Sports
-- url: https://www.freelancer.com/projects/sports/Build-Basketball-Plays-Drill-Library
-- Build a Basketball Plays & Drills Library in Athleon Tactics Studio (+ QA and product feedback) Wha
