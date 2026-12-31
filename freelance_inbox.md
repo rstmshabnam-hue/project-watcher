@@ -1,5 +1,17 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 23:31 Istanbul
+updated: 2027-01-01 00:31 Istanbul
+
+## F10067 Grow YouTube Subscribers and Watch Hours
+- found: 2027-01-01 00:31 | USD 30.0-250.0 fixed | bids: 19
+- skills: Internet Marketing, SEO, Link Building, YouTube, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Grow-YouTube-Subscribers-Watch-Hours
+- I am looking for an experienced YouTube Growth Strategist / SEO Specialist to help expand the visibi
+
+## F10066 STAR Design KNX Smart Home System
+- found: 2027-01-01 00:31 | USD 250.0-750.0 fixed | bids: 25
+- skills: Wireless, Electronics, Verilog / VHDL, Electrical Engineering, Building Design, Home Automation
+- url: https://www.freelancer.com/projects/home-automation/Design-KNX-Smart-Home-System
+- I need a complete KNX smart-home system design for a new-build house or apartment. The system should
 
 ## F10065 Website Profil Bisnis Profesional
 - found: 2026-12-31 23:31 | USD 15.0-25.0 hourly | bids: 17
@@ -4278,81 +4290,3 @@ updated: 2026-12-31 23:31 Istanbul
 - skills: Project Management, Risk Management, Time Management, Agile Project Management, Project Planning, Change Management
 - url: https://www.freelancer.com/projects/project-management/Test-Project-Scheduling-App
 - I need a project manager who specializes in project scheduling to test Timebars, my browser-based pr
-
-## F9352 Dietician Recipe Review for Families
-- found: 2026-12-28 23:31 | INR 1500.0-12500.0 fixed | bids: 0
-- skills: Nutrition, Food Safety
-- url: https://www.freelancer.com/projects/nutrition/Dietician-Recipe-Review-for-Families
-- I need a dietician to review a set of recipes intended for families with children, with the goal of 
-
-## F9351 Pennsylvania NDA and IP Terms Review
-- found: 2026-12-28 23:31 | USD 250.0-750.0 fixed | bids: 6
-- skills: Legal, Contracts, Legal Research, Legal Writing, Startup Consulting, Corporate Law
-- url: https://www.freelancer.com/projects/contract-management/Pennsylvania-NDA-Terms-Review
-- I need a Pennsylvania-licensed startup attorney to review and refine a fixed-fee NDA and interim IP 
-
-## F9350 Remote Writing Job Research
-- found: 2026-12-28 23:31 | EUR 12.0-18.0 hourly | bids: 18
-- skills: Copywriting, Research, Editing, Content Writing, Content Strategy, Writing
-- url: https://www.freelancer.com/projects/writing/Remote-Writing-Job-Research
-- I need worldwide research into remote writing and editing opportunities, with direct application lin
-
-## F9349 HOT STAR Fix Sonos Speaker Grouping Issue
-- found: 2026-12-28 23:31 | GBP 250.0-750.0 fixed | bids: 0
-- skills: Audio Services, Customer Support, Troubleshooting, Technical Support, Home Automation, Technical Documentation
-- url: https://www.freelancer.com/projects/troubleshooting/Fix-Sonos-Speaker-Grouping-Issue
-- I'm seeking help to resolve a problem with my Sonos system. Here are the details: - Issue: Two spe
-
-## F9348 Instagram DM setter with voice notes (desktop)
-- found: 2026-12-28 23:31 | USD 30.0-250.0 fixed | bids: 14
-- skills: Virtual Assistant, Social Media Marketing, Social Media Management, Instagram Marketing, Audio Editing
-- url: https://www.freelancer.com/projects/audio-editing/Instagram-setter-with-voice-notes
-- I need a person to send welcome messages to my Instagram followers. You send 50 messages a day, abou
-
-## F9347 Legal Journal Paper Writing
-- found: 2026-12-28 23:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Legal, Legal Research, Research Writing, Legal Writing, Academic Writing, Legal Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Legal-Journal-Paper-Writing
-- I need a legal paper written in my name for publication in a reputable journal. The paper should foc
-
-## F9346 Legal Journal Paper Writing -- 2
-- found: 2026-12-28 23:31 | INR 600.0-1500.0 fixed | bids: 4
-- skills: Legal, Legal Research, Research Writing, Legal Writing, Academic Writing, Legal Analysis
-- url: https://www.freelancer.com/projects/academic-writing/Legal-Journal-Paper-Writing-40887495
-- I need a legal paper written in my name for publication in a reputable journal. The paper should foc
-
-## F9345 STAR Migrate Reckon Data to MYOB
-- found: 2026-12-28 23:31 | AUD 250.0-750.0 fixed | bids: 60
-- skills: Data Processing, Accounting, Excel, Intuit QuickBooks, Xero, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Migrate-Reckon-Data-MYOB
-- I need my Reckon Accounts Hosted file fully migrated into MYOB Business. This includes everything, i
-
-## F9344 Local SEO Backlinks for Google Rankings
-- found: 2026-12-28 23:31 | USD 250.0-750.0 fixed | bids: 74
-- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Digital Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-Backlinks-for-Google
-- I need high-quality, relevant backlinks to help my website rank higher on Google for local keywords 
-
-## F9343 Finalize Meta Ads eBook Campaign
-- found: 2026-12-28 23:31 | USD 10.0-30.0 fixed | bids: 36
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Advertising, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/ebook-design/Finalize-Meta-Ads-eBook-Campaign
-- We are seeking an experienced Meta Ads specialist to assist with the final technical verification an
-
-## F9342 STAR Export Spreadsheet Data to Template
-- found: 2026-12-28 23:31 | USD 250.0-750.0 fixed | bids: 101
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Automation
-- url: https://www.freelancer.com/projects/data-management/Export-Spreadsheet-Data-Template
-- I need assistance exporting data from a spreadsheet into an Excel or Google Sheets template. Requi
-
-## F9341 Pop/R&B Song Production
-- found: 2026-12-28 23:31 | USD 30.0-250.0 fixed | bids: 30
-- skills: Graphic Design, Audio Services, Music, Audio Production, Audio Editing, Audio Engineering
-- url: https://www.freelancer.com/projects/music-production/Pop-Song-Production-40887457
-- I have used ai to put my lyrics into a song format. I am looking for professional help to create a s
-
-## F9340 Wireless Pump Protection System Design
-- found: 2026-12-28 23:31 | INR 600.0-1500.0 fixed | bids: 1
-- skills: C Programming, Wireless, Engineering, Automotive, Embedded Software, Human Sciences
-- url: https://www.freelancer.com/projects/lora/Wireless-Pump-Protection-System-Design
-- Custom 800-Metre Wireless Water Pump Protection System – ESP32, LoRa & IoT Engineer Required Projec
