@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 10:31 Istanbul
+updated: 2026-12-31 11:31 Istanbul
+
+## F9958 Pre-employment vetting in Shijiazhuang, Hebei
+- found: 2026-12-31 11:31 | USD 20.0-50.0 fixed | bids: 1
+- skills: Photography, Data Processing, Data Entry, Research, Compliance, Data Analysis
+- url: https://www.freelancer.com/projects/data-entry/Pre-employment-vetting-Shijiazhuang
+- I need a reliable freelancer for a document verification task. Requirements: - Verify the accuracy a
+
+## F9957 Meesho & JioMart Promotion Articles
+- found: 2026-12-31 11:31 | INR 1500.0-12500.0 fixed | bids: 27
+- skills: Copywriting, Blog, PDF, Article Writing, Word, Content Writing
+- url: https://www.freelancer.com/projects/blog-writing/Meesho-JioMart-Promotion-Articles
+- I need engaging product promotion articles for Meesho and JioMart that are designed to bring more vi
+
+## F9956 5 minute survey for Australian business owners, $15
+- found: 2026-12-31 11:31 | AUD 15.0-16.0 fixed | bids: 0
+- skills: Market Research, Business Management
+- url: https://www.freelancer.com/projects/market-research/minute-survey-for-Australian-business
+- Do you run your own business in Australia? Fill in a 5 minute survey about how you get sales. It pay
+
+## F9955 ECM Modification Software Development
+- found: 2026-12-31 11:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Python, C# Programming, Software Architecture, Automotive, C++ Programming, Software Development
+- url: https://www.freelancer.com/projects/automotive/ECM-Modification-Software-Development
+- I'm seeking an experienced developer to create software that modifies ECM files for agricultural and
+
+## F9954 Enter logo desine
+- found: 2026-12-31 11:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: PDF, Copy Typing, Data Cleansing, Data Collection, Data Management, Data Annotation
+- url: https://www.freelancer.com/projects/data-management/Enter-logo-desine
+- I need customer contact details entered accurately from paper documents or handwritten notes into a 
+
+## F9953 STAR Comparar Tablas Excel Grandes -- 2
+- found: 2026-12-31 11:31 | EUR 30.0-250.0 fixed | bids: 35
+- skills: Data Processing, Data Entry, Excel, Data Visualization, Data Analysis, Data Management
+- url: https://www.freelancer.com/projects/data-processing/Comparar-Tablas-Excel-Grandes
+- Tengo dos hojas de Excel de más de 5 000 registros cada una y ambas incluyen una columna de identifi
+
+## F9952 US Company Setup for Nonresident -- 2
+- found: 2026-12-31 11:31 | USD 30.0-250.0 fixed | bids: 1
+- skills: Market Research, Tax Compliance, Business Strategy, Startup Consulting, Business Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/business-consultant/Company-Setup-for-Nonresident
+- I need guidance and end-to-end support to register a company in the United States as a non-citizen. 
+
+## F9951 SEO, AEO, GEO & SXO Expert Needed to Optimise Redesigned B2B Technology Website
+- found: 2026-12-31 11:31 | INR 37500.0-75000.0 fixed | bids: 59
+- skills: Website Design, Internet Marketing, SEO, Link Building, Conversion Rate Optimization, Content Marketing
+- url: https://www.freelancer.com/projects/content-strategy/SEO-AEO-GEO-SXO-Expert
+- We are looking for an experienced SEO, AEO, GEO and SXO specialist to improve the search visibility,
 
 ## F9950 STAR Business Website for Enquiries
 - found: 2026-12-31 10:31 | USD 15.0-25.0 hourly | bids: 192
@@ -4638,75 +4686,3 @@ updated: 2026-12-31 10:31 Istanbul
 - skills: Data Entry, PDF, Web Search, Sourcing
 - url: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Sardinian-Training
 - Summary We are looking for native Sardinian speakers or experienced document sourcing specialists t
-
-## F9177 Skincare And serums
-- found: 2026-12-28 10:32 | INR 750.0-1250.0 hourly | bids: 40
-- skills: Copywriting, Branding, Advertising, Slogans, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/social-media-marketing/Skincare-And-serums
-- I need original, easy-to-understand copywriting for a skincare brand, focused first on serums and tr
-
-## F9176 Teen Mental Health Article Writing
-- found: 2026-12-28 10:32 | INR 1500.0-12500.0 fixed | bids: 27
-- skills: Copywriting, Proofreading, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writing-40886504
-- I need engaging mental health awareness articles written for teenagers in a friendly and conversatio
-
-## F9175 US Payroll Tax Filing Support
-- found: 2026-12-28 10:32 | INR 1500.0-12500.0 fixed | bids: 2
-- skills: Accounting, Payroll, Tax Compliance, US Taxation, Tax Preparation
-- url: https://www.freelancer.com/projects/payroll/Payroll-Tax-Filing-Support
-- I need short-term support over the next 10 to 15 days for US payroll tax compliance for one business
-
-## F9174 NGO Website Content Writing - 28/12/2026 02:14 EST
-- found: 2026-12-28 10:32 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Copywriting, Ghostwriting, Article Writing, Content Writing, SEO Writing, Content Creation
-- url: https://www.freelancer.com/projects/article-writing/NGO-Website-Content-Writing-EST
-- I need clear, compelling website copy for my NGO that communicates our purpose, work, and impact to 
-
-## F9173 STAR Car Detailing CRM Development
-- found: 2026-12-28 10:32 | INR 12500.0-37500.0 fixed | bids: 114
-- skills: Python, Django, Inventory Management, PostgreSQL, Software Development, Web Development
-- url: https://www.freelancer.com/projects/web-development/Car-Detailing-CRM-Development
-- We need a web-based CRM for a car detailing business. It should manage customers, vehicles, bookings
-
-## F9172 STAR Excel DD/MM/YYYY Date Validation
-- found: 2026-12-28 10:32 | INR 750.0-1250.0 hourly | bids: 26
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/data-entry/Excel-YYYY-Date-Validation
-- I need an Excel date validation setup that only accepts dates entered in the DD/MM/YYYY format (for 
-
-## F9171 STAR Convert PDF Tables to Excel
-- found: 2026-12-28 10:32 | INR 600.0-1500.0 fixed | bids: 9
-- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-management/Convert-PDF-Tables-Excel-40886510
-- I need text-based PDF tables converted accurately into an Excel workbook. The tables can be selected
-
-## F9170 Drive Salon App Bookings
-- found: 2026-12-28 10:32 | INR 1500.0-12500.0 fixed | bids: 25
-- skills: Internet Marketing, SEO, Google Adwords, Marketing, Advertising, Social Media Marketing
-- url: https://www.freelancer.com/projects/google-ads/Drive-Salon-App-Bookings
-- I need a performance marketing strategist for meta & google performance marketing ads focused on inc
-
-## F9169 Document Sourcing- Bodo (AI Training Project)_3
-- found: 2026-12-28 10:32 | USD 10.0-30.0 fixed | bids: 6
-- skills: Data Entry, PDF, Data Mining, Internet Research, Sourcing, Data Collection
-- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Bodo-Training-Project
-- Summary We are looking for native Bodo speakers or experienced document sourcing specialists to col
-
-## F9168 Need someone to get a one month Facebook free Meta one Maxmaxtrial and speak to meta support
-- found: 2026-12-28 10:32 | USD 250.0-750.0 fixed | bids: 13
-- skills: Instagram, Social Media Management
-- url: https://www.freelancer.com/projects/instagram/Need-someone-get-one-month
-- I am looking for someone to get a Facebook Meta one max free one month trial and speak to Meta suppo
-
-## F9167 Document Sourcing- Santali (AI Training Project)_3
-- found: 2026-12-28 10:32 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Entry, Research, Data Mining, Sourcing, Data Collection
-- url: https://www.freelancer.com/projects/data-collection/Document-Sourcing-Santali-Training
-- Summary We are looking for native Santali speakers or experienced document sourcing specialists to 
-
-## F9166 Document Sourcing- Tongan (AI Training Project)_3
-- found: 2026-12-28 10:32 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Entry, Web Search, Sourcing
-- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Tongan-Training
-- Summary We are looking for native Tongan speakers or experienced document sourcing specialists to c
