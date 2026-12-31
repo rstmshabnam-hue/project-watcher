@@ -1,5 +1,47 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 04:31 Istanbul
+updated: 2026-12-31 05:31 Istanbul
+
+## F9888 HOT STAR Submit Accounting Business Report
+- found: 2026-12-31 05:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Accounting, Excel, Report Writing, Finance, Business Analysis, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Submit-Accounting-Business-Report
+- I need an accounting-related business document or report finalized and submitted. Please ensure the 
+
+## F9887 STAR Setup Gmail Bisnis untuk Lead
+- found: 2026-12-31 05:31 | USD 15.0-25.0 hourly | bids: 7
+- skills: Data Entry, Excel, Web Search, HTML, Email Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/email-marketing/Setup-Gmail-Bisnis-untuk-Lead
+- Saya ingin menyiapkan Gmail bisnis yang membantu saya mendapatkan calon pelanggan baru dari pengunju
+
+## F9886 Conversion-Focused Website Blog Posts
+- found: 2026-12-31 05:31 | USD 10.0-30.0 fixed | bids: 40
+- skills: Copywriting, Blog, Article Writing, Content Writing, Blog Writing, SEO Writing
+- url: https://www.freelancer.com/projects/blog-writing/Conversion-Focused-Website-Blog-Posts
+- I need engaging blog posts for my website that encourage people new to my product or service to make
+
+## F9885 Social Ads for Global Freelance Platform -- 2
+- found: 2026-12-31 05:31 | USD 15.0-25.0 hourly | bids: 20
+- skills: Copywriting, Internet Marketing, Sales, Branding, Advertising, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Social-Ads-for-Global-Freelance
+- I need compelling marketing text and ads based on these core messages: - Connecting 91M+ profession
+
+## F9884 Build 30 Singapore Local Citations
+- found: 2026-12-31 05:31 | SGD 12.0-30.0 fixed | bids: 11
+- skills: Internet Marketing, SEO, Link Building, Marketing, Website Management, Content Writing
+- url: https://www.freelancer.com/projects/digital-marketing/Build-Singapore-Local-Citations
+- I need 30 Singapore-local business citations created for one client business on well-known local dir
+
+## F9883 STAR Extract PDF Products to Excel
+- found: 2026-12-31 05:31 | INR 12500.0-37500.0 fixed | bids: 30
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Extract-PDF-Products-Excel-40890639
+- I need product details extracted from a PDF and delivered in an Excel spreadsheet. Please capture th
+
+## F9882 Recover Gmail With Email Address
+- found: 2026-12-31 05:31 | USD 30.0-250.0 fixed | bids: 2
+- skills: Customer Support, Technical Support, Data Recovery, Privacy Compliance
+- url: https://www.freelancer.com/projects/data-recovery/Recover-Gmail-With-Email-Address
+- I need help recovering access to a Gmail account. The recovery phone number or email is no longer av
 
 ## F9881 Research Lead, PhD in Yoga or Ayurveda (India, remote)
 - found: 2026-12-31 04:31 | INR 750.0-1250.0 hourly | bids: 1
@@ -4536,45 +4578,3 @@ updated: 2026-12-31 04:31 Istanbul
 - skills: Data Processing, Web Development, API, Data Analysis
 - url: https://www.freelancer.com/projects/data-analysis/Build-Broker-Statement-Import-Tool
 - I'm building a website that works out investors' real returns. I need testers WHO HAVE THEIR OWN ACC
-
-## F9125 Modern Presentation Organizer
-- found: 2026-12-28 04:31 | USD 250.0-750.0 fixed | bids: 46
-- skills: Graphic Design, Powerpoint, Presentations, Adobe Illustrator, Adobe Creative Suite, Adobe Photoshop
-- url: https://www.freelancer.com/projects/adobe-creative-suite/Modern-Presentation-Organizer
-- I need assistance organizing a PowerPoint presentation for a student/general audience. The goal is t
-
-## F9124 Remote Eyewear Affiliate Promoters Wanted
-- found: 2026-12-28 04:31 | AUD 10.0-30.0 fixed | bids: 0
-- skills: Internet Marketing, Sales, Advertising, Affiliate Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-creation/Remote-Eyewear-Affiliate-Promoters
-- WANT TO EARN EXTRA INCOME FROM HOME? Turn your social media skills into extra cash! Australia & Ne
-
-## F9123 Travel Photo Editing for Instagram
-- found: 2026-12-28 04:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Photography, Photoshop, Photo Editing, Adobe Lightroom, Visual Design
-- url: https://www.freelancer.com/projects/visual-design/Travel-Photo-Editing-for-Instagram
-- I need a skilled photo editor to enhance my travel landscape photos. The goal is to make them bright
-
-## F9122 Publisher Controller 10 -- 4
-- found: 2026-12-28 04:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Project Management, Technical Writing, Editing, Ghostwriting, Research Writing, Project Scheduling
-- url: https://www.freelancer.com/projects/ghostwriting/Publisher-Controller
-- Greetings Freelancer, I am coordinating a client project that will expand across multiple regional 
-
-## F9121 Edgy Parody Song Vocalist - 27/12/2026 20:04 EST
-- found: 2026-12-28 04:31 | USD 30.0-250.0 fixed | bids: 2
-- skills: Audio Services, Music, Voice Talent, Audio Production, Comedy Writing, Audio Engineering
-- url: https://www.freelancer.com/projects/audio-engineering/Edgy-Parody-Song-Vocalist-EST
-- I'm seeking a talented female singer for an edgy parody of "My Boyfriend's Back" by The Angels. Re
-
-## F9120 STAR Integración Shopify-SYSCOM en Tiempo Real
-- found: 2026-12-28 04:31 | USD 30.0-250.0 fixed | bids: 89
-- skills: Inventory Management, Product Management, Shopify, Web Development, API, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Integraci-Shopify-SYSCOM-Tiempo-Real
-- Necesito desarrollar una app en español que conecte mi tienda Shopify con la API de SYSCOM, con resp
-
-## F9119 STAR Twilio Toll-Free SMS Resubmission
-- found: 2026-12-28 04:31 | CAD 10.0-30.0 fixed | bids: 36
-- skills: Project Management, Customer Support, Business Analysis, Compliance, Web Development, API
-- url: https://www.freelancer.com/projects/twilio/Twilio-Toll-Free-SMS-Resubmission
-- 1- I have two Canadian toll-free numbers on Twilio (one English, one French). Both texting verificat
