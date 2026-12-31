@@ -1,5 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 16:01 Istanbul
+updated: 2026-12-31 18:01 Istanbul
+
+## J1902 Freelance Translator
+- TercümEvi | Greater Istanbul | LinkedIn | found 2026-12-31 18:01
+- url: https://www.linkedin.com/jobs/view/4505738852
+
+## J1901 Araştırmacı (Asian side)
+- Enstitü Sosyal | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-31 18:01
+- url: https://www.linkedin.com/jobs/view/4505734357
+
+## J1900 Pizza Chef De Part
+- MOTTİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 18:01
+- url: https://www.linkedin.com/jobs/view/4505739903
+
+## J1899 tersane personeli (Asian side)
+- KALAYCI DENİZCİLİK | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-31 18:01
+- url: https://www.linkedin.com/jobs/view/4505720666
+
+## J1898 Eşarp Varyantçısı
+- Zerafetim Eşarp | Istanbul, Türkiye | LinkedIn | found 2026-12-31 18:01
+- url: https://www.linkedin.com/jobs/view/4505760010
+
+## J1897 Business Development Manager
+- Reform Sports ® | Istanbul, Türkiye | LinkedIn | found 2026-12-31 18:01
+- url: https://www.linkedin.com/jobs/view/4507571838
 
 ## J1896 Acente Açılış ve Süreç Operasyon Uzmanı (Asian side)
 - Viennalife | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-31 16:01
@@ -1176,27 +1200,3 @@ updated: 2026-12-31 16:01 Istanbul
 ## J1603 Digital Marketing Specialist (Asian side)
 - Mükellef | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
 - url: https://www.linkedin.com/jobs/view/4504210273
-
-## J1602 E-Ticaret ve Dijital Pazarlama Yöneticisi
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4504200931
-
-## J1601 E-Commerce & Digital Marketing Specialist
-- Nethouse | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4504212622
-
-## J1600 Performans ve Dijital Pazarlama Uzmanı
-- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4504219128
-
-## J1599 International Sales Executive (English Speaking)
-- DCI - Dental Center International | Antalya, Antalya, Türkiye | LinkedIn remote | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4503893926
-
-## J1598 Portuguese - Speaking International Sales Consultant
-- ESTECAPELLI | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4504217402
-
-## J1597 Fransızca Konuşan Dış Ticaret
-- Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4506179650
