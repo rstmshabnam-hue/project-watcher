@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 09:31 Istanbul
+updated: 2026-12-31 10:31 Istanbul
+
+## F9950 STAR Business Website for Enquiries
+- found: 2026-12-31 10:31 | USD 15.0-25.0 hourly | bids: 192
+- skills: Website Design, Graphic Design, HTML, Web Development, Website Optimization, Content Management System (CMS)
+- url: https://www.freelancer.com/projects/web-design/Business-Website-for-Enquiries
+- I need a professional business website that showcases what I do and encourages potential customers t
+
+## F9949 Realistic Nude Sketch -- 2
+- found: 2026-12-31 10:31 | USD 30.0-250.0 fixed | bids: 35
+- skills: Fashion Design, Illustration, Caricature & Cartoons, Visual Arts, Art Consulting, 2D Drawing
+- url: https://www.freelancer.com/projects/fashion-design/Realistic-Nude-Sketch
+- I need an artist to create a realistic nude sketch. The sketch should be done in pencil. Can be done
+
+## F9948 Redesign Executive Prequalification Deck
+- found: 2026-12-31 10:31 | INR 600.0-1000.0 fixed | bids: 27
+- skills: Graphic Design, Powerpoint, Typography, Adobe InDesign, Corporate Identity, Brochure Design
+- url: https://www.freelancer.com/projects/visual-design/Redesign-Executive-Prequalification-Deck
+- I need an existing prequalification document redesigned into a polished, executive-ready presentatio
+
+## F9947 Teen Mental Health Article Writing
+- found: 2026-12-31 10:31 | INR 600.0-1500.0 fixed | bids: 33
+- skills: Copywriting, Research, Editing, Ghostwriting, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/creative-writing/Teen-Mental-Health-Article-Writing-40890941
+- I need an engaging, age-appropriate article written for teenagers about common mental health challen
+
+## F9946 International Education Sales Executive Needed
+- found: 2026-12-31 10:31 | INR 12500.0-37500.0 fixed | bids: 1
+- skills: Sales, Communications, Sales Promotion, Sales Account Management, Sales Management, Lead Generation
+- url: https://www.freelancer.com/projects/sales/International-Education-Sales-Executive
+- # Freelance International Sales Executive – Learning Hooman | Unlimited Earning Potential ### Turn 
+
+## F9945 Permanent Embroidery Digitizer Needed
+- found: 2026-12-31 10:31 | INR 1000.0-2000.0 fixed | bids: 2
+- skills: Graphic Design, Photoshop, Photoshop Design, T-Shirts, Pattern Making, Sewing
+- url: https://www.freelancer.com/projects/embroidery/Permanent-Embroidery-Digitizer-Needed
+- I need an experienced embroidery digitizer for ongoing, permanent work. Most projects will involve d
+
+## F9944 Skincare Tips for Young Adults
+- found: 2026-12-31 10:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Article Writing, Nutrition, Personal Development, Content Writing, Blog Writing, Health Plans Digitization
+- url: https://www.freelancer.com/projects/article-writing/Skincare-Tips-for-Young-Adults
+- I need clear, practical skincare and healthy-skin tips created for teenagers and young adults. The c
+
+## F9943 Wikipedia Page Creation for Notable Individual
+- found: 2026-12-31 10:31 | USD 15.0-25.0 hourly | bids: 6
+- skills: Research, Proofreading, Editing, Article Writing, Article Rewriting, WIKI
+- url: https://www.freelancer.com/projects/article-rewriting/Wikipedia-Page-Creation-for-Notable-40890966
+- I need a skilled Wikipedia editor to create a page about a notable person. The subject has significa
+
+## F9942 Google & Meta Ads for Tire Repair
+- found: 2026-12-31 10:31 | INR 12500.0-37500.0 fixed | bids: 58
+- skills: Internet Marketing, SEO, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Meta-Ads-for-Tire
+- I need Google Ads and Meta Ads campaigns for my tire repair company, targeting customers in Ajman an
+
+## F9941 Bilingual SaaS Email Platform Copywriter
+- found: 2026-12-31 10:31 | USD 10.0-30.0 fixed | bids: 9
+- skills: Copywriting, SEO, Marketing, Technical Writing, Ghostwriting, Email Marketing
+- url: https://www.freelancer.com/projects/b2b-marketing/Bilingual-SaaS-Email-Platform-Copywriter
+- We are looking for an experienced B2B SaaS & Technical Copywriter to craft persuasive, developer-fri
 
 ## F9940 Veterinary Content Writing Support
 - found: 2026-12-31 09:31 | INR 750.0-1250.0 hourly | bids: 23
@@ -4650,57 +4710,3 @@ updated: 2026-12-31 09:31 Istanbul
 - skills: Data Entry, Web Search, Sourcing
 - url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Tongan-Training
 - Summary We are looking for native Tongan speakers or experienced document sourcing specialists to c
-
-## F9165 New York Pre-Employment Vetting
-- found: 2026-12-28 09:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Website Design, Graphic Design, Photography, Data Processing, Photo Editing, Business Card Design
-- url: https://www.freelancer.com/projects/photography/New-York-Pre-Employment-Vetting
-- Requirements: 1-7-8 Geo tagged site visit pictures with signage visible(internal and external) 2- V
-
-## F9164 Annotate Industrial Parts Images
-- found: 2026-12-28 09:31 | INR 12500.0-37500.0 fixed | bids: 24
-- skills: Artificial Intelligence, Image Processing, Computer Vision, Deep Learning, Image Recognition, Image Analysis
-- url: https://www.freelancer.com/projects/artificial-intelligence/Annotate-Industrial-Parts-Images
-- I need industrial or machine parts identified and marked in product images. Draw accurate bounding b
-
-## F9163 HOT STAR Build Authority With Media Backlinks
-- found: 2026-12-28 09:31 | USD 15.0-25.0 hourly | bids: 2
-- skills: Offline Conversion Facebook API Integration, Office Add-ins
-- url: https://www.freelancer.com/projects/office-add-ins/Build-Authority-With-Media-Backlinks
-- I need an off-page SEO strategy focused on building website authority through quality backlinks. Th
-
-## F9162 Writing and Rewriting Support
-- found: 2026-12-28 09:31 | INR 750.0-1250.0 hourly | bids: 39
-- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
-- url: https://www.freelancer.com/projects/article-writing/Writing-Rewriting-Support
-- I need help writing or rewriting content to make it clear, polished, and ready to use. I will provid
-
-## F9161 Heritage Saree Brand Social Media Strategy
-- found: 2026-12-28 09:31 | INR 400.0-750.0 hourly | bids: 16
-- skills: Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/content-creation/Heritage-Saree-Brand-Social-Media
-- I'm launching a premium heritage saree brand and need a social media strategist to build brand aware
-
-## F9160 Heritage Saree Brand Social Media Strategy -- 2
-- found: 2026-12-28 09:31 | INR 400.0-750.0 hourly | bids: 19
-- skills: Twitter, Facebook Marketing, Content Writing, Social Media Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/content-creation/Heritage-Saree-Brand-Social-Media-40886447
-- I'm launching a premium heritage saree brand and need a social media strategist to build brand aware
-
-## F9159 Instagram Outreach for Fitness Creators -- 2
-- found: 2026-12-28 09:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Internet Marketing, Twitter, Facebook Marketing, Social Media Marketing, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/instagram-marketing/Instagram-Outreach-for-Fitness-Creators-40886457
-- I’m expanding my Creator Monetization Agency and need remote Instagram DM outreach assistants to con
-
-## F9158 Recruit Spanish Voice Recording Participants
-- found: 2026-12-28 09:31 | USD 15.0-25.0 hourly | bids: 1
-- skills: Audio Services, Recruitment
-- url: https://www.freelancer.com/projects/recruitment/Recruit-Spanish-Voice-Recording
-- We are looking for freelancers based in Spain to help us recruit native speakers of Spanish from Spa
-
-## F9157 STAR Claude Beauty Content Automation
-- found: 2026-12-28 09:31 | INR 12500.0-37500.0 fixed | bids: 66
-- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Content Strategy, AI Chatbot Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Claude-Beauty-Content-Automation
-- I need a Claude automation setup to streamline marketing content creation for my beauty business, wi
