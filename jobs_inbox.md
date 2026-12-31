@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 22:01 Istanbul
+updated: 2027-01-01 00:01 Istanbul
+
+## J1913 Pazar Geliştirme Kıdemli Uzmanı
+- AGT Ağaç Sanayi ve Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn remote | found 2027-01-01 00:01
+- url: https://www.linkedin.com/jobs/view/4505740734
+
+## J1912 BD TL Turkey-META, Istanbul
+- Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2027-01-01 00:01
+- url: https://www.linkedin.com/jobs/view/4506716091
+
+## J1911 Account Manager, Interventional Cardiology - Ankara
+- Boston Scientific | Ankara, Ankara, Türkiye | LinkedIn remote | found 2027-01-01 00:01
+- url: https://www.linkedin.com/jobs/view/4507591608
+
+## J1910 GenAI Business Development Manager-Turkey
+- Alibaba Cloud | İstanbul, Türkiye | LinkedIn remote | found 2027-01-01 00:01
+- url: https://www.linkedin.com/jobs/view/4506721275
 
 ## J1909 İhracat Satış Temsilcisi
 - Mega Basım / Mega Print | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-31 22:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-31 22:01 Istanbul
 ## J1614 Medical Sales Representative
 - Promed Clinic | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 08:01
 - url: https://www.linkedin.com/jobs/view/4504220809
-
-## J1613 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 06:00
-- url: https://www.linkedin.com/jobs/view/4504233091
-
-## J1612 Sales Manager
-- idenfit | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-25 04:00
-- url: https://www.linkedin.com/jobs/view/4503880806
-
-## J1611 Business Development Manager
-- Limo Miami | Türkiye | LinkedIn remote | found 2026-12-25 00:01
-- url: https://www.linkedin.com/jobs/view/4505205487
-
-## J1610 İnşaat Proje Müdürü
-- RAFİNE Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 00:01
-- url: https://www.linkedin.com/jobs/view/4503889537
