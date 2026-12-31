@@ -1,5 +1,77 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 17:31 Istanbul
+updated: 2026-12-31 18:31 Istanbul
+
+## F10029 Recreate 4-Bit CircuitVerse Arithmetic Circuit
+- found: 2026-12-31 18:31 | INR 600.0-1500.0 fixed | bids: 4
+- skills: Engineering, Electronics, Verilog / VHDL, Electrical Engineering, Circuit Design, Digital Electronics
+- url: https://www.freelancer.com/projects/signal-processing/Recreate-Bit-CircuitVerse-Arithmetic
+- I need someone to recreate a **4-bit Arithmetic Circuit** in CircuitVerse based on the two reference
+
+## F10028 Cemetery Grave Photography Needed
+- found: 2026-12-31 18:31 | EUR 8.0-30.0 fixed | bids: 0
+- skills: Photography, Courier Errands
+- url: https://www.freelancer.com/projects/photography/Cemetery-Grave-Photography-Needed
+- I need clear photographs of a few graves at a cemetery. I can provide the exact grave locations or p
+
+## F10027 School Sales Partner (Commission 30%) – Animated Lessons for CBSE/AP Schools, Telangana & Andhra Pradesh
+- found: 2026-12-31 18:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Sales, eLearning, Lead Generation, B2B Marketing, Business Development
+- url: https://www.freelancer.com/projects/sales/School-Sales-Partner-Commission-Animated
+- This is a SALES role, not a development role. Developers, please do not bid. Tweenora (tweenora.com
+
+## F10026 Post Single Intern Jobs on LinkedIn (India, Remote, Simple Copy-Paste Task)
+- found: 2026-12-31 18:31 | EUR 8.0-30.0 fixed | bids: 8
+- skills: Human Resources, Recruitment, Odd Jobs, Linkedin, Social Media Marketing, Local Job
+- url: https://www.freelancer.com/projects/linkedin/Post-Single-Intern-Jobs-LinkedIn
+- We're an early-stage startup hiring unpaid, remote [Role] interns in India. This is a small, simple 
+
+## F10025 Memoir Clarity & Flow Editor
+- found: 2026-12-31 18:31 | USD 250.0-750.0 fixed | bids: 29
+- skills: Proofreading, Editing, Research Writing, Creative Writing, Content Writing, Writing
+- url: https://www.freelancer.com/projects/content-development/Memoir-Clarity-Flow-Editor-40891395
+- To be memoir clarity and flow editor
+
+## F10024 STAR Step-by-Step Work Instructions
+- found: 2026-12-31 18:31 | INR 750.0-1250.0 hourly | bids: 6
+- skills: Copywriting, Data Processing, Data Entry, Excel, Typing
+- url: https://www.freelancer.com/projects/data-entry/Step-Step-Work-Instructions
+- I need clear, easy-to-follow step-by-step instructions for a work process. The guide will be used by
+
+## F10023 Write Clear Office Job Descriptions
+- found: 2026-12-31 18:31 | GBP 250.0-750.0 fixed | bids: 36
+- skills: Copywriting, Technical Writing, Editing, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/writing/Write-Clear-Office-Job-Descriptions
+- I need well-written job descriptions for office and administrative roles that clearly explain each p
+
+## F10022 Emotional Drama Scriptwriting
+- found: 2026-12-31 18:31 | GBP 250.0-750.0 fixed | bids: 2
+- skills: Proofreading, Editing, Ghostwriting, Fiction, Screenwriting, Creative Writing
+- url: https://www.freelancer.com/projects/script-writing/Emotional-Drama-Scriptwriting
+- I need a compelling film or short story script centered on a drama or emotional story. The narrative
+
+## F10021 Google Ads and Shopify SEO Growth
+- found: 2026-12-31 18:31 | USD 30.0-250.0 fixed | bids: 49
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Shopify, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Google-Ads-Shopify-SEO-Growth
+- I need to increase sales from my Shopify store through a focused combination of Google Ads and Shopi
+
+## F10020 Google Ads Leads for IT Services
+- found: 2026-12-31 18:31 | USD 15.0-25.0 hourly | bids: 62
+- skills: Internet Marketing, Marketing, Advertising, Keyword Research, Lead Generation
+- url: https://www.freelancer.com/projects/advertising/Google-Ads-Leads-for-Services
+- I need a Google Ads lead generation campaign for my IT or software services business. The campaign s
+
+## F10019 HOT STAR Commission-Based SaaS Sales Partner
+- found: 2026-12-31 18:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Internet Marketing, Sales, Google Adwords, Marketing, Sales Management, SaaS
+- url: https://www.freelancer.com/projects/saas/Commission-Based-SaaS-Sales-Partner-40891388
+- Commission-only sales partner for Selvi, an AI assistant app (25% of every payment for 12 months). 
+
+## F10018 Ghostwriter for a Grand Strategy Book on International Relations
+- found: 2026-12-31 18:31 | CAD 15.0-25.0 hourly | bids: 20
+- skills: Research, Editing, Ghostwriting, eBooks, Research Writing, Book Writing
+- url: https://www.freelancer.com/projects/writing/Ghostwriter-for-Grand-Strategy-Book
+- I need an experienced English-language ghostwriter to turn my ideas and outline into a polished prac
 
 ## F10017 Business Publication Content Writing
 - found: 2026-12-31 17:31 | USD 2.0-8.0 hourly | bids: 45
@@ -4380,81 +4452,3 @@ updated: 2026-12-31 17:31 Istanbul
 - skills: Project Management, App Development, AI Chatbot, AI Development, AI Integration, AI Automation
 - url: https://www.freelancer.com/projects/ai-app-development/Powered-Task-Management-App
 - I need a complete project plan and a functional app created with AI for managing work, bookings, or 
-
-## F9287 Engaging Insurance Deck for Women
-- found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Graphic Design, Copywriting, Powerpoint, Insurance, Ghostwriting, Content Writing
-- url: https://www.freelancer.com/projects/insurance/Engaging-Insurance-Deck-for-Women
-- I need a compelling PowerPoint presentation tailored for an insurance broker targeting married women
-
-## F9286 Pelatihan Neraca Keuangan Bisnis -- 2
-- found: 2026-12-28 17:32 | USD 15.0-25.0 hourly | bids: 0
-- skills: Accounting, Business Analysis, Financial Analysis, Financial Planning, Financial Modeling, Financial Accounting
-- url: https://www.freelancer.com/projects/accounting/Pelatihan-Neraca-Keuangan-Bisnis
-- Saya ingin belajar business accounting untuk mengembangkan keterampilan dan memperoleh penghasilan t
-
-## F9285 STAR Build ShopMitra Fashion Store
-- found: 2026-12-28 17:32 | INR 750.0-1250.0 hourly | bids: 54
-- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Website Management, Web Development
-- url: https://www.freelancer.com/projects/web-development/Build-ShopMitra-Fashion-Store
-- I need a complete ecommerce website for ShopMitra, focused on selling fashion and accessories. The s
-
-## F9284 Penulis Artikel Kesehatan dan Gaya Hidup Berbahasa Indonesia
-- found: 2026-12-28 17:32 | USD 2.0-8.0 hourly | bids: 5
-- skills: Copywriting, Research, Editing, Article Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Penulis-Artikel-Kesehatan-dan-Gaya
-- Saya sedang mencari penulis yang mampu membuat artikel menarik dan informatif untuk kebutuhan konten
-
-## F9283 STAR Organize and Rename PDF Files
-- found: 2026-12-28 17:32 | USD 250.0-750.0 fixed | bids: 31
-- skills: Data Processing, Data Entry, Excel, PDF, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Organize-Rename-PDF-Files
-- I need my PDF documents reviewed, renamed, and organized. Please use the names found inside each doc
-
-## F9282 Seeking a New Jersey\-licensed employment attorney to prepare a Voluntary Separation and Retirement Settlement Proposal\. Flat\-fee arrangement preferred\. Immediate availability required\.
-- found: 2026-12-28 17:32 | USD 250.0-750.0 fixed | bids: 11
-- skills: Legal, Accounting, Tax, Contracts, Legal Research, Financial Analysis
-- url: https://www.freelancer.com/projects/financial-analysis/Seeking-New-Jersey-licensed-employment
-- Seeking a New Jersey\-licensed employment attorney to prepare a Voluntary Separation and Retirement 
-
-## F9281 Build Job Description Assistant
-- found: 2026-12-28 17:32 | INR 750.0-1250.0 hourly | bids: 38
-- skills: Project Management, Technical Writing, User Interface / IA, Software Development, Content Writing, Web Development
-- url: https://www.freelancer.com/projects/content-writing/Build-Job-Description-Assistant
-- I need a tool that streamlines Freelancer job posting by helping me create clear, useful job descrip
-
-## F9280 Editable Word Conversion With Forms
-- found: 2026-12-28 17:32 | USD 30.0-250.0 fixed | bids: 11
-- skills: Graphic Design, Data Entry, PDF, Word, Word Processing, Microsoft Office
-- url: https://www.freelancer.com/projects/microsoft-word/Editable-Word-Conversion-With-Forms
-- I need a PDF converted into a fully editable Microsoft Word document. The PDF contains text with tab
-
-## F9279 STAR Data entry  - 28/12/2026 08:28 EST
-- found: 2026-12-28 17:32 | USD 2.0-8.0 hourly | bids: 9
-- skills: Data Processing, Data Entry, Excel, Virtual Assistant, Web Search
-- url: https://www.freelancer.com/projects/data-entry/Data-entry-EST-40887018
-- Data entry
-
-## F9278 Scoping Review on Health Topic - 28/12/2026 09:12 EST
-- found: 2026-12-28 17:32 | AUD 250.0-750.0 fixed | bids: 33
-- skills: Research, Technical Writing, Article Writing, Research Writing, Health, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Scoping-Review-Health-Topic-EST
-- I need a comprehensive scoping review written on a health topic. I have already collected studies an
-
-## F9277 Drive Travel Bookings With Paid Ads
-- found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 19
-- skills: Internet Marketing, Facebook Marketing, Marketing, Advertising, Digital Marketing, Instagram Marketing
-- url: https://www.freelancer.com/projects/google-ads/Drive-Travel-Bookings-With-Paid
-- I need performance marketing support to increase bookings for travel arrangements through targeted p
-
-## F9276 Source Māori School Learning Materials
-- found: 2026-12-28 17:32 | INR 12500.0-37500.0 fixed | bids: 5
-- skills: Research, Education & Tutoring, Educational Research, Content Creation, Data Collection, Content Development
-- url: https://www.freelancer.com/projects/ai-content-creation/Source-ori-School-Learning-Materials
-- I need Māori educational materials sourced for an AI training project, focused on school learning re
-
-## F9275 STAR NinjaTrader ATM Alert Automation
-- found: 2026-12-28 17:32 | USD 100.0-200.0 fixed | bids: 49
-- skills: C# Programming, Backtesting, NinjaTrader, Trading Bot Development, Algorithmic Trading
-- url: https://www.freelancer.com/projects/Ninjatrader/NinjaTrader-ATM-Alert-Automation
-- I need a NinjaTrader solution that connects alerts generated by a NinjaTrader strategy to automated
