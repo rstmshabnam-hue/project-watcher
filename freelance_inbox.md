@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 03:31 Istanbul
+updated: 2026-12-31 04:31 Istanbul
+
+## F9881 Research Lead, PhD in Yoga or Ayurveda (India, remote)
+- found: 2026-12-31 04:31 | INR 750.0-1250.0 hourly | bids: 1
+- skills: Research, Report Writing, Medical, Research Writing, Nutrition, Medical Research
+- url: https://www.freelancer.com/projects/yoga/Research-Lead-PhD-Yoga-Ayurveda
+- Research Lead (PhD in Yoga or Ayurveda), part-time and remote, anywhere in India Project Sulaya is 
+
+## F9880 Fractional CSO - B2B Sales Leadership Role
+- found: 2026-12-31 04:31 | USD 250.0-750.0 fixed | bids: 7
+- skills: Sales, CRM, Recruitment, Market Research, Account Management, Sales Management
+- url: https://www.freelancer.com/projects/sales/Fractional-CSO-Sales-Leadership-Role
+- Fractional Sales Manager — B2B Business Development Company: Snack Hive Commitment: Part-time, 10–1
+
+## F9879 Share the Latest Updates
+- found: 2026-12-31 04:31 | INR 12500.0-37500.0 fixed | bids: 10
+- skills: Copywriting, Creative Writing, Content Writing, Digital Marketing, Social Media Management, Content Strategy
+- url: https://www.freelancer.com/projects/content-creation/Share-the-Latest-Updates
+- I need help creating and sharing fresh, engaging updates with an exciting, attention-grabbing tone. 
+
+## F9878 Engaging YouTube Content Writing
+- found: 2026-12-31 04:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: YouTube, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/youtube/Engaging-YouTube-Content-Writing
+- I need high-quality, original content focused primarily on YouTube to help me get more views and fol
+
+## F9877 Urgent Drafting of Subpoenas, Irs potential seizure confirmation, financial abuse...,
+- found: 2026-12-31 04:31 | USD 250.0-750.0 fixed | bids: 11
+- skills: Legal, Legal Research, Property Law, Real Estate, Legal Writing, Tax Compliance
+- url: https://www.freelancer.com/projects/legal-consultation/Urgent-Drafting-Subpoenas-Irs-potential
+- Legal help -IMMEDIATELY PLEASE Hi! I am looking for someone who is immediately available to draft: 
+
+## F9876 Fix Adobe Acrobat Upgrade Installation
+- found: 2026-12-31 04:31 | USD 30.0-250.0 fixed | bids: 14
+- skills: Troubleshooting, Technical Support, Installation, Computer Repair, Adobe Acrobat, Adobe Creative Cloud
+- url: https://www.freelancer.com/projects/adobe-acrobat/Fix-Adobe-Acrobat-Upgrade-Installation
+- I need help resolving an Adobe Acrobat upgrade installation issue. I am using an installer file down
+
+## F9875 Native English Client Interview Representative -- 2
+- found: 2026-12-31 04:31 | USD 8.0-15.0 hourly | bids: 5
+- skills: Virtual Assistant, Software Development, Customer Service, Time Management, Interviewing, Public Speaking
+- url: https://www.freelancer.com/projects/customer-service/Native-English-Client-Interview
+- We are looking for native English guy who can conduct interview with our customers. I co-founded LLC
+
+## F9874 STAR Curate and Analyze 50 YouTube Shorts
+- found: 2026-12-31 04:31 | USD 10.0-30.0 fixed | bids: 18
+- skills: Data Entry, Excel, Virtual Assistant, YouTube
+- url: https://www.freelancer.com/projects/youtube/Curate-Analyze-YouTube-Shorts
+- Title: Find and review 50 YouTube Shorts you like (spreadsheet template provided) We need people wh
+
+## F9873 Nursing Secondary Data Study
+- found: 2026-12-31 04:31 | USD 30.0-250.0 fixed | bids: 37
+- skills: Python, Research, Research Writing, Statistical Analysis, SPSS Statistics, Academic Writing
+- url: https://www.freelancer.com/projects/biostatistics/Nursing-Secondary-Data-Study
+- Hello, I want to confirm the terms for this project. You will prepare a complete research paper read
+
+## F9872 STAR Secure Bank Statement Redaction Tool
+- found: 2026-12-31 04:31 | USD 250.0-750.0 fixed | bids: 82
+- skills: Graphic Design, Editing, PDF, Word, AI Model Development, AI Content Creation
+- url: https://www.freelancer.com/projects/ai-content-creation/Secure-Bank-Statement-Redaction-Tool
+- I need help using AI or suitable document-processing tools to create redacted copies of bank stateme
 
 ## F9871 Register Copyright for Written Work
 - found: 2026-12-31 03:31 | INR 12500.0-37500.0 fixed | bids: 2
@@ -4518,45 +4578,3 @@ updated: 2026-12-31 03:31 Istanbul
 - skills: Project Management, Customer Support, Business Analysis, Compliance, Web Development, API
 - url: https://www.freelancer.com/projects/twilio/Twilio-Toll-Free-SMS-Resubmission
 - 1- I have two Canadian toll-free numbers on Twilio (one English, one French). Both texting verificat
-
-## F9118 Clear and Level Sandy Patch
-- found: 2026-12-28 03:31 | AUD 30.0-250.0 fixed | bids: 0
-- skills: Gardening, Landscaping, Yard Work & Removal
-- url: https://www.freelancer.com/projects/gardening/Clear-Level-Sandy-Patch
-- I need a sandy patch weeded and cleared of garden waste, including weeds, branches and leaves. Pleas
-
-## F9117 HNI Investor Acquisition for Unlisted NCDs
-- found: 2026-12-28 03:31 | INR 250000.0-500000.0 fixed | bids: 2
-- skills: Sales, Market Research, Social Media Marketing, Sales Promotion, Sales Management, Lead Generation
-- url: https://www.freelancer.com/projects/sales/HNI-Investor-Acquisition-for-Unlisted
-- I need support acquiring High-net-worth individuals (HNI) for unlisted NCD products. The primary foc
-
-## F9116 Find Email Newsletter Affiliate Partners
-- found: 2026-12-28 03:31 | USD 2.0-8.0 hourly | bids: 10
-- skills: Internet Marketing, Marketing, Bulk Marketing, Market Research, Affiliate Marketing, Email Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Find-Email-Newsletter-Affiliate-Partners
-- I need support finding affiliate partners to promote my business, with a focus on Email newsletter p
-
-## F9115 Grow NGO Awareness on Instagram
-- found: 2026-12-28 03:31 | USD 15.0-25.0 hourly | bids: 21
-- skills: Graphic Design, Facebook Marketing, Article Writing, Content Writing, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/article-writing/Grow-NGO-Awareness-Instagram
-- I need support managing and promoting my NGO on Instagram to help us reach more people and raise awa
-
-## F9114 STAR Shopify Fundraising Snack Store
-- found: 2026-12-28 03:31 | CAD 250.0-750.0 fixed | bids: 155
-- skills: Website Design, HTML, Shopify Templates, Shopify, Payment Gateway Integration, Shopify Development
-- url: https://www.freelancer.com/projects/shopify-development/Shopify-Fundraising-Snack-Store
-- I need a Shopify store built for 13 snack products sold through fundraising campaigns. Customers mu
-
-## F9113 Marketers for a new product with worldwide reach
-- found: 2026-12-28 03:31 | USD 100.0-1000.0 fixed | bids: 13
-- skills: SEO, Sales, Marketing, Advertising, Market Research, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Marketers-for-new-product-with
-- **** Important Note: We are recruiting multiple marketing professionals across different countries a
-
-## F9112 Dark Sci-Fi Book Cover Art
-- found: 2026-12-28 03:31 | AUD 250.0-750.0 fixed | bids: 72
-- skills: Graphic Design, Illustration, Concept Art, Digital Art, Book Cover Design
-- url: https://www.freelancer.com/projects/digital-art/Dark-Sci-Book-Cover-Art
-- I'm seeking a talented artist to create a captivating book cover for my sci-fi novel. The cover shou
