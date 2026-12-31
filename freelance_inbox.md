@@ -1,5 +1,53 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 18:31 Istanbul
+updated: 2026-12-31 19:31 Istanbul
+
+## F10037 Polish and Format Word Document
+- found: 2026-12-31 19:31 | USD 15.0-25.0 hourly | bids: 26
+- skills: Proofreading, Technical Writing, Editing, Word, Word Processing, Microsoft Office
+- url: https://www.freelancer.com/projects/copy-editing/Polish-Format-Word-Document
+- I need help creating or formatting a Microsoft Word document and improving it into a polished, profe
+
+## F10036 Cemetery Grave Photography Needed -- 2
+- found: 2026-12-31 19:31 | EUR 8.0-30.0 fixed | bids: 0
+- skills: Photography, Photoshop, Illustration, Photo Editing, Visual Arts, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Cemetery-Grave-Photography-Needed
+- I need several clear photographs of a grave from different angles. The photos should primarily show 
+
+## F10035 Serene Abstract Canvas
+- found: 2026-12-31 19:31 | USD 30.0-250.0 fixed | bids: 24
+- skills: Graphic Design, Illustration, Concept Design, Caricature & Cartoons, Painting, Abstract
+- url: https://www.freelancer.com/projects/art-consulting/Serene-Abstract-Canvas
+- I'm seeking a skilled artist to create a soft and calming abstract canvas painting for my living roo
+
+## F10034 Elegant Calligraphy for 40 Place Cards
+- found: 2026-12-31 19:31 | USD 30.0-250.0 fixed | bids: 4
+- skills: Typography, Calligraphy
+- url: https://www.freelancer.com/projects/calligraphy/Elegant-Calligraphy-for-Place-Cards
+- Hello! I'm seeking a skilled calligrapher to beautifully inscribe a name for a birthday celebration 
+
+## F10033 HOT STAR Accurate Data Entry and Spreadsheet Organisation
+- found: 2026-12-31 19:31 | USD 10.0-11.0 fixed | bids: 5
+- skills: Data Processing, Data Entry, Excel, Web Search, Copy Typing, Data Cleansing
+- url: https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Spreadsheet-40891471
+- I am looking for a reliable, detail-oriented freelancer to assist with a data entry and spreadsheet 
+
+## F10032 Offline Bengali Historical OCR Pipeline
+- found: 2026-12-31 19:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Python, OCR, Image Processing, OpenCV, Tensorflow, Pytorch
+- url: https://www.freelancer.com/projects/computer-vision/Offline-Bengali-Historical-OCR-Pipeline
+- I am looking for an experienced Computer Vision / Deep Learning / OCR engineer to build a reproducib
+
+## F10031 ERP implementation partner: go-live through our platform (ERPNext / Odoo / NetSuite / SAP B1, India)
+- found: 2026-12-31 19:31 | INR 5000.0-12500.0 fixed | bids: 5
+- skills: ERP, Odoo, NetSuite, ERPNext
+- url: https://www.freelancer.com/projects/erp/ERP-implementation-partner-live-through
+- We're looking for ERP implementation partners in India who are currently running an ERPNext, Odoo, N
+
+## F10030 STAR Social Media Growth and WhatsApp Automation
+- found: 2026-12-31 19:31 | INR 1500.0-12500.0 fixed | bids: 18
+- skills: Internet Marketing, Twitter, Facebook Marketing, Branding, Social Media Marketing, Artificial Intelligence
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Growth-WhatsApp-Automation
+- I need ongoing management of my Instagram and Facebook accounts to build brand awareness and grow fo
 
 ## F10029 Recreate 4-Bit CircuitVerse Arithmetic Circuit
 - found: 2026-12-31 18:31 | INR 600.0-1500.0 fixed | bids: 4
@@ -4368,87 +4416,3 @@ updated: 2026-12-31 18:31 Istanbul
 - skills: Sales, Market Research, Software Sales, Account Management, Sales Management, Business Strategy
 - url: https://www.freelancer.com/projects/business-development/Business-Development-Partner-Commission-40887187
 - PLEASE READ: This is a SALES / BUSINESS DEVELOPMENT role only. We are NOT hiring engineers, develope
-
-## F9301 Country Market Demand Research
-- found: 2026-12-28 18:31 | INR 750.0-1250.0 hourly | bids: 18
-- skills: Research, Report Writing, Business Analysis, Market Research, Statistical Analysis, Data Visualization
-- url: https://www.freelancer.com/projects/business-analysis/Country-Market-Demand-Research
-- I need a market research report focused on a specific country to help me understand customer demand 
-
-## F9300 Professional Product YouTube Thumbnail
-- found: 2026-12-28 18:31 | INR 12500.0-37500.0 fixed | bids: 32
-- skills: Graphic Design, Digital Art
-- url: https://www.freelancer.com/projects/graphic-design/Professional-Product-YouTube-Thumbnail
-- I need a clean and professional YouTube thumbnail designed with a product or object as the main focu
-
-## F9299 Airbnb Sourcing and Guest Support
-- found: 2026-12-28 18:31 | USD 10.0-30.0 fixed | bids: 11
-- skills: Sales, Virtual Assistant, Market Research, Real Estate, Property Management, Customer Service
-- url: https://www.freelancer.com/projects/lead-generation/Airbnb-Sourcing-Guest-Support-fix
-- We’re expanding our Airbnb real estate management service. We are currently looking for about 10 re
-
-## F9298 Current Employer Verification in Shamkir, Azerbaijan
-- found: 2026-12-28 18:31 | USD 10.0-60.0 fixed | bids: 0
-- skills: Photography, Research, Report Writing, Documentation, Local Job, Data Collection
-- url: https://www.freelancer.com/projects/report-writing/Current-Employer-Verification-Shamkir
-- I need pre-employment vetting for a candidate based in Shamkir, Azerbaijan. The work is limited to e
-
-## F9297 Webcam Emotional Support Assistant
-- found: 2026-12-28 18:31 | USD 25.0-50.0 hourly | bids: 3
-- skills: Data Entry, Customer Support, Virtual Assistant, Web Search, Life Coaching, Customer Service
-- url: https://www.freelancer.com/projects/customer-service/Webcam-Emotional-Support-Assistant
-- I need a female virtual assistant to provide warm, empathetic webcam conversations that help custome
-
-## F9296 Website Testing and Feedback
-- found: 2026-12-28 18:31 | USD 10.0-30.0 fixed | bids: 43
-- skills: Website Design, Testing / QA, User Interface / IA, Software Testing, Website Testing, Usability Testing
-- url: https://www.freelancer.com/projects/user-experience-research/Website-Testing-Feedback-40887176
-- I'm looking for individuals to review an job search platform and provide honest feedback. The main 
-
-## F9295 HOT STAR Pelatihan Neraca Usaha Jasa
-- found: 2026-12-28 18:31 | USD 15.0-25.0 hourly | bids: 3
-- skills: Data Processing, Data Entry, Accounting, Excel, Web Search, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/Pelatihan-Neraca-Usaha-Jasa
-- Saya membutuhkan pelatihan neraca keuangan bisnis yang berfokus pada penyusunan neraca untuk bisnis 
-
-## F9294 HOT STAR Home PC, Printer & Smart TV Setup
-- found: 2026-12-28 18:31 | GBP 20.0-250.0 fixed | bids: 1
-- skills: Wireless, Troubleshooting, Technical Support, Network Administration, Home Automation, WiFi
-- url: https://www.freelancer.com/projects/pc-repair/Home-Printer-Smart-Setup
-- I need help setting up and connecting PCs or laptops, a printer or scanner, and a Smart TV with stre
-
-## F9293 Meta Ads, Google Ads & SEO
-- found: 2026-12-28 18:31 | USD 250.0-750.0 fixed | bids: 79
-- skills: Internet Marketing, SEO, Link Building, Google Adwords, Facebook Marketing, Marketing
-- url: https://www.freelancer.com/projects/seo/Meta-Ads-Google-Ads-SEO
-- I need ongoing setup and management of Meta Advertising, Google Ads, and SEO for a new travel data e
-
-## F9292 HOT STAR Civil Engineering GIS Profile Summary
-- found: 2026-12-28 18:31 | INR 400.0-750.0 hourly | bids: 5
-- skills: Excel, Building Architecture, Civil Engineering, AutoCAD, Google Earth, Engineering Drawing
-- url: https://www.freelancer.com/projects/drafting/Civil-Engineering-GIS-Profile-Summary
-- I need a polished Freelancer profile summary that presents my 2+ years of civil engineering experien
-
-## F9291 Family Photo Integration
-- found: 2026-12-28 18:31 | USD 10.0-30.0 fixed | bids: 65
-- skills: Photography, Photoshop, Photo Editing, Photoshop Design, Creative Design, Image Processing
-- url: https://www.freelancer.com/projects/image-processing/Family-Photo-Integration-40887155
-- I need a skilled photo editor to add my wife's grandpa to a recent outdoor family photo. He passed a
-
-## F9290 Revamp Screen Porch Insulated Roof
-- found: 2026-12-28 18:31 | USD 250.0-750.0 fixed | bids: 38
-- skills: CAD/CAM, Building Architecture, AutoCAD, Interior Design, Roofing, Building Design
-- url: https://www.freelancer.com/projects/construction/Revamp-Screen-Porch-Insulated-Roof
-- I need to revamp an existing 612-square-foot screen porch in Ft. Pierce, Florida. The porch currentl
-
-## F9289 One-Month AI Engineering Training
-- found: 2026-12-28 18:31 | INR 12500.0-37500.0 fixed | bids: 30
-- skills: Python, Matlab and Mathematica, Statistics, Machine Learning (ML), Mathematics, Deep Learning
-- url: https://www.freelancer.com/projects/deep-learning/One-Month-Engineering-Training
-- I am looking for an experienced and passionate trainer to teach me AI engineering from scratch withi
-
-## F9288 STAR AI-Powered Task Management App
-- found: 2026-12-28 18:31 | INR 12500.0-37500.0 fixed | bids: 47
-- skills: Project Management, App Development, AI Chatbot, AI Development, AI Integration, AI Automation
-- url: https://www.freelancer.com/projects/ai-app-development/Powered-Task-Management-App
-- I need a complete project plan and a functional app created with AI for managing work, bookings, or 
