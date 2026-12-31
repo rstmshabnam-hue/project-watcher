@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 06:31 Istanbul
+updated: 2026-12-31 07:31 Istanbul
+
+## F9908 Update Bali Villa Drawings
+- found: 2026-12-31 07:31 | AUD 8.0-15.0 hourly | bids: 24
+- skills: CAD/CAM, Building Architecture, Home Design, AutoCAD, Building Design, 2D Drafting
+- url: https://www.freelancer.com/projects/2d-drafting/Update-Bali-Villa-Drawings
+- I need existing 2D CAD drawings updated for a three-bedroom, three-bathroom residential villa renova
+
+## F9907 Children’s Story Editing Needed
+- found: 2026-12-31 07:31 | INR 12500.0-37500.0 fixed | bids: 3
+- skills: Proofreading, Editing, REALbasic, Short Stories, Creative Writing, Copy Editing
+- url: https://www.freelancer.com/projects/proofreading/Children-Story-Editing-Needed
+- The Blue Folder On Tuesday morning, Maya’s hands felt slightly damp as she zipped her backpack. At t
+
+## F9906 Business Workflow Audit for RoscaApp
+- found: 2026-12-31 07:31 | GBP 20.0-250.0 fixed | bids: 31
+- skills: Testing / QA, Business Plans, Business Analysis, Usability Testing, Product Management, Business Writing
+- url: https://www.freelancer.com/projects/user-experience-research/Business-Workflow-Audit-for-RoscaApp
+- IMPORTANT — PLEASE READ BEFORE BIDDING I am the developer building RoscaApp (https://roscaapp.com), 
+
+## F9905 STAR NAP Citation / Business Listing for Local SEO
+- found: 2026-12-31 07:31 | USD 10.0-30.0 fixed | bids: 19
+- skills: Internet Marketing, SEO, Link Building, Marketing, Market Research, Digital Marketing
+- url: https://www.freelancer.com/projects/google-sheets/NAP-Citation-Business-Listing-for
+- Hi, I’m looking for a freelancer to help create NAP (Name, Address, Phone Number) citations for SEO 
+
+## F9904 Recover Gmail Account Access
+- found: 2026-12-31 07:31 | USD 30.0-31.0 fixed | bids: 0
+- skills: Customer Support, Technical Support, Account Management, Security, Certified Ethical Hacking, Data Recovery
+- url: https://www.freelancer.com/projects/account-management/Recover-Gmail-Account-Access-40890763
+- I need help recovering access to my Gmail / Google account. I cannot access the recovery phone or em
+
+## F9903 STAR Historical Equity Estimates Data Sourcing
+- found: 2026-12-31 07:31 | USD 250.0-750.0 fixed | bids: 28
+- skills: Excel, Financial Research, Statistics, Finance, Financial Markets, Market Research
+- url: https://www.freelancer.com/projects/financial-analysis/Historical-Equity-Estimates-Data
+- I am an independent researcher looking for a financial data specialist to find and validate licensed
 
 ## F9902 Complete Structural Drawings for House
 - found: 2026-12-31 06:31 | INR 600.0-1500.0 fixed | bids: 3
@@ -4590,51 +4626,3 @@ updated: 2026-12-31 06:31 Istanbul
 - skills: Project Management, Data Entry, Recruitment, Technical Support, Customer Service, Time Management
 - url: https://www.freelancer.com/projects/customer-service/Operations-Coordinator-for-Home-Services
 - Freelance Operations Coordinator | Australian Home Services Remote · 40 hours per week · Ongoing fr
-
-## F9137 College Student Marketing Campaign
-- found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Internet Marketing, Facebook Marketing, Marketing, Social Media Marketing, Digital Marketing, Marketing Strategy
-- url: https://www.freelancer.com/projects/digital-marketing/College-Student-Marketing-Campaign
-- I need a full marketing campaign to promote a product, service, or organization to college students.
-
-## F9136 Business Plan for Funding
-- found: 2026-12-28 06:31 | USD 250.0-750.0 fixed | bids: 16
-- skills: Financial Research, Business Plans, Business Analysis, Market Research, Financial Analysis, Business Strategy
-- url: https://www.freelancer.com/projects/business-plan-writing/Business-Plan-for-Funding
-- I'm seeking an experienced business plan writer to help secure funding from investors or banks for m
-
-## F9135 STAR WhatsApp Privacy and Reporting Guidance
-- found: 2026-12-28 06:31 | EUR 8.0-30.0 fixed | bids: 13
-- skills: Legal, Legal Research, Compliance, Legal Writing, Documentation, Data Protection
-- url: https://www.freelancer.com/projects/legal/WhatsApp-Privacy-Reporting-Guidance
-- I need clear guidance on the legal and privacy options available for handling a WhatsApp-related sit
-
-## F9134 SEO Health & Lifestyle Content Writer
-- found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 14
-- skills: Editing, Article Writing, Content Writing, Blog Writing, Keyword Research
-- url: https://www.freelancer.com/projects/article-writing/SEO-Health-Lifestyle-Content-Writer
-- # PROJECT BLUEPRINT ## Health & Lifestyle Blog and Article Writing ### 1. Project Overview The obje
-
-## F9133 Agricultural Business Plan Development
-- found: 2026-12-28 06:31 | USD 250.0-750.0 fixed | bids: 18
-- skills: Financial Research, Business Plans, Business Analysis, Market Research, Financial Analysis
-- url: https://www.freelancer.com/projects/business-analysis/Agricultural-Business-Plan-Development
-- I need a detailed business plan for an agricultural processing and selling venture in the Philippine
-
-## F9132 Thermal System Design
-- found: 2026-12-28 06:31 | INR 12500.0-37500.0 fixed | bids: 6
-- skills: Engineering, CAD/CAM, Solidworks, Mechanical Engineering, Mechanical Design, Ansys
-- url: https://www.freelancer.com/projects/cad-solidworks/Thermal-System-Design
-- Mechanical / Thermal Engineer We are looking for a freelance Mechanical Engineer with experience in
-
-## F9131 STAR Data Entry & Data Annotation Specialist
-- found: 2026-12-28 06:31 | USD 250.0-750.0 fixed | bids: 26
-- skills: Data Processing, Data Entry, Excel, Web Search, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/data-annotation/Data-Entry-Data-Annotation-Specialist
-- Summary We are looking for a reliable and detail-oriented freelancer to assist with data entry and d
-
-## F9130 STAR Google Sheets Payment Totals Button
-- found: 2026-12-28 06:31 | NZD 14.0-30.0 fixed | bids: 37
-- skills: JavaScript, Data Processing, Software Architecture, Data Visualization, Data Analysis, Google Sheets
-- url: https://www.freelancer.com/projects/google-sheets/Google-Sheets-Payment-Totals-Button
-- Google Sheets Payment Totals Button I need an Google Sheets solution that calculates cumulative ecom
