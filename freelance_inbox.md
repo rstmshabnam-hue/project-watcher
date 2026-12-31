@@ -1,5 +1,107 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 11:31 Istanbul
+updated: 2026-12-31 12:32 Istanbul
+
+## F9975 Find a Buyer for My Website
+- found: 2026-12-31 12:32 | USD 10.0-30.0 fixed | bids: 10
+- skills: Internet Marketing, SEO, Research, Sales, Market Research, Lead Generation
+- url: https://www.freelancer.com/projects/business-development/Find-Buyer-for-Website
+- I want to sell an existing Business or service website and need help identifying and connecting with
+
+## F9974 Ecommerce Outreach Specialist Needed
+- found: 2026-12-31 12:32 | USD 30.0-250.0 fixed | bids: 47
+- skills: SEO, Marketing, eCommerce, Email Marketing, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/ecommerce/Ecommerce-Outreach-Specialist-Needed
+- Looking to out reach my e commerce busineses online guidlines and tasks will be sent 140 usd a m
+
+## F9973 Jiomart Product Promotion Articles
+- found: 2026-12-31 12:32 | INR 1500.0-12500.0 fixed | bids: 10
+- skills: Copywriting, Marketing, Advertising, Ghostwriting, Article Writing, Content Writing
+- url: https://www.freelancer.com/projects/seo-writing/Jiomart-Product-Promotion-Articles
+- I need engaging promotional articles for Jiomart that help drive more product sales. The content sho
+
+## F9972 Product Catalog and Promotional Designs
+- found: 2026-12-31 12:32 | INR 1500.0-12500.0 fixed | bids: 14
+- skills: Graphic Design, Banner Design, Photoshop, Adobe InDesign, Photoshop Design, Advertisement Design
+- url: https://www.freelancer.com/projects/print-design/Product-Catalog-Promotional-Designs
+- I need a clean, modern product catalog designed as a digital PDF for online sharing. The layout shou
+
+## F9971 1-hour CPD course content review and signed statement - Food Hygiene, Allergens & HACCP
+- found: 2026-12-31 12:32 | GBP 10.0-20.0 fixed | bids: 1
+- skills: Training, Nutrition, Compliance, Learning Management Systems (LMS), Training Development, Instructional Design
+- url: https://www.freelancer.com/projects/food-safety/hour-CPD-course-content-review
+- Hi, we're TCR Staffing Solutions, a UK training provider getting our online courses CPD-accredited. 
+
+## F9970 1-hour CPD course content review and signed statement - Clinical (NMC Registered Nurse)
+- found: 2026-12-31 12:32 | GBP 10.0-20.0 fixed | bids: 1
+- skills: Medical Writing, Training Development, Instructional Design, Content Verification
+- url: https://www.freelancer.com/projects/medical-writing/hour-CPD-course-content-review
+- Hi, we're TCR Staffing Solutions, a UK training provider getting our online courses CPD-accredited. 
+
+## F9969 Large Parcel Delivery Needed
+- found: 2026-12-31 12:32 | USD 15.0-25.0 hourly | bids: 0
+- skills: Logistics, Delivery, Cargo Freight, Shipping, Freight, Parcel Delivery
+- url: https://www.freelancer.com/projects/cargo/Large-Parcel-Delivery-Needed
+- I need to send a large or heavy item safely. Please provide a reliable parcel delivery service and a
+
+## F9968 1-hour CPD course content review and signed statement - Health & Safety and Fire Safety
+- found: 2026-12-31 12:32 | GBP 10.0-20.0 fixed | bids: 0
+- skills: Training, Compliance, Health Planning, Health Plans Digitization, Training Development, Health Care Management
+- url: https://www.freelancer.com/projects/compliance/hour-CPD-course-content-review
+- Hi, we're TCR Staffing Solutions, a UK training provider getting our online courses CPD-accredited. 
+
+## F9967 Contested Probate Assistance in California
+- found: 2026-12-31 12:32 | USD 30.0-250.0 fixed | bids: 6
+- skills: Legal, Legal Research, Employment Law, Legal Writing, Writing, Legal Assistance
+- url: https://www.freelancer.com/projects/legal-consultation/Contested-Probate-Assistance
+- I need help preparing court forms and written responses for a contested probate case. Key Tasks: -
+
+## F9966 1-hour CPD course content review and signed statement - Moving & Handling
+- found: 2026-12-31 12:32 | GBP 10.0-20.0 fixed | bids: 3
+- skills: Training, Accounting, Education & Tutoring, Report Writing, Article Writing, Research Writing
+- url: https://www.freelancer.com/projects/training/hour-CPD-course-content-review
+- Hi, we're TCR Staffing Solutions, a UK training provider getting our online courses CPD-accredited. 
+
+## F9965 STAR Data Entry and Spreadsheet Support
+- found: 2026-12-31 12:32 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Analysis
+- url: https://www.freelancer.com/projects/data-management/Data-Entry-Spreadsheet-Support
+- I need business and administrative support focused on data entry and spreadsheet work. Please help o
+
+## F9964 STAR Evening Product Data Entry Support
+- found: 2026-12-31 12:32 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, Web Search, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/google-sheets/Evening-Product-Data-Entry-Support
+- I need daily support with data entry and admin work from 6:30 pm to 10:00 pm, with two days off each
+
+## F9963 Optimize Google Ads for Stock Tips
+- found: 2026-12-31 12:32 | INR 1500.0-12500.0 fixed | bids: 40
+- skills: Internet Marketing, SEO, Link Building, Google Adwords, Advertising, Digital Marketing
+- url: https://www.freelancer.com/projects/google-ads/Optimize-Google-Ads-for-Stock
+- I need an experienced Google Ads specialist with 10+ years of proven expertise to manage and optimiz
+
+## F9962 SEO Content and Link Building
+- found: 2026-12-31 12:32 | INR 600.0-1500.0 fixed | bids: 39
+- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, SEO Auditing
+- url: https://www.freelancer.com/projects/keyword-research/SEO-Content-Link-Building
+- I need SEO work completed for our website to improve rankings for specific search terms. The work s
+
+## F9961 Review Management and Genuine Customer Feedback Collection
+- found: 2026-12-31 12:32 | INR 600.0-1500.0 fixed | bids: 0
+- skills: Reviews, Customer Service, Digital Marketing, Brand Management, Customer Experience
+- url: https://www.freelancer.com/projects/brand-management/Review-Management-Genuine-Customer
+- Hi, I'm looking for affordable review management and genuine customer review collection services fo
+
+## F9960 STAR One-Off SQL to REST Migration
+- found: 2026-12-31 12:32 | USD 250.0-750.0 fixed | bids: 96
+- skills: SQL, Microsoft SQL Server, JSON, Database Management, API Integration, REST API
+- url: https://www.freelancer.com/projects/rest-api/One-Off-SQL-REST-Migration
+- I need an integration module to transfer data from SQL Server to a new destination as a one-off migr
+
+## F9959 Configure Multi-Site Headscale LAN
+- found: 2026-12-31 12:32 | USD 250.0-750.0 fixed | bids: 28
+- skills: System Admin, Computer Security, Network Administration, Network Security, VPN, Network Monitoring
+- url: https://www.freelancer.com/projects/vpn/Configure-Multi-Site-Headscale-LAN
+- I need a Headscale-based VPN designed and configured to securely connect four geographically separat
 
 ## F9958 Pre-employment vetting in Shijiazhuang, Hebei
 - found: 2026-12-31 11:31 | USD 20.0-50.0 fixed | bids: 1
@@ -4596,93 +4698,3 @@ updated: 2026-12-31 11:31 Istanbul
 - skills: SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing, SEO Auditing
 - url: https://www.freelancer.com/projects/seo/SEO-for-tour-travel-website
 - I need SEO work for my website to increase organic traffic from Google / AI and attract clients/cust
-
-## F9192 Cat Food Packaging Design
-- found: 2026-12-28 11:31 | INR 1500.0-12500.0 fixed | bids: 50
-- skills: Graphic Design, Branding, Corporate Identity, Covers & Packaging, Brochure Design, Product Design
-- url: https://www.freelancer.com/projects/packaging-design/Cat-Food-Packaging-Design
-- I need cohesive packaging designs for my cat food and treat brand. I already have the logo and refer
-
-## F9191 Recover Files From Formatted Drive
-- found: 2026-12-28 11:31 | USD 30.0-250.0 fixed | bids: 11
-- skills: Data Processing, Data Cleansing, Data Extraction, Computer Repair, Data Management, Data Backup
-- url: https://www.freelancer.com/projects/data-recovery/Recover-Files-From-Formatted-Drive
-- I need to recover all file types from a computer hard drive or SSD that was formatted. The drive has
-
-## F9190 Product Articles for Jiomart and Meesho
-- found: 2026-12-28 11:31 | INR 1500.0-12500.0 fixed | bids: 10
-- skills: Copywriting, Marketing, Article Writing, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Product-Articles-for-Jiomart-Meesho
-- I need clear, engaging product description and promotional articles for Jiomart and Meesho that help
-
-## F9189 IEEE Article on Tech News
-- found: 2026-12-28 11:31 | USD 30.0-250.0 fixed | bids: 24
-- skills: Research, Technical Writing, Editing, Article Writing, Research Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/editing/IEEE-Article-Tech-News
-- I need an experienced journalist to craft a technology news article for IEEE Spectrum/MIT technology
-
-## F9188 Children’s Story Editing Needed
-- found: 2026-12-28 11:31 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Proofreading, Editing, REALbasic, Short Stories, Creative Writing, Copy Editing
-- url: https://www.freelancer.com/projects/ai-upskilling/Children-Story-Editing-Needed
-- The Blue Folder On Tuesday morning, Maya’s hands felt slightly damp as she zipped her backpack. At t
-
-## F9187 Promote my ebook: $10 for every 2 sales
-- found: 2026-12-28 11:31 | USD 10.0-20.0 fixed | bids: 0
-- skills: Internet Marketing, Sales, Affiliate Marketing
-- url: https://www.freelancer.com/projects/affiliate-marketing/Promote-ebook-for-every-sales
-- I need people to promote my ebook, The Side Hustle Code (2027 Edition), a beginner-friendly guide to
-
-## F9186 Flipkart Festival Sale Articles
-- found: 2026-12-28 11:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Copywriting, Marketing, Ghostwriting, Article Writing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Flipkart-Festival-Sale-Articles
-- I need engaging promotional articles for Flipkart festival and seasonal sales, focused on fashion an
-
-## F9185 Writers for Human Rights Reporting
-- found: 2026-12-28 11:31 | USD 250.0-750.0 fixed | bids: 37
-- skills: Copywriting, Research, Report Writing, Article Writing, Public Relations, Journalism
-- url: https://www.freelancer.com/projects/journalist/Writers-for-Human-Rights-Reporting
-- Freelance Journalists, Writers & Researchers Needed – Human Rights, Social Issues & International Af
-
-## F9184 NVivo Qualitative Data Analysis – Scope of Work and Required Deliverables
-- found: 2026-12-28 11:31 | USD 200.0-300.0 fixed | bids: 27
-- skills: Statistics, Data Mining, Statistical Analysis, SPSS Statistics, Coding, Qualitative Research
-- url: https://www.freelancer.com/projects/qualitative-research/NVivo-Qualitative-Data-Analysis-Scope
-- Dataset Overview - Number of qualitative questions: 10 - Number of participants: 25 - Total textual 
-
-## F9183 Remove Fake Google Review after appeal has been rejected
-- found: 2026-12-28 11:31 | AUD 250.0-750.0 fixed | bids: 16
-- skills: Research, Content Writing, Customer Service, Legal Writing, Documentation, Customer Strategy
-- url: https://www.freelancer.com/projects/content-writing/Appeal-Rejected-Fake-Google-Review
-- I need help escalating the removal of a fake Google review after my initial report and review was re
-
-## F9182 Document Sourcing- Hawaiian (AI Training Project)_3
-- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Entry, Research, Web Search, Sourcing
-- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Hawaiian-Training
-- Summary We are looking for native Hawaiian speakers or experienced document sourcing specialists to
-
-## F9181 Document Sourcing- Māori (AI Training Project)_3
-- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 6
-- skills: Data Entry, Web Search, Documentation, Sourcing
-- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-ori-Training-Project
-- Summary We are looking for native Māori speakers or experienced document sourcing specialists to co
-
-## F9180 AI Lifestyle Images for Fashion Products
-- found: 2026-12-28 11:31 | INR 12500.0-37500.0 fixed | bids: 32
-- skills: Graphic Design, Photoshop, Illustrator, Photo Editing, AI Art Creation, AI Image Editing
-- url: https://www.freelancer.com/projects/ai-image-generation/Lifestyle-Images-for-Fashion-Products
-- I need an AI photo editor to create high-quality lifestyle images for clothing, footwear, and fashio
-
-## F9179 Document Sourcing- Corsican (AI Training Project)_3
-- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Entry, PDF, Web Search, Sourcing
-- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Corsican-Training
-- Summary We are looking for native Corsican speakers or experienced document sourcing specialists to
-
-## F9178 Document Sourcing- Sardinian (AI Training Project)_3
-- found: 2026-12-28 11:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Entry, PDF, Web Search, Sourcing
-- url: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Sardinian-Training
-- Summary We are looking for native Sardinian speakers or experienced document sourcing specialists t
