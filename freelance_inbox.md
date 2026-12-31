@@ -1,5 +1,65 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 13:32 Istanbul
+updated: 2026-12-31 14:31 Istanbul
+
+## F9998 Delivery Executives Needed in Savanur
+- found: 2026-12-31 14:31 | INR 37500.0-75000.0 fixed | bids: 0
+- skills: Inventory Management, Customer Service, Time Management, Parcel Delivery, Supply Chain, Route Optimization
+- url: https://www.freelancer.com/projects/customer-service/Delivery-Executives-Needed-Savanur
+- Ezyone Sources has 10 full-time openings for Delivery Executives/Delivery Boys in Savanur, Haveri Di
+
+## F9997 Content Writer Needed for Long-Term Writing Projects
+- found: 2026-12-31 14:31 | INR 12500.0-37500.0 fixed | bids: 32
+- skills: Copywriting, Technical Writing, Ghostwriting, Article Writing, Creative Writing, Content Writing
+- url: https://www.freelancer.com/projects/content-creation/Content-Writer-Needed-for-Long
+- We are looking for a talented and reliable Content Writer to create high-quality, original, engaging
+
+## F9996 Business Litigation Defense
+- found: 2026-12-31 14:31 | GBP 250.0-750.0 fixed | bids: 8
+- skills: Legal Research, Research Writing, Business Analysis, Business Writing, Legal Writing, Business Consulting
+- url: https://www.freelancer.com/projects/litigation-expert/Business-Litigation-Defense
+- I need an experienced solicitor to defend me against a business dispute claim. This is a high-stakes
+
+## F9995 Website UI Revamp Recommendations
+- found: 2026-12-31 14:31 | INR 600.0-1500.0 fixed | bids: 53
+- skills: Website Design, Graphic Design, Website Management, UI / User Interface, Web Development, Content Strategy
+- url: https://www.freelancer.com/projects/ui-design/Website-Revamp-Recommendations
+- I need a thoughtful review and revamp recommendation for my recently created website. The main goal 
+
+## F9994 Altium PCB Design Updates
+- found: 2026-12-31 14:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Electronics, Electrical Engineering, PCB Layout, Circuit Design, Circuit Board Layout, Prototyping
+- url: https://www.freelancer.com/projects/altium-designer/Altium-PCB-Design-Updates
+- I need updates made to two existing PCB designs in Altium Designer. I have complete editable Altium 
+
+## F9993 Guest Post & Business Profile Publisher
+- found: 2026-12-31 14:31 | USD 30.0-250.0 fixed | bids: 61
+- skills: Internet Marketing, SEO, Link Building, Marketing, Website Management, Digital Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Guest-Post-Business-Profile-Publisher
+- Project Title: Media Buyer / Publisher with Access to Guest Post & Business Profile Sites ($100 per 
+
+## F9992 Entry Level Article Writer and Blog Writers needed Urgently
+- found: 2026-12-31 14:31 | EUR 250.0-750.0 fixed | bids: 6
+- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
+- url: https://www.freelancer.com/projects/blog-writing/Entry-Level-Article-Writer-Blog-40891240
+- I need entry-level article and blog writers to create professional, formal blog posts for a business
+
+## F9991 STAR PDF Tables to Excel Data Entry - 31/12/2026 05:20 EST
+- found: 2026-12-31 14:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/copy-typing/PDF-Tables-Excel-Data-Entry-40891191
+- I need approximately 100 pages of clear, typed PDF tables entered accurately into one clean, well-or
+
+## F9990 STAR Customer Data Entry From Online Sources
+- found: 2026-12-31 14:31 | INR 750.0-1250.0 hourly | bids: 9
+- skills: Data Processing, Data Entry, Web Search, Google Sheets, Data Collection, Data Management
+- url: https://www.freelancer.com/projects/google-sheets/Customer-Data-Entry-From-Online
+- I need customer names and contact details collected from websites, emails, or online forms and enter
+
+## F9989 STAR PDF Invoice Data Entry
+- found: 2026-12-31 14:31 | INR 750.0-1250.0 hourly | bids: 13
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Google Sheets
+- url: https://www.freelancer.com/projects/data-annotation/PDF-Invoice-Data-Entry
+- I need accurate invoice data entered from PDF files into Google Sheets. For each invoice, please cap
 
 ## F9988 Country-Pop Song Orchestration
 - found: 2026-12-31 13:32 | USD 30.0-250.0 fixed | bids: 6
@@ -4590,93 +4650,3 @@ updated: 2026-12-31 13:32 Istanbul
 - skills: Internet Marketing, SEO, Marketing, Digital Marketing, Content Marketing, Lead Generation
 - url: https://www.freelancer.com/projects/digital-marketing/Drive-SaaS-Paid-Customer-Growth
 - Retrievia (https://www.retrievia.ai) is a cloud business platform for companies in any industry. It 
-
-## F9223 Amazon SEO Product Listings
-- found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 37
-- skills: Internet Marketing, SEO, Link Building, Product Descriptions, Content Writing, Amazon App Development
-- url: https://www.freelancer.com/projects/amazon-ads/Amazon-SEO-Product-Listings
-- I need new Amazon Seller Central product listings created with SEO-friendly titles, bullet points, a
-
-## F9222 Manage Instagram and Facebook Growth
-- found: 2026-12-28 13:31 | INR 1500.0-12500.0 fixed | bids: 34
-- skills: Twitter, Facebook Marketing, Marketing, Pinterest, Social Media Marketing, Social Media Management
-- url: https://www.freelancer.com/projects/social-media-management/Manage-Instagram-Facebook-Growth
-- I need ongoing social media management for my client’s Instagram and Facebook accounts, with a stron
-
-## F9221 Premium 29-Page Portfolio Design
-- found: 2026-12-28 13:31 | USD 30.0-250.0 fixed | bids: 115
-- skills: Graphic Design, Photoshop, Branding, Adobe InDesign, Brochure Design, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-creative-suite/Premium-Page-Portfolio-Design
-- I need my prepared company portfolio assembled into a polished 29-page Adobe InDesign document with 
-
-## F9220 Verify Professional Certificate Authenticity-Dearborn, USA
-- found: 2026-12-28 13:31 | USD 10.0-100.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Research, Compliance, Data Analysis, Administrative Support
-- url: https://www.freelancer.com/projects/data-entry/Verify-Professional-Certificate
-- I need a reliable freelancer for a document verification task. Requirements -Attention to detail -E
-
-## F9219 Clear Articles and Reports
-- found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Copywriting, Editing, Ghostwriting, Article Writing, Article Rewriting, Creative Writing
-- url: https://www.freelancer.com/projects/academic-writing/Clear-Articles-Reports
-- I need professional article and report writing for a general-public audience. The content must be cl
-
-## F9218 STAR Enter Customer Data From PDFs
-- found: 2026-12-28 13:31 | INR 600.0-1500.0 fixed | bids: 11
-- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
-- url: https://www.freelancer.com/projects/data-extraction/Enter-Customer-Data-From-PDFs
-- I need customer or contact details extracted from PDFs or scanned documents and entered accurately i
-
-## F9217 Entry level context writing and blog writing task
-- found: 2026-12-28 13:31 | USD 250.0-750.0 fixed | bids: 45
-- skills: Copywriting, Research, Proofreading, Blog, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/content-writing/Entry-level-context-writing-blog
-- I need entry-level blog and content writing focused on business and marketing trends for small busin
-
-## F9216 STAR Creating Romanian Company Database -- 3
-- found: 2026-12-28 13:31 | USD 10.0-30.0 fixed | bids: 34
-- skills: Data Processing, Data Entry, Excel, Web Scraping, Web Search, Database Development
-- url: https://www.freelancer.com/projects/data-scraping/Creating-Romanian-Company-Database-40886740
-- I need automatically-scraped database of Romanian companies broken down into five sectors: design o
-
-## F9215 STAR Virtual Assistant–Administration,Procurement&Accounts Support
-- found: 2026-12-28 13:31 | AUD 15.0-25.0 hourly | bids: 23
-- skills: Data Entry, Accounting, Excel, Virtual Assistant, MYOB, Microsoft Office
-- url: https://www.freelancer.com/projects/virtual-assistant/Virtual-Assistant-Administration-40886788
-- Project Overview I'm looking for a reliable, organised and experienced Virtual Assistant to provide
-
-## F9214 STAR Accurate Data Entry and Typing
-- found: 2026-12-28 13:31 | INR 12500.0-37500.0 fixed | bids: 16
-- skills: Data Processing, Excel, Copy Typing, Data Cleansing, Google Sheets, Data Management
-- url: https://www.freelancer.com/projects/google-sheets/Accurate-Data-Entry-Typing
-- I need reliable support with accurate data entry and typing, primarily converting information from p
-
-## F9213 I am looking for an artist to recreate this reference image as a digital oil painting
-- found: 2026-12-28 13:31 | USD 30.0-250.0 fixed | bids: 65
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Digital Art
-- url: https://www.freelancer.com/projects/digital-art/looking-for-artist-recreate-this
-- I am looking for an artist to recreate this reference image as a digital oil painting for my upcomin
-
-## F9212 Source Authentic Estonian Documents
-- found: 2026-12-28 13:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Legal Writing, Documentation, Sourcing
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Estonian-Documents
-- We are looking for native Estonian speakers or experienced document sourcing specialists to collect 
-
-## F9211 Hindi/Hinglish Research Content Writer
-- found: 2026-12-28 13:31 | INR 400.0-750.0 hourly | bids: 9
-- skills: Copywriting, Ghostwriting, Article Writing, Research Writing, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/research-writing/Hindi-Hinglish-Research-Content-Writer
-- I need original Hindi/Hinglish content for PPT/PDF-style research reports and data-based explainers.
-
-## F9210 STAR Web Scraping & Lead Generation Specialist – Pentecostal and Apostolic Churches in Africa
-- found: 2026-12-28 13:31 | CAD 30.0-250.0 fixed | bids: 57
-- skills: Data Processing, Web Scraping, Data Mining, Data Cleansing, Data Extraction, Google Sheets
-- url: https://www.freelancer.com/projects/web-scraping/Web-Scraping-Lead-Generation-Specialist
-- I am looking for an experienced web scraping and lead generation specialist who can use Apify, AI-po
-
-## F9209 Document Sourcing- Hiligaynon (AI Training Project)_3
-- found: 2026-12-28 13:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Entry, Web Search, Sourcing
-- url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Hiligaynon-Training
-- Summary: We are looking for native Hiligaynon speakers or experienced document sourcing specialists 
