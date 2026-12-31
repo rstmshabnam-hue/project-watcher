@@ -1,5 +1,89 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 05:31 Istanbul
+updated: 2026-12-31 06:31 Istanbul
+
+## F9902 Complete Structural Drawings for House
+- found: 2026-12-31 06:31 | INR 600.0-1500.0 fixed | bids: 3
+- skills: CAD/CAM, Building Architecture, Home Design, Structural Engineering, AutoCAD, Building Design
+- url: https://www.freelancer.com/projects/2d-drafting/Complete-Structural-Drawings-for-House
+- I have 2D elevations and a furniture layout for my two-floor residential house and need these develo
+
+## F9901 Closer Freelance para Vender Webs
+- found: 2026-12-31 06:31 | EUR 30.0-250.0 fixed | bids: 6
+- skills: Sales, CRM, Customer Service, Digital Marketing, Account Management, Customer Strategy
+- url: https://www.freelancer.com/projects/sales/Closer-Freelance-para-Vender-Webs
+- # Closer de ventas freelance | 150 € por venta | En remoto Vende un producto claro, con precio cerr
+
+## F9900 On-Site Verification in Côte d’Ivoire
+- found: 2026-12-31 06:31 | USD 10.0-50.0 fixed | bids: 0
+- skills: Photography, Project Management, Report Writing, PDF, Customer Service, Documentation
+- url: https://www.freelancer.com/projects/photography/Site-Verification-Ivoire
+- 1- Task is to visit Ministry of Higher Education and Scientific Research Cité Administrative, Tour B
+
+## F9899 Client-Ready Business Service Proposal
+- found: 2026-12-31 06:31 | INR 12500.0-37500.0 fixed | bids: 19
+- skills: Copywriting, Sales, Business Analysis, Proposal Writing, Content Writing, Business Writing
+- url: https://www.freelancer.com/projects/business-writing/Client-Ready-Business-Service-Proposal
+- I need a clear, persuasive proposal for a business service or project that will be presented to a po
+
+## F9898 Recover Disabled Meta Ads Account
+- found: 2026-12-31 06:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Advertising, Compliance, Social Media Marketing, Digital Marketing, Social Media Management, Account Management
+- url: https://www.freelancer.com/projects/compliance/Recover-Disabled-Meta-Ads-Account
+- My Meta ad account has been disabled or restricted due to a policy violation or unusual activity not
+
+## F9897 Product Photo Editing Needed
+- found: 2026-12-31 06:31 | INR 12500.0-37500.0 fixed | bids: 2
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Digital Design, Image Processing
+- url: https://www.freelancer.com/projects/background-removal/Product-Photo-Editing-Needed-40890718
+- I need photo editing for product images. Please remove the background and replace it with a white or
+
+## F9896 Artikel Tren Ekonomi untuk Investor
+- found: 2026-12-31 06:31 | USD 250.0-750.0 fixed | bids: 5
+- skills: Research, Article Writing, Content Writing, Business Writing, Financial Analysis, Business Strategy
+- url: https://www.freelancer.com/projects/article-writing/Artikel-Tren-Ekonomi-untuk-Investor
+- Saya membutuhkan artikel bisnis dan keuangan yang edukatif untuk pembaca profesional atau investor b
+
+## F9895 Local SEO Backlinks and Maps Growth
+- found: 2026-12-31 06:31 | SGD 30.0-250.0 fixed | bids: 38
+- skills: Internet Marketing, SEO, Link Building, Analytics, Social Media Marketing, Search Engine Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Local-SEO-Backlinks-Maps-Growth
+- I need 30 strong, verifiable backlinks from local business and map-related websites for my professio
+
+## F9894 Photo Integration Specialist
+- found: 2026-12-31 06:31 | GBP 250.0-750.0 fixed | bids: 93
+- skills: Graphic Design, Photoshop, Photo Editing, Photoshop Design, Adobe Lightroom, Image Processing
+- url: https://www.freelancer.com/projects/image-processing/Photo-Integration-Specialist-40890676
+- I'm looking for a talented photo editor to seamlessly add me to an existing image. Requirements: -
+
+## F9893 Real-time audio with coding agents, contract
+- found: 2026-12-31 06:31 | USD 149.0-150.0 fixed | bids: 40
+- skills: Software Architecture, Software Testing, Software Development, Audio Processing, Audio Engineering, Software Performance Testing
+- url: https://www.freelancer.com/projects/audio-engineering/Real-time-audio-with-coding
+- One late block of sound and everybody hears a click. We need contractors who can get a coding agent 
+
+## F9892 Japan Pokémon Card Sourcing Agent
+- found: 2026-12-31 06:31 | USD 10.0-30.0 fixed | bids: 3
+- skills: Data Entry, Research, Web Search, Logistics, Inventory Management, Market Research
+- url: https://www.freelancer.com/projects/sourcing/Japan-Pok-mon-Card-Sourcing
+- I am looking for a reliable individual based in Japan to act as my personal purchasing and sourcing 
+
+## F9891 Results-Driven SEO With AI Tools
+- found: 2026-12-31 06:31 | INR 1500.0-12500.0 fixed | bids: 15
+- skills: Internet Marketing, SEO, Link Building, Marketing, Analytics, Search Engine Marketing
+- url: https://www.freelancer.com/projects/analytics/Results-Driven-SEO-With-Tools
+- I need SEO work that delivers measurable results across month 1, month 2, and month 3. I only want t
+
+## F9890 Design a Standout Travel eSIM Homepage
+- found: 2026-12-31 06:31 | USD 250.0-750.0 fixed | bids: 96
+- skills: Website Design, UX / User Experience, App Design, UI / User Interface, Customer Experience, Figma
+- url: https://www.freelancer.com/projects/user-experience-design/Design-Standout-Travel-eSIM-Homepage
+- Senior UX/UI Designer for Travel eSIM Homepage in Figma (No AI) About the project We help internatio
+
+## F9889 STAR Power Automate Invoice Processing
+- found: 2026-12-31 06:31 | USD 15.0-25.0 hourly | bids: 69
+- skills: Data Extraction, Automation, Power Automate, Microsoft 365, AI Model Development, AI Integration
+- url: https://www.freelancer.com/projects/ai-integration/Power-Automate-Invoice-Processing
+- I need a Power Automate flow that uses AI document processing to extract data from invoices and rece
 
 ## F9888 HOT STAR Submit Accounting Business Report
 - found: 2026-12-31 05:31 | INR 750.0-1250.0 hourly | bids: 2
@@ -4554,27 +4638,3 @@ updated: 2026-12-31 05:31 Istanbul
 - skills: JavaScript, Data Processing, Software Architecture, Data Visualization, Data Analysis, Google Sheets
 - url: https://www.freelancer.com/projects/google-sheets/Google-Sheets-Payment-Totals-Button
 - Google Sheets Payment Totals Button I need an Google Sheets solution that calculates cumulative ecom
-
-## F9129 Sales Partner for SME Growth
-- found: 2026-12-28 05:31 | INR 600.0-1500.0 fixed | bids: 2
-- skills: Sales, Marketing Strategy, Sales Promotion, Account Management, Sales Management, Customer Strategy
-- url: https://www.freelancer.com/projects/sales/Sales-Partner-for-SME-Growth
-- I need a business partner who can help me find customers and grow sales, with a clear focus on reach
-
-## F9128 Fikadu  Zewdu
-- found: 2026-12-28 05:31 | USD 250.0-750.0 fixed | bids: 21
-- skills: Copywriting, Marketing, Human Resources, Finance, Recruitment, Content Writing
-- url: https://www.freelancer.com/projects/ab-testing/Fikadu-Zewdu
-- I’m getting ready to bring a new full-time professional into my finance team and I need a polished v
-
-## F9127 STAR Excel Payment Totals Button
-- found: 2026-12-28 05:31 | NZD 14.0-30.0 fixed | bids: 46
-- skills: Visual Basic, Data Processing, Excel, Excel VBA, Excel Macros, Data Visualization
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Payment-Totals-Button
-- I need an Excel solution that calculates cumulative ecommerce order totals by payment method. Sheet
-
-## F9126 STAR Broker Statements and Connection Link
-- found: 2026-12-28 05:31 | USD 10.0-30.0 fixed | bids: 15
-- skills: Data Processing, Web Development, API, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Build-Broker-Statement-Import-Tool
-- I'm building a website that works out investors' real returns. I need testers WHO HAVE THEIR OWN ACC
