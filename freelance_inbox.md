@@ -1,5 +1,71 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 07:31 Istanbul
+updated: 2026-12-31 08:31 Istanbul
+
+## F9919 Customer Chatters for Sales Growth
+- found: 2026-12-31 08:31 | USD 15.0-25.0 hourly | bids: 13
+- skills: Sales, Customer Service, Sales Promotion, Sales Account Management, Sales Management, Customer Retention
+- url: https://www.freelancer.com/projects/customer-retention/Customer-Chatters-for-Sales-Growth
+- I need customer chatters who can engage potential customers through chat and help convert conversati
+
+## F9918 Research Presentation on India’s Red-Light Areas -- 2
+- found: 2026-12-31 08:31 | INR 750.0-1250.0 hourly | bids: 16
+- skills: Graphic Design, Research, Powerpoint, Editing, Research Writing, Market Research
+- url: https://www.freelancer.com/projects/content-writing/Research-Presentation-India-Red-Light-40890815
+- I need an informative, well-structured PowerPoint presentation based on research into red-light area
+
+## F9917 Improve Existing Work
+- found: 2026-12-31 08:31 | INR 12500.0-37500.0 fixed | bids: 24
+- skills: Project Management, Proofreading, Technical Writing, Editing, Content Writing, Copy Editing
+- url: https://www.freelancer.com/projects/editing/Improve-Existing-Work
+- I need help fixing or improving existing work. Please review the current materials, identify what ne
+
+## F9916 Carpentry Portfolio Brochure Design
+- found: 2026-12-31 08:31 | USD 250.0-750.0 fixed | bids: 92
+- skills: Graphic Design, Photoshop, Adobe InDesign, Corporate Identity, Brochure Design, Adobe Illustrator
+- url: https://www.freelancer.com/projects/print-design/Carpentry-Portfolio-Brochure-Design
+- I need a polished product brochure for my carpentry company that showcases completed projects and ap
+
+## F9915 Meta Ads Lead Generation Campaign
+- found: 2026-12-31 08:31 | EUR 30.0-250.0 fixed | bids: 73
+- skills: Internet Marketing, Sales, Advertising, Leads, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/instagram-marketing/Meta-Ads-Lead-Generation-Campaign-40890794
+- I need a Meta advertising campaign for Facebook and Instagram focused on generating more leads and e
+
+## F9914 STAR Reckon One Bookkeeping Cleanup
+- found: 2026-12-31 08:31 | AUD 250.0-750.0 fixed | bids: 21
+- skills: Data Entry, Excel, Bookkeeping, Bank Reconciliation
+- url: https://www.freelancer.com/projects/data-entry/Reckon-One-Bookkeeping-Cleanup
+- I need a one-time cleanup of my existing records in Reckon One. This includes entering supplier bill
+
+## F9913 Research Collaborator Needed --- 012
+- found: 2026-12-31 08:31 | USD 10.0-30.0 fixed | bids: 2
+- skills: Statistics, Machine Learning (ML), Physics, Statistical Analysis, Data Science, Computer Science
+- url: https://www.freelancer.com/projects/statistics/Research-Collaborator-Needed-40890830
+- NOTE: This is purely intellectual partnership. Money is not a motivation in this project. Seeking a
+
+## F9912 STAR Spreadsheet Data Entry and CCTV Review -- 2
+- found: 2026-12-31 08:31 | INR 12500.0-37500.0 fixed | bids: 13
+- skills: Data Processing, Data Entry, Excel, Report Writing, Virtual Assistant, Data Cleansing
+- url: https://www.freelancer.com/projects/report-writing/Spreadsheet-Data-Entry-CCTV-Review
+- I need help with both spreadsheet work and CCTV footage review. For the spreadsheet portion, I need
+
+## F9911 STAR FMCG E-Commerce Website Development
+- found: 2026-12-31 08:31 | INR 1500.0-12500.0 fixed | bids: 84
+- skills: Website Design, Shopping Cart Integration, eCommerce, HTML, Web Development, Payment Gateway Integration
+- url: https://www.freelancer.com/projects/web-development/FMCG-Commerce-Website-Development-40890779
+- I need an e-commerce website for my FMCG brand focused on selling daily kitchen-use edible items onl
+
+## F9910 Hand-Drawn Children’s Book Illustrations
+- found: 2026-12-31 08:31 | AUD 250.0-750.0 fixed | bids: 52
+- skills: Graphic Design, Illustrator, Illustration, Caricature & Cartoons, Character Illustration, Drawing Artist
+- url: https://www.freelancer.com/projects/art-direction-bijutsu-kantoku/Hand-Drawn-Children-Book-Illustrations
+- I need original, hand-drawn cartoon-style illustrations for a children’s book, with absolutely no AI
+
+## F9909 STAR PostgreSQL Integration Testing Automation Expert
+- found: 2026-12-31 08:31 | USD 100.0-300.0 fixed | bids: 69
+- skills: Python, SQL, Software Testing, Test Automation, MySQL, Database Administration
+- url: https://www.freelancer.com/projects/sql/PostgreSQL-Integration-Testing
+- Senior PostgreSQL 15 engineer wanted for fixed-price database integration testing and automation on 
 
 ## F9908 Update Bali Villa Drawings
 - found: 2026-12-31 07:31 | AUD 8.0-15.0 hourly | bids: 24
@@ -4578,51 +4644,3 @@ updated: 2026-12-31 07:31 Istanbul
 - skills: Recruitment, Voice Talent
 - url: https://www.freelancer.com/projects/recruitment/Recruit-Italian-Voice-Recording
 - I need help recruiting native Italian speakers who currently live in Italy for an AI voice recording
-
-## F9145 Explain Civil Court Judgment
-- found: 2026-12-28 07:31 | USD 30.0-250.0 fixed | bids: 9
-- skills: Legal Research, Legal Writing, Legal Analysis, Legal Consultation
-- url: https://www.freelancer.com/projects/legal-writing/Explain-Civil-Court-Judgment
-- I need a clear review of a court judgment or final decision from a complex civil case. Please explai
-
-## F9144 Boost UAE, India, USA Tax Book Sales
-- found: 2026-12-28 07:31 | INR 600.0-1500.0 fixed | bids: 8
-- skills: Internet Marketing, SEO, Facebook Marketing, Marketing, Email Marketing, Social Media Marketing
-- url: https://www.freelancer.com/projects/digital-marketing/Boost-UAE-India-USA-Tax
-- I need to increase online sales of my book covering taxation in the UAE, India, and the USA. The mai
-
-## F9143 STAR Convert Scanned Images to Word
-- found: 2026-12-28 07:31 | USD 2.0-8.0 hourly | bids: 7
-- skills: Data Entry, Proofreading, Excel, Word, Copy Typing, Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Convert-Scanned-Images-Word
-- I need English text from images or scanned pages typed accurately into a Microsoft Word document. Th
-
-## F9142 Social Media VA for Growth
-- found: 2026-12-28 07:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Twitter, Facebook Marketing, Pinterest, Social Media Marketing, Instagram, Social Media Management
-- url: https://www.freelancer.com/projects/content-creation/Social-Media-for-Growth
-- I need ongoing support managing Instagram, Facebook, and TikTok to grow followers and reach more peo
-
-## F9141 Spoken English Trainer in Koramangala
-- found: 2026-12-28 07:31 | INR 750.0-1250.0 hourly | bids: 0
-- skills: Training, Teaching/Lecturing, Instructional Design, English Teaching, Language Tutoring, Public Speaking
-- url: https://www.freelancer.com/projects/teaching-lecturing/Spoken-English-Trainer-Koramangala
-- I need a part-time/freelance Spoken English trainer for an in-person six-month training program in K
-
-## F9140 Engaging E-Commerce Product Descriptions
-- found: 2026-12-28 07:31 | USD 250.0-750.0 fixed | bids: 9
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/seo-writing/Engaging-Commerce-Product-Descriptions
-- I need help with writing clear and professional product descriptions for online stores. The descript
-
-## F9139 STAR Shopify Pre-Launch Technical Audit (Quiz Flow, Tracking & Bilingual SEO)
-- found: 2026-12-28 07:31 | USD 30.0-250.0 fixed | bids: 109
-- skills: SEO, Website Testing, Google Analytics, HTML, Shopify, A/B Testing
-- url: https://www.freelancer.com/projects/shopify-site/Shopify-Pre-Launch-Technical-Audit
-- Pre-launch technical audit for the Shopify store (Estimated 3–4 hours). Mandatory Requirement: Appl
-
-## F9138 Operations Coordinator for Home Services
-- found: 2026-12-28 07:31 | AUD 10.0-25.0 hourly | bids: 10
-- skills: Project Management, Data Entry, Recruitment, Technical Support, Customer Service, Time Management
-- url: https://www.freelancer.com/projects/customer-service/Operations-Coordinator-for-Home-Services
-- Freelance Operations Coordinator | Australian Home Services Remote · 40 hours per week · Ongoing fr
