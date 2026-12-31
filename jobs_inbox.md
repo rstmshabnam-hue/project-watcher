@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 14:01 Istanbul
+updated: 2026-12-31 16:01 Istanbul
+
+## J1896 Acente Açılış ve Süreç Operasyon Uzmanı (Asian side)
+- Viennalife | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-31 16:01
+- url: https://www.linkedin.com/jobs/view/4505729748
+
+## J1895 Satış Planlama İzleme ve Geliştirme Uzmanı
+- Sütaş Group | Istanbul, Türkiye | LinkedIn | found 2026-12-31 16:01
+- url: https://www.linkedin.com/jobs/view/4505724677
+
+## J1894 Sales Coordinator
+- Dentakay Dental Clinic | Istanbul, Türkiye | LinkedIn | found 2026-12-31 16:01
+- url: https://www.linkedin.com/jobs/view/4499141031
+
+## J1893 Uluslararası İş Geliştirme Uzmanı / Kıdemli Uzmanı Out-Licensing & Co-Development
+- Sanovel İlaç | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 16:01
+- url: https://www.linkedin.com/jobs/view/4506709351
 
 ## J1892 Ticari Pazarlama Müdürü
 - Wyser | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-31 14:01 Istanbul
 ## J1597 Fransızca Konuşan Dış Ticaret
 - Luxury Line Furniture | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
 - url: https://www.linkedin.com/jobs/view/4506179650
-
-## J1596 Partner Business Development Professionals
-- Uber Eats Trendyol Go | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4505206091
-
-## J1595 Key Account Sales Manager
-- Levi Strauss & Co. | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4458698788
-
-## J1594 Satış Yöneticisi OT/VT & Bilişim Donanımları
-- POSSIFY | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4504203744
-
-## J1593 Sales Manager
-- Daniya Technology | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4504223118

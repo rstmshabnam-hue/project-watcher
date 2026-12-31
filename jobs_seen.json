@@ -2165,52 +2165,17 @@
 "li:4491199780": 1798714873,
 "li:4507593045": 1798714873,
 "li:4507355898": 1798714873,
-"li:4505378339": 1798714873
+"li:4505378339": 1798714873,
+"li:4506709351": 1798722076,
+"li:4499141031": 1798722076,
+"li:4505724677": 1798722076,
+"li:4505745329": 1798722076,
+"li:4505729748": 1798722076
 },
-"counter": 1892,
-"last_run": 1798714873.6789358,
+"counter": 1896,
+"last_run": 1798722076.7709272,
 "initialized": true,
 "sent": [
-{
-"num": "J1593",
-"title": "Sales Manager",
-"company": "Daniya Technology",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504223118",
-"location": "Istanbul, Türkiye",
-"t": 1798124472,
-"asian": false
-},
-{
-"num": "J1594",
-"title": "Satış Yöneticisi OT/VT & Bilişim Donanımları",
-"company": "POSSIFY",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504203744",
-"location": "Istanbul, Türkiye",
-"t": 1798124472,
-"asian": false
-},
-{
-"num": "J1595",
-"title": "Key Account Sales Manager",
-"company": "Levi Strauss & Co.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4458698788",
-"location": "Istanbul, Türkiye",
-"t": 1798124472,
-"asian": false
-},
-{
-"num": "J1596",
-"title": "Partner Business Development Professionals",
-"company": "Uber Eats Trendyol Go",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505206091",
-"location": "Istanbul, Türkiye",
-"t": 1798124472,
-"asian": false
-},
 {
 "num": "J1597",
 "title": "Fransızca Konuşan Dış Ticaret",
@@ -5170,6 +5135,46 @@
 "location": "Şişli, Istanbul, Türkiye",
 "t": 1798714873,
 "asian": false
+},
+{
+"num": "J1893",
+"title": "Uluslararası İş Geliştirme Uzmanı / Kıdemli Uzmanı Out-Licensing & Co-Development",
+"company": "Sanovel İlaç",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506709351",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798722076,
+"asian": false
+},
+{
+"num": "J1894",
+"title": "Sales Coordinator",
+"company": "Dentakay Dental Clinic",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4499141031",
+"location": "Istanbul, Türkiye",
+"t": 1798722076,
+"asian": false
+},
+{
+"num": "J1895",
+"title": "Satış Planlama İzleme ve Geliştirme Uzmanı",
+"company": "Sütaş Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505724677",
+"location": "Istanbul, Türkiye",
+"t": 1798722076,
+"asian": false
+},
+{
+"num": "J1896",
+"title": "Acente Açılış ve Süreç Operasyon Uzmanı",
+"company": "Viennalife",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505729748",
+"location": "Kadıköy, Istanbul, Türkiye",
+"t": 1798722076,
+"asian": true
 }
 ]
 }
