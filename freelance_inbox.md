@@ -1,5 +1,35 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 15:31 Istanbul
+updated: 2026-12-31 16:31 Istanbul
+
+## F10009 Clean Social Media Photo Post
+- found: 2026-12-31 16:31 | INR 12500.0-37500.0 fixed | bids: 46
+- skills: Graphic Design, Photoshop, Facebook Marketing, Social Media Marketing, Adobe Illustrator, Content Creation
+- url: https://www.freelancer.com/projects/content-creation/Clean-Social-Media-Photo-Post
+- I need a clean, professional photo post designed for use on Instagram or Facebook. Please create a p
+
+## F10008 Social Content for More Sales
+- found: 2026-12-31 16:31 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Digital Marketing, Marketing Strategy
+- url: https://www.freelancer.com/projects/marketing-strategy/Social-Content-for-More-Sales
+- I need ongoing social media posts and captions for Instagram and Facebook, with content designed to 
+
+## F10007 Create Engaging Instagram Content
+- found: 2026-12-31 16:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Social Networking, Twitter, Facebook Marketing, Social Media Marketing, Social Media Management, Instagram Marketing
+- url: https://www.freelancer.com/projects/content-creation/Create-Engaging-Instagram-Content
+- I need social media content created specifically for Instagram. The content should be engaging, alig
+
+## F10006 Writing and Rewriting Support
+- found: 2026-12-31 16:31 | EUR 250.0-750.0 fixed | bids: 50
+- skills: Proofreading, Technical Writing, Editing, Ghostwriting, Article Writing, Creative Writing
+- url: https://www.freelancer.com/projects/content-writing/Writing-Rewriting-Support
+- I need help writing or rewriting content to make it clear, polished, and ready to use. I will provid
+
+## F10005 Tax Return Specialist Needed in Sutton QC
+- found: 2026-12-31 16:31 | CAD 250.0-750.0 fixed | bids: 8
+- skills: Accounting, Tax, Bookkeeping, Financial Accounting, Tax Preparation
+- url: https://www.freelancer.com/projects/tax-preparation/Tax-Return-Specialist-Needed-Sutton
+- I'm a retired person, artist, and B&B owner in Sutton, QC, seeking an experienced tax accountant to 
 
 ## F10004 Fantasy/Sci-Fi Novel Refinement
 - found: 2026-12-31 15:31 | AUD 30.0-250.0 fixed | bids: 42
@@ -4434,153 +4464,3 @@ updated: 2026-12-31 15:31 Istanbul
 - skills: User Experience Research, AI Research, AI Development
 - url: https://www.freelancer.com/projects/ai-research/Project-Contributors-Wanted-American
 - ### About Us We're SolutionX, a team working on AI development and training projects. Our current 
-
-## F9265 Work-From-Home Fashion Model Photos
-- found: 2026-12-28 15:31 | USD 250.0-750.0 fixed | bids: 28
-- skills: Graphic Design, Photography, Photoshop, Fashion Design, Photo Editing, Fashion Modeling
-- url: https://www.freelancer.com/projects/fashion-modeling/Work-From-Home-Fashion-Model
-- I will send dresses and products to you, and you will create simple, high-quality photos wearing and
-
-## F9264 Polish Academic Science Introduction
-- found: 2026-12-28 15:31 | USD 30.0-250.0 fixed | bids: 41
-- skills: Proofreading, Technical Writing, Editing, Article Rewriting, Content Writing, Academic Writing
-- url: https://www.freelancer.com/projects/academic-writing/Polish-Academic-Science-Introduction
-- I need my academic science introduction proofread in British English. Please carefully correct gramm
-
-## F9263 Nikul Sarvaiya Project
-- found: 2026-12-28 15:31 | INR 750.0-1250.0 hourly | bids: 1
-- skills: Project Management, Business Analysis, Proposal Writing, Documentation, Consulting, Project Planning
-- url: https://www.freelancer.com/projects/project-management/Nikul-Sarvaiya-Project
-- I have a project related to Nikul Sarvaiya and would like to discuss the requirements with the right
-
-## F9262 Canva Sale Posters for Instagram
-- found: 2026-12-28 15:31 | USD 250.0-750.0 fixed | bids: 53
-- skills: Graphic Design, Photoshop, Poster Design, Flyer Design, Social Media Marketing, Adobe Illustrator
-- url: https://www.freelancer.com/projects/adobe-illustrator/Canva-Sale-Posters-for-Instagram
-- I need Canva sale posters designed to promote a percentage-off discount, such as 20% off. The design
-
-## F9261 Ongoing Remote and On-Site IT Support
-- found: 2026-12-28 15:31 | INR 750.0-1250.0 hourly | bids: 2
-- skills: Troubleshooting, Technical Support, Network Administration, Helpdesk, Computer Repair, System Administration
-- url: https://www.freelancer.com/projects/pc-repair/Ongoing-Remote-Site-Support
-- I need ongoing remote or on-site IT help for a mix of Windows, Mac, and mobile devices. The main foc
-
-## F9260 Weight-Loss Nutrition Blog Content
-- found: 2026-12-28 15:31 | USD 250.0-750.0 fixed | bids: 32
-- skills: Copywriting, Ghostwriting, Article Writing, Health, Nutrition, Content Writing
-- url: https://www.freelancer.com/projects/blog-writing/Weight-Loss-Nutrition-Blog-Content
-- I need engaging health and wellness blog content focused on nutrition and healthy eating for people 
-
-## F9259 Fun Adventure Book for Preschoolers
-- found: 2026-12-28 15:31 | USD 250.0-750.0 fixed | bids: 39
-- skills: Editing, Ghostwriting, eBooks, Illustration, Book Writing, Creative Writing
-- url: https://www.freelancer.com/projects/editing/Fun-Adventure-Book-for-Preschoolers
-- I need an engaging children’s book written for ages 3–5. The story should be a fun adventure with a 
-
-## F9258 Entry level Content writer and blog writers needed urgently
-- found: 2026-12-28 15:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Proofreading, Blog, Editing, Article Writing, Article Rewriting
-- url: https://www.freelancer.com/projects/blog-writing/Entry-level-Content-writer-blog-40886929
-- I need entry-level content writers to create clear, engaging blog posts for a website focused on bus
-
-## F9257 STAR Excel Data Entry and Formatting
-- found: 2026-12-28 15:31 | INR 600.0-1500.0 fixed | bids: 14
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Formatting-40886920
-- I need three well-organized Excel spreadsheets using the data I will provide in files or text. The 
-
-## F9256 STAR Correct Hotel Listings Immediately
-- found: 2026-12-28 15:31 | INR 600.0-1500.0 fixed | bids: 7
-- skills: Data Processing, SEO, Data Entry, Excel, Web Scraping, Google Analytics
-- url: https://www.freelancer.com/projects/data-management/Correct-Hotel-Listings-Immediately
-- I need to urgently correct inaccurate hotel property information showing on Google Business Profile 
-
-## F9255 Grow Genuine Google Reviews for Girls PG
-- found: 2026-12-28 15:31 | INR 600.0-1500.0 fixed | bids: 16
-- skills: Internet Marketing, SEO, Link Building, Marketing, Social Media Marketing, Digital Marketing
-- url: https://www.freelancer.com/projects/google-ads/Grow-Genuine-Google-Reviews-for
-- Increase Google Reviews for Girls PG Project Description: We are looking for a company that can help
-
-## F9254 Ubuntu VPS and Multi-Proxy Browser Setup
-- found: 2026-12-28 15:31 | AUD 30.0-250.0 fixed | bids: 81
-- skills: Python, Linux, Software Architecture, Firefox, Google Chrome, VPS
-- url: https://www.freelancer.com/projects/system-administration/Ubuntu-VPS-Multi-Proxy-Browser
-- IMPORTANT — ANTI-BOT FILTER: Start your bid with the exact phrase MELBOURNE CONTAINER PROXY and ans
-
-## F9253 Research Targeted Instagram Influencer Leads
-- found: 2026-12-28 15:31 | INR 12500.0-37500.0 fixed | bids: 11
-- skills: Data Entry, Research, Leads, Email Marketing, Social Media Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/lead-generation/Research-Targeted-Instagram-Influencer
-- I need a reliable influencer researcher and lead sourcing agent to identify quality Instagram creato
-
-## F9252 Document Sourcing- Zulu (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Documentation, Sourcing, AI Training Data
-- url: https://www.freelancer.com/projects/ai-training-data/Document-Sourcing-Zulu-Training-Project
-- We are looking for native Zulu speakers or experienced document sourcing specialists to collect auth
-
-## F9251 Document Sourcing- Xhosa (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Documentation, Sourcing, AI Content Creation, Data Annotation
-- url: https://www.freelancer.com/projects/ai-content-creation/Document-Sourcing-Xhosa-Training-Project
-- We are looking for native Xhosa speakers or experienced document sourcing specialists to collect aut
-
-## F9250 Document Sourcing- Armenian (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Legal Writing, Documentation, Sourcing
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Armenian-Documents
-- We are looking for native Armenian speakers or experienced document sourcing specialists to collect 
-
-## F9249 Document Sourcing- Sinhala (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Documentation, Data Collection, AI Content Creation
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Sinhala-Public
-- We are looking for native Sinhala speakers or experienced document sourcing specialists to collect a
-
-## F9248 Document Sourcing- Turkmen (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 7
-- skills: Documentation, Data Collection, AI Training Data, Content Verification
-- url: https://www.freelancer.com/projects/ai-training-data/Source-Authentic-Turkmen-Documents
-- We are looking for native Turkmen speakers or experienced document sourcing specialists to collect a
-
-## F9247 Document Sourcing- Maithili (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Collection, AI Training Data, Content Verification
-- url: https://www.freelancer.com/projects/ai-training-data/Source-Authentic-Maithili-Documents
-- We are looking for native Maithili speakers or experienced document sourcing specialists to collect 
-
-## F9246 Document Sourcing- Sanskrit (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Documentation, Data Collection, AI Training Data, Content Verification
-- url: https://www.freelancer.com/projects/ai-training-data/Source-Authentic-Sanskrit-Documents
-- We are looking for native Sanskrit speakers or experienced document sourcing specialists to collect 
-
-## F9245 Document Sourcing- Tibetan (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 4
-- skills: Data Collection, AI Training Data, Content Verification
-- url: https://www.freelancer.com/projects/ai-training-data/Source-Authentic-Tibetan-Documents-for
-- We are looking for native Tibetan speakers or experienced document sourcing specialists to collect a
-
-## F9244 Document Sourcing- Dzongkha (AI Training Project)_3
-- found: 2026-12-28 15:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Collection, AI Training Data, Content Verification
-- url: https://www.freelancer.com/projects/ai-training-data/Source-Authentic-Dzongkha-Documents
-- We are looking for native Dzongkha speakers or experienced document sourcing specialists to collect 
-
-## F9243 IT Business Development Partnership
-- found: 2026-12-28 15:31 | USD 8.0-15.0 hourly | bids: 3
-- skills: Sales, Market Research, Account Management, Sales Management, Business Strategy, Lead Generation
-- url: https://www.freelancer.com/projects/business-development/Business-Development-Partnership-40886936
-- PLEASE READ CAREFULLY AND DON'T USE A BOT. The last posting got a lot of junk responses, clearly sho
-
-## F9242 STAR Automated Excel Data Organizer
-- found: 2026-12-28 15:31 | INR 1000.0-5000.0 fixed | bids: 15
-- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Automated-Excel-Data-Organizer
-- I'm looking for an Excel automation expert to create a robust automated Excel file based on a master
-
-## F9241 STAR Automated Excel Data Organizer -- 2
-- found: 2026-12-28 15:31 | INR 1000.0-5000.0 fixed | bids: 23
-- skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-macros/Automated-Excel-Data-Organizer-40886946
-- I'm looking for an Excel automation expert to create a robust automated Excel file based on a master
