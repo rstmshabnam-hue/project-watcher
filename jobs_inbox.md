@@ -1,5 +1,13 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 10:01 Istanbul
+updated: 2026-12-31 12:01 Istanbul
+
+## J1884 Senior Specialist - Sales / North Africa
+- Beko Corporate | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 12:01
+- url: https://www.linkedin.com/jobs/view/4506701496
+
+## J1883 Account Manager (Palo Alto)
+- TD SYNNEX Turkiye | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 12:01
+- url: https://www.linkedin.com/jobs/view/4505708416
 
 ## J1882 Yurt Dışı Franchise Satış Müdürü
 - FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-31 10:01
@@ -1192,11 +1200,3 @@ updated: 2026-12-31 10:01 Istanbul
 ## J1585 Sales Consultant - Dental Department
 - Hair Center of Turkey | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
 - url: https://www.linkedin.com/jobs/view/4503898662
-
-## J1584 Radiologist
-- Phenome Longevity Türkiye | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4506145863
-
-## J1583 Karaköy Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni
-- Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4482285243

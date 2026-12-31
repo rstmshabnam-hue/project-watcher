@@ -2154,32 +2154,14 @@
 "li:4505023138": 1798657298,
 "li:4505370373": 1798671665,
 "li:4505383377": 1798678863,
-"li:4505725422": 1798700469
+"li:4505725422": 1798700469,
+"li:4505708416": 1798707664,
+"li:4506701496": 1798707664
 },
-"counter": 1882,
-"last_run": 1798700469.8997903,
+"counter": 1884,
+"last_run": 1798707664.8533955,
 "initialized": true,
 "sent": [
-{
-"num": "J1583",
-"title": "Karaköy Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
-"company": "Türkiye Finans",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4482285243",
-"location": "Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
-{
-"num": "J1584",
-"title": "Radiologist",
-"company": "Phenome Longevity Türkiye",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4506145863",
-"location": "Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
 {
 "num": "J1585",
 "title": "Sales Consultant - Dental Department",
@@ -5158,6 +5140,26 @@
 "url": "https://www.linkedin.com/jobs/view/4505725422",
 "location": "Istanbul, Türkiye",
 "t": 1798700469,
+"asian": false
+},
+{
+"num": "J1883",
+"title": "Account Manager (Palo Alto)",
+"company": "TD SYNNEX Turkiye",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505708416",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798707664,
+"asian": false
+},
+{
+"num": "J1884",
+"title": "Senior Specialist - Sales / North Africa",
+"company": "Beko Corporate",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506701496",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798707664,
 "asian": false
 }
 ]
