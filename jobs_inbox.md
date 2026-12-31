@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 18:01 Istanbul
+updated: 2026-12-31 20:01 Istanbul
+
+## J1905 Export Sales Manager
+- Reform Sports ® | Greater Istanbul | LinkedIn | found 2026-12-31 20:01
+- url: https://www.linkedin.com/jobs/view/4507584327
+
+## J1904 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-31 20:01
+- url: https://www.linkedin.com/jobs/view/4505744404
+
+## J1903 İhracat Müdürü
+- ILBAK Holding | Istanbul, Türkiye | LinkedIn | found 2026-12-31 20:01
+- url: https://www.linkedin.com/jobs/view/4505720954
 
 ## J1902 Freelance Translator
 - TercümEvi | Greater Istanbul | LinkedIn | found 2026-12-31 18:01
@@ -1188,15 +1200,3 @@ updated: 2026-12-31 18:01 Istanbul
 ## J1606 İhracat Müşteri Temsilcisi
 - ÇELİK ÇORAP SAN. VE TİC. A.Ş. | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
 - url: https://www.linkedin.com/jobs/view/4504205796
-
-## J1605 Technical Marketing Specialist
-- ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4504208707
-
-## J1604 Dijital Reklam Yöneticisi
-- Closer ONE | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4503187187
-
-## J1603 Digital Marketing Specialist (Asian side)
-- Mükellef | Ataşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4504210273

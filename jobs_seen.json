@@ -2178,42 +2178,15 @@
 "li:4505739903": 1798729282,
 "li:4505734357": 1798729282,
 "li:4338097956": 1798729282,
-"li:4505738852": 1798729282
+"li:4505738852": 1798729282,
+"li:4505720954": 1798736475,
+"li:4505744404": 1798736475,
+"li:4507584327": 1798736475
 },
-"counter": 1902,
-"last_run": 1798729282.4670558,
+"counter": 1905,
+"last_run": 1798736475.0739565,
 "initialized": true,
 "sent": [
-{
-"num": "J1603",
-"title": "Digital Marketing Specialist",
-"company": "Mükellef",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504210273",
-"location": "Ataşehir, Istanbul, Türkiye",
-"t": 1798131684,
-"asian": true
-},
-{
-"num": "J1604",
-"title": "Dijital Reklam Yöneticisi",
-"company": "Closer ONE",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503187187",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1798131684,
-"asian": false
-},
-{
-"num": "J1605",
-"title": "Technical Marketing Specialist",
-"company": "ELECTRA IC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504208707",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798131684,
-"asian": false
-},
 {
 "num": "J1606",
 "title": "İhracat Müşteri Temsilcisi",
@@ -5182,6 +5155,36 @@
 "url": "https://www.linkedin.com/jobs/view/4505738852",
 "location": "Greater Istanbul",
 "t": 1798729282,
+"asian": false
+},
+{
+"num": "J1903",
+"title": "İhracat Müdürü",
+"company": "ILBAK Holding",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505720954",
+"location": "Istanbul, Türkiye",
+"t": 1798736475,
+"asian": false
+},
+{
+"num": "J1904",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505744404",
+"location": "Greater Istanbul",
+"t": 1798736475,
+"asian": false
+},
+{
+"num": "J1905",
+"title": "Export Sales Manager",
+"company": "Reform Sports ®",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507584327",
+"location": "Greater Istanbul",
+"t": 1798736475,
 "asian": false
 }
 ]
