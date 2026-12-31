@@ -1,5 +1,23 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2027-01-01 01:31 Istanbul
+updated: 2027-01-01 02:31 Istanbul
+
+## F10071 Meta Monthly Invoicing Setup
+- found: 2027-01-01 02:31 | USD 10.0-30.0 fixed | bids: 10
+- skills: Facebook Marketing, Advertising, Digital Marketing, Social Media Management, Account Management, Business Consulting
+- url: https://www.freelancer.com/projects/advertising/Meta-Monthly-Invoicing-Setup
+- I need help obtaining Meta Business Manager monthly invoicing and an approved advertising credit lin
+
+## F10070 Certify Our CMMS App
+- found: 2027-01-01 02:31 | USD 10.0-30.0 fixed | bids: 7
+- skills: Project Management, Software Testing, ISO9001, Software Development, Compliance, Risk Management
+- url: https://www.freelancer.com/projects/documentation/Certify-Our-CMMS-App
+- I need end-to-end support to prepare our CMMS application for both ISO 27001 information security ce
+
+## F10069 Website Launch Press Release Writing
+- found: 2027-01-01 02:31 | USD 30.0-250.0 fixed | bids: 41
+- skills: SEO, Article Writing, Public Relations, Press Releases, Content Writing, Content Marketing
+- url: https://www.freelancer.com/projects/public-relations/Website-Launch-Press-Release-Writing
+- I need a compelling press release for my new website, positioned as a major company milestone or exp
 
 ## F10068 Find a Personal Product or Service
 - found: 2027-01-01 01:31 | USD 250.0-750.0 fixed | bids: 25
@@ -4236,27 +4254,3 @@ updated: 2027-01-01 01:31 Istanbul
 - skills: Sales, Digital Marketing, AI Chatbot, AI Content Creation, AI Writing, AI Development
 - url: https://www.freelancer.com/projects/ai-content-creation/Promote-Sales-Page-Generator
 - I am personally selling the AI Sales Page Generator. It is a tool that helps users easily create and
-
-## F9362 Building Regulations Drawing Package
-- found: 2026-12-29 01:31 | GBP 250.0-750.0 fixed | bids: 1
-- skills: CAD/CAM, Building Architecture, Civil Engineering, AutoCAD, Building Design, Building Regulations
-- url: https://www.freelancer.com/projects/2d-drafting/Building-Regulations-Drawing-Package
-- I need a complete construction drawing package for a redevelopment, prepared for building regulation
-
-## F9361 Editable Apparel Wholesale Lookbook
-- found: 2026-12-29 01:31 | USD 250.0-750.0 fixed | bids: 114
-- skills: Graphic Design, Photoshop, Marketing, Branding, Brochure Design, Digital Design
-- url: https://www.freelancer.com/projects/canva/Editable-Apparel-Wholesale-Lookbook
-- I need a polished digital lookbook for an apparel brand that buyers can use to review our offerings 
-
-## F9360 STAR Boost International ChatGPT Traffic
-- found: 2026-12-29 01:31 | USD 25.0-50.0 hourly | bids: 58
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Strategy, AI Chatbot
-- url: https://www.freelancer.com/projects/ai-content-creation/Boost-International-ChatGPT-Traffic
-- I want to improve my business visibility in ChatGPT so that it drives more website visits and custom
-
-## F9359 STAR AI Business Virtual Assistant
-- found: 2026-12-29 01:31 | USD 250.0-750.0 fixed | bids: 22
-- skills: Project Management, Data Entry, Accounting, Virtual Assistant, Business Analysis, AI Automation
-- url: https://www.freelancer.com/projects/project-management/Business-Virtual-Assistant
-- I am seeking an approachable and highly organized Virtual Assistant to assist me with both client an
