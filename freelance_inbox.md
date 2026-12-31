@@ -1,5 +1,131 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 08:31 Istanbul
+updated: 2026-12-31 09:31 Istanbul
+
+## F9940 Veterinary Content Writing Support
+- found: 2026-12-31 09:31 | INR 750.0-1250.0 hourly | bids: 23
+- skills: Copywriting, Research, Proofreading, Technical Writing, Editing, Ghostwriting
+- url: https://www.freelancer.com/projects/research/Veterinary-Content-Writing-Support
+- I need support creating clear, accurate, and engaging veterinary content. The writing should be easy
+
+## F9939 US Healthcare BA Profile Marketing
+- found: 2026-12-31 09:31 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Sales, Marketing, Recruitment, Business Analysis, Account Management, Talent Acquisition
+- url: https://www.freelancer.com/projects/sales/Healthcare-Profile-Marketing
+- I need support marketing my candidates’ profiles in the US job market for a three-month period. The 
+
+## F9938 Amazon Outreach & Social Media Assistant
+- found: 2026-12-31 09:31 | USD 30.0-250.0 fixed | bids: 16
+- skills: Internet Marketing, Sales, Facebook Marketing, Social Media Marketing, Instagram, Social Media Management
+- url: https://www.freelancer.com/projects/amazon/Amazon-Outreach-Social-Media-Assistant
+- # Amazon Seller Inquiry & Social Media Promotion Assistant We are a Chinese supplier of smart toile
+
+## F9937 STAR Promotional Email Sender Template
+- found: 2026-12-31 09:31 | INR 1500.0-12500.0 fixed | bids: 41
+- skills: Website Design, Marketing, HTML, Email Marketing, Email Handling, Mailchimp
+- url: https://www.freelancer.com/projects/email-campaign/Promotional-Email-Sender-Template
+- I need an email sender set up for marketing and promotional campaigns, along with a polished email t
+
+## F9936 ADNAN SHAHARIAR ABID CEO2 - 13/12/2026 13:34 EST
+- found: 2026-12-31 09:31 | USD 250.0-750.0 fixed | bids: 24
+- skills: C Programming, Graphic Design, Sales
+- url: https://www.freelancer.com/projects/c-programming/ADNAN-SHAHARIAR-ABID-CEO-EST-40864734
+- I want a clean, modern website that introduces Adnan Shahariar Abid—our CEO—and clearly tells visito
+
+## F9935 ADNAN SHAHARIAR ABID CEO2
+- found: 2026-12-31 09:31 | USD 250.0-750.0 fixed | bids: 41
+- skills: C Programming, SEO
+- url: https://www.freelancer.com/projects/c-programming/ADNAN-SHAHARIAR-ABID-CEO
+- I want a clean, modern website that introduces Adnan Shahariar Abid—our CEO—and clearly tells visito
+
+## F9934 ADNAN SHAHARIAR ABID CEO2 - 09/11/2026 09:03 EST
+- found: 2026-12-31 09:31 | USD 250.0-750.0 fixed | bids: 26
+- skills: C Programming, Graphic Design, Sales
+- url: https://www.freelancer.com/projects/c-programming/ADNAN-SHAHARIAR-ABID-CEO-EST
+- I want a clean, modern website that introduces Adnan Shahariar Abid—our CEO—and clearly tells visito
+
+## F9933 Social Media Graphics for Brand Awareness
+- found: 2026-12-31 09:31 | INR 750.0-1250.0 hourly | bids: 27
+- skills: Photoshop, Branding, Social Media Marketing, Social Media Management, Adobe Creative Cloud, Adobe Photoshop
+- url: https://www.freelancer.com/projects/social-media-management/Social-Media-Graphics-for-Brand
+- I need custom social media graphics designed to build brand awareness across Instagram and Facebook.
+
+## F9932 Performance Marketing for Call Leads
+- found: 2026-12-31 09:31 | INR 1500.0-12500.0 fixed | bids: 19
+- skills: Internet Marketing, Sales, Facebook Marketing, Advertising, Digital Marketing, Instagram Marketing
+- url: https://www.freelancer.com/projects/digital-marketing/Performance-Marketing-for-Call-Leads
+- I need a digital and performance marketing campaign focused on generating more leads and enquiries t
+
+## F9931 On-Site Shopify UI/UX Developer Mumbai
+- found: 2026-12-31 09:31 | INR 1500.0-12500.0 fixed | bids: 29
+- skills: Website Design, Graphic Design, User Interface / IA, Shopify Templates, Shopify, UX / User Experience
+- url: https://www.freelancer.com/projects/ui-design/Site-Shopify-Developer-Mumbai
+- Freelance Shopify Developer with Web UI/UX Expertise – On-site Mumbai We are looking for an experie
+
+## F9930 Social Media Marketing Campaign
+- found: 2026-12-31 09:31 | USD 10.0-30.0 fixed | bids: 30
+- skills: Twitter, Facebook Marketing, Marketing, Advertising, Social Media Marketing, Digital Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Marketing-Campaign-fix
+- I need support with social media marketing and advertising to strengthen my online presence and prom
+
+## F9929 Instagram Feed Content Creation
+- found: 2026-12-31 09:31 | USD 30.0-250.0 fixed | bids: 11
+- skills: Graphic Design, Copywriting, Branding, Article Writing, Content Writing, Social Media Marketing
+- url: https://www.freelancer.com/projects/social-media-marketing/Instagram-Feed-Content-Creation
+- Instagram Feed Content Creator (Posts & Carousels) We're [brand name], a [short description of your
+
+## F9928 HOT STAR Upload 1,000 Amazon Listings
+- found: 2026-12-31 09:31 | INR 600.0-1500.0 fixed | bids: 1
+- skills: Data Processing, Data Entry, Excel, eCommerce, Amazon Web Services, Product Management
+- url: https://www.freelancer.com/projects/amazon/Upload-Amazon-Listings
+- I need 1,000 new product listings created and uploaded to Amazon. The work should include setting up
+
+## F9927 3 BHK Space Planning Layout
+- found: 2026-12-31 09:31 | INR 2000.0-4000.0 fixed | bids: 3
+- skills: Building Architecture, AutoCAD, Building Design, 2D Drafting, 2D Layout, Architecture
+- url: https://www.freelancer.com/projects/2d-drafting/BHK-Space-Planning-Layout
+- I need a 2D space-planning and furniture-layout proposal for my 3 BHK flat, with a strong focus on m
+
+## F9926 STAR Sistem Web Manajemen Bisnis
+- found: 2026-12-31 09:31 | USD 8.0-15.0 hourly | bids: 43
+- skills: Project Management, HTML, Web Development, Database Management, Web Application
+- url: https://www.freelancer.com/projects/web-development/Sistem-Web-Manajemen-Bisnis
+- Saya ingin membuat sistem web untuk mengelola penjualan, pesanan, dan pelanggan dalam bisnis saya. 
+
+## F9925 HOT STAR Data Entry and Email Collection
+- found: 2026-12-31 09:31 | INR 12500.0-37500.0 fixed | bids: 0
+- skills: Data Processing, Data Entry, Excel, Web Scraping, Data Cleansing, Data Collection
+- url: https://www.freelancer.com/projects/data-management/Data-Entry-Email-Collection
+- I need help with data entry and collecting email addresses, with the completed information delivered
+
+## F9924 STAR Convert PDF Tables Into Excel
+- found: 2026-12-31 09:31 | INR 12500.0-37500.0 fixed | bids: 16
+- skills: Data Processing, Data Entry, Excel, PDF, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/data-analysis/Convert-PDF-Tables-Into-Excel
+- I need tables extracted from text-based PDFs where the text can be selected and converted into a cle
+
+## F9923 STAR PDF Tables to Excel Data Entry
+- found: 2026-12-31 09:31 | INR 12500.0-37500.0 fixed | bids: 17
+- skills: Data Processing, Data Entry, Excel, Copy Typing, Data Cleansing, Data Extraction
+- url: https://www.freelancer.com/projects/copy-typing/PDF-Tables-Excel-Data-Entry
+- I need approximately 100 pages of clear, typed PDF tables entered accurately into one clean, well-or
+
+## F9922 STAR Build Comprehensive HRMS Workflow System
+- found: 2026-12-31 09:31 | INR 12500.0-37500.0 fixed | bids: 69
+- skills: Cloud Computing, Software Development, Full Stack Development, Data Visualization, API Development, Workflow Automation
+- url: https://www.freelancer.com/projects/software-development/Build-Comprehensive-HRMS-Workflow-System
+- HRMS – Flowchart Explanatory Notes 1. HR Main Navigation & Role Access This workflow explains how di
+
+## F9921 Authorized Virtual Card Supplier Needed
+- found: 2026-12-31 09:31 | USD 10.0-30.0 fixed | bids: 5
+- skills: Accounting, Payment Gateway Integration, Account Management, Financial Services Tax, Business Consulting, Financial Consulting
+- url: https://www.freelancer.com/projects/payment-processing/Authorized-Virtual-Card-Supplier-Needed
+- Looking to Buy Virtual Visa and Mastercard Cards Daily – Direct Suppliers Only I am looking for a r
+
+## F9920 STAR TwinCAT PLC Programming for Test Bench Automation
+- found: 2026-12-31 09:31 | INR 150000.0-250000.0 fixed | bids: 9
+- skills: Electronics, Microcontroller, PLC & SCADA, Electrical Engineering, Robotics, Embedded Systems
+- url: https://www.freelancer.com/projects/automation/TwinCAT-PLC-Programming-for-Test
+- I'm looking for an experienced TwinCAT PLC programmer to create a new PLC program for a test bench o
 
 ## F9919 Customer Chatters for Sales Growth
 - found: 2026-12-31 08:31 | USD 15.0-25.0 hourly | bids: 13
@@ -4578,69 +4704,3 @@ updated: 2026-12-31 08:31 Istanbul
 - skills: Copywriting, Facebook Marketing, Content Writing, Social Media Marketing, Content Strategy, AI Chatbot Development
 - url: https://www.freelancer.com/projects/ai-content-creation/Claude-Beauty-Content-Automation
 - I need a Claude automation setup to streamline marketing content creation for my beauty business, wi
-
-## F9156 Ventas B2B de software contable por comisión en Colombia (remoto)
-- found: 2026-12-28 08:32 | USD 10.0-30.0 fixed | bids: 3
-- skills: Sales, Account Management, Lead Generation, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/sales/Ventas-software-contable-por-comisi
-- Buscamos a una persona que contacte empresas de Colombia, a distancia y por comisión, para ofrecerle
-
-## F9155 STAR Website Profil Perusahaan Profesional
-- found: 2026-12-28 08:32 | USD 250.0-750.0 fixed | bids: 50
-- skills: Website Design, Graphic Design, Data Entry, CSS, HTML, Web Development
-- url: https://www.freelancer.com/projects/web-design/Website-Profil-Perusahaan-Profesional
-- Saya ingin membuat website profil bisnis atau perusahaan untuk menampilkan layanan dan informasi per
-
-## F9154 Transcribe Handwritten PDF to Word
-- found: 2026-12-28 08:32 | USD 2.0-8.0 hourly | bids: 2
-- skills: Data Entry, Proofreading, Editing, Transcription, Word, Copy Typing
-- url: https://www.freelancer.com/projects/microsoft-word/Transcribe-Handwritten-PDF-Word
-- I need a handwritten English PDF transcribed into a Microsoft Word document. Please provide an exact
-
-## F9153 Organic Instagram Growth Expert Needed
-- found: 2026-12-28 08:32 | INR 1500.0-12500.0 fixed | bids: 43
-- skills: Internet Marketing, Social Media Marketing, Digital Marketing, Content Marketing, Social Media Management, Brand Management
-- url: https://www.freelancer.com/projects/instagram-marketing/Organic-Instagram-Growth-Expert-Needed-40886369
-- Instagram growth specialist to increase organic reach
-
-## F9152 Forensic Accounting for Embezzlement Case
-- found: 2026-12-28 08:32 | USD 250.0-750.0 fixed | bids: 18
-- skills: Accounting, Financial Research, Report Writing, Finance, Research Writing, Financial Analysis
-- url: https://www.freelancer.com/projects/report-writing/Forensic-Accounting-for-Embezzlement
-- I need a skilled forensic accountant to help recoup my losses from an embezzlement case. I have the 
-
-## F9151 Elegant Bag and Wallet Descriptions
-- found: 2026-12-28 08:32 | USD 250.0-750.0 fixed | bids: 1
-- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/creative-writing/Elegant-Bag-Wallet-Descriptions
-- I need professional, attractive product descriptions for my online store selling women’s bags and wa
-
-## F9150 Build Trusted Local SEO Backlinks
-- found: 2026-12-28 08:32 | USD 10.0-30.0 fixed | bids: 2
-- skills: Link Building, Social Media Marketing, Digital Marketing, Content Marketing, Keyword Research
-- url: https://www.freelancer.com/projects/content-marketing/Build-Trusted-Local-SEO-Backlinks
-- I need off-page SEO focused on building trusted, high-quality backlinks to my website from local bus
-
-## F9149 STAR Data Entry From PDF Files
-- found: 2026-12-28 08:32 | INR 750.0-1250.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Excel, PDF, Copy Typing, Word Processing
-- url: https://www.freelancer.com/projects/pdf/Data-Entry-From-PDF-Files
-- I need accurate data entry and list creation for 1,000 Tabassum Begum records. The source data is cu
-
-## F9148 STAR Workbook-Wide Excel Date Validation
-- found: 2026-12-28 08:32 | INR 750.0-1250.0 hourly | bids: 17
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-vba/Workbook-Wide-Excel-Date-Validation
-- I need date validation set up across all date-entry cells in my Excel workbook. The validation shoul
-
-## F9147 STAR Excel Date Validation Rules
-- found: 2026-12-28 08:32 | INR 12500.0-37500.0 fixed | bids: 21
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel VBA, Excel Macros
-- url: https://www.freelancer.com/projects/excel-vba/Excel-Date-Validation-Rules
-- I need an Excel sheet configured with date validation so users can enter only dates before or after 
-
-## F9146 Recruit Italian Voice Recording Participants
-- found: 2026-12-28 08:32 | USD 15.0-25.0 hourly | bids: 0
-- skills: Recruitment, Voice Talent
-- url: https://www.freelancer.com/projects/recruitment/Recruit-Italian-Voice-Recording
-- I need help recruiting native Italian speakers who currently live in Italy for an AI voice recording
