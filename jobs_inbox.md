@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 08:01 Istanbul
+updated: 2026-12-31 10:01 Istanbul
+
+## J1882 Yurt Dışı Franchise Satış Müdürü
+- FLO Group | Istanbul, Türkiye | LinkedIn | found 2026-12-31 10:01
+- url: https://www.linkedin.com/jobs/view/4505725422
 
 ## J1881 Sales Team Leader (Russian-Speaking)
 - Naya Clinic | Kucukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-31 04:01
@@ -1196,7 +1200,3 @@ updated: 2026-12-31 08:01 Istanbul
 ## J1583 Karaköy Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni
 - Türkiye Finans | Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
 - url: https://www.linkedin.com/jobs/view/4482285243
-
-## J1582 Piyano Öğretmeni
-- Öztürk Güzel Sanatlar Akademisi ve Müzik Organizasyonları | Başakşehir, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4503886218

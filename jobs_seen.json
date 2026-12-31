@@ -2153,22 +2153,13 @@
 "li:4505392042": 1798657298,
 "li:4505023138": 1798657298,
 "li:4505370373": 1798671665,
-"li:4505383377": 1798678863
+"li:4505383377": 1798678863,
+"li:4505725422": 1798700469
 },
-"counter": 1881,
-"last_run": 1798693289.5711324,
+"counter": 1882,
+"last_run": 1798700469.8997903,
 "initialized": true,
 "sent": [
-{
-"num": "J1582",
-"title": "Piyano Öğretmeni",
-"company": "Öztürk Güzel Sanatlar Akademisi ve Müzik Organizasyonları",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503886218",
-"location": "Başakşehir, Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
 {
 "num": "J1583",
 "title": "Karaköy Şube Müdürlüğü - Şb. Obi Portföy Yönetmeni",
@@ -5157,6 +5148,16 @@
 "url": "https://www.linkedin.com/jobs/view/4505383377",
 "location": "Kucukcekmece, Istanbul, Türkiye",
 "t": 1798678863,
+"asian": false
+},
+{
+"num": "J1882",
+"title": "Yurt Dışı Franchise Satış Müdürü",
+"company": "FLO Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505725422",
+"location": "Istanbul, Türkiye",
+"t": 1798700469,
 "asian": false
 }
 ]
