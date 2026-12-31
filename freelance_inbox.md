@@ -1,5 +1,29 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 20:31 Istanbul
+updated: 2026-12-31 21:31 Istanbul
+
+## F10052 Post Tech Internship on LinkedIn in India
+- found: 2026-12-31 21:31 | EUR 8.0-30.0 fixed | bids: 5
+- skills: Human Resources, Recruitment, Linkedin, Digital Marketing, Social Media Management, LinkedIn Recruiting
+- url: https://www.freelancer.com/projects/linkedin/Post-Tech-Internship-LinkedIn-India
+- We're an early-stage startup hiring remote interns in India. This is a small, simple task: the job d
+
+## F10051 Beginner Fiction Writing Course Outline
+- found: 2026-12-31 21:31 | USD 250.0-750.0 fixed | bids: 17
+- skills: Editing, Fiction, Creative Writing, Writing, Instructional Design, Content Creation
+- url: https://www.freelancer.com/projects/creative-writing/Beginner-Fiction-Writing-Course-Outline
+- I need a clear, engaging course outline that helps people with an idea but no writing experience wri
+
+## F10050 Chennai Field Marketer for NEET PG App
+- found: 2026-12-31 21:31 | INR 1500.0-12500.0 fixed | bids: 2
+- skills: Sales, Marketing, Advertising, Market Research, Social Media Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/marketing/Chennai-Field-Marketer-for-NEET
+- Field marketing person for a NEET PG app, Chennai. This is in-person work, not online. Visit medica
+
+## F10049 STAR Customer Contact Data Collection
+- found: 2026-12-31 21:31 | INR 12500.0-37500.0 fixed | bids: 22
+- skills: Data Entry, Excel, Web Scraping, Web Search, Google Sheets, Data Collection
+- url: https://www.freelancer.com/projects/data-collection/Customer-Contact-Data-Collection-40891542
+- I need customer contact information collected from business directories and company websites and ent
 
 ## F10048 Chilling Horror Story
 - found: 2026-12-31 20:31 | INR 750.0-1250.0 hourly | bids: 10
@@ -4344,51 +4368,3 @@ updated: 2026-12-31 20:31 Istanbul
 - skills: Training, Software Testing, Sports
 - url: https://www.freelancer.com/projects/sports/Build-Basketball-Plays-Drill-Library
 - Build a Basketball Plays & Drills Library in Athleon Tactics Studio (+ QA and product feedback) Wha
-
-## F9324 [US only] Software Testing Assistant
-- found: 2026-12-28 20:31 | USD 250.0-750.0 fixed | bids: 47
-- skills: Testing / QA, Technical Writing, Software Testing, Technical Support, Website Testing, Software Development
-- url: https://www.freelancer.com/projects/technical-support/only-Software-Testing-Assistant
-- I need a reliable technical assistant currently residing in the United States to support ongoing sof
-
-## F9323 STAR Atención WhatsApp Business a Clientes
-- found: 2026-12-28 20:31 | USD 15.0-25.0 hourly | bids: 17
-- skills: Customer Support, Content Writing, Customer Service, Social Media Management, Customer Experience, Chatbot
-- url: https://www.freelancer.com/projects/customer-service/Atenci-WhatsApp-Business-Clientes
-- Necesito gestionar los mensajes de WhatsApp Business y responder consultas de clientes de forma clar
-
-## F9322 STAR Algo Strategy Enhancement with Chartink Webhook
-- found: 2026-12-28 20:31 | INR 1500.0-12500.0 fixed | bids: 23
-- skills: Data Processing, Algorithm, Financial Analysis, Data Analysis, Trading, Financial Consulting
-- url: https://www.freelancer.com/projects/algorithm/Algo-Strategy-Enhancement-with-Chartink
-- I need an improvement on my existing algo trading strategy by integrating a Chartink webhook. Requi
-
-## F9321 STAR Excel Data Cleanup and Dashboard
-- found: 2026-12-28 20:31 | INR 750.0-1250.0 hourly | bids: 21
-- skills: Visual Basic, Data Processing, Data Entry, Excel, Excel Macros, Data Visualization
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleanup-Dashboard-40886999
-- I need an Excel workbook cleaned up and transformed into a clear, easy-to-use dashboard. The work sh
-
-## F9320 SaaS Lead Generation Marketing Expert
-- found: 2026-12-28 20:31 | INR 12500.0-37500.0 fixed | bids: 25
-- skills: Internet Marketing, SEO, Link Building, Facebook Marketing, Digital Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/digital-marketing/SaaS-Lead-Generation-Marketing-Expert
-- # Digital Marketing Expert Required – SaaS Lead Generation & Customer Acquisition We are looking fo
-
-## F9319 Google Review Insights Management
-- found: 2026-12-28 20:31 | USD 10.0-30.0 fixed | bids: 45
-- skills: Internet Marketing, Marketing, Content Writing, Human Review
-- url: https://www.freelancer.com/projects/content-writing/Google-Review-Insights-Management
-- Hi, I need support managing Google reviews by preparing professional, genuine responses and analyzin
-
-## F9318 STAR Wix Designer for High-Converting Websites
-- found: 2026-12-28 20:31 | USD 30.0-250.0 fixed | bids: 233
-- skills: Website Design, Graphic Design, SEO, CSS, User Interface / IA, HTML
-- url: https://www.freelancer.com/projects/wix/Wix-Designer-for-High-Converting
-- Wix Web Designer Job Title: Wix Web Designer Location: [Remote] Job Type: Freelancer Compensation: $
-
-## F9317 Full-Cycle B2B Sales & Business Development Manager – IT & Software Services
-- found: 2026-12-28 20:31 | USD 30.0-250.0 fixed | bids: 6
-- skills: Sales, Software Sales, Sales Management, B2B Marketing, Business Development
-- url: https://www.freelancer.com/projects/sales/Full-Cycle-Sales-Business-Development
-- ## About Kaelor Technologies Kaelor Technologies is a growing technology business providing customi
