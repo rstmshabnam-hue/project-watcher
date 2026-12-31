@@ -1,5 +1,41 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 14:31 Istanbul
+updated: 2026-12-31 15:31 Istanbul
+
+## F10004 Fantasy/Sci-Fi Novel Refinement
+- found: 2026-12-31 15:31 | AUD 30.0-250.0 fixed | bids: 42
+- skills: Proofreading, Editing, Publishing, Fiction, Book Writing, Copy Editing
+- url: https://www.freelancer.com/projects/copy-editing/Fantasy-Sci-Novel-Refinement
+- I'm seeking a skilled proofreader for my fantasy/science fiction novel. The ideal freelancer will ha
+
+## F10003 Marketplace Store Owner Partnership
+- found: 2026-12-31 15:31 | USD 100.0-10000.0 fixed | bids: 7
+- skills: Inventory Management, Market Research, Customer Service, Etsy, Digital Marketing, Sales Management
+- url: https://www.freelancer.com/projects/etsy/Marketplace-Store-Owner-Partnership
+- We’re looking to collaborate with a seller who owns and actively operates a store on Etsy, Walmart M
+
+## F10002 Review CBSE Class 10 Maths Bank
+- found: 2026-12-31 15:31 | INR 750.0-1250.0 hourly | bids: 0
+- skills: Proofreading, Matlab and Mathematica, Education & Tutoring, Statistics, Mathematics, Academic Writing
+- url: https://www.freelancer.com/projects/education-consulting/Review-CBSE-Class-Maths-Bank
+- I need a thorough quality review of a CBSE Class 10 Mathematics question bank. I will provide the qu
+
+## F10001 STAR Convert Text PDFs to Word/Excel
+- found: 2026-12-31 15:31 | INR 750.0-1250.0 hourly | bids: 14
+- skills: Data Entry, Proofreading, Excel, Editing, PDF, Word
+- url: https://www.freelancer.com/projects/microsoft-word/Convert-Text-PDFs-Word-Excel
+- I need text-based PDFs with selectable text converted accurately into editable Microsoft Word or Exc
+
+## F10000 Oracle EBS 12.2 Finance Functional Consultant (OFI / India GST Specialist)
+- found: 2026-12-31 15:31 | INR 750.0-1250.0 hourly | bids: 2
+- skills: Accounting, SQL, Troubleshooting, Oracle, Finance, Tax
+- url: https://www.freelancer.com/projects/tax/Oracle-EBS-Finance-Functional-Consultant
+- We are looking for an experienced, freelance Oracle EBS 12.2 Finance Functional Consultant based in 
+
+## F9999 Remote Admission Advisors Needed
+- found: 2026-12-31 15:31 | INR 1500.0-12500.0 fixed | bids: 4
+- skills: Sales, Customer Support, Marketing, Freelance, Social Media Marketing, Lead Generation
+- url: https://www.freelancer.com/projects/freelance/Remote-Admission-Advisors-Needed
+- Your Network. Your Time. Your Earning Potential! Become a Freelance Admission Advisor with TUTRAIN!
 
 ## F9998 Delivery Executives Needed in Savanur
 - found: 2026-12-31 14:31 | INR 37500.0-75000.0 fixed | bids: 0
@@ -4548,105 +4584,3 @@ updated: 2026-12-31 14:31 Istanbul
 - skills: Visual Basic, Data Processing, Excel, Visual Basic for Apps, Excel VBA, Excel Macros
 - url: https://www.freelancer.com/projects/excel-macros/Automated-Excel-Data-Organizer-40886946
 - I'm looking for an Excel automation expert to create a robust automated Excel file based on a master
-
-## F9240 Genuine DA 40+ Guest Post Backlinks
-- found: 2026-12-28 14:31 | INR 1500.0-12500.0 fixed | bids: 27
-- skills: Internet Marketing, SEO, Link Building, Marketing, Content Writing, Digital Marketing
-- url: https://www.freelancer.com/projects/content-writing/Genuine-Guest-Post-Backlinks
-- I need genuine, high-quality guest-post backlinks for my website from reputable news, blog, and maga
-
-## F9239 Sales-Focused Product Description Writer
-- found: 2026-12-28 14:31 | INR 1500.0-12500.0 fixed | bids: 22
-- skills: Copywriting, Proofreading, Sales, Marketing, Ghostwriting, PDF
-- url: https://www.freelancer.com/projects/sales/Sales-Focused-Product-Description-Writer-40886838
-- I need persuasive product or service descriptions designed to increase sales and encourage purchases
-
-## F9238 Nairobi Local Business Liaison Needed -- 2
-- found: 2026-12-28 14:31 | USD 250.0-750.0 fixed | bids: 3
-- skills: Project Management, Marketing, Human Resources, Recruitment, Real Estate, Customer Service
-- url: https://www.freelancer.com/projects/project-management/Nairobi-Local-Business-Liaison-Needed
-- We need to recruit a remote worker in Nairobi, Kenya (yes, you must be in this city). We hope you me
-
-## F9237 Website Content and Copywriting Specialist Needed
-- found: 2026-12-28 14:31 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Article Writing, Email Marketing, Creative Writing, Content Writing, Blog Writing
-- url: https://www.freelancer.com/projects/blog-writing/Website-Content-Copywriting-Specialist
-- I need engaging, conversion-focused copy for blog posts and email content aimed at existing customer
-
-## F9236 Employee Skills Assessment Questions
-- found: 2026-12-28 14:31 | USD 15.0-25.0 hourly | bids: 10
-- skills: Technical Writing, Report Writing, Human Resources, Business Analysis, Training Development, Employee Training
-- url: https://www.freelancer.com/projects/employee-training/Employee-Skills-Assessment-Questions
-- I need an employee skills test focused on communication and teamwork. The assessment should use mult
-
-## F9235 STAR Long-Term Shopify Website Maintenance
-- found: 2026-12-28 14:31 | USD 2.0-8.0 hourly | bids: 65
-- skills: Website Design, Web Security, HTML, Shopify Templates, Shopify, Web Hosting
-- url: https://www.freelancer.com/projects/web-security/Long-Term-Shopify-Website-Maintenance
-- I need ongoing support to improve and maintain my existing Shopify website. The main focus is keepin
-
-## F9234 Mei Cosplay Comedy Meetup
-- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Acting, Cosplay
-- url: https://www.freelancer.com/projects/cosplay/Mei-Cosplay-Comedy-Meetup
-- I need someone who is heavier set to wear a Mei cosplay that I will provide and meet my buddy in per
-
-## F9233 Email search and otreach for web scraping business
-- found: 2026-12-28 14:31 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: Internet Marketing, Sales, Marketing, Web Scraping, Data Mining, Market Research
-- url: https://www.freelancer.com/projects/lead-generation/Email-search-otreach-for-web
-- 1. Find potential clients Identify US businesses that regularly need web scraping service(Data 
-
-## F9232 STAR Excel Data Entry Support
-- found: 2026-12-28 14:31 | INR 750.0-1250.0 hourly | bids: 12
-- skills: Data Processing, Data Entry, Excel, Word, Data Cleansing, Data Analysis
-- url: https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Support-40886671
-- I need data entry work completed using Excel or spreadsheet files. Please handle the information acc
-
-## F9231 Google & Meta Lead Generation Ads -- 2
-- found: 2026-12-28 14:31 | INR 750.0-1250.0 hourly | bids: 28
-- skills: Google Adwords, Advertising, Analytics, A/B Testing, Google Ads
-- url: https://www.freelancer.com/projects/google-ads/Google-Meta-Lead-Generation-Ads
-- I need Google Ads and Meta Ads campaigns set up and managed to generate more qualified leads, with c
-
-## F9230 Custom Client Investment & Portfolio Management Software
-- found: 2026-12-28 14:31 | INR 1500.0-12500.0 fixed | bids: 47
-- skills: MySQL, Shopify Templates, Shopify, Software Development, Artificial Intelligence, Web Development
-- url: https://www.freelancer.com/projects/web-development/Custom-Client-Investment-Portfolio
-- Project Description I am associated with Sharekhan (online trading and investment services) and look
-
-## F9229 Source Authentic Georgian Documents
-- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 0
-- skills: Data Processing, Legal Writing, Documentation, Sourcing
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Georgian-Documents
-- We are looking for native Georgian speakers or experienced document sourcing specialists to collect 
-
-## F9228 Source Authentic Amharic Documents
-- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 5
-- skills: Data Entry, Report Writing, Documentation
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Amharic-Documents
-- We are looking for native Amharic speakers or experienced document sourcing specialists to collect a
-
-## F9227 Source Authentic Burmese Documents
-- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Legal Writing, Documentation, Sourcing, Document Checking
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Burmese-Documents
-- We are looking for native Burmese/Myanmar speakers or experienced document sourcing specialists to c
-
-## F9226 Source Authentic Khmer Documents for AI
-- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 2
-- skills: Legal Writing, Documentation, Sourcing
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Khmer-Documents-for
-- We are looking for native Khmer speakers or experienced document sourcing specialists to collect aut
-
-## F9225 Source Authentic Lao Documents for AI
-- found: 2026-12-28 14:31 | USD 10.0-30.0 fixed | bids: 1
-- skills: Data Processing, Book Writing, Documentation, Sourcing
-- url: https://www.freelancer.com/projects/documentation/Source-Authentic-Lao-Documents-for
-- We are looking for native Lao speakers or experienced document sourcing specialists to collect authe
-
-## F9224 Drive SaaS Paid Customer Growth
-- found: 2026-12-28 14:31 | USD 250.0-750.0 fixed | bids: 41
-- skills: Internet Marketing, SEO, Marketing, Digital Marketing, Content Marketing, Lead Generation
-- url: https://www.freelancer.com/projects/digital-marketing/Drive-SaaS-Paid-Customer-Growth
-- Retrievia (https://www.retrievia.ai) is a cloud business platform for companies in any industry. It 
