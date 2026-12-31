@@ -1,5 +1,21 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 20:01 Istanbul
+updated: 2026-12-31 22:01 Istanbul
+
+## J1909 İhracat Satış Temsilcisi
+- Mega Basım / Mega Print | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-31 22:01
+- url: https://www.linkedin.com/jobs/view/4505735120
+
+## J1908 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-31 22:01
+- url: https://www.linkedin.com/jobs/view/4505752664
+
+## J1907 Junior Export Specialist
+- JUVECO (Juvera - Radix) | Istanbul, Türkiye | LinkedIn | found 2026-12-31 22:01
+- url: https://www.linkedin.com/jobs/view/4505740179
+
+## J1906 Satış ve Pazarlama Uzmanı
+- Yaycılı Uluslararası Nakliyat | Buyukcekmece, Istanbul, Türkiye | LinkedIn | found 2026-12-31 22:01
+- url: https://www.linkedin.com/jobs/view/4505742697
 
 ## J1905 Export Sales Manager
 - Reform Sports ® | Greater Istanbul | LinkedIn | found 2026-12-31 20:01
@@ -1184,19 +1200,3 @@ updated: 2026-12-31 20:01 Istanbul
 ## J1610 İnşaat Proje Müdürü
 - RAFİNE Global | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 00:01
 - url: https://www.linkedin.com/jobs/view/4503889537
-
-## J1609 Trade Marketing Specialist (ASICS)
-- Marlin Spor | Istanbul, Türkiye | LinkedIn | found 2026-12-25 00:01
-- url: https://www.linkedin.com/jobs/view/4504994318
-
-## J1608 Retail & E-Commerce Manager – Mother & Baby Care
-- Intra Medical | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 22:01
-- url: https://www.linkedin.com/jobs/view/4504215885
-
-## J1607 Satış Geliştirme Müdürü
-- İzibiz Bilişim Teknolojileri A.Ş. | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 22:01
-- url: https://www.linkedin.com/jobs/view/4504220760
-
-## J1606 İhracat Müşteri Temsilcisi
-- ÇELİK ÇORAP SAN. VE TİC. A.Ş. | Bayrampasa, Istanbul, Türkiye | LinkedIn | found 2026-12-24 20:01
-- url: https://www.linkedin.com/jobs/view/4504205796

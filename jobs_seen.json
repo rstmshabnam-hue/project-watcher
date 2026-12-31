@@ -2181,52 +2181,16 @@
 "li:4505738852": 1798729282,
 "li:4505720954": 1798736475,
 "li:4505744404": 1798736475,
-"li:4507584327": 1798736475
+"li:4507584327": 1798736475,
+"li:4505742697": 1798743678,
+"li:4505740179": 1798743678,
+"li:4505752664": 1798743678,
+"li:4505735120": 1798743678
 },
-"counter": 1905,
-"last_run": 1798736475.0739565,
+"counter": 1909,
+"last_run": 1798743678.6706014,
 "initialized": true,
 "sent": [
-{
-"num": "J1606",
-"title": "İhracat Müşteri Temsilcisi",
-"company": "ÇELİK ÇORAP SAN. VE TİC. A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504205796",
-"location": "Bayrampasa, Istanbul, Türkiye",
-"t": 1798131684,
-"asian": false
-},
-{
-"num": "J1607",
-"title": "Satış Geliştirme Müdürü",
-"company": "İzibiz Bilişim Teknolojileri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504220760",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798138890,
-"asian": false
-},
-{
-"num": "J1608",
-"title": "Retail & E-Commerce Manager – Mother & Baby Care",
-"company": "Intra Medical",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504215885",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798138890,
-"asian": false
-},
-{
-"num": "J1609",
-"title": "Trade Marketing Specialist (ASICS)",
-"company": "Marlin Spor",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504994318",
-"location": "Istanbul, Türkiye",
-"t": 1798146070,
-"asian": false
-},
 {
 "num": "J1610",
 "title": "İnşaat Proje Müdürü",
@@ -5185,6 +5149,46 @@
 "url": "https://www.linkedin.com/jobs/view/4507584327",
 "location": "Greater Istanbul",
 "t": 1798736475,
+"asian": false
+},
+{
+"num": "J1906",
+"title": "Satış ve Pazarlama Uzmanı",
+"company": "Yaycılı Uluslararası Nakliyat",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505742697",
+"location": "Buyukcekmece, Istanbul, Türkiye",
+"t": 1798743678,
+"asian": false
+},
+{
+"num": "J1907",
+"title": "Junior Export Specialist",
+"company": "JUVECO (Juvera - Radix)",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505740179",
+"location": "Istanbul, Türkiye",
+"t": 1798743678,
+"asian": false
+},
+{
+"num": "J1908",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505752664",
+"location": "Greater Istanbul",
+"t": 1798743678,
+"asian": false
+},
+{
+"num": "J1909",
+"title": "İhracat Satış Temsilcisi",
+"company": "Mega Basım / Mega Print",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505735120",
+"location": "Avcilar, Istanbul, Türkiye",
+"t": 1798743678,
 "asian": false
 }
 ]
