@@ -1,5 +1,83 @@
 # Freelancer inbox (last 3 days, newest first)
-updated: 2026-12-31 12:32 Istanbul
+updated: 2026-12-31 13:32 Istanbul
+
+## F9988 Country-Pop Song Orchestration
+- found: 2026-12-31 13:32 | USD 30.0-250.0 fixed | bids: 6
+- skills: Audio Services, Music, Sound Design, Audio Production, Audio Engineering, Music Production
+- url: https://www.freelancer.com/projects/audio-engineering/Country-Pop-Song-Orchestration
+- I need my original pop song orchestrated into a warm, emotional country-pop arrangement with a conte
+
+## F9987 Verify Kandla Used Clothing Suppliers
+- found: 2026-12-31 13:32 | GBP 10.0-15.0 hourly | bids: 9
+- skills: Project Management, Supplier Sourcing, Logistics, Market Research, Supply Chain, B2B Marketing
+- url: https://www.freelancer.com/projects/market-research/Verify-Kandla-Used-Clothing-Suppliers
+- Find verified used-clothing recycling/sorting suppliers in Kandla SEZ (UK buyer) We are a UK clothin
+
+## F9986 STAR Python Expert Needed -- 4
+- found: 2026-12-31 13:32 | CAD 10.0-30.0 fixed | bids: 85
+- skills: Python, Django, Software Architecture, Software Development, Web Development, Backend Development
+- url: https://www.freelancer.com/projects/software-development/Python-Expert-Needed-40891167
+- I need an experienced Python developer to assist with a Python-based project. Please share your rele
+
+## F9985 Kandla Used Clothing Supplier Research
+- found: 2026-12-31 13:32 | GBP 10.0-15.0 hourly | bids: 12
+- skills: Internet Marketing, Research, Web Search, Supplier Sourcing, Logistics, Market Research
+- url: https://www.freelancer.com/projects/supplier-sourcing/Kandla-Used-Clothing-Supplier-Research
+- Find verified used-clothing recycling/sorting suppliers in Kandla SEZ (UK buyer) We are a UK clothi
+
+## F9984 Healthy Eating Article for Busy Adults
+- found: 2026-12-31 13:32 | GBP 10.0-15.0 hourly | bids: 46
+- skills: Ghostwriting, Article Writing, Article Rewriting, Health, Nutrition, Creative Writing
+- url: https://www.freelancer.com/projects/health/Healthy-Eating-Article-for-Busy
+- I need a short, engaging article of around 500 words about healthy eating for busy adults who want s
+
+## F9983 High-Converting Beauty Reels Scripts
+- found: 2026-12-31 13:32 | USD 250.0-750.0 fixed | bids: 33
+- skills: Copywriting, Marketing, Advertising, Creative Writing, Social Media Marketing, Brand Management
+- url: https://www.freelancer.com/projects/copywriting/High-Converting-Beauty-Reels-Scripts
+- I need engaging Instagram Reels scripts for beauty brands, created to promote products and increase 
+
+## F9982 Clear Product Description Writing
+- found: 2026-12-31 13:32 | INR 1500.0-12500.0 fixed | bids: 9
+- skills: Copywriting, Marketing, Ghostwriting, Product Descriptions, Content Writing, SEO Writing
+- url: https://www.freelancer.com/projects/seo-writing/Clear-Product-Description-Writing-40891195
+- I need product or service descriptions that clearly explain features and benefits, helping customers
+
+## F9981 EU Marketplace Legal Terms Review
+- found: 2026-12-31 13:32 | EUR 12.0-18.0 hourly | bids: 4
+- skills: Legal, Contracts, Legal Research, Legal Writing, Payment Processing, Legal Consultation
+- url: https://www.freelancer.com/projects/contracts/Marketplace-Legal-Terms-Review
+- I am looking for a European based lawyer to review the legal documents for an EU multi-vendor e-comm
+
+## F9980 HOT STAR Optimalkan Email Promosi Bisnis -- 2
+- found: 2026-12-31 13:32 | USD 15.0-25.0 hourly | bids: 2
+- skills: Copywriting, Data Processing, Data Entry, Excel, Web Search, Email Marketing
+- url: https://www.freelancer.com/projects/email-marketing/Optimalkan-Email-Promosi-Bisnis
+- Saya membutuhkan layanan email promosi untuk membantu meningkatkan penjualan atau jumlah pelanggan. 
+
+## F9979 STAR Restore Missing AzuraCast Stations
+- found: 2026-12-31 13:32 | USD 10.0-30.0 fixed | bids: 74
+- skills: Cloud Computing, Troubleshooting, Debugging, Web Development, API, Application Performance Monitoring
+- url: https://www.freelancer.com/projects/database-management/Restore-Missing-AzuraCast-Stations
+- I restored AzuraCast using a full AzuraCast system backup file, but the radio stations no longer app
+
+## F9978 PDF and Image Copy Typing
+- found: 2026-12-31 13:32 | INR 750.0-1250.0 hourly | bids: 3
+- skills: Data Entry, Proofreading, Editing, PDF, Word, Copy Typing
+- url: https://www.freelancer.com/projects/copy-typing/PDF-Image-Copy-Typing-40890670
+- I need assistance with copy typing content from PDF files or images into an accurate, editable digit
+
+## F9977 STAR Transcribe Study Notes to Google Docs
+- found: 2026-12-31 13:32 | INR 750.0-1250.0 hourly | bids: 11
+- skills: Data Entry, Proofreading, Excel, Transcription, Copy Typing, Writing
+- url: https://www.freelancer.com/projects/copy-typing/Transcribe-Study-Notes-Google-Docs
+- I need my handwritten class or study notes typed accurately into Google Docs. The output should be p
+
+## F9976 STAR Windows Local AI Environment Setup
+- found: 2026-12-31 13:32 | INR 400.0-750.0 hourly | bids: 14
+- skills: CUDA, AI (Artificial Intelligence) HW/SW, Website Build, AI Model Development, AI Development, Ollama
+- url: https://www.freelancer.com/projects/ai-hw-sw/Windows-Local-Environment-Setup
+- I need my Windows PC configured as a fully local AI development environment using Ollama, NVIDIA CUD
 
 ## F9975 Find a Buyer for My Website
 - found: 2026-12-31 12:32 | USD 10.0-30.0 fixed | bids: 10
@@ -4602,99 +4680,3 @@ updated: 2026-12-31 12:32 Istanbul
 - skills: Data Entry, Web Search, Sourcing
 - url: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Hiligaynon-Training
 - Summary: We are looking for native Hiligaynon speakers or experienced document sourcing specialists 
-
-## F9208 Hand-Drawn Product Illustration
-- found: 2026-12-28 12:32 | INR 1500.0-12500.0 fixed | bids: 14
-- skills: Illustration, Caricature & Cartoons, Creative Design, 2D Drawing, Drawing Artist, Art Direction (Bijutsu Kantoku)
-- url: https://www.freelancer.com/projects/drawing/Hand-Drawn-Product-Illustration
-- I need a hand-drawn illustration of a physical product, such as a tool or package. The drawing shoul
-
-## F9207 STAR Improve Website Business Content
-- found: 2026-12-28 12:32 | USD 3000.0-5000.0 fixed | bids: 12
-- skills: Data Entry, Excel, Word, Data Analytics
-- url: https://www.freelancer.com/projects/data-entry/Improve-Website-Business-Content
-- I need help writing or improving website or business content. The content should be clear, professio
-
-## F9206 STAR USA Based Company Owner or CFO for Non-Binding Letter of Interest and Collaboration
-- found: 2026-12-28 12:32 | USD 100.0-200.0 fixed | bids: 11
-- skills: Accounting, Excel, Financial Research, Finance, Financial Analysis
-- url: https://www.freelancer.com/projects/accounting/USA-Based-Company-Owner-CFO
-- I am looking for a USA based company owner or CFO to provide a non-binding letter of interest in con
-
-## F9205 Clear Content for Important Ideas
-- found: 2026-12-28 12:32 | INR 750.0-1250.0 hourly | bids: 20
-- skills: Copywriting, Proofreading, Technical Writing, Editing, Article Writing, Content Writing
-- url: https://www.freelancer.com/projects/article-writing/Clear-Content-for-Important-Ideas
-- I need writing or editing support to explain an important idea clearly for a first-time audience. Th
-
-## F9204 Dark Moody Album Art & Socials
-- found: 2026-12-28 12:32 | INR 3500.0-7000.0 fixed | bids: 20
-- skills: Graphic Design, Photoshop, Illustrator, Illustration, Adobe Illustrator, Album Design
-- url: https://www.freelancer.com/projects/album-design/Dark-Moody-Album-Art-Socials
-- I'm seeking a talented designer to create an album cover and accompanying social media graphics. The
-
-## F9203 Personal Story for Collaborative Book
-- found: 2026-12-28 12:32 | CAD 250.0-750.0 fixed | bids: 30
-- skills: Proofreading, Editing, Ghostwriting, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/writing/Personal-Story-for-Collaborative-Book
-- I need a heartfelt 10,000-word personal narrative for a five-chapter collaborative book. My contribu
-
-## F9202 Proofread My Book Naturally
-- found: 2026-12-28 12:32 | GBP 20.0-250.0 fixed | bids: 39
-- skills: Proofreading, Editing, Publishing, Creative Writing, English Spelling, English Grammar
-- url: https://www.freelancer.com/projects/editing/Proofread-Book-Naturally-fix
-- I need my book proofread for general adult readers. Please correct spelling, grammar, and punctuatio
-
-## F9201 One-to-One British English Conversation Lessons
-- found: 2026-12-28 12:32 | USD 10.0-60.0 fixed | bids: 0
-- skills: English Teaching, Language Tutoring, Public Speaking
-- url: https://www.freelancer.com/projects/english-teaching/One-One-British-English-Conversation
-- I want personalized one-to-one English speaking lessons to build my everyday conversation skills and
-
-## F9200 Business Blog Content Writer
-- found: 2026-12-28 12:32 | USD 250.0-750.0 fixed | bids: 42
-- skills: Copywriting, Blog, Marketing, Article Writing, Content Writing, Business Writing
-- url: https://www.freelancer.com/projects/blog-writing/Business-Blog-Content-Writer
-- I need engaging blog posts focused on Business and marketing for Small business owners. The content 
-
-## F9199 Meta Ads Audit & Growth Manager
-- found: 2026-12-28 12:32 | USD 2.0-8.0 hourly | bids: 42
-- skills: Internet Marketing, Google Adwords, Facebook Marketing, Marketing, Analytics, Social Media Marketing
-- url: https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Audit-Growth-Manager
-- # Meta Ads Specialist Needed – Campaign Audit & Ongoing Management (Hourly Payment) I am looking fo
-
-## F9198 Set Up Multi-Brand TR-069 ACS
-- found: 2026-12-28 12:32 | INR 12500.0-37500.0 fixed | bids: 12
-- skills: Linux, Computer Security, Cloud Computing, Cisco, Telecommunications Engineering, Network Administration
-- url: https://www.freelancer.com/projects/network-engineer/Set-Multi-Brand-ACS
-- I need a TR-069 ACS set up to remotely manage and configure customer routers across a mix of differe
-
-## F9197 Fun Adventure Children’s Book
-- found: 2026-12-28 12:32 | USD 250.0-750.0 fixed | bids: 35
-- skills: Editing, Ghostwriting, Fiction, Book Writing, Creative Writing, Content Writing
-- url: https://www.freelancer.com/projects/editing/Fun-Adventure-Children-Book-40886712
-- I need an original children’s book written for Ages 6–8. The story should be a fun adventure led by 
-
-## F9196 STAR Enter Invoice and Receipt Data
-- found: 2026-12-28 12:32 | INR 400.0-750.0 hourly | bids: 8
-- skills: Data Processing, Data Entry, Accounting, Excel, Photo Editing, Copy Typing
-- url: https://www.freelancer.com/projects/data-management/Enter-Invoice-Receipt-Data
-- I need accounting data entered from invoices and receipts currently provided as paper documents or p
-
-## F9195 HOT STAR Administrative Support, Scheduling & Communication
-- found: 2026-12-28 12:32 | USD 30.0-250.0 fixed | bids: 2
-- skills: Excel, Human Resources, Management, Time Management, Google Sheets, Administrative Support
-- url: https://www.freelancer.com/projects/administrative-support/Administrative-Support-Scheduling
-- My retail operation is expanding into a small training arm, and daily coordination is starting to sl
-
-## F9194 STAR Windows Remote Desktop Application Development
-- found: 2026-12-28 12:32 | INR 12500.0-37500.0 fixed | bids: 23
-- skills: C# Programming, User Interface / IA, Software Development, Network Administration, Network Security, Software Engineering
-- url: https://www.freelancer.com/projects/network-security/Windows-Remote-Desktop-Application
-- I'm looking for a skilled developer to create a remote desktop application specifically for Windows 
-
-## F9193 SEO for my tour and travel website.
-- found: 2026-12-28 12:32 | INR 1500.0-12500.0 fixed | bids: 76
-- skills: SEO, Link Building, Google Analytics, Analytics, Search Engine Marketing, SEO Auditing
-- url: https://www.freelancer.com/projects/seo/SEO-for-tour-travel-website
-- I need SEO work for my website to increase organic traffic from Google / AI and attract clients/cust
