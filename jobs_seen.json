@@ -2156,92 +2156,21 @@
 "li:4505383377": 1798678863,
 "li:4505725422": 1798700469,
 "li:4505708416": 1798707664,
-"li:4506701496": 1798707664
+"li:4506701496": 1798707664,
+"li:4505715991": 1798714873,
+"li:4506595997": 1798714873,
+"li:4505384562": 1798714873,
+"li:4505380257": 1798714873,
+"li:4506522335": 1798714873,
+"li:4491199780": 1798714873,
+"li:4507593045": 1798714873,
+"li:4507355898": 1798714873,
+"li:4505378339": 1798714873
 },
-"counter": 1884,
-"last_run": 1798707664.8533955,
+"counter": 1892,
+"last_run": 1798714873.6789358,
 "initialized": true,
 "sent": [
-{
-"num": "J1585",
-"title": "Sales Consultant - Dental Department",
-"company": "Hair Center of Turkey",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503898662",
-"location": "Bakırköy, Istanbul, Türkiye",
-"t": 1798110092,
-"asian": false
-},
-{
-"num": "J1586",
-"title": "Consumer Account Manager",
-"company": "ASUS",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504997216",
-"location": "Istanbul, Türkiye",
-"t": 1798117280,
-"asian": false
-},
-{
-"num": "J1587",
-"title": "Technical Sales Specialist",
-"company": "ELECTRA IC",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504214244",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798117280,
-"asian": false
-},
-{
-"num": "J1588",
-"title": "Bütçe ve Planlama Uzmanı",
-"company": "Arkas Holding",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4506162491",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1798117280,
-"asian": true
-},
-{
-"num": "J1589",
-"title": "Product Marketing Executive",
-"company": "Assan Panel",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4494640537",
-"location": "Tuzla, Istanbul, Türkiye",
-"t": 1798117280,
-"asian": true
-},
-{
-"num": "J1590",
-"title": "Inside Sales Representative",
-"company": "Forcerta",
-"source": "LinkedIn remote",
-"url": "https://www.linkedin.com/jobs/view/4503597097",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798117280,
-"asian": false
-},
-{
-"num": "J1591",
-"title": "Sales & Business Development Manager / CIS Region",
-"company": "Michael Page",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504209674",
-"location": "Istanbul, Türkiye",
-"t": 1798124472,
-"asian": false
-},
-{
-"num": "J1592",
-"title": "Territory Manager, Cardio Pulmonary",
-"company": "LivaNova",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504209346",
-"location": "Greater Istanbul",
-"t": 1798124472,
-"asian": false
-},
 {
 "num": "J1593",
 "title": "Sales Manager",
@@ -5160,6 +5089,86 @@
 "url": "https://www.linkedin.com/jobs/view/4506701496",
 "location": "Istanbul, Istanbul, Türkiye",
 "t": 1798707664,
+"asian": false
+},
+{
+"num": "J1885",
+"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
+"company": "MetropolMed",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505715991",
+"location": "Kartal, Istanbul, Türkiye",
+"t": 1798714873,
+"asian": true
+},
+{
+"num": "J1886",
+"title": "Campaign Executive",
+"company": "Yemeksepeti",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506595997",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798714873,
+"asian": false
+},
+{
+"num": "J1887",
+"title": "ÜST DÜZEY REKLAM UZMANI ARANIYOR",
+"company": "CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505384562",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798714873,
+"asian": false
+},
+{
+"num": "J1888",
+"title": "(Senior) E-Commerce Activation Manager, Consumer Products",
+"company": "L'Oréal",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506522335",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798714873,
+"asian": false
+},
+{
+"num": "J1889",
+"title": "Trade Marketing Specialist",
+"company": "Avon",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4491199780",
+"location": "Istanbul, Türkiye",
+"t": 1798714873,
+"asian": false
+},
+{
+"num": "J1890",
+"title": "Meta Reklam Yöneticisi",
+"company": "Reklam Ajansı",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507593045",
+"location": "Kadikoy, Istanbul, Türkiye",
+"t": 1798714873,
+"asian": false
+},
+{
+"num": "J1891",
+"title": "Marketing Manager",
+"company": "Aves A.Ş.",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507355898",
+"location": "Sarıyer, Istanbul, Türkiye",
+"t": 1798714873,
+"asian": false
+},
+{
+"num": "J1892",
+"title": "Ticari Pazarlama Müdürü",
+"company": "Wyser",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505378339",
+"location": "Şişli, Istanbul, Türkiye",
+"t": 1798714873,
 "asian": false
 }
 ]

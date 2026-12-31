@@ -1,5 +1,37 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2026-12-31 12:01 Istanbul
+updated: 2026-12-31 14:01 Istanbul
+
+## J1892 Ticari Pazarlama Müdürü
+- Wyser | Şişli, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4505378339
+
+## J1891 Marketing Manager
+- Aves A.Ş. | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4507355898
+
+## J1890 Meta Reklam Yöneticisi
+- Reklam Ajansı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4507593045
+
+## J1889 Trade Marketing Specialist
+- Avon | Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4491199780
+
+## J1888 (Senior) E-Commerce Activation Manager, Consumer Products
+- L'Oréal | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4506522335
+
+## J1887 ÜST DÜZEY REKLAM UZMANI ARANIYOR
+- CLİNCO İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4505384562
+
+## J1886 Campaign Executive
+- Yemeksepeti | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4506595997
+
+## J1885 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
+- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-31 14:01
+- url: https://www.linkedin.com/jobs/view/4505715991
 
 ## J1884 Senior Specialist - Sales / North Africa
 - Beko Corporate | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-31 12:01
@@ -1168,35 +1200,3 @@ updated: 2026-12-31 12:01 Istanbul
 ## J1593 Sales Manager
 - Daniya Technology | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
 - url: https://www.linkedin.com/jobs/view/4504223118
-
-## J1592 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4504209346
-
-## J1591 Sales & Business Development Manager / CIS Region
-- Michael Page | Istanbul, Türkiye | LinkedIn | found 2026-12-24 18:01
-- url: https://www.linkedin.com/jobs/view/4504209674
-
-## J1590 Inside Sales Representative
-- Forcerta | Istanbul, Istanbul, Türkiye | LinkedIn remote | found 2026-12-24 16:01
-- url: https://www.linkedin.com/jobs/view/4503597097
-
-## J1589 Product Marketing Executive (Asian side)
-- Assan Panel | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
-- url: https://www.linkedin.com/jobs/view/4494640537
-
-## J1588 Bütçe ve Planlama Uzmanı (Asian side)
-- Arkas Holding | Tuzla, Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
-- url: https://www.linkedin.com/jobs/view/4506162491
-
-## J1587 Technical Sales Specialist
-- ELECTRA IC | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
-- url: https://www.linkedin.com/jobs/view/4504214244
-
-## J1586 Consumer Account Manager
-- ASUS | Istanbul, Türkiye | LinkedIn | found 2026-12-24 16:01
-- url: https://www.linkedin.com/jobs/view/4504997216
-
-## J1585 Sales Consultant - Dental Department
-- Hair Center of Turkey | Bakırköy, Istanbul, Türkiye | LinkedIn | found 2026-12-24 14:01
-- url: https://www.linkedin.com/jobs/view/4503898662
