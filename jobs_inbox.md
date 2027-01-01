@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-02 00:01 Istanbul
+updated: 2027-01-02 02:01 Istanbul
 
 ## J1941 Fuar Satış Yöneticisi
 - Changer Agency | Istanbul, Türkiye | LinkedIn | found 2027-01-02 00:01
