@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 08:01 Istanbul
+updated: 2027-01-01 10:01 Istanbul
+
+## J1919 Satış Yöneticisi
+- Ahenk Laboratuvarı | Sisli, Istanbul, Türkiye | LinkedIn | found 2027-01-01 10:01
+- url: https://www.linkedin.com/jobs/view/4505755271
+
+## J1918 Field Sales Manager
+- Diageo Türkiye | Istanbul, Türkiye | LinkedIn | found 2027-01-01 10:01
+- url: https://www.linkedin.com/jobs/view/4483557428
+
+## J1917 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2027-01-01 10:01
+- url: https://www.linkedin.com/jobs/view/4505778749
 
 ## J1916 Kurumsal Satış Uzmanı (Lead) (Asian side)
 - SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2027-01-01 06:01
@@ -1188,15 +1200,3 @@ updated: 2027-01-01 08:01 Istanbul
 ## J1620 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
 - MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
 - url: https://www.linkedin.com/jobs/view/4505228697
-
-## J1619 Sous Chef
-- Zorlu Performans Sanatları Merkezi | Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
-- url: https://www.linkedin.com/jobs/view/4505238225
-
-## J1618 Acenteler satış yetkilisi
-- Gazella Turizm | Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
-- url: https://www.linkedin.com/jobs/view/4506336358
-
-## J1617 Key Account Manager
-- Gurvita | Doğal Kolajenli Gıda Üreticisi | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
-- url: https://www.linkedin.com/jobs/view/4506345207
