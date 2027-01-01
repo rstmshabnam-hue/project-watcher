@@ -1,6 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 04:00 Istanbul
-note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
+updated: 2027-01-01 06:01 Istanbul
+
+## J1916 Kurumsal Satış Uzmanı (Lead) (Asian side)
+- SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2027-01-01 06:01
+- url: https://www.linkedin.com/jobs/view/4507595716
+
+## J1915 Satış Uzmanı
+- Adecco | Istanbul, Türkiye | LinkedIn | found 2027-01-01 06:01
+- url: https://www.linkedin.com/jobs/view/4505747564
+
+## J1914 Satış ve Müşteri Yöneticisi (Asian side)
+- Otreka | Pendik, Istanbul, Türkiye | LinkedIn | found 2027-01-01 06:01
+- url: https://www.linkedin.com/jobs/view/4507823813
 
 ## J1913 Pazar Geliştirme Kıdemli Uzmanı
 - AGT Ağaç Sanayi ve Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn remote | found 2027-01-01 00:01
@@ -1189,15 +1200,3 @@ note: no site answered: fetch_linkedin 'business development OR partnerships OR 
 ## J1617 Key Account Manager
 - Gurvita | Doğal Kolajenli Gıda Üreticisi | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
 - url: https://www.linkedin.com/jobs/view/4506345207
-
-## J1616 Saha Satış Müdürü (Asian side)
-- İzibiz Bilişim Teknolojileri A.Ş. | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
-- url: https://www.linkedin.com/jobs/view/4506343177
-
-## J1615 Kurumsal Satış ve Bayi Geliştirme Müdürü
-- PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 10:01
-- url: https://www.linkedin.com/jobs/view/4486244341
-
-## J1614 Medical Sales Representative
-- Promed Clinic | Avcilar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 08:01
-- url: https://www.linkedin.com/jobs/view/4504220809

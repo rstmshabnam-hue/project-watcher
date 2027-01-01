@@ -2190,42 +2190,15 @@
 "li:4507591608": 1798750867,
 "li:4506716091": 1798750867,
 "li:4505740734": 1798750867,
-"li:4505760202": 1798758060
+"li:4505760202": 1798758060,
+"li:4507823813": 1798772461,
+"li:4505747564": 1798772461,
+"li:4507595716": 1798772461
 },
-"counter": 1913,
-"last_run": 1798765257.209276,
+"counter": 1916,
+"last_run": 1798772461.8510976,
 "initialized": true,
 "sent": [
-{
-"num": "J1614",
-"title": "Medical Sales Representative",
-"company": "Promed Clinic",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504220809",
-"location": "Avcilar, Istanbul, Türkiye",
-"t": 1798174868,
-"asian": false
-},
-{
-"num": "J1615",
-"title": "Kurumsal Satış ve Bayi Geliştirme Müdürü",
-"company": "PROMARC IÇ VE DIŞ TICARET LIMITED ŞIRKETI",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4486244341",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798182101,
-"asian": false
-},
-{
-"num": "J1616",
-"title": "Saha Satış Müdürü",
-"company": "İzibiz Bilişim Teknolojileri A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4506343177",
-"location": "Maltepe, Istanbul, Türkiye",
-"t": 1798182101,
-"asian": true
-},
 {
 "num": "J1617",
 "title": "Key Account Manager",
@@ -5195,6 +5168,36 @@
 "location": "Istanbul, Türkiye",
 "t": 1798750867,
 "asian": false
+},
+{
+"num": "J1914",
+"title": "Satış ve Müşteri Yöneticisi",
+"company": "Otreka",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507823813",
+"location": "Pendik, Istanbul, Türkiye",
+"t": 1798772461,
+"asian": true
+},
+{
+"num": "J1915",
+"title": "Satış Uzmanı",
+"company": "Adecco",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505747564",
+"location": "Istanbul, Türkiye",
+"t": 1798772461,
+"asian": false
+},
+{
+"num": "J1916",
+"title": "Kurumsal Satış Uzmanı (Lead)",
+"company": "SETCARD",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507595716",
+"location": "Üsküdar, Istanbul, Türkiye",
+"t": 1798772461,
+"asian": true
 }
 ]
 }
