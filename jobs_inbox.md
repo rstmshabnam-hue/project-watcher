@@ -1,5 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 22:01 Istanbul
+updated: 2027-01-02 00:01 Istanbul
+
+## J1941 Fuar Satış Yöneticisi
+- Changer Agency | Istanbul, Türkiye | LinkedIn | found 2027-01-02 00:01
+- url: https://www.linkedin.com/jobs/view/4506015083
+
+## J1940 TikTok Commerce - Senior Account Manager
+- TikTok | Istanbul, Türkiye | LinkedIn | found 2027-01-02 00:01
+- url: https://www.linkedin.com/jobs/view/4507115344
+
+## J1939 Territory Manager, Cardio Pulmonary
+- LivaNova | Greater Istanbul | LinkedIn | found 2027-01-02 00:01
+- url: https://www.linkedin.com/jobs/view/4506013206
 
 ## J1938 Restaurant Hostess
 - Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2027-01-01 22:01
@@ -1108,27 +1120,3 @@ updated: 2027-01-01 22:01 Istanbul
 ## J1662 Tüketici Lastikleri İstanbul Bölge Satış Müdürü
 - YUKE | Istanbul, Türkiye | LinkedIn | found 2026-12-26 10:01
 - url: https://www.linkedin.com/jobs/view/4504262605
-
-## J1661 Kurumsal Satış ve İş Geliştirme Uzmanı
-- Akmut Digital | Mersin, İçel, Türkiye | LinkedIn remote | found 2026-12-26 00:01
-- url: https://www.linkedin.com/jobs/view/4504278235
-
-## J1660 International Dental Sales Consultants
-- Inci Dis International | Kagithane, Istanbul, Türkiye | LinkedIn | found 2026-12-26 00:01
-- url: https://www.linkedin.com/jobs/view/4504264630
-
-## J1659 Postdoctoral Researcher
-- Yıldız Technical University | Istanbul, Türkiye | LinkedIn | found 2026-12-26 00:01
-- url: https://www.linkedin.com/jobs/view/4504280143
-
-## J1658 Satış Operasyonları Sorumlusu (Asian side)
-- İzibiz Bilişim Teknolojileri A.Ş. | Maltepe, Istanbul, Türkiye | LinkedIn | found 2026-12-26 00:01
-- url: https://www.linkedin.com/jobs/view/4504273212
-
-## J1657 Marketing Manager - Neuromodulation
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 22:01
-- url: https://www.linkedin.com/jobs/view/4504272436
-
-## J1656 Territory Manager, Cardio Pulmonary
-- LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 22:01
-- url: https://www.linkedin.com/jobs/view/4504270536

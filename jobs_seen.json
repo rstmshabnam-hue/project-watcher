@@ -2219,42 +2219,15 @@
 "li:4476344143": 1798822869,
 "li:4492484165": 1798822869,
 "li:4420600871": 1798822869,
-"li:4492433032": 1798830067
+"li:4492433032": 1798830067,
+"li:4506013206": 1798837270,
+"li:4507115344": 1798837270,
+"li:4506015083": 1798837270
 },
-"counter": 1938,
-"last_run": 1798830067.51526,
+"counter": 1941,
+"last_run": 1798837270.9900246,
 "initialized": true,
 "sent": [
-{
-"num": "J1639",
-"title": "Veritabanı Teknik Hizmet Danışmanı",
-"company": "KoçSistem",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504252860",
-"location": "Istanbul, Türkiye",
-"t": 1798203669,
-"asian": false
-},
-{
-"num": "J1640",
-"title": "Business Excellence Executive",
-"company": "Viatris",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4506342726",
-"location": "Ortaköy, Istanbul, Türkiye",
-"t": 1798210881,
-"asian": false
-},
-{
-"num": "J1641",
-"title": "Strateji ve İş Geliştirme Uzmanı",
-"company": "İlko Pharmaceuticals",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504250611",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798210881,
-"asian": false
-},
 {
 "num": "J1642",
 "title": "Dijital Pazarlama Uzmanı",
@@ -5223,6 +5196,36 @@
 "url": "https://www.linkedin.com/jobs/view/4492433032",
 "location": "Istanbul, Türkiye",
 "t": 1798830067,
+"asian": false
+},
+{
+"num": "J1939",
+"title": "Territory Manager, Cardio Pulmonary",
+"company": "LivaNova",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506013206",
+"location": "Greater Istanbul",
+"t": 1798837270,
+"asian": false
+},
+{
+"num": "J1940",
+"title": "TikTok Commerce - Senior Account Manager",
+"company": "TikTok",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507115344",
+"location": "Istanbul, Türkiye",
+"t": 1798837270,
+"asian": false
+},
+{
+"num": "J1941",
+"title": "Fuar Satış Yöneticisi",
+"company": "Changer Agency",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506015083",
+"location": "Istanbul, Türkiye",
+"t": 1798837270,
 "asian": false
 }
 ]
