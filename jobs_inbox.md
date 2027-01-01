@@ -1,6 +1,29 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 16:01 Istanbul
-note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
+updated: 2027-01-01 18:01 Istanbul
+
+## J1928 Satış Uzmanı
+- Adecco | Gaziantep, Türkiye | LinkedIn remote | found 2027-01-01 18:01
+- url: https://www.linkedin.com/jobs/view/4505733447
+
+## J1927 Sales Specialist - Perten Türkiye (Ankara)
+- PerkinElmer | Ankara, Ankara, Türkiye | LinkedIn remote | found 2027-01-01 18:01
+- url: https://www.linkedin.com/jobs/view/4391622881
+
+## J1926 Satış ve Pazarlama Temsilcisi
+- yazılım | Esenler, Istanbul, Türkiye | LinkedIn | found 2027-01-01 18:01
+- url: https://www.linkedin.com/jobs/view/4505798585
+
+## J1925 Sağlık Teknik Personeli
+- Tuğra Sigorta | Bagcilar, Istanbul, Türkiye | LinkedIn | found 2027-01-01 18:01
+- url: https://www.linkedin.com/jobs/view/4505761140
+
+## J1924 Viatris Representative - CV (Afyonkarahisar)
+- Viatris | Greater Istanbul | LinkedIn | found 2027-01-01 18:01
+- url: https://www.linkedin.com/jobs/view/4500817154
+
+## J1923 International Sales Specialist – Middle East & CIS Markets
+- PaMaRa Group | Istanbul, Türkiye | LinkedIn | found 2027-01-01 18:01
+- url: https://www.linkedin.com/jobs/view/4505782982
 
 ## J1922 Traditional Trade Sales Supervisor, Istanbul (Europe)
 - Brown-Forman | Greater Istanbul | LinkedIn | found 2027-01-01 14:01
@@ -1133,31 +1156,3 @@ note: no site answered: fetch_linkedin 'business development OR partnerships OR 
 ## J1640 Business Excellence Executive
 - Viatris | Ortaköy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
 - url: https://www.linkedin.com/jobs/view/4506342726
-
-## J1639 Veritabanı Teknik Hizmet Danışmanı
-- KoçSistem | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4504252860
-
-## J1638 -Sales Specialist (Asian side)
-- KTM | Kadıköy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4504251949
-
-## J1637 Export Sales Jr. Specialist (Asian side)
-- Sincanlı | Ümraniye, Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4505248268
-
-## J1636 Uluslararası Satış ve İş Geliştirme Uzmanı - Havacılık Teknolojileri
-- Junosis Technology | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4504258600
-
-## J1635 Denizyolu Satış Uzmanı - İstanbul
-- Yusen Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4506348855
-
-## J1634 Havayolu Satış Uzmanı - İstanbul
-- Yusen Logistics | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4506345926
-
-## J1633 İhracat Müdürü
-- PınarOnline | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
-- url: https://www.linkedin.com/jobs/view/4504255677

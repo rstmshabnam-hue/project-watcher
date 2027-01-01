@@ -2199,72 +2199,20 @@
 "li:4505755271": 1798786873,
 "li:4507593299": 1798801264,
 "li:4506747504": 1798801264,
-"li:4506731890": 1798801264
+"li:4506731890": 1798801264,
+"li:4505782982": 1798815666,
+"li:4500817154": 1798815666,
+"li:4505761140": 1798815666,
+"li:4483557180": 1798815666,
+"li:4505798585": 1798815666,
+"li:4391622881": 1798815666,
+"li:4490733956": 1798815666,
+"li:4505733447": 1798815666
 },
-"counter": 1922,
-"last_run": 1798808465.2960653,
+"counter": 1928,
+"last_run": 1798815666.8066096,
 "initialized": true,
 "sent": [
-{
-"num": "J1623",
-"title": "E-Ticaret Satış ve Pazarlama Kıdemli Uzmanı/Yönetmeni",
-"company": "TURK EGITIM VAKFI",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504214255",
-"location": "Istanbul, Türkiye",
-"t": 1798189268,
-"asian": false
-},
-{
-"num": "J1624",
-"title": "İhracat Satış Yöneticisi",
-"company": "Balmy",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504258369",
-"location": "Istanbul, Istanbul, Türkiye",
-"t": 1798189268,
-"asian": false
-},
-{
-"num": "J1625",
-"title": "Key Account Manager",
-"company": "Fuodix",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504246809",
-"location": "Sisli, Istanbul, Türkiye",
-"t": 1798189268,
-"asian": false
-},
-{
-"num": "J1626",
-"title": "Sales Manager(MJ001731)",
-"company": "GRG Banking Equipment (HK) Co. Limited.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505233676",
-"location": "Istanbul, Türkiye",
-"t": 1798196491,
-"asian": false
-},
-{
-"num": "J1627",
-"title": "KEY ACCOUNT MANAGER",
-"company": "Kozmoklinik",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4504247911",
-"location": "Atasehir, Istanbul, Türkiye",
-"t": 1798196491,
-"asian": false
-},
-{
-"num": "J1628",
-"title": "Satış Yöneticisi",
-"company": "Özak GYO",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4506336457",
-"location": "Istanbul, Türkiye",
-"t": 1798196491,
-"asian": false
-},
 {
 "num": "J1629",
 "title": "Media Advertising Sales Executive",
@@ -5203,6 +5151,66 @@
 "url": "https://www.linkedin.com/jobs/view/4506731890",
 "location": "Greater Istanbul",
 "t": 1798801264,
+"asian": false
+},
+{
+"num": "J1923",
+"title": "International Sales Specialist – Middle East & CIS Markets",
+"company": "PaMaRa Group",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505782982",
+"location": "Istanbul, Türkiye",
+"t": 1798815666,
+"asian": false
+},
+{
+"num": "J1924",
+"title": "Viatris Representative - CV (Afyonkarahisar)",
+"company": "Viatris",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4500817154",
+"location": "Greater Istanbul",
+"t": 1798815666,
+"asian": false
+},
+{
+"num": "J1925",
+"title": "Sağlık Teknik Personeli",
+"company": "Tuğra Sigorta",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505761140",
+"location": "Bagcilar, Istanbul, Türkiye",
+"t": 1798815666,
+"asian": false
+},
+{
+"num": "J1926",
+"title": "Satış ve Pazarlama Temsilcisi",
+"company": "yazılım",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4505798585",
+"location": "Esenler, Istanbul, Türkiye",
+"t": 1798815666,
+"asian": false
+},
+{
+"num": "J1927",
+"title": "Sales Specialist - Perten Türkiye (Ankara)",
+"company": "PerkinElmer",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4391622881",
+"location": "Ankara, Ankara, Türkiye",
+"t": 1798815666,
+"asian": false
+},
+{
+"num": "J1928",
+"title": "Satış Uzmanı",
+"company": "Adecco",
+"source": "LinkedIn remote",
+"url": "https://www.linkedin.com/jobs/view/4505733447",
+"location": "Gaziantep, Türkiye",
+"t": 1798815666,
 "asian": false
 }
 ]
