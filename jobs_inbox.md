@@ -1,5 +1,5 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 06:01 Istanbul
+updated: 2027-01-01 08:01 Istanbul
 
 ## J1916 Kurumsal Satış Uzmanı (Lead) (Asian side)
 - SETCARD | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2027-01-01 06:01
