@@ -2196,42 +2196,15 @@
 "li:4507595716": 1798772461,
 "li:4505778749": 1798786873,
 "li:4483557428": 1798786873,
-"li:4505755271": 1798786873
+"li:4505755271": 1798786873,
+"li:4507593299": 1798801264,
+"li:4506747504": 1798801264,
+"li:4506731890": 1798801264
 },
-"counter": 1919,
-"last_run": 1798794093.3047137,
+"counter": 1922,
+"last_run": 1798801264.9193723,
 "initialized": true,
 "sent": [
-{
-"num": "J1620",
-"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4505228697",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1798189268,
-"asian": true
-},
-{
-"num": "J1621",
-"title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)",
-"company": "MetropolMed",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4506340253",
-"location": "Kartal, Istanbul, Türkiye",
-"t": 1798189268,
-"asian": true
-},
-{
-"num": "J1622",
-"title": "Pazarlama Uzmanı",
-"company": "OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş.",
-"source": "LinkedIn",
-"url": "https://www.linkedin.com/jobs/view/4503898751",
-"location": "Istanbul, Türkiye",
-"t": 1798189268,
-"asian": false
-},
 {
 "num": "J1623",
 "title": "E-Ticaret Satış ve Pazarlama Kıdemli Uzmanı/Yönetmeni",
@@ -5200,6 +5173,36 @@
 "url": "https://www.linkedin.com/jobs/view/4505755271",
 "location": "Sisli, Istanbul, Türkiye",
 "t": 1798786873,
+"asian": false
+},
+{
+"num": "J1920",
+"title": "License Owner, Istanbul",
+"company": "Stranger Soccer",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4507593299",
+"location": "Istanbul, Türkiye",
+"t": 1798801264,
+"asian": false
+},
+{
+"num": "J1921",
+"title": "Ürün Yöneticisi (Product Manager)",
+"company": "Mettler-Toledo International, Inc",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506747504",
+"location": "Istanbul, Istanbul, Türkiye",
+"t": 1798801264,
+"asian": false
+},
+{
+"num": "J1922",
+"title": "Traditional Trade Sales Supervisor, Istanbul (Europe)",
+"company": "Brown-Forman",
+"source": "LinkedIn",
+"url": "https://www.linkedin.com/jobs/view/4506731890",
+"location": "Greater Istanbul",
+"t": 1798801264,
 "asian": false
 }
 ]

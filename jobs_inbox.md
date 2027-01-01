@@ -1,6 +1,17 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 12:01 Istanbul
-note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
+updated: 2027-01-01 14:01 Istanbul
+
+## J1922 Traditional Trade Sales Supervisor, Istanbul (Europe)
+- Brown-Forman | Greater Istanbul | LinkedIn | found 2027-01-01 14:01
+- url: https://www.linkedin.com/jobs/view/4506731890
+
+## J1921 Ürün Yöneticisi (Product Manager)
+- Mettler-Toledo International, Inc | Istanbul, Istanbul, Türkiye | LinkedIn | found 2027-01-01 14:01
+- url: https://www.linkedin.com/jobs/view/4506747504
+
+## J1920 License Owner, Istanbul
+- Stranger Soccer | Istanbul, Türkiye | LinkedIn | found 2027-01-01 14:01
+- url: https://www.linkedin.com/jobs/view/4507593299
 
 ## J1919 Satış Yöneticisi
 - Ahenk Laboratuvarı | Sisli, Istanbul, Türkiye | LinkedIn | found 2027-01-01 10:01
