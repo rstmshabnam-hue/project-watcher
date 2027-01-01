@@ -1,5 +1,6 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 02:01 Istanbul
+updated: 2027-01-01 04:00 Istanbul
+note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
 
 ## J1913 Pazar Geliştirme Kıdemli Uzmanı
 - AGT Ağaç Sanayi ve Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn remote | found 2027-01-01 00:01
