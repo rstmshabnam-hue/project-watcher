@@ -1,5 +1,6 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 14:01 Istanbul
+updated: 2027-01-01 16:01 Istanbul
+note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
 
 ## J1922 Traditional Trade Sales Supervisor, Istanbul (Europe)
 - Brown-Forman | Greater Istanbul | LinkedIn | found 2027-01-01 14:01
@@ -1160,31 +1161,3 @@ updated: 2027-01-01 14:01 Istanbul
 ## J1633 İhracat Müdürü
 - PınarOnline | Istanbul, Türkiye | LinkedIn | found 2026-12-25 16:01
 - url: https://www.linkedin.com/jobs/view/4504255677
-
-## J1632 Satış Sorumlusu
-- Selcuk Metal Group Company | Karatay, Konya, Türkiye | LinkedIn remote | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4504234120
-
-## J1631 Satış ve Pazarlama Uzmanı
-- Catering Network Türkiye | Atasehir, Istanbul, Türkiye | LinkedIn remote | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4504213887
-
-## J1630 EBYS Satış Uzmanı / Satış Yöneticisi
-- Disun Yazılım Hizmetleri | İzmir, İzmir, Türkiye | LinkedIn remote | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4503889437
-
-## J1629 Media Advertising Sales Executive
-- Persiana Media Group | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4506342420
-
-## J1628 Satış Yöneticisi
-- Özak GYO | Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4506336457
-
-## J1627 KEY ACCOUNT MANAGER
-- Kozmoklinik | Atasehir, Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4504247911
-
-## J1626 Sales Manager(MJ001731)
-- GRG Banking Equipment (HK) Co. Limited. | Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
-- url: https://www.linkedin.com/jobs/view/4505233676
