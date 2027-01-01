@@ -1,5 +1,6 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 10:01 Istanbul
+updated: 2027-01-01 12:01 Istanbul
+note: no site answered: fetch_linkedin 'business development OR partnerships OR partnership manager': HTTP Error 429: Too Many Requests; fetch_linkedin 'key account manager OR account manager OR account executive': HTTP Error 429: Too Many Requests; fetch_linkedin 'sales operations OR commercial specialist OR B2B sales': HTTP Error 429: Too Many Requests
 
 ## J1919 Satış Yöneticisi
 - Ahenk Laboratuvarı | Sisli, Istanbul, Türkiye | LinkedIn | found 2027-01-01 10:01
@@ -1176,27 +1177,3 @@ updated: 2027-01-01 10:01 Istanbul
 ## J1626 Sales Manager(MJ001731)
 - GRG Banking Equipment (HK) Co. Limited. | Istanbul, Türkiye | LinkedIn | found 2026-12-25 14:01
 - url: https://www.linkedin.com/jobs/view/4505233676
-
-## J1625 Key Account Manager
-- Fuodix | Sisli, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
-- url: https://www.linkedin.com/jobs/view/4504246809
-
-## J1624 İhracat Satış Yöneticisi
-- Balmy | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
-- url: https://www.linkedin.com/jobs/view/4504258369
-
-## J1623 E-Ticaret Satış ve Pazarlama Kıdemli Uzmanı/Yönetmeni
-- TURK EGITIM VAKFI | Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
-- url: https://www.linkedin.com/jobs/view/4504214255
-
-## J1622 Pazarlama Uzmanı
-- OPT Bilişim Hizmetleri ve Elektronik Ticaret A.Ş. | Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
-- url: https://www.linkedin.com/jobs/view/4503898751
-
-## J1621 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
-- url: https://www.linkedin.com/jobs/view/4506340253
-
-## J1620 Dijital Pazarlama Uzmanı (Digital Marketing Specialist) (Asian side)
-- MetropolMed | Kartal, Istanbul, Türkiye | LinkedIn | found 2026-12-25 12:01
-- url: https://www.linkedin.com/jobs/view/4505228697
