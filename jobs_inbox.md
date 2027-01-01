@@ -1,5 +1,9 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 20:01 Istanbul
+updated: 2027-01-01 22:01 Istanbul
+
+## J1938 Restaurant Hostess
+- Raffles Hotels & Resorts | Istanbul, Türkiye | LinkedIn | found 2027-01-01 22:01
+- url: https://www.linkedin.com/jobs/view/4492433032
 
 ## J1937 Manager of Collections
 - GA Telesis | Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
@@ -1128,11 +1132,3 @@ updated: 2027-01-01 20:01 Istanbul
 ## J1656 Territory Manager, Cardio Pulmonary
 - LivaNova | Greater Istanbul | LinkedIn | found 2026-12-25 22:01
 - url: https://www.linkedin.com/jobs/view/4504270536
-
-## J1655 Medical Advisor (Asian side)
-- Zenrota | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2026-12-25 20:01
-- url: https://www.linkedin.com/jobs/view/4506367146
-
-## J1654 Marmara Region Sales Manager
-- ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-25 20:01
-- url: https://www.linkedin.com/jobs/view/4506363241
