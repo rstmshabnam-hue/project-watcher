@@ -1,5 +1,41 @@
 # LinkedIn jobs inbox (last 7 days, newest first)
-updated: 2027-01-01 18:01 Istanbul
+updated: 2027-01-01 20:01 Istanbul
+
+## J1937 Manager of Collections
+- GA Telesis | Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4420600871
+
+## J1936 Style Maker - Emaar
+- Golden Goose | Greater Istanbul | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4492484165
+
+## J1935 Chinese Restaurant Manager
+- Shangri-La Group | Greater Istanbul | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4476344143
+
+## J1934 Tenure-track faculty position in polymer chemistry and science
+- Crosslinked | Greater Istanbul | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4506791292
+
+## J1933 İlaç Satış Temsilcisi
+- PARS PHARMA İlaç Tanıtım ve Pazarlama Ltd. | Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4506008115
+
+## J1932 International Medical Sales Advisor – Russian & English (Asian side)
+- Zenrota | Üsküdar, Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4506004217
+
+## J1931 Boutique Manager – Emaar
+- Cartier | Istanbul, Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4475102128
+
+## J1930 Commercial Category Lead (F/M/X)
+- Mondelēz International | Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4484460120
+
+## J1929 EY Parthenon Türkiye - Mergers & Acquisitions Senior / Manager
+- EY-Parthenon | Istanbul, Istanbul, Türkiye | LinkedIn | found 2027-01-01 20:01
+- url: https://www.linkedin.com/jobs/view/4474033634
 
 ## J1928 Satış Uzmanı
 - Adecco | Gaziantep, Türkiye | LinkedIn remote | found 2027-01-01 18:01
@@ -1100,59 +1136,3 @@ updated: 2027-01-01 18:01 Istanbul
 ## J1654 Marmara Region Sales Manager
 - ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-25 20:01
 - url: https://www.linkedin.com/jobs/view/4506363241
-
-## J1653 Saha Satış Personeli
-- HMS Hotel Software | Denizli, Denizli, Türkiye | LinkedIn remote | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4504268296
-
-## J1652 Kilit Müşteri Yöneticisi(Ankara)
-- MultiSport Türkiye | Ankara, Türkiye | LinkedIn remote | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4504259577
-
-## J1651 Sales Representative (English)
-- Think Teknoloji Danışmanlık | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4504255899
-
-## J1650 Service Sales Support Representative (German Speaker)
-- Eaton | Greater Istanbul | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4495472736
-
-## J1649 Marketing Communication Lead
-- Groupe SEB | Sarıyer, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4504245829
-
-## J1648 Sales & Trade Marketing Planner
-- Mondelēz International | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4506343618
-
-## J1647 E-ticaret Uzmanı
-- Ticaretus E-ticaret Danışmanlığı | Kadikoy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4506353119
-
-## J1646 Growth Specialist (New Grad)
-- Agave Games | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4504263535
-
-## J1645 Marketing Specialist
-- ABB | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4506344585
-
-## J1644 Growth Manager - New Grad
-- Good Job Games | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4446577248
-
-## J1643 GROWTH MARKETING MANAGER
-- Astera Career and Consultancy | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4506354281
-
-## J1642 Dijital Pazarlama Uzmanı
-- Allbatross Securities | Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4506354111
-
-## J1641 Strateji ve İş Geliştirme Uzmanı
-- İlko Pharmaceuticals | Istanbul, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4504250611
-
-## J1640 Business Excellence Executive
-- Viatris | Ortaköy, Istanbul, Türkiye | LinkedIn | found 2026-12-25 18:01
-- url: https://www.linkedin.com/jobs/view/4506342726
